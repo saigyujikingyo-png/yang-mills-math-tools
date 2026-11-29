@@ -133,10 +133,15 @@ def verify(files):
         for module in CALCULATIONS:
             command([sys.executable, "-B", "-m", "scalar." + module], cwd=root, env=env)
         # Exercise the exported catalogue even when the original research tree is absent.
-        route = json.loads(command([sys.executable, "-B", "math_tools/tool.py", "route",
-                                    "neutral-cutoff"], cwd=root, env=env).stdout)
-        if not all((root/p).is_file() for c in route["steps"] for p in c["notes"] + c["code"]):
-            raise RuntimeError("公开组合链有失效的代码或文档链接")
+        catalog = read_json(root / "math_tools/catalog.json")
+        audited = read_json(root / "math_tools/.runtime/lean.json")["axioms"]
+        for key, card in catalog["cards"].items():
+            if not all((root/p).is_file() for p in card["notes"] + card["code"]):
+                raise RuntimeError(f"公开工具 {key} 有失效的代码或文档链接")
+            if set(card.get("lean", [])) - audited.keys():
+                raise RuntimeError(f"公开工具 {key} 引用了未通过公理核验的 Lean 定理")
+        for key in catalog["routes"]:
+            command([sys.executable, "-B", "math_tools/tool.py", "route", key], cwd=root, env=env)
 
 
 def local_commit(files, fingerprint, prev):
