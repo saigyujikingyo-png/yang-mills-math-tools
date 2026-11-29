@@ -20,6 +20,13 @@ import YMTools
 #print axioms YMTools.endpoint_relative_budget
 #print axioms YMTools.circle_change_budget
 #print axioms YMTools.circle_loss_product
+#print axioms YMTools.replica_error_budget
+
+-- Binary symmetric channel, unit amplitude, flip probability 1/5.
+example (e : Rat) (he : 0 ≤ e) (hm : (8/25 : Rat)^2 ≤ 2*(8/25)*e) : (4/25 : Rat) ≤ e := by
+  exact YMTools.replica_error_budget (8/25) (8/25) (8/25) (8/25) e (4/25)
+    (by decide +kernel) (by decide +kernel) he (by decide +kernel) (by decide +kernel) hm
+    (by decide +kernel)
 
 -- A positive on-circle loss can be exactly offset by a change of circle.
 example (u next loss : Rat) (hl : (1/10 : Rat) ≤ loss) (hu : next ≤ 4/5)

@@ -354,4 +354,21 @@ theorem circle_loss_product (u factor : Nat → R) (n : Nat)
     grind
 end
 
+section
+variable {R : Type} [CommRing R] [LE R] [LT R]
+    [LawfulOrderLT R] [IsLinearOrder R] [OrderedRing R]
+
+/-- Normalize a replica witness with an upper bound on u Q and a lower bound
+on its nonnegative signal. The conditional bridge moment inequality is explicit. -/
+theorem replica_error_budget (p lo weight cap e d : R)
+    (hlo : 0 ≤ lo) (hp : lo ≤ p) (he : 0 ≤ e) (hc : 0 < cap) (hw : weight ≤ cap)
+    (hm : p^2 ≤ 2*weight*e) (hb : 2*cap*d ≤ lo^2) : d ≤ e := by
+  have h₁ := OrderedRing.mul_nonneg (show 0 ≤ p-lo by grind) (show 0 ≤ p+lo by grind)
+  have h₂ := OrderedRing.mul_le_mul_of_nonneg_right hw he
+  apply Classical.byContradiction
+  intro hbad
+  have h₃ := OrderedRing.mul_pos hc (show 0 < d-e by grind)
+  grind
+end
+
 end YMTools

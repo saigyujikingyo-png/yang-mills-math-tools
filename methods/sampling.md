@@ -16,7 +16,7 @@
 
 ## Lean
 
-`YMTools.band_witness_gain` · `YMTools.endpoint_relative_budget` · `YMTools.circle_change_budget` · `YMTools.circle_loss_product`
+`YMTools.band_witness_gain` · `YMTools.endpoint_relative_budget` · `YMTools.circle_change_budget` · `YMTools.circle_loss_product` · `YMTools.replica_error_budget`
 
 [Source](../math_tools/lean/YMTools.lean)
 
