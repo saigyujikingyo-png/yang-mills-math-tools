@@ -27,7 +27,7 @@ Write `S₂(r) = 2 log Z(r) − log Z(2r)`. Lean also verifies that after J doub
 
 ## Find the tools for a research stage
 
-To find the tools for a recorded research stage, run `python3 -B math_tools/tool.py stage` or supply its number. The output shows curated methods, proofs, sources that changed after review and open assumptions. The public stage table contains the stages represented in this release.
+To find the tools for a recorded research stage, run `python3 -B math_tools/tool.py stage` or supply its number. The output shows curated methods, proofs, sources that changed after review and open assumptions. The five groups covering stages 113 through 156 also support topic lookup when a stage has no dedicated method card.
 
 The route `python3 -B math_tools/tool.py route endpoint-to-spectrum` starts from an on-circle lower bound for the loss of an endpoint observable. It includes the change of measure when the time circle is extended. For example, a loss of one ninth is exactly offset by a change-of-measure factor of nine eighths. To combine a workspace theorem with this library, run `python3 -B math_tools/tool.py explore --with-module MyLemma.lean proof.lean` with both imports in the proof. [Endpoint estimates](methods/sampling.md) · [Spectral criterion](methods/phase-test.md)
 
@@ -77,3 +77,6 @@ The research host checks for changes every minute while its monitor is running. 
 | 一百三十六 | [phase-test](methods/phase-test.md) | 假设和适用条件见相应工具卡 |
 | 一百五十一 | [sampling](methods/sampling.md) | 假设和适用条件见相应工具卡 |
 | 一百五十六 | [sampling](methods/sampling.md) | 假设和适用条件见相应工具卡 |
+| 一百五十八 | [sampling](methods/sampling.md) | 假设和适用条件见相应工具卡 |
+| 一百五十九 | [phase-test](methods/phase-test.md) | 假设和适用条件见相应工具卡 |
+| 一百六十一 | [sampling](methods/sampling.md) | 假设和适用条件见相应工具卡 |

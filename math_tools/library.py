@@ -203,7 +203,7 @@ def stage_tools(catalog, notes, rows, label=None):
     related = {k for note in stage_notes.values() for k in note["related"]} - direct
     routes = {}
     for key, route in catalog["routes"].items():
-        if route["check"] in direct:
+        if route["check"] in direct or (key in sections and direct.intersection(route.get("cards", []))):
             basis = "本阶段工具卡"
         elif key in sections:
             basis = "按主索引摘要编排"
