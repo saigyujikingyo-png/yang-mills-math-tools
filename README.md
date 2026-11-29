@@ -66,3 +66,8 @@ The research host checks for changes every minute while its monitor is running. 
 | 一百零四 | [spin-cutoff](methods/spin-cutoff.md) | 假设和适用条件见相应工具卡 |
 | 一百零五 | [spin-cutoff](methods/spin-cutoff.md) · [neutral-wall](methods/neutral-wall.md) | 假设和适用条件见相应工具卡 |
 | 一百一十二 | [short-circle](methods/short-circle.md) · [finite-spectra](methods/finite-spectra.md) | 假设和适用条件见相应工具卡 |
+| 一百二十二 | [phase-test](methods/phase-test.md) | 假设和适用条件见相应工具卡 |
+| 一百二十六 | [sampling](methods/sampling.md) | 假设和适用条件见相应工具卡 |
+| 一百三十六 | [phase-test](methods/phase-test.md) | 假设和适用条件见相应工具卡 |
+| 一百五十一 | [sampling](methods/sampling.md) | 假设和适用条件见相应工具卡 |
+| 一百五十六 | [sampling](methods/sampling.md) | 假设和适用条件见相应工具卡 |

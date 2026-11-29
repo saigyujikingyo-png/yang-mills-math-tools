@@ -2,6 +2,14 @@
 
 ## 组合路线
 
+### 从双端点损失，经换圆代价，到局域谱阈值
+
+[sampling](methods/sampling.md) → [phase-test](methods/phase-test.md)
+
+先在同一长圆取得绝对损失下界 L 和中心二阶矩上界 U，认证相对损失 d。若沿用主控的残余力估计，可把残余协方差和完全积分分母的上界接入 band_witness_gain。然后回到同一空间和裸耦合，使用短圆到长圆早片的分布改变上界 Aⱼ，逐段相乘 (1−dⱼ)Aⱼ。这里的 u 是四角有符号条件均值的二阶矩。
+
+固定正物理带厚 t 和空间移距、初始物理周长约为 θP（0<θ<1）。沿原格距再体积的限序，须证明这些因子的平均负对数下极限为 γ>0。工作稿由此给各支撑相 Δᵢ≥(1−θ)γ/(2t)。每个有限步证书以给定的总体上、下界为前提。
+
 ### 截断热迹或中性墙 → 零通量短圆 → 指定相
 
 [spin-cutoff](methods/spin-cutoff.md) → [neutral-wall](methods/neutral-wall.md) → [flux](methods/flux.md) → [short-circle](methods/short-circle.md)
@@ -56,6 +64,6 @@
 - [从共边方格检验边界影响](methods/open-block.md)　受限几何的数值证书
 - [用中性电通量扇区覆盖局域场](methods/flux.md)　工作稿中的条件定理
 - [尺度反检验，过短的时间圆容纳很多激发](methods/mesoscopic.md)　工作稿中的适用范围障碍
-- [在指定纯相用一个固定正质量检验谱底](methods/phase-test.md)　工作稿中的等价判据
+- [指定纯相的两体质量壳和移位热动量判据](methods/phase-test.md)　研究工作稿中的两项谱判据
 - [有限真空隙与钉端收缩仍可丢失到极限](methods/limit-counterexample.md)　工作稿中的正转移反例
-- [真实 Wilson 格上的条件均方复测](methods/sampling.md)　统计证据
+- [Wilson 格的双端点探针与带内条件均方](methods/sampling.md)　有限格统计证据和经 Lean 核验的条件不等式

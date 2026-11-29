@@ -153,36 +153,48 @@
       "title": "从共边方格检验边界影响"
     },
     "phase-test": {
-      "assumes": "十月构造的纯相、稠密局域时间差词的总谱测度、两个渐远簇的同相因子化和能动量谱条件。",
+      "assumes": "两体质量壳判据使用同一纯相中稠密局域时间差词的谱、两簇的同相因子化及能动量谱条件。移位判据在原等边 Wilson 圆上固定两个轴向物理移距，先在每个物理盒细化，再按原提取增加盒长 P。",
       "code": [
         "scalar/physical_phase_pressure.py"
       ],
-      "gives": "用两体质量壳核形成非负 Jᵢ(M)。Jᵢ(M)=0 当且仅当该相的完整质量阈值 Δᵢ≥M/2。",
-      "kind": "工作稿中的等价判据",
+      "gives": "两体壳量 Jᵢ(M)=0 当且仅当该相的谱阈值 Δᵢ≥M/2。移位路线取轴移和面对角移配分对普通配分的比 R₁₀、R₁₁。若混合亏量 1−2R₁₀+R₁₁ 在原提取上有物理指数 m>0，工作稿的局域场谱判据给出各支撑相 Δᵢ≥m。",
+      "kind": "研究工作稿中的两项谱判据",
       "notes": [
         "methods/phase-test.md"
       ],
-      "open": "仍须在某个固定 M>0 严格证明零。单探针、有限误差内的小正数或高质量非零都不足以接入这个结论。",
+      "open": "两体壳量在固定 M>0 的精确零，或混合亏量统一的正指数，均待证明。后者要求随物理周期增长的一串估计，并保留换圆代价。",
       "refs": [
         "october",
-        "kinematics"
+        "kinematics",
+        "shifted-momentum"
       ],
-      "title": "在指定纯相用一个固定正质量检验谱底"
+      "title": "指定纯相的两体质量壳和移位热动量判据"
     },
     "sampling": {
-      "assumes": "6³×24、单一标量方环时间差、两组独立系综，原稿的条件更新与分批规程。",
-      "code": [],
-      "gives": "32 条链和 6144 个外构型使两组的预登记主对比均通过，可用于调试正性、时间分块及噪声控制。",
-      "kind": "统计证据",
+      "assumes": "固定同一 Wilson 圆的参考片和两端。端点字典的系数由训练样本冻结，在独立样本上计算 B(c)=cᵀm−cᵀMc/2。带内均方 Dₘ 使用条件平稳的起点、自伴热浴和 2m 步相关。早期 6³×24 复测另使用两组独立系综及单一标量方环。",
+      "code": [
+        "math_tools/lean/YMTools.lean",
+        "math_tools/lean/Audit.lean"
+      ],
+      "gives": "端点读数给绝对损失 Δ 的下界。若 0≤d≤1、L≤Δ、u≤U 且 d(U+L)≤L，则 d(u+Δ)≤Δ。带内热浴给完全条件平均分母 D*≤Dₘ；与中心残余协方差界合用可提高绝对损失的下界。6⁴ 上八次内扫使同批试场分母下降 3.999%±0.060%（一倍工作标准误）。匹配细盒的留出样本中，四项端点字典比原方环多检出 0.0001580±0.0000448 的绝对损失。早期 32 链、6144 个外构型的两组主对比也均通过。",
+      "kind": "有限格统计证据和经 Lean 核验的条件不等式",
+      "lean": [
+        "band_witness_gain",
+        "endpoint_relative_budget",
+        "circle_change_budget",
+        "circle_loss_product"
+      ],
       "notes": [
         "methods/sampling.md"
       ],
-      "open": "要估计全部切片函数或最坏端面，须给新的范数上界。有限通道样本用于挑选测试方向。",
+      "open": "内扫次数属于数值条件积分。把总体下界用作物理输入需要相同几何、同时成立的误差界及沿细化和扩盒的控制。六格所得探针增益向扩大五格盒的迁移仍待检验。",
       "refs": [
         "multilevel",
-        "independent-code"
+        "independent-code",
+        "mean-force",
+        "shifted-momentum"
       ],
-      "title": "真实 Wilson 格上的条件均方复测"
+      "title": "Wilson 格的双端点探针与带内条件均方"
     },
     "short-circle": {
       "assumes": "同一空间、同一裸耦合、同一转移。固定 ℓ,C>0，L=1+P/ℓ，短圆物理时长趋近 Cℓ log L。固定 P 先细化，再沿原体积提取。",
@@ -289,6 +301,16 @@
       "need": "既要全空间一致的 c<1/2，又要原圆真空占比趋 1 或有足够的重整化场控制。",
       "title": "真实四切片比较 → 有限真空隙 → 指定相"
     },
+    "endpoint-to-spectrum": {
+      "cards": [
+        "sampling",
+        "phase-test"
+      ],
+      "check": "sampling",
+      "match": "先在同一长圆取得绝对损失下界 L 和中心二阶矩上界 U，认证相对损失 d。若沿用主控的残余力估计，可把残余协方差和完全积分分母的上界接入 band_witness_gain。然后回到同一空间和裸耦合，使用短圆到长圆早片的分布改变上界 Aⱼ，逐段相乘 (1−dⱼ)Aⱼ。这里的 u 是四角有符号条件均值的二阶矩。",
+      "need": "固定正物理带厚 t 和空间移距、初始物理周长约为 θP（0<θ<1）。沿原格距再体积的限序，须证明这些因子的平均负对数下极限为 γ>0。工作稿由此给各支撑相 Δᵢ≥(1−θ)γ/(2t)。每个有限步证书以给定的总体上、下界为前提。",
+      "title": "从双端点损失，经换圆代价，到局域谱阈值"
+    },
     "neutral-cutoff": {
       "cards": [
         "spin-cutoff",
@@ -376,6 +398,11 @@
       "https://leanprover-community.github.io/mathlib4_docs/Mathlib/Analysis/MeanInequalities.html#Real.lyapunov_inequality_of_nonneg",
       "取两端指数 1 与 4、权重 2/3 与 1/3 得到二阶矩插值。可对照本包在有限有理谱上的纯多项式证明。"
     ],
+    "mean-force": [
+      "Kalligiannaki 等，条件平均力的变分刻画",
+      "https://arxiv.org/abs/1504.02152",
+      "用条件期望作粗变量上的正交投影，可对照 Wilson 带中将作用力对内部链接积分的步骤。"
+    ],
     "moments": [
       "十月提交，分离插入的统一界",
       "https://github.com/yang-mills-group/OpenAI-YM-20261028/blob/3456e5e75cf8d4cd558955a5c7638fba2d68f464/YM/FullVolume/Discrete.lean#L48-L52",
@@ -400,6 +427,11 @@
       "Bałaban，小场四维重整化",
       "https://www.researchwithrutgers.org/en/publications/renormalization-group-approach-to-lattice-gauge-field-theories-i-/",
       "候选补充工具。比较局域有效作用和尺度误差，应用到当前带墙条件测度需另证一致估计。"
+    ],
+    "shifted-momentum": [
+      "Giusti 与 Meyer，移位边界上的热动量分布",
+      "https://arxiv.org/abs/1011.2727",
+      "移位配分与普通配分的比值给热动量生成函数。其 SU(3) 数值可对照配分约定。"
     ],
     "twists": [
       "de Forcrand、von Smekal，扭曲边界与电通量",
