@@ -16,6 +16,20 @@ import YMTools
 #print axioms YMTools.dyadic_trace_interpolation
 #print axioms YMTools.dyadic_entropy_telescope
 #print axioms YMTools.dyadic_entropy_budget
+#print axioms YMTools.band_witness_gain
+#print axioms YMTools.endpoint_relative_budget
+#print axioms YMTools.circle_change_budget
+#print axioms YMTools.circle_loss_product
+
+-- A positive on-circle loss can be exactly offset by a change of circle.
+example (u next loss : Rat) (hl : (1/10 : Rat) ≤ loss) (hu : next ≤ 4/5)
+    (hchange : next+loss ≤ u*(9/8)) : next ≤ u := by
+  have h := YMTools.endpoint_relative_budget loss next (1/10) (4/5) (1/9)
+    (by decide +kernel) (by decide +kernel) hl hu (by decide +kernel)
+  have hs := YMTools.circle_change_budget u next (next+loss) (1/9) (9/8)
+    (by decide +kernel) (by grind) hchange
+  rw [show (1-(1/9 : Rat))*(9/8) = 1 by decide +kernel, Rat.mul_one] at hs
+  exact hs
 
 example : YMTools.purity [1/10, 1/20] = 405/529 := by decide +kernel
 example : YMTools.moment [1/10, 1/20] 3 = 9/8000 := by decide +kernel

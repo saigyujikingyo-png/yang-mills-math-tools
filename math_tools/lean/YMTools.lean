@@ -303,4 +303,55 @@ theorem dyadic_entropy_budget {R : Type} [CommRing R] [LE R] [LT R]
     change dyadicEntropy f j ≤ dyadicEntropy f ((j+k)+1) + _
     grind
 
+section
+variable {R : Type} [CommRing R] [LE R] [LT R]
+    [LawfulOrderLT R] [IsLinearOrder R] [OrderedRing R]
+
+/-- A bound on the cost of a force witness gives a certified additional loss.
+The last premise matches the conclusion of CenterCurvature.residualCurrent. -/
+theorem band_witness_gain (loss probe cross cost cap gain : R)
+    (hcost : 0 < cost) (hcap : cost ≤ cap) (hg : 0 ≤ gain)
+    (hbudget : cap*gain ≤ cross^2)
+    (hres : cross^2 + cost*probe ≤ cost*loss) : probe + gain ≤ loss := by
+  have h := OrderedRing.mul_le_mul_of_nonneg_right hcap hg
+  apply Classical.byContradiction
+  intro hbad
+  have hpos : 0 < probe + gain - loss := by grind
+  have := OrderedRing.mul_pos hcost hpos
+  grind
+
+/-- Certify a fractional loss with separate bounds on the absolute loss and
+the center second moment. The conclusion uses no division at a zero endpoint. -/
+theorem endpoint_relative_budget (loss center lower upper d : R)
+    (hd : 0 ≤ d) (hd1 : d ≤ 1) (hl : lower ≤ loss) (hu : center ≤ upper)
+    (hb : d*(upper+lower) ≤ lower) : d*(center+loss) ≤ loss := by
+  have h₁ := OrderedRing.mul_le_mul_of_nonneg_left hu hd
+  have h₂ := OrderedRing.mul_nonneg (show 0 ≤ 1-d by grind) (show 0 ≤ loss-lower by grind)
+  grind
+
+/-- Transfer an on-circle loss to the next circle, charging its change of law. -/
+theorem circle_change_budget (prev next early d amp : R) (hd : d ≤ 1)
+    (hloss : d*early ≤ early-next) (hchange : early ≤ prev*amp) :
+    next ≤ prev*((1-d)*amp) := by
+  have := OrderedRing.mul_le_mul_of_nonneg_left hchange (show 0 ≤ 1-d by grind)
+  grind
+
+/-- Compose possibly different nonnegative factors on a finite sequence of circles. -/
+theorem circle_loss_product (u factor : Nat → R) (n : Nat)
+    (hf : ∀ j < n, 0 ≤ factor j) (hs : ∀ j < n, u (j+1) ≤ u j * factor j) :
+    u n ≤ u 0 * ((List.range n).map factor).prod := by
+  induction n with
+  | zero => simp [Semiring.mul_one]
+  | succ n ih =>
+    have prev := ih (fun j hj => hf j (by omega)) (fun j hj => hs j (by omega))
+    have step := hs n (by omega)
+    have product := OrderedRing.mul_le_mul_of_nonneg_right prev (hf n (by omega))
+    letI : LeftIdentity (α := R) (· * ·) 1 := ⟨⟩
+    letI : LawfulLeftIdentity (α := R) (· * ·) 1 := ⟨Semiring.one_mul⟩
+    letI : Associative (α := R) (· * ·) := ⟨Semiring.mul_assoc⟩
+    rw [List.range_succ, List.map_append, List.prod_append]
+    simp only [List.map_cons, List.map_nil, List.prod_cons, List.prod_nil, Semiring.mul_one]
+    grind
+end
+
 end YMTools
