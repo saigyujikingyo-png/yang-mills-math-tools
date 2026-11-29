@@ -9,6 +9,7 @@ import subprocess
 import sys
 import time
 from fractions import Fraction
+from math import isqrt
 from pathlib import Path
 
 import feeds
@@ -219,6 +220,140 @@ def bound(args):
             "hypotheses": "同一转移的整数倍时长。块预算要求真实条件平方 Hellinger 上界；截断预算要求同一转移的相对迹比较。Lean 实例的谱列表为有限有理数。"})
 
 
+def paired_count_scores(counts):
+    """Per endpoint, return (active, lower retained, upper retained)."""
+    if (not isinstance(counts, list) or len(counts) != 3
+            or any(type(x) is not int or x < 0 for x in counts)):
+        raise ValueError("计数须为三个非负整数 [正, 负, 零]。")
+    plus, minus, zero = counts
+    live = plus + minus
+    total = live + zero
+    if total < 2:
+        raise ValueError("每一臂至少须有两份预定的独立提议。")
+    active = Fraction(live, total)
+    # Average the first active anchor and its first active partner over all orders.
+    seen = Fraction(2 * plus * minus, total * (live - 1)) if live >= 2 else Fraction(0)
+    missing = Fraction(1, total) if live == 1 else Fraction(0)
+    upper = active - seen
+    return active, upper - missing / 2, upper
+
+
+def paired_law_scores(probabilities, draws):
+    """Conditional mean scores and exact retained mass for a finite endpoint law."""
+    if not isinstance(probabilities, list) or len(probabilities) != 2:
+        raise ValueError("每臂需要 [正签概率, 负签概率]。")
+    if any(type(x) not in (str, int, Fraction) for x in probabilities):
+        raise ValueError("正负签概率请使用整数或有理数。")
+    plus, minus = map(Fraction, probabilities)
+    active = plus + minus
+    if min(plus, minus) < 0 or active > 1:
+        raise ValueError("正负签概率须非负且和至多为一。")
+    conflict = 2 * plus * minus / active**2 if active else Fraction(0)
+    missing = active * (1 - active)**(draws - 1)
+    exact = active * (1 - conflict)
+    upper = exact + missing * conflict
+    return active, upper - missing / 2, upper, exact
+
+
+def paired_block(rows, draws=None, risk=None):
+    """Bound next/current survival on the unfiltered positive endpoint-pair law."""
+    if not isinstance(rows, list) or not rows:
+        raise ValueError("输入应为非空的端点对数组。")
+    if (draws is None) == (risk is None):
+        raise ValueError("请选择精确端点律或独立端点样本。")
+    if draws is not None and (type(draws) is not int or draws < 2):
+        raise ValueError("每臂的预定提议数至少为二。")
+    if risk is not None and not 0 < risk < 1:
+        raise ValueError("独立端点样本的总失败概率须严格介于零与一。")
+    denomin = low = high = exact = total_weight = Fraction(0)
+    for row in rows:
+        fields = {"weight", "left", "right"} if draws is not None else {"left", "right"}
+        if not isinstance(row, dict) or set(row) != fields:
+            raise ValueError("每行须含 " + ", ".join(sorted(fields)) + "。")
+        try:
+            if draws is None:
+                weight = 1
+                left = paired_count_scores(row["left"])
+                right = paired_count_scores(row["right"])
+            else:
+                if type(row["weight"]) not in (str, int, Fraction):
+                    raise ValueError("端点权重请使用整数或有理数。")
+                weight = Fraction(row["weight"])
+                if weight < 0:
+                    raise ValueError("端点权重须非负。")
+                left = paired_law_scores(row["left"], draws)
+                right = paired_law_scores(row["right"], draws)
+                exact += weight * left[3] * right[3]
+        except (TypeError, ZeroDivisionError) as exc:
+            raise ValueError("端点权重和概率请使用整数或有理数字符串。") from exc
+        total_weight += weight
+        denomin += weight * left[0] * right[0]
+        low += weight * left[1] * right[1]
+        high += weight * left[2] * right[2]
+
+    if draws is not None:
+        if not denomin:
+            raise ValueError("两端共同活跃的总体质量为零，留存比未定义。")
+        return {"mode": "exact_endpoint_law", "draws_per_arm": draws,
+                "active_pair_mass": str(denomin / total_weight),
+                "retention_interval": [str(low / denomin), str(high / denomin)],
+                "exact_retention": str(exact / denomin)}
+
+    # At the true ratio r, each contrast (score - r * active) lies in
+    # [-r, 1-r]. Two one-sided Hoeffding bounds share the error budget.
+    n = len(rows)
+    bits = ((2 * risk.denominator - 1) // risk.numerator).bit_length()
+    radius_count = isqrt((n * bits) // 2)
+    if 2 * radius_count**2 < n * bits:
+        radius_count += 1
+    lower, upper = Fraction(1, 4), Fraction(1)
+    status = "no_observed_joint_activity"
+    if denomin:
+        lower = max(lower, (low - radius_count) / denomin)
+        upper = min(upper, (high + radius_count) / denomin)
+        status = "iid_bound"
+        if lower > upper:
+            lower, upper = Fraction(1, 4), Fraction(1)
+            status = "outside_structural_range"
+    return {"mode": "independent_endpoint_pairs", "endpoint_pairs": n,
+            "risk_at_most": str(risk), "score_radius": str(Fraction(radius_count, n)),
+            "observed_active_pair_mass": str(denomin / n),
+            "retention_interval": [str(lower), str(upper)], "status": status}
+
+
+def tilt_blocks(rows, blocks):
+    """Bound a positive circle's Laplace transform with certified prefix-tilt means."""
+    if type(blocks) is not int or blocks < 1 or not isinstance(rows, list) or not rows:
+        raise ValueError("需要正的物理段数和非空的倾斜层数组。")
+    reached = score = Fraction(0)
+    factors = {}
+    for row in rows:
+        if not isinstance(row, dict) or set(row) != {"s", "h", "mean_lower"}:
+            raise ValueError("每层需要左端 s、宽度 h 和该倾斜律下的 mean_lower。")
+        try:
+            if any(type(x) not in (str, int, Fraction) for x in row.values()):
+                raise ValueError("倾斜参数与均值下界应为有理数。")
+            start, width, lower = (Fraction(row[key]) for key in ("s", "h", "mean_lower"))
+        except ZeroDivisionError as exc:
+            raise ValueError("有理数分母须非零。") from exc
+        if start != reached:
+            raise ValueError("此均值的倾斜律与前一层的终点不符。")
+        if width <= 0 or not 0 <= lower <= 1:
+            raise ValueError("宽度须为正，均值下界须在 [0,1]。")
+        reached += width / blocks
+        if reached > Fraction(1, 2):
+            raise ValueError("公共字符判据要求最终倾斜参数至多为 1/2。")
+        coefficient = 1 - 2 / (2 + 2*width + width**2)
+        gain = coefficient * lower
+        factor = 1 - gain
+        factors[factor] = factors.get(factor, 0) + 1
+        score += gain
+    return {"blocks": blocks, "tilt_levels": len(rows), "tilt_reached": str(reached),
+            "ratio_upper_product": [{"factor": str(f), "power": n} for f, n in factors.items()],
+            "per_block_log_rate_lower": str(score / blocks),
+            "input_scope": "各层 mean_lower 是该层正倾斜整圆律的总体下界，同时成立。"}
+
+
 def main():
     p = argparse.ArgumentParser(description=__doc__)
     sub = p.add_subparsers(dest="cmd", required=True)
@@ -242,8 +377,23 @@ def main():
     b.add_argument("--cut-error", type=fraction_arg, default=Fraction(0))
     b.add_argument("--k", type=int, required=True)
     b.add_argument("--emit-lean", action="store_true")
+    paired = sub.add_parser("paired-block", help="在固定重抽次数下夹住双臂的单段留存比")
+    paired.add_argument("path", nargs="?", default="-", help="端点对 JSON 文件，默认标准输入")
+    mode = paired.add_mutually_exclusive_group(required=True)
+    mode.add_argument("--exact-draws", type=int, help="有限端点律下每臂预定的提议数")
+    mode.add_argument("--iid-risk", type=fraction_arg, help="独立端点对样本的总失败概率")
+    tilt = sub.add_parser("tilt-blocks", help="由各正倾斜整圆的均值下界累计字符扇区的热衰减")
+    tilt.add_argument("--blocks", required=True, type=int, help="整圆物理段数 J")
+    tilt.add_argument("path", nargs="?", default="-", help="倾斜层 JSON 文件，默认标准输入")
     a = p.parse_args()
-    if a.cmd == "bound":
+    if a.cmd in {"paired-block", "tilt-blocks"}:
+        data = sys.stdin.read() if a.path == "-" else Path(a.path).read_text()
+        rows = json.loads(data, parse_float=Fraction)
+        if a.cmd == "paired-block":
+            report(paired_block(rows, draws=a.exact_draws, risk=a.iid_risk))
+        else:
+            report(tilt_blocks(rows, a.blocks))
+    elif a.cmd == "bound":
         bound(a)
     elif a.cmd in {"show", "route"}:
         show(a.key, a.cmd == "route")

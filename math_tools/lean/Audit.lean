@@ -21,6 +21,11 @@ import YMTools
 #print axioms YMTools.circle_change_budget
 #print axioms YMTools.circle_loss_product
 #print axioms YMTools.replica_error_budget
+#print axioms YMTools.capped_retry_identity
+#print axioms YMTools.capped_arm_bounds
+#print axioms YMTools.paired_tail_width
+#print axioms YMTools.tilt_chord_budget
+#print axioms YMTools.paired_law_bounds
 
 -- Binary symmetric channel, unit amplitude, flip probability 1/5.
 example (e : Rat) (he : 0 ≤ e) (hm : (8/25 : Rat)^2 ≤ 2*(8/25)*e) : (4/25 : Rat) ≤ e := by
@@ -69,3 +74,12 @@ example (xs : List Rat) (hx : ∀ x ∈ xs, 0 ≤ x ∧ x ≤ 1)
   apply YMTools.purity_to_long_circle xs (1/8) (1/7) 2 hx (by decide +kernel) _ (by decide +kernel)
   rw [show (1 - 1/8 : Rat) = 7/8 by decide +kernel]
   exact hp
+
+-- Two IID proposals on each side: activity 1/2, unbiased active signs.
+-- Population retention is 1/4; a cap of two gives [1/4, 9/16].
+private def halfArm : YMTools.CappedArm := ⟨1/2, 1/4, 1/2⟩
+private def halfPair : List YMTools.EndpointPair := [⟨1, halfArm, halfArm⟩]
+example :
+    YMTools.pairedMass YMTools.CappedArm.lower halfPair / YMTools.pairedMass YMTools.CappedArm.active halfPair = 1/4 ∧
+    YMTools.pairedMass YMTools.CappedArm.upper halfPair / YMTools.pairedMass YMTools.CappedArm.active halfPair = 9/16 := by
+  decide +kernel

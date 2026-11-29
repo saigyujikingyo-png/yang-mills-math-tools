@@ -90,7 +90,7 @@
     "limit-counterexample": {
       "assumes": "工作稿中的显式非 Wilson 张量积转移，按固定周期先细化、再令体积趋无穷。",
       "code": [],
-      "gives": "各有限系统的真空隙恒为 1，同时存在统一的桥收缩；所取极限有趋零的正能量。可用来检验任何省略热权或场匹配的拼接。",
+      "gives": "各有限系统的真空隙恒为 1，同时存在统一的桥收缩；所取极限有趋零的正能量。可用来检验任何省略热权或场匹配的拼接。 有质量的独立站模型在扩盒时逐块取模可丢失全部衰减指数，保留前层符号的双臂递推仍有正指数。 同样的退化也出现在先细化再扩盒、质量已知的自由相对论标量场上。",
       "kind": "工作稿中的正转移反例",
       "notes": [
         "methods/limit-counterexample.md"
@@ -155,47 +155,61 @@
     "phase-test": {
       "assumes": "两体质量壳判据使用同一纯相中稠密局域时间差词的谱、两簇的同相因子化及能动量谱条件。移位判据在原等边 Wilson 圆上固定两个轴向物理移距，先在每个物理盒细化，再按原提取增加盒长 P。",
       "code": [
-        "scalar/physical_phase_pressure.py"
+        "scalar/physical_phase_pressure.py",
+        "math_tools/tool.py"
       ],
-      "gives": "两体壳量 Jᵢ(M)=0 当且仅当该相的谱阈值 Δᵢ≥M/2。移位路线取轴移和面对角移配分对普通配分的比 R₁₀、R₁₁。若混合亏量 1−2R₁₀+R₁₁ 在原提取上有物理指数 m>0，工作稿的局域场谱判据给出各支撑相 Δᵢ≥m。",
+      "gives": "两体壳量 Jᵢ(M)=0 当且仅当该相的谱阈值 Δᵢ≥M/2。移位路线取轴移和面对角移配分对普通配分的比 R₁₀、R₁₁。若混合亏量 1−2R₁₀+R₁₁ 在原提取上有物理指数 m>0，工作稿的局域场谱判据给出各支撑相 Δᵢ≥m。 相邻片字符投影通过整圆倾斜平均给另一项条件谱判据。",
       "kind": "研究工作稿中的两项谱判据",
+      "lean": [
+        "tilt_chord_budget"
+      ],
       "notes": [
         "methods/phase-test.md"
       ],
-      "open": "两体壳量在固定 M>0 的精确零，或混合亏量统一的正指数，均待证明。后者要求随物理周期增长的一串估计，并保留换圆代价。",
+      "open": "两体壳量在固定 M>0 的精确零，或混合亏量统一的正指数，均待证明。后者要求随物理周期增长的一串估计，并保留换圆代价。 分层倾斜证书需要真实整圆的均值下界。",
       "refs": [
         "october",
         "kinematics",
-        "shifted-momentum"
+        "shifted-momentum",
+        "tempering",
+        "exp-quadratic"
       ],
       "title": "指定纯相的两体质量壳和移位热动量判据"
     },
     "sampling": {
-      "assumes": "固定同一 Wilson 圆的参考片和两端。端点字典的系数由训练样本冻结，在独立样本上计算 B(c)=cᵀm−cᵀMc/2。带内均方 Dₘ 使用条件平稳的起点、自伴热浴和 2m 步相关。早期 6³×24 复测另使用两组独立系综及单一标量方环。",
+      "assumes": "固定同一 Wilson 圆的参考片和两端。端点字典的系数由训练样本冻结，在独立样本上计算 B(c)=cᵀm−cᵀMc/2。带内均方 Dₘ 使用条件平稳的起点、自伴热浴和 2m 步相关。早期 6³×24 复测另使用两组独立系综及单一标量方环。 双短臂阶段以同一元组固定两侧端点、参考片和分支，各臂独立抽取完整的精确前驱标记。",
       "code": [
         "math_tools/lean/YMTools.lean",
-        "math_tools/lean/Audit.lean"
+        "math_tools/lean/Audit.lean",
+        "math_tools/tool.py"
       ],
-      "gives": "端点读数给绝对损失 Δ 的下界。若 0≤d≤1、L≤Δ、u≤U 且 d(U+L)≤L，则 d(u+Δ)≤Δ。带内热浴给完全条件平均分母 D*≤Dₘ；与中心残余协方差界合用可提高绝对损失的下界。6⁴ 上八次内扫使同批试场分母下降 3.999%±0.060%（一倍工作标准误）。匹配细盒的留出样本中，四项端点字典比原方环多检出 0.0001580±0.0000448 的绝对损失。早期 32 链、6144 个外构型的两组主对比也均通过。",
+      "gives": "端点读数给绝对损失 Δ 的下界。若 0≤d≤1、L≤Δ、u≤U 且 d(U+L)≤L，则 d(u+Δ)≤Δ。带内热浴给完全条件平均分母 D*≤Dₘ；与中心残余协方差界合用可提高绝对损失的下界。6⁴ 上八次内扫使同批试场分母下降 3.999%±0.060%（一倍工作标准误）。匹配细盒的留出样本中，四项端点字典比原方环多检出 0.0001580±0.0000448 的绝对损失。早期 32 链、6144 个外构型的两组主对比也均通过。 固定每臂提议数即可夹住下一段的留存比。有限有理端点律的区间和低活率造成的宽度经 Lean 核验。",
       "kind": "有限格统计证据和经 Lean 核验的条件不等式",
       "lean": [
         "band_witness_gain",
         "endpoint_relative_budget",
         "circle_change_budget",
         "circle_loss_product",
-        "replica_error_budget"
+        "replica_error_budget",
+        "capped_retry_identity",
+        "capped_arm_bounds",
+        "paired_law_bounds",
+        "paired_tail_width"
       ],
       "notes": [
         "methods/sampling.md"
       ],
-      "open": "内扫次数属于数值条件积分。把总体下界用作物理输入需要相同几何、同时成立的误差界及沿细化和扩盒的控制。六格所得探针增益向扩大五格盒的迁移仍待检验。",
+      "open": "内扫次数属于数值条件积分。把总体下界用作物理输入需要相同几何、同时成立的误差界及沿细化和扩盒的控制。六格所得探针增益向扩大五格盒的迁移仍待检验。 双短臂仍需控制真实幸存端点的低活率尾部和跨物理时间段的平均衰减。",
       "refs": [
         "multilevel",
         "independent-code",
         "mean-force",
-        "shifted-momentum"
+        "shifted-momentum",
+        "hoeffding-bounded",
+        "pair-counts",
+        "fluxcode"
       ],
-      "title": "Wilson 格的双端点探针与带内条件均方"
+      "title": "Wilson 格的端点探针、条件均方与双臂留存"
     },
     "short-circle": {
       "assumes": "同一空间、同一裸耦合、同一转移。固定 ℓ,C>0，L=1+P/ℓ，短圆物理时长趋近 Cℓ log L。固定 P 先细化，再沿原体积提取。",
@@ -302,6 +316,34 @@
       "need": "既要全空间一致的 c<1/2，又要原圆真空占比趋 1 或有足够的重整化场控制。",
       "title": "真实四切片比较 → 有限真空隙 → 指定相"
     },
+    "character-tilt": {
+      "cards": [
+        "phase-test",
+        "sampling",
+        "limit-counterexample"
+      ],
+      "check": "phase-test",
+      "match": "固定 J 个物理块，令 Y=A/J。以 exp(−sA) 对整圆加权，在步长 h=JΔs 的每一层提供 EₛY 的同时下界 m。tilt-blocks 用 c=(2h+h²)/(2+2h+h²) 给出配分比上界 Π(1−cm) 及逐段的负对数下界 Σcm/J。",
+      "need": "每一层的 m 都属于其标出的倾斜整圆律，所需字符要一致。连续质量界还需固定物理段厚，并沿细化再扩盒保留正速率。普通热圆的单个平均值不足以确定长圆指数。 有质量的独立站反例在扩盒时可完全记住整片平移。",
+      "stage_groups": [
+        [
+          173,
+          173,
+          "八步与十步圆上远处方环的响应减弱，促使改用相邻入口、出口的平移重叠。"
+        ],
+        [
+          180,
+          181,
+          "相邻片字符核、正重叠和真实四维小盒的整圆倾斜。分清普通均值、倾斜均值和完整乘积。"
+        ],
+        [
+          182,
+          183,
+          "独立站与相对论自由标量场在扩盒时保存整片平移。逐段取模可能给零指数，保留前层符号的双臂递推仍能传递正指数。"
+        ]
+      ],
+      "title": "从相邻块的字符重叠经整圆倾斜到谱阈值"
+    },
     "endpoint-to-spectrum": {
       "cards": [
         "sampling",
@@ -367,6 +409,49 @@
       "need": "中性 1−u₀(n) 的正物理速率。全迹允许跨通量近简并。",
       "title": "正扭曲迹 → 中性短圆估计 → 局域场谱隙"
     },
+    "paired-blocks": {
+      "cards": [
+        "sampling",
+        "phase-test",
+        "limit-counterexample"
+      ],
+      "check": "sampling",
+      "match": "用 paired-block 输入原正圆上的端点对及两侧独立提议。每个端点 A 为活签比例，B 为观察到的异号质量，T 为恰一份活签时的未辨认质量。两臂 L=A−B−T/2、U=A−B 的乘积均值除以同一活率分母，夹住第 178 阶段正振幅的单段留存比。连续各段若有同时成立的上界，可送入 circle_loss_product。",
+      "need": "外层需按原正圆端点律取样，两臂条件独立，固定全部共同条件和上一层的精确前驱历史律。低活率的端点在幸存分布中占多少，决定固定重抽次数能否在扩盒、格距趋零时仍分辨净收缩。独立样本误差与有限重抽宽度分别计算。",
+      "stage_groups": [
+        [
+          164,
+          165,
+          "固定移位的谱指数与末段方环的检出力。核对相同物理移位及原平移签名。"
+        ],
+        [
+          166,
+          170,
+          "比较细盒的两层衰减、较大盒的联合误差及单链接翻转。对应时间段和配分的共同归一各自保留。"
+        ],
+        [
+          171,
+          173,
+          "交叉接缝校准使五格首箱得到有条件的单侧结果。八步与十步长圆上的原方环读数尚未分辨整段损失。"
+        ],
+        [
+          174,
+          177,
+          "全步零面流、可记住冗余符号的边界、多数签区间及 2³ 开邻域的独立连续短桥。"
+        ],
+        [
+          178,
+          179,
+          "每段在前层幸存权重上比较同一端点的两份独立活签。有限格正界的空间体积代价保留。"
+        ],
+        [
+          182,
+          183,
+          "在有质量的对照模型及自由场中保留前层符号得到正指数。检验实际幸存端点的活率尾部。"
+        ]
+      ],
+      "title": "固定重抽次数下双短臂的幸存权重与留存率"
+    },
     "phase-spectrum": {
       "cards": [
         "phase-test",
@@ -423,6 +508,11 @@
       "https://arxiv.org/abs/2404.16925",
       "候选补充工具。有限回路方程和正性可夹逼已选回路的期望。"
     ],
+    "exp-quadratic": [
+      "mathlib，实指数的二次下界",
+      "https://leanprover-community.github.io/mathlib4_docs/Mathlib/Analysis/Complex/Exponential.html#Real.quadratic_le_exp_of_nonneg",
+      "取 x=hY≥0，把实指数估计接到这里的有序环弦界。"
+    ],
     "florentino": [
       "Florentino，二阶矩阵的同时共轭不变量",
       "https://arxiv.org/abs/math/0603049",
@@ -437,6 +527,11 @@
       "Foster、Han、Qian、Rakhlin，引理 F.2",
       "https://proceedings.neurips.cc/paper_files/paper/2024/file/4b6908c6695009dd84846e273d6c2607-Paper-Conference.pdf#page=28",
       "单侧平方 Hellinger 链式不等式，前缀按第一个联合律采样，常数 7。"
+    ],
+    "hoeffding-bounded": [
+      "Hoeffding，独立有界变量的有限样本指数界",
+      "https://doi.org/10.1080/01621459.1963.10500830",
+      "对同一端点对的分子与共同活率作差。以独立外层端点对为单位，对真留存比使用两个单侧界。"
     ],
     "independent-code": [
       "Gaugefields.jl，SU(2) 热浴回归用例，固定提交",
@@ -478,6 +573,11 @@
       "https://github.com/yang-mills-group/OpenAI-YM-20261028/blob/3456e5e75cf8d4cd558955a5c7638fba2d68f464/YM/Nonperturbative/Continuum.lean#L23-L36",
       "先对固定周期细化，再沿提取的物理体积序列取极限。"
     ],
+    "pair-counts": [
+      "SciPy 1.11.4，超几何分布的固定实现",
+      "https://github.com/scipy/scipy/blob/5e4a5e3785f79dd4e8930eed883da89958860db2/scipy/stats/_discrete_distns.py#L451-L481",
+      "对照在 k 个活签中无放回取一对时异号的概率。独立重抽本身的律由项目的 Wilson 正桥给出。"
+    ],
     "peyre": [
       "Peyre，最大相关的张量化",
       "https://arxiv.org/abs/1004.1602",
@@ -492,6 +592,11 @@
       "Giusti 与 Meyer，移位边界上的热动量分布",
       "https://arxiv.org/abs/1011.2727",
       "移位配分与普通配分的比值给热动量生成函数。其 SU(3) 数值可对照配分约定。"
+    ],
+    "tempering": [
+      "Neal，退火重要性抽样的中间分布",
+      "https://glizen.com/radfordneal/ais-pub.abstract.html",
+      "比较沿一列中间分布估计配分的方法。此项目的逐层单侧证书要求各自倾斜律上的总体均值下界。"
     ],
     "twists": [
       "de Forcrand、von Smekal，扭曲边界与电通量",

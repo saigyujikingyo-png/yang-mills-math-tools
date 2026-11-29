@@ -371,4 +371,135 @@ theorem replica_error_budget (p lo weight cap e d : R)
   grind
 end
 
+/-- Given an independent activity test with probability p on each retry,
+this recursion is the chance of finding an active proposal by a fixed cap. -/
+def cappedHit (p : Rat) : Nat → Rat
+  | 0 => 0
+  | n+1 => p + (1-p) * cappedHit p n
+
+theorem capped_retry_identity (p : Rat) (n : Nat) : cappedHit p n + (1-p)^n = 1 := by
+  induction n with
+  | zero => simp [cappedHit, Rat.zero_add]
+  | succ n ih =>
+    change p + (1-p)*cappedHit p n + (1-p)^(n+1) = 1
+    rw [Rat.pow_succ]
+    have h := congrArg (fun x : Rat => (1-p)*x) ih
+    grind
+
+/-- Per-endpoint population masses for a fixed budget of independent trivalent
+proposals. With n proposals, unresolved = active * (1-active)^(n-1). -/
+structure CappedArm where
+  active : Rat
+  unresolved : Rat
+  mismatch : Rat
+
+def CappedArm.Valid (a : CappedArm) : Prop :=
+  0 ≤ a.unresolved ∧ a.unresolved ≤ a.active ∧ a.active ≤ 1 ∧
+  0 ≤ a.mismatch ∧ a.mismatch ≤ 1/2
+
+def CappedArm.keep (a : CappedArm) := a.active * (1 - a.mismatch)
+def CappedArm.upper (a : CappedArm) := a.keep + a.unresolved * a.mismatch
+def CappedArm.lower (a : CappedArm) := a.upper - (1/2 : Rat) * a.unresolved
+
+/-- Resolved opposite signs and singleton active proposals bracket the true
+retained mass. The singleton contributes at most half its mass to conflict. -/
+theorem capped_arm_bounds (a : CappedArm) (h : a.Valid) :
+    0 ≤ a.lower ∧ a.lower ≤ a.keep ∧ a.keep ≤ a.upper := by
+  rcases h with ⟨hm, hmp, _, hq, hhalf⟩
+  have h₀ := Rat.mul_nonneg (show 0 ≤ a.active-a.unresolved by grind)
+    (show 0 ≤ 1-a.mismatch by grind)
+  have h₁ := Rat.mul_nonneg hm (show 0 ≤ (1/2 : Rat)-a.mismatch by grind)
+  have h₂ := Rat.mul_nonneg hm hq
+  unfold CappedArm.lower CappedArm.upper CappedArm.keep
+  grind
+
+/-- The two-arm bracket width is controlled by the chance, under the
+survivor law, that all remaining proposals on either arm are inactive. -/
+theorem paired_tail_width (a b : CappedArm) (ha : a.Valid) (hb : b.Valid) :
+    a.upper*b.upper - a.lower*b.lower ≤
+      (1/2 : Rat)*(a.unresolved*b.active + a.active*b.unresolved) := by
+  have upper_le (z : CappedArm) (hz : z.Valid) : z.upper ≤ z.active := by
+    rcases hz with ⟨_, hm, _, hq, _⟩
+    have h := Rat.mul_nonneg (show 0 ≤ z.active-z.unresolved by grind) hq
+    unfold CappedArm.upper CappedArm.keep
+    grind
+  have al := capped_arm_bounds a ha
+  have alo := Rat.le_trans al.2.1 (Rat.le_trans al.2.2 (upper_le a ha))
+  have h₁ := Rat.mul_le_mul_of_nonneg_left (upper_le b hb) ha.1
+  have h₂ := Rat.mul_le_mul_of_nonneg_right alo hb.1
+  unfold CappedArm.lower at *
+  grind
+
+structure EndpointPair where
+  weight : Rat
+  left : CappedArm
+  right : CappedArm
+
+def EndpointPair.Valid (row : EndpointPair) : Prop :=
+  0 ≤ row.weight ∧ row.left.Valid ∧ row.right.Valid
+
+def pairedMass (score : CappedArm → Rat) (rows : List EndpointPair) : Rat :=
+  (rows.map (fun row => row.weight * (score row.left * score row.right))).sum
+
+private theorem pairedMass_le (rows : List EndpointPair) (f g : CappedArm → Rat)
+    (hrow : ∀ row ∈ rows, row.Valid) (hfg : ∀ a, a.Valid → 0 ≤ f a ∧ f a ≤ g a) :
+    pairedMass f rows ≤ pairedMass g rows := by
+  induction rows with
+  | nil => simp [pairedMass]
+  | cons r rs ih =>
+    obtain ⟨hw, hl, hr⟩ := hrow r (by simp)
+    have l := hfg r.left hl
+    have h := hfg r.right hr
+    have step := Rat.le_trans (Rat.mul_le_mul_of_nonneg_right l.2 h.1)
+      (Rat.mul_le_mul_of_nonneg_left h.2 (Rat.le_trans l.1 l.2))
+    have term := Rat.mul_le_mul_of_nonneg_left step hw
+    have tail := ih (fun s hs => hrow s (by simp [hs]))
+    change _ + pairedMass f rs ≤ _ + pairedMass g rs
+    grind
+
+/-- Average both arms on the original endpoint-pair law. Independence of the
+two sets of proposals is what gives each product of conditional expectations. -/
+theorem paired_law_bounds (rows : List EndpointPair) (h : ∀ r ∈ rows, r.Valid)
+    (hs : 0 < pairedMass CappedArm.active rows) :
+    pairedMass CappedArm.lower rows / pairedMass CappedArm.active rows ≤
+      pairedMass CappedArm.keep rows / pairedMass CappedArm.active rows ∧
+    pairedMass CappedArm.keep rows / pairedMass CappedArm.active rows ≤
+      pairedMass CappedArm.upper rows / pairedMass CappedArm.active rows := by
+  have hl := pairedMass_le rows CappedArm.lower CappedArm.keep h (fun a ha =>
+    let v := capped_arm_bounds a ha
+    ⟨v.1, v.2.1⟩)
+  have hu := pairedMass_le rows CappedArm.keep CappedArm.upper h (fun a ha =>
+    let v := capped_arm_bounds a ha
+    ⟨Rat.le_trans v.1 v.2.1, v.2.2⟩)
+  have hi := (Rat.inv_pos.mpr hs)
+  simpa only [Rat.div_def] using And.intro
+    (Rat.mul_le_mul_of_nonneg_right hl (Rat.le_of_lt hi))
+    (Rat.mul_le_mul_of_nonneg_right hu (Rat.le_of_lt hi))
+
+section
+variable {R : Type} [CommRing R] [LE R] [LT R]
+    [LawfulOrderLT R] [IsLinearOrder R] [OrderedRing R]
+
+/-- Denominator-free linear upper bound for the step weight.
+For exp(-h*y) the last hypothesis follows from the quadratic Taylor bound. -/
+theorem tilt_chord_budget (h y w : R) (hh : 0 ≤ h) (hy : 0 ≤ y) (hy1 : y ≤ 1)
+    (he : w*(2+2*h*y+(h*y)^2) ≤ 2) :
+    w*(2+2*h+h^2) ≤ (1-y)*(2+2*h+h^2)+2*y := by
+  have hx := OrderedRing.mul_nonneg hh hy
+  have hh₂ := OrderedRing.mul_nonneg hh hh
+  have hx₂ := OrderedRing.mul_nonneg hx hx
+  have hd : 0 ≤ 2+2*h+h^2 := by grind
+  have hb : 0 < 2+2*h*y+(h*y)^2 := by grind
+  have h₀ := OrderedRing.mul_nonneg (show 0 ≤ 2*h+h^2 by grind) hy
+  have h₁ := OrderedRing.mul_nonneg (show 0 ≤ h^2 by grind)
+    (show 0 ≤ 2+2*h+(2*h+h^2)*y by grind)
+  have h₂ := OrderedRing.mul_nonneg h₁ (OrderedRing.mul_nonneg hy (show 0 ≤ 1-y by grind))
+  have scaled := OrderedRing.mul_le_mul_of_nonneg_right he hd
+  apply Classical.byContradiction
+  intro bad
+  have pos := OrderedRing.mul_pos
+    (show 0 < w*(2+2*h+h^2)-((1-y)*(2+2*h+h^2)+2*y) by grind) hb
+  grind
+end
+
 end YMTools

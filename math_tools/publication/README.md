@@ -27,11 +27,44 @@ Write `S₂(r) = 2 log Z(r) − log Z(2r)`. Lean also verifies that after J doub
 
 ## Find the tools for a research stage
 
-To find the tools for a recorded research stage, run `python3 -B math_tools/tool.py stage` or supply its number. The output shows curated methods, proofs, sources that changed after review and open assumptions. Stages 113 through 163 also support topic lookup when a stage has no dedicated method card.
+To find the tools for a recorded research stage, run `python3 -B math_tools/tool.py stage` or supply its number. The output shows curated methods, proofs, sources that changed after review and open assumptions. Stages 113 through 183 also support topic lookup when a stage has no dedicated method card.
 
 The route `python3 -B math_tools/tool.py route endpoint-to-spectrum` starts from an on-circle lower bound for the loss of an endpoint observable. It includes the change of measure when the time circle is extended. For example, a loss of one ninth is exactly offset by a change-of-measure factor of nine eighths. To combine a workspace theorem with this library, run `python3 -B math_tools/tool.py explore --with-module MyLemma.lean proof.lean` with both imports in the proof. [Endpoint estimates](methods/sampling.md) · [Spectral criterion](methods/phase-test.md)
 
 The route `python3 -B math_tools/tool.py route sign-replicas` uses independent positive bridges conditioned on the same endpoint, reference slice and translation label. Its certificate bounds the optimal sign error. With equal priors, the overlap of the two endpoint laws is twice that error. Using this bound in a fixed-circle product requires comparing its center-squared weighting with the product's two-arm weighting. [Method routes](METHODS.md)
+
+## Measure survival on a signed time block
+
+Use the original positive circle to select a pair of endpoints with the same reference slice and translation label. At each end draw a preassigned number of independent trivalent marks from the exact precursor law. The two sets of draws must be conditionally independent given the whole endpoint pair. Each mark regenerates the full history on its own arm, including its precursor slice. This estimates the ratio of successive paired-block survival masses.
+
+~~~bash
+python3 -B math_tools/tool.py paired-block --exact-draws 2 - <<'JSON'
+[{"weight":1,"left":["1/4","1/4"],"right":["1/4","1/4"]}]
+JSON
+python3 -B math_tools/tool.py paired-block --iid-risk 1/20 endpoints.json
+~~~
+
+The first command uses a known finite endpoint law. Each arm lists its positive and negative proposal probabilities, with the remainder inactive. The example returns an exact retention of 1/4 and a two-draw interval of [1/4, 9/16]. Relative endpoint weights can be unnormalized. In the second command the file is a JSON array of independent outer pairs, such as `[{"left":[3,1,4],"right":[1,4,3]}]`. The three integers on each side count positive, negative and inactive proposals. Include every sampled outer pair and every predetermined proposal. Markov-chain rows require a separate justification of their sampling error.
+
+For one arm let p be the activity probability and π the probability that two independent active signs disagree. Then 0 ≤ π ≤ 1/2. With n draws and k active marks out of n, the observable activity is A=k/n. For k≥2 define B=2 k₊ k₋/[n(k−1)], and take B=0 otherwise. This averages the ordered choice of a first active sign and its partner over all permutations. Set T=1/n when k=1 and T=0 otherwise. Their conditional means are E A=p, E T=p(1−p)ⁿ⁻¹ and E B=(p−E T)π. The conditional means of L=A−B−T/2 and U=A−B therefore bracket p(1−π).
+
+Write S=E[A_left A_right]>0 on the original positive endpoint-pair law. Conditional arm independence gives the full retention bracket E[L_left L_right]/S ≤ H_next/H_now ≤ E[U_left U_right]/S for the paired amplitude. The uncertainty from the draw cap is at most half the sum of the two survivor-weighted means of (1−p)ⁿ⁻¹. For each arm, a bound δ on the survivor probability of p<η gives a contribution to that mean of at most δ+(1−δ)(1−η)ⁿ⁻¹. The input still requires exact precursor marks and control of the endpoints visited by surviving paths at fixed physical block thickness.
+
+For independent outer pairs, let r be the true retention. Both score contrasts L_left L_right−r A_left A_right and U_left U_right−r A_left A_right have range contained in [−r,1−r]. Two one-sided Hoeffding bounds at this fixed r give a simultaneous interval, preserving the shared activity denominator. The command reports a rational outward radius and intersects with [1/4,1]. It returns the structural range with a status if joint activity is unobserved or the data interval misses that range. Allocate the failure budget across blocks before using a product of sample bounds. [Hoeffding’s inequality](https://doi.org/10.1080/01621459.1963.10500830) · [Lean arithmetic and finite endpoint sums](math_tools/lean/YMTools.lean)
+
+## Weight whole circles in the character projection
+
+For J physical blocks let Y be their mean overlap observable, 0 ≤ Y ≤ 1. Tilt the joint positive circle by exp(−s JY). The character bound applies for 0 < s ≤ 1/2 under the projected-kernel and overlap hypotheses. With h=J Δs, the next partition ratio is E_s exp(−hY). If m is a lower bound on E_s Y and c=(2h+h²)/(2+2h+h²), that ratio is at most 1−c m. Correlations among the J physical blocks are allowed. Multiplication gives the factored ratio bound; summing c m/J gives a lower bound on the negative log ratio per block. For a physical rate along a sequence the block thickness and the required momentum sectors must also be controlled.
+
+~~~bash
+python3 -B math_tools/tool.py tilt-blocks --blocks 2 - <<'JSON'
+[{"s":0,"h":"1/2","mean_lower":"1/2"},{"s":"1/4","h":"1/2","mean_lower":"1/4"}]
+JSON
+~~~
+
+Supply simultaneous population bounds for the indicated left-end tilt at each level. This example assumes those bounds and returns (21/26)(47/52) and the per-block rate lower bound 15/104. Each new level starts at the preceding s+h/J. A circle with Y=0 or Y=1 with equal probability has ordinary mean 1/2 at every size, yet its final partition ratio at s=1/2 tends to 1/2 as J grows. This example tests the need for the correct tilt. The Lean lemma proves the chord bound from the quadratic exponential inequality. The real exponential inequality is available in mathlib. [Quadratic Taylor bound](https://leanprover-community.github.io/mathlib4_docs/Mathlib/Analysis/Complex/Exponential.html#Real.quadratic_le_exp_of_nonneg) · [Neal on intermediate measures](https://glizen.com/radfordneal/ais-pub.abstract.html)
+
+In a control model of independent massive sites, a global permutation can be recognized from two complete slices at large spatial volume. The product of the blockwise absolute signs can then have zero physical decay rate despite a positive true mass. The paired-history construction retains the sign between blocks and can retain a positive exponent in that same model. A massive relativistic free scalar exhibits the same distinction when the lattice spacing tends to zero before the spatial volume grows. Finite-volume Wilson data and control models leave the required uniform Wilson estimate open.
 
 ## Reproduce numerical checks
 

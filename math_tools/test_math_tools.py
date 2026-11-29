@@ -2,12 +2,16 @@ import json
 import subprocess
 import sys
 import unittest
+from fractions import Fraction as F
+from itertools import product
+from math import comb, exp, log, prod
 from pathlib import Path
 from tempfile import TemporaryDirectory
 from unittest.mock import patch
 
 import library
 import release
+import tool
 
 CLI = [sys.executable, "-B", str(library.HERE / "tool.py")]
 
@@ -52,6 +56,104 @@ class CertificateTests(unittest.TestCase):
                       "--cut-error", "1/100", "--k", "2")
         self.assertNotEqual(result.returncode, 0)
         self.assertIn("原正路径律", result.stderr)
+
+
+class PairedBlockTests(unittest.TestCase):
+    def test_permutation_scores_match_exact_trivalent_law(self):
+        for plus, minus in [(F(0), F(0)), (F(1), F(0)), (F(1, 4), F(1, 4)),
+                            (F(1, 5), F(1, 2)), (F(1, 3), F(2, 3))]:
+            for n in (2, 3, 5):
+                sums = [F(0), F(0), F(0)]
+                for marks in product(range(3), repeat=n):
+                    counts = [marks.count(s) for s in range(3)]
+                    probability = prod((plus, minus, 1-plus-minus)[s] for s in marks)
+                    scores = tool.paired_count_scores(counts)
+                    self.assertTrue(0 <= scores[1] <= scores[2] <= scores[0] <= 1)
+                    for k in range(3):
+                        sums[k] += probability * scores[k]
+                arm = tool.paired_law_scores([plus, minus], n)
+                self.assertEqual(tuple(sums), arm[:3])
+                self.assertLessEqual(arm[1], arm[3])
+                self.assertLessEqual(arm[3], arm[2])
+
+    def test_heterogeneous_endpoint_weights_and_increasing_draws(self):
+        # Equal raw endpoint weights, sharply unequal survival and sign overlap.
+        law = [{"weight": 1, "left": ["1/4","1/4"], "right": ["1/4","1/4"]},
+               {"weight": 1, "left": [1,0], "right": [1,0]},
+               {"weight": 5, "left": [0,0], "right": [0,1]}]
+        prev_lo, prev_hi = F(0), F(1)
+        for n in (2, 4, 8, 16):
+            result = tool.paired_block(law, draws=n)
+            lo, hi = map(F, result["retention_interval"])
+            self.assertEqual(F(result["exact_retention"]), F(17, 20))
+            self.assertEqual(F(result["active_pair_mass"]), F(5, 28))
+            self.assertTrue(prev_lo <= lo <= F(17,20) <= hi <= prev_hi)
+            prev_lo, prev_hi = lo, hi
+        rare = [{"weight": 1, "left": ["1/200","1/200"], "right": ["1/200","1/200"]}]
+        case = tool.paired_block(rare, draws=2)
+        self.assertEqual(case["exact_retention"], "1/4")
+        self.assertEqual(case["retention_interval"][1], "39601/40000")
+        raw = json.dumps([law[0]])
+        cli = call("paired-block", "--exact-draws", "2", source=raw)
+        self.assertEqual(cli.returncode, 0, cli.stderr)
+        self.assertEqual(json.loads(cli.stdout)["retention_interval"], ["1/4", "9/16"])
+        for malformed in ([law[2]], [{"weight": True, "left":[1,0], "right":[1,0]}],
+                          [{"weight":1, "left":[1,1], "right":[1,0]}]):
+            with self.assertRaises(ValueError):
+                tool.paired_block(malformed, draws=2)
+
+    def test_iid_ratio_uses_independent_outer_rows_and_handles_no_survivors(self):
+        row = {"left": [2, 0, 0], "right": [1, 1, 0]}
+        n = 80
+        good = {"left": [0, 2, 0], "right": [0, 2, 0]}
+        coverage = F(0)
+        # Both arms always live and have fair independent signs; with two draws
+        # on each side, the row numerator is Bernoulli(1/4), denominator one.
+        for successes in range(n+1):
+            result = tool.paired_block([good]*successes + [row]*(n-successes), risk=F(1,20))
+            lo, hi = map(F, result["retention_interval"])
+            if lo <= F(1,4) <= hi:
+                coverage += comb(n,successes) * F(1,4)**successes * F(3,4)**(n-successes)
+        self.assertGreaterEqual(coverage, F(19,20))
+        self.assertLess(F(tool.paired_block([row]*72 + [good]*8, risk=F(1,20))["retention_interval"][1]), 1)
+        empty = tool.paired_block([{"left":[0,0,2],"right":[1,1,0]}], risk=F(1,20))
+        self.assertEqual(empty["status"], "no_observed_joint_activity")
+        self.assertEqual(empty["retention_interval"], ["1/4", "1"])
+        with self.assertRaises(ValueError):
+            tool.paired_block([{"left":[0,1,0],"right":[1,0,1]}], risk=F(1,20))
+
+
+class TiltTests(unittest.TestCase):
+    def test_levels_require_the_correct_tilted_population(self):
+        levels = [{"s": 0, "h": "1/2", "mean_lower": "1/2"},
+                  {"s": "1/4", "h": "1/2", "mean_lower": "1/4"}]
+        result = call("tilt-blocks", "--blocks", "2", source=json.dumps(levels))
+        self.assertEqual(result.returncode, 0, result.stderr)
+        summary = json.loads(result.stdout)
+        self.assertEqual(summary["tilt_reached"], "1/2")
+        self.assertEqual(summary["per_block_log_rate_lower"], "15/104")
+        factors = summary["ratio_upper_product"]
+        self.assertEqual(prod(F(t["factor"])**t["power"] for t in factors), F(987,1352))
+        for bad in ([levels[0], levels[0]], [{**levels[0], "h": 2}],
+                    [{**levels[0], "mean_lower": 2}], [{**levels[0], "h": 0}]):
+            with self.assertRaises(ValueError):
+                tool.tilt_blocks(bad, 2)
+
+    def test_correlated_circle_cannot_reuse_untilted_mean(self):
+        # Y is either 0 or 1 for the entire circle. A constant ordinary mean
+        # would predict a false positive limiting rate for this example.
+        for blocks in (2, 8, 32):
+            levels = []
+            for j in range(blocks):
+                mean = 1 / (1 + exp(j/2))
+                levels.append({"s": F(j, 2*blocks), "h": F(1,2),
+                               "mean_lower": F(int(mean*10**9), 10**9)})
+            result = tool.tilt_blocks(levels, blocks)
+            upper = prod(F(t["factor"])**t["power"] for t in result["ratio_upper_product"])
+            true_ratio = (1+exp(-blocks/2))/2
+            self.assertLessEqual(true_ratio, float(upper)+1e-14)
+            self.assertLessEqual(float(F(result["per_block_log_rate_lower"])), -log(true_ratio)/blocks)
+        self.assertLess((1-F(5,26))**32, F(1,2))
 
 
 class InventoryTests(unittest.TestCase):
