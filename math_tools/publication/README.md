@@ -25,6 +25,21 @@ At periods `r`, `2r` and `4r`, a finite nonnegative rational spectrum with vacuu
 
 Write `S₂(r) = 2 log Z(r) − log Z(2r)`. Lean also verifies that after J doublings the initial entropy equals the sum of its J successive drops plus the final entropy. If every drop is at most K, the resulting upper bound is `S₂(2ᴶr) + J K`. A mass-gap argument using this bound still needs cutoff- and volume-uniform control of the drops and the final entropy on the physical Wilson trajectory. [Short-circle method](methods/short-circle.md)
 
+## Test a low-energy window
+
+Use the same finite-volume sector for the thermal trace, the purity and a bounded Hermitian probe of norm at most one. Assume a single ground state, a positive transfer matrix and a finite Gibbs trace. For a candidate threshold (m), choose three Euclidean times (t,t+h,t+2h<T), with (tgeq0), (h>0). Supply the exact rational parameter `q = exp(-mh)`. A rational q rounded upward tests a narrower energy interval. If only confidence bounds are available, supply simultaneous bounds.
+
+~~~bash
+python3 -B math_tools/tool.py spectral-window --q 1/2 --purity-lower 7/8 --combination-lower 1/32
+python3 -B math_tools/tool.py phase-coverage --mean-lower 1/384 --same-phase-second-upper 1/7168
+~~~
+
+The first command returns a vacuum spectral weight of at least **3/7** in the open window `(0,m)`, conditional on its inputs. Form `B = (1+q) C(t+h) − q C(t) − C(t+2h)`. Alternatively, use `--correlator-bounds EARLY_UPPER MIDDLE_LOWER LATE_UPPER`. For a transition of frequency ω the kernel is `exp(-tω) (1-x) (x-q)` with `x = exp(-hω)`. It vanishes at zero and at the threshold, is positive only inside the window and is at most `K = (1-q)²/4`. Each excited initial state contributes at most K. The ground probability is at least the Gibbs purity `Z(2T)/Z(T)²`. A lower bound u on that purity gives the signed vacuum lower bound `[B − (1-u)K]/u`. Divide by K and take the positive part to bound the vacuum weight. Carry the signed observable and the same physical probe through the continuum and large-volume limits.
+
+The second command bounds the probability of phases that have spectrum in the chosen window. Let b be a phase's signed witness, positive only if that phase has such spectrum. With a mean lower bound M and a same-phase second-moment upper bound S, the phase probability is at least `max(0,M)²/S` for S positive. Measuring two widely separated copies in one sample gives the second moment if each pure phase clusters and the limit passes through the phase integral. Independently drawing a new phase for each copy gives the square of the mean and can yield a spurious probability of one. A positive lower bound on the phase probability persisting along thresholds tending to zero gives positive probability to gapless phases. Identifying a prescribed phase needs additional input.
+
+A four-dimensional free-field control has a compact set of phase labels `r = 2^-j` for j ≥ 1 and their limit point 0. Give phase r probability r/2, and phase 0 probability 1/2. In phase r use a Gaussian field with mass 1 of spectral weight 1−r and mass r of weight r. In phase 0 use just mass 1. Each phase has a positive gap. The mixture and a single gapless generalized free field have exactly the same two-point distribution. Below the strict invariant-mass threshold `2^-n` the mean spectral weight is `4^-n/6`. Its same-phase second moment is `8^-n/14`. The fraction of contributing phases is `2^(-n-1)` and tends to zero. At n = 3 the second command gives **7/144** against the exact **1/16**. These are invariant-mass weights in a scalar control model. Applying the test to Yang–Mills requires the physical spectrum of its gauge-invariant observables. [Generalized free fields and their two-point functions](https://arxiv.org/abs/math-ph/0209035) · [Scope of the Yang–Mills construction](https://github.com/yang-mills-group/YM)
+
 ## Find the tools for a research stage
 
 To find the tools for a recorded research stage, run `python3 -B math_tools/tool.py stage` or supply its number. The output shows curated methods, proofs, sources that changed after review and open assumptions. Stages 113 through 184 also support topic lookup when a stage has no dedicated method card.

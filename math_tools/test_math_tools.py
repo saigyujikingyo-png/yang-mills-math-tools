@@ -58,6 +58,51 @@ class CertificateTests(unittest.TestCase):
         self.assertIn("原正路径律", result.stderr)
 
 
+class SpectralWindowTests(unittest.TestCase):
+    def test_vacuum_transition_and_thermal_impostor(self):
+        # x_i = exp(-h E_i). O exchanges just the two indicated states.
+        for weights, transition, period, exact_weight in [
+            ([F(1), F(3, 4)], (0, 1), 16, 1),
+            ([F(1), F(1, 4), F(3, 16)], (1, 2), 8, 0),
+        ]:
+            partition = sum(x**period for x in weights)
+            purity = sum(x**(2*period) for x in weights) / partition**2
+            x, y = (weights[i] for i in transition)
+            moments = [(x**(period-k)*y**k + y**(period-k)*x**k) / partition
+                       for k in (1, 2, 3)]
+            combo = F(3, 2)*moments[1] - moments[0]/2 - moments[2]
+            self.assertGreater(combo, 0)
+            via_cli = call("spectral-window", "--q", "1/2", "--purity-lower", str(purity),
+                           "--correlator-bounds", *map(str, moments))
+            self.assertEqual(via_cli.returncode, 0, via_cli.stderr)
+            result = json.loads(via_cli.stdout)
+            self.assertEqual(result, tool.spectral_window(F(1, 2), purity, combo))
+            bound = F(result["window_weight_lower"])
+            self.assertEqual(bound > 0, bool(exact_weight))
+            self.assertLessEqual(bound, exact_weight)
+        with self.assertRaises(ValueError):
+            tool.spectral_window(F(1, 2), F(1), F(1, 8))
+        at_edge = tool.spectral_window(F(1, 2), F(7, 8), F(1, 128))
+        self.assertEqual(at_edge["window_weight_lower"], "0")
+
+    def test_different_phases_supply_successive_windows(self):
+        # In the dyadic mixture the light mass and its residue are both 2^-j.
+        for n in (1, 3, 6):
+            mean = F(1, 6*4**n)
+            second = F(1, 14*8**n)
+            result = call("phase-coverage", "--mean-lower", str(mean),
+                          "--same-phase-second-upper", str(second))
+            self.assertEqual(result.returncode, 0, result.stderr)
+            lower = F(json.loads(result.stdout)["phase_probability_lower"])
+            self.assertEqual(lower, F(7, 18*2**n))
+            self.assertLessEqual(lower, F(1, 2**(n+1)))
+            # Independent phase draws would supply the wrong second moment.
+            self.assertEqual(tool.phase_coverage(mean, mean**2)["phase_probability_lower"], "1")
+        self.assertEqual(tool.phase_coverage(-1, 0)["phase_probability_lower"], "0")
+        with self.assertRaises(ValueError):
+            tool.phase_coverage(F(1, 4), F(1, 17))
+
+
 class PairedBlockTests(unittest.TestCase):
     def test_permutation_scores_match_exact_trivalent_law(self):
         for plus, minus in [(F(0), F(0)), (F(1), F(0)), (F(1, 4), F(1, 4)),

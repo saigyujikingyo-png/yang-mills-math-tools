@@ -540,4 +540,79 @@ theorem shell_affinity_budget (xs : List Rat) (h : ∀ s ∈ xs, 0 ≤ s ∧ s �
     simp only [shellAffinitySq, List.sum_cons]
     grind
 
+/-- The library's finite Gibbs purity is a lower bound for the probability
+of its single vacuum, whose relative Boltzmann weight is one. -/
+theorem purity_le_vacuum_weight (xs : List Rat) (hx : ∀ x ∈ xs, 0 ≤ x ∧ x ≤ 1) :
+    purity xs ≤ 1 / (1 + xs.sum) := by
+  have hm : moment xs 2 ≤ xs.sum := by simpa [moment] using moment_step xs 1 1 hx
+  have hs := sum_nonneg xs (fun x h => (hx x h).1)
+  have hz : 0 < 1 + xs.sum := by grind
+  have hz2 : 0 < (1 + xs.sum)^2 := Rat.pow_pos hz
+  apply Rat.le_of_mul_le_mul_right (c := (1 + xs.sum)^2) _ hz2
+  unfold purity
+  rw [Rat.div_mul_cancel (Rat.ne_of_gt hz2)]
+  rw [Rat.pow_succ, Rat.pow_one, ← Rat.mul_assoc, Rat.div_mul_cancel (Rat.ne_of_gt hz), Rat.one_mul]
+  grind
+
+section
+variable {R : Type} [CommRing R] [LE R] [LT R]
+    [LawfulOrderLT R] [IsLinearOrder R] [OrderedRing R]
+
+/-- The maximum of the three-time polynomial is (1-q)^2/4. -/
+theorem window_kernel_cap (x q : R) :
+    4 * ((1 - x) * (x - q)) ≤ (1 - q)^2 := by
+  have hs := OrderedRing.sq_nonneg (a := 2*x - (1+q))
+  grind
+
+theorem window_kernel_outside (x q : R) (hq : q ≤ 1) (hout : x ≤ q ∨ 1 ≤ x) :
+    (1 - x) * (x - q) ≤ 0 := by
+  rcases hout with h | h
+  · have hh := OrderedRing.mul_nonneg (show 0 ≤ 1-x by grind) (show 0 ≤ q-x by grind)
+    grind
+  · have hh := OrderedRing.mul_nonneg (show 0 ≤ x-1 by grind) (show 0 ≤ x-q by grind)
+    grind
+
+/-- Transfer a thermal row bound to its vacuum row using a lower bound u
+on the vacuum probability p. The spectral expansion supplies hthermal. -/
+theorem thermal_window_budget (b vac cap u p : R) (hup : u ≤ p) (hv : vac ≤ cap)
+    (hthermal : b ≤ p*vac + (1-p)*cap) :
+    b - (1-u)*cap ≤ u*vac := by
+  have hh := OrderedRing.mul_nonneg (show 0 ≤ p-u by grind) (show 0 ≤ cap-vac by grind)
+  grind
+
+/-- A phase outside the spectral event has a nonpositive signed witness. -/
+theorem phase_coverage_atom (score slope : R) (active : Bool) (hs : 0 ≤ slope)
+    (hmiss : active = false → score ≤ 0) :
+    2*slope*score - (slope*score)^2 ≤ if active then 1 else 0 := by
+  cases active with
+  | false =>
+    have hneg := hmiss rfl
+    have hh := OrderedRing.mul_nonneg hs (show 0 ≤ -score by grind)
+    have hsq := OrderedRing.sq_nonneg (a := slope*score)
+    simp
+    grind
+  | true =>
+    have hsq := OrderedRing.sq_nonneg (a := 1-slope*score)
+    simp
+    grind
+end
+
+/-- Summing the signed witnesses within the same phase gives a probability
+bound at every nonnegative slope. Both moments use the same rows and weights. -/
+theorem phase_coverage_finite {ι : Type} (rows : List ι) (weight score : ι → Rat)
+    (active : ι → Bool) (slope : Rat) (hs : 0 ≤ slope)
+    (hw : ∀ i ∈ rows, 0 ≤ weight i)
+    (hmiss : ∀ i ∈ rows, active i = false → score i ≤ 0) :
+    2*slope*(rows.map (fun i => weight i * score i)).sum -
+      slope^2 * (rows.map (fun i => weight i * (score i)^2)).sum ≤
+      (rows.map (fun i => weight i * (if active i then 1 else 0))).sum := by
+  induction rows with
+  | nil => simp; decide +kernel
+  | cons i rest ih =>
+    have ht := ih (fun j hj => hw j (by simp [hj])) (fun j hj => hmiss j (by simp [hj]))
+    have hh := phase_coverage_atom (score i) slope (active i) hs (hmiss i (by simp))
+    have hi := Rat.mul_le_mul_of_nonneg_left hh (hw i (by simp))
+    simp only [List.map_cons, List.sum_cons]
+    grind
+
 end YMTools

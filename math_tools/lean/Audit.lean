@@ -1,5 +1,12 @@
 import YMTools
 
+#print axioms YMTools.purity_le_vacuum_weight
+#print axioms YMTools.window_kernel_cap
+#print axioms YMTools.window_kernel_outside
+#print axioms YMTools.thermal_window_budget
+#print axioms YMTools.phase_coverage_atom
+#print axioms YMTools.phase_coverage_finite
+
 #print axioms YMTools.shell_affinity_budget
 
 #print axioms YMTools.sum_nonneg
