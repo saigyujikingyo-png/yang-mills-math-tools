@@ -8,11 +8,21 @@
 
 ## 结论
 
-对每组固定时距先传过两次极限，再用时间差和稠密性把 (0,m) 中的空谱窗传到指定相。
+对每组固定时距先传过两次极限，再用时间差和稠密性把 (0,m) 中的空谱窗传到指定相。反向测试 spectral-window 使用三个时距的热关联和同扇区纯度，给出真空开能窗权重的下界。
 
 ## 适用范围和待证输入
 
-若只有有限空间真空隙，需补热权或另一足够的场控制。空间格距固定的已控例需保持该标度。
+若只有有限空间真空隙，需补热权或另一足够的场控制。空间格距固定的已控例需保持该标度。反向测试假设单重地态、自伴收缩探针和有限 Gibbs 迹。要在极限中检出低能谱，需传递有符号组合的严格正余量。
+
+## Lean
+
+`YMTools.purity_le_vacuum_weight` · `YMTools.window_kernel_cap` · `YMTools.window_kernel_outside` · `YMTools.thermal_window_budget`
+
+[Source](../math_tools/lean/YMTools.lean)
+
+## 可复算代码
+
+- [math_tools/tool.py](../math_tools/tool.py)
 
 ## 外部参照
 

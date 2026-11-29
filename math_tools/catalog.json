@@ -89,15 +89,22 @@
     },
     "limit-counterexample": {
       "assumes": "工作稿中的显式非 Wilson 张量积转移，按固定周期先细化、再令体积趋无穷。",
-      "code": [],
-      "gives": "各有限系统的真空隙恒为 1，同时存在统一的桥收缩；所取极限有趋零的正能量。可用来检验任何省略热权或场匹配的拼接。 有质量的独立站模型在扩盒时逐块取模可丢失全部衰减指数，保留前层符号的双臂递推仍有正指数。 同样的退化也出现在先细化再扩盒、质量已知的自由相对论标量场上。",
+      "code": [
+        "math_tools/tool.py"
+      ],
+      "gives": "各有限系统的真空隙恒为 1，同时存在统一的桥收缩，所取极限有趋零的正能量。可用来检验省略热权或场匹配的拼接。有质量的独立站模型在扩盒时逐块取模可丢失全部衰减指数，保留前层符号的双臂递推仍有正指数。同样的退化也出现在先细化再扩盒、质量已知的自由相对论标量场上。另一个四维标量对照中，各个有隙相的混合态与单个无隙广义自由场的全部基本场两点函数相同。相平均见证的均值下界 M>0 与同相二阶矩上界 S 给出有低能谱的相所占概率下界 M²/S。",
       "kind": "工作稿中的正转移反例",
+      "lean": [
+        "phase_coverage_atom",
+        "phase_coverage_finite"
+      ],
       "notes": [
         "methods/limit-counterexample.md"
       ],
-      "open": "反例指出缺失前提；目标 Wilson 测度需要自身的正向估计。",
+      "open": "三个对照均需另行核实目标 Wilson 测度上的估计。逐阈值检测时必须固定相分解测度。两团观测独立重抽相所得的二阶数据会抹去相间波动。",
       "refs": [
-        "october"
+        "october",
+        "generalized-free"
       ],
       "title": "有限真空隙与钉端收缩仍可丢失到极限"
     },
@@ -273,13 +280,21 @@
     },
     "thermal-limit": {
       "assumes": "原格距后体积的提取上，热真空概率趋 1（例如 u_N→1）且有限空间物理真空隙下极限 ≥ m>0，重整化的分离四词满足原有界。",
-      "code": [],
-      "gives": "对每组固定时距先传过两次极限，再用时间差和稠密性把 (0,m) 中的空谱窗传到指定相。",
+      "code": [
+        "math_tools/tool.py"
+      ],
+      "gives": "对每组固定时距先传过两次极限，再用时间差和稠密性把 (0,m) 中的空谱窗传到指定相。反向测试 spectral-window 使用三个时距的热关联和同扇区纯度，给出真空开能窗权重的下界。",
       "kind": "工作稿中的条件定理",
+      "lean": [
+        "purity_le_vacuum_weight",
+        "window_kernel_cap",
+        "window_kernel_outside",
+        "thermal_window_budget"
+      ],
       "notes": [
         "methods/thermal-limit.md"
       ],
-      "open": "若只有有限空间真空隙，需补热权或另一足够的场控制。空间格距固定的已控例需保持该标度。",
+      "open": "若只有有限空间真空隙，需补热权或另一足够的场控制。空间格距固定的已控例需保持该标度。反向测试假设单重地态、自伴收缩探针和有限 Gibbs 迹。要在极限中检出低能谱，需传递有符号组合的严格正余量。",
       "refs": [
         "october",
         "moments"
@@ -533,6 +548,11 @@
       "Foster、Han、Qian、Rakhlin，引理 F.2",
       "https://proceedings.neurips.cc/paper_files/paper/2024/file/4b6908c6695009dd84846e273d6c2607-Paper-Conference.pdf#page=28",
       "单侧平方 Hellinger 链式不等式，前缀按第一个联合律采样，常数 7。"
+    ],
+    "generalized-free": [
+      "Dütsch 与 Rehren，广义自由场",
+      "https://arxiv.org/abs/math-ph/0209035",
+      "用正的质量谱测度构造局域自由场叠加，并由 Wick 规则确定其高阶关联。"
     ],
     "hoeffding-bounded": [
       "Hoeffding，独立有界变量的有限样本指数界",
