@@ -410,6 +410,39 @@ def shell_affinity(rows, tail_upper=None):
             "full_squared_upper_product": upper_factors}
 
 
+def spectral_window(q, purity_lower, combination_lower=None, correlator_bounds=None):
+    """Bound vacuum spectral weight in (0, -log(q)/h) for a contraction."""
+    q, purity_lower = Fraction(q), Fraction(purity_lower)
+    if not 0 < q < 1 or not 0 < purity_lower <= 1:
+        raise ValueError("需要 0 < q < 1 和同扇区的正纯度下界 u ≤ 1。")
+    if (combination_lower is None) == (correlator_bounds is None):
+        raise ValueError("请提供组合下界或三个同时成立的关联界。")
+    if correlator_bounds is not None:
+        early_upper, middle_lower, late_upper = map(Fraction, correlator_bounds)
+        combination_lower = (1 + q)*middle_lower - q*early_upper - late_upper
+    else:
+        combination_lower = Fraction(combination_lower)
+    cap = (1 - q)**2 / 4
+    if combination_lower > cap:
+        raise ValueError("组合下界超过范数至多为 1 的探针所允许的核上界。")
+    thermal_allowance = (1 - purity_lower)*cap
+    vacuum_lower = (combination_lower - thermal_allowance) / purity_lower
+    return {"thermal_combination_lower": str(combination_lower), "kernel_cap": str(cap),
+            "thermal_allowance": str(thermal_allowance),
+            "vacuum_combination_lower": str(vacuum_lower),
+            "window_weight_lower": str(max(Fraction(0), vacuum_lower / cap))}
+
+
+def phase_coverage(mean_lower, same_phase_second_upper):
+    """Lower-bound the probability of phases with a positive-energy window."""
+    mean_lower, second_upper = Fraction(mean_lower), Fraction(same_phase_second_upper)
+    positive_mean = max(Fraction(0), mean_lower)
+    if second_upper < positive_mean**2:
+        raise ValueError("同相二阶矩上界与给定均值下界不相容。")
+    lower = positive_mean**2 / second_upper if second_upper else Fraction(0)
+    return {"phase_probability_lower": str(lower)}
+
+
 def main():
     p = argparse.ArgumentParser(description=__doc__)
     sub = p.add_subparsers(dest="cmd", required=True)
@@ -449,6 +482,16 @@ def main():
     shell = sub.add_parser("shell-affinity", help="由独立高斯角模的平方相关夹住整面交换亲和度的平方")
     shell.add_argument("path", nargs="?", default="-", help="各组模式的 JSON，默认标准输入")
     shell.add_argument("--tail-sum-upper", type=fraction_arg, help="所有遗漏实模的平方相关总和上界")
+    window = sub.add_parser("spectral-window", help="用同扇区热纯度修正三时距低能窗")
+    window.add_argument("--q", required=True, type=fraction_arg, help="精确阈值参数 exp(-mh)")
+    window.add_argument("--purity-lower", required=True, type=fraction_arg)
+    data = window.add_mutually_exclusive_group(required=True)
+    data.add_argument("--combination-lower", type=fraction_arg, help="热三时距线性组合 B 的下界")
+    data.add_argument("--correlator-bounds", type=fraction_arg, nargs=3,
+                      metavar=("EARLY_UPPER", "MIDDLE_LOWER", "LATE_UPPER"))
+    coverage = sub.add_parser("phase-coverage", help="用同相四点矩给出低能相所占概率下界")
+    coverage.add_argument("--mean-lower", required=True, type=fraction_arg)
+    coverage.add_argument("--same-phase-second-upper", required=True, type=fraction_arg)
     a = p.parse_args()
     if a.cmd in {"paired-block", "tilt-blocks", "shell-affinity"}:
         data = sys.stdin.read() if a.path == "-" else Path(a.path).read_text()
@@ -459,6 +502,10 @@ def main():
             report(shell_affinity(rows, a.tail_sum_upper))
         else:
             report(tilt_blocks(rows, a.blocks))
+    elif a.cmd == "spectral-window":
+        report(spectral_window(a.q, a.purity_lower, a.combination_lower, a.correlator_bounds))
+    elif a.cmd == "phase-coverage":
+        report(phase_coverage(a.mean_lower, a.same_phase_second_upper))
     elif a.cmd == "offcenter-block":
         report(offcenter_block(a.signed_upper, a.drift_upper, a.target_mismatch))
     elif a.cmd == "bound":
