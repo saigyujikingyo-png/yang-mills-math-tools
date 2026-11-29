@@ -201,9 +201,16 @@ def stage_tools(catalog, notes, rows, label=None):
     stage_notes = {p: notes[p] for p in row["paths"] if p in notes}
     direct = {k for note in stage_notes.values() for k in note["cards"]}
     related = {k for note in stage_notes.values() for k in note["related"]} - direct
+    cited_stages = {stage_number(s) for n in stage_notes.values() for p in n.get("local", [])
+                    if p in notes and p != "README.md" for s in notes[p].get("stages", [])}
     routes = {}
     for key, route in catalog["routes"].items():
-        if route["check"] in direct or (key in sections and direct.intersection(route.get("cards", []))):
+        groups = route.get("stage_groups", [])
+        if groups and key not in sections:
+            if not any(start <= cited <= end for start, end, _ in groups for cited in cited_stages):
+                continue
+            basis = "由稿件引用找到的候选"
+        elif route["check"] in direct or (key in sections and direct.intersection(route.get("cards", []))):
             basis = "本阶段工具卡"
         elif key in sections:
             basis = "按主索引摘要编排"
@@ -220,6 +227,9 @@ def stage_tools(catalog, notes, rows, label=None):
         if p.endswith(".lean") and not p.startswith("math_tools/") and (ROOT/p).is_file():
             source = (ROOT/p).read_text()
             workspace_lean[p] = {
+                "declarations": [{"name": m.group(1), "line": i}
+                                 for i, line in enumerate(source.splitlines(), 1)
+                                 if (m := re.match(r"^theorem\s+([\w']+)", line))],
                 "axiom_queries": re.findall(r"^\s*#print\s+axioms\s+([\w.']+)", source, re.M),
                 "check": "python3 -B math_tools/tool.py explore " + shlex.quote(p)}
     return {"stage": row["id"], "in_stage_table": has_row, "scope": row["scope"], "notes": row["paths"],

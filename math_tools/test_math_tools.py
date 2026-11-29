@@ -77,6 +77,11 @@ class InventoryTests(unittest.TestCase):
         self.assertFalse(sparse["in_stage_table"])
         self.assertEqual(sparse["cards"], {})
         self.assertEqual(sparse["routes"]["test"]["basis"], "按主索引摘要编排")
+        self.assertEqual(library.stage_tools(catalog, notes, rows, "156")["routes"], {})
+        notes["a.md"]["stages"] = ["一百三十"]
+        notes["b.md"]["local"] = {"a.md": "上一步"}
+        late = library.stage_tools(catalog, notes, rows, "156")
+        self.assertEqual(late["routes"]["test"]["basis"], "由稿件引用找到的候选")
 
     def test_new_draft_gets_cross_references_without_changing_curated_revision(self):
         with TemporaryDirectory() as temp:

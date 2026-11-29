@@ -27,9 +27,11 @@ Write `S₂(r) = 2 log Z(r) − log Z(2r)`. Lean also verifies that after J doub
 
 ## Find the tools for a research stage
 
-To find the tools for a recorded research stage, run `python3 -B math_tools/tool.py stage` or supply its number. The output shows curated methods, proofs, sources that changed after review and open assumptions. The five groups covering stages 113 through 156 also support topic lookup when a stage has no dedicated method card.
+To find the tools for a recorded research stage, run `python3 -B math_tools/tool.py stage` or supply its number. The output shows curated methods, proofs, sources that changed after review and open assumptions. Stages 113 through 163 also support topic lookup when a stage has no dedicated method card.
 
 The route `python3 -B math_tools/tool.py route endpoint-to-spectrum` starts from an on-circle lower bound for the loss of an endpoint observable. It includes the change of measure when the time circle is extended. For example, a loss of one ninth is exactly offset by a change-of-measure factor of nine eighths. To combine a workspace theorem with this library, run `python3 -B math_tools/tool.py explore --with-module MyLemma.lean proof.lean` with both imports in the proof. [Endpoint estimates](methods/sampling.md) · [Spectral criterion](methods/phase-test.md)
+
+The route `python3 -B math_tools/tool.py route sign-replicas` uses independent positive bridges conditioned on the same endpoint, reference slice and translation label. Its certificate bounds the optimal sign error. With equal priors, the overlap of the two endpoint laws is twice that error. Using this bound in a fixed-circle product requires comparing its center-squared weighting with the product's two-arm weighting. [Method routes](METHODS.md)
 
 ## Reproduce numerical checks
 
