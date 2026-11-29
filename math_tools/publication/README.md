@@ -25,11 +25,13 @@ At periods `r`, `2r` and `4r`, a finite nonnegative rational spectrum with vacuu
 
 Write `S₂(r) = 2 log Z(r) − log Z(2r)`. Lean also verifies that after J doublings the initial entropy equals the sum of its J successive drops plus the final entropy. If every drop is at most K, the resulting upper bound is `S₂(2ᴶr) + J K`. A mass-gap argument using this bound still needs cutoff- and volume-uniform control of the drops and the final entropy on the physical Wilson trajectory. [Short-circle method](methods/short-circle.md)
 
-## Reproduce numerical checks
+## Find the tools for a research stage
 
 To find the tools for a recorded research stage, run `python3 -B math_tools/tool.py stage` or supply its number. The output shows curated methods, proofs, sources that changed after review and open assumptions. The public stage table contains the stages represented in this release.
 
 The route `python3 -B math_tools/tool.py route endpoint-to-spectrum` starts from an on-circle lower bound for the loss of an endpoint observable. It includes the change of measure when the time circle is extended. For example, a loss of one ninth is exactly offset by a change-of-measure factor of nine eighths. To combine a workspace theorem with this library, run `python3 -B math_tools/tool.py explore --with-module MyLemma.lean proof.lean` with both imports in the proof. [Endpoint estimates](methods/sampling.md) · [Spectral criterion](methods/phase-test.md)
+
+## Reproduce numerical checks
 
 The optional numerical programs use NumPy, SciPy and mpmath. The pinned versions were tested with Python 3.12. A strict analytical upper bound for the relative short-period trace loss at β = 2.299188, spatial size 6³, temporal size 8 and cutoff j < 40 lies below 4.70 × 10⁻¹⁵. The Lean example uses this upper bound as an explicit hypothesis. Computing the truncated purity requires additional information.
 

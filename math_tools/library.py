@@ -5,6 +5,7 @@ import hashlib
 import json
 import os
 import re
+import shlex
 import tempfile
 from datetime import datetime, timezone
 from pathlib import Path
@@ -200,13 +201,21 @@ def stage_tools(catalog, notes, rows, label=None):
     routes = {k: {"basis": "本阶段工具卡" if v["check"] in direct else "由稿件引用找到的候选",
                   "command": f"python3 -B math_tools/tool.py route {k}", "open_input": v["need"]}
               for k, v in catalog["routes"].items() if v.get("check") in direct | related}
+    code = sorted({p for n in stage_notes.values() for p in n["code"]} |
+                  {p for k in direct for p in catalog["cards"][k]["code"]})
+    workspace_lean = {}
+    for p in code:
+        if p.endswith(".lean") and not p.startswith("math_tools/") and (ROOT/p).is_file():
+            source = (ROOT/p).read_text()
+            workspace_lean[p] = {
+                "axiom_queries": re.findall(r"^\s*#print\s+axioms\s+([\w.']+)", source, re.M),
+                "check": "python3 -B math_tools/tool.py explore " + shlex.quote(p)}
     return {"stage": row["id"], "scope": row["scope"], "notes": row["paths"],
             "cards": {k: {"lean": catalog["cards"][k].get("lean", []),
                           "changed_sources": catalog["cards"][k].get("changed", []),
                           "open_input": catalog["cards"][k]["open"]} for k in sorted(direct)},
             "cited_cards": sorted(related), "routes": routes,
-            "code": sorted({p for n in stage_notes.values() for p in n["code"]} |
-                           {p for k in direct for p in catalog["cards"][k]["code"]}),
+            "code": code, "workspace_lean": workspace_lean,
             "awaiting_card": [p for p in row["paths"] if p not in stage_notes or not stage_notes[p]["cards"]]}
 
 
