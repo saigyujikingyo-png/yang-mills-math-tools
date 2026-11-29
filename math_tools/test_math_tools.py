@@ -72,6 +72,11 @@ class InventoryTests(unittest.TestCase):
                          "本阶段工具卡")
         with self.assertRaisesRegex(ValueError, "没有登记"):
             library.stage_tools(catalog, notes, rows, "2")
+        catalog["routes"]["test"]["stage_groups"] = [[120, 140, "换圆代价"]]
+        sparse = library.stage_tools(catalog, notes, rows, "一百三十")
+        self.assertFalse(sparse["in_stage_table"])
+        self.assertEqual(sparse["cards"], {})
+        self.assertEqual(sparse["routes"]["test"]["basis"], "按主索引摘要编排")
 
     def test_new_draft_gets_cross_references_without_changing_curated_revision(self):
         with TemporaryDirectory() as temp:

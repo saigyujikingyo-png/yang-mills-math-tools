@@ -189,18 +189,30 @@ def stage_number(label):
 def stage_tools(catalog, notes, rows, label=None):
     if not rows:
         raise ValueError("当前目录没有登记阶段")
-    row = rows[-1]
-    if label is not None:
-        number = stage_number(label)
-        row = next((r for r in rows if stage_number(r["id"]) == number), None)
-        if row is None:
+    number = stage_number(label if label is not None else rows[-1]["id"])
+    sections = {key: topic for key, route in catalog["routes"].items()
+                for start, end, topic in route.get("stage_groups", []) if start <= number <= end}
+    row = next((r for r in rows if stage_number(r["id"]) == number), None)
+    has_row = row is not None
+    if not has_row:
+        if not sections:
             raise ValueError(f"当前目录没有登记第 {label} 阶段")
+        row = {"id": str(number), "scope": "阶段摘要的主题导航", "paths": []}
     stage_notes = {p: notes[p] for p in row["paths"] if p in notes}
     direct = {k for note in stage_notes.values() for k in note["cards"]}
     related = {k for note in stage_notes.values() for k in note["related"]} - direct
-    routes = {k: {"basis": "本阶段工具卡" if v["check"] in direct else "由稿件引用找到的候选",
-                  "command": f"python3 -B math_tools/tool.py route {k}", "open_input": v["need"]}
-              for k, v in catalog["routes"].items() if v.get("check") in direct | related}
+    routes = {}
+    for key, route in catalog["routes"].items():
+        if route["check"] in direct:
+            basis = "本阶段工具卡"
+        elif key in sections:
+            basis = "按主索引摘要编排"
+        elif route["check"] in related:
+            basis = "由稿件引用找到的候选"
+        else:
+            continue
+        routes[key] = {"basis": basis, "section": sections.get(key),
+                       "command": f"python3 -B math_tools/tool.py route {key}", "open_input": route["need"]}
     code = sorted({p for n in stage_notes.values() for p in n["code"]} |
                   {p for k in direct for p in catalog["cards"][k]["code"]})
     workspace_lean = {}
@@ -210,7 +222,7 @@ def stage_tools(catalog, notes, rows, label=None):
             workspace_lean[p] = {
                 "axiom_queries": re.findall(r"^\s*#print\s+axioms\s+([\w.']+)", source, re.M),
                 "check": "python3 -B math_tools/tool.py explore " + shlex.quote(p)}
-    return {"stage": row["id"], "scope": row["scope"], "notes": row["paths"],
+    return {"stage": row["id"], "in_stage_table": has_row, "scope": row["scope"], "notes": row["paths"],
             "cards": {k: {"lean": catalog["cards"][k].get("lean", []),
                           "changed_sources": catalog["cards"][k].get("changed", []),
                           "open_input": catalog["cards"][k]["open"]} for k in sorted(direct)},
@@ -237,12 +249,18 @@ def show_card(key, card, sources):
     return "\n".join(lines)
 
 
+def route_stage_lines(route):
+    return [f"- 第 {start}–{end} 阶段　{topic}" for start, end, topic in route.get("stage_groups", [])]
+
+
 def render_guide(catalog):
     lines = ["# 数学工具与组合条件", "",
              "按命题查假设、结论及未闭合的条件；每个代号也可交给命令行的 show 或 route。", ""]
     for key, route in catalog["routes"].items():
         lines += [f"## {route['title']}", "", f"`{key}`　" + " → ".join(route["cards"]),
                   "", route["match"], "", "**待证输入**　" + route["need"], ""]
+        if groups := route_stage_lines(route):
+            lines += ["阶段摘要导航", "", *groups, ""]
     lines += ["## 命题与复算", ""]
     for key, card in catalog["cards"].items():
         lines.extend([show_card(key, card, catalog["sources"]), ""])
@@ -270,7 +288,8 @@ def live_text(catalog, notes, progress, feeds, lean):
              "命令末尾可接任意已收录的阶段编号。", ""]
     if progress:
         current = stage_tools(catalog, notes, progress)
-        active = [f"`{r['command']}`" for r in current["routes"].values() if r["basis"] == "本阶段工具卡"]
+        active = [f"`{r['command']}`" for r in current["routes"].values()
+                  if r["basis"] in ("本阶段工具卡", "按主索引摘要编排")]
         if active:
             lines += ["本阶段可直接查阅的路线　" + " · ".join(active), ""]
         missing = [row["id"] for row in progress if not any(notes.get(p, {}).get("cards") for p in row["paths"])]

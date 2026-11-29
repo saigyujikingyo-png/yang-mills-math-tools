@@ -14,7 +14,7 @@ import time
 from pathlib import Path
 
 import formal
-from library import CATALOG, HERE, ROOT, STATE, digest, inventory, read_json, write_changed
+from library import CATALOG, HERE, ROOT, STATE, digest, inventory, read_json, route_stage_lines, write_changed
 
 CHECKOUT = HERE / "open_source"
 TARGET = STATE / "public-target.json"
@@ -68,6 +68,8 @@ def payload(catalog=None):
         guide.extend([f"### {route['title']}", "", " → ".join(
             f"[{c}](methods/{c}.md)" for c in route["cards"]), "",
             route["match"], "", route["need"], ""])
+        if groups := route_stage_lines(route):
+            guide.extend(["阶段摘要导航", "", *groups, ""])
     guide.extend(["## 具体工具", ""])
     revisions = {}
     for key, card in catalog["cards"].items():
