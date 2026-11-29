@@ -1,0 +1,61 @@
+# Mathematical tools / 数学工具
+
+## 组合路线
+
+### 截断热迹或中性墙 → 零通量短圆 → 指定相
+
+[spin-cutoff](methods/spin-cutoff.md) → [neutral-wall](methods/neutral-wall.md) → [flux](methods/flux.md) → [short-circle](methods/short-circle.md)
+
+谱分支中，截断矩阵和原矩阵的 n、2n 热迹共用同一格距、同一空间及投影。墙分支用原先的中性正路径律。两种输入不必同时证明。
+
+在对数增长的正物理时长上得 d+2e≤L^(−s+o(1))，或直接给中性墙的总条件距离这个量级的上界。
+
+### 墙轨道 → 条件块误差 → 短圆热纯度 → 原纯相
+
+[wall](methods/wall.md) → [block-purity](methods/block-purity.md) → [short-circle](methods/short-circle.md) → [thermal-limit](methods/thermal-limit.md)
+
+同一 SU(2) 裸轨迹和原提取。墙和块使用同一个真实细块前缀。固定 P 先取 a→0，之后增大 P。
+
+若每块对整张对面片在 Cℓ log L 的短圆达到 L^(−v+o(1)) 且 v>3，就有 s=v−3 和 m≥s/(Cℓ)。剩余输入是墙上实际红外动力学。
+
+### 真实四切片比较 → 有限真空隙 → 指定相
+
+[open-block](methods/open-block.md) → [bridge](methods/bridge.md) → [limit-counterexample](methods/limit-counterexample.md) → [thermal-limit](methods/thermal-limit.md)
+
+匹配闭空间、格距标度与物理厚度；开放小图只校准第一步。
+
+既要全空间一致的 c<1/2，又要原圆真空占比趋 1 或有足够的重整化场控制。
+
+### 正扭曲迹 → 中性短圆估计 → 局域场谱隙
+
+[flux](methods/flux.md) → [finite-spectra](methods/finite-spectra.md) → [thermal-limit](methods/thermal-limit.md)
+
+只对中心投影后的同一转移应用谱算术，返回全模型时使用 flux 卡的局域词守通量论证。
+
+中性 1−u₀(n) 的正物理速率。全迹允许跨通量近简并。
+
+### 指定相中的稠密场词 → 正质量处的零值
+
+[phase-test](methods/phase-test.md) → [limit-counterexample](methods/limit-counterexample.md)
+
+两簇须来自同一相，全部局域谱由同一稠密词族覆盖。
+
+从真实红外动力学推出 Jᵢ(M)=0。高质量壳积分可作归一校验。
+
+## 具体工具
+
+- [把有限电表示的纯度证书传回原转移](methods/spin-cutoff.md)　工作稿的热迹比较；误差合成已形式化
+- [零中心通量下的两条红外检验](methods/neutral-wall.md)　工作稿中的组合判据
+- [局部复制交换中的紫外边界代价](methods/swap-boundary.md)　工作稿中的反向估计
+- [从完整 Wilson 块移到薄带内的墙轨道](methods/wall.md)　工作稿中的归约
+- [由条件块距离加出全周期纯度误差](methods/block-purity.md)　工作稿中的条件不等式，常数组合已形式化
+- [短时间圆的纯度误差推出物理质量阈值](methods/short-circle.md)　工作稿中的条件定理
+- [有限谱的精确有理纯度与长圆证书](methods/finite-spectra.md)　Lean 形式化
+- [用同一周期的分离四词传递有限体积真空隙](methods/thermal-limit.md)　工作稿中的条件定理
+- [四张真实切片的最坏钉端最大相关](methods/bridge.md)　工作稿中的条件定理
+- [从共边方格检验边界影响](methods/open-block.md)　受限几何的数值证书
+- [用中性电通量扇区覆盖局域场](methods/flux.md)　工作稿中的条件定理
+- [尺度反检验，过短的时间圆容纳很多激发](methods/mesoscopic.md)　工作稿中的适用范围障碍
+- [在指定纯相用一个固定正质量检验谱底](methods/phase-test.md)　工作稿中的等价判据
+- [有限真空隙与钉端收缩仍可丢失到极限](methods/limit-counterexample.md)　工作稿中的正转移反例
+- [真实 Wilson 格上的条件均方复测](methods/sampling.md)　统计证据

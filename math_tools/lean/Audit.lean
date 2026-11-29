@@ -1,0 +1,38 @@
+import YMTools
+
+#print axioms YMTools.sum_nonneg
+#print axioms YMTools.purity_nonneg
+
+#print axioms YMTools.long_circle_weight
+#print axioms YMTools.short_circle_weight
+#print axioms YMTools.purity_to_long_circle
+#print axioms YMTools.purity_deficit_le
+#print axioms YMTools.long_circle_deficit
+#print axioms YMTools.block_purity_budget
+#print axioms YMTools.wall_pair_budget
+#print axioms YMTools.cutoff_purity_budget
+#print axioms YMTools.trace_cutoff_deficit
+#print axioms YMTools.eight_sector_projection
+
+example : YMTools.purity [1/10, 1/20] = 405/529 := by decide +kernel
+example : YMTools.moment [1/10, 1/20] 3 = 9/8000 := by decide +kernel
+
+example : 8*(7 : Rat)^2 = 7*(7^2 + 7*(-1)^2) := by decide +kernel
+
+-- At beta=2.299188, 6³ × 8, j<40, the separate Wilson calculation
+-- bounds the relative n-trace error by 47/10^16. Keep that premise explicit.
+example (u cut r s d : Rat) (hu : 0 ≤ u) (hc : 0 ≤ cut)
+    (hd : 0 ≤ d) (hd1 : d ≤ 1) (hcut : 1-d ≤ cut)
+    (hr : 1-(47/10^16 : Rat) ≤ r) (hs : s ≤ 1) (hi : r^2*cut = u*s) :
+    1-u ≤ d + 94/10^16 := by
+  have h := YMTools.trace_cutoff_deficit u cut r s (47/10^16) d hu hc
+    (by decide +kernel) (by decide +kernel) hd hd1 hr hs hcut hi
+  rw [show (2*(47/10^16) : Rat) = 94/10^16 by decide +kernel] at h
+  exact h
+
+example (xs : List Rat) (hx : ∀ x ∈ xs, 0 ≤ x ∧ x ≤ 1)
+    (hp : (7/8 : Rat) ≤ YMTools.purity xs) :
+    YMTools.moment xs 3 ≤ (1/7 : Rat)^3 := by
+  apply YMTools.purity_to_long_circle xs (1/8) (1/7) 2 hx (by decide +kernel) _ (by decide +kernel)
+  rw [show (1 - 1/8 : Rat) = 7/8 by decide +kernel]
+  exact hp

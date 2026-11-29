@@ -1,0 +1,212 @@
+import Std
+
+/-! Exact arithmetic for finite spectral lists. Each entry is an excited
+weight relative to a single vacuum weight of one, at the same time period. -/
+
+namespace YMTools
+
+def moment (xs : List Rat) (k : Nat) : Rat :=
+  (xs.map (· ^ k)).sum
+
+theorem sum_nonneg (xs : List Rat) (h : ∀ x ∈ xs, 0 ≤ x) : 0 ≤ xs.sum := by
+  induction xs with
+  | nil => decide
+  | cons x xs ih =>
+    simp only [List.sum_cons]
+    exact Rat.add_nonneg (h x (by simp)) (ih (fun y hy => h y (by simp [hy])))
+
+private theorem member_le_sum (xs : List Rat) (h : ∀ x ∈ xs, 0 ≤ x)
+    (y : Rat) (hy : y ∈ xs) : y ≤ xs.sum := by
+  induction xs with
+  | nil => simp at hy
+  | cons x xs ih =>
+    have hx := h x (by simp)
+    have ht : ∀ z ∈ xs, 0 ≤ z := fun z hz => h z (by simp [hz])
+    have hs := sum_nonneg xs ht
+    simp only [List.sum_cons, List.mem_cons] at *
+    rcases hy with rfl | hy
+    · grind
+    · have := ih ht hy
+      grind
+
+private theorem moment_step (xs : List Rat) (k : Nat) (cap : Rat)
+    (h : ∀ x ∈ xs, 0 ≤ x ∧ x ≤ cap) :
+    moment xs (k+1) ≤ moment xs k * cap := by
+  induction xs with
+  | nil => simp [moment]
+  | cons x xs ih =>
+    have hx := h x (by simp)
+    have ht := ih (fun y hy => h y (by simp [hy]))
+    have hterm := Rat.mul_le_mul_of_nonneg_left hx.2 (Rat.pow_nonneg (n := k) hx.1)
+    change x ^ (k+1) + moment xs (k+1) ≤ (x ^ k + moment xs k) * cap
+    rw [Rat.pow_succ, Rat.add_mul]
+    grind
+
+/-- Integer time extension. A certified bound on the total excited weight
+at one time controls the sum of the powered weights at every integer multiple. -/
+theorem long_circle_weight (xs : List Rat) (q : Rat)
+    (h : ∀ x ∈ xs, 0 ≤ x) (hq : xs.sum ≤ q) (k : Nat) :
+    moment xs (k+1) ≤ q ^ (k+1) := by
+  have hq0 := Rat.le_trans (sum_nonneg xs h) hq
+  induction k with
+  | zero => simpa [moment] using hq
+  | succ k ih =>
+    have hstep := moment_step xs (k+1) q (fun x hx =>
+      ⟨h x hx, Rat.le_trans (member_le_sum xs h x hx) hq⟩)
+    exact Rat.le_trans hstep (by
+      rw [Rat.pow_succ q (k+1)]
+      exact Rat.mul_le_mul_of_nonneg_right ih hq0)
+
+def purity (xs : List Rat) : Rat :=
+  (1 + moment xs 2) / (1 + xs.sum)^2
+
+theorem purity_nonneg (xs : List Rat) (hx : ∀ x ∈ xs, 0 ≤ x) : 0 ≤ purity xs := by
+  have hs := sum_nonneg xs hx
+  have hh : 0 ≤ moment xs 2 := by
+    apply sum_nonneg
+    intro y hy
+    obtain ⟨x, h, rfl⟩ := List.mem_map.mp hy
+    exact Rat.pow_nonneg (hx x h)
+  have hpos : 0 < 1 + xs.sum := by grind
+  apply Rat.le_of_lt
+  apply (Rat.lt_div_iff (Rat.pow_pos (n := 2) hpos)).mpr
+  rw [Rat.zero_mul]
+  grind
+
+/-- Given a purity deficit at most d, q is a certified ratio whenever
+(1-d)q ≥ d. Clearing the denominator keeps the certificate rational. -/
+theorem short_circle_weight (xs : List Rat) (d q : Rat)
+    (hx : ∀ x ∈ xs, 0 ≤ x ∧ x ≤ 1)
+    (hd : d < 1) (hp : 1-d ≤ purity xs) (hq : d ≤ (1-d)*q) :
+    xs.sum ≤ q := by
+  have hs := sum_nonneg xs (fun x h => (hx x h).1)
+  have hm : moment xs 2 ≤ xs.sum := by
+    simpa [moment] using moment_step xs 1 1 hx
+  have hpos : 0 < 1 + xs.sum := by grind
+  have hpos2 : 0 < (1 + xs.sum)^2 := Rat.pow_pos hpos
+  have cross : (1-d) * ((1 + xs.sum)^2) ≤ 1 + moment xs 2 := by
+    apply Classical.byContradiction
+    intro h
+    have hlt : 1 + moment xs 2 < (1-d) * ((1 + xs.sum)^2) := by grind
+    exact (Rat.not_lt.mpr hp) ((Rat.div_lt_iff hpos2).mpr hlt)
+  have cancel : ((1-d)*(1+xs.sum))*(1+xs.sum) ≤ 1*(1+xs.sum) := by
+    have := Rat.le_trans cross ((Rat.add_le_add_left (c := 1)).mpr hm)
+    simpa [Rat.pow_succ, Rat.mul_assoc] using this
+  have linear := Rat.le_of_mul_le_mul_right cancel hpos
+  apply Rat.le_of_mul_le_mul_left (c := 1-d) _ (by grind)
+  rw [Rat.mul_add, Rat.mul_one] at linear
+  grind
+
+/-- The combined implication with the physical input hp exposed. -/
+theorem purity_to_long_circle (xs : List Rat) (d q : Rat) (k : Nat)
+    (hx : ∀ x ∈ xs, 0 ≤ x ∧ x ≤ 1) (hd : d < 1)
+    (hp : 1-d ≤ purity xs) (hq : d ≤ (1-d)*q) :
+    moment xs (k+1) ≤ q ^ (k+1) :=
+  long_circle_weight xs q (fun x h => (hx x h).1)
+    (short_circle_weight xs d q hx hd hp hq) k
+
+theorem purity_deficit_le (xs : List Rat) (hx : ∀ x ∈ xs, 0 ≤ x) :
+    1 - purity xs ≤ 2 * xs.sum := by
+  have hs := sum_nonneg xs hx
+  have hh : 0 ≤ moment xs 2 := by
+    apply sum_nonneg
+    intro y hy
+    obtain ⟨x, h, rfl⟩ := List.mem_map.mp hy
+    exact Rat.pow_nonneg (hx x h)
+  have hpos : 0 < 1 + xs.sum := by grind
+  have hs2 := Rat.mul_nonneg hs hs
+  have hs3 := Rat.mul_nonneg hs2 hs
+  have cross : (1-2*xs.sum)*(1+xs.sum)^2 ≤ 1 + moment xs 2 := by grind
+  have hl : 1-2*xs.sum ≤ purity xs := by
+    apply Classical.byContradiction
+    intro hn
+    have hlt : purity xs < 1-2*xs.sum := by grind
+    exact (Rat.not_lt.mpr cross) ((Rat.div_lt_iff (Rat.pow_pos hpos)).mp hlt)
+  grind
+
+/-- Purity deficit at an integer multiple of the original period. -/
+theorem long_circle_deficit (xs : List Rat) (d q : Rat) (k : Nat)
+    (hx : ∀ x ∈ xs, 0 ≤ x ∧ x ≤ 1) (hd : d < 1)
+    (hp : 1-d ≤ purity xs) (hq : d ≤ (1-d)*q) :
+    1 - purity (xs.map (· ^ (k+1))) ≤ 2 * q ^ (k+1) := by
+  have hn : ∀ y ∈ xs.map (· ^ (k+1)), 0 ≤ y := by
+    intro y hy
+    obtain ⟨x, h, rfl⟩ := List.mem_map.mp hy
+    exact Rat.pow_nonneg (hx x h).1
+  exact Rat.le_trans (purity_deficit_le _ hn)
+    (Rat.mul_le_mul_of_nonneg_left (purity_to_long_circle xs d q k hx hd hp hq) (by decide))
+
+open Std Lean.Grind
+attribute [local instance] Semiring.natCast Ring.intCast
+
+/-- Compose a bound on the Hellinger distance of the two slices with a
+sum of conditional squared distances. Both measure-theoretic inputs are explicit. -/
+theorem block_purity_budget {R : Type} [CommRing R] [LE R] [LT R]
+    [LawfulOrderLT R] [IsLinearOrder R] [OrderedRing R] (deficit joint blockTotal : R)
+    (hpur : deficit ≤ 4 * joint) (hchain : joint ≤ 7 * blockTotal) :
+    deficit ≤ 28 * blockTotal := by grind
+
+/-- Two conditional Hellinger chains, retaining a separate finite-mesh
+reconstruction error from the two walls. -/
+theorem wall_pair_budget {R : Type} [CommRing R] [LE R] [LT R]
+    [LawfulOrderLT R] [IsLinearOrder R] [OrderedRing R]
+    (deficit joint first pairTotal remainder : R)
+    (hpur : deficit ≤ 4*joint+remainder) (hnear : joint ≤ 7*first)
+    (hfar : first ≤ 7*pairTotal) : deficit ≤ 196*pairTotal+remainder := by grind
+
+/-- One-sided relative trace errors suffice. After clearing the full and
+cut partition-function denominators, hrel reads u ≥ (1−e)² uCut.
+The ordered-ring interface also admits non-rational trace values. -/
+theorem cutoff_purity_budget {R : Type} [CommRing R] [LE R] [LT R]
+    [LawfulOrderLT R] [IsLinearOrder R] [OrderedRing R] (u uCut e d : R)
+    (he : 0 ≤ e) (he1 : e ≤ 1) (hd : 0 ≤ d) (hd1 : d ≤ 1)
+    (hcut : 1-d ≤ uCut) (hrel : (1-e)^2 * uCut ≤ u) :
+    1-u ≤ d + 2*e := by
+  have hne : 0 ≤ 1-e := by grind
+  have hsq : 0 ≤ (1-e)^2 := by
+    simpa [Semiring.pow_succ, Semiring.pow_zero, Semiring.one_mul] using
+      OrderedRing.mul_nonneg hne hne
+  have hprod : (1-e)^2*(1-d) ≤ (1-e)^2*uCut := by
+    exact OrderedRing.mul_le_mul_of_nonneg_left hcut hsq
+  have hcross : 0 ≤ (e*e)*(1-d) := by
+    apply OrderedRing.mul_nonneg
+    · exact OrderedRing.mul_nonneg he he
+    · grind
+  have hed : 0 ≤ e*d := OrderedRing.mul_nonneg he hd
+  grind
+
+/-- Input r = Zcut(n)/Z(n), r₂ = Zcut(2n)/Z(2n). The identity is
+just the definition of the two purities. Only the n-trace needs a
+quantitative lower bound; for the doubled trace r₂ ≤ 1 is enough. -/
+theorem trace_cutoff_deficit {R : Type} [CommRing R] [LE R] [LT R]
+    [LawfulOrderLT R] [IsLinearOrder R] [OrderedRing R]
+    (u uCut r r₂ e d : R) (hu : 0 ≤ u) (hc : 0 ≤ uCut)
+    (he : 0 ≤ e) (he1 : e ≤ 1) (hd : 0 ≤ d) (hd1 : d ≤ 1)
+    (hret : 1-e ≤ r) (h₂ : r₂ ≤ 1) (hcut : 1-d ≤ uCut)
+    (hid : r^2*uCut = u*r₂) : 1-u ≤ d+2*e := by
+  have hn : 0 ≤ 1-e := by grind
+  have hr : 0 ≤ r := by grind
+  have ha := OrderedRing.mul_le_mul_of_nonneg_right hret hn
+  have hb := OrderedRing.mul_le_mul_of_nonneg_left hret hr
+  have sq : (1-e)^2 ≤ r^2 := by grind
+  have hleft := OrderedRing.mul_le_mul_of_nonneg_right sq hc
+  have hright := OrderedRing.mul_le_mul_of_nonneg_left h₂ hu
+  exact cutoff_purity_budget u uCut e d he he1 hd hd1 hcut (by grind)
+
+/-- Projection onto the zero-sum subspace of eight real sector amplitudes.
+For a complex amplitude apply separately to its real and imaginary parts. -/
+theorem eight_sector_projection {R : Type} [CommRing R] [LE R] [LT R]
+    [LawfulOrderLT R] [IsLinearOrder R] [OrderedRing R]
+    (z a b c d e f g : R) (hzero : z+a+b+c+d+e+f+g = 0) :
+    8*z^2 ≤ 7*(z^2+a^2+b^2+c^2+d^2+e^2+f^2+g^2) := by
+  have horth : z*(z+a+b+c+d+e+f+g) = 0 := by rw [hzero, Semiring.mul_zero]
+  have ha := OrderedRing.sq_nonneg (a := 7*a+z)
+  have hb := OrderedRing.sq_nonneg (a := 7*b+z)
+  have hc := OrderedRing.sq_nonneg (a := 7*c+z)
+  have hd := OrderedRing.sq_nonneg (a := 7*d+z)
+  have he := OrderedRing.sq_nonneg (a := 7*e+z)
+  have hf := OrderedRing.sq_nonneg (a := 7*f+z)
+  have hg := OrderedRing.sq_nonneg (a := 7*g+z)
+  grind
+
+end YMTools

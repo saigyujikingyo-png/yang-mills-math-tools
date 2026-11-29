@@ -1,0 +1,406 @@
+{
+  "cards": {
+    "block-purity": {
+      "assumes": "K=T^(N/2) 是同一空间和裸耦合的对称正密度核，N 偶。两片联合律是 K²/Z_N；δᵢ 比较给定真实旧前缀后，第 i 块看到整张对面片前后的条件分布。H²=1−亲和度。",
+      "code": [
+        "scalar/opposite_slice_purity.py"
+      ],
+      "gives": "1−u_N ≤ 4 H²(r,r_Xr_Z) ≤ 28 Σᵢδᵢ；逐块对条件变化另得 196 Σᵢⱼεᵢⱼ。",
+      "kind": "工作稿中的条件不等式，常数组合已形式化",
+      "lean": [
+        "block_purity_budget"
+      ],
+      "notes": [
+        "methods/block-purity.md"
+      ],
+      "open": "目标轨迹上仍需真实块预算的上界。Lean 只合成两个不等式的系数；F.2 的测度论和 Wilson 两片恒等式见原文。",
+      "refs": [
+        "foster",
+        "wilson"
+      ],
+      "title": "由条件块距离加出全周期纯度误差"
+    },
+    "bridge": {
+      "assumes": "物理厚度 ab→ℓ>0，对全部端面、全部中间切片函数及所需格距、空间尺寸有统一 c_b≤c<1/2。",
+      "code": [
+        "scalar/bridge_recursion.py"
+      ],
+      "gives": "c_(kb)≤1/[2 cosh(k arcosh(1/(2c)))]。有限空间物理真空隙下界为 arcosh(1/(2c))/ℓ。",
+      "kind": "工作稿中的条件定理",
+      "notes": [
+        "methods/bridge.md"
+      ],
+      "open": "原轨迹的统一 c 仍待证明。要到指定相还要 thermal-limit 的热或场输入。",
+      "refs": [
+        "wilson",
+        "leake",
+        "peyre"
+      ],
+      "title": "四张真实切片的最坏钉端最大相关"
+    },
+    "finite-spectra": {
+      "assumes": "xs 是以真空权 1 归一的有限激发权列表，每项为 [0,1] 内有理数。d<1，1−d≤purity(xs)，(1−d)q≥d，长圆为原时长的 k 倍，整数 k≥1。",
+      "code": [
+        "math_tools/lean/YMTools.lean",
+        "math_tools/lean/Audit.lean"
+      ],
+      "gives": "Σxᵏ≤qᵏ 且 1−purity({xᵏ})≤2qᵏ。取 d<1/2、q=d/(1−d) 即有 q<1。命令 bound 可产生带此假设的 Lean 实例。",
+      "kind": "Lean 形式化",
+      "lean": [
+        "sum_nonneg",
+        "purity_nonneg",
+        "short_circle_weight",
+        "long_circle_weight",
+        "purity_to_long_circle",
+        "purity_deficit_le",
+        "long_circle_deficit"
+      ],
+      "notes": [
+        "methods/finite-spectra.md"
+      ],
+      "open": "用于算术检查、有限谱模型和有界截断。真实紧群有限格的转移也可有无穷谱；真实谱、尾余量、连续相提取均需单独建立。",
+      "refs": [
+        "wilson"
+      ],
+      "title": "有限谱的精确有理纯度与长圆证书"
+    },
+    "flux": {
+      "assumes": "周期 SU(2) 有八个中心电通量扇区，固定紧支架的局部场词保持通量，同空间同裸耦合。短时 t 与 P−t 均趋无穷。",
+      "code": [
+        "math_tools/lean/YMTools.lean"
+      ],
+      "gives": "八个正扭曲迹的平均给中性迹。若 1−u₀(n)≤exp(−mt+o(t))，中性热预算和同扇区能级估计可将 (0,m) 中无局域谱传到原相。另一入口用两份独立的同标签插入测 V_F。八项中心化幅度和为零，单项平方 ≤ 总平方的 7/8，给原周期与中性均值差平方 ≤56 V_F。",
+      "kind": "工作稿中的条件定理",
+      "lean": [
+        "eight_sector_projection"
+      ],
+      "notes": [
+        "methods/flux.md"
+      ],
+      "open": "中性短圆的速率是独立动力学输入。其它群的中心和扇区须重建；直接用全迹纯度会丢掉近简并通量态的信息。",
+      "refs": [
+        "twists",
+        "fluxcode",
+        "moments"
+      ],
+      "title": "用中性电通量扇区覆盖局域场"
+    },
+    "limit-counterexample": {
+      "assumes": "工作稿中的显式非 Wilson 张量积转移，按固定周期先细化、再令体积趋无穷。",
+      "code": [],
+      "gives": "各有限系统的真空隙恒为 1，同时存在统一的桥收缩；所取极限有趋零的正能量。可用来检验任何省略热权或场匹配的拼接。",
+      "kind": "工作稿中的正转移反例",
+      "notes": [
+        "methods/limit-counterexample.md"
+      ],
+      "open": "反例指出缺失前提；目标 Wilson 测度需要自身的正向估计。",
+      "refs": [
+        "october"
+      ],
+      "title": "有限真空隙与钉端收缩仍可丢失到极限"
+    },
+    "mesoscopic": {
+      "assumes": "真实各向同性弱裸耦合 SU(2)，三个空间周期 ≥β^(1/20)，n=⌊β^α⌋，0<α<1/20。",
+      "code": [],
+      "gives": "任意固定缩放正能窗 [A/n,B/n] 含增长的态数，时间步数 O(n) 的热纯度趋零。其物理时长趋零。",
+      "kind": "工作稿中的适用范围障碍",
+      "notes": [
+        "methods/mesoscopic.md"
+      ],
+      "open": "这个窗口约束选尺度的方法；固定正物理时长或对数增长的物理时长需另作分析。",
+      "refs": [
+        "wilson"
+      ],
+      "title": "尺度反检验，过短的时间圆容纳很多激发"
+    },
+    "neutral-wall": {
+      "assumes": "原 SU(2) 裸耦合与偶周期，中性两片正测度，先取固定 P 的连续极限，再沿原子列取大体积；短圆时长 Cℓ log L。",
+      "code": [
+        "scalar/physical_spin_cutoff.py"
+      ],
+      "gives": "可分别检验中性墙条件距离的总和，或同一中心投影下有限表示转移的短圆纯度误差。新整墙分解在两端读累积轨道，对每对新块条件于两端旧轨道，给 1−u₀≤196 Σeᵢⱼ+r。r 是固定物理盒的重建误差。任一入口达 L^(−s+o(1)) 且 s>0，均给局域场 m≥s/(Cℓ)。",
+      "kind": "工作稿中的组合判据",
+      "lean": [
+        "wall_pair_budget"
+      ],
+      "notes": [
+        "methods/neutral-wall.md"
+      ],
+      "open": "两者是可替代的充分输入。原 Wilson 墙的局部条件独立性不能直接套到截断矩阵的核上。",
+      "refs": [
+        "twists",
+        "fluxcode",
+        "moments",
+        "foster"
+      ],
+      "title": "零中心通量下的两条红外检验"
+    },
+    "open-block": {
+      "assumes": "开放的两张共边空间方格，积分图中全部时间边。",
+      "code": [],
+      "gives": "β_t=2.299188 时一格步证书给 c₁<0.412983。适合检验电核和共享边通道的符号、抵消与截断。",
+      "kind": "受限几何的数值证书",
+      "notes": [
+        "methods/open-block.md"
+      ],
+      "open": "要用于周期三维空间切片，须控制接回去的外部通量及全部截面函数。",
+      "refs": [
+        "wilson",
+        "bootstrap"
+      ],
+      "title": "从共边方格检验边界影响"
+    },
+    "phase-test": {
+      "assumes": "十月构造的纯相、稠密局域时间差词的总谱测度、两个渐远簇的同相因子化和能动量谱条件。",
+      "code": [
+        "scalar/physical_phase_pressure.py"
+      ],
+      "gives": "用两体质量壳核形成非负 Jᵢ(M)。Jᵢ(M)=0 当且仅当该相的完整质量阈值 Δᵢ≥M/2。",
+      "kind": "工作稿中的等价判据",
+      "notes": [
+        "methods/phase-test.md"
+      ],
+      "open": "仍须在某个固定 M>0 严格证明零。单探针、有限误差内的小正数或高质量非零都不足以接入这个结论。",
+      "refs": [
+        "october",
+        "kinematics"
+      ],
+      "title": "在指定纯相用一个固定正质量检验谱底"
+    },
+    "sampling": {
+      "assumes": "6³×24、单一标量方环时间差、两组独立系综，原稿的条件更新与分批规程。",
+      "code": [],
+      "gives": "32 条链和 6144 个外构型使两组的预登记主对比均通过，可用于调试正性、时间分块及噪声控制。",
+      "kind": "统计证据",
+      "notes": [
+        "methods/sampling.md"
+      ],
+      "open": "要估计全部切片函数或最坏端面，须给新的范数上界。有限通道样本用于挑选测试方向。",
+      "refs": [
+        "multilevel",
+        "independent-code"
+      ],
+      "title": "真实 Wilson 格上的条件均方复测"
+    },
+    "short-circle": {
+      "assumes": "同一空间、同一裸耦合、同一转移。固定 ℓ,C>0，L=1+P/ℓ，短圆物理时长趋近 Cℓ log L。固定 P 先细化，再沿原体积提取。",
+      "code": [
+        "scalar/opposite_slice_purity.py"
+      ],
+      "gives": "若短圆 1−u≤L^(−s+o(1))，且 s>0，经时间延长和分离四词可得 m≥s/(Cℓ)。J=O(L³) 时，每块对整张对面片的指数 v 要支付 3，每块对逐块的指数要支付 6。",
+      "kind": "工作稿中的条件定理",
+      "lean": [
+        "long_circle_deficit"
+      ],
+      "notes": [
+        "methods/short-circle.md"
+      ],
+      "open": "原各向同性弱裸耦合上未知 s>0。q=δ/(1−δ) 是较保守的有理预算。有限有理谱的 Lean 版本只覆盖整数倍时长。",
+      "refs": [
+        "october",
+        "moments"
+      ],
+      "title": "短时间圆的纯度误差推出物理质量阈值"
+    },
+    "spin-cutoff": {
+      "assumes": "原 SU(2) 各向同性 Wilson 转移，n 为偶数。对同一空间和裸耦合取 T_J=P_J T P_J。相对短圆迹损失 ≤e，截断纯度误差 ≤d，0≤e,d≤1。",
+      "code": [
+        "scalar/physical_spin_cutoff.py",
+        "math_tools/lean/YMTools.lean"
+      ],
+      "gives": "由 u≥(1−e)²u_J 得 1−u≤d+2e。该合成在任意满足相应实例的线性有序交换环上经 Lean 核验。物理格上 e 可取 12nVₛ exp[−6β I(J/(6β))]。",
+      "kind": "工作稿的热迹比较；误差合成已形式化",
+      "lean": [
+        "cutoff_purity_budget",
+        "trace_cutoff_deficit"
+      ],
+      "notes": [
+        "methods/spin-cutoff.md"
+      ],
+      "open": "要把 d 输进预算，需对日益增大的整个有限表示矩阵给出带余量的上界；有限秩本身没有给 d 的值。",
+      "refs": [
+        "wilson",
+        "october"
+      ],
+      "title": "把有限电表示的纯度证书传回原转移"
+    },
+    "swap-boundary": {
+      "assumes": "真实四维 SU(2) 弱裸耦合周期格，切口有 k 个满足分离条件的角，空间周期满足原稿的下界。",
+      "code": [],
+      "gives": "任意对面接线的局部交换权至多 (C/β)^k。可检验把很小的交换读数当作红外衰减的论证是否混入边界电自由度。",
+      "kind": "工作稿中的反向估计",
+      "notes": [
+        "methods/swap-boundary.md"
+      ],
+      "open": "应转向中性两片的真实条件距离或整体短圆热迹，以鉴别红外传播。",
+      "refs": [
+        "wilson",
+        "fluxcode"
+      ],
+      "title": "局部复制交换中的紫外边界代价"
+    },
+    "thermal-limit": {
+      "assumes": "原格距后体积的提取上，热真空概率趋 1（例如 u_N→1）且有限空间物理真空隙下极限 ≥ m>0，重整化的分离四词满足原有界。",
+      "code": [],
+      "gives": "对每组固定时距先传过两次极限，再用时间差和稠密性把 (0,m) 中的空谱窗传到指定相。",
+      "kind": "工作稿中的条件定理",
+      "notes": [
+        "methods/thermal-limit.md"
+      ],
+      "open": "若只有有限空间真空隙，需补热权或另一足够的场控制。空间格距固定的已控例需保持该标度。",
+      "refs": [
+        "october",
+        "moments"
+      ],
+      "title": "用同一周期的分离四词传递有限体积真空隙"
+    },
+    "wall": {
+      "assumes": "各向同性 SU(2)，偶周期，β 与 log(1/a) 同阶。固定物理体积与正的近远间距，旧前缀 A 保留真实细块读数。",
+      "code": [],
+      "gives": "先取固定周期的格距极限，可把块内额外依赖控制到格距的任意固定正幂。剩余上界涉及近远整段墙历史的联合轨道条件距离。",
+      "kind": "工作稿中的归约",
+      "notes": [
+        "methods/wall.md"
+      ],
+      "open": "证明这些墙轨道在短时间圆上的条件依赖有随物理体积衰减的统一上界。单层墙、若干环的边缘或把真实前缀换成旧墙均缺少这个上界。",
+      "refs": [
+        "foster",
+        "florentino",
+        "rg",
+        "bootstrap"
+      ],
+      "title": "从完整 Wilson 块移到薄带内的墙轨道"
+    }
+  },
+  "routes": {
+    "bridge-to-phase": {
+      "cards": [
+        "open-block",
+        "bridge",
+        "limit-counterexample",
+        "thermal-limit"
+      ],
+      "check": "bridge",
+      "match": "匹配闭空间、格距标度与物理厚度；开放小图只校准第一步。",
+      "need": "既要全空间一致的 c<1/2，又要原圆真空占比趋 1 或有足够的重整化场控制。",
+      "title": "真实四切片比较 → 有限真空隙 → 指定相"
+    },
+    "neutral-cutoff": {
+      "cards": [
+        "spin-cutoff",
+        "neutral-wall",
+        "flux",
+        "short-circle"
+      ],
+      "check": "spin-cutoff",
+      "match": "谱分支中，截断矩阵和原矩阵的 n、2n 热迹共用同一格距、同一空间及投影。墙分支用原先的中性正路径律。两种输入不必同时证明。",
+      "need": "在对数增长的正物理时长上得 d+2e≤L^(−s+o(1))，或直接给中性墙的总条件距离这个量级的上界。",
+      "title": "截断热迹或中性墙 → 零通量短圆 → 指定相"
+    },
+    "neutral-sector": {
+      "cards": [
+        "flux",
+        "finite-spectra",
+        "thermal-limit"
+      ],
+      "check": "finite-spectra",
+      "match": "只对中心投影后的同一转移应用谱算术，返回全模型时使用 flux 卡的局域词守通量论证。",
+      "need": "中性 1−u₀(n) 的正物理速率。全迹允许跨通量近简并。",
+      "title": "正扭曲迹 → 中性短圆估计 → 局域场谱隙"
+    },
+    "phase-spectrum": {
+      "cards": [
+        "phase-test",
+        "limit-counterexample"
+      ],
+      "check": "phase-test",
+      "match": "两簇须来自同一相，全部局域谱由同一稠密词族覆盖。",
+      "need": "从真实红外动力学推出 Jᵢ(M)=0。高质量壳积分可作归一校验。",
+      "title": "指定相中的稠密场词 → 正质量处的零值"
+    },
+    "wall-to-gap": {
+      "cards": [
+        "wall",
+        "block-purity",
+        "short-circle",
+        "thermal-limit"
+      ],
+      "check": "finite-spectra",
+      "match": "同一 SU(2) 裸轨迹和原提取。墙和块使用同一个真实细块前缀。固定 P 先取 a→0，之后增大 P。",
+      "need": "若每块对整张对面片在 Cℓ log L 的短圆达到 L^(−v+o(1)) 且 v>3，就有 s=v−3 和 m≥s/(Cℓ)。剩余输入是墙上实际红外动力学。",
+      "title": "墙轨道 → 条件块误差 → 短圆热纯度 → 原纯相"
+    }
+  },
+  "sources": {
+    "bootstrap": [
+      "Kazakov、Zheng，有限 N 的格点回路 bootstrap",
+      "https://arxiv.org/abs/2404.16925",
+      "候选补充工具。有限回路方程和正性可夹逼已选回路的期望。"
+    ],
+    "florentino": [
+      "Florentino，二阶矩阵的同时共轭不变量",
+      "https://arxiv.org/abs/math/0603049",
+      "比较 SU(2) 墙回路迹坐标和取向信息。"
+    ],
+    "fluxcode": [
+      "Della Morte、Giusti，对称群投影的格点计算",
+      "https://arxiv.org/abs/1012.2562",
+      "分扇区计算转移谱的外部做法。"
+    ],
+    "foster": [
+      "Foster、Han、Qian、Rakhlin，引理 F.2",
+      "https://proceedings.neurips.cc/paper_files/paper/2024/file/4b6908c6695009dd84846e273d6c2607-Paper-Conference.pdf#page=28",
+      "单侧平方 Hellinger 链式不等式，前缀按第一个联合律采样，常数 7。"
+    ],
+    "independent-code": [
+      "Gaugefields.jl，SU(2) 热浴回归用例，固定提交",
+      "https://github.com/akio-tomiya/Gaugefields.jl/blob/556d63fde9e7cdd75d015dcb3a5f92117a6a5d6a/test/heatbath_su2_regressions.jl",
+      "独立实现的核和归一约定可供复核，接入测量前须对齐 beta、面迹与几何。"
+    ],
+    "kinematics": [
+      "Particle Data Group，两体相空间",
+      "https://pdg.lbl.gov/2025/reviews/rpp2025-rev-kinematics.pdf",
+      "两体壳卷积的运动学归一，可独立检查固定质量核。"
+    ],
+    "leake": [
+      "Leake、Li，区块动力学定理 3",
+      "https://arxiv.org/html/2611.05228v1#S1.SS2",
+      "给定其余站点的两块相关比较和边缘化。将所得静态比较应用于真实 Wilson 时间核才得到项目的拼接。"
+    ],
+    "moments": [
+      "十月提交，分离插入的统一界",
+      "https://github.com/yang-mills-group/OpenAI-YM-20261028/blob/3456e5e75cf8d4cd558955a5c7638fba2d68f464/YM/FullVolume/Discrete.lean#L48-L52",
+      "接入四词估计前逐项核对场的支架和分离量词。"
+    ],
+    "multilevel": [
+      "Lüscher、Weisz，局域分层估计",
+      "https://arxiv.org/abs/hep-lat/0108014",
+      "与固定外层、内部重复更新的取样方法对照。"
+    ],
+    "october": [
+      "十月提交，固定源码的连续极限",
+      "https://github.com/yang-mills-group/OpenAI-YM-20261028/blob/3456e5e75cf8d4cd558955a5c7638fba2d68f464/YM/Nonperturbative/Continuum.lean#L23-L36",
+      "先对固定周期细化，再沿提取的物理体积序列取极限。"
+    ],
+    "peyre": [
+      "Peyre，最大相关的张量化",
+      "https://arxiv.org/abs/1004.1602",
+      "比较独立乘积中的最大相关，对照最坏端面范数。"
+    ],
+    "rg": [
+      "Bałaban，小场四维重整化",
+      "https://www.researchwithrutgers.org/en/publications/renormalization-group-approach-to-lattice-gauge-field-theories-i-/",
+      "候选补充工具。比较局域有效作用和尺度误差，应用到当前带墙条件测度需另证一致估计。"
+    ],
+    "twists": [
+      "de Forcrand、von Smekal，扭曲边界与电通量",
+      "https://arxiv.org/abs/hep-lat/0107018",
+      "SU(2) 通量扇区与扭曲配分函数的离散 Fourier 关系。"
+    ],
+    "wilson": [
+      "Lüscher 1977，Wilson 时间正转移矩阵",
+      "https://bib-pubdb1.desy.de/record/396349/files/7611148.pdf",
+      "正转移的物理时间、规范投影和内积。"
+    ]
+  }
+}
