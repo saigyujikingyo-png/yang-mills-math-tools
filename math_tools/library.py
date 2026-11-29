@@ -165,6 +165,51 @@ def inventory():
     return catalog, notes, progress
 
 
+def stage_number(label):
+    if label.isdecimal():
+        return int(label)
+    if not STAGE.fullmatch(label):
+        raise ValueError("请输入目录中的中文或阿拉伯阶段编号")
+    digits = {c: i for i, c in enumerate("零一二三四五六七八九")}
+    digits.update({"两": 2, "〇": 0})
+    total = section = part = 0
+    for c in label:
+        if c in digits:
+            part = 10*part + digits[c]
+        elif c == "万":
+            total += (section + part or 1)*10000
+            section = part = 0
+        else:
+            section += (part or 1)*{"十": 10, "百": 100, "千": 1000}[c]
+            part = 0
+    return total + section + part
+
+
+def stage_tools(catalog, notes, rows, label=None):
+    if not rows:
+        raise ValueError("当前目录没有登记阶段")
+    row = rows[-1]
+    if label is not None:
+        number = stage_number(label)
+        row = next((r for r in rows if stage_number(r["id"]) == number), None)
+        if row is None:
+            raise ValueError(f"当前目录没有登记第 {label} 阶段")
+    stage_notes = {p: notes[p] for p in row["paths"] if p in notes}
+    direct = {k for note in stage_notes.values() for k in note["cards"]}
+    related = {k for note in stage_notes.values() for k in note["related"]} - direct
+    routes = {k: {"basis": "本阶段工具卡" if v["check"] in direct else "由稿件引用找到的候选",
+                  "command": f"python3 -B math_tools/tool.py route {k}", "open_input": v["need"]}
+              for k, v in catalog["routes"].items() if v.get("check") in direct | related}
+    return {"stage": row["id"], "scope": row["scope"], "notes": row["paths"],
+            "cards": {k: {"lean": catalog["cards"][k].get("lean", []),
+                          "changed_sources": catalog["cards"][k].get("changed", []),
+                          "open_input": catalog["cards"][k]["open"]} for k in sorted(direct)},
+            "cited_cards": sorted(related), "routes": routes,
+            "code": sorted({p for n in stage_notes.values() for p in n["code"]} |
+                           {p for k in direct for p in catalog["cards"][k]["code"]}),
+            "awaiting_card": [p for p in row["paths"] if p not in stage_notes or not stage_notes[p]["cards"]]}
+
+
 def link(path, title=None):
     return f"[{title or Path(path).name}](../{path})"
 
@@ -212,7 +257,17 @@ def live_text(catalog, notes, progress, feeds, lean):
              f"共收录 {len(progress)} 个已编号阶段和 {len(notes)} 份研究稿。"
              "日期来自源文件或公开源。直接共引或引用给出候选组合，命题的适用范围见专项工具。",
              "", navigation, "",
-             "## 最近改动的研究稿", ""]
+             "从项目根目录运行 `python3 -B math_tools/tool.py stage`，可读出最新编号的工具、Lean 定理及待证输入。"
+             "命令末尾可接任意已收录的阶段编号。", ""]
+    if progress:
+        current = stage_tools(catalog, notes, progress)
+        active = [f"`{r['command']}`" for r in current["routes"].values() if r["basis"] == "本阶段工具卡"]
+        if active:
+            lines += ["本阶段可直接查阅的路线　" + " · ".join(active), ""]
+        missing = [row["id"] for row in progress if not any(notes.get(p, {}).get("cards") for p in row["paths"])]
+        if missing:
+            lines += ["近六个已有阶段记录、尚待整理为工具卡的编号　" + "、".join(missing[-6:]), ""]
+    lines += ["## 最近改动的研究稿", ""]
     recent = sorted((n for p, n in notes.items() if p != "README.md"), key=lambda n: -n["mtime"])[:9]
     for n in recent:
         stage = "、".join(n["stages"]) if n["stages"] else "未在阶段表中单列"

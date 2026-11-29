@@ -8,6 +8,7 @@ import re
 import shutil
 import subprocess
 import sys
+import tempfile
 import time
 from pathlib import Path
 
@@ -84,11 +85,25 @@ def _check(force, verbose):
     return record
 
 
-def explore(path):
+def explore(path, module=None):
     record = check()
     if not record["ok"]:
         raise RuntimeError(record["error"])
     lake, env, _ = compiler()
     source = sys.stdin.read() if path == "-" else Path(path).read_text()
-    return subprocess.run([lake, "env", "lean", "-DwarningAsError=true", "--stdin"],
-                          cwd=PACKAGE, env=env, text=True, input=source).returncode
+    lean = [lake, "env", "lean", "-DwarningAsError=true"]
+    if not module:
+        return subprocess.run([*lean, "--stdin"], cwd=PACKAGE, env=env, text=True, input=source).returncode
+    module = Path(module)
+    if module.suffix != ".lean":
+        raise ValueError("本地模块需要一份 .lean 源文件")
+    with tempfile.TemporaryDirectory(dir=STATE, prefix="lean-module-") as folder:
+        copy = Path(folder) / module.name
+        shutil.copyfile(module, copy)
+        env["LEAN_PATH"] = os.pathsep.join(filter(None, (folder, env.get("LEAN_PATH"))))
+        built = subprocess.run([*lean, "--root="+folder, "-o", copy.with_suffix(".olean"), copy],
+                               cwd=PACKAGE, env=env, text=True, capture_output=True)
+        if built.returncode:
+            sys.stderr.write(built.stdout + built.stderr)
+            return built.returncode
+        return subprocess.run([*lean, "--stdin"], cwd=PACKAGE, env=env, text=True, input=source).returncode

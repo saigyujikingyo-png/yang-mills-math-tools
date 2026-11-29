@@ -13,7 +13,7 @@ from pathlib import Path
 
 import feeds
 import formal
-from library import CATALOG, HERE, ROOT, STATE, digest, inventory, read_json, refresh, write_changed
+from library import CATALOG, HERE, ROOT, STATE, digest, inventory, read_json, refresh, stage_tools, write_changed
 
 PERIOD = 60
 PROCESS_LOCK = STATE / "monitor.lock"
@@ -226,8 +226,11 @@ def main():
         sub.add_parser(name).add_argument("key")
     for name in ("list", "status", "follow", "stop", "_watch", "lean"):
         sub.add_parser(name)
+    sub.add_parser("stage").add_argument("number", nargs="?")
     sub.add_parser("refresh").add_argument("--feeds", action="store_true")
-    sub.add_parser("explore").add_argument("path", nargs="?", default="-")
+    explore = sub.add_parser("explore")
+    explore.add_argument("path", nargs="?", default="-")
+    explore.add_argument("--with-module", metavar="FILE.lean", help="同时导入一份研究工作区模块")
     reviewed = sub.add_parser("record-revision")
     reviewed.add_argument("path")
     reviewed.add_argument("sha256")
@@ -258,6 +261,8 @@ def main():
         report({"latest_stage": rows[-1]["id"] if rows else None,
                 "cards": {k: v["title"] for k, v in c["cards"].items()},
                 "routes": {k: v["title"] for k, v in c["routes"].items()}})
+    elif a.cmd == "stage":
+        report(stage_tools(*inventory(), a.number))
     elif a.cmd == "refresh":
         if a.feeds:
             feeds.update(force=True)
@@ -270,7 +275,7 @@ def main():
             raise RuntimeError(record["error"])
         print(record["summary"])
     elif a.cmd == "explore":
-        return formal.explore(a.path)
+        return formal.explore(a.path, a.with_module)
     elif a.cmd == "follow":
         report({"pid": follow(), "local_seconds": PERIOD, "public_hours": 6})
     elif a.cmd == "_watch":
