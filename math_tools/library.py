@@ -203,10 +203,15 @@ def stage_link_text(entry):
 
 
 def live_text(catalog, notes, progress, feeds, lean):
+    navigation = "[可调用的数学工具](TOOLS.md) · [命令和复核方法](README.md)"
+    receipt = read_json(STATE / "public.json", {})
+    sha, url = receipt.get("public_commit"), receipt.get("public_url")
+    if url and sha:
+        navigation += f" · [已核对的开源版 {sha[:8]}]({url}/tree/{sha})"
     lines = ["# 主控研究动态", "", f"主索引最新编号为**{progress[-1]['id'] if progress else '未编号'}**，"
              f"共收录 {len(progress)} 个已编号阶段和 {len(notes)} 份研究稿。"
              "日期来自源文件或公开源。直接共引或引用给出候选组合，命题的适用范围见专项工具。",
-             "", "[可调用的数学工具](TOOLS.md) · [命令和复核方法](README.md)", "",
+             "", navigation, "",
              "## 最近改动的研究稿", ""]
     recent = sorted((n for p, n in notes.items() if p != "README.md"), key=lambda n: -n["mtime"])[:9]
     for n in recent:

@@ -38,8 +38,21 @@ def command(argv, *, cwd=CHECKOUT, env=None, check=True, timeout=120):
     return proc
 
 
-def payload():
-    catalog = read_json(CATALOG)
+def select_public_methods(catalog, allowed):
+    pending = [k for k in catalog["cards"] if f"methods/{k}.md" not in allowed]
+    if pending:
+        for key in pending:
+            del catalog["cards"][key]
+        catalog["routes"] = {name: route for name, route in catalog["routes"].items()
+                             if all(card in catalog["cards"] for card in route["cards"])}
+        cited = {ref for card in catalog["cards"].values() for ref in card["refs"]}
+        catalog["sources"] = {key: entry for key, entry in catalog["sources"].items() if key in cited}
+    return sorted(f"methods/{key}.md" for key in pending)
+
+
+def payload(catalog=None):
+    if catalog is None:
+        catalog = read_json(CATALOG)
     _, notes, stages = inventory()
     paths = ["math_tools/" + n for n in TOOL_FILES] + ["scalar/" + n + ".py" for n in CALCULATIONS]
     files = {p: (ROOT / p).read_bytes() for p in paths}
@@ -175,11 +188,44 @@ def gh_settings():
     return gh, env
 
 
-def publish(head, config, prev):
+def tree_paths(commit):
+    return set(command(["git", "ls-tree", "-r", "-z", "--name-only", commit]).stdout.split("\0")) - {""}
+
+
+def check_update_history(base, published, head, allowed):
+    for earlier, later in ((base, published), (published, head)):
+        if command(["git", "merge-base", "--is-ancestor", earlier, later], check=False).returncode:
+            raise RuntimeError("待发布历史与已确认的远端版本分叉")
+    # A file added and removed between releases would still travel in the Git history.
+    for commit in command(["git", "rev-list", f"{published}..{head}"]).stdout.splitlines():
+        extra = tree_paths(commit) - allowed
+        if extra:
+            raise RuntimeError(f"暂存历史 {commit[:12]} 含有清单外路径 " + ", ".join(sorted(extra)))
+
+
+def enable_updates(base):
+    STATE.mkdir(exist_ok=True)
+    with (STATE / "public.lock").open("a") as lock:
+        fcntl.flock(lock, fcntl.LOCK_EX)
+        config, receipt = read_json(TARGET, {}), read_json(RECEIPT, {})
+        url = f"https://github.com/{config.get('owner')}/{config.get('name')}"
+        if not re.fullmatch(r"[a-f0-9]{40}", base) or not config.get("created") or receipt.get("public_url") != url:
+            raise ValueError("请提供本机已核对的公开仓完整提交号")
+        if config.get("updates_from") == base:
+            return
+        if config.get("updates_from") or receipt.get("public_commit") != base:
+            raise ValueError("持续更新的基准须为首次登记时已核对的公开版本")
+        if "release-manifest.json" not in tree_paths(base):
+            raise ValueError("公开版本缺少发布清单")
+        config["updates_from"] = base
+        write_changed(TARGET, serial(config))
+
+
+def publish(head, config):
     gh, env = gh_settings()
     login = command([gh, "api", "user", "--jq", ".login"], env=env, check=False)
     if login.returncode:
-        return {"remote_status": "等待 GitHub 设备授权"}
+        raise RuntimeError("未能核验 GitHub 登录，等待恢复后重试")
     owner = login.stdout.strip()
     if not re.fullmatch(r"[A-Za-z0-9-]+", owner):
         raise RuntimeError("GitHub 未返回有效登录名")
@@ -191,6 +237,8 @@ def publish(head, config, prev):
     if info.returncode:
         if "404" not in info.stderr + info.stdout:
             raise RuntimeError("GitHub 尚未确认目标仓库状态")
+        if config.get("created"):
+            raise RuntimeError("已登记仓库当前不可见，等待核对原仓")
         command([gh, "repo", "create", full, "--public", "--description", DESCRIPTION], env=env)
         config.update(owner=owner, created=True)
         write_changed(TARGET, serial(config))
@@ -201,6 +249,11 @@ def publish(head, config, prev):
         raise RuntimeError("目标仓的公开性、所有者或可写权限与发布配置不符")
     if not config.get("created"):
         raise RuntimeError(f"{full} 已存在，本地没有该仓的发布记录。请另选新仓名或核对原仓。")
+    if config.get("repo_id", repo["id"]) != repo["id"]:
+        raise RuntimeError("同名仓库的 GitHub ID 已变化，等待核对原仓")
+    if "repo_id" not in config:
+        config["repo_id"] = repo["id"]
+        write_changed(TARGET, serial(config))
     url = "https://github.com/" + full
     git = ["git", "-c", "credential.helper=", "-c",
            "credential.helper=!" + shlex.quote(gh) + " auth git-credential"]
@@ -212,7 +265,8 @@ def publish(head, config, prev):
     branch = repo["default_branch"] or "main"
     if branch != "main":
         raise RuntimeError("公开仓默认分支已改变，需要核对更新目标")
-    command([*git, "push", "--porcelain", "origin", head + ":refs/heads/main"], env=env)
+    command([*git, "push", "--porcelain", "--no-follow-tags", "--recurse-submodules=no",
+             "origin", head + ":refs/heads/main"], env=env)
     remote = command([gh, "api", f"repos/{full}/git/ref/heads/main", "--jq", ".object.sha"], env=env)
     if remote.stdout.strip() != head:
         raise RuntimeError("远端提交与本次受测版本不同")
@@ -220,22 +274,31 @@ def publish(head, config, prev):
             "public_commit": head, "published": time.time()}
 
 
-def sync(force=False, local_only=False):
+def sync(force=False, local_only=False, automatic=False):
     STATE.mkdir(exist_ok=True)
     with (STATE / "public.lock").open("a") as lock:
         fcntl.flock(lock, fcntl.LOCK_EX)
         prev = read_json(RECEIPT, {})
         try:
-            files, signature = payload()
+            config = read_json(TARGET, {})
+            base = config.get("updates_from")
+            allowed = tree_paths(base) if base else None
+            catalog = read_json(CATALOG)
+            pending = select_public_methods(catalog, allowed) if base else []
+            files, signature = payload(catalog)
+            if base and (extra := set(files) - allowed):
+                raise ValueError("发布候选含有清单外路径 " + ", ".join(sorted(extra)))
             head = local_commit(files, signature, prev)
             record = {**prev, "signature": signature, "local_commit": head,
-                      "verified_files": len(files), "checked": time.time()}
+                      "verified_files": len(files), "checked": time.time(),
+                      "updates_from": base, "pending_paths": pending}
             record.pop("error", None)
-            config = read_json(TARGET)
-            if config and not local_only:
+            if config and not local_only and (not automatic or base):
                 if force or head != prev.get("public_commit") or time.time()-prev.get("published", 0) > 6*3600:
                     try:
-                        record.update(publish(head, config, prev))
+                        if base:
+                            check_update_history(base, prev.get("public_commit") or base, head, allowed)
+                        record.update(publish(head, config))
                     except (RuntimeError, OSError, subprocess.TimeoutExpired) as exc:
                         record.update(remote_status="公开更新待重试", error=str(exc))
             elif not config:
@@ -248,14 +311,22 @@ def sync(force=False, local_only=False):
 
 if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("--enable", metavar="OWNER/NEW_REPOSITORY")
+    mode = parser.add_mutually_exclusive_group()
+    mode.add_argument("--enable", metavar="OWNER/NEW_REPOSITORY")
+    mode.add_argument("--follow-published", metavar="COMMIT",
+                      help="以已核对的公开版本登记持续更新的路径范围")
+    mode.add_argument("--local-only", action="store_true",
+                      help="生成并独立验证本地开源包，全程禁用远端发布")
     parser.add_argument("--force", action="store_true")
-    parser.add_argument("--local-only", action="store_true",
-                        help="生成并独立验证本地开源包，全程禁用远端发布")
     args = parser.parse_args()
+    if args.follow_published:
+        try:
+            enable_updates(args.follow_published)
+        except (ValueError, OSError, RuntimeError) as exc:
+            parser.exit(1, f"{exc}\n")
+        print(serial({"updates_from": args.follow_published, "paths": len(tree_paths(args.follow_published))}))
+        sys.exit(0)
     if args.enable:
-        if args.local_only:
-            parser.error("--local-only 与 --enable 互斥")
         name = re.fullmatch(r"([A-Za-z0-9][A-Za-z0-9-]*)/([A-Za-z0-9][A-Za-z0-9._-]{0,98})", args.enable)
         if not name:
             parser.error("需要明确指定 OWNER/REPOSITORY")
@@ -264,6 +335,6 @@ if __name__ == "__main__":
         if target and (target.get("name") != repo or target.get("owner", "").lower() != owner.lower()):
             parser.error("已指定其他仓，不会自动改址")
         write_changed(TARGET, serial({**target, "owner": owner, "name": repo}))
-    result = sync(force=args.force)
+    result = sync(force=args.force, local_only=args.local_only)
     print(serial(result))
     sys.exit(1 if result.get("error") else 0)

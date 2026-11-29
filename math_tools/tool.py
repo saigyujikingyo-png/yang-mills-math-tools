@@ -62,7 +62,7 @@ def watch():
                     formal.check()
                 if (STATE / "public.json").exists() and (HERE / "release.py").is_file():
                     import release
-                    release.sync(local_only=True)
+                    release.sync(automatic=True)
                 feeds.update()
                 notes, stages = refresh()
                 state = {"last_success": time.time(), "notes": notes, "stages": stages}

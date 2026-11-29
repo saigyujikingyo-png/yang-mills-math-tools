@@ -6,7 +6,7 @@ Reusable Lean proofs, exact rational certificates and lattice calculations for s
 
 ## Verify a certificate
 
-Install [elan](https://lean-lang.org/install/) and Python 3.10 or later. The package uses the Lean standard library and pins Lean 4.32.0. These commands run from the repository root.
+Install Git, Python 3.10 or later and elan. The package uses the Lean standard library and pins Lean 4.32.0. These commands run from the repository root. [Install elan](https://lean-lang.org/install/)
 
 ~~~bash
 elan toolchain install leanprover/lean4:v4.32.0
@@ -34,3 +34,5 @@ python3 -B -m scalar.physical_phase_pressure
 ## Contribute
 
 For a theorem, include its assumptions, the branch of the argument it supports and a reproducible Lean statement or numerical check. For a counterexample, give the geometry, transfer operator and order of limits. Issues and pull requests can also supply independent comparisons with published work. The repository uses the [MIT license](LICENSE). Cited papers and external code retain their respective terms.
+
+The research host checks for changes every minute while its monitor is running. Before publishing a changed release it builds the Lean proofs, runs the regression suite and reproduces the four numerical programs in a clean source directory. Each published release includes the SHA-256 digest of every payload file. [File manifest](release-manifest.json) · [Issues](https://github.com/saigyujikingyo-png/yang-mills-math-tools/issues) · [Pull requests](https://github.com/saigyujikingyo-png/yang-mills-math-tools/pulls)

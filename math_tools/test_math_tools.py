@@ -7,6 +7,7 @@ from tempfile import TemporaryDirectory
 from unittest.mock import patch
 
 import library
+import release
 
 CLI = [sys.executable, "-B", str(library.HERE / "tool.py")]
 
@@ -65,6 +66,69 @@ class InventoryTests(unittest.TestCase):
                 self.assertEqual(notes["new.md"]["related"], ["a"])
                 self.assertIn("new.md", notes["a.md"]["cited_by"])
                 self.assertEqual(json.loads((here / "revisions.json").read_text())["a.md"], old)
+
+
+class ReleaseTests(unittest.TestCase):
+    def test_new_card_and_dependent_route_stay_local(self):
+        catalog = {
+            "cards": {"known": {"refs": ["paper"]}, "candidate": {"refs": ["preprint"]}},
+            "routes": {"usable": {"cards": ["known"]}, "next": {"cards": ["known", "candidate"]}},
+            "sources": {"paper": [], "preprint": []},
+        }
+        pending = release.select_public_methods(catalog, {"methods/known.md"})
+        self.assertEqual(pending, ["methods/candidate.md"])
+        self.assertEqual(list(catalog["cards"]), ["known"])
+        self.assertEqual(list(catalog["routes"]), ["usable"])
+        self.assertEqual(list(catalog["sources"]), ["paper"])
+
+    def test_update_checks_files_removed_from_intermediate_history(self):
+        with TemporaryDirectory() as temp:
+            repo = Path(temp)
+            command = release.command
+
+            def here(args, **kw):
+                return command(args, cwd=repo, **kw)
+
+            def commit():
+                here(["git", "add", "-A"])
+                here(["git", "-c", "user.name=Test", "-c", "user.email=test@example.invalid",
+                      "commit", "-qm", "fixture"])
+                return here(["git", "rev-parse", "HEAD"]).stdout.strip()
+
+            with patch.object(release, "command", side_effect=here):
+                here(["git", "init", "-q"])
+                (repo / "method.md").write_text("initial")
+                base = commit()
+                allowed = release.tree_paths(base)
+                (repo / "method.md").write_text("verified update")
+                good = commit()
+                release.check_update_history(base, base, good, allowed)
+                candidate = repo / "new-method.md"
+                candidate.write_text("local candidate")
+                commit()
+                candidate.unlink()
+                head = commit()
+                self.assertEqual(release.tree_paths(head), allowed)
+                with self.assertRaisesRegex(RuntimeError, "new-method.md"):
+                    release.check_update_history(base, good, head, allowed)
+                with self.assertRaisesRegex(RuntimeError, "分叉"):
+                    release.check_update_history(base, good, base, allowed)
+
+    def test_unconfigured_monitor_and_local_only_mode_keep_remote_idle(self):
+        with TemporaryDirectory() as temp:
+            root = Path(temp)
+            target, receipt, catalog = (root / n for n in ("target", "receipt", "catalog"))
+            target.write_text('{"name":"example","owner":"test"}')
+            catalog.write_text('{"cards":{},"routes":{},"sources":{}}')
+            with patch.multiple(release, STATE=root, TARGET=target, RECEIPT=receipt, CATALOG=catalog), \
+                    patch.object(release, "payload", return_value=({}, "hash")), \
+                    patch.object(release, "local_commit", return_value="head"), \
+                    patch.object(release, "publish") as publish:
+                self.assertNotIn("error", release.sync(force=True, automatic=True))
+                target.write_text('{"name":"example","owner":"test","updates_from":"base"}')
+                with patch.object(release, "tree_paths", return_value={"README.md"}):
+                    self.assertNotIn("error", release.sync(force=True, local_only=True))
+                publish.assert_not_called()
 
 
 if __name__ == "__main__":
