@@ -2,7 +2,6 @@
 
 import argparse
 import fcntl
-import hashlib
 import json
 import os
 import re
@@ -104,6 +103,12 @@ def write_files(root, files):
 
 
 def verify(files):
+    private_value = re.compile(rb"(?:gh[pousr]_[A-Za-z0-9]{30,}|github_pat_[A-Za-z0-9_]{40,}|"
+                               rb"-----BEGIN (?:OPENSSH |RSA |EC )?PRIVATE KEY-----|"
+                               rb"/home/[^/\s]+/(?:Documents|\.codex)/)")
+    for name, data in files.items():
+        if private_value.search(data):
+            raise ValueError(f"{name} 含有不属于公开包的本机路径或凭证格式")
     _, env, _ = formal.compiler()
     env = {**env, "PYTHONDONTWRITEBYTECODE": "1", "OPENBLAS_NUM_THREADS": "1"}
     with tempfile.TemporaryDirectory(dir=STATE, prefix="public-check-") as tmp:
@@ -178,7 +183,7 @@ def publish(head, config, prev):
     owner = login.stdout.strip()
     if not re.fullmatch(r"[A-Za-z0-9-]+", owner):
         raise RuntimeError("GitHub 未返回有效登录名")
-    if config.get("owner") and owner != config["owner"]:
+    if not config.get("owner") or owner.lower() != config["owner"].lower():
         raise RuntimeError("当前账户与已选发布账户不同")
     full = f"{owner}/{config['name']}"
     api = ["repos/" + full]
@@ -243,7 +248,7 @@ def sync(force=False, local_only=False):
 
 if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("--enable", metavar="NEW_REPOSITORY")
+    parser.add_argument("--enable", metavar="OWNER/NEW_REPOSITORY")
     parser.add_argument("--force", action="store_true")
     parser.add_argument("--local-only", action="store_true",
                         help="生成并独立验证本地开源包，全程禁用远端发布")
@@ -251,12 +256,14 @@ if __name__ == "__main__":
     if args.enable:
         if args.local_only:
             parser.error("--local-only 与 --enable 互斥")
-        if not re.fullmatch(r"[A-Za-z0-9][A-Za-z0-9._-]{0,98}", args.enable):
-            parser.error("无效仓库名")
+        name = re.fullmatch(r"([A-Za-z0-9][A-Za-z0-9-]*)/([A-Za-z0-9][A-Za-z0-9._-]{0,98})", args.enable)
+        if not name:
+            parser.error("需要明确指定 OWNER/REPOSITORY")
+        owner, repo = name.groups()
         target = read_json(TARGET, {})
-        if target.get("name", args.enable) != args.enable:
+        if target and (target.get("name") != repo or target.get("owner", "").lower() != owner.lower()):
             parser.error("已指定其他仓，不会自动改址")
-        write_changed(TARGET, serial({**target, "name": args.enable}))
+        write_changed(TARGET, serial({**target, "owner": owner, "name": repo}))
     result = sync(force=args.force)
     print(serial(result))
     sys.exit(1 if result.get("error") else 0)

@@ -60,6 +60,9 @@ def watch():
                 if (record.get("hash") != formal.fingerprint() or
                         (not record.get("ok") and time.time() - record.get("checked", 0) >= 600)):
                     formal.check()
+                if (STATE / "public.json").exists() and (HERE / "release.py").is_file():
+                    import release
+                    release.sync(local_only=True)
                 feeds.update()
                 notes, stages = refresh()
                 state = {"last_success": time.time(), "notes": notes, "stages": stages}
@@ -281,7 +284,8 @@ def main():
         record = read_json(STATE / "lean.json", {})
         report({"monitor_pid": monitor_pid(), **read_json(STATE / "monitor.json", {}),
                 "lean_current": record.get("hash") == formal.fingerprint() and bool(record.get("ok")),
-                "lean": record, "feeds": read_json(STATE / "feeds.json", {})})
+                "lean": record, "feeds": read_json(STATE / "feeds.json", {}),
+                "public": read_json(STATE / "public.json", {})})
     return 0
 
 
