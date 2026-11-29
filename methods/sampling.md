@@ -16,7 +16,7 @@
 
 ## Lean
 
-`YMTools.band_witness_gain` · `YMTools.endpoint_relative_budget` · `YMTools.circle_change_budget` · `YMTools.circle_loss_product` · `YMTools.replica_error_budget` · `YMTools.capped_retry_identity` · `YMTools.capped_arm_bounds` · `YMTools.paired_law_bounds` · `YMTools.paired_tail_width`
+`YMTools.band_witness_gain` · `YMTools.endpoint_relative_budget` · `YMTools.circle_change_budget` · `YMTools.circle_loss_product` · `YMTools.replica_error_budget` · `YMTools.capped_retry_identity` · `YMTools.capped_arm_bounds` · `YMTools.paired_law_bounds` · `YMTools.paired_tail_width` · `YMTools.offcenter_mismatch_budget`
 
 [Source](../math_tools/lean/YMTools.lean)
 

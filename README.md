@@ -27,7 +27,7 @@ Write `S₂(r) = 2 log Z(r) − log Z(2r)`. Lean also verifies that after J doub
 
 ## Find the tools for a research stage
 
-To find the tools for a recorded research stage, run `python3 -B math_tools/tool.py stage` or supply its number. The output shows curated methods, proofs, sources that changed after review and open assumptions. Stages 113 through 183 also support topic lookup when a stage has no dedicated method card.
+To find the tools for a recorded research stage, run `python3 -B math_tools/tool.py stage` or supply its number. The output shows curated methods, proofs, sources that changed after review and open assumptions. Stages 113 through 184 also support topic lookup when a stage has no dedicated method card.
 
 The route `python3 -B math_tools/tool.py route endpoint-to-spectrum` starts from an on-circle lower bound for the loss of an endpoint observable. It includes the change of measure when the time circle is extended. For example, a loss of one ninth is exactly offset by a change-of-measure factor of nine eighths. To combine a workspace theorem with this library, run `python3 -B math_tools/tool.py explore --with-module MyLemma.lean proof.lean` with both imports in the proof. [Endpoint estimates](methods/sampling.md) · [Spectral criterion](methods/phase-test.md)
 
@@ -51,6 +51,17 @@ For one arm let p be the activity probability and π the probability that two in
 Write S=E[A_left A_right]>0 on the original positive endpoint-pair law. Conditional arm independence gives the full retention bracket E[L_left L_right]/S ≤ H_next/H_now ≤ E[U_left U_right]/S for the paired amplitude. The uncertainty from the draw cap is at most half the sum of the two survivor-weighted means of (1−p)ⁿ⁻¹. For each arm, a bound δ on the survivor probability of p<η gives a contribution to that mean of at most δ+(1−δ)(1−η)ⁿ⁻¹. The input still requires exact precursor marks and control of the endpoints visited by surviving paths at fixed physical block thickness.
 
 For independent outer pairs, let r be the true retention. Both score contrasts L_left L_right−r A_left A_right and U_left U_right−r A_left A_right have range contained in [−r,1−r]. Two one-sided Hoeffding bounds at this fixed r give a simultaneous interval, preserving the shared activity denominator. The command reports a rational outward radius and intersects with [1/4,1]. It returns the structural range with a status if joint activity is unobserved or the data interval misses that range. Allocate the failure budget across blocks before using a product of sample bounds. [Hoeffding’s inequality](https://doi.org/10.1080/01621459.1963.10500830) · [Lean arithmetic and finite endpoint sums](math_tools/lean/YMTools.lean)
+
+### Extend the center identity to an interior block
+
+Let q(x) be the bias of an active sign at endpoint x. On the symmetric surviving pair let v=E[q(x)q(x′)] and D=E[(q(x)−q(x′))²]. Expanding the square gives the exact mean mismatch (1−v)/2−D/4. The middle transfer kernel identifies v with the terminal signed squared norm divided by the survival mass before this block. At the center the endpoints coincide and D=0. With two conditionally independent pairs of active signs at the same endpoints, (L₁−R₁)(L₂−R₂) measures D under the survivor law. Within either pair the arms may be coupled, provided each conditional marginal is correct and the two pairs are independent. For independent fair endpoint labels with fully determined signs, v=0 and D=2, giving zero active-sign mismatch.
+
+~~~bash
+python3 -B math_tools/tool.py offcenter-block --signed-upper 1/5 --drift-upper 2/5
+python3 -B math_tools/tool.py offcenter-block --signed-upper 0.103576 --target-mismatch 1/10
+~~~
+
+The first call certifies a mismatch of at least 3/10 conditional on both population bounds. The second returns 1.392848 as the maximum permissible upper bound on D, for a proposed experiment targeting 10%. This is a design threshold. The squared drift still needs an estimate under the same survivor law. [Arithmetic theorem](math_tools/lean/YMTools.lean)
 
 ## Weight whole circles in the character projection
 
@@ -128,3 +139,4 @@ The research host checks for changes every minute while its monitor is running. 
 | 一百八十一 | [phase-test](methods/phase-test.md) | 假设和适用条件见相应工具卡 |
 | 一百八十二 | [phase-test](methods/phase-test.md) · [limit-counterexample](methods/limit-counterexample.md) | 假设和适用条件见相应工具卡 |
 | 一百八十三 | [limit-counterexample](methods/limit-counterexample.md) | 假设和适用条件见相应工具卡 |
+| 一百八十四 | [sampling](methods/sampling.md) | 假设和适用条件见相应工具卡 |

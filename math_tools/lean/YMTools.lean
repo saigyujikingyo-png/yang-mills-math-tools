@@ -480,6 +480,18 @@ section
 variable {R : Type} [CommRing R] [LE R] [LT R]
     [LawfulOrderLT R] [IsLinearOrder R] [OrderedRing R]
 
+/-- A symmetric endpoint pair has mean squared signed drift "energy".
+Away from the center this drift corrects the diagonal sign identity.
+The two expectation expansions and both population upper bounds are explicit. -/
+theorem offcenter_mismatch_budget (leftSq rightSq signed energy mismatch
+    signedCap energyCap gain : R)
+    (hs : 4*mismatch = 2-leftSq-rightSq)
+    (hd : energy = leftSq+rightSq-2*signed)
+    (hv : signed ≤ signedCap) (he : energy ≤ energyCap)
+    (hg : 4*gain ≤ 2-2*signedCap-energyCap) :
+    4*mismatch+2*signed+energy = 2 ∧ gain ≤ mismatch := by
+  constructor <;> grind
+
 /-- Denominator-free linear upper bound for the step weight.
 For exp(-h*y) the last hypothesis follows from the quadratic Taylor bound. -/
 theorem tilt_chord_budget (h y w : R) (hh : 0 ≤ h) (hy : 0 ≤ y) (hy1 : y ≤ 1)

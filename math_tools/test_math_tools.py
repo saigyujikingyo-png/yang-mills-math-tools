@@ -76,6 +76,33 @@ class PairedBlockTests(unittest.TestCase):
                 self.assertLessEqual(arm[1], arm[3])
                 self.assertLessEqual(arm[3], arm[2])
 
+    def test_offcenter_drift_and_terminal_identity(self):
+        # Independent fair endpoint signs have zero cross moment and drift two;
+        # their conditional signs are fully determined and no conflict occurs.
+        self.assertEqual(tool.offcenter_block(F(0), F(2))["mismatch_lower"], "0")
+        diagonal = tool.offcenter_block(F(1, 5), F(0))
+        self.assertEqual(diagonal["mismatch_lower"], "2/5")
+        self.assertEqual(diagonal["retention_upper"], "2/5")
+        for left, right in product([F(-1), F(-1,3), F(0), F(1,2), F(1)], repeat=2):
+            mismatch = (2-left**2-right**2)/4
+            self.assertEqual(4*mismatch + 2*left*right + (left-right)**2, 2)
+        left, right = F(1, 3), F(-1, 2)
+        drift = F(0)
+        for a, b, c, d in product((-1,1), repeat=4):
+            prob = prod((1+sign*bias)/2 for sign,bias in zip((a,b,c,d),(left,right,left,right)))
+            drift += prob * (a-b)*(c-d)
+        self.assertEqual(drift,(left-right)**2)
+        coupled = [(1,1,F(1,4)), (1,-1,F(5,12)), (-1,-1,F(1,3))]
+        shared = sum((a-b)*(c-d)*w*v for a,b,w in coupled for c,d,v in coupled)
+        self.assertEqual(shared, (left-right)**2)
+        self.assertEqual(tool.offcenter_block(F("0.103576"),target=F(1,10))["max_drift_upper"],"87053/62500")
+        self.assertFalse(tool.offcenter_block(F(1),target=F(1,10))["feasible_with_this_cap"])
+        result = call("offcenter-block","--signed-upper","1/5","--drift-upper","2/5")
+        self.assertEqual(result.returncode,0,result.stderr)
+        self.assertEqual(json.loads(result.stdout)["mismatch_lower"],"3/10")
+        with self.assertRaises(ValueError):
+            tool.offcenter_block(F(1,5), F(-1))
+
     def test_heterogeneous_endpoint_weights_and_increasing_draws(self):
         # Equal raw endpoint weights, sharply unequal survival and sign overlap.
         law = [{"weight": 1, "left": ["1/4","1/4"], "right": ["1/4","1/4"]},

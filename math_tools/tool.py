@@ -321,6 +321,26 @@ def paired_block(rows, draws=None, risk=None):
             "retention_interval": [str(lower), str(upper)], "status": status}
 
 
+def offcenter_block(signed_upper, energy_upper=None, target=None):
+    """Certified upper inputs must use the same paired survivor law."""
+    signed_upper = Fraction(signed_upper)
+    if (energy_upper is None) == (target is None) or not 0 <= signed_upper <= 1:
+        raise ValueError("需要 [0,1] 中的有符号谱比上界及一种非中心偏差预算。")
+    if target is not None:
+        target = Fraction(target)
+        if not 0 < target <= Fraction(1,2):
+            raise ValueError("目标异号概率须在 (0,1/2]。")
+        budget = 2-2*signed_upper-4*target
+        return {"target_mismatch": str(target), "feasible_with_this_cap": budget >= 0,
+                "max_drift_upper": str(budget) if budget >= 0 else None}
+    energy_upper = Fraction(energy_upper)
+    if not 0 <= energy_upper <= 4:
+        raise ValueError("有符号谱比上界须在 [0,1]，两端偏差平方差的上界须在 [0,4]。")
+    mismatch = max(Fraction(0), (2-2*signed_upper-energy_upper)/4)
+    return {"mismatch_lower": str(mismatch), "retention_upper": str(1-Fraction(3,2)*mismatch),
+            "input_scope": "同一段的双臂幸存律 Γ 和同一签名归一。第一项为终端有符号平方范数与该段开始时幸存质量的比。"}
+
+
 def tilt_blocks(rows, blocks):
     """Bound a positive circle's Laplace transform with certified prefix-tilt means."""
     if type(blocks) is not int or blocks < 1 or not isinstance(rows, list) or not rows:
@@ -385,6 +405,11 @@ def main():
     tilt = sub.add_parser("tilt-blocks", help="由各正倾斜整圆的均值下界累计字符扇区的热衰减")
     tilt.add_argument("--blocks", required=True, type=int, help="整圆物理段数 J")
     tilt.add_argument("path", nargs="?", default="-", help="倾斜层 JSON 文件，默认标准输入")
+    offcenter = sub.add_parser("offcenter-block", help="用非中心两端签偏差的平方差修正末块公式")
+    offcenter.add_argument("--signed-upper", required=True, type=fraction_arg)
+    goal = offcenter.add_mutually_exclusive_group(required=True)
+    goal.add_argument("--drift-upper", type=fraction_arg)
+    goal.add_argument("--target-mismatch", type=fraction_arg)
     a = p.parse_args()
     if a.cmd in {"paired-block", "tilt-blocks"}:
         data = sys.stdin.read() if a.path == "-" else Path(a.path).read_text()
@@ -393,6 +418,8 @@ def main():
             report(paired_block(rows, draws=a.exact_draws, risk=a.iid_risk))
         else:
             report(tilt_blocks(rows, a.blocks))
+    elif a.cmd == "offcenter-block":
+        report(offcenter_block(a.signed_upper, a.drift_upper, a.target_mismatch))
     elif a.cmd == "bound":
         bound(a)
     elif a.cmd in {"show", "route"}:
