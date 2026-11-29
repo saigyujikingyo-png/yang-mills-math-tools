@@ -13,9 +13,21 @@ import YMTools
 #print axioms YMTools.cutoff_purity_budget
 #print axioms YMTools.trace_cutoff_deficit
 #print axioms YMTools.eight_sector_projection
+#print axioms YMTools.dyadic_trace_interpolation
+#print axioms YMTools.dyadic_entropy_telescope
+#print axioms YMTools.dyadic_entropy_budget
 
 example : YMTools.purity [1/10, 1/20] = 405/529 := by decide +kernel
 example : YMTools.moment [1/10, 1/20] 3 = 9/8000 := by decide +kernel
+
+example : YMTools.purity [1/2, 1/4] = 3/7 ∧
+    YMTools.purity [(1/2)^2, (1/4)^2] = 13/21 := by decide +kernel
+
+-- A constant log trace has zero increments and retains its entire endpoint.
+example (c : Rat) (j : Nat) : YMTools.dyadicDrop (fun _ => c) j = 0 ∧
+    YMTools.dyadicEntropy (fun _ => c) j = c := by
+  unfold YMTools.dyadicDrop YMTools.dyadicEntropy
+  constructor <;> grind
 
 example : 8*(7 : Rat)^2 = 7*(7^2 + 7*(-1)^2) := by decide +kernel
 

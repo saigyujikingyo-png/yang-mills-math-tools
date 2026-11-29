@@ -8,15 +8,15 @@
 
 ## 结论
 
-若短圆 1−u≤L^(−s+o(1))，且 s>0，经时间延长和分离四词可得 m≥s/(Cℓ)。J=O(L³) 时，每块对整张对面片的指数 v 要支付 3，每块对逐块的指数要支付 6。
+若短圆 1−u≤L^(−s+o(1))，且 s>0，经时间延长和分离四词可得 m≥s/(Cℓ)。块数为 O(L³) 时，每块对整张对面片的指数 v 要支付 3，每块对逐块的指数要支付 6。另可用热熵 S₂(r)=2 log Z(r)−log Z(2r) 追踪各尺度。J 次倍增各损失至多 K 时，Lean 给出 S₂(n)≤S₂(2ᴶn)+JK。
 
 ## 适用范围和待证输入
 
-原各向同性弱裸耦合上未知 s>0。q=δ/(1−δ) 是较保守的有理预算。有限有理谱的 Lean 版本只覆盖整数倍时长。
+逐尺度的 K 和最长圆余项都需要沿原轨迹控制。第 112 阶段工作稿提出在对数时间圆上中性热迹至多按 L 的固定幂增长即可推出逐相阈值 3/(Cℓ)。弱耦合下的增长界与多簇传递的完整形式化均待建立。原短圆路线的速率 s>0 也待证。
 
 ## Lean
 
-`YMTools.long_circle_deficit`
+`YMTools.long_circle_deficit` · `YMTools.dyadic_entropy_telescope` · `YMTools.dyadic_entropy_budget`
 
 [Source](../math_tools/lean/YMTools.lean)
 

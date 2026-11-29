@@ -19,6 +19,12 @@ python3 -B math_tools/tool.py bound --delta 1/10 --cut-error 1/100 --k 4 --emit-
 
 The first sample assumes a certified blockwise squared Hellinger error at most 1/2240 for each of ten blocks. The resulting three-period deficit is at most 2/343 for a finite list of rational relative spectral weights. The last command generates a Lean proof with the short-circle and trace hypotheses visible and checks it in the kernel. To try a new implication, write a file beginning with `import YMTools` and pass its path to `explore`. The source and axiom audit are both included. [Lean declarations](math_tools/lean/YMTools.lean) · [Examples and audit](math_tools/lean/Audit.lean)
 
+## Compare three time periods
+
+At periods `r`, `2r` and `4r`, a finite nonnegative rational spectrum with vacuum weight one satisfies `Z(2r)^3 ≤ Z(r)^2 Z(4r)`. With excited weights 1/2 and 1/4, the purity rises from 3/7 to 13/21 on doubling. The Lean proof uses a polynomial inequality. The same interpolation for finite real spectra follows from Lyapunov's inequality with exponents 1 and 4. [Finite spectra](methods/finite-spectra.md) · [mathlib theorem](https://leanprover-community.github.io/mathlib4_docs/Mathlib/Analysis/MeanInequalities.html#Real.lyapunov_inequality_of_nonneg)
+
+Write `S₂(r) = 2 log Z(r) − log Z(2r)`. Lean also verifies that after J doublings the initial entropy equals the sum of its J successive drops plus the final entropy. If every drop is at most K, the resulting upper bound is `S₂(2ᴶr) + J K`. A mass-gap argument using this bound still needs cutoff- and volume-uniform control of the drops and the final entropy on the physical Wilson trajectory. [Short-circle method](methods/short-circle.md)
+
 ## Reproduce numerical checks
 
 The optional numerical programs use NumPy, SciPy and mpmath. The pinned versions were tested with Python 3.12. A strict analytical upper bound for the relative short-period trace loss at β = 2.299188, spatial size 6³, temporal size 8 and cutoff j < 40 lies below 4.70 × 10⁻¹⁵. The Lean example uses this upper bound as an explicit hypothesis. Computing the truncated purity requires additional information.

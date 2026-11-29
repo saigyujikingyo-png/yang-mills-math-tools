@@ -209,4 +209,98 @@ theorem eight_sector_projection {R : Type} [CommRing R] [LE R] [LT R]
   have hg := OrderedRing.sq_nonneg (a := 7*g+z)
   grind
 
+-- Three consecutive dyadic traces count the same spectrum at times r, 2r and 4r.
+private theorem weighted_cubic_tangent (xs : List Rat) (a b : Rat)
+    (ha : 0 ≤ a) (hb : 0 ≤ b) (hx : ∀ x ∈ xs, 0 ≤ x) :
+    3*a*b^2 * moment xs 2 ≤ a^3 * moment xs 4 + 2*b^3 * xs.sum := by
+  induction xs with
+  | nil =>
+    simp [moment]
+    grind
+  | cons x xs ih =>
+    have h := hx x (by simp)
+    have ht := ih (fun y hy => hx y (by simp [hy]))
+    have hax := Rat.mul_nonneg ha h
+    have hterm := Rat.mul_nonneg (Rat.mul_nonneg h (OrderedRing.sq_nonneg (a := a*x-b)))
+      (show 0 ≤ a*x + 2*b by grind)
+    change 3*a*b^2*(x^2 + moment xs 2) ≤ a^3*(x^4 + moment xs 4) + 2*b^3*(x+xs.sum)
+    grind
+
+/-- For a finite nonnegative spectrum with vacuum weight one,
+Z(2r)^3 ≤ Z(r)^2 Z(4r). All three traces come from the same weights. -/
+theorem dyadic_trace_interpolation (xs : List Rat) (hx : ∀ x ∈ xs, 0 ≤ x) :
+    (1 + moment xs 2)^3 ≤ (1 + xs.sum)^2 * (1 + moment xs 4) := by
+  let a := 1 + xs.sum
+  let b := 1 + moment xs 2
+  have ha : 0 < a := by
+    have := sum_nonneg xs hx
+    dsimp [a]
+    grind
+  have h2 : 0 ≤ moment xs 2 := by
+    apply sum_nonneg
+    intro y hy
+    obtain ⟨x, _, rfl⟩ := List.mem_map.mp hy
+    exact OrderedRing.sq_nonneg
+  have hb : 0 ≤ b := by
+    dsimp [b]
+    grind
+  have hall : ∀ y ∈ (1 :: xs), 0 ≤ y := by
+    intro y hy
+    rcases List.mem_cons.mp hy with rfl | h
+    · decide
+    · exact hx y h
+  have h := weighted_cubic_tangent (1::xs) a b (Rat.le_of_lt ha) hb hall
+  change 3*a*b^2*((1:Rat)^2 + moment xs 2) ≤
+    a^3*((1:Rat)^4 + moment xs 4) + 2*b^3*(1+xs.sum) at h
+  rw [show (1 : Rat)^2 = 1 by decide +kernel, show (1 : Rat)^4 = 1 by decide +kernel] at h
+  change 3*a*b^2*b ≤ a^3*(1 + moment xs 4) + 2*b^3*a at h
+  change b^3 ≤ a^2*(1 + moment xs 4)
+  apply Rat.le_of_mul_le_mul_left (c := a) _ ha
+  grind
+
+/-- If f j = log Z(2^j n), this is the second Rényi entropy on that circle. -/
+def dyadicEntropy {R : Type} [CommRing R] (f : Nat → R) (j : Nat) : R :=
+  2 * f j - f (j+1)
+
+/-- The entropy lost in one time doubling, expressed by three log traces. -/
+def dyadicDrop {R : Type} [CommRing R] (f : Nat → R) (j : Nat) : R :=
+  2 * f j - 3 * f (j+1) + f (j+2)
+
+private theorem dyadic_step {R : Type} [CommRing R] (f : Nat → R) (j : Nat) :
+    dyadicEntropy f j = dyadicEntropy f (j+1) + dyadicDrop f j := by
+  unfold dyadicEntropy dyadicDrop
+  grind
+
+/-- Exact at every finite number of doublings, with the final entropy retained. -/
+theorem dyadic_entropy_telescope {R : Type} [CommRing R] (f : Nat → R) (j k : Nat) :
+    dyadicEntropy f j = dyadicEntropy f (j+k) +
+      ((List.range k).map (fun h => dyadicDrop f (j+h))).sum := by
+  induction k with
+  | zero => simp [Semiring.add_zero]
+  | succ k ih =>
+    letI : LeftIdentity (α := R) (· + ·) 0 := ⟨⟩
+    letI : LawfulLeftIdentity (α := R) (· + ·) 0 :=
+      ⟨fun x => (Semiring.add_comm 0 x).trans (Semiring.add_zero x)⟩
+    letI : Associative (α := R) (· + ·) := ⟨Semiring.add_assoc⟩
+    rw [List.range_succ, List.map_append, List.sum_append]
+    simp only [List.map_cons, List.map_nil, List.sum_cons, List.sum_nil, Semiring.add_zero]
+    have step := dyadic_step f (j+k)
+    change dyadicEntropy f j = dyadicEntropy f ((j+k)+1) + _
+    grind
+
+/-- An upper bound at each of the k scales transfers to the original circle. -/
+theorem dyadic_entropy_budget {R : Type} [CommRing R] [LE R] [LT R]
+    [LawfulOrderLT R] [IsLinearOrder R] [OrderedRing R] (f : Nat → R) (j k : Nat) (cap : R)
+    (hcap : ∀ h < k, dyadicDrop f (j+h) ≤ cap) :
+    dyadicEntropy f j ≤ dyadicEntropy f (j+k) + (k : R)*cap := by
+  induction k with
+  | zero => simp [Semiring.natCast_zero, Semiring.zero_mul, Semiring.add_zero]
+  | succ k ih =>
+    have first := ih (fun h hh => hcap h (by omega))
+    have last := hcap k (by omega)
+    have step := dyadic_step f (j+k)
+    rw [Semiring.natCast_succ]
+    change dyadicEntropy f j ≤ dyadicEntropy f ((j+k)+1) + _
+    grind
+
 end YMTools

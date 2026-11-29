@@ -39,12 +39,12 @@
       "title": "四张真实切片的最坏钉端最大相关"
     },
     "finite-spectra": {
-      "assumes": "xs 是以真空权 1 归一的有限激发权列表，每项为 [0,1] 内有理数。d<1，1−d≤purity(xs)，(1−d)q≥d，长圆为原时长的 k 倍，整数 k≥1。",
+      "assumes": "xs 是以真空权 1 归一的有限非负有理激发权列表。三热迹插值只需各时长使用同一谱。长圆收缩另要求各项 ≤1，d<1，1−d≤purity(xs)，(1−d)q≥d，整数倍数 k≥1。",
       "code": [
         "math_tools/lean/YMTools.lean",
         "math_tools/lean/Audit.lean"
       ],
-      "gives": "Σxᵏ≤qᵏ 且 1−purity({xᵏ})≤2qᵏ。取 d<1/2、q=d/(1−d) 即有 q<1。命令 bound 可产生带此假设的 Lean 实例。",
+      "gives": "记 Z(mr)=1+Σxᵐ。三热迹满足 Z(2r)³≤Z(r)²Z(4r)，故 u(2r)≥u(r)。例如激发权 1/2、1/4 给出 u(r)=3/7、u(2r)=13/21。长圆另有 Σxᵏ≤qᵏ 且 1−purity({xᵏ})≤2qᵏ。取 d<1/2、q=d/(1−d) 即有 q<1。命令 bound 可产生带此假设的 Lean 实例。",
       "kind": "Lean 形式化",
       "lean": [
         "sum_nonneg",
@@ -53,14 +53,16 @@
         "long_circle_weight",
         "purity_to_long_circle",
         "purity_deficit_le",
-        "long_circle_deficit"
+        "long_circle_deficit",
+        "dyadic_trace_interpolation"
       ],
       "notes": [
         "methods/finite-spectra.md"
       ],
       "open": "用于算术检查、有限谱模型和有界截断。真实紧群有限格的转移也可有无穷谱；真实谱、尾余量、连续相提取均需单独建立。",
       "refs": [
-        "wilson"
+        "wilson",
+        "lyapunov"
       ],
       "title": "有限谱的精确有理纯度与长圆证书"
     },
@@ -187,15 +189,17 @@
       "code": [
         "scalar/opposite_slice_purity.py"
       ],
-      "gives": "若短圆 1−u≤L^(−s+o(1))，且 s>0，经时间延长和分离四词可得 m≥s/(Cℓ)。J=O(L³) 时，每块对整张对面片的指数 v 要支付 3，每块对逐块的指数要支付 6。",
+      "gives": "若短圆 1−u≤L^(−s+o(1))，且 s>0，经时间延长和分离四词可得 m≥s/(Cℓ)。块数为 O(L³) 时，每块对整张对面片的指数 v 要支付 3，每块对逐块的指数要支付 6。另可用热熵 S₂(r)=2 log Z(r)−log Z(2r) 追踪各尺度。J 次倍增各损失至多 K 时，Lean 给出 S₂(n)≤S₂(2ᴶn)+JK。",
       "kind": "工作稿中的条件定理",
       "lean": [
-        "long_circle_deficit"
+        "long_circle_deficit",
+        "dyadic_entropy_telescope",
+        "dyadic_entropy_budget"
       ],
       "notes": [
         "methods/short-circle.md"
       ],
-      "open": "原各向同性弱裸耦合上未知 s>0。q=δ/(1−δ) 是较保守的有理预算。有限有理谱的 Lean 版本只覆盖整数倍时长。",
+      "open": "逐尺度的 K 和最长圆余项都需要沿原轨迹控制。第 112 阶段工作稿提出在对数时间圆上中性热迹至多按 L 的固定幂增长即可推出逐相阈值 3/(Cℓ)。弱耦合下的增长界与多簇传递的完整形式化均待建立。原短圆路线的速率 s>0 也待证。",
       "refs": [
         "october",
         "moments"
@@ -366,6 +370,11 @@
       "Leake、Li，区块动力学定理 3",
       "https://arxiv.org/html/2611.05228v1#S1.SS2",
       "给定其余站点的两块相关比较和边缘化。将所得静态比较应用于真实 Wilson 时间核才得到项目的拼接。"
+    ],
+    "lyapunov": [
+      "mathlib，有限非负实谱矩的 Lyapunov 对数凸性",
+      "https://leanprover-community.github.io/mathlib4_docs/Mathlib/Analysis/MeanInequalities.html#Real.lyapunov_inequality_of_nonneg",
+      "取两端指数 1 与 4、权重 2/3 与 1/3 得到二阶矩插值。可对照本包在有限有理谱上的纯多项式证明。"
     ],
     "moments": [
       "十月提交，分离插入的统一界",
