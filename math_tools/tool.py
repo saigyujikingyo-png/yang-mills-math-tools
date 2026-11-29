@@ -374,6 +374,42 @@ def tilt_blocks(rows, blocks):
             "input_scope": "各层 mean_lower 是该层正倾斜整圆律的总体下界，同时成立。"}
 
 
+def shell_affinity(rows, tail_upper=None):
+    """Bound the squared swap affinity for independent real Gaussian mode pairs."""
+    if not isinstance(rows, list):
+        raise ValueError("球谐模式输入须为 JSON 数组。")
+    if tail_upper is not None and tail_upper < 0:
+        raise ValueError("未计入模式的平方相关总和上界须非负。")
+    lower_sum = upper_sum = Fraction(0)
+    lower_factors, upper_factors = [], []
+    for row in rows:
+        if not isinstance(row, dict) or set(row) != {"multiplicity", "rho2_lower", "rho2_upper"}:
+            raise ValueError("每组须给 multiplicity、rho2_lower 与 rho2_upper。")
+        n = row["multiplicity"]
+        if type(n) is not int or n <= 0:
+            raise ValueError("每组模式的重数须为正整数。")
+        try:
+            lower = Fraction(row["rho2_lower"])
+            upper = Fraction(row["rho2_upper"])
+        except (ValueError, ZeroDivisionError, TypeError, OverflowError) as exc:
+            raise ValueError("平方相关界须为有限有理数。") from exc
+        if isinstance(row["rho2_lower"], bool) or isinstance(row["rho2_upper"], bool) or not 0 <= lower <= upper <= 1:
+            raise ValueError("平方相关界须满足 0 ≤ lower ≤ upper ≤ 1。")
+        lower_sum += n * lower
+        upper_sum += n * upper
+        lower_factors.append({"factor": str(1-upper), "power": n})
+        upper_factors.append({"factor": str(1-lower), "power": n})
+    tail_factor = Fraction(0) if tail_upper is None else max(Fraction(0), 1-tail_upper)
+    full_lower = Fraction(0) if tail_upper is None else max(Fraction(0), 1-upper_sum-tail_upper)
+    full_upper = Fraction(1, 1)/(1+lower_sum)
+    if any(row["factor"] == "0" for row in upper_factors):
+        full_upper = Fraction(0)
+    return {"projected_sum_rho2": [str(lower_sum), str(upper_sum)],
+            "full_squared_affinity_interval": [str(full_lower), str(full_upper)],
+            "full_squared_lower_product": [{"factor": str(tail_factor), "power": 1}, *lower_factors],
+            "full_squared_upper_product": upper_factors}
+
+
 def main():
     p = argparse.ArgumentParser(description=__doc__)
     sub = p.add_subparsers(dest="cmd", required=True)
@@ -410,12 +446,17 @@ def main():
     goal = offcenter.add_mutually_exclusive_group(required=True)
     goal.add_argument("--drift-upper", type=fraction_arg)
     goal.add_argument("--target-mismatch", type=fraction_arg)
+    shell = sub.add_parser("shell-affinity", help="由独立高斯角模的平方相关夹住整面交换亲和度的平方")
+    shell.add_argument("path", nargs="?", default="-", help="各组模式的 JSON，默认标准输入")
+    shell.add_argument("--tail-sum-upper", type=fraction_arg, help="所有遗漏实模的平方相关总和上界")
     a = p.parse_args()
-    if a.cmd in {"paired-block", "tilt-blocks"}:
+    if a.cmd in {"paired-block", "tilt-blocks", "shell-affinity"}:
         data = sys.stdin.read() if a.path == "-" else Path(a.path).read_text()
         rows = json.loads(data, parse_float=Fraction)
         if a.cmd == "paired-block":
             report(paired_block(rows, draws=a.exact_draws, risk=a.iid_risk))
+        elif a.cmd == "shell-affinity":
+            report(shell_affinity(rows, a.tail_sum_upper))
         else:
             report(tilt_blocks(rows, a.blocks))
     elif a.cmd == "offcenter-block":

@@ -89,6 +89,18 @@ python3 -B -m scalar.bridge_recursion
 python3 -B -m scalar.physical_phase_pressure
 ~~~
 
+### Concentric shells and two-copy exchange
+
+For two independent copies of a centered Gaussian field, exchange their outer spherical boundaries. A normalized real mode with inner–outer correlation \(\rho\) contributes \(\sqrt{1-\rho^2}\) to the Hellinger affinity \(A\). Independent real modes multiply. On \(S^3\), degree \(j\) has \((j+1)^2\) such modes. The command returns bounds on **\(A^2\)** and keeps exact products in factored form. An upper bound on a finite projection applies to the full field. A lower bound on the full field needs control of the omitted modes.
+
+~~~bash
+echo '[{"multiplicity":14,"rho2_lower":"1/64","rho2_upper":"1/50"}]' | python3 -B math_tools/tool.py shell-affinity --tail-sum-upper 1/10
+~~~
+
+Here the squared affinity lies between \((9/10)(49/50)^{14}\) and \((63/64)^{14}\). Both the input mode intervals and the upper bound \(1/10\) on the sum of all omitted squared correlations are assumptions. The rational Lean theorem `YMTools.shell_affinity_budget` proves \(1-\sum s_i\le\prod(1-s_i)\) and \((1+\sum s_i)\prod(1-s_i)\le1\) for \(0\le s_i\le1\). [Lean source](math_tools/lean/YMTools.lean)
+
+On flat four-dimensional Euclidean space the massless scalar has \(\rho_j=(r/(r+h))^{j+1}\). Tracking \(j=\lfloor kr\rfloor\) produces a positive limiting rate \(k\) even at fixed physical thickness \(h\). In the free scalar of mass \(M>0\), radial Green-function comparison gives \(\rho_j\le\min(e^{-Mh},(r/(r+h))^{j+1})\). For each fixed \(j,h\), \(\rho_j\to e^{-Mh}\) as the inner radius \(r\to\infty\). Taking any finite mode projection first proves the full fixed-width swap affinity tends to zero. With \(h=h_0+c\log(r/r_0)\) and \(2Mc>3\), the full affinity tends to one. Indeed for \(0<\theta<1\) and \(x=(r/(r+h))^{2(1-\theta)}\), the sum of the squared correlations is at most \(e^{-2\theta Mh}x(1+x)/(1-x)^3\). These formulas provide free-field controls for shell diagnostics. An interacting Wilson application requires estimates for its own joint law. [Bessel Wronskian](https://dlmf.nist.gov/10.28) · [Large-argument asymptotics](https://dlmf.nist.gov/10.40)
+
 ## Contribute
 
 For a theorem, include its assumptions, the branch of the argument it supports and a reproducible Lean statement or numerical check. For a counterexample, give the geometry, transfer operator and order of limits. Issues and pull requests can also supply independent comparisons with published work. The repository uses the [MIT license](LICENSE). Cited papers and external code retain their respective terms.

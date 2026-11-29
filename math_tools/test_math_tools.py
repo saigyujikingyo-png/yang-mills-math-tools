@@ -76,6 +76,24 @@ class PairedBlockTests(unittest.TestCase):
                 self.assertLessEqual(arm[1], arm[3])
                 self.assertLessEqual(arm[3], arm[2])
 
+    def test_shell_affinity_projection_and_tail(self):
+        # All fourteen real modes have squared correlation in [1/64, 1/50].
+        rows = [{"multiplicity": 14, "rho2_lower": "1/64", "rho2_upper": "1/50"}]
+        missing = tool.shell_affinity(rows)
+        self.assertEqual(missing["full_squared_affinity_interval"], ["0", "32/39"])
+        trial = call("shell-affinity", "--tail-sum-upper", "1/10", source=json.dumps(rows))
+        self.assertEqual(trial.returncode, 0, trial.stderr)
+        bounds = json.loads(trial.stdout)
+        self.assertEqual(bounds["full_squared_affinity_interval"], ["31/50", "32/39"])
+        lower = prod(F(term["factor"])**term["power"] for term in bounds["full_squared_lower_product"])
+        upper = prod(F(term["factor"])**term["power"] for term in bounds["full_squared_upper_product"])
+        self.assertEqual((lower, upper), (F(9,10)*F(49,50)**14, F(63,64)**14))
+        exact_zero = [{"multiplicity": 1, "rho2_lower": "1", "rho2_upper": "1"}]
+        self.assertEqual(tool.shell_affinity(exact_zero)["full_squared_affinity_interval"], ["0", "0"])
+        self.assertEqual(tool.shell_affinity([], F(0))["full_squared_affinity_interval"], ["1", "1"])
+        with self.assertRaises(ValueError):
+            tool.shell_affinity([{**rows[0], "multiplicity": True}])
+
     def test_offcenter_drift_and_terminal_identity(self):
         # Independent fair endpoint signs have zero cross moment and drift two;
         # their conditional signs are fully determined and no conflict occurs.
