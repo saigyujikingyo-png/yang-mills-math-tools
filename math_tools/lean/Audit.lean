@@ -1,5 +1,7 @@
 import YMTools
 
+#print axioms YMTools.shell_affinity_budget
+
 #print axioms YMTools.sum_nonneg
 #print axioms YMTools.purity_nonneg
 

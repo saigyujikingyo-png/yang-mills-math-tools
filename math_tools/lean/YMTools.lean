@@ -514,4 +514,30 @@ theorem tilt_chord_budget (h y w : R) (hh : 0 ≤ h) (hy : 0 ≤ y) (hy1 : y ≤
   grind
 end
 
+/-- Squared swap affinity for independent normalized Gaussian modes with
+squared shell correlations given by xs. -/
+def shellAffinitySq : List Rat → Rat
+  | [] => 1
+  | s :: rest => (1 - s) * shellAffinitySq rest
+
+/-- A small total squared correlation preserves affinity. A growing total
+forces it down. The statement uses rational inputs and no division. -/
+theorem shell_affinity_budget (xs : List Rat) (h : ∀ s ∈ xs, 0 ≤ s ∧ s ≤ 1) :
+    0 ≤ xs.sum ∧ 0 ≤ shellAffinitySq xs ∧ shellAffinitySq xs ≤ 1 ∧
+    1 - xs.sum ≤ shellAffinitySq xs ∧ shellAffinitySq xs * (1 + xs.sum) ≤ 1 := by
+  induction xs with
+  | nil => decide +kernel
+  | cons s rest ih =>
+    have hs := h s (by simp)
+    obtain ⟨ht, hp, hp1, hlo, hhi⟩ := ih (fun v hv => h v (by simp [hv]))
+    have hleft : 0 ≤ 1 - s := by grind
+    have hpnew := Rat.mul_nonneg hleft hp
+    have hcross := Rat.mul_nonneg hs.1 hp
+    have hdp : s * shellAffinitySq rest ≤ s := by
+      simpa using Rat.mul_le_mul_of_nonneg_left hp1 hs.1
+    have hsum : 0 ≤ rest.sum + s := by grind
+    have hterm := Rat.mul_nonneg hcross hsum
+    simp only [shellAffinitySq, List.sum_cons]
+    grind
+
 end YMTools
