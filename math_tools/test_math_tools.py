@@ -3,7 +3,7 @@ import subprocess
 import sys
 import unittest
 from fractions import Fraction as F
-from itertools import product
+from itertools import combinations, product
 from math import comb, exp, log, prod
 from pathlib import Path
 from tempfile import TemporaryDirectory
@@ -101,6 +101,30 @@ class SpectralWindowTests(unittest.TestCase):
             self.assertEqual(F(midpoint["window_weight_lower"]) > 0, should_detect)
             if weights[-1] == q:
                 self.assertEqual(F(midpoint["thermal_combination_lower"]), 0)
+
+    def test_midpoint_bound_against_exact_three_level_spectra(self):
+        levels = [F(1, 8), F(1, 4), F(1, 3), F(1, 2), F(2, 3), F(3, 4), F(7, 8)]
+        # Entries give (i, j, O_ij) of a symmetric contraction, i ≤ j.
+        probes = [[(0, 1, 1)], [(1, 2, 1)],
+                  [(0, 0, F(1, 4)), (0, 1, F(1, 2)), (0, 2, F(-1, 4)), (1, 2, F(1, 4))]]
+        detected = thermal_only = cases = 0
+        for lo, hi in combinations(levels, 2):
+            weights = (F(1), hi, lo)
+            for edges, period in product(probes, (4, 6, 8, 12, 16)):
+                partition = sum(x**period for x in weights)
+                purity = sum(x**(2*period) for x in weights) / partition**2
+                entries = edges + [(j, i, v) for i, j, v in edges if i != j]
+                moments = [sum(weights[i]**(period-s)*weights[j]**s*v**2 for i, j, v in entries)
+                           / partition for s in range(period//2-2, period//2+1)]
+                for q in (F(1, 4), F(1, 2), F(2, 3), F(3, 4)):
+                    truth = sum(v**2 for i, j, v in edges if i == 0 and q < weights[j] < 1)
+                    result = tool.spectral_window(q, purity, correlator_bounds=moments, midpoint=True)
+                    bound = F(result["window_weight_lower"])
+                    self.assertTrue(0 <= bound <= truth)
+                    cases += 1
+                    detected += bound > 0
+                    thermal_only += truth == 0 and F(result["thermal_combination_lower"]) > 0
+        self.assertEqual((cases, detected, thermal_only), (1260, 199, 165))
 
     def test_vacuum_transition_and_thermal_impostor(self):
         # x_i = exp(-h E_i). O exchanges just the two indicated states.
