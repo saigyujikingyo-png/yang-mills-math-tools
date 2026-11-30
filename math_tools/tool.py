@@ -419,6 +419,8 @@ def spectral_window(q, purity_lower, combination_lower=None, correlator_bounds=N
         raise ValueError("请提供组合下界或三个同时成立的关联界。")
     if correlator_bounds is not None:
         early_upper, middle_lower, late_upper = map(Fraction, correlator_bounds)
+        if early_upper < 0 or late_upper < 0 or middle_lower > 1:
+            raise ValueError("三个单侧界必须与收缩探针的热关联范围 [0,1] 相容。")
         combination_lower = (1 + q)*middle_lower - q*early_upper - late_upper
     else:
         combination_lower = Fraction(combination_lower)
@@ -441,6 +443,18 @@ def phase_coverage(mean_lower, same_phase_second_upper):
         raise ValueError("同相二阶矩上界与给定均值下界不相容。")
     lower = positive_mean**2 / second_upper if second_upper else Fraction(0)
     return {"phase_probability_lower": str(lower)}
+
+
+def thermal_geometry(q, period_over_h, start_over_h):
+    """Test whether time reflection permits a positive three-time thermal score."""
+    q, period, start = map(Fraction, (q, period_over_h, start_over_h))
+    if not 0 < q < 1 or start < 0 or start + 2 >= period:
+        raise ValueError("需要 0 < q < 1，t ≥ 0，且三个时距都严格小于 T。")
+    remaining = period - 2*start - 3
+    ceiling = remaining / (remaining + 2) if remaining > 0 else Fraction(0)
+    min_period = 2*start + 1 + 2 / (1 - q)
+    return {"q_ceiling_exclusive": str(ceiling), "minimum_period_over_h_exclusive": str(min_period),
+            "positive_score_possible": q < ceiling}
 
 
 def main():
@@ -485,10 +499,14 @@ def main():
     window = sub.add_parser("spectral-window", help="用同扇区热纯度修正三时距低能窗")
     window.add_argument("--q", required=True, type=fraction_arg, help="精确阈值参数 exp(-mh)")
     window.add_argument("--purity-lower", required=True, type=fraction_arg)
-    data = window.add_mutually_exclusive_group(required=True)
-    data.add_argument("--combination-lower", type=fraction_arg, help="热三时距线性组合 B 的下界")
-    data.add_argument("--correlator-bounds", type=fraction_arg, nargs=3,
-                      metavar=("EARLY_UPPER", "MIDDLE_LOWER", "LATE_UPPER"))
+    window_inputs = window.add_mutually_exclusive_group(required=True)
+    window_inputs.add_argument("--combination-lower", type=fraction_arg, help="热三时距线性组合 B 的下界")
+    window_inputs.add_argument("--correlator-bounds", type=fraction_arg, nargs=3,
+                               metavar=("EARLY_UPPER", "MIDDLE_LOWER", "LATE_UPPER"))
+    geometry = sub.add_parser("thermal-geometry", help="给定热周期和时距后，反射对称性是否允许正的谱窗读数")
+    geometry.add_argument("--q", required=True, type=fraction_arg)
+    geometry.add_argument("--period-over-h", required=True, type=fraction_arg, help="热周期 T 除以时距步长 h")
+    geometry.add_argument("--start-over-h", required=True, type=fraction_arg, help="首个时距 t 除以步长 h")
     coverage = sub.add_parser("phase-coverage", help="用同相四点矩给出低能相所占概率下界")
     coverage.add_argument("--mean-lower", required=True, type=fraction_arg)
     coverage.add_argument("--same-phase-second-upper", required=True, type=fraction_arg)
@@ -504,6 +522,8 @@ def main():
             report(tilt_blocks(rows, a.blocks))
     elif a.cmd == "spectral-window":
         report(spectral_window(a.q, a.purity_lower, a.combination_lower, a.correlator_bounds))
+    elif a.cmd == "thermal-geometry":
+        report(thermal_geometry(a.q, a.period_over_h, a.start_over_h))
     elif a.cmd == "phase-coverage":
         report(phase_coverage(a.mean_lower, a.same_phase_second_upper))
     elif a.cmd == "offcenter-block":

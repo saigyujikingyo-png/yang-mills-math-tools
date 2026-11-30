@@ -59,6 +59,27 @@ class CertificateTests(unittest.TestCase):
 
 
 class SpectralWindowTests(unittest.TestCase):
+    def test_time_reflection_blocks_short_circles(self):
+        report = call("thermal-geometry", "--q", "1/2", "--period-over-h", "6", "--start-over-h", "1")
+        self.assertEqual(report.returncode, 0, report.stderr)
+        self.assertEqual(json.loads(report.stdout), {"q_ceiling_exclusive": "1/3",
+                         "minimum_period_over_h_exclusive": "7", "positive_score_possible": False})
+        for period in range(3, 16):
+            for start in range(period-2):
+                for q in (F(1, 4), F(1, 3), F(1, 2), F(3, 4)):
+                    possible = tool.thermal_geometry(q, period, start)["positive_score_possible"]
+                    self.assertEqual(possible, period > 2*start + 1 + 2/(1-q))
+                    for x in (F(1, 8), F(3, 4), F(999, 1000)):
+                        early, middle, late = (x**s + x**(period-s) for s in range(start, start+3))
+                        score = (1+q)*middle - q*early - late
+                        if not possible:
+                            self.assertLessEqual(score, 0)
+                        elif x == F(999, 1000):
+                            self.assertGreater(score, 0)
+        for args in [(F(1, 2), 3, 1), (F(1, 2), 3, -1), (1, 6, 1)]:
+            with self.assertRaises(ValueError):
+                tool.thermal_geometry(*args)
+
     def test_vacuum_transition_and_thermal_impostor(self):
         # x_i = exp(-h E_i). O exchanges just the two indicated states.
         for weights, transition, period, exact_weight in [

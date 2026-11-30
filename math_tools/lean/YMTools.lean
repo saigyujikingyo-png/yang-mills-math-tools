@@ -580,6 +580,22 @@ theorem thermal_window_budget (b vac cap u p : R) (hup : u ≤ p) (hv : vac ≤ 
   have hh := OrderedRing.mul_nonneg (show 0 ≤ p-u by grind) (show 0 ≤ cap-vac by grind)
   grind
 
+/-- Pair the two directions of a thermal transition at times h, 2h, 3h on a 6h circle. -/
+theorem six_step_pair_factor (x q : R) :
+    (1+q)*(x^2+x^4) - q*(x+x^5) - 2*x^3 =
+      x*(1-x)^2*(x-q*(1+x+x^2)) := by grind
+
+/-- At q ≥ 1/3 no paired transition can give a positive score on this geometry. -/
+theorem six_step_pair_nonpos (x q : R) (hx : 0 ≤ x) (hq : 1 ≤ 3*q) :
+    (1+q)*(x^2+x^4) - q*(x+x^5) - 2*x^3 ≤ 0 := by
+  rw [six_step_pair_factor]
+  have hs := OrderedRing.sq_nonneg (a := 1-x)
+  have hx2 := OrderedRing.sq_nonneg (a := x)
+  have hp := OrderedRing.mul_nonneg (show 0 ≤ 3*q-1 by grind) (show 0 ≤ 1+x+x^2 by grind)
+  have hb : 0 ≤ q*(1+x+x^2)-x := by grind
+  have hprod := OrderedRing.mul_nonneg (OrderedRing.mul_nonneg hx hs) hb
+  grind
+
 /-- A phase outside the spectral event has a nonpositive signed witness. -/
 theorem phase_coverage_atom (score slope : R) (active : Bool) (hs : 0 ≤ slope)
     (hmiss : active = false → score ≤ 0) :

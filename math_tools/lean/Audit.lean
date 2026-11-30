@@ -4,6 +4,8 @@ import YMTools
 #print axioms YMTools.window_kernel_cap
 #print axioms YMTools.window_kernel_outside
 #print axioms YMTools.thermal_window_budget
+#print axioms YMTools.six_step_pair_factor
+#print axioms YMTools.six_step_pair_nonpos
 #print axioms YMTools.phase_coverage_atom
 #print axioms YMTools.phase_coverage_finite
 
