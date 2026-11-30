@@ -80,6 +80,28 @@ class SpectralWindowTests(unittest.TestCase):
             with self.assertRaises(ValueError):
                 tool.thermal_geometry(*args)
 
+    def test_midpoint_resolves_a_light_transition_on_six_steps(self):
+        q = F(1, 2)
+        for weights, pair, should_detect in [
+            ([F(1), F(3, 4)], (0, 1), True),
+            ([F(1), F(1, 4), F(3, 16)], (1, 2), False),
+            ([F(1), q], (0, 1), False),
+        ]:
+            partition = sum(x**6 for x in weights)
+            purity = sum(x**12 for x in weights) / partition**2
+            x, y = (weights[i] for i in pair)
+            moments = [(x**(6-k)*y**k + y**(6-k)*x**k) / partition for k in (1, 2, 3)]
+            original = tool.spectral_window(q, purity, correlator_bounds=moments)
+            self.assertLessEqual(F(original["thermal_combination_lower"]), 0)
+            result = call("spectral-window", "--midpoint", "--q", str(q), "--purity-lower",
+                          str(purity), "--correlator-bounds", *map(str, moments))
+            self.assertEqual(result.returncode, 0, result.stderr)
+            midpoint = json.loads(result.stdout)
+            self.assertEqual(F(midpoint["kernel_cap"]), F(1, 64))
+            self.assertEqual(F(midpoint["window_weight_lower"]) > 0, should_detect)
+            if weights[-1] == q:
+                self.assertEqual(F(midpoint["thermal_combination_lower"]), 0)
+
     def test_vacuum_transition_and_thermal_impostor(self):
         # x_i = exp(-h E_i). O exchanges just the two indicated states.
         for weights, transition, period, exact_weight in [

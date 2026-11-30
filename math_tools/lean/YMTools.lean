@@ -580,6 +580,7 @@ theorem thermal_window_budget (b vac cap u p : R) (hup : u ≤ p) (hv : vac ≤ 
   have hh := OrderedRing.mul_nonneg (show 0 ≤ p-u by grind) (show 0 ≤ cap-vac by grind)
   grind
 
+omit [LE R] [LT R] [LawfulOrderLT R] [IsLinearOrder R] [OrderedRing R] in
 /-- Pair the two directions of a thermal transition at times h, 2h, 3h on a 6h circle. -/
 theorem six_step_pair_factor (x q : R) :
     (1+q)*(x^2+x^4) - q*(x+x^5) - 2*x^3 =
@@ -594,6 +595,24 @@ theorem six_step_pair_nonpos (x q : R) (hx : 0 ≤ x) (hq : 1 ≤ 3*q) :
   have hp := OrderedRing.mul_nonneg (show 0 ≤ 3*q-1 by grind) (show 0 ≤ 1+x+x^2 by grind)
   have hb : 0 ≤ q*(1+x+x^2)-x := by grind
   have hprod := OrderedRing.mul_nonneg (OrderedRing.mul_nonneg hx hs) hb
+  grind
+
+omit [LE R] [LT R] [LawfulOrderLT R] [IsLinearOrder R] [OrderedRing R] in
+/-- Pairing at the thermal midpoint gives a polynomial in y = cosh(hω). -/
+theorem midpoint_pair_factor (y edge : R) :
+    2*(1+edge)*y - (2*y^2-1) - (2*edge+1) = 2*((y-1)*(edge-y)) := by grind
+
+theorem midpoint_kernel_cap (y edge : R) : 4*((y-1)*(edge-y)) ≤ (edge-1)^2 := by
+  have hs := OrderedRing.sq_nonneg (a := 2*y-1-edge)
+  grind
+
+/-- The pair containing the vacuum counts both directions. Dividing by p>0
+and u>0 gives a lower bound for the midpoint-weighted vacuum combination. -/
+theorem midpoint_thermal_budget (b vac cap u p : R) (hu : 0 ≤ u) (hp : u ≤ p)
+    (hb : b ≤ cap) (ht : b ≤ 2*p*vac+(1-p)*cap) :
+    p*(b-(1-u)*cap) ≤ 2*u*p*vac := by
+  have hs := OrderedRing.mul_nonneg (show 0 ≤ p-u by grind) (show 0 ≤ cap-b by grind)
+  have hh := OrderedRing.mul_nonneg hu (show 0 ≤ 2*p*vac+(1-p)*cap-b by grind)
   grind
 
 /-- A phase outside the spectral event has a nonpositive signed witness. -/

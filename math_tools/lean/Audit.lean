@@ -6,6 +6,9 @@ import YMTools
 #print axioms YMTools.thermal_window_budget
 #print axioms YMTools.six_step_pair_factor
 #print axioms YMTools.six_step_pair_nonpos
+#print axioms YMTools.midpoint_pair_factor
+#print axioms YMTools.midpoint_kernel_cap
+#print axioms YMTools.midpoint_thermal_budget
 #print axioms YMTools.phase_coverage_atom
 #print axioms YMTools.phase_coverage_finite
 

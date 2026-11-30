@@ -410,25 +410,33 @@ def shell_affinity(rows, tail_upper=None):
             "full_squared_upper_product": upper_factors}
 
 
-def spectral_window(q, purity_lower, combination_lower=None, correlator_bounds=None):
+def spectral_window(q, purity_lower, combination_lower=None, correlator_bounds=None, *, midpoint=False):
     """Bound vacuum spectral weight in (0, -log(q)/h) for a contraction."""
     q, purity_lower = Fraction(q), Fraction(purity_lower)
     if not 0 < q < 1 or not 0 < purity_lower <= 1:
         raise ValueError("需要 0 < q < 1 和同扇区的正纯度下界 u ≤ 1。")
     if (combination_lower is None) == (correlator_bounds is None):
         raise ValueError("请提供组合下界或三个同时成立的关联界。")
+    if midpoint:
+        edge = (q + 1/q) / 2
+        early, middle, late = Fraction(1, 2), 1 + edge, edge + Fraction(1, 2)
+        cap = (edge - 1)**2 / 4
+        vacuum_factor = 2
+    else:
+        early, middle, late = q, 1 + q, 1
+        cap = (1 - q)**2 / 4
+        vacuum_factor = 1
     if correlator_bounds is not None:
         early_upper, middle_lower, late_upper = map(Fraction, correlator_bounds)
         if early_upper < 0 or late_upper < 0 or middle_lower > 1:
             raise ValueError("三个单侧界必须与收缩探针的热关联范围 [0,1] 相容。")
-        combination_lower = (1 + q)*middle_lower - q*early_upper - late_upper
+        combination_lower = middle*middle_lower - early*early_upper - late*late_upper
     else:
         combination_lower = Fraction(combination_lower)
-    cap = (1 - q)**2 / 4
     if combination_lower > cap:
         raise ValueError("组合下界超过范数至多为 1 的探针所允许的核上界。")
     thermal_allowance = (1 - purity_lower)*cap
-    vacuum_lower = (combination_lower - thermal_allowance) / purity_lower
+    vacuum_lower = (combination_lower - thermal_allowance) / (vacuum_factor * purity_lower)
     return {"thermal_combination_lower": str(combination_lower), "kernel_cap": str(cap),
             "thermal_allowance": str(thermal_allowance),
             "vacuum_combination_lower": str(vacuum_lower),
@@ -499,6 +507,8 @@ def main():
     window = sub.add_parser("spectral-window", help="用同扇区热纯度修正三时距低能窗")
     window.add_argument("--q", required=True, type=fraction_arg, help="精确阈值参数 exp(-mh)")
     window.add_argument("--purity-lower", required=True, type=fraction_arg)
+    window.add_argument("--midpoint", action="store_true",
+                        help="使用对称热核，三个输入须位于 T/2-2h、T/2-h、T/2")
     window_inputs = window.add_mutually_exclusive_group(required=True)
     window_inputs.add_argument("--combination-lower", type=fraction_arg, help="热三时距线性组合 B 的下界")
     window_inputs.add_argument("--correlator-bounds", type=fraction_arg, nargs=3,
@@ -521,7 +531,8 @@ def main():
         else:
             report(tilt_blocks(rows, a.blocks))
     elif a.cmd == "spectral-window":
-        report(spectral_window(a.q, a.purity_lower, a.combination_lower, a.correlator_bounds))
+        report(spectral_window(a.q, a.purity_lower, a.combination_lower, a.correlator_bounds,
+                               midpoint=a.midpoint))
     elif a.cmd == "thermal-geometry":
         report(thermal_geometry(a.q, a.period_over_h, a.start_over_h))
     elif a.cmd == "phase-coverage":
