@@ -8,7 +8,7 @@
 
 ## 结论
 
-对每组固定时距先传过两次极限，再用时间差和稠密性把 (0,m) 中的空谱窗传到指定相。反向测试 spectral-window 使用三个时距的热关联和同扇区纯度，给出真空开能窗权重的下界。
+对每组固定时距先传过两次极限，再用时间差和稠密性把 (0,m) 中的空谱窗传到指定相。反向测试 spectral-window 用三个时距的热关联和同扇区纯度给出真空开能窗权重下界。thermal-geometry 给出前向读数能取正的尖锐周期条件。中点模式直接对称化正反跃迁，可在六格热圆的双能级对照中检出轻态。
 
 ## 适用范围和待证输入
 
@@ -16,7 +16,7 @@
 
 ## Lean
 
-`YMTools.purity_le_vacuum_weight` · `YMTools.window_kernel_cap` · `YMTools.window_kernel_outside` · `YMTools.thermal_window_budget`
+`YMTools.purity_le_vacuum_weight` · `YMTools.window_kernel_cap` · `YMTools.window_kernel_outside` · `YMTools.thermal_window_budget` · `YMTools.six_step_pair_factor` · `YMTools.six_step_pair_nonpos` · `YMTools.midpoint_pair_factor` · `YMTools.midpoint_kernel_cap` · `YMTools.midpoint_thermal_budget`
 
 [Source](../math_tools/lean/YMTools.lean)
 

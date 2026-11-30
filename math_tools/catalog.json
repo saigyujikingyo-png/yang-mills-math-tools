@@ -283,13 +283,18 @@
       "code": [
         "math_tools/tool.py"
       ],
-      "gives": "对每组固定时距先传过两次极限，再用时间差和稠密性把 (0,m) 中的空谱窗传到指定相。反向测试 spectral-window 使用三个时距的热关联和同扇区纯度，给出真空开能窗权重的下界。",
+      "gives": "对每组固定时距先传过两次极限，再用时间差和稠密性把 (0,m) 中的空谱窗传到指定相。反向测试 spectral-window 用三个时距的热关联和同扇区纯度给出真空开能窗权重下界。thermal-geometry 给出前向读数能取正的尖锐周期条件。中点模式直接对称化正反跃迁，可在六格热圆的双能级对照中检出轻态。",
       "kind": "工作稿中的条件定理",
       "lean": [
         "purity_le_vacuum_weight",
         "window_kernel_cap",
         "window_kernel_outside",
-        "thermal_window_budget"
+        "thermal_window_budget",
+        "six_step_pair_factor",
+        "six_step_pair_nonpos",
+        "midpoint_pair_factor",
+        "midpoint_kernel_cap",
+        "midpoint_thermal_budget"
       ],
       "notes": [
         "methods/thermal-limit.md"

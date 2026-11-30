@@ -38,6 +38,21 @@ The first command returns a vacuum spectral weight of at least **3/7** in the op
 
 The second command bounds the probability of phases that have spectrum in the chosen window. Let b be a phase's signed witness, positive only if that phase has such spectrum. With a mean lower bound M and a same-phase second-moment upper bound S, the phase probability is at least `max(0,M)²/S` for S positive. Measuring two widely separated copies in one sample gives the second moment if each pure phase clusters and the limit passes through the phase integral. Independently drawing a new phase for each copy gives the square of the mean and can yield a spurious probability of one. A positive lower bound on the phase probability persisting along thresholds tending to zero gives positive probability to gapless phases. Identifying a prescribed phase needs additional input.
 
+### Time reflection on short thermal circles
+
+For the forward formula at t, t+h and t+2h, a positive thermal score is possible only when `T/h > 2t/h + 1 + 2/(1-q)`. For a transition of frequency ω > 0 paired with its reverse, the ratio of consecutive positive differences is `sinh(Aω)/sinh((A+h)ω)` with `A = (T−2t−3h)/2`. If A > 0, this ratio lies below A/(A+h) and approaches it as ω tends to zero. For A ≤ 0, reflection and convexity give a nonpositive score. The ceiling is sharp over finite thermal models. On a circle of six steps at t=h, the forward test is insensitive for every q ≥ 1/3.
+
+The midpoint formula uses the same three measurements on that circle. In general it uses the ordered times T/2−2h, T/2−h and T/2, requiring T ≥ 4h. Put `w = (q+1/q)/2`. Combine the correlations as `D = (1+w) C_middle − C_early/2 − (w+1/2) C_late`. The paired kernel is `P(y) = (y−1)(w−y)` with `y = cosh(hω)` and maximum `K = (w−1)²/4`. Each isolated transition with 0 < |ω| < m gives a positive raw contribution at any threshold. For a Hermitian contraction the sum of midpoint weights √(pᵢpⱼ)|Oᵢⱼ|² over excited pairs is at most 1−p₀ by the arithmetic-geometric mean inequality. The vacuum term occurs twice. This yields the vacuum window-weight bound `max(0, [D/K − (1−u)]/(2u))` for a purity lower bound u. The signed vacuum combination returned in midpoint mode includes the kernel factor exp(−TE/2). The kernel cap decreases as (mh)⁴/16 at small mh.
+
+~~~bash
+python3 -B math_tools/tool.py thermal-geometry --q 1/2 --period-over-h 6 --start-over-h 1
+python3 -B math_tools/tool.py spectral-window --midpoint --q 1/2 --purity-lower 17308657/23280625 --correlator-bounds 4044/4825 144/193 3456/4825
+~~~
+
+The first command reports a strict q ceiling of 1/3. The second uses a two-level system on the same six-step circle with exp(−hE₁) = 3/4. Its midpoint score is exactly 6/965, and its certified vacuum window weight is at least 1646016/17308657. All its one-probe vacuum weight lies in the target interval.
+
+### Four-dimensional comparison
+
 A four-dimensional free-field control has a compact set of phase labels `r = 2^-j` for j ≥ 1 and their limit point 0. Give phase r probability r/2, and phase 0 probability 1/2. In phase r use a Gaussian field with mass 1 of spectral weight 1−r and mass r of weight r. In phase 0 use just mass 1. Each phase has a positive gap. The mixture and a single gapless generalized free field have exactly the same two-point distribution. Below the strict invariant-mass threshold `2^-n` the mean spectral weight is `4^-n/6`. Its same-phase second moment is `8^-n/14`. The fraction of contributing phases is `2^(-n-1)` and tends to zero. At n = 3 the second command gives **7/144** against the exact **1/16**. These are invariant-mass weights in a scalar control model. Applying the test to Yang–Mills requires the physical spectrum of its gauge-invariant observables. [Generalized free fields and their two-point functions](https://arxiv.org/abs/math-ph/0209035) · [Scope of the Yang–Mills construction](https://github.com/yang-mills-group/YM)
 
 At large Euclidean separation R the common two-point function is bounded above and below by positive multiples of R⁻⁴. A fourth cumulant of a suitable smeared field separates the models. For an interacting pure phase, a nonzero fourth cumulant can already occur within the phase. The same-phase second moment uses large spatial separation between the two pairs.
