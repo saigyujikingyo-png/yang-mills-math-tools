@@ -1,0 +1,113 @@
+{
+  "sources": {
+    "finite-wilson-bootstrap": [
+      "Kazakov 与 Zheng，有限 N 的原格环方程和正性",
+      "https://arxiv.org/abs/2404.16925",
+      "SU(2) 单迹环方程为线性闭合方程，可为选定的有限反射配对寻求上下界。时距、词长和原极限的统一性仍需证明。"
+    ],
+    "gibbs-comparison": [
+      "Rebeschini 与 van Handel，Gibbs 测度比较定理，推论 2.6",
+      "https://arxiv.org/pdf/1308.4117#page=8",
+      "对钉边后链接应用单点比较，求从输出首次到达历史的影响路径和。"
+    ],
+    "wilson": [
+      "Lüscher 1977，Wilson 时间正转移矩阵",
+      "https://bib-pubdb1.desy.de/record/396349/files/7611148.pdf",
+      "正转移的物理时间、规范投影和内积。"
+    ]
+  },
+  "cards": {
+    "midpoint-purity-closure": {
+      "title": "原 Wilson 剪切中点、普通热纯度与同源真空倍距",
+      "kind": "小磁耦合严格估计、各向同性 Haar 积分归约、独立整链验收、同源反例",
+      "assumes": "周期 4³ 的 SU(2) 原 Wilson 作用，时间耦合 2.299188，同一格步去迹剪切。各向同性数值使用平衡、整链或整梯误差近似。",
+      "gives": "β_s≤1/200 时慢窗权<0.001259、1−u24<1.032×10⁻¹⁸、全部时距重叠>0.53359。各向同性两条独立纯度工作下端为0.8716718和0.8417469；新中点98%工作上端为−9.90064×10⁻⁶。联合工作事件给v=1真空谱t<5/9的份额>0.93409。",
+      "next_step": "主控三路分别收缩十二层中点的有理 Haar 积分、八与十六层普通热圆的纯度差，以及沿倍距控制同一剪切带的源权。",
+      "skeptic": [
+        "直接24→48批单列，冷热起点与半程诊断均公开；各有标签未走完全程。联合工作事件只使用事前选定的8→16接缝，两个额外旧端点及中点绝对上端用于探索性谱窗定位。"
+      ],
+      "falsifiers": [
+        "固定剪切算子及真空，把两个立方E复本的转移作旋转。两个有限圆目标均成立，在指定s=2^j的归一重叠仍可等于4·2⁻ˢ/(1+2⁻ˢ)²。"
+      ],
+      "reproduce": [
+        "依次运行工具卡内四个模块（接缝另加 --direct），并运行 scalar.isotropic_purity_doubling 及 MidpointPurity.lean。三份原始数据均可用 --replay-to 从原种子重建。"
+      ],
+      "open": "各向同性两个有理积分的符号、无界倍距动力学、扩盒和去截止下一致的源匹配及全谱传递。",
+      "notes": [
+        "scalar/midpoint_purity_closure.md",
+        "scalar/midpoint_purity_haar.md",
+        "scalar/isotropic_purity_doubling.md",
+        "scalar/thermal_two_period_identification.md"
+      ],
+      "code": [
+        "scalar/midpoint_purity_transfer.py",
+        "scalar/midpoint_purity_haar.py",
+        "scalar/midpoint_purity_joint.py",
+        "scalar/midpoint_purity_seam.py",
+        "math_tools/frontier_2026/MidpointPurity.lean",
+        "math_tools/frontier_2026/midpoint-purity-transfer.json",
+        "math_tools/frontier_2026/midpoint-purity-haar.json",
+        "math_tools/frontier_2026/midpoint-purity-joint.json",
+        "math_tools/frontier_2026/midpoint-purity-design.json",
+        "math_tools/frontier_2026/midpoint-purity-seam.json",
+        "math_tools/frontier_2026/midpoint-source-design.json",
+        "math_tools/frontier_2026/midpoint-source.npz",
+        "math_tools/frontier_2026/midpoint-purity-ladders.zip",
+        "math_tools/frontier_2026/purity-direct-design.json",
+        "math_tools/frontier_2026/purity-direct-seam.json",
+        "math_tools/frontier_2026/purity-direct-ladders.zip"
+      ],
+      "refs": [
+        "wilson",
+        "finite-wilson-bootstrap"
+      ]
+    },
+    "wilson-two-ends": {
+      "title": "原 Wilson 剪切的空间条件积分与远时距回推",
+      "kind": "原作用局域算子、有限盒有理误差、无限 Gibbs 态对偶及真空终值",
+      "assumes": "数值界采用周期 SU(2) 4³×12 和各向同性 β=2.299188。无限端固定格距的 Gibbs 投影与连续真空非零 Ward 源分开处理，后者的远端输入是同源五阶逆能矩。",
+      "gives": "积尽所有时间链接仍有 H6|A=56.7950678… 及 H6|六A六B<−2.38600。剥离任一方向至少128/768张磁面半迹≤−0.99的全区域，原积分和多项式积分的贡献均<3.34×10⁻¹⁵。剩余区仍有正条件均值>0.04518。",
+      "next_step": "以主控的空间位移试词和原 Gauss 两片核估计保留区域的半周偶、奇剪切平方差。在固定物理时距上从 Ward 末窗回推，与有限 Wilson 行及误差对接。",
+      "skeptic": [
+        "六步热窗、无限体积局域 Gibbs 边缘和指定真空的低能窗用不同的极限量词。被舍弃区域的误差不能代替整个空间积分。"
+      ],
+      "falsifiers": [
+        "保留场 (i,(7+24j)/25,1) 的负磁面半迹为−527/625，仍有严格正条件残差。主控的无隙反例允许有限模型同时扩盒、增层时给错误符号。"
+      ],
+      "reproduce": [
+        "python3 -B -m scalar.shear_spatial_two_ends；lean -DwarningAsError=true math_tools/frontier_2026/WilsonTwoEnds.lean。固定三卡的 windows、controls、loop_row、screen 已从公开包复算。"
+      ],
+      "open": "其余空间片的带符号积分、各向同性扩盒去截止的一致局域误差、同源连续倍距证书及全谱传递。",
+      "notes": [
+        "scalar/shear_spatial_two_ends.md",
+        "scalar/shear_renewal_transfer.md",
+        "scalar/shear_spatial_cancel.md",
+        "scalar/ward_window_inverse_weight.md",
+        "scalar/ward_raw_limit_audit.md",
+        "scalar/shear_gauss_floor.md",
+        "math_tools/handoffs/2026-12-02/wilson-window-scale/README.md"
+      ],
+      "code": [
+        "scalar/shear_spatial_two_ends.py",
+        "scalar/shear_renewal_transfer.py",
+        "math_tools/frontier_2026/WilsonTwoEnds.lean",
+        "scalar/ward_window_inverse_weight.py",
+        "scalar/ward_raw_limit_audit.py",
+        "scalar/shear_gauss_floor.py",
+        "scalar/shear_spatial_cancel.py",
+        "math_tools/handoffs/2026-12-02/wilson-window-scale/controls.py",
+        "math_tools/handoffs/2026-12-02/wilson-window-scale/windows.py",
+        "math_tools/handoffs/2026-12-02/wilson-window-scale/screen.py",
+        "math_tools/handoffs/2026-12-02/wilson-window-scale/loop_row.py",
+        "math_tools/handoffs/2026-12-02/wilson-window-scale/first-row.json.gz",
+        "math_tools/handoffs/2026-12-02/wilson-window-scale/screen-results.json"
+      ],
+      "refs": [
+        "wilson",
+        "finite-wilson-bootstrap",
+        "gibbs-comparison"
+      ]
+    }
+  },
+  "routes": {}
+}

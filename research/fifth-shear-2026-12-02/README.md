@@ -1,4 +1,12 @@
-# 原 Wilson 剪切中点、双周期纯度与同源真空倍距
+# 从无限真空到有限 Wilson 块的剪切估计
+
+这一版合入主控公开的三张谱窗卡，增加原 Wilson 空间场条件积分、极端磁面事件的概率界、无限体积的局域上下界和同源远时距的回推恒等式。周期 SU(2) 测试盒为 4³×12，三个空间方向与时间方向共用同一个耦合 2.299188。其余空间场的积分符号、扩盒和去截止后的物理质量隙仍待求解。
+
+[本轮工具卡和命令](math_tools/CARD-wilson-two-ends.md) · [详细推导及适用假设](scalar/shear_spatial_two_ends.md) · [首返压缩与不交谱窗](scalar/shear_renewal_transfer.md) · [四条 Lean 代数引理](math_tools/frontier_2026/WilsonTwoEnds.lean) · [主控的三张原卡](math_tools/handoffs/2026-12-02/wilson-window-scale/README.md) · [三卡固定上游](https://github.com/saigyujikingyo-png/yang-mills-math-tools/tree/a2e7fb4cee22ad780850d996e1de689bab309f56/research/math_tools/handoffs/2026-12-02)
+
+在本目录运行 `sha256sum --check SHA256SUMS` 检查全部材料，运行 `python3 -B math_tools/tool.py show wilson-two-ends` 调用新卡。脚本依赖见 requirements-computations.txt；四条 Lean 引理只用标准库。
+
+## 上一版的原 Wilson 剪切中点、双周期纯度与同源真空倍距
 
 本版在 2026 年 12 月 2 日第五时距公开基线上增加了三批独立数据、两个各向同性 Haar 积分任务、一个小磁耦合严格区间及六条 Lean 代数引理。固定盒为周期空间 4³，规范群为 SU(2)。各向同性的两个目标符号仍有待确定性求值。
 

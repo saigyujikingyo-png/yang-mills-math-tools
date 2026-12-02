@@ -1,0 +1,94 @@
+{
+  "trace": {
+    "complete_bipartite_interval": [
+      "2498639526773936281721865775705477550173/10000000000000000000000",
+      "2498639526773936281721917565376100001371/10000000000000000000000"
+    ],
+    "omitted_series_upper": 5.1789670622451195e-06,
+    "k66_degree": 112,
+    "bipartite_constant_bracket": [
+      4.95998e+42,
+      4.96e+42
+    ],
+    "magnetic_plaquette_lower": 0.1814260690061641,
+    "vacuum_trial_factor_lower": 2.332561261999385,
+    "trace_upper": 2.127e+42,
+    "thermal_tail_upper": {
+      "3/1000": 2.00242541365029e-16,
+      "23/2500": 3.125269825478277e-05,
+      "6/625": 8.317749747797363e-05,
+      "1/100": 0.0002127
+    },
+    "middle_budget_at_0096": "17661/100000",
+    "unconditional_purity_floor": 5.91e-44
+  },
+  "sectors": [
+    {
+      "multiplicity": 1,
+      "orbits": 4,
+      "weight_threshold": 0.2,
+      "gap_necessary": 0.06705991301808752
+    },
+    {
+      "multiplicity": 3,
+      "orbits": 12,
+      "weight_threshold": 0.061088421765985716,
+      "gap_necessary": 0.11647637196776485
+    },
+    {
+      "multiplicity": 6,
+      "orbits": 12,
+      "weight_threshold": 0.0299774764491457,
+      "gap_necessary": 0.1461378735136952
+    },
+    {
+      "multiplicity": 8,
+      "orbits": 2,
+      "weight_threshold": 0.02238152972789883,
+      "gap_necessary": 0.15831330108255207
+    },
+    {
+      "multiplicity": 12,
+      "orbits": 20,
+      "weight_threshold": 0.014854470603568199,
+      "gap_necessary": 0.17539393367894907
+    },
+    {
+      "multiplicity": 24,
+      "orbits": 6,
+      "weight_threshold": 0.007394526889433735,
+      "gap_necessary": 0.20445896508141928
+    }
+  ],
+  "costs": {
+    "p8_geometry": {
+      "faces_per_endpoint": 6144,
+      "interpolation_links": 4224
+    },
+    "p24_geometry": {
+      "faces_per_endpoint": 18432,
+      "interpolation_links": 12416
+    },
+    "haar_face_factor_upper": 0.0151386747834171,
+    "mean_Haar_proposals_power_of_2_bracket": [
+      6144,
+      20380
+    ],
+    "variation_upper": 1577.535679473599,
+    "midpoint_10000_error": 0.07887678397367995,
+    "independent_exact_samples": 2200000,
+    "one_sided_accuracy": 0.08,
+    "bernstein_exponent_lower": 4.210543395821533
+  },
+  "direct_long_circle": {
+    "log_estimate": -0.06165845378469115,
+    "se_working": 0.046148168332897345,
+    "one_sided_985_lower": 0.8417469488093029,
+    "two_sided_95_raw": [
+      0.8521259399735962,
+      1.0373859492400928
+    ],
+    "min_adjacent_overlap": 0.384536675606792,
+    "min_roundtrips_per_label": 0
+  }
+}
