@@ -886,4 +886,19 @@ theorem anchor_block_exists (y : Nat → Rat) (n : Nat) (h : y n < y 0) :
       obtain ⟨j, hj, hv⟩ := ih before
       exact ⟨j, Nat.lt_trans hj (Nat.lt_succ_self n), hv⟩
 
+/-- Critical Ward envelope with weight j+1 has enough slack for double-exponential iteration. -/
+theorem ward_weight_slack (j : Rat) : (j+2)^2-(j+1)*(j+3)=1 := by grind
+
+/-- Rational remainder for a single-replica tangent to the overlap product. -/
+theorem overlap_tangent_square (a b k z : Rat) :
+    k*b^2 - k*(2*b*z-a*z^2)*a = k*(b-a*z)^2 := by grind
+
+/-- Vacuum dressing cancels exactly on the disconnected two-plaquette eigenvalue y=x^2. -/
+theorem electric_dressing_numerator (x y : Rat) :
+    (x+y)*(1-x)-(1+x)*(x-y)=2*(y-x^2) := by grind
+
+/-- Angular variance for scalar and shear fractions 2/3, 1/3 and splitting 12j. -/
+theorem mixed_plaquette_splitting (a j : Rat) :
+    (2/3)*(a+12*j)^2+(1/3)*a^2-((2/3)*(a+12*j)+(1/3)*a)^2=32*j^2 := by grind
+
 end YMTools
