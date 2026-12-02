@@ -740,4 +740,31 @@ theorem exterior_variance_split {ι : Type} (xs : List ι) (weight predict err :
   rw [expand xs, h]
   grind
 
+/-- The squared change across two independent draws on the same normalized
+finite fiber is twice its variance. This fixes the heat-bath loss normalization. -/
+theorem independent_redraw_square {ι : Type} (xs : List ι) (w f : ι → Rat)
+    (hn : (xs.map w).sum = 1) :
+    (xs.map (fun i => w i * (xs.map (fun j => w j*(f i-f j)^2)).sum)).sum =
+      2*((xs.map (fun i => w i*(f i)^2)).sum - (xs.map (fun i => w i*f i)).sum^2) := by
+  have row (x : Rat) (ys : List ι) :
+      (ys.map (fun j => w j*(x-f j)^2)).sum =
+      x^2*(ys.map w).sum - 2*x*(ys.map (fun j => w j*f j)).sum +
+        (ys.map (fun j => w j*(f j)^2)).sum := by
+    induction ys with
+    | nil => simp; grind
+    | cons i rest ih => simp only [List.map_cons, List.sum_cons]; grind
+  have outer (ys : List ι) :
+      (ys.map (fun i => w i * (xs.map (fun j => w j*(f i-f j)^2)).sum)).sum =
+        (ys.map (fun i => w i*(f i)^2)).sum -
+        2*(xs.map (fun j => w j*f j)).sum*(ys.map (fun i => w i*f i)).sum +
+        (xs.map (fun j => w j*(f j)^2)).sum*(ys.map w).sum := by
+    induction ys with
+    | nil => simp; grind
+    | cons i rest ih =>
+      simp only [List.map_cons, List.sum_cons]
+      rw [row (f i) xs, hn]
+      grind
+  rw [outer xs, hn]
+  grind
+
 end YMTools

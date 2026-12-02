@@ -2,6 +2,11 @@ import YMTools
 
 #print axioms YMTools.exchange_flip_cancellation
 #print axioms YMTools.exterior_variance_split
+#print axioms YMTools.independent_redraw_square
+
+example (contrast beta e₁ e₂ : Rat) (h : 217/10000 ≤ contrast) (hb : beta ≤ 2511/1000)
+    (h₁ : e₁ ≤ 60*beta/30000) (h₂ : e₂ ≤ 60*beta/30000) :
+    1/100 < contrast-e₁-e₂ := by grind
 #print axioms YMTools.purity_le_vacuum_weight
 #print axioms YMTools.window_kernel_cap
 #print axioms YMTools.window_kernel_outside
