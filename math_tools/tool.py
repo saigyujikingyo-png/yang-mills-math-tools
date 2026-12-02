@@ -649,6 +649,66 @@ def transfer_strip(intervals, threshold, probe=None, vertex_budget=256):
     return {**answer, "status": "unresolved"}
 
 
+def transfer_chebyshev(degree, edge, compare=None, *, moments=None, square=None, source_mass=None,
+                       missing_mass=0):
+    """Enclose one positive reflection square and the transfer weight above a second edge."""
+    a = Fraction(edge)
+    b = a if compare is None else Fraction(compare)
+    missing = Fraction(missing_mass)
+    if type(degree) is not int or degree < 1 or not 0 < a <= b < 1 or missing < 0:
+        raise ValueError("需要正整数阶数、0 < a ≤ b < 1 和非负的遗漏源总质量上界")
+    def chebyshev(x):
+        previous, current = Fraction(1), x
+        for _ in range(1, degree):
+            previous, current = current, 2*x*current-previous
+        return current
+    full_cap = chebyshev(2/a-1)**2
+    band_cap = chebyshev(2*b/a-1)**2
+    result = {"degree": degree, "edge": str(a), "comparison_edge": str(b),
+              "max_square_on_unit_interval": str(full_cap), "max_square_to_comparison": str(band_cap),
+              "ordinary_moment_error_amplification": str(chebyshev(1+2/a)**2),
+              "missing_square_upper": str(missing*full_cap)}
+    if moments is not None:
+        if square is not None or source_mass is not None:
+            raise ValueError("普通矩与直接测得的反射平方请分别输入")
+        bounds = [tuple(map(Fraction,pair)) for pair in moments]
+        if len(bounds) != 2*degree+1 or any(len(pair)!=2 or pair[0]>pair[1] for pair in bounds):
+            raise ValueError("n 阶平方需零至 2n 阶的联合双端矩区间")
+        if all(lo == hi for lo,hi in bounds):
+            check_moment_cone([lo for lo,hi in bounds])
+        # T_n(2x/a-1) in ordinary time translations. The same moment only appears once in its square.
+        prev, p = [Fraction(1)], [Fraction(-1),2/a]
+        for _ in range(1, degree):
+            nxt = [Fraction(0)]*(len(p)+1)
+            for j, value in enumerate(p):
+                nxt[j] -= 2*value
+                nxt[j+1] += 4*value/a
+            for j, value in enumerate(prev):
+                nxt[j] -= value
+            prev, p = p, nxt
+        coeff = [Fraction(0)]*(2*degree+1)
+        for i, ci in enumerate(p):
+            for j, cj in enumerate(p):
+                coeff[i+j] += ci*cj
+        lo = sum(c*(u if c < 0 else l) for c,(l,u) in zip(coeff,bounds))
+        hi = sum(c*(l if c < 0 else u) for c,(l,u) in zip(coeff,bounds))
+        square, source_mass = (lo,hi), bounds[0]
+    if square is None and source_mass is None:
+        return result
+    if square is None or source_mass is None:
+        raise ValueError("直接反射平方需同时给测到的源总质量区间")
+    lo, hi = map(Fraction,square)
+    mass_lo, mass_hi = map(Fraction,source_mass)
+    if lo > hi or hi < 0 or not 0 < mass_lo <= mass_hi or lo > full_cap*mass_hi:
+        raise ValueError("反射平方或源质量区间与正谱的范围不相容")
+    lower = max(Fraction(0),lo)/(mass_hi+missing)
+    upper = min(full_cap,(hi+missing*full_cap)/mass_lo)
+    weight = max(Fraction(0),(lower-band_cap)/(full_cap-band_cap))
+    return {**result, "normalized_square_interval": [str(lower),str(upper)],
+            "weight_above_comparison_lower": str(weight),
+            "single_order_excludes_comparison_edge": weight > 0}
+
+
 def transfer_hardy(moments, growth=2, uniform_upper=None, block_length=1, factor_bounds=None):
     """Finite resistance tests on exact moments of the vacuum transfer x=exp(-hE)."""
     s = list(map(Fraction, moments))
@@ -1007,6 +1067,15 @@ def main():
     strip.add_argument("--threshold", type=fraction_arg, required=True)
     strip.add_argument("--probe", nargs="+", type=fraction_arg, help="反向试词，按幂升序列系数")
     strip.add_argument("--vertex-budget", type=int, default=256, help="回退核对联合矩盒的最多顶点数")
+    cheb = sub.add_parser("transfer-chebyshev", help="用同一正反射平方测试候选谱边，并计入截断源尾")
+    cheb.add_argument("degree", type=int)
+    cheb.add_argument("--edge", type=fraction_arg, required=True)
+    cheb.add_argument("--compare", type=fraction_arg)
+    measurement = cheb.add_mutually_exclusive_group()
+    measurement.add_argument("--moments", help="零至 2n 阶矩包围区间的 JSON 文件，或 - 表示标准输入")
+    measurement.add_argument("--square", nargs=2, type=fraction_arg, metavar=("LO","HI"))
+    cheb.add_argument("--source-mass", nargs=2, type=fraction_arg, metavar=("LO","HI"))
+    cheb.add_argument("--missing-mass", type=fraction_arg, default=0)
     coverage = sub.add_parser("phase-coverage", help="用同相四点矩给出低能相所占概率下界")
     coverage.add_argument("--mean-lower", required=True, type=fraction_arg)
     coverage.add_argument("--same-phase-second-upper", required=True, type=fraction_arg)
@@ -1048,6 +1117,13 @@ def main():
     elif a.cmd == "transfer-strip":
         data = sys.stdin.read() if a.path == "-" else Path(a.path).read_text()
         report(transfer_strip(json.loads(data, parse_float=Fraction), a.threshold, a.probe, a.vertex_budget))
+    elif a.cmd == "transfer-chebyshev":
+        moments = None
+        if a.moments is not None:
+            data = sys.stdin.read() if a.moments == "-" else Path(a.moments).read_text()
+            moments = json.loads(data, parse_float=Fraction)
+        report(transfer_chebyshev(a.degree, a.edge, a.compare, moments=moments, square=a.square,
+                                  source_mass=a.source_mass, missing_mass=a.missing_mass))
     elif a.cmd == "phase-coverage":
         report(phase_coverage(a.mean_lower, a.same_phase_second_upper))
     elif a.cmd == "offcenter-block":

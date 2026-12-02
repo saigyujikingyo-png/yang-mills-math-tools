@@ -721,6 +721,32 @@ class VacuumTransferTests(unittest.TestCase):
         self.assertEqual(cli.returncode, 0, cli.stderr)
         self.assertEqual(json.loads(cli.stdout)["status"], "finite_strip_upper")
 
+    def test_chebyshev_detects_rare_soft_spectrum_and_budgets_missing_sources(self):
+        edge, rare = F(3,4), F(1,2**40)
+        detected = []
+        for n in (2, 5, 10, 16):
+            rigid = self.semicircle(edge, 2*n)
+            # A tiny continuous component on [7/8,1] has a gapless endpoint and no atom at one.
+            mixed = [(1-rare)*v + rare*8*(1-F(7,8)**(k+1))/(k+1) for k,v in enumerate(rigid)]
+            gapped = tool.transfer_chebyshev(n,edge,moments=[(v,v) for v in rigid])
+            check = tool.transfer_chebyshev(n,edge,moments=[(v,v) for v in mixed])
+            self.assertEqual(list(map(F,gapped["normalized_square_interval"])), [F(1,2)]*2)
+            self.assertEqual(F(gapped["max_square_on_unit_interval"]), ((3**n+F(1,3**n))/2)**2)
+            self.assertLessEqual(F(check["weight_above_comparison_lower"]), rare)
+            detected.append(check["single_order_excludes_comparison_edge"])
+            design = tool.transfer_chebyshev(n,edge,missing_mass=F(1,2**(4*n)))
+            self.assertLessEqual(F(design["missing_square_upper"]), F(9,16)**n)
+            self.assertLessEqual(F(design["ordinary_moment_error_amplification"])/2**(6*n), F(121,144)**n)
+            matched = tool.transfer_chebyshev(n,edge,square=check["normalized_square_interval"],
+                                              source_mass=(1,1))
+            self.assertEqual(matched, check)
+        self.assertEqual(detected, [False,False,False,True])
+        cmd = call("transfer-chebyshev","2","--edge","3/4","--square","1","1","--source-mass","2","2")
+        self.assertEqual(cmd.returncode, 0, cmd.stderr)
+        self.assertEqual(json.loads(cmd.stdout)["normalized_square_interval"], ["1/2","1/2"])
+        with self.assertRaises(ValueError):
+            tool.transfer_chebyshev(2,edge,square=(200,200),source_mass=(1,1))
+
 
 class InventoryTests(unittest.TestCase):
     def test_sparse_stage_numbers_keep_cited_tools_separate_from_reviewed_cards(self):
