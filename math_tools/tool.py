@@ -735,6 +735,24 @@ def energy_square_depth(depth, degree, edge=Fraction(3,4)):
     return {"fixed_difference_depth": depth, "edge": str(edge), "orders": rows}
 
 
+def energy_depth_rate(edge, slope, radius, rate):
+    """Calibrate a growing difference depth against the full interval support of the T00 source."""
+    edge, slope, radius, rate = map(Fraction,(edge,slope,radius,rate))
+    if not 0 < edge < 1 or slope < 0 or radius <= 1 or rate < 1:
+        raise ValueError("需有 0<a<1、非负时间差增长斜率、r>1、G≥1")
+    x = edge*(radius+1)**2/(4*radius)
+    if x >= 1:
+        raise ValueError("所选 Chebyshev 参数对应的谱点必须位于候选边与 1 之间")
+    power = slope.denominator
+    required = radius**power*(1-x)**slope.numerator
+    passed = rate**power < required
+    return {"trial_transfer_point": str(x), "comparison_power": power,
+            "required_growth_power_if_point_in_support": str(required),
+            "proposed_asymptotic_growth_power_upper": str(rate**power),
+            "excludes_point_if_asymptotic_bound_proved": passed,
+            "exp_minus_2h_gap_upper_if_proved_for_point_energy_density": str(x) if passed else None}
+
+
 def transfer_hardy(moments, growth=2, uniform_upper=None, block_length=1, factor_bounds=None):
     """Finite resistance tests on exact moments of the vacuum transfer x=exp(-hE)."""
     s = list(map(Fraction, moments))
@@ -1106,6 +1124,11 @@ def main():
     energy.add_argument("depth", type=int, help="施于同一空间点能量密度的时间差次数")
     energy.add_argument("degree", type=int, help="最大 Chebyshev 阶数")
     energy.add_argument("--edge", type=fraction_arg, default=Fraction(3,4))
+    growing = sub.add_parser("energy-depth-rate", help="为线性增长的时间差校准原能量密度无隙时必须达到的增长率")
+    growing.add_argument("--edge", type=fraction_arg, default=Fraction(3,4))
+    growing.add_argument("--slope", type=fraction_arg, required=True)
+    growing.add_argument("--radius", type=fraction_arg, required=True, help="候选谱点的 Chebyshev 参数 r>1")
+    growing.add_argument("--rate-upper", type=fraction_arg, required=True, help="另需在无界阶子列证明的增长率上界")
     coverage = sub.add_parser("phase-coverage", help="用同相四点矩给出低能相所占概率下界")
     coverage.add_argument("--mean-lower", required=True, type=fraction_arg)
     coverage.add_argument("--same-phase-second-upper", required=True, type=fraction_arg)
@@ -1156,6 +1179,8 @@ def main():
                                   source_mass=a.source_mass, missing_mass=a.missing_mass))
     elif a.cmd == "energy-square-depth":
         report(energy_square_depth(a.depth, a.degree, a.edge))
+    elif a.cmd == "energy-depth-rate":
+        report(energy_depth_rate(a.edge,a.slope,a.radius,a.rate_upper))
     elif a.cmd == "phase-coverage":
         report(phase_coverage(a.mean_lower, a.same_phase_second_upper))
     elif a.cmd == "offcenter-block":
