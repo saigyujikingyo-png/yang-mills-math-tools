@@ -824,4 +824,31 @@ theorem range_five_moments (x cap : Rat) :
     2*(1+6*x)-(1-2*x)^2*(1+6*x)^2-cap =
     1-cap+4*x+8*x^2+96*x^3-144*x^4 := by grind
 
+/-- One doubling with curvature log-cap c and a per-level increment l. -/
+theorem source_curvature_step (a b c l : Rat) (h : 2*a-b ≤ c) :
+    2*(a-c-l) ≤ b-(c+l)-l := by grind
+
+/-- A positive surplus can be carried through arbitrarily many finite doublings. -/
+theorem source_surplus_doubling (s : Nat → Rat)
+    (h : ∀ j, 2*s j ≤ s (j+1)) (n : Nat) : (2:Rat)^n*s 0 ≤ s n := by
+  induction n with
+  | zero => simp
+  | succ n ih =>
+    have twice := Rat.mul_le_mul_of_nonneg_left ih (show (0:Rat) ≤ 2 by decide)
+    have next := h n
+    rw [Rat.pow_succ]
+    grind
+
+/-- The equal-time normalization of the five-lag Wilson gain. -/
+theorem wilson_equal_time_peak (x : Rat) (hx : 0 ≤ x) (hu : x ≤ 1) :
+    3125*x^2*(1-x)^3 ≤ 108 := by
+  have hy : 0 ≤ 1-x := by grind
+  have ha := Rat.pow_nonneg (n := 3) hy
+  have hb := Rat.mul_nonneg hx (Rat.pow_nonneg (n := 2) hy)
+  have hc := Rat.mul_nonneg (Rat.pow_nonneg (n := 2) hx) hy
+  have hd := Rat.pow_nonneg (n := 3) hx
+  have sum : 0 ≤ 27*(1-x)^3+216*(x*(1-x)^2)+76*(x^2*(1-x))+12*x^3 := by grind
+  have := Rat.mul_nonneg (OrderedRing.sq_nonneg (a := 5*x-2)) sum
+  grind
+
 end YMTools
