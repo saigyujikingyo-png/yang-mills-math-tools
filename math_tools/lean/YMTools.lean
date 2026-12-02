@@ -851,4 +851,12 @@ theorem wilson_equal_time_peak (x : Rat) (hx : 0 ≤ x) (hu : x ≤ 1) :
   have := Rat.mul_nonneg (OrderedRing.sq_nonneg (a := 5*x-2)) sum
   grind
 
+/-- The moment interpolation (E m²)³ ≤ (E m)² E m⁴ bounds variance of m. -/
+theorem mass_variance_from_moments (a b d : Rat) (h : b^3 ≤ a^2*d) :
+    d*(b-a^2) ≤ b*(d-b^2) := by grind
+
+/-- A centered mass-squared residual is minimal at the physical first moment. -/
+theorem mass_square_trial (b d l : Rat) :
+    (d-2*l*b+l^2)-(d-b^2) = (l-b)^2 := by grind
+
 end YMTools

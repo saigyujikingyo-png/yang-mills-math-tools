@@ -62,6 +62,8 @@ example (contrast beta e₁ e₂ : Rat) (h : 217/10000 ≤ contrast) (hb : beta 
 #print axioms YMTools.source_curvature_step
 #print axioms YMTools.source_surplus_doubling
 #print axioms YMTools.wilson_equal_time_peak
+#print axioms YMTools.mass_variance_from_moments
+#print axioms YMTools.mass_square_trial
 
 -- Lower rational bound for the shell density on [7/16,9/16] from the trace at 16h.
 example : (1/8 : Rat) < 16^2*(7/16 : Rat)^2*((4/7 : Rat)^2-(1/2 : Rat)^2)^2*

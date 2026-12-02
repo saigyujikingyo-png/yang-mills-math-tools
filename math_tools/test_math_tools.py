@@ -4,7 +4,7 @@ import sys
 import unittest
 from fractions import Fraction as F
 from itertools import combinations, product
-from math import acos, comb, cos, exp, log, pi, prod, sin
+from math import acos, comb, cos, exp, factorial, log, pi, prod, sin
 from pathlib import Path
 from tempfile import TemporaryDirectory
 from unittest.mock import patch
@@ -830,6 +830,104 @@ class EnergyRangeTests(unittest.TestCase):
         cmd = call("energy-range-trace","--energy-norm-upper","2","--trace-readings","1","1/256")
         self.assertEqual(cmd.returncode,0,cmd.stderr)
         self.assertEqual(json.loads(cmd.stdout),out)
+
+
+class PhysicalTimeDoublingTests(unittest.TestCase):
+    @staticmethod
+    def readings(values):
+        return [(value,value) for value in values]
+
+    def test_conditional_mass_and_delayed_gapless_failure(self):
+        power = [F(1,2**(8*j)) for j in range(6)]
+        gapless = tool.energy_dyadic(self.readings(power),tail=(256,1))
+        self.assertTrue(all(row["curvature_ratio_lower"]=="256" for row in gapless["levels"][:-1]))
+        self.assertEqual(gapless["status"],"no_positive_margin")
+        massive = [p*F(1,2)**(2**j) for j,p in enumerate(power)]
+        bound = tool.energy_dyadic(self.readings(massive),tail=(256,1))
+        self.assertEqual(bound["conditional_lower_bounds"][0]["exp_time_times_source_edge_lower"],"2")
+        self.assertEqual(bound["conditional_lower_bounds"][-1]["exp_time_times_source_edge_lower"],str(2**16))
+        soft = F(1,2**32)
+        hidden = [(soft+(1-soft)*F(1,2)**(2**j))*p for j,p in enumerate(power)]
+        self.assertEqual(tool.energy_dyadic(self.readings(hidden[:5]),tail=(300,1))["status"],
+                         "positive_if_all_future_curvatures_obey_tail")
+        blocked = tool.energy_dyadic(self.readings(hidden),tail=(300,1))
+        self.assertEqual(blocked["excluded_tail_at"],[3])
+        self.assertEqual(blocked["conditional_lower_bounds"],[])
+        self.assertEqual(tool.energy_dyadic(self.readings(hidden),tail=(10**10,2),tail_start=3)["status"],
+                         "no_positive_margin")
+        self.assertEqual(tool.energy_dyadic(self.readings(massive))["status"],"finite_readings_only")
+
+    def test_bounds_thermal_geometry_and_unknown_denominator(self):
+        finite = tool.energy_dyadic([(0,2),(0,3),(0,1)],thermal=True)
+        self.assertIsNone(finite["levels"][0]["ratio_upper"])
+        self.assertEqual(finite["status"],"finite_readings_only")
+        with self.assertRaises(ValueError):
+            tool.energy_dyadic([(1,1),(2,2)])
+        with self.assertRaises(ValueError):
+            tool.energy_dyadic([(1,1),(1,1),(F(1,3),F(1,3))])
+        with self.assertRaises(ValueError):
+            tool.energy_dyadic([(1,1),(2,2)],thermal=True,tail=(1,1))
+        got = call("energy-dyadic","-","--tail","1","1",source='[[1,1],["1/2","1/2"]]')
+        self.assertEqual(json.loads(got.stdout)["conditional_lower_bounds"][0]["time"],"1")
+
+    def test_replicas_and_folded_paths(self):
+        obj = tool.energy_dyadic_objective(1,1,256,2,period=12,plaquette=True)
+        self.assertEqual(obj["anchor_require_strictly_positive"][1]["coefficient"],"-512")
+        self.assertEqual(obj["propagation_require_upper_at_most_zero"][0]["independent_copy_delays"],[1,1,4])
+        self.assertEqual(obj["source_factors"]["4"]["raw_time_coefficients"],{"5":1,"6":-2,"7":1})
+        self.assertTrue(all(sum(i==4 for i in term["path"])==sum(i==-4 for i in term["path"])
+                            for f in obj["source_factors"].values() for term in f["single_traces"]))
+        moments = {k:(F(1,3)**k+F(4,5)**k)/2 for k in range(8)}
+        pairs = {int(d):sum(c*moments[int(k)] for k,c in factor["raw_time_coefficients"].items())
+                 for d,factor in obj["source_factors"].items()}
+        value = sum(F(term["coefficient"])*prod(pairs[k] for k in term["independent_copy_delays"])
+                    for term in obj["propagation_require_upper_at_most_zero"])
+        self.assertEqual(value,pairs[1]**2*pairs[4]-256*pairs[2]**3)
+        table = {str(k):[{"path":[],"coefficient":moments[k]}] for k in range(2,8)}
+        via = tool.energy_dyadic_objective(1,1,256,loop_table=table)
+        self.assertTrue(all(F(f["single_traces"][0]["coefficient"])==pairs[int(k)]
+                            for k,f in via["source_factors"].items()))
+        with self.assertRaises(ValueError):
+            tool.energy_dyadic_objective(2,1,2,period=11)
+        with self.assertRaises(ValueError):
+            tool.energy_dyadic_objective(1,1,2,loop_table={})
+
+    def test_certified_wilson_input(self):
+        for beta, ceiling in ((F(1,8),F("0.056669910")), (F("2.299188"),F("0.445528232")),
+                              (F("2.510363"),F("0.453597288"))):
+            out = tool.wilson_dyadic_anchor(beta)
+            self.assertLessEqual(F(out["unnormalized_gain_one_upper"]),ceiling)
+            self.assertGreater(F(out["unnormalized_gain_one_upper"]),ceiling-F(1,10**8))
+        self.assertEqual(tool.wilson_dyadic_anchor(0)["unnormalized_gain_one_upper"],"0")
+        self.assertEqual(tool.wilson_dyadic_anchor(2,10,2)["difference_upper"],"0")
+        with self.assertRaises(ValueError):
+            tool.wilson_dyadic_anchor(2,9,2)
+        for n,k in ((12,1),(12,2),(20,3)):
+            for x in (F(0),F(2,5),F(1)):
+                corr=lambda i: (x**i+x**(n-i))/(1+x**n)
+                src=lambda j: corr(j+1)-2*corr(j+2)+corr(j+3)
+                self.assertEqual(src(k)-src(2*k),x**(k+1)*(1-x)**2*(1-x**k)*
+                                 (1-x**(n-3*k-4))/(1+x**n))
+
+    def test_casimir_gram_and_two_single_shells(self):
+        # The two-shell distribution m=0,2 with probabilities 3/4,1/4 attains the moment bound.
+        two = tool.energy_casimir_propagation(2,1,1,3,[1,1,1,1,4,4])
+        self.assertEqual(two["mixing_variance_times_time_squared_upper"],"3")
+        self.assertTrue(two["local_mixing_budget_proved"])
+        self.assertGreater(F(two["local_linear_upper"]),0)
+        # Physical single massive shell, fixed unit buffer, anchor t=4.
+        # exp(4)>48 and (9/5)^(7/2)>(9/5)^3*(4/3), giving C(4)/C(8)>373.
+        self.assertGreater(sum(F(4**j,factorial(j)) for j in range(10)),48)
+        self.assertGreater(48*F(9,5)**3*F(4,3),373)
+        positive = tool.energy_casimir_propagation(4,1,1,0,[1]*6,0,373)
+        self.assertEqual(positive["local_linear_upper"],"0")
+        self.assertGreater(F(positive["exp_two_den_time_gap_lower_if_uniform"]),3)
+        gapless = lambda t:F(1,(t+1)**6)-2*F(1,(t+2)**6)+F(1,(t+3)**6)
+        negative = tool.energy_casimir_propagation(4,1,0,0,[1,1,0,0,0,0],0,gapless(4)/gapless(8))
+        self.assertFalse(negative["anchor_has_strict_margin"])
+        self.assertEqual(negative["exp_two_den_time_gap_lower_if_uniform"],"1")
+        with self.assertRaises(ValueError):
+            tool.energy_casimir_propagation(1,1,0,1,[1,1,2,2,1,1])
 
 
 class InventoryTests(unittest.TestCase):
