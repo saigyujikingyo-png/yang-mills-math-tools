@@ -250,14 +250,16 @@
       ],
       "reproduce": [
         "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-02/joint515-volume/verify.py",
-        "lean -DwarningAsError=true math_tools/frontier_2026/Joint515Volume.lean"
+        "lean -DwarningAsError=true math_tools/frontier_2026/Joint515Volume.lean",
+        "python3 -B -m scalar.shear_conditional_variance_lower"
       ],
       "open": "原 Wilson 的确定性慢窗界和固定物理时步的细化、无限体积一致动力学界。",
       "notes": [
         "math_tools/CARD-joint515-volume.md",
         "scalar/shear_opposite_slab.md",
         "scalar/shear_doublet_tent.md",
-        "math_tools/handoffs/2026-12-02/joint515-volume/README.md"
+        "math_tools/handoffs/2026-12-02/joint515-volume/README.md",
+        "math_tools/handoffs/2026-12-02/joint515-volume/CONDITIONAL.md"
       ],
       "code": [
         "scalar/ir_fifth_box.cpp",
@@ -291,7 +293,10 @@
         "math_tools/handoffs/2026-12-02/joint515-volume/signed-midpoint.npz",
         "math_tools/handoffs/2026-12-02/joint515-volume/verify.py",
         "math_tools/handoffs/2026-12-02/joint515-volume/volume.json",
-        "math_tools/frontier_2026/Joint515Volume.lean"
+        "math_tools/frontier_2026/Joint515Volume.lean",
+        "scalar/shear_conditional_variance_lower.py",
+        "math_tools/frontier_2026/ConditionalVarianceLower.lean",
+        "math_tools/handoffs/2026-12-02/joint515-volume/conditional-variance.json"
       ],
       "refs": [
         "wilson",

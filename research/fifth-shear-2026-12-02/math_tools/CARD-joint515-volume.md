@@ -75,3 +75,5 @@
 OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-02/joint515-volume/verify.py
 lean -DwarningAsError=true math_tools/frontier_2026/Joint515Volume.lean
 ~~~
+
+分析侧随后给出了基于 \(z_n\) 的原谱顶判据。随附的有限扫副本把实际 D4 条件协方差从下方逼近，并给出随机路径估计交叉乘积的去偏方法。三态桥上的全部矩阵和两把移位尺规可精确复算。[D4 条件方差补卡](handoffs/2026-12-02/joint515-volume/CONDITIONAL.md)
