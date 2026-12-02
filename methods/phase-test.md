@@ -8,15 +8,15 @@
 
 ## 结论
 
-两体壳量 Jᵢ(M)=0 当且仅当该相的谱阈值 Δᵢ≥M/2。若两个移位配分比的混合亏量 1−2R₁₀+R₁₁ 在原提取上有物理指数 m>0，则各支撑相 Δᵢ≥m。相邻片字符投影另有整圆倾斜判据。Jacobi 枢轴和离散 Hardy 窗口给真空转移缺陷的双向检验。固定 0<a<1，若反射平方 Yₙ=∫Tₙ(2x/a−1)²dμ/∫dμ 沿无界子列至多亚指数增长，则 Δ≥−log(a)/h。有限阶的正下界也可证明候选边之上的谱权严格为正。依赖局域剪切阈和 Ward 归一的点 T00，指定相全部谱可由单源门槛检验；十二次固定时间差的连续符号已核验到四十二阶。
+两体壳量 Jᵢ(M)=0 当且仅当该相的谱阈值 Δᵢ≥M/2。若两个移位配分比的混合亏量 1−2R₁₀+R₁₁ 在原提取上有物理指数 m>0，则各支撑相 Δᵢ≥m。相邻片字符投影另有整圆倾斜判据。Jacobi 枢轴和离散 Hardy 窗口给真空转移缺陷的双向检验。固定 0<a<1，若反射平方 Yₙ=∫Tₙ(2x/a−1)²dμ/∫dμ 沿无界子列至多亚指数增长，则 Δ≥−log(a)/h。有限阶的正下界也可证明候选边之上的谱权严格为正。依赖局域剪切阈和 Ward 归一的点 T00，指定相全部谱可由单源门槛检验，十二次固定时间差的连续符号已核验到四十二阶。对一次时间差的能量密度，预算 C=533/500 下的方程 (1−2X)u=v 等价于所有阶的显式时间矩阵半正定，159 阶真实试解相对残差小于 0.750%，明确无隙壳权对照中任何试解均大于 0.730%。同相点迹组合 K=CΘ(32h)−CΘ(16h)/2048 为正时，所有试解的残差下端为 min(1,K/‖v‖²)/(32√C)，且 Δ<11log(2)/(16h)。
 
 ## 适用范围和待证输入
 
-两体壳量的精确零、混合亏量的物理指数及倾斜均值下界均待证明。时间矩路线需对固定物理 h 的真实稠密源控制一个无界阶数子列的正平方，或给出全阶窗口预算。用点 T00 的 n=4k、时间差 k 方案，另须沿无界子列控制真实平方的 2n 次根不超过 4/3。反面需在同一相和同一个 h 得到逼近零能的试词序列。
+两体壳量的精确零、混合亏量的物理指数及倾斜均值下界均待证明。时间矩路线需对固定物理 h 的真实稠密源控制一个无界阶数子列的正平方，或给出全阶窗口预算。用点 T00 的 n=4k、时间差 k 方案，另须沿无界子列控制真实平方的 2n 次根不超过 4/3。新单源方程需在某个固定的较长物理 h 上由原 Wilson 动力学上控全阶对偶代价，或在同一相无界的一列 h 上排除候选质量门槛。短距原场已排除有界解，热圆裸剪切与真空点场还要分别匹配。
 
 ## Lean
 
-`YMTools.tilt_chord_budget` · `YMTools.casimir_relative_margin` · `YMTools.hardy_window_telescope` · `YMTools.jacobi_pivot_square` · `YMTools.schur_ratio_bound` · `YMTools.square_tail_weight`
+`YMTools.tilt_chord_budget` · `YMTools.casimir_relative_margin` · `YMTools.hardy_window_telescope` · `YMTools.jacobi_pivot_square` · `YMTools.schur_ratio_bound` · `YMTools.square_tail_weight` · `YMTools.range_two_squares` · `YMTools.range_five_moments`
 
 [Source](../math_tools/lean/YMTools.lean)
 
@@ -37,4 +37,5 @@
 - 用谱测度与 Jacobi 矩阵的对应构造有隙、无隙及共享任意长前缀的对照。 [Webb 与 Olver，Jacobi 算子的谱测度和计算](https://link.springer.com/article/10.1007/s00220-021-03939-w)
 - 可用于常系数尾部的独立模型对照。Wilson 真场的尾部需要单独控制。 [SpectralMeasures.jl，结构化自伴算子的谱测度](https://github.com/JuliaApproximation/SpectralMeasures.jl)
 - 提供有限时间平移子空间的矩判据。项目另做有理联合区间核验及反向试词提取。 [Lasserre，用矩阵矩的广义特征值逼近谱支撑](https://arxiv.org/abs/1011.0138)
+- 在单源循环空间上，由所有多项式的有界线性泛函得到预算内解。有限负二次型排除一个候选能量。 [Douglas，算子值域、分解与有界二次型](https://doi.org/10.1090/S0002-9939-1966-0203464-1)
 - SU(2) 单迹环方程为线性闭合方程，可为选定的有限反射配对寻求上下界。时距、词长和原极限的统一性仍需证明。 [Kazakov 与 Zheng，有限 N 的原格环方程和正性](https://arxiv.org/abs/2404.16925)
