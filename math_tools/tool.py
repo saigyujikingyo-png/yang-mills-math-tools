@@ -472,6 +472,19 @@ def spectral_band_upper(transfer_band, start, period, curvature_upper, vacuum_pr
             "vacuum_band_upper": vacuum_upper}
 
 
+def local_block_contraction(row_sum, distance, links, next_acceptance=Fraction(1)):
+    """Bound squared maximal correlation for a past-weighted local Gibbs block."""
+    row_sum, acceptance = Fraction(row_sum), Fraction(next_acceptance)
+    if row_sum < 0 or not 0 < acceptance <= 1:
+        raise ValueError("影响矩阵行和须非负，逐边界条件接受率下界须在 (0,1] 中。")
+    if type(distance) is not int or distance < 1 or type(links) is not int or links < 1:
+        raise ValueError("共面图距离下界和输出链接数均须为正整数。")
+    unit = Fraction(1)
+    channel = min(unit, links * row_sum**distance) if row_sum < 1 else unit
+    return {"row_sum_upper": str(row_sum), "channel_tv_upper": str(channel),
+            "weighted_rho_squared_upper": str(min(unit, channel / acceptance))}
+
+
 def phase_coverage(mean_lower, same_phase_second_upper):
     """Lower-bound the probability of phases with a positive-energy window."""
     mean_lower, second_upper = Fraction(mean_lower), Fraction(same_phase_second_upper)
@@ -555,6 +568,14 @@ def main():
                       help="对整体差分 C(t)−2C(t+h)+C(t+2h) 的上界")
     band.add_argument("--vacuum-prob-lower", type=fraction_arg, help="可由同扇区 Gibbs 纯度提供")
     band.add_argument("--sharp", action="store_true", help="使用闭带两个端点给出的精确核下确界")
+    local = sub.add_parser("local-block-contraction", help="上控在历史重加权后局部块的最大相关平方")
+    influence = local.add_mutually_exclusive_group(required=True)
+    influence.add_argument("--beta", type=fraction_arg, help="普通四维各向同性 SU(2) Wilson 裸耦合，取 q=9β")
+    influence.add_argument("--row-sum-upper", type=fraction_arg, help="由调用者验证的单点总变差影响矩阵行和上界")
+    local.add_argument("--distance", required=True, type=int, help="过去到输出的相互作用图距离下界")
+    local.add_argument("--links", required=True, type=int, help="输出及其局部筛选使用的链接总数")
+    local.add_argument("--next-acceptance-lower", type=fraction_arg, default=Fraction(1),
+                       help="逐个保留输入的输出筛选条件接受率下界，无输出筛选时取 1")
     coverage = sub.add_parser("phase-coverage", help="用同相四点矩给出低能相所占概率下界")
     coverage.add_argument("--mean-lower", required=True, type=fraction_arg)
     coverage.add_argument("--same-phase-second-upper", required=True, type=fraction_arg)
@@ -576,6 +597,9 @@ def main():
     elif a.cmd == "spectral-band-upper":
         report(spectral_band_upper(a.transfer_band, a.start_step, a.period_steps, a.curvature_upper,
                                    a.vacuum_prob_lower, sharp=a.sharp))
+    elif a.cmd == "local-block-contraction":
+        row_sum = 9 * a.beta if a.beta is not None else a.row_sum_upper
+        report(local_block_contraction(row_sum, a.distance, a.links, a.next_acceptance_lower))
     elif a.cmd == "phase-coverage":
         report(phase_coverage(a.mean_lower, a.same_phase_second_upper))
     elif a.cmd == "offcenter-block":

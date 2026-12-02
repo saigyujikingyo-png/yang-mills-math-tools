@@ -58,6 +58,37 @@ class CertificateTests(unittest.TestCase):
         self.assertIn("原正路径律", result.stderr)
 
 
+class WeightedLocalBlockTests(unittest.TestCase):
+    def test_wilson_distance_and_acceptance_inputs(self):
+        q = F(279, 400)
+        for suffix, acceptance in [((), F(1)), (("--next-acceptance-lower", "1/2"), F(1, 2))]:
+            result = call("local-block-contraction", "--beta", "31/400", "--links", "4",
+                          "--distance", "6", *suffix)
+            self.assertEqual(result.returncode, 0, result.stderr)
+            bounds = json.loads(result.stdout)
+            self.assertEqual(F(bounds["row_sum_upper"]), q)
+            self.assertEqual(F(bounds["channel_tv_upper"]), 4*q**6)
+            self.assertEqual(F(bounds["weighted_rho_squared_upper"]), 4*q**6/acceptance)
+        for row, expected in [(0, "0"), (1, "1"), (F(20692692, 1000000), "1")]:
+            self.assertEqual(tool.local_block_contraction(row, 6, 4)["weighted_rho_squared_upper"], expected)
+        for invalid in [(-1, 1, 1, 1), (q, 0, 4, 1), (q, 1, 0, 1), (q, 1, 1, 0), (q, 1, 1, 2)]:
+            with self.assertRaises(ValueError):
+                tool.local_block_contraction(*invalid)
+
+    def test_exact_output_filter_cost_in_an_erasure_channel(self):
+        reveal = F(1, 4)
+        for accept_erasure in [0, F(1, 3), 1]:
+            acceptance = reveal + (1-reveal)*accept_erasure
+            for prior in [F(1, 9), F(1, 2), F(8, 9)]:
+                # Output either reveals X or is erased. Given an erasure the prior is unchanged.
+                outputs = [(reveal*prior/acceptance, 1), (reveal*(1-prior)/acceptance, 0),
+                           ((1-reveal)*accept_erasure/acceptance, prior)]
+                var_cond_mean = sum(mass*(mean-prior)**2 for mass, mean in outputs)
+                exact_rho_squared = var_cond_mean / (prior*(1-prior))
+                computed = tool.local_block_contraction(reveal, 1, 1, acceptance)
+                self.assertEqual(F(computed["weighted_rho_squared_upper"]), exact_rho_squared)
+
+
 class SpectralWindowTests(unittest.TestCase):
     def test_positive_curvature_bounds_the_gibbs_weighted_vacuum_band(self):
         band = (F(2, 3), F(3, 4))

@@ -615,6 +615,15 @@ theorem midpoint_thermal_budget (b vac cap u p : R) (hu : 0 ≤ u) (hp : u ≤ p
   have hh := OrderedRing.mul_nonneg hu (show 0 ≤ 2*p*vac+(1-p)*cap-b by grind)
   grind
 
+/-- For an event oriented to have p ≥ q, a common acceptance floor pays for
+the difference of the normalized, filtered rows. -/
+theorem right_filter_event_budget (p q a b s delta : R)
+    (hpq : q ≤ p) (hq : 0 ≤ q) (hs : s ≤ a) (hb : b ≤ a)
+    (hd : a*p-b*q ≤ delta) : s*(p-q) ≤ delta := by
+  have h₁ := OrderedRing.mul_nonneg (show 0 ≤ a-s by grind) (show 0 ≤ p-q by grind)
+  have h₂ := OrderedRing.mul_nonneg (show 0 ≤ a-b by grind) hq
+  grind
+
 /-- A phase outside the spectral event has a nonpositive signed witness. -/
 theorem phase_coverage_atom (score slope : R) (active : Bool) (hs : 0 ≤ slope)
     (hmiss : active = false → score ≤ 0) :
