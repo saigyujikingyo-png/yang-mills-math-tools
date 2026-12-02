@@ -8,7 +8,7 @@ from itertools import combinations, product
 from .wilson_shear_force_range import face_edges
 
 
-def geometry():
+def exterior_geometry(equal_time_blocks=False,odd_times=None):
     periods = (12,4,4,4)
     origin = (0,0,0,0)
     incident = defaultdict(set)
@@ -34,18 +34,41 @@ def geometry():
         return min(dist[tuple((v+d)%n for v,d,n in zip(site,shift,periods)),axis]
                    for site,axis in source)
     sites = list(product(range(4),repeat=3))
+    if equal_time_blocks:
+        sep = {w:separation(0,w) for w in sites}
+        return {r:[w for w in sites if sep[w]>r] for r in (1,2,3)}
     diff = lambda x,y:tuple((v-w)%4 for v,w in zip(x,y))
-    add = lambda x,y:tuple((v+w)%4 for v,w in zip(x,y))
+    if odd_times is not None:
+        t,u=odd_times
+        if not (0<t<3 and u==6-t):
+            raise ValueError("choose the reflected pair (1,5) or (2,4)")
+        sep={k:{w:separation(k,w) for w in sites} for k in (t,u,(t-6)%12,(u-6)%12,6)}
+        out={}
+        for z in sites:
+            radius=(sep[6][z]-2)//2
+            choices=[w for w in sites if min(sep[k][w] for k in (t,u))>radius
+                     and min(sep[(k-6)%12][diff(w,z)] for k in (t,u))>radius]
+            if choices:
+                out[z]=choices
+        return out
     dist3 = {x:separation(3,x) for x in sites}
     dist9 = {x:separation(9,x) for x in sites}
+    exterior = {}
+    for z in sites:
+        r = (separation(6,z)-2)//2
+        exterior[z] = [w for w in sites if min(dist3[w],dist9[diff(w,z)]) > r]
+    return exterior
+
+
+def geometry():
     selected = {}
     raw = Counter()
-    for z in sites:
+    add = lambda x,y:tuple((v+w)%4 for v,w in zip(x,y))
+    diff = lambda x,y:tuple((v-w)%4 for v,w in zip(x,y))
+    for z,sites in exterior_geometry().items():
         if not any(z):
             continue
-        r = (separation(6,z)-2)//2
-        allowed = [w for w in sites if min(dist3[w],dist3[add(w,z)],
-                                            dist9[diff(w,z)],dist9[w]) > r]
+        allowed = [w for w in sites if add(w,z) in sites]
         if not allowed:
             continue
         w = min(allowed,key=lambda x:(sum(min(i,4-i) for i in x),x))

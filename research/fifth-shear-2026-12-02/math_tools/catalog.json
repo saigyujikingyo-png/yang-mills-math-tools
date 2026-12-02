@@ -141,6 +141,59 @@
         "wilson",
         "finite-wilson-bootstrap"
       ]
+    },
+    "spatial57-return": {
+      "title": "57 项空间剪切、时间反射奇通道及单副本首返筛选",
+      "kind": "原 Wilson 的确定性方差、有限盒整链统计、精确谱对照及有理环系数",
+      "assumes": "近端用各向同性 SU(2) 周期 4³×12、β=2.299188、同一个键心剪切。首返用固定物理时步和归一去真空源，在它的循环空间取压缩。",
+      "gives": "全部 57 个等时差严格大于 73/45000。12 项三步正号给最优扣除至少 9ΣA_z²/256。奇与偶试词可相加，独立保留 16 链的合并工作下端约 9.48323×10⁻⁸。单源候选必须满足 y²(y−q)≤c₃。",
+      "next_step": "近端对 8249 项有理环行及三个局部块平方求联合原作用界。对角反射的第五距试词另可严格区分两谱，并给出 166 项原环靶标，真实 24 链净收益尚未验出。远端在物理时步不变的扩盒去格距家族约束 0.80 附近的薄谱权。",
+      "skeptic": [
+        "等时到四步的全空间读数可在两个正转移中完全相等，同时慢窗权分处 1/64 两侧。固定盒首返的工作筛选须带上其矩和谱端的统计前提。"
+      ],
+      "falsifiers": [
+        "第一个抽象对照给慢窗权 0 与 0.01681357712。第二个有相同的 0 至 46 阶真空矩和 81 个热读数，慢源到第 28 次才排除 q=0.80。"
+      ],
+      "reproduce": [
+        "python3 -B math_tools/handoffs/2026-12-02/spatial57-return/verify.py",
+        "lean -DwarningAsError=true math_tools/frontier_2026/Spatial57Return.lean"
+      ],
+      "open": "各向同性原作用中点 H₆ 的符号，对固定物理步长统一的非平凡首返收缩和稠密源族的谱端。",
+      "notes": [
+        "math_tools/CARD-spatial57-return.md",
+        "scalar/shear_displaced_result.md",
+        "scalar/shear_cancel_measurement.md",
+        "math_tools/handoffs/2026-12-02/spatial57-return/README.md"
+      ],
+      "code": [
+        "scalar/shear_displaced_scores.py",
+        "scalar/shear_displaced_cert.py",
+        "scalar/shear_displaced_replay.py",
+        "scalar/shear_displaced_loop_row.py",
+        "scalar/shear_cross_fifth.py",
+        "scalar/shear_odd_sheet_ceiling.py",
+        "scalar/shear_cancel_odd_midpoint.json",
+        "scalar/shear_edge_moment_screen.py",
+        "scalar/shear_edge_precision.py",
+        "scalar/shear_spatial_cancel.py",
+        "scalar/shear_cancel_observer.cpp",
+        "scalar/shear_cancel_full_split_means.json",
+        "math_tools/frontier_2026/Spatial57Return.lean",
+        "math_tools/handoffs/2026-12-02/spatial57-return/verify.py",
+        "math_tools/handoffs/2026-12-02/spatial57-return/pairs57.csv",
+        "math_tools/handoffs/2026-12-02/spatial57-return/even-odd-loops.json.gz",
+        "math_tools/handoffs/2026-12-02/spatial57-return/displaced-midpoint.json",
+        "math_tools/handoffs/2026-12-02/spatial57-return/displaced-confirmation.json",
+        "math_tools/handoffs/2026-12-02/spatial57-return/displaced-target.json",
+        "math_tools/handoffs/2026-12-02/spatial57-return/cross5-train.json",
+        "math_tools/handoffs/2026-12-02/spatial57-return/cross5-test.json",
+        "math_tools/handoffs/2026-12-02/spatial57-return/cross5-linear-loops.json.gz",
+        "math_tools/handoffs/2026-12-02/spatial57-return/results.json"
+      ],
+      "refs": [
+        "wilson",
+        "finite-wilson-bootstrap"
+      ]
     }
   },
   "routes": {}

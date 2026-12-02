@@ -1,4 +1,15 @@
-# 从无限真空到有限 Wilson 块的剪切估计
+# 57 个空间位移的剪切配对与单副本首返
+
+普通各向同性 SU(2) Wilson 固定盒的 57 行配对及三批从种子重放的独立读数均收入本包。12 个可同点放置的三步分量给严格正扣除。加入时间反射奇通道后，两类冻结尺规在共同留出的 16 条链上有正的统计下端。包内含有理 Wilson 环行、仍跨零的逐环确定性界以及可输入新盒谱端的首返筛选器。对角位移上的交叉第五距与原试词严格正交，能分开两份短距配对相同的对照谱。相应的 166 项原环目标和独立 24 链验收也收入本包，验收区间跨零。有限盒的慢窗门槛与统一的物理谱隙仍待证明。[研究结果](scalar/shear_displaced_result.md) · [57 项配对表](math_tools/handoffs/2026-12-02/spatial57-return/pairs57.csv) · [复算与原种子](math_tools/handoffs/2026-12-02/spatial57-return/README.md)
+
+~~~sh
+sha256sum --quiet --check SHA256SUMS
+python3 -B math_tools/tool.py show spatial57-return
+OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-02/spatial57-return/verify.py
+lean -DwarningAsError=true math_tools/frontier_2026/Spatial57Return.lean
+~~~
+
+## 前版的无限真空与有限 Wilson 块
 
 这一版合入主控公开的三张谱窗卡，增加原 Wilson 空间场条件积分、极端磁面事件的概率界、无限体积的局域上下界和同源远时距的回推恒等式。周期 SU(2) 测试盒为 4³×12，三个空间方向与时间方向共用同一个耦合 2.299188。其余空间场的积分符号、扩盒和去截止后的物理质量隙仍待求解。
 
