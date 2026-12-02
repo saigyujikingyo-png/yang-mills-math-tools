@@ -1,3 +1,7 @@
+# OpenAI 与 Anthropic 数学研究方法工具包
+
+[十一张操作卡、可运行工具与双向谱检验](research/math_tools/handoffs/2026-12-02/model-methods-round2/README.md) · [主控回件](research/math_tools/handoffs/2026-12-02/model-methods-round2/MAIN_RETURN.md) · [工具侧回件](research/math_tools/handoffs/2026-12-02/model-methods-round2/TOOL_RETURN.md)
+
 # 第 323–328 阶段工具卡及研究交接
 
 - [六张工具卡与复算](research/math_tools/CARDS-323-328.md)

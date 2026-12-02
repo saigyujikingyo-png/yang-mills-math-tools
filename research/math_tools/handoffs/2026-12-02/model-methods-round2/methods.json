@@ -1,0 +1,188 @@
+[
+  {
+    "id": "counterfamily",
+    "labs": [
+      "OpenAI"
+    ],
+    "when": "若一条有限尺度判据宣称排除所有无隙谱。",
+    "action": "固定一个满足假设的有隙参考，主动给它添加能量伸到零的尾，同时补偿全部已测矩。按任意阶 K 产生替代模型。",
+    "deliver": "同一物理步长、精确等式、从哪一阶开始可区分，以及始终保留的逆矩预算。",
+    "check": "第 K 阶的替代谱可依赖 K。要检查待证论断是否要求同一谱在无界序列上成立。",
+    "falsifier": "若两谱的待测行完全相同却得出不同谱端点，有限输入无法裁决该结论。若补上原作用特有的新量，应分别重算。",
+    "replay": "python3 -B tool.py probe 3 1 0 -2 1",
+    "sources": [
+      "https://openai.com/index/model-disproves-discrete-geometry-conjecture/"
+    ]
+  },
+  {
+    "id": "signed-form",
+    "labs": [
+      "Anthropic",
+      "OpenAI"
+    ],
+    "when": "各个对角项和成对检验已经通过，联合方向是否仍会失败。",
+    "action": "保留同一基下所有交叉项，先用迹和平方迹给正方向数下界，再用有理合同消元找一个可直接代回的负方向。",
+    "deliver": "惯性三元组（正、负、零）与向量 v、精确值 vᵀGv；有误差的格点数据需另给联合严格区间。",
+    "check": "配对须属于同一源、相、几何和基。将非对角项取绝对值或跨采样集合拼表会改变二次型。",
+    "falsifier": "三阶例有正对角和全部正二阶主子式，向量 (1,1,1) 仍给 −3/5。两份旧环松弛见证可逐分数重现。",
+    "replay": "python3 -B tool.py gram --example pair-minors-pass",
+    "sources": [
+      "https://arxiv.org/abs/2608.13637",
+      "https://www.anthropic.com/research/riemann-zeta",
+      "https://github.com/openai/math/blob/3344da59991ed94f9ba711217b29c1d760badfa6/reasoning_traces/ordinary-two-point-correlations.pdf"
+    ]
+  },
+  {
+    "id": "local-cost",
+    "labs": [
+      "Anthropic"
+    ],
+    "when": "希望把单边热浴或翻转影响合成全局方差控制。",
+    "action": "写明每个局部证书的代价和底层分布，在可合成的阈值事件上做积分，单独证明依赖场的合成不等式。",
+    "deliver": "可检查的局部权、总成本及适用的输入测度。原著为有界低次多项式和均匀布尔立方体。",
+    "check": "PSI 的系统使用非公开 Claude。独立讲解放宽指数，原输入的均匀性和逐位翻转结构须逐条追踪。",
+    "falsifier": "两位以概率 99/100 相等时，第一个位的条件方差仅占总方差 99/2500。让不相等概率趋零，任何未支付依赖代价的固定正比例都失效。",
+    "replay": "python3 -B replay.py 3",
+    "sources": [
+      "https://arxiv.org/abs/2611.09773",
+      "https://arxiv.org/abs/2611.11626",
+      "https://github.com/physical-superintelligence/aaronson-ambainis/tree/2a6ceaef872ae993708950f951989134084b851a"
+    ]
+  },
+  {
+    "id": "same-background",
+    "labs": [
+      "OpenAI"
+    ],
+    "when": "准备从多个副本得到协方差或条件方差，边界又被筛选。",
+    "action": "先固定背景再制作所有副本，显式写出谁条件独立、锚点归一如何消去及截断误差如何一致。",
+    "deliver": "共用背景的联合配对和截断误差表。用一次独立重抽作为不同背景的反向实验。",
+    "check": "稀释自旋玻璃的腔场、泊松删除与因子化有模型专属假设。Wilson 需要自己的条件分布和保留概率。",
+    "falsifier": "同享一个随机边界符号的两个读者协方差可为一，若各自重抽背景则协方差为零。",
+    "replay": "python3 -B tool.py route same-background",
+    "sources": [
+      "https://github.com/openai/math/blob/3344da59991ed94f9ba711217b29c1d760badfa6/reasoning_traces/mezard-parisi-formula.pdf"
+    ]
+  },
+  {
+    "id": "scale-order",
+    "labs": [
+      "OpenAI"
+    ],
+    "when": "一个有限层级有余量，打算把阶数、截断或体积推到无穷。",
+    "action": "为每一项误差写明在哪些参数上统一，冻结几何后选择截断，记录误差消失和有用增益保留是否能由同一选择实现。",
+    "deliver": "一条含量词的估计和一个还能区分两种极限顺序的例子。",
+    "check": "BasicSDP 公开材料要同时压稀疏投影误差和留足干净块；Vlasov–Maxwell 材料复查切断后的抵消。两个对象都不提供 Wilson 常数。",
+    "falsifier": "同一固定参考谱的任意有限前缀可被不同无隙谱复现，包含所有阶的结论需要谱选择和界真正统一。",
+    "replay": "python3 -B replay.py 8 16 24",
+    "sources": [
+      "https://github.com/openai/math/blob/3344da59991ed94f9ba711217b29c1d760badfa6/reasoning_traces/basic-semidefinite-threshold-np-hardness.pdf",
+      "https://github.com/openai/math/blob/3344da59991ed94f9ba711217b29c1d760badfa6/reasoning_traces/relativistic-vlasov-maxwell.pdf",
+      "https://github.com/openai/math/blob/3344da59991ed94f9ba711217b29c1d760badfa6/reasoning_traces/quasipolynomial-arithmetic-progressions.pdf"
+    ]
+  },
+  {
+    "id": "first-blocker",
+    "labs": [
+      "Anthropic",
+      "OpenAI"
+    ],
+    "when": "许多局部引理已核过，但主命题仍然悬空。",
+    "action": "冻结声明，绘制依赖图，从目标向后找到最先可单独工作的开放前提。某前提撤回时，从该点向下重新判定状态。",
+    "deliver": "开放前提的名称、声明、证据归属和可否证条件。允许把尚未满足输入的正确蕴涵存起来。",
+    "check": "每条输入必须用同一物理词和极限次序。工具只传播使用者给定的证据状态。",
+    "falsifier": "如果把非负性或内核已核等价为真实 Wilson 的无界估计，示例中两个独立的未付前提会被漏掉。",
+    "replay": "python3 -B tool.py frontier original-gap",
+    "sources": [
+      "https://www.anthropic.com/research/formalizing-fermats-last-theorem",
+      "https://github.com/openai/math/blob/3344da59991ed94f9ba711217b29c1d760badfa6/history.md"
+    ]
+  },
+  {
+    "id": "stronger-or-weaker",
+    "labs": [
+      "Anthropic",
+      "OpenAI"
+    ],
+    "when": "第二条路线声称重新得到了前一条证明。",
+    "action": "独立读者只取核心引理和完整目标，记录能重导的定性结论、常数、有效阈值，以及仍需进口的前提。",
+    "deliver": "原声明与重导声明并排的表，写明哪一条蕴含成立及其参数。",
+    "check": "Anthropic 的 ETH 目录明确说明压缩线索可重得较弱的定性结论。OpenAI 的 π 摘要记录第二段承接插值行列式方法、另行处理其假设。",
+    "falsifier": "若重导只得每个有限 N 的界，或只得存在常数而项目需要显式常数，把强结论标为待证。",
+    "replay": "python3 -B tool.py route stronger-or-weaker",
+    "sources": [
+      "https://github.com/anthropics/formal-math/blob/487d55985d80f85f6b749248c513ec43eae38336/eth/README.md",
+      "https://github.com/openai/math/blob/3344da59991ed94f9ba711217b29c1d760badfa6/reasoning_traces/irrationality-exponent-of-pi.pdf"
+    ]
+  },
+  {
+    "id": "analogy-calibration",
+    "labs": [
+      "OpenAI",
+      "Anthropic"
+    ],
+    "when": "在另一领域发现一种极值形状，可能提示当前谱上界。",
+    "action": "先在原领域的已知值上同时重现上界和饱和构造，再抄下目标空间中能保留的正性、归一与变换。两边分别给送入检查器的对象。",
+    "deliver": "一个对偶上界、一个可行见证、两者差值及达到取等所需的条件。",
+    "check": "Anthropic 的模自举报告具体提到 OpenAI 球堆积结果参与校准。文章涉及不同阶段的 Claude，模型归属依发布者的逐段说明。",
+    "falsifier": "若布尔恒等式、模对称或取等对象在 Wilson 中无对应，原常数不得入账。仅击破一个旧可行点时须独立计算全域上界。",
+    "replay": "python3 -B tool.py gram --example wilson-shear",
+    "sources": [
+      "https://openai.com/index/ten-advances-in-mathematics/",
+      "https://www.anthropic.com/research/claude-black-hole-physics"
+    ]
+  },
+  {
+    "id": "statement-audit",
+    "labs": [
+      "OpenAI",
+      "Anthropic"
+    ],
+    "when": "论文、Lean 和原物理目标表面同名，或者带条件的旁证被接回主目标。",
+    "action": "把原作的参数范围、适用对象、正反方向和输入依赖逐项对到短形式化声明，另找独立证据来检查这层解释。",
+    "deliver": "声明对照和差异清单，区分证明被内核验过、用词忠实以及独立人类审阅。",
+    "check": "Mahler 的对称下界、等号分类和非对称体有不同前提。Claude 的 VP/VNP 固定版说明当时无人类数学家检查证明。",
+    "falsifier": "把有限热圆的镜像配对归作真空单向读数，或把只在指定域成立的结论扩到所有域，即可使命题错配。",
+    "replay": "python3 -B tool.py frontier original-gap",
+    "sources": [
+      "https://github.com/openai/math/blob/3344da59991ed94f9ba711217b29c1d760badfa6/reasoning_traces/symmetric-and-general-mahler-conjectures.pdf",
+      "https://github.com/openai/math/blob/3344da59991ed94f9ba711217b29c1d760badfa6/reasoning_traces/kaplansky-direct-finiteness-characteristic-two.pdf",
+      "https://github.com/anthropics/formal-math/blob/487d55985d80f85f6b749248c513ec43eae38336/vp-vnp/README.md",
+      "https://arxiv.org/abs/2610.08144"
+    ]
+  },
+  {
+    "id": "measurement-focus",
+    "labs": [
+      "OpenAI",
+      "Anthropic"
+    ],
+    "when": "两个候选均符合前三个时距，下一次测量有多大判别力。",
+    "action": "冻结两种预测，优先考察预期间距相对同一误差半宽较大的时距；同时检查两个模型各自与实测值的联合差区间。",
+    "deliver": "按分辨力排序的测量、两个零点包含判断及数据来源。分辨力排序本身不排除模型。",
+    "check": "所有候选使用同一误差约定与同一源，模型必须在该观测量有非零间距。已有有限整链给出的是工作区间。",
+    "falsifier": "第五时距降噪后排名第一，两种模型与实测的差区间仍分别包含零。",
+    "replay": "python3 -B tool.py focus",
+    "sources": [
+      "https://www.anthropic.com/research/riemann-zeta",
+      "https://openai.com/index/model-disproves-discrete-geometry-conjecture/",
+      "https://github.com/saigyujikingyo-png/yang-mills-math-tools/releases/tag/frontier-math-2026-12-02"
+    ]
+  },
+  {
+    "id": "bootstrap-holdout",
+    "labs": [
+      "Anthropic"
+    ],
+    "when": "数值模式提示一种函数族或固定几项谱，但用来发现它的读数也参与了拟合。",
+    "action": "为函数族列出独立数据行，一部分只用来选系数，留出行在冻结系数后调用。工具同时返回秩不足、数据矛盾与留出残差。再用已知解复测，固定新的模型或不等式才投入原场。",
+    "deliver": "系数、每个留出读数的有理误差、被否定的具体模型，以及原数据来源。",
+    "check": "BootLoops 研究者把半数实例用于重现已知积分，再扩展函数族。高精点合得上仍须单独建立完备性和误差界。",
+    "falsifier": "三个固定原子拟合均匀谱的 0 至 2 阶，第三阶留出仍通过，第四阶的实值减预测恰为 −1/30720。",
+    "replay": "python3 -B tool.py calibrate --example three-node-fit",
+    "sources": [
+      "https://www.anthropic.com/research/claude-shaped-science",
+      "https://bootloops.ai/"
+    ]
+  }
+]

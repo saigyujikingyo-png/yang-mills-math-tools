@@ -1,0 +1,110 @@
+{
+  "periods": [
+    4,
+    4,
+    4,
+    12
+  ],
+  "beta": "574797/250000",
+  "native_id_order": "all E words, then missing M words in their original order",
+  "native_word_counts": {
+    "E": {
+      "local_words": 727597,
+      "local_raw_rows": 102436,
+      "new_distinct_raw_rows": 102436
+    },
+    "M": {
+      "local_words": 424811,
+      "local_raw_rows": 55980,
+      "new_distinct_raw_rows": 3268
+    }
+  },
+  "all_native_words": 751292,
+  "shared_physical_words_across_sources": 401116,
+  "word_id_provenance_sha256": "9b8b83aae90d339e34b3f40b7e78cc9ddf25a2e9d2a8d446e9c55f1e1901c795",
+  "all_distinct_raw_equations": 105704,
+  "raw_equations_shared_by_channels": 52712,
+  "active_words": 17068,
+  "direct_raw_rows": 4062,
+  "projected_rank": 3919,
+  "indirect_projection_rank": 328,
+  "separate_channel_projection_ranks": {
+    "M": 2144,
+    "E": 3621
+  },
+  "mirrors": 8,
+  "all_positive_rows": 2072,
+  "additional_coupled_or_signed_rows": 26,
+  "separate_norm_words": [
+    15,
+    15
+  ],
+  "norm_union_size": 20,
+  "shared_D_native_id": 460029,
+  "support_rounded_up": {
+    "L_M": "23.361866872",
+    "L_E": "5.840833838",
+    "L_M+L_E": "23.362356365",
+    "R_M": "26.686985643",
+    "R_E": "6.328536547",
+    "D": "0.798154512",
+    "N_M": "13.852467435",
+    "N_E": "0.298004824",
+    "N_M+N_E": "14.150471856",
+    "S_M+S_E": "3.812821394",
+    "-S_M-S_E": "3.812821394",
+    "R_M+R_E": "27.175177758",
+    "R_M+R_E+D": "27.973332263",
+    "R_M+R_E-4D": "24.583497092",
+    "R_E+D": "7.126691059"
+  },
+  "explicit_coupled_multipliers": {
+    "L_M": [
+      "joint/signed_adjacent_cap_mixed-shear",
+      "joint/signed_adjacent_cap_mixed+shear"
+    ],
+    "L_E": [
+      "joint/scalar_W2",
+      "joint/scalar_W1-W2",
+      "joint/signed_adjacent_cap_shear+scalar/4"
+    ],
+    "L_M+L_E": [
+      "joint/scalar_tight_adjacent",
+      "joint/signed_adjacent_cap_mixed-shear",
+      "joint/signed_adjacent_cap_shear+scalar/4"
+    ],
+    "R_M": [
+      "joint/scalar_tight_adjacent",
+      "joint/signed_adjacent_cap_mixed-shear",
+      "joint/signed_adjacent_cap_shear+scalar/4"
+    ],
+    "R_E": [
+      "joint/scalar_W10",
+      "joint/scalar_W1-W2",
+      "joint/signed_adjacent_cap_shear+scalar/4"
+    ],
+    "D": [],
+    "N_M": [],
+    "N_E": [],
+    "N_M+N_E": [],
+    "S_M+S_E": [],
+    "-S_M-S_E": [],
+    "R_M+R_E": [
+      "joint/signed_adjacent_cap_mixed-shear",
+      "joint/signed_adjacent_cap_shear+scalar/4"
+    ],
+    "R_M+R_E+D": [
+      "joint/signed_adjacent_cap_mixed-shear",
+      "joint/signed_adjacent_cap_shear+scalar/4"
+    ],
+    "R_M+R_E-4D": [
+      "joint/signed_adjacent_cap_mixed-shear",
+      "joint/signed_adjacent_cap_shear+scalar/4"
+    ],
+    "R_E+D": [
+      "joint/scalar_W2",
+      "joint/scalar_W1-W2",
+      "joint/signed_adjacent_cap_shear+scalar/4"
+    ]
+  }
+}

@@ -1,0 +1,115 @@
+{
+  "periods": [
+    4,
+    4,
+    4,
+    12
+  ],
+  "beta": "574797/250000",
+  "original_loop_equalities": 105704,
+  "projected_rank": 3919,
+  "native_norm_words": 20,
+  "active_words": 17068,
+  "total_positive_rows": 3978,
+  "distinct_plaquette_orbits_with_two_isolated_pairs": 155,
+  "native_amplitudes": {
+    "M": {
+      "distinct_l1": "2047/2",
+      "coincident_positive": "1/2",
+      "W1_upper_round_up": "641.473479270",
+      "L_transfer_upper": "19.438911018"
+    },
+    "E": {
+      "distinct_l1": "2047/6",
+      "coincident_positive": "1/6",
+      "W1_upper_round_up": "213.824493090",
+      "L_transfer_upper": "6.479637006"
+    },
+    "M-E": {
+      "distinct_l1": "3071/3",
+      "coincident_positive": "1/3",
+      "W1_upper_round_up": "641.445587236",
+      "L_transfer_upper": "19.438065791"
+    },
+    "M+E": {
+      "distinct_l1": "3070/3",
+      "coincident_positive": "2/3",
+      "W1_upper_round_up": "641.501371304",
+      "L_transfer_upper": "19.439756245"
+    },
+    "E+A/4": {
+      "distinct_l1": "1023/4",
+      "coincident_positive": "1/4",
+      "W1_upper_round_up": "160.389288843",
+      "L_transfer_upper": "4.860361675"
+    }
+  },
+  "support_rounded_up": {
+    "L_M": "19.438911018",
+    "L_E": "4.860361675",
+    "L_M+L_E": "19.439756245",
+    "R_M": "22.734535937",
+    "R_E": "5.346927848",
+    "D": "0.798154512",
+    "N_M": "13.825220197",
+    "N_E": "0.297331263",
+    "N_M+N_E": "14.122539378",
+    "S_M+S_E": "3.797168749",
+    "-S_M-S_E": "3.782179418",
+    "R_M+R_E": "23.221935663",
+    "R_M+R_E+D": "24.020090174",
+    "R_M+R_E-4D": "20.643699633",
+    "R_E+D": "6.145082359",
+    "-D": "-0.007225000",
+    "-p_t": "-0.085000000",
+    "-mean_M": "-0.001658966",
+    "mean_M": "1.302867615",
+    "mean_E": "-0.012776922",
+    "-mean_E": "0.277117874"
+  },
+  "uses_two_link": {
+    "L_M": [
+      "transverse/M-E",
+      "transverse/M+E"
+    ],
+    "L_E": [
+      "transverse/E+A/4"
+    ],
+    "L_M+L_E": [
+      "transverse/M-E",
+      "transverse/E+A/4"
+    ],
+    "R_M": [
+      "transverse/M-E",
+      "transverse/M+E"
+    ],
+    "R_E": [
+      "transverse/E+A/4"
+    ],
+    "D": [],
+    "N_M": [],
+    "N_E": [],
+    "N_M+N_E": [],
+    "S_M+S_E": [],
+    "-S_M-S_E": [],
+    "R_M+R_E": [
+      "transverse/M-E",
+      "transverse/E+A/4"
+    ],
+    "R_M+R_E+D": [
+      "transverse/M+E"
+    ],
+    "R_M+R_E-4D": [
+      "transverse/M+E"
+    ],
+    "R_E+D": [
+      "transverse/E+A/4"
+    ],
+    "-D": [],
+    "-p_t": [],
+    "-mean_M": [],
+    "mean_M": [],
+    "mean_E": [],
+    "-mean_E": []
+  }
+}
