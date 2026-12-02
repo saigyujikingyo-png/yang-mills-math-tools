@@ -108,8 +108,8 @@ def note_info(path, data, mtime):
             external.setdefault(target, label)
         elif item := local_link(path, target):
             local.setdefault(item, label)
-    return {"path": path, "title": title, "intro": intro.partition("](")[0].rsplit("[", 1)[0][:260]
-            if "](" in intro else intro[:260],
+    excerpt = intro.partition("](")[0].rsplit("[", 1)[0] if "](" in intro else intro
+    return {"path": path, "title": title, "intro": excerpt[:260].rstrip(),
             "headings": headings, "local": local, "external": external,
             "hash": digest(data), "mtime": mtime}
 
