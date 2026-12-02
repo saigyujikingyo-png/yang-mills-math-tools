@@ -2238,7 +2238,7 @@ def main():
     elif a.cmd == "stage":
         report(stage_tools(*inventory(), a.number))
     elif a.cmd == "cards":
-        print(render_stage_cards(*inventory(), a.first, a.last))
+        print(render_stage_cards(*inventory(), a.first, a.last), end="")
     elif a.cmd == "feeds":
         report(feeds.update())
     elif a.cmd == "refresh":
