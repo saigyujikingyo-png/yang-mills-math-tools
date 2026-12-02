@@ -77,12 +77,12 @@ class OrbitMergeTests(unittest.TestCase):
         # the direct three-block bridge event. Values in these rows are exact decimals.
         rows = [
             ("0.08047508836654603", "0.901290885261", "0.112815201450", "0.017559876063",
-             "0.002733224277", "2.197762673183", "0.974729063507", "0.74769565"),
+             "0.002733224277", "2.197762673183", "0.974729063507", "0.74769565", "0.74933567"),
             ("0.10815921120497521", "0.868275820873", "0.116857073016", "0.018620889136",
-             "0.002967193199", "2.003803600876", "0.974580294330", "0.74768462"),
+             "0.002967193199", "2.003803600876", "0.974580294330", "0.74768462", "0.74931040"),
         ]
         for row in rows:
-            purity, shift, e1, e2, e3, thermal, orbit, claimed = map(F, row)
+            purity, shift, e1, e2, e3, thermal, orbit, claimed, stronger_claim = map(F, row)
             alpha = (1-shift)/12
             self.assertLessEqual(4*alpha, F(10, 13)*purity)
             self.assertLess(alpha, F(1, 16))
@@ -98,7 +98,6 @@ class OrbitMergeTests(unittest.TestCase):
             # The main study then expands the previous positive update and
             # bounds the cubic remainder on the true middle segment.
             improved = F(7, 5)*e3**2 + e3*((thermal+e1)/100 + F(49, 400)*e2)
-            stronger_claim = F("0.74933567") if purity < F(1, 10) else F("0.74931040")
             self.assertGreaterEqual(F(3, 4)-4*(2*improved+(e3*orbit)**2), stronger_claim)
 
     def test_concentrated_pairs_attain_the_cyclic_envelope(self):
