@@ -1218,7 +1218,7 @@ def casimir_pair_stencil(delay, buffer, spacing, center=None):
 
 
 def energy_casimir_slab(left, right, gamma, center=None, readings=None, fit=None,
-                       spacing=None, buffer=None):
+                       spacing=None, buffer=None, rulers=None):
     """Control the invariant-mass variance throughout a time interval using two replicas."""
     u,v,cap = map(Fraction,(left,right,gamma))
     if u <= 0 or u >= v or cap < 0 or (fit is None) == (center is None):
@@ -1282,22 +1282,61 @@ def energy_casimir_slab(left, right, gamma, center=None, readings=None, fit=None
         result["stencil_scope"] = "separated_centered_differences_take_continuum_then_spacing_to_zero_or_bound_error"
     if fit_bracket is not None:
         result["quadratic_minimizer_bracket"] = fit_bracket
-    if readings is None:
-        result["status"] = "objectives_only"
-        return result
-    if len(readings) != 5:
-        raise ValueError("需要两端 B 上界、中点 B 正下界和两端 R 上界")
-    bu,bm,bv,ru,rv = map(Fraction,readings)
-    if bm <= 0 or min(bu,bv,ru,rv) < 0 or bm > bu or bm**2 > bu*bv:
-        raise ValueError("需要正的中点 B 下界，且各读数须与正真空转移相容")
-    # One zero of a positive Laplace transform forces it to vanish at every positive time.
-    if min(ru,rv) == 0:
-        ru = rv = Fraction(0)
-    rv = min(ru,rv)
-    bv = min(bu,bv)
-    upper = mid**4/bm**2 * max(bv*ru/v**2,bu*rv/u**2)
-    result.update(mixing_budget_upper=str(upper),
-                  status="whole_slab_certified" if upper <= cap else "readings_inconclusive")
+    result["status"] = "objectives_only"
+    if readings is not None:
+        if len(readings) != 5:
+            raise ValueError("需要两端 B 上界、中点 B 正下界和两端 R 上界")
+        bu,bm,bv,ru,rv = map(Fraction,readings)
+        if bm <= 0 or min(bu,bv,ru,rv) < 0 or bm > bu or bm**2 > bu*bv:
+            raise ValueError("需要正的中点 B 下界，且各读数须与正真空转移相容")
+        # One zero of a positive Laplace transform forces it to vanish at every positive time.
+        if min(ru,rv) == 0:
+            ru = rv = Fraction(0)
+        rv,bv = min(ru,rv),min(bu,bv)
+        upper = mid**4/bm**2 * max(bv*ru/v**2,bu*rv/u**2)
+        result.update(mixing_budget_upper=str(upper), squared_mass_residual_over_mean_times_time_squared_upper=str(upper),
+                      status="whole_slab_certified" if upper <= cap else "readings_inconclusive")
+        if rulers is None and cap:
+            rulers = []
+            for other,b_hi,r_hi in ((v,bv,ru),(u,bu,rv)):
+                if r_hi == 0:
+                    rulers.append(bm/b_hi)
+                    continue
+                square = mid**4*r_hi/(cap*other**2*b_hi)
+                bits = 36 + max(0,(square.denominator.bit_length()-square.numerator.bit_length()+1)//2)
+                scale = 2**bits
+                rulers.append(Fraction(isqrt(floor(square*scale**2)),scale))
+    if rulers is not None:
+        if cap == 0 or len(rulers) != 2 or min(map(Fraction,rulers)) <= 0:
+            raise ValueError("线性化尺规需正预算和两个正有理数")
+        rulers = list(map(Fraction,rulers))
+        result["rulers"] = list(map(str,rulers))
+    if cap == 0 or rulers is not None:
+        linear = []
+        linear_raw = []
+        for j,(time,other) in enumerate(((u,v),(v,u))):
+            terms = [("R",time,Fraction(1))]
+            if cap:
+                z = rulers[j]
+                terms = [("B",other,z),("R",time,mid**4/(z*cap*other**2)),("B",mid,Fraction(-2))]
+            linear.append([{"factor":[name,str(s)], "coefficient":str(c)} for name,s,c in terms])
+            if "raw_pair_stencils" in result:
+                signed = {}
+                for name,s,c in terms:
+                    for item in result["raw_pair_stencils"][name][str(s)]:
+                        point = tuple(item["offset"])
+                        signed[point] = signed.get(point,0)+c*Fraction(item["coefficient"])
+                linear_raw.append([{"offset":list(p), "coefficient":str(w)} for p,w in signed.items() if w])
+        result["one_copy_objectives_require_upper_at_most_zero"] = linear
+        if linear_raw:
+            result["one_copy_raw_objectives"] = linear_raw
+        if readings is not None:
+            if cap:
+                remainders = [z*bh+mid**4*rh/(z*cap*other**2)-2*bm
+                              for z,other,bh,rh in zip(rulers,(v,u),(bv,bu),(ru,rv))]
+            else:
+                remainders = [ru,rv]
+            result["one_copy_objective_uppers"] = list(map(str,remainders))
     return result
 
 
@@ -1763,6 +1802,8 @@ def main():
                       metavar=("BU_HI","BMID_LO","BV_HI","RU_HI","RV_HI"))
     slab.add_argument("--spacing", type=fraction_arg, help="原场四轴中心差分的物理步长")
     slab.add_argument("--buffer", type=fraction_arg, help="给原场 W 配对展开使用的同一固定缓冲")
+    slab.add_argument("--rulers", type=fraction_arg, nargs=2, metavar=("Z1","Z2"),
+                      help="两条单副本线性原场目标的正尺规；有读数时可自动生成")
     search = sub.add_parser("energy-anchor-search", help="固定缓冲，以成对原读数锁定严格的动力学锚点所在区间")
     search.add_argument("path", help="倍距读数区间的 JSON 或 -；未测的内部时距写 null")
     search.add_argument("--first-time", type=fraction_arg, required=True)
@@ -1846,7 +1887,7 @@ def main():
         report(energy_casimir_propagation(a.time,a.buffer,a.center,a.gamma,a.grams,a.residual_upper,
                                           a.ratio_lower,a.growth,a.source))
     elif a.cmd == "energy-casimir-slab":
-        report(energy_casimir_slab(a.left,a.right,a.gamma,a.center,a.readings,a.fit,a.spacing,a.buffer))
+        report(energy_casimir_slab(a.left,a.right,a.gamma,a.center,a.readings,a.fit,a.spacing,a.buffer,a.rulers))
     elif a.cmd == "energy-anchor-search":
         data = sys.stdin.read() if a.path == "-" else Path(a.path).read_text()
         report(energy_anchor_search(a.first_time,a.buffer,a.target,json.loads(data,parse_float=Fraction)))
