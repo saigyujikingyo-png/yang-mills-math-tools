@@ -194,6 +194,40 @@
         "wilson",
         "finite-wilson-bootstrap"
       ]
+    },
+    "spatial57-crossed-circle": {
+      "title": "对角位移第五距的全圆两维检验",
+      "kind": "完全外部几何、严格镜像增益、原 Wilson 两维 Gram 及独立链验收",
+      "assumes": "各向同性 SU(2) 周期 4³×12、β=2.299188，位移为 (2,2,2)，使用相同一格宽原剪切。",
+      "gives": "整个热圆 10 个允许位置只需两个方向。镜像严格多扣 73λ²/30000 以上，指定尺规的实测增量约 6.92182×10⁻⁹。训练的两维净扣除仍未通过独立检验。",
+      "next_step": "在 515 项原环行中联合约束 C5(0)−C1(z) 和 C6(0)−C0(z)，与同一中点的三个块预算比较。",
+      "skeptic": [
+        "得分相对单侧提高与得分本身大于零，是两个不同的不等式。"
+      ],
+      "falsifiers": [
+        "全两维冻结系数 (5209,6449)/10⁷ 在 24 条未参与拟合的链上的净得分工作区间跨零。"
+      ],
+      "reproduce": [
+        "python3 -B -m scalar.shear_crossed_midpoint --rulers 3884/10000000 0",
+        "python3 -B -m scalar.shear_cross_fifth_circle --verify-row math_tools/handoffs/2026-12-02/spatial57-return/crossed-circle-loops.json.gz"
+      ],
+      "open": "同位与对角配对的原作用定量差、整体中点预算和物理极限。",
+      "notes": [
+        "math_tools/CARD-spatial57-crossed-circle.md",
+        "scalar/shear_crossed_midpoint.md"
+      ],
+      "code": [
+        "scalar/shear_crossed_midpoint.py",
+        "scalar/shear_cross_fifth_circle.py",
+        "math_tools/handoffs/2026-12-02/spatial57-return/cross6-train.json",
+        "math_tools/handoffs/2026-12-02/spatial57-return/cross6-test.json",
+        "math_tools/handoffs/2026-12-02/spatial57-return/crossed-circle-results.json",
+        "math_tools/handoffs/2026-12-02/spatial57-return/crossed-circle-loops.json.gz"
+      ],
+      "refs": [
+        "wilson",
+        "finite-wilson-bootstrap"
+      ]
     }
   },
   "routes": {}
