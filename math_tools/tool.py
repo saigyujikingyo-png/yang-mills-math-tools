@@ -546,12 +546,14 @@ def positive_semidefinite(matrix):
     return True
 
 
-def transfer_hardy(moments, growth=2, uniform_upper=None):
+def transfer_hardy(moments, growth=2, uniform_upper=None, block_length=1, factor_bounds=None):
     """Finite resistance tests on exact moments of the vacuum transfer x=exp(-hE)."""
     s = list(map(Fraction, moments))
     growth = Fraction(growth)
     if len(s) < 2 or s[0] <= 0 or growth <= 1:
         raise ValueError("需要从零阶开始的至少两个矩、正源质量及大于一的增长因子")
+    if type(block_length) is not int or block_length < 1:
+        raise ValueError("枢轴窗口长度需为正整数")
     order = len(s)-1
     size = order//2+1
     if order % 2:
@@ -561,7 +563,7 @@ def transfer_hardy(moments, growth=2, uniform_upper=None):
     for count, entry in tests:
         if not positive_semidefinite([[entry(i+j) for j in range(count)] for i in range(count)]):
             raise ValueError("输入违反 [0,1] 上的矩正性；原始热能差或含噪中心值须单独处理")
-    prefix, resist = [], []
+    prefix, resist, masses, pivots = [], [], [], []
     previous, polynomial, previous_norm = [], [Fraction(1)], Fraction(1)
     closed = False
     for n in range(size):
@@ -573,7 +575,8 @@ def transfer_hardy(moments, growth=2, uniform_upper=None):
         value = sum(polynomial)
         if norm < 0 or value <= 0:
             raise ValueError("单点规范或端点多项式不相容")
-        prefix.append((prefix[-1] if prefix else 0) + value**2/norm)
+        masses.append(value**2/norm)
+        prefix.append((prefix[-1] if prefix else 0) + masses[-1])
         if 2*n+1 > order:
             break
         alpha = sum(c*s[n+1+j] for j, c in enumerate(polynomial))/norm
@@ -587,6 +590,7 @@ def transfer_hardy(moments, growth=2, uniform_upper=None):
         next_value = sum(following)
         if next_value <= 0:
             raise ValueError("端点 1 的原子或不相容的输入；请核对真空零能扣除")
+        pivots.append(next_value/value)
         resist.append(norm/(value*next_value))
         previous, polynomial, previous_norm = polynomial, following, norm
     cumulative = [Fraction(0)]
@@ -615,6 +619,22 @@ def transfer_hardy(moments, growth=2, uniform_upper=None):
         if cap < tested or growth*cap < (growth-1)*partial:
             raise ValueError("所设全层预算已被有限前缀排除")
         result["defect_lower_if_all_windows_bounded"] = str((growth-1)/(4*growth*cap))
+    # t_n^2 = m_n/m_(n+1). Consecutive products telescope, including when t_n>1.
+    ratios = [left/right for left, right in zip(masses, masses[1:])]
+    blocks = [masses[i]/masses[i+block_length] for i in range(len(masses)-block_length)]
+    result["factor_windows"] = {
+        "length": block_length, "pivot_min_seen": str(min(pivots)),
+        "step_ratio_squared_max_seen": str(max(ratios)) if ratios else None,
+        "block_ratio_squared_max_seen": str(max(blocks)) if blocks else None,
+        "complete_blocks_seen": len(blocks)}
+    if factor_bounds is not None:
+        floor, step, block = map(Fraction, factor_bounds)
+        if not 0 < floor <= 1 or step < 0 or not 0 <= block < 1:
+            raise ValueError("全层界需满足 0 < b ≤ 1，L ≥ 0，0 ≤ q < 1")
+        if min(pivots) < floor or any(t > step**2 for t in ratios) or any(t > block**2 for t in blocks):
+            raise ValueError("所设全层枢轴或乘积界已被有限前缀排除")
+        geometric = sum(step**j for j in range(block_length))
+        result["defect_lower_if_all_factor_bounds_hold"] = str(floor*((1-block)/geometric)**2)
     return result
 
 
@@ -882,6 +902,9 @@ def main():
     hardy.add_argument("moments", nargs="+", type=fraction_arg, help="同一去零能源从零阶开始的精确矩")
     hardy.add_argument("--growth", type=fraction_arg, default=Fraction(2))
     hardy.add_argument("--all-windows-upper", type=fraction_arg, help="外部证明的全层窗口预算上端")
+    hardy.add_argument("--block-length", type=int, default=1, help="连续枢轴乘积的固定窗口长度 K")
+    hardy.add_argument("--all-factor-bounds", nargs=3, type=fraction_arg, metavar=("B", "L", "Q"),
+                       help="另已证明对所有阶成立的枢轴下界、单步和 K 步乘积上界")
     coverage = sub.add_parser("phase-coverage", help="用同相四点矩给出低能相所占概率下界")
     coverage.add_argument("--mean-lower", required=True, type=fraction_arg)
     coverage.add_argument("--same-phase-second-upper", required=True, type=fraction_arg)
@@ -919,7 +942,7 @@ def main():
     elif a.cmd == "casimir-coercivity":
         report(casimir_coercivity(a.uniform_margin))
     elif a.cmd == "transfer-hardy":
-        report(transfer_hardy(a.moments, a.growth, a.all_windows_upper))
+        report(transfer_hardy(a.moments, a.growth, a.all_windows_upper, a.block_length, a.all_factor_bounds))
     elif a.cmd == "phase-coverage":
         report(phase_coverage(a.mean_lower, a.same_phase_second_upper))
     elif a.cmd == "offcenter-block":

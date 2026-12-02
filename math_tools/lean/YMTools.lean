@@ -767,4 +767,34 @@ theorem independent_redraw_square {ι : Type} (xs : List ι) (w f : ι → Rat)
   rw [outer xs, hn]
   grind
 
+/-- Translate a uniform observed margin when the Casimir contribution has a certified relative cap. -/
+theorem casimir_relative_margin (eta norm loss extra cap : Rat)
+    (hq : extra ≤ cap*loss) (h : eta*norm ≤ loss+extra) :
+    eta*norm ≤ (1+cap)*loss := by grind
+
+/-- Finite sum of consecutive window costs. -/
+def hardyCost (cost : Nat → Rat) : Nat → Rat
+  | 0 => 0
+  | n+1 => hardyCost cost n + cost n
+
+/-- Bound any finite string of adaptive windows. At their starts w is reciprocal prefix mass. -/
+theorem hardy_window_telescope (n : Nat) (cost w : Nat → Rat) (growth cap : Rat)
+    (hg : 1 < growth) (ha : 0 ≤ cap)
+    (hd : ∀ i, i < n → growth*w (i+1) ≤ w i)
+    (hc : ∀ i, i < n → cost i ≤ cap*w i) :
+    (growth-1)*hardyCost cost n ≤ growth*cap*(w 0 - w n) := by
+  induction n with
+  | zero => simp [hardyCost]; grind
+  | succ n ih =>
+    have hprev := ih (fun i hi => hd i (by omega)) (fun i hi => hc i (by omega))
+    have hcost := Rat.mul_le_mul_of_nonneg_left (hc n (by omega)) (show 0 ≤ growth-1 by grind)
+    have hmass := Rat.mul_le_mul_of_nonneg_left (hd n (by omega)) ha
+    simp only [hardyCost]
+    grind
+
+/-- One Jacobi edge after real upper bidiagonal factorization. The diagonal remainder is
+absorbed into the next pivot via b_next = 1 - alpha_next - a^2 / b. -/
+theorem jacobi_pivot_square (b a t u v : Rat) (ht : b*t = a) :
+    b*(u-t*v)^2 = b*u^2 - 2*a*u*v + (a*t)*v^2 := by grind
+
 end YMTools

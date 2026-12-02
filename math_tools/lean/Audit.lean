@@ -52,6 +52,9 @@ example (contrast beta e₁ e₂ : Rat) (h : 217/10000 ≤ contrast) (hb : beta 
 #print axioms YMTools.tilt_chord_budget
 #print axioms YMTools.offcenter_mismatch_budget
 #print axioms YMTools.paired_law_bounds
+#print axioms YMTools.casimir_relative_margin
+#print axioms YMTools.hardy_window_telescope
+#print axioms YMTools.jacobi_pivot_square
 
 -- Binary symmetric channel, unit amplitude, flip probability 1/5.
 example (e : Rat) (he : 0 ≤ e) (hm : (8/25 : Rat)^2 ≤ 2*(8/25)*e) : (4/25 : Rat) ≤ e := by
