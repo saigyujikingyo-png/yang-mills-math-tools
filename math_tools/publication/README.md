@@ -234,6 +234,8 @@ echo '[[1,1],["1/2","1/2"],["1/4","1/4"],["1/8","1/8"],["1/16","1/16"]]' | pytho
 python3 -B math_tools/tool.py energy-range-trace --energy-norm-upper 2 --trace-readings 1 1/256
 ~~~
 
+The physical separation also matters when increasing the order. For the normalized energy law above, consider the nonnegative linear moment \(G_N(h)\) with multiplier \(\sin^2(2N\arcsin z)/z^2,\ z=1-2x\). The gapless shell control \(F(E)=\int_0^{\min(E,1)}(1-m^2/E^2)^{5/2}e^{-1/m}\,dm\) has \(G_N(h)/N\to\pi w_h(1/2)>0\) at each fixed \(h\), with \(w_h\) the density in \(x\). Yet \(h_N=16\log(N+1)\) gives \(\limsup G_N(h_N)\le2500/2401<C\) in reference mass units. On \(x\le1/100\) the multiplier is at most \(2500/2401\). Elsewhere it is at most \(4N^2\) and the normalized mass is \(O(h^{-7/2}e^{-h/\log100+4\sqrt h})\). The latter bound follows by restricting the normalizing integral to \(\sqrt h\le y\le2\sqrt h,\ 1/(2\sqrt h)\le m\le3/(4\sqrt h)\). This example shows why a proof that varies \(h\) across polynomial orders needs control of the physical scales it visits.
+
 ## Reproduce numerical checks
 
 The optional numerical programs use NumPy, SciPy and mpmath. The pinned versions were tested with Python 3.12. A strict analytical upper bound for the relative short-period trace loss at β = 2.299188, spatial size 6³, temporal size 8 and cutoff j < 40 lies below 4.70 × 10⁻¹⁵. The Lean example uses this upper bound as an explicit hypothesis. Computing the truncated purity requires additional information.
