@@ -709,6 +709,32 @@ def transfer_chebyshev(degree, edge, compare=None, *, moments=None, square=None,
             "single_order_excludes_comparison_edge": weight > 0}
 
 
+def energy_square_depth(depth, degree, edge=Fraction(3,4)):
+    """Exact Gamma(6) comparison for a point energy density with d fixed time differences."""
+    edge = Fraction(edge)
+    if type(depth) is not int or depth < 0 or type(degree) is not int or degree < 1 or not 0 < edge < 1:
+        raise ValueError("时间差次数需非负，最大阶需为正，候选端点需在 (0,1) 内")
+    coefficients = [(-1)**i*comb(2*depth,i) for i in range(2*depth+1)]
+    moments = [sum(Fraction(c,(1+j+i)**6) for i,c in enumerate(coefficients)) for j in range(2*degree+1)]
+    # T_n^2=(1+T_(2n))/2 avoids squaring two long time-translation lists.
+    previous, current = [Fraction(1)], [Fraction(-1),2/edge]
+    rows = []
+    for k in range(2,2*degree+1):
+        following = [Fraction(0)]*(k+1)
+        for i, c in enumerate(current):
+            following[i] -= 2*c
+            following[i+1] += 4*c/edge
+        for i, c in enumerate(previous):
+            following[i] -= c
+        previous, current = current, following
+        if k % 2 == 0:
+            mean = sum(c*m for c,m in zip(current,moments))/moments[0]
+            square = (1+mean)/2
+            rows.append({"degree": k//2, "comparison_square": str(square),
+                         "certifies_physical_square_below_one": square < 1})
+    return {"fixed_difference_depth": depth, "edge": str(edge), "orders": rows}
+
+
 def transfer_hardy(moments, growth=2, uniform_upper=None, block_length=1, factor_bounds=None):
     """Finite resistance tests on exact moments of the vacuum transfer x=exp(-hE)."""
     s = list(map(Fraction, moments))
@@ -1076,6 +1102,10 @@ def main():
     measurement.add_argument("--square", nargs=2, type=fraction_arg, metavar=("LO","HI"))
     cheb.add_argument("--source-mass", nargs=2, type=fraction_arg, metavar=("LO","HI"))
     cheb.add_argument("--missing-mass", type=fraction_arg, default=0)
+    energy = sub.add_parser("energy-square-depth", help="用 Ward 壳权比较认证时间差能量密度在固定物理步长的平方符号")
+    energy.add_argument("depth", type=int, help="施于同一空间点能量密度的时间差次数")
+    energy.add_argument("degree", type=int, help="最大 Chebyshev 阶数")
+    energy.add_argument("--edge", type=fraction_arg, default=Fraction(3,4))
     coverage = sub.add_parser("phase-coverage", help="用同相四点矩给出低能相所占概率下界")
     coverage.add_argument("--mean-lower", required=True, type=fraction_arg)
     coverage.add_argument("--same-phase-second-upper", required=True, type=fraction_arg)
@@ -1124,6 +1154,8 @@ def main():
             moments = json.loads(data, parse_float=Fraction)
         report(transfer_chebyshev(a.degree, a.edge, a.compare, moments=moments, square=a.square,
                                   source_mass=a.source_mass, missing_mass=a.missing_mass))
+    elif a.cmd == "energy-square-depth":
+        report(energy_square_depth(a.depth, a.degree, a.edge))
     elif a.cmd == "phase-coverage":
         report(phase_coverage(a.mean_lower, a.same_phase_second_upper))
     elif a.cmd == "offcenter-block":
