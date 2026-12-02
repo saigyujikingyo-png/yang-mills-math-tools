@@ -1072,6 +1072,66 @@ def energy_dyadic_objective(step, buffer, cap, growth=1, period=None, loop_table
                 {"coefficient": "1", "delay": step}, {"coefficient": str(-cap*growth), "delay": 2*step}]}
 
 
+def energy_casimir_propagation(time_value, buffer, center, gamma, grams=None, residual_upper=None,
+                              ratio_lower=None):
+    """Use local Casimir Gram bounds to control spreading between invariant-mass shells."""
+    t, b, center, gamma = map(Fraction,(time_value,buffer,center,gamma))
+    if t <= 0 or b <= 0 or center < 0 or gamma < 0:
+        raise ValueError("需要正时距和固定缓冲，以及非负的质量平方中心和方差预算")
+    result = {"time":str(t), "buffer":str(b), "center":str(center), "gamma":str(gamma),
+              "linear_coefficients_C_B_D":list(map(str,(t*t*center**2,-2*t*t*center-gamma,t*t))),
+              "require_linear_upper_at_most_zero":True}
+    local_impossible = False
+    if grams is not None:
+        if len(grams) != 6:
+            raise ValueError("需要 C、B、D 的三对联合上下界")
+        c0,c1,b0,b1,d0,d1 = map(Fraction,grams)
+        if c0 <= 0 or c0 > c1 or b1 < max(0,b0) or d1 < max(0,d0):
+            raise ValueError("配对 C 的下界须为正，B 和 D 为非负矩")
+        b0,d0 = max(Fraction(0),b0), max(Fraction(0),d0)
+        if c1*d1 < b0*b0 or (b1 == 0 and d0 > 0):
+            raise ValueError("质量平方矩与同源正谱不相容")
+        residual_lo = max(Fraction(0),d0-2*center*b1+center**2*c0)
+        residual_hi = d1-2*center*b0+center**2*c1
+        if residual_upper is not None:
+            residual_hi = min(residual_hi,Fraction(residual_upper))
+        if residual_hi < residual_lo:
+            raise ValueError("余项平方的联合上界与输入矩不相容")
+        var_upper = b1/c0
+        if d1 == 0:
+            var_upper = Fraction(0)
+        elif d0:
+            var_s = d1/c0-(b0/c1)**2
+            var_upper = min(var_upper,b1/d0*var_s)
+        if b0:
+            var_upper = min(var_upper,residual_hi/b0)
+        curvature = t*t*var_upper
+        local_impossible = t*t*residual_lo > gamma*b1
+        result.update(mixing_variance_times_time_squared_upper=str(curvature),
+                      energy_variance_times_time_squared_upper=str(8*(t/(t+b))**2+curvature),
+                      local_mixing_budget_proved=curvature <= gamma,
+                      local_linear_upper=str(t*t*residual_hi-gamma*b0),
+                      local_linear_lower=str(t*t*residual_lo-gamma*b1))
+    elif residual_upper is not None:
+        raise ValueError("代入独立的余项平方上界时需要提供同源 Gram 区间")
+    if ratio_lower is not None:
+        r = Fraction(ratio_lower)
+        if r < 0:
+            raise ValueError("源的近远比下界须为非负数")
+        if r == 0:
+            r = Fraction(1)
+        # For the positive-energy Laplace transform, the near/far ratio is at least one.
+        scale_factor = max(r,Fraction(1))*((t+b)/(2*t+b))**8
+        den = gamma.denominator
+        gain = scale_factor**den / 2**gamma.numerator
+        result.update(exp_two_den_time_gap_lower_if_uniform=str(max(Fraction(1),gain)),
+                      gamma_denominator=den, anchor_has_strict_margin=gain > 1,
+                      condition="same_phase_mixing_budget_at_every_real_scale_from_anchor")
+        if local_impossible:
+            result["chosen_linear_trial_excluded_at_anchor"] = True
+    return result
+
+
 def wilson_dyadic_anchor(beta, period=12, lag=1):
     """Use an exact heat-bath second moment and both thermal directions of a spatial plaquette."""
     beta = Fraction(beta)
@@ -1510,6 +1570,14 @@ def main():
     readers = objective.add_mutually_exclusive_group()
     readers.add_argument("--loop-table", help="可选的逐时距单迹展开 JSON，或 - 读标准输入")
     readers.add_argument("--plaquette", action="store_true", help="将原空间 xy 基本面直接展开成 SU(2) 单迹环")
+    propagation = sub.add_parser("energy-casimir-propagation", help="用局域不变质量平方配对控制实际倍距的谱传播")
+    propagation.add_argument("--time", type=fraction_arg, required=True)
+    propagation.add_argument("--buffer", type=fraction_arg, required=True)
+    propagation.add_argument("--center", type=fraction_arg, required=True, help="质量平方试中心 λ")
+    propagation.add_argument("--gamma", type=fraction_arg, required=True)
+    propagation.add_argument("--grams", type=fraction_arg, nargs=6, metavar=("C0","C1","B0","B1","D0","D1"))
+    propagation.add_argument("--residual-upper", type=fraction_arg, help="(S−λ) 两端直接反射配对的联合上界")
+    propagation.add_argument("--ratio-lower", type=fraction_arg, help="同源真空 C(t)/C(2t) 的下界")
     anchor = sub.add_parser("wilson-dyadic-anchor", help="用原 SU(2) 热浴和周期热谱同时约束倍距方环配对差")
     anchor.add_argument("--beta", type=fraction_arg, required=True)
     anchor.add_argument("--period", type=int, default=12)
@@ -1584,6 +1652,8 @@ def main():
         report(energy_dyadic_objective(a.step,a.buffer,a.cap,a.growth,a.period,table,a.plaquette))
     elif a.cmd == "wilson-dyadic-anchor":
         report(wilson_dyadic_anchor(a.beta,a.period,a.lag))
+    elif a.cmd == "energy-casimir-propagation":
+        report(energy_casimir_propagation(a.time,a.buffer,a.center,a.gamma,a.grams,a.residual_upper,a.ratio_lower))
     elif a.cmd == "phase-coverage":
         report(phase_coverage(a.mean_lower, a.same_phase_second_upper))
     elif a.cmd == "offcenter-block":
