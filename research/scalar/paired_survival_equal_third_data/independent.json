@@ -1,0 +1,148 @@
+{
+  "independent_decimal_reconstruction": [
+    {
+      "side": 3,
+      "product": {
+        "late_z_lower": 0.4438293199900169,
+        "early_B_lower": 1.768398085446158,
+        "h1_upper": 0.5579004786384605,
+        "h2_upper": 0.5287059068656871,
+        "baseline_third_loss_lower": 0.009303330747753134,
+        "third_relative_loss_lower": 0.011637035918661031
+      },
+      "ordinary_only_product": {
+        "late_z_lower": 0.08340433490414098,
+        "early_B_lower": 0.33157464102115464,
+        "h1_upper": 0.9171063397447113,
+        "h2_upper": 0.9164819702275377,
+        "baseline_third_loss_lower": 0.00012142170244902914,
+        "third_relative_loss_lower": 0.00015862789896945245
+      },
+      "working": {
+        "late_z_lower": 0.6174329459705767,
+        "early_B_lower": 2.5597088835439923,
+        "h1_upper": 0.36007277911400193,
+        "h2_upper": 0.2652986871840054,
+        "baseline_third_loss_lower": 0.03366107390847769,
+        "third_relative_loss_lower": 0.05151198872533982
+      },
+      "ordinary_only_working": {
+        "late_z_lower": 0.11576867736948315,
+        "early_B_lower": 0.4803687127358414,
+        "h1_upper": 0.8799078218160397,
+        "h2_upper": 0.8785419466164456,
+        "baseline_third_loss_lower": 0.0002591790094907406,
+        "third_relative_loss_lower": 0.00033609212256409924
+      }
+    },
+    {
+      "side": 6,
+      "product": {
+        "late_z_lower": 0.07043998070180357,
+        "early_B_lower": 0.8279798748176197,
+        "h1_upper": 0.7930050312955951,
+        "h2_upper": 0.7885024414235259,
+        "baseline_third_loss_lower": 9.747826069410163e-05,
+        "third_relative_loss_lower": 0.0001284113298454126
+      },
+      "ordinary_only_product": {
+        "late_z_lower": 0.013966473555791028,
+        "early_B_lower": 0.1552462265283037,
+        "h1_upper": 0.9611884433679241,
+        "h2_upper": 0.9610578466277984,
+        "baseline_third_loss_lower": 2.686272284951124e-06,
+        "third_relative_loss_lower": 3.569675475044138e-06
+      },
+      "working": {
+        "late_z_lower": 0.07468662032701634,
+        "early_B_lower": 0.9927382690172851,
+        "h1_upper": 0.7518154327456787,
+        "h2_upper": 0.7449880057890537,
+        "baseline_third_loss_lower": 0.00011664768151855867,
+        "third_relative_loss_lower": 0.00015402497492087266
+      },
+      "ordinary_only_working": {
+        "late_z_lower": 0.015888538971472504,
+        "early_B_lower": 0.18613842544074097,
+        "h1_upper": 0.9534653936398148,
+        "h2_upper": 0.9532761305576986,
+        "baseline_third_loss_lower": 3.534175876649022e-06,
+        "third_relative_loss_lower": 4.694448720879059e-06
+      }
+    }
+  ],
+  "maximum_absolute_difference": 9.650298820388966e-16,
+  "exact_transfer_checks": [
+    {
+      "diagonal": 3,
+      "h": [
+        1.0,
+        0.250110179474927,
+        0.06252775132283629,
+        0.01563193824090604
+      ],
+      "exact_third_loss": 0.7499999934397614,
+      "late_exact_z": 0.9999999983592104,
+      "late_finite_kernel_a": 0.9999999924671348,
+      "early_b": 2.9979507329673085,
+      "h2_upper": 0.06365131573686109,
+      "third_lower": 0.7364340943426265
+    },
+    {
+      "diagonal": 30,
+      "h": [
+        1.0,
+        0.4865449809025838,
+        0.2379131649099859,
+        0.12165464837920292
+      ],
+      "exact_third_loss": 0.4886594509167629,
+      "late_exact_z": 0.8105655034439521,
+      "late_finite_kernel_a": 0.6750689171448975,
+      "early_b": 1.7578404493197122,
+      "h2_upper": 0.5318287000904552,
+      "third_lower": 0.032059788997244335
+    },
+    {
+      "diagonal": 300,
+      "h": [
+        1.0,
+        0.9509945050811596,
+        0.9179778728088221,
+        0.8877408098516384
+      ],
+      "exact_third_loss": 0.032938771023602764,
+      "late_exact_z": 0.018770755673666876,
+      "late_finite_kernel_a": 0.010882947183165547,
+      "early_b": 0.12553005460745156,
+      "h2_upper": 0.9685327554320815,
+      "third_lower": 2.1210265510451883e-06
+    }
+  ],
+  "first_root_replays": [
+    {
+      "side": 3,
+      "stratum": "ordinary",
+      "chain": 0,
+      "first_root_byte_identical": true
+    },
+    {
+      "side": 3,
+      "stratum": "axial",
+      "chain": 11,
+      "first_root_byte_identical": true
+    },
+    {
+      "side": 6,
+      "stratum": "ordinary",
+      "chain": 6,
+      "first_root_byte_identical": true
+    },
+    {
+      "side": 6,
+      "stratum": "diagonal",
+      "chain": 13,
+      "first_root_byte_identical": true
+    }
+  ]
+}

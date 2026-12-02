@@ -1,0 +1,35 @@
+{
+  "L": 6,
+  "beta": 2.299188,
+  "r": 2,
+  "b": 2,
+  "gaps": [
+    2,
+    4
+  ],
+  "separations": [
+    1,
+    2
+  ],
+  "seed_keys": {
+    "training": 29112655,
+    "holdout": 29112656
+  },
+  "starts": "alternating cold/hot",
+  "chains_per_batch_and_gap": 24,
+  "workers": 12,
+  "records": 320,
+  "burn": 512,
+  "stride": 4,
+  "inner": 8,
+  "baseline": [
+    "P",
+    "W",
+    "Z"
+  ],
+  "fixed_order": [
+    "O1",
+    "O2"
+  ],
+  "confirmation": "fit training batch, test holdout batch"
+}

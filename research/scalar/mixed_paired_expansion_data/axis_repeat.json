@@ -1,0 +1,736 @@
+{
+  "L": 6,
+  "T": 6,
+  "shift": 1,
+  "shift_order": 6,
+  "beta": 2.299188,
+  "log_ratio": 0.026710970394709044,
+  "se_full_chain": 0.019834269432162002,
+  "se_working": 0.019834269432162002,
+  "se_by_block_sweeps": {
+    "32": 0.01762712054638578,
+    "64": 0.017712430073963312,
+    "128": 0.01790907944149292,
+    "256": 0.01819917142768438,
+    "512": 0.01852871181448015,
+    "1024": 0.017348940590929323,
+    "2048": 0.017750536956085562,
+    "4096": 0.018101736671339727
+  },
+  "stat_inefficiency_in_saved_rows": 1.3380828467697616,
+  "adjacent_overlap": [
+    0.4267135199503344,
+    0.42649447870521384,
+    0.42980939350485875,
+    0.4308689646802664,
+    0.4313308355479036,
+    0.43207606239599783,
+    0.43295185224038407,
+    0.4343580288973355,
+    0.4340864567877047,
+    0.4356012352211438,
+    0.4359190017470551,
+    0.43496725660475194,
+    0.4346604890686669,
+    0.4365652600160654,
+    0.43499415421915283,
+    0.43408497696260345,
+    0.4349830308130034,
+    0.43223023524359877,
+    0.43368925013197024,
+    0.4309430884436223,
+    0.4297500303245492,
+    0.4290329947828826,
+    0.4276823514131616,
+    0.4260237859795352
+  ],
+  "skip_one_ratio": 0.04138441304380969,
+  "direct_endpoint_overlap": 8.439380625869359e-47,
+  "direct_endpoint_log_ratio": null,
+  "paired_primary_skip_log_se": 0.021368167286508127,
+  "mean_swap_acceptance": [
+    0.5574137369791666,
+    0.5642598470052084,
+    0.5674031575520834,
+    0.5728556315104166,
+    0.5741475423177084,
+    0.5784810384114584,
+    0.5807596842447916,
+    0.585479736328125,
+    0.5839742024739584,
+    0.5876363118489584,
+    0.58868408203125,
+    0.5865681966145834,
+    0.5871480305989584,
+    0.587738037109375,
+    0.586944580078125,
+    0.5850626627604166,
+    0.5851643880208334,
+    0.5817057291666666,
+    0.5798746744791666,
+    0.5737202962239584,
+    0.57012939453125,
+    0.567718505859375,
+    0.5656229654947916,
+    0.5589090983072916
+  ],
+  "min_trips_per_label": 9,
+  "max_trips_per_label": 21,
+  "plaquettes": [
+    0.6026694532657942,
+    0.6026807549977808
+  ],
+  "se_plaquettes": [
+    3.304134616861191e-05,
+    2.9336087809198018e-05
+  ],
+  "hot_cold": {
+    "cold": -0.00913014897595854,
+    "hot": 0.06255043615800204
+  },
+  "se_hot_cold": {
+    "cold": 0.025642838453857824,
+    "hot": 0.02904343943551136
+  },
+  "temporal_half": [
+    0.0320414106295992,
+    0.02139678587032634
+  ],
+  "batches": {
+    "a": 0.034216517716670225,
+    "b": 0.019206762887994167
+  },
+  "per_chain": [
+    {
+      "seed": 7105534847003,
+      "start": "cold",
+      "batch": "a",
+      "log_ratio": 0.0032683807508897544,
+      "plaquettes": [
+        0.6028089991381836,
+        0.6027902256625961
+      ],
+      "recorded_round_trips": 352
+    },
+    {
+      "seed": 7105535008284,
+      "start": "hot",
+      "batch": "a",
+      "log_ratio": 0.19601038506613833,
+      "plaquettes": [
+        0.6025480460527346,
+        0.6026022892060543
+      ],
+      "recorded_round_trips": 358
+    },
+    {
+      "seed": 7105535169565,
+      "start": "cold",
+      "batch": "a",
+      "log_ratio": 0.04862389387350774,
+      "plaquettes": [
+        0.6026156120856918,
+        0.6026824122717288
+      ],
+      "recorded_round_trips": 391
+    },
+    {
+      "seed": 7105535330846,
+      "start": "hot",
+      "batch": "a",
+      "log_ratio": 0.054286584322627895,
+      "plaquettes": [
+        0.60266886659375,
+        0.6027261576391596
+      ],
+      "recorded_round_trips": 374
+    },
+    {
+      "seed": 7105535492127,
+      "start": "cold",
+      "batch": "a",
+      "log_ratio": -0.0940570700369392,
+      "plaquettes": [
+        0.6025083996088857,
+        0.6026657639599609
+      ],
+      "recorded_round_trips": 379
+    },
+    {
+      "seed": 7105535653408,
+      "start": "hot",
+      "batch": "a",
+      "log_ratio": -0.0028799402639174687,
+      "plaquettes": [
+        0.6025817715134282,
+        0.6025333415314933
+      ],
+      "recorded_round_trips": 378
+    },
+    {
+      "seed": 7105535814689,
+      "start": "cold",
+      "batch": "b",
+      "log_ratio": -0.004966727192043052,
+      "plaquettes": [
+        0.6026263600957035,
+        0.6024998720119631
+      ],
+      "recorded_round_trips": 364
+    },
+    {
+      "seed": 7105535975970,
+      "start": "hot",
+      "batch": "b",
+      "log_ratio": 0.06582470842923183,
+      "plaquettes": [
+        0.602850952573241,
+        0.6027789544809586
+      ],
+      "recorded_round_trips": 385
+    },
+    {
+      "seed": 7105536137251,
+      "start": "cold",
+      "batch": "b",
+      "log_ratio": 0.011461079461918544,
+      "plaquettes": [
+        0.6027016970366217,
+        0.6026588372849118
+      ],
+      "recorded_round_trips": 370
+    },
+    {
+      "seed": 7105536298532,
+      "start": "hot",
+      "batch": "b",
+      "log_ratio": 0.006940678404038891,
+      "plaquettes": [
+        0.602854722615724,
+        0.6028157087404789
+      ],
+      "recorded_round_trips": 366
+    },
+    {
+      "seed": 7105536459813,
+      "start": "cold",
+      "batch": "b",
+      "log_ratio": -0.01896216427231856,
+      "plaquettes": [
+        0.6026153827558604,
+        0.602640936603516
+      ],
+      "recorded_round_trips": 372
+    },
+    {
+      "seed": 7105536621094,
+      "start": "hot",
+      "batch": "b",
+      "log_ratio": 0.05486788613830473,
+      "plaquettes": [
+        0.60265262911963,
+        0.6027745605805667
+      ],
+      "recorded_round_trips": 363
+    }
+  ],
+  "batch_difference": -0.015014462123862444,
+  "batch_difference_se": 0.04134098353112773,
+  "start_difference": 0.0716138182519015,
+  "start_difference_se": 0.03491083542607117,
+  "half_difference": -0.010625259585014035,
+  "half_difference_se": 0.02076193410710123,
+  "observed_trips": 4452,
+  "point": 1.0270709059610177,
+  "difference_from_first": 0.014381715596134548,
+  "difference_from_first_se": 0.03400757172952198,
+  "working_lower": 0.9831987793026484,
+  "union_lower": 0.9731664481490921,
+  "replicate_spectrum": {
+    "L": 6,
+    "beta": 2.299188,
+    "N": 6,
+    "axis_lower": 0.9831987793026484,
+    "purity_lower": 0.6884857574749245,
+    "maximal_xi": 0.012201574625865439,
+    "energy_lattice_lower": 0.7343650446462594,
+    "energy_over_Tc_lower": 2.9374601785850376,
+    "primary": {
+      "width": 2,
+      "first_posterior_square_upper": 0.11046073793826221,
+      "multiplier": 0.4604353109962483,
+      "all_layers_mismatch_lower": 0.4447696310308689
+    },
+    "first_positive_width": {
+      "width": 2,
+      "first_posterior_square_upper": 0.11046073793826221,
+      "multiplier": 0.4604353109962483,
+      "all_layers_mismatch_lower": 0.4447696310308689
+    },
+    "weights": [
+      {
+        "orbit": [
+          0,
+          1,
+          1
+        ],
+        "labels": 12,
+        "mixed": 4,
+        "axis_cost": 4.0,
+        "filter_sum": 0.0625,
+        "xi": 0.0061007873129327195
+      },
+      {
+        "orbit": [
+          0,
+          1,
+          2
+        ],
+        "labels": 24,
+        "mixed": 8,
+        "axis_cost": 16.0,
+        "filter_sum": 0.75,
+        "xi": 0.0015251968282331799
+      },
+      {
+        "orbit": [
+          0,
+          1,
+          3
+        ],
+        "labels": 12,
+        "mixed": 4,
+        "axis_cost": 10.0,
+        "filter_sum": 0.625,
+        "xi": 0.0024403149251730877
+      },
+      {
+        "orbit": [
+          0,
+          2,
+          2
+        ],
+        "labels": 12,
+        "mixed": 4,
+        "axis_cost": 12.0,
+        "filter_sum": 1.6875,
+        "xi": 0.0020335957709775735
+      },
+      {
+        "orbit": [
+          0,
+          2,
+          3
+        ],
+        "labels": 12,
+        "mixed": 4,
+        "axis_cost": 14.0,
+        "filter_sum": 2.625,
+        "xi": 0.0017430820894093486
+      },
+      {
+        "orbit": [
+          0,
+          3,
+          3
+        ],
+        "labels": 3,
+        "mixed": 1,
+        "axis_cost": 4.0,
+        "filter_sum": 1.0,
+        "xi": 0.0061007873129327195
+      },
+      {
+        "orbit": [
+          1,
+          1,
+          1
+        ],
+        "labels": 8,
+        "mixed": 8,
+        "axis_cost": 4.0,
+        "filter_sum": 0.125,
+        "xi": 0.0061007873129327195
+      },
+      {
+        "orbit": [
+          1,
+          1,
+          2
+        ],
+        "labels": 24,
+        "mixed": 24,
+        "axis_cost": 20.0,
+        "filter_sum": 1.625,
+        "xi": 0.0012201574625865439
+      },
+      {
+        "orbit": [
+          1,
+          1,
+          3
+        ],
+        "labels": 12,
+        "mixed": 12,
+        "axis_cost": 12.0,
+        "filter_sum": 1.3125,
+        "xi": 0.0020335957709775735
+      },
+      {
+        "orbit": [
+          1,
+          2,
+          2
+        ],
+        "labels": 24,
+        "mixed": 24,
+        "axis_cost": 28.0,
+        "filter_sum": 4.875,
+        "xi": 0.0008715410447046743
+      },
+      {
+        "orbit": [
+          1,
+          2,
+          3
+        ],
+        "labels": 24,
+        "mixed": 24,
+        "axis_cost": 32.0,
+        "filter_sum": 7.25,
+        "xi": 0.0007625984141165899
+      },
+      {
+        "orbit": [
+          1,
+          3,
+          3
+        ],
+        "labels": 6,
+        "mixed": 6,
+        "axis_cost": 9.0,
+        "filter_sum": 2.625,
+        "xi": 0.0027114610279700977
+      },
+      {
+        "orbit": [
+          2,
+          2,
+          2
+        ],
+        "labels": 8,
+        "mixed": 8,
+        "axis_cost": 12.0,
+        "filter_sum": 3.375,
+        "xi": 0.0020335957709775735
+      },
+      {
+        "orbit": [
+          2,
+          2,
+          3
+        ],
+        "labels": 12,
+        "mixed": 12,
+        "axis_cost": 20.0,
+        "filter_sum": 6.9375,
+        "xi": 0.0012201574625865439
+      },
+      {
+        "orbit": [
+          2,
+          3,
+          3
+        ],
+        "labels": 6,
+        "mixed": 6,
+        "axis_cost": 11.0,
+        "filter_sum": 4.625,
+        "xi": 0.002218468113793716
+      },
+      {
+        "orbit": [
+          3,
+          3,
+          3
+        ],
+        "labels": 1,
+        "mixed": 1,
+        "axis_cost": 2.0,
+        "filter_sum": 1.0,
+        "xi": 0.012201574625865439
+      }
+    ]
+  },
+  "conservative_three_boxes": {
+    "matched_3": {
+      "side": 3,
+      "inverse_aTc": 4,
+      "short_circle_steps": 3,
+      "first_arm_steps": 1,
+      "block_steps": 2,
+      "xi": 0.10342263652281074,
+      "amplitude_weight": 3.375,
+      "energy_lattice_lower": 0.7563104729945525,
+      "energy_over_Tc_lower": 3.02524189197821,
+      "posterior_square_prefactor": 0.18999951550066338,
+      "layer_multiplier": 0.4406634858621799,
+      "all_mismatch_lower": 0.4050002422496683,
+      "first_three_mismatch_lower": [
+        0.4050002422496683,
+        0.4581370755936762,
+        0.48155253780272445
+      ]
+    },
+    "matched_6": {
+      "side": 6,
+      "inverse_aTc": 8,
+      "short_circle_steps": 6,
+      "first_arm_steps": 2,
+      "block_steps": 4,
+      "xi": 0.10426992325922745,
+      "amplitude_weight": 3.375,
+      "energy_lattice_lower": 0.37679538769370485,
+      "energy_over_Tc_lower": 3.014363101549639,
+      "posterior_square_prefactor": 0.1915560806282001,
+      "layer_multiplier": 0.4430669595138626,
+      "all_mismatch_lower": 0.40422195968589997,
+      "first_three_mismatch_lower": [
+        0.40422195968589997,
+        0.45756391488983555,
+        0.48119797279656795
+      ]
+    },
+    "expanded": {
+      "L": 6,
+      "beta": 2.299188,
+      "N": 6,
+      "axis_lower": 0.9421760465213849,
+      "purity_lower": 0.6658896164467052,
+      "maximal_xi": 0.0434185727261923,
+      "energy_lattice_lower": 0.5228113310695742,
+      "energy_over_Tc_lower": 2.091245324278297,
+      "primary": {
+        "width": 2,
+        "first_posterior_square_upper": 0.20837123776133862,
+        "multiplier": 0.7029458047204685,
+        "all_layers_mismatch_lower": 0.3958143811193307
+      },
+      "first_positive_width": {
+        "width": 2,
+        "first_posterior_square_upper": 0.20837123776133862,
+        "multiplier": 0.7029458047204685,
+        "all_layers_mismatch_lower": 0.3958143811193307
+      },
+      "weights": [
+        {
+          "orbit": [
+            0,
+            1,
+            1
+          ],
+          "labels": 12,
+          "mixed": 4,
+          "axis_cost": 4.0,
+          "filter_sum": 0.0625,
+          "xi": 0.02170928636309615
+        },
+        {
+          "orbit": [
+            0,
+            1,
+            2
+          ],
+          "labels": 24,
+          "mixed": 8,
+          "axis_cost": 16.0,
+          "filter_sum": 0.75,
+          "xi": 0.005427321590774038
+        },
+        {
+          "orbit": [
+            0,
+            1,
+            3
+          ],
+          "labels": 12,
+          "mixed": 4,
+          "axis_cost": 10.0,
+          "filter_sum": 0.625,
+          "xi": 0.00868371454523846
+        },
+        {
+          "orbit": [
+            0,
+            2,
+            2
+          ],
+          "labels": 12,
+          "mixed": 4,
+          "axis_cost": 12.0,
+          "filter_sum": 1.6875,
+          "xi": 0.007236428787698717
+        },
+        {
+          "orbit": [
+            0,
+            2,
+            3
+          ],
+          "labels": 12,
+          "mixed": 4,
+          "axis_cost": 14.0,
+          "filter_sum": 2.625,
+          "xi": 0.0062026532465989
+        },
+        {
+          "orbit": [
+            0,
+            3,
+            3
+          ],
+          "labels": 3,
+          "mixed": 1,
+          "axis_cost": 4.0,
+          "filter_sum": 1.0,
+          "xi": 0.02170928636309615
+        },
+        {
+          "orbit": [
+            1,
+            1,
+            1
+          ],
+          "labels": 8,
+          "mixed": 8,
+          "axis_cost": 4.0,
+          "filter_sum": 0.125,
+          "xi": 0.02170928636309615
+        },
+        {
+          "orbit": [
+            1,
+            1,
+            2
+          ],
+          "labels": 24,
+          "mixed": 24,
+          "axis_cost": 20.0,
+          "filter_sum": 1.625,
+          "xi": 0.00434185727261923
+        },
+        {
+          "orbit": [
+            1,
+            1,
+            3
+          ],
+          "labels": 12,
+          "mixed": 12,
+          "axis_cost": 12.0,
+          "filter_sum": 1.3125,
+          "xi": 0.007236428787698717
+        },
+        {
+          "orbit": [
+            1,
+            2,
+            2
+          ],
+          "labels": 24,
+          "mixed": 24,
+          "axis_cost": 28.0,
+          "filter_sum": 4.875,
+          "xi": 0.00310132662329945
+        },
+        {
+          "orbit": [
+            1,
+            2,
+            3
+          ],
+          "labels": 24,
+          "mixed": 24,
+          "axis_cost": 32.0,
+          "filter_sum": 7.25,
+          "xi": 0.002713660795387019
+        },
+        {
+          "orbit": [
+            1,
+            3,
+            3
+          ],
+          "labels": 6,
+          "mixed": 6,
+          "axis_cost": 9.0,
+          "filter_sum": 2.625,
+          "xi": 0.009648571716931622
+        },
+        {
+          "orbit": [
+            2,
+            2,
+            2
+          ],
+          "labels": 8,
+          "mixed": 8,
+          "axis_cost": 12.0,
+          "filter_sum": 3.375,
+          "xi": 0.007236428787698717
+        },
+        {
+          "orbit": [
+            2,
+            2,
+            3
+          ],
+          "labels": 12,
+          "mixed": 12,
+          "axis_cost": 20.0,
+          "filter_sum": 6.9375,
+          "xi": 0.00434185727261923
+        },
+        {
+          "orbit": [
+            2,
+            3,
+            3
+          ],
+          "labels": 6,
+          "mixed": 6,
+          "axis_cost": 11.0,
+          "filter_sum": 4.625,
+          "xi": 0.007894285950216781
+        },
+        {
+          "orbit": [
+            3,
+            3,
+            3
+          ],
+          "labels": 1,
+          "mixed": 1,
+          "axis_cost": 2.0,
+          "filter_sum": 1.0,
+          "xi": 0.0434185727261923
+        }
+      ]
+    }
+  },
+  "conservative_doubling_cost_upper": 0.16252177654382868,
+  "raw_sha256": {
+    "ladder00.txt.gz": "20b359e7c29313e5b9b9e4904404292727de56c1d30e9f45e3357af64b799c3c",
+    "ladder01.txt.gz": "fa7196afb74fb1dc1a9cac8996176d2cc43a1b672c4e692e26a1c23122053008",
+    "ladder02.txt.gz": "c56c73f4785176ac31417954d2123b43d16070ff6b99c475a8adddf36f3a0a20",
+    "ladder03.txt.gz": "fb3af593b0f10d31c5d79414da484bd357e08ffeecc8d1cb0c9ce77b0bc09bde",
+    "ladder04.txt.gz": "69cc47d8a732ecd4a96b2d39fd4948d931fa652c57cba320b6b17b785ef19001",
+    "ladder05.txt.gz": "b67132ffd95d88fb0b2b80d80d158e1c6e46bd00c6b2c352fa28cac0a4e0fcef",
+    "ladder06.txt.gz": "8b0f11ff9d06bfcfb7b82bdfe118b614e9337e142fc0dd9faa22e648b45214d6",
+    "ladder07.txt.gz": "f2487f9713a43048b0b7acf3a72042cb0176727db203b55647e060509bc178a1",
+    "ladder08.txt.gz": "41c8a179ee6f18560b18d83e39dfd339c7cb2ea4b91e96ef7c880e6f828b068a",
+    "ladder09.txt.gz": "6f487e232d2ef9aa6e6621792a9085ae8af095856eb8aa4a5304eb9d96c36966",
+    "ladder10.txt.gz": "2ba965fc57c7f42322083f57c7cd67e4b984d2a8dec8f265fbb09e3e45420cc4",
+    "ladder11.txt.gz": "08c0777fa6902fcaef5ef35cf012134d19f1fa122edabb1a01f4a0502c194d14"
+  }
+}

@@ -1,3 +1,9 @@
+# Full research snapshot dated 2026-12-02
+
+[Complete ledger, proofs, source and results](research/SNAPSHOT.md) · [Literature and analysis handoff](research/math_tools/handoffs/2026-12-02/README.md) · [Data release](https://github.com/saigyujikingyo-png/yang-mills-math-tools/releases/tag/research-snapshot-2026-12-02)
+
+The independently packaged tools are documented below.
+
 # Yang–Mills Math Tools
 
 Reusable Lean proofs, exact rational certificates and lattice calculations for studying the mass gap of four-dimensional pure Yang–Mills theory. Each method records its hypotheses, conclusion, scope and the missing physical estimate. The project starts with the Wilson formulation for SU(2). Contributions in English or Chinese are welcome.

@@ -1,0 +1,74 @@
+{
+  "finite": [
+    {
+      "side": 3,
+      "inverse_a_tc": 4,
+      "shift": 1,
+      "axis_ratio": 0.9405758400135811,
+      "purity": 0.8431501677688361,
+      "V": 0.07047873825805974,
+      "all_layers_mismatch_lower": 0.4946050954235182,
+      "mixed_energy_over_Tc_lower": 6.849801132573165
+    },
+    {
+      "side": 6,
+      "inverse_a_tc": 8,
+      "shift": 2,
+      "axis_ratio": 0.9838756200527804,
+      "purity": 0.9503080120007358,
+      "V": 0.01696753025713428,
+      "all_layers_mismatch_lower": 0.4987011940210871,
+      "mixed_energy_over_Tc_lower": 8.748480527913848
+    },
+    {
+      "side": 6,
+      "inverse_a_tc": 4,
+      "shift": 1,
+      "axis_ratio": 0.9938441600443777,
+      "purity": 0.9503080120007358,
+      "V": 0.006477731301730337,
+      "all_layers_mismatch_lower": 0.47154448361536394,
+      "mixed_energy_over_Tc_lower": 3.8216880788250616
+    }
+  ],
+  "continuum": {
+    "alpha": 0.5,
+    "shift": 1.0,
+    "mass": 1.0,
+    "cutoff": 64,
+    "massless_limit": 16.791811223304737,
+    "massive_limit": 0.1795871221251666,
+    "comparison": [
+      {
+        "period": 16.0,
+        "massless_rescaled": 16.16217708029585,
+        "massive_rescaled": 0.28881505740475044
+      },
+      {
+        "period": 32.0,
+        "massless_rescaled": 16.63045407683791,
+        "massive_rescaled": 0.2295648853382793
+      },
+      {
+        "period": 64.0,
+        "massless_rescaled": 16.75121776040854,
+        "massive_rescaled": 0.20367648683068526
+      },
+      {
+        "period": 128.0,
+        "massless_rescaled": 16.781646852638435,
+        "massive_rescaled": 0.1913992074723082
+      },
+      {
+        "period": 256.0,
+        "massless_rescaled": 16.789269128457054,
+        "massive_rescaled": 0.1854341462771653
+      },
+      {
+        "period": 512.0,
+        "massless_rescaled": 16.791175636927186,
+        "massive_rescaled": 0.18249577901435657
+      }
+    ]
+  }
+}

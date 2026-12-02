@@ -1,0 +1,29 @@
+{
+  "coarse": "calibrated-t3.json",
+  "fine": "refine-t6.json",
+  "tc_times_spatial_period": 0.75,
+  "tc_times_shift": 0.25,
+  "tc_times_time_period": 0.75,
+  "D_fine_minus_coarse": -0.0133673702698337,
+  "se_D_difference": 0.04525998435798022,
+  "t95_difference": [
+    -0.12039022688306053,
+    0.09365548634339313
+  ],
+  "df": 7,
+  "fine_dD_dbeta": 0.04249407289577251,
+  "fine_local_D_from_beta": 3.0170791755998487e-06,
+  "coarse_local_D_from_beta": 2.0703795340734752e-06,
+  "fine_beta_endpoints": {
+    "-7.1e-05": {
+      "change_D": -3.0027389978926067e-06,
+      "paired_se": 3.231805787321938e-05,
+      "min_relative_ess": 0.9999925436353234
+    },
+    "7.1e-05": {
+      "change_D": 3.031805186792802e-06,
+      "paired_se": 3.230471888551472e-05,
+      "min_relative_ess": 0.9999925447522329
+    }
+  }
+}

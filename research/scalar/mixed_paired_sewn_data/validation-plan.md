@@ -1,0 +1,5 @@
+# Conditional validation before seeing B
+
+The primary consists solely of the original A and B ladders. A separate long-warm validation is triggered if the combined full-ladder A/B Welch comparison has two-sided \(p<.05\), the paired combined late-minus-early shift in total log purity is at least two standard errors in absolute value, or the combined paired central-window score (at \(\lambda=.5\)) shows a three-standard-error late-minus-early shift with matching A/B directions. Additionally, a batch whose late-minus-early total differs by more than three whole-ladder paired standard errors triggers the validation on its own. The central-window diagnostic uses all recorded score values at this window on each full ladder.
+
+If triggered, use four independent ladders at the already frozen 33 windows, warm 4096 full sweeps, retain 4096 production sweeps at stride four, two cold, two hot. Base seed 6291274580048 plus \(104729i\). Report separately without altering the registered main sample. New validation can check a proposed drift but cannot retroactively make the old chains equilibrated.

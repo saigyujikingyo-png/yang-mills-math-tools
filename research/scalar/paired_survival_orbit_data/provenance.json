@@ -1,0 +1,40 @@
+{
+  "first_root_replays": [
+    {
+      "side": 3,
+      "chain": 0,
+      "stratum": "ordinary",
+      "first_row_byte_identical": true
+    },
+    {
+      "side": 6,
+      "chain": 2,
+      "stratum": "ordinary",
+      "first_row_byte_identical": true
+    },
+    {
+      "side": 3,
+      "chain": 5,
+      "stratum": "axial",
+      "first_row_byte_identical": true
+    },
+    {
+      "side": 6,
+      "chain": 2,
+      "stratum": "diagonal",
+      "first_row_byte_identical": true
+    }
+  ],
+  "frozen_ordinary_source_sha256": "3d272c01a958a55b1229cdbcf127e01d96d1a9874a42191aa46db4edd8e8155d",
+  "source_sha256": {
+    "scalar/paired_survival_orbit.cpp": "70feaf0e493fe4836b0ecd4dc2bc506d54257a004be3528f8c513152e355bd97",
+    "scalar/mixed_slice_measure.cpp": "25ee8fe940eeafa9059f0121209a597289783c9d175c9cb58b301af4797e1859",
+    "slabs/heatbath.cpp": "15437179b5587d753cb1ce443591df84257c486abf50d03f0a4cc2343b512fe6"
+  },
+  "gxx": "g++ (Ubuntu 13.3.0-6ubuntu2~24.04.1) 13.3.0",
+  "build_flags": [
+    "-O3",
+    "-march=native",
+    "-std=c++17"
+  ]
+}

@@ -1,0 +1,98 @@
+{
+  "expanded_event": {
+    "purity_input": "1376971514949849/2000000000000000",
+    "vacuum_probability_lower": 0.80699003035516,
+    "excited_trace_to_vacuum_upper": 0.2391726816747605,
+    "energy_over_Tc_lower_six_decimal": 0.953712,
+    "energy_lattice_lower_six_decimal": 0.238428,
+    "doubled_excited_probability_upper": 0.0541083791172817,
+    "quadrupled_excited_probability_upper": 0.0032615759233196712
+  },
+  "three_box_event": {
+    "purity_input": "1664724041116763/2500000000000000",
+    "vacuum_probability_lower": 0.78800140316212,
+    "excited_trace_to_vacuum_upper": 0.26903327327485016,
+    "energy_over_Tc_lower_six_decimal": 0.87528,
+    "energy_lattice_lower_six_decimal": 0.21882,
+    "doubled_excited_probability_upper": 0.06749377667286002,
+    "quadrupled_excited_probability_upper": 0.005211404460326101
+  },
+  "massless_finite_boxes": [
+    {
+      "purity_input": "8431501677688361/10000000000000000",
+      "vacuum_probability_lower": 0.914216228417495,
+      "excited_trace_to_vacuum_upper": 0.0938331315021572,
+      "energy_over_Tc_lower_six_decimal": 3.154982,
+      "energy_lattice_lower_six_decimal": 0.788745,
+      "doubled_excited_probability_upper": 0.008727811187409989,
+      "quadrupled_excited_probability_upper": 7.751596808052501e-05
+    },
+    {
+      "purity_input": "4751540060003679/5000000000000000",
+      "vacuum_probability_lower": 0.97450395783425,
+      "excited_trace_to_vacuum_upper": 0.026163097605486105,
+      "energy_over_Tc_lower_six_decimal": 4.846679,
+      "energy_lattice_lower_six_decimal": 0.605834,
+      "doubled_excited_probability_upper": 0.0006840394460624614,
+      "quadrupled_excited_probability_upper": 4.68550539393345e-07
+    },
+    {
+      "purity_input": "4751540060003679/5000000000000000",
+      "vacuum_probability_lower": 0.97450395783425,
+      "excited_trace_to_vacuum_upper": 0.026163097605486105,
+      "energy_over_Tc_lower_six_decimal": 2.423339,
+      "energy_lattice_lower_six_decimal": 0.605834,
+      "doubled_excited_probability_upper": 0.0006840394460624614,
+      "quadrupled_excited_probability_upper": 4.68550539393345e-07
+    }
+  ],
+  "calibration_band": {
+    "beta_center": 2.299188,
+    "half_width": 6.1e-05,
+    "center_per_face": 0.6,
+    "faces": 15552,
+    "nominal_union_failure": 0.05,
+    "endpoint_inputs": {
+      "long_absolute_action": {
+        "mean": 62.93354510500867,
+        "se": 0.3524176125837128,
+        "upper": 63.81102256572718
+      },
+      "two_short_exponential": {
+        "mean": 1.004055435703569,
+        "se": 2.2776478065210906e-05,
+        "upper": 1.0041121463940201
+      }
+    },
+    "uniform": {
+      "purity_input": "136600489721/200000000000",
+      "vacuum_probability_lower": 0.80249169294792,
+      "excited_trace_to_vacuum_upper": 0.24611881816064837,
+      "energy_over_Tc_lower_six_decimal": 0.934627,
+      "energy_lattice_lower_six_decimal": 0.233656,
+      "doubled_excited_probability_upper": 0.057114775260694854,
+      "quadrupled_excited_probability_upper": 0.0036558524394122095
+    }
+  },
+  "strong_coupling_example": {
+    "beta": "0.001",
+    "Q": "0.3481141020842919125498626205175113923972592381450743547060983250491988",
+    "boxes": {
+      "8": {
+        "shift_defect_log_upper": "0.00002381309426700273972741993601588235854025508072436745173962851918360714",
+        "negative_log_purity_upper": "0.00004762618853400547945483987203176471708051016144873490347925703836721428",
+        "V_upper": "0.00002381394487794491930312028675663780408599210299520923952745290024077877"
+      },
+      "16": {
+        "shift_defect_log_upper": "1.772073308028621093948855154964801130475099437314317274349875062037386E-11",
+        "negative_log_purity_upper": "3.544146616057242187897710309929602260950198874628634548699750124074772E-11",
+        "V_upper": "1.772073308075724751084916878151174682613883184263094836273002106191782E-11"
+      },
+      "32": {
+        "shift_defect_log_upper": "6.133288689506836361847406721799774841512066831812469480469111624817092E-25",
+        "negative_log_purity_upper": "1.226657737901367272369481344359954968302413366362493896093822324963418E-24",
+        "V_upper": "6.133288689506836361847412364384297166384992608423243030316607384826042E-25"
+      }
+    }
+  }
+}

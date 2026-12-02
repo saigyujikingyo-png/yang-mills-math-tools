@@ -1,0 +1,632 @@
+{
+  "summaries": [
+    "batch-a.json",
+    "batch-b.json"
+  ],
+  "contrasts": [
+    {
+      "difference": -0.0338598812202493,
+      "se": 0.0445233807621539,
+      "df": 5.896598636335059,
+      "t": -0.7604966343667939,
+      "p_two_sided": 0.47625595423409417
+    },
+    {
+      "difference": 0.028659122976065987,
+      "se": 0.04306621867767527,
+      "df": 5.975320651053765,
+      "t": 0.6654664341571819,
+      "p_two_sided": 0.5305856845377277
+    }
+  ],
+  "persistent_drift": [],
+  "suitable_for_pooling": true,
+  "batches": [
+    "production_a",
+    "production_b"
+  ],
+  "L": 5,
+  "N": 5,
+  "beta": 2.299188,
+  "shift": 1,
+  "sampler_sha256": {
+    "scalar/mixed_wilson_measure.cpp": "5c22325e7464b2f285723cec3b50d6b9d8c83cf45da02dad433119157090d7c8",
+    "slabs/heatbath.cpp": "db8cd5f6a0bd117ec6afde2ce279e53ac474ce1b42e34a6c38bd16f0b84d862a"
+  },
+  "paths": [
+    {
+      "log_ratio": 0.0031178212566773666,
+      "se_working": 0.02222734967898922,
+      "df": 7,
+      "se_jackknife": 0.017152496839713805,
+      "se_by_block_sweeps": {
+        "16": 0.01961241963413607,
+        "32": 0.019611450896783997,
+        "64": 0.01980510412950448,
+        "128": 0.020190135393521588,
+        "256": 0.020443999127205573,
+        "512": 0.02036793803554831,
+        "1024": 0.02222734967898922,
+        "2048": 0.02033099139040822
+      },
+      "overlap_range": [
+        0.40824575629384274,
+        0.4196656683417009
+      ],
+      "swap_range": [
+        0.50665283203125,
+        0.5396728515625
+      ],
+      "median_swap": 0.528289794921875,
+      "skip_one_log": -0.006596474361721505,
+      "paired_skip_difference": 0.009714295618398872,
+      "paired_skip_se": 0.0201001236306694,
+      "skip_overlap_min": 0.2473218719309263,
+      "cold_hot": {
+        "cold": 0.015423053920334162,
+        "hot": -0.00924039215313055
+      },
+      "cold_hot_ladder_contrast": {
+        "difference": -0.024611560496412332,
+        "se": 0.03558981141549843,
+        "df": 3.388654747334199,
+        "t": -0.6915338833656939,
+        "p_two_sided": 0.533652936778134
+      },
+      "temporal_halves": [
+        -0.03389598496654145,
+        0.04008699907679336
+      ],
+      "temporal_quarters": [
+        -0.03973665351835454,
+        -0.027996420590604032,
+        0.06477706844319808,
+        0.015413615403218728
+      ],
+      "endpoint_plaquettes": [
+        0.6050259038078009,
+        0.6048818128636453
+      ],
+      "endpoint_plaquette_ses": [
+        0.00010285250090222986,
+        7.879164195212233e-05
+      ],
+      "beta_reweighting": [
+        {
+          "delta_beta": -6.1e-05,
+          "log_ratio_change": 3.300144053968888e-05,
+          "paired_se": 2.808641450296678e-05,
+          "ess_fraction": [
+            0.9999955324432528,
+            0.9999954512718693
+          ]
+        },
+        {
+          "delta_beta": 6.1e-05,
+          "log_ratio_change": -3.292011528327563e-05,
+          "paired_se": 2.8096093789876537e-05,
+          "ess_fraction": [
+            0.9999955338459855,
+            0.9999954523678284
+          ]
+        }
+      ],
+      "last_minus_first_paired": {
+        "difference": 0.07389673420451637,
+        "se": 0.02786736096088639,
+        "df": 7,
+        "p_two_sided": 0.03285904936480591
+      },
+      "ladders": [
+        {
+          "raw": "production_a/path0-chain00.txt.gz",
+          "seed": 1053100007,
+          "hot": false,
+          "warm_sweeps": 4096,
+          "log_ratio": 0.03211670504792519,
+          "halves": [
+            0.03604454199426321,
+            0.028126709915553327
+          ],
+          "round_trips": 453,
+          "min_round_trips_per_label": 21,
+          "max_round_trips_per_label": 33
+        },
+        {
+          "raw": "production_a/path0-chain01.txt.gz",
+          "seed": 1053204736,
+          "hot": true,
+          "warm_sweeps": 4096,
+          "log_ratio": 0.0673883957203758,
+          "halves": [
+            0.03179560897163736,
+            0.10287678742806161
+          ],
+          "round_trips": 449,
+          "min_round_trips_per_label": 22,
+          "max_round_trips_per_label": 34
+        },
+        {
+          "raw": "production_a/path0-chain02.txt.gz",
+          "seed": 1053309465,
+          "hot": false,
+          "warm_sweeps": 4096,
+          "log_ratio": 0.024924383063648747,
+          "halves": [
+            -0.008170898716323372,
+            0.05783073310585163
+          ],
+          "round_trips": 438,
+          "min_round_trips_per_label": 21,
+          "max_round_trips_per_label": 31
+        },
+        {
+          "raw": "production_a/path0-chain03.txt.gz",
+          "seed": 1053414194,
+          "hot": true,
+          "warm_sweeps": 4096,
+          "log_ratio": -0.044735227604943084,
+          "halves": [
+            -0.07215026147944048,
+            -0.016902477237170643
+          ],
+          "round_trips": 461,
+          "min_round_trips_per_label": 23,
+          "max_round_trips_per_label": 31
+        },
+        {
+          "raw": "production_b/path0-chain00.txt.gz",
+          "seed": 1157100007,
+          "hot": false,
+          "warm_sweeps": 8192,
+          "log_ratio": -0.008051035510680649,
+          "halves": [
+            -0.1180732027678646,
+            0.10195862387494792
+          ],
+          "round_trips": 439,
+          "min_round_trips_per_label": 21,
+          "max_round_trips_per_label": 32
+        },
+        {
+          "raw": "production_b/path0-chain01.txt.gz",
+          "seed": 1157204736,
+          "hot": true,
+          "warm_sweeps": 8192,
+          "log_ratio": 0.026312791157514503,
+          "halves": [
+            -0.03503728057760114,
+            0.08766433896839043
+          ],
+          "round_trips": 433,
+          "min_round_trips_per_label": 21,
+          "max_round_trips_per_label": 33
+        },
+        {
+          "raw": "production_b/path0-chain02.txt.gz",
+          "seed": 1157309465,
+          "hot": false,
+          "warm_sweeps": 8192,
+          "log_ratio": 0.012530673690990035,
+          "halves": [
+            0.03018874903179114,
+            -0.005368216951606719
+          ],
+          "round_trips": 425,
+          "min_round_trips_per_label": 20,
+          "max_round_trips_per_label": 30
+        },
+        {
+          "raw": "production_b/path0-chain03.txt.gz",
+          "seed": 1157414194,
+          "hot": true,
+          "warm_sweeps": 8192,
+          "log_ratio": -0.08589147496671323,
+          "halves": [
+            -0.1357474559390095,
+            -0.036162824950443984
+          ],
+          "round_trips": 462,
+          "min_round_trips_per_label": 21,
+          "max_round_trips_per_label": 32
+        }
+      ],
+      "measured_sweeps_per_ladder": 16384,
+      "stride": 4,
+      "windows": 17
+    },
+    {
+      "log_ratio": -0.006124842137360531,
+      "se_working": 0.021438216334383108,
+      "df": 7,
+      "se_jackknife": 0.016711157221540318,
+      "se_by_block_sweeps": {
+        "16": 0.019875686633771074,
+        "32": 0.020016533074554352,
+        "64": 0.01989512202428624,
+        "128": 0.019949114196589735,
+        "256": 0.020127033334568153,
+        "512": 0.019549069502871576,
+        "1024": 0.02070684068223403,
+        "2048": 0.021438216334383108
+      },
+      "overlap_range": [
+        0.40815323263048503,
+        0.4197074207034713
+      ],
+      "swap_range": [
+        0.50640869140625,
+        0.5404815673828125
+      ],
+      "median_swap": 0.5293502807617188,
+      "skip_one_log": 0.011655718570676044,
+      "paired_skip_difference": -0.017780560708036575,
+      "paired_skip_se": 0.02296171491505465,
+      "skip_overlap_min": 0.24731249107141628,
+      "cold_hot": {
+        "cold": -0.0310606552419177,
+        "hot": 0.018822493646148963
+      },
+      "cold_hot_ladder_contrast": {
+        "difference": 0.04983468605026453,
+        "se": 0.02981714968494636,
+        "df": 5.736606907764569,
+        "t": 1.671343055148706,
+        "p_two_sided": 0.1479571718439455
+      },
+      "temporal_halves": [
+        0.011437322482890977,
+        -0.023667002987303398
+      ],
+      "temporal_quarters": [
+        0.01629748124111785,
+        0.006629322314840813,
+        0.005557065733488464,
+        -0.052909519760789614
+      ],
+      "endpoint_plaquettes": [
+        0.604847268071867,
+        0.6049412333621764
+      ],
+      "endpoint_plaquette_ses": [
+        9.032031378993084e-05,
+        7.582850524250547e-05
+      ],
+      "beta_reweighting": [
+        {
+          "delta_beta": -6.1e-05,
+          "log_ratio_change": -2.1500663319655097e-05,
+          "paired_se": 2.6058704843959762e-05,
+          "ess_fraction": [
+            0.9999954445811721,
+            0.9999954569704077
+          ]
+        },
+        {
+          "delta_beta": 6.1e-05,
+          "log_ratio_change": 2.148854847685124e-05,
+          "paired_se": 2.6052998806991586e-05,
+          "ess_fraction": [
+            0.9999954465570582,
+            0.999995458397469
+          ]
+        }
+      ],
+      "last_minus_first_paired": {
+        "difference": -0.035210858955851965,
+        "se": 0.0493309232991993,
+        "df": 7,
+        "p_two_sided": 0.4984714346983521
+      },
+      "ladders": [
+        {
+          "raw": "production_a/path1-chain00.txt.gz",
+          "seed": 1063100026,
+          "hot": false,
+          "warm_sweeps": 4096,
+          "log_ratio": 0.00817751321310034,
+          "halves": [
+            0.027738210088863013,
+            -0.011446816103977575
+          ],
+          "round_trips": 482,
+          "min_round_trips_per_label": 24,
+          "max_round_trips_per_label": 34
+        },
+        {
+          "raw": "production_a/path1-chain01.txt.gz",
+          "seed": 1063204755,
+          "hot": true,
+          "warm_sweeps": 4096,
+          "log_ratio": 0.0363925761915711,
+          "halves": [
+            0.11079330626841966,
+            -0.03793563081247342
+          ],
+          "round_trips": 457,
+          "min_round_trips_per_label": 22,
+          "max_round_trips_per_label": 32
+        },
+        {
+          "raw": "production_a/path1-chain02.txt.gz",
+          "seed": 1063309484,
+          "hot": false,
+          "warm_sweeps": 4096,
+          "log_ratio": -0.09442993843246228,
+          "halves": [
+            -0.1070325443039879,
+            -0.08173513755200634
+          ],
+          "round_trips": 456,
+          "min_round_trips_per_label": 21,
+          "max_round_trips_per_label": 37
+        },
+        {
+          "raw": "production_a/path1-chain03.txt.gz",
+          "seed": 1063414213,
+          "hot": true,
+          "warm_sweeps": 4096,
+          "log_ratio": -0.032025185846939586,
+          "halves": [
+            -0.10983654728820014,
+            0.0456352284962227
+          ],
+          "round_trips": 464,
+          "min_round_trips_per_label": 22,
+          "max_round_trips_per_label": 37
+        },
+        {
+          "raw": "production_b/path1-chain00.txt.gz",
+          "seed": 1167100026,
+          "hot": false,
+          "warm_sweeps": 8192,
+          "log_ratio": -0.001225767487420093,
+          "halves": [
+            -0.0008763586188971217,
+            -0.0016961836079074644
+          ],
+          "round_trips": 459,
+          "min_round_trips_per_label": 23,
+          "max_round_trips_per_label": 31
+        },
+        {
+          "raw": "production_b/path1-chain01.txt.gz",
+          "seed": 1167204755,
+          "hot": true,
+          "warm_sweeps": 8192,
+          "log_ratio": 0.05473130724408026,
+          "halves": [
+            0.15417580967621447,
+            -0.044841456925151846
+          ],
+          "round_trips": 437,
+          "min_round_trips_per_label": 20,
+          "max_round_trips_per_label": 34
+        },
+        {
+          "raw": "production_b/path1-chain02.txt.gz",
+          "seed": 1167309484,
+          "hot": false,
+          "warm_sweeps": 8192,
+          "log_ratio": -0.03671627100089747,
+          "halves": [
+            0.0651909218805029,
+            -0.13849034635073565
+          ],
+          "round_trips": 461,
+          "min_round_trips_per_label": 23,
+          "max_round_trips_per_label": 35
+        },
+        {
+          "raw": "production_b/path1-chain03.txt.gz",
+          "seed": 1167414213,
+          "hot": true,
+          "warm_sweeps": 8192,
+          "log_ratio": 0.016045582904666844,
+          "halves": [
+            -0.04830278688050793,
+            0.08067348203162084
+          ],
+          "round_trips": 473,
+          "min_round_trips_per_label": 21,
+          "max_round_trips_per_label": 32
+        }
+      ],
+      "measured_sweeps_per_ladder": 16384,
+      "stride": 4,
+      "windows": 17
+    }
+  ],
+  "common_axis_endpoint_plaquette_second_path_minus_first": {
+    "difference": -3.4544791778334805e-05,
+    "se": 0.0001198577570481903,
+    "df": 13.746811159295055,
+    "t": -0.28821490264034927,
+    "p_two_sided": 0.7774820971478679
+  },
+  "beta_scale_sensitivity": [
+    {
+      "delta_beta": -6.1e-05,
+      "u_change": -1.3629767413241272e-05,
+      "cauchy_linearized_working_se": 9.623750129076399e-06
+    },
+    {
+      "delta_beta": 6.1e-05,
+      "u_change": 1.3606398789608749e-05,
+      "cauchy_linearized_working_se": 9.62430450422438e-06
+    }
+  ],
+  "log_ratios": [
+    0.0031178212566773666,
+    -0.006124842137360531
+  ],
+  "log_covariance": [
+    [
+      0.0004940550737520622,
+      0.0
+    ],
+    [
+      0.0,
+      0.0004595971195998107
+    ]
+  ],
+  "df_by_path": [
+    7,
+    7
+  ],
+  "joint_order": [
+    "Zaxis/Z",
+    "Zdiag/Zaxis",
+    "Zdiag/Z",
+    "u",
+    "D",
+    "1+2Rx+Rxy"
+  ],
+  "joint_point": [
+    1.0031226867166023,
+    0.9938938764725687,
+    0.996997495678342,
+    -0.002310096603485674,
+    -0.009247877754862688,
+    4.0032428691115465
+  ],
+  "joint_covariance": [
+    [
+      0.000497145449800378,
+      0.0,
+      0.0004941098182727964,
+      -0.0001240850850488664,
+      -0.0005001810813279595,
+      0.0014884007178735522
+    ],
+    [
+      0.0,
+      0.0004540015419907466,
+      0.0004554192465752381,
+      0.00011402538490781595,
+      0.0004554192465752381,
+      0.0004554192465752381
+    ],
+    [
+      0.0004941098182727965,
+      0.0004554192465752381,
+      0.0009479341008933098,
+      -8.945955729023147e-06,
+      -4.02855356522832e-05,
+      0.0019361537374389026
+    ],
+    [
+      -0.00012408508504886638,
+      0.00011402538490781595,
+      -8.945955729023134e-06,
+      5.9609236581915386e-05,
+      0.00023922421436870964,
+      -0.00025711612582675586
+    ],
+    [
+      -0.0005001810813279595,
+      0.0004554192465752381,
+      -4.02855356522832e-05,
+      0.0002392242143687097,
+      0.0009600766270036359,
+      -0.0010406476983082023
+    ],
+    [
+      0.0014884007178735522,
+      0.0004554192465752381,
+      0.0019361537374389024,
+      -0.00025711612582675586,
+      -0.001040647698308202,
+      0.0049129551731860064
+    ]
+  ],
+  "joint_se": [
+    0.022296758728577074,
+    0.021307311937237568,
+    0.030788538466340193,
+    0.007720701819259398,
+    0.030985103307938733,
+    0.07009247586714287
+  ],
+  "class_order": [
+    "ordinary",
+    "all_axis",
+    "face_diagonal"
+  ],
+  "class_probabilities": [
+    0.2497974848630489,
+    0.5011550483017428,
+    0.2490474668352083
+  ],
+  "class_covariance": [
+    [
+      1.912912242709811e-05,
+      -8.021866727699804e-06,
+      -1.1107255699398306e-05
+    ],
+    [
+      -8.021866727699804e-06,
+      1.4902309145478843e-05,
+      -6.8804424177790385e-06
+    ],
+    [
+      -1.1107255699398308e-05,
+      -6.880442417779039e-06,
+      1.7987698117177344e-05
+    ]
+  ],
+  "grad_u": [
+    -0.2503745411843903,
+    0.24962279054245104
+  ],
+  "u": -0.002310096603485674,
+  "u_se": 0.007720701819259398,
+  "u_linear_two_sided_95": [
+    -0.020566655360125786,
+    0.015946462153154435
+  ],
+  "u_bounds": {
+    "95": {
+      "alpha": 0.05,
+      "lower_log_axis": -0.04944150882994653,
+      "upper_log_next": 0.04456848410532689,
+      "min_cosine": -0.8090169943749473,
+      "upper_rectangle": 0.02349965517869751,
+      "upper_momentum": 0.02240846580658112,
+      "upper": 0.02240846580658112
+    },
+    "97.5": {
+      "alpha": 0.025,
+      "lower_log_axis": -0.060035508324422254,
+      "upper_log_next": 0.05478636686188429,
+      "min_cosine": -0.8090169943749473,
+      "upper_rectangle": 0.028699307593915035,
+      "upper_momentum": 0.02722116603042446,
+      "upper": 0.02722116603042446
+    },
+    "99": {
+      "alpha": 0.01,
+      "lower_log_axis": -0.07466641768931447,
+      "upper_log_next": 0.06889783784979987,
+      "min_cosine": -0.8090169943749473,
+      "upper_rectangle": 0.0358777376782138,
+      "upper_momentum": 0.0338732271414864,
+      "upper": 0.0338732271414864
+    }
+  },
+  "size_comparison": {
+    "three_archive": "mixed_wilson_measure_data/calibrated-t3.json",
+    "three_u": 0.011418244273257664,
+    "three_se": 0.002376773675988396,
+    "five_minus_three": -0.013728340876743338,
+    "se": 0.008078260313259703,
+    "welch_df": 16.683734251445546,
+    "linear_two_sided_95": [
+      -0.030796625232825427,
+      0.0033399434793387524
+    ],
+    "old_one_sided_lower_97p5": 0.003049334976558011,
+    "five_one_sided_upper_97p5": 0.02722116603042446,
+    "physical_upper_five_minus_three_95": 0.024171831053866447
+  }
+}

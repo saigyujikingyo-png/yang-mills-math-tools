@@ -1,0 +1,112 @@
+{
+  "angular_variable": "SU(2) ~ S^3, degrees n=0..D",
+  "rational_total_error_target": "1/1000000",
+  "grids": {
+    "L12_beta2.299188": {
+      "site_count": 1728,
+      "chords": 3457,
+      "completed_faces": {
+        "0": {
+          "edges": 3,
+          "degree": 66,
+          "harmonic_dimension": 102510,
+          "log_bias_upper": "1.6308417E-10"
+        },
+        "1": {
+          "edges": 1757,
+          "degree": 58,
+          "harmonic_dimension": 70210,
+          "log_bias_upper": "2.6030265E-10"
+        },
+        "2": {
+          "edges": 1665,
+          "degree": 51,
+          "harmonic_dimension": 48230,
+          "log_bias_upper": "1.1293409E-10"
+        },
+        "3": {
+          "edges": 31,
+          "degree": 42,
+          "harmonic_dimension": 27434,
+          "log_bias_upper": "2.5077696E-10"
+        },
+        "4": {
+          "edges": 1,
+          "degree": 33,
+          "harmonic_dimension": 13685,
+          "log_bias_upper": "2.7021073E-10"
+        }
+      },
+      "total_signed_entropy_error_upper": "6.539206E-7"
+    },
+    "L24_beta2.510363": {
+      "site_count": 13824,
+      "chords": 27649,
+      "completed_faces": {
+        "0": {
+          "edges": 3,
+          "degree": 72,
+          "harmonic_dimension": 132349,
+          "log_bias_upper": "2.850003E-11"
+        },
+        "1": {
+          "edges": 13889,
+          "degree": 64,
+          "harmonic_dimension": 93665,
+          "log_bias_upper": "2.355240E-11"
+        },
+        "2": {
+          "edges": 13689,
+          "degree": 56,
+          "harmonic_dimension": 63365,
+          "log_bias_upper": "1.306370E-11"
+        },
+        "3": {
+          "edges": 67,
+          "degree": 47,
+          "harmonic_dimension": 38024,
+          "log_bias_upper": "1.155569E-11"
+        },
+        "4": {
+          "edges": 1,
+          "degree": 37,
+          "harmonic_dimension": 19019,
+          "log_bias_upper": "1.312466E-11"
+        }
+      },
+      "total_signed_entropy_error_upper": "5.068211E-7"
+    }
+  },
+  "independent_mixture_checks": [
+    {
+      "completed": 0,
+      "degree": 35,
+      "min_ratio": 0.8513363774998178,
+      "uniform_floor": 0.8369239571762375
+    },
+    {
+      "completed": 1,
+      "degree": 30,
+      "min_ratio": 0.9263417143540656,
+      "uniform_floor": 0.8585540437256162
+    },
+    {
+      "completed": 2,
+      "degree": 25,
+      "min_ratio": 0.8974494962871172,
+      "uniform_floor": 0.8840802282458354
+    },
+    {
+      "completed": 3,
+      "degree": 20,
+      "min_ratio": 0.9415340589886965,
+      "uniform_floor": 0.9144024321485836
+    },
+    {
+      "completed": 4,
+      "degree": 15,
+      "min_ratio": 0.9853191816376958,
+      "uniform_floor": 0.949805508620932
+    }
+  ]
+}

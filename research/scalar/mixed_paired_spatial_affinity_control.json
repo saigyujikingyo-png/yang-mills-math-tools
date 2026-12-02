@@ -1,0 +1,61 @@
+{
+  "finite": {
+    "purity": 0.8395427195852085,
+    "geometric_prefix_losses": [
+      0.020597125861475624,
+      0.027783157034194112,
+      0.03608299938424378
+    ],
+    "ordinary_prefix_losses": [
+      0.020597125861475624,
+      0.028327953440139265,
+      0.038973362943637575
+    ],
+    "tilted_prefix_losses": [
+      0.020597125861475624,
+      0.027918560254287347,
+      0.03679320403268319
+    ],
+    "ordinary_purity_lower": 0.8319292516586371
+  },
+  "six_full_continuum_real_gaussian_fields_x8": {
+    "sum_ordinary_losses": [
+      "0.028842727993420685846900155009828791322664183438212",
+      "0.028842727994142731745337655009828791322664215332429"
+    ],
+    "lower_using_ordinary_prefix": "0.94314644696985864131917447607496215093713298795755",
+    "lower_using_geometric_prefix": "0.94394390162870319168576584064904025501312791535459"
+  },
+  "single_field_boundary_covariance": [
+    {
+      "m": 6,
+      "true_boundary_averaged_KL": 0.06346374945839017,
+      "two_fixed_uniform_boundaries_KL": 6.115445810102745,
+      "true_zero_mode_spatial_average_difference_variance": 0.0003615319394752535
+    },
+    {
+      "m": 12,
+      "true_boundary_averaged_KL": 0.026030708321627707,
+      "two_fixed_uniform_boundaries_KL": 15.012265176905103,
+      "true_zero_mode_spatial_average_difference_variance": 0.00010301829448820209
+    },
+    {
+      "m": 24,
+      "true_boundary_averaged_KL": 0.02076883502277757,
+      "two_fixed_uniform_boundaries_KL": 52.016776961449644,
+      "true_zero_mode_spatial_average_difference_variance": 2.6776275423234366e-05
+    },
+    {
+      "m": 48,
+      "true_boundary_averaged_KL": 0.01960677826355104,
+      "two_fixed_uniform_boundaries_KL": 200.39095740592163,
+      "true_zero_mode_spatial_average_difference_variance": 6.7628363350995095e-06
+    },
+    {
+      "m": 96,
+      "true_boundary_averaged_KL": 0.019324816670773556,
+      "two_fixed_uniform_boundaries_KL": 793.9768078873899,
+      "true_zero_mode_spatial_average_difference_variance": 1.6950907304615505e-06
+    }
+  ]
+}

@@ -1,0 +1,77 @@
+{
+  "star": [
+    {
+      "degree": 1,
+      "nodes": 128,
+      "rational": "15625/64",
+      "relative_error": 4.440892098500626e-16
+    },
+    {
+      "degree": 2,
+      "nodes": 784,
+      "rational": "16165514489059/4697620480",
+      "relative_error": 8.881784197001252e-16
+    },
+    {
+      "degree": 3,
+      "nodes": 2000,
+      "rational": "95318143101925915/7696581394432",
+      "relative_error": 2.220446049250313e-16
+    }
+  ],
+  "spectra": [
+    {
+      "degree": 1,
+      "nodes": 16,
+      "ordered_spectrum_error": 4.640385298237959e-17,
+      "largest_extra_abs_eigenvalue": 2.770012631765154e-16,
+      "center_trace_error": 1.1102230246251565e-16
+    },
+    {
+      "degree": 2,
+      "nodes": 128,
+      "ordered_spectrum_error": 2.1442003785032172e-17,
+      "largest_extra_abs_eigenvalue": 8.053897544397055e-16,
+      "center_trace_error": 1.9984014443252818e-15
+    },
+    {
+      "degree": 3,
+      "nodes": 300,
+      "ordered_spectrum_error": 5.2004434829625024e-17,
+      "largest_extra_abs_eigenvalue": 1.455495533048889e-15,
+      "center_trace_error": 9.992007221626409e-16
+    },
+    {
+      "degree": 4,
+      "nodes": 784,
+      "ordered_spectrum_error": 3.087265686152474e-17,
+      "largest_extra_abs_eigenvalue": 4.759217594018224e-15,
+      "center_trace_error": 4.551914400963142e-15
+    }
+  ],
+  "unmodified_frames": [
+    {
+      "degree": 1,
+      "nodes": 16,
+      "polynomial_absolute_error": 6.661338147750939e-16,
+      "unmodified_ratio_error": 0.0008930282954847224,
+      "unmodified_ratio_bound": 0.36081604172419945,
+      "lowest_matrix_eigenvalue": -1.325447803011063e-16
+    },
+    {
+      "degree": 2,
+      "nodes": 72,
+      "polynomial_absolute_error": 4.524684398918501e-16,
+      "unmodified_ratio_error": 4.0502391446142576e-05,
+      "unmodified_ratio_bound": 0.05755071186788275,
+      "lowest_matrix_eigenvalue": -2.0170866689052263e-16
+    }
+  ],
+  "fine_box": {
+    "degree": 31,
+    "incidence_degree": 186,
+    "nodes_per_link": 1661168,
+    "face_tail_upper": 7.855223662581045e-16,
+    "normalized_level_error_upper": 4.072147946682014e-12
+  }
+}

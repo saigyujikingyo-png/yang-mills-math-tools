@@ -1,0 +1,216 @@
+{
+  "wilson": {
+    "L_upper": 0.32261719774532455,
+    "one_edge_loss_lower": 0.1091718589513549,
+    "quarter_arc_fourth_root_upper": 0.7536537746659236,
+    "first_survival_upper": 0.7688253903500106,
+    "mismatch_lower": [
+      0.12317311266703818,
+      0.017749781081900468,
+      0.47143769691940074
+    ],
+    "average_lower": 0.20412019688944646
+  },
+  "dense": [
+    {
+      "order": 2,
+      "n": 12,
+      "theta": 0.3333333333333333,
+      "log_curvature": 0.1210897602058347,
+      "terminal": 0.04531328607330938,
+      "rows": [
+        {
+          "b": 3,
+          "absolute_arc": 0.18219775894089874,
+          "curvature_upper": 0.8321560413133907,
+          "positive_survival": 0.3822721784651213,
+          "mismatch": 0.38229881997386334,
+          "cycle": {
+            "ell": 2,
+            "positive": 0.04531328607330938,
+            "signed": 0.04531328607330938,
+            "ratio": 1.0
+          }
+        },
+        {
+          "b": 4,
+          "absolute_arc": 0.10764457801171183,
+          "curvature_upper": 0.3770978806740834,
+          "positive_survival": 0.1729340650557107,
+          "mismatch": 0.3293695242563234,
+          "cycle": null
+        },
+        {
+          "b": 5,
+          "absolute_arc": 0.06695011754907937,
+          "curvature_upper": 0.1429314131173001,
+          "positive_survival": 0.08926185615650017,
+          "mismatch": 0.28629335776852877,
+          "cycle": null
+        },
+        {
+          "b": 6,
+          "absolute_arc": 0.0453132860733094,
+          "curvature_upper": 0.04531328607330938,
+          "positive_survival": 0.051960207086931796,
+          "mismatch": 0.2461777738866256,
+          "cycle": null
+        }
+      ]
+    },
+    {
+      "order": 3,
+      "n": 12,
+      "theta": 0.3333333333333333,
+      "log_curvature": 0.22094175912498953,
+      "terminal": 0.005502392905253943,
+      "rows": [
+        {
+          "b": 3,
+          "absolute_arc": 0.05081778712956007,
+          "curvature_upper": 0.6676566977460945,
+          "positive_survival": 0.2953301067894657,
+          "mismatch": 0.4567138466984251,
+          "cycle": {
+            "ell": 2,
+            "positive": 0.0038915761443412576,
+            "signed": 0.0023213220069039967,
+            "ratio": 1.6764482190609766
+          }
+        },
+        {
+          "b": 4,
+          "absolute_arc": 0.020819571934650685,
+          "curvature_upper": 0.18228111788946658,
+          "positive_survival": 0.0917136783761318,
+          "mismatch": 0.4434380356347968,
+          "cycle": null
+        },
+        {
+          "b": 5,
+          "absolute_arc": 0.00973766198686306,
+          "curvature_upper": 0.03681921114684781,
+          "positive_survival": 0.030116243394558193,
+          "mismatch": 0.42936067102793773,
+          "cycle": null
+        },
+        {
+          "b": 6,
+          "absolute_arc": 0.005502392905253931,
+          "curvature_upper": 0.005502392905253943,
+          "positive_survival": 0.010770844010255784,
+          "mismatch": 0.4086474227019933,
+          "cycle": null
+        }
+      ]
+    }
+  ],
+  "hidden": [
+    {
+      "period": 16,
+      "soft": false,
+      "log10_heat_curvature": -42.7972415924387,
+      "old_log_K_squared_per_period": 1.25,
+      "terminal_exponent": 0.44,
+      "positive_exponent": 0.3326556750193547,
+      "first_half_mean_loss": 0.491961011571949
+    },
+    {
+      "period": 64,
+      "soft": false,
+      "log10_heat_curvature": -1094.521749285346,
+      "old_log_K_squared_per_period": 1.25,
+      "terminal_exponent": 0.44,
+      "positive_exponent": 0.34652390940984606,
+      "first_half_mean_loss": 0.49999829678298313
+    },
+    {
+      "period": 256,
+      "soft": false,
+      "log10_heat_curvature": -19172.88198025323,
+      "old_log_K_squared_per_period": 1.25,
+      "terminal_exponent": 0.44,
+      "positive_exponent": 0.346573590279771,
+      "first_half_mean_loss": 0.5
+    },
+    {
+      "period": 16,
+      "soft": true,
+      "log10_heat_curvature": -42.7972415924387,
+      "old_log_K_squared_per_period": 1.25,
+      "terminal_exponent": 0.0625,
+      "positive_exponent": 0.062237330428045884,
+      "first_half_mean_loss": 0.16577691665635283
+    },
+    {
+      "period": 64,
+      "soft": true,
+      "log10_heat_curvature": -1094.521749285346,
+      "old_log_K_squared_per_period": 1.25,
+      "terminal_exponent": 0.015625,
+      "positive_exponent": 0.01562112467061849,
+      "first_half_mean_loss": 0.043531052393243036
+    },
+    {
+      "period": 256,
+      "soft": true,
+      "log10_heat_curvature": -19172.88198025323,
+      "old_log_K_squared_per_period": 1.25,
+      "terminal_exponent": 0.00390625,
+      "positive_exponent": 0.003906190161534833,
+      "first_half_mean_loss": 0.010976009962731332
+    }
+  ],
+  "free": {
+    "theta": 0.5,
+    "multiple": 2,
+    "curvature": 0.5170203879497035,
+    "heat_log": [
+      1.4090054092691369,
+      0.47079372789479285,
+      0.1454315289952151
+    ],
+    "frequency_cube_radius": 9,
+    "signed_checks": [
+      {
+        "period": 32,
+        "scaled_sixth_weight": 0.0008082459998587503,
+        "physical_exponent": 0.6577087560066096
+      },
+      {
+        "period": 128,
+        "scaled_sixth_weight": 0.000818035911326868,
+        "physical_exponent": 0.22931567647944434
+      },
+      {
+        "period": 512,
+        "scaled_sixth_weight": 0.000818652773839669,
+        "physical_exponent": 0.07357308391155379
+      }
+    ]
+  },
+  "ultralocal": [
+    {
+      "period": 16,
+      "terminal_u": 0.056560592678303975,
+      "terminal_exponent": 0.1795276736684447,
+      "ratio_to_one_particle": 1.0873023949903478,
+      "log10_of_negative_log_registration_error_lower": 7.62098636734638
+    },
+    {
+      "period": 64,
+      "terminal_u": 1.0342680023930867e-12,
+      "terminal_exponent": 0.4312082372420458,
+      "ratio_to_one_particle": 1.0000000000017237,
+      "log10_of_negative_log_registration_error_lower": 36.805575608883494
+    },
+    {
+      "period": 256,
+      "terminal_u": 6.167210153321878e-61,
+      "terminal_exponent": 0.5415564222661444,
+      "ratio_to_one_particle": 1.0,
+      "log10_of_negative_log_registration_error_lower": 153.54393234447758
+    }
+  ],
+  "finite_twisted_orbit_error": 2.220446049250313e-16
+}

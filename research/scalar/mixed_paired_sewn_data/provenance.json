@@ -1,0 +1,38 @@
+{
+  "sha256": {
+    "scalar/mixed_paired_sewn.py": "63aac93bf3a425d1783ad7b50010fe6f78c050edb0de46f74c1391959c01fa15",
+    "scalar/mixed_paired_sewn_data/a/ladder00.txt.gz": "c0360273d74490b825b85271777baeed72441bfba067669dd833726614dc0b7f",
+    "scalar/mixed_paired_sewn_data/a/ladder01.txt.gz": "956ba4988076e94606b4b90d2b24287a472e6838bbb2072cd992b86fbffc3c0e",
+    "scalar/mixed_paired_sewn_data/a/ladder02.txt.gz": "ce21cf6f2ba1028dca9ab72ece54f78552e0505269c75c73830e72c05364fac3",
+    "scalar/mixed_paired_sewn_data/a/ladder03.txt.gz": "2ba3d5275da61bfb983031232dfe3f651777a1e9eda58d9a3ae182ed1cab1e2d",
+    "scalar/mixed_paired_sewn_data/a.json": "baa55bfbda0d73e66fb66c1ab60f8f30e7669aeb07599fb1a14ce6deee6e5dc7",
+    "scalar/mixed_paired_sewn_data/b/ladder00.txt.gz": "64c2ec22e5147f77d1ffd6335fafc0e912d28b028e56b17f848432a91a41852a",
+    "scalar/mixed_paired_sewn_data/b/ladder01.txt.gz": "5385163c1ff8d7055f1bf4997c28e02dcb8536bd1869ef76565249a6c78350a2",
+    "scalar/mixed_paired_sewn_data/b/ladder02.txt.gz": "10b21fedecb8e4435c447d61f04ff2a04b1c2d165acb4cdda65da8d2a77ca17d",
+    "scalar/mixed_paired_sewn_data/b/ladder03.txt.gz": "b524a54eb14b19a8b03fe883e383dd6be9df8fc6f24b8b3f16420f317f70ac52",
+    "scalar/mixed_paired_sewn_data/b.json": "ee147066e50e0ae3861b9117862cad6c33b0039fe111318d63839ef666a4ed4b",
+    "scalar/mixed_paired_sewn_data/combined.json": "424ae8ab067673fc741c06405d25ef37e7c96f1f48c3c2b9e99f1c612102b541",
+    "scalar/mixed_paired_sewn_data/design.md": "164b617278923eeab74226f8a3fd1239c44611a99f534d8317795903d7038037",
+    "scalar/mixed_paired_sewn_data/pilot/ladder00.txt.gz": "cb269a894e27646e444ed5cf92729bec98aa055aa9d8885a9441de0a7286a268",
+    "scalar/mixed_paired_sewn_data/pilot/ladder01.txt.gz": "d14d0d083f57ab62299e2cceaf0e4c86ef0261de6296a8dddaecc35be859166e",
+    "scalar/mixed_paired_sewn_data/pilot/ladder02.txt.gz": "0f479dc269ce3ef3ae4f8d18b26d9a52ebb4187fe3a3755f83fedabd791eba0f",
+    "scalar/mixed_paired_sewn_data/pilot/ladder03.txt.gz": "9d4aff9665d9017b020dceb5cf54f505aebe553b1a951c3d148f8a0c5506e87e",
+    "scalar/mixed_paired_sewn_data/pilot.json": "c9ffd19d864577854db5cb013bdb72012fcbd789be1e1a52d5be1af41f249ce5",
+    "scalar/mixed_paired_sewn_data/sampler-source.cpp.gz": "f8674650c8bfcb7fc82246ee4b6b98f187d77f47d00963a4558055267fc18de1",
+    "scalar/mixed_paired_sewn_data/validation-plan.md": "aaac4ee9dd18ac32a0c5fe83c84f74061350e96241afd1c161bb845fbd4a826e",
+    "scalar/mixed_wilson_measure.py": "0128341af98cc04543f9a052e4d899f1c293c33e36a20b3711a89ff6adaba968",
+    "slabs/heatbath.cpp": "db8cd5f6a0bd117ec6afde2ce279e53ac474ce1b42e34a6c38bd16f0b84d862a"
+  },
+  "uncompressed_sampler_sha256": "8e7eb83926cdc77ec3d89d2d181802767f0025ed85798daa58eadfab55ccc143",
+  "production_executable_sha256": "8721485ea9b837582230943356401ba81c2b672680da5fba947674b7645533e9",
+  "compiler": "g++ (Ubuntu 13.3.0-6ubuntu2~24.04.1) 13.3.0",
+  "geometry_checks": [
+    "L 2 T 3 degrees 208 endpoint 2.66454e-15 every link 1.22125e-15 gauge 5.55112e-15 slope 0 unused Haar field 0",
+    "L 6 T 10 degrees 17712 endpoint 2.27374e-13 every link 3.55271e-15 gauge 4.26326e-14 slope 0 unused Haar field 0"
+  ],
+  "replay": {
+    "file": "pilot/ladder00.txt.gz",
+    "rows": "headers 2 plus first two full data rows (sweeps 4, 8); both data rows exactly match",
+    "data_sha256": "715476fc5ab696235631359decd9deb73e33b18049cfa604728974d5a4eeafba"
+  }
+}

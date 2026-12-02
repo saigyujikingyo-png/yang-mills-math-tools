@@ -1,0 +1,146 @@
+{
+  "primary": {
+    "quantities": [
+      "radius1_lower",
+      "radius1_upper",
+      "radius2_upper",
+      "radius3_upper"
+    ],
+    "estimate": [
+      0.0002842622185331089,
+      0.00028875355756990056,
+      1.7781215760156016e-05,
+      3.0478781619495133e-06
+    ],
+    "chain_jackknife_se": [
+      4.623706332372091e-06,
+      3.620598310937223e-06,
+      7.268655876562429e-06,
+      7.775955996773849e-06
+    ],
+    "radius1_working_lower": 0.00027408550951097635,
+    "radius3_working_upper": 2.016264191630677e-05,
+    "retention_upper": 0.07356332683285947
+  },
+  "diagnostics": {
+    "cold": {
+      "quantities": [
+        "radius1_lower",
+        "radius1_upper",
+        "radius2_upper",
+        "radius3_upper"
+      ],
+      "estimate": [
+        0.0002854281820710937,
+        0.0002919152746914706,
+        1.9124552301590914e-05,
+        1.2613480714036422e-05
+      ],
+      "chain_jackknife_se": [
+        8.240816886736649e-06,
+        6.204723776013633e-06,
+        1.1665904199764456e-05,
+        8.089752610670365e-06
+      ],
+      "radius1_working_lower": 0.0002642444878631805,
+      "radius3_working_upper": 3.340885183773233e-05,
+      "retention_upper": 0.1264315941191199
+    },
+    "hot": {
+      "quantities": [
+        "radius1_lower",
+        "radius1_upper",
+        "radius2_upper",
+        "radius3_upper"
+      ],
+      "estimate": [
+        0.0002830249396628402,
+        0.0002855205251160468,
+        1.636656388643739e-05,
+        -6.58903972242112e-06
+      ],
+      "chain_jackknife_se": [
+        5.729290759157155e-06,
+        4.487294172487888e-06,
+        9.942508580716897e-06,
+        1.2494662044397358e-05
+      ],
+      "radius1_working_lower": 0.00026829732890066617,
+      "radius3_working_upper": 2.5529511583546317e-05,
+      "retention_upper": 0.09515380450544221
+    },
+    "early": {
+      "quantities": [
+        "radius1_lower",
+        "radius1_upper",
+        "radius2_upper",
+        "radius3_upper"
+      ],
+      "estimate": [
+        0.0002794944195992082,
+        0.00028164532206067036,
+        1.8977971032163116e-05,
+        -3.131052376668044e-06
+      ],
+      "chain_jackknife_se": [
+        8.77918859898186e-06,
+        8.14871617884455e-06,
+        8.49123666861288e-06,
+        8.173055086533785e-06
+      ],
+      "radius1_working_lower": 0.0002601715557752797,
+      "radius3_working_upper": 1.485772058133328e-05,
+      "retention_upper": 0.05710739798998808
+    },
+    "late": {
+      "quantities": [
+        "radius1_lower",
+        "radius1_upper",
+        "radius2_upper",
+        "radius3_upper"
+      ],
+      "estimate": [
+        0.00028922095568904957,
+        0.00029605273130117076,
+        1.6775398710188964e-05,
+        9.417746922607123e-06
+      ],
+      "chain_jackknife_se": [
+        7.991714336626585e-06,
+        7.165477301539888e-06,
+        1.214297981095411e-05,
+        1.0304770472622165e-05
+      ],
+      "radius1_working_lower": 0.0002716313110305123,
+      "radius3_working_upper": 3.2098393810909464e-05,
+      "retention_upper": 0.11816897576768627
+    }
+  },
+  "previous_ensemble_root_discrepancy": 0.2550031663789388,
+  "sha256": {
+    "radial_shell_retained_paired_data/chain00.csv.gz": "0a5113767af34b67e765fcc1b0e31a574ad0f5e6c66dce1481730ba6a3723aaf",
+    "radial_shell_pointset_probe_data/chain00.csv.gz": "b36a2e4abc426dce23b55bc6a47e84acce703a148a257c7d5257adfb99c5ef12",
+    "radial_shell_retained_paired_data/chain01.csv.gz": "c423dad3d07de0ab083da34d22f76f80ffde3f83422c8d8ed5f0efe0c570c43b",
+    "radial_shell_pointset_probe_data/chain01.csv.gz": "6c94bee35111cd839b05e6fbd04b07cd30b0affad670610f99a0c702d632106d",
+    "radial_shell_retained_paired_data/chain02.csv.gz": "8f29eb2ad831f39521254a2a0cadbdd0d22cb3278c45be2382ee374ef18ae9b6",
+    "radial_shell_pointset_probe_data/chain02.csv.gz": "0d1d21f35d61fb60e773b37e058ea492ff9ae3b432e9d09bb0776b25ac8e951f",
+    "radial_shell_retained_paired_data/chain03.csv.gz": "0a84521d3695cf4d0906384bb5b664e85612a0d28140576fb1202fc658d8cdf4",
+    "radial_shell_pointset_probe_data/chain03.csv.gz": "a9019e22b8958ec77b70d2a3dd238ce42f9dbeba21669af09ebf6d6747549399",
+    "radial_shell_retained_paired_data/chain04.csv.gz": "9d82626abfe8c94fa5425b5896bb27be8962e0df6533cd2cc5c1a967cfa601de",
+    "radial_shell_pointset_probe_data/chain04.csv.gz": "66f657ba1d2a7f03f94e57ed5f9082c7824c4ad3806acabca87c5a20d438debc",
+    "radial_shell_retained_paired_data/chain05.csv.gz": "5de4f0b4275486de99406828558694b11bf3f695bd1e8d8069d172be93148cc8",
+    "radial_shell_pointset_probe_data/chain05.csv.gz": "172abf1f126f2053e5c35cf17878b45d15f67d0ae1b73650d4640a1517685404",
+    "radial_shell_retained_paired_data/chain06.csv.gz": "e2f6f94f876f24466c22ef80300c8c827874e963a8d27f3ddf4caa70334a68a1",
+    "radial_shell_pointset_probe_data/chain06.csv.gz": "b9238765ba454d3e38c47a3b9f6fa5d58936c52e09852d13b11899b58614af60",
+    "radial_shell_retained_paired_data/chain07.csv.gz": "8a58a65f79cb26cc8ce511161c892a934ef179d4ada3b00110ed427930bbb4aa",
+    "radial_shell_pointset_probe_data/chain07.csv.gz": "b11ec96f88ae60bd0fd45ed05603623c4a760bdd45dff007ed8e84992715f6f0",
+    "radial_shell_retained_paired_data/chain08.csv.gz": "dc527253f129fb499f3bf90733b66602c141572fa2c6999f7c43aa933ffb33d3",
+    "radial_shell_pointset_probe_data/chain08.csv.gz": "1bd8962bd6852813ab01ec1172678d62b94aebe1b087afbe39efc19e442c42ae",
+    "radial_shell_retained_paired_data/chain09.csv.gz": "a9c9ef20acb4360ae06b4e2a4e3d9414c512665d78871b372c9cbd14a091f847",
+    "radial_shell_pointset_probe_data/chain09.csv.gz": "afc1493871b0ea24969143b388c5cc3a2a9b3ed3fd6321b7460046657ca7000e",
+    "radial_shell_retained_paired_data/chain10.csv.gz": "d8721c8015212391d9e4f63d87db376d3c9a8a87b6bc6bbdfce97349738c91b1",
+    "radial_shell_pointset_probe_data/chain10.csv.gz": "9a9c4c664559fa43c490bec134f95977ad8d47d493ef3866ed6fa406e35f228b",
+    "radial_shell_retained_paired_data/chain11.csv.gz": "1d75177c56e591e4f62ce49539f63de49355b66bf7f31b02023caa1af5e130bb",
+    "radial_shell_pointset_probe_data/chain11.csv.gz": "2c091bd779e6fee339d9397dffcea5dd6ed9edb16dda09f4ec00a593db5c45fd"
+  }
+}

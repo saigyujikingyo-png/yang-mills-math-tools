@@ -1,0 +1,52 @@
+{
+  "space_length_Tc": 0.75,
+  "displacement_Tc": 0.25,
+  "short_circle_Tc": 0.75,
+  "arm_start_Tc": 0.25,
+  "block_width_Tc": 0.5,
+  "rows": [
+    {
+      "side": 3,
+      "inverse_aTc": 4,
+      "short_circle_steps": 3,
+      "first_arm_steps": 1,
+      "block_steps": 2,
+      "xi": 0.10221498017022161,
+      "amplitude_weight": 3.375,
+      "energy_lattice_lower": 0.7602256783152845,
+      "energy_over_Tc_lower": 3.040902713261138,
+      "posterior_square_prefactor": 0.18778090911430786,
+      "layer_multiplier": 0.43722638433360606,
+      "all_mismatch_lower": 0.40610954544284605,
+      "first_three_mismatch_lower": [
+        0.40610954544284605,
+        0.4589486160305368,
+        0.4820512518151411
+      ]
+    },
+    {
+      "side": 6,
+      "inverse_aTc": 8,
+      "short_circle_steps": 6,
+      "first_arm_steps": 2,
+      "block_steps": 4,
+      "xi": 0.10148941366119232,
+      "amplitude_weight": 3.375,
+      "energy_lattice_lower": 0.3813001308073855,
+      "energy_over_Tc_lower": 3.050401046459084,
+      "posterior_square_prefactor": 0.1864479583231272,
+      "layer_multiplier": 0.4351548463260511,
+      "all_mismatch_lower": 0.4067760208384364,
+      "first_three_mismatch_lower": [
+        0.4067760208384364,
+        0.4594331336740468,
+        0.4823471315180004
+      ]
+    }
+  ],
+  "all_mismatch_joint_lower": 0.40610954544284605,
+  "thermal_sector_energy_over_Tc_joint_lower": 3.040902713261138,
+  "nominal_union_failure": 0.05,
+  "temperature_ladders": 32,
+  "saved_raw_ladders_sha256": "5ffd36d01c78b92252d2f7fd1419f62c3ab91118b78cc9e60469dc27992efb16"
+}

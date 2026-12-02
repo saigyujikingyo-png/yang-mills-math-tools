@@ -1,0 +1,55 @@
+{
+  "rational_orders": [
+    {
+      "radius": 8,
+      "k": 8,
+      "target_HGR": "1/4",
+      "ratio_of_log_trace_bound_to_threshold": 0.4907832967065304
+    },
+    {
+      "radius": 64,
+      "k": 13,
+      "target_HGR": "1/4",
+      "ratio_of_log_trace_bound_to_threshold": 0.49139157824616897
+    },
+    {
+      "radius": 256,
+      "k": 16,
+      "target_HGR": "1/4",
+      "ratio_of_log_trace_bound_to_threshold": 0.8039217746272979
+    },
+    {
+      "radius": 1000,
+      "k": 20,
+      "target_HGR": "1/4",
+      "ratio_of_log_trace_bound_to_threshold": 0.3677133484694906
+    },
+    {
+      "radius": 1000000,
+      "k": 37,
+      "target_HGR": "1/4",
+      "ratio_of_log_trace_bound_to_threshold": 0.383888113221796
+    }
+  ],
+  "rare_flags": [
+    {
+      "eps": 0.1,
+      "HGR": 0.9,
+      "swapped_affinity": 0.8479269012286725
+    },
+    {
+      "eps": 0.01,
+      "HGR": 0.9900000000000001,
+      "swapped_affinity": 0.9804371648156021
+    },
+    {
+      "eps": 0.001,
+      "HGR": 0.9990000000000001,
+      "swapped_affinity": 0.9980041242342588
+    }
+  ],
+  "cyclic_trace": {
+    "fourth_trace_excess": 0.0020440749380032947,
+    "centered_square_integral": 0.0020440749380032947
+  }
+}

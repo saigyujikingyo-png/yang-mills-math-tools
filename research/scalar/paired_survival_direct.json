@@ -1,0 +1,379 @@
+{
+  "geometry": {
+    "L": 2,
+    "N": 8,
+    "b": [
+      1,
+      2,
+      3
+    ],
+    "isotropic": true,
+    "group": "xy shifts Z2 x Z2",
+    "sign": "(-1)^(gx+gy)"
+  },
+  "family_coverage": {
+    "joint_positive_couplings": 0.95,
+    "haar_control_separate": 0.999,
+    "method": "Clopper-Pearson with Bonferroni over the five binomial readouts per coupling"
+  },
+  "runs": [
+    {
+      "beta": 0.0,
+      "batches": 8,
+      "roots_per_batch": 1024,
+      "roots": 8192,
+      "seeds": [
+        634247898182274649,
+        8489952971463231157,
+        2973055413522468368,
+        2950928933860057483,
+        18042054880943488430,
+        13848177199772189310,
+        7632002699308860703,
+        4011072088287086792
+      ],
+      "sha256_csv_gzip": "e9fe38242d2332f9a96c398c6a45249c5325f65000994335ab403f8f4252e553",
+      "cell_counts_neither_lost_retained": [
+        6105,
+        1582,
+        505
+      ],
+      "metrics": {
+        "D": {
+          "count": 2087,
+          "total": 8192,
+          "estimate": 0.2547607421875,
+          "interval": [
+            0.23709003144155263,
+            0.2730059608391607
+          ]
+        },
+        "A": {
+          "count": 505,
+          "total": 8192,
+          "estimate": 0.0616455078125,
+          "interval": [
+            0.052214827002131675,
+            0.0721069289217664
+          ]
+        },
+        "loss_given_E1": {
+          "count": 1582,
+          "total": 2087,
+          "estimate": 0.7580258744609487,
+          "interval": [
+            0.7217831506116912,
+            0.791888318024026
+          ]
+        },
+        "left_conflict_given_E1": {
+          "count": 1082,
+          "total": 2087,
+          "estimate": 0.5184475323430762,
+          "interval": [
+            0.47751991051819626,
+            0.5592051952168419
+          ]
+        },
+        "right_conflict_given_E1": {
+          "count": 1032,
+          "total": 2087,
+          "estimate": 0.49448969813128896,
+          "interval": [
+            0.45364728482157396,
+            0.5353828781552483
+          ]
+        }
+      },
+      "weighted_one_end_conflict": {
+        "estimate": 0.5064686152371826,
+        "interval_by_reflection": [
+          0.47751991051819626,
+          0.5353828781552483
+        ]
+      },
+      "deterministic_finite_box_envelope": {
+        "h": 0.0,
+        "maximum_absolute_second_bias": 0.0,
+        "D_lower": 0.25,
+        "D_upper": 0.25,
+        "one_end_conflict_lower": 0.5,
+        "relative_loss_lower": 0.75
+      },
+      "conflict_both_given_E1": [
+        532,
+        2087
+      ],
+      "endpoint_bias_difference_squared_diagnostic": {
+        "estimate": -0.04791566842357451,
+        "iid_root_se": 0.043408371846561766
+      },
+      "sample_covariance_E1_E2": [
+        [
+          0.18988088524657398,
+          0.045946261164120684
+        ],
+        [
+          0.045946261164120684,
+          0.057852401239737214
+        ]
+      ],
+      "reference_spatial_plaquette": {
+        "estimate": -0.0014159561401252464,
+        "iid_root_se": 0.0011097854471139154
+      },
+      "sampling_counts": {
+        "magnetic_proposals": 106937,
+        "magnetic_accepts": 106937,
+        "seam_proposals": 139999,
+        "seam_accepts": 139999,
+        "active_tries_left": 4108,
+        "active_tries_right": 4231
+      }
+    },
+    {
+      "beta": 0.25,
+      "batches": 16,
+      "roots_per_batch": 2048,
+      "roots": 32768,
+      "seeds": [
+        7263185261711796083,
+        4128626925941517910,
+        14678560946787434847,
+        13268143005570409919,
+        13740046134307364926,
+        15722005501067981512,
+        14986227056360840795,
+        10807887883751213363,
+        17048045502952860676,
+        11026511384829921374,
+        12883375990711878518,
+        7324014096559098690,
+        15131076894828740329,
+        9250025074986938465,
+        9415990765112944374,
+        4779156242057051593
+      ],
+      "sha256_csv_gzip": "03369cff5aff14b6cf43f0eccdb4fae2b28dcb6068ebd0fcdcb60001557d235e",
+      "cell_counts_neither_lost_retained": [
+        24549,
+        6201,
+        2018
+      ],
+      "metrics": {
+        "D": {
+          "count": 8219,
+          "total": 32768,
+          "estimate": 0.250823974609375,
+          "interval": [
+            0.24412970144326035,
+            0.25760347109168774
+          ]
+        },
+        "A": {
+          "count": 2018,
+          "total": 32768,
+          "estimate": 0.06158447265625,
+          "interval": [
+            0.05791638858461542,
+            0.06540288267009035
+          ]
+        },
+        "loss_given_E1": {
+          "count": 6201,
+          "total": 8219,
+          "estimate": 0.7544713468791824,
+          "interval": [
+            0.7409131896596486,
+            0.7676814863283147
+          ]
+        },
+        "left_conflict_given_E1": {
+          "count": 4162,
+          "total": 8219,
+          "estimate": 0.5063876383988319,
+          "interval": [
+            0.4908465982641667,
+            0.5219199503548759
+          ]
+        },
+        "right_conflict_given_E1": {
+          "count": 4121,
+          "total": 8219,
+          "estimate": 0.5013991969826013,
+          "interval": [
+            0.48586036287024986,
+            0.5169361192090116
+          ]
+        }
+      },
+      "weighted_one_end_conflict": {
+        "estimate": 0.5038934176907166,
+        "interval_by_reflection": [
+          0.4908465982641667,
+          0.5169361192090116
+        ]
+      },
+      "deterministic_finite_box_envelope": {
+        "h": 0.30647835369285786,
+        "maximum_absolute_second_bias": 0.05707088247247848,
+        "D_lower": 0.25,
+        "D_upper": 0.25443078656616824,
+        "one_end_conflict_lower": 0.4983714571869063,
+        "relative_loss_lower": 0.7483688050352122
+      },
+      "conflict_both_given_E1": [
+        2082,
+        8219
+      ],
+      "endpoint_bias_difference_squared_diagnostic": {
+        "estimate": 0.01022022143813116,
+        "iid_root_se": 0.02226621918880313
+      },
+      "sample_covariance_E1_E2": [
+        [
+          0.18791704314357577,
+          0.04613901850148873
+        ],
+        [
+          0.04613901850148873,
+          0.05779358910427221
+        ]
+      ],
+      "reference_spatial_plaquette": {
+        "estimate": 0.06217791841289019,
+        "iid_root_se": 0.0005610753433440503
+      },
+      "sampling_counts": {
+        "magnetic_proposals": 17512363,
+        "magnetic_accepts": 10125490,
+        "seam_proposals": 7080424,
+        "seam_accepts": 2910941,
+        "active_tries_left": 16370,
+        "active_tries_right": 16454
+      }
+    },
+    {
+      "beta": 0.375,
+      "batches": 16,
+      "roots_per_batch": 1024,
+      "roots": 16384,
+      "seeds": [
+        7165272229153865313,
+        10038523545336888588,
+        14373516227463092921,
+        15686701756394993800,
+        16070662956157690793,
+        3604601509430585667,
+        14987992915640803428,
+        7380580102968598888,
+        9820807846438537587,
+        3423793103836489903,
+        17020073129556449158,
+        8858870423190051858,
+        14441471117701263371,
+        3227314425394854474,
+        6337176729254567846,
+        8147977333004479208
+      ],
+      "sha256_csv_gzip": "7c5da19bbf633f39088fb70a8789a72b51b4ae3d94f9760320a89c90729b1336",
+      "cell_counts_neither_lost_retained": [
+        12312,
+        3052,
+        1020
+      ],
+      "metrics": {
+        "D": {
+          "count": 4072,
+          "total": 16384,
+          "estimate": 0.24853515625,
+          "interval": [
+            0.23911450304422827,
+            0.2581280356496056
+          ]
+        },
+        "A": {
+          "count": 1020,
+          "total": 16384,
+          "estimate": 0.062255859375,
+          "interval": [
+            0.05707662449447741,
+            0.06773594862946475
+          ]
+        },
+        "loss_given_E1": {
+          "count": 3052,
+          "total": 4072,
+          "estimate": 0.74950884086444,
+          "interval": [
+            0.7299895135969203,
+            0.768337867085186
+          ]
+        },
+        "left_conflict_given_E1": {
+          "count": 2033,
+          "total": 4072,
+          "estimate": 0.4992632612966601,
+          "interval": [
+            0.4771591836401807,
+            0.5213693748630306
+          ]
+        },
+        "right_conflict_given_E1": {
+          "count": 2057,
+          "total": 4072,
+          "estimate": 0.5051571709233792,
+          "interval": [
+            0.483046094485714,
+            0.527253995986137
+          ]
+        }
+      },
+      "weighted_one_end_conflict": {
+        "estimate": 0.5022102161100196,
+        "interval_by_reflection": [
+          0.483046094485714,
+          0.5213693748630306
+        ]
+      },
+      "deterministic_finite_box_envelope": {
+        "h": 0.6042998539480197,
+        "maximum_absolute_second_bias": 0.38942284180251896,
+        "D_lower": 0.25,
+        "D_upper": 0.32112350270288337,
+        "one_end_conflict_lower": 0.4241749251412251,
+        "relative_loss_lower": 0.6684254831638863
+      },
+      "conflict_both_given_E1": [
+        1038,
+        4072
+      ],
+      "endpoint_bias_difference_squared_diagnostic": {
+        "estimate": -0.02848722986247544,
+        "iid_root_se": 0.0316338230938385
+      },
+      "sample_covariance_E1_E2": [
+        [
+          0.18677683231093206,
+          0.04678594522523347
+        ],
+        [
+          0.04678594522523347,
+          0.0583836308025087
+        ]
+      ],
+      "reference_spatial_plaquette": {
+        "estimate": 0.09230745669842526,
+        "iid_root_se": 0.000797632647759734
+      },
+      "sampling_counts": {
+        "magnetic_proposals": 830731792,
+        "magnetic_accepts": 251739173,
+        "seam_proposals": 138272328,
+        "seam_accepts": 20911523,
+        "active_tries_left": 8138,
+        "active_tries_right": 7925
+      }
+    }
+  ]
+}

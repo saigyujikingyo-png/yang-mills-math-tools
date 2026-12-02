@@ -1,0 +1,53 @@
+{
+  "common_displacement_Tc": 0.25,
+  "initial_arm_Tc": 0.25,
+  "common_block_Tc": 0.5,
+  "box_sides_Tc": [
+    0.5,
+    0.75
+  ],
+  "nominal_failure_union": 0.04864583333333333,
+  "coarse": {
+    "side": 2,
+    "inverse_aTc": 4,
+    "short_circle_steps": 4,
+    "first_arm_steps": 1,
+    "block_steps": 2,
+    "xi": 0.057411884071913555,
+    "amplitude_weight": 1.0,
+    "energy_lattice_lower": 0.7143759893764943,
+    "energy_over_Tc_lower": 2.857503957505977,
+    "posterior_square_prefactor": 0.11728739740121923,
+    "layer_multiplier": 0.47921554261903293,
+    "all_mismatch_lower": 0.4413563012993904,
+    "first_three_mismatch_lower": [
+      0.4413563012993904,
+      0.4718970281060003,
+      0.4865326190746095
+    ]
+  },
+  "fine": {
+    "side": 6,
+    "inverse_aTc": 8,
+    "short_circle_steps": 10,
+    "first_arm_steps": 2,
+    "block_steps": 4,
+    "xi": 0.08740022608024665,
+    "amplitude_weight": 3.375,
+    "energy_lattice_lower": 0.2437257409593482,
+    "energy_over_Tc_lower": 1.9498059276747857,
+    "posterior_square_prefactor": 0.425641948079894,
+    "layer_multiplier": 0.7544579132751873,
+    "all_mismatch_lower": 0.287179025960053,
+    "first_three_mismatch_lower": [
+      0.287179025960053,
+      0.3394355320246288,
+      0.3788608665451608
+    ]
+  },
+  "fine_axial_seam_lower": 0.8205276333400974,
+  "fine_mixed_character_cost_upper": 0.014956030554991886,
+  "fine_purity_one_sided_98_lower": 0.17112118841958124,
+  "common_all_mismatch_lower": 0.287179025960053,
+  "common_filtered_energy_over_Tc_lower": 1.9498059276747857
+}

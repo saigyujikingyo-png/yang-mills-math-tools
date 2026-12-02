@@ -1,0 +1,227 @@
+{
+  "mass": 0.8,
+  "step": 1.0,
+  "registration_width": 0.25,
+  "theta": 0.5,
+  "checks": {
+    "gaussian_determinant_error": 8.881784197001252e-16,
+    "spatial_dispersion_errors": [
+      0.1240484177995258,
+      0.013897118126291907,
+      0.001545535878021198
+    ],
+    "even_group_maximum_trace_ratio": {
+      "4": 0.20000000000000004,
+      "6": 0.14285714285714346,
+      "8": 0.11111111111111138
+    }
+  },
+  "registration": [
+    {
+      "d": 3,
+      "period": 3.0,
+      "real_coordinates": 27,
+      "all_twists": 9,
+      "block_count": 12,
+      "min_signal": 0.4450758834230789,
+      "elementary_signal_lower": 0.0,
+      "chernoff_alpha": 0.1959088326478565,
+      "worst_twist_union_upper": 1.0,
+      "product_lower": 0.0
+    },
+    {
+      "d": 5,
+      "period": 5.0,
+      "real_coordinates": 125,
+      "all_twists": 25,
+      "block_count": 20,
+      "min_signal": 0.4338701100752956,
+      "elementary_signal_lower": 0.1767194034995318,
+      "chernoff_alpha": 0.22654648131781693,
+      "worst_twist_union_upper": 0.01607267815430552,
+      "product_lower": 0.3570928738277792
+    },
+    {
+      "d": 7,
+      "period": 7.0,
+      "real_coordinates": 343,
+      "all_twists": 49,
+      "block_count": 28,
+      "min_signal": 0.4309423308688236,
+      "elementary_signal_lower": 0.2377021428852969,
+      "chernoff_alpha": 0.2332684072472651,
+      "worst_twist_union_upper": 1.0474493444554531e-07,
+      "product_lower": 0.999994134283671
+    },
+    {
+      "d": 9,
+      "period": 9.0,
+      "real_coordinates": 729,
+      "all_twists": 81,
+      "block_count": 36,
+      "min_signal": 0.42976780983179286,
+      "elementary_signal_lower": 0.2497978702641551,
+      "chernoff_alpha": 0.2346493664480967,
+      "worst_twist_union_upper": 1.294589181815021e-16,
+      "product_lower": 0.9999999999999907
+    }
+  ],
+  "thermal_and_signed": [
+    {
+      "d": 9,
+      "terminal": {
+        "period": 9.0,
+        "duration": 9,
+        "u": 1.2351909242465166e-07,
+        "log_w": 0.0012415094858823379,
+        "projected_exponent": 1.767430010921699,
+        "one_particle_term": 1.7275815290327765e-08,
+        "missing_cycle_and_mode_intensity": 2.027709523115619e-37,
+        "relative_error_from_truncation": 1.6437943598387274e-30,
+        "relative_character_check": 2.1831180695397908e-14,
+        "relative_first_cycle_character_check": 4.645896728460618e-13
+      },
+      "paired": [
+        {
+          "width": 0.25,
+          "count": 9,
+          "initial_circle": 4.5,
+          "log_initial_heat_ratio": 0.12199550407729357,
+          "inherited_rate_bracket": [
+            0.9939063957249856,
+            1.3862943611198906
+          ],
+          "limiting_inherited_rate": 0.8
+        },
+        {
+          "width": 1.0,
+          "count": 2,
+          "initial_circle": 5.0,
+          "log_initial_heat_ratio": 0.06861084742263109,
+          "inherited_rate_bracket": [
+            0.1464092792996955,
+            0.3080654135821979
+          ],
+          "limiting_inherited_rate": 0.34657359027997264
+        }
+      ]
+    },
+    {
+      "d": 17,
+      "terminal": {
+        "period": 17.0,
+        "duration": 17,
+        "u": 4.3601783967045925e-11,
+        "log_w": 4.3725470491557905e-06,
+        "projected_exponent": 1.4032895911608976,
+        "one_particle_term": 3.3885873975315775e-12,
+        "missing_cycle_and_mode_intensity": 5.046835711817311e-65,
+        "relative_error_from_truncation": 1.1574890349260197e-54,
+        "relative_character_check": 0.0,
+        "relative_first_cycle_character_check": 4.599392520327712e-12
+      },
+      "paired": [
+        {
+          "width": 0.25,
+          "count": 17,
+          "initial_circle": 8.5,
+          "log_initial_heat_ratio": 0.011800509068595482,
+          "inherited_rate_bracket": [
+            1.1207423548680326,
+            1.3862943611198906
+          ],
+          "limiting_inherited_rate": 0.8
+        },
+        {
+          "width": 1.0,
+          "count": 4,
+          "initial_circle": 9.0,
+          "log_initial_heat_ratio": 0.007208654856983864,
+          "inherited_rate_bracket": [
+            0.19651436542860937,
+            0.3261869084987978
+          ],
+          "limiting_inherited_rate": 0.34657359027997264
+        }
+      ]
+    },
+    {
+      "d": 33,
+      "terminal": {
+        "period": 33.0,
+        "duration": 33,
+        "u": 3.020225152171746e-17,
+        "log_w": 3.1007015173471084e-11,
+        "projected_exponent": 1.1526853090482343,
+        "one_particle_term": 5.894980244193423e-19,
+        "missing_cycle_and_mode_intensity": 1.0035051746984186e-65,
+        "relative_error_from_truncation": 3.322617103590995e-49,
+        "relative_character_check": 2.0405683388923711e-16,
+        "relative_first_cycle_character_check": 4.310170068643451e-11
+      },
+      "paired": [
+        {
+          "width": 0.25,
+          "count": 33,
+          "initial_circle": 16.5,
+          "log_initial_heat_ratio": 4.952704994439546e-05,
+          "inherited_rate_bracket": [
+            0.9792185889919031,
+            1.1526853090482343
+          ],
+          "limiting_inherited_rate": 0.8
+        },
+        {
+          "width": 1.0,
+          "count": 8,
+          "initial_circle": 17.0,
+          "log_initial_heat_ratio": 3.166774580368127e-05,
+          "inherited_rate_bracket": [
+            0.23852870898015516,
+            0.33607136027148865
+          ],
+          "limiting_inherited_rate": 0.34657359027997264
+        }
+      ]
+    },
+    {
+      "d": 65,
+      "terminal": {
+        "period": 65.0,
+        "duration": 65,
+        "u": 6.772948324955424e-29,
+        "log_w": 6.378880477618043e-22,
+        "projected_exponent": 0.9978774031721352,
+        "one_particle_term": 1.5622385388638603e-31,
+        "missing_cycle_and_mode_intensity": 2.0781661660693165e-68,
+        "relative_error_from_truncation": 3.0683331192889235e-40,
+        "relative_character_check": 0.0,
+        "relative_first_cycle_character_check": 5.861735163778198e-10
+      },
+      "paired": [
+        {
+          "width": 0.25,
+          "count": 65,
+          "initial_circle": 32.5,
+          "log_initial_heat_ratio": 3.619215549638236e-10,
+          "inherited_rate_bracket": [
+            0.8898298512081038,
+            0.9978774031721352
+          ],
+          "limiting_inherited_rate": 0.8
+        },
+        {
+          "width": 1.0,
+          "count": 16,
+          "initial_circle": 33.0,
+          "log_initial_heat_ratio": 2.3693926922537996e-10,
+          "inherited_rate_bracket": [
+            0.2736347788155211,
+            0.34124168889105
+          ],
+          "limiting_inherited_rate": 0.34657359027997264
+        }
+      ]
+    }
+  ]
+}

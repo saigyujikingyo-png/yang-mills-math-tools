@@ -1,0 +1,265 @@
+{
+  "pin_integral": {
+    "terms": 120,
+    "lower": "0.82947619305146865396116178971327919509",
+    "upper": "0.82947619305146868784804275428545632486",
+    "elementary_lower": "72/91",
+    "finite_cube": {
+      "r": 1024,
+      "s": "1/100",
+      "packed_trace_lower": "76450627584/97997046875",
+      "packed_laplace_slope_lower": "1901709361152/2449926171875"
+    }
+  },
+  "open_cubes": [
+    {
+      "r": 2,
+      "vertices": 8,
+      "edges": 12,
+      "faces": 6,
+      "normal_dim": 5,
+      "pins": 24,
+      "trace_per_colour_per_vertex": 0.19047619047619047,
+      "packed_per_colour": 0.0564373897707231
+    },
+    {
+      "r": 3,
+      "vertices": 27,
+      "edges": 54,
+      "faces": 36,
+      "normal_dim": 28,
+      "pins": 72,
+      "trace_per_colour_per_vertex": 0.3490887622832441,
+      "packed_per_colour": 0.1472718215882436
+    },
+    {
+      "r": 4,
+      "vertices": 64,
+      "edges": 144,
+      "faces": 108,
+      "normal_dim": 81,
+      "pins": 144,
+      "trace_per_colour_per_vertex": 0.4484366048579688,
+      "packed_per_colour": 0.22959954168728003
+    },
+    {
+      "r": 5,
+      "vertices": 125,
+      "edges": 300,
+      "faces": 240,
+      "normal_dim": 176,
+      "pins": 240,
+      "trace_per_colour_per_vertex": 0.5146028110793722,
+      "packed_per_colour": 0.29780255270797007
+    }
+  ],
+  "su2_ring": [
+    {
+      "beta": 32,
+      "displacement": 0,
+      "actual": 0.60354039309403,
+      "displaced_limit": 0.6036816105203691,
+      "uniform_limit": 0.6036816105203691
+    },
+    {
+      "beta": 32,
+      "displacement": 1,
+      "actual": 0.59924643787199,
+      "displaced_limit": 0.5993849624563554,
+      "uniform_limit": 0.6036816105203691
+    },
+    {
+      "beta": 32,
+      "displacement": 3,
+      "actual": 0.5660337296220627,
+      "displaced_limit": 0.5660946043692319,
+      "uniform_limit": 0.6036816105203691
+    },
+    {
+      "beta": 128,
+      "displacement": 0,
+      "actual": 0.6036456981336579,
+      "displaced_limit": 0.6036816105203691,
+      "uniform_limit": 0.6036816105203691
+    },
+    {
+      "beta": 128,
+      "displacement": 1,
+      "actual": 0.599349823112391,
+      "displaced_limit": 0.5993849624563554,
+      "uniform_limit": 0.6036816105203691
+    },
+    {
+      "beta": 128,
+      "displacement": 3,
+      "actual": 0.5660794364540412,
+      "displaced_limit": 0.5660946043692319,
+      "uniform_limit": 0.6036816105203691
+    },
+    {
+      "beta": 512,
+      "displacement": 0,
+      "actual": 0.6036725981684354,
+      "displaced_limit": 0.6036816105203691,
+      "uniform_limit": 0.6036816105203691
+    },
+    {
+      "beta": 512,
+      "displacement": 1,
+      "actual": 0.5993761493314166,
+      "displaced_limit": 0.5993849624563554,
+      "uniform_limit": 0.6036816105203691
+    },
+    {
+      "beta": 512,
+      "displacement": 3,
+      "actual": 0.5660908170620825,
+      "displaced_limit": 0.5660946043692319,
+      "uniform_limit": 0.6036816105203691
+    }
+  ],
+  "direct_green_max_error": 3.055333763768431e-13,
+  "direct_logq_max_error": 1.6960202406034217e-14,
+  "maxwell_integrals": [
+    {
+      "midpoints": 48,
+      "periodic_per_colour": 0.7500000369854646,
+      "free_end_per_colour": 0.8533121926117994,
+      "one_neighbour_per_colour": 0.8294761930514689
+    },
+    {
+      "midpoints": 96,
+      "periodic_per_colour": 0.7500000023060757,
+      "free_end_per_colour": 0.8533121233710448,
+      "one_neighbour_per_colour": 0.8294761930514687
+    },
+    {
+      "midpoints": 192,
+      "periodic_per_colour": 0.750000000144044,
+      "free_end_per_colour": 0.8533121190488145,
+      "one_neighbour_per_colour": 0.8294761930514684
+    }
+  ],
+  "physical_buffers": [
+    {
+      "L": 24,
+      "m": 12,
+      "free_slices": 24,
+      "depth": 0,
+      "periodic_density": 2.250031153803212,
+      "free_density": 2.559921200345519,
+      "minus_log_affinity": 111.17595552385123,
+      "free_arc_partition_ratio": 0.043273018815515145
+    },
+    {
+      "L": 24,
+      "m": 12,
+      "free_slices": 24,
+      "depth": 1,
+      "periodic_density": 2.250031153803212,
+      "free_density": 2.2601652298736,
+      "minus_log_affinity": 1.866607096896494,
+      "free_arc_partition_ratio": 0.043273018815515145
+    },
+    {
+      "L": 24,
+      "m": 12,
+      "free_slices": 24,
+      "depth": 3,
+      "periodic_density": 2.250031153803212,
+      "free_density": 2.250200914048305,
+      "minus_log_affinity": 0.02830360762272012,
+      "free_arc_partition_ratio": 0.043273018815515145
+    },
+    {
+      "L": 24,
+      "m": 12,
+      "free_slices": 24,
+      "depth": 6,
+      "periodic_density": 2.250031153803212,
+      "free_density": 2.250005407920028,
+      "minus_log_affinity": 0.008018009929525626,
+      "free_arc_partition_ratio": 0.043273018815515145
+    },
+    {
+      "L": 48,
+      "m": 24,
+      "free_slices": 48,
+      "depth": 0,
+      "periodic_density": 2.2500018684894636,
+      "free_density": 2.5599354095951763,
+      "minus_log_affinity": 893.1432740402272,
+      "free_arc_partition_ratio": 0.048375622089302024
+    },
+    {
+      "L": 48,
+      "m": 24,
+      "free_slices": 48,
+      "depth": 1,
+      "periodic_density": 2.2500018684894636,
+      "free_density": 2.2601791277135566,
+      "minus_log_affinity": 17.198734519628935,
+      "free_arc_partition_ratio": 0.048375622089302024
+    },
+    {
+      "L": 48,
+      "m": 24,
+      "free_slices": 48,
+      "depth": 6,
+      "periodic_density": 2.2500018684894636,
+      "free_density": 2.2500156070055315,
+      "minus_log_affinity": 0.04711668804748564,
+      "free_arc_partition_ratio": 0.048375622089302024
+    },
+    {
+      "L": 48,
+      "m": 24,
+      "free_slices": 48,
+      "depth": 12,
+      "periodic_density": 2.2500018684894636,
+      "free_density": 2.250000474822344,
+      "minus_log_affinity": 0.00647372721533485,
+      "free_arc_partition_ratio": 0.048375622089302024
+    },
+    {
+      "L": 96,
+      "m": 48,
+      "free_slices": 96,
+      "depth": 0,
+      "periodic_density": 2.250000115623729,
+      "free_density": 2.559936297123056,
+      "minus_log_affinity": 7149.226418496365,
+      "free_arc_partition_ratio": 0.04968453047110627
+    },
+    {
+      "L": 96,
+      "m": 48,
+      "free_slices": 96,
+      "depth": 1,
+      "periodic_density": 2.250000115623729,
+      "free_density": 2.2601800103207688,
+      "minus_log_affinity": 140.81801987758263,
+      "free_arc_partition_ratio": 0.04968453047110627
+    },
+    {
+      "L": 96,
+      "m": 48,
+      "free_slices": 96,
+      "depth": 12,
+      "periodic_density": 2.250000115623729,
+      "free_density": 2.250001122882049,
+      "minus_log_affinity": 0.06045006665336908,
+      "free_arc_partition_ratio": 0.04968453047110627
+    },
+    {
+      "L": 96,
+      "m": 48,
+      "free_slices": 96,
+      "depth": 24,
+      "periodic_density": 2.250000115623729,
+      "free_density": 2.2500000350282874,
+      "minus_log_affinity": 0.005759965932385397,
+      "free_arc_partition_ratio": 0.04968453047110627
+    }
+  ]
+}

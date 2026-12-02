@@ -1,0 +1,973 @@
+{
+  "L": 5,
+  "N": 5,
+  "beta": 2.299188,
+  "base": [
+    1,
+    0,
+    0
+  ],
+  "destination": [
+    1,
+    2,
+    0
+  ],
+  "equivalent_destination": [
+    2,
+    1,
+    0
+  ],
+  "pilot": {
+    "min_overlap": 0.3273588091519939,
+    "median_swap": 0.3955078125,
+    "windows": 17
+  },
+  "windows": 17,
+  "batches": {
+    "a": {
+      "batches": [
+        "a"
+      ],
+      "ladders": 8,
+      "saved_rows": 147456,
+      "df": 7,
+      "log_ratio": -0.008993584624217732,
+      "se": 0.02139791612884343,
+      "log_interval": [
+        -0.05959161602356532,
+        0.04160444677512986
+      ],
+      "ratio": 0.9910467366897231,
+      "ratio_delta_se": 0.021206334951450672,
+      "ratio_interval": [
+        0.9421492136725848,
+        1.0424820400526003
+      ],
+      "se_full_ladder": 0.02139791612884343,
+      "se_blocks": {
+        "16": 0.01272548985587627,
+        "32": 0.012839357914841856,
+        "64": 0.012953093683886252,
+        "128": 0.013034274506767017,
+        "256": 0.013038303335629215,
+        "512": 0.013041468704781883,
+        "1024": 0.013166598936184224,
+        "2048": 0.01308777470662131,
+        "4096": 0.012737589205049036
+      },
+      "standard_bar_se_512_to_2048": 0.02139791612884343,
+      "overlap": [
+        0.34558512164127664,
+        0.3501787114361178,
+        0.35762148513382014,
+        0.36320100398775335,
+        0.3670155178058645,
+        0.3718300946741053,
+        0.3735753417272814,
+        0.3759912511305742,
+        0.3753474349878452,
+        0.3736691914372217,
+        0.37189389456229294,
+        0.3683059920692462,
+        0.361936907253976,
+        0.35752078645897056,
+        0.35080661715744965,
+        0.3452466220236265
+      ],
+      "swap": [
+        0.3583984375,
+        0.3701002332899306,
+        0.3839823404947917,
+        0.3955145941840278,
+        0.4056905110677083,
+        0.4153476291232639,
+        0.4197896321614583,
+        0.4233839246961806,
+        0.4233669704861111,
+        0.4210238986545139,
+        0.415618896484375,
+        0.4052395290798611,
+        0.3948126898871528,
+        0.38238525390625,
+        0.369110107421875,
+        0.3583713107638889
+      ],
+      "min_skip_overlap": 0.144223064595114,
+      "skipped": -0.022142235708599856,
+      "paired_skip_difference": 0.013148651084382124,
+      "paired_skip_se": 0.013147162403741405,
+      "reversed": 0.008993584624244377,
+      "cold_hot": {
+        "cold": 0.017758592664671724,
+        "hot": -0.035767653536666444
+      },
+      "hot_minus_cold_test": {
+        "difference": -0.053499728045824035,
+        "se": 0.04072820376517734,
+        "df": 5.672579040136392,
+        "t": -1.3135793651564462,
+        "p_two_sided": 0.239610148662492
+      },
+      "pooled_halves": [
+        0.0022828892686881375,
+        -0.02027031594958295
+      ],
+      "last_minus_first_test": {
+        "difference": -0.022555797300137126,
+        "se": 0.027478008990560496,
+        "p_two_sided": 0.43877871153066905
+      },
+      "plaquettes": [
+        0.6048832199352165,
+        0.6048472937142105
+      ],
+      "plaquette_se": [
+        3.454156578258199e-05,
+        3.736116863516111e-05
+      ],
+      "per_chain": [
+        {
+          "raw": "a/cross-chain00.txt.gz",
+          "sha256": "a38005d04918fc63c8359a49eec42b10767fd304c2e4000c54abccdeb5910c3a",
+          "seed": 2050390027,
+          "hot": false,
+          "log_ratio": 0.06432162864181201,
+          "time_halves": [
+            -0.0009459198027652604,
+            0.12957563281173812
+          ],
+          "round_trips": 1193,
+          "smallest_label_round_trips": 61,
+          "largest_label_round_trips": 75
+        },
+        {
+          "raw": "a/cross-chain01.txt.gz",
+          "sha256": "308ffd81ab6a2cd18fb975c12e22a309798f00411c5301c31bca3a23a3b9ffef",
+          "seed": 2050494756,
+          "hot": true,
+          "log_ratio": -0.03379916327513577,
+          "time_halves": [
+            -0.04189744330233047,
+            -0.025710889989609242
+          ],
+          "round_trips": 1161,
+          "smallest_label_round_trips": 56,
+          "largest_label_round_trips": 81
+        },
+        {
+          "raw": "a/cross-chain02.txt.gz",
+          "sha256": "6705245a9736b0034318d12441dab6f6805418fac881a4563fa7379043cb455c",
+          "seed": 2050599485,
+          "hot": false,
+          "log_ratio": -0.04023718837390611,
+          "time_halves": [
+            -0.04112664157008794,
+            -0.03933607581048193
+          ],
+          "round_trips": 1183,
+          "smallest_label_round_trips": 61,
+          "largest_label_round_trips": 75
+        },
+        {
+          "raw": "a/cross-chain03.txt.gz",
+          "sha256": "6c8dc84ab90d13902f0386a641e7093ba671f848451e9065ba047c29ef3e6150",
+          "seed": 2050704214,
+          "hot": true,
+          "log_ratio": 0.018472501747689662,
+          "time_halves": [
+            0.02012545869321869,
+            0.01684013509817639
+          ],
+          "round_trips": 1166,
+          "smallest_label_round_trips": 60,
+          "largest_label_round_trips": 76
+        },
+        {
+          "raw": "a/cross-chain04.txt.gz",
+          "sha256": "db27ab063587b3750549502b43b71aad9b1a76cbe6a02ab0c6b32cb96cc986e6",
+          "seed": 2050808943,
+          "hot": false,
+          "log_ratio": -0.007878665009171115,
+          "time_halves": [
+            0.025766593776644697,
+            -0.04138540667989865
+          ],
+          "round_trips": 1212,
+          "smallest_label_round_trips": 60,
+          "largest_label_round_trips": 80
+        },
+        {
+          "raw": "a/cross-chain05.txt.gz",
+          "sha256": "75b7cd2844794f7a62a4ea3c159ad696c78219c75cae0e15eff3aba1f56575c5",
+          "seed": 2050913672,
+          "hot": true,
+          "log_ratio": -0.0012866501659463125,
+          "time_halves": [
+            0.043269927408909226,
+            -0.04592214710934073
+          ],
+          "round_trips": 1183,
+          "smallest_label_round_trips": 60,
+          "largest_label_round_trips": 79
+        },
+        {
+          "raw": "a/cross-chain06.txt.gz",
+          "sha256": "c453e46783c9cd6d20c0184506a35991beaaf0e7826a509ca7671d332641f6ba",
+          "seed": 2051018401,
+          "hot": false,
+          "log_ratio": 0.05480835941102491,
+          "time_halves": [
+            0.08036811906812424,
+            0.029191741746569022
+          ],
+          "round_trips": 1196,
+          "smallest_label_round_trips": 60,
+          "largest_label_round_trips": 76
+        },
+        {
+          "raw": "a/cross-chain07.txt.gz",
+          "sha256": "62f4e4ffa3e44936c34e515817f76b284167334575fa3793d6b67b9aeb10627c",
+          "seed": 2051123130,
+          "hot": true,
+          "log_ratio": -0.12637146582014402,
+          "time_halves": [
+            -0.06730754284090423,
+            -0.18544681703744104
+          ],
+          "round_trips": 1218,
+          "smallest_label_round_trips": 63,
+          "largest_label_round_trips": 87
+        }
+      ]
+    },
+    "b": {
+      "batches": [
+        "b"
+      ],
+      "ladders": 8,
+      "saved_rows": 147456,
+      "df": 7,
+      "log_ratio": -0.011158667345087636,
+      "se": 0.015509372843817777,
+      "log_interval": [
+        -0.04783250648953972,
+        0.025515171799364446
+      ],
+      "ratio": 0.988903359656103,
+      "ratio_delta_se": 0.015337270911410527,
+      "ratio_interval": [
+        0.953293444171831,
+        1.0258434700436858
+      ],
+      "se_full_ladder": 0.015509372843817777,
+      "se_blocks": {
+        "16": 0.012681598031717376,
+        "32": 0.01284400422119524,
+        "64": 0.012936231774560812,
+        "128": 0.012969666364649444,
+        "256": 0.01300180315997175,
+        "512": 0.012913809372283279,
+        "1024": 0.013040498613861176,
+        "2048": 0.012573229257065765,
+        "4096": 0.013161722569344265
+      },
+      "standard_bar_se_512_to_2048": 0.015509372843817777,
+      "overlap": [
+        0.3452563661144581,
+        0.35124765799583835,
+        0.35694597060954725,
+        0.3630259710685386,
+        0.3680961033201887,
+        0.3709962505455047,
+        0.3746500674350348,
+        0.3752464898323303,
+        0.3752557274705847,
+        0.374103398959444,
+        0.37197784419208224,
+        0.3676138409775834,
+        0.3624062221182378,
+        0.35708947483867304,
+        0.3508868741092018,
+        0.3452642446517238
+      ],
+      "swap": [
+        0.3579881456163194,
+        0.3703172471788194,
+        0.3828633626302083,
+        0.3957994249131944,
+        0.4050733778211806,
+        0.4154595269097222,
+        0.4204440646701389,
+        0.4233228895399306,
+        0.4229702419704861,
+        0.42218017578125,
+        0.4158867730034722,
+        0.4065280490451389,
+        0.3935072157118056,
+        0.3828057183159722,
+        0.3694593641493056,
+        0.3572726779513889
+      ],
+      "min_skip_overlap": 0.14452948223830678,
+      "skipped": -0.010471744101902658,
+      "paired_skip_difference": -0.0006869232431849781,
+      "paired_skip_se": 0.013715507998407954,
+      "reversed": 0.011158667345073425,
+      "cold_hot": {
+        "cold": -0.0406746102099671,
+        "hot": 0.01836083270530864
+      },
+      "hot_minus_cold_test": {
+        "difference": 0.05905791433947627,
+        "se": 0.023300787618820342,
+        "df": 5.831671806317123,
+        "t": 2.5345887574965253,
+        "p_two_sided": 0.04551932471827402
+      },
+      "pooled_halves": [
+        -0.001498109767885225,
+        -0.02081641427471581
+      ],
+      "last_minus_first_test": {
+        "difference": -0.019260130869879655,
+        "se": 0.02902588970692803,
+        "p_two_sided": 0.5282187459603029
+      },
+      "plaquettes": [
+        0.6048841685638571,
+        0.6049200091030204
+      ],
+      "plaquette_se": [
+        3.5397887828613585e-05,
+        3.46944338185589e-05
+      ],
+      "per_chain": [
+        {
+          "raw": "b/cross-chain00.txt.gz",
+          "sha256": "54efb04a824009ef757411eddd72cf40b30cce294450e80791c46d0aa34cd435",
+          "seed": 2083490027,
+          "hot": false,
+          "log_ratio": -0.05434708476859207,
+          "time_halves": [
+            -0.06203346660815079,
+            -0.04670897647430472
+          ],
+          "round_trips": 1136,
+          "smallest_label_round_trips": 57,
+          "largest_label_round_trips": 75
+        },
+        {
+          "raw": "b/cross-chain01.txt.gz",
+          "sha256": "60c82af1880f67ccb5e8b592575d67db3aa40565b6728dc2f014aae19b232e40",
+          "seed": 2083594756,
+          "hot": true,
+          "log_ratio": 0.03608120293564099,
+          "time_halves": [
+            0.09897599237104338,
+            -0.026784532651006998
+          ],
+          "round_trips": 1169,
+          "smallest_label_round_trips": 61,
+          "largest_label_round_trips": 77
+        },
+        {
+          "raw": "b/cross-chain02.txt.gz",
+          "sha256": "72167a1b1204dc038ece21dd7afd48c804bd97797d4464731dd91c2b31413080",
+          "seed": 2083699485,
+          "hot": false,
+          "log_ratio": -0.08417855198421442,
+          "time_halves": [
+            -0.09644060888407857,
+            -0.0719305413115432
+          ],
+          "round_trips": 1164,
+          "smallest_label_round_trips": 63,
+          "largest_label_round_trips": 74
+        },
+        {
+          "raw": "b/cross-chain03.txt.gz",
+          "sha256": "e09a2cf5ff457a3551db27115f9cd9f7a7f6d53725c1cf64e77a1505503d1cd3",
+          "seed": 2083804214,
+          "hot": true,
+          "log_ratio": 0.04721149055537488,
+          "time_halves": [
+            -0.012221005534161833,
+            0.10667206189901712
+          ],
+          "round_trips": 1190,
+          "smallest_label_round_trips": 61,
+          "largest_label_round_trips": 77
+        },
+        {
+          "raw": "b/cross-chain04.txt.gz",
+          "sha256": "a6fe91e61fab2256b716213033816953504c014e18d7a0622c28379c1e3d56b7",
+          "seed": 2083908943,
+          "hot": false,
+          "log_ratio": -0.019425225831437132,
+          "time_halves": [
+            0.017937588166006435,
+            -0.05663081977210993
+          ],
+          "round_trips": 1237,
+          "smallest_label_round_trips": 65,
+          "largest_label_round_trips": 83
+        },
+        {
+          "raw": "b/cross-chain05.txt.gz",
+          "sha256": "779888833dc04a0525e29eca926465900d7364660db18d4296ff45c5260d81c5",
+          "seed": 2084013672,
+          "hot": true,
+          "log_ratio": 0.010382428397935684,
+          "time_halves": [
+            0.01606240287829408,
+            0.004689871879628882
+          ],
+          "round_trips": 1214,
+          "smallest_label_round_trips": 59,
+          "largest_label_round_trips": 80
+        },
+        {
+          "raw": "b/cross-chain06.txt.gz",
+          "sha256": "bbb26f871edf8c3dcc2947f850fc80a49942fa87a6b0be0ce8df6ec5896ec1f9",
+          "seed": 2084118401,
+          "hot": false,
+          "log_ratio": -0.004898292629885503,
+          "time_halves": [
+            0.05306280681443809,
+            -0.06291165857732928
+          ],
+          "round_trips": 1180,
+          "smallest_label_round_trips": 61,
+          "largest_label_round_trips": 76
+        },
+        {
+          "raw": "b/cross-chain07.txt.gz",
+          "sha256": "72aa2a9eaea71b9db1972256665c6c357e74737229d5f345ecab5be797fb1aed",
+          "seed": 2084223130,
+          "hot": true,
+          "log_ratio": -0.0202926197451756,
+          "time_halves": [
+            -0.027733899717787835,
+            -0.012866642465786171
+          ],
+          "round_trips": 1193,
+          "smallest_label_round_trips": 65,
+          "largest_label_round_trips": 77
+        }
+      ]
+    }
+  },
+  "pooled": {
+    "batches": [
+      "a",
+      "b"
+    ],
+    "ladders": 16,
+    "saved_rows": 294912,
+    "df": 15,
+    "log_ratio": -0.010074199093788039,
+    "se": 0.012769527365674516,
+    "log_interval": [
+      -0.03729180239436232,
+      0.017143404206786245
+    ],
+    "ratio": 0.9899763756739939,
+    "ratio_delta_se": 0.01264153042054034,
+    "ratio_interval": [
+      0.9633949733692333,
+      1.0172911957025532
+    ],
+    "se_full_ladder": 0.012769527365674516,
+    "se_blocks": {
+      "16": 0.008982730471406837,
+      "32": 0.009080327571243657,
+      "64": 0.009153026259571755,
+      "128": 0.009193301779023973,
+      "256": 0.009205582266553828,
+      "512": 0.00917473928005171,
+      "1024": 0.009261792157035759,
+      "2048": 0.009066734803247786,
+      "4096": 0.009142292875831334
+    },
+    "standard_bar_se_512_to_2048": 0.012769527365674516,
+    "overlap": [
+      0.34542073730833067,
+      0.35071323241533636,
+      0.35728379632535645,
+      0.36311354711507005,
+      0.3675558226395568,
+      0.3714131332863372,
+      0.37411274029792063,
+      0.3756189685293416,
+      0.37530165787910463,
+      0.373886288306816,
+      0.3719357983125769,
+      0.3679599193769525,
+      0.36217160944153926,
+      0.3573051170684315,
+      0.35084677190353764,
+      0.3452554611957616
+    ],
+    "swap": [
+      0.3581932915581597,
+      0.370208740234375,
+      0.3834228515625,
+      0.3956570095486111,
+      0.4053819444444444,
+      0.4154035780164931,
+      0.4201168484157986,
+      0.4233534071180556,
+      0.4231686062282986,
+      0.4216020372178819,
+      0.4157528347439236,
+      0.4058837890625,
+      0.3941599527994792,
+      0.3825954861111111,
+      0.3692847357855903,
+      0.3578219943576389
+    ],
+    "min_skip_overlap": 0.14437626754039265,
+    "skipped": -0.01630199801491017,
+    "paired_skip_difference": 0.00622779892112213,
+    "paired_skip_se": 0.009417565620405431,
+    "reversed": 0.01007419909384133,
+    "cold_hot": {
+      "cold": -0.011449334363266672,
+      "hot": -0.008700349862085233
+    },
+    "hot_minus_cold_test": {
+      "difference": 0.002779093146826117,
+      "se": 0.02642675666037197,
+      "df": 13.934042130721469,
+      "t": 0.10516209698155975,
+      "p_two_sided": 0.9177460183665958
+    },
+    "pooled_halves": [
+      0.0003999457107557447,
+      -0.020542482038583998
+    ],
+    "last_minus_first_test": {
+      "difference": -0.02090796408500839,
+      "se": 0.01931168339646433,
+      "p_two_sided": 0.2960575855110568
+    },
+    "plaquettes": [
+      0.6048836942495343,
+      0.604883651408622
+    ],
+    "plaquette_se": [
+      2.42327801874213e-05,
+      2.4876385740979032e-05
+    ],
+    "per_chain": [
+      {
+        "raw": "a/cross-chain00.txt.gz",
+        "sha256": "a38005d04918fc63c8359a49eec42b10767fd304c2e4000c54abccdeb5910c3a",
+        "seed": 2050390027,
+        "hot": false,
+        "log_ratio": 0.06432162864181201,
+        "time_halves": [
+          -0.0009459198027652604,
+          0.12957563281173812
+        ],
+        "round_trips": 1193,
+        "smallest_label_round_trips": 61,
+        "largest_label_round_trips": 75
+      },
+      {
+        "raw": "a/cross-chain01.txt.gz",
+        "sha256": "308ffd81ab6a2cd18fb975c12e22a309798f00411c5301c31bca3a23a3b9ffef",
+        "seed": 2050494756,
+        "hot": true,
+        "log_ratio": -0.03379916327513577,
+        "time_halves": [
+          -0.04189744330233047,
+          -0.025710889989609242
+        ],
+        "round_trips": 1161,
+        "smallest_label_round_trips": 56,
+        "largest_label_round_trips": 81
+      },
+      {
+        "raw": "a/cross-chain02.txt.gz",
+        "sha256": "6705245a9736b0034318d12441dab6f6805418fac881a4563fa7379043cb455c",
+        "seed": 2050599485,
+        "hot": false,
+        "log_ratio": -0.04023718837390611,
+        "time_halves": [
+          -0.04112664157008794,
+          -0.03933607581048193
+        ],
+        "round_trips": 1183,
+        "smallest_label_round_trips": 61,
+        "largest_label_round_trips": 75
+      },
+      {
+        "raw": "a/cross-chain03.txt.gz",
+        "sha256": "6c8dc84ab90d13902f0386a641e7093ba671f848451e9065ba047c29ef3e6150",
+        "seed": 2050704214,
+        "hot": true,
+        "log_ratio": 0.018472501747689662,
+        "time_halves": [
+          0.02012545869321869,
+          0.01684013509817639
+        ],
+        "round_trips": 1166,
+        "smallest_label_round_trips": 60,
+        "largest_label_round_trips": 76
+      },
+      {
+        "raw": "a/cross-chain04.txt.gz",
+        "sha256": "db27ab063587b3750549502b43b71aad9b1a76cbe6a02ab0c6b32cb96cc986e6",
+        "seed": 2050808943,
+        "hot": false,
+        "log_ratio": -0.007878665009171115,
+        "time_halves": [
+          0.025766593776644697,
+          -0.04138540667989865
+        ],
+        "round_trips": 1212,
+        "smallest_label_round_trips": 60,
+        "largest_label_round_trips": 80
+      },
+      {
+        "raw": "a/cross-chain05.txt.gz",
+        "sha256": "75b7cd2844794f7a62a4ea3c159ad696c78219c75cae0e15eff3aba1f56575c5",
+        "seed": 2050913672,
+        "hot": true,
+        "log_ratio": -0.0012866501659463125,
+        "time_halves": [
+          0.043269927408909226,
+          -0.04592214710934073
+        ],
+        "round_trips": 1183,
+        "smallest_label_round_trips": 60,
+        "largest_label_round_trips": 79
+      },
+      {
+        "raw": "a/cross-chain06.txt.gz",
+        "sha256": "c453e46783c9cd6d20c0184506a35991beaaf0e7826a509ca7671d332641f6ba",
+        "seed": 2051018401,
+        "hot": false,
+        "log_ratio": 0.05480835941102491,
+        "time_halves": [
+          0.08036811906812424,
+          0.029191741746569022
+        ],
+        "round_trips": 1196,
+        "smallest_label_round_trips": 60,
+        "largest_label_round_trips": 76
+      },
+      {
+        "raw": "a/cross-chain07.txt.gz",
+        "sha256": "62f4e4ffa3e44936c34e515817f76b284167334575fa3793d6b67b9aeb10627c",
+        "seed": 2051123130,
+        "hot": true,
+        "log_ratio": -0.12637146582014402,
+        "time_halves": [
+          -0.06730754284090423,
+          -0.18544681703744104
+        ],
+        "round_trips": 1218,
+        "smallest_label_round_trips": 63,
+        "largest_label_round_trips": 87
+      },
+      {
+        "raw": "b/cross-chain00.txt.gz",
+        "sha256": "54efb04a824009ef757411eddd72cf40b30cce294450e80791c46d0aa34cd435",
+        "seed": 2083490027,
+        "hot": false,
+        "log_ratio": -0.05434708476859207,
+        "time_halves": [
+          -0.06203346660815079,
+          -0.04670897647430472
+        ],
+        "round_trips": 1136,
+        "smallest_label_round_trips": 57,
+        "largest_label_round_trips": 75
+      },
+      {
+        "raw": "b/cross-chain01.txt.gz",
+        "sha256": "60c82af1880f67ccb5e8b592575d67db3aa40565b6728dc2f014aae19b232e40",
+        "seed": 2083594756,
+        "hot": true,
+        "log_ratio": 0.03608120293564099,
+        "time_halves": [
+          0.09897599237104338,
+          -0.026784532651006998
+        ],
+        "round_trips": 1169,
+        "smallest_label_round_trips": 61,
+        "largest_label_round_trips": 77
+      },
+      {
+        "raw": "b/cross-chain02.txt.gz",
+        "sha256": "72167a1b1204dc038ece21dd7afd48c804bd97797d4464731dd91c2b31413080",
+        "seed": 2083699485,
+        "hot": false,
+        "log_ratio": -0.08417855198421442,
+        "time_halves": [
+          -0.09644060888407857,
+          -0.0719305413115432
+        ],
+        "round_trips": 1164,
+        "smallest_label_round_trips": 63,
+        "largest_label_round_trips": 74
+      },
+      {
+        "raw": "b/cross-chain03.txt.gz",
+        "sha256": "e09a2cf5ff457a3551db27115f9cd9f7a7f6d53725c1cf64e77a1505503d1cd3",
+        "seed": 2083804214,
+        "hot": true,
+        "log_ratio": 0.04721149055537488,
+        "time_halves": [
+          -0.012221005534161833,
+          0.10667206189901712
+        ],
+        "round_trips": 1190,
+        "smallest_label_round_trips": 61,
+        "largest_label_round_trips": 77
+      },
+      {
+        "raw": "b/cross-chain04.txt.gz",
+        "sha256": "a6fe91e61fab2256b716213033816953504c014e18d7a0622c28379c1e3d56b7",
+        "seed": 2083908943,
+        "hot": false,
+        "log_ratio": -0.019425225831437132,
+        "time_halves": [
+          0.017937588166006435,
+          -0.05663081977210993
+        ],
+        "round_trips": 1237,
+        "smallest_label_round_trips": 65,
+        "largest_label_round_trips": 83
+      },
+      {
+        "raw": "b/cross-chain05.txt.gz",
+        "sha256": "779888833dc04a0525e29eca926465900d7364660db18d4296ff45c5260d81c5",
+        "seed": 2084013672,
+        "hot": true,
+        "log_ratio": 0.010382428397935684,
+        "time_halves": [
+          0.01606240287829408,
+          0.004689871879628882
+        ],
+        "round_trips": 1214,
+        "smallest_label_round_trips": 59,
+        "largest_label_round_trips": 80
+      },
+      {
+        "raw": "b/cross-chain06.txt.gz",
+        "sha256": "bbb26f871edf8c3dcc2947f850fc80a49942fa87a6b0be0ce8df6ec5896ec1f9",
+        "seed": 2084118401,
+        "hot": false,
+        "log_ratio": -0.004898292629885503,
+        "time_halves": [
+          0.05306280681443809,
+          -0.06291165857732928
+        ],
+        "round_trips": 1180,
+        "smallest_label_round_trips": 61,
+        "largest_label_round_trips": 76
+      },
+      {
+        "raw": "b/cross-chain07.txt.gz",
+        "sha256": "72aa2a9eaea71b9db1972256665c6c357e74737229d5f345ecab5be797fb1aed",
+        "seed": 2084223130,
+        "hot": true,
+        "log_ratio": -0.0202926197451756,
+        "time_halves": [
+          -0.027733899717787835,
+          -0.012866642465786171
+        ],
+        "round_trips": 1193,
+        "smallest_label_round_trips": 65,
+        "largest_label_round_trips": 77
+      }
+    ]
+  },
+  "b_minus_a_welch": {
+    "difference": -0.002165082720869904,
+    "se": 0.02642747548793812,
+    "df": 12.764037249305584,
+    "t": -0.08192544618414571,
+    "p_two_sided": 0.9359767432943912
+  },
+  "finite_bar_check": {
+    "known": 0.47000362924573563,
+    "forward": 0.4700036292457491,
+    "reverse": -0.4700036292457448
+  },
+  "persistent_diagnostics": [],
+  "primary_reporting": "pooled",
+  "batch_envelope_log": [
+    -0.05959161602356532,
+    0.04160444677512986
+  ],
+  "log_interval_for_report": [
+    -0.03729180239436232,
+    0.017143404206786245
+  ],
+  "old_ladder_headers": [
+    [
+      "mixed_volume_partition_data/production_a/path0-chain00.txt.gz",
+      1053100007
+    ],
+    [
+      "mixed_volume_partition_data/production_a/path0-chain01.txt.gz",
+      1053204736
+    ],
+    [
+      "mixed_volume_partition_data/production_a/path0-chain02.txt.gz",
+      1053309465
+    ],
+    [
+      "mixed_volume_partition_data/production_a/path0-chain03.txt.gz",
+      1053414194
+    ],
+    [
+      "mixed_volume_partition_data/production_a/path1-chain00.txt.gz",
+      1063100026
+    ],
+    [
+      "mixed_volume_partition_data/production_a/path1-chain01.txt.gz",
+      1063204755
+    ],
+    [
+      "mixed_volume_partition_data/production_a/path1-chain02.txt.gz",
+      1063309484
+    ],
+    [
+      "mixed_volume_partition_data/production_a/path1-chain03.txt.gz",
+      1063414213
+    ],
+    [
+      "mixed_volume_partition_data/production_b/path0-chain00.txt.gz",
+      1157100007
+    ],
+    [
+      "mixed_volume_partition_data/production_b/path0-chain01.txt.gz",
+      1157204736
+    ],
+    [
+      "mixed_volume_partition_data/production_b/path0-chain02.txt.gz",
+      1157309465
+    ],
+    [
+      "mixed_volume_partition_data/production_b/path0-chain03.txt.gz",
+      1157414194
+    ],
+    [
+      "mixed_volume_partition_data/production_b/path1-chain00.txt.gz",
+      1167100026
+    ],
+    [
+      "mixed_volume_partition_data/production_b/path1-chain01.txt.gz",
+      1167204755
+    ],
+    [
+      "mixed_volume_partition_data/production_b/path1-chain02.txt.gz",
+      1167309484
+    ],
+    [
+      "mixed_volume_partition_data/production_b/path1-chain03.txt.gz",
+      1167414213
+    ],
+    [
+      "mixed_odd_axis_two_data/a/path0-chain00.txt.gz",
+      1767530007
+    ],
+    [
+      "mixed_odd_axis_two_data/a/path0-chain01.txt.gz",
+      1767634736
+    ],
+    [
+      "mixed_odd_axis_two_data/a/path0-chain02.txt.gz",
+      1767739465
+    ],
+    [
+      "mixed_odd_axis_two_data/a/path0-chain03.txt.gz",
+      1767844194
+    ],
+    [
+      "mixed_odd_axis_two_data/a/path0-chain04.txt.gz",
+      1767948923
+    ],
+    [
+      "mixed_odd_axis_two_data/a/path0-chain05.txt.gz",
+      1768053652
+    ],
+    [
+      "mixed_odd_axis_two_data/b/path0-chain00.txt.gz",
+      1790570007
+    ],
+    [
+      "mixed_odd_axis_two_data/b/path0-chain01.txt.gz",
+      1790674736
+    ],
+    [
+      "mixed_odd_axis_two_data/b/path0-chain02.txt.gz",
+      1790779465
+    ],
+    [
+      "mixed_odd_axis_two_data/b/path0-chain03.txt.gz",
+      1790884194
+    ],
+    [
+      "mixed_odd_axis_two_data/b/path0-chain04.txt.gz",
+      1790988923
+    ],
+    [
+      "mixed_odd_axis_two_data/b/path0-chain05.txt.gz",
+      1791093652
+    ]
+  ],
+  "independent_of_old_paths": true,
+  "production_sampler_uncompressed_sha256": "5c22325e7464b2f285723cec3b50d6b9d8c83cf45da02dad433119157090d7c8",
+  "live_sampler_sha256_when_analyzed": "c7712c37611cb1ff22fcedaa51d17dbf68a56eb1c41043b1a548de348a171d30",
+  "source_sha256": {
+    "mixed_odd_cross_calibration.py": "4a011624cf45e941a03005a0c692a88846bb29f611859c69b54957d597f15b93",
+    "mixed_odd_cross_calibration.cpp": "83634527bbc1f863cdae5ed846a7a33a093099d7d3d1ea524aa8f26fa932fbb8",
+    "production-sampler.cpp.gz": "623a1ba7ed2d9d15a1603044c0e67d7e40f4a2fb3f3f0c3358798aaf46668d5e",
+    "mixed_wilson_measure.py": "0128341af98cc04543f9a052e4d899f1c293c33e36a20b3711a89ff6adaba968",
+    "mixed_volume_partition.py": "b5b6995aa95998354162c48aac20a3fe015f4ae7835638dcb54c6d72a6c327da",
+    "heatbath.cpp": "db8cd5f6a0bd117ec6afde2ce279e53ac474ce1b42e34a6c38bd16f0b84d862a",
+    "design.md": "81b19fa036b49a91a0fa3fcfbe86dcbfb410c8fd99648f230305a3e135231703"
+  },
+  "supplementary_absolute_with_archived_A": {
+    "old_A": 0.0031178212566773666,
+    "old_A_se": 0.02222734967898922,
+    "df_old_A": 7,
+    "log_R21": -0.006956377837110672,
+    "se": 0.025634272037543263,
+    "welch_df": 11.784118487834444,
+    "ratio": 0.9930677617520612,
+    "ratio_interval": [
+      0.939016383634077,
+      1.050230429009801
+    ],
+    "cov_logR21_with_A": 0.0004940550737520622,
+    "log_cov_A_Bold_C_D_diagonal": [
+      0.0004940550737520622,
+      0.0004595971195998107,
+      0.00027869619256668486,
+      0.00016306082914271036
+    ]
+  },
+  "supplementary_common_ten_plaquette": [
+    {
+      "difference": 1.8813858889688007e-06,
+      "se": 8.243391581820751e-05,
+      "df": 8.352020962251451,
+      "t": 0.022822959097537513,
+      "p_two_sided": 0.9823273912392739
+    },
+    {
+      "difference": 3.6426177667303605e-05,
+      "se": 9.351463371432007e-05,
+      "df": 8.024642409448893,
+      "t": 0.389523823389853,
+      "p_two_sided": 0.7070224697302017
+    }
+  ]
+}

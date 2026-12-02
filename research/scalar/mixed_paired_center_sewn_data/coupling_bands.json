@@ -1,0 +1,102 @@
+{
+  "3": {
+    "beta": 2.299188,
+    "half_width": 6.1e-05,
+    "face_count": 972,
+    "center_over_faces": 0.6,
+    "weight_cost": [
+      {
+        "mean": 0.00098814616007558,
+        "se": 4.355389251023304e-06
+      },
+      {
+        "mean": 0.0009384364675720129,
+        "se": 3.47093784582813e-06
+      }
+    ],
+    "cost_upper": [
+      0.0010022342226652821,
+      0.0009496636591727415
+    ],
+    "joint": {
+      "purity_lower": 0.6398361687213663,
+      "neutral_vacuum_probability_lower": 0.7644202797833085,
+      "neutral_long_vacuum_lower": 0.9132624767238774,
+      "neutral_n_step_ratio_upper": 0.30818088746085026,
+      "neutral_energy_over_Tc_lower": 1.5694244952654814,
+      "flux": {
+        "1": {
+          "short_upper": 0.5372975341291987,
+          "long_upper": 0.24313587884435836,
+          "ratio_upper": 0.5159726936895883,
+          "energy_over_Tc_lower": 0.8822685788094256
+        },
+        "2": {
+          "short_upper": 0.37565147950914163,
+          "long_upper": 0.0736463221712698,
+          "ratio_upper": 0.28397344145592834,
+          "energy_over_Tc_lower": 1.678499414925436
+        },
+        "3": {
+          "short_upper": 0.30145782600715504,
+          "long_upper": 0.04870654933127383,
+          "ratio_upper": 0.23093825198440635,
+          "energy_over_Tc_lower": 1.9541398821602052
+        }
+      },
+      "all_energy_over_Tc_lower": 0.8822685788094256,
+      "n_step_ratio_upper": 0.5159726936895883
+    },
+    "lattice_gap_lower": 0.2205671447023564
+  },
+  "6": {
+    "beta": 2.510363,
+    "half_width": 7.1e-05,
+    "face_count": 15552,
+    "center_over_faces": 0.65,
+    "weight_cost": [
+      {
+        "mean": 0.005408785692967731,
+        "se": 1.6374285276649982e-05
+      },
+      {
+        "mean": 0.005288804925563606,
+        "se": 1.6833136436593942e-05
+      }
+    ],
+    "cost_upper": [
+      0.005461750409217808,
+      0.005343253854472547
+    ],
+    "joint": {
+      "purity_lower": 0.5700631207754023,
+      "neutral_vacuum_probability_lower": 0.6871671990165509,
+      "neutral_long_vacuum_lower": 0.8283271486883158,
+      "neutral_n_step_ratio_upper": 0.4552499034167583,
+      "neutral_energy_over_Tc_lower": 1.0492116967049798,
+      "flux": {
+        "1": {
+          "short_upper": 0.6025012162214836,
+          "long_upper": 0.30225538006997094,
+          "ratio_upper": 0.6040683368120185,
+          "energy_over_Tc_lower": 0.6720905960399562
+        },
+        "2": {
+          "short_upper": 0.47940896307465963,
+          "long_upper": 0.14401817487451812,
+          "ratio_upper": 0.4169727784868171,
+          "energy_over_Tc_lower": 1.1663124516296552
+        },
+        "3": {
+          "short_upper": 0.4320380693085307,
+          "long_upper": 0.14405629021812064,
+          "ratio_upper": 0.4170279521110055,
+          "energy_over_Tc_lower": 1.1661360373181093
+        }
+      },
+      "all_energy_over_Tc_lower": 0.6720905960399562,
+      "n_step_ratio_upper": 0.6040683368120185
+    },
+    "lattice_gap_lower": 0.08401132450499453
+  }
+}
