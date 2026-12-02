@@ -929,6 +929,77 @@ class PhysicalTimeDoublingTests(unittest.TestCase):
         with self.assertRaises(ValueError):
             tool.energy_casimir_propagation(1,1,0,1,[1,1,2,2,1,1])
 
+    def test_two_copy_slab_and_mass_center_search(self):
+        # Two positive mass-squared atoms 1 and 4, at energies log(4) and log(16).
+        def moments(s):
+            p,q = F(1,4)**s,F(1,16)**s
+            return (p+q,p+4*q,p+16*q)
+
+        cu,bu,du = moments(2)
+        _,bm,_ = moments(4)
+        cv,bv,dv = moments(6)
+        fit = [cu,bu,bu,du,bm,cv,bv,bv,dv]
+        auto = tool.energy_casimir_slab(2,6,5,fit=fit)
+        center = F(auto["center"])
+        ru,rv = (d-2*b*center+c*center**2 for c,b,d in (moments(2),moments(6)))
+        readings = [bu,bm,bv,ru,rv]
+        actual = tool.energy_casimir_slab(2,6,5,center,readings)
+        upper = F(auto["mixing_budget_upper"])
+        self.assertEqual(auto["mixing_budget_upper"],actual["mixing_budget_upper"])
+        self.assertEqual(auto["status"],"whole_slab_certified")
+        lo,hi = map(F,auto["quadratic_minimizer_bracket"])
+        self.assertLessEqual(hi-lo,(bu/cu-bv/cv)/2**40)
+        for j in range(101):
+            x = bv/cv+(bu/cu-bv/cv)*F(j,100)
+            trial = [bu,bm,bv,*[d-2*b*x+c*x*x for c,b,d in (moments(2),moments(6))]]
+            endpoint_bound = F(tool.energy_casimir_slab(2,6,5,x,trial)["mixing_budget_upper"])
+            self.assertLessEqual(upper,endpoint_bound)
+        for s in range(2,7):
+            p,q = F(1,4)**s,F(1,16)**s
+            self.assertLessEqual(s*s*p*q/(p+q)**2,upper)
+        delayed = [number*F(1,2)**s for number,s in zip(readings,[2,4,6,2,6])]
+        self.assertEqual(tool.energy_casimir_slab(2,6,5,center,delayed)["mixing_budget_upper"],str(upper))
+        factors = auto["two_copy_objectives_require_upper_at_most_zero"]
+        self.assertEqual(factors[0][0]["independent_factors"],[["R","2"],["B","6"]])
+        self.assertEqual(factors[1][1]["independent_factors"],[["B","4"],["B","4"]])
+        self.assertEqual(tool.energy_casimir_slab(2,6,0,center,readings)["status"],"readings_inconclusive")
+        self.assertEqual(tool.energy_casimir_slab(2,6,0,1,[1,1,1,1,0])["mixing_budget_upper"],"0")
+        for bad in ([1,2,1,0,0],[1,0,1,1,1],[1,1,F(1,2),0,0]):
+            with self.assertRaises(ValueError):
+                tool.energy_casimir_slab(2,6,0,1,bad)
+
+    def test_raw_four_axis_stencil(self):
+        out = tool.energy_casimir_slab(4,8,0,2,spacing=1,buffer=1)
+        # Evaluate on a Euclidean time exponential and a spatial Fourier mode at momentum pi.
+        # Their centered difference eigenvalues are 1/2 and -4, respectively.
+        eigen = F(-7,2)
+        for name,times in out["raw_pair_stencils"].items():
+            for time,terms in times.items():
+                value = 0
+                for row in terms:
+                    x,_,_,s = map(int,row["offset"])
+                    value += F(row["coefficient"])*(-1 if x%2 else 1)*F(1,2)**s
+                c = F(1,2)**(int(time)+1) * F(1,2)**2
+                self.assertEqual(value,c*(eigen if name == "B" else (eigen-2)**2))
+                self.assertEqual(sum(F(row["coefficient"]) for row in terms),0)
+        with self.assertRaises(ValueError):
+            tool.energy_casimir_slab(1,2,0,1,spacing=1,buffer=1)
+
+    def test_diagonal_source_and_growing_budget(self):
+        for source in ("t00","diagonal"):
+            massive = tool.energy_casimir_propagation(4,1,1,0,ratio_lower=373,source=source)
+            self.assertGreater(F(massive["exp_two_den_time_gap_lower_if_uniform"]),3)
+            massless = lambda t: F(1,(t+1)**6)-2*F(1,(t+2)**6)+F(1,(t+3)**6)
+            out = tool.energy_casimir_propagation(4,1,0,0,ratio_lower=massless(4)/massless(8),source=source)
+            self.assertFalse(out["anchor_has_strict_margin"])
+        r = F(2)**22
+        growing = tool.energy_casimir_propagation(4,1,1,3,ratio_lower=r,growth=2,source="diagonal")
+        self.assertEqual(growing["root_mean_budget_upper"],"2")
+        self.assertEqual(growing["exponent_denominator"],2)
+        self.assertEqual(F(growing["exp_two_den_time_gap_lower_if_uniform"]),(r*F(5,9)**8/2)**2/2**19)
+        zero = tool.energy_casimir_slab(4,8,0,fit=[1,1,1,1,1,1,1,1,1])
+        self.assertEqual((zero["center"],zero["mixing_budget_upper"]),("1","0"))
+
 
 class InventoryTests(unittest.TestCase):
     def test_sparse_stage_numbers_keep_cited_tools_separate_from_reviewed_cards(self):
