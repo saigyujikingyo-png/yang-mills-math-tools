@@ -9,7 +9,7 @@ import subprocess
 import sys
 import time
 from fractions import Fraction
-from math import isqrt
+from math import ceil, factorial, floor, isqrt, prod
 from pathlib import Path
 
 import feeds
@@ -555,6 +555,78 @@ def exchange_character(basis, source, *, witness=False):
     return (-1 if parity else 1), None
 
 
+def wilson_face_moments(beta, strengths, alignment, digits=10):
+    """Outward rational bounds on the conditional first two moments of a fundamental SU(2) face."""
+    beta, alignment = Fraction(beta), Fraction(alignment)
+    strengths = tuple(map(Fraction, strengths))
+    if beta < 0 or abs(alignment) > 1 or len(strengths) != 4 or not all(0 <= h <= 5*beta for h in strengths):
+        raise ValueError("四维普通 Wilson 基本面要求 β≥0、四个场强均在 [0,5β]、合成方向的半迹在 [-1,1]")
+    if digits < 1:
+        raise ValueError("证书的小数位数须为正")
+    grid = 10**digits
+    precision = 10**5 * grid * 16**ceil(beta)
+
+    def times_trace(coeff):
+        result = [Fraction(0)]*(len(coeff)+1)
+        for j, value in enumerate(coeff):
+            result[j+1] += value/2
+            if j:
+                result[j-1] += value/2
+        return result
+
+    # Positive series for 2 I_(n+1)(h)/h, including the continuous value at h=0.
+    def bessel(n, h):
+        term = (h/2)**n / factorial(n+1)
+        total, k = Fraction(0), 0
+        while True:
+            total += term
+            ratio = h*h/(4*(k+1)*(k+n+2))
+            term *= ratio
+            if ratio < 1 and term*precision <= total*(1-ratio):
+                return total, total + term/(1-ratio)
+            k += 1
+
+    coeff, power, term = [], [Fraction(1)], Fraction(1)
+    while True:
+        coeff.append(Fraction(0))
+        for j, value in enumerate(power):
+            coeff[j] += term*value
+        degree = len(coeff)-1
+        term *= beta/(degree+1)
+        ratio = beta/(degree+2)
+        if ratio < 1 and term*precision <= 1-ratio:
+            tail = term/(1-ratio)
+            break
+        power = times_trace(power)
+    first = times_trace(coeff)
+    polynomials = (coeff, first, times_trace(first))
+    intervals = [[-tail, tail] for _ in polynomials]
+    normal = {h: bessel(0, h) for h in strengths}
+    prev, current = Fraction(0), Fraction(1)
+    for n in range(len(polynomials[2])):
+        ratios = {}
+        for h, (zlo, zhi) in normal.items():
+            lo, hi = bessel(n, h)
+            ratios[h] = (Fraction(floor(precision*lo/zhi), precision),
+                         Fraction(ceil(precision*hi/zlo), precision)) if n else (1, 1)
+        lo = prod(ratios[h][0] for h in strengths)
+        hi = prod(ratios[h][1] for h in strengths)
+        for polynomial, interval in zip(polynomials, intervals):
+            if n < len(polynomial):
+                c = polynomial[n]*current
+                interval[0] += min(c*lo, c*hi)
+                interval[1] += max(c*lo, c*hi)
+        prev, current = current, 2*alignment*current-prev
+    denominator, *numerators = intervals
+    denominator[0] = max(denominator[0], Fraction(1, 4**ceil(beta)))
+    result = {}
+    for name, bounds, minimum in zip(("mean", "second_moment"), numerators, (-1, 0)):
+        corners = [x/y for x in bounds for y in denominator]
+        result[name] = [str(max(Fraction(minimum), Fraction(floor(grid*min(corners)), grid))),
+                        str(min(Fraction(1), Fraction(ceil(grid*max(corners)), grid)))]
+    return result
+
+
 def phase_coverage(mean_lower, same_phase_second_upper):
     """Lower-bound the probability of phases with a positive-energy window."""
     mean_lower, second_upper = Fraction(mean_lower), Fraction(same_phase_second_upper)
@@ -653,6 +725,11 @@ def main():
     parity = sub.add_parser("exchange-parity", help="检验活动奇偶方程是否固定插入的符号，返回条件均值和抵消见证")
     parity.add_argument("--source", required=True, type=int, help="插入的链接位掩码")
     parity.add_argument("--rows", nargs="*", type=int, default=[], help="带号活动行，负数表示奇校验")
+    wilson_face = sub.add_parser("wilson-face-moments", help="给定原格四边的外部场，认证 SU(2) 面迹的条件一、二阶矩")
+    wilson_face.add_argument("--beta", type=fraction_arg, required=True)
+    wilson_face.add_argument("--strengths", type=fraction_arg, nargs=4, required=True, help="删去中心面后四个 staple 场强，已含 β")
+    wilson_face.add_argument("--alignment", type=fraction_arg, required=True, help="四个外场单位方向按方环相乘的实半迹")
+    wilson_face.add_argument("--digits", type=int, default=10)
     coverage = sub.add_parser("phase-coverage", help="用同相四点矩给出低能相所占概率下界")
     coverage.add_argument("--mean-lower", required=True, type=fraction_arg)
     coverage.add_argument("--same-phase-second-upper", required=True, type=fraction_arg)
@@ -685,6 +762,8 @@ def main():
         basis = exchange_basis(a.rows)
         mean, flip = exchange_character(basis, a.source, witness=True)
         report({"rank": len(basis), "conditional_sign_mean": mean, "cancelling_flip": flip})
+    elif a.cmd == "wilson-face-moments":
+        report(wilson_face_moments(a.beta, a.strengths, a.alignment, a.digits))
     elif a.cmd == "phase-coverage":
         report(phase_coverage(a.mean_lower, a.same_phase_second_upper))
     elif a.cmd == "offcenter-block":
