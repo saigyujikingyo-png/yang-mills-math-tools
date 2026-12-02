@@ -1,0 +1,109 @@
+{
+  "depth": 1,
+  "half_steps": 2,
+  "margin": "1/5",
+  "required_sign": "nonnegative",
+  "s_unit": "one physical h",
+  "J_unit": "one cutoff step a",
+  "terms": [
+    {
+      "coefficient": "-1/5",
+      "factors": [
+        "B",
+        "s[0]",
+        "s[0]",
+        "s[2]"
+      ]
+    },
+    {
+      "coefficient": "1/5",
+      "factors": [
+        "B",
+        "s[0]",
+        "s[1]",
+        "s[1]"
+      ]
+    },
+    {
+      "coefficient": "1",
+      "factors": [
+        "J[0]",
+        "J[0]",
+        "s[1]",
+        "s[1]"
+      ]
+    },
+    {
+      "coefficient": "-2",
+      "factors": [
+        "J[0]",
+        "J[4]",
+        "s[0]",
+        "s[1]"
+      ]
+    },
+    {
+      "coefficient": "2",
+      "factors": [
+        "J[1]",
+        "J[1]",
+        "s[1]",
+        "s[1]"
+      ]
+    },
+    {
+      "coefficient": "-4",
+      "factors": [
+        "J[1]",
+        "J[5]",
+        "s[0]",
+        "s[1]"
+      ]
+    },
+    {
+      "coefficient": "1",
+      "factors": [
+        "J[2]",
+        "J[2]",
+        "s[1]",
+        "s[1]"
+      ]
+    },
+    {
+      "coefficient": "-2",
+      "factors": [
+        "J[2]",
+        "J[6]",
+        "s[0]",
+        "s[1]"
+      ]
+    },
+    {
+      "coefficient": "1",
+      "factors": [
+        "J[4]",
+        "J[4]",
+        "s[0]",
+        "s[0]"
+      ]
+    },
+    {
+      "coefficient": "2",
+      "factors": [
+        "J[5]",
+        "J[5]",
+        "s[0]",
+        "s[0]"
+      ]
+    },
+    {
+      "coefficient": "1",
+      "factors": [
+        "J[6]",
+        "J[6]",
+        "s[0]",
+        "s[0]"
+      ]
+    }
+  ]
+}

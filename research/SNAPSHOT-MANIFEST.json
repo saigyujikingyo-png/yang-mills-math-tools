@@ -133,8 +133,8 @@
     {
       "path": "math_tools/catalog.json",
       "carrier": "git",
-      "bytes": 64235,
-      "sha256": "8460c13e9c02cfe3dcd1d99eda9bcd4f17e59c05e4b652c1f181f81a33c790dc"
+      "bytes": 66493,
+      "sha256": "ee50b27f3721b2649f755d99569cf04ebd37628c4c808adea85a360682a716f9"
     },
     {
       "path": "math_tools/check_paired_wilson.py",
@@ -312,9 +312,9 @@
     },
     {
       "path": "math_tools/handoffs/2026-12-02/README.md",
-      "bytes": 2658,
+      "bytes": 2831,
       "carrier": "git",
-      "sha256": "e9f0ff30414511991f1a0196d254e035febc435bbb4c9cdaa33af71e9a4d73b1"
+      "sha256": "4228bf4f46607a2cf2abff61e85ded1faf397341d9b542fc9938a7a5dc3a619a"
     },
     {
       "path": "math_tools/handoffs/2026-12-02/REFERENCES.json",
@@ -357,6 +357,18 @@
       "carrier": "git",
       "bytes": 4105,
       "sha256": "bba1f059d0383304bf29b11cfad31775fecacb0335c1f293c123278cec86567e"
+    },
+    {
+      "path": "math_tools/handoffs/2026-12-02/joint515-volume/design.json",
+      "bytes": 1289,
+      "carrier": "git",
+      "sha256": "3916e1392032f456362f60931c10cabada2a5a74b0bff209dcf5765a9786df06"
+    },
+    {
+      "path": "math_tools/handoffs/2026-12-02/joint515-volume/large-shear.npz",
+      "bytes": 519334,
+      "carrier": "git",
+      "sha256": "3f274720244eb67cfe5f1042f997e55a7549ba7777a7a692fcd7a2217608eda3"
     },
     {
       "path": "math_tools/handoffs/2026-12-02/model-methods-round2/MAIN_RETURN.md",
@@ -455,6 +467,12 @@
       "sha256": "0179509cad44b4866abfd13832bcd243b573e1c91935b5da6de680edbf87a3a2"
     },
     {
+      "path": "math_tools/handoffs/2026-12-02/wilson-gamma-supplement.zip",
+      "bytes": 570516,
+      "carrier": "git",
+      "sha256": "3dc283ac70c96c61522fef0ecb754440f2aa6d0491d94a9501e1b142b9a8a9ba"
+    },
+    {
       "path": "math_tools/handoffs/2026-12-02/wilson-return-review.zip",
       "bytes": 34172570,
       "carrier": "git",
@@ -467,16 +485,28 @@
       "sha256": "c1a86206467a21856e5e7b19361e388643513b0fcd21f87c27a3606cd1bda9c4"
     },
     {
+      "path": "math_tools/handoffs/2026-12-02/wilson-return-review/GAMMA.md",
+      "bytes": 17331,
+      "carrier": "git",
+      "sha256": "29125b28632177f9a5d6a90861b069d68b032256bb4e7128db7d26f6a0aa20ff"
+    },
+    {
       "path": "math_tools/handoffs/2026-12-02/wilson-return-review/HONEYCOMB.md",
       "bytes": 7586,
       "carrier": "git",
       "sha256": "aa1ef2b262e4dca48dd4b3eeba662484f2482a20ccf88968f489830a2b132e21"
     },
     {
-      "path": "math_tools/handoffs/2026-12-02/wilson-return-review/README.md",
-      "bytes": 7322,
+      "path": "math_tools/handoffs/2026-12-02/wilson-return-review/KeptGamma.lean",
+      "bytes": 1156,
       "carrier": "git",
-      "sha256": "ee3a3e437ad93e0dc849b5d14c1bb47608e4d450b7691cbf0743acc188ba1ff5"
+      "sha256": "fd87a859a112a6fbc74707b2cf3643f9883f3e558198dafb1e36a9f00ab948b4"
+    },
+    {
+      "path": "math_tools/handoffs/2026-12-02/wilson-return-review/README.md",
+      "bytes": 7641,
+      "carrier": "git",
+      "sha256": "7b6baeb3e87969cadd4c5db6eb3cc4d6205a7a5504ac94d79fde8170c8085cf3"
     },
     {
       "path": "math_tools/handoffs/2026-12-02/wilson-return-review/RETURN.md",
@@ -495,6 +525,42 @@
       "bytes": 15920,
       "carrier": "git",
       "sha256": "2bc0f0d5bf7946d00ad9b8bddd93462889aa5fe04cd24d54e9f00e8aa73c554f"
+    },
+    {
+      "path": "math_tools/handoffs/2026-12-02/wilson-return-review/gamma-boxes.json",
+      "bytes": 1706,
+      "carrier": "git",
+      "sha256": "87a8ecbc4de734494544f4c5c3c19d301828fceaa9d3dfeb0ae22e1090bbcf85"
+    },
+    {
+      "path": "math_tools/handoffs/2026-12-02/wilson-return-review/gamma-control.json",
+      "bytes": 3658,
+      "carrier": "git",
+      "sha256": "e6db13b2f16e86d2821229400acce6729125f5e8c67efc67194e76c4ebae54d8"
+    },
+    {
+      "path": "math_tools/handoffs/2026-12-02/wilson-return-review/gamma-electric.json",
+      "bytes": 2568,
+      "carrier": "git",
+      "sha256": "610d0940131afae72356a0fc81eadc15ffcb3effaf4d6216ab1564c3095a8310"
+    },
+    {
+      "path": "math_tools/handoffs/2026-12-02/wilson-return-review/gamma-links.json",
+      "bytes": 4983,
+      "carrier": "git",
+      "sha256": "a6266339e3f797c788083ee433c5748834cc7ae8997696be9142cf8d10a31b99"
+    },
+    {
+      "path": "math_tools/handoffs/2026-12-02/wilson-return-review/gamma-row.json",
+      "bytes": 1590,
+      "carrier": "git",
+      "sha256": "48e2581c13f4b0f902da4481f06851b11c5180291deed404dc59442619453aaa"
+    },
+    {
+      "path": "math_tools/handoffs/2026-12-02/wilson-return-review/gamma.py",
+      "bytes": 17537,
+      "carrier": "git",
+      "sha256": "3249e8f0553ddc1379b3cf57a172560306b749751b3e373b72c7e9b67768edbb"
     },
     {
       "path": "math_tools/handoffs/2026-12-02/wilson-return-review/gram.py",
@@ -37301,6 +37367,18 @@
       "carrier": "git"
     },
     {
+      "path": "scalar/shear_kept_return.md",
+      "bytes": 3863,
+      "carrier": "git",
+      "sha256": "2eb97c1011c5ec0a87e682d7e5cd62bd6f7b459b4a5471b801ead13d78367735"
+    },
+    {
+      "path": "scalar/shear_kept_return.py",
+      "bytes": 1848,
+      "carrier": "git",
+      "sha256": "bc57c4e6b1692ce2d7d9ecf65362a0b5caa27dcc25411c5a8f992820a55dc6f2"
+    },
+    {
       "path": "scalar/shear_polarization.cpp",
       "bytes": 4722,
       "carrier": "git",
@@ -39912,5 +39990,14 @@
     "base_sha256": "f3f2f3846b48366d9fad4c552acf61e1852fa649fc7b0845a03cf179b3e54347",
     "files_in_zip": 22,
     "scope": "Exact even-site SU(2) Wilson representation, relative seam cost on original half-states, counterexamples, joint source compression, review corrections. No uniform infrared contraction claimed."
+  },
+  "wilson_gamma_supplement": {
+    "date_london": "2026-12-02",
+    "offline_bundle": "math_tools/handoffs/2026-12-02/wilson-gamma-supplement.zip",
+    "sha256": "3dc283ac70c96c61522fef0ecb754440f2aa6d0491d94a9501e1b142b9a8a9ba",
+    "entries": 21,
+    "base_sha256": "f3f2f3846b48366d9fad4c552acf61e1852fa649fc7b0845a03cf179b3e54347",
+    "previous_overlay_sha256": "046ca2fd5e18d0fc463003d9f0bcec7d9440bb99e0d65bf1a5043067ab0b828a",
+    "scope": "Original Wilson telescoping loss, single-copy response, physical contact null, finite boxes, electric-axis continuum benchmark. The uniform isotropic Ward-source margin remains open."
   }
 }

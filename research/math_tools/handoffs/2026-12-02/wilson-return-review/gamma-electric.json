@@ -1,0 +1,89 @@
+{
+  "model": "original Wilson beta_s=0, fixed spatial graph loops, h=kappa=1",
+  "time_continuum_paid": {
+    "4": 0.2493803119558334,
+    "6": 0.16664609836598557
+  },
+  "rows": [
+    {
+      "half_steps": 2,
+      "beta_t": 4,
+      "perimeters": {
+        "4": {
+          "exact_loss_approx": 0.9987637296888384,
+          "score_loss_lower_approx": 0.38897937289715634,
+          "one_separated_step_response": 0.14063377136345767
+        },
+        "6": {
+          "exact_loss_approx": 0.999956531949816,
+          "score_loss_lower_approx": 0.36780608723621727,
+          "one_separated_step_response": 0.06089810846011654
+        }
+      }
+    },
+    {
+      "half_steps": 8,
+      "beta_t": 16,
+      "perimeters": {
+        "4": {
+          "exact_loss_approx": 0.9979496596305897,
+          "score_loss_lower_approx": 0.25338864059045635,
+          "one_separated_step_response": 0.5093899661287995
+        },
+        "6": {
+          "exact_loss_approx": 0.9999071591850538,
+          "score_loss_lower_approx": 0.17900024415738366,
+          "one_separated_step_response": 0.41980242927597766
+        }
+      }
+    },
+    {
+      "half_steps": 32,
+      "beta_t": 64,
+      "perimeters": {
+        "4": {
+          "exact_loss_approx": 0.9976351698346942,
+          "score_loss_lower_approx": 0.24818116454466638,
+          "one_separated_step_response": 0.6823809398879759
+        },
+        "6": {
+          "exact_loss_approx": 0.9998849994453984,
+          "score_loss_lower_approx": 0.16644105830841902,
+          "one_separated_step_response": 0.6508931482348855
+        }
+      }
+    },
+    {
+      "half_steps": 128,
+      "beta_t": 256,
+      "perimeters": {
+        "4": {
+          "exact_loss_approx": 0.9975501538645857,
+          "score_loss_lower_approx": 0.24894525646640342,
+          "one_separated_step_response": 0.7325927001502828
+        },
+        "6": {
+          "exact_loss_approx": 0.9998787426107097,
+          "score_loss_lower_approx": 0.16638912628433966,
+          "one_separated_step_response": 0.7240411485034471
+        }
+      }
+    },
+    {
+      "half_steps": 512,
+      "beta_t": 1024,
+      "perimeters": {
+        "4": {
+          "exact_loss_approx": 0.9975285009278906,
+          "score_loss_lower_approx": 0.24926315254073647,
+          "one_separated_step_response": 0.745616184497009
+        },
+        "6": {
+          "exact_loss_approx": 0.9998771314656947,
+          "score_loss_lower_approx": 0.1665690717451887,
+          "one_separated_step_response": 0.7434338950461025
+        }
+      }
+    }
+  ]
+}

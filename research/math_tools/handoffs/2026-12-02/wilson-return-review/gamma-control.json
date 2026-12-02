@@ -1,0 +1,147 @@
+{
+  "gaussian_equalities": 364,
+  "delayed_gapless": [
+    {
+      "n": 1,
+      "norm2_scientific": "1.000000000003E-2",
+      "return_ratio": 0.2999999999994476,
+      "passes_four_fifths": true
+    },
+    {
+      "n": 8,
+      "norm2_scientific": "1.065369600132E-7",
+      "return_ratio": 0.30000000005446414,
+      "passes_four_fifths": true
+    },
+    {
+      "n": 16,
+      "norm2_scientific": "4.611581504384E-14",
+      "return_ratio": 0.30000428984966476,
+      "passes_four_fifths": true
+    },
+    {
+      "n": 20,
+      "norm2_scientific": "3.032984762613E-17",
+      "return_ratio": 0.3020146141004093,
+      "passes_four_fifths": true
+    },
+    {
+      "n": 24,
+      "norm2_scientific": "5.852596029219E-20",
+      "return_ratio": 0.6909267424757617,
+      "passes_four_fifths": true
+    },
+    {
+      "n": 32,
+      "norm2_scientific": "7.626843633159E-21",
+      "return_ratio": 0.9154922712190882,
+      "passes_four_fifths": false
+    },
+    {
+      "n": 64,
+      "norm2_scientific": "1.393149641834E-22",
+      "return_ratio": 0.9555555555555556,
+      "passes_four_fifths": false
+    },
+    {
+      "n": 128,
+      "norm2_scientific": "2.358113781451E-24",
+      "return_ratio": 0.9771863117870723,
+      "passes_four_fifths": false
+    }
+  ],
+  "matched_first_three": [
+    "3/100",
+    "23/20000",
+    "99/2000000"
+  ],
+  "matched_four_step_gapped": [
+    {
+      "n": 1,
+      "norm2_scientific": "6.370425000000E-12",
+      "return_ratio": 3.97342722424328e-06,
+      "passes_four_fifths": true
+    },
+    {
+      "n": 4,
+      "norm2_scientific": "4.287112047821E-43",
+      "return_ratio": 4.881486654566899e-06,
+      "passes_four_fifths": true
+    },
+    {
+      "n": 8,
+      "norm2_scientific": "1.015903303822E-84",
+      "return_ratio": 4.9141264852139134e-06,
+      "passes_four_fifths": true
+    },
+    {
+      "n": 12,
+      "norm2_scientific": "2.366547532468E-126",
+      "return_ratio": 4.914975467592151e-06,
+      "passes_four_fifths": true
+    },
+    {
+      "n": 16,
+      "norm2_scientific": "5.510127463639E-168",
+      "return_ratio": 4.914999309517551e-06,
+      "passes_four_fifths": true
+    },
+    {
+      "n": 32,
+      "norm2_scientific": "1.619281604080E-334",
+      "return_ratio": 4.914999999999567e-06,
+      "passes_four_fifths": true
+    }
+  ],
+  "matched_four_step_gapless": [
+    {
+      "n": 1,
+      "norm2_scientific": "6.370425000000E-12",
+      "return_ratio": 3.97342722424328e-06,
+      "passes_four_fifths": true
+    },
+    {
+      "n": 4,
+      "norm2_scientific": "4.287112047821E-43",
+      "return_ratio": 4.881486654566899e-06,
+      "passes_four_fifths": true
+    },
+    {
+      "n": 8,
+      "norm2_scientific": "1.015903303822E-84",
+      "return_ratio": 4.9141264852139134e-06,
+      "passes_four_fifths": true
+    },
+    {
+      "n": 12,
+      "norm2_scientific": "2.367290171799E-126",
+      "return_ratio": 0.000252537999659606,
+      "passes_four_fifths": true
+    },
+    {
+      "n": 16,
+      "norm2_scientific": "1.393149641834E-130",
+      "return_ratio": 0.8354220985971877,
+      "passes_four_fifths": false
+    },
+    {
+      "n": 32,
+      "norm2_scientific": "2.358113781451E-132",
+      "return_ratio": 0.9123022698696405,
+      "passes_four_fifths": false
+    },
+    {
+      "n": 64,
+      "norm2_scientific": "3.836849627551E-134",
+      "return_ratio": 0.9546814564424556,
+      "passes_four_fifths": false
+    },
+    {
+      "n": 128,
+      "norm2_scientific": "6.118502087428E-136",
+      "return_ratio": 0.9769572532183303,
+      "passes_four_fifths": false
+    }
+  ],
+  "matched_gapless_fifth_inverse_energy_bound": "(log 20)^(-5) + 6e-120 in a=1 units"
+}

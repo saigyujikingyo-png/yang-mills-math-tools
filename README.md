@@ -416,3 +416,5 @@ The research host checks for changes every minute while its monitor is running. 
 | 三百二十 | [phase-test](methods/phase-test.md) | 假设和适用条件见相应工具卡 |
 | 三百二十一 | [phase-test](methods/phase-test.md) | 假设和适用条件见相应工具卡 |
 | 三百二十二 | [phase-test](methods/phase-test.md) | 假设和适用条件见相应工具卡 |
+
+[保留场收缩、原 Wilson 时间面响应与接触反例](research/math_tools/handoffs/2026-12-02/wilson-return-review/GAMMA.md) · [可复算数据与工具补包](research/math_tools/handoffs/2026-12-02/wilson-gamma-supplement.zip)

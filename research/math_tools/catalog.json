@@ -172,6 +172,43 @@
     ]
   },
   "cards": {
+    "wilson-kept-gamma": {
+      "title": "原 Wilson 保留场的时间拼接与双侧环响应",
+      "kind": "原作用条件方差下界、有限盒统计、严格谱反例及纯电轴阳性对照",
+      "assumes": "同一指定真空、原 Ward 剪切源、正缓冲及固定物理块 h=2ka。两侧条件源与截面分离。",
+      "gives": "端点权 1、内点权 2 的条件方差和下控原物理损失。正反时间面差可读取归一边界函数的响应。原裸剪切的局部欧氏方差可严格落在反射零空间。",
+      "next_step": "在同一连续极限的无界子列，用原环行或完整星方差下控 QT^n v 的相对损失。",
+      "skeptic": [
+        "分别检查原场时间真空、有限圈第二边界和实际 Ward 相对混合。固定物理 h；晚阶误差要相对于中心化范数。"
+      ],
+      "falsifiers": [
+        "两份对照的前三矩精确相同，均落在两盒工作区间。无隙对照在四步第16阶突破0.835。原12³×6无接触响应的工作区间跨零。"
+      ],
+      "reproduce": [
+        "python3 -B math_tools/handoffs/2026-12-02/wilson-return-review/gamma.py control",
+        "python3 -B math_tools/handoffs/2026-12-02/wilson-return-review/gamma.py row --depth 1 --half-steps 2 --margin 1/5",
+        "其余三项实算及 Lean 命令见原稿。"
+      ],
+      "open": "各向同性原 Ward 源的保留场余量在细化、扩盒和无界传播后的正下界。",
+      "notes": [
+        "math_tools/handoffs/2026-12-02/wilson-return-review/GAMMA.md"
+      ],
+      "code": [
+        "math_tools/handoffs/2026-12-02/wilson-return-review/gamma.py",
+        "math_tools/handoffs/2026-12-02/wilson-return-review/KeptGamma.lean",
+        "math_tools/handoffs/2026-12-02/wilson-return-review/gamma-boxes.json",
+        "math_tools/handoffs/2026-12-02/wilson-return-review/gamma-links.json",
+        "math_tools/handoffs/2026-12-02/wilson-return-review/gamma-control.json",
+        "math_tools/handoffs/2026-12-02/wilson-return-review/gamma-electric.json",
+        "math_tools/handoffs/2026-12-02/wilson-return-review/gamma-row.json"
+      ],
+      "refs": [
+        "wilson",
+        "october",
+        "multilevel",
+        "support-moments"
+      ]
+    },
     "spatial-prefix-purity": {
       "title": "完整空间切片的顺序亲和损失与条件均力",
       "kind": "有限格正转移恒等式、强耦合逐边界与弱耦合实格检验",
