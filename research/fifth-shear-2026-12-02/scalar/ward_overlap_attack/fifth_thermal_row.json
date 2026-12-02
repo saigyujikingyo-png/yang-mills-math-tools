@@ -1,0 +1,118 @@
+{
+  "geometry": [
+    4,
+    4,
+    4,
+    12
+  ],
+  "beta": "574797/250000",
+  "native_word_count": 751292,
+  "active_words": 17068,
+  "original_loop_equations": 105704,
+  "mirror_equalities": 8,
+  "old_positive_rows": 3978,
+  "new_positive_rows": 3980,
+  "common_words_in_new_rows": 4327,
+  "integer_time_coefficients": {
+    "2": 7023616,
+    "3": -18582720,
+    "5": 15787961
+  },
+  "normalized_by": 15787961,
+  "kernel_numerator": [
+    0,
+    7023616,
+    -18582720,
+    0,
+    15787961,
+    0,
+    15787961,
+    0,
+    -18582720,
+    7023616
+  ],
+  "twins": [
+    {
+      "atoms": [
+        "1/1024",
+        "5/16",
+        "63/64"
+      ],
+      "normalized_slack": "1693452006431267700897019040190848718600664/375053433814010014788520706368978730348245035",
+      "E_row": "211681500803908462612127380023856089825083/750106867628020029577041412737957460696490070",
+      "M_row": "211681500803908462612127380023856089825083/375053433814010014788520706368978730348245035"
+    },
+    {
+      "atoms": [
+        "1/1024",
+        "1/32",
+        "13/16"
+      ],
+      "normalized_slack": "5927684403391922759761535549108508513544/932047521709833364806425086109033017495785",
+      "E_row": "740960550423990344970191943638563564193/1864095043419666729612850172218066034991570",
+      "M_row": "740960550423990344970191943638563564193/932047521709833364806425086109033017495785"
+    }
+  ],
+  "calibrated_lower_normalized": "176792/33831345",
+  "compiled": {
+    "M": {
+      "positive_row_label": "fifth_thermal/M",
+      "right_side": "0",
+      "readout_word_counts": {
+        "2": 1990,
+        "3": 1990,
+        "5": 1990
+      },
+      "native_row_size": 4647,
+      "coefficient_sum": "0",
+      "coefficient_l1": "4867677312/2255423",
+      "row_sha256": "67b2bc90f7486ab41f79ffd5458dd9e1b26bca5dc7cf2d41f71c057685c212fc"
+    },
+    "E": {
+      "positive_row_label": "fifth_thermal/E",
+      "right_side": "0",
+      "readout_word_counts": {
+        "2": 3420,
+        "3": 3420,
+        "5": 3420
+      },
+      "native_row_size": 7999,
+      "coefficient_sum": "0",
+      "coefficient_l1": "38406983081/47363883",
+      "row_sha256": "8247c69968329a3408141639ea44f78658ef8af95a2fc22f26bf8031ba04d8b1"
+    }
+  },
+  "supports": {
+    "native": {
+      "L_M": {
+        "upper_round_up": "19.438911018",
+        "selected": "archived",
+        "new_lp_fifth_multipliers": {}
+      },
+      "L_E": {
+        "upper_round_up": "4.860361675",
+        "selected": "new_lp",
+        "new_lp_fifth_multipliers": {}
+      },
+      "L_M+L_E": {
+        "upper_round_up": "19.439756245",
+        "selected": "archived",
+        "new_lp_fifth_multipliers": {}
+      }
+    },
+    "calibrated": {
+      "upper_W5_over_W1": {
+        "upper_round_up": "0.013888889",
+        "selected": "archived",
+        "new_lp_fifth_multipliers": {}
+      },
+      "upper_minus_W5_over_W1": {
+        "upper_round_up": "-0.005225686",
+        "selected": "analytic_lower",
+        "new_lp_fifth_multipliers": {
+          "fifth_thermal/E": "16"
+        }
+      }
+    }
+  }
+}

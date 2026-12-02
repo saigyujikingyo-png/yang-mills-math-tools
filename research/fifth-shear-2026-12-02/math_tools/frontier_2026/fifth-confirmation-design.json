@@ -1,0 +1,19 @@
+{
+  "purpose": "Independent confirmation of the 4^3 by 12 periodic Wilson shear contrasts after a pilot with separate seeds",
+  "spatial_length": 4,
+  "time_period": 12,
+  "beta": "574797/250000",
+  "chains": 24,
+  "frames_per_chain": 480,
+  "warmup_sweeps": 1200,
+  "outer_stride": 12,
+  "slab_sweeps": 128,
+  "seed_base": 561240790738511,
+  "cold_and_hot": "even indices cold and odd indices Haar",
+  "source": "mean of three diagonal traceless component autocorrelations times spatial volume",
+  "primary_estimator": "raw all-origin W1 and split-slab estimates at lags 2 through 6",
+  "two_sided_family_alpha": 0.05,
+  "family": ["W5-W1/96", "W5-r_minus*W1", "W5-r_plus*W1", "W2-W1/40", "W3-W1/72", "W1-1/16", "L"],
+  "precision": "Bonferroni across seven whole-chain Student intervals. Raw versus slab agreement and hot/cold split are descriptive diagnostics.",
+  "pilot_seed_base": 19260007098231
+}

@@ -1,0 +1,18 @@
+{
+  "purpose": "Independent holdout of a Wilson shear transition-window cap chosen using the earlier pilot, confirmation and full-row samples",
+  "geometry": [4, 4, 4, 12],
+  "beta": "574797/250000",
+  "source": "the same spatially averaged diagonal traceless band shear and volume normalization as the earlier samples",
+  "ratio_cutoff": "5/9",
+  "tail_cap": "1/64",
+  "primary": "W5 - q5(5/9)*W1/64, q5(x)=(x^4+x^6)/(1+x^10); upper endpoint of the two-sided 95% whole-chain Student interval below zero",
+  "estimator": "raw all-origin W1 and conditional split-slab W5; one primary contrast",
+  "chains": 16,
+  "frames_per_chain": 384,
+  "warmup_sweeps": 1400,
+  "slab_sweeps": 160,
+  "outer_stride": 14,
+  "seed_base": 716240843910037,
+  "cold_and_hot": "even indices cold and odd indices Haar",
+  "chain_columns": "Full 12 raw and slab observables preserved. Only the frozen linear contrast is primary."
+}

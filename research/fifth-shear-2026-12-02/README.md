@@ -1,0 +1,36 @@
+# 原 Wilson 剪切的第五时距和长距谱重叠
+
+2026 年 12 月 2 日。本文档对应工具卡 340 和 341，涵盖周期空间格 \(4^3\) 的纯 \(SU(2)\) Wilson 作用。每个相关函数都使用同一个空间平均、去迹的对角剪切插入。时间差分源另外固定一格缓冲和一阶差分。[工具卡](math_tools/CARDS-340-341.md)
+
+## 研究结果
+
+- **第五时距的原环不等式。** 在 12 层热圆有 \(15787961W_5\ge18582720W_3-7023616W_2\)。两份候选谱的共同精确校准下，右侧给出 \(W_5/W_1\ge176792/33831345\)。此行已接入 105,704 条原环等式的双通道字典，两份修复后的有理赋值都通过。[解析推导](scalar/ir_fifth_results.md) · [原环证书](scalar/ward_overlap_attack/fifth_thermal_row.md)
+- **能分开两谱的量。** 用原剪切对 \(W_1\) 的贡献归一，考察转移本征值之比 \(x\in[5/9,1]\) 的总权。上限 \(1/64\) 位于两份有理谱的 0.00927215、0.01802036 之间。在各向同性 \(\beta=2.299188\) 的 16 条独立验收链上，相应原读数对比的 95% 整链工作区间为 \([-3.06742,-0.31439]\times10^{-5}\)。小磁耦合区中该窗有严格上界 0.002793。[窗口推导和与中点的关系](scalar/ir_fifth_results.md) · [独立验收档案](math_tools/frontier_2026/fifth-window.json)
+- **真实有限体积的完整目标。** 对应原字典的同一格盒上，24 条预登记确认链的第五读数低于两个候选预测。在另 32 条新链上，完整 \(L=(3W_2-30W_3+83W_4-88W_5+32W_6)/12\) 的双侧 95% 整链工作区间为 \([0.92271,1.32112]\times10^{-4}\)。整链推断依赖平衡和近似正态。[统计定义和逐帧归档](scalar/ir_fifth_results.md)
+- **同源倍距。** 在 \(\beta_t=2.299188,\ 0\le\beta_s\le1/200000\) 的固定空间盒，时间真空中的归一剪切源对每个 \(s>0\) 满足 \(c(s)^2/c(2s)>0.8615382\)。在各向同性点，24 与 48 格热圆使用相同统计事件、热核单调性和差值后，第三级 \(s=4\) 的工作下界分别为 \(1.55798\times10^{-7}\)、\(9.98491\times10^{-7}\)。后两级来自解析传播。推广到无界物理时距、无限体积和连续极限仍需动力学估计。[严格证明与待合龙的条件](scalar/ir_fifth_overlap.md) · [热核差值](scalar/thermal_overlap_monotone.md)
+
+## 复算
+
+在本目录下运行。数值复算所用的 Python 包版本见 requirements-computations.txt。形式化使用 Lean 4.32.0 及标准库。程序默认读取归档。完整的原环证书核验需要比前三项更多的运行内存。
+
+~~~sh
+sha256sum --check SHA256SUMS
+python3 -B -m scalar.ir_fifth_fold
+python3 -B -m scalar.ir_fifth_transfer
+python3 -B -m scalar.ir_fifth_chains
+python3 -B -m scalar.ir_fifth_window
+python3 -B -m scalar.thermal_overlap_monotone
+OPENBLAS_NUM_THREADS=1 python3 -B -m scalar.ward_overlap_attack.fifth_thermal_row --verify
+lean -DwarningAsError=true math_tools/frontier_2026/FifthFold.lean
+~~~
+
+以下命令从种子开始编译 C++ 观测器，重放两项逐帧归档。各命令使用单独的新目录。相同编译器和处理器设置下可做字节比较，跨平台可对比逐帧数值。
+
+~~~sh
+python3 -B -m scalar.ir_fifth_chains --replay-to ./replay-baseline --workers 8
+python3 -B -m scalar.ir_fifth_window --replay-to ./replay-window --workers 8
+cmp replay-baseline/fifth-chains.npz math_tools/frontier_2026/fifth-chains.npz
+cmp replay-window/fifth-window.npz math_tools/frontier_2026/fifth-window.npz
+~~~
+
+首次使用完整数据可从 zip 解压后进入本目录。范围涵盖本轮六组共 116 条链、四份独立验收设计、原环证书及六项 Lean 代数核验。旧阶段原稿中的交叉引用可由同一研究仓库的历史发布追溯。[标准 Wilson 转移](https://bib-pubdb1.desy.de/record/396349) · [分层读数的原始论文](https://arxiv.org/abs/hep-lat/0108014) · [Clay 问题定义](https://www.claymath.org/wp-content/uploads/2022/06/yangmills.pdf)
