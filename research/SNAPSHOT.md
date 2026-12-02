@@ -6,6 +6,10 @@ This is a dated research record. Mathematical implications retain their stated h
 
 ## Reading and verification
 
+- [Supplement for stages 323–328](math_tools/CARDS-323-328.md)
+- [External source review and company-model research methods](math_tools/handoffs/2026-12-02/README.md)
+- [Frozen baseline and data assets](https://github.com/saigyujikingyo-png/yang-mills-math-tools/releases/tag/research-snapshot-2026-12-02)
+
 - [Stage ledger and results](README.md)
 - [Tool guide and Lean audit](math_tools/README.md)
 - [Recent Ward overlap criterion](scalar/ward_overlap_tail.md)

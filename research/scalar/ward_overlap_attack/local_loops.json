@@ -1,0 +1,4740 @@
+{
+  "support": "one anchored spatial site; time support and six plaquette weights match the archive reader",
+  "full_certificates": "local_loop_certificates.json.gz",
+  "gzip_sha256": "5d524690ec1c7ca9de2b60f8dbfba7cd30d7bb069f6fb161826cea5fe8d521cd",
+  "full_spatial_W2_heatbath_selections": [
+    {
+      "native_length": 12,
+      "native_side": 1,
+      "lag_native_links": 2,
+      "root_incident_face_sets_disjoint_for_every_spatial_displacement": true,
+      "reader": {
+        "periods": [
+          12,
+          12,
+          12,
+          12
+        ],
+        "step_links": 1,
+        "left": [
+          {
+            "offset": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "weight": "-1",
+            "path": [
+              2,
+              4,
+              -2,
+              -4
+            ]
+          },
+          {
+            "offset": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "weight": "1/2",
+            "path": [
+              1,
+              2,
+              -1,
+              -2
+            ]
+          },
+          {
+            "offset": [
+              0,
+              0,
+              0,
+              1
+            ],
+            "weight": "1/2",
+            "path": [
+              1,
+              2,
+              -1,
+              -2
+            ]
+          },
+          {
+            "offset": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "weight": "-1",
+            "path": [
+              3,
+              4,
+              -3,
+              -4
+            ]
+          },
+          {
+            "offset": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "weight": "1/2",
+            "path": [
+              1,
+              3,
+              -1,
+              -3
+            ]
+          },
+          {
+            "offset": [
+              0,
+              0,
+              0,
+              1
+            ],
+            "weight": "1/2",
+            "path": [
+              1,
+              3,
+              -1,
+              -3
+            ]
+          }
+        ],
+        "right": [
+          {
+            "offset": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "weight": "-1",
+            "path": [
+              2,
+              4,
+              -2,
+              -4
+            ]
+          },
+          {
+            "offset": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "weight": "1/2",
+            "path": [
+              1,
+              2,
+              -1,
+              -2
+            ]
+          },
+          {
+            "offset": [
+              0,
+              0,
+              0,
+              1
+            ],
+            "weight": "1/2",
+            "path": [
+              1,
+              2,
+              -1,
+              -2
+            ]
+          },
+          {
+            "offset": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "weight": "-1",
+            "path": [
+              3,
+              4,
+              -3,
+              -4
+            ]
+          },
+          {
+            "offset": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "weight": "1/2",
+            "path": [
+              1,
+              3,
+              -1,
+              -3
+            ]
+          },
+          {
+            "offset": [
+              0,
+              0,
+              0,
+              1
+            ],
+            "weight": "1/2",
+            "path": [
+              1,
+              3,
+              -1,
+              -3
+            ]
+          }
+        ]
+      },
+      "selection_pairs": [
+        {
+          "left_term": 0,
+          "right_term": 0,
+          "left_positive_edges": [
+            [
+              0,
+              0,
+              0,
+              0,
+              2
+            ]
+          ],
+          "right_positive_edges_before_spatial_translation": [
+            [
+              0,
+              0,
+              0,
+              2,
+              2
+            ]
+          ]
+        },
+        {
+          "left_term": 0,
+          "right_term": 1,
+          "left_positive_edges": [
+            [
+              0,
+              0,
+              0,
+              0,
+              2
+            ]
+          ],
+          "right_positive_edges_before_spatial_translation": [
+            [
+              0,
+              0,
+              0,
+              2,
+              1
+            ]
+          ]
+        },
+        {
+          "left_term": 0,
+          "right_term": 2,
+          "left_positive_edges": [
+            [
+              0,
+              0,
+              0,
+              0,
+              2
+            ]
+          ],
+          "right_positive_edges_before_spatial_translation": [
+            [
+              0,
+              0,
+              0,
+              3,
+              1
+            ]
+          ]
+        },
+        {
+          "left_term": 0,
+          "right_term": 3,
+          "left_positive_edges": [
+            [
+              0,
+              0,
+              0,
+              0,
+              2
+            ]
+          ],
+          "right_positive_edges_before_spatial_translation": [
+            [
+              0,
+              0,
+              0,
+              2,
+              3
+            ]
+          ]
+        },
+        {
+          "left_term": 0,
+          "right_term": 4,
+          "left_positive_edges": [
+            [
+              0,
+              0,
+              0,
+              0,
+              2
+            ]
+          ],
+          "right_positive_edges_before_spatial_translation": [
+            [
+              0,
+              0,
+              0,
+              2,
+              1
+            ]
+          ]
+        },
+        {
+          "left_term": 0,
+          "right_term": 5,
+          "left_positive_edges": [
+            [
+              0,
+              0,
+              0,
+              0,
+              2
+            ]
+          ],
+          "right_positive_edges_before_spatial_translation": [
+            [
+              0,
+              0,
+              0,
+              3,
+              1
+            ]
+          ]
+        },
+        {
+          "left_term": 1,
+          "right_term": 0,
+          "left_positive_edges": [
+            [
+              0,
+              0,
+              0,
+              0,
+              1
+            ]
+          ],
+          "right_positive_edges_before_spatial_translation": [
+            [
+              0,
+              0,
+              0,
+              2,
+              2
+            ]
+          ]
+        },
+        {
+          "left_term": 1,
+          "right_term": 1,
+          "left_positive_edges": [
+            [
+              0,
+              0,
+              0,
+              0,
+              1
+            ]
+          ],
+          "right_positive_edges_before_spatial_translation": [
+            [
+              0,
+              0,
+              0,
+              2,
+              1
+            ]
+          ]
+        },
+        {
+          "left_term": 1,
+          "right_term": 2,
+          "left_positive_edges": [
+            [
+              0,
+              0,
+              0,
+              0,
+              1
+            ]
+          ],
+          "right_positive_edges_before_spatial_translation": [
+            [
+              0,
+              0,
+              0,
+              3,
+              1
+            ]
+          ]
+        },
+        {
+          "left_term": 1,
+          "right_term": 3,
+          "left_positive_edges": [
+            [
+              0,
+              0,
+              0,
+              0,
+              1
+            ]
+          ],
+          "right_positive_edges_before_spatial_translation": [
+            [
+              0,
+              0,
+              0,
+              2,
+              3
+            ]
+          ]
+        },
+        {
+          "left_term": 1,
+          "right_term": 4,
+          "left_positive_edges": [
+            [
+              0,
+              0,
+              0,
+              0,
+              1
+            ]
+          ],
+          "right_positive_edges_before_spatial_translation": [
+            [
+              0,
+              0,
+              0,
+              2,
+              1
+            ]
+          ]
+        },
+        {
+          "left_term": 1,
+          "right_term": 5,
+          "left_positive_edges": [
+            [
+              0,
+              0,
+              0,
+              0,
+              1
+            ]
+          ],
+          "right_positive_edges_before_spatial_translation": [
+            [
+              0,
+              0,
+              0,
+              3,
+              1
+            ]
+          ]
+        },
+        {
+          "left_term": 2,
+          "right_term": 0,
+          "left_positive_edges": [
+            [
+              0,
+              0,
+              0,
+              1,
+              1
+            ]
+          ],
+          "right_positive_edges_before_spatial_translation": [
+            [
+              0,
+              0,
+              0,
+              2,
+              2
+            ]
+          ]
+        },
+        {
+          "left_term": 2,
+          "right_term": 1,
+          "left_positive_edges": [
+            [
+              0,
+              0,
+              0,
+              1,
+              1
+            ]
+          ],
+          "right_positive_edges_before_spatial_translation": [
+            [
+              1,
+              0,
+              0,
+              2,
+              2
+            ]
+          ]
+        },
+        {
+          "left_term": 2,
+          "right_term": 2,
+          "left_positive_edges": [
+            [
+              0,
+              0,
+              0,
+              1,
+              1
+            ]
+          ],
+          "right_positive_edges_before_spatial_translation": [
+            [
+              0,
+              0,
+              0,
+              3,
+              1
+            ]
+          ]
+        },
+        {
+          "left_term": 2,
+          "right_term": 3,
+          "left_positive_edges": [
+            [
+              0,
+              0,
+              0,
+              1,
+              1
+            ]
+          ],
+          "right_positive_edges_before_spatial_translation": [
+            [
+              0,
+              0,
+              0,
+              2,
+              3
+            ]
+          ]
+        },
+        {
+          "left_term": 2,
+          "right_term": 4,
+          "left_positive_edges": [
+            [
+              0,
+              0,
+              0,
+              1,
+              1
+            ]
+          ],
+          "right_positive_edges_before_spatial_translation": [
+            [
+              1,
+              0,
+              0,
+              2,
+              3
+            ]
+          ]
+        },
+        {
+          "left_term": 2,
+          "right_term": 5,
+          "left_positive_edges": [
+            [
+              0,
+              0,
+              0,
+              1,
+              1
+            ]
+          ],
+          "right_positive_edges_before_spatial_translation": [
+            [
+              0,
+              0,
+              0,
+              3,
+              1
+            ]
+          ]
+        },
+        {
+          "left_term": 3,
+          "right_term": 0,
+          "left_positive_edges": [
+            [
+              0,
+              0,
+              0,
+              0,
+              3
+            ]
+          ],
+          "right_positive_edges_before_spatial_translation": [
+            [
+              0,
+              0,
+              0,
+              2,
+              2
+            ]
+          ]
+        },
+        {
+          "left_term": 3,
+          "right_term": 1,
+          "left_positive_edges": [
+            [
+              0,
+              0,
+              0,
+              0,
+              3
+            ]
+          ],
+          "right_positive_edges_before_spatial_translation": [
+            [
+              0,
+              0,
+              0,
+              2,
+              1
+            ]
+          ]
+        },
+        {
+          "left_term": 3,
+          "right_term": 2,
+          "left_positive_edges": [
+            [
+              0,
+              0,
+              0,
+              0,
+              3
+            ]
+          ],
+          "right_positive_edges_before_spatial_translation": [
+            [
+              0,
+              0,
+              0,
+              3,
+              1
+            ]
+          ]
+        },
+        {
+          "left_term": 3,
+          "right_term": 3,
+          "left_positive_edges": [
+            [
+              0,
+              0,
+              0,
+              0,
+              3
+            ]
+          ],
+          "right_positive_edges_before_spatial_translation": [
+            [
+              0,
+              0,
+              0,
+              2,
+              3
+            ]
+          ]
+        },
+        {
+          "left_term": 3,
+          "right_term": 4,
+          "left_positive_edges": [
+            [
+              0,
+              0,
+              0,
+              0,
+              3
+            ]
+          ],
+          "right_positive_edges_before_spatial_translation": [
+            [
+              0,
+              0,
+              0,
+              2,
+              1
+            ]
+          ]
+        },
+        {
+          "left_term": 3,
+          "right_term": 5,
+          "left_positive_edges": [
+            [
+              0,
+              0,
+              0,
+              0,
+              3
+            ]
+          ],
+          "right_positive_edges_before_spatial_translation": [
+            [
+              0,
+              0,
+              0,
+              3,
+              1
+            ]
+          ]
+        },
+        {
+          "left_term": 4,
+          "right_term": 0,
+          "left_positive_edges": [
+            [
+              0,
+              0,
+              0,
+              0,
+              1
+            ]
+          ],
+          "right_positive_edges_before_spatial_translation": [
+            [
+              0,
+              0,
+              0,
+              2,
+              2
+            ]
+          ]
+        },
+        {
+          "left_term": 4,
+          "right_term": 1,
+          "left_positive_edges": [
+            [
+              0,
+              0,
+              0,
+              0,
+              1
+            ]
+          ],
+          "right_positive_edges_before_spatial_translation": [
+            [
+              0,
+              0,
+              0,
+              2,
+              1
+            ]
+          ]
+        },
+        {
+          "left_term": 4,
+          "right_term": 2,
+          "left_positive_edges": [
+            [
+              0,
+              0,
+              0,
+              0,
+              1
+            ]
+          ],
+          "right_positive_edges_before_spatial_translation": [
+            [
+              0,
+              0,
+              0,
+              3,
+              1
+            ]
+          ]
+        },
+        {
+          "left_term": 4,
+          "right_term": 3,
+          "left_positive_edges": [
+            [
+              0,
+              0,
+              0,
+              0,
+              1
+            ]
+          ],
+          "right_positive_edges_before_spatial_translation": [
+            [
+              0,
+              0,
+              0,
+              2,
+              3
+            ]
+          ]
+        },
+        {
+          "left_term": 4,
+          "right_term": 4,
+          "left_positive_edges": [
+            [
+              0,
+              0,
+              0,
+              0,
+              1
+            ]
+          ],
+          "right_positive_edges_before_spatial_translation": [
+            [
+              0,
+              0,
+              0,
+              2,
+              1
+            ]
+          ]
+        },
+        {
+          "left_term": 4,
+          "right_term": 5,
+          "left_positive_edges": [
+            [
+              0,
+              0,
+              0,
+              0,
+              1
+            ]
+          ],
+          "right_positive_edges_before_spatial_translation": [
+            [
+              0,
+              0,
+              0,
+              3,
+              1
+            ]
+          ]
+        },
+        {
+          "left_term": 5,
+          "right_term": 0,
+          "left_positive_edges": [
+            [
+              0,
+              0,
+              0,
+              1,
+              1
+            ]
+          ],
+          "right_positive_edges_before_spatial_translation": [
+            [
+              0,
+              0,
+              0,
+              2,
+              2
+            ]
+          ]
+        },
+        {
+          "left_term": 5,
+          "right_term": 1,
+          "left_positive_edges": [
+            [
+              0,
+              0,
+              0,
+              1,
+              1
+            ]
+          ],
+          "right_positive_edges_before_spatial_translation": [
+            [
+              1,
+              0,
+              0,
+              2,
+              2
+            ]
+          ]
+        },
+        {
+          "left_term": 5,
+          "right_term": 2,
+          "left_positive_edges": [
+            [
+              0,
+              0,
+              0,
+              1,
+              1
+            ]
+          ],
+          "right_positive_edges_before_spatial_translation": [
+            [
+              0,
+              0,
+              0,
+              3,
+              1
+            ]
+          ]
+        },
+        {
+          "left_term": 5,
+          "right_term": 3,
+          "left_positive_edges": [
+            [
+              0,
+              0,
+              0,
+              1,
+              1
+            ]
+          ],
+          "right_positive_edges_before_spatial_translation": [
+            [
+              0,
+              0,
+              0,
+              2,
+              3
+            ]
+          ]
+        },
+        {
+          "left_term": 5,
+          "right_term": 4,
+          "left_positive_edges": [
+            [
+              0,
+              0,
+              0,
+              1,
+              1
+            ]
+          ],
+          "right_positive_edges_before_spatial_translation": [
+            [
+              1,
+              0,
+              0,
+              2,
+              3
+            ]
+          ]
+        },
+        {
+          "left_term": 5,
+          "right_term": 5,
+          "left_positive_edges": [
+            [
+              0,
+              0,
+              0,
+              1,
+              1
+            ]
+          ],
+          "right_positive_edges_before_spatial_translation": [
+            [
+              0,
+              0,
+              0,
+              3,
+              1
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "native_length": 24,
+      "native_side": 2,
+      "lag_native_links": 4,
+      "root_incident_face_sets_disjoint_for_every_spatial_displacement": true,
+      "reader": {
+        "periods": [
+          24,
+          24,
+          24,
+          24
+        ],
+        "step_links": 2,
+        "left": [
+          {
+            "offset": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "weight": "-1",
+            "path": [
+              2,
+              2,
+              4,
+              4,
+              -2,
+              -2,
+              -4,
+              -4
+            ]
+          },
+          {
+            "offset": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "weight": "1/2",
+            "path": [
+              1,
+              1,
+              2,
+              2,
+              -1,
+              -1,
+              -2,
+              -2
+            ]
+          },
+          {
+            "offset": [
+              0,
+              0,
+              0,
+              2
+            ],
+            "weight": "1/2",
+            "path": [
+              1,
+              1,
+              2,
+              2,
+              -1,
+              -1,
+              -2,
+              -2
+            ]
+          },
+          {
+            "offset": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "weight": "-1",
+            "path": [
+              3,
+              3,
+              4,
+              4,
+              -3,
+              -3,
+              -4,
+              -4
+            ]
+          },
+          {
+            "offset": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "weight": "1/2",
+            "path": [
+              1,
+              1,
+              3,
+              3,
+              -1,
+              -1,
+              -3,
+              -3
+            ]
+          },
+          {
+            "offset": [
+              0,
+              0,
+              0,
+              2
+            ],
+            "weight": "1/2",
+            "path": [
+              1,
+              1,
+              3,
+              3,
+              -1,
+              -1,
+              -3,
+              -3
+            ]
+          }
+        ],
+        "right": [
+          {
+            "offset": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "weight": "-1",
+            "path": [
+              2,
+              2,
+              4,
+              4,
+              -2,
+              -2,
+              -4,
+              -4
+            ]
+          },
+          {
+            "offset": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "weight": "1/2",
+            "path": [
+              1,
+              1,
+              2,
+              2,
+              -1,
+              -1,
+              -2,
+              -2
+            ]
+          },
+          {
+            "offset": [
+              0,
+              0,
+              0,
+              2
+            ],
+            "weight": "1/2",
+            "path": [
+              1,
+              1,
+              2,
+              2,
+              -1,
+              -1,
+              -2,
+              -2
+            ]
+          },
+          {
+            "offset": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "weight": "-1",
+            "path": [
+              3,
+              3,
+              4,
+              4,
+              -3,
+              -3,
+              -4,
+              -4
+            ]
+          },
+          {
+            "offset": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "weight": "1/2",
+            "path": [
+              1,
+              1,
+              3,
+              3,
+              -1,
+              -1,
+              -3,
+              -3
+            ]
+          },
+          {
+            "offset": [
+              0,
+              0,
+              0,
+              2
+            ],
+            "weight": "1/2",
+            "path": [
+              1,
+              1,
+              3,
+              3,
+              -1,
+              -1,
+              -3,
+              -3
+            ]
+          }
+        ]
+      },
+      "selection_pairs": [
+        {
+          "left_term": 0,
+          "right_term": 0,
+          "left_positive_edges": [
+            [
+              0,
+              0,
+              0,
+              0,
+              2
+            ],
+            [
+              0,
+              1,
+              0,
+              0,
+              2
+            ],
+            [
+              0,
+              1,
+              0,
+              2,
+              2
+            ],
+            [
+              0,
+              0,
+              0,
+              2,
+              2
+            ]
+          ],
+          "right_positive_edges_before_spatial_translation": [
+            [
+              0,
+              0,
+              0,
+              4,
+              2
+            ],
+            [
+              0,
+              1,
+              0,
+              4,
+              2
+            ],
+            [
+              0,
+              1,
+              0,
+              6,
+              2
+            ],
+            [
+              0,
+              0,
+              0,
+              6,
+              2
+            ]
+          ]
+        },
+        {
+          "left_term": 0,
+          "right_term": 1,
+          "left_positive_edges": [
+            [
+              0,
+              0,
+              0,
+              0,
+              2
+            ],
+            [
+              0,
+              1,
+              0,
+              0,
+              2
+            ],
+            [
+              0,
+              1,
+              0,
+              2,
+              2
+            ],
+            [
+              0,
+              0,
+              0,
+              2,
+              2
+            ]
+          ],
+          "right_positive_edges_before_spatial_translation": [
+            [
+              0,
+              0,
+              0,
+              4,
+              1
+            ],
+            [
+              1,
+              0,
+              0,
+              4,
+              1
+            ],
+            [
+              1,
+              2,
+              0,
+              4,
+              1
+            ],
+            [
+              0,
+              2,
+              0,
+              4,
+              1
+            ]
+          ]
+        },
+        {
+          "left_term": 0,
+          "right_term": 2,
+          "left_positive_edges": [
+            [
+              0,
+              0,
+              0,
+              0,
+              2
+            ],
+            [
+              0,
+              1,
+              0,
+              0,
+              2
+            ],
+            [
+              0,
+              1,
+              0,
+              2,
+              2
+            ],
+            [
+              0,
+              0,
+              0,
+              2,
+              2
+            ]
+          ],
+          "right_positive_edges_before_spatial_translation": [
+            [
+              0,
+              0,
+              0,
+              6,
+              1
+            ],
+            [
+              1,
+              0,
+              0,
+              6,
+              1
+            ],
+            [
+              1,
+              2,
+              0,
+              6,
+              1
+            ],
+            [
+              0,
+              2,
+              0,
+              6,
+              1
+            ]
+          ]
+        },
+        {
+          "left_term": 0,
+          "right_term": 3,
+          "left_positive_edges": [
+            [
+              0,
+              0,
+              0,
+              0,
+              2
+            ],
+            [
+              0,
+              1,
+              0,
+              0,
+              2
+            ],
+            [
+              0,
+              1,
+              0,
+              2,
+              2
+            ],
+            [
+              0,
+              0,
+              0,
+              2,
+              2
+            ]
+          ],
+          "right_positive_edges_before_spatial_translation": [
+            [
+              0,
+              0,
+              0,
+              4,
+              3
+            ],
+            [
+              0,
+              0,
+              1,
+              4,
+              3
+            ],
+            [
+              0,
+              0,
+              1,
+              6,
+              3
+            ],
+            [
+              0,
+              0,
+              0,
+              6,
+              3
+            ]
+          ]
+        },
+        {
+          "left_term": 0,
+          "right_term": 4,
+          "left_positive_edges": [
+            [
+              0,
+              0,
+              0,
+              0,
+              2
+            ],
+            [
+              0,
+              1,
+              0,
+              0,
+              2
+            ],
+            [
+              0,
+              1,
+              0,
+              2,
+              2
+            ],
+            [
+              0,
+              0,
+              0,
+              2,
+              2
+            ]
+          ],
+          "right_positive_edges_before_spatial_translation": [
+            [
+              0,
+              0,
+              0,
+              4,
+              1
+            ],
+            [
+              1,
+              0,
+              0,
+              4,
+              1
+            ],
+            [
+              1,
+              0,
+              2,
+              4,
+              1
+            ],
+            [
+              0,
+              0,
+              2,
+              4,
+              1
+            ]
+          ]
+        },
+        {
+          "left_term": 0,
+          "right_term": 5,
+          "left_positive_edges": [
+            [
+              0,
+              0,
+              0,
+              0,
+              2
+            ],
+            [
+              0,
+              1,
+              0,
+              0,
+              2
+            ],
+            [
+              0,
+              1,
+              0,
+              2,
+              2
+            ],
+            [
+              0,
+              0,
+              0,
+              2,
+              2
+            ]
+          ],
+          "right_positive_edges_before_spatial_translation": [
+            [
+              0,
+              0,
+              0,
+              6,
+              1
+            ],
+            [
+              1,
+              0,
+              0,
+              6,
+              1
+            ],
+            [
+              1,
+              0,
+              2,
+              6,
+              1
+            ],
+            [
+              0,
+              0,
+              2,
+              6,
+              1
+            ]
+          ]
+        },
+        {
+          "left_term": 1,
+          "right_term": 0,
+          "left_positive_edges": [
+            [
+              0,
+              0,
+              0,
+              0,
+              1
+            ],
+            [
+              1,
+              0,
+              0,
+              0,
+              1
+            ],
+            [
+              1,
+              2,
+              0,
+              0,
+              1
+            ],
+            [
+              0,
+              2,
+              0,
+              0,
+              1
+            ]
+          ],
+          "right_positive_edges_before_spatial_translation": [
+            [
+              0,
+              0,
+              0,
+              4,
+              2
+            ],
+            [
+              0,
+              1,
+              0,
+              4,
+              2
+            ],
+            [
+              0,
+              1,
+              0,
+              6,
+              2
+            ],
+            [
+              0,
+              0,
+              0,
+              6,
+              2
+            ]
+          ]
+        },
+        {
+          "left_term": 1,
+          "right_term": 1,
+          "left_positive_edges": [
+            [
+              0,
+              0,
+              0,
+              0,
+              1
+            ],
+            [
+              1,
+              0,
+              0,
+              0,
+              1
+            ],
+            [
+              1,
+              2,
+              0,
+              0,
+              1
+            ],
+            [
+              0,
+              2,
+              0,
+              0,
+              1
+            ]
+          ],
+          "right_positive_edges_before_spatial_translation": [
+            [
+              0,
+              0,
+              0,
+              4,
+              1
+            ],
+            [
+              1,
+              0,
+              0,
+              4,
+              1
+            ],
+            [
+              1,
+              2,
+              0,
+              4,
+              1
+            ],
+            [
+              0,
+              2,
+              0,
+              4,
+              1
+            ]
+          ]
+        },
+        {
+          "left_term": 1,
+          "right_term": 2,
+          "left_positive_edges": [
+            [
+              0,
+              0,
+              0,
+              0,
+              1
+            ],
+            [
+              1,
+              0,
+              0,
+              0,
+              1
+            ],
+            [
+              1,
+              2,
+              0,
+              0,
+              1
+            ],
+            [
+              0,
+              2,
+              0,
+              0,
+              1
+            ]
+          ],
+          "right_positive_edges_before_spatial_translation": [
+            [
+              0,
+              0,
+              0,
+              6,
+              1
+            ],
+            [
+              1,
+              0,
+              0,
+              6,
+              1
+            ],
+            [
+              1,
+              2,
+              0,
+              6,
+              1
+            ],
+            [
+              0,
+              2,
+              0,
+              6,
+              1
+            ]
+          ]
+        },
+        {
+          "left_term": 1,
+          "right_term": 3,
+          "left_positive_edges": [
+            [
+              0,
+              0,
+              0,
+              0,
+              1
+            ],
+            [
+              1,
+              0,
+              0,
+              0,
+              1
+            ],
+            [
+              1,
+              2,
+              0,
+              0,
+              1
+            ],
+            [
+              0,
+              2,
+              0,
+              0,
+              1
+            ]
+          ],
+          "right_positive_edges_before_spatial_translation": [
+            [
+              0,
+              0,
+              0,
+              4,
+              3
+            ],
+            [
+              0,
+              0,
+              1,
+              4,
+              3
+            ],
+            [
+              0,
+              0,
+              1,
+              6,
+              3
+            ],
+            [
+              0,
+              0,
+              0,
+              6,
+              3
+            ]
+          ]
+        },
+        {
+          "left_term": 1,
+          "right_term": 4,
+          "left_positive_edges": [
+            [
+              0,
+              0,
+              0,
+              0,
+              1
+            ],
+            [
+              1,
+              0,
+              0,
+              0,
+              1
+            ],
+            [
+              1,
+              2,
+              0,
+              0,
+              1
+            ],
+            [
+              0,
+              2,
+              0,
+              0,
+              1
+            ]
+          ],
+          "right_positive_edges_before_spatial_translation": [
+            [
+              0,
+              0,
+              0,
+              4,
+              1
+            ],
+            [
+              1,
+              0,
+              0,
+              4,
+              1
+            ],
+            [
+              1,
+              0,
+              2,
+              4,
+              1
+            ],
+            [
+              0,
+              0,
+              2,
+              4,
+              1
+            ]
+          ]
+        },
+        {
+          "left_term": 1,
+          "right_term": 5,
+          "left_positive_edges": [
+            [
+              0,
+              0,
+              0,
+              0,
+              1
+            ],
+            [
+              1,
+              0,
+              0,
+              0,
+              1
+            ],
+            [
+              1,
+              2,
+              0,
+              0,
+              1
+            ],
+            [
+              0,
+              2,
+              0,
+              0,
+              1
+            ]
+          ],
+          "right_positive_edges_before_spatial_translation": [
+            [
+              0,
+              0,
+              0,
+              6,
+              1
+            ],
+            [
+              1,
+              0,
+              0,
+              6,
+              1
+            ],
+            [
+              1,
+              0,
+              2,
+              6,
+              1
+            ],
+            [
+              0,
+              0,
+              2,
+              6,
+              1
+            ]
+          ]
+        },
+        {
+          "left_term": 2,
+          "right_term": 0,
+          "left_positive_edges": [
+            [
+              0,
+              0,
+              0,
+              2,
+              1
+            ],
+            [
+              1,
+              0,
+              0,
+              2,
+              1
+            ],
+            [
+              1,
+              2,
+              0,
+              2,
+              1
+            ],
+            [
+              0,
+              2,
+              0,
+              2,
+              1
+            ]
+          ],
+          "right_positive_edges_before_spatial_translation": [
+            [
+              0,
+              0,
+              0,
+              4,
+              2
+            ],
+            [
+              0,
+              1,
+              0,
+              4,
+              2
+            ],
+            [
+              0,
+              1,
+              0,
+              6,
+              2
+            ],
+            [
+              0,
+              0,
+              0,
+              6,
+              2
+            ]
+          ]
+        },
+        {
+          "left_term": 2,
+          "right_term": 1,
+          "left_positive_edges": [
+            [
+              0,
+              0,
+              0,
+              2,
+              1
+            ],
+            [
+              1,
+              0,
+              0,
+              2,
+              1
+            ],
+            [
+              1,
+              2,
+              0,
+              2,
+              1
+            ],
+            [
+              0,
+              2,
+              0,
+              2,
+              1
+            ]
+          ],
+          "right_positive_edges_before_spatial_translation": [
+            [
+              0,
+              0,
+              0,
+              4,
+              1
+            ],
+            [
+              1,
+              0,
+              0,
+              4,
+              1
+            ],
+            [
+              1,
+              2,
+              0,
+              4,
+              1
+            ],
+            [
+              0,
+              2,
+              0,
+              4,
+              1
+            ]
+          ]
+        },
+        {
+          "left_term": 2,
+          "right_term": 2,
+          "left_positive_edges": [
+            [
+              0,
+              0,
+              0,
+              2,
+              1
+            ],
+            [
+              1,
+              0,
+              0,
+              2,
+              1
+            ],
+            [
+              1,
+              2,
+              0,
+              2,
+              1
+            ],
+            [
+              0,
+              2,
+              0,
+              2,
+              1
+            ]
+          ],
+          "right_positive_edges_before_spatial_translation": [
+            [
+              0,
+              0,
+              0,
+              6,
+              1
+            ],
+            [
+              1,
+              0,
+              0,
+              6,
+              1
+            ],
+            [
+              1,
+              2,
+              0,
+              6,
+              1
+            ],
+            [
+              0,
+              2,
+              0,
+              6,
+              1
+            ]
+          ]
+        },
+        {
+          "left_term": 2,
+          "right_term": 3,
+          "left_positive_edges": [
+            [
+              0,
+              0,
+              0,
+              2,
+              1
+            ],
+            [
+              1,
+              0,
+              0,
+              2,
+              1
+            ],
+            [
+              1,
+              2,
+              0,
+              2,
+              1
+            ],
+            [
+              0,
+              2,
+              0,
+              2,
+              1
+            ]
+          ],
+          "right_positive_edges_before_spatial_translation": [
+            [
+              0,
+              0,
+              0,
+              4,
+              3
+            ],
+            [
+              0,
+              0,
+              1,
+              4,
+              3
+            ],
+            [
+              0,
+              0,
+              1,
+              6,
+              3
+            ],
+            [
+              0,
+              0,
+              0,
+              6,
+              3
+            ]
+          ]
+        },
+        {
+          "left_term": 2,
+          "right_term": 4,
+          "left_positive_edges": [
+            [
+              0,
+              0,
+              0,
+              2,
+              1
+            ],
+            [
+              1,
+              0,
+              0,
+              2,
+              1
+            ],
+            [
+              1,
+              2,
+              0,
+              2,
+              1
+            ],
+            [
+              0,
+              2,
+              0,
+              2,
+              1
+            ]
+          ],
+          "right_positive_edges_before_spatial_translation": [
+            [
+              0,
+              0,
+              0,
+              4,
+              1
+            ],
+            [
+              1,
+              0,
+              0,
+              4,
+              1
+            ],
+            [
+              1,
+              0,
+              2,
+              4,
+              1
+            ],
+            [
+              0,
+              0,
+              2,
+              4,
+              1
+            ]
+          ]
+        },
+        {
+          "left_term": 2,
+          "right_term": 5,
+          "left_positive_edges": [
+            [
+              0,
+              0,
+              0,
+              2,
+              1
+            ],
+            [
+              1,
+              0,
+              0,
+              2,
+              1
+            ],
+            [
+              1,
+              2,
+              0,
+              2,
+              1
+            ],
+            [
+              0,
+              2,
+              0,
+              2,
+              1
+            ]
+          ],
+          "right_positive_edges_before_spatial_translation": [
+            [
+              0,
+              0,
+              0,
+              6,
+              1
+            ],
+            [
+              1,
+              0,
+              0,
+              6,
+              1
+            ],
+            [
+              1,
+              0,
+              2,
+              6,
+              1
+            ],
+            [
+              0,
+              0,
+              2,
+              6,
+              1
+            ]
+          ]
+        },
+        {
+          "left_term": 3,
+          "right_term": 0,
+          "left_positive_edges": [
+            [
+              0,
+              0,
+              0,
+              0,
+              3
+            ],
+            [
+              0,
+              0,
+              1,
+              0,
+              3
+            ],
+            [
+              0,
+              0,
+              1,
+              2,
+              3
+            ],
+            [
+              0,
+              0,
+              0,
+              2,
+              3
+            ]
+          ],
+          "right_positive_edges_before_spatial_translation": [
+            [
+              0,
+              0,
+              0,
+              4,
+              2
+            ],
+            [
+              0,
+              1,
+              0,
+              4,
+              2
+            ],
+            [
+              0,
+              1,
+              0,
+              6,
+              2
+            ],
+            [
+              0,
+              0,
+              0,
+              6,
+              2
+            ]
+          ]
+        },
+        {
+          "left_term": 3,
+          "right_term": 1,
+          "left_positive_edges": [
+            [
+              0,
+              0,
+              0,
+              0,
+              3
+            ],
+            [
+              0,
+              0,
+              1,
+              0,
+              3
+            ],
+            [
+              0,
+              0,
+              1,
+              2,
+              3
+            ],
+            [
+              0,
+              0,
+              0,
+              2,
+              3
+            ]
+          ],
+          "right_positive_edges_before_spatial_translation": [
+            [
+              0,
+              0,
+              0,
+              4,
+              1
+            ],
+            [
+              1,
+              0,
+              0,
+              4,
+              1
+            ],
+            [
+              1,
+              2,
+              0,
+              4,
+              1
+            ],
+            [
+              0,
+              2,
+              0,
+              4,
+              1
+            ]
+          ]
+        },
+        {
+          "left_term": 3,
+          "right_term": 2,
+          "left_positive_edges": [
+            [
+              0,
+              0,
+              0,
+              0,
+              3
+            ],
+            [
+              0,
+              0,
+              1,
+              0,
+              3
+            ],
+            [
+              0,
+              0,
+              1,
+              2,
+              3
+            ],
+            [
+              0,
+              0,
+              0,
+              2,
+              3
+            ]
+          ],
+          "right_positive_edges_before_spatial_translation": [
+            [
+              0,
+              0,
+              0,
+              6,
+              1
+            ],
+            [
+              1,
+              0,
+              0,
+              6,
+              1
+            ],
+            [
+              1,
+              2,
+              0,
+              6,
+              1
+            ],
+            [
+              0,
+              2,
+              0,
+              6,
+              1
+            ]
+          ]
+        },
+        {
+          "left_term": 3,
+          "right_term": 3,
+          "left_positive_edges": [
+            [
+              0,
+              0,
+              0,
+              0,
+              3
+            ],
+            [
+              0,
+              0,
+              1,
+              0,
+              3
+            ],
+            [
+              0,
+              0,
+              1,
+              2,
+              3
+            ],
+            [
+              0,
+              0,
+              0,
+              2,
+              3
+            ]
+          ],
+          "right_positive_edges_before_spatial_translation": [
+            [
+              0,
+              0,
+              0,
+              4,
+              3
+            ],
+            [
+              0,
+              0,
+              1,
+              4,
+              3
+            ],
+            [
+              0,
+              0,
+              1,
+              6,
+              3
+            ],
+            [
+              0,
+              0,
+              0,
+              6,
+              3
+            ]
+          ]
+        },
+        {
+          "left_term": 3,
+          "right_term": 4,
+          "left_positive_edges": [
+            [
+              0,
+              0,
+              0,
+              0,
+              3
+            ],
+            [
+              0,
+              0,
+              1,
+              0,
+              3
+            ],
+            [
+              0,
+              0,
+              1,
+              2,
+              3
+            ],
+            [
+              0,
+              0,
+              0,
+              2,
+              3
+            ]
+          ],
+          "right_positive_edges_before_spatial_translation": [
+            [
+              0,
+              0,
+              0,
+              4,
+              1
+            ],
+            [
+              1,
+              0,
+              0,
+              4,
+              1
+            ],
+            [
+              1,
+              0,
+              2,
+              4,
+              1
+            ],
+            [
+              0,
+              0,
+              2,
+              4,
+              1
+            ]
+          ]
+        },
+        {
+          "left_term": 3,
+          "right_term": 5,
+          "left_positive_edges": [
+            [
+              0,
+              0,
+              0,
+              0,
+              3
+            ],
+            [
+              0,
+              0,
+              1,
+              0,
+              3
+            ],
+            [
+              0,
+              0,
+              1,
+              2,
+              3
+            ],
+            [
+              0,
+              0,
+              0,
+              2,
+              3
+            ]
+          ],
+          "right_positive_edges_before_spatial_translation": [
+            [
+              0,
+              0,
+              0,
+              6,
+              1
+            ],
+            [
+              1,
+              0,
+              0,
+              6,
+              1
+            ],
+            [
+              1,
+              0,
+              2,
+              6,
+              1
+            ],
+            [
+              0,
+              0,
+              2,
+              6,
+              1
+            ]
+          ]
+        },
+        {
+          "left_term": 4,
+          "right_term": 0,
+          "left_positive_edges": [
+            [
+              0,
+              0,
+              0,
+              0,
+              1
+            ],
+            [
+              1,
+              0,
+              0,
+              0,
+              1
+            ],
+            [
+              1,
+              0,
+              2,
+              0,
+              1
+            ],
+            [
+              0,
+              0,
+              2,
+              0,
+              1
+            ]
+          ],
+          "right_positive_edges_before_spatial_translation": [
+            [
+              0,
+              0,
+              0,
+              4,
+              2
+            ],
+            [
+              0,
+              1,
+              0,
+              4,
+              2
+            ],
+            [
+              0,
+              1,
+              0,
+              6,
+              2
+            ],
+            [
+              0,
+              0,
+              0,
+              6,
+              2
+            ]
+          ]
+        },
+        {
+          "left_term": 4,
+          "right_term": 1,
+          "left_positive_edges": [
+            [
+              0,
+              0,
+              0,
+              0,
+              1
+            ],
+            [
+              1,
+              0,
+              0,
+              0,
+              1
+            ],
+            [
+              1,
+              0,
+              2,
+              0,
+              1
+            ],
+            [
+              0,
+              0,
+              2,
+              0,
+              1
+            ]
+          ],
+          "right_positive_edges_before_spatial_translation": [
+            [
+              0,
+              0,
+              0,
+              4,
+              1
+            ],
+            [
+              1,
+              0,
+              0,
+              4,
+              1
+            ],
+            [
+              1,
+              2,
+              0,
+              4,
+              1
+            ],
+            [
+              0,
+              2,
+              0,
+              4,
+              1
+            ]
+          ]
+        },
+        {
+          "left_term": 4,
+          "right_term": 2,
+          "left_positive_edges": [
+            [
+              0,
+              0,
+              0,
+              0,
+              1
+            ],
+            [
+              1,
+              0,
+              0,
+              0,
+              1
+            ],
+            [
+              1,
+              0,
+              2,
+              0,
+              1
+            ],
+            [
+              0,
+              0,
+              2,
+              0,
+              1
+            ]
+          ],
+          "right_positive_edges_before_spatial_translation": [
+            [
+              0,
+              0,
+              0,
+              6,
+              1
+            ],
+            [
+              1,
+              0,
+              0,
+              6,
+              1
+            ],
+            [
+              1,
+              2,
+              0,
+              6,
+              1
+            ],
+            [
+              0,
+              2,
+              0,
+              6,
+              1
+            ]
+          ]
+        },
+        {
+          "left_term": 4,
+          "right_term": 3,
+          "left_positive_edges": [
+            [
+              0,
+              0,
+              0,
+              0,
+              1
+            ],
+            [
+              1,
+              0,
+              0,
+              0,
+              1
+            ],
+            [
+              1,
+              0,
+              2,
+              0,
+              1
+            ],
+            [
+              0,
+              0,
+              2,
+              0,
+              1
+            ]
+          ],
+          "right_positive_edges_before_spatial_translation": [
+            [
+              0,
+              0,
+              0,
+              4,
+              3
+            ],
+            [
+              0,
+              0,
+              1,
+              4,
+              3
+            ],
+            [
+              0,
+              0,
+              1,
+              6,
+              3
+            ],
+            [
+              0,
+              0,
+              0,
+              6,
+              3
+            ]
+          ]
+        },
+        {
+          "left_term": 4,
+          "right_term": 4,
+          "left_positive_edges": [
+            [
+              0,
+              0,
+              0,
+              0,
+              1
+            ],
+            [
+              1,
+              0,
+              0,
+              0,
+              1
+            ],
+            [
+              1,
+              0,
+              2,
+              0,
+              1
+            ],
+            [
+              0,
+              0,
+              2,
+              0,
+              1
+            ]
+          ],
+          "right_positive_edges_before_spatial_translation": [
+            [
+              0,
+              0,
+              0,
+              4,
+              1
+            ],
+            [
+              1,
+              0,
+              0,
+              4,
+              1
+            ],
+            [
+              1,
+              0,
+              2,
+              4,
+              1
+            ],
+            [
+              0,
+              0,
+              2,
+              4,
+              1
+            ]
+          ]
+        },
+        {
+          "left_term": 4,
+          "right_term": 5,
+          "left_positive_edges": [
+            [
+              0,
+              0,
+              0,
+              0,
+              1
+            ],
+            [
+              1,
+              0,
+              0,
+              0,
+              1
+            ],
+            [
+              1,
+              0,
+              2,
+              0,
+              1
+            ],
+            [
+              0,
+              0,
+              2,
+              0,
+              1
+            ]
+          ],
+          "right_positive_edges_before_spatial_translation": [
+            [
+              0,
+              0,
+              0,
+              6,
+              1
+            ],
+            [
+              1,
+              0,
+              0,
+              6,
+              1
+            ],
+            [
+              1,
+              0,
+              2,
+              6,
+              1
+            ],
+            [
+              0,
+              0,
+              2,
+              6,
+              1
+            ]
+          ]
+        },
+        {
+          "left_term": 5,
+          "right_term": 0,
+          "left_positive_edges": [
+            [
+              0,
+              0,
+              0,
+              2,
+              1
+            ],
+            [
+              1,
+              0,
+              0,
+              2,
+              1
+            ],
+            [
+              1,
+              0,
+              2,
+              2,
+              1
+            ],
+            [
+              0,
+              0,
+              2,
+              2,
+              1
+            ]
+          ],
+          "right_positive_edges_before_spatial_translation": [
+            [
+              0,
+              0,
+              0,
+              4,
+              2
+            ],
+            [
+              0,
+              1,
+              0,
+              4,
+              2
+            ],
+            [
+              0,
+              1,
+              0,
+              6,
+              2
+            ],
+            [
+              0,
+              0,
+              0,
+              6,
+              2
+            ]
+          ]
+        },
+        {
+          "left_term": 5,
+          "right_term": 1,
+          "left_positive_edges": [
+            [
+              0,
+              0,
+              0,
+              2,
+              1
+            ],
+            [
+              1,
+              0,
+              0,
+              2,
+              1
+            ],
+            [
+              1,
+              0,
+              2,
+              2,
+              1
+            ],
+            [
+              0,
+              0,
+              2,
+              2,
+              1
+            ]
+          ],
+          "right_positive_edges_before_spatial_translation": [
+            [
+              0,
+              0,
+              0,
+              4,
+              1
+            ],
+            [
+              1,
+              0,
+              0,
+              4,
+              1
+            ],
+            [
+              1,
+              2,
+              0,
+              4,
+              1
+            ],
+            [
+              0,
+              2,
+              0,
+              4,
+              1
+            ]
+          ]
+        },
+        {
+          "left_term": 5,
+          "right_term": 2,
+          "left_positive_edges": [
+            [
+              0,
+              0,
+              0,
+              2,
+              1
+            ],
+            [
+              1,
+              0,
+              0,
+              2,
+              1
+            ],
+            [
+              1,
+              0,
+              2,
+              2,
+              1
+            ],
+            [
+              0,
+              0,
+              2,
+              2,
+              1
+            ]
+          ],
+          "right_positive_edges_before_spatial_translation": [
+            [
+              0,
+              0,
+              0,
+              6,
+              1
+            ],
+            [
+              1,
+              0,
+              0,
+              6,
+              1
+            ],
+            [
+              1,
+              2,
+              0,
+              6,
+              1
+            ],
+            [
+              0,
+              2,
+              0,
+              6,
+              1
+            ]
+          ]
+        },
+        {
+          "left_term": 5,
+          "right_term": 3,
+          "left_positive_edges": [
+            [
+              0,
+              0,
+              0,
+              2,
+              1
+            ],
+            [
+              1,
+              0,
+              0,
+              2,
+              1
+            ],
+            [
+              1,
+              0,
+              2,
+              2,
+              1
+            ],
+            [
+              0,
+              0,
+              2,
+              2,
+              1
+            ]
+          ],
+          "right_positive_edges_before_spatial_translation": [
+            [
+              0,
+              0,
+              0,
+              4,
+              3
+            ],
+            [
+              0,
+              0,
+              1,
+              4,
+              3
+            ],
+            [
+              0,
+              0,
+              1,
+              6,
+              3
+            ],
+            [
+              0,
+              0,
+              0,
+              6,
+              3
+            ]
+          ]
+        },
+        {
+          "left_term": 5,
+          "right_term": 4,
+          "left_positive_edges": [
+            [
+              0,
+              0,
+              0,
+              2,
+              1
+            ],
+            [
+              1,
+              0,
+              0,
+              2,
+              1
+            ],
+            [
+              1,
+              0,
+              2,
+              2,
+              1
+            ],
+            [
+              0,
+              0,
+              2,
+              2,
+              1
+            ]
+          ],
+          "right_positive_edges_before_spatial_translation": [
+            [
+              0,
+              0,
+              0,
+              4,
+              1
+            ],
+            [
+              1,
+              0,
+              0,
+              4,
+              1
+            ],
+            [
+              1,
+              0,
+              2,
+              4,
+              1
+            ],
+            [
+              0,
+              0,
+              2,
+              4,
+              1
+            ]
+          ]
+        },
+        {
+          "left_term": 5,
+          "right_term": 5,
+          "left_positive_edges": [
+            [
+              0,
+              0,
+              0,
+              2,
+              1
+            ],
+            [
+              1,
+              0,
+              0,
+              2,
+              1
+            ],
+            [
+              1,
+              0,
+              2,
+              2,
+              1
+            ],
+            [
+              0,
+              0,
+              2,
+              2,
+              1
+            ]
+          ],
+          "right_positive_edges_before_spatial_translation": [
+            [
+              0,
+              0,
+              0,
+              6,
+              1
+            ],
+            [
+              1,
+              0,
+              0,
+              6,
+              1
+            ],
+            [
+              1,
+              0,
+              2,
+              6,
+              1
+            ],
+            [
+              0,
+              0,
+              2,
+              6,
+              1
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "native_length": 16,
+      "native_side": 1,
+      "lag_native_links": 2,
+      "root_incident_face_sets_disjoint_for_every_spatial_displacement": true,
+      "reader": {
+        "periods": [
+          16,
+          16,
+          16,
+          16
+        ],
+        "step_links": 1,
+        "left": [
+          {
+            "offset": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "weight": "-1",
+            "path": [
+              2,
+              4,
+              -2,
+              -4
+            ]
+          },
+          {
+            "offset": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "weight": "1/2",
+            "path": [
+              1,
+              2,
+              -1,
+              -2
+            ]
+          },
+          {
+            "offset": [
+              0,
+              0,
+              0,
+              1
+            ],
+            "weight": "1/2",
+            "path": [
+              1,
+              2,
+              -1,
+              -2
+            ]
+          },
+          {
+            "offset": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "weight": "-1",
+            "path": [
+              3,
+              4,
+              -3,
+              -4
+            ]
+          },
+          {
+            "offset": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "weight": "1/2",
+            "path": [
+              1,
+              3,
+              -1,
+              -3
+            ]
+          },
+          {
+            "offset": [
+              0,
+              0,
+              0,
+              1
+            ],
+            "weight": "1/2",
+            "path": [
+              1,
+              3,
+              -1,
+              -3
+            ]
+          }
+        ],
+        "right": [
+          {
+            "offset": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "weight": "-1",
+            "path": [
+              2,
+              4,
+              -2,
+              -4
+            ]
+          },
+          {
+            "offset": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "weight": "1/2",
+            "path": [
+              1,
+              2,
+              -1,
+              -2
+            ]
+          },
+          {
+            "offset": [
+              0,
+              0,
+              0,
+              1
+            ],
+            "weight": "1/2",
+            "path": [
+              1,
+              2,
+              -1,
+              -2
+            ]
+          },
+          {
+            "offset": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "weight": "-1",
+            "path": [
+              3,
+              4,
+              -3,
+              -4
+            ]
+          },
+          {
+            "offset": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "weight": "1/2",
+            "path": [
+              1,
+              3,
+              -1,
+              -3
+            ]
+          },
+          {
+            "offset": [
+              0,
+              0,
+              0,
+              1
+            ],
+            "weight": "1/2",
+            "path": [
+              1,
+              3,
+              -1,
+              -3
+            ]
+          }
+        ]
+      },
+      "selection_pairs": [
+        {
+          "left_term": 0,
+          "right_term": 0,
+          "left_positive_edges": [
+            [
+              0,
+              0,
+              0,
+              0,
+              2
+            ]
+          ],
+          "right_positive_edges_before_spatial_translation": [
+            [
+              0,
+              0,
+              0,
+              2,
+              2
+            ]
+          ]
+        },
+        {
+          "left_term": 0,
+          "right_term": 1,
+          "left_positive_edges": [
+            [
+              0,
+              0,
+              0,
+              0,
+              2
+            ]
+          ],
+          "right_positive_edges_before_spatial_translation": [
+            [
+              0,
+              0,
+              0,
+              2,
+              1
+            ]
+          ]
+        },
+        {
+          "left_term": 0,
+          "right_term": 2,
+          "left_positive_edges": [
+            [
+              0,
+              0,
+              0,
+              0,
+              2
+            ]
+          ],
+          "right_positive_edges_before_spatial_translation": [
+            [
+              0,
+              0,
+              0,
+              3,
+              1
+            ]
+          ]
+        },
+        {
+          "left_term": 0,
+          "right_term": 3,
+          "left_positive_edges": [
+            [
+              0,
+              0,
+              0,
+              0,
+              2
+            ]
+          ],
+          "right_positive_edges_before_spatial_translation": [
+            [
+              0,
+              0,
+              0,
+              2,
+              3
+            ]
+          ]
+        },
+        {
+          "left_term": 0,
+          "right_term": 4,
+          "left_positive_edges": [
+            [
+              0,
+              0,
+              0,
+              0,
+              2
+            ]
+          ],
+          "right_positive_edges_before_spatial_translation": [
+            [
+              0,
+              0,
+              0,
+              2,
+              1
+            ]
+          ]
+        },
+        {
+          "left_term": 0,
+          "right_term": 5,
+          "left_positive_edges": [
+            [
+              0,
+              0,
+              0,
+              0,
+              2
+            ]
+          ],
+          "right_positive_edges_before_spatial_translation": [
+            [
+              0,
+              0,
+              0,
+              3,
+              1
+            ]
+          ]
+        },
+        {
+          "left_term": 1,
+          "right_term": 0,
+          "left_positive_edges": [
+            [
+              0,
+              0,
+              0,
+              0,
+              1
+            ]
+          ],
+          "right_positive_edges_before_spatial_translation": [
+            [
+              0,
+              0,
+              0,
+              2,
+              2
+            ]
+          ]
+        },
+        {
+          "left_term": 1,
+          "right_term": 1,
+          "left_positive_edges": [
+            [
+              0,
+              0,
+              0,
+              0,
+              1
+            ]
+          ],
+          "right_positive_edges_before_spatial_translation": [
+            [
+              0,
+              0,
+              0,
+              2,
+              1
+            ]
+          ]
+        },
+        {
+          "left_term": 1,
+          "right_term": 2,
+          "left_positive_edges": [
+            [
+              0,
+              0,
+              0,
+              0,
+              1
+            ]
+          ],
+          "right_positive_edges_before_spatial_translation": [
+            [
+              0,
+              0,
+              0,
+              3,
+              1
+            ]
+          ]
+        },
+        {
+          "left_term": 1,
+          "right_term": 3,
+          "left_positive_edges": [
+            [
+              0,
+              0,
+              0,
+              0,
+              1
+            ]
+          ],
+          "right_positive_edges_before_spatial_translation": [
+            [
+              0,
+              0,
+              0,
+              2,
+              3
+            ]
+          ]
+        },
+        {
+          "left_term": 1,
+          "right_term": 4,
+          "left_positive_edges": [
+            [
+              0,
+              0,
+              0,
+              0,
+              1
+            ]
+          ],
+          "right_positive_edges_before_spatial_translation": [
+            [
+              0,
+              0,
+              0,
+              2,
+              1
+            ]
+          ]
+        },
+        {
+          "left_term": 1,
+          "right_term": 5,
+          "left_positive_edges": [
+            [
+              0,
+              0,
+              0,
+              0,
+              1
+            ]
+          ],
+          "right_positive_edges_before_spatial_translation": [
+            [
+              0,
+              0,
+              0,
+              3,
+              1
+            ]
+          ]
+        },
+        {
+          "left_term": 2,
+          "right_term": 0,
+          "left_positive_edges": [
+            [
+              0,
+              0,
+              0,
+              1,
+              1
+            ]
+          ],
+          "right_positive_edges_before_spatial_translation": [
+            [
+              0,
+              0,
+              0,
+              2,
+              2
+            ]
+          ]
+        },
+        {
+          "left_term": 2,
+          "right_term": 1,
+          "left_positive_edges": [
+            [
+              0,
+              0,
+              0,
+              1,
+              1
+            ]
+          ],
+          "right_positive_edges_before_spatial_translation": [
+            [
+              1,
+              0,
+              0,
+              2,
+              2
+            ]
+          ]
+        },
+        {
+          "left_term": 2,
+          "right_term": 2,
+          "left_positive_edges": [
+            [
+              0,
+              0,
+              0,
+              1,
+              1
+            ]
+          ],
+          "right_positive_edges_before_spatial_translation": [
+            [
+              0,
+              0,
+              0,
+              3,
+              1
+            ]
+          ]
+        },
+        {
+          "left_term": 2,
+          "right_term": 3,
+          "left_positive_edges": [
+            [
+              0,
+              0,
+              0,
+              1,
+              1
+            ]
+          ],
+          "right_positive_edges_before_spatial_translation": [
+            [
+              0,
+              0,
+              0,
+              2,
+              3
+            ]
+          ]
+        },
+        {
+          "left_term": 2,
+          "right_term": 4,
+          "left_positive_edges": [
+            [
+              0,
+              0,
+              0,
+              1,
+              1
+            ]
+          ],
+          "right_positive_edges_before_spatial_translation": [
+            [
+              1,
+              0,
+              0,
+              2,
+              3
+            ]
+          ]
+        },
+        {
+          "left_term": 2,
+          "right_term": 5,
+          "left_positive_edges": [
+            [
+              0,
+              0,
+              0,
+              1,
+              1
+            ]
+          ],
+          "right_positive_edges_before_spatial_translation": [
+            [
+              0,
+              0,
+              0,
+              3,
+              1
+            ]
+          ]
+        },
+        {
+          "left_term": 3,
+          "right_term": 0,
+          "left_positive_edges": [
+            [
+              0,
+              0,
+              0,
+              0,
+              3
+            ]
+          ],
+          "right_positive_edges_before_spatial_translation": [
+            [
+              0,
+              0,
+              0,
+              2,
+              2
+            ]
+          ]
+        },
+        {
+          "left_term": 3,
+          "right_term": 1,
+          "left_positive_edges": [
+            [
+              0,
+              0,
+              0,
+              0,
+              3
+            ]
+          ],
+          "right_positive_edges_before_spatial_translation": [
+            [
+              0,
+              0,
+              0,
+              2,
+              1
+            ]
+          ]
+        },
+        {
+          "left_term": 3,
+          "right_term": 2,
+          "left_positive_edges": [
+            [
+              0,
+              0,
+              0,
+              0,
+              3
+            ]
+          ],
+          "right_positive_edges_before_spatial_translation": [
+            [
+              0,
+              0,
+              0,
+              3,
+              1
+            ]
+          ]
+        },
+        {
+          "left_term": 3,
+          "right_term": 3,
+          "left_positive_edges": [
+            [
+              0,
+              0,
+              0,
+              0,
+              3
+            ]
+          ],
+          "right_positive_edges_before_spatial_translation": [
+            [
+              0,
+              0,
+              0,
+              2,
+              3
+            ]
+          ]
+        },
+        {
+          "left_term": 3,
+          "right_term": 4,
+          "left_positive_edges": [
+            [
+              0,
+              0,
+              0,
+              0,
+              3
+            ]
+          ],
+          "right_positive_edges_before_spatial_translation": [
+            [
+              0,
+              0,
+              0,
+              2,
+              1
+            ]
+          ]
+        },
+        {
+          "left_term": 3,
+          "right_term": 5,
+          "left_positive_edges": [
+            [
+              0,
+              0,
+              0,
+              0,
+              3
+            ]
+          ],
+          "right_positive_edges_before_spatial_translation": [
+            [
+              0,
+              0,
+              0,
+              3,
+              1
+            ]
+          ]
+        },
+        {
+          "left_term": 4,
+          "right_term": 0,
+          "left_positive_edges": [
+            [
+              0,
+              0,
+              0,
+              0,
+              1
+            ]
+          ],
+          "right_positive_edges_before_spatial_translation": [
+            [
+              0,
+              0,
+              0,
+              2,
+              2
+            ]
+          ]
+        },
+        {
+          "left_term": 4,
+          "right_term": 1,
+          "left_positive_edges": [
+            [
+              0,
+              0,
+              0,
+              0,
+              1
+            ]
+          ],
+          "right_positive_edges_before_spatial_translation": [
+            [
+              0,
+              0,
+              0,
+              2,
+              1
+            ]
+          ]
+        },
+        {
+          "left_term": 4,
+          "right_term": 2,
+          "left_positive_edges": [
+            [
+              0,
+              0,
+              0,
+              0,
+              1
+            ]
+          ],
+          "right_positive_edges_before_spatial_translation": [
+            [
+              0,
+              0,
+              0,
+              3,
+              1
+            ]
+          ]
+        },
+        {
+          "left_term": 4,
+          "right_term": 3,
+          "left_positive_edges": [
+            [
+              0,
+              0,
+              0,
+              0,
+              1
+            ]
+          ],
+          "right_positive_edges_before_spatial_translation": [
+            [
+              0,
+              0,
+              0,
+              2,
+              3
+            ]
+          ]
+        },
+        {
+          "left_term": 4,
+          "right_term": 4,
+          "left_positive_edges": [
+            [
+              0,
+              0,
+              0,
+              0,
+              1
+            ]
+          ],
+          "right_positive_edges_before_spatial_translation": [
+            [
+              0,
+              0,
+              0,
+              2,
+              1
+            ]
+          ]
+        },
+        {
+          "left_term": 4,
+          "right_term": 5,
+          "left_positive_edges": [
+            [
+              0,
+              0,
+              0,
+              0,
+              1
+            ]
+          ],
+          "right_positive_edges_before_spatial_translation": [
+            [
+              0,
+              0,
+              0,
+              3,
+              1
+            ]
+          ]
+        },
+        {
+          "left_term": 5,
+          "right_term": 0,
+          "left_positive_edges": [
+            [
+              0,
+              0,
+              0,
+              1,
+              1
+            ]
+          ],
+          "right_positive_edges_before_spatial_translation": [
+            [
+              0,
+              0,
+              0,
+              2,
+              2
+            ]
+          ]
+        },
+        {
+          "left_term": 5,
+          "right_term": 1,
+          "left_positive_edges": [
+            [
+              0,
+              0,
+              0,
+              1,
+              1
+            ]
+          ],
+          "right_positive_edges_before_spatial_translation": [
+            [
+              1,
+              0,
+              0,
+              2,
+              2
+            ]
+          ]
+        },
+        {
+          "left_term": 5,
+          "right_term": 2,
+          "left_positive_edges": [
+            [
+              0,
+              0,
+              0,
+              1,
+              1
+            ]
+          ],
+          "right_positive_edges_before_spatial_translation": [
+            [
+              0,
+              0,
+              0,
+              3,
+              1
+            ]
+          ]
+        },
+        {
+          "left_term": 5,
+          "right_term": 3,
+          "left_positive_edges": [
+            [
+              0,
+              0,
+              0,
+              1,
+              1
+            ]
+          ],
+          "right_positive_edges_before_spatial_translation": [
+            [
+              0,
+              0,
+              0,
+              2,
+              3
+            ]
+          ]
+        },
+        {
+          "left_term": 5,
+          "right_term": 4,
+          "left_positive_edges": [
+            [
+              0,
+              0,
+              0,
+              1,
+              1
+            ]
+          ],
+          "right_positive_edges_before_spatial_translation": [
+            [
+              1,
+              0,
+              0,
+              2,
+              3
+            ]
+          ]
+        },
+        {
+          "left_term": 5,
+          "right_term": 5,
+          "left_positive_edges": [
+            [
+              0,
+              0,
+              0,
+              1,
+              1
+            ]
+          ],
+          "right_positive_edges_before_spatial_translation": [
+            [
+              0,
+              0,
+              0,
+              3,
+              1
+            ]
+          ]
+        }
+      ]
+    }
+  ],
+  "cases": [
+    {
+      "length": 12,
+      "native_square_side": 1,
+      "kind": "overlap",
+      "j": 0,
+      "z": "1/4",
+      "cap": "3/2",
+      "beta": "1/8",
+      "nonzero_target_terms": 176,
+      "rooted_rows": 176,
+      "nonzero_residual_terms": 1848,
+      "box_zero_multiplier": "279/2",
+      "box_row_multiplier": "1023/32",
+      "heatbath_zero_multiplier_upper": "4.684712558",
+      "heatbath_row_multiplier_upper": "1.508564834",
+      "best_of_these_upper": "1.508564834",
+      "thermal_radius_feasible_fraction": "17511949828164043830563133847595865975371/58143437320156979961680115334788947666832",
+      "feasible_target_value_exact": "1972772104550955389309033536242249238710474305977494085913803852384473578574589677/1398170607169632783564322679957741859716596822063120394509888163158816982139699200",
+      "feasible_target_value": 1.4109666548809154,
+      "best_upper_exact": "210923100872477534795131514922557880308384598856845255975669909913964030429159541/139817060716963278356432267995774185971659682206312039450988816315881698213969920",
+      "nonzero_assignment_size": 1936,
+      "proves_zero_multiplier_optimal": false,
+      "construction": "target sign(c)*radii*scale; shared nontarget loops zero; distribute each row deficit among private nontarget children proportional to its absolute capacity"
+    },
+    {
+      "length": 12,
+      "native_square_side": 1,
+      "kind": "overlap",
+      "j": 0,
+      "z": "1/4",
+      "cap": "3/2",
+      "beta": "574797/250000",
+      "nonzero_target_terms": 176,
+      "rooted_rows": 176,
+      "nonzero_residual_terms": 1848,
+      "box_zero_multiplier": "279/2",
+      "box_row_multiplier": "588017331/1000000",
+      "heatbath_zero_multiplier_upper": "111.342554364",
+      "heatbath_row_multiplier_upper": "474.419869268",
+      "best_of_these_upper": "111.342554364",
+      "thermal_radius_feasible_fraction": "1",
+      "feasible_target_value_exact": "24161361332146680468532634928523038358006113443751047602207224512500420856522280261076497794241824322682572688803779690755812156892172088673378454140556651902321070554501108834965711266716983906934932399230049358254179327956739026540134347572095722828461587983390335356769544512953929712683756439/217000242810937676601994109322836148576908490241506384376234489374916517737625792972527836970716413329214660182002939272893362475337589202508997295685538909947490393593679807211440132926399400479514143006840811724034760120562061252353355870875488114220354749476539571687613921692162000000000000",
+      "feasible_target_value": 111.34255436385554,
+      "best_upper_exact": "24161361332146680468532634928523038358006113443751047602207224512500420856522280261076497794241824322682572688803779690755812156892172088673378454140556651902321070554501108834965711266716983906934932399230049358254179327956739026540134347572095722828461587983390335356769544512953929712683756439/217000242810937676601994109322836148576908490241506384376234489374916517737625792972527836970716413329214660182002939272893362475337589202508997295685538909947490393593679807211440132926399400479514143006840811724034760120562061252353355870875488114220354749476539571687613921692162000000000000",
+      "nonzero_assignment_size": 1936,
+      "proves_zero_multiplier_optimal": true,
+      "construction": "target sign(c)*radii*scale; shared nontarget loops zero; distribute each row deficit among private nontarget children proportional to its absolute capacity"
+    },
+    {
+      "length": 12,
+      "native_square_side": 1,
+      "kind": "curvature",
+      "j": 0,
+      "z": "1/16",
+      "cap": "64",
+      "beta": "1/8",
+      "nonzero_target_terms": 144,
+      "rooted_rows": 144,
+      "nonzero_residual_terms": 1512,
+      "box_zero_multiplier": "109/2",
+      "box_row_multiplier": "1199/96",
+      "heatbath_zero_multiplier_upper": "1.830228204",
+      "heatbath_row_multiplier_upper": "0.589367623",
+      "best_of_these_upper": "0.589367623",
+      "thermal_radius_feasible_fraction": "17511949828164043830563133847595865975371/58143437320156979961680115334788947666832",
+      "feasible_target_value_exact": "770724585648939560697794463979946835195131538894433173349837347347339140016595967/1398170607169632783564322679957741859716596822063120394509888163158816982139699200",
+      "feasible_target_value": 0.5512378687527592,
+      "best_upper_exact": "82403648727957173092004785399852361840910112098194024736014409249541502927521111/139817060716963278356432267995774185971659682206312039450988816315881698213969920",
+      "nonzero_assignment_size": 1584,
+      "proves_zero_multiplier_optimal": false,
+      "construction": "target sign(c)*radii*scale; shared nontarget loops zero; distribute each row deficit among private nontarget children proportional to its absolute capacity"
+    },
+    {
+      "length": 12,
+      "native_square_side": 1,
+      "kind": "curvature",
+      "j": 0,
+      "z": "1/16",
+      "cap": "64",
+      "beta": "574797/250000",
+      "nonzero_target_terms": 144,
+      "rooted_rows": 144,
+      "nonzero_residual_terms": 1512,
+      "box_zero_multiplier": "109/2",
+      "box_row_multiplier": "229727201/1000000",
+      "heatbath_zero_multiplier_upper": "43.499420881",
+      "heatbath_row_multiplier_upper": "185.346830646",
+      "best_of_these_upper": "43.499420881",
+      "thermal_radius_feasible_fraction": "1",
+      "feasible_target_value_exact": "9439384893204258677670455939817244376425327474440373435987768716353211015630568274040638923198418821406453129317605685635783244090490170843721331545952240348935472008747745028714202609577603031741604414036112473296435651423958974526432415359707647986746641900320955390279141046279492253342399469/217000242810937676601994109322836148576908490241506384376234489374916517737625792972527836970716413329214660182002939272893362475337589202508997295685538909947490393593679807211440132926399400479514143006840811724034760120562061252353355870875488114220354749476539571687613921692162000000000000",
+      "feasible_target_value": 43.499420880502704,
+      "best_upper_exact": "9439384893204258677670455939817244376425327474440373435987768716353211015630568274040638923198418821406453129317605685635783244090490170843721331545952240348935472008747745028714202609577603031741604414036112473296435651423958974526432415359707647986746641900320955390279141046279492253342399469/217000242810937676601994109322836148576908490241506384376234489374916517737625792972527836970716413329214660182002939272893362475337589202508997295685538909947490393593679807211440132926399400479514143006840811724034760120562061252353355870875488114220354749476539571687613921692162000000000000",
+      "nonzero_assignment_size": 1584,
+      "proves_zero_multiplier_optimal": true,
+      "construction": "target sign(c)*radii*scale; shared nontarget loops zero; distribute each row deficit among private nontarget children proportional to its absolute capacity"
+    },
+    {
+      "length": 24,
+      "native_square_side": 2,
+      "kind": "overlap",
+      "j": 0,
+      "z": "1/4",
+      "cap": "3/2",
+      "beta": "1/8",
+      "nonzero_target_terms": 176,
+      "rooted_rows": 176,
+      "nonzero_residual_terms": 2112,
+      "box_zero_multiplier": "279/2",
+      "box_row_multiplier": "279/8",
+      "heatbath_zero_multiplier_upper": "4.684712558",
+      "heatbath_row_multiplier_upper": "1.171178140",
+      "best_of_these_upper": "1.171178140",
+      "thermal_radius_feasible_fraction": "1/4",
+      "feasible_target_value_exact": "409376712521459875926844838949988693120115047772875421528685740265500177151017199/349542651792408195891080669989435464929149205515780098627472040789704245534924800",
+      "feasible_target_value": 1.1711781392692153,
+      "best_upper_exact": "409376712521459875926844838949988693120115047772875421528685740265500177151017199/349542651792408195891080669989435464929149205515780098627472040789704245534924800",
+      "nonzero_assignment_size": 2288,
+      "proves_zero_multiplier_optimal": false,
+      "construction": "target sign(c)*radii*scale; shared nontarget loops zero; distribute each row deficit among private nontarget children proportional to its absolute capacity"
+    },
+    {
+      "length": 24,
+      "native_square_side": 2,
+      "kind": "overlap",
+      "j": 0,
+      "z": "1/4",
+      "cap": "3/2",
+      "beta": "2510363/1000000",
+      "nonzero_target_terms": 176,
+      "rooted_rows": 176,
+      "nonzero_residual_terms": 2112,
+      "box_zero_multiplier": "279/2",
+      "box_row_multiplier": "700391277/1000000",
+      "heatbath_zero_multiplier_upper": "113.544654668",
+      "heatbath_row_multiplier_upper": "570.076599849",
+      "best_of_these_upper": "113.544654668",
+      "thermal_radius_feasible_fraction": "1",
+      "feasible_target_value_exact": "588927433599449543970586100948898627359430343583051879811009788577985639719398620035603468242478368835720773037403649431127725963447536470685479335656033717403291846624153988625729099690990557099129309948277044260324492157199478741933985815855140163373584637936162242856948707881467644644569229149032853217890612545576114119/5186747322676933995654162660369872597249155346930920329571170970391837285556865558466457534254318705747104203290073196751099903319123762809781063767085514888298674245868650744858895122620641603133644225574781667677513560740135704131101903793483714474550703467804415882309011025064708882657559013675461833425952000000000000",
+      "feasible_target_value": 113.54465466721406,
+      "best_upper_exact": "588927433599449543970586100948898627359430343583051879811009788577985639719398620035603468242478368835720773037403649431127725963447536470685479335656033717403291846624153988625729099690990557099129309948277044260324492157199478741933985815855140163373584637936162242856948707881467644644569229149032853217890612545576114119/5186747322676933995654162660369872597249155346930920329571170970391837285556865558466457534254318705747104203290073196751099903319123762809781063767085514888298674245868650744858895122620641603133644225574781667677513560740135704131101903793483714474550703467804415882309011025064708882657559013675461833425952000000000000",
+      "nonzero_assignment_size": 2288,
+      "proves_zero_multiplier_optimal": true,
+      "construction": "target sign(c)*radii*scale; shared nontarget loops zero; distribute each row deficit among private nontarget children proportional to its absolute capacity"
+    },
+    {
+      "length": 16,
+      "native_square_side": 1,
+      "kind": "curvature",
+      "j": 1,
+      "z": "1/16",
+      "cap": "48",
+      "beta": "1/8",
+      "nonzero_target_terms": 144,
+      "rooted_rows": 144,
+      "nonzero_residual_terms": 1512,
+      "box_zero_multiplier": "525/2",
+      "box_row_multiplier": "1925/32",
+      "heatbath_zero_multiplier_upper": "8.815319328",
+      "heatbath_row_multiplier_upper": "2.838697267",
+      "best_of_these_upper": "2.838697267",
+      "thermal_radius_feasible_fraction": "17511949828164043830563133847595865975371/58143437320156979961680115334788947666832",
+      "feasible_target_value_exact": "148488222923190190593153061867696179257777635933789877434372332975175430645399223/55926824286785311342572907198309674388663872882524815780395526526352679285587968",
+      "feasible_target_value": 2.6550447806898947,
+      "best_upper_exact": "79379661618674341051931215293435761406381300645049289883316632763319796398070795/27963412143392655671286453599154837194331936441262407890197763263176339642793984",
+      "nonzero_assignment_size": 1584,
+      "proves_zero_multiplier_optimal": false,
+      "construction": "target sign(c)*radii*scale; shared nontarget loops zero; distribute each row deficit among private nontarget children proportional to its absolute capacity"
+    },
+    {
+      "length": 16,
+      "native_square_side": 1,
+      "kind": "curvature",
+      "j": 1,
+      "z": "1/16",
+      "cap": "48",
+      "beta": "574797/250000",
+      "nonzero_target_terms": 144,
+      "rooted_rows": 144,
+      "nonzero_residual_terms": 1512,
+      "box_zero_multiplier": "525/2",
+      "box_row_multiplier": "44259369/40000",
+      "heatbath_zero_multiplier_upper": "209.515559287",
+      "heatbath_row_multiplier_upper": "892.725560451",
+      "best_of_these_upper": "209.515559287",
+      "thermal_radius_feasible_fraction": "1",
+      "feasible_target_value_exact": "1818597089516416809459445639781303962430567678561906808768285715994655333286623245457370801717126561922344180877703847691297689228443060437781173967568780250712338643887180234889892245881923519876822868759251026965368336512872829954633768096824409245153022751437982231154696898824489333212755861/8680009712437507064079764372913445943076339609660255375049379574996660709505031718901113478828656533168586407280117570915734499013503568100359891827421556397899615743747192288457605317055976019180565720273632468961390404822482450094134234835019524568814189979061582867504556867686480000000000",
+      "feasible_target_value": 209.51555928682495,
+      "best_upper_exact": "1818597089516416809459445639781303962430567678561906808768285715994655333286623245457370801717126561922344180877703847691297689228443060437781173967568780250712338643887180234889892245881923519876822868759251026965368336512872829954633768096824409245153022751437982231154696898824489333212755861/8680009712437507064079764372913445943076339609660255375049379574996660709505031718901113478828656533168586407280117570915734499013503568100359891827421556397899615743747192288457605317055976019180565720273632468961390404822482450094134234835019524568814189979061582867504556867686480000000000",
+      "nonzero_assignment_size": 1584,
+      "proves_zero_multiplier_optimal": true,
+      "construction": "target sign(c)*radii*scale; shared nontarget loops zero; distribute each row deficit among private nontarget children proportional to its absolute capacity"
+    }
+  ]
+}

@@ -42,15 +42,21 @@
     },
     {
       "path": "README.md",
-      "bytes": 142434,
-      "sha256": "a4388789610a394a556760b98e334125d4d103bbaeb1b0008f3fd22943cf895b",
-      "carrier": "git"
+      "carrier": "git",
+      "bytes": 144544,
+      "sha256": "518b2f45c448e3926cc4c16de0745b65f07e52e7bf0eaec66f58985ed80e2d9f"
     },
     {
       "path": "SNAPSHOT.md",
       "carrier": "git",
-      "bytes": 2227,
-      "sha256": "cff3fcfb14a5663fbe0d893e3bac1863e7065e4b81ebb86b5a6a857fab70f1aa"
+      "bytes": 2536,
+      "sha256": "ef2f0b2a1838a69c16f08644bf6c85610dfa71ad419706f7d39eb1c2e1efbaf8"
+    },
+    {
+      "path": "WARD_OVERLAP_RETURN.md",
+      "carrier": "git",
+      "bytes": 2046,
+      "sha256": "90900d12de6ca21dd79b8518cca2af5209c21398e6c282d46b2c527490190ce4"
     },
     {
       "path": "boundary-response.png",
@@ -95,28 +101,40 @@
       "carrier": "git"
     },
     {
+      "path": "math_tools/CARDS-323-328.md",
+      "carrier": "git",
+      "bytes": 14775,
+      "sha256": "9b936f5b17d6583bc774b727c93a5a64f887cf7f66dd3a92811c3130391385a6"
+    },
+    {
       "path": "math_tools/LIVE.md",
-      "bytes": 113210,
-      "sha256": "ca189e70f6dee4adc364091cb2c84c825dce81f524e93d2207207137e0899570",
-      "carrier": "git"
+      "carrier": "git",
+      "bytes": 114447,
+      "sha256": "ffa41a26ff1b0da96270d42974c6ea9cf084849c6d52e1558f293f39ea4aa1eb"
     },
     {
       "path": "math_tools/README.md",
-      "bytes": 23597,
-      "sha256": "98520bd61844f6694d6e267486352d179192ff2c7615fe7e987d4cbaa1b595ba",
-      "carrier": "git"
+      "carrier": "git",
+      "bytes": 23960,
+      "sha256": "d3a5aa43c3e9e8aab99e2028964c59dacc0bbe9cc1a9b142925a1f53f0e5f24b"
+    },
+    {
+      "path": "math_tools/RESEARCH_CYCLE.md",
+      "carrier": "git",
+      "bytes": 3046,
+      "sha256": "207003cc23a53519e00c47b52e573169e19e7a8c6ca098bb03d06aba8dc1e7de"
     },
     {
       "path": "math_tools/TOOLS.md",
-      "bytes": 61052,
-      "sha256": "1f03ac6b19e0fd70665403ebfa7c50f2e30d082f7b2537e76bf65630a08b51f6",
-      "carrier": "git"
+      "carrier": "git",
+      "bytes": 76535,
+      "sha256": "8476b78037c8789e31a62c82d8fa8aac13d6c4840601611e8b7a87dce980302e"
     },
     {
       "path": "math_tools/catalog.json",
-      "bytes": 49170,
-      "sha256": "b19405222168c0bfbde03c4ceddb38b820ea60bc4d4f1567041e19482071743b",
-      "carrier": "git"
+      "carrier": "git",
+      "bytes": 64235,
+      "sha256": "8460c13e9c02cfe3dcd1d99eda9bcd4f17e59c05e4b652c1f181f81a33c790dc"
     },
     {
       "path": "math_tools/check_paired_wilson.py",
@@ -125,16 +143,52 @@
       "carrier": "git"
     },
     {
+      "path": "math_tools/check_stage_cards.py",
+      "carrier": "git",
+      "bytes": 4840,
+      "sha256": "c12b6ca6d01ca45bb836276dd7fc1cb29c78679bd021fb4668f5f29552d1a154"
+    },
+    {
       "path": "math_tools/feeds.py",
-      "bytes": 3587,
-      "sha256": "136f261b87b89d8d8d150187ec385eb22cd5e2e4c8c1d6165b670594b1be2f25",
-      "carrier": "git"
+      "carrier": "git",
+      "bytes": 5052,
+      "sha256": "485614e7a8e149e40e940f697e063b45f57355ea6496d61e467363c3ca6cb797"
     },
     {
       "path": "math_tools/formal.py",
       "bytes": 4930,
       "sha256": "c0e52fc52a7fb1a444c0ac87d73a3bb7595352e7a866c5f2c30e1f10701b0afe",
       "carrier": "git"
+    },
+    {
+      "path": "math_tools/frontier_2026/index.py",
+      "carrier": "git",
+      "bytes": 2920,
+      "sha256": "a2e2eaf4517ecfd3294e33d031e0e3ee0ddf060db2b20fd7912123713f1ec246"
+    },
+    {
+      "path": "math_tools/frontier_2026/openai-2026-10-06.tsv",
+      "carrier": "git",
+      "bytes": 265841,
+      "sha256": "7ac80ac48e3ef900a408460657f5977272b8ee35a13fd8a8c6d10885a691b5a3"
+    },
+    {
+      "path": "math_tools/frontier_2026/openai-2026-12-02.tsv",
+      "carrier": "git",
+      "bytes": 270391,
+      "sha256": "a98b7167d8d854c329205c5207f2afd51e4adbcd9a201fa99863f3a4680bff0d"
+    },
+    {
+      "path": "math_tools/frontier_2026/reflection-certificates.json",
+      "carrier": "git",
+      "bytes": 22169,
+      "sha256": "65025c8f207ad8aa1cfebecba18f8dac9cde792f70ba6b07d7fbdc3d74e2e110"
+    },
+    {
+      "path": "math_tools/handoffs/2026-12-02/INTERNAL_MODEL_MATH.md",
+      "carrier": "git",
+      "bytes": 14075,
+      "sha256": "64c29781c85c48eba56dac21beaa15d77231fb74c4333c9b723440b3b5368cfb"
     },
     {
       "path": "math_tools/handoffs/2026-12-02/LITERATURE.md",
@@ -145,8 +199,8 @@
     {
       "path": "math_tools/handoffs/2026-12-02/README.md",
       "carrier": "git",
-      "bytes": 1386,
-      "sha256": "d6d92bfd2fab837908b01164324760559058631341c9c5ba4205fd4e7960f88f"
+      "bytes": 1694,
+      "sha256": "6ddb5192a85d82311d5c5d26350ac013d64b490b9b2928c83721c5d9c377ebcb"
     },
     {
       "path": "math_tools/handoffs/2026-12-02/REFERENCES.json",
@@ -159,6 +213,12 @@
       "carrier": "git",
       "bytes": 2103,
       "sha256": "677979e08077e7f9046f5a2f1158bc5f994bb7e23907916f400ba8c6aabd9443"
+    },
+    {
+      "path": "math_tools/handoffs/2026-12-02/STAGES_323_328_SCAN.md",
+      "carrier": "git",
+      "bytes": 5218,
+      "sha256": "c8ca1da324ca757bb16fd076be37179d4d28210e0f7c69007e3c71f8a6d4bba5"
     },
     {
       "path": "math_tools/lean/Audit.lean",
@@ -192,9 +252,9 @@
     },
     {
       "path": "math_tools/library.py",
-      "bytes": 16857,
-      "sha256": "3472ff1118294f645f4f1477e205369532edba71e7d4e5d71a47e15806282195",
-      "carrier": "git"
+      "carrier": "git",
+      "bytes": 19332,
+      "sha256": "de618c4ea76e0344059f2e8bd7b87394f34909b0f418c93922b0d65310198fe0"
     },
     {
       "path": "math_tools/publication/LICENSE",
@@ -216,9 +276,9 @@
     },
     {
       "path": "math_tools/revisions.json",
-      "bytes": 8832,
-      "sha256": "c6a84b270a7b05880ac9aeeef1cdc12fc5bccf4418860749aa7dc1a46699bfd1",
-      "carrier": "git"
+      "carrier": "git",
+      "bytes": 10958,
+      "sha256": "f9769fef08b860d68f8ca83a4d5bbc48c171da30591e56e8f8d22ab2d4ad4b96"
     },
     {
       "path": "math_tools/test_math_tools.py",
@@ -228,9 +288,9 @@
     },
     {
       "path": "math_tools/tool.py",
-      "bytes": 111130,
-      "sha256": "830445dc77f5179f7e735674efc0b073418857137cbf3986358d11760fccbf08",
-      "carrier": "git"
+      "carrier": "git",
+      "bytes": 112862,
+      "sha256": "5bf6674980f92a01a67c614c70d46637ef235f6cde49e1a8a573a830aabc4499"
     },
     {
       "path": "research-stages.png",
@@ -1857,6 +1917,12 @@
       "bytes": 4155,
       "sha256": "1354977ad2ca7b049bd3156dc36fe4cd399a141fdfcd1059a25e92d2eaede99a",
       "carrier": "git"
+    },
+    {
+      "path": "scalar/ir_reflection_cut.py",
+      "carrier": "git",
+      "bytes": 5444,
+      "sha256": "83b94f3c99dff783b6cb9481117453b9e76a8adc99f4ff8227e32f001fa49c40"
     },
     {
       "path": "scalar/iterated-measurement/audit.json",
@@ -38225,16 +38291,40 @@
       "carrier": "git"
     },
     {
+      "path": "scalar/ward_overlap_attack/REPORT.md",
+      "carrier": "git",
+      "bytes": 16014,
+      "sha256": "4ba895ce684b51d4151eaf84029c7d00f92ab09d5408f19ea61edd58977af3d5"
+    },
+    {
       "path": "scalar/ward_overlap_attack/attack.py",
-      "bytes": 16569,
-      "sha256": "36807616914efa8c6dc823afcad7581888d6bcd04cd92de1a054712c12d9de23",
-      "carrier": "git"
+      "carrier": "git",
+      "bytes": 19736,
+      "sha256": "e722545abfbe6970a847d101556c13d39c7657ec3038e580399064d94f8bf3b7"
+    },
+    {
+      "path": "scalar/ward_overlap_attack/local_loop_certificates.json.gz",
+      "carrier": "git",
+      "bytes": 104958,
+      "sha256": "5d524690ec1c7ca9de2b60f8dbfba7cd30d7bb069f6fb161826cea5fe8d521cd"
+    },
+    {
+      "path": "scalar/ward_overlap_attack/local_loops.json",
+      "carrier": "git",
+      "bytes": 95658,
+      "sha256": "654455bc77fd79668afb0f3c6c8ab00c4f9fe0e2f458928ea39a04df772b81bb"
+    },
+    {
+      "path": "scalar/ward_overlap_attack/local_sd.py",
+      "carrier": "git",
+      "bytes": 8969,
+      "sha256": "6d623113fcff95fc45952326c326937546687a30253e2e829b666c96eeb8f553"
     },
     {
       "path": "scalar/ward_overlap_attack/rows.json",
-      "bytes": 515665,
-      "sha256": "bd2c5f37607508067ad60cbb8b2055837e411a09ec9d8aeeb88dc663e42c849a",
-      "carrier": "git"
+      "carrier": "git",
+      "bytes": 541648,
+      "sha256": "a1ad44ad849a5a331d3ea8ec0de5bba268cf1144460af433fd4270fcf1f5bde2"
     },
     {
       "path": "scalar/ward_overlap_checks.py",
@@ -38244,9 +38334,9 @@
     },
     {
       "path": "scalar/ward_overlap_tail.md",
-      "bytes": 5236,
-      "sha256": "1db1a541b20670ba5adffa6dfb5502db3a1ad36615805b19d52cd831c91e3ee7",
-      "carrier": "git"
+      "carrier": "git",
+      "bytes": 5258,
+      "sha256": "a1879a72fbff266a412d336059a10b7c472c20bda22ef59f5bfd577c477b30a5"
     },
     {
       "path": "scalar/ward_pair.md",
@@ -38630,5 +38720,18 @@
   "scope": {
     "tracked": "All research material in the scoped project directories except numerical archives, private operational files and caches.",
     "assets": "Numerical archives preserve paths relative to research/."
+  },
+  "supplement": {
+    "date_london": "2026-12-02",
+    "stages": [
+      323,
+      324,
+      325,
+      326,
+      327,
+      328
+    ],
+    "base_commit": "0ee1ef16a2252f655e5bdfdf29570a0aef192d70",
+    "contents": "Bi-directional stage cards, published Wilson certificate replay, external source scan and independently traceable AI mathematics bibliography."
   }
 }

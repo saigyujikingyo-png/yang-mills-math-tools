@@ -160,16 +160,18 @@ env ELAN_HOME="$PWD/math_tools/.runtime/elan" elan toolchain install leanprover/
 ~~~bash
 python3 -B math_tools/tool.py status
 python3 -B math_tools/tool.py follow
-python3 -B math_tools/tool.py refresh --feeds
+python3 -B math_tools/tool.py feeds
 python3 -B math_tools/tool.py stop
 ~~~
 
 - 本机运行期间每 60 秒重读研究稿。工具包内的 Lean 源码变化会触发一次内核复核并保存结果。监视进程通过文件锁保持单实例。停机后可用 `follow` 恢复。
-- 每六小时检查 Yang–Mills 公开核验仓、Gaugefields.jl 和 arXiv 的 math-ph、hep-lat 公告。文献候选按标题和摘要筛选，保留来源。网络读取失败会显示状态并保留上次记录。
+- 公开候选缓存按 48 小时间隔刷新，覆盖核验仓与独立工具仓、公司数学公开仓、INSPIRE 和 arXiv 的 math-ph、hep-lat 公告。每轮研究复读缓存并择项查原文。网络读取失败会显示状态并保留上次候选。
 - [catalog.json](catalog.json) 收录已整理命题及组合条件。原稿与关联代码的内容指纹保存在 [revisions.json](revisions.json)。原稿变化时，实时页会列出需要回读的卡片。新发现先带着原文、代码与引用进入实时页。跨定理组合经过数学复核后再更新卡片与对应指纹。
 - 复核记录、公开源缓存和进程锁位于本目录的 `.runtime/`。机器重启后的第一次 `refresh` 可以仅凭本地文件重建索引。
 
 复读变更稿并补正相关卡片后，可用 `record-revision 路径 SHA256` 登记实际读过的版本。稿件的当前摘要由 `note` 给出。已经继续变动的源文件会保留在待回读列表。
+
+编号阶段按[研究轮次交接标准](RESEARCH_CYCLE.md)同步登记正向衔接、怀疑派核查、可构造的反例与复算入口。从项目根运行 `python3 -B math_tools/tool.py cards 323 328` 重建[首批六张卡](CARDS-323-328.md)。组合路径可用 `python3 -B math_tools/tool.py route rest-ward-tail` 阅读。
 
 ## 从两端检验固定物理时距的质量隙
 

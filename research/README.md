@@ -372,6 +372,12 @@
 | 三百二十 | [单时刻 Casimir 锚点与整段线性证书](scalar/casimir_dyadic_drift.md) · [有理区间目标](scalar/casimir_dyadic_drift.py) · [一个截面的局部纯自旋二点源](scalar/ward_casimir_shear.md) | 原点能量或此纯剪切源给 \(2\Delta\ge\sqrt{B/C}-(\gamma+\log L)/(2t)\)，条件为每个倍距段的 Casimir 尾预算。 |
 | 三百二十一 | [固定物理尺长的不变质量读数](scalar/casimir_fixed_ruler.md) · [直接编译实际格点单迹](scalar/casimir_wilson_stencil.py) | 用同一无迹读者，九点差分的长时比准确读出谱阈，可在无界子列检验有理线性目标。固定区间的 Casimir 导数路线可复用同一环展开。 |
 | 三百二十二 | [质量平方漂移的常数四条件](scalar/casimir_dyadic_drift.md#常数预算至多四时任何非零锚点均已足够) · [无隙纯剪切对照](scalar/casimir_dyadic_drift.py) | 若点能量或纯剪切源的 Casimir 相对残差乘时间平方在整个尾部至多为 4，任何正锚点即给严格正隙。无隙幂律剪切对照的尾预算趋于 \(648/13\)。 |
+| 三百二十三 | [点能量的同相尺度选择与质量导数](scalar/uv_point_anchor.md) · [有理比较](scalar/uv_rest_anchor.py) | 可预先固定 \(b=t/32\)，原点能量源在各相共用的某些任意短尺度上有 \(A>3.37\)。八维径向时间算子精确读出点能量的质量平方插入。 |
+| 三百二十四 | [静止时空对角差的双通道与倍时锚点](scalar/uv_rest_anchor.md) · [三盒裸量复核](scalar/rest_diagonal_archive.md) | 同一截面的静止谱同时含迹和剪切；\(b=t/32\) 时存在共同静止倍时比大于 104 的尺度。36 条旧链对 \(b=t=\ell\) 未确认正比值。 |
+| 三百二十五 | [固定缓冲剪切和逐尺度的真实方差](scalar/rest_buffered_shear.md) · [同一起点的预算必要下端](scalar/uv_variance_floor.md) | 静止一次差读者在每个 \([t,t^\theta]\) 紫外窗必须出现至少 \(7-o(1)\) 的无量纲质量方差；原点能量一次差对应下端为 \(2-o(1)\)。 |
+| 三百二十六 | [独立端点中心的单副本 Wilson 目标](scalar/rest_variance_endpoints.md) · [两条全有理行](scalar/rest_variance_endpoints.py) | 对正双副本行列式作整段覆盖，只在端点引入拟合中心。两端可独立选中心、差分宽度和尺规，然后各交一条单副本线性行。 |
+| 三百二十七 | [Ward 临界重叠的有理对数放宽](scalar/ward_overlap_tail.md) · [热圆保护核验](scalar/ward_overlap_checks.py) · [可明确取参的强耦合正对照](scalar/rest_overlap_strong_box.md) | 全局重叠预算可多容许一个调和因子；静止一次差在所有充分晚的段若有质量方差预算 5 就可定隙。有限立方空间盒的充分小正耦合、同一裸读者全深度 \(R,\kappa\le10/3\)。 |
+| 三百二十八 | [单独委派的 117 行 Wilson 攻击](scalar/ward_overlap_attack/REPORT.md) · [逐行结果](scalar/ward_overlap_attack/rows.json) · [主控返回清单](WARD_OVERLAP_RETURN.md) | 三盒共 71 行具有严格分离的两个热圆弧，14 行有严格反号障碍。两档生产耦合的原静止场统一长程上界仍待证。 |
 
 三个校准盒已有任意深度的双臂留存上界。原弱裸耦合格族上，半周期支要控制的是相对平移一张墙的重叠在真实幸存律下能否在正比例的块中保持正值。局域词另有一条直接路线：在每个盒上读两组短时间带中的壁链接，估计它们能以多高的均方精度预测原归一时间差。先在每个物理盒中完成细化，再安排 \(d_P\) 和 \(P\) 共同增长。整盒热纯度、无隙模型与固定厚度的配准对照保留各自的检验作用。[两墙的真实幸存律](scalar/survival_wall_variance.md) · [两端面预测的原谱判据](scalar/local_word_midpoint.md) · [可解换缝对照](scalar/half_period_switch_scale.md)
 

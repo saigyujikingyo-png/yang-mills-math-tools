@@ -1,3 +1,10 @@
+# 第 323–328 阶段工具卡及研究交接
+
+- [六张工具卡与复算](research/math_tools/CARDS-323-328.md)
+- [外部数学文献与独立工具](research/math_tools/handoffs/2026-12-02/STAGES_323_328_SCAN.md)
+- [内部模型公开数学成果、逐稿索引与可迁移方法](research/math_tools/handoffs/2026-12-02/INTERNAL_MODEL_MATH.md)
+- [每轮整理和即时交接标准](research/math_tools/RESEARCH_CYCLE.md)
+
 # Full research snapshot dated 2026-12-02
 
 [Complete ledger, proofs, source and results](research/SNAPSHOT.md) · [Literature and analysis handoff](research/math_tools/handoffs/2026-12-02/README.md) · [Data release](https://github.com/saigyujikingyo-png/yang-mills-math-tools/releases/tag/research-snapshot-2026-12-02)

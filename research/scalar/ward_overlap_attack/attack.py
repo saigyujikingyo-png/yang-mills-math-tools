@@ -15,6 +15,7 @@ import json
 
 import numpy as np
 from scipy.stats import t as student
+from scipy.stats import f as fisher
 
 from scalar.energy_range_loop_bound import bessel_upper, round_up
 from scalar.rest_diagonal_archive import ARCHIVE, BASELINE, LENGTHS, check_orientation, diagonal
@@ -82,14 +83,15 @@ def centered_row(row, circumference):
     return compact(result)
 
 
-def zero_control_W(k):
-    # Continuous mass density m^3 exp(-m) / 6 plus one atom of mass log(4).
-    return F(1, 4)**k + EPS/F((1+k)**4)
+def zero_control_W(k, q=F(1,4), epsilon=EPS):
+    # Continuous mass density EPS*m^3 exp(-m)/6 plus one atom of mass log(4).
+    return q**k + epsilon/F((1+k)**4)
 
 
-def control_C(t, circumference=None):
+def control_C(t, circumference=None, q=F(1,4), epsilon=EPS):
     def reading(k):
-        return zero_control_W(k) + (zero_control_W(circumference-k) if circumference else 0)
+        forward = zero_control_W(k,q,epsilon)
+        return forward + (zero_control_W(circumference-k,q,epsilon) if circumference else 0)
     return reading(t+1)-2*reading(t+2)+reading(t+3)
 
 
@@ -266,6 +268,64 @@ def estimates(values, critical):
             "working_upper":mean+critical*error,"positive_chain_count":int((values>0).sum())}
 
 
+def all_rulers(chains, times):
+    values = chains[:,times]
+    samples,dimension = values.shape
+    covariance = np.cov(values,rowvar=False,ddof=1)
+    mean = values.mean(axis=0)
+    eigenvalues = np.linalg.eigvalsh(covariance)
+    assert min(eigenvalues)>0
+    score = float(np.sqrt(samples*mean@np.linalg.solve(covariance,mean)))
+    cutoff = float(np.sqrt(dimension*(samples-1)/(samples-dimension)
+                    *fisher.ppf(1-0.05/len(LENGTHS),dimension,samples-dimension)))
+    return {"folded_C_times":times,"mean":mean.tolist(),"between_chain_covariance":covariance.tolist(),
+            "largest_absolute_studentized_linear_combination":score,
+            "joint_Hotelling_working_cutoff":cutoff,"origin_strictly_interior":score<cutoff,
+            "all_nonzero_linear_rows_have_positive_joint_working_upper":score<cutoff,
+            "working_model":"independent multivariate normal whole-chain means, three-box Bonferroni"}
+
+
+def gapless_tail():
+    result = []
+    for j in range(9):
+        s = 2**j
+        vals = {k:control_C(1+k*s) for k in (0,1,2,4)}
+        ratios = {"overlap":vals[0]*vals[2]/vals[1]**2,
+                  "curvature":vals[1]**2*vals[4]/vals[2]**3}
+        line = {"j":j,"s":s}
+        for kind,r in ratios.items():
+            line[kind] = {"ratio_exact":str(r),"ratio":float(r)}
+            for budget in ("linear","harmonic"):
+                cap = budget_cap(j,kind,budget)
+                line[kind][budget] = {"cap":str(cap),"passes":r<=cap}
+        result.append(line)
+    return result
+
+
+def anchored_control():
+    q,epsilon = F(1,128), F(1,2**200)
+    def c(t):
+        return control_C(t,None,q,epsilon)
+    anchor_ratio = c(1)/c(2)
+    assert anchor_ratio > 104
+    levels = []
+    for j in range(6):
+        s = 2**j
+        level = {"j":j,"z":str(q**s)}
+        for kind in ("overlap","curvature"):
+            cap = budget_cap(j,kind,"linear")
+            row = signed_row(s,kind,cap,q**s)
+            sign = sum(v*c(t) for t,v in row.items())
+            ratio = c(1)*c(1+2*s)/c(1+s)**2 if kind=="overlap" else c(1+s)**2*c(1+4*s)/c(1+2*s)**3
+            level[kind] = {"cap":str(cap), "signed_exact":str(sign), "linear_pass":sign<=0,
+                           "ratio_exact":str(ratio), "ratio":float(ratio), "product_pass":ratio<=cap}
+        levels.append(level)
+    assert all(r[k]["linear_pass"] for r in levels[:3] for k in ("overlap","curvature"))
+    assert not levels[3]["curvature"]["product_pass"]
+    return {"q":str(q),"epsilon":str(epsilon),"C1_over_C2_exact":str(anchor_ratio),
+            "strictly_exceeds_104":True,"levels":levels}
+
+
 def planned_rows():
     for length in LENGTHS:
         step = 2 if length==24 else 1
@@ -313,9 +373,13 @@ def main():
                             "whole_chain_se":float(chains[:,t].std(ddof=1)/np.sqrt(12))}
                     for t in range(n-3)}
         archives[length] = chains
+        valid_times = sorted({t for line,row,_ in plans
+                              if line["length"]==length and line["two_strictly_free_arcs"]
+                              for t in centered_row(row,n)})
         source_records[str(length)] = {"source_files":manifest,"raw_C_readings":sections,
              "beta":str(beta),"N_ell":n,"native_links_per_ell":step,
              "configurations":sum(x["configurations"] for x in manifest),
+             "all_rulers_on_these_times":all_rulers(chains,valid_times),
              "deterministic_W2_amplitudes":wilson_amplitude(n,step,beta)}
     output = []
     for line,row,raw in plans:
@@ -354,7 +418,9 @@ def main():
                "normalization":"N^3 times the correlation of native full-space averages; axis averaged",
                "original_field_limit":"refine at each fixed physical R and separation, original box limit, then R to infinity",
                "gapless_control":{"W(k)":"(1/4)^k + epsilon/(1+k)^4","epsilon":str(EPS),
-                   "two_arc":"W(k)+W(N-k)","mass_support_infimum":0},
+                   "two_arc":"W(k)+W(N-k)","mass_support_infimum":0,
+                   "dyadic_vacuum_products_through_j8":gapless_tail(),
+                   "additional_104_anchor_gapless_control":anchored_control()},
                "statistical_family":{"retained_distinct_geometry_budget_ruler_rows":retained,
                     "two_sided_bonferroni_t11":critical,
                     "scope":"whole-chain working intervals, including duplicate numerical hypotheses conservatively"},

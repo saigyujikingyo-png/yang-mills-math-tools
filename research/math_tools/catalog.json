@@ -178,9 +178,49 @@
       "assumes": "在同一普通 Wilson 短圆固定一张远片，另一张片按实际前缀读入。两张独立远片对应的下一块条件律必须保留完整动态环境。使用密度差乘积时各库须在给定外片前缀后独立且逐点无偏。",
       "gives": "热纯度等于两个远片的整片条件亲和度平方的平均。若普通前缀的逐块 H² 和为 C，则 p≥(1−C)₊²。树边精确零成本。对全片的有向条件 KL 求和也正好得到双向熵 μ。独立正库及切面给出 H² 或 KL 的总体上、下端。",
       "open": "弱裸耦合轨迹上需要固定物理尺度的整片上界。粗细格的空间方环提供熵下端。粗格随机弦边的条件均力与四份密度库尚受采样波动、条件平衡影响。",
-      "notes": ["scalar/mixed_paired_spatial_affinity.md", "scalar/mixed_paired_spatial_clone_bound.md", "scalar/mixed_paired_spatial_dirichlet.md", "scalar/mixed_paired_spatial_coupled_probe.md", "scalar/mixed_paired_spatial_boundary_covariance.md", "scalar/mixed_paired_spatial_clipped_covariance.md", "scalar/mixed_paired_spatial_clipped_probe.md", "scalar/mixed_paired_spatial_purity_observations.md", "scalar/mixed_paired_spatial_block_entropy.md", "scalar/mixed_paired_spatial_harmonics.md", "scalar/mixed_paired_spatial_pin_entropy.md", "scalar/mixed_paired_last_plaquette.md", "scalar/mixed_paired_spatial_force_probe.md", "scalar/mixed_paired_spatial_force_calibration.md", "scalar/mixed_paired_spatial_information_probe.md"],
-      "code": ["scalar/mixed_paired_spatial_affinity_control.py", "scalar/mixed_paired_spatial_affinity.py", "scalar/mixed_paired_spatial_clone_bound.py", "scalar/mixed_paired_spatial_dirichlet.py", "scalar/mixed_paired_spatial_coupled_probe.cpp", "scalar/mixed_paired_spatial_coupled_probe.py", "scalar/mixed_paired_spatial_clipped_covariance.py", "scalar/mixed_paired_spatial_clipped_probe.py", "scalar/mixed_paired_spatial_purity_observations.py", "scalar/mixed_paired_spatial_block_entropy.py", "scalar/mixed_paired_spatial_harmonics.py", "scalar/mixed_paired_last_plaquette.cpp", "scalar/mixed_paired_last_plaquette.py", "scalar/mixed_paired_spatial_force_probe.cpp", "scalar/mixed_paired_spatial_force_probe.py", "scalar/mixed_paired_spatial_force_calibration.py", "scalar/mixed_paired_spatial_pin_entropy.py", "scalar/mixed_paired_spatial_information_probe.py"],
-      "refs": ["wilson", "october", "multilevel", "mean-force"]
+      "notes": [
+        "scalar/mixed_paired_spatial_affinity.md",
+        "scalar/mixed_paired_spatial_clone_bound.md",
+        "scalar/mixed_paired_spatial_dirichlet.md",
+        "scalar/mixed_paired_spatial_coupled_probe.md",
+        "scalar/mixed_paired_spatial_boundary_covariance.md",
+        "scalar/mixed_paired_spatial_clipped_covariance.md",
+        "scalar/mixed_paired_spatial_clipped_probe.md",
+        "scalar/mixed_paired_spatial_purity_observations.md",
+        "scalar/mixed_paired_spatial_block_entropy.md",
+        "scalar/mixed_paired_spatial_harmonics.md",
+        "scalar/mixed_paired_spatial_pin_entropy.md",
+        "scalar/mixed_paired_last_plaquette.md",
+        "scalar/mixed_paired_spatial_force_probe.md",
+        "scalar/mixed_paired_spatial_force_calibration.md",
+        "scalar/mixed_paired_spatial_information_probe.md"
+      ],
+      "code": [
+        "scalar/mixed_paired_spatial_affinity_control.py",
+        "scalar/mixed_paired_spatial_affinity.py",
+        "scalar/mixed_paired_spatial_clone_bound.py",
+        "scalar/mixed_paired_spatial_dirichlet.py",
+        "scalar/mixed_paired_spatial_coupled_probe.cpp",
+        "scalar/mixed_paired_spatial_coupled_probe.py",
+        "scalar/mixed_paired_spatial_clipped_covariance.py",
+        "scalar/mixed_paired_spatial_clipped_probe.py",
+        "scalar/mixed_paired_spatial_purity_observations.py",
+        "scalar/mixed_paired_spatial_block_entropy.py",
+        "scalar/mixed_paired_spatial_harmonics.py",
+        "scalar/mixed_paired_last_plaquette.cpp",
+        "scalar/mixed_paired_last_plaquette.py",
+        "scalar/mixed_paired_spatial_force_probe.cpp",
+        "scalar/mixed_paired_spatial_force_probe.py",
+        "scalar/mixed_paired_spatial_force_calibration.py",
+        "scalar/mixed_paired_spatial_pin_entropy.py",
+        "scalar/mixed_paired_spatial_information_probe.py"
+      ],
+      "refs": [
+        "wilson",
+        "october",
+        "multilevel",
+        "mean-force"
+      ]
     },
     "opposite-slice-entropy": {
       "title": "普通短圆的相对切片信息与热纯度",
@@ -188,9 +228,23 @@
       "assumes": "相隔半周的两张完整空间片取自同一普通 Wilson 短圆。需要对联合律与两片独立边缘律的双向相对熵之和作上界。奇数半周格步时可用真实半臂测量全部参数积分。",
       "gives": "热纯度 p 与双向相对熵和 μ 满足 sqrt(1−p²) arcosh(1/p)≤μ。沿原裸轨迹的严格 μ<0.11655226568 是此前有限物理尺度扩盒的充分输入。",
       "open": "实际弱裸耦合格族的平衡条件和一致熵上界待证。已测有限格的预热、根间波动和参数随机积分都须计入误差。",
-      "notes": ["scalar/mixed_paired_fixed_anchor_entropy.md", "scalar/mixed_paired_fixed_anchor_probe.md", "scalar/mixed_paired_reflected_anchors.md"],
-      "code": ["scalar/mixed_paired_fixed_anchor_entropy.py", "scalar/mixed_paired_fixed_anchor_probe.cpp", "scalar/mixed_paired_fixed_anchor_probe.py", "scalar/mixed_paired_fixed_anchor_winding.py", "scalar/mixed_paired_reflected_anchors.py"],
-      "refs": ["wilson", "october", "multilevel"]
+      "notes": [
+        "scalar/mixed_paired_fixed_anchor_entropy.md",
+        "scalar/mixed_paired_fixed_anchor_probe.md",
+        "scalar/mixed_paired_reflected_anchors.md"
+      ],
+      "code": [
+        "scalar/mixed_paired_fixed_anchor_entropy.py",
+        "scalar/mixed_paired_fixed_anchor_probe.cpp",
+        "scalar/mixed_paired_fixed_anchor_probe.py",
+        "scalar/mixed_paired_fixed_anchor_winding.py",
+        "scalar/mixed_paired_reflected_anchors.py"
+      ],
+      "refs": [
+        "wilson",
+        "october",
+        "multilevel"
+      ]
     },
     "reflected-seam-purity": {
       "title": "相隔半周的两处副本交换与普通热纯度",
@@ -210,7 +264,11 @@
         "scalar/mixed_paired_reflected_seams.py",
         "scalar/mixed_paired_internal_decay.py"
       ],
-      "refs": ["wilson", "october", "multilevel"]
+      "refs": [
+        "wilson",
+        "october",
+        "multilevel"
+      ]
     },
     "spin-cutoff": {
       "title": "把有限电表示的纯度证书传回原转移",
@@ -651,6 +709,204 @@
         "exterior_variance_split",
         "independent_redraw_square"
       ]
+    },
+    "uv-point-anchor": {
+      "stage": 323,
+      "title": "第 323 阶段 · 点能量短距锚点和质量平方读数",
+      "kind": "逐相连续场推导，有理幂律对照",
+      "assumes": "正能、守恒应力的类时壳表示及原相 OPE 上下界。质量导数次数 k 固定，选定 t 后冻结 b=t/32，在 t、2t 和后续传播用同一读者。",
+      "gives": "T₀₀ 或 Y=T₀₀−Θ/4 的原点源有各相共用的任意短尺度使 A=[C_b(t)/C_b(2t)]·[(t+b)/(2t+b)]⁸>3.37。T₀₀ 的单一类时壳允许对每个原始时距用 ∂²+7∂/u 精确读取一次 S=H²−P² 插入。",
+      "next_step": "把锚点及同源 C、B、D 送到点源 Casimir 漂移。若此前已证明所有后续固定物理倍距段的质量方差预算与该锚点相容，就可给正谱底。",
+      "skeptic": [
+        "检查 OPE 的各相余量能否选择共同的 t；有理参照只是幂律基准，逐相传递另有证明。",
+        "系数 7/u 要用各项自己的分离时距，仅适用于已经匹配的点 T₀₀ 单壳幂。Y 的其余壳幂有不同系数。",
+        "k≥1 时零锥被去掉。报告全谱下界须保留正类时剪切谱的探针覆盖，并用同一重新加权源支付尾部预算。"
+      ],
+      "falsifiers": [
+        "无隙幂律 W(u)=u⁻⁸、同一 b=t/32 给 A≈3.372767767，足以推翻从锚点单独定隙的推论。原场上同一固定源的一个严格预算违例可否证所选的共同预算。"
+      ],
+      "reproduce": [
+        "`python3 -B -m scalar.uv_rest_anchor` 核对调整后的锚点和有理夹逼。",
+        "`python3 -B -m math_tools.check_stage_cards 323` 用纯有理幂律重算无隙对照。"
+      ],
+      "open": "原 Wilson 点应力分量的格点相对归一及固定物理源上的无界尾预算。",
+      "notes": [
+        "scalar/uv_point_anchor.md"
+      ],
+      "code": [
+        "scalar/uv_rest_anchor.py",
+        "math_tools/check_stage_cards.py"
+      ],
+      "refs": [
+        "october",
+        "prekopa-marginal"
+      ]
+    },
+    "rest-diagonal-anchor": {
+      "stage": 324,
+      "title": "第 324 阶段 · 静止时空对角应力、双通道谱和倍时锚点",
+      "kind": "原连续读者的解析推导，另有三盒裸场整链对照",
+      "assumes": "原构造固定的应力截面，配对 D=J₄₄−J₁₁。先固定物理涂抹窗 R，按原顺序细化、扩盒并取得真空配对，之后 R→∞，最后长时间。",
+      "gives": "静止质量律为 dβ/(2m)，dβ=dρΘ/9+4dσ/3，所见谱底满足 Δ≤m*≤m₂≤2Δ。一次差在各相共用的任意短尺度可取 b=t/32，C_b(t)/C_b(2t)>104。",
+      "next_step": "把同一静止读者交给第 326 阶段的整段质量方差行或第 327 阶段的 Ward 长距重叠。证明 m*>0 后才能用 m*/2 给全谱下界。",
+      "skeptic": [
+        "核对 Wick 符号使 D 对应 T₀₀+T₁₁，及静止谱的迹、剪切归一和对指定相的匹配。",
+        "44/11 两分量的格点代表须按固定截面识别。旧档裸量的缓冲 b=t=ℓ、归一及误差与 104 的原场读数各有自己的条件。"
+      ],
+      "falsifiers": [
+        "无隙 W(u)=u⁻⁵ 的质量密度正比 m⁴ dm，低质量 Ward 逆矩有限，且同一 b/t=1/32 的比值约 104.17032，否证锚点或逆矩单独定隙。"
+      ],
+      "reproduce": [
+        "`python3 -B -m scalar.uv_rest_anchor --anchor 5 1/32` 核对参照精确比值。",
+        "`python3 -B -m math_tools.check_stage_cards 324` 检查无隙参照；恢复归档且装有 NumPy、SciPy 时运行 `OPENBLAS_NUM_THREADS=1 python3 -B -m scalar.rest_diagonal_archive` 复算 36 条整链。"
+      ],
+      "open": "原截面的有限格环系数和体积一致的长距动力学。旧档的统计精度未得到原场正锚点的实格见证。",
+      "notes": [
+        "scalar/uv_rest_anchor.md",
+        "scalar/rest_diagonal_archive.md"
+      ],
+      "code": [
+        "scalar/rest_diagonal_archive.py",
+        "scalar/uv_rest_anchor.py",
+        "math_tools/check_stage_cards.py"
+      ],
+      "refs": [
+        "october",
+        "generalized-free"
+      ]
+    },
+    "uv-variance-floor": {
+      "stage": 325,
+      "title": "第 325 阶段 · 固定缓冲下的紫外质量方差必要下界",
+      "kind": "原连续场的必要条件和精确谱对照",
+      "assumes": "在每个 [t,t^θ] 内冻结同一 0<b(t)≤at、差分阶与读者；0<θ<1。额外剪切缓冲固定为正。点 T₀₀ 的质量结论使用单一壳内方差上界。",
+      "gives": "每个足够短的静止一次差窗口，sup s²Var_s(m)≥7−o(1)。点 T₀₀ 一次差为≥2−o(1)。固定缓冲静止读者在 b/t=1/32 的起点标定约 6.222189006。",
+      "next_step": "用三个同源时刻的方差下端淘汰过紧的第 326 阶段预算，或改走第 327 阶段仅从充分晚的尺度要求上界的路线。",
+      "skeptic": [
+        "区分起点方差、窗口上确界和晚时尾预算。检查时间用固定参考物理长度无量纲化，且整窗没有改变 b。",
+        "确认静止时 E=m；点读者先控 Var(E)，再扣除同壳运动学方差。用额外剪切缓冲时要复查类时支撑保留。"
+      ],
+      "falsifiers": [
+        "无隙 W(u)=u⁻⁵ 在起点给 6.222189006，冻结 b 后在 s/b→∞ 给 7，推翻从起点把 γ<7 传播到全窗的规则。原场三读数下端若已超过拟报 γ，也可直接否证该窗口上界。"
+      ],
+      "reproduce": [
+        "`python3 -B -m scalar.uv_rest_anchor` 核对起点。",
+        "`python3 -B -m math_tools.check_stage_cards 325` 精确比较同一 b 的起点和后续时刻；真实场三读数公式见原稿式 (3)。"
+      ],
+      "open": "必要下界用于筛选证书；它对晚时尾的原 Wilson 上界没有给定值。",
+      "notes": [
+        "scalar/rest_buffered_shear.md",
+        "scalar/uv_variance_floor.md"
+      ],
+      "code": [
+        "scalar/uv_rest_anchor.py",
+        "math_tools/check_stage_cards.py"
+      ],
+      "refs": [
+        "prekopa-marginal",
+        "october"
+      ]
+    },
+    "rest-variance-endpoints": {
+      "stage": 326,
+      "title": "第 326 阶段 · 独立端点中心的整段方差证书",
+      "kind": "正谱插值推导、有理单副本行和越界对照",
+      "assumes": "同一正静止谱 C、同一 b 和差阶 n；0<u<v，中点 w=(u+v)/2，C(w)>0。两个端点分别可选 0<δₓ<x、pₓ>0 和正尺规。原始分离与热圆匹配须同时成立。",
+      "gives": "用 V=CC″−(C′)²。若 w⁴ C(v)²V(u)≤γ v² C(w)⁴ 且 w⁴ C(u)²V(v)≤γ u² C(w)⁴，则整个区间 s² Var_s(m)≤γ。正有限差和两组有理尺规把两条预算各转为一条单副本线性行。",
+      "next_step": "把各段 γ 送入第 327 阶段的邻段权重公式；逐段原 Wilson 端点行必须有同时有效的非正上端。",
+      "skeptic": [
+        "核对 V 和 C²/s² 的对数凸性所使用的正谱。端点行须共享中点、同源联合界和相同时间单位；放宽为原 Wilson 区间要同时支付格点、热回绕和重整化误差。",
+        "两个单副本线性行只是各自足够；某组尺规失败可再找联合界或更合适尺规，或用原始正双副本量直接验证。"
+      ],
+      "falsifiers": [
+        "两质量 C(s)=2⁻ˢ+512·4⁻ˢ 在 [1,17] 两端 s²Var_s(m)<1，中点 9 处 >1。它推翻只看原始端点方差的办法；本卡的含中点乘积证书会排除这类反例。"
+      ],
+      "reproduce": [
+        "`python3 -B -m scalar.rest_variance_endpoints` 核对 10 个固定源算例及可分别选中心的联合区间。",
+        "`python3 -B -m math_tools.check_stage_cards 326` 用有理界核查两质量中点超预算；编译原始 W 系数的参数见 `python3 -B -m scalar.rest_variance_endpoints --help`。"
+      ],
+      "open": "对原 Wilson 长距同一静止应力源证两条线性行在无界倍距段同时成立。",
+      "notes": [
+        "scalar/rest_variance_endpoints.md"
+      ],
+      "code": [
+        "scalar/rest_variance_endpoints.py",
+        "math_tools/check_stage_cards.py"
+      ],
+      "refs": [
+        "finite-wilson-bootstrap",
+        "wilson"
+      ]
+    },
+    "ward-overlap-tail": {
+      "stage": 327,
+      "title": "第 327 阶段 · Ward 逆矩与临界重叠尾判据",
+      "kind": "静止连续谱充分条件、热圆保护及固定小耦合盒定理",
+      "assumes": "固定 b,n,t₀,h 的同一真空静止源，c(s)=C(t₀+s)/C(t₀)，sⱼ=2ʲh。p=2n+3，低端 Ward 逆矩给 Σⱼ 2^(pj)c(sⱼ)<∞。尾包络用正对数凹 wⱼ、Σ1/wⱼ₊₁=∞、log wⱼ=o(2ʲ)。",
+      "gives": "若充分晚的全部 j 有 Rⱼ=c(2sⱼ)/c(sⱼ)²≤D·2^(pj)wⱼ 且 D<∞，则 m*≥−log Zⱼ/sⱼ>0 对某个 Zⱼ=2ᵖD wⱼ₊₁2^(pj)c(sⱼ)<1 成立。可取 wⱼ=(j+1)Hⱼ₊₁。也可证 κⱼ=Rⱼ₊₁/Rⱼ≤2ᵖwⱼ₊₁/wⱼ，或者在全部充分晚方差段给出 γ≤p。",
+      "next_step": "把重叠三时刻、三倍距曲率的有理尺规送第 328 阶段编译。原源的谱阈换成全谱下界时再用静止读者的剪切覆盖。",
+      "skeptic": [
+        "检查逆矩属于匹配后的同一正真空谱。全部充分晚 j、固定 t₀,b,n 和可控的共同 D 是平方递推所需的量词。要从某个 Zⱼ<1 给数值下界，必须已覆盖它之后的全部步。",
+        "真空负行须结算反向热支并核对两弧与激发态匹配。固定盒小耦合的 R、κ≤10/3 使用 β≤10⁻¹²(L³)⁻² 的范围，须另证体积与细化所需的统一动力学。"
+      ],
+      "falsifiers": [
+        "满足逆矩的无隙低端密度 m^(p−1)/[log(1/m)(log log(1/m))^(1+ε)] 产生 Rⱼ 量级 2^(pj)·j(log j)^(1+ε)，否证把窗口再放宽一个正对数幂仍可定隙。",
+        "严格有隙的对数周期阈密度能无限次不满足局部 κ 门槛，否证把局部充分界当成必要条件。两能级热圆可在同一尺规把向上支正值翻成负值。"
+      ],
+      "reproduce": [
+        "`python3 -B -m scalar.ward_overlap_checks` 核对谐和尺规、热回绕反号和两种保护条件。",
+        "低端密度及有隙对数周期逆向对照按原稿的 Laplace 积分复算，小耦合参数代入见固定盒原稿。"
+      ],
+      "open": "原生产耦合、原截面、连续及扩盒极限上的全尾共同上界。",
+      "notes": [
+        "scalar/ward_overlap_tail.md",
+        "scalar/rest_overlap_strong_box.md"
+      ],
+      "code": [
+        "scalar/ward_overlap_checks.py"
+      ],
+      "refs": [
+        "october",
+        "wilson"
+      ]
+    },
+    "ward-overlap-wilson": {
+      "stage": 328,
+      "title": "第 328 阶段 · 三盒 Wilson 重叠与曲率行的系统审计",
+      "kind": "有理有限盒证书、截断松弛反例及三盒整链统计",
+      "assumes": "固定 t₀=b=s₀=ℓ、n=1；用零空间动量裸对角方环比较两档生产耦合的三个盒。真正应用需匹配原重整化截面、同一正真空谱及原极限。",
+      "gives": "117 个预定组合中 71 行有两条严格自由弧，14 行在存在非零热能差时有确定反号。四个生产耦合的单锚点线性松弛均有严格正的有理可行点。三盒联合整链工作椭球均严格含原点。",
+      "next_step": "单点旧见证已用反射正行排除，可复用相同检验寻找全空间残余正可行点违反的 Gram 约束或附加环方程。再检验上端是否严格降低、是否能在固定物理尺度沿原极限传递。",
+      "skeptic": [
+        "对每行检查两个弧长、原始插入和折叠系数，保留原始归一。区分热圆符号障碍、线性松弛的可行点以及带误差的真实构形读数。",
+        "观测量是裸场。若换剪切扇区、热圈或基底，重做相对混合、物理匹配与共同误差，避免把固定单尺规的反号当作重叠积不等式反号。"
+      ],
+      "falsifiers": [
+        "12ℓ 圆上 K=64、z=1/16 的 κ 行折叠为 C(2)/8+C(3)>0，否证该尺规在这个热圆取非正。",
+        "W(k)=128⁻ᵏ+2⁻²⁰⁰/(1+k)⁴ 是可复算的无隙谱，锚点近 128，最初三级两行全过，第四级曲率违例。截断正可行点还否证只靠该批等式和热浴半径即可推出非正目标。"
+      ],
+      "reproduce": [
+        "`OPENBLAS_NUM_THREADS=1 python3 -B -m math_tools.check_stage_cards 328` 只读地核对保存的 117/71/14、符号折叠、无隙前缀和八组单点有理证书。",
+        "恢复公开档案后，在独立副本运行 `OPENBLAS_NUM_THREADS=1 python3 -B -m scalar.ward_overlap_attack.attack` 重建三盒表，运行 `python3 -B -m scalar.ward_overlap_attack.local_sd` 重建单点环证书。两条重建命令写入副本的结果文件。"
+      ],
+      "open": "从原截面和生产耦合站稳一条真正长距符号，并证明该动力学约束可沿无界深度及原极限传播。",
+      "notes": [
+        "scalar/ward_overlap_attack/REPORT.md",
+        "scalar/ward_overlap_attack/rows.json",
+        "WARD_OVERLAP_RETURN.md"
+      ],
+      "code": [
+        "scalar/ward_overlap_attack/attack.py",
+        "scalar/ward_overlap_attack/local_sd.py",
+        "scalar/ward_overlap_attack/local_loops.json",
+        "scalar/ward_overlap_attack/local_loop_certificates.json.gz",
+        "math_tools/check_stage_cards.py"
+      ],
+      "refs": [
+        "finite-wilson-bootstrap",
+        "wilson",
+        "october"
+      ]
     }
   },
   "routes": {
@@ -855,6 +1111,32 @@
       "match": "两簇须来自同一相，全部局域谱由同一稠密词族覆盖。",
       "need": "从真实红外动力学推出 Jᵢ(M)=0。高质量壳积分可作归一校验。",
       "check": "phase-test"
+    },
+    "rest-ward-tail": {
+      "title": "固定原应力读者，经整段方差或 Wilson 重叠，读出长距质量阈",
+      "cards": [
+        "uv-point-anchor",
+        "rest-diagonal-anchor",
+        "uv-variance-floor",
+        "rest-variance-endpoints",
+        "ward-overlap-tail",
+        "ward-overlap-wilson"
+      ],
+      "stage_groups": [
+        [
+          323,
+          325,
+          "点、静止读者的锚点和真实紫外方差的必要下端。"
+        ],
+        [
+          326,
+          328,
+          "端点证书、Ward 尾闭合和真实 Wilson 有限盒障碍。"
+        ]
+      ],
+      "match": "点锚点与静止锚点分别接各自的预算。静止同源端点方差可上控相邻段曲率，也可在 Wilson 上独立尝试重叠行。热圆有严格反号的尺规先行筛除。",
+      "need": "生产耦合下同一原 Ward 真空源的无界长距上界，以及沿原提取的均匀性及全谱覆盖。",
+      "check": "ward-overlap-tail"
     }
   }
 }

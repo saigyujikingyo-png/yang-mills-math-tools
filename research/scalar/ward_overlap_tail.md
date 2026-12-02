@@ -4,7 +4,7 @@
 
 ## 带额外有理对数因子的充分界
 
-令 \(R_j=c(2s_j)/c(s_j)^2\)。对任意正的对数凹数列 \(w_j\)，若 \(\sum_j1/w_{j+1}=\infty\)，则下述足以推出正隙：
+令 \(R_j=c(2s_j)/c(s_j)^2\)。对任意正的对数凹数列 \(w_j\)，若 \(\sum_j1/w_{j+1}=\infty\) 且 \(\log w_j=o(2^j)\)，则下述足以推出正隙：
 \[
  R_j\le D\,2^{pj} w_j\quad (j\text{ 充分大}),\qquad 0<D<\infty .
 \]
@@ -20,7 +20,7 @@
 \]
 两个因子均正且对数凹，倒数和由积分检验发散。对于生成 Wilson 行，原预算因此可多容许一个随 \(j\) 增大的调和数。若另多容许 \(H_{j+1}^{\epsilon}\)，已可包含无隙对照：在小质量上取
 \[
- d\nu(m)\ propto\ \frac{m^{p-1}\,dm}
+ d\nu(m)\propto \frac{m^{p-1}\,dm}
    {\log(1/m)\,[\log\log(1/m)]^{1+\epsilon}} .
 \]
 它满足上述逆矩，且 Karamata 的 Laplace 渐近给 \(R_j\asymp2^{pj}j(\log j)^{1+\epsilon}\)。可在固定小质量截断处将原静止测度从 \(d\nu\) 反解出来，再在高质量加正谱。此例只用二点壳条件。

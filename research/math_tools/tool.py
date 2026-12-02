@@ -15,7 +15,8 @@ from pathlib import Path
 
 import feeds
 import formal
-from library import CATALOG, HERE, ROOT, STATE, digest, inventory, read_json, refresh, stage_tools, write_changed
+from library import (CATALOG, HERE, ROOT, STATE, digest, inventory, read_json,
+                     refresh, render_stage_cards, stage_tools, write_changed)
 
 PERIOD = 60
 PROCESS_LOCK = STATE / "monitor.lock"
@@ -1727,6 +1728,31 @@ def thermal_geometry(q, period_over_h, start_over_h):
             "positive_score_possible": q < ceiling}
 
 
+def positive_row_correction(objective, positive_row, radii):
+    """Minimize the exact box upper bound after adding a nonnegative observable."""
+    c = {key:Fraction(value) for key,value in objective.items() if Fraction(value)}
+    g = {key:Fraction(value) for key,value in positive_row.items() if Fraction(value)}
+    keys = c.keys() | g.keys()
+    if not keys <= radii.keys() or any(Fraction(radii[key]) < 0 for key in keys):
+        raise ValueError("目标与正行的每个坐标都需要非负的已证幅度半径")
+    bounds = {key:Fraction(radii[key]) for key in keys}
+    breaks = {}
+    for key, coeff in g.items():
+        at = -c.get(key,0)/coeff
+        breaks[at] = breaks.get(at,0) + bounds[key]*abs(coeff)
+    mass = sum(breaks.values())
+    multiplier, partial = Fraction(0), Fraction(0)
+    for at, weight in sorted(breaks.items()):
+        partial += weight
+        if 2*partial >= mass:
+            multiplier = max(Fraction(0),at)
+            break
+    residual = {key:c.get(key,0)+multiplier*g.get(key,0) for key in keys}
+    initial = sum(abs(value)*bounds[key] for key,value in c.items())
+    upper = sum(abs(value)*bounds[key] for key,value in residual.items())
+    return multiplier, initial, upper
+
+
 def main():
     p = argparse.ArgumentParser(description=__doc__)
     sub = p.add_subparsers(dest="cmd", required=True)
@@ -1736,6 +1762,10 @@ def main():
         sub.add_parser(name)
     sub.add_parser("stage").add_argument("number", nargs="?")
     sub.add_parser("refresh").add_argument("--feeds", action="store_true")
+    sub.add_parser("feeds", help="read or refresh public candidates using the normal cooldown")
+    card_range = sub.add_parser("cards", help="render checked-format cards for a numbered stage range")
+    card_range.add_argument("first")
+    card_range.add_argument("last", nargs="?")
     explore = sub.add_parser("explore")
     explore.add_argument("path", nargs="?", default="-")
     explore.add_argument("--with-module", metavar="FILE.lean", help="同时导入一份研究工作区模块")
@@ -2005,6 +2035,10 @@ def main():
                 "routes": {k: v["title"] for k, v in c["routes"].items()}})
     elif a.cmd == "stage":
         report(stage_tools(*inventory(), a.number))
+    elif a.cmd == "cards":
+        print(render_stage_cards(*inventory(), a.first, a.last), end="")
+    elif a.cmd == "feeds":
+        report(feeds.update())
     elif a.cmd == "refresh":
         if a.feeds:
             feeds.update(force=True)
@@ -2019,7 +2053,7 @@ def main():
     elif a.cmd == "explore":
         return formal.explore(a.path, a.with_module)
     elif a.cmd == "follow":
-        report({"pid": follow(), "local_seconds": PERIOD, "public_hours": 6})
+        report({"pid": follow(), "local_seconds": PERIOD, "public_hours": feeds.PUBLIC_HOURS})
     elif a.cmd == "_watch":
         return watch()
     elif a.cmd == "stop":

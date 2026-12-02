@@ -1,132 +1,146 @@
 # 主控研究动态
 
-主索引最新编号为**三百二十二**，共收录 322 个已编号阶段和 497 份研究稿。日期来自源文件或公开源。直接共引或引用给出候选组合，命题的适用范围见专项工具。
+主索引最新编号为**三百二十八**，共收录 328 个已编号阶段和 499 份研究稿。日期来自源文件或公开源。直接共引或引用给出候选组合，命题的适用范围见专项工具。
 
-[可调用的数学工具](TOOLS.md) · [命令和复核方法](README.md) · [已核对的开源版 9f6cc6ef](https://github.com/saigyujikingyo-png/yang-mills-math-tools/tree/9f6cc6efa1f0844f1a40895793d54d7f5209d429)
+[可调用的数学工具](TOOLS.md) · [命令和复核方法](README.md)
 
 从项目根目录运行 `python3 -B math_tools/tool.py stage`，可读出最新编号的工具、Lean 定理及待证输入。命令末尾可接任意已收录的阶段编号。
 
-本阶段可直接查阅的路线　`python3 -B math_tools/tool.py route phase-spectrum`
+本阶段可直接查阅的路线　`python3 -B math_tools/tool.py route rest-ward-tail`
 
 近六个已有阶段记录、尚待整理为工具卡的编号　三百零九、三百一十二、三百一十三、三百一十五、三百一十六、三百一十七
 
 ## 最近改动的研究稿
 
+### [Four-dimensional Wilson Yang–Mills research snapshot](../SNAPSHOT.md)
+
+2026-12-02 16:44 UTC · 未在阶段表中单列
+
+The
+
+原稿小节　Reading and verification
+
+已有工具　本稿尚未单列。原稿直接引用相关工具的材料　ward-overlap-tail
+
+原稿引用　[Clay problem description](https://www.claymath.org/yangmills/) · [October construction and assessments](https://github.com/yang-mills-group/YM) · [Frozen baseline and data assets](https://github.com/saigyujikingyo-png/yang-mills-math-tools/releases/tag/research-snapshot-2026-12-02)
+
+### [主控返回清单 · 2026-12-02](../WARD_OVERLAP_RETURN.md)
+
+2026-12-02 16:43 UTC · 三百二十八
+
+在周长 \(12\ell\) 处，\(K=64,z=1/16\) 的曲率行折叠为 \(C(2)/8+C(3)\)，对有非零热能差的读者严格为正。混合源的同一组时距上，三盒的整链均值联合工作椭球都包含原点；更密的尺规格点无法使该统计检验产生非正上端。裸源与 Ward 指定的有限格截面仍需匹配。各固定时距先在原家族细化、扩盒，之后才取空间投影极限及无界倍距。
+
+原稿小节　原 Wilson 行与接收位置
+
+已有工具　ward-overlap-wilson。原稿直接引用相关工具的材料　rest-variance-endpoints、ward-overlap-tail
+
+关联代码　[attack.py](../scalar/ward_overlap_attack/attack.py) · [local_sd.py](../scalar/ward_overlap_attack/local_sd.py)
+
+引用本稿的研究稿　[README.md](../README.md)
+
 ### [Ward 逆矩、临界重叠增长和热圆回绕](../scalar/ward_overlap_tail.md)
 
-2026-12-02 15:43 UTC · 未在阶段表中单列
+2026-12-02 16:43 UTC · 三百二十七
 
 用固定 \(b,n,t_0\) 的静止时空对角差，或带额外固定剪切缓冲的读者。令 \(c(s)=C(t_0+s)/C(t_0)\)，\(p=2n+3\)，\(s_j=2^jh\)。归一谱 \(d\nu\) 在低质量端至多为 \({\rm const.}\,m^{2n-1}d\beta\)，故 Ward 的 \(\int_0^1m^{-4}d\beta<\infty\) 给 \(\int m^{-p}d\nu<\infty\)。写 \(Y_j=2^{pj}c(s_j)\)。因 \(\sup_{x>0}\sum_{j\…
 
 原稿小节　带额外有理对数因子的充分界 · 把端点方差工具直接接入长距重叠 · 哪些热圆的线性行有回绕保护
 
-已有工具　本稿尚未单列。原稿直接引用相关工具的材料　phase-test
+已有工具　ward-overlap-tail。原稿直接引用相关工具的材料　phase-test、rest-diagonal-anchor、rest-variance-endpoints
 
 原稿引用　[指数谱积分](https://dlmf.nist.gov/5.9.E1)
 
-### [三盒裸时空对角差的固定源倍时读数](../scalar/rest_diagonal_archive.md)
+引用本稿的研究稿　[README.md](../README.md) · [SNAPSHOT.md](../SNAPSHOT.md) · [WARD_OVERLAP_RETURN.md](../WARD_OVERLAP_RETURN.md)
 
-2026-12-02 15:41 UTC · 未在阶段表中单列
+### [静止 Ward 重叠的三盒 Wilson 检验](../scalar/ward_overlap_attack/REPORT.md)
 
-在原 \(12^4,24^4,16^4\) Wilson 档上，只读重组 36 条独立链的 6144 份构形。\(\ell\) 在两个粗格为一格，细格为两格。每个盒轮换时间方向 \(d\)，平均另三个空间方向 \(i\)，每次取全空间面均值。若 \(j,k\) 是剩余两轴，对同一时带读
+2026-12-02 16:43 UTC · 三百二十八
 
-关联代码　[rest_diagonal_archive.py](../scalar/rest_diagonal_archive.py)
+冻结 \(t_0=b=s_0=\ell,\ n=1,\ p=5\)，在 \(s=2^j\ell,\ j=0,1,2\) 检验三时距积和局部三倍距积。在普通周期 \(12^4,24^4,16^4\) 的 6,144 个原 Wilson 构形上，117 个预定几何、预算和有理尺规组合有 71 个保留两条严格自由弧。71 个带符号行的全空间 Wilson 确定上端均为正。三盒联合整链工作区间也均未给出非正上端。**其中 14 行可证明，一旦读者含有非零热能差，热圆上的带符号行就严格为正。** 这个结论指指定尺规，积条件还…
 
-### [普通各向同性 Wilson 强耦合盒的全深度重叠行](../scalar/rest_overlap_strong_box.md)
+原稿小节　原场、裸场和热圆 · 两个带符号判据 · 全空间环方程和两弧确定界
 
-2026-12-02 15:40 UTC · 未在阶段表中单列
+已有工具　ward-overlap-wilson。原稿直接引用相关工具的材料　rest-diagonal-anchor、ward-overlap-tail
 
-固定空间立方三维周期盒，边长 \(L\ge5\) 格。取普通四维各向同性 \(SU(2)\) Wilson 作用，时间先取真空极限。所用格上读者是全空间平均的裸时空对角方环差，时间面横跨一格，纯空间面在两个端片等权平均。下面的 \(\beta_0(L)>0\) 是存在常数。对每个 \(0<\beta<\beta_0\)，固定格步 \(b,n,t_0\)（若改变这三者允许缩小 \(\beta_0\)），这个真实裸 Wilson 源的长距重叠满足
+关联代码　[ir_reflection_cut.py](../scalar/ir_reflection_cut.py) · [rest_diagonal_archive.py](../scalar/rest_diagonal_archive.py) · [shear_wilson_archive_replay.cpp](../scalar/shear_wilson_archive_replay.cpp) · [attack.py](../scalar/ward_overlap_attack/attack.py)
 
-原稿小节　低能支撑的两个立方群分量 · 可实际枚举的有理尺规
+原稿引用　[原家族指定的截面](https://github.com/yang-mills-group/OpenAI-YM-20261028/blob/3456e5e75cf8d4cd558955a5c7638fba2d68f464/YM/FullVolume/Cross.lean#L43-L49) · [截面选择的定义](https://github.com/yang-mills-group/OpenAI-YM-20261028/blob/3456e5e75cf8d4cd558955a5c7638fba2d68f464/YM/Next/FOUNDATIONS/Primary.lean#L91-L99) · [Wilson 正转移构造](https://bib-pubdb1.desy.de/record/396349)
 
-关联代码　[rest_diagonal_archive.py](../scalar/rest_diagonal_archive.py)
-
-原稿引用　[Wilson 正转移的原始构造](https://doi.org/10.1007/BF01614090)
-
-### [固定剪切缓冲使静止锚点在每个充分短的尺度成立](../scalar/rest_buffered_shear.md)
-
-2026-12-02 15:28 UTC · 未在阶段表中单列
-
-在静止谱中，可以用同一实际无迹对角 Wilson 截面的两个旋转组合，将可定标的迹和决定全谱传递的剪切分开。在欧氏记号取
-
-关联代码　[uv_rest_anchor.py](../scalar/uv_rest_anchor.py)
-
-原稿引用　[正则变化与 Laplace 变换](https://www.ams.org/tran/2013-365-04/S0002-9947-2012-05751-5/S0002-9947-2012-05751-5.pdf)
-
-引用本稿的研究稿　[uv_point_anchor.md](../scalar/uv_point_anchor.md)
-
-### [点能量倍时锚点的固定宽度比例与质量导数](../scalar/uv_point_anchor.md)
-
-2026-12-02 15:28 UTC · 未在阶段表中单列
-
-记 \(S=H^2-\mathbf P^2\)，\(O=T_{00}\) 或 \(Y=T_{00}-\Theta/4\)。若使用固定整数 \(k\ge0\) 阶质量导数 \(S^k O\)，两点谱在每个类时壳乘以 \(s^{2k}\)，其中 \(s=m^2\)。时间缓冲为 \(b/2\)，一次差为 \(1-e^{-bH}\)。定义
-
-原稿小节　可从原场两点界得到相间余量 · 点能量的质量矩可以只用时间轴读取
-
-已有工具　本稿尚未单列。原稿直接引用相关工具的材料　phase-test
-
-原稿引用　[零级 OPE 的公开条款](https://github.com/yang-mills-group/OpenAI-YM-20261028/blob/3456e5e75cf8d4cd558955a5c7638fba2d68f464/YM/Nonperturbative/HeadlineSpec.lean#L19-L38) · [原物理导数标签](https://github.com/yang-mills-group/OpenAI-YM-20261028/blob/3456e5e75cf8d4cd558955a5c7638fba2d68f464/YM/Euclid/Differential.lean#L117-L121) · [各相读者的导数识别](https://github.com/yang-mills-group/OpenAI-YM-20261028/blob/3456e5e75cf8d4cd558955a5c7638fba2d68f464/YM/OPE/Eye/Views.lean#L25-L38)
-
-引用本稿的研究稿　[uv_variance_floor.md](../scalar/uv_variance_floor.md)
-
-### [静止谱区间可以在两个端点独立选中心](../scalar/rest_variance_endpoints.md)
-
-2026-12-02 15:27 UTC · 未在阶段表中单列
-
-固定同一静止正谱 \(C(s)=\int e^{-sm}d\nu(m)>0\)。其缓冲、时间差阶数、空间投影和相均已固定。用户给出的 \(Q_\delta=C(s-\delta)C(s+\delta)-C(s)^2\) 是正双副本 Laplace 配对，成对乘子为 \(\cosh[\delta(m_1-m_2)]-1\)。还可直接用它的无穷小极限
-
-原稿小节　两条有理线性行
-
-关联代码　[rest_variance_endpoints.py](../scalar/rest_variance_endpoints.py)
-
-原稿引用　[已发布的共同 Casimir 中心编译器](https://github.com/saigyujikingyo-png/yang-mills-math-tools/tree/db072da23f5a6f6f85854d0715cef3648ddac25f)
-
-引用本稿的研究稿　[ward_overlap_tail.md](../scalar/ward_overlap_tail.md)
+引用本稿的研究稿　[README.md](../README.md) · [WARD_OVERLAP_RETURN.md](../WARD_OVERLAP_RETURN.md)
 
 ### [OPE 对同一短距起点的尾预算也有下界](../scalar/uv_variance_floor.md)
 
-2026-12-02 15:23 UTC · 未在阶段表中单列
+2026-12-02 16:43 UTC · 三百二十五
 
 固定一个原真空相、\(0<\theta<1\)、\(a>0\) 和参考物理长度（下式取为一）。从 \(t\downarrow0\) 出发，可以任意选 \(0<b=b(t)\le at\)，然后在每个区间 \([t,U]\) 内冻结这个 \(b\)，其中 \(U=t^\theta\)。取 \(n\ge1\) 次时间差。令 \(d=8+4k\) 对应点源 \(S^k T_{00}\) 或 \(S^kY\)，\(d=5\) 对应
 
 原稿小节　三个固定传播读数即可检验有限窗口 · 两个尺度端点足以推出极限
 
-已有工具　本稿尚未单列。原稿直接引用相关工具的材料　phase-test
+已有工具　uv-variance-floor。原稿直接引用相关工具的材料　phase-test、uv-point-anchor、rest-diagonal-anchor
 
-引用本稿的研究稿　[rest_buffered_shear.md](../scalar/rest_buffered_shear.md)
+引用本稿的研究稿　[README.md](../README.md) · [rest_buffered_shear.md](../scalar/rest_buffered_shear.md)
 
 ### [从同一个无迹 Wilson 截面读取静止质量与短距倍时锚点](../scalar/uv_rest_anchor.md)
 
-2026-12-02 15:13 UTC · 未在阶段表中单列
+2026-12-02 16:43 UTC · 三百二十四
 
 取原应力的一个欧氏对角差 \(J_{44}-J_{11}\)，第四轴为时间。它 Wick 转动到 \(D=T_{00}+T_{11}\)，容许共同负号。按相扣除真空。在每个原截断，对角差只使用一个固定局部截面乘以非零实数。以下先取固定空间涂抹的原连续真空极限，再扩大涂抹。原格上具体的短环系数仍需恢复或由包含它的基底覆盖。
 
 原稿小节　静止读者同时覆盖迹和剪切 · 可以预先指定缓冲比例 · 固定源上的精准方差代价
 
-已有工具　本稿尚未单列。原稿直接引用相关工具的材料　phase-test
+已有工具　rest-diagonal-anchor。原稿直接引用相关工具的材料　phase-test
 
 关联代码　[casimir_wilson_stencil.py](../scalar/casimir_wilson_stencil.py) · [uv_rest_anchor.py](../scalar/uv_rest_anchor.py)
 
 原稿引用　[有限格 Wilson 正转移](https://doi.org/10.1007/BF01614090)
 
-引用本稿的研究稿　[rest_buffered_shear.md](../scalar/rest_buffered_shear.md) · [rest_diagonal_archive.md](../scalar/rest_diagonal_archive.md) · [rest_variance_endpoints.md](../scalar/rest_variance_endpoints.md) · [uv_point_anchor.md](../scalar/uv_point_anchor.md)
+引用本稿的研究稿　[README.md](../README.md) · [rest_buffered_shear.md](../scalar/rest_buffered_shear.md) · [rest_diagonal_archive.md](../scalar/rest_diagonal_archive.md) · [rest_variance_endpoints.md](../scalar/rest_variance_endpoints.md)
 
-### [质量壳的漂移与三个时距的原场不等式](../scalar/energy_casimir_doubling.md)
+### [点能量倍时锚点的固定宽度比例与质量导数](../scalar/uv_point_anchor.md)
 
-2026-12-02 15:12 UTC · 未在阶段表中单列
+2026-12-02 16:43 UTC · 三百二十三
 
-固定同一真空相、同一空间点、一个物理缓冲 \(b>0\)。取 \(O=T_{00}\)，也可取主控刚识别的无迹对角场 \(Y=T_{00}-\Theta/4\)。令
+记 \(S=H^2-\mathbf P^2\)，\(O=T_{00}\) 或 \(Y=T_{00}-\Theta/4\)。若使用固定整数 \(k\ge0\) 阶质量导数 \(S^k O\)，两点谱在每个类时壳乘以 \(s^{2k}\)，其中 \(s=m^2\)。时间缓冲为 \(b/2\)，一次差为 \(1-e^{-bH}\)。定义
 
-原稿小节　一个区间由两个双副本不等式覆盖 · 从区间到整个谱 · 真实短距展开保证扣除运动学损失的锚点可超过任意 \(c<4\)
+原稿小节　可从原场两点界得到相间余量 · 点能量的质量矩可以只用时间轴读取
 
-已有工具　phase-test
+已有工具　uv-point-anchor。原稿直接引用相关工具的材料　phase-test、rest-diagonal-anchor、uv-variance-floor
 
-关联代码　[energy_range_wilson_loops.py](../scalar/energy_range_wilson_loops.py)
+原稿引用　[零级 OPE 的公开条款](https://github.com/yang-mills-group/OpenAI-YM-20261028/blob/3456e5e75cf8d4cd558955a5c7638fba2d68f464/YM/Nonperturbative/HeadlineSpec.lean#L19-L38) · [原物理导数标签](https://github.com/yang-mills-group/OpenAI-YM-20261028/blob/3456e5e75cf8d4cd558955a5c7638fba2d68f464/YM/Euclid/Differential.lean#L117-L121) · [各相读者的导数识别](https://github.com/yang-mills-group/OpenAI-YM-20261028/blob/3456e5e75cf8d4cd558955a5c7638fba2d68f464/YM/OPE/Eye/Views.lean#L25-L38)
 
-原稿引用　[守恒应力谱分解](https://arxiv.org/abs/2012.08538) · [Prékopa 原始论文](https://acta.bibl.u-szeged.hu/14411/) · [原格单迹环方程](https://arxiv.org/abs/2404.16925)
+引用本稿的研究稿　[README.md](../README.md) · [uv_variance_floor.md](../scalar/uv_variance_floor.md)
 
-引用本稿的研究稿　[uv_variance_floor.md](../scalar/uv_variance_floor.md)
+### [静止谱区间可以在两个端点独立选中心](../scalar/rest_variance_endpoints.md)
+
+2026-12-02 16:43 UTC · 三百二十六
+
+固定同一静止正谱 \(C(s)=\int e^{-sm}d\nu(m)>0\)。其缓冲、时间差阶数、空间投影和相均已固定。用户给出的 \(Q_\delta=C(s-\delta)C(s+\delta)-C(s)^2\) 是正双副本 Laplace 配对，成对乘子为 \(\cosh[\delta(m_1-m_2)]-1\)。还可直接用它的无穷小极限
+
+原稿小节　两条有理线性行
+
+已有工具　rest-variance-endpoints。原稿直接引用相关工具的材料　rest-diagonal-anchor
+
+关联代码　[rest_variance_endpoints.py](../scalar/rest_variance_endpoints.py)
+
+原稿引用　[已发布的共同 Casimir 中心编译器](https://github.com/saigyujikingyo-png/yang-mills-math-tools/tree/db072da23f5a6f6f85854d0715cef3648ddac25f)
+
+引用本稿的研究稿　[README.md](../README.md) · [WARD_OVERLAP_RETURN.md](../WARD_OVERLAP_RETURN.md) · [ward_overlap_tail.md](../scalar/ward_overlap_tail.md)
+
+### [普通各向同性 Wilson 强耦合盒的全深度重叠行](../scalar/rest_overlap_strong_box.md)
+
+2026-12-02 16:43 UTC · 三百二十七
+
+固定空间立方三维周期盒，边长 \(L\ge5\) 格。取普通四维各向同性 \(SU(2)\) Wilson 作用，时间先取真空极限。所用格上读者是全空间平均的裸时空对角方环差，时间面横跨一格，纯空间面在两个端片等权平均。下面的 \(\beta_0(L)>0\) 是存在常数。对每个 \(0<\beta<\beta_0\)，固定格步 \(b,n,t_0\)（若改变这三者允许缩小 \(\beta_0\)），这个真实裸 Wilson 源的长距重叠满足
+
+原稿小节　低能支撑的两个立方群分量 · 一个显式的正耦合区间 · 可实际枚举的有理尺规
+
+已有工具　ward-overlap-tail
+
+关联代码　[rest_diagonal_archive.py](../scalar/rest_diagonal_archive.py)
+
+原稿引用　[Wilson 正转移的原始构造](https://doi.org/10.1007/BF01614090)
+
+引用本稿的研究稿　[README.md](../README.md) · [WARD_OVERLAP_RETURN.md](../WARD_OVERLAP_RETURN.md) · [REPORT.md](../scalar/ward_overlap_attack/REPORT.md)
 
 ## 需要回读的工具卡
 
@@ -138,39 +152,26 @@
 - bridge　[tool.py](../math_tools/tool.py)
 - phase-test　[energy_gap_square.md](../scalar/energy_gap_square.md) · [energy_range_affine.md](../scalar/energy_range_affine.md) · [tool.py](../math_tools/tool.py)
 - limit-counterexample　[tool.py](../math_tools/tool.py)
-- sampling　[mixed_odd_wilson.md](../scalar/mixed_odd_wilson.md) · [mixed_odd_translation.md](../scalar/mixed_odd_translation.md) · [mixed_odd_sign_transfer.md](../scalar/mixed_odd_sign_transfer.md) · [wilson_exchange_parity.md](../scalar/wilson_exchange_parity.md) · [Audit.lean](../math_tools/lean/Audit.lean) · [tool.py](../math_tools/tool.py) · [wilson_exchange_parity_results.json](../scalar/wilson_exchange_parity_results.json)
+- sampling　[mixed_odd_wilson.md](../scalar/mixed_odd_wilson.md) · [mixed_odd_translation.md](../scalar/mixed_odd_translation.md) · [mixed_odd_sign_transfer.md](../scalar/mixed_odd_sign_transfer.md) · [wilson_exchange_parity.md](../scalar/wilson_exchange_parity.md) · [Audit.lean](../math_tools/lean/Audit.lean) · [tool.py](../math_tools/tool.py)
 
 ## Lean 内核最近检查
 
-2026-12-02 15:09 UTC，Lean 4.32.0 已编译 60 个公开定理并复核运用例。公理清单见 lean 命令。
+2026-12-02 16:45 UTC，Lean 4.32.0 已编译 60 个公开定理并复核运用例。公理清单见 lean 命令。
 
 ## 公开材料的新增候选
 
-- Yang–Mills 公开核验仓　公开源确认内容无更新 · 2026-12-02 10:01 UTC
-  - [Clarify AI draft assessments and group receipt dates](https://github.com/yang-mills-group/YM/commit/319ecd5274241200b27bb5b143a59133fd670ea6)
-  - [Link final November assessment and update review index](https://github.com/yang-mills-group/YM/commit/e0dd7cb730c162e5df654af00279b8c1c1e6595b)
-  - [List Alpöge and Sussman's November 15 submission](https://github.com/yang-mills-group/YM/commit/b379615f559643d30b49fb2e05e1efb83d755fc8)
-- Gaugefields.jl 独立代码　公开源确认内容无更新 · 2026-12-02 10:01 UTC
-  - [Merge pull request #203 from akio-tomiya/milc-format](https://github.com/akio-tomiya/Gaugefields.jl/commit/556d63fde9e7cdd75d015dcb3a5f92117a6a5d6a)
-  - [Prepare v1.1.16 and match MILC reunitarization checks](https://github.com/akio-tomiya/Gaugefields.jl/commit/ddb348f99ffbda56886affad4934ec1a3450a839)
-  - [changes: record the manual CUDA run of the MILC I/O tests](https://github.com/akio-tomiya/Gaugefields.jl/commit/0272e1fd1c2f156ff28f7a438f99d967f1ffbf94)
-- arXiv 数学物理　本次公告 87 篇，关键词命中 2 篇 · 2026-12-02 10:03 UTC
-  - [Towards an understanding of the Yang-Mills Existence and Mass Gap problem](https://arxiv.org/abs/2612.00046)
-  - [Glueball bound state and mass gap at weak coupling in SU(2) lattice gauge theory on $\mathbb R^2 \times T^2$ with 't Hooft flux](https://arxiv.org/abs/2612.00849)
-  - [Area law for three-dimensional U(1) lattice gauge theory with the Wilson action at every coupling](https://arxiv.org/abs/2611.38488)
-  - [Free cumulants and the analytic trajectory bootstrap for Yang-Mills matrix integrals](https://arxiv.org/abs/2611.38886)
-  - [Anisotropic lattice Yang-Mills: mass gap at semi-strong couplings](https://arxiv.org/abs/2611.39042)
-- arXiv 格点　本次公告 18 篇，关键词命中 3 篇 · 2026-12-02 10:03 UTC
-  - [Two-colour $\mathrm{QCD}_2$, Cartan geometry and baryon binding](https://arxiv.org/abs/2612.00418)
-  - [Glueball bound state and mass gap at weak coupling in SU(2) lattice gauge theory on $\mathbb R^2 \times T^2$ with 't Hooft flux](https://arxiv.org/abs/2612.00849)
-  - [Resource-efficient quantum simulation of $(2+1)$-dimensional $\mathbb{Z}_d$ lattice gauge theory using qudits](https://arxiv.org/abs/2612.02264)
-  - [ASTRA: Action-based stochastic transport for lattice field theory](https://arxiv.org/abs/2611.41356)
-  - [Area law for three-dimensional U(1) lattice gauge theory with the Wilson action at every coupling](https://arxiv.org/abs/2611.38488)
+公开源等待首次读取。
 
 ## 已编号阶段
 
 以下标题和适用范围取自主控的阶段表。
 
+- **三百二十八**　[单独委派的 117 行 Wilson 攻击](../scalar/ward_overlap_attack/REPORT.md) · [逐行结果](../scalar/ward_overlap_attack/rows.json) · [主控返回清单](../WARD_OVERLAP_RETURN.md)　三盒共 71 行具有严格分离的两个热圆弧，14 行有严格反号障碍。两档生产耦合的原静止场统一长程上界仍待证。
+- **三百二十七**　[Ward 临界重叠的有理对数放宽](../scalar/ward_overlap_tail.md) · [热圆保护核验](../scalar/ward_overlap_checks.py) · [可明确取参的强耦合正对照](../scalar/rest_overlap_strong_box.md)　全局重叠预算可多容许一个调和因子；静止一次差在所有充分晚的段若有质量方差预算 5 就可定隙。有限立方空间盒的充分小正耦合、同一裸读者全深度 \(R,\kappa\le10/3\)。
+- **三百二十六**　[独立端点中心的单副本 Wilson 目标](../scalar/rest_variance_endpoints.md) · [两条全有理行](../scalar/rest_variance_endpoints.py)　对正双副本行列式作整段覆盖，只在端点引入拟合中心。两端可独立选中心、差分宽度和尺规，然后各交一条单副本线性行。
+- **三百二十五**　[固定缓冲剪切和逐尺度的真实方差](../scalar/rest_buffered_shear.md) · [同一起点的预算必要下端](../scalar/uv_variance_floor.md)　静止一次差读者在每个 \([t,t^\theta]\) 紫外窗必须出现至少 \(7-o(1)\) 的无量纲质量方差；原点能量一次差对应下端为 \(2-o(1)\)。
+- **三百二十四**　[静止时空对角差的双通道与倍时锚点](../scalar/uv_rest_anchor.md) · [三盒裸量复核](../scalar/rest_diagonal_archive.md)　同一截面的静止谱同时含迹和剪切；\(b=t/32\) 时存在共同静止倍时比大于 104 的尺度。36 条旧链对 \(b=t=\ell\) 未确认正比值。
+- **三百二十三**　[点能量的同相尺度选择与质量导数](../scalar/uv_point_anchor.md) · [有理比较](../scalar/uv_rest_anchor.py)　可预先固定 \(b=t/32\)，原点能量源在各相共用的某些任意短尺度上有 \(A>3.37\)。八维径向时间算子精确读出点能量的质量平方插入。
 - **三百二十二**　[质量平方漂移的常数四条件](../scalar/casimir_dyadic_drift.md#常数预算至多四时任何非零锚点均已足够) · [无隙纯剪切对照](../scalar/casimir_dyadic_drift.py)　若点能量或纯剪切源的 Casimir 相对残差乘时间平方在整个尾部至多为 4，任何正锚点即给严格正隙。无隙幂律剪切对照的尾预算趋于 \(648/13\)。
 - **三百二十一**　[固定物理尺长的不变质量读数](../scalar/casimir_fixed_ruler.md) · [直接编译实际格点单迹](../scalar/casimir_wilson_stencil.py)　用同一无迹读者，九点差分的长时比准确读出谱阈，可在无界子列检验有理线性目标。固定区间的 Casimir 导数路线可复用同一环展开。
 - **三百二十**　[单时刻 Casimir 锚点与整段线性证书](../scalar/casimir_dyadic_drift.md) · [有理区间目标](../scalar/casimir_dyadic_drift.py) · [一个截面的局部纯自旋二点源](../scalar/ward_casimir_shear.md)　原点能量或此纯剪切源给 \(2\Delta\ge\sqrt{B/C}-(\gamma+\log L)/(2t)\)，条件为每个倍距段的 Casimir 尾预算。

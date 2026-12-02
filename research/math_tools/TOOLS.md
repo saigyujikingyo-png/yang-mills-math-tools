@@ -105,6 +105,19 @@
 
 **待证输入**　从真实红外动力学推出 Jᵢ(M)=0。高质量壳积分可作归一校验。
 
+## 固定原应力读者，经整段方差或 Wilson 重叠，读出长距质量阈
+
+`rest-ward-tail`　uv-point-anchor → rest-diagonal-anchor → uv-variance-floor → rest-variance-endpoints → ward-overlap-tail → ward-overlap-wilson
+
+点锚点与静止锚点分别接各自的预算。静止同源端点方差可上控相邻段曲率，也可在 Wilson 上独立尝试重叠行。热圆有严格反号的尺规先行筛除。
+
+**待证输入**　生产耦合下同一原 Ward 真空源的无界长距上界，以及沿原提取的均匀性及全谱覆盖。
+
+阶段摘要导航
+
+- 第 323–325 阶段　点、静止读者的锚点和真实紫外方差的必要下端。
+- 第 326–328 阶段　端点证书、Ward 尾闭合和真实 Wilson 有限盒障碍。
+
 ## 命题与复算
 
 ### spatial-prefix-purity · 完整空间切片的顺序亲和损失与条件均力
@@ -119,7 +132,7 @@
 
 原稿　[mixed_paired_spatial_affinity.md](../scalar/mixed_paired_spatial_affinity.md) · [mixed_paired_spatial_clone_bound.md](../scalar/mixed_paired_spatial_clone_bound.md) · [mixed_paired_spatial_dirichlet.md](../scalar/mixed_paired_spatial_dirichlet.md) · [mixed_paired_spatial_coupled_probe.md](../scalar/mixed_paired_spatial_coupled_probe.md) · [mixed_paired_spatial_boundary_covariance.md](../scalar/mixed_paired_spatial_boundary_covariance.md) · [mixed_paired_spatial_clipped_covariance.md](../scalar/mixed_paired_spatial_clipped_covariance.md) · [mixed_paired_spatial_clipped_probe.md](../scalar/mixed_paired_spatial_clipped_probe.md) · [mixed_paired_spatial_purity_observations.md](../scalar/mixed_paired_spatial_purity_observations.md) · [mixed_paired_spatial_block_entropy.md](../scalar/mixed_paired_spatial_block_entropy.md) · [mixed_paired_spatial_harmonics.md](../scalar/mixed_paired_spatial_harmonics.md) · [mixed_paired_spatial_pin_entropy.md](../scalar/mixed_paired_spatial_pin_entropy.md) · [mixed_paired_last_plaquette.md](../scalar/mixed_paired_last_plaquette.md) · [mixed_paired_spatial_force_probe.md](../scalar/mixed_paired_spatial_force_probe.md) · [mixed_paired_spatial_force_calibration.md](../scalar/mixed_paired_spatial_force_calibration.md) · [mixed_paired_spatial_information_probe.md](../scalar/mixed_paired_spatial_information_probe.md)
 
-复算　[mixed_paired_spatial_affinity_control.py](../scalar/mixed_paired_spatial_affinity_control.py) · [mixed_paired_spatial_affinity.py](../scalar/mixed_paired_spatial_affinity.py) · [mixed_paired_spatial_clone_bound.py](../scalar/mixed_paired_spatial_clone_bound.py) · [mixed_paired_spatial_dirichlet.py](../scalar/mixed_paired_spatial_dirichlet.py) · [mixed_paired_spatial_coupled_probe.cpp](../scalar/mixed_paired_spatial_coupled_probe.cpp) · [mixed_paired_spatial_coupled_probe.py](../scalar/mixed_paired_spatial_coupled_probe.py) · [mixed_paired_spatial_clipped_covariance.py](../scalar/mixed_paired_spatial_clipped_covariance.py) · [mixed_paired_spatial_clipped_probe.py](../scalar/mixed_paired_spatial_clipped_probe.py) · [mixed_paired_spatial_purity_observations.py](../scalar/mixed_paired_spatial_purity_observations.py) · [mixed_paired_spatial_block_entropy.py](../scalar/mixed_paired_spatial_block_entropy.py) · [mixed_paired_spatial_harmonics.py](../scalar/mixed_paired_spatial_harmonics.py) · [mixed_paired_last_plaquette.cpp](../scalar/mixed_paired_last_plaquette.cpp) · [mixed_paired_last_plaquette.py](../scalar/mixed_paired_last_plaquette.py) · [mixed_paired_spatial_force_probe.cpp](../scalar/mixed_paired_spatial_force_probe.cpp) · [mixed_paired_spatial_force_probe.py](../scalar/mixed_paired_spatial_force_probe.py) · [mixed_paired_spatial_force_calibration.py](../scalar/mixed_paired_spatial_force_calibration.py) · [mixed_paired_spatial_pin_entropy.py](../scalar/mixed_paired_spatial_pin_entropy.py) · [mixed_paired_spatial_information_probe.py](../scalar/mixed_paired_spatial_information_probe.py)
+代码与证书　[mixed_paired_spatial_affinity_control.py](../scalar/mixed_paired_spatial_affinity_control.py) · [mixed_paired_spatial_affinity.py](../scalar/mixed_paired_spatial_affinity.py) · [mixed_paired_spatial_clone_bound.py](../scalar/mixed_paired_spatial_clone_bound.py) · [mixed_paired_spatial_dirichlet.py](../scalar/mixed_paired_spatial_dirichlet.py) · [mixed_paired_spatial_coupled_probe.cpp](../scalar/mixed_paired_spatial_coupled_probe.cpp) · [mixed_paired_spatial_coupled_probe.py](../scalar/mixed_paired_spatial_coupled_probe.py) · [mixed_paired_spatial_clipped_covariance.py](../scalar/mixed_paired_spatial_clipped_covariance.py) · [mixed_paired_spatial_clipped_probe.py](../scalar/mixed_paired_spatial_clipped_probe.py) · [mixed_paired_spatial_purity_observations.py](../scalar/mixed_paired_spatial_purity_observations.py) · [mixed_paired_spatial_block_entropy.py](../scalar/mixed_paired_spatial_block_entropy.py) · [mixed_paired_spatial_harmonics.py](../scalar/mixed_paired_spatial_harmonics.py) · [mixed_paired_last_plaquette.cpp](../scalar/mixed_paired_last_plaquette.cpp) · [mixed_paired_last_plaquette.py](../scalar/mixed_paired_last_plaquette.py) · [mixed_paired_spatial_force_probe.cpp](../scalar/mixed_paired_spatial_force_probe.cpp) · [mixed_paired_spatial_force_probe.py](../scalar/mixed_paired_spatial_force_probe.py) · [mixed_paired_spatial_force_calibration.py](../scalar/mixed_paired_spatial_force_calibration.py) · [mixed_paired_spatial_pin_entropy.py](../scalar/mixed_paired_spatial_pin_entropy.py) · [mixed_paired_spatial_information_probe.py](../scalar/mixed_paired_spatial_information_probe.py)
 
 对照　[Lüscher 1977，Wilson 时间正转移矩阵](https://bib-pubdb1.desy.de/record/396349/files/7611148.pdf) · [十月提交，固定源码的连续极限](https://github.com/yang-mills-group/OpenAI-YM-20261028/blob/3456e5e75cf8d4cd558955a5c7638fba2d68f464/YM/Nonperturbative/Continuum.lean#L23-L36) · [Lüscher、Weisz，局域分层估计](https://arxiv.org/abs/hep-lat/0108014) · [Kalligiannaki 等，条件平均力的变分刻画](https://arxiv.org/abs/1504.02152)
 
@@ -137,7 +150,7 @@
 
 原稿　[mixed_paired_fixed_anchor_entropy.md](../scalar/mixed_paired_fixed_anchor_entropy.md) · [mixed_paired_fixed_anchor_probe.md](../scalar/mixed_paired_fixed_anchor_probe.md) · [mixed_paired_reflected_anchors.md](../scalar/mixed_paired_reflected_anchors.md)
 
-复算　[mixed_paired_fixed_anchor_entropy.py](../scalar/mixed_paired_fixed_anchor_entropy.py) · [mixed_paired_fixed_anchor_probe.cpp](../scalar/mixed_paired_fixed_anchor_probe.cpp) · [mixed_paired_fixed_anchor_probe.py](../scalar/mixed_paired_fixed_anchor_probe.py) · [mixed_paired_fixed_anchor_winding.py](../scalar/mixed_paired_fixed_anchor_winding.py) · [mixed_paired_reflected_anchors.py](../scalar/mixed_paired_reflected_anchors.py)
+代码与证书　[mixed_paired_fixed_anchor_entropy.py](../scalar/mixed_paired_fixed_anchor_entropy.py) · [mixed_paired_fixed_anchor_probe.cpp](../scalar/mixed_paired_fixed_anchor_probe.cpp) · [mixed_paired_fixed_anchor_probe.py](../scalar/mixed_paired_fixed_anchor_probe.py) · [mixed_paired_fixed_anchor_winding.py](../scalar/mixed_paired_fixed_anchor_winding.py) · [mixed_paired_reflected_anchors.py](../scalar/mixed_paired_reflected_anchors.py)
 
 对照　[Lüscher 1977，Wilson 时间正转移矩阵](https://bib-pubdb1.desy.de/record/396349/files/7611148.pdf) · [十月提交，固定源码的连续极限](https://github.com/yang-mills-group/OpenAI-YM-20261028/blob/3456e5e75cf8d4cd558955a5c7638fba2d68f464/YM/Nonperturbative/Continuum.lean#L23-L36) · [Lüscher、Weisz，局域分层估计](https://arxiv.org/abs/hep-lat/0108014)
 
@@ -155,7 +168,7 @@
 
 原稿　[mixed_paired_reflected_path.md](../scalar/mixed_paired_reflected_path.md) · [mixed_paired_reflected_seams.md](../scalar/mixed_paired_reflected_seams.md) · [mixed_paired_internal_bridges.md](../scalar/mixed_paired_internal_bridges.md) · [mixed_paired_internal_decay.md](../scalar/mixed_paired_internal_decay.md)
 
-复算　[mixed_paired_reflected_path.py](../scalar/mixed_paired_reflected_path.py) · [mixed_paired_reflected_seams.cpp](../scalar/mixed_paired_reflected_seams.cpp) · [mixed_paired_reflected_seams.py](../scalar/mixed_paired_reflected_seams.py) · [mixed_paired_internal_decay.py](../scalar/mixed_paired_internal_decay.py)
+代码与证书　[mixed_paired_reflected_path.py](../scalar/mixed_paired_reflected_path.py) · [mixed_paired_reflected_seams.cpp](../scalar/mixed_paired_reflected_seams.cpp) · [mixed_paired_reflected_seams.py](../scalar/mixed_paired_reflected_seams.py) · [mixed_paired_internal_decay.py](../scalar/mixed_paired_internal_decay.py)
 
 对照　[Lüscher 1977，Wilson 时间正转移矩阵](https://bib-pubdb1.desy.de/record/396349/files/7611148.pdf) · [十月提交，固定源码的连续极限](https://github.com/yang-mills-group/OpenAI-YM-20261028/blob/3456e5e75cf8d4cd558955a5c7638fba2d68f464/YM/Nonperturbative/Continuum.lean#L23-L36) · [Lüscher、Weisz，局域分层估计](https://arxiv.org/abs/hep-lat/0108014)
 
@@ -173,7 +186,7 @@
 
 原稿　[physical_spin_cutoff.md](../scalar/physical_spin_cutoff.md) · [neutral_wall_transfer.md](../scalar/neutral_wall_transfer.md)
 
-复算　[physical_spin_cutoff.py](../scalar/physical_spin_cutoff.py) · [YMTools.lean](../math_tools/lean/YMTools.lean)
+代码与证书　[physical_spin_cutoff.py](../scalar/physical_spin_cutoff.py) · [YMTools.lean](../math_tools/lean/YMTools.lean)
 
 Lean　`YMTools.cutoff_purity_budget`、`YMTools.trace_cutoff_deficit`
 
@@ -191,7 +204,7 @@ Lean　`YMTools.cutoff_purity_budget`、`YMTools.trace_cutoff_deficit`
 
 原稿　[neutral_wall_transfer.md](../scalar/neutral_wall_transfer.md) · [local_flux_purity.md](../scalar/local_flux_purity.md)
 
-复算　[physical_spin_cutoff.py](../scalar/physical_spin_cutoff.py) · [local_flux_purity.py](../scalar/local_flux_purity.py)
+代码与证书　[physical_spin_cutoff.py](../scalar/physical_spin_cutoff.py) · [local_flux_purity.py](../scalar/local_flux_purity.py)
 
 Lean　`YMTools.wall_pair_budget`
 
@@ -209,7 +222,7 @@ Lean　`YMTools.wall_pair_budget`
 
 原稿　[gauge_swap_boundary.md](../scalar/gauge_swap_boundary.md)
 
-复算　[gauge_swap_boundary.py](../scalar/gauge_swap_boundary.py)
+代码与证书　[gauge_swap_boundary.py](../scalar/gauge_swap_boundary.py)
 
 对照　[Lüscher 1977，Wilson 时间正转移矩阵](https://bib-pubdb1.desy.de/record/396349/files/7611148.pdf) · [Della Morte、Giusti，对称群投影的格点计算](https://arxiv.org/abs/1012.2562)
 
@@ -225,7 +238,7 @@ Lean　`YMTools.wall_pair_budget`
 
 原稿　[block_uv_disclosure.md](../scalar/block_uv_disclosure.md)
 
-复算　[block_uv_disclosure.py](../scalar/block_uv_disclosure.py)
+代码与证书　[block_uv_disclosure.py](../scalar/block_uv_disclosure.py)
 
 对照　[Foster、Han、Qian、Rakhlin，引理 F.2](https://proceedings.neurips.cc/paper_files/paper/2024/file/4b6908c6695009dd84846e273d6c2607-Paper-Conference.pdf#page=28) · [Florentino，二阶矩阵的同时共轭不变量](https://arxiv.org/abs/math/0603049) · [Bałaban，小场四维重整化](https://www.researchwithrutgers.org/en/publications/renormalization-group-approach-to-lattice-gauge-field-theories-i-/) · [Kazakov、Zheng，有限 N 的格点回路 bootstrap](https://arxiv.org/abs/2404.16925)
 
@@ -241,7 +254,7 @@ Lean　`YMTools.wall_pair_budget`
 
 原稿　[opposite_slice_purity.md](../scalar/opposite_slice_purity.md)
 
-复算　[opposite_slice_purity.py](../scalar/opposite_slice_purity.py)
+代码与证书　[opposite_slice_purity.py](../scalar/opposite_slice_purity.py)
 
 Lean　`YMTools.block_purity_budget`
 
@@ -259,7 +272,7 @@ Lean　`YMTools.block_purity_budget`
 
 原稿　[opposite_slice_purity.md](../scalar/opposite_slice_purity.md) · [thermal_purity_transfer.md](../scalar/thermal_purity_transfer.md) · [thermal_multicluster_rank.md](../scalar/thermal_multicluster_rank.md)
 
-复算　[opposite_slice_purity.py](../scalar/opposite_slice_purity.py) · [thermal_purity_transfer.py](../scalar/thermal_purity_transfer.py)
+代码与证书　[opposite_slice_purity.py](../scalar/opposite_slice_purity.py) · [thermal_purity_transfer.py](../scalar/thermal_purity_transfer.py)
 
 Lean　`YMTools.long_circle_deficit`、`YMTools.dyadic_entropy_telescope`、`YMTools.dyadic_entropy_budget`
 
@@ -277,7 +290,7 @@ Lean　`YMTools.long_circle_deficit`、`YMTools.dyadic_entropy_telescope`、`YMT
 
 原稿　[opposite_slice_purity.md](../scalar/opposite_slice_purity.md) · [thermal_multicluster_rank.md](../scalar/thermal_multicluster_rank.md)
 
-复算　[YMTools.lean](../math_tools/lean/YMTools.lean) · [Audit.lean](../math_tools/lean/Audit.lean)
+代码与证书　[YMTools.lean](../math_tools/lean/YMTools.lean) · [Audit.lean](../math_tools/lean/Audit.lean)
 
 Lean　`YMTools.sum_nonneg`、`YMTools.purity_nonneg`、`YMTools.short_circle_weight`、`YMTools.long_circle_weight`、`YMTools.purity_to_long_circle`、`YMTools.purity_deficit_le`、`YMTools.long_circle_deficit`、`YMTools.dyadic_trace_interpolation`
 
@@ -297,7 +310,7 @@ Lean　`YMTools.sum_nonneg`、`YMTools.purity_nonneg`、`YMTools.short_circle_we
 
 原稿　[thermal_purity_transfer.md](../scalar/thermal_purity_transfer.md) · [local_word_density.md](../scalar/local_word_density.md) · [thermal_local_spectral_window.md](../scalar/thermal_local_spectral_window.md)
 
-复算　[thermal_purity_transfer.py](../scalar/thermal_purity_transfer.py) · [thermal_spectral_window_pilot.py](../scalar/thermal_spectral_window_pilot.py) · [tool.py](../math_tools/tool.py)
+代码与证书　[thermal_purity_transfer.py](../scalar/thermal_purity_transfer.py) · [thermal_spectral_window_pilot.py](../scalar/thermal_spectral_window_pilot.py) · [tool.py](../math_tools/tool.py)
 
 Lean　`YMTools.purity_le_vacuum_weight`、`YMTools.window_kernel_cap`、`YMTools.window_kernel_outside`、`YMTools.thermal_window_budget`、`YMTools.six_step_pair_factor`、`YMTools.six_step_pair_nonpos`、`YMTools.midpoint_pair_factor`、`YMTools.midpoint_kernel_cap`、`YMTools.midpoint_thermal_budget`、`YMTools.curvature_paired_floor`
 
@@ -317,7 +330,7 @@ Lean　`YMTools.purity_le_vacuum_weight`、`YMTools.window_kernel_cap`、`YMTool
 
 原稿　[bridge_recursion.md](../scalar/bridge_recursion.md) · [blocked_bridge_audit.md](../scalar/blocked_bridge_audit.md) · [weighted_local_wilson_block.md](../scalar/weighted_local_wilson_block.md)
 
-复算　[bridge_recursion.py](../scalar/bridge_recursion.py) · [physical_bridge_seed.py](../scalar/physical_bridge_seed.py) · [tool.py](../math_tools/tool.py)
+代码与证书　[bridge_recursion.py](../scalar/bridge_recursion.py) · [physical_bridge_seed.py](../scalar/physical_bridge_seed.py) · [tool.py](../math_tools/tool.py)
 
 Lean　`YMTools.right_filter_event_budget`
 
@@ -337,7 +350,7 @@ Lean　`YMTools.right_filter_event_budget`
 
 原稿　[two_loop_pinned.md](../scalar/two_loop_pinned.md) · [star_exterior_transfer.md](../scalar/star_exterior_transfer.md)
 
-复算　[two_loop_pinned.py](../scalar/two_loop_pinned.py) · [star_exterior_transfer.py](../scalar/star_exterior_transfer.py)
+代码与证书　[two_loop_pinned.py](../scalar/two_loop_pinned.py) · [star_exterior_transfer.py](../scalar/star_exterior_transfer.py)
 
 对照　[Lüscher 1977，Wilson 时间正转移矩阵](https://bib-pubdb1.desy.de/record/396349/files/7611148.pdf) · [Kazakov、Zheng，有限 N 的格点回路 bootstrap](https://arxiv.org/abs/2404.16925)
 
@@ -353,7 +366,7 @@ Lean　`YMTools.right_filter_event_budget`
 
 原稿　[local_flux_purity.md](../scalar/local_flux_purity.md)
 
-复算　[local_flux_purity.py](../scalar/local_flux_purity.py) · [YMTools.lean](../math_tools/lean/YMTools.lean)
+代码与证书　[local_flux_purity.py](../scalar/local_flux_purity.py) · [YMTools.lean](../math_tools/lean/YMTools.lean)
 
 Lean　`YMTools.eight_sector_projection`
 
@@ -371,7 +384,7 @@ Lean　`YMTools.eight_sector_projection`
 
 原稿　[mesoscopic_thermal_count.md](../scalar/mesoscopic_thermal_count.md) · [replica_block_transfer.md](../scalar/replica_block_transfer.md)
 
-复算　[mesoscopic_thermal_count.py](../scalar/mesoscopic_thermal_count.py)
+代码与证书　[mesoscopic_thermal_count.py](../scalar/mesoscopic_thermal_count.py)
 
 对照　[Lüscher 1977，Wilson 时间正转移矩阵](https://bib-pubdb1.desy.de/record/396349/files/7611148.pdf)
 
@@ -387,7 +400,7 @@ Lean　`YMTools.eight_sector_projection`
 
 原稿　[physical_phase_pressure.md](../scalar/physical_phase_pressure.md) · [local_word_density.md](../scalar/local_word_density.md) · [thermal_momentum_transport.md](../scalar/thermal_momentum_transport.md) · [mixed_center_iteration.md](../scalar/mixed_center_iteration.md) · [mixed_signed_circle_penalty.md](../scalar/mixed_signed_circle_penalty.md) · [mixed_character_blocks.md](../scalar/mixed_character_blocks.md) · [mixed_character_overlap.md](../scalar/mixed_character_overlap.md) · [mixed_character_memory.md](../scalar/mixed_character_memory.md) · [casimir_transfer_hardy.md](../scalar/casimir_transfer_hardy.md) · [lorentz_jacobi_tail.md](../scalar/lorentz_jacobi_tail.md) · [shear_gap_transfer.md](../scalar/shear_gap_transfer.md) · [energy_gap_square.md](../scalar/energy_gap_square.md) · [energy_transfer_range.md](../scalar/energy_transfer_range.md) · [energy_range_dual.md](../scalar/energy_range_dual.md) · [energy_range_affine.md](../scalar/energy_range_affine.md) · [energy_casimir_doubling.md](../scalar/energy_casimir_doubling.md) · [casimir_dyadic_drift.md](../scalar/casimir_dyadic_drift.md) · [casimir_fixed_ruler.md](../scalar/casimir_fixed_ruler.md) · [ward_diagonal_density.md](../scalar/ward_diagonal_density.md) · [ward_casimir_shear.md](../scalar/ward_casimir_shear.md) · [dyadic_thermal_single_link.md](../scalar/dyadic_thermal_single_link.md)
 
-复算　[physical_phase_pressure.py](../scalar/physical_phase_pressure.py) · [HalfPeriodParity.lean](../scalar/HalfPeriodParity.lean) · [CenterCurvature.lean](../scalar/CenterCurvature.lean) · [tool.py](../math_tools/tool.py) · [check_paired_wilson.py](../math_tools/check_paired_wilson.py) · [casimir_transfer_hardy.py](../scalar/casimir_transfer_hardy.py) · [YMTools.lean](../math_tools/lean/YMTools.lean)
+代码与证书　[physical_phase_pressure.py](../scalar/physical_phase_pressure.py) · [HalfPeriodParity.lean](../scalar/HalfPeriodParity.lean) · [CenterCurvature.lean](../scalar/CenterCurvature.lean) · [tool.py](../math_tools/tool.py) · [check_paired_wilson.py](../math_tools/check_paired_wilson.py) · [casimir_transfer_hardy.py](../scalar/casimir_transfer_hardy.py) · [YMTools.lean](../math_tools/lean/YMTools.lean)
 
 Lean　`YMTools.tilt_chord_budget`、`YMTools.casimir_relative_margin`、`YMTools.hardy_window_telescope`、`YMTools.jacobi_pivot_square`、`YMTools.schur_ratio_bound`、`YMTools.square_tail_weight`、`YMTools.range_two_squares`、`YMTools.range_five_moments`、`YMTools.source_curvature_step`、`YMTools.source_surplus_doubling`、`YMTools.wilson_equal_time_peak`、`YMTools.mass_variance_from_moments`、`YMTools.mass_square_trial`、`YMTools.midpoint_defect_bound`、`YMTools.diagonal_offset_variance`、`YMTools.anchor_block_exists`
 
@@ -407,7 +420,7 @@ Lean　`YMTools.tilt_chord_budget`、`YMTools.casimir_relative_margin`、`YMTool
 
 原稿　[bridge_phase_transfer.md](../scalar/bridge_phase_transfer.md) · [mixed_character_memory.md](../scalar/mixed_character_memory.md) · [mixed_character_free_field.md](../scalar/mixed_character_free_field.md) · [thermal_local_spectral_window.md](../scalar/thermal_local_spectral_window.md)
 
-复算　[bridge_phase_transfer.py](../scalar/bridge_phase_transfer.py) · [tool.py](../math_tools/tool.py)
+代码与证书　[bridge_phase_transfer.py](../scalar/bridge_phase_transfer.py) · [tool.py](../math_tools/tool.py)
 
 Lean　`YMTools.phase_coverage_atom`、`YMTools.phase_coverage_finite`
 
@@ -427,13 +440,208 @@ Lean　`YMTools.phase_coverage_atom`、`YMTools.phase_coverage_finite`
 
 原稿　[iterated_measurement.md](../scalar/iterated_measurement.md) · [mixed_fixed_circle.md](../scalar/mixed_fixed_circle.md) · [mixed_band_mean_force.md](../scalar/mixed_band_mean_force.md) · [mixed_band_bridge_relax.md](../scalar/mixed_band_bridge_relax.md) · [mixed_endpoint_dictionary.md](../scalar/mixed_endpoint_dictionary.md) · [mixed_odd_wilson.md](../scalar/mixed_odd_wilson.md) · [mixed_odd_translation.md](../scalar/mixed_odd_translation.md) · [mixed_odd_sign_transfer.md](../scalar/mixed_odd_sign_transfer.md) · [mixed_odd_replica.md](../scalar/mixed_odd_replica.md) · [mixed_odd_cross_witness.md](../scalar/mixed_odd_cross_witness.md) · [mixed_odd_deeper_slice.md](../scalar/mixed_odd_deeper_slice.md) · [mixed_odd_majority.md](../scalar/mixed_odd_majority.md) · [mixed_odd_forest_bridge.md](../scalar/mixed_odd_forest_bridge.md) · [mixed_odd_paired_blocks.md](../scalar/mixed_odd_paired_blocks.md) · [mixed_odd_absolute_floor.md](../scalar/mixed_odd_absolute_floor.md) · [mixed_odd_paired_terminal.md](../scalar/mixed_odd_paired_terminal.md) · [paired_survival_orbit_kernel.md](../scalar/paired_survival_orbit_kernel.md) · [wilson_exchange_parity.md](../scalar/wilson_exchange_parity.md)
 
-复算　[iterated_measurement.py](../scalar/iterated_measurement.py) · [iterated_measurement.cpp](../scalar/iterated_measurement.cpp) · [CenterCurvature.lean](../scalar/CenterCurvature.lean) · [OddSignTransfer.lean](../scalar/OddSignTransfer.lean) · [YMTools.lean](../math_tools/lean/YMTools.lean) · [Audit.lean](../math_tools/lean/Audit.lean) · [tool.py](../math_tools/tool.py) · [check_paired_wilson.py](../math_tools/check_paired_wilson.py) · [paired_survival_orbit_kernel.py](../scalar/paired_survival_orbit_kernel.py) · [wilson_exchange_parity.py](../scalar/wilson_exchange_parity.py) · [wilson_exchange_parity_results.json](../scalar/wilson_exchange_parity_results.json)
+代码与证书　[iterated_measurement.py](../scalar/iterated_measurement.py) · [iterated_measurement.cpp](../scalar/iterated_measurement.cpp) · [CenterCurvature.lean](../scalar/CenterCurvature.lean) · [OddSignTransfer.lean](../scalar/OddSignTransfer.lean) · [YMTools.lean](../math_tools/lean/YMTools.lean) · [Audit.lean](../math_tools/lean/Audit.lean) · [tool.py](../math_tools/tool.py) · [check_paired_wilson.py](../math_tools/check_paired_wilson.py) · [paired_survival_orbit_kernel.py](../scalar/paired_survival_orbit_kernel.py) · [wilson_exchange_parity.py](../scalar/wilson_exchange_parity.py) · [wilson_exchange_parity_results.json](../scalar/wilson_exchange_parity_results.json)
 
 Lean　`YMTools.band_witness_gain`、`YMTools.endpoint_relative_budget`、`YMTools.circle_change_budget`、`YMTools.circle_loss_product`、`YMTools.replica_error_budget`、`YMTools.capped_retry_identity`、`YMTools.capped_arm_bounds`、`YMTools.paired_law_bounds`、`YMTools.paired_tail_width`、`YMTools.offcenter_mismatch_budget`、`YMTools.orbit_weighted_square`、`YMTools.third_survival_budget`、`YMTools.exchange_flip_cancellation`、`YMTools.exterior_variance_split`、`YMTools.independent_redraw_square`
 
 对照　[Lüscher、Weisz，局域分层估计](https://arxiv.org/abs/hep-lat/0108014) · [Gaugefields.jl，SU(2) 热浴回归用例，固定提交](https://github.com/akio-tomiya/Gaugefields.jl/blob/556d63fde9e7cdd75d015dcb3a5f92117a6a5d6a/test/heatbath_su2_regressions.jl) · [Kalligiannaki 等，条件平均力的变分刻画](https://arxiv.org/abs/1504.02152) · [Giusti 与 Meyer，移位边界上的热动量分布](https://arxiv.org/abs/1011.2727) · [Hoeffding，独立有界变量的有限样本指数界](https://doi.org/10.1080/01621459.1963.10500830) · [SciPy 1.11.4，超几何分布的固定实现](https://github.com/scipy/scipy/blob/5e4a5e3785f79dd4e8930eed883da89958860db2/scipy/stats/_discrete_distns.py#L451-L481) · [Della Morte、Giusti，对称群投影的格点计算](https://arxiv.org/abs/1012.2562) · [Barker，有限标签切换的接受规则](https://doi.org/10.1071/PH650119) · [Hasenbusch，交换团簇的连通两点函数估计](https://arxiv.org/abs/1512.02491) · [Duncan 与 Schweinhart，Potts 格点规范关联的拓扑公式](https://arxiv.org/abs/2607.02434v2)
 
-整理后发生变更或尚未登记　[mixed_odd_wilson.md](../scalar/mixed_odd_wilson.md) · [mixed_odd_translation.md](../scalar/mixed_odd_translation.md) · [mixed_odd_sign_transfer.md](../scalar/mixed_odd_sign_transfer.md) · [wilson_exchange_parity.md](../scalar/wilson_exchange_parity.md) · [Audit.lean](../math_tools/lean/Audit.lean) · [tool.py](../math_tools/tool.py) · [wilson_exchange_parity_results.json](../scalar/wilson_exchange_parity_results.json)
+整理后发生变更或尚未登记　[mixed_odd_wilson.md](../scalar/mixed_odd_wilson.md) · [mixed_odd_translation.md](../scalar/mixed_odd_translation.md) · [mixed_odd_sign_transfer.md](../scalar/mixed_odd_sign_transfer.md) · [wilson_exchange_parity.md](../scalar/wilson_exchange_parity.md) · [Audit.lean](../math_tools/lean/Audit.lean) · [tool.py](../math_tools/tool.py)
+
+### uv-point-anchor · 第 323 阶段 · 点能量短距锚点和质量平方读数
+
+**性质**　逐相连续场推导，有理幂律对照
+
+**所需假设**　正能、守恒应力的类时壳表示及原相 OPE 上下界。质量导数次数 k 固定，选定 t 后冻结 b=t/32，在 t、2t 和后续传播用同一读者。
+
+**可得结论**　T₀₀ 或 Y=T₀₀−Θ/4 的原点源有各相共用的任意短尺度使 A=[C_b(t)/C_b(2t)]·[(t+b)/(2t+b)]⁸>3.37。T₀₀ 的单一类时壳允许对每个原始时距用 ∂²+7∂/u 精确读取一次 S=H²−P² 插入。
+
+**正向衔接**　把锚点及同源 C、B、D 送到点源 Casimir 漂移。若此前已证明所有后续固定物理倍距段的质量方差预算与该锚点相容，就可给正谱底。
+
+**怀疑派核查**
+
+- 检查 OPE 的各相余量能否选择共同的 t；有理参照只是幂律基准，逐相传递另有证明。
+- 系数 7/u 要用各项自己的分离时距，仅适用于已经匹配的点 T₀₀ 单壳幂。Y 的其余壳幂有不同系数。
+- k≥1 时零锥被去掉。报告全谱下界须保留正类时剪切谱的探针覆盖，并用同一重新加权源支付尾部预算。
+
+**反例或否证条件**
+
+- 无隙幂律 W(u)=u⁻⁸、同一 b=t/32 给 A≈3.372767767，足以推翻从锚点单独定隙的推论。原场上同一固定源的一个严格预算违例可否证所选的共同预算。
+
+**复算入口**
+
+- `python3 -B -m scalar.uv_rest_anchor` 核对调整后的锚点和有理夹逼。
+- `python3 -B -m math_tools.check_stage_cards 323` 用纯有理幂律重算无隙对照。
+
+**待补或适用边界**　原 Wilson 点应力分量的格点相对归一及固定物理源上的无界尾预算。
+
+原稿　[uv_point_anchor.md](../scalar/uv_point_anchor.md)
+
+代码与证书　[uv_rest_anchor.py](../scalar/uv_rest_anchor.py) · [check_stage_cards.py](../math_tools/check_stage_cards.py)
+
+对照　[十月提交，固定源码的连续极限](https://github.com/yang-mills-group/OpenAI-YM-20261028/blob/3456e5e75cf8d4cd558955a5c7638fba2d68f464/YM/Nonperturbative/Continuum.lean#L23-L36) · [Prékopa，对数凹测度及函数的边际](https://acta.bibl.u-szeged.hu/14411/)
+
+### rest-diagonal-anchor · 第 324 阶段 · 静止时空对角应力、双通道谱和倍时锚点
+
+**性质**　原连续读者的解析推导，另有三盒裸场整链对照
+
+**所需假设**　原构造固定的应力截面，配对 D=J₄₄−J₁₁。先固定物理涂抹窗 R，按原顺序细化、扩盒并取得真空配对，之后 R→∞，最后长时间。
+
+**可得结论**　静止质量律为 dβ/(2m)，dβ=dρΘ/9+4dσ/3，所见谱底满足 Δ≤m*≤m₂≤2Δ。一次差在各相共用的任意短尺度可取 b=t/32，C_b(t)/C_b(2t)>104。
+
+**正向衔接**　把同一静止读者交给第 326 阶段的整段质量方差行或第 327 阶段的 Ward 长距重叠。证明 m*>0 后才能用 m*/2 给全谱下界。
+
+**怀疑派核查**
+
+- 核对 Wick 符号使 D 对应 T₀₀+T₁₁，及静止谱的迹、剪切归一和对指定相的匹配。
+- 44/11 两分量的格点代表须按固定截面识别。旧档裸量的缓冲 b=t=ℓ、归一及误差与 104 的原场读数各有自己的条件。
+
+**反例或否证条件**
+
+- 无隙 W(u)=u⁻⁵ 的质量密度正比 m⁴ dm，低质量 Ward 逆矩有限，且同一 b/t=1/32 的比值约 104.17032，否证锚点或逆矩单独定隙。
+
+**复算入口**
+
+- `python3 -B -m scalar.uv_rest_anchor --anchor 5 1/32` 核对参照精确比值。
+- `python3 -B -m math_tools.check_stage_cards 324` 检查无隙参照；恢复归档且装有 NumPy、SciPy 时运行 `OPENBLAS_NUM_THREADS=1 python3 -B -m scalar.rest_diagonal_archive` 复算 36 条整链。
+
+**待补或适用边界**　原截面的有限格环系数和体积一致的长距动力学。旧档的统计精度未得到原场正锚点的实格见证。
+
+原稿　[uv_rest_anchor.md](../scalar/uv_rest_anchor.md) · [rest_diagonal_archive.md](../scalar/rest_diagonal_archive.md)
+
+代码与证书　[rest_diagonal_archive.py](../scalar/rest_diagonal_archive.py) · [uv_rest_anchor.py](../scalar/uv_rest_anchor.py) · [check_stage_cards.py](../math_tools/check_stage_cards.py)
+
+对照　[十月提交，固定源码的连续极限](https://github.com/yang-mills-group/OpenAI-YM-20261028/blob/3456e5e75cf8d4cd558955a5c7638fba2d68f464/YM/Nonperturbative/Continuum.lean#L23-L36) · [Dütsch 与 Rehren，广义自由场](https://arxiv.org/abs/math-ph/0209035)
+
+### uv-variance-floor · 第 325 阶段 · 固定缓冲下的紫外质量方差必要下界
+
+**性质**　原连续场的必要条件和精确谱对照
+
+**所需假设**　在每个 [t,t^θ] 内冻结同一 0<b(t)≤at、差分阶与读者；0<θ<1。额外剪切缓冲固定为正。点 T₀₀ 的质量结论使用单一壳内方差上界。
+
+**可得结论**　每个足够短的静止一次差窗口，sup s²Var_s(m)≥7−o(1)。点 T₀₀ 一次差为≥2−o(1)。固定缓冲静止读者在 b/t=1/32 的起点标定约 6.222189006。
+
+**正向衔接**　用三个同源时刻的方差下端淘汰过紧的第 326 阶段预算，或改走第 327 阶段仅从充分晚的尺度要求上界的路线。
+
+**怀疑派核查**
+
+- 区分起点方差、窗口上确界和晚时尾预算。检查时间用固定参考物理长度无量纲化，且整窗没有改变 b。
+- 确认静止时 E=m；点读者先控 Var(E)，再扣除同壳运动学方差。用额外剪切缓冲时要复查类时支撑保留。
+
+**反例或否证条件**
+
+- 无隙 W(u)=u⁻⁵ 在起点给 6.222189006，冻结 b 后在 s/b→∞ 给 7，推翻从起点把 γ<7 传播到全窗的规则。原场三读数下端若已超过拟报 γ，也可直接否证该窗口上界。
+
+**复算入口**
+
+- `python3 -B -m scalar.uv_rest_anchor` 核对起点。
+- `python3 -B -m math_tools.check_stage_cards 325` 精确比较同一 b 的起点和后续时刻；真实场三读数公式见原稿式 (3)。
+
+**待补或适用边界**　必要下界用于筛选证书；它对晚时尾的原 Wilson 上界没有给定值。
+
+原稿　[rest_buffered_shear.md](../scalar/rest_buffered_shear.md) · [uv_variance_floor.md](../scalar/uv_variance_floor.md)
+
+代码与证书　[uv_rest_anchor.py](../scalar/uv_rest_anchor.py) · [check_stage_cards.py](../math_tools/check_stage_cards.py)
+
+对照　[Prékopa，对数凹测度及函数的边际](https://acta.bibl.u-szeged.hu/14411/) · [十月提交，固定源码的连续极限](https://github.com/yang-mills-group/OpenAI-YM-20261028/blob/3456e5e75cf8d4cd558955a5c7638fba2d68f464/YM/Nonperturbative/Continuum.lean#L23-L36)
+
+### rest-variance-endpoints · 第 326 阶段 · 独立端点中心的整段方差证书
+
+**性质**　正谱插值推导、有理单副本行和越界对照
+
+**所需假设**　同一正静止谱 C、同一 b 和差阶 n；0<u<v，中点 w=(u+v)/2，C(w)>0。两个端点分别可选 0<δₓ<x、pₓ>0 和正尺规。原始分离与热圆匹配须同时成立。
+
+**可得结论**　用 V=CC″−(C′)²。若 w⁴ C(v)²V(u)≤γ v² C(w)⁴ 且 w⁴ C(u)²V(v)≤γ u² C(w)⁴，则整个区间 s² Var_s(m)≤γ。正有限差和两组有理尺规把两条预算各转为一条单副本线性行。
+
+**正向衔接**　把各段 γ 送入第 327 阶段的邻段权重公式；逐段原 Wilson 端点行必须有同时有效的非正上端。
+
+**怀疑派核查**
+
+- 核对 V 和 C²/s² 的对数凸性所使用的正谱。端点行须共享中点、同源联合界和相同时间单位；放宽为原 Wilson 区间要同时支付格点、热回绕和重整化误差。
+- 两个单副本线性行只是各自足够；某组尺规失败可再找联合界或更合适尺规，或用原始正双副本量直接验证。
+
+**反例或否证条件**
+
+- 两质量 C(s)=2⁻ˢ+512·4⁻ˢ 在 [1,17] 两端 s²Var_s(m)<1，中点 9 处 >1。它推翻只看原始端点方差的办法；本卡的含中点乘积证书会排除这类反例。
+
+**复算入口**
+
+- `python3 -B -m scalar.rest_variance_endpoints` 核对 10 个固定源算例及可分别选中心的联合区间。
+- `python3 -B -m math_tools.check_stage_cards 326` 用有理界核查两质量中点超预算；编译原始 W 系数的参数见 `python3 -B -m scalar.rest_variance_endpoints --help`。
+
+**待补或适用边界**　对原 Wilson 长距同一静止应力源证两条线性行在无界倍距段同时成立。
+
+原稿　[rest_variance_endpoints.md](../scalar/rest_variance_endpoints.md)
+
+代码与证书　[rest_variance_endpoints.py](../scalar/rest_variance_endpoints.py) · [check_stage_cards.py](../math_tools/check_stage_cards.py)
+
+对照　[Kazakov 与 Zheng，有限 N 的原格环方程和正性](https://arxiv.org/abs/2404.16925) · [Lüscher 1977，Wilson 时间正转移矩阵](https://bib-pubdb1.desy.de/record/396349/files/7611148.pdf)
+
+### ward-overlap-tail · 第 327 阶段 · Ward 逆矩与临界重叠尾判据
+
+**性质**　静止连续谱充分条件、热圆保护及固定小耦合盒定理
+
+**所需假设**　固定 b,n,t₀,h 的同一真空静止源，c(s)=C(t₀+s)/C(t₀)，sⱼ=2ʲh。p=2n+3，低端 Ward 逆矩给 Σⱼ 2^(pj)c(sⱼ)<∞。尾包络用正对数凹 wⱼ、Σ1/wⱼ₊₁=∞、log wⱼ=o(2ʲ)。
+
+**可得结论**　若充分晚的全部 j 有 Rⱼ=c(2sⱼ)/c(sⱼ)²≤D·2^(pj)wⱼ 且 D<∞，则 m*≥−log Zⱼ/sⱼ>0 对某个 Zⱼ=2ᵖD wⱼ₊₁2^(pj)c(sⱼ)<1 成立。可取 wⱼ=(j+1)Hⱼ₊₁。也可证 κⱼ=Rⱼ₊₁/Rⱼ≤2ᵖwⱼ₊₁/wⱼ，或者在全部充分晚方差段给出 γ≤p。
+
+**正向衔接**　把重叠三时刻、三倍距曲率的有理尺规送第 328 阶段编译。原源的谱阈换成全谱下界时再用静止读者的剪切覆盖。
+
+**怀疑派核查**
+
+- 检查逆矩属于匹配后的同一正真空谱。全部充分晚 j、固定 t₀,b,n 和可控的共同 D 是平方递推所需的量词。要从某个 Zⱼ<1 给数值下界，必须已覆盖它之后的全部步。
+- 真空负行须结算反向热支并核对两弧与激发态匹配。固定盒小耦合的 R、κ≤10/3 使用 β≤10⁻¹²(L³)⁻² 的范围，须另证体积与细化所需的统一动力学。
+
+**反例或否证条件**
+
+- 满足逆矩的无隙低端密度 m^(p−1)/[log(1/m)(log log(1/m))^(1+ε)] 产生 Rⱼ 量级 2^(pj)·j(log j)^(1+ε)，否证把窗口再放宽一个正对数幂仍可定隙。
+- 严格有隙的对数周期阈密度能无限次不满足局部 κ 门槛，否证把局部充分界当成必要条件。两能级热圆可在同一尺规把向上支正值翻成负值。
+
+**复算入口**
+
+- `python3 -B -m scalar.ward_overlap_checks` 核对谐和尺规、热回绕反号和两种保护条件。
+- 低端密度及有隙对数周期逆向对照按原稿的 Laplace 积分复算，小耦合参数代入见固定盒原稿。
+
+**待补或适用边界**　原生产耦合、原截面、连续及扩盒极限上的全尾共同上界。
+
+原稿　[ward_overlap_tail.md](../scalar/ward_overlap_tail.md) · [rest_overlap_strong_box.md](../scalar/rest_overlap_strong_box.md)
+
+代码与证书　[ward_overlap_checks.py](../scalar/ward_overlap_checks.py)
+
+对照　[十月提交，固定源码的连续极限](https://github.com/yang-mills-group/OpenAI-YM-20261028/blob/3456e5e75cf8d4cd558955a5c7638fba2d68f464/YM/Nonperturbative/Continuum.lean#L23-L36) · [Lüscher 1977，Wilson 时间正转移矩阵](https://bib-pubdb1.desy.de/record/396349/files/7611148.pdf)
+
+### ward-overlap-wilson · 第 328 阶段 · 三盒 Wilson 重叠与曲率行的系统审计
+
+**性质**　有理有限盒证书、截断松弛反例及三盒整链统计
+
+**所需假设**　固定 t₀=b=s₀=ℓ、n=1；用零空间动量裸对角方环比较两档生产耦合的三个盒。真正应用需匹配原重整化截面、同一正真空谱及原极限。
+
+**可得结论**　117 个预定组合中 71 行有两条严格自由弧，14 行在存在非零热能差时有确定反号。四个生产耦合的单锚点线性松弛均有严格正的有理可行点。三盒联合整链工作椭球均严格含原点。
+
+**正向衔接**　单点旧见证已用反射正行排除，可复用相同检验寻找全空间残余正可行点违反的 Gram 约束或附加环方程。再检验上端是否严格降低、是否能在固定物理尺度沿原极限传递。
+
+**怀疑派核查**
+
+- 对每行检查两个弧长、原始插入和折叠系数，保留原始归一。区分热圆符号障碍、线性松弛的可行点以及带误差的真实构形读数。
+- 观测量是裸场。若换剪切扇区、热圈或基底，重做相对混合、物理匹配与共同误差，避免把固定单尺规的反号当作重叠积不等式反号。
+
+**反例或否证条件**
+
+- 12ℓ 圆上 K=64、z=1/16 的 κ 行折叠为 C(2)/8+C(3)>0，否证该尺规在这个热圆取非正。
+- W(k)=128⁻ᵏ+2⁻²⁰⁰/(1+k)⁴ 是可复算的无隙谱，锚点近 128，最初三级两行全过，第四级曲率违例。截断正可行点还否证只靠该批等式和热浴半径即可推出非正目标。
+
+**复算入口**
+
+- `OPENBLAS_NUM_THREADS=1 python3 -B -m math_tools.check_stage_cards 328` 只读地核对保存的 117/71/14、符号折叠、无隙前缀和八组单点有理证书。
+- 恢复公开档案后，在独立副本运行 `OPENBLAS_NUM_THREADS=1 python3 -B -m scalar.ward_overlap_attack.attack` 重建三盒表，运行 `python3 -B -m scalar.ward_overlap_attack.local_sd` 重建单点环证书。两条重建命令写入副本的结果文件。
+
+**待补或适用边界**　从原截面和生产耦合站稳一条真正长距符号，并证明该动力学约束可沿无界深度及原极限传播。
+
+原稿　[REPORT.md](../scalar/ward_overlap_attack/REPORT.md) · [rows.json](../scalar/ward_overlap_attack/rows.json) · [WARD_OVERLAP_RETURN.md](../WARD_OVERLAP_RETURN.md)
+
+代码与证书　[attack.py](../scalar/ward_overlap_attack/attack.py) · [local_sd.py](../scalar/ward_overlap_attack/local_sd.py) · [local_loops.json](../scalar/ward_overlap_attack/local_loops.json) · [local_loop_certificates.json.gz](../scalar/ward_overlap_attack/local_loop_certificates.json.gz) · [check_stage_cards.py](../math_tools/check_stage_cards.py)
+
+对照　[Kazakov 与 Zheng，有限 N 的原格环方程和正性](https://arxiv.org/abs/2404.16925) · [Lüscher 1977，Wilson 时间正转移矩阵](https://bib-pubdb1.desy.de/record/396349/files/7611148.pdf) · [十月提交，固定源码的连续极限](https://github.com/yang-mills-group/OpenAI-YM-20261028/blob/3456e5e75cf8d4cd558955a5c7638fba2d68f464/YM/Nonperturbative/Continuum.lean#L23-L36)
 
 ## 外部原始材料的用途
 
