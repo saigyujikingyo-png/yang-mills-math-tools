@@ -873,4 +873,17 @@ theorem diagonal_offset_variance (a q lo hi : Rat)
   have := OrderedRing.sq_nonneg (a := 2*a-lo-hi)
   grind
 
+/-- If the scaled endpoint readings force a strict total surplus, one physical anchor
+inside the observed block exceeds its target. The same source and buffer define all y. -/
+theorem anchor_block_exists (y : Nat → Rat) (n : Nat) (h : y n < y 0) :
+    ∃ j, j < n ∧ y (j+1) < y j := by
+  induction n with
+  | zero => grind
+  | succ n ih =>
+    by_cases last : y (n+1) < y n
+    · exact ⟨n, Nat.lt_succ_self n, last⟩
+    · have before : y n < y 0 := by grind
+      obtain ⟨j, hj, hv⟩ := ih before
+      exact ⟨j, Nat.lt_trans hj (Nat.lt_succ_self n), hv⟩
+
 end YMTools

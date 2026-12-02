@@ -182,7 +182,15 @@
         "schur_ratio_bound",
         "square_tail_weight",
         "range_two_squares",
-        "range_five_moments"
+        "range_five_moments",
+        "source_curvature_step",
+        "source_surplus_doubling",
+        "wilson_equal_time_peak",
+        "mass_variance_from_moments",
+        "mass_square_trial",
+        "midpoint_defect_bound",
+        "diagonal_offset_variance",
+        "anchor_block_exists"
       ],
       "notes": [
         "methods/phase-test.md"
@@ -199,6 +207,7 @@
         "jacobi-code",
         "support-moments",
         "douglas-range",
+        "prekopa-marginal",
         "finite-wilson-bootstrap"
       ],
       "title": "指定纯相的质量壳、移位热动量和真空时间矩判据"
@@ -692,6 +701,11 @@
       "Duncan 与 Schweinhart，Potts 格点规范关联的拓扑公式",
       "https://arxiv.org/abs/2607.02434v2",
       "参照离散规范群中 Wilson 关联与拓扑事件的联系。此处二元约束来自两份 SU(2) 原场的交换标记。"
+    ],
+    "prekopa-marginal": [
+      "Prékopa，对数凹测度及函数的边际",
+      "https://acta.bibl.u-szeged.hu/14411/",
+      "给定正质量壳上的运动学涨落上界，和质量壳间通过原场配对估计的涨落合并。"
     ],
     "rg": [
       "Bałaban，小场四维重整化",

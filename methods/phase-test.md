@@ -16,7 +16,7 @@
 
 ## Lean
 
-`YMTools.tilt_chord_budget` · `YMTools.casimir_relative_margin` · `YMTools.hardy_window_telescope` · `YMTools.jacobi_pivot_square` · `YMTools.schur_ratio_bound` · `YMTools.square_tail_weight` · `YMTools.range_two_squares` · `YMTools.range_five_moments`
+`YMTools.tilt_chord_budget` · `YMTools.casimir_relative_margin` · `YMTools.hardy_window_telescope` · `YMTools.jacobi_pivot_square` · `YMTools.schur_ratio_bound` · `YMTools.square_tail_weight` · `YMTools.range_two_squares` · `YMTools.range_five_moments` · `YMTools.source_curvature_step` · `YMTools.source_surplus_doubling` · `YMTools.wilson_equal_time_peak` · `YMTools.mass_variance_from_moments` · `YMTools.mass_square_trial` · `YMTools.midpoint_defect_bound` · `YMTools.diagonal_offset_variance` · `YMTools.anchor_block_exists`
 
 [Source](../math_tools/lean/YMTools.lean)
 
@@ -38,4 +38,5 @@
 - 可用于常系数尾部的独立模型对照。Wilson 真场的尾部需要单独控制。 [SpectralMeasures.jl，结构化自伴算子的谱测度](https://github.com/JuliaApproximation/SpectralMeasures.jl)
 - 提供有限时间平移子空间的矩判据。项目另做有理联合区间核验及反向试词提取。 [Lasserre，用矩阵矩的广义特征值逼近谱支撑](https://arxiv.org/abs/1011.0138)
 - 在单源循环空间上，由所有多项式的有界线性泛函得到预算内解。有限负二次型排除一个候选能量。 [Douglas，算子值域、分解与有界二次型](https://doi.org/10.1090/S0002-9939-1966-0203464-1)
+- 给定正质量壳上的运动学涨落上界，和质量壳间通过原场配对估计的涨落合并。 [Prékopa，对数凹测度及函数的边际](https://acta.bibl.u-szeged.hu/14411/)
 - SU(2) 单迹环方程为线性闭合方程，可为选定的有限反射配对寻求上下界。时距、词长和原极限的统一性仍需证明。 [Kazakov 与 Zheng，有限 N 的原格环方程和正性](https://arxiv.org/abs/2404.16925)
