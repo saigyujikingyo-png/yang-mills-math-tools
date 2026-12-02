@@ -37,8 +37,12 @@ def hat(x, r):
     return max(F(0), 1-(1-x)/r)
 
 
-def budget(p, j):
-    return F(j+1, 2**p * (j+2))
+def budget(p, j, harmonic=False):
+    bound = F(j+1, 2**p * (j+2))
+    if harmonic:
+        partial = sum(F(1,k) for k in range(1,j+2))
+        bound *= partial/(partial+F(1,j+2))
+    return bound
 
 
 def leakage(r, degree):
@@ -48,11 +52,11 @@ def leakage(r, degree):
     return q * comb(degree-1, k) * q**k * r**(degree-1-k)
 
 
-def window(j, degree, p):
+def window(j, degree, p, harmonic=False):
     if j < 0 or degree < 1 or p < 1:
         raise ValueError("require j>=0, degree>=1 and p>=1")
     r = F(1, 2**(j+1))
-    d = budget(p, j)
+    d = budget(p, j, harmonic)
     nodes = [hat(F(k, degree), r/2) - d*hat(F(k, degree), r)
              for k in range(degree+1)]
     return nodes, r, d
@@ -102,10 +106,10 @@ def show_anchors():
                   f"witness={float(up):.12g}  headroom_percent={float(100*(up/lo-1)):.9g}")
 
 
-def show_row(j, degree, order, b, t0, h, basis):
+def show_row(j, degree, order, b, t0, h, basis, harmonic):
     if min(order,b,h) < 1 or t0 < 0:
         raise ValueError("positive order, buffer, step and nonnegative reference time required")
-    nodes, r, d = window(j, degree, 2*order+3)
+    nodes, r, d = window(j, degree, 2*order+3,harmonic)
     print(f"r={r} d={d}  raw-polynomial minus true-row in "
           f"[-{d*leakage(r,degree)}, {leakage(r/2,degree)}] times source norm squared")
     if basis == "bernstein":
@@ -164,9 +168,11 @@ def checks():
         print(f"gapless j={j:2d}  F_next/F={float(lower_next/hi):.10g}  critical={float(critical):.10g}")
     for j in range(7):
         degree = 2**(j+2)
-        nodes,_,d = window(j,degree,5)
-        coeff = degree*d/2
-        assert power_row(nodes) == {degree-1:-coeff, degree:1-d+coeff}
+        for harmonic in (False,True):
+            nodes,_,d = window(j,degree,5,harmonic)
+            coeff = degree*d/2
+            assert power_row(nodes) == {degree-1:-coeff, degree:1-d+coeff}
+    assert budget(5,0,True) == F(1,96)
     print(f"{checked} exact basis/endpoint/row checks passed")
 
 
@@ -183,10 +189,11 @@ if __name__ == "__main__":
     row.add_argument("--reference", type=int, default=1)
     row.add_argument("--step", type=int, default=1)
     row.add_argument("--basis", choices=["bernstein","moments","raw"], default="raw")
+    row.add_argument("--harmonic", action="store_true", help="apply the harmonic-loss Ward criterion")
     args = parser.parse_args()
     if args.action == "anchors":
         show_anchors()
     elif args.action == "check":
         checks()
     else:
-        show_row(args.j,args.degree,args.order,args.buffer,args.reference,args.step,args.basis)
+        show_row(args.j,args.degree,args.order,args.buffer,args.reference,args.step,args.basis,args.harmonic)
