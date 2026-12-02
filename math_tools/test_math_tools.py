@@ -95,6 +95,11 @@ class OrbitMergeTests(unittest.TestCase):
             predecessor = (thermal+e1+2*e2)/4
             cross = F(5, 6)*e3**2 + F(25, 144)*e3*predecessor
             self.assertGreaterEqual(F(3, 4)-4*(2*cross+(e3*orbit)**2), claimed)
+            # The main study then expands the previous positive update and
+            # bounds the cubic remainder on the true middle segment.
+            improved = F(7, 5)*e3**2 + e3*((thermal+e1)/100 + F(49, 400)*e2)
+            stronger_claim = F("0.74933567") if purity < F(1, 10) else F("0.74931040")
+            self.assertGreaterEqual(F(3, 4)-4*(2*improved+(e3*orbit)**2), stronger_claim)
 
     def test_concentrated_pairs_attain_the_cyclic_envelope(self):
         for weights in [(1, 1, 0), (5, 2, 1), (1, 0, 0, 0), (3, 2, 1, 5, 4)]:
