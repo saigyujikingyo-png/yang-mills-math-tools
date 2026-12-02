@@ -4,7 +4,7 @@ import sys
 import unittest
 from fractions import Fraction as F
 from itertools import combinations, product
-from math import comb, exp, log, prod
+from math import acos, comb, cos, exp, log, pi, prod, sin
 from pathlib import Path
 from tempfile import TemporaryDirectory
 from unittest.mock import patch
@@ -59,6 +59,33 @@ class CertificateTests(unittest.TestCase):
 
 
 class ExchangeParityTests(unittest.TestCase):
+    def test_four_link_conditional_moments_against_angular_quadrature(self):
+        self.assertEqual(tool.wilson_face_moments(0, [0]*4, 0), {"mean": ["0", "0"], "second_moment": ["1/4", "1/4"]})
+        beta, strengths, alignment = 2, [2, 4, 5, 6], F(-2, 3)
+        grid = [pi*(i+.5)/128 for i in range(128)]
+        chars = [[sin((n+1)*t)/sin(t) for t in grid] for n in range(25)]
+        moments = []
+        for n, values in enumerate(chars):
+            moment = sin((n+1)*acos(alignment))/sin(acos(alignment))
+            for h in strengths:
+                density = [sin(t)**2*exp(h*cos(t)) for t in grid]
+                moment *= sum(w*c for w, c in zip(density, values))/((n+1)*sum(density))
+            moments.append(moment)
+        weights = [sin(t)**2*exp(beta*cos(t))*sum(m*ch[i] for m, ch in zip(moments, chars))
+                   for i, t in enumerate(grid)]
+        result = call("wilson-face-moments", "--beta", "2", "--strengths", "2", "4", "5", "6",
+                      "--alignment=-2/3")
+        self.assertEqual(result.returncode, 0, result.stderr)
+        bounds = json.loads(result.stdout)
+        for power, key in enumerate(("mean", "second_moment"), 1):
+            value = sum(w*cos(t)**power for w, t in zip(weights, grid))/sum(weights)
+            lo, hi = map(F, bounds[key])
+            self.assertLessEqual(float(lo), value)
+            self.assertLessEqual(value, float(hi))
+            self.assertLessEqual(hi-lo, F(2, 10**10))
+        with self.assertRaises(ValueError):
+            tool.wilson_face_moments(2, [11, 2, 3, 4], 0)
+
     def test_walsh_reconstructs_every_four_link_table(self):
         weights = list(map(F, ("2/7", "-3", "11/5", "4", "19/11", "-7/2", "1", "0")))
         terms = tool.plaquette_exchange_terms(weights)
@@ -141,6 +168,7 @@ class ExchangeParityTests(unittest.TestCase):
         cov = t**4 * (1-t**2)**2 / (1+t**6)**2
         means, squares = self.cube_moments()
         self.assertEqual(means, (cov, cov, cov))
+        self.assertEqual(squares, (F(104992, 133225), F(96, 365), F(3936, 26645)))
         self.assertGreater(squares[0], squares[1])
         self.assertGreater(squares[1], squares[2])
 
