@@ -1145,7 +1145,33 @@ def energy_casimir_propagation(time_value, buffer, center, gamma, grams=None, re
     return result
 
 
-def energy_casimir_slab(left, right, gamma, center=None, readings=None, fit=None):
+def casimir_pair_stencil(delay, buffer, spacing, center=None):
+    """Signed raw W(x,y,z,time) coefficients for B or R at a positive separation."""
+    identity = (0,0,0,0)
+    laplace = {identity: -8/spacing**2}
+    for axis in range(4):
+        for sign in (-1,1):
+            step = tuple(sign*spacing if k == axis else 0 for k in range(4))
+            laplace[step] = 1/spacing**2
+    operator = laplace
+    if center is not None:
+        laplace[identity] -= center
+        operator = {}
+        for x,a in laplace.items():
+            for y,b in laplace.items():
+                offset = tuple(i+j for i,j in zip(x,y))
+                operator[offset] = operator.get(offset,0) + a*b
+    terms = {}
+    for (x,y,z,time),coefficient in operator.items():
+        for k,weight in ((1,1),(2,-2),(3,1)):
+            point = (x,y,z,time+delay+k*buffer)
+            terms[point] = terms.get(point,0) + weight*coefficient
+    return [{"offset":list(map(str,point)), "coefficient":str(value)}
+            for point,value in sorted(terms.items()) if value]
+
+
+def energy_casimir_slab(left, right, gamma, center=None, readings=None, fit=None,
+                       spacing=None, buffer=None):
     """Control the invariant-mass variance throughout a time interval using two replicas."""
     u,v,cap = map(Fraction,(left,right,gamma))
     if u <= 0 or u >= v or cap < 0 or (fit is None) == (center is None):
@@ -1159,6 +1185,8 @@ def energy_casimir_slab(left, right, gamma, center=None, readings=None, fit=None
         ends = [(cu,blu,bu,du),(cv,blv,bv,dv)]
         if any(c <= 0 or bl < 0 or bh < bl or d < 0 or bl**2 > c*d for c,bl,bh,d in ends):
             raise ValueError("端点矩界与正谱不相容")
+        if blv > bu or bm <= 0 or bm > bu or bm**2 > bu*bv:
+            raise ValueError("两个端点和中点的 B 矩界须与同一个真空正谱相容")
 
         def values(x):
             return [d-2*bl*x+c*x*x for c,bl,_,d in ends]
@@ -1195,6 +1223,16 @@ def energy_casimir_slab(left, right, gamma, center=None, readings=None, fit=None
         result["two_copy_objectives_require_upper_at_most_zero"].append([
             {"coefficient":str(mid**4), "independent_factors":[["R",str(time)],["B",str(other)]]},
             {"coefficient":str(-cap*other**2), "independent_factors":[["B",str(mid)],["B",str(mid)]]}])
+    if spacing is not None or buffer is not None:
+        if spacing is None or buffer is None:
+            raise ValueError("展开原场系数时须同时指定差分步长和固定时间缓冲")
+        delta,b = map(Fraction,(spacing,buffer))
+        if min(delta,b) <= 0 or 2*delta >= u+b:
+            raise ValueError("需在两次拉普拉斯差分之后仍保留正原场时距")
+        result["raw_pair_stencils"] = {
+            name: {str(time):casimir_pair_stencil(time,b,delta,trial) for time in times}
+            for name,trial,times in (("B",None,(u,mid,v)),("R",center,(u,v)))}
+        result["stencil_scope"] = "separated_centered_differences_take_continuum_then_spacing_to_zero_or_bound_error"
     if fit_bracket is not None:
         result["quadratic_minimizer_bracket"] = fit_bracket
     if readings is None:
@@ -1676,6 +1714,8 @@ def main():
                        help="用同一源两端的矩界自动选取试中心")
     slab.add_argument("--readings", type=fraction_arg, nargs=5,
                       metavar=("BU_HI","BMID_LO","BV_HI","RU_HI","RV_HI"))
+    slab.add_argument("--spacing", type=fraction_arg, help="原场四轴中心差分的物理步长")
+    slab.add_argument("--buffer", type=fraction_arg, help="给原场 W 配对展开使用的同一固定缓冲")
     anchor = sub.add_parser("wilson-dyadic-anchor", help="用原 SU(2) 热浴和周期热谱同时约束倍距方环配对差")
     anchor.add_argument("--beta", type=fraction_arg, required=True)
     anchor.add_argument("--period", type=int, default=12)
@@ -1754,7 +1794,7 @@ def main():
         report(energy_casimir_propagation(a.time,a.buffer,a.center,a.gamma,a.grams,a.residual_upper,
                                           a.ratio_lower,a.growth,a.source))
     elif a.cmd == "energy-casimir-slab":
-        report(energy_casimir_slab(a.left,a.right,a.gamma,a.center,a.readings,a.fit))
+        report(energy_casimir_slab(a.left,a.right,a.gamma,a.center,a.readings,a.fit,a.spacing,a.buffer))
     elif a.cmd == "phase-coverage":
         report(phase_coverage(a.mean_lower, a.same_phase_second_upper))
     elif a.cmd == "offcenter-block":
