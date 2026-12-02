@@ -1019,13 +1019,26 @@ def energy_dyadic(intervals, first_time=1, tail=None, tail_start=0, thermal=Fals
     return result
 
 
-def energy_dyadic_objective(step, buffer, cap, growth=1, period=None, loop_table=None):
+def energy_dyadic_objective(step, buffer, cap, growth=1, period=None, loop_table=None, plaquette=False):
     """Compile the unnormalized propagation and anchor tests while retaining replica factors."""
     cap, growth = Fraction(cap), Fraction(growth)
     if any(type(n) is not int or n < 1 for n in (step, buffer)) or min(cap, growth) < 1:
         raise ValueError("时距和固定缓冲步须为正整数，尾界倍数须至少为一")
     if period is not None and (type(period) is not int or 4*step+3*buffer >= period):
         raise ValueError("原热圆必须在最远的点源配对之外还保有正空弧")
+    if plaquette and loop_table is not None:
+        raise ValueError("单迹表与内置磁方环只能选一项")
+    if plaquette:
+        face = [1,2,-1,-2]
+        inverse_face = [-a for a in reversed(face)]
+        loop_table = {}
+        for delay in (step, 2*step, 4*step):
+            for lag in (delay+buffer, delay+2*buffer, delay+3*buffer):
+                offset = lag-period if period is not None and 2*lag > period else lag
+                route = [4 if offset > 0 else -4]*abs(offset)
+                back = [-a for a in reversed(route)]
+                loop_table[str(lag)] = [{"path":face+route+other+back, "coefficient":"1/2"}
+                                        for other in (face, inverse_face)]
     factors = {}
     for delay in (step, 2*step, 4*step):
         lags = {delay+buffer: 1, delay+2*buffer: -2, delay+3*buffer: 1}
@@ -1037,7 +1050,12 @@ def energy_dyadic_objective(step, buffer, cap, growth=1, period=None, loop_table
             for lag, weight in lags.items():
                 if str(lag) not in loop_table:
                     raise ValueError(f"单迹表缺少时距 {lag}")
-                for item in loop_table[str(lag)]:
+                entries = loop_table[str(lag)]
+                if not isinstance(entries, list):
+                    raise ValueError("每个时距的单迹展开应是一组路径与有理系数")
+                for item in entries:
+                    if not isinstance(item, dict) or "path" not in item or "coefficient" not in item:
+                        raise ValueError("单迹项缺少路径或系数")
                     path = item["path"]
                     if not isinstance(path, list) or any(type(i) is not int or not 1 <= abs(i) <= 4 for i in path):
                         raise ValueError("单迹路径需由四个有向坐标轴组成")
@@ -1489,7 +1507,9 @@ def main():
     objective.add_argument("--cap", type=fraction_arg, required=True)
     objective.add_argument("--growth", type=fraction_arg, default=1)
     objective.add_argument("--period", type=int)
-    objective.add_argument("--loop-table", help="可选的逐时距单迹展开 JSON，或 - 读标准输入")
+    readers = objective.add_mutually_exclusive_group()
+    readers.add_argument("--loop-table", help="可选的逐时距单迹展开 JSON，或 - 读标准输入")
+    readers.add_argument("--plaquette", action="store_true", help="将原空间 xy 基本面直接展开成 SU(2) 单迹环")
     anchor = sub.add_parser("wilson-dyadic-anchor", help="用原 SU(2) 热浴和周期热谱同时约束倍距方环配对差")
     anchor.add_argument("--beta", type=fraction_arg, required=True)
     anchor.add_argument("--period", type=int, default=12)
@@ -1561,7 +1581,7 @@ def main():
         if a.loop_table is not None:
             data = sys.stdin.read() if a.loop_table == "-" else Path(a.loop_table).read_text()
             table = json.loads(data,parse_float=Fraction)
-        report(energy_dyadic_objective(a.step,a.buffer,a.cap,a.growth,a.period,table))
+        report(energy_dyadic_objective(a.step,a.buffer,a.cap,a.growth,a.period,table,a.plaquette))
     elif a.cmd == "wilson-dyadic-anchor":
         report(wilson_dyadic_anchor(a.beta,a.period,a.lag))
     elif a.cmd == "phase-coverage":
