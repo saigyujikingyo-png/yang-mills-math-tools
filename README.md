@@ -207,6 +207,17 @@ On the short-distance scaling measure of the spatially smeared stress trace, \(s
 
 For the positive-square test at \(a=3/4\), the first crossing above one in this spatial trace scaling law occurs at degree 12 with \(Y_{12}=1.7042839\ldots\). For the point trace replace the power 5 by 8. Its first crossing occurs at degree 19 with \(Y_{19}=1.5772217\ldots\). At these fixed orders the strict margins carry to sufficiently small positive physical \(h\). The accessible energy window is \(0<E<\log(4/3)/h\). The same command can be used at fixed \(h\) as new vacuum word correlations become available. [Moment and interval certificate code](math_tools/tool.py)
 
+### A single point energy-density source
+
+The working reduction for Ward-normalized \(T_{00}\) uses the bounds \(\Delta\le m_{00}\le2\Delta\) and the buffered energy law proportional to \(e^{-hE}E^5F(E)dE\) with \(F\) nonnegative and nondecreasing. With \(d\) fixed time differences the reference moments at \(F=1\) are \(\sum_{i=0}^{2d}(-1)^i {2d\choose i}(1+j+i)^{-6}\). At \(a=3/4\), tilting both laws by \(xU_{n-1}(2x/a-1)^2\) shows that a reference \(Y_n<1\) implies the same strict sign for the physical point source. This follows from \(1-T_n^2=4x(a-x)U_{n-1}^2/a^2\) with the polynomials evaluated at \(2x/a-1\). Exact arithmetic verifies all consecutive signs through degrees **13, 16, 19, 21, 27, 32 and 42** for fixed depths **1, 2, 3, 4, 6, 8 and 12** respectively, at every fixed \(h>0\). Depth 12 gives reference values 0.609108 at degree 42 and 1.076166 at 43. The sign of the true degree-43 measurement remains open.
+
+Sublinear depth \(d_n=o(n)\) preserves the fixed-source exponential threshold. Any fixed band \(a<b<c<1\) of positive mass loses at most a subexponential factor \((1-c)^{2d_n}\) in its lower bound. Linear depth requires a new threshold. For the uniform gapless law on \([0,1]\), \(d_n=n\) gives a square bounded by \(1+(2n+1)(3/4)^{2n}\). For the point energy density, its interval support allows a separate calibration. Set \(d_n/n\to p/q\) and \(x_0=a(r+1)^2/(4r)<1\). If \(x_0\) belongs to that support, the \(2n\)-th root growth of the normalized square is at least \(r(1-x_0)^{p/q}\) in the limit inferior. With \(d_{4k}=k,\ r=12/5,\ x_0=289/320\), its fourth power exceeds \((4/3)^4\). An independently proved upper growth rate of \(4/3\) on any unbounded subsequence would give \(\Delta>\log(320/289)/(2h)\). [Exact comparisons and gapless controls](math_tools/test_math_tools.py) · [Lean arithmetic](math_tools/lean/Audit.lean)
+
+~~~bash
+python3 -B math_tools/tool.py energy-square-depth 12 43
+python3 -B math_tools/tool.py energy-depth-rate --slope 1/4 --radius 12/5 --rate-upper 4/3
+~~~
+
 ## Reproduce numerical checks
 
 The optional numerical programs use NumPy, SciPy and mpmath. The pinned versions were tested with Python 3.12. A strict analytical upper bound for the relative short-period trace loss at β = 2.299188, spatial size 6³, temporal size 8 and cutoff j < 40 lies below 4.70 × 10⁻¹⁵. The Lean example uses this upper bound as an explicit hypothesis. Computing the truncated purity requires additional information.
