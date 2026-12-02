@@ -59,6 +59,31 @@ class CertificateTests(unittest.TestCase):
 
 
 class OrbitMergeTests(unittest.TestCase):
+    def test_matched_third_block_with_integer_power_witnesses(self):
+        # Each radical is bounded directly by raising both sides to integer powers.
+        # The first two inputs are the archived short-circle event, independent of
+        # the direct three-block bridge event. Values in these rows are exact decimals.
+        rows = [
+            ("0.08047508836654603", "0.901290885261", "0.112815201450", "0.017559876063",
+             "0.002733224277", "2.197762673183", "0.974729063507", "0.74769565"),
+            ("0.10815921120497521", "0.868275820873", "0.116857073016", "0.018620889136",
+             "0.002967193199", "2.003803600876", "0.974580294330", "0.74768462"),
+        ]
+        for row in rows:
+            purity, shift, e1, e2, e3, thermal, orbit, claimed = map(F, row)
+            alpha = (1-shift)/12
+            self.assertLessEqual(4*alpha, F(10, 13)*purity)
+            self.assertLess(alpha, F(1, 16))
+            self.assertGreater(purity, 8*alpha**2)
+            cap16 = alpha**16*(1-8*alpha)**10/(purity-8*alpha**2)**13
+            for end, en in [(3, e1), (5, e2), (7, e3)]:
+                self.assertGreaterEqual(en**48, F(27, 8)**24 * cap16**end)
+            self.assertGreaterEqual(thermal**16 * purity**5, 1)
+            self.assertGreaterEqual((9*orbit**2-8)**3, (4*alpha/purity)**2)
+            predecessor = (thermal+e1+2*e2)/4
+            cross = F(5, 6)*e3**2 + F(25, 144)*e3*predecessor
+            self.assertGreaterEqual(F(3, 4)-4*(2*cross+(e3*orbit)**2), claimed)
+
     def test_concentrated_pairs_attain_the_cyclic_envelope(self):
         for weights in [(1, 1, 0), (5, 2, 1), (1, 0, 0, 0), (3, 2, 1, 5, 4)]:
             n = len(weights)
