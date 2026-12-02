@@ -59,6 +59,18 @@ class CertificateTests(unittest.TestCase):
 
 
 class ExchangeParityTests(unittest.TestCase):
+    def test_one_time_neighbor_has_volume_independent_variance_loss(self):
+        radius = F(1, 30000)
+        for beta, gap in [(F("2.299188"), F("0.0235390642")), (F("2.510363"), F("0.0217469430"))]:
+            original = tool.wilson_face_moments(beta, [5*beta]*4, 1)
+            switched = tool.wilson_face_moments(beta, [5*beta, 3*beta, 5*beta, 5*beta], 1)
+            self.assertGreaterEqual(F(original["mean"][0]) - F(switched["mean"][1]), gap)
+            self.assertGreater(gap-120*beta*radius, F(1, 100))
+            self.assertLess(12*beta, 31)
+        self.assertLess(3**31, 10**15)
+        self.assertGreater(radius**3/16, F(1, 10**15))
+        self.assertGreater(F(1, 2)*F(1, 100)**2 * F(1, 10**30)**61, F(1, 10**1835))
+
     def test_four_link_conditional_moments_against_angular_quadrature(self):
         self.assertEqual(tool.wilson_face_moments(0, [0]*4, 0), {"mean": ["0", "0"], "second_moment": ["1/4", "1/4"]})
         beta, strengths, alignment = 2, [2, 4, 5, 6], F(-2, 3)
