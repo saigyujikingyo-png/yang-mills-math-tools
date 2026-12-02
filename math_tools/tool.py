@@ -443,7 +443,8 @@ def spectral_window(q, purity_lower, combination_lower=None, correlator_bounds=N
             "window_weight_lower": str(max(Fraction(0), vacuum_lower / cap))}
 
 
-def spectral_band_upper(transfer_band, start, period, curvature_upper, vacuum_prob_lower=None):
+def spectral_band_upper(transfer_band, start, period, curvature_upper, vacuum_prob_lower=None,
+                        *, sharp=False):
     """Bound the closed-band vacuum weight times its Gibbs probability on one circle."""
     low, high = map(Fraction, transfer_band)
     upper = Fraction(curvature_upper)
@@ -454,7 +455,11 @@ def spectral_band_upper(transfer_band, start, period, curvature_upper, vacuum_pr
     if upper < 0:
         raise ValueError("真实二阶差分非负，所给上界不能为负。")
     reflected_step = period - start - 2
-    kernel_floor = (low**start + low**reflected_step) * (1-high)**2
+    if sharp:
+        # The paired kernel is log-concave in hE for these integer time steps.
+        kernel_floor = min((x**start + x**reflected_step) * (1-x)**2 for x in (low, high))
+    else:
+        kernel_floor = (low**start + low**reflected_step) * (1-high)**2
     weighted_upper = min(Fraction(1), upper / kernel_floor)
     vacuum_upper = None
     if vacuum_prob_lower is not None:
@@ -549,6 +554,7 @@ def main():
     band.add_argument("--curvature-upper", required=True, type=fraction_arg,
                       help="对整体差分 C(t)−2C(t+h)+C(t+2h) 的上界")
     band.add_argument("--vacuum-prob-lower", type=fraction_arg, help="可由同扇区 Gibbs 纯度提供")
+    band.add_argument("--sharp", action="store_true", help="使用闭带两个端点给出的精确核下确界")
     coverage = sub.add_parser("phase-coverage", help="用同相四点矩给出低能相所占概率下界")
     coverage.add_argument("--mean-lower", required=True, type=fraction_arg)
     coverage.add_argument("--same-phase-second-upper", required=True, type=fraction_arg)
@@ -569,7 +575,7 @@ def main():
         report(thermal_geometry(a.q, a.period_over_h, a.start_over_h))
     elif a.cmd == "spectral-band-upper":
         report(spectral_band_upper(a.transfer_band, a.start_step, a.period_steps, a.curvature_upper,
-                                   a.vacuum_prob_lower))
+                                   a.vacuum_prob_lower, sharp=a.sharp))
     elif a.cmd == "phase-coverage":
         report(phase_coverage(a.mean_lower, a.same_phase_second_upper))
     elif a.cmd == "offcenter-block":

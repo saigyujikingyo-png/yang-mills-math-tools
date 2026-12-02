@@ -89,6 +89,22 @@ class SpectralWindowTests(unittest.TestCase):
             with self.assertRaises(ValueError):
                 tool.spectral_band_upper(*bad)
 
+    def test_sharp_band_floor_including_both_possible_endpoints(self):
+        band = (F(2, 3), F(3, 4))
+        for start, period in [(0, 3), (1, 6), (5, 12), (7, 20), (1, 22)]:
+            other = period - start - 2
+            def kernel(x):
+                return (x**start + x**other) * (1-x)**2
+            given = tool.spectral_band_upper(band, start, period, 0, sharp=True)
+            floor = F(given["paired_kernel_lower"])
+            self.assertEqual(floor, min(map(kernel, band)))
+            for j in range(61):
+                self.assertLessEqual(floor, kernel(band[0] + (band[1]-band[0])*j/60))
+        report = call("spectral-band-upper", "--transfer-band", "2/3", "3/4", "--start-step", "1",
+                      "--period-steps", "6", "--curvature-upper", "0.0004345217", "--sharp")
+        self.assertEqual(report.returncode, 0, report.stderr)
+        self.assertEqual(json.loads(report.stdout)["paired_kernel_lower"], "75/1024")
+
     def test_time_reflection_blocks_short_circles(self):
         report = call("thermal-geometry", "--q", "1/2", "--period-over-h", "6", "--start-over-h", "1")
         self.assertEqual(report.returncode, 0, report.stderr)
