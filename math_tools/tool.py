@@ -443,6 +443,28 @@ def spectral_window(q, purity_lower, combination_lower=None, correlator_bounds=N
             "window_weight_lower": str(max(Fraction(0), vacuum_lower / cap))}
 
 
+def spectral_band_upper(transfer_band, start, period, curvature_upper, vacuum_prob_lower=None):
+    """Bound the closed-band vacuum weight times its Gibbs probability on one circle."""
+    low, high = map(Fraction, transfer_band)
+    upper = Fraction(curvature_upper)
+    if not 0 < low <= high < 1 or start < 0 or start + 2 >= period:
+        raise ValueError("需要 0 < X_MIN ≤ X_MAX < 1，n ≥ 0，且 n+2 < N。")
+    if upper < 0:
+        raise ValueError("真实二阶差分非负，所给上界不能为负。")
+    reflected_step = period - start - 2
+    kernel_floor = (low**start + low**reflected_step) * (1-high)**2
+    weighted_upper = min(Fraction(1), upper / kernel_floor)
+    vacuum_upper = None
+    if vacuum_prob_lower is not None:
+        probability = Fraction(vacuum_prob_lower)
+        if not 0 < probability <= 1:
+            raise ValueError("同一扇区的真空概率下界须在 (0,1] 中。")
+        vacuum_upper = str(min(Fraction(1), weighted_upper / probability))
+    return {"paired_kernel_lower": str(kernel_floor),
+            "gibbs_weighted_vacuum_band_upper": str(weighted_upper),
+            "vacuum_band_upper": vacuum_upper}
+
+
 def phase_coverage(mean_lower, same_phase_second_upper):
     """Lower-bound the probability of phases with a positive-energy window."""
     mean_lower, second_upper = Fraction(mean_lower), Fraction(same_phase_second_upper)
@@ -517,6 +539,14 @@ def main():
     geometry.add_argument("--q", required=True, type=fraction_arg)
     geometry.add_argument("--period-over-h", required=True, type=fraction_arg, help="热周期 T 除以时距步长 h")
     geometry.add_argument("--start-over-h", required=True, type=fraction_arg, help="首个时距 t 除以步长 h")
+    band = sub.add_parser("spectral-band-upper", help="用同圆热关联的二阶差分上控真空谱带权重")
+    band.add_argument("--transfer-band", nargs=2, required=True, type=fraction_arg,
+                      metavar=("X_MIN", "X_MAX"), help="闭区间变量 x=exp(−hE)")
+    band.add_argument("--start-step", type=int, required=True, help="首个时距 t/h")
+    band.add_argument("--period-steps", type=int, required=True, help="热周期 T/h")
+    band.add_argument("--curvature-upper", required=True, type=fraction_arg,
+                      help="对整体差分 C(t)−2C(t+h)+C(t+2h) 的上界")
+    band.add_argument("--vacuum-prob-lower", type=fraction_arg, help="可由同扇区 Gibbs 纯度提供")
     coverage = sub.add_parser("phase-coverage", help="用同相四点矩给出低能相所占概率下界")
     coverage.add_argument("--mean-lower", required=True, type=fraction_arg)
     coverage.add_argument("--same-phase-second-upper", required=True, type=fraction_arg)
@@ -535,6 +565,9 @@ def main():
                                midpoint=a.midpoint))
     elif a.cmd == "thermal-geometry":
         report(thermal_geometry(a.q, a.period_over_h, a.start_over_h))
+    elif a.cmd == "spectral-band-upper":
+        report(spectral_band_upper(a.transfer_band, a.start_step, a.period_steps, a.curvature_upper,
+                                   a.vacuum_prob_lower))
     elif a.cmd == "phase-coverage":
         report(phase_coverage(a.mean_lower, a.same_phase_second_upper))
     elif a.cmd == "offcenter-block":
