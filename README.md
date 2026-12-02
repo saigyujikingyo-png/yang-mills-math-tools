@@ -2,6 +2,8 @@
 
 [三张工具卡、原场与论文对照](research/math_tools/handoffs/2026-12-02/wilson-return-review/README.md) · [离线复算包](research/math_tools/handoffs/2026-12-02/wilson-return-review.zip)
 
+[原 Wilson 在偶点蜂巢的精确表示与反射相对误差](research/math_tools/handoffs/2026-12-02/wilson-return-review/STAR.md) · [首返回稿复核](research/math_tools/handoffs/2026-12-02/wilson-return-review/CHAT-REVIEW.md) · [离线补包](research/math_tools/handoffs/2026-12-02/wilson-star-supplement.zip)
+
 # 各向同性 Wilson 真空的紧低能窗与跨尺度判据
 
 [三张双向工具卡、原场复算和公开来源](research/math_tools/handoffs/2026-12-02/wilson-window-scale/README.md) · [原始链与有理环行离线包](research/math_tools/handoffs/2026-12-02/wilson-window-scale.zip)

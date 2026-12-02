@@ -65,6 +65,63 @@ def bridge(z,slack,floor):
             "transfer_endpoint_upper":str(1/radius)}
 
 
+def sharp_prefix(scale):
+    """Positive four-atom spectra attaining the limiting order-three Lipschitz constant."""
+    from math import prod
+    if scale <= 4:
+        raise ValueError("scale must be an integer greater than four")
+    nodes = [1-F(i,scale) for i in range(1,5)]
+    direction = []
+    for x in nodes:
+        def cardinal(t):
+            return prod((t-y)/(x-y) for y in nodes if y != x)
+        direction.append(cardinal(F(0))-cardinal(F(-1)))
+    eps = 1/(4*max(map(abs,direction)))
+    def moments(sign):
+        weights = [F(1,4)+sign*eps*w/2 for w in direction]
+        assert min(weights) >= F(1,8) and sum(weights) == 1
+        return [sum(w*x**k for w,x in zip(weights,nodes,strict=True)) for k in range(4)]
+    plus, minus = moments(1), moments(-1)
+    assert [x-y for x,y in zip(plus,minus,strict=True)] == [0,eps,-eps,eps]
+    ratio = (returns(plus)[3]-returns(minus)[3])/eps
+    assert ratio <= 4
+    return {"scale":scale,"nodes":[str(x) for x in nodes],"moment_error":str(eps),
+            "return3_ratio":str(ratio),"return3_ratio_approx":float(ratio)}
+
+
+def block_control():
+    """Exact noncommuting two-source example for the common Ward compression bound."""
+    def positive(matrix):
+        a = matrix
+        while a:
+            if a[0][0] <= 0:
+                return False
+            a = [[a[i][j]-a[i][0]*a[0][j]/a[0][0] for j in range(1,len(a))]
+                 for i in range(1,len(a))]
+        return True
+    def defect(x, matrix):
+        return [[x*int(i==j)-entry for j,entry in enumerate(row)] for i,row in enumerate(matrix)]
+    top = [[F(1,2),F(1,12)],[F(1,12),F(1,3)]]
+    b = [F(1,8),F(1,10)]
+    d, delta = F(1,4), F(2,5)
+    transfer = [[*row, b[i]] for i,row in enumerate(top)] + [[*b,d]]
+    second = [[x*y for y in b] for x in b]
+    commutator = sum(top[0][i]*second[i][1]-second[0][i]*top[i][1] for i in range(2))
+    total = [[top[i][j]+second[i][j]/(1-d) for j in range(2)] for i in range(2)]
+    endpoint = 1-delta*(1-d)
+    assert commutator != 0 and positive(transfer) and positive(defect(1,transfer))
+    assert positive(defect(1-delta,total)) and positive(defect(endpoint,transfer))
+    green_inverse = defect(1,total)
+    det = green_inverse[0][0]*green_inverse[1][1]-green_inverse[0][1]**2
+    trace_green = (green_inverse[0][0]+green_inverse[1][1])/det
+    from_diagonals = 1/(trace_green-1)
+    assert positive(defect(1-from_diagonals,total))
+    assert 1-F(1,2)*(1-F(1,3)) == F(2,3)
+    return {"return_block_dimension":2, "commutator_01":str(commutator), "d":str(d),
+            "joint_Ward_slack_lower":str(delta), "transfer_top_upper":str(endpoint),
+            "joint_Ward_slack_from_diagonal_Green_only":str(from_diagonals)}
+
+
 def exact_checks():
     examples = []
     N=14
@@ -176,7 +233,8 @@ def box(data_dir):
 
 if __name__=="__main__":
     parser=argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("task",choices=("check","thin","box","prefix","bridge"))
+    parser.add_argument("task",choices=("check","thin","box","prefix","bridge","sharp","block"))
+    parser.add_argument("--scale",type=int,default=1000)
     parser.add_argument("--moments",nargs="+",type=F)
     parser.add_argument("--radius",type=F,default=F(3,2))
     parser.add_argument("--error",type=F,default=F(0))
@@ -187,6 +245,10 @@ if __name__=="__main__":
     args=parser.parse_args()
     if args.task=="check":
         exact_checks()
+    elif args.task=="sharp":
+        print(json.dumps(sharp_prefix(args.scale),indent=2))
+    elif args.task=="block":
+        print(json.dumps(block_control(),indent=2))
     elif args.task=="thin":
         ultrathin()
     elif args.task=="prefix":

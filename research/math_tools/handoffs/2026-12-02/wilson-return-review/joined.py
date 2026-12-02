@@ -101,3 +101,12 @@ def separator(gram,value,t=F(1,128)):
     norm0=at(6,6)-2*at(6,1)+at(1,1)
     norm2=at(8,8)-2*at(8,1)+at(1,1)
     return norm0+norm2-2*t*(at(0,1)-at(1,1))+t*t*(at(0,0)+at(1,1))
+
+
+if __name__ == "__main__":
+    names = legs()
+    inner = {w for row in joined_geometry() for w in row}
+    full = {half_pair(a,b,4) for a in [(),*names] for b in [(),*names]}
+    extra = {(), reduced((1,4,-1,-4)), reduced((1,2,-1,-2))}
+    assert len(inner) == 83 and full-inner == extra and len(full) == 86
+    print(f"18-leg subblock: {len(inner)} words; complete 19-leg Gram: {len(full)} words")
