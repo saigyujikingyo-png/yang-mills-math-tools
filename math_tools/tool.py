@@ -1476,6 +1476,24 @@ def main():
     trdata = trace_test.add_mutually_exclusive_group(required=True)
     trdata.add_argument("--trace-readings", nargs=2, type=fraction_arg, metavar=("AT_16H_UPPER","AT_32H_LOWER"))
     trdata.add_argument("--contrast-lower", type=fraction_arg, help="同相 CΘ(32h)−CΘ(16h)/2048 的联合下界")
+    dyadic = sub.add_parser("energy-dyadic", help="由原场的倍距配对、锚点和可选的无界曲率假设给出谱边")
+    dyadic.add_argument("path", help="联合区间的 JSON 文件，或 - 读标准输入")
+    dyadic.add_argument("--first-time", type=fraction_arg, default=1)
+    dyadic.add_argument("--tail", type=fraction_arg, nargs=2, metavar=("K","L"),
+                        help="假设从指定层起所有未来曲率比分别至多 K·L^i")
+    dyadic.add_argument("--tail-start", type=int, default=0)
+    dyadic.add_argument("--thermal", action="store_true", help="仅给同一热圆内的有限诊断")
+    objective = sub.add_parser("energy-dyadic-objective", help="生成三份独立同相副本的 Wilson 传播目标与锚点")
+    objective.add_argument("--step", type=int, required=True)
+    objective.add_argument("--buffer", type=int, default=1, help="正时间缓冲总长和一次时间差的固定步长")
+    objective.add_argument("--cap", type=fraction_arg, required=True)
+    objective.add_argument("--growth", type=fraction_arg, default=1)
+    objective.add_argument("--period", type=int)
+    objective.add_argument("--loop-table", help="可选的逐时距单迹展开 JSON，或 - 读标准输入")
+    anchor = sub.add_parser("wilson-dyadic-anchor", help="用原 SU(2) 热浴和周期热谱同时约束倍距方环配对差")
+    anchor.add_argument("--beta", type=fraction_arg, required=True)
+    anchor.add_argument("--period", type=int, default=12)
+    anchor.add_argument("--lag", type=int, default=1)
     coverage = sub.add_parser("phase-coverage", help="用同相四点矩给出低能相所占概率下界")
     coverage.add_argument("--mean-lower", required=True, type=fraction_arg)
     coverage.add_argument("--same-phase-second-upper", required=True, type=fraction_arg)
@@ -1535,6 +1553,17 @@ def main():
         report(energy_range_test(json.loads(data,parse_float=Fraction),a.budget,a.penalty,a.probe,a.vertex_budget))
     elif a.cmd == "energy-range-trace":
         report(energy_range_trace(a.energy_norm_upper,a.contrast_lower,a.trace_readings))
+    elif a.cmd == "energy-dyadic":
+        data = sys.stdin.read() if a.path == "-" else Path(a.path).read_text()
+        report(energy_dyadic(json.loads(data,parse_float=Fraction),a.first_time,a.tail,a.tail_start,a.thermal))
+    elif a.cmd == "energy-dyadic-objective":
+        table = None
+        if a.loop_table is not None:
+            data = sys.stdin.read() if a.loop_table == "-" else Path(a.loop_table).read_text()
+            table = json.loads(data,parse_float=Fraction)
+        report(energy_dyadic_objective(a.step,a.buffer,a.cap,a.growth,a.period,table))
+    elif a.cmd == "wilson-dyadic-anchor":
+        report(wilson_dyadic_anchor(a.beta,a.period,a.lag))
     elif a.cmd == "phase-coverage":
         report(phase_coverage(a.mean_lower, a.same_phase_second_upper))
     elif a.cmd == "offcenter-block":
