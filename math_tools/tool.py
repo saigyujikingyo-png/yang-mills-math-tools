@@ -9,6 +9,7 @@ import subprocess
 import sys
 import time
 from fractions import Fraction
+from itertools import product
 from math import ceil, comb, factorial, floor, isqrt, prod
 from pathlib import Path
 
@@ -546,6 +547,106 @@ def positive_semidefinite(matrix):
     return True
 
 
+def check_moment_cone(s):
+    order = len(s)-1
+    size = order//2+1
+    if order % 2:
+        tests = [(size, lambda j: s[j+1]), (size, lambda j: s[j]-s[j+1])]
+    else:
+        tests = [(size, lambda j: s[j]), (size-1, lambda j: s[j+1]-s[j+2])]
+    for count, entry in tests:
+        if not positive_semidefinite([[entry(i+j) for j in range(count)] for i in range(count)]):
+            raise ValueError("输入违反 [0,1] 上的矩正性；原始热能差或含噪中心值须单独处理")
+
+
+def transfer_strip(intervals, threshold, probe=None, vertex_budget=256):
+    """Check a finite translated strip, or a soft trial state, on simultaneous moment bounds."""
+    rho = Fraction(threshold)
+    bounds = [tuple(map(Fraction, pair)) for pair in intervals]
+    if not 0 < rho < 1 or len(bounds) < 2 or len(bounds) % 2:
+        raise ValueError("需要 0 < ρ < 1 和 s₀ 至 s₂ᵣ₋₁ 的偶数个联合区间")
+    if any(len(b) != 2 or b[0] > b[1] for b in bounds) or bounds[0][1] <= 0:
+        raise ValueError("各矩需要有序的双端区间，零阶质量的上界须为正")
+    if type(vertex_budget) is not int or vertex_budget < 0:
+        raise ValueError("顶点检查预算应为非负整数")
+    middle = [(lo+hi)/2 for lo, hi in bounds]
+    error = [(hi-lo)/2 for lo, hi in bounds]
+    if not any(error):
+        check_moment_cone(middle)
+    size = len(bounds)//2
+    if probe is not None:
+        probe = list(map(Fraction, probe))
+        if len(probe) > size or not any(probe):
+            raise ValueError("反向测试需要非零且次数小于时间平移数的多项式")
+
+    def product_coeff(p, q):
+        c = [Fraction(0)]*(len(p)+len(q)-1)
+        for i, a in enumerate(p):
+            for j, b in enumerate(q):
+                c[i+j] += a*b
+        return c
+
+    def contrast(p, q):
+        c = product_coeff(p, q)
+        return [rho*a-b for a,b in zip([*c,0], [0,*c])]
+
+    def value(c, data):
+        return sum(a*b for a,b in zip(c, data))
+
+    # Monic center polynomials keep exact rank even for a singular midpoint.
+    basis, norms = [], []
+    for n in range(size):
+        p = [Fraction(0)]*n+[Fraction(1)]
+        for q, norm in zip(basis, norms):
+            if norm > 0:
+                ratio = value(contrast(p,q), middle)/norm
+                for i, a in enumerate(q):
+                    p[i] -= ratio*a
+        basis.append(p)
+        norms.append(value(contrast(p,p), middle))
+    answer = {"translates": size, "threshold": str(rho)}
+    for p in ([probe] if probe is not None else [])+basis:
+        c = contrast(p,p)
+        gain = -value(c,middle)-value(list(map(abs,c)),error)
+        if gain > 0:
+            square = product_coeff(p,p)
+            norm_hi = value(square,middle)+value(list(map(abs,square)),error)
+            if norm_hi <= 0:
+                raise ValueError("区间与正的测试词范数不相容")
+            ratio = rho+gain/norm_hi
+            if ratio > 1:
+                raise ValueError("区间与 [0,1] 上的谱支撑不相容")
+            weight = gain/((1-rho)*sum(map(abs,p))**2)
+            word_count = max(0, weight.denominator.bit_length()-weight.numerator.bit_length())
+            if 2**word_count*weight <= 1:
+                word_count += 1
+            return {**answer, "status": "soft_word", "polynomial": list(map(str,p)),
+                    "contrast_lower": str(gain), "transfer_mean_lower": str(ratio),
+                    "soft_weight_lower": str(weight),
+                    "h2_normalized_energy_squared_upper_after_half_step": str((1-ratio)/ratio),
+                    "sufficient_prefix_if_geometric_dense_mixture": word_count}
+    lower = []
+    for i, p in enumerate(basis):
+        row = [contrast(p,q) for q in basis]
+        central = [value(c,middle) for c in row]
+        central[i] -= sum(value(list(map(abs,c)),error) for c in row)
+        lower.append(central)
+    method = None
+    if positive_semidefinite(lower):
+        method = "matrix_interval_bound"
+    elif 2**sum(e > 0 for e in error) <= vertex_budget:
+        choices = [(lo,) if lo == hi else (lo,hi) for lo,hi in bounds]
+        def positive_vertex(s):
+            return positive_semidefinite([[rho*s[i+j]-s[i+j+1] for j in range(size)] for i in range(size)])
+        if all(positive_vertex(s) for s in product(*choices)):
+            method = "all_box_vertices"
+    if method:
+        return {**answer, "status": "finite_strip_upper", "certificate": method,
+                "visible_pivot_lower_if_independent": str(1-rho),
+                "visible_step_squared_upper_if_independent": str(rho**2/(4*(1-rho)))}
+    return {**answer, "status": "unresolved"}
+
+
 def transfer_hardy(moments, growth=2, uniform_upper=None, block_length=1, factor_bounds=None):
     """Finite resistance tests on exact moments of the vacuum transfer x=exp(-hE)."""
     s = list(map(Fraction, moments))
@@ -556,13 +657,7 @@ def transfer_hardy(moments, growth=2, uniform_upper=None, block_length=1, factor
         raise ValueError("枢轴窗口长度需为正整数")
     order = len(s)-1
     size = order//2+1
-    if order % 2:
-        tests = [(size, lambda j: s[j+1]), (size, lambda j: s[j]-s[j+1])]
-    else:
-        tests = [(size, lambda j: s[j]), (size-1, lambda j: s[j+1]-s[j+2])]
-    for count, entry in tests:
-        if not positive_semidefinite([[entry(i+j) for j in range(count)] for i in range(count)]):
-            raise ValueError("输入违反 [0,1] 上的矩正性；原始热能差或含噪中心值须单独处理")
+    check_moment_cone(s)
     prefix, resist, masses, pivots = [], [], [], []
     previous, polynomial, previous_norm = [], [Fraction(1)], Fraction(1)
     closed = False
@@ -905,6 +1000,11 @@ def main():
     hardy.add_argument("--block-length", type=int, default=1, help="连续枢轴乘积的固定窗口长度 K")
     hardy.add_argument("--all-factor-bounds", nargs=3, type=fraction_arg, metavar=("B", "L", "Q"),
                        help="另已证明对所有阶成立的枢轴下界、单步和 K 步乘积上界")
+    strip = sub.add_parser("transfer-strip", help="用联合时间矩区间证明有限子空间收缩或提取低能试词")
+    strip.add_argument("path", help="从零阶开始的有理区间对 JSON，或 - 表示标准输入")
+    strip.add_argument("--threshold", type=fraction_arg, required=True)
+    strip.add_argument("--probe", nargs="+", type=fraction_arg, help="反向试词，按幂升序列系数")
+    strip.add_argument("--vertex-budget", type=int, default=256, help="回退核对联合矩盒的最多顶点数")
     coverage = sub.add_parser("phase-coverage", help="用同相四点矩给出低能相所占概率下界")
     coverage.add_argument("--mean-lower", required=True, type=fraction_arg)
     coverage.add_argument("--same-phase-second-upper", required=True, type=fraction_arg)
@@ -943,6 +1043,9 @@ def main():
         report(casimir_coercivity(a.uniform_margin))
     elif a.cmd == "transfer-hardy":
         report(transfer_hardy(a.moments, a.growth, a.all_windows_upper, a.block_length, a.all_factor_bounds))
+    elif a.cmd == "transfer-strip":
+        data = sys.stdin.read() if a.path == "-" else Path(a.path).read_text()
+        report(transfer_strip(json.loads(data, parse_float=Fraction), a.threshold, a.probe, a.vertex_budget))
     elif a.cmd == "phase-coverage":
         report(phase_coverage(a.mean_lower, a.same_phase_second_upper))
     elif a.cmd == "offcenter-block":
