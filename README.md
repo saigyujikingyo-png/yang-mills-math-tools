@@ -1,3 +1,7 @@
+# 第 341 阶段的单锚点上限和低能窗判据
+
+[两张工具卡、数学推导与公开来源](research/math_tools/handoffs/2026-12-02/gap-methods-341/README.md) · [离线包、原链和 Wilson 环编译器](research/math_tools/handoffs/2026-12-02/gap-methods-341.zip)
+
 # OpenAI 与 Anthropic 数学研究方法工具包
 
 [下载可离线运行的 ZIP](research/math_tools/handoffs/2026-12-02/openai-anthropic-math-methods.zip) · [十一张操作卡、可运行工具与双向谱检验](research/math_tools/handoffs/2026-12-02/model-methods-round2/README.md) · [主控回件](research/math_tools/handoffs/2026-12-02/model-methods-round2/MAIN_RETURN.md) · [工具侧回件](research/math_tools/handoffs/2026-12-02/model-methods-round2/TOOL_RETURN.md)

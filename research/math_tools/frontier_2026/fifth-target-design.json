@@ -1,0 +1,17 @@
+{
+  "purpose": "A fresh independent run targeted at the sign of the complete finite-box functional after the seven-contrast confirmation included zero for that functional",
+  "spatial_length": 4,
+  "time_period": 12,
+  "beta": "574797/250000",
+  "chains": 32,
+  "frames_per_chain": 800,
+  "warmup_sweeps": 1500,
+  "outer_stride": 12,
+  "slab_sweeps": 256,
+  "seed_base": 990384771235109,
+  "cold_and_hot": "even indices cold and odd indices Haar",
+  "family": ["L"],
+  "two_sided_family_alpha": 0.05,
+  "primary_estimator": "per chain form (3 W2 - 30 W3 + 83 W4 - 88 W5 + 32 W6)/12 from split slabs, with the same middle-origin rule as the pilot; report the two-sided Student interval over 32 chain means without pooling previous samples",
+  "secondary": "Show all six raw and split-slab means and the separate fifth-lag contrasts descriptively."
+}

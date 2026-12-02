@@ -1,0 +1,17 @@
+{
+  "purpose": "Matched isotropic bare shear on two longer time circles; measure the time-differenced Ward stencil before forming any ratio",
+  "spatial_length": 4,
+  "periods": [24, 48],
+  "beta": "574797/250000",
+  "chains_per_period": 16,
+  "frames_per_chain": 320,
+  "warmup_sweeps": 1200,
+  "outer_stride": 12,
+  "slab_sweeps": 192,
+  "seed_bases": {"24": 340198672764001, "48": 891651427660031},
+  "observable": "C(v) = W(v+1)-2W(v+2)+W(v+3), from opposite signed first differences on separated half circles",
+  "times_v": [1, 2, 3, 5, 9],
+  "dyadic_s": [1, 2, 4],
+  "family": "Ten two-sided whole-chain Student intervals on the five raw-scale C(v) means at the two periods jointly, Bonferroni 95 percent",
+  "report": "For each s, if the interval lower endpoint of C(1+s) and upper endpoints of C(1),C(1+2s) are positive, divide squared middle lower by the product of upper endpoints. Periodic bounds retain both thermal arcs. No extrapolation to vacuum."
+}
