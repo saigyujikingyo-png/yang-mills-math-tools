@@ -447,6 +447,8 @@ def spectral_band_upper(transfer_band, start, period, curvature_upper, vacuum_pr
     """Bound the closed-band vacuum weight times its Gibbs probability on one circle."""
     low, high = map(Fraction, transfer_band)
     upper = Fraction(curvature_upper)
+    if not isinstance(start, int) or not isinstance(period, int):
+        raise ValueError("n=t/h 和 N=T/h 必须是整数。")
     if not 0 < low <= high < 1 or start < 0 or start + 2 >= period:
         raise ValueError("需要 0 < X_MIN ≤ X_MAX < 1，n ≥ 0，且 n+2 < N。")
     if upper < 0:

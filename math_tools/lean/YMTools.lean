@@ -632,6 +632,33 @@ theorem phase_coverage_atom (score slope : R) (active : Bool) (hs : 0 ≤ slope)
     grind
 end
 
+/-- On a closed transfer band, bound both directions of each vacuum transition
+in a thermal second difference. Here k=n and r=N-n-2. -/
+theorem curvature_paired_floor (lo hi x : Rat) (k r : Nat)
+    (hl : 0 ≤ lo) (hlx : lo ≤ x) (hxh : x ≤ hi) (hh : hi ≤ 1) :
+    (lo^k + lo^r)*(1-hi)^2 ≤ (x^k + x^r)*(1-x)^2 := by
+  have hx : 0 ≤ x := Rat.le_trans hl hlx
+  have hpow (s : Nat) : lo^s ≤ x^s := by
+    induction s with
+    | zero => simp [Rat.pow_zero]
+    | succ s ih =>
+      have h1 := Rat.mul_le_mul_of_nonneg_right ih hl
+      have h2 := Rat.mul_le_mul_of_nonneg_left hlx (Rat.pow_nonneg (n := s) hx)
+      simpa only [Rat.pow_succ] using Rat.le_trans h1 h2
+  have hsq : (1-hi)^2 ≤ (1-x)^2 := by
+    have hf := Rat.mul_nonneg (show 0 ≤ hi-x by grind) (show 0 ≤ 2-hi-x by grind)
+    grind
+  have hsum : lo^k + lo^r ≤ x^k + x^r := by
+    have hk := hpow k
+    have hr := hpow r
+    grind
+  have hpos : 0 ≤ x^k + x^r := by
+    have hk := Rat.pow_nonneg (n := k) hx
+    have hr := Rat.pow_nonneg (n := r) hx
+    grind
+  exact Rat.le_trans (Rat.mul_le_mul_of_nonneg_right hsum (Rat.pow_nonneg (show 0 ≤ 1-hi by grind)))
+    (Rat.mul_le_mul_of_nonneg_left hsq hpos)
+
 /-- Summing the signed witnesses within the same phase gives a probability
 bound at every nonnegative slope. Both moments use the same rows and weights. -/
 theorem phase_coverage_finite {ι : Type} (rows : List ι) (weight score : ι → Rat)

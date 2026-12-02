@@ -9,6 +9,7 @@ import YMTools
 #print axioms YMTools.midpoint_pair_factor
 #print axioms YMTools.midpoint_kernel_cap
 #print axioms YMTools.midpoint_thermal_budget
+#print axioms YMTools.curvature_paired_floor
 #print axioms YMTools.phase_coverage_atom
 #print axioms YMTools.phase_coverage_finite
 
