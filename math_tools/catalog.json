@@ -169,25 +169,35 @@
       "assumes": "两体质量壳判据使用同一纯相中稠密局域时间差词的谱、两簇的同相因子化及能动量谱条件。移位判据在原等边 Wilson 圆上固定两个轴向物理移距，先在每个物理盒细化，再按原提取增加盒长 P。",
       "code": [
         "scalar/physical_phase_pressure.py",
-        "math_tools/tool.py"
+        "math_tools/tool.py",
+        "math_tools/lean/YMTools.lean"
       ],
       "gives": "两体壳量 Jᵢ(M)=0 当且仅当该相的谱阈值 Δᵢ≥M/2。移位路线取轴移和面对角移配分对普通配分的比 R₁₀、R₁₁。若混合亏量 1−2R₁₀+R₁₁ 在原提取上有物理指数 m>0，工作稿的局域场谱判据给出各支撑相 Δᵢ≥m。 相邻片字符投影通过整圆倾斜平均给另一项条件谱判据。",
-      "kind": "研究工作稿中的两项谱判据",
+      "kind": "研究工作稿中的谱判据与双向检验",
       "lean": [
-        "tilt_chord_budget"
+        "tilt_chord_budget",
+        "casimir_relative_margin",
+        "hardy_window_telescope",
+        "jacobi_pivot_square",
+        "schur_ratio_bound"
       ],
       "notes": [
         "methods/phase-test.md"
       ],
-      "open": "两体壳量在固定 M>0 的精确零，或混合亏量统一的正指数，均待证明。后者要求随物理周期增长的一串估计，并保留换圆代价。 分层倾斜证书需要真实整圆的均值下界。",
+      "open": "两体壳量的精确零、混合亏量的物理指数及倾斜均值下界均待证明。真空时间矩路线需要稠密去零能源在固定物理时距的全阶枢轴和窗口控制。反面需要在同一原极限得到归一能量趋零的试词序列。",
       "refs": [
         "october",
         "kinematics",
         "shifted-momentum",
         "tempering",
-        "exp-quadratic"
+        "exp-quadratic",
+        "miclo-hardy",
+        "jacobi-spectral",
+        "jacobi-code",
+        "support-moments",
+        "finite-wilson-bootstrap"
       ],
-      "title": "指定纯相的两体质量壳和移位热动量判据"
+      "title": "指定纯相的质量壳、移位热动量和真空时间矩判据"
     },
     "sampling": {
       "assumes": "固定同一 Wilson 圆的参考片和两端。端点字典的系数由训练样本冻结，在独立样本上计算 B(c)=cᵀm−cᵀMc/2。带内均方 Dₘ 使用条件平稳的起点、自伴热浴和 2m 步相关。早期 6³×24 复测另使用两组独立系综及单一标量方环。 双短臂阶段以同一元组固定两侧端点、参考片和分支，各臂独立抽取完整的精确前驱标记。",
@@ -569,6 +579,11 @@
       "https://leanprover-community.github.io/mathlib4_docs/Mathlib/Analysis/Complex/Exponential.html#Real.quadratic_le_exp_of_nonneg",
       "取 x=hY≥0，把实指数估计接到这里的有序环弦界。"
     ],
+    "finite-wilson-bootstrap": [
+      "Kazakov 与 Zheng，有限 N 的原格环方程和正性",
+      "https://arxiv.org/abs/2404.16925",
+      "SU(2) 单迹环方程为线性闭合方程，可为选定的有限反射配对寻求上下界。时距、词长和原极限的统一性仍需证明。"
+    ],
     "florentino": [
       "Florentino，二阶矩阵的同时共轭不变量",
       "https://arxiv.org/abs/math/0603049",
@@ -604,6 +619,16 @@
       "https://github.com/akio-tomiya/Gaugefields.jl/blob/556d63fde9e7cdd75d015dcb3a5f92117a6a5d6a/test/heatbath_su2_regressions.jl",
       "独立实现的核和归一约定可供复核，接入测量前须对齐 beta、面迹与几何。"
     ],
+    "jacobi-code": [
+      "SpectralMeasures.jl，结构化自伴算子的谱测度",
+      "https://github.com/JuliaApproximation/SpectralMeasures.jl",
+      "可用于常系数尾部的独立模型对照。Wilson 真场的尾部需要单独控制。"
+    ],
+    "jacobi-spectral": [
+      "Webb 与 Olver，Jacobi 算子的谱测度和计算",
+      "https://link.springer.com/article/10.1007/s00220-021-03939-w",
+      "用谱测度与 Jacobi 矩阵的对应构造有隙、无隙及共享任意长前缀的对照。"
+    ],
     "kinematics": [
       "Particle Data Group，两体相空间",
       "https://pdg.lbl.gov/2025/reviews/rpp2025-rev-kinematics.pdf",
@@ -623,6 +648,11 @@
       "Kalligiannaki 等，条件平均力的变分刻画",
       "https://arxiv.org/abs/1504.02152",
       "用条件期望作粗变量上的正交投影，可对照 Wilson 带中将作用力对内部链接积分的步骤。"
+    ],
+    "miclo-hardy": [
+      "Miclo，带权离散 Hardy 不等式，命题 1",
+      "https://perso.math.univ-toulouse.fr/miclo/files/2012/04/Hardy.pdf",
+      "带权路径最优常数与累积质量乘尾电阻之比在 1 至 4 之间。真空转移的路径系数需由原场矩求出。"
     ],
     "moments": [
       "十月提交，分离插入的统一界",
@@ -663,6 +693,11 @@
       "Giusti 与 Meyer，移位边界上的热动量分布",
       "https://arxiv.org/abs/1011.2727",
       "移位配分与普通配分的比值给热动量生成函数。其 SU(3) 数值可对照配分约定。"
+    ],
+    "support-moments": [
+      "Lasserre，用矩阵矩的广义特征值逼近谱支撑",
+      "https://arxiv.org/abs/1011.0138",
+      "提供有限时间平移子空间的矩判据。项目另做有理联合区间核验及反向试词提取。"
     ],
     "tempering": [
       "Neal，退火重要性抽样的中间分布",

@@ -617,14 +617,16 @@ def transfer_strip(intervals, threshold, probe=None, vertex_budget=256):
             if ratio > 1:
                 raise ValueError("区间与 [0,1] 上的谱支撑不相容")
             weight = gain/((1-rho)*sum(map(abs,p))**2)
-            word_count = max(0, weight.denominator.bit_length()-weight.numerator.bit_length())
-            if 2**word_count*weight <= 1:
-                word_count += 1
-            return {**answer, "status": "soft_word", "polynomial": list(map(str,p)),
+            result = {**answer, "status": "soft_word", "polynomial": list(map(str,p)),
                     "contrast_lower": str(gain), "transfer_mean_lower": str(ratio),
                     "soft_weight_lower": str(weight),
-                    "h2_normalized_energy_squared_upper_after_half_step": str((1-ratio)/ratio),
-                    "sufficient_prefix_if_geometric_dense_mixture": word_count}
+                    "h2_normalized_energy_squared_upper_after_half_step": str((1-ratio)/ratio)}
+            if weight <= 1:
+                word_count = max(0, weight.denominator.bit_length()-weight.numerator.bit_length())
+                if 2**word_count*weight <= 1:
+                    word_count += 1
+                result["sufficient_prefix_if_geometric_dense_mixture"] = word_count
+            return result
     lower = []
     for i, p in enumerate(basis):
         row = [contrast(p,q) for q in basis]

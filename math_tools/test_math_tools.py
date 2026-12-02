@@ -686,6 +686,41 @@ class VacuumTransferTests(unittest.TestCase):
         self.assertEqual(gapless[-1]-gapped[-1], F(1,8)**(2*cut)*(F(1,4)**2-F(1,8)**2))
         self.assertEqual(tool.transfer_hardy(gapped[:-1]), tool.transfer_hardy(gapless[:-1]))
 
+    def test_interval_strip_returns_a_contraction_a_soft_word_or_an_unresolved_box(self):
+        probe = [0, 1, -13, 36]
+        s = [F(1,(k+1)**5)-2*F(1,(k+2)**5)+F(1,(k+3)**5) for k in range(8)]
+        s = [x/s[0] for x in s]
+        def boxes(values, error):
+            return [(v-error,v+error) if k else (v,v) for k,v in enumerate(values)]
+        fixed = tool.transfer_strip(boxes(s[:6], F(0)), F(77,200))
+        self.assertEqual(fixed["status"], "finite_strip_upper")
+        self.assertEqual(F(fixed["visible_step_squared_upper_if_independent"]), F(5929,98400))
+        exact = tool.transfer_strip(boxes(s, F(0)), F(51,100), probe)
+        trial = tool.transfer_strip(boxes(s, F(1,10**12)), F(51,100), probe)
+        self.assertEqual(trial["status"], "soft_word")
+        self.assertEqual(trial["polynomial"], ["0","1","-13","36"])
+        self.assertLess(F(trial["transfer_mean_lower"]), F(exact["transfer_mean_lower"]))
+        self.assertEqual(F(exact["transfer_mean_lower"]), F(13053865051075,25585906031784))
+        self.assertEqual(tool.transfer_strip([(1,1),(0,1)], F(1,2))["status"], "unresolved")
+        # A proof at all vertices can succeed when the entrywise row bound loses the margin.
+        rectangle = [(1,1),(F(249,1000),F(251,1000)),(F(203,2000),F(207,2000)),
+                     (F(309,8000),F(421,8000))]
+        proof = tool.transfer_strip(rectangle,F(3,5))
+        self.assertEqual(proof["status"], "finite_strip_upper")
+        self.assertEqual(proof["certificate"], "all_box_vertices")
+        self.assertEqual(tool.transfer_strip(rectangle,F(3,5),vertex_budget=0)["status"], "unresolved")
+        # The normalized two-point law has positive tail and gives a known conditional word count.
+        s = [(F(1,4)**k+F(3,4)**k)/2 for k in range(4)]
+        small = tool.transfer_strip([(v,v) for v in s], F(1,2), [0,1])
+        self.assertEqual(F(small["soft_weight_lower"]), F(1,8))
+        self.assertEqual(small["sufficient_prefix_if_geometric_dense_mixture"], 4)
+        self.assertEqual(F(small["transfer_mean_lower"]), F(7,10))
+        with self.assertRaises(ValueError):
+            tool.transfer_strip([(1,1),(0,0),(1,1),(0,0)], F(1,2))
+        cli = call("transfer-strip", "-", "--threshold", "1/2", source='[[1,1],["1/4","1/4"]]')
+        self.assertEqual(cli.returncode, 0, cli.stderr)
+        self.assertEqual(json.loads(cli.stdout)["status"], "finite_strip_upper")
+
 
 class InventoryTests(unittest.TestCase):
     def test_sparse_stage_numbers_keep_cited_tools_separate_from_reviewed_cards(self):

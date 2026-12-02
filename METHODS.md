@@ -119,6 +119,6 @@
 - [从共边方格检验边界影响](methods/open-block.md)　受限几何的数值证书
 - [用中性电通量扇区覆盖局域场](methods/flux.md)　工作稿中的条件定理
 - [尺度反检验，过短的时间圆容纳很多激发](methods/mesoscopic.md)　工作稿中的适用范围障碍
-- [指定纯相的两体质量壳和移位热动量判据](methods/phase-test.md)　研究工作稿中的两项谱判据
+- [指定纯相的质量壳、移位热动量和真空时间矩判据](methods/phase-test.md)　研究工作稿中的谱判据与双向检验
 - [有限真空隙与钉端收缩仍可丢失到极限](methods/limit-counterexample.md)　工作稿中的正转移反例
 - [Wilson 格的端点探针、条件均方与双臂留存](methods/sampling.md)　有限格统计证据和经 Lean 核验的条件不等式
