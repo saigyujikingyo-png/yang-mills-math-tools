@@ -57,6 +57,12 @@ example (contrast beta e₁ e₂ : Rat) (h : 217/10000 ≤ contrast) (hb : beta 
 #print axioms YMTools.jacobi_pivot_square
 #print axioms YMTools.schur_ratio_bound
 #print axioms YMTools.square_tail_weight
+#print axioms YMTools.range_two_squares
+#print axioms YMTools.range_five_moments
+
+-- Lower rational bound for the shell density on [7/16,9/16] from the trace at 16h.
+example : (1/8 : Rat) < 16^2*(7/16 : Rat)^2*((4/7 : Rat)^2-(1/2 : Rat)^2)^2*
+    (1/4 : Rat)/(9*(1/2 : Rat)^4) := by decide +kernel
 
 -- The fourth-power comparison for depth n/4, a=3/4 and r=12/5.
 example : (3/4 : Rat)*((12/5 : Rat)+1)^2/(4*(12/5 : Rat)) = 289/320 ∧

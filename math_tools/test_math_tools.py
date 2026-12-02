@@ -774,6 +774,64 @@ class VacuumTransferTests(unittest.TestCase):
         self.assertEqual(json.loads(cli.stdout),calibrated)
 
 
+class EnergyRangeTests(unittest.TestCase):
+    @staticmethod
+    def reference(order, eps=F(0)):
+        s = [F(1,(j+1)**6)-2*F(1,(j+2)**6)+F(1,(j+3)**6) for j in range(order+1)]
+        return [(F(1),F(1))]+[(m/s[0]-eps,m/s[0]+eps) for m in s[1:]]
+
+    def test_five_readings_catch_a_gapless_reference_with_a_small_primal_residual(self):
+        self.assertEqual(tool.energy_range_test(self.reference(2))["status"],"finite_matrix_positive")
+        out = tool.energy_range_test(self.reference(4),probe=[1,6])
+        self.assertEqual(out["status"],"budget_excluded")
+        self.assertEqual(out["linear_moment_coefficients"],["-33/500","4","8","96","-144"])
+        self.assertGreater(F(out["relative_residual_squared_lower"]),F(235,100000)**2)
+        self.assertGreater(F(out["optimal_finite_cost_lower_rounded"][1]),F(107144,100000))
+        tight = tool.energy_range_test(self.reference(4,F(1,100000)),probe=[1,6])
+        self.assertEqual(tight["status"],"budget_excluded")
+        wide = tool.energy_range_test(self.reference(4,F(3,100000)),probe=[1,6])
+        self.assertEqual(wide["status"],"unresolved")
+        self.assertEqual(tool.energy_range_test([(lo*7,hi*7) for lo,hi in self.reference(4)],
+                                                probe=[1,6]),out)
+
+    def test_finite_singular_projection_and_positive_penalty(self):
+        law = [F(1,3)*F(1,4)**j+F(2,3)*F(1,8)**j for j in range(7)]
+        s = [(x,x) for x in law]
+        needed = F(4,3)+F(2,3)*F(16,9)
+        exact = tool.energy_range_test(s,needed)
+        self.assertEqual(exact["status"],"finite_matrix_positive")
+        self.assertEqual(tool.energy_range_test(s,needed-F(1,1000))["status"],"budget_excluded")
+        singular = tool.energy_range_test([(1,1),(F(1,2),F(1,2)),(F(1,4),F(1,4))],100)
+        self.assertTrue(singular["annihilating_probe_with_nonzero_mean"])
+        self.assertEqual(singular["status"],"budget_excluded")
+        lower = tool.energy_range_test(self.reference(22),penalty=F(1,196))
+        self.assertGreater(F(lower["relative_residual_squared_lower"]),F(66,10000)**2)
+        with self.assertRaises(ValueError):
+            tool.energy_range_test([(1,1),(F(1,2),F(1,2)),(0,0)])
+        cmd = call("energy-range-test","-","--probe","1","6",source=json.dumps(
+            [[str(lo),str(hi)] for lo,hi in self.reference(4)]))
+        self.assertEqual(cmd.returncode,0,cmd.stderr)
+        self.assertEqual(json.loads(cmd.stdout)["status"],"budget_excluded")
+
+    def test_reference_floor_and_original_shell_upper_are_independently_certified(self):
+        out = tool.energy_range_trial()
+        self.assertEqual(out["finite_translate_degree"],159)
+        self.assertEqual(F(out["relative_residual_upper_for_finite_trial"]),F(3,400))
+        self.assertEqual(F(out["reference_relative_residual_lower_for_any_trial"]),F(73,10000))
+        self.assertLess(F(out["relative_residual_upper_for_rational_function"]),F(3,400))
+
+    def test_trace_pair_can_set_a_physical_lower_residual(self):
+        out = tool.energy_range_trace(2,readings=(1,F(1,256)))
+        self.assertEqual(out,tool.energy_range_trace(2,contrast_lower=F(7,2048)))
+        self.assertEqual(F(out["relative_residual_squared_lower"]), (F(7,4096)/32)**2/F(533,500))
+        self.assertIsNone(tool.energy_range_trace(2,contrast_lower=-1)["strict_upper_h_gap_if_positive"])
+        with self.assertRaises(ValueError):
+            tool.energy_range_trace(1,readings=(F(1,4),F(1,2)))
+        cmd = call("energy-range-trace","--energy-norm-upper","2","--trace-readings","1","1/256")
+        self.assertEqual(cmd.returncode,0,cmd.stderr)
+        self.assertEqual(json.loads(cmd.stdout),out)
+
+
 class InventoryTests(unittest.TestCase):
     def test_sparse_stage_numbers_keep_cited_tools_separate_from_reviewed_cards(self):
         rows = [{"id": "七", "scope": "模型", "paths": ["a.md"]},

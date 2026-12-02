@@ -814,4 +814,14 @@ theorem square_tail_weight (inside outside total band cap val gain : Rat)
   have budget := Rat.le_trans hg hu
   grind
 
+/-- Pointwise completion of the two squares for a bounded inverse problem. -/
+theorem range_two_squares (a u v p l : Rat) :
+    (v-a*u-l*p)^2 + l*(u-a*p)^2 =
+    (v-a*u)^2 + l*u^2 - l*(2*v*p-(a^2+l)*p^2) := by grind
+
+/-- The test polynomial 1+6x combines into five ordinary transfer moments. -/
+theorem range_five_moments (x cap : Rat) :
+    2*(1+6*x)-(1-2*x)^2*(1+6*x)^2-cap =
+    1-cap+4*x+8*x^2+96*x^3-144*x^4 := by grind
+
 end YMTools
