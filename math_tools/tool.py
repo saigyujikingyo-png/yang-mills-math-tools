@@ -1123,7 +1123,9 @@ def energy_casimir_propagation(time_value, buffer, center, gamma, grams=None, re
         if r < 0:
             raise ValueError("源的近远比下界须为非负数")
         # For the positive-energy Laplace transform, the near/far ratio is at least one.
-        scale_factor = max(r,Fraction(1))*((t+b)/(2*t+b))**8 / growth
+        anchor = max(r,Fraction(1))*((t+b)/(2*t+b))**8
+        result["anchor_after_kinetic_factor_lower"] = str(anchor)
+        scale_factor = anchor/growth
         exponent = gamma
         if source == "diagonal":
             log_ceiling = (ceil(growth)-1).bit_length()
@@ -1142,6 +1144,46 @@ def energy_casimir_propagation(time_value, buffer, center, gamma, grams=None, re
                       condition="same_phase_mixing_budget_gamma_plus_j_log_growth_on_every_dyadic_slab")
         if local_impossible:
             result["chosen_linear_trial_excluded_at_anchor"] = True
+    return result
+
+
+def energy_anchor_search(first_time, buffer, target, intervals):
+    """Locate a kinetic-corrected near/far anchor, allowing unmeasured interior times."""
+    first,b,c = map(Fraction,(first_time,buffer,target))
+    if min(first,b,c) <= 0 or len(intervals) < 2:
+        raise ValueError("需要正的时距、缓冲、目标与至少两个时间位置")
+    if intervals[0] is None or intervals[-1] is None:
+        raise ValueError("区间两端需要原源配对读数，内部允许暂缺")
+    known = []
+    for j,pair in enumerate(intervals):
+        if pair is None:
+            continue
+        if not isinstance(pair,(tuple,list)) or len(pair) != 2:
+            raise ValueError("每个已测时距需要一对上下界")
+        lo,hi = map(Fraction,pair)
+        if hi <= 0 or lo > hi:
+            raise ValueError("原源配对区间须容许正的真空读数")
+        known.append([j,max(lo,Fraction(0)),hi])
+    for row,previous in zip(known[1:],known):
+        row[2] = min(row[2],previous[2])
+    for i in reversed(range(len(known)-1)):
+        known[i][1] = max(known[i][1],known[i+1][1])
+    if any(lo > hi for _,lo,hi in known):
+        raise ValueError("输入排除了同一真空源的时间单调性")
+    best = None
+    # Any strictly positive log surplus on a block includes one between successive known readings.
+    for (j,lo,_),(k,_,hi) in zip(known,known[1:]):
+        u,v = first*2**j, first*2**k
+        lower = max(Fraction(1),lo/hi)*((u+b)/(v+b))**8
+        if lower > c**(k-j) and (best is None or k-j < best[0]):
+            best = (k-j,j,k,lower)
+    result = {"buffer":str(b), "first_time":str(first), "target":str(c), "status":"no_certified_block"}
+    if best is not None:
+        width,j,k,lower = best
+        result.update(status="anchor_located" if width == 1 else "anchor_in_block",
+                      first_candidate_time=str(first*2**j),last_candidate_time=str(first*2**(k-1)),
+                      product_lower=str(lower), steps=width,
+                      next_midpoint_reading=str(first*2**((j+k)//2)) if width > 1 else None)
     return result
 
 
@@ -1716,6 +1758,11 @@ def main():
                       metavar=("BU_HI","BMID_LO","BV_HI","RU_HI","RV_HI"))
     slab.add_argument("--spacing", type=fraction_arg, help="原场四轴中心差分的物理步长")
     slab.add_argument("--buffer", type=fraction_arg, help="给原场 W 配对展开使用的同一固定缓冲")
+    search = sub.add_parser("energy-anchor-search", help="固定缓冲，以成对原读数锁定严格的动力学锚点所在区间")
+    search.add_argument("path", help="倍距读数区间的 JSON 或 -；未测的内部时距写 null")
+    search.add_argument("--first-time", type=fraction_arg, required=True)
+    search.add_argument("--buffer", type=fraction_arg, required=True)
+    search.add_argument("--target", type=fraction_arg, required=True)
     anchor = sub.add_parser("wilson-dyadic-anchor", help="用原 SU(2) 热浴和周期热谱同时约束倍距方环配对差")
     anchor.add_argument("--beta", type=fraction_arg, required=True)
     anchor.add_argument("--period", type=int, default=12)
@@ -1795,6 +1842,9 @@ def main():
                                           a.ratio_lower,a.growth,a.source))
     elif a.cmd == "energy-casimir-slab":
         report(energy_casimir_slab(a.left,a.right,a.gamma,a.center,a.readings,a.fit,a.spacing,a.buffer))
+    elif a.cmd == "energy-anchor-search":
+        data = sys.stdin.read() if a.path == "-" else Path(a.path).read_text()
+        report(energy_anchor_search(a.first_time,a.buffer,a.target,json.loads(data,parse_float=Fraction)))
     elif a.cmd == "phase-coverage":
         report(phase_coverage(a.mean_lower, a.same_phase_second_upper))
     elif a.cmd == "offcenter-block":
