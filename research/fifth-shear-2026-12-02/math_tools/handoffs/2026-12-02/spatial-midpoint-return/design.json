@@ -1,0 +1,19 @@
+{
+  "date": "2026-12-02",
+  "box": [12,4,4,4],
+  "beta": "574797/250000",
+  "source": "Same three-component traceless electric minus adjacent magnetic bond source and one-third component inner product as ir_fifth_box.cpp.",
+  "chains": 32,
+  "frames": 208,
+  "warmup": 1200,
+  "stride": 12,
+  "skip": 4,
+  "copies": 4,
+  "burn": 64,
+  "kept": 128,
+  "outer_seed": 830190613174203,
+  "inner_seed": 693271804956397,
+  "displacements": "Sweep the sorted 13 radius-one displacements four times per chain in cyclic order offset by chain. Both centers use their translated 153-edge Wilson blocks. Use a fair independent choice of original or bond-time-reflected update order for each Haar branch.",
+  "primary": "One joint working family with three directed endpoints at .05/3. Lower endpoint for the directly measured sum of the 13 nonlinear variational scores, lower endpoint for the expectation of the per-chain smallest nonzero-momentum six-face Gram eigenvalue, upper endpoint on the squared full exterior source gradients from disjoint consecutive chain pairs. Report the difference regardless of sign. For the nonlinear family the other 51 scores are zero.",
+  "diagnostics": "Separately report finite-run upper score, residual and equal-time/midpoint calibration. Secondary frozen one-sided check for direct gain at least half the true 13-term cancellation, using the shared-start upper bound. Spatial affine eigenvalue and squared-gradient bounds are unchanged from the exploratory 32-chain analysis. All new seeds are separate from its two archives."
+}

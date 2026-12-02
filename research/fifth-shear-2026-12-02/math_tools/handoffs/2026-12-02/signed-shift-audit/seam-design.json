@@ -1,0 +1,9 @@
+{
+  "geometry": [224, 4, 4, 4], "beta": 2.299188,
+  "chains": 16, "frames": 48, "warmup": 384, "stride": 6, "seed": 707642319843,
+  "start": "even identity, odd independent Haar", "block_lattice_steps": 4, "n": 1,
+  "moment_lags": [0, 2, 4, 6, 8, 10], "response_lags": [0,1,2,3,4,5,6,7],
+  "primary": "unbuffered x-y shear difference; z_1; both signed endpoints on the same color-averaged trial",
+  "secondary": "one-step buffered x-y shear difference; separated insertions only; same two signs on its own z_1",
+  "analysis": "exploratory; 15 chain-mean columns with both tails at .05/30 Student; two-site color conditionings form a direct-sum trial; report no signed endpoint when its denominator is unresolved"
+}

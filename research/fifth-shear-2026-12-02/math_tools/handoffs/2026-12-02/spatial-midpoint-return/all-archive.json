@@ -1,0 +1,37 @@
+{
+  "family_directed_endpoints": 3,
+  "fourier_floor": {
+    "n": 32,
+    "mean": 0.06575422040828105,
+    "chain_or_pair_se": 0.0005404122876476374,
+    "lower": 0.06455063057764394,
+    "upper": 0.06695781023891816
+  },
+  "sum_gradient_squared": {
+    "n": 16,
+    "mean": 6.38505333364735e-05,
+    "chain_or_pair_se": 3.269658750513783e-05,
+    "lower": -1.275510657084695e-05,
+    "upper": 0.00014045617324379394
+  },
+  "descriptive_gradient_pairings": {
+    "all_distinct_pairs": 7.753834655333742e-05,
+    "cross_half_pairs": 7.267560063261484e-05
+  },
+  "all_64_affine_upper": 0.0010879535334271284,
+  "nonlinear_64": {
+    "n": 32,
+    "mean": 0.008799159601043945,
+    "chain_or_pair_se": 0.000836827850235054,
+    "lower": 0.006935402033796435,
+    "upper": 0.010662917168291455
+  },
+  "nonlinear_minus_all_affine_lower": 0.005847448500369307,
+  "separate_gain_minus_four_fifths_J_lower": {
+    "n": 32,
+    "mean": 0.0017484293312328555,
+    "chain_or_pair_se": 0.0007954934447838161,
+    "lower": 0.0003996552489668448,
+    "upper": 0.003097203413498866
+  }
+}

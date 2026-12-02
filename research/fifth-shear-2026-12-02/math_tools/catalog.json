@@ -303,6 +303,63 @@
         "finite-wilson-bootstrap",
         "multilevel"
       ]
+    },
+    "signed-shift-audit": {
+      "title": "全位移非线性剪切、条件星与单物理中点",
+      "kind": "反射平方、条件采样、原环多项式有理误差、整链统计和 Lean 算术",
+      "assumes": "裸热圆 4³×12、同一半径一。物理行固定真空和剪切源、h=4da；V_i 受两侧原条件方差上端控制。",
+      "gives": "冻结32×256的三端点 D64 下0.00704919310、仿射上0.00102332347；独立的一侧 D64−0.8U_J 下0.00072222705。可精确采给定场的整星；单物理中点双向根号比较误差至多√ξ。",
+      "next_step": "对同相空间波函数 P^d z_n 的单中点条件损失取得相对于 L_n 的解析正下端，先控制细化与扩盒，再取无界阶。",
+      "skeptic": [
+        "有限热圆中点分数与空间截面上的物理损失各有自己的可测条件。两档多项式截断误差均为绝对误差。",
+        "32768次三角星对照支持抽样实现；一个稠密星65536次零接受，生产成本依赖外场。"
+      ],
+      "falsifiers": [
+        "公开三矩区间容许单点1/32，单由该区间无法取得用于误差排程的正 L1。",
+        "固定同源224层工作矩形内，单试词两符号和单中点均容许零。"
+      ],
+      "reproduce": [
+        "python3 -B -m scalar.shear_nonlinear_audit --common",
+        "python3 -B -m scalar.d4_tree_refresh",
+        "python3 -B -m scalar.shear_polynomial_precision",
+        "python3 -B -m scalar.shear_seam_signed report",
+        "lean -DwarningAsError=true math_tools/handoffs/2026-12-02/signed-shift-audit/SignedShift.lean"
+      ],
+      "open": "各向同性 Wilson 原环期望的符号、跨极限统一的 L1 和中点真实相对损失仍开放。",
+      "notes": [
+        "math_tools/CARD-signed-shift-audit.md",
+        "math_tools/handoffs/2026-12-02/signed-shift-audit/README.md",
+        "math_tools/handoffs/2026-12-02/signed-shift-audit/STAR.md",
+        "math_tools/handoffs/2026-12-02/signed-shift-audit/SPECTRUM.md"
+      ],
+      "code": [
+        "scalar/d4_tree_field.py",
+        "scalar/d4_tree_refresh.py",
+        "scalar/shear_nonlinear_audit.py",
+        "scalar/shear_late_shift_bound.py",
+        "scalar/shear_polynomial_precision.py",
+        "scalar/shear_seam_signed.cpp",
+        "scalar/shear_seam_signed.py",
+        "math_tools/handoffs/2026-12-02/signed-shift-audit/SignedShift.lean",
+        "math_tools/handoffs/2026-12-02/signed-shift-audit/fixture.json",
+        "math_tools/handoffs/2026-12-02/signed-shift-audit/late.json",
+        "math_tools/handoffs/2026-12-02/signed-shift-audit/nonlinear-13.json",
+        "math_tools/handoffs/2026-12-02/signed-shift-audit/nonlinear-64.json",
+        "math_tools/handoffs/2026-12-02/signed-shift-audit/nonlinear-old.json",
+        "math_tools/handoffs/2026-12-02/signed-shift-audit/precision.json",
+        "math_tools/handoffs/2026-12-02/signed-shift-audit/seam-design.json",
+        "math_tools/handoffs/2026-12-02/signed-shift-audit/seam-frames.npz",
+        "math_tools/handoffs/2026-12-02/signed-shift-audit/seam.json",
+        "math_tools/handoffs/2026-12-02/signed-shift-audit/tree-example-design.json",
+        "math_tools/handoffs/2026-12-02/signed-shift-audit/tree-field.json",
+        "math_tools/handoffs/2026-12-02/signed-shift-audit/tree.json",
+        "math_tools/handoffs/2026-12-02/signed-shift-audit/upstream.json"
+      ],
+      "refs": [
+        "wilson",
+        "multilevel",
+        "finite-wilson-bootstrap"
+      ]
     }
   },
   "routes": {}

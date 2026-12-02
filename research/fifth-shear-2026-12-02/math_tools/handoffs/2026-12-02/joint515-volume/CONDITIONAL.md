@@ -28,3 +28,5 @@
 python3 -B -m scalar.shear_conditional_variance_lower
 lean -DwarningAsError=true math_tools/frontier_2026/ConditionalVarianceLower.lean
 ~~~
+
+主控的整星有限更新给出统一的 \(1-4^{-k}\) 捕获率。对每星另有一项树提议，接受的两份独立端点恰取得完整条件方差。新补卡列出森林与非交换闭环的验证，以及固定稠密星的接受成本。[整星条件律与复算](../signed-shift-audit/STAR.md) · [随机核的单一物理中点](../signed-shift-audit/SPECTRUM.md)

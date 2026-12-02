@@ -1,0 +1,6 @@
+{
+  "uses_outer_design": "design.json",
+  "inner_temporal": 128,
+  "primary": "On all 32 new chains and all 208 frames, use the two deepest reflection-related bond origins in each six-layer half, cuts rotated by chain and frame. Sum all 64 spatial translations with signs; report the one-sided 95% whole-chain Student upper endpoint on W6-eta W1. The stored raw W1 and W6 must reproduce each outer chain in independent.npz. Retain either sign.",
+  "secondary": "Invert that one-sided pivot for the ratio on this one target. As diagnostics only, give depth-zero and depth-one estimates and the three signed spatial radius classes. This is a separate statistical family from the three-endpoint face comparison."
+}

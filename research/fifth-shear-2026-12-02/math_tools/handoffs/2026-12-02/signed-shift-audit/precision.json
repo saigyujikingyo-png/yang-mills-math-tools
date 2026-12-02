@@ -1,0 +1,27 @@
+{
+  "absolute_kernel_bounds": [
+    {
+      "field_bound": 14,
+      "partition_cap": 32768,
+      "chebyshev_degree": 2048,
+      "moves": 29376,
+      "error_upper_1e18_grid": "133413/25000000000000000",
+      "strict_decimal_ceiling": "5337/1000000000000000"
+    },
+    {
+      "field_bound": 16,
+      "partition_cap": 131072,
+      "chebyshev_degree": 4096,
+      "moves": 29376,
+      "error_upper_1e18_grid": "9358441/500000000000000000",
+      "strict_decimal_ceiling": "117/6250000000000"
+    }
+  ],
+  "single_atom_consistent_with_three_box_intervals": "1/32",
+  "its_L1": "0",
+  "sharp_lower_norm_rational_checks": 8,
+  "illustrative_precision_with_ell_1_32_n4_d3_rho_1_20": {
+    "normalized_Ln_floor": "1/16384",
+    "mixed_or_cost_entry_error_at_most": "1/19660800"
+  }
+}

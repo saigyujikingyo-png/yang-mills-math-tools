@@ -1,0 +1,50 @@
+{
+  "family_directed_endpoints": 3,
+  "fourier_floor": {
+    "n": 32,
+    "mean": 0.06575422040828105,
+    "chain_or_pair_se": 0.0005404122876476374,
+    "lower": 0.06455063057764394,
+    "upper": 0.06695781023891816
+  },
+  "sum_gradient_squared": {
+    "n": 16,
+    "mean": 3.465523235657078e-05,
+    "chain_or_pair_se": 1.8382876280401022e-05,
+    "lower": -8.414461096176802e-06,
+    "upper": 7.772492580931836e-05
+  },
+  "descriptive_gradient_pairings": {
+    "all_distinct_pairs": 2.1603289221007972e-05,
+    "cross_half_pairs": 1.813970367626636e-05
+  },
+  "all_64_affine_upper": 0.0006020462163869017,
+  "nonlinear_13": {
+    "n": 32,
+    "mean": 0.0017820381135480563,
+    "chain_or_pair_se": 0.0003531833139290993,
+    "lower": 0.0009954389656157562,
+    "upper": 0.0025686372614803564
+  },
+  "nonlinear_minus_all_affine_lower": 0.0003933927492288544,
+  "sharper_reflected_lower": {
+    "n": 32,
+    "mean": 0.0017849333021552267,
+    "chain_or_pair_se": 0.00020048218085169742,
+    "lower": 0.0013384254791236657,
+    "upper": 0.0022314411251867874
+  },
+  "no_reflection_lower_comparator": {
+    "n": 32,
+    "mean": 0.0017798110453886946,
+    "chain_or_pair_se": 0.00047746482703473874,
+    "lower": 0.0007164158868377898,
+    "upper": 0.0028432062039395996
+  },
+  "separate_half_fraction_lower": 0.00042038947320701314,
+  "original_input_sha256": {
+    "block-face-pairs.npz": "bd8b0e91f475026f1a2cffc40e52702f387a23a9827b72ca7885bc1ec5b9757a",
+    "replicas.npz": "f95adb9576a476c2404e9595595190e53b10566f9b184e2b1d61b7ece34b2308",
+    "signed-midpoint.npz": "8155764b399dbbbf12929694cfe7531a2913cd122c143f6cac6b6d23b6b10883"
+  }
+}

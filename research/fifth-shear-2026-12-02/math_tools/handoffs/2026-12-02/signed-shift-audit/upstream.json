@@ -1,0 +1,31 @@
+{
+  "source_archives": {
+    "physical-shift-gram.zip": {
+      "sha256": "f97f2159008b27ec36e9be08da53feb3d17314d7e85cd4a7f992136532ede52e",
+      "entries": 40
+    },
+    "wilson-gamma-supplement.zip": {
+      "sha256": "3dc283ac70c96c61522fef0ecb754440f2aa6d0491d94a9501e1b142b9a8a9ba",
+      "entries": 21
+    },
+    "spatial-midpoint-return.zip": {
+      "sha256": "df54f5babbe3fac6ff354d26905cdc387fab2632e209737d4c99c2377ff6c782",
+      "entries": 81
+    }
+  },
+  "gamma_card_fixed_commit": "352b49b4ea5d9f7f17dd9f10fb9f3a9810b68114",
+  "gamma_card_git_blob": "9bd5e9da78296bc184c9b519c304d9ee4a32fa5d",
+  "gamma_replay": [
+    "control",
+    "row",
+    "boxes",
+    "links",
+    "electric",
+    "KeptGamma.lean (4 theorems)"
+  ],
+  "physical_cold_replay": [
+    "shear_shift_variance_gram",
+    "shear_shift_variance_gram --responses 2 3 2 -1 1 0 2 --score-norm 4",
+    "shear_replica_circle_compare"
+  ]
+}
