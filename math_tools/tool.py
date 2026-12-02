@@ -503,6 +503,58 @@ def orbit_merge(weights):
             "one_arm_retention_upper": str(1 - loss)}
 
 
+def plaquette_exchange_terms(log_weights):
+    """Walsh coefficients of a four-link paired log weight, using global flip symmetry."""
+    if len(log_weights) != 8:
+        raise ValueError("四边面的对数权须含末位固定为正时的全部八个取向")
+    weights = tuple(map(Fraction, log_weights))
+    return {mask: sum((-w if (mask & state).bit_count() % 2 else w)
+                      for state, w in enumerate(weights)) / 8
+            for mask in range(16) if mask.bit_count() % 2 == 0}
+
+
+def exchange_basis(signed_rows):
+    """An echelon basis of parity equations. A negative row fixes an odd parity."""
+    basis = {}
+    for signed in signed_rows:
+        if not isinstance(signed, int) or isinstance(signed, bool) or signed == 0:
+            raise ValueError("每条约束须为非零整数，绝对值为位掩码，正负号指定偶或奇")
+        row, rhs = abs(signed), int(signed < 0)
+        while row:
+            pivot = row.bit_length() - 1
+            if pivot not in basis:
+                basis[pivot] = row, rhs
+                break
+            previous, value = basis[pivot]
+            row ^= previous
+            rhs ^= value
+        if row == 0 and rhs:
+            raise ValueError("所给奇偶约束互相矛盾")
+    return basis
+
+
+def exchange_character(basis, source, *, witness=False):
+    """Average a sign under uniform affine labels, optionally certifying cancellation."""
+    if not isinstance(source, int) or isinstance(source, bool) or source < 0:
+        raise ValueError("插入源须为非负整数位掩码")
+    residual, parity = source, 0
+    while residual:
+        pivot = residual.bit_length() - 1
+        if pivot not in basis:
+            if not witness:
+                return 0, None
+            # Toggle this free label and solve for the pivot labels in increasing order.
+            flip = 1 << pivot
+            for lead, (row, _) in sorted(basis.items()):
+                if (row & flip).bit_count() % 2:
+                    flip |= 1 << lead
+            return 0, flip
+        row, rhs = basis[pivot]
+        residual ^= row
+        parity ^= rhs
+    return (-1 if parity else 1), None
+
+
 def phase_coverage(mean_lower, same_phase_second_upper):
     """Lower-bound the probability of phases with a positive-energy window."""
     mean_lower, second_upper = Fraction(mean_lower), Fraction(same_phase_second_upper)
@@ -596,6 +648,11 @@ def main():
                        help="逐个保留输入的输出筛选条件接受率下界，无输出筛选时取 1")
     orbit = sub.add_parser("orbit-merge", help="用一个短桥的全部循环移位条件权计算轨道平均单臂留存上端")
     orbit.add_argument("weights", nargs="+", type=fraction_arg, help="两端固定时按循环顺序的完整短桥权")
+    face = sub.add_parser("exchange-plaquette", help="将一个双副本 Wilson 面的八个对数权分解为奇偶耦合")
+    face.add_argument("log_weights", nargs=8, type=fraction_arg, help="第四位固定为正，其余三位按掩码 0 至 7 排列")
+    parity = sub.add_parser("exchange-parity", help="检验活动奇偶方程是否固定插入的符号，返回条件均值和抵消见证")
+    parity.add_argument("--source", required=True, type=int, help="插入的链接位掩码")
+    parity.add_argument("--rows", nargs="*", type=int, default=[], help="带号活动行，负数表示奇校验")
     coverage = sub.add_parser("phase-coverage", help="用同相四点矩给出低能相所占概率下界")
     coverage.add_argument("--mean-lower", required=True, type=fraction_arg)
     coverage.add_argument("--same-phase-second-upper", required=True, type=fraction_arg)
@@ -622,6 +679,12 @@ def main():
         report(local_block_contraction(row_sum, a.distance, a.links, a.next_acceptance_lower))
     elif a.cmd == "orbit-merge":
         report(orbit_merge(a.weights))
+    elif a.cmd == "exchange-plaquette":
+        report({str(mask): str(coeff) for mask, coeff in plaquette_exchange_terms(a.log_weights).items()})
+    elif a.cmd == "exchange-parity":
+        basis = exchange_basis(a.rows)
+        mean, flip = exchange_character(basis, a.source, witness=True)
+        report({"rank": len(basis), "conditional_sign_mean": mean, "cancelling_flip": flip})
     elif a.cmd == "phase-coverage":
         report(phase_coverage(a.mean_lower, a.same_phase_second_upper))
     elif a.cmd == "offcenter-block":

@@ -58,6 +58,93 @@ class CertificateTests(unittest.TestCase):
         self.assertIn("原正路径律", result.stderr)
 
 
+class ExchangeParityTests(unittest.TestCase):
+    def test_walsh_reconstructs_every_four_link_table(self):
+        weights = list(map(F, ("2/7", "-3", "11/5", "4", "19/11", "-7/2", "1", "0")))
+        terms = tool.plaquette_exchange_terms(weights)
+        self.assertEqual(len(terms), 8)
+        for state in range(16):
+            predicted = sum((-v if (state & mask).bit_count() % 2 else v) for mask, v in terms.items())
+            self.assertEqual(predicted, weights[min(state, state ^ 15)])
+        pure = call("exchange-plaquette", "1", "-1", "-1", "1", "-1", "1", "1", "-1")
+        self.assertEqual(pure.returncode, 0, pure.stderr)
+        self.assertEqual({k: v for k, v in json.loads(pure.stdout).items() if v != "0"}, {"15": "1"})
+
+    def test_projection_and_flip_against_affine_enumeration(self):
+        for selection in range(16):
+            masks = [3, 5, 6, 15]
+            for state in range(16):
+                rows = [(-r if (r & state).bit_count() % 2 else r)
+                        for j, r in enumerate(masks) if selection & (1 << j)]
+                compatible = [x for x in range(16) if all(
+                    (x & abs(r)).bit_count() % 2 == (r < 0) for r in rows)]
+                basis = tool.exchange_basis(rows)
+                for source in range(16):
+                    mean, flip = tool.exchange_character(basis, source, witness=True)
+                    self.assertEqual(mean * len(compatible), sum(
+                        (-1)**((x & source).bit_count() % 2) for x in compatible))
+                    if mean == 0:
+                        self.assertEqual((source & flip).bit_count() % 2, 1)
+                        self.assertTrue(all((abs(r) & flip).bit_count() % 2 == 0 for r in rows))
+                    else:
+                        self.assertIsNone(flip)
+        with self.assertRaises(ValueError):
+            tool.exchange_basis([3, 5, -6])
+        invalid = call("exchange-parity", "--source", "3", "--rows", "15", "-15")
+        self.assertNotEqual(invalid.returncode, 0)
+        trial = call("exchange-parity", "--source", "3", "--rows", "15")
+        self.assertEqual(trial.returncode, 0, trial.stderr)
+        self.assertEqual(json.loads(trial.stdout)["conditional_sign_mean"], 0)
+
+    @staticmethod
+    def cube_moments():
+        # Six faces of the cube after fixing four vertical and three lower edges on a tree.
+        faces = [15, 16, 1, 2, 4, 24]
+        def flux(state, face):
+            return (-1)**((state & face).bit_count() % 2)
+        weights = [2**sum(flux(x, face) > 0 for face in faces) for x in range(32)]
+        norm = sum(weights)**2 * 4**len(faces)
+        total = 0
+        means = [0, 0, 0]
+        squares = [0, 0, 0]
+        for x, y in product(range(32), repeat=2):
+            diff = x ^ y
+            raw = (flux(x, 1) - flux(y, 1)) * (flux(x, 4) - flux(y, 4)) // 2
+            eligible = [diff & face for face in faces
+                        if diff & face and flux(x, face) == flux(y, face) == 1]
+            for event in range(1 << len(eligible)):
+                rows = [r for j, r in enumerate(eligible) if event & (1 << j)]
+                weight = weights[x] * weights[y] * 3**event.bit_count() * 4**(len(faces)-len(eligible))
+                total += weight
+                if raw == 0:
+                    continue
+                # Orient the unordered pairs by their value in the actual first copy.
+                # The sampled label vector becomes zero and all open rows have even parity.
+                reachable = 1
+                while True:
+                    before = reachable
+                    for r in rows:
+                        if r & reachable:
+                            reachable |= r
+                    if reachable == before:
+                        break
+                fixed, _ = tool.exchange_character(tool.exchange_basis(rows), 1 ^ 4)
+                for j, score in enumerate((raw, raw * bool(reachable & 4), raw * fixed)):
+                    means[j] += weight * score
+                    squares[j] += weight * score**2
+        assert total == norm
+        return tuple(F(x, norm) for x in means), tuple(F(x, norm) for x in squares)
+
+    def test_closed_cube_correlator_and_noise(self):
+        # Six independent flux weights conditioned on the product of all faces being one.
+        t = F(1, 3)
+        cov = t**4 * (1-t**2)**2 / (1+t**6)**2
+        means, squares = self.cube_moments()
+        self.assertEqual(means, (cov, cov, cov))
+        self.assertGreater(squares[0], squares[1])
+        self.assertGreater(squares[1], squares[2])
+
+
 class OrbitMergeTests(unittest.TestCase):
     def test_common_macro_block_budget_on_three_boxes(self):
         # Rounded exterior endpoints of the six-input working event. The first
