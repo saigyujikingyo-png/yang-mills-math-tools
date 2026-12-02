@@ -1340,6 +1340,96 @@ def energy_casimir_slab(left, right, gamma, center=None, readings=None, fit=None
     return result
 
 
+def ward_ir_rows(levels, first_step=1, origin=0, buffer=1, differences=1, prefactor=1,
+                 cycle=(1,), readings=None, rulers=(), thermal_period=None, inverse_power=None):
+    """Compile long-time rest-source comparisons using its negative mass moment."""
+    h,t0,b,D = map(Fraction,(first_step,origin,buffer,prefactor))
+    if type(differences) is not int or differences < 1 or h <= 0 or b <= 0 or t0 < 0 or D <= 0:
+        raise ValueError("需要正的物理步长、缓冲、差分阶和系数，以及非负参考时刻")
+    power = 2*differences+3 if inverse_power is None else inverse_power
+    if type(power) is not int or power <= 0:
+        raise ValueError("一般源需要已由外部证明的正整数阶负矩")
+    if not levels or any(type(j) is not int or j < 0 for j in levels):
+        raise ValueError("每个倍距层号应为非负整数")
+    cycle,rulers = list(map(Fraction,cycle)),list(map(Fraction,rulers))
+    if not cycle or min(cycle) <= 0 or prod(cycle) > 1 or any(z <= 0 for z in rulers):
+        raise ValueError("曲率周期的各项须正、乘积至多为一，线性尺规也须正")
+    period = Fraction(thermal_period) if thermal_period is not None else None
+    if period is not None and period <= 0:
+        raise ValueError("有限热圆的周期须为正")
+    pairs = {}
+    if readings is not None and not isinstance(readings,dict):
+        raise ValueError("需以物理时距为键给出同源相关的联合区间")
+    for s,interval in (readings or {}).items():
+        s = Fraction(s)
+        if s < 0 or s in pairs or not isinstance(interval,(list,tuple)) or len(interval) != 2:
+            raise ValueError("时距须唯一且非负，各读数需要一对上下界")
+        lo,hi = map(Fraction,interval)
+        if hi <= 0 or lo > hi:
+            raise ValueError("同源正配对的区间应容许正值")
+        pairs[s] = [max(Fraction(0),lo),hi]
+    if period is None:
+        times = sorted(pairs)
+        for x,y in zip(times,times[1:]):
+            pairs[y][1] = min(pairs[y][1],pairs[x][1])
+        for x,y in reversed(list(zip(times,times[1:]))):
+            pairs[x][0] = max(pairs[x][0],pairs[y][0])
+        if any(lo > hi for lo,hi in pairs.values()):
+            raise ValueError("区间与同源真空时间单调性不相容")
+    rows = []
+    for j in sorted(set(levels)):
+        s = h*2**j
+        settings = (("overlap",1,(t0,t0+s,t0+2*s),D*2**(power*j)*(j+1)),
+                    ("curvature",2,(t0+s,t0+2*s,t0+4*s),
+                     2**power*Fraction(j+2,j+1)*cycle[j%len(cycle)]))
+        for family,d,times,cap in settings:
+            row = {"family":family,"level":j,"separation":str(s),"cap":str(cap),
+                   "times":list(map(str,times)),"linear_trials":[]}
+            rows.append(row)
+            if period is not None and times[-1]+(2*differences+1)*b >= period:
+                row["status"] = "outside_separated_thermal_circle"
+                continue
+            trial_values = dict.fromkeys(rulers)
+            use = all(x in pairs for x in times)
+            if use:
+                (al,ah),(ml,mh),(fl,fh) = (pairs[x] for x in times)
+                lower = max(Fraction(1),al**d*fl/mh**(d+1))
+                upper = ah**d*fh/ml**(d+1) if ml else None
+                if upper is not None and upper < lower:
+                    raise ValueError("读数与正转移的对数凸性不相容")
+                row.update(product_ratio_lower=str(lower),product_ratio_upper=str(upper) if upper is not None else None,
+                           status="level_proved_from_bounds" if upper is not None and upper <= cap else
+                                  "level_excluded_from_bounds" if lower > cap else "bounds_inconclusive")
+                if ml:
+                    trial_values[ml/ah] = "from_bounds"
+                if family == "overlap" and period is None and al:
+                    crossing = 2**(power*(j+1))*D*(j+2)*mh/al
+                    row["quadratic_iteration_start_upper"] = str(crossing)
+                    if crossing < 1 and lower <= cap:
+                        row["exp_s_times_source_edge_lower_if_overlap_tail"] = str(1/crossing)
+            else:
+                row["status"] = "targets_only"
+            for z,method in trial_values.items():
+                coefficients = (d*z,Fraction(-d-1),1/(cap*z**d))
+                raw = {}
+                for at,c in zip(times,coefficients):
+                    for k in range(2*differences+1):
+                        lag = at+(k+1)*b
+                        raw[lag] = raw.get(lag,0)+c*(-1)**k*comb(2*differences,k)
+                trial = {"ruler":str(z),"selection":method or "given",
+                         "source_coefficients":list(map(str,coefficients)),
+                         "raw_W_upper_target":{str(lag):str(c) for lag,c in sorted(raw.items()) if c}}
+                if use:
+                    trial["row_upper"] = str(sum(c*pairs[x][int(c>0)] for c,x in zip(coefficients,times)))
+                row["linear_trials"].append(trial)
+    return {"mode":"finite_thermal" if period is not None else "vacuum",
+            "inverse_moment_power":power,"inverse_moment_source":"assumed_for_this_source" if inverse_power is not None
+                  else "rest_diagonal_Ward_with_frozen_time_differences",
+            "tail_implication":None if period is not None else
+                      "positive_source_edge_if_one_family_holds_on_every_sufficiently_late_level_and_inverse_moment_is_finite",
+            "rows":rows}
+
+
 def wilson_dyadic_anchor(beta, period=12, lag=1):
     """Use an exact heat-bath second moment and both thermal directions of a spatial plaquette."""
     beta = Fraction(beta)
