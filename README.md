@@ -1,3 +1,7 @@
+# 各向同性 Wilson 真空的紧低能窗与跨尺度判据
+
+[三张双向工具卡、原场复算和公开来源](research/math_tools/handoffs/2026-12-02/wilson-window-scale/README.md) · [原始链与有理环行离线包](research/math_tools/handoffs/2026-12-02/wilson-window-scale.zip)
+
 # 第 341 阶段的单锚点上限和低能窗判据
 
 [两张工具卡、数学推导与公开来源](research/math_tools/handoffs/2026-12-02/gap-methods-341/README.md) · [离线包、原链和 Wilson 环编译器](research/math_tools/handoffs/2026-12-02/gap-methods-341.zip)
