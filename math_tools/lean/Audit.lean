@@ -58,6 +58,10 @@ example (contrast beta e₁ e₂ : Rat) (h : 217/10000 ≤ contrast) (hb : beta 
 #print axioms YMTools.schur_ratio_bound
 #print axioms YMTools.square_tail_weight
 
+-- The fourth-power comparison for depth n/4, a=3/4 and r=12/5.
+example : (3/4 : Rat)*((12/5 : Rat)+1)^2/(4*(12/5 : Rat)) = 289/320 ∧
+    (4/3 : Rat)^4 < (12/5 : Rat)^4*(1-289/320) := by decide +kernel
+
 -- Binary symmetric channel, unit amplitude, flip probability 1/5.
 example (e : Rat) (he : 0 ≤ e) (hm : (8/25 : Rat)^2 ≤ 2*(8/25)*e) : (4/25 : Rat) ≤ e := by
   exact YMTools.replica_error_budget (8/25) (8/25) (8/25) (8/25) e (4/25)

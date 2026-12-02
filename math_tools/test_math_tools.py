@@ -747,6 +747,32 @@ class VacuumTransferTests(unittest.TestCase):
         with self.assertRaises(ValueError):
             tool.transfer_chebyshev(2,edge,square=(200,200),source_mass=(1,1))
 
+    def test_point_energy_density_depths_and_critical_rate(self):
+        for depth, end in ((0,11),(1,13),(2,16),(3,19),(4,21),(6,27),(8,32),(12,42)):
+            rows = tool.energy_square_depth(depth,end+1)["orders"]
+            self.assertTrue(all(row["certifies_physical_square_below_one"] for row in rows[:-1]))
+            self.assertGreater(F(rows[-1]["comparison_square"]),1)
+        n,d = 14,2
+        moments = [sum(F((-1)**i*comb(2*d,i),(1+j+i)**6) for i in range(2*d+1))
+                   for j in range(2*n+1)]
+        independent = tool.transfer_chebyshev(n,F(3,4),moments=[(v,v) for v in moments])
+        row = tool.energy_square_depth(d,n)["orders"][-1]
+        self.assertEqual(independent["normalized_square_interval"], [row["comparison_square"]]*2)
+        calibrated = tool.energy_depth_rate(F(3,4),F(1,4),F(12,5),F(4,3))
+        self.assertTrue(calibrated["excludes_point_if_asymptotic_bound_proved"])
+        self.assertEqual(F(calibrated["trial_transfer_point"]),F(289,320))
+        self.assertEqual(F(calibrated["required_growth_power_if_point_in_support"]),F(10044,3125))
+        self.assertFalse(tool.energy_depth_rate(F(3,4),1,F(12,5),1)["excludes_point_if_asymptotic_bound_proved"])
+        # The very same gapless uniform law can mimic a subexponential square at d=n.
+        for n in (2,4,8):
+            # Beta(1,2n+1) = normalized (1-x)^(2n) dx.
+            s = [F(1,comb(2*n+1+k,k)) for k in range(2*n+1)]
+            square = tool.transfer_chebyshev(n,F(3,4),moments=[(v,v) for v in s])
+            self.assertLessEqual(F(square["normalized_square_interval"][1]),1+(2*n+1)*F(3,4)**(2*n))
+        cli = call("energy-depth-rate","--slope","1/4","--radius","12/5","--rate-upper","4/3")
+        self.assertEqual(cli.returncode, 0, cli.stderr)
+        self.assertEqual(json.loads(cli.stdout),calibrated)
+
 
 class InventoryTests(unittest.TestCase):
     def test_sparse_stage_numbers_keep_cited_tools_separate_from_reviewed_cards(self):
