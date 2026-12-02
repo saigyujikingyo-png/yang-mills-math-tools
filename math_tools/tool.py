@@ -1469,6 +1469,31 @@ def ward_window_rows(levels, ruler, scale=64, first_step=1, origin=1, buffer=1, 
             "required_for_gap":"one fixed matched source, finite inverse moment, and all late edges of one unbounded increasing chain"}
 
 
+def positive_row_correction(objective, positive_row, radii):
+    """Minimize the exact box upper bound after adding a nonnegative observable."""
+    c = {key:Fraction(value) for key,value in objective.items() if Fraction(value)}
+    g = {key:Fraction(value) for key,value in positive_row.items() if Fraction(value)}
+    keys = c.keys() | g.keys()
+    if not keys <= radii.keys() or any(Fraction(radii[key]) < 0 for key in keys):
+        raise ValueError("目标与正行的每个坐标都需要非负的已证幅度半径")
+    bounds = {key:Fraction(radii[key]) for key in keys}
+    breaks = {}
+    for key, coeff in g.items():
+        at = -c.get(key,0)/coeff
+        breaks[at] = breaks.get(at,0) + bounds[key]*abs(coeff)
+    mass = sum(breaks.values())
+    multiplier, partial = Fraction(0), Fraction(0)
+    for at, weight in sorted(breaks.items()):
+        partial += weight
+        if 2*partial >= mass:
+            multiplier = max(Fraction(0),at)
+            break
+    residual = {key:c.get(key,0)+multiplier*g.get(key,0) for key in keys}
+    initial = sum(abs(value)*bounds[key] for key,value in c.items())
+    upper = sum(abs(value)*bounds[key] for key,value in residual.items())
+    return multiplier, initial, upper
+
+
 def ir_action_budget(power, base, segments):
     """Transport a uniform overlap bound along a magnetic-coupling interpolation."""
     if type(power) is not int or power < 1 or len(base) != 3:
@@ -2063,6 +2088,8 @@ def main():
     windows.add_argument("--origin", type=fraction_arg, default=1)
     windows.add_argument("--buffer", type=fraction_arg, default=1)
     windows.add_argument("--differences", type=int, default=1)
+    cut = sub.add_parser("positive-row-bound", help="将一条已证非负的原场行加入盒上界，并精确优化其非负乘数")
+    cut.add_argument("path", help="含 objective, positive_row 和 radii 三张系数表的 JSON；- 表示标准输入")
     response = sub.add_parser("wilson-electric-response", help="认证原 Wilson 磁作用沿纯电轴的长时 Taylor 系数")
     response.add_argument("--beta", type=fraction_arg, required=True, help="固定时间面耦合")
     response.add_argument("--channel", choices=("mixed","shear","scalar","plaquette"), default="mixed")
@@ -2169,6 +2196,11 @@ def main():
                             values,a.rulers,a.thermal_period,a.inverse_power,a.harmonic))
     elif a.cmd == "ward-window-rows":
         report(ward_window_rows(a.levels,a.ruler,a.scale,a.first_step,a.origin,a.buffer,a.differences))
+    elif a.cmd == "positive-row-bound":
+        data = sys.stdin.read() if a.path == "-" else Path(a.path).read_text()
+        row = json.loads(data,parse_float=Fraction)
+        y,old,new = positive_row_correction(row["objective"],row["positive_row"],row["radii"])
+        report({"optimal_nonnegative_multiplier":str(y),"initial_box_upper":str(old),"new_box_upper":str(new)})
     elif a.cmd == "ir-action-budget":
         data = sys.stdin.read() if a.path == "-" else Path(a.path).read_text()
         report(ir_action_budget(a.inverse_power,a.base,json.loads(data,parse_float=Fraction)))

@@ -1055,6 +1055,14 @@ class PhysicalTimeDoublingTests(unittest.TestCase):
 
 
 class LongDistanceOverlapTests(unittest.TestCase):
+    def test_optimal_positive_row_correction_and_scope(self):
+        result=tool.positive_row_correction({"a":-5,"b":3},{"a":1,"b":1},{"a":2,"b":1})
+        self.assertEqual(result,(5,13,8))
+        self.assertEqual(tool.positive_row_correction({"a":2},{"a":1},{"a":3}),(0,6,6))
+        self.assertEqual(tool.positive_row_correction({"a":-1},{"b":1},{"a":1,"b":1}),(0,1,1))
+        with self.assertRaises(ValueError):
+            tool.positive_row_correction({"a":2},{"b":1},{"a":1})
+
     def test_windows_compile_the_correct_nonconsecutive_recursion(self):
         out = tool.ward_window_rows([0,2,3],F(1,4),scale=64)
         self.assertEqual(out["scope"],"finite_vacuum_targets_only")
