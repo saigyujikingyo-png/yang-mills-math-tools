@@ -2,7 +2,7 @@
 
 这一版合入主控公开的三张谱窗卡，增加原 Wilson 空间场条件积分、极端磁面事件的概率界、无限体积的局域上下界和同源远时距的回推恒等式。周期 SU(2) 测试盒为 4³×12，三个空间方向与时间方向共用同一个耦合 2.299188。其余空间场的积分符号、扩盒和去截止后的物理质量隙仍待求解。
 
-[本轮工具卡和命令](math_tools/CARD-wilson-two-ends.md) · [详细推导及适用假设](scalar/shear_spatial_two_ends.md) · [首返压缩与不交谱窗](scalar/shear_renewal_transfer.md) · [四条 Lean 代数引理](math_tools/frontier_2026/WilsonTwoEnds.lean) · [主控的三张原卡](math_tools/handoffs/2026-12-02/wilson-window-scale/README.md) · [三卡固定上游](https://github.com/saigyujikingyo-png/yang-mills-math-tools/tree/a2e7fb4cee22ad780850d996e1de689bab309f56/research/math_tools/handoffs/2026-12-02)
+[单副本首返检验与运行命令](math_tools/CARD-wilson-two-ends-return.md) · [本轮工具卡和命令](math_tools/CARD-wilson-two-ends.md) · [详细推导及适用假设](scalar/shear_spatial_two_ends.md) · [首返压缩与不交谱窗](scalar/shear_renewal_transfer.md) · [四条 Lean 代数引理](math_tools/frontier_2026/WilsonTwoEnds.lean) · [主控的三张原卡](math_tools/handoffs/2026-12-02/wilson-window-scale/README.md) · [三卡固定上游](https://github.com/saigyujikingyo-png/yang-mills-math-tools/tree/a2e7fb4cee22ad780850d996e1de689bab309f56/research/math_tools/handoffs/2026-12-02)
 
 在本目录运行 `sha256sum --check SHA256SUMS` 检查全部材料，运行 `python3 -B math_tools/tool.py show wilson-two-ends` 调用新卡。脚本依赖见 requirements-computations.txt；四条 Lean 引理只用标准库。
 

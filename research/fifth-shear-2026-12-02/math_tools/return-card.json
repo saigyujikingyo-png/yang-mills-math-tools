@@ -1,0 +1,51 @@
+{
+  "sources": {
+    "wilson": [
+      "Lüscher 1977，Wilson 时间正转移矩阵",
+      "https://bib-pubdb1.desy.de/record/396349/files/7611148.pdf",
+      "正转移的物理时间、规范投影和内积。"
+    ],
+    "finite-wilson-bootstrap": [
+      "Kazakov 与 Zheng，有限 N 的原格环方程和正性",
+      "https://arxiv.org/abs/2404.16925",
+      "SU(2) 单迹环方程为线性闭合方程，可为选定的有限反射配对寻求上下界。时距、词长和原极限的统一性仍需证明。"
+    ]
+  },
+  "cards": {
+    "wilson-two-ends-return": {
+      "title": "两个不交谱段与单份原时间矩的首返惯性",
+      "kind": "固定真空的谱试函数、单副本有理消元和首返压缩",
+      "assumes": "固定同一非零剪切源和物理时距。输入是精确的单份原真空矩，或已认证的两段互不重叠谱权。",
+      "gives": "两段中心化试函数能严格排除的 q，在某个有限次数的带边框矩阵中也会出现第二个正特征值。程序返回从零阶起首次可排除的次数。锐界 263/300 的两点对照在一次即排除 17/20。",
+      "next_step": "在同一物理真空认证不交区间的相对权重并排除不合适的 q，然后用嵌套的整块矩行上攻同一个 q 的所有次数。",
+      "skeptic": [
+        "嵌套窗可来自同一原子。有限个次数有同一惯性也容许高一阶翻转。"
+      ],
+      "falsifiers": [
+        "双原子试验在锐界处各次数恰一正，在 17/20 处从一次起有两正。主控还给出了任意预选次数后恰在下一阶失效的谱。"
+      ],
+      "reproduce": [
+        "python3 -B -m scalar.shear_two_window_inertia；python3 -B -m scalar.shear_renewal_single_copy。固定盒首返统计取 returns.py box。"
+      ],
+      "open": "固定物理尺度的全阶矩误差和各向同性原作用下、扩盒去截止共同有效的 q<1。",
+      "notes": [
+        "math_tools/CARD-wilson-two-ends-return.md",
+        "scalar/shear_renewal_single_copy.md",
+        "scalar/shear_renewal_transfer.md",
+        "scalar/shear_spatial_two_ends.md"
+      ],
+      "code": [
+        "scalar/shear_two_window_inertia.py",
+        "scalar/shear_renewal_single_copy.py",
+        "scalar/wilson_inertia_count.py",
+        "math_tools/handoffs/2026-12-02/wilson-return-review/returns.py",
+        "math_tools/handoffs/2026-12-02/wilson-return-review/return-box.json"
+      ],
+      "refs": [
+        "wilson",
+        "finite-wilson-bootstrap"
+      ]
+    }
+  },
+  "routes": {}
+}
