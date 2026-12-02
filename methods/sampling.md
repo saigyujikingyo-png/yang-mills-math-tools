@@ -12,11 +12,11 @@
 
 ## 适用范围和待证输入
 
-内扫次数属于数值条件积分。把总体下界用作物理输入需要相同几何、同时成立的误差界及沿细化和扩盒的控制。六格所得探针增益向扩大五格盒的迁移仍待检验。深层留存可由普通两段轨道桥中的条件切换量控制，跨格距和物理体积的统一界仍待证明。
+内扫次数属于数值条件积分。把总体下界用作物理输入需要相同几何、同时成立的误差界及沿细化和扩盒的控制。六格所得探针增益向扩大五格盒的迁移仍待检验。深层留存可由普通两段轨道桥中的条件切换量控制，跨格距和物理体积的统一界仍待证明。对带内裸基本面，积分四条链接给 H₀/2 ≤ Var(两端预测) ≤ Var(四边外部预测)。wilson-face-moments 对一个实际外场的条件一、二阶矩作有理包围。12³×6 旧档上四边外部预测方差的样本值为 0.00456987。重整化插入和各物理层的相对方差损失仍需估计。exchange-parity 核验双副本活动方程对有符号插入的约束。
 
 ## Lean
 
-`YMTools.band_witness_gain` · `YMTools.endpoint_relative_budget` · `YMTools.circle_change_budget` · `YMTools.circle_loss_product` · `YMTools.replica_error_budget` · `YMTools.capped_retry_identity` · `YMTools.capped_arm_bounds` · `YMTools.paired_law_bounds` · `YMTools.paired_tail_width` · `YMTools.offcenter_mismatch_budget` · `YMTools.orbit_weighted_square` · `YMTools.third_survival_budget`
+`YMTools.band_witness_gain` · `YMTools.endpoint_relative_budget` · `YMTools.circle_change_budget` · `YMTools.circle_loss_product` · `YMTools.replica_error_budget` · `YMTools.capped_retry_identity` · `YMTools.capped_arm_bounds` · `YMTools.paired_law_bounds` · `YMTools.paired_tail_width` · `YMTools.offcenter_mismatch_budget` · `YMTools.orbit_weighted_square` · `YMTools.third_survival_budget` · `YMTools.exchange_flip_cancellation` · `YMTools.exterior_variance_split`
 
 [Source](../math_tools/lean/YMTools.lean)
 
@@ -36,3 +36,5 @@
 - 对照在 k 个活签中无放回取一对时异号的概率。独立重抽本身的律由项目的 Wilson 正桥给出。 [SciPy 1.11.4，超几何分布的固定实现](https://github.com/scipy/scipy/blob/5e4a5e3785f79dd4e8930eed883da89958860db2/scipy/stats/_discrete_distns.py#L451-L481)
 - 分扇区计算转移谱的外部做法。 [Della Morte、Giusti，对称群投影的格点计算](https://arxiv.org/abs/1012.2562)
 - 在阶三等概率提议另一个移位时，平衡接受概率给出轨道平均单臂损失系数。 [Barker，有限标签切换的接受规则](https://doi.org/10.1071/PH650119)
+- 以副本交换条件平均去除可翻转的得分。连续规范格上的面权分解由本项目逐面验证。 [Hasenbusch，交换团簇的连通两点函数估计](https://arxiv.org/abs/1512.02491)
+- 参照离散规范群中 Wilson 关联与拓扑事件的联系。此处二元约束来自两份 SU(2) 原场的交换标记。 [Duncan 与 Schweinhart，Potts 格点规范关联的拓扑公式](https://arxiv.org/abs/2607.02434v2)

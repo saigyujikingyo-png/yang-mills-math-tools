@@ -160,6 +160,25 @@ Supply simultaneous population bounds for the indicated left-end tilt at each le
 
 In a control model of independent massive sites, a global permutation can be recognized from two complete slices at large spatial volume. The product of the blockwise absolute signs can then have zero physical decay rate despite a positive true mass. The paired-history construction retains the sign between blocks and can retain a positive exponent in that same model. A massive relativistic free scalar exhibits the same distinction when the lattice spacing tends to zero before the spatial volume grows. Finite-volume Wilson data and control models leave the required uniform Wilson estimate open.
 
+## Conditional plaquette moments and replica signs
+
+For the normalized real trace of one SU(2) Wilson plaquette, integrate its four original links at fixed exterior field. Deleting the central Wilson factor leaves four independent one-link fields with strengths hᵢ ≤ 5β. The input alignment is the normalized real trace of their unit directions multiplied in the oriented plaquette order. Let Uₙ be the Chebyshev polynomial of the second kind. Before reinserting the central factor, the expectation of Uₙ of the trace is Uₙ(alignment) times the product of Iₙ₊₁(hᵢ)/I₁(hᵢ). Reinserting exp(β trace) gives the original conditional moments. The command bounds both moments with rational power series and outward rounding. A zero field gives a Haar factor. Each lattice period must be at least three. [Earlier local averaging in lattice gauge theory](https://doi.org/10.1016/0370-2693(83)90930-9)
+
+~~~bash
+python3 -B math_tools/tool.py wilson-face-moments --beta 2 --strengths 2 4 5 6 --alignment=-2/3
+python3 -B math_tools/tool.py exchange-plaquette 1 -1 -1 1 -1 1 1 -1
+python3 -B math_tools/tool.py exchange-parity --source 3 --rows 15
+python3 -B -m unittest discover -s math_tools -p test_math_tools.py -k ExchangeParityTests -v
+~~~
+
+The first call gives a conditional mean in [0.3535519283, 0.3535519284] and second moment in [0.3122363290, 0.3122363291]. For a plaquette f strictly inside a time band, write m for its prediction from all links outside its four edges. The variance of its prediction from the band endpoints is at most Var(m). More generally, enlarging the integrated region decreases the remaining variance by the mean square change in the prediction. [Finite orthogonal decomposition](math_tools/lean/YMTools.lean)
+
+The two exchange commands work with two independent Wilson copies and unordered link pairs. The eight paired log weights have the fourth exchange bit fixed to zero. The other three bits run from 0 to 7, with the lowest bit first. The even Walsh expansion gives six pair couplings and one quartic coupling in addition to the constant. Given the realized bits, mark each satisfied nonzero coupling J independently with probability 1−exp(−2|J|). Conditioning on the unordered pairs and all marks makes the signs uniform on the affine binary system Mx=b. The sign of a source is fixed exactly when its mask lies in the row space. Enter each equation as a positive mask for even parity or a negative mask for odd parity. An unforced sign gets conditional mean zero and an explicit flip preserving every equation. The example has one four-link constraint and a two-link source. [Exchange estimators](https://arxiv.org/abs/1512.02491) · [Topological correlations in discrete Potts lattice gauge theory](https://arxiv.org/abs/2607.02434v2)
+
+In the exact closed-cube ℤ₂ control at exp(2β)=2 the covariance of opposite faces is 1296/133225. The unconditioned, connectivity-filtered and parity-projected estimators have variances 0.787986, 0.262919 and 0.147625. The test enumerates all 1024 pairs and all eligible mark sets. [Exact enumeration and independent numerical quadrature](math_tools/test_math_tools.py)
+
+In sixteen archived 12³×6 SU(2) Wilson fields at β=2.299188, paired across four disjoint pairs of chains at two draws each, single-link and four-link integration gave sample exterior-prediction variances of 0.044894 and 0.004570 for the bare plaquette. At separations 2a and 3a, no Wilson factor meets both interiors. Integrating each four-link interior retained 0.2404% and 0.2288% of the single-pair second moment, relative to the original second moment integrated on the same exteriors. These figures measure local noise. Spatial readings and successive draws share fields. In the same box roughly 97% of the probe pairs had their relative exchange sign fixed. A common physical decay rate for renormalized words still requires control of successively larger buffers and of continuum and volume limits.
+
 ## Reproduce numerical checks
 
 The optional numerical programs use NumPy, SciPy and mpmath. The pinned versions were tested with Python 3.12. A strict analytical upper bound for the relative short-period trace loss at β = 2.299188, spatial size 6³, temporal size 8 and cutoff j < 40 lies below 4.70 × 10⁻¹⁵. The Lean example uses this upper bound as an explicit hypothesis. Computing the truncated purity requires additional information.

@@ -210,12 +210,14 @@
         "paired_tail_width",
         "offcenter_mismatch_budget",
         "orbit_weighted_square",
-        "third_survival_budget"
+        "third_survival_budget",
+        "exchange_flip_cancellation",
+        "exterior_variance_split"
       ],
       "notes": [
         "methods/sampling.md"
       ],
-      "open": "内扫次数属于数值条件积分。把总体下界用作物理输入需要相同几何、同时成立的误差界及沿细化和扩盒的控制。六格所得探针增益向扩大五格盒的迁移仍待检验。深层留存可由普通两段轨道桥中的条件切换量控制，跨格距和物理体积的统一界仍待证明。",
+      "open": "内扫次数属于数值条件积分。把总体下界用作物理输入需要相同几何、同时成立的误差界及沿细化和扩盒的控制。六格所得探针增益向扩大五格盒的迁移仍待检验。深层留存可由普通两段轨道桥中的条件切换量控制，跨格距和物理体积的统一界仍待证明。对带内裸基本面，积分四条链接给 H₀/2 ≤ Var(两端预测) ≤ Var(四边外部预测)。wilson-face-moments 对一个实际外场的条件一、二阶矩作有理包围。12³×6 旧档上四边外部预测方差的样本值为 0.00456987。重整化插入和各物理层的相对方差损失仍需估计。exchange-parity 核验双副本活动方程对有符号插入的约束。",
       "refs": [
         "multilevel",
         "independent-code",
@@ -224,7 +226,9 @@
         "hoeffding-bounded",
         "pair-counts",
         "fluxcode",
-        "barker-acceptance"
+        "barker-acceptance",
+        "exchange-estimator",
+        "plaquette-percolation"
       ],
       "title": "Wilson 格的端点探针、条件均方与双臂留存"
     },
@@ -554,6 +558,11 @@
       "https://arxiv.org/pdf/1508.06025#page=5",
       "用信道总变差直径控制任意输入先验下的最大相关平方。"
     ],
+    "exchange-estimator": [
+      "Hasenbusch，交换团簇的连通两点函数估计",
+      "https://arxiv.org/abs/1512.02491",
+      "以副本交换条件平均去除可翻转的得分。连续规范格上的面权分解由本项目逐面验证。"
+    ],
     "exp-quadratic": [
       "mathlib，实指数的二次下界",
       "https://leanprover-community.github.io/mathlib4_docs/Mathlib/Analysis/Complex/Exponential.html#Real.quadratic_le_exp_of_nonneg",
@@ -638,6 +647,11 @@
       "Peyre，最大相关的张量化",
       "https://arxiv.org/abs/1004.1602",
       "比较独立乘积中的最大相关，对照最坏端面范数。"
+    ],
+    "plaquette-percolation": [
+      "Duncan 与 Schweinhart，Potts 格点规范关联的拓扑公式",
+      "https://arxiv.org/abs/2607.02434v2",
+      "参照离散规范群中 Wilson 关联与拓扑事件的联系。此处二元约束来自两份 SU(2) 原场的交换标记。"
     ],
     "rg": [
       "Bałaban，小场四维重整化",
