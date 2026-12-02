@@ -30,3 +30,9 @@
 复算命令如下。两个有理数仅作编译示例。程序逐支架验证对称投影、交叉 Gram、私有边与热浴方差界，并输出每项 \(C_t(w)\) 的精确系数。[复算工具](shear_crossed_midpoint.py)
 
     python3 -B -m scalar.shear_crossed_midpoint --rulers 1/200 1/1000
+
+**保留链上的总扣除。** 资料侧的 16 条训练链给 \((\lambda,\mu)=(5209,6449)/10^7\)，24 条独立保留链上的冻结行均值为 \(-2.66381\times10^{-7}\)，16 个定向端点的联合 95% 工作区间为 \([-5.92078\times10^{-7},\,5.93149\times10^{-8}]\)。在原单边尺规 \(3884/10^7\) 上，单独比较镜像带来的改进，工作区间是 \([6.90207,6.94157]\times10^{-9}\)。两类得分各在原预算内计费。主控从逐链读数重算原表，515 项合并环行逐字节相同。[资料侧原结果](../math_tools/handoffs/2026-12-02/spatial57-return/crossed-circle-results.json)
+
+可在**同一批联合端点**上把该位移全部合法单点试词的最优扣除上端从 \(5.41443\times10^{-6}\) 收至 **\(2.233226\times10^{-6}\)**。写 \(G_{11}=a,G_{22}=d,G_{12}=c,\ g=(x,y)\)。取两个正对角的下端，矩阵在所有余下端点仍严格正定。函数 \(g^\top G^{-1}g/2=\sup_\theta(g^\top\theta-\theta^\top G\theta/2)\) 对 \((x,y,c)\) 联合凸。故只需计算长方体八个顶点的 \((dx^2-2cxy+ay^2)/[2(ad-c^2)]\)。程序对五个输入区间先按 \(10^{-12}\) 向外取整再作有理计算。零尺规始终给零扣除，联合最优的正下端仍未检出。
+
+    python3 -B -m scalar.shear_crossed_midpoint --working-box math_tools/handoffs/2026-12-02/spatial57-return/crossed-circle-results.json

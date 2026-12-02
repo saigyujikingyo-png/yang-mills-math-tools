@@ -36,6 +36,8 @@ SheetSignal local_shear(const boundary::Field& field) {
     return shear;
 }
 
+#ifndef YM_SHEAR_CANCEL_OBSERVER_NO_MAIN
+#ifndef YM_SHEAR_CANCEL_OBSERVER_NO_MAIN
 int main(int argc,char** argv) {
     if(argc!=7) throw std::invalid_argument("chain frames warmup stride seed inner");
     int chain=std::stoi(argv[1]),frames=std::stoi(argv[2]),warm=std::stoi(argv[3]),stride=std::stoi(argv[4]);
@@ -73,3 +75,5 @@ int main(int argc,char** argv) {
         }
     }
 }
+#endif
+#endif

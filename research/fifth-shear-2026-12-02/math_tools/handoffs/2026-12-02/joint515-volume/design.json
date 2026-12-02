@@ -1,0 +1,13 @@
+{
+  "large_shear": {
+    "side": 6, "periods": [24, 48], "beta": "574797/250000", "chains": 16, "frames": 96,
+    "warmup": 1200, "stride": 12, "inner": 96, "seeds": {"24": 974130317359427, "48": 593817435012957},
+    "source": "Same volume-normalized, zero-momentum diagonal shear with one-link support, first difference and the unchanged W(v+1)-2W(v+2)+W(v+3) stencil. One physical transfer step equals one time link at the unchanged isotropic bare coupling. Even chain cold, odd chain Haar.",
+    "statistics": "Six-layer ordinary purity receives one-sided 0.015; sixteen directed 24/48 shear endpoints share 0.035. The separate user-specified rate test uses the maximum of the two one-sided purity p-values."
+  },
+  "block_tests": {
+    "training": {"chains": 16, "frames": 96, "warmup": 1200, "stride": 12, "seed": 380419741582319},
+    "validation": "Use all original 32 x 192 independent outer chains from shear_opposite_confirm_design.json. Verify each archived chain mean for all six raw shear time lags.",
+    "trial": "Choose exterior individual plaquettes, subtract the affine constant using traceless cubic coefficients, select features and fit coefficients using training data alone. Use three block radii and the actual 515-loop objective on the same holdout chains."
+  }
+}

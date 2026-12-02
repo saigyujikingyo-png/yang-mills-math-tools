@@ -1,4 +1,14 @@
-# 57 个空间位移的剪切配对与单副本首返
+# 原 Wilson 的联合环、中点与同源扩盒
+
+研究对象是同一裸耦合的两个有限空间盒。515 个环在近端给出五条精确行和四个有理约束见证。带符号的 64 项空间总和给慢窗单侧 95% 工作上端 0.011359，三块逐项平方预算显示出显著的剩余量。远端同源单步谱在两盒较大值的 95% 工作上端为 0.795388418。严格有限维结论、原作用条件不等式、统计端点及仍缺的极限估计均附原数据。[研究卡](math_tools/CARD-joint515-volume.md) · [复现与原档](math_tools/handoffs/2026-12-02/joint515-volume/README.md)
+
+~~~sh
+sha256sum --quiet --check SHA256SUMS
+OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-02/joint515-volume/verify.py
+lean -DwarningAsError=true math_tools/frontier_2026/Joint515Volume.lean
+~~~
+
+## 57 个空间位移的剪切配对与单副本首返
 
 普通各向同性 SU(2) Wilson 固定盒的 57 行配对及三批从种子重放的独立读数均收入本包。12 个可同点放置的三步分量给严格正扣除。加入时间反射奇通道后，两类冻结尺规在共同留出的 16 条链上有正的统计下端。包内含有理 Wilson 环行、仍跨零的逐环确定性界以及可输入新盒谱端的首返筛选器。对角位移上的交叉第五距与原试词严格正交，能分开两份短距配对相同的对照谱。相应的 166 项原环目标和独立 24 链验收也收入本包，验收区间跨零。有限盒的慢窗门槛与统一的物理谱隙仍待证明。[研究结果](scalar/shear_displaced_result.md) · [57 项配对表](math_tools/handoffs/2026-12-02/spatial57-return/pairs57.csv) · [复算与原种子](math_tools/handoffs/2026-12-02/spatial57-return/README.md)
 

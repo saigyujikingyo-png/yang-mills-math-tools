@@ -46,6 +46,7 @@ def displaced_row(folder):
 
 
 def compile_terms(raw):
+    raw={key:F(weight) for key,weight in raw.items()}
     # The reader supplies component 1. Averaging the displacement over the six permutations
     # converts that reader to the normalized three-component dot pairing in the Wilson law.
     symmetric = defaultdict(F)

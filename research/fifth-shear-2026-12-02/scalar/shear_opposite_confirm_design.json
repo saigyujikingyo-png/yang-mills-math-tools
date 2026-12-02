@@ -1,0 +1,17 @@
+{
+  "purpose": "Independent confirmation of the net fifth-direction gain and the two-direction gain at z=(2,2,2) after the 24-chain spatial-slab reanalysis",
+  "geometry": [12, 4, 4, 4],
+  "beta": "574797/250000",
+  "chains": 32,
+  "frames": 192,
+  "warmup": 1800,
+  "outer_stride": 12,
+  "inner_temporal": 128,
+  "inner_spatial": 128,
+  "seed": 80148317946357,
+  "start": "even chains cold, odd chains Haar",
+  "rulers_lambda_mu": [["1/10000", "0"], ["1/10000", "1/10000"]],
+  "primary": "For each fixed ruler use the whole-chain mean of g dot ruler minus half its Gram cost. Two separate one-sided Student t lower endpoints at 0.025 each. No other sign is part of this confidence family.",
+  "observations": "Use the unfiltered same-site C0 contact, temporal half-circle conditional products at same-site lags 1,2,5,6 and spatial half-slab centered-origin products at z for lags 0,1,4,5,6. Rotate the spatial normal and its offset by frame and chain. No use of training or older holdout means in this calculation.",
+  "controls": "Keep hot/cold group means and raw temporal/spatial estimates as descriptive checks. Retain the result whatever the signs."
+}

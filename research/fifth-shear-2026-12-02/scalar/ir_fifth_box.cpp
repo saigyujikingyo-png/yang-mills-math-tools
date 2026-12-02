@@ -7,7 +7,11 @@ namespace fifth {
 #ifndef IR_FIFTH_PERIOD
 #define IR_FIFTH_PERIOD 12
 #endif
-constexpr int length=4, time=IR_FIFTH_PERIOD, half=time/2, volume=length*length*length;
+#ifndef IR_FIFTH_SPATIAL_LENGTH
+#define IR_FIFTH_SPATIAL_LENGTH 4
+#endif
+constexpr int length=IR_FIFTH_SPATIAL_LENGTH, time=IR_FIFTH_PERIOD, half=time/2, volume=length*length*length;
+static_assert(length>=4);
 static_assert(time>=12 && time%2==0);
 constexpr double beta=2.299188;
 using Signal=std::array<std::array<double,3>,time>;

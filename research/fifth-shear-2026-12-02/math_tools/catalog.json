@@ -14,6 +14,11 @@
       "Lüscher 1977，Wilson 时间正转移矩阵",
       "https://bib-pubdb1.desy.de/record/396349/files/7611148.pdf",
       "正转移的物理时间、规范投影和内积。"
+    ],
+    "multilevel": [
+      "Lüscher、Weisz，局域分层估计",
+      "https://arxiv.org/abs/hep-lat/0108014",
+      "与固定外层、内部重复更新的取样方法对照。"
     ]
   },
   "cards": {
@@ -227,6 +232,71 @@
       "refs": [
         "wilson",
         "finite-wilson-bootstrap"
+      ]
+    },
+    "joint515-volume": {
+      "title": "515 个原环、带符号的六步中点与同源扩盒",
+      "kind": "有限环等式和有理见证、条件副本夹逼、整链统计和 Lean 代数证书",
+      "assumes": "各向同性 SU(2) Wilson，β=2.299188，一个粗格距为同一物理时步，零动量去迹对角裸剪切。近端用十二层热圆，远端使用各自盒的时间真空。统计端点使用平衡与整链或整梯 Student 近似。",
+      "gives": "514 条选根原环方程容许四种符号。32 条链上，单对角两维尺规全部优化后，三块预算仍欠 0.00127713。保留 64 个空间位移的符号，慢窗 95% 工作上端 0.011359。4³、6³ 两盒最大同源谱端 95% 工作上端 0.795388418。",
+      "next_step": "直接估计全位移的有符号中点，或给条件均值差的平方和取原作用下界。沿格族对齐固定物理时步和同一真空源，并控制居中商的同一无界子列。",
+      "skeptic": [
+        "三块上下端在精确平衡原律上成立。有限样本给出了工作端点。所检根等式与幅界允许四种有理赋值，未施加全部 Wilson 正性行。",
+        "两盒联合检验针对两盒谱顶的最大值。纯度与同源真空矩的既有联合预算单列。"
+      ],
+      "falsifiers": [
+        "两种单面读数同取 3/5，三条 Gram 坐标相同，g1、g2 的四种符号都满足 514 条选根等式。",
+        "在 4³ 盒三个矩的区间内，居中商极限恰为 0.80 的两点谱可达 0.801535569 的谱顶。"
+      ],
+      "reproduce": [
+        "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-02/joint515-volume/verify.py",
+        "lean -DwarningAsError=true math_tools/frontier_2026/Joint515Volume.lean"
+      ],
+      "open": "原 Wilson 的确定性慢窗界和固定物理时步的细化、无限体积一致动力学界。",
+      "notes": [
+        "math_tools/CARD-joint515-volume.md",
+        "scalar/shear_opposite_slab.md",
+        "scalar/shear_doublet_tent.md",
+        "math_tools/handoffs/2026-12-02/joint515-volume/README.md"
+      ],
+      "code": [
+        "scalar/ir_fifth_box.cpp",
+        "scalar/shear_block_faces.cpp",
+        "scalar/shear_block_face_replay.py",
+        "scalar/shear_joint_block_budget.py",
+        "scalar/shear_block_replicas.cpp",
+        "scalar/shear_block_replicas.py",
+        "scalar/shear_joint_loop_rows.py",
+        "scalar/shear_signed_midpoint.py",
+        "scalar/shear_matched_six.py",
+        "scalar/shear_displaced_loop_row.py",
+        "scalar/shear_cancel_observer.cpp",
+        "scalar/shear_opposite_slab.cpp",
+        "scalar/shear_opposite_slab.py",
+        "scalar/shear_opposite_slab.json",
+        "scalar/shear_opposite_confirm.py",
+        "scalar/shear_opposite_confirm_design.json",
+        "scalar/shear_opposite_confirm_results.json",
+        "scalar/shear_opposite_confirm_loops.json.gz",
+        "math_tools/handoffs/2026-12-02/joint515-volume/block-budget.json",
+        "math_tools/handoffs/2026-12-02/joint515-volume/block-face-pairs.npz",
+        "math_tools/handoffs/2026-12-02/joint515-volume/design.json",
+        "math_tools/handoffs/2026-12-02/joint515-volume/joint-rows.json.gz",
+        "math_tools/handoffs/2026-12-02/joint515-volume/large-shear.npz",
+        "math_tools/handoffs/2026-12-02/joint515-volume/replica-budget.json",
+        "math_tools/handoffs/2026-12-02/joint515-volume/replica-design.json",
+        "math_tools/handoffs/2026-12-02/joint515-volume/replicas.npz",
+        "math_tools/handoffs/2026-12-02/joint515-volume/signed-budget.json",
+        "math_tools/handoffs/2026-12-02/joint515-volume/signed-design.json",
+        "math_tools/handoffs/2026-12-02/joint515-volume/signed-midpoint.npz",
+        "math_tools/handoffs/2026-12-02/joint515-volume/verify.py",
+        "math_tools/handoffs/2026-12-02/joint515-volume/volume.json",
+        "math_tools/frontier_2026/Joint515Volume.lean"
+      ],
+      "refs": [
+        "wilson",
+        "finite-wilson-bootstrap",
+        "multilevel"
       ]
     }
   },
