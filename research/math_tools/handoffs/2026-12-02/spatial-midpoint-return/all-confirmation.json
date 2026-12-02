@@ -1,0 +1,53 @@
+{
+  "family_directed_endpoints": 3,
+  "fourier_floor": {
+    "n": 32,
+    "mean": 0.06845356861484814,
+    "chain_or_pair_se": 0.000352692182235198,
+    "lower": 0.06766806330050511,
+    "upper": 0.06923907392919117
+  },
+  "sum_gradient_squared": {
+    "n": 16,
+    "mean": 8.601632633580458e-05,
+    "chain_or_pair_se": 2.239777878810026e-05,
+    "lower": 3.354001894453892e-05,
+    "upper": 0.00013849263372707024
+  },
+  "descriptive_gradient_pairings": {
+    "all_distinct_pairs": 7.329567228418704e-05,
+    "cross_half_pairs": 8.045829576148729e-05
+  },
+  "all_64_affine_upper": 0.0010233234628870816,
+  "nonlinear_64": {
+    "n": 32,
+    "mean": 0.008655459720484851,
+    "chain_or_pair_se": 0.0007212143160167581,
+    "lower": 0.007049193104590183,
+    "upper": 0.01026172633637952
+  },
+  "nonlinear_minus_all_affine_lower": 0.006025869641703102,
+  "separate_gain_minus_four_fifths_J_upper": {
+    "n": 32,
+    "mean": 0.0018506263304433517,
+    "chain_or_pair_se": 0.0006655185909769976,
+    "lower": 0.0007222270549220929,
+    "upper": 0.0029790256059646107
+  },
+  "diagnostic_shared_start_upper": {
+    "n": 32,
+    "mean": 0.008506041737551876,
+    "chain_or_pair_se": 0.0005976493608564755,
+    "lower": 0.007492716016904203,
+    "upper": 0.009519367458199549
+  },
+  "descriptive_raw_W1_W6": [
+    0.020061740129070877,
+    0.0005345983292072674
+  ],
+  "direct_gain_by_start": {
+    "cold": 0.007876900188461051,
+    "hot": 0.009434019252508651
+  },
+  "input_sha256": "b5b721ce3d42684539bcf80365373d610709720ee244957b16194bdad8713cc0"
+}

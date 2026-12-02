@@ -101,6 +101,12 @@
       "carrier": "git"
     },
     {
+      "path": "math_tools/CARD-joint515-volume.md",
+      "bytes": 12005,
+      "carrier": "git",
+      "sha256": "a7a0d31261e8ae0c3e135aed452e57df43c106232d8ff3da5a5ddb7a14ca14e7"
+    },
+    {
       "path": "math_tools/CARDS-323-328.md",
       "carrier": "git",
       "bytes": 14775,
@@ -133,8 +139,8 @@
     {
       "path": "math_tools/catalog.json",
       "carrier": "git",
-      "bytes": 66493,
-      "sha256": "ee50b27f3721b2649f755d99569cf04ebd37628c4c808adea85a360682a716f9"
+      "bytes": 69049,
+      "sha256": "1a32002ae6299187490c5c680a54c0d2a551def1ea3ca22930583164e8baa255"
     },
     {
       "path": "math_tools/check_paired_wilson.py",
@@ -312,9 +318,9 @@
     },
     {
       "path": "math_tools/handoffs/2026-12-02/README.md",
-      "bytes": 2831,
+      "bytes": 3070,
       "carrier": "git",
-      "sha256": "4228bf4f46607a2cf2abff61e85ded1faf397341d9b542fc9938a7a5dc3a619a"
+      "sha256": "c9df2530c6593e4edec86d688b278cd090b8dded7c0b499b5d0f1369db3eb6f1"
     },
     {
       "path": "math_tools/handoffs/2026-12-02/REFERENCES.json",
@@ -359,6 +365,24 @@
       "sha256": "bba1f059d0383304bf29b11cfad31775fecacb0335c1f293c123278cec86567e"
     },
     {
+      "path": "math_tools/handoffs/2026-12-02/joint515-volume/CONDITIONAL.md",
+      "bytes": 3629,
+      "carrier": "git",
+      "sha256": "4bfdf3bf7ab8f0af2cdc91368fd239b7cd38a2b05c6635e975d0062a86f54074"
+    },
+    {
+      "path": "math_tools/handoffs/2026-12-02/joint515-volume/README.md",
+      "bytes": 2962,
+      "carrier": "git",
+      "sha256": "d651ec1041f3bbeee460013e17ff992bf3a61c54a92b9735c5a3aa46187fc4da"
+    },
+    {
+      "path": "math_tools/handoffs/2026-12-02/joint515-volume/block-face-pairs.npz",
+      "bytes": 9558552,
+      "carrier": "git",
+      "sha256": "bd8b0e91f475026f1a2cffc40e52702f387a23a9827b72ca7885bc1ec5b9757a"
+    },
+    {
       "path": "math_tools/handoffs/2026-12-02/joint515-volume/design.json",
       "bytes": 1289,
       "carrier": "git",
@@ -369,6 +393,30 @@
       "bytes": 519334,
       "carrier": "git",
       "sha256": "3f274720244eb67cfe5f1042f997e55a7549ba7777a7a692fcd7a2217608eda3"
+    },
+    {
+      "path": "math_tools/handoffs/2026-12-02/joint515-volume/replica-design.json",
+      "bytes": 483,
+      "carrier": "git",
+      "sha256": "0518541010876387e56698bb1189a68541485334452b5525a3dd1d7076e9edc1"
+    },
+    {
+      "path": "math_tools/handoffs/2026-12-02/joint515-volume/replicas.npz",
+      "bytes": 125170,
+      "carrier": "git",
+      "sha256": "f95adb9576a476c2404e9595595190e53b10566f9b184e2b1d61b7ece34b2308"
+    },
+    {
+      "path": "math_tools/handoffs/2026-12-02/joint515-volume/signed-design.json",
+      "bytes": 576,
+      "carrier": "git",
+      "sha256": "9f87c98260833059292b5848c09e58845f0cb645ebee2a6a367414996bd2d1c7"
+    },
+    {
+      "path": "math_tools/handoffs/2026-12-02/joint515-volume/signed-midpoint.npz",
+      "bytes": 4297391,
+      "carrier": "git",
+      "sha256": "8155764b399dbbbf12929694cfe7531a2913cd122c143f6cac6b6d23b6b10883"
     },
     {
       "path": "math_tools/handoffs/2026-12-02/model-methods-round2/MAIN_RETURN.md",
@@ -465,6 +513,132 @@
       "bytes": 49805,
       "carrier": "git",
       "sha256": "0179509cad44b4866abfd13832bcd243b573e1c91935b5da6de680edbf87a3a2"
+    },
+    {
+      "path": "math_tools/handoffs/2026-12-02/spatial-midpoint-return.zip",
+      "bytes": 15031916,
+      "carrier": "git",
+      "sha256": "df54f5babbe3fac6ff354d26905cdc387fab2632e209737d4c99c2377ff6c782"
+    },
+    {
+      "path": "math_tools/handoffs/2026-12-02/spatial-midpoint-return/CENTRAL.md",
+      "bytes": 6210,
+      "carrier": "git",
+      "sha256": "6bdcddf95a0046e1f813b01f7c660e76a54421ff8cc84bf033e12985092302cc"
+    },
+    {
+      "path": "math_tools/handoffs/2026-12-02/spatial-midpoint-return/MATH.md",
+      "bytes": 12108,
+      "carrier": "git",
+      "sha256": "1818adc6ef6dbe6abc8c737bb92540c3d76a7c2be199df0586e1d3ee7485e9fc"
+    },
+    {
+      "path": "math_tools/handoffs/2026-12-02/spatial-midpoint-return/README.md",
+      "bytes": 8431,
+      "carrier": "git",
+      "sha256": "978c909bbcdeaf3e138b26458ac76782fcbb65e09b7538539af883d7236b6d2e"
+    },
+    {
+      "path": "math_tools/handoffs/2026-12-02/spatial-midpoint-return/SpatialReturn.lean",
+      "bytes": 1382,
+      "carrier": "git",
+      "sha256": "7cb55e856bfb00cee9abdbb412e254afef7ac5131e2918b1496c3ce78fa66e80"
+    },
+    {
+      "path": "math_tools/handoffs/2026-12-02/spatial-midpoint-return/all-archive.json",
+      "bytes": 1072,
+      "carrier": "git",
+      "sha256": "5650c61d75e6e49ba42ecc2cc00c6600d250bb941d5f162c229c29e2a5adb714"
+    },
+    {
+      "path": "math_tools/handoffs/2026-12-02/spatial-midpoint-return/all-confirmation.json",
+      "bytes": 1548,
+      "carrier": "git",
+      "sha256": "e5ea4b6e0cb2f8b606549cd232c97712a4e362a04a7bea86f733662963496ca1"
+    },
+    {
+      "path": "math_tools/handoffs/2026-12-02/spatial-midpoint-return/all-design.json",
+      "bytes": 1268,
+      "carrier": "git",
+      "sha256": "ffd4f024a77fa7328a3c5288b9383e8c3bfc6c819cee5b401eab299cd174c13a"
+    },
+    {
+      "path": "math_tools/handoffs/2026-12-02/spatial-midpoint-return/all-independent.npz",
+      "bytes": 474489,
+      "carrier": "git",
+      "sha256": "b5b721ce3d42684539bcf80365373d610709720ee244957b16194bdad8713cc0"
+    },
+    {
+      "path": "math_tools/handoffs/2026-12-02/spatial-midpoint-return/archive.json",
+      "bytes": 1645,
+      "carrier": "git",
+      "sha256": "ece447c78c9983cb400927672fa3571cf43ce404b893d163699a20c9062e3970"
+    },
+    {
+      "path": "math_tools/handoffs/2026-12-02/spatial-midpoint-return/confirmation.json",
+      "bytes": 1553,
+      "carrier": "git",
+      "sha256": "e740995ee24aa2b0750210829eb32d325750889361b3445a668fe5ee0a46c97e"
+    },
+    {
+      "path": "math_tools/handoffs/2026-12-02/spatial-midpoint-return/control-result.json",
+      "bytes": 1751,
+      "carrier": "git",
+      "sha256": "43b6451cf777374f066028bae875d06275676a6b9904c7f876576063927e53ae"
+    },
+    {
+      "path": "math_tools/handoffs/2026-12-02/spatial-midpoint-return/controls.py",
+      "bytes": 8055,
+      "carrier": "git",
+      "sha256": "00ad5896cef05c74f1582b25dbb18f2d06bb91fe72838f294b381aff9e4a3869"
+    },
+    {
+      "path": "math_tools/handoffs/2026-12-02/spatial-midpoint-return/design.json",
+      "bytes": 1557,
+      "carrier": "git",
+      "sha256": "d88f1b06f3ae42854d25f41335e718638fda0846b23458b5b49a72ab409afe9f"
+    },
+    {
+      "path": "math_tools/handoffs/2026-12-02/spatial-midpoint-return/independent.npz",
+      "bytes": 474268,
+      "carrier": "git",
+      "sha256": "ce6d5ba39e227a52ddfb65a10180a95e50c7b87f52ef7fa7739c1fb214fff8e5"
+    },
+    {
+      "path": "math_tools/handoffs/2026-12-02/spatial-midpoint-return/midpoint-chains.json",
+      "bytes": 8091,
+      "carrier": "git",
+      "sha256": "d929f70cb6db60aba90f31cf4744fc075efaed6364f8d6528f22bdfb277bcf18"
+    },
+    {
+      "path": "math_tools/handoffs/2026-12-02/spatial-midpoint-return/midpoint-design.json",
+      "bytes": 712,
+      "carrier": "git",
+      "sha256": "89af8d3d8e7e8ee1e17edfaa052a328df169e33506e02cb49ddbc645020d2392"
+    },
+    {
+      "path": "math_tools/handoffs/2026-12-02/spatial-midpoint-return/midpoint-result.json",
+      "bytes": 730,
+      "carrier": "git",
+      "sha256": "ae19d885253c5b07e6481380a96d2a3ee0e2539a4f6638f16ee9dc5858acd42e"
+    },
+    {
+      "path": "math_tools/handoffs/2026-12-02/spatial-midpoint-return/midpoint.py",
+      "bytes": 4764,
+      "carrier": "git",
+      "sha256": "fd59eab2244f6076104ab1bc71ab56bf889b1e14a8270424d7fcbd42162ade36"
+    },
+    {
+      "path": "math_tools/handoffs/2026-12-02/spatial-midpoint-return/paired.cpp",
+      "bytes": 4563,
+      "carrier": "git",
+      "sha256": "a6f98e8adf5609ab98b4ff7808f277126676e05a022711d7f1b53278fb1da30d"
+    },
+    {
+      "path": "math_tools/handoffs/2026-12-02/spatial-midpoint-return/spatial.py",
+      "bytes": 10708,
+      "carrier": "git",
+      "sha256": "783520a1bdab9237a530d996968e910541dacbabdd101630c2507e99658e1cf2"
     },
     {
       "path": "math_tools/handoffs/2026-12-02/wilson-gamma-supplement.zip",
@@ -781,8 +955,8 @@
     {
       "path": "math_tools/revisions.json",
       "carrier": "git",
-      "bytes": 10958,
-      "sha256": "f9769fef08b860d68f8ca83a4d5bbc48c171da30591e56e8f8d22ab2d4ad4b96"
+      "bytes": 12076,
+      "sha256": "ad17940c8c2f1b977bf2b9bcf374794a48f14acc58cc9858267f24a5aa7677b9"
     },
     {
       "path": "math_tools/test_math_tools.py",
@@ -3459,6 +3633,24 @@
       "bytes": 4158,
       "sha256": "42e8bad918138b5dff0dbc249ae33c933088d3340759634b000846f72b0a854e",
       "carrier": "git"
+    },
+    {
+      "path": "scalar/midpoint_purity_haar.py",
+      "bytes": 4944,
+      "carrier": "git",
+      "sha256": "4aa79400ee82466eeb2d465b221effca65cf3c1f0b2b9befb0937e977d2e1726"
+    },
+    {
+      "path": "scalar/midpoint_purity_joint.py",
+      "bytes": 5163,
+      "carrier": "git",
+      "sha256": "611f2d646b64f74231893eb2ecd7eb7294e081ce086ae506394ebaac20842fd8"
+    },
+    {
+      "path": "scalar/midpoint_purity_transfer.py",
+      "bytes": 4592,
+      "carrier": "git",
+      "sha256": "e9809dcccd2aa347a5818ad3aa09f7b99bf50849733b3f5594b55d4a67733f20"
     },
     {
       "path": "scalar/mixed_band_bridge_figure.py",
@@ -37337,6 +37529,36 @@
       "sha256": "c194a1cd3188cae3fcafb376567cfc5aa9cf1878a93711e2c978ed2cd5bad534"
     },
     {
+      "path": "scalar/shear_block_face_replay.py",
+      "bytes": 3011,
+      "carrier": "git",
+      "sha256": "5596c50a6522e9b85637d7752218a01d006919f74c9834b5a6e6a009bf15738c"
+    },
+    {
+      "path": "scalar/shear_block_replicas.cpp",
+      "bytes": 3844,
+      "carrier": "git",
+      "sha256": "9c04cec2231c1227ae35162f2ac59c6ea9a9ab8d28456eddae998b6c72a12da5"
+    },
+    {
+      "path": "scalar/shear_cancel_observer.cpp",
+      "bytes": 3514,
+      "carrier": "git",
+      "sha256": "efa45657a00984828ffafe277ab3c41b3789b06dbdc9bb1c9b79d98665b2be67"
+    },
+    {
+      "path": "scalar/shear_displaced_cert.py",
+      "bytes": 8383,
+      "carrier": "git",
+      "sha256": "9d7b685aeefa8e6e6aa3b252e8e46b31176bddc6f9662216dc9451f29b6f3a6c"
+    },
+    {
+      "path": "scalar/shear_displaced_replay.py",
+      "bytes": 4745,
+      "carrier": "git",
+      "sha256": "ae43bc2b850a71ebc33e2d501dfd8d5d533eca9be7d2fa58b083b0022bbe323f"
+    },
+    {
       "path": "scalar/shear_doublet_tent.md",
       "bytes": 6250,
       "carrier": "git",
@@ -37367,6 +37589,12 @@
       "carrier": "git"
     },
     {
+      "path": "scalar/shear_joint_block_budget.py",
+      "bytes": 7759,
+      "carrier": "git",
+      "sha256": "007ca8d20aee9a60585e667d27ba548172128abf9db7375da4a47263b8ca46e4"
+    },
+    {
       "path": "scalar/shear_kept_return.md",
       "bytes": 3863,
       "carrier": "git",
@@ -37377,6 +37605,18 @@
       "bytes": 1848,
       "carrier": "git",
       "sha256": "bc57c4e6b1692ce2d7d9ecf65362a0b5caa27dcc25411c5a8f992820a55dc6f2"
+    },
+    {
+      "path": "scalar/shear_late_shift_bound.py",
+      "bytes": 3970,
+      "carrier": "git",
+      "sha256": "48416c58b49b96702bda2865d8b0987d867e6562211abf7306018aab16956fc7"
+    },
+    {
+      "path": "scalar/shear_nonlinear_audit.py",
+      "bytes": 7513,
+      "carrier": "git",
+      "sha256": "3b700cc72d0e3bf6a9a0e62d29b5c35a14e849d6bc6f854a49af67834e7d0242"
     },
     {
       "path": "scalar/shear_polarization.cpp",
@@ -37461,6 +37701,36 @@
       "bytes": 8019,
       "sha256": "c541a435898bc693f46ba8ec592e20ab39d09c7732b5c1eabac6f0c1a4852d07",
       "carrier": "git"
+    },
+    {
+      "path": "scalar/shear_shift_variance_gram.md",
+      "bytes": 19826,
+      "carrier": "git",
+      "sha256": "9f6ab24e8871b357d8a2922433dd42edada81f7f19fbfee893557e656c00848c"
+    },
+    {
+      "path": "scalar/shear_signed_midpoint.py",
+      "bytes": 4020,
+      "carrier": "git",
+      "sha256": "3eca2450e6e0e05e77fa388cd7cfed1abb352752e547e28ba1a505a608fe28b3"
+    },
+    {
+      "path": "scalar/shear_spatial_cancel.py",
+      "bytes": 3758,
+      "carrier": "git",
+      "sha256": "98b6c737ca762ad477e6ee9085df9e645c470c4329f5ce14434859341140ecfc"
+    },
+    {
+      "path": "scalar/shear_star_refresh.md",
+      "bytes": 7060,
+      "carrier": "git",
+      "sha256": "f24bc7fc34cbcd21d968335027926c2fe235d93433077c13f867bef51f34cd67"
+    },
+    {
+      "path": "scalar/shear_star_refresh.py",
+      "bytes": 4372,
+      "carrier": "git",
+      "sha256": "8e19cf9d00236103226343db9a872109a4171818649f4ae0e2ded1bb67a07fad"
     },
     {
       "path": "scalar/shear_wilson_archive.md",
@@ -39999,5 +40269,13 @@
     "base_sha256": "f3f2f3846b48366d9fad4c552acf61e1852fa649fc7b0845a03cf179b3e54347",
     "previous_overlay_sha256": "046ca2fd5e18d0fc463003d9f0bcec7d9440bb99e0d65bf1a5043067ab0b828a",
     "scope": "Original Wilson telescoping loss, single-copy response, physical contact null, finite boxes, electric-axis continuum benchmark. The uniform isotropic Ward-source margin remains open."
+  },
+  "spatial_midpoint_return": {
+    "date_london": "2026-12-02",
+    "standalone_bundle": "math_tools/handoffs/2026-12-02/spatial-midpoint-return.zip",
+    "entries": 81,
+    "bytes": 15031916,
+    "sha256": "df54f5babbe3fac6ff354d26905cdc387fab2632e209737d4c99c2377ff6c782",
+    "scope": "One finite isotropic Wilson box, two independent new ensembles, conditional reflection bound, uniform polynomial trial approximation, and a sharp one-time physical sufficient condition. The uniform physical variance fraction remains open."
   }
 }

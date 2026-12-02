@@ -1,0 +1,18 @@
+{
+  "box": [12,4,4,4],
+  "beta": "574797/250000",
+  "source": "The same three-component traceless electric minus adjacent magnetic bond source with one-third inner product. Use radius one at both endpoints for every one of the 64 spatial translations.",
+  "chains": 32,
+  "frames": 256,
+  "warmup": 1200,
+  "stride": 12,
+  "skip": 4,
+  "copies": 4,
+  "burn": 64,
+  "kept": 128,
+  "outer_seed": 473619853720617,
+  "inner_seed": 57103684290719,
+  "schedule": "Every chain visits each spatial displacement exactly once, in lexical order rotated by the chain index. All seeds are distinct from the earlier two studies. Use the original or bond-reflected sweep order with equal probability on Haar starts.",
+  "primary": "Report the directly measured nonlinear gain and the ceiling on every affine exterior elementary plaquette trial at the same 64 radius-one pairs. Joint one-sided whole-chain or disjoint-chain-pair Student family .05/3 for gain, Fourier floor, and squared gradient ceiling. Keep either sign.",
+  "secondary": "One separate one-sided .05 pivot for the direct gain minus four fifths of the shared-start upper bound on the true sum of conditional difference squares. Report even if negative. All-pairs gradient and hot/cold comparisons are descriptive."
+}

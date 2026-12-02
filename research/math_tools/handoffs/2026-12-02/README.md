@@ -12,6 +12,7 @@
 - [共同反射面、首返误差与二十四方向剪切，含模型文献复核](wilson-return-review/README.md) · [原场与有理证书离线包](wilson-return-review.zip)
 - [原 Wilson 偶点蜂巢、截面相对损失和未闭合的返回估计](wilson-return-review/STAR.md) · [Chat 侧复核和多源压缩](wilson-return-review/CHAT-REVIEW.md) · [叠加复算包](wilson-star-supplement.zip)
 - [保留场收缩的原时间块、同源接触反例和单份环响应](wilson-return-review/GAMMA.md) · [原档、编译与冷复算补包](wilson-gamma-supplement.zip)
+- [全空间条件均值差、原 Wilson 新链及固定物理中点的锐对角行](spatial-midpoint-return/README.md) · [真空单中点推导](spatial-midpoint-return/CENTRAL.md) · [独立离线复算包](spatial-midpoint-return.zip)
 - [下载 OpenAI 与 Anthropic 方法工具和双侧回件 ZIP](openai-anthropic-math-methods.zip)
 - [此后每轮的工具卡、批量扫描和即时交接标准](../../RESEARCH_CYCLE.md)
 - [项目完整阶段目录](../../../README.md)

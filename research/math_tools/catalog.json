@@ -172,6 +172,42 @@
     ]
   },
   "cards": {
+    "spatial-midpoint-return": {
+      "title": "全空间 Wilson 条件均值差及一个物理中点的锐对角行",
+      "kind": "原作用反射不等式、可控环多项式逼近、两个独立新样本、无隙反例及物理块条件归约",
+      "assumes": "裸场实验在同一 4³×12 普通 Wilson 盒上进行。物理行取相同真空、Ward 源、物理块 h=4da 及 0≤V≤(I−P²)/(I+P²)。",
+      "gives": "共同半径一有 D64≥64l−W6。新 32×256 的非线性扣除比同几何全单方环仿射上端至少多 0.00602586。4d V(P^d z) 下控真实块损失，谱顶无原子时单中点可覆盖全部对角族。",
+      "next_step": "固定同一 h/4 的 Ward 边界函数，测两独立星终点及无偏的双路径交叉积，证明相对于 L_n 的余量经细化、扩盒后仍在无界阶为正。",
+      "skeptic": [
+        "分清共同半径一与按 13、44、7 分组的不同预算。核对独立外链平衡、热圆反射、各统计事件、有限内扫，以及可见空间截面。全族上端仅涵盖单方环的确定性仿射组合。"
+      ],
+      "falsifiers": [
+        "有界无隙正转移的五阶逆能矩有限，同型热慢窗上端小于 8.679e−7，非线性仍可完整读出源。带负特征值的 Gram 取正部可能超过真实条件方差。"
+      ],
+      "reproduce": [
+        "python3 -B math_tools/handoffs/2026-12-02/spatial-midpoint-return/spatial.py confirm --common",
+        "python3 -B math_tools/handoffs/2026-12-02/spatial-midpoint-return/midpoint.py report",
+        "python3 -B math_tools/handoffs/2026-12-02/spatial-midpoint-return/controls.py"
+      ],
+      "open": "各向同性 Wilson 同相真空在固定物理时距上的单中点相对条件方差及无界阶收缩。",
+      "notes": [
+        "math_tools/handoffs/2026-12-02/spatial-midpoint-return/README.md",
+        "math_tools/handoffs/2026-12-02/spatial-midpoint-return/MATH.md",
+        "math_tools/handoffs/2026-12-02/spatial-midpoint-return/CENTRAL.md"
+      ],
+      "code": [
+        "math_tools/handoffs/2026-12-02/spatial-midpoint-return/spatial.py",
+        "math_tools/handoffs/2026-12-02/spatial-midpoint-return/midpoint.py",
+        "math_tools/handoffs/2026-12-02/spatial-midpoint-return/paired.cpp",
+        "math_tools/handoffs/2026-12-02/spatial-midpoint-return/controls.py",
+        "math_tools/handoffs/2026-12-02/spatial-midpoint-return/SpatialReturn.lean"
+      ],
+      "refs": [
+        "wilson",
+        "multilevel",
+        "finite-wilson-bootstrap"
+      ]
+    },
     "wilson-kept-gamma": {
       "title": "原 Wilson 保留场的时间拼接与双侧环响应",
       "kind": "原作用条件方差下界、有限盒统计、严格谱反例及纯电轴阳性对照",
