@@ -635,7 +635,7 @@ theorem orbit_weighted_square (s t x y : R) (hs : 0 ≤ s) (ht : 0 ≤ t) :
 theorem third_survival_budget (h a x y u v : R) (hh : 1 ≤ 16*h)
     (hr : 4*a = h+2*x+y) (hx : x ≤ u) (hy : y ≤ v) (hu : 0 ≤ u) (hv : 0 ≤ v) :
     4*a ≤ h*(1+16*(2*u+v)) := by
-  have h := OrderedRing.mul_nonneg (show 0 ≤ 16*h-1 by grind) (show 0 ≤ 2*u+v by grind)
+  have hprod := OrderedRing.mul_nonneg (show 0 ≤ 16*h-1 by grind) (show 0 ≤ 2*u+v by grind)
   grind
 
 /-- A phase outside the spectral event has a nonpositive signed witness. -/
