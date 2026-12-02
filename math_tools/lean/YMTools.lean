@@ -859,4 +859,18 @@ theorem mass_variance_from_moments (a b d : Rat) (h : b^3 ≤ a^2*d) :
 theorem mass_square_trial (b d l : Rat) :
     (d-2*l*b+l^2)-(d-b^2) = (l-b)^2 := by grind
 
+/-- For a nonnegative concave chord defect, the midpoint sees at least half any value.
+The convex combination with the opposite endpoint supplies the hypothesis on its weight. -/
+theorem midpoint_defect_bound (val mid weight : Rat)
+    (hv : 0 ≤ val) (hw : 1/2 ≤ weight) (h : weight*val ≤ mid) : val ≤ 2*mid := by
+  have := Rat.mul_le_mul_of_nonneg_right hw hv
+  grind
+
+/-- Popoviciu's variance inequality for the shell-mean displacement.
+The supplied moment inequality is the expectation of (X-lo)(X-hi) ≤ 0. -/
+theorem diagonal_offset_variance (a q lo hi : Rat)
+    (h : q-(lo+hi)*a+lo*hi ≤ 0) : 4*(q-a^2) ≤ (hi-lo)^2 := by
+  have := OrderedRing.sq_nonneg (a := 2*a-lo-hi)
+  grind
+
 end YMTools
