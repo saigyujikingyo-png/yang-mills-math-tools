@@ -58,6 +58,53 @@ class CertificateTests(unittest.TestCase):
         self.assertIn("原正路径律", result.stderr)
 
 
+class OrbitMergeTests(unittest.TestCase):
+    def test_concentrated_pairs_attain_the_cyclic_envelope(self):
+        for weights in [(1, 1, 0), (5, 2, 1), (1, 0, 0, 0), (3, 2, 1, 5, 4)]:
+            n = len(weights)
+            p = [F(w, sum(weights)) for w in weights]
+            worst = F(0)
+            for shift in range(1, n):
+                # Equal opposite signs on two inputs at this relative displacement.
+                a = [p[(i+shift) % n] for i in range(n)]
+                energy = sum((x-y)**2/(2*(x+y)) for x, y in zip(p, a) if x+y)
+                worst = max(worst, (1+energy)/2)
+            self.assertEqual(F(tool.orbit_merge(weights)["one_arm_retention_upper"]), worst)
+        result = call("orbit-merge", "1", "1", "0")
+        self.assertEqual(result.returncode, 0, result.stderr)
+        self.assertEqual(json.loads(result.stdout)["one_arm_retention_upper"], "3/4")
+        for bad in [[], [1], [0, 0], [-1, 2]]:
+            with self.assertRaises(ValueError):
+                tool.orbit_merge(bad)
+
+    def test_three_label_bound_and_mixed_orbit_iteration(self):
+        for weights in product(range(4), repeat=3):
+            if not sum(weights):
+                continue
+            p = [F(w, sum(weights)) for w in weights]
+            kappa = 2*F(tool.orbit_merge(weights)["one_arm_retention_upper"]) - 1
+            fourier_modulus_sq = 1 - 3*sum(x*y for x, y in combinations(p, 2))
+            self.assertLessEqual(kappa**2, fourier_modulus_sq)
+
+        # Each row is one unnormalized block between two base orbits. The
+        # off-diagonal pair has its shifts reversed to make the full kernel symmetric.
+        blocks = [[(6, 1, 1), (1, 2, 3)], [(1, 3, 2), (4, 3, 3)]]
+        f = [[F(7), F(4), F(5)], [F(6), F(4), F(2)]]
+        d = [[F(5), F(-3), F(-2)], [F(-2), F(1), F(1)]]
+        upper = [sum(row)/3 for row in f]
+        def propagate(rows):
+            return [[sum(F(blocks[x][y][(j-i) % 3], 16)*rows[y][j]
+                         for y in range(2) for j in range(3)) for i in range(3)] for x in range(2)]
+        for _ in range(3):
+            c, d = propagate(f), propagate(d)
+            f = [[(a+b*b/a)/2 for a, b in zip(aa, bb)] for aa, bb in zip(c, d)]
+            upper = [sum(F(sum(w), 16)*F(tool.orbit_merge(w)["one_arm_retention_upper"])*u
+                         for w, u in zip(row, upper)) for row in blocks]
+            for row, bound in zip(f, upper):
+                self.assertLessEqual(sum(row)/3, bound)
+                self.assertLessEqual(sum(x*x for x in row)/3, 3*bound**2)
+
+
 class WeightedLocalBlockTests(unittest.TestCase):
     def test_wilson_distance_and_acceptance_inputs(self):
         q = F(279, 400)
