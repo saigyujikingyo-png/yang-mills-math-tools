@@ -1054,6 +1054,99 @@ class PhysicalTimeDoublingTests(unittest.TestCase):
         self.assertLess(abs(s*s*(d-p*p)/p-cap),F(1,100))
 
 
+class LongDistanceOverlapTests(unittest.TestCase):
+    def test_ward_rows_critical_tail_and_hidden_continuum(self):
+        levels = [0,1,6]
+        times = {0,*[2**(j+k) for j in levels for k in range(3)]}
+        mass = {s:[F(1,2)**s]*2 for s in times}
+        out = tool.ward_ir_rows(levels,readings=mass,cycle=[2,F(1,2)])
+        self.assertTrue(all(row["status"]=="level_proved_from_bounds" for row in out["rows"]))
+        for row in out["rows"]:
+            self.assertEqual((row["product_ratio_lower"],row["product_ratio_upper"]),("1","1"))
+            trial = row["linear_trials"][0]
+            self.assertLessEqual(F(trial["row_upper"]),0)
+            raw = sum(F(x)*F(1,2)**int(t) for t,x in trial["raw_W_upper_target"].items())
+            self.assertEqual(raw,F(trial["row_upper"])*F(1,8))
+        last = next(row for row in out["rows"] if row["level"]==6 and row["family"]=="overlap")
+        self.assertEqual(F(last["exp_s_times_source_edge_lower_if_overlap_tail"]),2**26)
+        s=2**20
+        gapless={i:[F(1,(1+i)**6)]*2 for i in (0,s,2*s,4*s)}
+        rows=tool.ward_ir_rows([20],readings=gapless)["rows"]
+        self.assertTrue(all(row["status"]=="level_excluded_from_bounds" for row in rows))
+        harmonic=tool.ward_ir_rows([1],harmonic=True)["rows"]
+        self.assertEqual(F(harmonic[0]["cap"]),96)
+        self.assertEqual(F(harmonic[1]["cap"]),F(176,3))
+        for bad in ([2],[0,2]):
+            with self.assertRaises(ValueError):
+                tool.ward_ir_rows([1],cycle=bad)
+
+    def test_thermal_scope_and_nonnegative_return_branch(self):
+        report=tool.ward_ir_rows([0,2],origin=1,prefactor=32,rulers=[F(1,64),1],thermal_period=12)
+        self.assertIsNone(report["tail_implication"])
+        for row in report["rows"]:
+            if row["level"]==2:
+                self.assertEqual(row["status"],"outside_separated_thermal_circle")
+                continue
+            self.assertTrue(row["linear_trials"][0]["reverse_branch_nonnegative_on_X_ge_one"])
+            self.assertFalse(row["linear_trials"][1]["reverse_branch_nonnegative_on_X_ge_one"])
+
+    def test_interpolate_action_and_reassemble_channels(self):
+        out=tool.ir_action_budget(5,[0,0,0],[[1,1,3,1],[2,0,1,0]])
+        self.assertTrue(out["implies_positive_edge_if_uniform"])
+        self.assertEqual(out["distance_power_upper"],"5")
+        self.assertFalse(tool.ir_action_budget(5,[0,5,1],[[1,0,0,F(1,100)]])["implies_positive_edge_if_uniform"])
+        self.assertTrue(tool.ir_action_budget(5,[0,4,0],[[1,0,0,99]])["implies_positive_edge_if_uniform"])
+        w=[F(2,3),F(1,3)]; c=[F(1,4),F(1,8)]
+        mix=sum(wi*ci for wi,ci in zip(w,c))
+        posterior=[wi*ci/mix for wi,ci in zip(w,c)]
+        combined=tool.ir_channel_envelope(w,[1,1],posterior)
+        self.assertEqual(F(combined["with_measured_channel_shares_upper"]),sum(wi*ci**2 for wi,ci in zip(w,c))/mix**2)
+        self.assertEqual(combined["mixed_overlap_upper"],"3")
+
+    def test_electric_haar_and_disconnected_cancellation(self):
+        # Independent Haar transports on the two unshared staples have covariance I/4.
+        # For these quadratic averages their axes can use the uniform signed coordinate basis.
+        total=sum(F((2*(a==u)*(b==u))**2,64) for a,b,u in product(range(4),repeat=3))
+        singlet=sum(F((a==b)**2,64) for a,b in product(range(4),repeat=2))
+        self.assertEqual((total,singlet,total-singlet),(F(1,4),F(1,16),F(3,16)))
+        x=F(1,7)
+        dressing=(1+x)/(2*(1-x))
+        for y in (x*x,F(1,21),F(1,49**2)):
+            for k in (0,1,3,8):
+                # Differentiate the k transfer factors separately before normalizing the angle.
+                direct=(y**k/x**k-1)*dressing+sum(y**i*x**(k-i-1) for i in range(k))*(x+y)/(2*x**k)
+                analytic=(1-(y/x)**k)*(y-x*x)/((x-y)*(1-x))
+                self.assertEqual(direct,analytic)
+                if y==x*x: self.assertEqual(direct,0)
+
+    def test_electric_response_from_independent_bessel_series(self):
+        beta=F("2.299188")
+        def bessel(order):
+            return sum((beta/2)**(2*k+order)/(factorial(k)*factorial(k+order)) for k in range(18))
+        r,q=bessel(2)/bessel(1),bessel(3)/bessel(1)
+        x=r**4
+        modes=[q**4,r**6,r**6*q]
+        pole=lambda y:(x+y)/(2*(x-y))
+        j=(pole(modes[1])+3*pole(modes[2])-4*pole(x*x))/16
+        for channel,neighbors,mult in (("mixed",20,32),("shear",12,0),("scalar",24,0)):
+            for k in (0,2,None):
+                out=tool.electric_overlap_response(beta,channel,k)
+                coeff=[]
+                for y in modes:
+                    extra=(1-(y/x)**k)**2 if k is not None else 1
+                    wt=(y/x)*((1-y)*(1+y)/((1-x)*(1+x)))**2
+                    coeff.append(wt*extra*(pole(y)-pole(x*x))**2)
+                second=coeff[0]/4+F(neighbors,16)*(coeff[1]+3*coeff[2])
+                for name,actual in (("log_overlap_lambda_squared_coefficient",second),
+                                    ("log_transfer_scalar_minus_shear_lambda_squared_coefficient",12*j),
+                                    ("limiting_log_overlap_lambda_fourth_coefficient_divided_by_lag_squared",mult*j*j)):
+                    l,u=map(F,out[name])
+                    self.assertLessEqual(l,actual)
+                    self.assertLessEqual(actual,u)
+        out=tool.electric_overlap_response(2,"shear",0)
+        self.assertEqual(out["log_overlap_lambda_squared_coefficient"],["0","0"])
+
+
 class InventoryTests(unittest.TestCase):
     def test_sparse_stage_numbers_keep_cited_tools_separate_from_reviewed_cards(self):
         rows = [{"id": "七", "scope": "模型", "paths": ["a.md"]},
