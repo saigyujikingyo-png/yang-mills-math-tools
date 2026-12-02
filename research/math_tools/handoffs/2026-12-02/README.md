@@ -9,6 +9,7 @@
 - [OpenAI 与 Anthropic 数学研究方法工具包、十一张操作卡和有理反例](model-methods-round2/README.md)
 - [第 341 阶段的单锚点极限、低能窗判据与真实 Wilson 环](gap-methods-341/README.md) · [离线复算包](gap-methods-341.zip)
 - [真空低能窗的跨尺度判据、原各向同性盒的可测负幅与全部更细窗](wilson-window-scale/README.md) · [原链、纯度梯与精确环行复算包](wilson-window-scale.zip)
+- [共同反射面、首返误差与二十四方向剪切，含模型文献复核](wilson-return-review/README.md) · [原场与有理证书离线包](wilson-return-review.zip)
 - [下载 OpenAI 与 Anthropic 方法工具和双侧回件 ZIP](openai-anthropic-math-methods.zip)
 - [此后每轮的工具卡、批量扫描和即时交接标准](../../RESEARCH_CYCLE.md)
 - [项目完整阶段目录](../../../README.md)
