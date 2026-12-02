@@ -805,4 +805,13 @@ theorem schur_ratio_bound (a b d : Rat) (hd : 0 ≤ d) (h : a^2 ≤ (1-b)*(b-d))
   have hs := OrderedRing.sq_nonneg (a := (1+d)*b-2*d)
   grind
 
+/-- A directly measured positive square above its band cap forces positive tail weight.
+The input masses may be unnormalized. Both integrals concern the same positive measure. -/
+theorem square_tail_weight (inside outside total band cap val gain : Rat)
+    (hm : inside+outside=total) (hu : val ≤ band*inside+cap*outside)
+    (hg : band*total+gain ≤ val) : gain ≤ (cap-band)*outside := by
+  rw [← hm] at hg
+  have budget := Rat.le_trans hg hu
+  grind
+
 end YMTools
