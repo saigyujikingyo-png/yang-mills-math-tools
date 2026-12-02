@@ -1341,7 +1341,7 @@ def energy_casimir_slab(left, right, gamma, center=None, readings=None, fit=None
 
 
 def ward_ir_rows(levels, first_step=1, origin=0, buffer=1, differences=1, prefactor=1,
-                 cycle=(1,), readings=None, rulers=(), thermal_period=None, inverse_power=None):
+                 cycle=(1,), readings=None, rulers=(), thermal_period=None, inverse_power=None, harmonic=False):
     """Compile long-time rest-source comparisons using its negative mass moment."""
     h,t0,b,D = map(Fraction,(first_step,origin,buffer,prefactor))
     if type(differences) is not int or differences < 1 or h <= 0 or b <= 0 or t0 < 0 or D <= 0:
@@ -1379,9 +1379,12 @@ def ward_ir_rows(levels, first_step=1, origin=0, buffer=1, differences=1, prefac
     rows = []
     for j in sorted(set(levels)):
         s = h*2**j
-        settings = (("overlap",1,(t0,t0+s,t0+2*s),D*2**(power*j)*(j+1)),
+        harmonic_j = sum((Fraction(1,i) for i in range(1,j+2)),Fraction(0)) if harmonic else 1
+        weight = (j+1)*harmonic_j
+        next_weight = (j+2)*(harmonic_j+Fraction(1,j+2)) if harmonic else j+2
+        settings = (("overlap",1,(t0,t0+s,t0+2*s),D*2**(power*j)*weight),
                     ("curvature",2,(t0+s,t0+2*s,t0+4*s),
-                     2**power*Fraction(j+2,j+1)*cycle[j%len(cycle)]))
+                     2**power*Fraction(next_weight,weight)*cycle[j%len(cycle)]))
         for family,d,times,cap in settings:
             row = {"family":family,"level":j,"separation":str(s),"cap":str(cap),
                    "times":list(map(str,times)),"linear_trials":[]}
@@ -1403,7 +1406,7 @@ def ward_ir_rows(levels, first_step=1, origin=0, buffer=1, differences=1, prefac
                 if ml:
                     trial_values[ml/ah] = "from_bounds"
                 if family == "overlap" and period is None and al:
-                    crossing = 2**(power*(j+1))*D*(j+2)*mh/al
+                    crossing = 2**(power*(j+1))*D*next_weight*mh/al
                     row["quadratic_iteration_start_upper"] = str(crossing)
                     if crossing < 1 and lower <= cap:
                         row["exp_s_times_source_edge_lower_if_overlap_tail"] = str(1/crossing)
@@ -1421,6 +1424,10 @@ def ward_ir_rows(levels, first_step=1, origin=0, buffer=1, differences=1, prefac
                          "raw_W_upper_target":{str(lag):str(c) for lag,c in sorted(raw.items()) if c}}
                 if use:
                     trial["row_upper"] = str(sum(c*pairs[x][int(c>0)] for c,x in zip(coefficients,times)))
+                if period is not None:
+                    trial["reverse_branch_nonnegative_on_X_ge_one"] = (cap <= 1 or
+                        (cap*z <= 1 and z+1/(cap*z) >= 2 if d == 1 else
+                         cap*z**3 <= 1 and 2*z+1/(cap*z**2) >= 3))
                 row["linear_trials"].append(trial)
     return {"mode":"finite_thermal" if period is not None else "vacuum",
             "inverse_moment_power":power,"inverse_moment_source":"assumed_for_this_source" if inverse_power is not None
@@ -1428,6 +1435,95 @@ def ward_ir_rows(levels, first_step=1, origin=0, buffer=1, differences=1, prefac
             "tail_implication":None if period is not None else
                       "positive_source_edge_if_one_family_holds_on_every_sufficiently_late_level_and_inverse_moment_is_finite",
             "rows":rows}
+
+
+def ir_action_budget(power, base, segments):
+    """Transport a uniform overlap bound along a magnetic-coupling interpolation."""
+    if type(power) is not int or power < 1 or len(base) != 3:
+        raise ValueError("需给正整数阶逆矩及初始常数、距离幂和对数幂的三项预算")
+    constant,degree,log_degree = map(Fraction,base)
+    endpoint = Fraction(0)
+    for segment in segments:
+        if not isinstance(segment,(list,tuple)) or len(segment) != 4:
+            raise ValueError("每段需给磁耦合宽度和三个一致导数上界系数")
+        width,offset,slope,log_slope = map(Fraction,segment)
+        if width <= 0:
+            raise ValueError("耦合步长须为正")
+        endpoint += width
+        constant += width*offset
+        degree += width*slope
+        log_degree += width*log_slope
+    return {"endpoint_coupling":str(endpoint), "log2_prefactor_upper":str(constant),
+            "distance_power_upper":str(degree),"log_distance_power_upper":str(log_degree),
+            "implies_positive_edge_if_uniform":degree < power or (degree == power and log_degree <= 1),
+            "requires":"same_reader_uniform_response_on_each_coupling_segment_and_all_late_physical_scales"}
+
+
+def electric_overlap_response(beta, channel="mixed", lag=None, buffer_steps=1, origin_steps=1, differences=1):
+    """Enclose the actual magnetic Taylor coefficients on the purely electric Wilson axis."""
+    beta = Fraction(beta)
+    adjacency = {"plaquette":12,"shear":12,"scalar":24,"mixed":20}
+    if beta <= 0 or channel not in adjacency or any(type(n) is not int or n < 0
+            for n in (buffer_steps,origin_steps,differences)) or not buffer_steps:
+        raise ValueError("需正时间耦合、正缓冲步数及非负整数阶、参考步数")
+    if lag is not None and (type(lag) is not int or lag < 0):
+        raise ValueError("传播须取非负整数物理格步")
+    # R_j = I_(j+1)/I_j; the positive continued fraction reverses the interval at each step.
+    depth = 24
+    while True:
+        lo,hi = Fraction(0),beta/(2*(depth+1))
+        for j in range(depth-1,0,-1):
+            lo,hi = beta/(2*(j+1)+beta*hi),beta/(2*(j+1)+beta*lo)
+            if j == 2:
+                second = (lo,hi)
+        q = (lo*second[0],hi*second[1])
+        x = (lo**4,hi**4)
+        modes = [(q[0]**4,q[1]**4), (lo**6,hi**6), (lo**6*q[0],hi**6*q[1])]
+        if x[1] < 1 and max(y[1] for y in modes) < x[0]:
+            break
+        depth *= 2
+
+    def tilt(a):
+        return (1+a)/(2*(1-a))
+
+    def square(interval):
+        l,u = interval
+        return (0 if l<=0<=u else min(l*l,u*u),max(l*l,u*u))
+
+    def display(interval):
+        scale = 10**12
+        return [str(Fraction(floor(interval[0]*scale),scale)),str(Fraction(ceil(interval[1]*scale),scale))]
+
+    bond = channel != "plaquette"
+    prep = origin_steps+buffer_steps-int(bond)
+    deltas, contributions = [],[]
+    for yl,yu in modes:
+        rl,ru = yl/x[1],yu/x[0]
+        delta = (tilt(rl)-tilt(x[1]),tilt(ru)-tilt(x[0]))
+        deltas.append(delta)
+        low,high = square(delta)
+        low *= rl**prep*((1-yu**buffer_steps)/(1-x[0]**buffer_steps))**(2*differences)
+        high *= ru**prep*((1-yl**buffer_steps)/(1-x[1]**buffer_steps))**(2*differences)
+        if bond:
+            low *= ((1+yl)/(1+x[1]))**2
+            high *= ((1+yu)/(1+x[0]))**2
+        if lag is not None:
+            low *= (1-ru**lag)**2
+            high *= (1-rl**lag)**2
+        contributions.append((low,high))
+    total = [contributions[0][i]/4 + Fraction(adjacency[channel],16)*
+             (contributions[1][i]+3*contributions[2][i]) for i in (0,1)]
+    coupling = [(deltas[1][i]+3*deltas[2][i])/16 for i in (0,1)]
+    fourth = {"mixed":32,"plaquette":12,"shear":0,"scalar":0}[channel]
+    return {"temporal_beta":str(beta),"spatial_beta":"0","channel":channel,"lag":lag,
+            "second_order_scope":"all_lag_supremum" if lag is None else "at_supplied_lag",
+            "overlap_on_electric_axis":"1","first_magnetic_derivative_of_log_overlap":"0",
+            "log_overlap_lambda_squared_coefficient":display(total),
+            "adjacent_plaquette_mixing":display(coupling),
+            "log_transfer_scalar_minus_shear_lambda_squared_coefficient":display([12*k for k in coupling]),
+            "limiting_log_overlap_lambda_fourth_coefficient_divided_by_lag_squared":
+                display([fourth*k for k in square(coupling)]),
+            "joint_limits":"Taylor_at_zero_first_then_large_lag_at_fixed_volume_period_at_least_five"}
 
 
 def wilson_dyadic_anchor(beta, period=12, lag=1):
@@ -1899,6 +1995,30 @@ def main():
     search.add_argument("--first-time", type=fraction_arg, required=True)
     search.add_argument("--buffer", type=fraction_arg, required=True)
     search.add_argument("--target", type=fraction_arg, required=True)
+    infrared = sub.add_parser("ward-ir-rows", help="从 Ward 逆矩产生有限有理 Wilson 重叠行及临界曲率行")
+    infrared.add_argument("--levels", type=int, nargs="+", required=True)
+    infrared.add_argument("--first-step", type=fraction_arg, default=1)
+    infrared.add_argument("--origin", type=fraction_arg, default=0)
+    infrared.add_argument("--buffer", type=fraction_arg, default=1)
+    infrared.add_argument("--differences", type=int, default=1)
+    infrared.add_argument("--prefactor", type=fraction_arg, default=1)
+    infrared.add_argument("--cycle", type=fraction_arg, nargs="+", default=[1])
+    infrared.add_argument("--harmonic", action="store_true", help="额外允许一个调和数的增长")
+    infrared.add_argument("--rulers", type=fraction_arg, nargs="+", default=[])
+    infrared.add_argument("--readings", help="依物理时距索引的同源配对区间 JSON，或 - 读标准输入")
+    infrared.add_argument("--thermal-period", type=fraction_arg, help="有限热圆只核验对应的热读数")
+    infrared.add_argument("--inverse-power", type=int, help="一般源需另有该阶负矩可积的证明")
+    response = sub.add_parser("wilson-electric-response", help="认证原 Wilson 磁作用沿纯电轴的长时 Taylor 系数")
+    response.add_argument("--beta", type=fraction_arg, required=True, help="固定时间面耦合")
+    response.add_argument("--channel", choices=("mixed","shear","scalar","plaquette"), default="mixed")
+    response.add_argument("--lag", type=int, help="给定格步，缺省时计算所有步数的二阶上确界")
+    response.add_argument("--buffer-steps", type=int, default=1)
+    response.add_argument("--origin-steps", type=int, default=1)
+    response.add_argument("--differences", type=int, default=1)
+    action = sub.add_parser("ir-action-budget", help="沿磁耦合各段组合重叠响应上界并核对远距临界幂")
+    action.add_argument("path", help="每段 [宽度,常数系数,距离幂系数,对数幂系数] 的 JSON，或 -")
+    action.add_argument("--base", type=fraction_arg, nargs=3, default=[0,0,0])
+    action.add_argument("--inverse-power", type=int, required=True)
     anchor = sub.add_parser("wilson-dyadic-anchor", help="用原 SU(2) 热浴和周期热谱同时约束倍距方环配对差")
     anchor.add_argument("--beta", type=fraction_arg, required=True)
     anchor.add_argument("--period", type=int, default=12)
@@ -1981,6 +2101,18 @@ def main():
     elif a.cmd == "energy-anchor-search":
         data = sys.stdin.read() if a.path == "-" else Path(a.path).read_text()
         report(energy_anchor_search(a.first_time,a.buffer,a.target,json.loads(data,parse_float=Fraction)))
+    elif a.cmd == "ward-ir-rows":
+        values = None
+        if a.readings is not None:
+            data = sys.stdin.read() if a.readings == "-" else Path(a.readings).read_text()
+            values = json.loads(data,parse_float=Fraction)
+        report(ward_ir_rows(a.levels,a.first_step,a.origin,a.buffer,a.differences,a.prefactor,a.cycle,
+                            values,a.rulers,a.thermal_period,a.inverse_power,a.harmonic))
+    elif a.cmd == "ir-action-budget":
+        data = sys.stdin.read() if a.path == "-" else Path(a.path).read_text()
+        report(ir_action_budget(a.inverse_power,a.base,json.loads(data,parse_float=Fraction)))
+    elif a.cmd == "wilson-electric-response":
+        report(electric_overlap_response(a.beta,a.channel,a.lag,a.buffer_steps,a.origin_steps,a.differences))
     elif a.cmd == "phase-coverage":
         report(phase_coverage(a.mean_lower, a.same_phase_second_upper))
     elif a.cmd == "offcenter-block":
