@@ -700,4 +700,26 @@ theorem phase_coverage_finite {ι : Type} (rows : List ι) (weight score : ι �
     simp only [List.map_cons, List.sum_cons]
     grind
 
+private theorem perm_rat_sum {xs ys : List Rat} (hp : xs.Perm ys) : xs.sum = ys.sum := by
+  induction hp with
+  | nil => rfl
+  | cons _ _ ih => simp only [List.sum_cons]; rw [ih]
+  | swap _ _ _ => simp only [List.sum_cons]; grind
+  | trans _ _ ih₁ ih₂ => exact ih₁.trans ih₂
+
+/-- An odd score cancels on any finite uniform fiber permuted by the proposed flip. -/
+theorem exchange_flip_cancellation {ι : Type} (xs : List ι) (flip : ι → ι) (score : ι → Rat)
+    (hp : (xs.map flip).Perm xs) (ha : ∀ i ∈ xs, score (flip i) = -score i) :
+    (xs.map score).sum = 0 := by
+  have perm := perm_rat_sum (hp.map score)
+  rw [List.map_map] at perm
+  have changed : xs.map (score ∘ flip) = xs.map (fun i => -score i) :=
+    List.map_congr_left ha
+  have negsum (ys : List ι) : (ys.map (fun i => -score i)).sum = -(ys.map score).sum := by
+    induction ys with
+    | nil => change (0 : Rat) = -0; decide +kernel
+    | cons i rest ih => simp only [List.map_cons, List.sum_cons]; grind
+  rw [changed, negsum] at perm
+  grind
+
 end YMTools

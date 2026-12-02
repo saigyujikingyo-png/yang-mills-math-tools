@@ -1,5 +1,6 @@
 import YMTools
 
+#print axioms YMTools.exchange_flip_cancellation
 #print axioms YMTools.purity_le_vacuum_weight
 #print axioms YMTools.window_kernel_cap
 #print axioms YMTools.window_kernel_outside
