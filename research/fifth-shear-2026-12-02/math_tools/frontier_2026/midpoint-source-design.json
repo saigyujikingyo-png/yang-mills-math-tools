@@ -1,0 +1,17 @@
+{
+  "purpose": "Independent direct midpoint-norm test on the isotropic Wilson action",
+  "beta": "574797/250000",
+  "spatial_length": 4,
+  "time_period": 12,
+  "chains": 24,
+  "frames_per_chain": 768,
+  "warmup_sweeps": 1800,
+  "slab_sweeps": 256,
+  "outer_stride": 14,
+  "seed_base": 230978156472009,
+  "estimator": "same three-component, volume-normalized diagonal shear and band endpoints as scalar/ir_fifth_box.cpp; raw all-origin W1, conditional split-slab W6",
+  "primary": "H6=W6-k6(5/9)*W1/64, k6(x)=2*x^5/(1+x^10); only a one-sided upper whole-chain Student endpoint at alpha 0.02 decides the outcome",
+  "secondary": "show unpooled cold/hot means and ratio of pooled means; no decision uses these",
+  "joint_working_budget": "0.02 midpoint, 0.015 short-period ordinary purity, 0.0075 for the three directed old C readouts. If successful the union model gives a shared working event with failure at most 0.0425.",
+  "cold_and_hot": "even indices cold, odd indices Haar"
+}

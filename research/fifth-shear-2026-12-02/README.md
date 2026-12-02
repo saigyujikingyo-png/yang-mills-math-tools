@@ -1,4 +1,12 @@
-# 原 Wilson 剪切的第五时距和长距谱重叠
+# 原 Wilson 剪切中点、双周期纯度与同源真空倍距
+
+本版在 2026 年 12 月 2 日第五时距公开基线上增加了三批独立数据、两个各向同性 Haar 积分任务、一个小磁耦合严格区间及六条 Lean 代数引理。固定盒为周期空间 4³，规范群为 SU(2)。各向同性的两个目标符号仍有待确定性求值。
+
+[本轮工具卡与运行命令](math_tools/CARD-midpoint-purity.md) · [推导、工作区间和反例](scalar/midpoint_purity_closure.md) · [原作用有理积分](scalar/midpoint_purity_haar.md) · [独立短圆交叉核验](scalar/isotropic_purity_doubling.md)
+
+解压后可先运行 `sha256sum --check SHA256SUMS`。下文保留第五时距基线的用法。
+
+## 上一轮的第五时距
 
 2026 年 12 月 2 日。本文档对应工具卡 340 和 341，涵盖周期空间格 \(4^3\) 的纯 \(SU(2)\) Wilson 作用。每个相关函数都使用同一个空间平均、去迹的对角剪切插入。时间差分源另外固定一格缓冲和一阶差分。[工具卡](math_tools/CARDS-340-341.md)
 

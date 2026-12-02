@@ -1,0 +1,58 @@
+{
+  "key": "midpoint-purity-closure",
+  "title": "原 Wilson 剪切中点、普通热纯度与同源真空倍距",
+  "kind": "小磁耦合严格估计、各向同性 Haar 积分归约、独立整链验收、同源反例",
+  "assumes": "周期 4³ 的 SU(2) 原 Wilson 作用，时间耦合 2.299188，同一格步去迹剪切。各向同性数值使用平衡、整链或整梯误差近似。",
+  "gives": "β_s≤1/200 时慢窗权<0.001259、1−u24<1.032×10⁻¹⁸、全部时距重叠>0.53359。各向同性两条独立纯度工作下端为0.8716718和0.8417469；新中点98%工作上端为−9.90064×10⁻⁶。联合工作事件给v=1真空谱t<5/9的份额>0.93409。",
+  "next_step": "主控三路分别收缩十二层中点的有理 Haar 积分、八与十六层普通热圆的纯度差，以及沿倍距控制同一剪切带的源权。",
+  "skeptic": [
+    "直接24→48批单列，冷热起点与半程诊断均公开；各有标签未走完全程。联合工作事件只使用事前选定的8→16接缝，两个额外旧端点及中点绝对上端用于探索性谱窗定位。"
+  ],
+  "falsifiers": [
+    "固定剪切算子及真空，把两个立方E复本的转移作旋转。两个有限圆目标均成立，在指定s=2^j的归一重叠仍可等于4·2⁻ˢ/(1+2⁻ˢ)²。"
+  ],
+  "reproduce": [
+    "依次运行工具卡内四个模块（接缝另加 --direct），并运行 scalar.isotropic_purity_doubling 及 MidpointPurity.lean。三份原始数据均可用 --replay-to 从原种子重建。"
+  ],
+  "open": "各向同性两个有理积分的符号、无界倍距动力学、扩盒和去截止下一致的源匹配及全谱传递。",
+  "notes": [
+    "scalar/midpoint_purity_closure.md",
+    "scalar/midpoint_purity_haar.md",
+    "scalar/isotropic_purity_doubling.md",
+    "scalar/thermal_two_period_identification.md"
+  ],
+  "code": [
+    "scalar/midpoint_purity_transfer.py",
+    "scalar/midpoint_purity_haar.py",
+    "scalar/midpoint_purity_joint.py",
+    "scalar/midpoint_purity_seam.py",
+    "math_tools/frontier_2026/MidpointPurity.lean",
+    "math_tools/frontier_2026/midpoint-purity-transfer.json",
+    "math_tools/frontier_2026/midpoint-purity-haar.json",
+    "math_tools/frontier_2026/midpoint-purity-joint.json",
+    "math_tools/frontier_2026/midpoint-purity-design.json",
+    "math_tools/frontier_2026/midpoint-purity-seam.json",
+    "math_tools/frontier_2026/midpoint-source-design.json",
+    "math_tools/frontier_2026/midpoint-source.npz",
+    "math_tools/frontier_2026/midpoint-purity-ladders.zip",
+    "math_tools/frontier_2026/purity-direct-design.json",
+    "math_tools/frontier_2026/purity-direct-seam.json",
+    "math_tools/frontier_2026/purity-direct-ladders.zip"
+  ],
+  "refs": [
+    "wilson",
+    "finite-wilson-bootstrap"
+  ],
+  "sources": {
+    "wilson": [
+      "Lüscher 1977，Wilson 时间正转移矩阵",
+      "https://bib-pubdb1.desy.de/record/396349/files/7611148.pdf",
+      "正转移的物理时间、规范投影和内积。"
+    ],
+    "finite-wilson-bootstrap": [
+      "Kazakov 与 Zheng，有限 N 的原格环方程和正性",
+      "https://arxiv.org/abs/2404.16925",
+      "SU(2) 单迹环方程为线性闭合方程，可为选定的有限反射配对寻求上下界。时距、词长和原极限的统一性仍需证明。"
+    ]
+  }
+}

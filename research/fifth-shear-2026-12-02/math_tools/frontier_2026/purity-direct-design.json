@@ -1,0 +1,23 @@
+{
+  "date": "2026-12-02",
+  "coupling": "574797/250000",
+  "spatial_side": 4,
+  "short_period": 24,
+  "sewn_period": 48,
+  "replicas": 2,
+  "projection": "ordinary periodic Wilson integral with normalized Haar on all links",
+  "purpose": "Independent direct check of Z48/Z24^2 in the same isotropic box, with a longer run independent of the completed eight-step seed",
+  "primary": "Single one-sided working test of u24>=13/18, using alpha 0.015. Keep this sample separate from the earlier short-period and shear joint event; do not choose whichever endpoint is stronger.",
+  "ladders": 16,
+  "windows": 33,
+  "warm_first_eight": 2048,
+  "warm_last_eight": 3072,
+  "production_sweeps": 8192,
+  "stride": 8,
+  "seed_base": 839147265104381,
+  "seed_stride": 104729,
+  "hot": "odd ladders start from Haar, even ladders from identity",
+  "observer": "scalar/mixed_paired_sewn.cpp: ordinary direct/crossed seams, free unused seam links",
+  "estimate": "unchanged adjacent-window BAR, maximum of whole-ladder jackknife and existing time-panel working errors, 15 degrees of freedom",
+  "diagnostics": "report adjacent overlaps, round trips, starts, halves and untruncated purity interval, including any interval above one"
+}
