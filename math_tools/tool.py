@@ -1459,6 +1459,21 @@ def ir_action_budget(power, base, segments):
             "requires":"same_reader_uniform_response_on_each_coupling_segment_and_all_late_physical_scales"}
 
 
+def ir_channel_envelope(weights, caps, posterior=None):
+    """Combine orthogonal probe channels without expanding the mixed decay rates."""
+    w = list(map(Fraction,weights))
+    g = list(map(Fraction,caps))
+    if not w or len(w) != len(g) or min(w) <= 0 or sum(w) != 1 or min(g) < 1:
+        raise ValueError("基准通道须有和为一的正权，每个重叠上界至少为一")
+    out = {"mixed_overlap_upper":str(max(k/p for k,p in zip(g,w)))}
+    if posterior is not None:
+        q = list(map(Fraction,posterior))
+        if len(q) != len(w) or min(q) < 0 or sum(q) != 1:
+            raise ValueError("倾斜后通道概率须非负且归一")
+        out["with_measured_channel_shares_upper"] = str(sum(v*v*k/p for v,k,p in zip(q,g,w)))
+    return out
+
+
 def electric_overlap_response(beta, channel="mixed", lag=None, buffer_steps=1, origin_steps=1, differences=1):
     """Enclose the actual magnetic Taylor coefficients on the purely electric Wilson axis."""
     beta = Fraction(beta)
@@ -2019,6 +2034,10 @@ def main():
     action.add_argument("path", help="每段 [宽度,常数系数,距离幂系数,对数幂系数] 的 JSON，或 -")
     action.add_argument("--base", type=fraction_arg, nargs=3, default=[0,0,0])
     action.add_argument("--inverse-power", type=int, required=True)
+    channels = sub.add_parser("ir-channel-envelope", help="将各对称性通道的重叠预算合成为混合观测量的界")
+    channels.add_argument("--weights", type=fraction_arg, nargs="+", required=True)
+    channels.add_argument("--caps", type=fraction_arg, nargs="+", required=True)
+    channels.add_argument("--posterior", type=fraction_arg, nargs="+")
     anchor = sub.add_parser("wilson-dyadic-anchor", help="用原 SU(2) 热浴和周期热谱同时约束倍距方环配对差")
     anchor.add_argument("--beta", type=fraction_arg, required=True)
     anchor.add_argument("--period", type=int, default=12)
@@ -2113,6 +2132,8 @@ def main():
         report(ir_action_budget(a.inverse_power,a.base,json.loads(data,parse_float=Fraction)))
     elif a.cmd == "wilson-electric-response":
         report(electric_overlap_response(a.beta,a.channel,a.lag,a.buffer_steps,a.origin_steps,a.differences))
+    elif a.cmd == "ir-channel-envelope":
+        report(ir_channel_envelope(a.weights,a.caps,a.posterior))
     elif a.cmd == "phase-coverage":
         report(phase_coverage(a.mean_lower, a.same_phase_second_upper))
     elif a.cmd == "offcenter-block":
