@@ -218,6 +218,22 @@ python3 -B math_tools/tool.py energy-square-depth 12 43
 python3 -B math_tools/tool.py energy-depth-rate --slope 1/4 --radius 12/5 --rate-upper 4/3
 ~~~
 
+### A bounded solution at one physical separation
+
+In a fixed vacuum phase take \(X=e^{-hH},\ A=1-2X\) and let \(v\) be the once time-differenced point energy density at buffer \(h/2\). The working reduction gives \(\Delta\ge\log(2)/(2h)\) whenever \(Au=v\) has a solution. If one exists, its norm squared can be bounded by \(C\|v\|^2\) with \(C=533/500\). All three commands use that budget.
+
+- **Construct a trial.** For every physical shell law \(F(E)\ge0\) nondecreasing, the tool certifies a degree-159 polynomial in \(X\) with relative residual below **0.750%**. It integrates the two multipliers of \(u=A(A^2+(9/125)^2)^{-1}v\) against every upper tail of \(e^{-y}(1-e^{-y})^2y^5dy,\ y=hE\), using outward rounding on 98,304 cells. A squared Chebyshev polynomial gives the finite trial. On the gapless control \(F=1\), an independent degree-42 rational-moment certificate puts the relative residual of **every** budgeted trial above **0.730%**. This lower bound belongs to the control.
+- **Test original time moments.** Put \(s_j=\langle v,X^jv\rangle\). Form the symmetric matrix with top left \(Cs_0\), first row \((s_i)_{0\le i\le r}\) after the corner, and remaining entries \(s_{i+j}-4s_{i+j+1}+4s_{i+j+2}\). Positivity at all orders is equivalent to budgeted solvability by bounded functional extension on the cyclic space. A single rigorously negative quadratic form excludes the candidate \(m_{00}\ge\log(2)/h\). With the supplied probe \(1+6x\), a positive value of \(-33s_0/500+4s_1+8s_2+96s_3-144s_4\) suffices. The command accepts simultaneous rational bounds on \(s_0,\ldots,s_{2r+2}\). For exact moments it also returns the optimal finite costs rounded down. [Range inclusion and operator inequalities](https://doi.org/10.1090/S0002-9939-1966-0203464-1)
+- **Use two stress-trace readings.** Let \(K=C_\Theta(32h)-C_\Theta(16h)/2048\) using connected, point-separated and consistently normalized vacuum correlators. Put \(\theta=\min(1,[K]_+/\|v\|^2)\). The Ward shell representation gives a relative residual of at least \(\theta/(32\sqrt C)\). Indeed, the positive trace weight below \(1/(2h)\) in the \(16h\)-buffered law is at least \(K\). On \(7/16\le x\le9/16\) its contribution to the normalized energy density in \(x\) is at least \([K]_+/(8\|v\|^2)\). Project the range equation onto \(|x-1/2|\le\theta/(64C)\). Separately, \(K>0\) implies \(h\Delta<11\log(2)/16\) by the trace Laplace ratio. The short-distance trace asymptotic in the working construction already gives \(K>0\) for sufficiently short \(h\). To infer zero gap by this test requires strict positivity along unbounded physical separations in the same phase.
+
+The second invocation below uses a single transfer atom at \(x=1/2\) to check the singular case. The third uses example units, with an upper bound on \(\|v\|^2\), an upper bound at \(16h\) and a lower bound at \(32h\). A joint lower bound on \(K\) can also be passed directly. An original finite-volume calculation requires operator matching and control of the vacuum and continuum limits. [Rational and rounding checks](math_tools/test_math_tools.py) · [Lean checks of the two-square identity and five-moment coefficients](math_tools/lean/YMTools.lean)
+
+~~~bash
+python3 -B math_tools/tool.py energy-range-trial
+echo '[[1,1],["1/2","1/2"],["1/4","1/4"],["1/8","1/8"],["1/16","1/16"]]' | python3 -B math_tools/tool.py energy-range-test - --probe 1 6
+python3 -B math_tools/tool.py energy-range-trace --energy-norm-upper 2 --trace-readings 1 1/256
+~~~
+
 ## Reproduce numerical checks
 
 The optional numerical programs use NumPy, SciPy and mpmath. The pinned versions were tested with Python 3.12. A strict analytical upper bound for the relative short-period trace loss at β = 2.299188, spatial size 6³, temporal size 8 and cutoff j < 40 lies below 4.70 × 10⁻¹⁵. The Lean example uses this upper bound as an explicit hypothesis. Computing the truncated purity requires additional information.
