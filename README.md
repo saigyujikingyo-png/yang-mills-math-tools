@@ -215,3 +215,5 @@ The research host checks for changes every minute while its monitor is running. 
 | 一百八十二 | [phase-test](methods/phase-test.md) · [limit-counterexample](methods/limit-counterexample.md) | 假设和适用条件见相应工具卡 |
 | 一百八十三 | [limit-counterexample](methods/limit-counterexample.md) | 假设和适用条件见相应工具卡 |
 | 一百八十四 | [sampling](methods/sampling.md) | 假设和适用条件见相应工具卡 |
+| 二百六十九 | [thermal-limit](methods/thermal-limit.md) · [limit-counterexample](methods/limit-counterexample.md) | 假设和适用条件见相应工具卡 |
+| 二百七十二 | [bridge](methods/bridge.md) | 假设和适用条件见相应工具卡 |
