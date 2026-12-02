@@ -12,11 +12,11 @@
 
 ## 适用范围和待证输入
 
-若只有有限空间真空隙，需补热权或另一足够的场控制。空间格距固定的已控例需保持该标度。反向测试假设单重地态、自伴收缩探针和有限 Gibbs 迹。要在极限中检出低能谱，需传递有符号组合的严格正余量。
+若只有有限空间真空隙，需补热权或另一足够的场控制。空间格距固定的已控例需保持该标度。热谱窗使用单重地态、自伴收缩探针和有限 Gibbs 迹。spectral-band-upper 利用二阶差分上控闭区间的真空谱权乘以热真空概率。要排除整个开低能窗，需把同一物理指数上的上界传给稠密词族。反向检出则需将有符号组合的严格正余量传到指定相。
 
 ## Lean
 
-`YMTools.purity_le_vacuum_weight` · `YMTools.window_kernel_cap` · `YMTools.window_kernel_outside` · `YMTools.thermal_window_budget` · `YMTools.six_step_pair_factor` · `YMTools.six_step_pair_nonpos` · `YMTools.midpoint_pair_factor` · `YMTools.midpoint_kernel_cap` · `YMTools.midpoint_thermal_budget`
+`YMTools.purity_le_vacuum_weight` · `YMTools.window_kernel_cap` · `YMTools.window_kernel_outside` · `YMTools.thermal_window_budget` · `YMTools.six_step_pair_factor` · `YMTools.six_step_pair_nonpos` · `YMTools.midpoint_pair_factor` · `YMTools.midpoint_kernel_cap` · `YMTools.midpoint_thermal_budget` · `YMTools.curvature_paired_floor`
 
 [Source](../math_tools/lean/YMTools.lean)
 

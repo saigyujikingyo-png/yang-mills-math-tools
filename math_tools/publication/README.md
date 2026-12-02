@@ -51,6 +51,18 @@ python3 -B math_tools/tool.py spectral-window --midpoint --q 1/2 --purity-lower 
 
 The first command reports a strict q ceiling of 1/3. The second uses a two-level system on the same six-step circle with exp(−hE₁) = 3/4. Its midpoint score is exactly 6/965, and its certified vacuum window weight is at least 1646016/17308657. All its one-probe vacuum weight lies in the target interval.
 
+### Bound weight in a positive energy band
+
+Use the same three thermal correlations to form their second difference `Q = C(t) − 2 C(t+h) + C(t+2h)`. A transition with signed frequency ω contributes a nonnegative factor `exp(−tω)(1−exp(−hω))²`. Let `n = t/h` and `N = T/h` be integers with n ≥ 0 and n+2 < N. The vacuum transition of energy E and its reverse together contribute the factor `p₀ (xⁿ + x^(N−n−2)) (1−x)²` times its vacuum spectral weight, with x = exp(−hE). For a closed transfer band [l,r] inside (0,1), the bracketed kernel has lower bound `(lⁿ + l^(N−n−2)) (1−r)²`. Dividing an upper bound on Q by this floor bounds p₀ times the vacuum band weight. A separately verified vacuum-probability lower bound gives the unweighted result. The physical energy band runs from −log(r)/h to −log(l)/h. Use an upper confidence bound for the combined difference when working with correlated data.
+
+~~~bash
+python3 -B math_tools/tool.py spectral-band-upper --transfer-band 3/4 3/4 --start-step 1 --period-steps 6 --curvature-upper 3/772 --vacuum-prob-lower 4096/4825
+~~~
+
+In this two-level example a self-adjoint probe exchanges the states with amplitude 1/4. The command recovers the exact vacuum spectral weight **1/16**. Omitting the vacuum probability still gives the Gibbs-weighted bound **256/4825**.
+
+In a reconstructed vacuum the same difference of reflection pairings is at least `exp(−bt) (1−exp(−ah))² μ_F([a,b])` on any fixed energy band 0 < a ≤ b. An upper bound `A_F exp(−mt)` at arbitrarily large t rules out all such bands strictly below m. To infer a Hamiltonian gap, the exponent must be common to a dense family of word vectors, and the lattice correlators must converge to the intended continuum pairings. For a phase mixture, zero averaged weight on a countable family of bands and dense words transfers to one common set of phases of full measure. A prescribed phase of measure zero requires a separate argument. [Phase and operator-domain checks](https://github.com/yang-mills-group/YM/blob/main/submissions/openai-20261028/docs/checks.md)
+
 ### Four-dimensional comparison
 
 A four-dimensional free-field control has a compact set of phase labels `r = 2^-j` for j ≥ 1 and their limit point 0. Give phase r probability r/2, and phase 0 probability 1/2. In phase r use a Gaussian field with mass 1 of spectral weight 1−r and mass r of weight r. In phase 0 use just mass 1. Each phase has a positive gap. The mixture and a single gapless generalized free field have exactly the same two-point distribution. Below the strict invariant-mass threshold `2^-n` the mean spectral weight is `4^-n/6`. Its same-phase second moment is `8^-n/14`. The fraction of contributing phases is `2^(-n-1)` and tends to zero. At n = 3 the `phase-coverage` command gives **7/144** against the exact **1/16**. These are invariant-mass weights in a scalar control model. Applying the test to Yang–Mills requires the physical spectrum of its gauge-invariant observables. [Generalized free fields and their two-point functions](https://arxiv.org/abs/math-ph/0209035) · [Scope of the Yang–Mills construction](https://github.com/yang-mills-group/YM)
