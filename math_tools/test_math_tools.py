@@ -71,6 +71,10 @@ class WeightedLocalBlockTests(unittest.TestCase):
             self.assertEqual(F(bounds["weighted_rho_squared_upper"]), 4*q**6/acceptance)
         for row, expected in [(0, "0"), (1, "1"), (F(20692692, 1000000), "1")]:
             self.assertEqual(tool.local_block_contraction(row, 6, 4)["weighted_rho_squared_upper"], expected)
+        # For the positive-trace plaquette filter the link flip gives acceptance > 1/4.
+        positive_trace = tool.local_block_contraction(q, 8, 4, F(1, 4))
+        self.assertEqual(F(positive_trace["weighted_rho_squared_upper"]), 16*q**8)
+        self.assertLess(16*q**8, F(897, 1000))
         for invalid in [(-1, 1, 1, 1), (q, 0, 4, 1), (q, 1, 0, 1), (q, 1, 1, 0), (q, 1, 1, 2)]:
             with self.assertRaises(ValueError):
                 tool.local_block_contraction(*invalid)
