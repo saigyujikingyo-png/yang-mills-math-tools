@@ -951,6 +951,143 @@ def energy_range_trace(source_mass_upper, contrast_lower=None, readings=None):
             "strict_upper_h_gap_if_positive":"11*log(2)/16" if contrast>0 else None}
 
 
+def energy_dyadic(intervals, first_time=1, tail=None, tail_start=0, thermal=False):
+    """Bound the spectral edge from one positive source at t, 2t, 4t, ... ."""
+    first_time = Fraction(first_time)
+    if first_time <= 0 or len(intervals) < 2:
+        raise ValueError("需要正的首时距和至少两组同源配对")
+    bounds = []
+    for pair in intervals:
+        if not isinstance(pair, (list, tuple)) or len(pair) != 2:
+            raise ValueError("每项须为同一源在相应时距的联合上下界")
+        low, high = map(Fraction, pair)
+        if high <= 0 or low > high:
+            raise ValueError("读数排除了非零源的正配对，或区间次序错误")
+        bounds.append((max(Fraction(0), low), high))
+    if not thermal:
+        # Vacuum Laplace transforms decrease. Propagate this known order through the box.
+        for j in range(1, len(bounds)):
+            bounds[j] = (bounds[j][0], min(bounds[j][1], bounds[j-1][1]))
+        for j in reversed(range(len(bounds)-1)):
+            bounds[j] = (max(bounds[j][0], bounds[j+1][0]), bounds[j][1])
+        if any(low > high for low, high in bounds):
+            raise ValueError("读数与真空时间谱的单调性不相容")
+    if type(tail_start) is not int or not 0 <= tail_start <= len(bounds)-2:
+        raise ValueError("尾界起点应为有相邻配对的非负层号")
+    if tail is not None:
+        cap, growth = map(Fraction, tail)
+        if thermal or cap < 1 or growth < 1:
+            raise ValueError("无界尾假设只适用于真空，两项倍数均须至少为一")
+    elif tail_start:
+        raise ValueError("指定尾界起点时须提供尾界")
+    rows, candidates, excluded = [], [], []
+    for j in range(len(bounds)-1):
+        lo, hi = bounds[j]
+        next_lo, next_hi = bounds[j+1]
+        ratio_lo = lo / next_hi
+        if not thermal:
+            ratio_lo = max(Fraction(1), ratio_lo)
+        scale = first_time * 2**j
+        row = {"index": j, "time": str(scale), "ratio_lower": str(ratio_lo),
+               "ratio_upper": str(hi/next_lo) if next_lo else None}
+        if j+2 < len(bounds):
+            far_lo, far_hi = bounds[j+2]
+            bend_lo = max(Fraction(1), lo**2*far_lo/next_hi**3)
+            bend_hi = hi**2*far_hi/next_lo**3 if next_lo else None
+            if bend_hi is not None and bend_hi < bend_lo:
+                raise ValueError("三时距读数与正谱的对数凸性不相容")
+            row.update(curvature_ratio_lower=str(bend_lo),
+                       curvature_ratio_upper=str(bend_hi) if bend_hi is not None else None)
+            if tail is not None and j >= tail_start and bend_lo > cap*growth**(j-tail_start):
+                excluded.append(j)
+        if tail is not None and j >= tail_start:
+            # Sum 2^(-i-1) log(K L^(j-tail_start+i)) = log(K L^(j-tail_start+1)).
+            gain = ratio_lo / (cap * growth**(j-tail_start+1))
+            if gain > 1:
+                candidates.append({"time": str(scale), "exp_time_times_source_edge_lower": str(gain)})
+        rows.append(row)
+    result = {"mode": "finite_thermal" if thermal else "vacuum", "levels": rows}
+    if tail is not None:
+        result.update(tail_cap=str(cap), tail_growth=str(growth), tail_start=tail_start,
+                      excluded_tail_at=excluded,
+                      conditional_lower_bounds=[] if excluded else candidates)
+        result["status"] = ("tail_contradicted" if excluded else
+                            "positive_if_all_future_curvatures_obey_tail" if candidates else
+                            "no_positive_margin")
+    else:
+        result["status"] = "finite_readings_only"
+    return result
+
+
+def energy_dyadic_objective(step, buffer, cap, growth=1, period=None, loop_table=None):
+    """Compile the unnormalized propagation and anchor tests while retaining replica factors."""
+    cap, growth = Fraction(cap), Fraction(growth)
+    if any(type(n) is not int or n < 1 for n in (step, buffer)) or min(cap, growth) < 1:
+        raise ValueError("时距和固定缓冲步须为正整数，尾界倍数须至少为一")
+    if period is not None and (type(period) is not int or 4*step+3*buffer >= period):
+        raise ValueError("原热圆必须在最远的点源配对之外还保有正空弧")
+    factors = {}
+    for delay in (step, 2*step, 4*step):
+        lags = {delay+buffer: 1, delay+2*buffer: -2, delay+3*buffer: 1}
+        factor = {"raw_time_coefficients": {str(k): c for k, c in lags.items()}}
+        if loop_table is not None:
+            if not isinstance(loop_table, dict):
+                raise ValueError("单迹表应按原始时距索引")
+            words = {}
+            for lag, weight in lags.items():
+                if str(lag) not in loop_table:
+                    raise ValueError(f"单迹表缺少时距 {lag}")
+                for item in loop_table[str(lag)]:
+                    path = item["path"]
+                    if not isinstance(path, list) or any(type(i) is not int or not 1 <= abs(i) <= 4 for i in path):
+                        raise ValueError("单迹路径需由四个有向坐标轴组成")
+                    word = tuple(path)
+                    words[word] = words.get(word, Fraction(0))+weight*Fraction(item["coefficient"])
+            factor["single_traces"] = [{"path": list(word), "coefficient": str(c)}
+                                       for word, c in sorted(words.items()) if c]
+        factors[str(delay)] = factor
+    return {"period": period, "source_factors": factors,
+            "propagation_require_upper_at_most_zero": [
+                {"coefficient": "1", "independent_copy_delays": [step,step,4*step]},
+                {"coefficient": str(-cap), "independent_copy_delays": [2*step]*3}],
+            "anchor_require_strictly_positive": [
+                {"coefficient": "1", "delay": step}, {"coefficient": str(-cap*growth), "delay": 2*step}]}
+
+
+def wilson_dyadic_anchor(beta, period=12, lag=1):
+    """Use an exact heat-bath second moment and both thermal directions of a spatial plaquette."""
+    beta = Fraction(beta)
+    if beta < 0 or type(period) is not int or period < 4 or type(lag) is not int or lag < 1:
+        raise ValueError("需要非负 Wilson 耦合、正整数倍距和至少四步的周期")
+    reverse = period-3*lag-4
+    if reverse < 0:
+        raise ValueError("该非负近远差需要时间圆长至少为 3k+4")
+    field = 6*beta
+    low, high = Fraction(0), field/50
+    for order in range(23, 0, -1):
+        low, high = field/(2*(order+1)+field*high), field/(2*(order+1)+field*low)
+    equal_time = 1-3*low/field if field else Fraction(1,4)
+
+    def peak(power, differences):
+        return Fraction(power**power * differences**differences, (power+differences)**(power+differences))
+
+    def folded_cap(power):
+        # Use 1-x^q <= 1 and <= q(1-x) for each of the two difference factors.
+        return min(peak(power,2), min(lag,reverse)*peak(power,3), lag*reverse*peak(power,4))
+
+    equal_bound = equal_time*folded_cap(lag+1)
+    separated_bound = high**2*folded_cap(lag)
+    def upward(value):
+        return str(Fraction(ceil(value*10**12),10**12))
+    result = {"period": period, "lag": lag, "beta": str(beta),
+              "equal_time_plaquette_square_upper": upward(equal_time),
+              "difference_lower": "0", "difference_upper": upward(min(equal_bound,separated_bound)),
+              "equal_time_route_upper": upward(equal_bound), "one_step_route_upper": upward(separated_bound)}
+    if lag == 1:
+        result["unnormalized_gain_one_upper"] = upward(16*min(equal_bound,separated_bound))
+    return result
+
+
 def transfer_hardy(moments, growth=2, uniform_upper=None, block_length=1, factor_bounds=None):
     """Finite resistance tests on exact moments of the vacuum transfer x=exp(-hE)."""
     s = list(map(Fraction, moments))
