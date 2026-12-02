@@ -59,6 +59,36 @@ class CertificateTests(unittest.TestCase):
 
 
 class SpectralWindowTests(unittest.TestCase):
+    def test_positive_curvature_bounds_the_gibbs_weighted_vacuum_band(self):
+        band = (F(2, 3), F(3, 4))
+        for x, y in ((F(3, 4), F(1, 8)), (F(2, 3), F(1, 2)), (F(5, 7), F(2, 3))):
+            levels = (F(1), x, y)
+            # A real symmetric contraction with both vacuum and excited transitions.
+            probe = ((0, F(1, 2), F(-1, 4)), (F(1, 2), 0, F(1, 4)), (F(-1, 4), F(1, 4), 0))
+            weight = sum(probe[0][j]**2 for j in (1, 2) if band[0] <= levels[j] <= band[1])
+            for period in (4, 6, 9):
+                partition = sum(v**period for v in levels)
+                ground = 1/partition
+                c = [sum(levels[i]**(period-k)*levels[j]**k*probe[i][j]**2
+                         for i, j in product(range(3), repeat=2))/partition for k in range(period)]
+                for start in range(period-2):
+                    curvature = c[start] - 2*c[start+1] + c[start+2]
+                    given = tool.spectral_band_upper(band, start, period, curvature, ground)
+                    self.assertGreaterEqual(F(given["gibbs_weighted_vacuum_band_upper"]), ground*weight)
+                    self.assertGreaterEqual(F(given["vacuum_band_upper"]), weight)
+        saturated = call("spectral-band-upper", "--transfer-band", "3/4", "3/4", "--start-step", "1",
+                         "--period-steps", "6", "--curvature-upper", "3/772", "--vacuum-prob-lower", "4096/4825")
+        self.assertEqual(saturated.returncode, 0, saturated.stderr)
+        self.assertEqual(json.loads(saturated.stdout), {"paired_kernel_lower": "75/1024",
+                         "gibbs_weighted_vacuum_band_upper": "256/4825", "vacuum_band_upper": "1/16"})
+        no_purity = tool.spectral_band_upper(band, 1, 6, F(1, 1000))
+        self.assertIsNone(no_purity["vacuum_band_upper"])
+        self.assertEqual(no_purity["paired_kernel_lower"], "13/216")
+        for bad in [((0, 1), 1, 6, 0), (band, F(1, 2), 6, 0), (band, 4, 6, 0),
+                    (band, 1, 6, -1), (band, 1, 6, 0, 0)]:
+            with self.assertRaises(ValueError):
+                tool.spectral_band_upper(*bad)
+
     def test_time_reflection_blocks_short_circles(self):
         report = call("thermal-geometry", "--q", "1/2", "--period-over-h", "6", "--start-over-h", "1")
         self.assertEqual(report.returncode, 0, report.stderr)
