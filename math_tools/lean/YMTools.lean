@@ -722,4 +722,22 @@ theorem exchange_flip_cancellation {ι : Type} (xs : List ι) (flip : ι → ι)
   rw [changed, negsum] at perm
   grind
 
+/-- On a finite weighted law a conditionally centered residual is orthogonal
+to an exterior prediction. Its second moment is exactly the variance removed. -/
+theorem exterior_variance_split {ι : Type} (xs : List ι) (weight predict err : ι → Rat) (m : Rat)
+    (h : (xs.map (fun i => weight i * (predict i-m) * err i)).sum = 0) :
+    (xs.map (fun i => weight i * (predict i+err i-m)^2)).sum =
+      (xs.map (fun i => weight i * (predict i-m)^2)).sum +
+      (xs.map (fun i => weight i * (err i)^2)).sum := by
+  have expand (ys : List ι) :
+      (ys.map (fun i => weight i * (predict i+err i-m)^2)).sum =
+      (ys.map (fun i => weight i * (predict i-m)^2)).sum +
+      (ys.map (fun i => weight i * (err i)^2)).sum +
+      2*(ys.map (fun i => weight i * (predict i-m) * err i)).sum := by
+    induction ys with
+    | nil => change (0 : Rat) = 0+0+2*0; decide +kernel
+    | cons i rest ih => simp only [List.map_cons, List.sum_cons]; grind
+  rw [expand xs, h]
+  grind
+
 end YMTools
