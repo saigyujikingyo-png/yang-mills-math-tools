@@ -1034,6 +1034,25 @@ class PhysicalTimeDoublingTests(unittest.TestCase):
         with self.assertRaises(ValueError):
             tool.energy_anchor_search(1,b,3,[[1,1],None,[2,2]])
 
+    def test_gapless_stress_control_with_a_large_uv_anchor(self):
+        b = F(1,128)
+        def derivative_pair(s,n):
+            # Integral of E^(7+n) against the fixed, differenced time weight.
+            return factorial(7+n)*sum(f*(s+k*b)**(-8-n) for k,f in ((1,1),(2,-2),(3,1)))
+        near,far = derivative_pair(1,0),derivative_pair(2,0)
+        a = near/far*((1+b)/(2+b))**8
+        self.assertLess(F("3.8211316153"),a)
+        self.assertLess(a,F("3.8211316154"))
+        located = tool.energy_anchor_search(1,b,F(19,5),[[near,near],[far,far]])
+        self.assertEqual(located["status"],"anchor_located")
+        s = F(200)
+        c = derivative_pair(s,0)
+        p = F(2,9)*derivative_pair(s,2)/c
+        d = F(8,99)*derivative_pair(s,4)/c
+        cap = F(3196,99)
+        self.assertEqual(cap,12*13*F(8,99)/F(2,9)-10*11*F(2,9))
+        self.assertLess(abs(s*s*(d-p*p)/p-cap),F(1,100))
+
 
 class InventoryTests(unittest.TestCase):
     def test_sparse_stage_numbers_keep_cited_tools_separate_from_reviewed_cards(self):
