@@ -19,7 +19,9 @@ SOURCES = {
     "SDPB 独立代码": "https://api.github.com/repos/davidsd/sdpb/commits?per_page=3",
     "OpenAI 数学手稿": "https://api.github.com/repos/openai/math/commits?per_page=3",
     "Anthropic 费马形式化": "https://api.github.com/repos/anthropics/fermats-last-theorem/commits?per_page=3",
+    "Anthropic formal-math": "https://api.github.com/repos/anthropics/formal-math/commits?per_page=3",
     "DeepMind Superhuman": "https://api.github.com/repos/google-deepmind/superhuman/commits?per_page=3",
+    "DeepMind AlphaProof Nexus": "https://api.github.com/repos/google-deepmind/alphaproof-nexus-results/commits?per_page=3",
     "arXiv 数学物理": "https://rss.arxiv.org/rss/math-ph",
     "arXiv 格点": "https://rss.arxiv.org/rss/hep-lat",
     "INSPIRE 高能文献库": "https://inspirehep.net/api/literature?" + urlencode({
