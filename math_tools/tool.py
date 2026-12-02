@@ -9,7 +9,7 @@ import subprocess
 import sys
 import time
 from fractions import Fraction
-from math import ceil, factorial, floor, isqrt, prod
+from math import ceil, comb, factorial, floor, isqrt, prod
 from pathlib import Path
 
 import feeds
@@ -472,6 +472,152 @@ def spectral_band_upper(transfer_band, start, period, curvature_upper, vacuum_pr
             "vacuum_band_upper": vacuum_upper}
 
 
+def casimir_coercivity(margin=None):
+    """Certify the optimal forward-cone comparison for the fixed 32-node stencil."""
+    low, high = Fraction(75020, 10**7), Fraction(75025, 10**7)
+    cells, root_scale = 4096, 2**24
+    grid = 4*cells
+    weight_lo, weight_hi = [], []
+    previous_lo = 0
+    for k in range(32):
+        left_sum = right_sum = 0
+        for j in range(k*cells+1, (k+1)*cells+1):
+            rad = max(0, j*j-grid*grid)
+            root = isqrt(rad*root_scale**2)
+            upper_root = root + (root*root < rad*root_scale**2)
+            left_sum += previous_lo
+            previous_lo = j**3*root_scale - rad*upper_root
+            right_sum += j**3*root_scale - rad*root
+        denom = 6*grid**4*root_scale
+        weight_lo.append(Fraction(left_sum, denom))
+        weight_hi.append(Fraction(right_sum, denom))
+
+    witness = Fraction(8902, 10000)
+    at_witness = (256*witness**14*(1-witness)**3 *
+                  sum(w*witness**k for k, w in enumerate(weight_lo, 1)) /
+                  sum(witness**k for k in range(16)))
+    if at_witness <= low:
+        raise ArithmeticError("下界见证未越过目标")
+    # high*(1+...+y^15) - 256*y^14*(1-y)^3*sum W_k^+ y^k.
+    power = [high]*16 + [Fraction(0)]*34
+    for k, weight in enumerate(weight_hi, 1):
+        for j, coefficient in enumerate((1, -3, 3, -1)):
+            power[14+k+j] -= 256*weight*coefficient
+    degree = len(power)-1
+    bernstein = [sum(power[k]*Fraction(comb(j, k), comb(degree, k)) for k in range(j+1))
+                 for j in range(degree+1)]
+    todo = [(bernstein, 0)]
+    leaves = 0
+    while todo:
+        coefficients, depth = todo.pop()
+        if min(coefficients) >= 0:
+            leaves += 1
+            continue
+        if depth >= 20:
+            raise ArithmeticError("全区间 Bernstein 上界未认证")
+        left, right = [coefficients[0]], [coefficients[-1]]
+        while len(coefficients) > 1:
+            coefficients = [(a+b)/2 for a, b in zip(coefficients, coefficients[1:])]
+            left.append(coefficients[0])
+            right.append(coefficients[-1])
+        todo.extend(((left, depth+1), (right[::-1], depth+1)))
+    result = {"relative_gain_lower": str(low), "relative_gain_upper": str(high),
+              "certified_cells": leaves, "rest_witness_y": str(witness)}
+    if margin is not None:
+        margin = Fraction(margin)
+        if not 0 <= margin <= 1:
+            raise ValueError("共同范数余量需位于 [0,1]")
+        result["time_defect_lower_if_uniform_margin"] = str(margin/(1+high))
+    return result
+
+
+def positive_semidefinite(matrix):
+    """Exact symmetric elimination, retaining null directions in a moment cone."""
+    a = [list(row) for row in matrix]
+    for i, row in enumerate(a):
+        pivot = row[i]
+        if pivot < 0 or (pivot == 0 and any(row[i+1:])):
+            return False
+        if pivot:
+            for j in range(i+1, len(a)):
+                ratio = row[j]/pivot
+                for k in range(j, len(a)):
+                    a[j][k] -= ratio*row[k]
+    return True
+
+
+def transfer_hardy(moments, growth=2, uniform_upper=None):
+    """Finite resistance tests on exact moments of the vacuum transfer x=exp(-hE)."""
+    s = list(map(Fraction, moments))
+    growth = Fraction(growth)
+    if len(s) < 2 or s[0] <= 0 or growth <= 1:
+        raise ValueError("需要从零阶开始的至少两个矩、正源质量及大于一的增长因子")
+    order = len(s)-1
+    size = order//2+1
+    if order % 2:
+        tests = [(size, lambda j: s[j+1]), (size, lambda j: s[j]-s[j+1])]
+    else:
+        tests = [(size, lambda j: s[j]), (size-1, lambda j: s[j+1]-s[j+2])]
+    for count, entry in tests:
+        if not positive_semidefinite([[entry(i+j) for j in range(count)] for i in range(count)]):
+            raise ValueError("输入违反 [0,1] 上的矩正性；原始热能差或含噪中心值须单独处理")
+    prefix, resist = [], []
+    previous, polynomial, previous_norm = [], [Fraction(1)], Fraction(1)
+    closed = False
+    for n in range(size):
+        # P_n is monic. Orthogonality gives its norm and alpha_n without squaring coefficients.
+        norm = sum(c*s[n+j] for j, c in enumerate(polynomial))
+        if norm == 0:
+            closed = True
+            break
+        value = sum(polynomial)
+        if norm < 0 or value <= 0:
+            raise ValueError("单点规范或端点多项式不相容")
+        prefix.append((prefix[-1] if prefix else 0) + value**2/norm)
+        if 2*n+1 > order:
+            break
+        alpha = sum(c*s[n+1+j] for j, c in enumerate(polynomial))/norm
+        if n:
+            alpha += polynomial[-2]
+        following = [Fraction(0), *polynomial]
+        for j, c in enumerate(polynomial):
+            following[j] -= alpha*c
+        for j, c in enumerate(previous):
+            following[j] -= (norm/previous_norm)*c
+        next_value = sum(following)
+        if next_value <= 0:
+            raise ValueError("端点 1 的原子或不相容的输入；请核对真空零能扣除")
+        resist.append(norm/(value*next_value))
+        previous, polynomial, previous_norm = polynomial, following, norm
+    cumulative = [Fraction(0)]
+    for r in resist:
+        cumulative.append(cumulative[-1]+r)
+    windows = []
+    for n in range(len(resist)):
+        end = n+1
+        while end < len(prefix) and prefix[end] < growth*prefix[n]:
+            end += 1
+        doubled = end < len(prefix)
+        end = min(end, len(resist))
+        budget = prefix[n]*(cumulative[end]-cumulative[n])
+        windows.append((n, end, doubled, budget))
+    tested = max(row[3] for row in windows)
+    partial = max(prefix[i]*(cumulative[-1]-cumulative[i]) for i in range(len(resist)))
+    result = {"data_status": "finite_support_forced" if closed else "finite_prefix",
+              "edges": len(resist), "resistance_product_lower": str(partial),
+              "defect_upper": str(min(Fraction(1), 1/partial)),
+              "windows": [{"start": n, "end_exclusive": end, "closed": hit or closed,
+                           "budget_seen": str(budget)} for n, end, hit, budget in windows]}
+    if closed:
+        result["defect_lower_finite_support"] = str(1/(4*partial))
+    if uniform_upper is not None:
+        cap = Fraction(uniform_upper)
+        if cap < tested or growth*cap < (growth-1)*partial:
+            raise ValueError("所设全层预算已被有限前缀排除")
+        result["defect_lower_if_all_windows_bounded"] = str((growth-1)/(4*growth*cap))
+    return result
+
+
 def local_block_contraction(row_sum, distance, links, next_acceptance=Fraction(1)):
     """Bound squared maximal correlation for a past-weighted local Gibbs block."""
     row_sum, acceptance = Fraction(row_sum), Fraction(next_acceptance)
@@ -730,6 +876,12 @@ def main():
     wilson_face.add_argument("--strengths", type=fraction_arg, nargs=4, required=True, help="删去中心面后四个 staple 场强，已含 β")
     wilson_face.add_argument("--alignment", type=fraction_arg, required=True, help="四个外场单位方向按方环相乘的实半迹")
     wilson_face.add_argument("--digits", type=int, default=10)
+    casimir = sub.add_parser("casimir-coercivity", help="认证 32 项 Casimir 读数相对纯时间范数损失的最佳倍率区间")
+    casimir.add_argument("--uniform-margin", type=fraction_arg, help="另外已证的稠密空间共同余量")
+    hardy = sub.add_parser("transfer-hardy", help="由真空时间矩计算离散 Hardy 检验及有限窗口")
+    hardy.add_argument("moments", nargs="+", type=fraction_arg, help="同一去零能源从零阶开始的精确矩")
+    hardy.add_argument("--growth", type=fraction_arg, default=Fraction(2))
+    hardy.add_argument("--all-windows-upper", type=fraction_arg, help="外部证明的全层窗口预算上端")
     coverage = sub.add_parser("phase-coverage", help="用同相四点矩给出低能相所占概率下界")
     coverage.add_argument("--mean-lower", required=True, type=fraction_arg)
     coverage.add_argument("--same-phase-second-upper", required=True, type=fraction_arg)
@@ -764,6 +916,10 @@ def main():
         report({"rank": len(basis), "conditional_sign_mean": mean, "cancelling_flip": flip})
     elif a.cmd == "wilson-face-moments":
         report(wilson_face_moments(a.beta, a.strengths, a.alignment, a.digits))
+    elif a.cmd == "casimir-coercivity":
+        report(casimir_coercivity(a.uniform_margin))
+    elif a.cmd == "transfer-hardy":
+        report(transfer_hardy(a.moments, a.growth, a.all_windows_upper))
     elif a.cmd == "phase-coverage":
         report(phase_coverage(a.mean_lower, a.same_phase_second_upper))
     elif a.cmd == "offcenter-block":
