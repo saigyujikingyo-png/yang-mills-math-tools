@@ -385,3 +385,5 @@ The research host checks for changes every minute while its monitor is running. 
 | 三百二十 | [phase-test](methods/phase-test.md) | 假设和适用条件见相应工具卡 |
 | 三百二十一 | [phase-test](methods/phase-test.md) | 假设和适用条件见相应工具卡 |
 | 三百二十二 | [phase-test](methods/phase-test.md) | 假设和适用条件见相应工具卡 |
+| 三百二十七 | [phase-test](methods/phase-test.md) | 假设和适用条件见相应工具卡 |
+| 三百二十九 | [phase-test](methods/phase-test.md) | 假设和适用条件见相应工具卡 |

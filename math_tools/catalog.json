@@ -190,7 +190,12 @@
         "mass_square_trial",
         "midpoint_defect_bound",
         "diagonal_offset_variance",
-        "anchor_block_exists"
+        "anchor_block_exists",
+        "ward_weight_slack",
+        "overlap_tangent_square",
+        "electric_dressing_numerator",
+        "mixed_plaquette_splitting",
+        "fourth_power_tangent"
       ],
       "notes": [
         "methods/phase-test.md"
@@ -208,7 +213,11 @@
         "support-moments",
         "douglas-range",
         "prekopa-marginal",
-        "finite-wilson-bootstrap"
+        "finite-wilson-bootstrap",
+        "ai-math-215",
+        "rh-dirichlet-audit",
+        "munster-glueball",
+        "bootstrap-black-holes"
       ],
       "title": "指定纯相的质量壳、移位热动量和真空时间矩判据"
     },
@@ -567,6 +576,11 @@
     }
   },
   "sources": {
+    "ai-math-215": [
+      "OpenAI 第 215 家族，二维 O(4) 质量界",
+      "https://github.com/openai/math/blob/3344da59991ed94f9ba711217b29c1d760badfa6/preprints/Sharp-mass-bounds-for-the-two-dimensional-O4-model-September-23-2026/paper.pdf",
+      "固定格距混合与连续物理下界之间需要对完整粗化律的一致比较。四维 Wilson 场的比较与误差另证。"
+    ],
     "barker-acceptance": [
       "Barker，有限标签切换的接受规则",
       "https://doi.org/10.1071/PH650119",
@@ -576,6 +590,11 @@
       "Kazakov、Zheng，有限 N 的格点回路 bootstrap",
       "https://arxiv.org/abs/2404.16925",
       "候选补充工具。有限回路方程和正性可夹逼已选回路的期望。"
+    ],
+    "bootstrap-black-holes": [
+      "Anthropic，模自举上界和饱和条件研究",
+      "https://www.anthropic.com/research/claude-black-hole-physics",
+      "把候选饱和向量代回真实约束，生成新的原格反射正行，并精确优化非负对偶乘数。"
     ],
     "channel-sdpi": [
       "Polyanskiy 与 Wu，强数据处理不等式，定理 1 与式 (9)",
@@ -682,6 +701,11 @@
       "https://arxiv.org/abs/hep-lat/0108014",
       "与固定外层、内部重复更新的取样方法对照。"
     ],
+    "munster-glueball": [
+      "Münster，胶球质量谱、晶格对称性及强耦合展开",
+      "https://www-library.desy.de/preparch/desy/postpr/1985/desy85-007.pdf",
+      "对照零动量单方环带的立方群分裂。各向异性纯电轴导数及混合重叠由本工具独立计算。"
+    ],
     "october": [
       "十月提交，固定源码的连续极限",
       "https://github.com/yang-mills-group/OpenAI-YM-20261028/blob/3456e5e75cf8d4cd558955a5c7638fba2d68f464/YM/Nonperturbative/Continuum.lean#L23-L36",
@@ -711,6 +735,11 @@
       "Bałaban，小场四维重整化",
       "https://www.researchwithrutgers.org/en/publications/renormalization-group-approach-to-lattice-gauge-field-theories-i-/",
       "候选补充工具。比较局域有效作用和尺度误差，应用到当前带墙条件测度需另证一致估计。"
+    ],
+    "rh-dirichlet-audit": [
+      "Sutherland，RH 和 Dirichlet GRH 五个目标的独立核验",
+      "https://math.mit.edu/~drew/grh/",
+      "可解除恰好依赖相应 L 函数零点的算术条件。长距谱问题可借鉴单侧窗口，Wilson 动力学仍需自身估计。"
     ],
     "shifted-momentum": [
       "Giusti 与 Meyer，移位边界上的热动量分布",

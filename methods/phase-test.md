@@ -16,7 +16,7 @@
 
 ## Lean
 
-`YMTools.tilt_chord_budget` · `YMTools.casimir_relative_margin` · `YMTools.hardy_window_telescope` · `YMTools.jacobi_pivot_square` · `YMTools.schur_ratio_bound` · `YMTools.square_tail_weight` · `YMTools.range_two_squares` · `YMTools.range_five_moments` · `YMTools.source_curvature_step` · `YMTools.source_surplus_doubling` · `YMTools.wilson_equal_time_peak` · `YMTools.mass_variance_from_moments` · `YMTools.mass_square_trial` · `YMTools.midpoint_defect_bound` · `YMTools.diagonal_offset_variance` · `YMTools.anchor_block_exists`
+`YMTools.tilt_chord_budget` · `YMTools.casimir_relative_margin` · `YMTools.hardy_window_telescope` · `YMTools.jacobi_pivot_square` · `YMTools.schur_ratio_bound` · `YMTools.square_tail_weight` · `YMTools.range_two_squares` · `YMTools.range_five_moments` · `YMTools.source_curvature_step` · `YMTools.source_surplus_doubling` · `YMTools.wilson_equal_time_peak` · `YMTools.mass_variance_from_moments` · `YMTools.mass_square_trial` · `YMTools.midpoint_defect_bound` · `YMTools.diagonal_offset_variance` · `YMTools.anchor_block_exists` · `YMTools.ward_weight_slack` · `YMTools.overlap_tangent_square` · `YMTools.electric_dressing_numerator` · `YMTools.mixed_plaquette_splitting` · `YMTools.fourth_power_tangent`
 
 [Source](../math_tools/lean/YMTools.lean)
 
@@ -40,3 +40,7 @@
 - 在单源循环空间上，由所有多项式的有界线性泛函得到预算内解。有限负二次型排除一个候选能量。 [Douglas，算子值域、分解与有界二次型](https://doi.org/10.1090/S0002-9939-1966-0203464-1)
 - 给定正质量壳上的运动学涨落上界，和质量壳间通过原场配对估计的涨落合并。 [Prékopa，对数凹测度及函数的边际](https://acta.bibl.u-szeged.hu/14411/)
 - SU(2) 单迹环方程为线性闭合方程，可为选定的有限反射配对寻求上下界。时距、词长和原极限的统一性仍需证明。 [Kazakov 与 Zheng，有限 N 的原格环方程和正性](https://arxiv.org/abs/2404.16925)
+- 固定格距混合与连续物理下界之间需要对完整粗化律的一致比较。四维 Wilson 场的比较与误差另证。 [OpenAI 第 215 家族，二维 O(4) 质量界](https://github.com/openai/math/blob/3344da59991ed94f9ba711217b29c1d760badfa6/preprints/Sharp-mass-bounds-for-the-two-dimensional-O4-model-September-23-2026/paper.pdf)
+- 可解除恰好依赖相应 L 函数零点的算术条件。长距谱问题可借鉴单侧窗口，Wilson 动力学仍需自身估计。 [Sutherland，RH 和 Dirichlet GRH 五个目标的独立核验](https://math.mit.edu/~drew/grh/)
+- 对照零动量单方环带的立方群分裂。各向异性纯电轴导数及混合重叠由本工具独立计算。 [Münster，胶球质量谱、晶格对称性及强耦合展开](https://www-library.desy.de/preparch/desy/postpr/1985/desy85-007.pdf)
+- 把候选饱和向量代回真实约束，生成新的原格反射正行，并精确优化非负对偶乘数。 [Anthropic，模自举上界和饱和条件研究](https://www.anthropic.com/research/claude-black-hole-physics)
