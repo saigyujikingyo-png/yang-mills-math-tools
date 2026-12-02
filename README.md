@@ -298,3 +298,6 @@ The research host checks for changes every minute while its monitor is running. 
 | 二百七十六 | [sampling](methods/sampling.md) | 假设和适用条件见相应工具卡 |
 | 二百八十四 | [sampling](methods/sampling.md) | 假设和适用条件见相应工具卡 |
 | 三百零一 | [phase-test](methods/phase-test.md) | 假设和适用条件见相应工具卡 |
+| 三百零五 | [phase-test](methods/phase-test.md) | 假设和适用条件见相应工具卡 |
+| 三百零六 | [phase-test](methods/phase-test.md) | 假设和适用条件见相应工具卡 |
+| 三百零七 | [phase-test](methods/phase-test.md) | 假设和适用条件见相应工具卡 |
