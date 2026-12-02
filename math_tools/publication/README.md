@@ -293,6 +293,23 @@ python3 -B math_tools/tool.py wilson-dyadic-anchor --beta 2.299188
 python3 -B math_tools/tool.py energy-dyadic-objective --step 1 --buffer 1 --period 12 --cap 256 --plaquette
 ~~~
 
+## Static stress fluctuations at long physical times
+
+For a fixed matched rest-frame stress source write \(c(s)=C(t_0+s)/C(t_0)\) and \(R(s)=c(2s)/c(s)^2\). A frozen buffer and \(n\ge1\) time differences give a mass measure with finite inverse moment of order \(p=2n+3\), under the project's continuum Ward hypotheses. Thus \(\sum_{j\ge0}2^{pj}c(2^jh)<\infty\). An eventual upper bound \(R(2^jh)\le D2^{pj}(j+1)\), at any finite \(D>0\), forces a positive source edge. Indeed \(Z_j=2^pD(j+2)2^{pj}c(2^jh)\) satisfies \(Z_{j+1}\le Z_j^2\) and some late \(Z_j<1\). The field-to-spectrum step requires the same vacuum and stress normalization. [Continuum construction](https://github.com/yang-mills-group/OpenAI-YM-20261028) · [Toolkit and research data](https://github.com/saigyujikingyo-png/yang-mills-math-tools/releases/tag/frontier-math-2026-12-02)
+
+The comparison can skip scales. Choose \(j_i\) strictly increasing, \(k=2^{j_{i+1}-j_i}\), \(A_i=B(i+1)\) with \(B\ge1\). An eventual comparison with \(K=2^{pj_i(k-1)-p(j_{i+1}-j_i)}A_i^k/A_{i+1}\) on every edge of one unbounded chain suffices. Each edge asks for a single signed row \((k-1)zC(t_0)-kC(t_0+2^{j_i}h)+C(t_0+2^{j_{i+1}}h)/(Kz^{k-1})\le0\). It implies that \(A_i2^{pj_i}c(2^{j_i}h)\) falls to at most its \(k\)-th power at the next vertex. Finite rows are emitted as exact rational targets. [Method](methods/phase-test.md)
+
+In a finite periodic spatial Wilson box with \(L\ge5\) and infinite Euclidean time, the magnetic expansion about zero spatial coupling can be performed on the original transfer operator. Disconnected faces cancel from the second-order coefficient of \(\log R\) at every propagation length. Scalar and shear face bands split at second order. For a mixed rest diagonal this generates a fourth-order coefficient growing as \(32J^2 k^2\) at large lattice lag \(k\), while the pure cubic shear removes this \(k^2\) contribution. Here \(J=[a(r^6)+3a(r^6q)-4a(x^2)]/16\), \(a(y)=(x+y)/(2(x-y))\), \(x=r^4\), \(r=I_2(\beta_t)/I_1(\beta_t)\), \(q=I_3(\beta_t)/I_1(\beta_t)\). The command reports rational enclosures at fixed temporal coupling. Extending them to the isotropic continuum trajectory requires a uniform magnetic remainder estimate. [Strong-coupling background](https://www-library.desy.de/preparch/desy/postpr/1985/desy85-007.pdf)
+
+For a bounded loop vector \(|u_i|\le r_i\) and a proved positive pairing \(g\cdot u\ge0\), any \(y\ge0\) gives the upper bound \(\sum_i r_i|c_i+yg_i|\) for \(c\cdot u\). The weighted median of the breakpoints \(-c_i/g_i\), restricted to nonnegative multipliers, minimizes this one-row bound. Combining several positive rows with loop equations removed all eight archived local candidate vectors. The new upper bound was smaller in seven cases and remained positive in all eight. Arithmetic comparisons and finite reflection constraints have distinct verification scopes. [Modular bootstrap study](https://www.anthropic.com/research/claude-black-hole-physics) · [Original Dirichlet RH proof audit](https://math.mit.edu/~drew/grh/)
+
+~~~bash
+python3 -B math_tools/tool.py ward-ir-rows --levels 0 1 2 --origin 1 --prefactor 2 --harmonic --rulers 1/4 1/16
+python3 -B math_tools/tool.py ward-window-rows --levels 0 2 3 --ruler 1/4
+python3 -B math_tools/tool.py wilson-electric-response --beta 2.510363 --channel shear
+python3 -B math_tools/tool.py ir-channel-envelope --weights 2/3 1/3 --caps 2 3
+~~~
+
 ## Reproduce numerical checks
 
 The optional numerical programs use NumPy, SciPy and mpmath. The pinned versions were tested with Python 3.12. A strict analytical upper bound for the relative short-period trace loss at β = 2.299188, spatial size 6³, temporal size 8 and cutoff j < 40 lies below 4.70 × 10⁻¹⁵. The Lean example uses this upper bound as an explicit hypothesis. Computing the truncated purity requires additional information.

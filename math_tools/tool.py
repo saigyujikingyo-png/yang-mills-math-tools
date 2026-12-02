@@ -15,7 +15,8 @@ from pathlib import Path
 
 import feeds
 import formal
-from library import CATALOG, HERE, ROOT, STATE, digest, inventory, read_json, refresh, stage_tools, write_changed
+from library import (CATALOG, HERE, ROOT, STATE, digest, inventory, read_json,
+                     refresh, render_stage_cards, stage_tools, write_changed)
 
 PERIOD = 60
 PROCESS_LOCK = STATE / "monitor.lock"
@@ -1904,6 +1905,10 @@ def main():
         sub.add_parser(name)
     sub.add_parser("stage").add_argument("number", nargs="?")
     sub.add_parser("refresh").add_argument("--feeds", action="store_true")
+    sub.add_parser("feeds", help="read or refresh public candidates using the normal cooldown")
+    card_range = sub.add_parser("cards", help="render checked-format cards for a numbered stage range")
+    card_range.add_argument("first")
+    card_range.add_argument("last", nargs="?")
     explore = sub.add_parser("explore")
     explore.add_argument("path", nargs="?", default="-")
     explore.add_argument("--with-module", metavar="FILE.lean", help="同时导入一份研究工作区模块")
@@ -2232,6 +2237,10 @@ def main():
                 "routes": {k: v["title"] for k, v in c["routes"].items()}})
     elif a.cmd == "stage":
         report(stage_tools(*inventory(), a.number))
+    elif a.cmd == "cards":
+        print(render_stage_cards(*inventory(), a.first, a.last))
+    elif a.cmd == "feeds":
+        report(feeds.update())
     elif a.cmd == "refresh":
         if a.feeds:
             feeds.update(force=True)
@@ -2246,7 +2255,7 @@ def main():
     elif a.cmd == "explore":
         return formal.explore(a.path, a.with_module)
     elif a.cmd == "follow":
-        report({"pid": follow(), "local_seconds": PERIOD, "public_hours": 6})
+        report({"pid": follow(), "local_seconds": PERIOD, "public_hours": feeds.PUBLIC_HOURS})
     elif a.cmd == "_watch":
         return watch()
     elif a.cmd == "stop":

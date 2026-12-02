@@ -905,4 +905,19 @@ theorem mixed_plaquette_splitting (a j : Rat) :
 theorem fourth_power_tangent (b z : Rat) :
     b^4 - z^3*(4*b-3*z) = (b-z)^2*(b^2+2*b*z+3*z^2) := by grind
 
+/-- A linear one-source comparison implies the fourth moment product bound. -/
+theorem fourth_power_tangent_le (b z : Rat) : z^3*(4*b-3*z) ≤ b^4 := by
+  have hs := OrderedRing.sq_nonneg (a := b+z)
+  have hz := OrderedRing.sq_nonneg (a := z)
+  have hq : 0 ≤ b^2+2*b*z+3*z^2 := by grind
+  have hp := Rat.mul_nonneg (OrderedRing.sq_nonneg (a := b-z)) hq
+  have he := fourth_power_tangent b z
+  grind
+
+/-- Adding a positive multiple of a nonnegative physical pairing preserves an upper bound. -/
+theorem positive_row_dual_upper (target pairing y upper : Rat)
+    (hg : 0 ≤ pairing) (hy : 0 ≤ y) (h : target+y*pairing ≤ upper) : target ≤ upper := by
+  have hp := Rat.mul_nonneg hy hg
+  grind
+
 end YMTools

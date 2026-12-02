@@ -18,6 +18,8 @@ CATALOG = HERE / "catalog.json"
 LINK = re.compile(r"(?<!!)\[([^\[\]\n]+)\]\(")
 STAGE = re.compile(r"(?:[零〇一二两三四五六七八九十百千万]+|\d+)")
 CODE = {".py", ".cpp", ".cc", ".hpp", ".lean", ".jl", ".ipynb", ".wl"}
+CARD_REVIEW = {"next_step": "正向衔接", "skeptic": "怀疑派核查",
+               "falsifiers": "反例或否证条件", "reproduce": "复算入口"}
 
 
 def utc(seconds):
@@ -146,10 +148,10 @@ def inventory():
         for p in row["paths"]:
             index.setdefault(p, []).append(row["id"])
     for card in catalog["cards"].values():
-        for p in card["code"]:
-            if p.startswith("math_tools/") and (ROOT / p).is_file():
-                hashes[p] = digest((ROOT / p).read_bytes())
         files = card["notes"] + card["code"]
+        for p in files:
+            if p not in hashes and (ROOT / p).is_file() and (p.startswith("math_tools/") or Path(p).suffix in {".json", ".gz"}):
+                hashes[p] = digest((ROOT / p).read_bytes())
         card["changed"] = [p for p in files if hashes.get(p) != baseline.get(p) or
                            p not in hashes or p not in baseline]
     for p, note in notes.items():
@@ -199,7 +201,12 @@ def stage_tools(catalog, notes, rows, label=None):
             raise ValueError(f"当前目录没有登记第 {label} 阶段")
         row = {"id": str(number), "scope": "阶段摘要的主题导航", "paths": []}
     stage_notes = {p: notes[p] for p in row["paths"] if p in notes}
-    direct = {k for note in stage_notes.values() for k in note["cards"]}
+    stage_paths = {p for p in row["paths"] if (ROOT / p).is_file()}
+    direct = {k for k, card in catalog["cards"].items() if stage_paths.intersection(card.get("notes", ()))}
+    # A compact in-memory catalogue can supply membership only on the note side.
+    direct.update(k for note in stage_notes.values() for k in note.get("cards", ())
+                  if k in catalog["cards"] and "notes" not in catalog["cards"][k])
+    covered = {p for k in direct for field in ("notes", "code") for p in catalog["cards"][k].get(field, ())}
     related = {k for note in stage_notes.values() for k in note["related"]} - direct
     cited_stages = {stage_number(s) for n in stage_notes.values() for p in n.get("local", [])
                     if p in notes and p != "README.md" for s in notes[p].get("stages", [])}
@@ -235,10 +242,13 @@ def stage_tools(catalog, notes, rows, label=None):
     return {"stage": row["id"], "in_stage_table": has_row, "scope": row["scope"], "notes": row["paths"],
             "cards": {k: {"lean": catalog["cards"][k].get("lean", []),
                           "changed_sources": catalog["cards"][k].get("changed", []),
-                          "open_input": catalog["cards"][k]["open"]} for k in sorted(direct)},
+                          "open_input": catalog["cards"][k]["open"],
+                          "command": f"python3 -B math_tools/tool.py show {k}",
+                          **{field: catalog["cards"][k][field] for field in CARD_REVIEW
+                             if field in catalog["cards"][k]}} for k in sorted(direct)},
             "cited_cards": sorted(related), "routes": routes,
             "code": code, "workspace_lean": workspace_lean,
-            "awaiting_card": [p for p in row["paths"] if p not in stage_notes or not stage_notes[p]["cards"]]}
+            "awaiting_card": [p for p in row["paths"] if p not in stage_paths or p not in covered]}
 
 
 def link(path, title=None):
@@ -247,15 +257,46 @@ def link(path, title=None):
 
 def show_card(key, card, sources):
     lines = [f"### {key} · {card['title']}", "", f"**性质**　{card['kind']}",
-             "", f"**所需假设**　{card['assumes']}", "", f"**可得结论**　{card['gives']}",
+             "", f"**所需假设**　{card['assumes']}", "", f"**可得结论**　{card['gives']}"]
+    for field, title in CARD_REVIEW.items():
+        if value := card.get(field):
+            if isinstance(value, list):
+                lines += ["", f"**{title}**", "", *(f"- {item}" for item in value)]
+            else:
+                lines += ["", f"**{title}**　{value}"]
+    lines += [
              "", f"**待补或适用边界**　{card['open']}", "",
              "原稿　" + " · ".join(link(p) for p in card["notes"]), "",
-             "复算　" + " · ".join(link(p) for p in card["code"])]
+             "代码与证书　" + " · ".join(link(p) for p in card["code"])]
     if card.get("lean"):
         lines += ["", "Lean　" + "、".join(f"`YMTools.{name}`" for name in card["lean"])]
     lines += ["", "对照　" + " · ".join(f"[{sources[s][0]}]({sources[s][1]})" for s in card["refs"])]
     if card["changed"]:
         lines += ["", "整理后发生变更或尚未登记　" + " · ".join(link(p) for p in card["changed"])]
+    return "\n".join(lines)
+
+
+def render_stage_cards(catalog, notes, rows, start, end=None):
+    first = stage_number(start)
+    last = first if end is None else stage_number(end)
+    if last < first:
+        raise ValueError("结束阶段须不早于起始阶段")
+    lines = [f"# 第 {first}–{last} 阶段的数学工具卡" if first < last else f"# 第 {first} 阶段的数学工具卡",
+             "", "复算命令从项目根目录运行。卡片中的正向结论以各自的输入为前提。", ""]
+    seen = set()
+    for number in range(first, last + 1):
+        stage = stage_tools(catalog, notes, rows, str(number))
+        explicit = {k for k in stage["cards"] if catalog["cards"][k].get("stage") == number}
+        keys = explicit or set(stage["cards"])
+        if stage["awaiting_card"] or not keys:
+            raise ValueError(f"第 {number} 阶段还有原稿没有配套工具卡")
+        for key in sorted(keys - seen):
+            card = catalog["cards"][key]
+            missing = [field for field in CARD_REVIEW if not card.get(field)]
+            if missing:
+                raise ValueError(f"{key} 缺少核查字段 {'、'.join(missing)}")
+            lines += [show_card(key, card, catalog["sources"]), ""]
+        seen.update(keys)
     return "\n".join(lines)
 
 

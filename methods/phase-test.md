@@ -8,15 +8,15 @@
 
 ## 结论
 
-两体壳量 Jᵢ(M)=0 当且仅当该相的谱阈值 Δᵢ≥M/2。若两个移位配分比的混合亏量 1−2R₁₀+R₁₁ 在原提取上有物理指数 m>0，则各支撑相 Δᵢ≥m。相邻片字符投影另有整圆倾斜判据。Jacobi 枢轴和离散 Hardy 窗口给真空转移缺陷的双向检验。固定 0<a<1，若反射平方 Yₙ=∫Tₙ(2x/a−1)²dμ/∫dμ 沿无界子列至多亚指数增长，则 Δ≥−log(a)/h。有限阶的正下界也可证明候选边之上的谱权严格为正。依赖局域剪切阈和 Ward 归一的点 T00，指定相全部谱可由单源门槛检验，十二次固定时间差的连续符号已核验到四十二阶。对一次时间差的能量密度，预算 C=533/500 下的方程 (1−2X)u=v 等价于所有阶的显式时间矩阵半正定，159 阶真实试解相对残差小于 0.750%，明确无隙壳权对照中任何试解均大于 0.730%。同相点迹组合 K=CΘ(32h)−CΘ(16h)/2048 为正时，所有试解的残差下端为 min(1,K/‖v‖²)/(32√C)，且 Δ<11log(2)/(16h)。物理倍距路线将整个时距区间的质量壳方差控制化成三个时距的两条原场线性不等式，可联合选择质量平方中心和有理尺规。逐相真实迹的短距展开保证能量密度和时间无迹源在某个固定缓冲、任意小起始时距有运动学修正比大于任意预定的 c<4。
+两体壳量 Jᵢ(M)=0 当且仅当该相的谱阈值 Δᵢ≥M/2。若两个移位配分比的混合亏量 1−2R₁₀+R₁₁ 在原提取上有物理指数 m>0，则各支撑相 Δᵢ≥m。相邻片字符投影另有整圆倾斜判据。Jacobi 枢轴和离散 Hardy 窗口给真空转移缺陷的双向检验。固定 0<a<1，若反射平方 Yₙ=∫Tₙ(2x/a−1)²dμ/∫dμ 沿无界子列至多亚指数增长，则 Δ≥−log(a)/h。有限阶的正下界也可证明候选边之上的谱权严格为正。依赖局域剪切阈和 Ward 归一的点 T00，指定相全部谱可由单源门槛检验，十二次固定时间差的连续符号已核验到四十二阶。对一次时间差的能量密度，预算 C=533/500 下的方程 (1−2X)u=v 等价于所有阶的显式时间矩阵半正定，159 阶真实试解相对残差小于 0.750%，明确无隙壳权对照中任何试解均大于 0.730%。同相点迹组合 K=CΘ(32h)−CΘ(16h)/2048 为正时，所有试解的残差下端为 min(1,K/‖v‖²)/(32√C)，且 Δ<11log(2)/(16h)。物理倍距路线将整个时距区间的质量壳方差控制化成三个时距的两条原场线性不等式，可联合选择质量平方中心和有理尺规。逐相真实迹的短距展开保证能量密度和时间无迹源在某个固定缓冲、任意小起始时距有运动学修正比大于任意预定的 c<4。固定静止探针的 Ward 逆矩把无界尺度的单侧重叠比较转为正源阈值，也允许跳过中间尺度。纯电轴上磁作用的二阶连通系数逐格距可核算，混合源的四阶长时间项在纯剪切中消失。非负反射行与环等式的有理对偶在八个单点案例中排除了原候选向量。
 
 ## 适用范围和待证输入
 
-两体壳量的精确零、混合亏量的物理指数及倾斜均值下界均待证明。时间矩路线需对固定物理 h 的真实稠密源控制一个无界阶数子列的正平方，或给出全阶窗口预算。用点 T00 的 n=4k、时间差 k 方案，另须沿无界子列控制真实平方的 2n 次根不超过 4/3。新单源方程需在某个固定的较长物理 h 上由原 Wilson 动力学上控全阶对偶代价，或在同一相无界的一列 h 上排除候选质量门槛。短距原场已排除有界解，热圆裸剪切与真空点场还要分别匹配。物理倍距线仍需在同一真空、同一缓冲的无界时距上取得与锚点相容的方差总预算。
+两体壳量的精确零、混合亏量的物理指数及倾斜均值下界均待证明。时间矩路线需对固定物理 h 的真实稠密源控制一个无界阶数子列的正平方，或给出全阶窗口预算。用点 T00 的 n=4k、时间差 k 方案，另须沿无界子列控制真实平方的 2n 次根不超过 4/3。新单源方程需在某个固定的较长物理 h 上由原 Wilson 动力学上控全阶对偶代价，或在同一相无界的一列 h 上排除候选质量门槛。短距原场已排除有界解，热圆裸剪切与真空点场还要分别匹配。物理倍距线仍需在同一真空、同一缓冲的无界时距上取得与锚点相容的方差总预算。还需同一真空中真实 Wilson 应力源在一条无界物理尺度链上的估计。有限热圆、纯电端的有限阶导数和固定强耦合盒都需要独立的原场匹配及一致性。
 
 ## Lean
 
-`YMTools.tilt_chord_budget` · `YMTools.casimir_relative_margin` · `YMTools.hardy_window_telescope` · `YMTools.jacobi_pivot_square` · `YMTools.schur_ratio_bound` · `YMTools.square_tail_weight` · `YMTools.range_two_squares` · `YMTools.range_five_moments` · `YMTools.source_curvature_step` · `YMTools.source_surplus_doubling` · `YMTools.wilson_equal_time_peak` · `YMTools.mass_variance_from_moments` · `YMTools.mass_square_trial` · `YMTools.midpoint_defect_bound` · `YMTools.diagonal_offset_variance` · `YMTools.anchor_block_exists` · `YMTools.ward_weight_slack` · `YMTools.overlap_tangent_square` · `YMTools.electric_dressing_numerator` · `YMTools.mixed_plaquette_splitting` · `YMTools.fourth_power_tangent`
+`YMTools.tilt_chord_budget` · `YMTools.casimir_relative_margin` · `YMTools.hardy_window_telescope` · `YMTools.jacobi_pivot_square` · `YMTools.schur_ratio_bound` · `YMTools.square_tail_weight` · `YMTools.range_two_squares` · `YMTools.range_five_moments` · `YMTools.source_curvature_step` · `YMTools.source_surplus_doubling` · `YMTools.wilson_equal_time_peak` · `YMTools.mass_variance_from_moments` · `YMTools.mass_square_trial` · `YMTools.midpoint_defect_bound` · `YMTools.diagonal_offset_variance` · `YMTools.anchor_block_exists` · `YMTools.ward_weight_slack` · `YMTools.overlap_tangent_square` · `YMTools.electric_dressing_numerator` · `YMTools.mixed_plaquette_splitting` · `YMTools.fourth_power_tangent` · `YMTools.fourth_power_tangent_le` · `YMTools.positive_row_dual_upper`
 
 [Source](../math_tools/lean/YMTools.lean)
 
