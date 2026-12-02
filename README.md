@@ -71,6 +71,21 @@ At large Euclidean separation R the common two-point function is bounded above a
 
 To compare two boundary conditions directly, match the physical scale, the bulk observables and the continuum vacuum states. If every correlation function of a translation-invariant local word algebra agrees in the two limits, and its words acting on each vacuum are dense, mapping corresponding word vectors to one another preserves inner products and intertwines translations. The two vacuum Hamiltonians then have the same spectrum. A difference in one local correlation establishes distinguishable states. A difference in their gaps still requires a spectral test. As a finite-volume benchmark, a pure SU(3) study at matched spacings compared open and periodic **temporal** boundaries and found consistent scalar glueball masses. [Chowdhury, Harindranath and Maiti, tables 1–2](https://arxiv.org/pdf/1402.7138#page=9)
 
+## Contraction after reweighting past links
+
+On a periodic four-dimensional isotropic SU(2) Wilson lattice with periods at least four and plaquette weight exp(β ReTr Uₚ / 2), let X be any past link set and Y the configuration of k output links. Let d ≥ 1 be a lower bound on their distance in the graph joining links that share a plaquette, including periodic wraps. At 0 ≤ q = 9β < 1, the squared maximal correlation under **any nonnegative integrable past weight** of positive mean is at most δ = min(1, k qᵈ). The estimate is uniform in the probability of the retained histories and the volume. For an additional output acceptance v(Y) between 0 and 1, a lower bound s > 0 on its conditional mean for every retained input gives min(1, δ/s).
+
+The single-link influence is at most β/2 per shared plaquette, with 18 neighbor occurrences per row. The comparison paths from an output link stop the first time they reach X. Reaching X requires at least d steps, each with survival probability q. Summing over k links bounds the total variation diameter of the output channel. Input reweighting preserves that channel. Squared maximal correlation is bounded by its total variation diameter for every input prior. [Gibbs comparison, Corollary 2.6](https://arxiv.org/pdf/1308.4117#page=8) · [Strong data processing, Theorem 1 and equation (9)](https://arxiv.org/pdf/1508.06025#page=5)
+
+~~~bash
+python3 -B math_tools/tool.py local-block-contraction --beta 31/400 --links 4 --distance 6
+python3 -B math_tools/tool.py local-block-contraction --beta 31/400 --links 4 --distance 6 --next-acceptance-lower 1/2
+~~~
+
+For one plaquette the first bound is exactly 4(279/400)⁶ ≈ 0.46060141. The second is twice that value under the stated acceptance assumption. The factor 1/s can be attained. A channel reveals the input bit with probability r, otherwise giving an erasure. Keeping every revealed bit and accepting erasures with probability t gives s = r + (1−r)t and squared maximal correlation exactly r/s. Lean checks the event inequality used for the normalization. [Lean source](math_tools/lean/YMTools.lean) · [Exact channel test](math_tools/test_math_tools.py)
+
+Whole-slice iteration requires additional control. For independent noisy copies of fair bits, conditioning the input bits to agree leaves each individual output noisy. A majority vote of many outputs recovers the common input with probability tending to one. For fixed local probes the distance bound can be used directly. Composing local probes as successive states requires a Markov property or a quantitative bound on the memory of omitted links. The microscopic Wilson estimate gives only the bound 1 at β = 2.299188. [Full-slice criterion](methods/bridge.md)
+
 ## Find the tools for a research stage
 
 To find the tools for a recorded research stage, run `python3 -B math_tools/tool.py stage` or supply its number. The output shows curated methods, proofs, sources that changed after review and open assumptions. Stages 113 through 184 also support topic lookup when a stage has no dedicated method card.

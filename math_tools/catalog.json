@@ -23,18 +23,24 @@
     "bridge": {
       "assumes": "物理厚度 ab→ℓ>0，对全部端面、全部中间切片函数及所需格距、空间尺寸有统一 c_b≤c<1/2。",
       "code": [
-        "scalar/bridge_recursion.py"
+        "scalar/bridge_recursion.py",
+        "math_tools/tool.py"
       ],
-      "gives": "c_(kb)≤1/[2 cosh(k arcosh(1/(2c)))]。有限空间物理真空隙下界为 arcosh(1/(2c))/ℓ。",
+      "gives": "c_(kb)≤1/[2 cosh(k arcosh(1/(2c)))]。有限空间物理真空隙下界为 arcosh(1/(2c))/ℓ。另有局部输入可直接复算：在各周期至少四的各向同性四维 SU(2) Wilson 格，0≤9β<1 时，任意过去重加权与相隔图距离 d 的 k 条链接之间最大相关平方至多 min(1,k(9β)^d)。再作未来局部筛选可除以其逐边界条件接受率下界。",
       "kind": "工作稿中的条件定理",
+      "lean": [
+        "right_filter_event_budget"
+      ],
       "notes": [
         "methods/bridge.md"
       ],
-      "open": "原轨迹的统一 c 仍待证明。要到指定相还要 thermal-limit 的热或场输入。",
+      "open": "原轨迹的统一 c 仍待证明。把局部结果拼成整层估计还要控制遗漏链接的记忆，尺度细化还须控制物理支撑与影响矩阵。要到指定相还要 thermal-limit 的热或场输入。",
       "refs": [
         "wilson",
         "leake",
-        "peyre"
+        "peyre",
+        "gibbs-comparison",
+        "channel-sdpi"
       ],
       "title": "四张真实切片的最坏钉端最大相关"
     },
@@ -535,6 +541,11 @@
       "https://arxiv.org/abs/2404.16925",
       "候选补充工具。有限回路方程和正性可夹逼已选回路的期望。"
     ],
+    "channel-sdpi": [
+      "Polyanskiy 与 Wu，强数据处理不等式，定理 1 与式 (9)",
+      "https://arxiv.org/pdf/1508.06025#page=5",
+      "用信道总变差直径控制任意输入先验下的最大相关平方。"
+    ],
     "exp-quadratic": [
       "mathlib，实指数的二次下界",
       "https://leanprover-community.github.io/mathlib4_docs/Mathlib/Analysis/Complex/Exponential.html#Real.quadratic_le_exp_of_nonneg",
@@ -559,6 +570,11 @@
       "Dütsch 与 Rehren，广义自由场",
       "https://arxiv.org/abs/math-ph/0209035",
       "用正的质量谱测度构造局域自由场叠加，并由 Wick 规则确定其高阶关联。"
+    ],
+    "gibbs-comparison": [
+      "Rebeschini 与 van Handel，Gibbs 测度比较定理，推论 2.6",
+      "https://arxiv.org/pdf/1308.4117#page=8",
+      "对钉边后链接应用单点比较，求从输出首次到达历史的影响路径和。"
     ],
     "hoeffding-bounded": [
       "Hoeffding，独立有界变量的有限样本指数界",
