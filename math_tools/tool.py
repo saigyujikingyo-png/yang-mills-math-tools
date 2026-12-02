@@ -1171,12 +1171,17 @@ def energy_anchor_search(first_time, buffer, target, intervals):
     if any(lo > hi for _,lo,hi in known):
         raise ValueError("输入排除了同一真空源的时间单调性")
     best = None
-    # Any strictly positive log surplus on a block includes one between successive known readings.
-    for (j,lo,_),(k,_,hi) in zip(known,known[1:]):
-        u,v = first*2**j, first*2**k
-        lower = max(Fraction(1),lo/hi)*((u+b)/(v+b))**8
-        if lower > c**(k-j) and (best is None or k-j < best[0]):
-            best = (k-j,j,k,lower)
+    # A wide intermediate reading can obscure both adjacent comparisons; retain longer blocks.
+    for i,(j,lo,_) in enumerate(known):
+        u = first*2**j
+        for k,_,hi in known[i+1:]:
+            if best is not None and k-j >= best[0]:
+                break
+            v = first*2**k
+            lower = max(Fraction(1),lo/hi)*((u+b)/(v+b))**8
+            if lower > c**(k-j):
+                best = (k-j,j,k,lower)
+                break
     result = {"buffer":str(b), "first_time":str(first), "target":str(c), "status":"no_certified_block"}
     if best is not None:
         width,j,k,lower = best

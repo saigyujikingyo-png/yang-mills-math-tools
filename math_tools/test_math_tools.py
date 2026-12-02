@@ -1000,6 +1000,21 @@ class PhysicalTimeDoublingTests(unittest.TestCase):
         zero = tool.energy_casimir_slab(4,8,0,fit=[1,1,1,1,1,1,1,1,1])
         self.assertEqual((zero["center"],zero["mixing_budget_upper"]),("1","0"))
 
+    def test_frozen_buffer_anchor_search_with_unmeasured_or_imprecise_middle(self):
+        b = F(1,4)
+        mass = [(F(1)/(s+b))**10 for s in (1,2,4)]
+        early,mid,late = mass
+        for unknown in (None,[late,early]):
+            search = tool.energy_anchor_search(1,b,3,[[early,early],unknown,[late,late]])
+            self.assertEqual(search["status"],"anchor_in_block")
+            self.assertEqual(search["next_midpoint_reading"],"2")
+            self.assertEqual(F(search["product_lower"]),((4+b)/(1+b))**2)
+        found = tool.energy_anchor_search(1,b,3,[[x,x] for x in mass])
+        self.assertEqual((found["status"],found["first_candidate_time"]),("anchor_located","1"))
+        self.assertEqual(tool.energy_anchor_search(1,b,4,[[x,x] for x in mass])["status"],"no_certified_block")
+        with self.assertRaises(ValueError):
+            tool.energy_anchor_search(1,b,3,[[1,1],None,[2,2]])
+
 
 class InventoryTests(unittest.TestCase):
     def test_sparse_stage_numbers_keep_cited_tools_separate_from_reviewed_cards(self):
