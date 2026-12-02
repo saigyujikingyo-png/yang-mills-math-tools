@@ -753,6 +753,183 @@ def energy_depth_rate(edge, slope, radius, rate):
             "exp_minus_2h_gap_upper_if_proved_for_point_energy_density": str(x) if passed else None}
 
 
+def range_projection(s, penalty):
+    """Riesz representer on the polynomial span with weight ((1-2x)^2+penalty) dμ."""
+    weights = [(1+penalty)*s[i]-4*s[i+1]+4*s[i+2] for i in range(len(s)-2)]
+    previous, polynomial = [], [Fraction(1)]
+    previous_norm, cost = Fraction(1), Fraction(0)
+    representer, levels, null = [], [], None
+    for j in range((len(s)-1)//2):
+        norm = sum(c*weights[j+k] for k,c in enumerate(polynomial))
+        hit = sum(c*s[k] for k,c in enumerate(polynomial))
+        if norm <= 0:
+            if norm == 0 and hit:
+                null = [c/hit for c in polynomial]
+            break
+        representer.append(Fraction(0))
+        for k,c in enumerate(polynomial):
+            representer[k] += hit*c/norm
+        cost += hit**2/norm
+        levels.append(cost/s[0])
+        if 2*j+1 >= len(weights):
+            break
+        alpha = sum(c*weights[j+k+1] for k,c in enumerate(polynomial))/norm
+        if j:
+            alpha += polynomial[-2]
+        following = [Fraction(0),*polynomial]
+        for k,c in enumerate(polynomial):
+            following[k] -= alpha*c
+        for k,c in enumerate(previous):
+            following[k] -= norm*c/previous_norm
+        previous, polynomial, previous_norm = polynomial, following, norm
+    return representer, levels, null
+
+
+def energy_range_test(intervals, budget=Fraction(533,500), penalty=0, probe=None, vertex_budget=64):
+    """Test finite linear matrix inequalities for (1-2X)u=v using simultaneous moments."""
+    cap, lam = Fraction(budget), Fraction(penalty)
+    bounds = [tuple(map(Fraction,pair)) for pair in intervals]
+    if len(bounds)<3 or len(bounds)%2==0 or any(len(p)!=2 or p[0]>p[1] for p in bounds):
+        raise ValueError("需要从零阶至 2r+2 阶的一组联合双端矩区间")
+    if bounds[0][0]<=0 or cap<0 or lam<0 or type(vertex_budget) is not int or vertex_budget<0:
+        raise ValueError("源总质量下界须为正，范数预算、正则参数和顶点预算须非负")
+    middle = [(lo+hi)/2 for lo,hi in bounds]
+    errors = [(hi-lo)/2 for lo,hi in bounds]
+    exact = not any(errors)
+    if exact:
+        check_moment_cone(middle)
+    optimum, levels, null = range_projection(middle,lam)
+    size = (len(bounds)-1)//2
+    def down(x):
+        return Fraction(floor(x*10**12),10**12)
+    result = {"degree": size-1, "budget": str(cap), "penalty": str(lam)}
+    if exact:
+        result["optimal_finite_cost_lower_rounded"] = list(map(str,map(down,levels)))
+        result["annihilating_probe_with_nonzero_mean"] = null is not None
+    candidates = []
+    if probe is not None:
+        p = list(map(Fraction,probe))
+        if not any(p) or len(p)>size:
+            raise ValueError("试词须非零，且给足至其次数两倍再加二的时间矩")
+        candidates.append(("supplied",p))
+    if null is not None:
+        candidates.append(("null_direction",[(cap+1)*middle[0]*c for c in null]))
+    if optimum:
+        candidates.append(("midpoint_projection",optimum))
+    for origin,p in candidates:
+        square = [Fraction(0)]*(2*len(p)-1)
+        for i,a in enumerate(p):
+            for j,b in enumerate(p):
+                square[i+j] += a*b
+        # Gain is linear in the original s_k. Combine repeated times before taking interval bounds.
+        gain = [Fraction(0)]*(len(square)+2)
+        gain[0] -= cap
+        for i,c in enumerate(p):
+            gain[i] += 2*c
+        for i,c in enumerate(square):
+            gain[i] -= (1+lam)*c
+            gain[i+1] += 4*c
+            gain[i+2] -= 4*c
+        lower = sum(c*(hi if c<0 else lo) for c,(lo,hi) in zip(gain,bounds))
+        if lower>0:
+            norm_upper = sum(c*(lo if c<0 else hi) for c,(lo,hi) in zip(square,bounds))
+            if norm_upper<=0:
+                raise ValueError("区间与非零测试词的正范数不相容")
+            mass_upper = bounds[0][1]
+            residual_squared = max(lam*lower/mass_upper, lower**2/(4*mass_upper*norm_upper))
+            result.update(status="budget_excluded", witness=origin, normalized_gain_lower=str(down(lower/mass_upper)),
+                          relative_residual_squared_lower=str(down(residual_squared)))
+            if origin=="supplied":
+                result["linear_moment_coefficients"] = list(map(str,gain))
+            return result
+    def matrix(s):
+        weights = [(1+lam)*s[i]-4*s[i+1]+4*s[i+2] for i in range(len(s)-2)]
+        return [[cap*s[0],*s[:size]]] + [[s[i],*weights[i:i+size]] for i in range(size)]
+    lower_matrix = matrix(middle)
+    radii = [(1+lam)*errors[i]+4*errors[i+1]+4*errors[i+2] for i in range(len(errors)-2)]
+    lower_matrix[0][0] -= cap*errors[0]+sum(errors[:size])
+    for i in range(size):
+        lower_matrix[i+1][i+1] -= errors[i]+sum(radii[i:i+size])
+    if positive_semidefinite(lower_matrix):
+        return {**result,"status":"finite_matrix_positive","certificate":"matrix_lower_bound"}
+    if not exact and 2**sum(v>0 for v in errors)<=vertex_budget:
+        endpoints = [(lo,) if lo==hi else (lo,hi) for lo,hi in bounds]
+        if all(positive_semidefinite(matrix(s)) for s in product(*endpoints)):
+            return {**result,"status":"finite_matrix_positive","certificate":"all_box_vertices"}
+    return {**result,"status":"unresolved"}
+
+
+def energy_range_trial():
+    """Certify the regularized trial on every decreasing tilt of the point-energy reference law."""
+    grid, scale = 4096, 2**80
+    d = Fraction(9,125)
+    cap, residual = Fraction(533,500), Fraction(743,100000)
+    targets = (cap,residual**2)
+    # Enclose exp(-j/grid) in a common fixed-point arithmetic; alternating Taylor bounds at one step.
+    step = Fraction(1,grid)
+    exp_hi = sum((-step)**k/factorial(k) for k in range(9))
+    decay_lo = floor(scale*(exp_hi-step**9/factorial(9)))
+    decay_hi = ceil(scale*exp_hi)
+    exp_bounds = [(scale,scale)]
+    for _ in range(24*grid):
+        lo,hi = exp_bounds[-1]
+        exp_bounds.append((lo*decay_lo//scale,(hi*decay_hi+scale-1)//scale))
+
+    def max_multipliers(low_a,high_a):
+        if low_a*high_a<=0:
+            qlo = 0
+        else:
+            qlo = min(abs(low_a),abs(high_a))*d.denominator
+        qhi = max(abs(low_a),abs(high_a))*d.denominator
+        ds = d.numerator*scale
+        peak = min(qhi,max(qlo,ds))
+        norm_num = (peak*scale*d.denominator)**2
+        norm_den = (peak**2+ds**2)**2
+        residual_den = (qlo**2+ds**2)**2
+        return ((scale*norm_num+norm_den-1)//norm_den,
+                (scale*ds**4+residual_den-1)//residual_den)
+
+    outside = max_multipliers(scale-2*exp_bounds[-1][1],scale)
+    if any(out*t.denominator>=scale*t.numerator for out,t in zip(outside,targets)):
+        raise ArithmeticError("尾区间未能严格控制")
+    tail_upper = [0,0]
+    for j in reversed(range(24*grid)):
+        left_lo,left_hi = exp_bounds[j]
+        right_lo,right_hi = exp_bounds[j+1]
+        mass_lo = right_lo * (scale-left_hi)**2 * j**5
+        mass_hi = left_hi * (scale-right_lo)**2 * (j+1)**5
+        maxima = max_multipliers(scale-2*left_hi,scale-2*right_lo)
+        for i,(upper,target) in enumerate(zip(maxima,targets)):
+            signed = upper*target.denominator-scale*target.numerator
+            cell = signed*(mass_hi if signed>0 else mass_lo)
+            # A layer-cake threshold may cut this cell at any point.
+            if tail_upper[i]+max(0,cell)>0:
+                raise ArithmeticError(f"第 {j} 段的第 {i+1} 个截尾期望上界未通过")
+            tail_upper[i] += cell
+    # Squared Chebyshev damping preserves the norm budget at every finite approximant.
+    count = 40
+    arg = 1+2*d**2
+    prev,current = Fraction(1),arg
+    for _ in range(1,count):
+        prev,current = current,2*arg*current-prev
+    finite_upper = Fraction(3,400)
+    if residual+1/current**2>=finite_upper:
+        raise ArithmeticError("有限平移多项式的余项过大")
+    # On the gapless control use the dual variational inequality, entirely in rational moments.
+    penalty, degree = Fraction(1,196), 42
+    moments = [Fraction(1,(j+1)**6)-2*Fraction(1,(j+2)**6)+Fraction(1,(j+3)**6)
+               for j in range(2*degree+3)]
+    _, levels, _ = range_projection(moments,penalty)
+    control_floor = Fraction(73,10000)
+    if penalty*(levels[-1]-cap)<=control_floor**2:
+        raise ArithmeticError("无隙参考谱的对偶下界未通过")
+    return {"squared_norm_budget":str(cap),"ridge_square_root":str(d),
+            "relative_residual_upper_for_rational_function":str(residual),
+            "finite_translate_degree":4*count-1,"relative_residual_upper_for_finite_trial":str(finite_upper),
+            "reference_relative_residual_lower_for_any_trial":str(control_floor),
+            "reference_dual_degree":degree,"certified_integration_cells":grid*24}
+
+
 def transfer_hardy(moments, growth=2, uniform_upper=None, block_length=1, factor_bounds=None):
     """Finite resistance tests on exact moments of the vacuum transfer x=exp(-hE)."""
     s = list(map(Fraction, moments))
@@ -1129,6 +1306,13 @@ def main():
     growing.add_argument("--slope", type=fraction_arg, required=True)
     growing.add_argument("--radius", type=fraction_arg, required=True, help="候选谱点的 Chebyshev 参数 r>1")
     growing.add_argument("--rate-upper", type=fraction_arg, required=True, help="另需在无界阶子列证明的增长率上界")
+    sub.add_parser("energy-range-trial", help="认证点能量密度的物理试解及无隙对照的最佳残差下界")
+    range_test = sub.add_parser("energy-range-test", help="由同一真空源的联合时间矩区间核验有界试解的对偶矩阵")
+    range_test.add_argument("path", help="零阶至 2r+2 阶联合区间 JSON，或 - 表示标准输入")
+    range_test.add_argument("--budget", type=fraction_arg, default=Fraction(533,500))
+    range_test.add_argument("--penalty", type=fraction_arg, default=Fraction(0))
+    range_test.add_argument("--probe", type=fraction_arg, nargs="+", help="优先核对的线性见证多项式")
+    range_test.add_argument("--vertex-budget", type=int, default=64)
     coverage = sub.add_parser("phase-coverage", help="用同相四点矩给出低能相所占概率下界")
     coverage.add_argument("--mean-lower", required=True, type=fraction_arg)
     coverage.add_argument("--same-phase-second-upper", required=True, type=fraction_arg)
@@ -1181,6 +1365,11 @@ def main():
         report(energy_square_depth(a.depth, a.degree, a.edge))
     elif a.cmd == "energy-depth-rate":
         report(energy_depth_rate(a.edge,a.slope,a.radius,a.rate_upper))
+    elif a.cmd == "energy-range-trial":
+        report(energy_range_trial())
+    elif a.cmd == "energy-range-test":
+        data = sys.stdin.read() if a.path=="-" else Path(a.path).read_text()
+        report(energy_range_test(json.loads(data,parse_float=Fraction),a.budget,a.penalty,a.probe,a.vertex_budget))
     elif a.cmd == "phase-coverage":
         report(phase_coverage(a.mean_lower, a.same_phase_second_upper))
     elif a.cmd == "offcenter-block":
