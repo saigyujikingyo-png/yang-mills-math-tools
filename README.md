@@ -275,7 +275,7 @@ For any **rational** budget \(\gamma>0\), the first product target is implied by
 Swap the two endpoints for the other objective, with a separate ruler \(z>0\). Optimizing over \(z\) gives the geometric mean and recovers the product test as an infimum. Strict margins admit rational rulers. The command selects rulers from endpoint bounds or accepts both directly and expands the resulting linear combinations to original-field pairs. The same interval estimate also bounds \(s^2\operatorname{Var}_s(S)/\mathbb E_s S\), because this quantity is at most \(s^2R_\lambda/B\). It can feed the project's complementary one-time drift test for \(T_{00}\) and a pure spin-two derivative reader.
 
 ~~~bash
-python3 -B math_tools/tool.py energy-casimir-slab --left 4 --right 8 --gamma 0 --fit 1 1 1 1 1 1 1 1 1
+python3 -B math_tools/tool.py energy-casimir-slab --left 1 --right 3 --gamma 0 --fit 1/4 1/4 1/4 1/4 1/16 1/64 1/64 1/64 1/64
 python3 -B math_tools/tool.py energy-casimir-slab --left 4 --right 8 --gamma 3/2 --center 1 --rulers 2/3 4/5 --spacing 1/2 --buffer 1
 python3 -B math_tools/tool.py energy-casimir-propagation --source diagonal --time 4 --buffer 1 --center 1 --gamma 0 --ratio-lower 373
 ~~~

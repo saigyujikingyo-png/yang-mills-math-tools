@@ -964,7 +964,7 @@ class PhysicalTimeDoublingTests(unittest.TestCase):
         self.assertEqual(factors[0][0]["independent_factors"],[["R","2"],["B","6"]])
         self.assertEqual(factors[1][1]["independent_factors"],[["B","4"],["B","4"]])
         self.assertEqual(tool.energy_casimir_slab(2,6,0,center,readings)["status"],"readings_inconclusive")
-        self.assertEqual(tool.energy_casimir_slab(2,6,0,1,[1,1,1,1,0])["mixing_budget_upper"],"0")
+        self.assertEqual(tool.energy_casimir_slab(2,6,0,1,[F(1,16),F(1,256),F(1,4096),1,0])["mixing_budget_upper"],"0")
         for bad in ([1,2,1,0,0],[1,0,1,1,1],[1,1,F(1,2),0,0]):
             with self.assertRaises(ValueError):
                 tool.energy_casimir_slab(2,6,0,1,bad)
@@ -1016,7 +1016,7 @@ class PhysicalTimeDoublingTests(unittest.TestCase):
         self.assertEqual(growing["root_mean_budget_upper"],"2")
         self.assertEqual(growing["exponent_denominator"],2)
         self.assertEqual(F(growing["exp_two_den_time_gap_lower_if_uniform"]),(r*F(5,9)**8/2)**2/2**19)
-        zero = tool.energy_casimir_slab(4,8,0,fit=[1,1,1,1,1,1,1,1,1])
+        zero = tool.energy_casimir_slab(1,3,0,fit=[F(1,4)]*4+[F(1,16)]+[F(1,64)]*4)
         self.assertEqual((zero["center"],zero["mixing_budget_upper"]),("1","0"))
 
     def test_frozen_buffer_anchor_search_with_unmeasured_or_imprecise_middle(self):
