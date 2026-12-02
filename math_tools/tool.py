@@ -1073,12 +1073,14 @@ def energy_dyadic_objective(step, buffer, cap, growth=1, period=None, loop_table
 
 
 def energy_casimir_propagation(time_value, buffer, center, gamma, grams=None, residual_upper=None,
-                              ratio_lower=None):
+                              ratio_lower=None, growth=1, source="t00"):
     """Use local Casimir Gram bounds to control spreading between invariant-mass shells."""
     t, b, center, gamma = map(Fraction,(time_value,buffer,center,gamma))
-    if t <= 0 or b <= 0 or center < 0 or gamma < 0:
+    growth = Fraction(growth)
+    if t <= 0 or b <= 0 or center < 0 or gamma < 0 or growth < 1 or source not in ("t00","diagonal"):
         raise ValueError("需要正时距和固定缓冲，以及非负的质量平方中心和方差预算")
     result = {"time":str(t), "buffer":str(b), "center":str(center), "gamma":str(gamma),
+              "source":source, "mixing_growth_factor":str(growth),
               "linear_coefficients_C_B_D":list(map(str,(t*t*center**2,-2*t*t*center-gamma,t*t))),
               "require_linear_upper_at_most_zero":True}
     local_impossible = False
@@ -1107,8 +1109,10 @@ def energy_casimir_propagation(time_value, buffer, center, gamma, grams=None, re
             var_upper = min(var_upper,residual_hi/b0)
         curvature = t*t*var_upper
         local_impossible = t*t*residual_lo > gamma*b1
+        kinetic = (8*(t/(t+b))**2+curvature if source == "t00" else
+                   Fraction(233,8)*(t/(t+b))**2+2*curvature)
         result.update(mixing_variance_times_time_squared_upper=str(curvature),
-                      energy_variance_times_time_squared_upper=str(8*(t/(t+b))**2+curvature),
+                      energy_variance_times_time_squared_upper=str(kinetic),
                       local_mixing_budget_proved=curvature <= gamma,
                       local_linear_upper=str(t*t*residual_hi-gamma*b0),
                       local_linear_lower=str(t*t*residual_lo-gamma*b1))
@@ -1118,17 +1122,97 @@ def energy_casimir_propagation(time_value, buffer, center, gamma, grams=None, re
         r = Fraction(ratio_lower)
         if r < 0:
             raise ValueError("源的近远比下界须为非负数")
-        if r == 0:
-            r = Fraction(1)
         # For the positive-energy Laplace transform, the near/far ratio is at least one.
-        scale_factor = max(r,Fraction(1))*((t+b)/(2*t+b))**8
-        den = gamma.denominator
-        gain = scale_factor**den / 2**gamma.numerator
+        scale_factor = max(r,Fraction(1))*((t+b)/(2*t+b))**8 / growth
+        exponent = gamma
+        if source == "diagonal":
+            log_ceiling = (ceil(growth)-1).bit_length()
+            square = 16*(gamma+log_ceiling)
+            quarter_root = isqrt(floor(square))
+            if quarter_root**2 < square:
+                quarter_root += 1
+            spread = Fraction(quarter_root,4)
+            exponent += Fraction(13,4)*spread
+            result["root_mean_budget_upper"] = str(spread)
+        den = exponent.denominator
+        gain = scale_factor**den / 2**exponent.numerator
         result.update(exp_two_den_time_gap_lower_if_uniform=str(max(Fraction(1),gain)),
-                      gamma_denominator=den, anchor_has_strict_margin=gain > 1,
-                      condition="same_phase_mixing_budget_at_every_real_scale_from_anchor")
+                      gamma_denominator=gamma.denominator, exponent_denominator=den,
+                      anchor_has_strict_margin=gain > 1,
+                      condition="same_phase_mixing_budget_gamma_plus_j_log_growth_on_every_dyadic_slab")
         if local_impossible:
             result["chosen_linear_trial_excluded_at_anchor"] = True
+    return result
+
+
+def energy_casimir_slab(left, right, gamma, center=None, readings=None, fit=None):
+    """Control the invariant-mass variance throughout a time interval using two replicas."""
+    u,v,cap = map(Fraction,(left,right,gamma))
+    if u <= 0 or u >= v or cap < 0 or (fit is None) == (center is None):
+        raise ValueError("需要 0<u<v、非负预算，并须指定一个试中心或两端的矩区间")
+    mid = (u+v)/2
+    fit_bracket = None
+    if fit is not None:
+        if readings is not None or len(fit) != 9:
+            raise ValueError("自动选中心需两端各四个矩界以及一个中点下界")
+        cu,blu,bu,du,bm,cv,blv,bv,dv = map(Fraction,fit)
+        ends = [(cu,blu,bu,du),(cv,blv,bv,dv)]
+        if any(c <= 0 or bl < 0 or bh < bl or d < 0 or bl**2 > c*d for c,bl,bh,d in ends):
+            raise ValueError("端点矩界与正谱不相容")
+
+        def values(x):
+            return [d-2*bl*x+c*x*x for c,bl,_,d in ends]
+
+        def objectives(x):
+            ru,rv = values(x)
+            return (bv*ru/v**2,bu*rv/u**2)
+
+        # A minimizer of the maximum of the two upper quadratics lies between their centers.
+        lo,hi = sorted([blu/cu,blv/cv])
+        for _ in range(40):
+            if lo == hi:
+                break
+            x = (lo+hi)/2
+            costs = objectives(x)
+            slopes = (bv*(cu*x-blu)/v**2,bu*(cv*x-blv)/u**2)
+            active = [s for cost,s in zip(costs,slopes) if cost == max(costs)]
+            if min(active) > 0:
+                hi = x
+            elif max(active) < 0:
+                lo = x
+            else:
+                lo = hi = x
+        fit_bracket = list(map(str,(lo,hi)))
+        center = min((lo,(lo+hi)/2,hi), key=lambda x:max(objectives(x)))
+        readings = (bu,bm,bv,*values(center))
+    center = Fraction(center)
+    if center < 0:
+        raise ValueError("试中心是非负的不变质量平方")
+    result = {"interval":list(map(str,(u,mid,v))), "center":str(center), "gamma":str(cap),
+              "residual_coefficients_C_B_D":list(map(str,(center**2,-2*center,1))),
+              "two_copy_objectives_require_upper_at_most_zero":[]}
+    for time,other in ((u,v),(v,u)):
+        result["two_copy_objectives_require_upper_at_most_zero"].append([
+            {"coefficient":str(mid**4), "independent_factors":[["R",str(time)],["B",str(other)]]},
+            {"coefficient":str(-cap*other**2), "independent_factors":[["B",str(mid)],["B",str(mid)]]}])
+    if fit_bracket is not None:
+        result["quadratic_minimizer_bracket"] = fit_bracket
+    if readings is None:
+        result["status"] = "objectives_only"
+        return result
+    if len(readings) != 5:
+        raise ValueError("需要两端 B 上界、中点 B 正下界和两端 R 上界")
+    bu,bm,bv,ru,rv = map(Fraction,readings)
+    if bm <= 0 or min(bu,bv,ru,rv) < 0 or bm > bu or bm**2 > bu*bv:
+        raise ValueError("需要正的中点 B 下界，且各读数须与正真空转移相容")
+    # One zero of a positive Laplace transform forces it to vanish at every positive time.
+    if min(ru,rv) == 0:
+        ru = rv = Fraction(0)
+    rv = min(ru,rv)
+    bv = min(bu,bv)
+    upper = mid**4/bm**2 * max(bv*ru/v**2,bu*rv/u**2)
+    result.update(mixing_budget_upper=str(upper),
+                  status="whole_slab_certified" if upper <= cap else "readings_inconclusive")
     return result
 
 
@@ -1575,9 +1659,23 @@ def main():
     propagation.add_argument("--buffer", type=fraction_arg, required=True)
     propagation.add_argument("--center", type=fraction_arg, required=True, help="质量平方试中心 λ")
     propagation.add_argument("--gamma", type=fraction_arg, required=True)
+    propagation.add_argument("--growth", type=fraction_arg, default=1, help="第 j 个倍距区间允许额外 j·log(L) 的方差")
+    propagation.add_argument("--source", choices=("t00","diagonal"), default="t00",
+                             help="固定的点能量密度或无迹时间对角分量 Y")
     propagation.add_argument("--grams", type=fraction_arg, nargs=6, metavar=("C0","C1","B0","B1","D0","D1"))
     propagation.add_argument("--residual-upper", type=fraction_arg, help="(S−λ) 两端直接反射配对的联合上界")
     propagation.add_argument("--ratio-lower", type=fraction_arg, help="同源真空 C(t)/C(2t) 的下界")
+    slab = sub.add_parser("energy-casimir-slab", help="生成两个同相双副本目标，以三个时距控制整段质量壳方差")
+    slab.add_argument("--left", type=fraction_arg, required=True)
+    slab.add_argument("--right", type=fraction_arg, required=True)
+    slab.add_argument("--gamma", type=fraction_arg, required=True)
+    trial = slab.add_mutually_exclusive_group(required=True)
+    trial.add_argument("--center", type=fraction_arg, help="固定在整段上的质量平方中心")
+    trial.add_argument("--fit", type=fraction_arg, nargs=9,
+                       metavar=("CU_HI","BU_LO","BU_HI","DU_HI","BMID_LO","CV_HI","BV_LO","BV_HI","DV_HI"),
+                       help="用同一源两端的矩界自动选取试中心")
+    slab.add_argument("--readings", type=fraction_arg, nargs=5,
+                      metavar=("BU_HI","BMID_LO","BV_HI","RU_HI","RV_HI"))
     anchor = sub.add_parser("wilson-dyadic-anchor", help="用原 SU(2) 热浴和周期热谱同时约束倍距方环配对差")
     anchor.add_argument("--beta", type=fraction_arg, required=True)
     anchor.add_argument("--period", type=int, default=12)
@@ -1653,7 +1751,10 @@ def main():
     elif a.cmd == "wilson-dyadic-anchor":
         report(wilson_dyadic_anchor(a.beta,a.period,a.lag))
     elif a.cmd == "energy-casimir-propagation":
-        report(energy_casimir_propagation(a.time,a.buffer,a.center,a.gamma,a.grams,a.residual_upper,a.ratio_lower))
+        report(energy_casimir_propagation(a.time,a.buffer,a.center,a.gamma,a.grams,a.residual_upper,
+                                          a.ratio_lower,a.growth,a.source))
+    elif a.cmd == "energy-casimir-slab":
+        report(energy_casimir_slab(a.left,a.right,a.gamma,a.center,a.readings,a.fit))
     elif a.cmd == "phase-coverage":
         report(phase_coverage(a.mean_lower, a.same_phase_second_upper))
     elif a.cmd == "offcenter-block":
