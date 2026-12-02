@@ -797,4 +797,12 @@ absorbed into the next pivot via b_next = 1 - alpha_next - a^2 / b. -/
 theorem jacobi_pivot_square (b a t u v : Rat) (ht : b*t = a) :
     b*(u-t*v)^2 = b*u^2 - 2*a*u*v + (a*t)*v^2 := by grind
 
+/-- A Schur complement with spectrum in [d,1] has row variance at most (1-b)(b-d).
+This turns one observed contraction into a uniform squared ratio for the visible edges. -/
+theorem schur_ratio_bound (a b d : Rat) (hd : 0 ≤ d) (h : a^2 ≤ (1-b)*(b-d)) :
+    4*d*a^2 ≤ (1-d)^2*b^2 := by
+  have hmul := Rat.mul_le_mul_of_nonneg_left h (show 0 ≤ 4*d by grind)
+  have hs := OrderedRing.sq_nonneg (a := (1+d)*b-2*d)
+  grind
+
 end YMTools
