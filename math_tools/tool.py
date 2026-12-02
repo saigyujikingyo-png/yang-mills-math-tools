@@ -930,6 +930,27 @@ def energy_range_trial():
             "reference_dual_degree":degree,"certified_integration_cells":grid*24}
 
 
+def energy_range_trace(source_mass_upper, contrast_lower=None, readings=None):
+    """Use a connected point-trace pair at 16h,32h to obstruct a point-T00 range solution at h."""
+    cap = Fraction(533,500)
+    mass = Fraction(source_mass_upper)
+    if mass<=0 or (contrast_lower is None)==(readings is None):
+        raise ValueError("需要能量密度源平方范数的正上界，以及迹配对或其组合的联合下界")
+    if readings is not None:
+        early,late = map(Fraction,readings)
+        if early<0 or late>early:
+            raise ValueError("中心化点迹的 16h 上界与 32h 下界同谱单调性不相容")
+        contrast_lower = late-early/2048
+    contrast = Fraction(contrast_lower)
+    ratio = max(Fraction(0),contrast)/mass
+    if ratio>64:
+        raise ValueError("谱密度下界在窗口上的积分已超过一，请检查归一")
+    theta = min(Fraction(1),ratio)
+    return {"trace_contrast_lower":str(contrast),"source_weight_density_lower_on_central_interval":str(ratio/8),
+            "window_half_width":str(theta/(64*cap)),"relative_residual_squared_lower":str(theta**2/(1024*cap)),
+            "strict_upper_h_gap_if_positive":"11*log(2)/16" if contrast>0 else None}
+
+
 def transfer_hardy(moments, growth=2, uniform_upper=None, block_length=1, factor_bounds=None):
     """Finite resistance tests on exact moments of the vacuum transfer x=exp(-hE)."""
     s = list(map(Fraction, moments))
@@ -1313,6 +1334,11 @@ def main():
     range_test.add_argument("--penalty", type=fraction_arg, default=Fraction(0))
     range_test.add_argument("--probe", type=fraction_arg, nargs="+", help="优先核对的线性见证多项式")
     range_test.add_argument("--vertex-budget", type=int, default=64)
+    trace_test = sub.add_parser("energy-range-trace", help="由两个真实点迹相关读数下控能量密度方程的残差")
+    trace_test.add_argument("--energy-norm-upper", type=fraction_arg, required=True)
+    trdata = trace_test.add_mutually_exclusive_group(required=True)
+    trdata.add_argument("--trace-readings", nargs=2, type=fraction_arg, metavar=("AT_16H_UPPER","AT_32H_LOWER"))
+    trdata.add_argument("--contrast-lower", type=fraction_arg, help="同相 CΘ(32h)−CΘ(16h)/2048 的联合下界")
     coverage = sub.add_parser("phase-coverage", help="用同相四点矩给出低能相所占概率下界")
     coverage.add_argument("--mean-lower", required=True, type=fraction_arg)
     coverage.add_argument("--same-phase-second-upper", required=True, type=fraction_arg)
@@ -1370,6 +1396,8 @@ def main():
     elif a.cmd == "energy-range-test":
         data = sys.stdin.read() if a.path=="-" else Path(a.path).read_text()
         report(energy_range_test(json.loads(data,parse_float=Fraction),a.budget,a.penalty,a.probe,a.vertex_budget))
+    elif a.cmd == "energy-range-trace":
+        report(energy_range_trace(a.energy_norm_upper,a.contrast_lower,a.trace_readings))
     elif a.cmd == "phase-coverage":
         report(phase_coverage(a.mean_lower, a.same_phase_second_upper))
     elif a.cmd == "offcenter-block":
