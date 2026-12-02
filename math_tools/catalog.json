@@ -208,7 +208,9 @@
         "capped_arm_bounds",
         "paired_law_bounds",
         "paired_tail_width",
-        "offcenter_mismatch_budget"
+        "offcenter_mismatch_budget",
+        "orbit_weighted_square",
+        "third_survival_budget"
       ],
       "notes": [
         "methods/sampling.md"
@@ -221,7 +223,8 @@
         "shifted-momentum",
         "hoeffding-bounded",
         "pair-counts",
-        "fluxcode"
+        "fluxcode",
+        "barker-acceptance"
       ],
       "title": "Wilson 格的端点探针、条件均方与双臂留存"
     },
@@ -536,6 +539,11 @@
     }
   },
   "sources": {
+    "barker-acceptance": [
+      "Barker，有限标签切换的接受规则",
+      "https://doi.org/10.1071/PH650119",
+      "在阶三等概率提议另一个移位时，平衡接受概率给出轨道平均单臂损失系数。"
+    ],
     "bootstrap": [
       "Kazakov、Zheng，有限 N 的格点回路 bootstrap",
       "https://arxiv.org/abs/2404.16925",

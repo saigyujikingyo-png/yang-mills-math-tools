@@ -16,7 +16,7 @@
 
 ## Lean
 
-`YMTools.band_witness_gain` · `YMTools.endpoint_relative_budget` · `YMTools.circle_change_budget` · `YMTools.circle_loss_product` · `YMTools.replica_error_budget` · `YMTools.capped_retry_identity` · `YMTools.capped_arm_bounds` · `YMTools.paired_law_bounds` · `YMTools.paired_tail_width` · `YMTools.offcenter_mismatch_budget`
+`YMTools.band_witness_gain` · `YMTools.endpoint_relative_budget` · `YMTools.circle_change_budget` · `YMTools.circle_loss_product` · `YMTools.replica_error_budget` · `YMTools.capped_retry_identity` · `YMTools.capped_arm_bounds` · `YMTools.paired_law_bounds` · `YMTools.paired_tail_width` · `YMTools.offcenter_mismatch_budget` · `YMTools.orbit_weighted_square` · `YMTools.third_survival_budget`
 
 [Source](../math_tools/lean/YMTools.lean)
 
@@ -35,3 +35,4 @@
 - 对同一端点对的分子与共同活率作差。以独立外层端点对为单位，对真留存比使用两个单侧界。 [Hoeffding，独立有界变量的有限样本指数界](https://doi.org/10.1080/01621459.1963.10500830)
 - 对照在 k 个活签中无放回取一对时异号的概率。独立重抽本身的律由项目的 Wilson 正桥给出。 [SciPy 1.11.4，超几何分布的固定实现](https://github.com/scipy/scipy/blob/5e4a5e3785f79dd4e8930eed883da89958860db2/scipy/stats/_discrete_distns.py#L451-L481)
 - 分扇区计算转移谱的外部做法。 [Della Morte、Giusti，对称群投影的格点计算](https://arxiv.org/abs/1012.2562)
+- 在阶三等概率提议另一个移位时，平衡接受概率给出轨道平均单臂损失系数。 [Barker，有限标签切换的接受规则](https://doi.org/10.1071/PH650119)
