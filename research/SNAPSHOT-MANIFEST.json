@@ -240,9 +240,9 @@
     },
     {
       "path": "math_tools/handoffs/2026-12-02/README.md",
+      "bytes": 1914,
       "carrier": "git",
-      "bytes": 1815,
-      "sha256": "b52f8145ac2c510c6f89e4206be870d436af2a6440e3d5e68db6ada38db62741"
+      "sha256": "e2d217e39ed5b0a8f078ce2ed354f98cd4b627cfcfe4b7de6484cd654953acc0"
     },
     {
       "path": "math_tools/handoffs/2026-12-02/REFERENCES.json",
@@ -351,6 +351,12 @@
       "carrier": "git",
       "bytes": 899,
       "sha256": "4549610f833c5d556598ce9511cda45786cc9792ca2e0d5b8ee01a14b90cd18c"
+    },
+    {
+      "path": "math_tools/handoffs/2026-12-02/openai-anthropic-math-methods.zip",
+      "bytes": 49805,
+      "carrier": "git",
+      "sha256": "0179509cad44b4866abfd13832bcd243b573e1c91935b5da6de680edbf87a3a2"
     },
     {
       "path": "math_tools/lean/Audit.lean",
@@ -39382,6 +39388,8 @@
     "methods": 11,
     "handoff_files": 15,
     "supporting_research_files": 92,
-    "scope": "OpenAI and Anthropic public research methods, exact executable checks, returned validations from main and tools, and the research references of those returns."
+    "scope": "OpenAI and Anthropic public research methods, exact executable checks, returned validations from main and tools, and the research references of those returns.",
+    "portable_source_commit": "a391559d78402e671a00e1a2d211954b5f729162",
+    "portable_zip_sha256": "0179509cad44b4866abfd13832bcd243b573e1c91935b5da6de680edbf87a3a2"
   }
 }

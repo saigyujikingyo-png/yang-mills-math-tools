@@ -7,6 +7,7 @@
 - [本轮外部成果筛选](STAGES_323_328_SCAN.md)
 - [公司内部模型的公开数学成果和可迁移研究动作](INTERNAL_MODEL_MATH.md)
 - [OpenAI 与 Anthropic 数学研究方法工具包、十一张操作卡和有理反例](model-methods-round2/README.md)
+- [下载 OpenAI 与 Anthropic 方法工具和双侧回件 ZIP](openai-anthropic-math-methods.zip)
 - [此后每轮的工具卡、批量扫描和即时交接标准](../../RESEARCH_CYCLE.md)
 - [项目完整阶段目录](../../../README.md)
 - [原静止应力读者与紫外锚点](../../../scalar/uv_rest_anchor.md)
