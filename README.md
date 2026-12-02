@@ -240,6 +240,47 @@ At a fixed physical separation \(h\), the signed comparison \(S_N=3G_N-2G_{2N}\)
 
 The positive shell measure \(d\beta(s)/s^2=(7/2)ds\) with zero light-cone coefficient gives \(F(E)=E^2\) exactly. This gapless control has the grade-eight transfer density proportional to \((1-x)^2(-\log x)^7\) at every \(h\). It passes the first 3,000 individual gains below 1.064, with \(G_{512}\simeq0.51568856\), even though \(G_N/N\to0.00001207194\ldots>0\). A two-point stress spectrum with the same energy law and the prescribed leading short-distance trace behavior is obtained by taking \(d\rho_\Theta(s)=3s^2{\bf1}_{s\ge1}ds/[16\pi^2\log^2(e+s)]\) and \(d\sigma=3(d\beta-d\rho_\Theta/9)/4\), both nonnegative in these units. [Stress-tensor spectral decomposition](https://arxiv.org/abs/2012.08538)
 
+## Invariant mass from three physical time separations
+
+In one selected continuum vacuum, keep a fixed physical buffer \(b>0\) and the once-differenced point source \(v=(1-e^{-bH})e^{-bH/2}O\Omega\). Take either \(O=T_{00}\) or its traceless time diagonal \(Y=T_{00}-\Theta/4\). Write \(v_s=e^{-sH/2}v\), \(S=H^2-\mathbf P^2\), \(C(s)=\|v_s\|^2\), \(B(s)=\langle v_s,Sv_s\rangle\) and \(R_\lambda(s)=\|(S-\lambda)v_s\|^2\). Let \(V(s)\) be the variance of the invariant mass \(m=\sqrt S\) in this normalized vector. All products below use independent replicas in the **same** vacuum phase. The working stress-tensor and local-charge transfer gives the full spectral gap \(\Delta\ge m_O/2\) from the bottom \(m_O\) of either source. [Stress-tensor spectral decomposition](https://arxiv.org/abs/2012.08538) · [Method and assumptions](methods/phase-test.md)
+
+For \(0<u<w\), \(a=(u+w)/2\), a **single** trial center \(\lambda\ge0\) on the interval gives
+
+\[
+\sup_{u\le s\le w}s^2V(s)\le
+ \frac{a^4}{B(a)^2}\max\!\left\{\frac{B(w)R_\lambda(u)}{w^2},
+                                  \frac{B(u)R_\lambda(w)}{u^2}\right\}.
+\]
+
+To see this, write \(b_1=\mathbb E_s m^2,\ d=\mathbb E_s m^4\). Hölder gives \(V\le b_1(d-b_1^2)/d\le R_\lambda/B\). The first bound is attained on the two masses \(0,\sqrt{d/b_1}\). Set \(F=B/s^2\). The difference between the chord of \(\log F\) and \(\log F\) is nonnegative, concave and zero at the endpoints. Its value anywhere is at most twice its midpoint value. Log-convex interpolation of \(R_\lambda\) supplies the displayed bound. A zero of \(B\) at positive time implies \(m=0\) almost surely and \(V\equiv0\). A zero of \(R_\lambda\) forces that residual to vanish at all times.
+
+For each dyadic interval \([2^jt,2^{j+1}t]\) suppose the displayed bound or another estimate gives \(s^2 V(s)\le\gamma+j\log L\), with \(\gamma\ge0,L\ge1\). Put \(r=C(t)/C(2t)\), \(\bar\gamma=\gamma+\log_2 L\). Then
+
+\[
+ e^{\,2t\Delta}\ge r\left(\frac{t+b}{2t+b}\right)^8
+  \big/ \left(L\,2^{\gamma+\eta}\right),\qquad
+ \eta=0\ (T_{00}),\quad \eta=\tfrac{13}{4}\sqrt{\bar\gamma}\ (Y).
+\]
+
+The kinetic estimate comes from the conditional energy densities \(e^{-TE}(1-e^{-bE})^2(E^2-m^2)^q_+\), \(T=s+b\), with \(q=5/2\) for \(T_{00}\) and positive components with \(q=1/2,3/2,5/2\) for \(Y\). With \(z=T(E-m)\), integration by parts gives \(\mathbb E z=1+q+q\,\mathbb E[z/(z+2Tm)]+2\mathbb E[(bz/T)/(e^{b(m+z/T)}-1)]\). Therefore \(3/(2T)\le h=\mathbb E[E-m\mid m,q]\le8/T\). At fixed \(q\), the likelihood ratio in \(z\) decreases with \(z\) when the mass increases, so \(h\) decreases with mass. For \(\mu(s)=\mathbb E_s m\), differentiation gives \(-\mu' = V+\operatorname{Cov}(m,h)\). The covariance is nonpositive for \(T_{00}\) and at most \(13\sqrt V/(4T)\) for \(Y\). Since \(\mu(\infty)=m_O\), integrating the drift with weight \(\min(s-t,t)\) above \(t\) gives the gap bound. The measure \(\min(s-t,t)ds/s^2\) has total mass \(\log2\) and first dyadic-index moment 1. Jensen's inequality gives the stated \(\sqrt{\bar\gamma}\). On a single shell, the separate curvature estimate \(\operatorname{Var}(E\mid m,q)\le(2q+3)/T^2\) follows by applying Prékopa to the jointly log-concave kernel \(e^{-z}z^q(z+2Tm)^q[T(1-e^{-b(m+z/T)})]^2\). [Prékopa's marginal theorem](https://acta.bibl.u-szeged.hu/14411/)
+
+The interval command constructs the two polynomial objectives, chooses a rational center from endpoint Gram bounds, or expands the factors into signed original-field pairs. In the Euclidean expansion \(B=(\partial_s^2+\nabla_x^2)C,\ R_\lambda=(\partial_s^2+\nabla_x^2-\lambda)^2C\). The options for spacing and buffer generate separated centered differences. To use these bounds at finite cutoff one must match the continuum reader and control the difference error or take the step to zero after matching the separated pairs. The field's common multiplicative normalization cancels. The all-one Gram input below illustrates a zero-residual mass center. For a genuine unit-mass shell with \(q=5/2,b=1\), rescaling \(z\) in the shell integral gives \(r(4)\ge e^4(9/5)^{7/2}>373\) and \(V=0\). The massless-shell control also has \(V=0\), with \(C(s)\propto(s+b)^{-6}-2(s+2b)^{-6}+(s+3b)^{-6}\); it misses the strict anchor. Two shells of masses \(0,M\) can be assigned positive weights giving equal posterior mass at any chosen time, hence \(V=M^2/4\) there. Proving both a strict anchor and all the required large-time bounds for the original Yang–Mills vacuum remains open.
+
+~~~bash
+python3 -B math_tools/tool.py energy-casimir-slab --left 4 --right 8 --gamma 0 --fit 1 1 1 1 1 1 1 1 1
+python3 -B math_tools/tool.py energy-casimir-slab --left 4 --right 8 --gamma 1 --center 1 --spacing 1/2 --buffer 1
+python3 -B math_tools/tool.py energy-casimir-propagation --source diagonal --time 4 --buffer 1 --center 1 --gamma 0 --ratio-lower 373
+~~~
+
+For readers with time data alone, \(k_j=C(t_j)^2C(4t_j)/C(2t_j)^3=r_j^2/r_{j+1}\) where \(t_j=2^jt,\ r_j=C(t_j)/C(2t_j)\). A bound \(k_{J+i}\le KL^i\) for all \(i\ge0\) implies \(t_Jm_O\ge\log[r_J/(KL)]\). The objective command builds the signed three-replica polynomial and can glue fundamental \(SU(2)\) spatial plaquettes into single traces.
+
+For a concrete original-action bound, take the bare spatial plaquette on the periodic \(12^4\) Wilson lattice, \(W_k=\langle P_0P_k\rangle\), \(\mathcal C(k)=W_{k+1}-2W_{k+2}+W_{k+3}\). Pairing forward and backward transfer transitions at period \(n\) gives the kernel \(x^{k+1}(1-x)^2(1-x^k)(1-x^{n-3k-4})/(1+x^n)\) for \(\mathcal C(k)-\mathcal C(2k)\) under a positive measure of mass \(W_0\), \(x=e^{-a|E_j-E_i|}\). At \(k=1,\ n=12\), \(16[\mathcal C(1)-\mathcal C(2)]\le(1728/3125)W_0\). The single-link heat bath gives \(W_0\le1-3I_2(6\beta)/(6\beta I_1(6\beta))\). For this same unnormalized plaquette objective, the previous strict upper bounds 1.346885739 and 1.373524049 improve to **0.445528232** and **0.453597288** at \(\beta=2.299188,2.510363\), respectively. These numbers concern the fixed lattice plaquette. [Positive Wilson transfer](https://doi.org/10.1007/BF01614090) · [Original heat bath](https://doi.org/10.1103/PhysRevD.21.2308) · [Loop equations](https://arxiv.org/abs/2404.16925)
+
+~~~bash
+python3 -B math_tools/tool.py wilson-dyadic-anchor --beta 2.299188
+python3 -B math_tools/tool.py energy-dyadic-objective --step 1 --buffer 1 --period 12 --cap 256 --plaquette
+~~~
+
 ## Reproduce numerical checks
 
 The optional numerical programs use NumPy, SciPy and mpmath. The pinned versions were tested with Python 3.12. A strict analytical upper bound for the relative short-period trace loss at β = 2.299188, spatial size 6³, temporal size 8 and cutoff j < 40 lies below 4.70 × 10⁻¹⁵. The Lean example uses this upper bound as an explicit hypothesis. Computing the truncated purity requires additional information.
