@@ -12,6 +12,8 @@ import YMTools
 #print axioms YMTools.curvature_paired_floor
 #print axioms YMTools.phase_coverage_atom
 #print axioms YMTools.right_filter_event_budget
+#print axioms YMTools.orbit_weighted_square
+#print axioms YMTools.third_survival_budget
 #print axioms YMTools.phase_coverage_finite
 
 #print axioms YMTools.shell_affinity_budget

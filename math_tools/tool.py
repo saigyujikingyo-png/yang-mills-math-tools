@@ -485,6 +485,24 @@ def local_block_contraction(row_sum, distance, links, next_acceptance=Fraction(1
             "weighted_rho_squared_upper": str(min(unit, channel / acceptance))}
 
 
+def orbit_merge(weights):
+    """Sharp single-arm upper factor after averaging a zero-sum cyclic sign source."""
+    weights = tuple(map(Fraction, weights))
+    order = len(weights)
+    total = sum(weights)
+    if order < 2 or total <= 0 or any(w < 0 for w in weights):
+        raise ValueError("需要至少两个按循环顺序排列的非负移位短桥权，且总权须为正。")
+    # Opposite shifts have identical acceptance. Pair a zero with zero at cost zero.
+    by_shift = []
+    for shift in range(1, order // 2 + 1):
+        shifted = weights[shift:] + weights[:shift]
+        overlap = sum(a*b/(a+b) for a, b in zip(weights, shifted) if a+b)
+        by_shift.append(overlap / total)
+    loss = min(by_shift)
+    return {"acceptance_by_shift": list(map(str, by_shift)), "one_arm_loss_lower": str(loss),
+            "one_arm_retention_upper": str(1 - loss)}
+
+
 def phase_coverage(mean_lower, same_phase_second_upper):
     """Lower-bound the probability of phases with a positive-energy window."""
     mean_lower, second_upper = Fraction(mean_lower), Fraction(same_phase_second_upper)
@@ -576,6 +594,8 @@ def main():
     local.add_argument("--links", required=True, type=int, help="输出及其局部筛选使用的链接总数")
     local.add_argument("--next-acceptance-lower", type=fraction_arg, default=Fraction(1),
                        help="逐个保留输入的输出筛选条件接受率下界，无输出筛选时取 1")
+    orbit = sub.add_parser("orbit-merge", help="用一个短桥的全部循环移位条件权计算轨道平均单臂留存上端")
+    orbit.add_argument("weights", nargs="+", type=fraction_arg, help="两端固定时按循环顺序的完整短桥权")
     coverage = sub.add_parser("phase-coverage", help="用同相四点矩给出低能相所占概率下界")
     coverage.add_argument("--mean-lower", required=True, type=fraction_arg)
     coverage.add_argument("--same-phase-second-upper", required=True, type=fraction_arg)
@@ -600,6 +620,8 @@ def main():
     elif a.cmd == "local-block-contraction":
         row_sum = 9 * a.beta if a.beta is not None else a.row_sum_upper
         report(local_block_contraction(row_sum, a.distance, a.links, a.next_acceptance_lower))
+    elif a.cmd == "orbit-merge":
+        report(orbit_merge(a.weights))
     elif a.cmd == "phase-coverage":
         report(phase_coverage(a.mean_lower, a.same_phase_second_upper))
     elif a.cmd == "offcenter-block":

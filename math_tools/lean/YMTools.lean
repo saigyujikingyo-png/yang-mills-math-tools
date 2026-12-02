@@ -624,6 +624,20 @@ theorem right_filter_event_budget (p q a b s delta : R)
   have h₂ := OrderedRing.mul_nonneg (show 0 ≤ a-b by grind) hq
   grind
 
+/-- Weighted square bound used when mixing signed input pairs on a translation orbit. -/
+theorem orbit_weighted_square (s t x y : R) (hs : 0 ≤ s) (ht : 0 ≤ t) :
+    (s*x+t*y)^2 ≤ (s+t)*(s*x^2+t*y^2) := by
+  have h := OrderedRing.mul_nonneg (OrderedRing.mul_nonneg hs ht)
+    (OrderedRing.sq_nonneg (a := x-y))
+  grind
+
+/-- Transfer a two-arm third-block estimate through the true survivor denominator h. -/
+theorem third_survival_budget (h a x y u v : R) (hh : 1 ≤ 16*h)
+    (hr : 4*a = h+2*x+y) (hx : x ≤ u) (hy : y ≤ v) (hu : 0 ≤ u) (hv : 0 ≤ v) :
+    4*a ≤ h*(1+16*(2*u+v)) := by
+  have h := OrderedRing.mul_nonneg (show 0 ≤ 16*h-1 by grind) (show 0 ≤ 2*u+v by grind)
+  grind
+
 /-- A phase outside the spectral event has a nonpositive signed witness. -/
 theorem phase_coverage_atom (score slope : R) (active : Bool) (hs : 0 ≤ slope)
     (hmiss : active = false → score ≤ 0) :
