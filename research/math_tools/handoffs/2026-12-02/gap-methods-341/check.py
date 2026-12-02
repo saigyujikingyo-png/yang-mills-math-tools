@@ -115,6 +115,8 @@ def show_row(j, degree, order, b, t0, h, basis):
     else:
         coeffs = raw_row(power_row(nodes), order, b, t0, h)
     print(" ".join(f"{k}={v}" for k,v in coeffs.items()) or "zero")
+    if basis == "raw" and coeffs and coeffs[min(coeffs)] < 0:
+        print(f"paired heat kernel takes both signs for every period N>{min(coeffs)+max(coeffs)}")
 
 
 def checks():
@@ -160,6 +162,11 @@ def checks():
         assert upper_next < critical*lo
         assert lower_next > critical*F(j+1,j+2)*hi
         print(f"gapless j={j:2d}  F_next/F={float(lower_next/hi):.10g}  critical={float(critical):.10g}")
+    for j in range(7):
+        degree = 2**(j+2)
+        nodes,_,d = window(j,degree,5)
+        coeff = degree*d/2
+        assert power_row(nodes) == {degree-1:-coeff, degree:1-d+coeff}
     print(f"{checked} exact basis/endpoint/row checks passed")
 
 
