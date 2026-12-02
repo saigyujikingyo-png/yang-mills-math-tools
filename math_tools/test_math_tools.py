@@ -947,6 +947,7 @@ class PhysicalTimeDoublingTests(unittest.TestCase):
         upper = F(auto["mixing_budget_upper"])
         self.assertEqual(auto["mixing_budget_upper"],actual["mixing_budget_upper"])
         self.assertEqual(auto["status"],"whole_slab_certified")
+        self.assertTrue(all(F(x)<=0 for x in auto["one_copy_objective_uppers"]))
         lo,hi = map(F,auto["quadratic_minimizer_bracket"])
         self.assertLessEqual(hi-lo,(bu/cu-bv/cv)/2**40)
         for j in range(101):
@@ -967,6 +968,24 @@ class PhysicalTimeDoublingTests(unittest.TestCase):
         for bad in ([1,2,1,0,0],[1,0,1,1,1],[1,1,F(1,2),0,0]):
             with self.assertRaises(ValueError):
                 tool.energy_casimir_slab(2,6,0,1,bad)
+
+    def test_single_copy_wilson_target_for_nonsquare_budget(self):
+        cap = F(3,2)
+        z = [F(2,3),F(4,5)]
+        out = tool.energy_casimir_slab(4,8,cap,1,spacing=1,buffer=1,rulers=z)
+        for j,terms in enumerate(out["one_copy_objectives_require_upper_at_most_zero"]):
+            time,other = [(4,8),(8,4)][j]
+            self.assertEqual([t["factor"] for t in terms],[["B",str(other)],["R",str(time)],["B","6"]])
+            self.assertEqual(list(map(lambda a:F(a["coefficient"]),terms)),
+                             [z[j],F(6**4)/(z[j]*cap*other**2),-2])
+            expanded = {tuple(t["offset"]):F(t["coefficient"]) for t in out["one_copy_raw_objectives"][j]}
+            expected = {}
+            for item in terms:
+                name,delay = item["factor"]
+                for raw in out["raw_pair_stencils"][name][delay]:
+                    point = tuple(raw["offset"])
+                    expected[point] = expected.get(point,0)+F(item["coefficient"])*F(raw["coefficient"])
+            self.assertEqual(expanded,{p:v for p,v in expected.items() if v})
 
     def test_raw_four_axis_stencil(self):
         out = tool.energy_casimir_slab(4,8,0,2,spacing=1,buffer=1)
