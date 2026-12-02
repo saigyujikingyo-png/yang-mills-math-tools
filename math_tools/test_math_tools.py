@@ -609,6 +609,84 @@ class TiltTests(unittest.TestCase):
         self.assertLess((1-F(5,26))**32, F(1,2))
 
 
+class VacuumTransferTests(unittest.TestCase):
+    def test_casimir_relative_cone_cap(self):
+        check = tool.casimir_coercivity(F(1,10))
+        self.assertEqual(F(check["relative_gain_lower"]), F(75020,10**7))
+        self.assertEqual(F(check["relative_gain_upper"]), F(75025,10**7))
+        self.assertEqual(F(check["time_defect_lower_if_uniform_margin"]), F(40000,403001))
+        self.assertGreater(check["certified_cells"], 1)
+
+    @staticmethod
+    def semicircle(radius, order):
+        return [F(comb(2*k+2,k+1), k+2)*(radius/4)**k for k in range(order+1)]
+
+    def test_exact_semicircle_and_factor_bounds(self):
+        moments = self.semicircle(F(3,4), 24)
+        proof = tool.transfer_hardy(moments, growth=9, uniform_upper=2, block_length=2,
+                                    factor_bounds=[F(9,16), F(1,3), F(1,9)])
+        self.assertEqual(proof["data_status"], "finite_prefix")
+        self.assertEqual(F(proof["defect_lower_if_all_factor_bounds_hold"]), F(1,4))
+        self.assertEqual(F(proof["defect_lower_if_all_windows_bounded"]), F(1,9))
+        self.assertNotIn("defect_lower_finite_support", proof)
+        for window in proof["windows"]:
+            self.assertTrue(window["closed"])
+            self.assertEqual(window["end_exclusive"], window["start"]+1)
+        massless = self.semicircle(F(1), 52)
+        check = tool.transfer_hardy(massless, block_length=5)
+        for w in check["windows"]:
+            n, end = w["start"], w["end_exclusive"]
+            m = F((n+1)*(n+2)*(2*n+3), 6)
+            self.assertEqual(F(w["budget_seen"]), 4*m*(F(1,n+1)-F(1,end+1)))
+        self.assertEqual(F(check["factor_windows"]["block_ratio_squared_max_seen"]), F(22,27)**2)
+        self.assertLess(F(check["defect_upper"]), F(1,30))
+        with self.assertRaisesRegex(ValueError, "有限前缀"):
+            tool.transfer_hardy(massless, uniform_upper=3)
+        with self.assertRaisesRegex(ValueError, "有限前缀"):
+            tool.transfer_hardy(massless, block_length=5, factor_bounds=[F(1,4), 1, F(1,2)])
+        # The same transfer and ratios are invariant under rescaling the entire law.
+        self.assertEqual(check, tool.transfer_hardy([s*7 for s in massless], block_length=5))
+
+    def test_truncated_moment_cone_and_exact_terminal_edge(self):
+        points = [F(0), F(1,3), F(4,5)]
+        moments = [sum((i+1)*x**k for i,x in enumerate(points)) for k in range(8)]
+        result = tool.transfer_hardy(moments)
+        self.assertEqual(result["data_status"], "finite_support_forced")
+        self.assertEqual(result["edges"], 3)
+        self.assertLessEqual(F(result["defect_lower_finite_support"]), F(1,5))
+        self.assertGreaterEqual(F(result["defect_upper"]), F(1,5))
+        self.assertEqual(tool.transfer_hardy([2,0,0])["data_status"], "finite_support_forced")
+        for bad in ([1,1,1], [1,F(1,2),F(1,8)], [1,F(1,2),F(3,4)], [1,F(1,2),F(1,2),0],
+                    [1,F(1,2),F(1,2),F(1,2),F(1,2)]):
+            with self.assertRaises(ValueError):
+                tool.transfer_hardy(bad)
+        cmd = call("transfer-hardy", "1", "1/2", "5/16", "--block-length", "1")
+        self.assertEqual(cmd.returncode, 0, cmd.stderr)
+        self.assertEqual(json.loads(cmd.stdout)["factor_windows"]["step_ratio_squared_max_seen"], "1/4")
+
+    def test_matching_moment_prefix_can_hide_a_gapless_tail(self):
+        cut = 10
+        def moments(tail):
+            path = [F(1)]
+            out = []
+            def link(n):
+                return F(1,8) if n <= cut else tail
+            for _ in range(2*cut+3):
+                out.append(path[0])
+                next_path = [F(0)]*(len(path)+1)
+                for j, value in enumerate(path):
+                    next_path[j] += value/2
+                    next_path[j+1] += link(j+1)*value
+                    if j:
+                        next_path[j-1] += link(j)*value
+                path = next_path
+            return out
+        gapped, gapless = moments(F(1,8)), moments(F(1,4))
+        self.assertEqual(gapped[:-1], gapless[:-1])
+        self.assertEqual(gapless[-1]-gapped[-1], F(1,8)**(2*cut)*(F(1,4)**2-F(1,8)**2))
+        self.assertEqual(tool.transfer_hardy(gapped[:-1]), tool.transfer_hardy(gapless[:-1]))
+
+
 class InventoryTests(unittest.TestCase):
     def test_sparse_stage_numbers_keep_cited_tools_separate_from_reviewed_cards(self):
         rows = [{"id": "七", "scope": "模型", "paths": ["a.md"]},
