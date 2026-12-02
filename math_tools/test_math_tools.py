@@ -59,6 +59,18 @@ class CertificateTests(unittest.TestCase):
 
 
 class OrbitMergeTests(unittest.TestCase):
+    def test_common_macro_block_budget_on_three_boxes(self):
+        # Rounded exterior endpoints of the six-input working event. The first
+        # two purities are recovered from the calibration's alpha / xi relation.
+        rows = [(3, F("0.008225759")/F("0.103422637"), 4*F("0.103422637"), 4),
+                (3, F("0.010977014")/F("0.104269924"), 4*F("0.104269924"), 4),
+                (6, F("0.665889616"), 2*(1-F("0.942176046"))/F("0.665889616"), 2)]
+        norm = F(656, 1000)
+        for order, purity, gamma, numerator in rows:
+            self.assertLessEqual(gamma**numerator, (2*norm-1)**3)
+            self.assertLessEqual(order / purity, 38)
+        self.assertLessEqual(38*norm**20, F("0.008277"))
+
     def test_matched_third_block_with_integer_power_witnesses(self):
         # Each radical is bounded directly by raising both sides to integer powers.
         # The first two inputs are the archived short-circle event, independent of
