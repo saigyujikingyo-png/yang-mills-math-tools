@@ -1055,6 +1055,25 @@ class PhysicalTimeDoublingTests(unittest.TestCase):
 
 
 class LongDistanceOverlapTests(unittest.TestCase):
+    def test_windows_compile_the_correct_nonconsecutive_recursion(self):
+        out = tool.ward_window_rows([0,2,3],F(1,4),scale=64)
+        self.assertEqual(out["scope"],"finite_vacuum_targets_only")
+        first, second = out["rows"]
+        self.assertEqual((first["time_multiplier"], F(first["cap"])), (4,F(128)))
+        self.assertEqual(second["time_multiplier"],2)
+        for i, row in enumerate(out["rows"]):
+            j, end, k = row["from_level"], row["to_level"], row["time_multiplier"]
+            cap = F(row["cap"])
+            self.assertEqual(cap*64*(i+2)*2**(5*end), (64*(i+1)*2**(5*j))**k)
+            raw = {int(t):F(v) for t,v in row["raw_W_coefficients"].items()}
+            coeff = {int(t):F(v) for t,v in row["C_coefficients"].items()}
+            x = F(3,5)
+            self.assertEqual(sum(v*x**t for t,v in raw.items()),
+                             x*(1-x)**2*sum(v*x**t for t,v in coeff.items()))
+        self.assertFalse(tool.ward_window_rows([0,1],1,scale=1)["rows"][0]["cap_allows_a_positive_spectrum"])
+        with self.assertRaises(ValueError):
+            tool.ward_window_rows([0,2,1],1)
+
     def test_ward_rows_critical_tail_and_hidden_continuum(self):
         levels = [0,1,6]
         times = {0,*[2**(j+k) for j in levels for k in range(3)]}

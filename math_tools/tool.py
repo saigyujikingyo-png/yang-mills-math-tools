@@ -1437,6 +1437,38 @@ def ward_ir_rows(levels, first_step=1, origin=0, buffer=1, differences=1, prefac
             "rows":rows}
 
 
+def ward_window_rows(levels, ruler, scale=64, first_step=1, origin=1, buffer=1, differences=1):
+    """Compile comparisons along a chosen subsequence of physical dyadic distances."""
+    levels = list(levels)
+    z, scale, h, t0, b = map(Fraction, (ruler, scale, first_step, origin, buffer))
+    if (len(levels) < 2 or any(type(j) is not int or j < 0 for j in levels)
+            or any(end <= start for start, end in zip(levels, levels[1:]))):
+        raise ValueError("需至少两个严格递增的非负倍距层号")
+    if z <= 0 or scale < 1 or min(h,b) <= 0 or t0 < 0 or type(differences) is not int or differences < 1:
+        raise ValueError("尺规、缓冲、步长和差分阶须正，权重倍数至少为一，起始时刻非负")
+    power = 2*differences+3
+    rows = []
+    for i, (start, end) in enumerate(zip(levels, levels[1:])):
+        stride = end-start
+        k = 2**stride
+        weight, next_weight = scale*(i+1), scale*(i+2)
+        cap = Fraction(2**(power*start*(k-1)), 2**(power*stride))*weight**k/next_weight
+        times = (t0, t0+h*2**start, t0+h*2**end)
+        coefficients = ((k-1)*z, -k, 1/(cap*z**(k-1)))
+        raw = {}
+        for at, coeff in zip(times, coefficients):
+            for d in range(2*differences+1):
+                lag = at+(d+1)*b
+                raw[lag] = raw.get(lag,0)+coeff*(-1)**d*comb(2*differences,d)
+        rows.append({"from_level":start, "to_level":end, "time_multiplier":k, "cap":str(cap),
+                     "cap_allows_a_positive_spectrum":cap >= 1,
+                     "C_coefficients":{str(at):str(c) for at,c in zip(times,coefficients)},
+                     "raw_W_coefficients":{str(at):str(c) for at,c in sorted(raw.items()) if c}})
+    return {"scope":"finite_vacuum_targets_only", "ward_inverse_power":power,
+            "weight_at_chosen_index":"scale*(i+1)", "rows":rows,
+            "required_for_gap":"one fixed matched source, finite inverse moment, and all late edges of one unbounded increasing chain"}
+
+
 def ir_action_budget(power, base, segments):
     """Transport a uniform overlap bound along a magnetic-coupling interpolation."""
     if type(power) is not int or power < 1 or len(base) != 3:
@@ -2023,6 +2055,14 @@ def main():
     infrared.add_argument("--readings", help="依物理时距索引的同源配对区间 JSON，或 - 读标准输入")
     infrared.add_argument("--thermal-period", type=fraction_arg, help="有限热圆只核验对应的热读数")
     infrared.add_argument("--inverse-power", type=int, help="一般源需另有该阶负矩可积的证明")
+    windows = sub.add_parser("ward-window-rows", help="跨过选定的倍距层，用同一源编译三个物理时刻的单侧比较")
+    windows.add_argument("--levels", type=int, nargs="+", required=True)
+    windows.add_argument("--ruler", type=fraction_arg, required=True)
+    windows.add_argument("--scale", type=fraction_arg, default=64)
+    windows.add_argument("--first-step", type=fraction_arg, default=1)
+    windows.add_argument("--origin", type=fraction_arg, default=1)
+    windows.add_argument("--buffer", type=fraction_arg, default=1)
+    windows.add_argument("--differences", type=int, default=1)
     response = sub.add_parser("wilson-electric-response", help="认证原 Wilson 磁作用沿纯电轴的长时 Taylor 系数")
     response.add_argument("--beta", type=fraction_arg, required=True, help="固定时间面耦合")
     response.add_argument("--channel", choices=("mixed","shear","scalar","plaquette"), default="mixed")
@@ -2127,6 +2167,8 @@ def main():
             values = json.loads(data,parse_float=Fraction)
         report(ward_ir_rows(a.levels,a.first_step,a.origin,a.buffer,a.differences,a.prefactor,a.cycle,
                             values,a.rulers,a.thermal_period,a.inverse_power,a.harmonic))
+    elif a.cmd == "ward-window-rows":
+        report(ward_window_rows(a.levels,a.ruler,a.scale,a.first_step,a.origin,a.buffer,a.differences))
     elif a.cmd == "ir-action-budget":
         data = sys.stdin.read() if a.path == "-" else Path(a.path).read_text()
         report(ir_action_budget(a.inverse_power,a.base,json.loads(data,parse_float=Fraction)))

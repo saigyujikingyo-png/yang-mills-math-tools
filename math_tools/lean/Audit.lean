@@ -71,6 +71,7 @@ example (contrast beta e₁ e₂ : Rat) (h : 217/10000 ≤ contrast) (hb : beta 
 #print axioms YMTools.overlap_tangent_square
 #print axioms YMTools.electric_dressing_numerator
 #print axioms YMTools.mixed_plaquette_splitting
+#print axioms YMTools.fourth_power_tangent
 
 -- Lower rational bound for the shell density on [7/16,9/16] from the trace at 16h.
 example : (1/8 : Rat) < 16^2*(7/16 : Rat)^2*((4/7 : Rat)^2-(1/2 : Rat)^2)^2*

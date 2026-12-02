@@ -901,4 +901,8 @@ theorem electric_dressing_numerator (x y : Rat) :
 theorem mixed_plaquette_splitting (a j : Rat) :
     (2/3)*(a+12*j)^2+(1/3)*a^2-((2/3)*(a+12*j)+(1/3)*a)^2=32*j^2 := by grind
 
+/-- Remainder for the fourfold single-source comparison across a skipped dyadic level. -/
+theorem fourth_power_tangent (b z : Rat) :
+    b^4 - z^3*(4*b-3*z) = (b-z)^2*(b^2+2*b*z+3*z^2) := by grind
+
 end YMTools
