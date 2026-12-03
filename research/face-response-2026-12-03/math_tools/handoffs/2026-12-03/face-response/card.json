@@ -1,0 +1,45 @@
+{
+  "title": "有序条件更新与基本面试词的全阶筛选",
+  "kind": "原 Wilson 时间真空、高斯条件均值、端片条件投影及热权交叉核查",
+  "assumes": "普通四维各向同性 SU(2)，β≥2，偶立方空间边长至少四。固定原时间真空、h=4da、非零零动量且 x、y 交换奇的 z。试词条件均值是固定实系数面和加 Y 项。",
+  "gives": "R/379≤Q≤R/Dβ，Dβ>48.12。下端需含修正延拓。直接用 ||PM||² 给全阶上端。端片固定、中央热浴 Q、保中央的臂更新 R 在函数次序 RQ 时，斜率优化可把 d₀ 提高到 d₀²/||R(I−Q)F||²。多步投影可逆序计算有符号收益。",
+  "next_step": "固定 Pz₂ 和同一分母。用改变条件均值的三片阈值或跨片词，保留独立源与两支共同起点的交叉。直接读 R 时补 c₅ 和 c₉。",
+  "skeptic": [
+    "普通波、投影波各自使用原物理时距和分母。修订只取 50ab41f5。",
+    "两盒工作上端按 8e742267 各自计算，另开的四项回溯与其分列。无法从接缝梯取平衡 R₂ 下端。",
+    "试词限制不产生完整桥的上端。新增的臂内收益不能套用单边微步系数。"
+  ],
+  "falsifiers": [
+    "旧一阶钉和若在三方向全作零，β=32 原一阶乘 β² 至少 3721/16 即冲突。",
+    "相关 4/5 公平号给反序 .36、正序 .5904、优化 1，遗留不动符号作为源则读零。",
+    "条件均值限定为固定面和时，在原两盒给定统计事件中所有传播阶都无法单付 1/4。"
+  ],
+  "reproduce": [
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-03/face-response/check.py --lean",
+    "python3 -B math_tools/handoffs/2026-12-03/face-response/gate.py --lags 1 2 --projected"
+  ],
+  "open": "同一平滑传播波的跨片响应、真空外臂与限界误差，扩盒、细化及无界阶共同下端。",
+  "refs": [
+    "wilson",
+    "multilevel"
+  ],
+  "notes": [
+    "math_tools/handoffs/2026-12-03/face-response/README.md",
+    "math_tools/handoffs/2026-12-03/face-response/MEASURE.md",
+    "math_tools/handoffs/2026-12-03/face-response/OPERATOR.md",
+    "math_tools/handoffs/2026-12-03/face-response/PROOF.md",
+    "math_tools/handoffs/2026-12-03/face-response/REVIEW.md"
+  ],
+  "code": [
+    "math_tools/handoffs/2026-12-03/face-response/Face.lean",
+    "math_tools/handoffs/2026-12-03/face-response/chaos.json",
+    "math_tools/handoffs/2026-12-03/face-response/chaos.py",
+    "math_tools/handoffs/2026-12-03/face-response/check.py",
+    "math_tools/handoffs/2026-12-03/face-response/gate.json",
+    "math_tools/handoffs/2026-12-03/face-response/gate.py",
+    "math_tools/handoffs/2026-12-03/face-response/ops.json",
+    "math_tools/handoffs/2026-12-03/face-response/ops.py",
+    "math_tools/handoffs/2026-12-03/face-response/third.json",
+    "math_tools/handoffs/2026-12-03/face-response/third.py"
+  ]
+}
