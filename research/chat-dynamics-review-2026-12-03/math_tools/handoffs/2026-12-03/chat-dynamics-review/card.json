@@ -1,0 +1,33 @@
+{
+  "id": "chat-dynamics-review-2026-12-03",
+  "kind": "independent_research_review",
+  "formal_stage_number": null,
+  "source_cutoff_utc": "2026-12-03T18:21:29Z",
+  "status": "conditional_interfaces_and_scoped_exact_controls",
+  "forward_linkage": [
+    "Weighted block Schur comparison for the actual physical transfer defect.",
+    "Source-weighted replica connectivity plus a separate localization residual.",
+    "Common-buffer finite-degree approximation under an original-norm budget.",
+    "Six-moment Schur residual test at fixed physical time."
+  ],
+  "skeptical_checks": [
+    "Same source, phase, normalization, support and buffer.",
+    "Gram cost lower bounds do not imply response lower bounds.",
+    "Work-event statistics are not strict continuum certificates.",
+    "Finite tables and finite degree do not establish a uniform infinite-family bound."
+  ],
+  "falsifiers": [
+    "Gapless positive source with all Toeplitz costs bounded below.",
+    "Rare Bernoulli source carrying all its variance on a rare event.",
+    "Gapped three-atom model whose additional word has zero response at one buffer."
+  ],
+  "reproduce": "python3 -B check.py",
+  "reproduction_scope": "Five finite algebra/model and published endpoint checks; no field sampling or full analysis formalization.",
+  "open_inputs": [
+    "Uniform isotropic Wilson late-state response.",
+    "Original-norm budgets, physical spatial coverage and normalized momentum control.",
+    "Cross-block tails and common continuum/volume limits.",
+    "Matched vacuum, source normalization and full physical spectral coverage."
+  ]
+}
+

@@ -1,0 +1,66 @@
+{
+  "chebyshev": [
+    {
+      "R": 1,
+      "exact_identity": true
+    },
+    {
+      "R": 3,
+      "exact_identity": true
+    },
+    {
+      "R": 5,
+      "exact_identity": true
+    },
+    {
+      "R": 7,
+      "exact_identity": true
+    },
+    {
+      "R": 9,
+      "exact_identity": true
+    },
+    {
+      "R": 11,
+      "exact_identity": true
+    }
+  ],
+  "sharp_mass": "1/81",
+  "thin_tail_841_integer_bound": true,
+  "jacobi": [
+    {
+      "diagonal": "1/2",
+      "off_diagonal": "-1/8",
+      "row_sum": "1/2",
+      "uniform_lower": "1/4",
+      "sequential_c2": [
+        "1/16",
+        "1/15",
+        "15/224",
+        "14/209",
+        "209/3120",
+        "195/2911",
+        "2911/43456",
+        "2716/40545"
+      ]
+    },
+    {
+      "diagonal": "1/2",
+      "off_diagonal": "-1/4",
+      "row_sum": "1",
+      "uniform_lower": "0",
+      "sequential_c2": [
+        "1/4",
+        "1/3",
+        "3/8",
+        "2/5",
+        "5/12",
+        "3/7",
+        "7/16",
+        "4/9"
+      ]
+    }
+  ],
+  "finite_core_schur_residual": "11/40",
+  "scope": "Exact algebraic controls only; not Wilson dynamics verification."
+}
