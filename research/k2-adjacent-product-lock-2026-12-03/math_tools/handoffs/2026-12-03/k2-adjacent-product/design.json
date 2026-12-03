@@ -1,0 +1,25 @@
+{
+  "scope": "4^3 x 224 ordinary isotropic SU(2), beta=2.299188, h=a, J=(M+R)/64, y=P(Pv-J). Same reader, axial average and both parity colours as k2-rectangle-mask. Only juxtapose plaquettes, do not change the source.",
+  "word": "Trace halves. Q = sum of [p_imu(x) p_imu(x+mu) - p_jmu(x) p_jmu(x+mu)] / sqrt(V), mu the common long direction. Include every incidence. The held-out primary scalar is Q residualized in the original (unmasked) equal-time Gram against M,R using the old 16-chain pilot only. Fix Q coefficient 1. Round two fitted coefficients to 1/2^20 before generating new chains.",
+  "response": "Use O+=F2-J1 against S0+2S- only and O-=-F-4-J-1 against S0+2S+ only. Keep old raw response and original two-cut multilevel estimates separate. Equal-time signed G, symmetrized nearest H, gradient H, all mixed-mask, unshared, flat and single-link costs. Strong conditional ANOVA singles, pairs, their union penalty at fixed original score. Independently project that score by integrating selected column links at times -1,+1. Keep the residual of the original masked lift unchanged for the primary cost. Also compute projection of the alternative mixed lift.",
+  "pilot": {
+    "chains": 16,
+    "frames": 48,
+    "warm": 400,
+    "stride": 6,
+    "draws": 6,
+    "outer": 592315773442673,
+    "inner": 823630090364527
+  },
+  "validation": {
+    "chains": 80,
+    "frames": 72,
+    "warm": 480,
+    "stride": 6,
+    "draws": 8,
+    "outer": 4766018739011333,
+    "inner": 6309194567940081
+  },
+  "seeds": "As upstream, add 1000003 id to outer, 1000000000 id + 100000 frame + 1000 offset + slab to inner. Cold even and hot odd. New validation shares neither seeds nor frames with the old 80 chains. Do not reuse old holdout as independent confirmation.",
+  "inference": "Whole-chain Student working event, not a rigorous CI. Reserve 0.015 for same-box S8<.43. 0.012 two-sided for the frozen residual layered response, 0.006 upper for its original single- and joint-hit lift with unmasked adjacent-time conditional correction. 0.017 divided among 9 two-sided means (six original Gram entries, three layered responses) to enclose the population Schur residual, its response and the incremental squared projection. All other quantities descriptive. Use (.43^27+.43^28) times envelopes plus 1e-9. No merging with previous work events. No mass-gap claim."
+}
