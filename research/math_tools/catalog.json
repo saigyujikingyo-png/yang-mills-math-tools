@@ -3342,6 +3342,80 @@
         "math_tools/handoffs/2026-12-03/tilted-cross/TiltedCross.lean",
         "math_tools/handoffs/2026-12-03/tilted-cross/check.py"
       ]
+    },
+    "wilson-mirror-axis": {
+      "refs": [
+        "wilson",
+        "multilevel"
+      ],
+      "reproduce": [
+        "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-03/mirror-axis/check.py --full --lean"
+      ],
+      "title": "指定态镜面与两时间表的显式空间宽度",
+      "kind": "固定两格时间表的确定性研究推导、有限模型反查",
+      "assumes": "普通四维各向同性 SU(2)，β≥2，v=sgn(Pxz−Pyz)，同一两列 v₁,v₂。无限格全平移不变 Gibbs 态，或满足宽度条件的普通立方周期柱真空、偶热圆。圆上目标保留对径两片。",
+      "gives": "s=max(1,β/3)。单位系数原反射分母 D≥2^(−330000s)。L=2^ceil(50000000s)，中央宽 2L、每边次数至 L^8 的交换奇多项式表，对所有两时间系数的相对范数误差≤2^(−40000s)。",
+      "next_step": "用同一截面的有限三片真边缘测局部条件熵和反演范数，替换最大值费用。固定物理缓冲时，须在更长时间表重新估分母、反演次数和空间宽度。",
+      "skeptic": [
+        "原整墙的 DLR 性必须先于单射反演。消周期先落回原场，再用辅助高斯条件律唯一性返回。",
+        "有限偶圆时间周长至少 2L+2、立方边长至少 2L+4。两个条件端片必须保留。仅在确认一至二格时间表时使用共同分母。",
+        "吸收完整磁面权后才可截线性外场。反演按总次数付款，缝片上须扣除一次真实条件误差。"
+      ],
+      "falsifiers": [
+        "三自旋六层整圆隐藏第三自旋，保持每段真实三片边缘，跨缝平方仍严格改变。",
+        "无质量最近邻自由场的交换奇差分，宽 9730 格即可使两列相对范数误差小于 1%。"
+      ],
+      "open": "两生产耦合的宽度上端 2^50000001 格不可实际展开。没有扩展到固定物理时间、无界表或连续质量隙。",
+      "notes": [
+        "math_tools/handoffs/2026-12-03/mirror-axis/README.md",
+        "math_tools/handoffs/2026-12-03/mirror-axis/JUMP.md",
+        "math_tools/handoffs/2026-12-03/mirror-axis/WIDTH.md",
+        "math_tools/handoffs/2026-12-03/mirror-axis/AUDIT.md"
+      ],
+      "code": [
+        "math_tools/handoffs/2026-12-03/mirror-axis/width.py",
+        "math_tools/handoffs/2026-12-03/mirror-axis/width.json",
+        "math_tools/handoffs/2026-12-03/mirror-axis/hinge.py",
+        "math_tools/handoffs/2026-12-03/mirror-axis/hinge.json",
+        "math_tools/handoffs/2026-12-03/mirror-axis/inputs.sha256",
+        "math_tools/handoffs/2026-12-03/mirror-axis/MirrorAxis.lean",
+        "math_tools/handoffs/2026-12-03/mirror-axis/check.py"
+      ]
+    },
+    "wilson-mirror-odd": {
+      "refs": [
+        "wilson",
+        "multilevel"
+      ],
+      "reproduce": [
+        "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-03/mirror-axis/check.py --full --lean"
+      ],
+      "title": "空间交换奇词的旧半空间预测与相邻增量",
+      "kind": "原无限格谱密度上端、同分母投影及自由场负对照",
+      "assumes": "全平移不变普通 Wilson 无限格，镜面及三动量锥按上游 mirror-state。g 在 x,y 交换下变号，W 为偶数公共宽度，n≥20。相邻层结论另限中央片旧信息及同一 v₁,v₂ 时间表。",
+      "gives": "四维密度≤2160W⁴，空间逆矩成本≤7146W⁴。整个旧半空间预测平方≤99(W/n)⁴ 倍原平方。旧信息只在中央片时，可用原两时间词把旧损失相对上端改写为 3168/(n⁴D)。加完盒后存在至多两个保留完整前缀的层，联合取回至少 .4999/K。",
+      "next_step": "在同一源上估两列 Gram 最小本征值和局部空间宽度，按累计增量选择两层。更晚时间必须保留原始支架和全部交叉。",
+      "skeptic": [
+        "斜折叠按两支逆像计，不假定两支质量相同。时间奇分量用带负号的 Abel 估计，λ=1 原子必须剔清。",
+        "整半空间距离从词支架算。退回原 Y 需旧域只读中央片。所选层保留各自全前缀。"
+      ],
+      "falsifiers": [
+        "两项互相正交的秩一投影，任何单层都可能全漏一个方向。",
+        "四维无质量格点差分仍可通过本包两时间近似检验。"
+      ],
+      "open": "旧域结论没有给有限热圆整半空间上端，未证明晚阶统一份额。",
+      "notes": [
+        "math_tools/handoffs/2026-12-03/mirror-axis/README.md",
+        "math_tools/handoffs/2026-12-03/mirror-axis/ODD.md",
+        "math_tools/handoffs/2026-12-03/mirror-axis/ADJACENT.md",
+        "math_tools/handoffs/2026-12-03/mirror-axis/AUDIT.md"
+      ],
+      "code": [
+        "math_tools/handoffs/2026-12-03/mirror-axis/odd.py",
+        "math_tools/handoffs/2026-12-03/mirror-axis/odd.json",
+        "math_tools/handoffs/2026-12-03/mirror-axis/MirrorAxis.lean",
+        "math_tools/handoffs/2026-12-03/mirror-axis/check.py"
+      ]
     }
   },
   "routes": {

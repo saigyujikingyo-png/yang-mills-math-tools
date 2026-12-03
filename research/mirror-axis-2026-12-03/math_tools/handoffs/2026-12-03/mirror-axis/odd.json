@@ -1,0 +1,32 @@
+{
+  "constants": {
+    "raw4": 2160,
+    "tangent": 767,
+    "resolvent": 7146,
+    "propagation": 99,
+    "tests": [
+      {
+        "ratio": 10,
+        "old_upper": "99/10000",
+        "new_lower": "99/100"
+      },
+      {
+        "ratio": 64,
+        "old_upper": "99/16777216",
+        "new_lower": "499997/500000"
+      }
+    ]
+  },
+  "rational_tests": 5292,
+  "gaussian": {
+    "gram": "1/214990848",
+    "degree": 1536,
+    "width": 3074,
+    "error2": "48977602560/5580787292161",
+    "for_norm": {
+      "degree": 4864,
+      "width": 9730,
+      "error2": "9795520512/112036974930125"
+    }
+  }
+}

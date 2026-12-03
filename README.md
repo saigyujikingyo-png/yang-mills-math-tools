@@ -496,3 +496,5 @@ The research host checks for changes every minute while its monitor is running. 
 [固定物理缓冲的归一残差与增词覆盖](research/buffered-face-2026-12-03/README.md)
 
 [两时间表的正交校正与物理厚带](research/tilted-cross-2026-12-03/README.md)
+
+[指定态镜面与两时间表的显式空间宽度](research/mirror-axis-2026-12-03/README.md)

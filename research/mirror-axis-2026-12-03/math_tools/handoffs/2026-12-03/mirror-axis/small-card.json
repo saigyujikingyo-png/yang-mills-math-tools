@@ -1,0 +1,35 @@
+{
+  "refs": [
+    "wilson",
+    "multilevel"
+  ],
+  "reproduce": [
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-03/mirror-axis/check.py --full --lean"
+  ],
+  "title": "空间交换奇词的旧半空间预测与相邻增量",
+  "kind": "原无限格谱密度上端、同分母投影及自由场负对照",
+  "assumes": "全平移不变普通 Wilson 无限格，镜面及三动量锥按上游 mirror-state。g 在 x,y 交换下变号，W 为偶数公共宽度，n≥20。相邻层结论另限中央片旧信息及同一 v₁,v₂ 时间表。",
+  "gives": "四维密度≤2160W⁴，空间逆矩成本≤7146W⁴。整个旧半空间预测平方≤99(W/n)⁴ 倍原平方。旧信息只在中央片时，可用原两时间词把旧损失相对上端改写为 3168/(n⁴D)。加完盒后存在至多两个保留完整前缀的层，联合取回至少 .4999/K。",
+  "next_step": "在同一源上估两列 Gram 最小本征值和局部空间宽度，按累计增量选择两层。更晚时间必须保留原始支架和全部交叉。",
+  "skeptic": [
+    "斜折叠按两支逆像计，不假定两支质量相同。时间奇分量用带负号的 Abel 估计，λ=1 原子必须剔清。",
+    "整半空间距离从词支架算。退回原 Y 需旧域只读中央片。所选层保留各自全前缀。"
+  ],
+  "falsifiers": [
+    "两项互相正交的秩一投影，任何单层都可能全漏一个方向。",
+    "四维无质量格点差分仍可通过本包两时间近似检验。"
+  ],
+  "open": "旧域结论没有给有限热圆整半空间上端，未证明晚阶统一份额。",
+  "notes": [
+    "math_tools/handoffs/2026-12-03/mirror-axis/README.md",
+    "math_tools/handoffs/2026-12-03/mirror-axis/ODD.md",
+    "math_tools/handoffs/2026-12-03/mirror-axis/ADJACENT.md",
+    "math_tools/handoffs/2026-12-03/mirror-axis/AUDIT.md"
+  ],
+  "code": [
+    "math_tools/handoffs/2026-12-03/mirror-axis/odd.py",
+    "math_tools/handoffs/2026-12-03/mirror-axis/odd.json",
+    "math_tools/handoffs/2026-12-03/mirror-axis/MirrorAxis.lean",
+    "math_tools/handoffs/2026-12-03/mirror-axis/check.py"
+  ]
+}

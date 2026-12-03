@@ -1,0 +1,62 @@
+{
+  "bits_unit": "max(1,beta/3)",
+  "geometry": {
+    "patch": [
+      7,
+      44,
+      135
+    ],
+    "complete": [
+      12,
+      144,
+      540
+    ],
+    "halo": [
+      -2,
+      3
+    ],
+    "anchor_colors": 216
+  },
+  "jump": {
+    "angular": 1024,
+    "harmonic": 2047,
+    "degree": 8188,
+    "coeff_bits": 20471,
+    "wick_square_upper_bits": 163940,
+    "direct_gram_loss_bits": 328314,
+    "common_gram_loss_bits": 330000
+  },
+  "budget": {
+    "stages": [
+      {
+        "start": 0,
+        "edges": 12,
+        "degree_scale": 65536,
+        "tail_power": 7,
+        "error_bits": -457264,
+        "output_bits": 2361252
+      },
+      {
+        "start": 2361252,
+        "edges": 144,
+        "degree_scale": 524288,
+        "tail_power": 6,
+        "error_bits": -765756,
+        "output_bits": 24406158
+      },
+      {
+        "start": 0,
+        "edges": 144,
+        "degree_scale": 524288,
+        "tail_power": 6,
+        "error_bits": -3127008,
+        "output_bits": 22044906
+      }
+    ],
+    "log2_L_scale": 50000000,
+    "seam_charge_bits": -593830,
+    "projection_error_square_bits": -440000,
+    "relative_norm_bits": -40000,
+    "polynomial_per_link_power": 8
+  }
+}
