@@ -1,0 +1,14 @@
+{
+  "title": "原 Wilson 真空的整组概率替换与两步球帽余量",
+  "kind": "原作用平方下界、有限缓冲相对误差、定端桥采样与确认档回读",
+  "assumes": "有限空间周期至少四，真空中固定所有时间链接与未选列，每面至多一条活动列。共同端点给定后两桥须条件独立。两档确定系数限普通各向同性 SU(2)。",
+  "gives": "同一中央态的整组替换平方下控时间损失，支配逐列前缀下端。固定 m 层外真端片后相对保留率≥(1−u_m²)²，不随列数衰减。两档四步能量≥.431698317 B+.245334880 T 或 .342762229 B+.225276283 T。另有物理步交替行。",
+  "next_step": "在同一晚阶物理波上估计接受后混合截面与原截面的无偏差，保留同一归一化。以两步端点积分版和显式 B、T 底线相互检验。",
+  "skeptic": ["共享一次热浴起点不保证条件独立。若用限次拒绝，失败只能在对应列保持原值。","固定厚度截断控制相对损失，不能保证被截断的读数本身为正。确认档重读没有直接抽取新的双桥。"],
+  "falsifiers": ["两颗独立自旋的乘积真能量为13/16，分列重复计会给1。","强制把独立公平单粒子的第二条轨迹取成首条反号，伪下端为2，真实只有1。"],
+  "reproduce": ["OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-03/wall-refresh/check.py --lean --archive","python3 -B -m scalar.shear_wall_gini","python3 -B -m scalar.shear_wall_refresh"],
+  "open": "同一指定真空传播态在固定物理步的相对参与，格距、体积与无界阶统一动力学及稠密覆盖。",
+  "notes": ["scalar/shear_wall_refresh.md","scalar/shear_wall_gini.md","math_tools/handoffs/2026-12-03/wall-refresh/README.md"],
+  "code": ["scalar/shear_wall_refresh.py","scalar/shear_wall_gini.py","math_tools/handoffs/2026-12-03/wall-refresh/check.py","math_tools/handoffs/2026-12-03/wall-refresh/Refresh.lean","math_tools/handoffs/2026-12-03/wall-refresh/report.json","math_tools/handoffs/2026-12-03/wall-refresh/gini.json"],
+  "refs": ["wilson","multilevel"]
+}
