@@ -2536,6 +2536,96 @@
         "math_tools/handoffs/2026-12-03/paired-seams/check.py",
         "math_tools/handoffs/2026-12-03/paired-seams/Seams.lean"
       ]
+    },
+    "wilson-rank-arms": {
+      "refs": [
+        "wilson",
+        "multilevel"
+      ],
+      "reproduce": [
+        "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-03/rank-arms/check.py --full --lean",
+        "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-03/rank-arms/check.py --replay --jobs 2",
+        "python3 -B math_tools/handoffs/2026-12-03/rank-arms/rankarms.py posterior math_tools/handoffs/2026-12-03/rank-arms/trial.json --detail"
+      ],
+      "title": "同一普通热圆的端片重抽与分层核差交乘",
+      "kind": "条件律有限步下界、分组残差上界及原六层重建",
+      "assumes": "两个独立同长度普通圆各取首片，公平选择一张对片。更新在固定两首片和选中对片后保真实条件律。标号的分支必须从同一起点独立。两组交乘只共享外标签。",
+      "gives": "一步或有限步根读数 L 的条件均值≤A。Rα≤U−E L L′，U=Tr(CC*)^(2h)，C 为同圆对片表的逐项平方根。同组一次读数另给近零尾上端。无界无偏根读数每次平均至多四个终点，二矩≤8/3。",
+      "next_step": "每个阈值把分组数与 U 减实际交乘下端送给 rank-shift。先改变邻片和连接时间键，再复核两次独立条件重抽。",
+      "skeptic": [
+        "后验选中对片固定，未选那一片需积分。不能把同一条圆的两对径片改作独立首片。",
+        "内层未混合时 L 的残差可大可小。只有单侧根读数和正交乘按规定方向收费。"
+      ],
+      "falsifiers": [
+        "标号恒等核给 L=0。对 A 恒一只在部分外片完全更新标号，有限步核的粗残差可严格为正。",
+        "6⁴ 树配准的单次交乘由一项支配。上游同倍率取整有 4/9>1/3 样例。"
+      ],
+      "open": "真实各向同性提取未取得可用的共同分层上端。旧 16 链只作回溯。",
+      "notes": [
+        "math_tools/handoffs/2026-12-03/rank-arms/README.md",
+        "math_tools/handoffs/2026-12-03/rank-arms/POSTERIOR.md",
+        "math_tools/handoffs/2026-12-03/rank-arms/WILSON.md",
+        "math_tools/handoffs/2026-12-03/rank-arms/SOURCES.md"
+      ],
+      "code": [
+        "math_tools/handoffs/2026-12-03/rank-arms/rankarms.py",
+        "math_tools/handoffs/2026-12-03/rank-arms/trial.json",
+        "math_tools/handoffs/2026-12-03/rank-arms/record.cpp",
+        "math_tools/handoffs/2026-12-03/rank-arms/local.inc",
+        "math_tools/handoffs/2026-12-03/rank-arms/pairs.csv",
+        "math_tools/handoffs/2026-12-03/rank-arms/local.csv",
+        "math_tools/handoffs/2026-12-03/rank-arms/sample.py",
+        "math_tools/handoffs/2026-12-03/rank-arms/sample.json",
+        "math_tools/handoffs/2026-12-03/rank-arms/replay.py",
+        "math_tools/handoffs/2026-12-03/rank-arms/tests.py",
+        "math_tools/handoffs/2026-12-03/rank-arms/report.json",
+        "math_tools/handoffs/2026-12-03/rank-arms/check.py",
+        "math_tools/handoffs/2026-12-03/rank-arms/RankArms.lean",
+        "math_tools/handoffs/2026-12-03/rank-arms/inputs.sha256"
+      ]
+    },
+    "wilson-source-filter": {
+      "refs": [
+        "wilson",
+        "multilevel"
+      ],
+      "reproduce": [
+        "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-03/rank-arms/check.py --full --lean",
+        "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-03/rank-arms/check.py --replay --jobs 2",
+        "python3 -B math_tools/handoffs/2026-12-03/rank-arms/rankarms.py endpoint math_tools/handoffs/2026-12-03/rank-arms/trial.json",
+        "python3 -B math_tools/handoffs/2026-12-03/rank-arms/rankarms.py output math_tools/handoffs/2026-12-03/rank-arms/trial.json --detail"
+      ],
+      "title": "同一热圆的带源输出滤波和端片移时",
+      "kind": "局域源窗口条件估计、旁观系统消去和表近似误差",
+      "assumes": "原平衡正转移、同一宏布局、自伴带源 A_X。G 是归一半圆核，F 为分离时间 τ 的带源半圆，K 是原分离四词矩。Q≥exp(PE)。",
+      "gives": "H_s=[QG²(QG²+s)⁻¹ F_X G(G²+s)⁻¹]。Φ 是跨 s 积分的平方奇异值逐项截顶 θ。ντ(ω≤E)/3≤Φ+K/(12θ)。独立旁观热权 q 只将 s 换成 s/q，积分精确抵消。单片源可把 Φ 移到端片，用无源表和片上乘法，K 仍取分离位置。",
+      "next_step": "对 j 级全部要求的真词与好布局，试 θ=P^(−b)，b<2j+1。证明沿原提取 Φ 趋零即可接上游 E/4^((j−1)(j+2)/2)。",
+      "skeptic": [
+        "正宽词贴边不一定成为乘法。反向能差要用同一自伴源配对，零原子按原顺序处理。",
+        "端片表误差含 √Q。不能直接从样本压缩矩阵反推真实费用。"
+      ],
+      "falsifiers": [
+        "热权 .9/.1 附加 .8/.2 旁观系统，全谱坏端率从 0 变为 .72。正确带源积分费不变。",
+        "原六层绕圈符号表中带源量很小，同位磁面交乘仍有可测的预测增益。"
+      ],
+      "open": "尚缺同一原连续格族上实际源输出的低秩逼近和误差预算。",
+      "notes": [
+        "math_tools/handoffs/2026-12-03/rank-arms/README.md",
+        "math_tools/handoffs/2026-12-03/rank-arms/OUTPUT.md",
+        "math_tools/handoffs/2026-12-03/rank-arms/ENDPOINT.md",
+        "math_tools/handoffs/2026-12-03/rank-arms/CELLS.md",
+        "math_tools/handoffs/2026-12-03/rank-arms/WILSON.md",
+        "math_tools/handoffs/2026-12-03/rank-arms/SOURCES.md"
+      ],
+      "code": [
+        "math_tools/handoffs/2026-12-03/rank-arms/filter.py",
+        "math_tools/handoffs/2026-12-03/rank-arms/rankarms.py",
+        "math_tools/handoffs/2026-12-03/rank-arms/trial.json",
+        "math_tools/handoffs/2026-12-03/rank-arms/tests.py",
+        "math_tools/handoffs/2026-12-03/rank-arms/report.json",
+        "math_tools/handoffs/2026-12-03/rank-arms/check.py",
+        "math_tools/handoffs/2026-12-03/rank-arms/RankArms.lean"
+      ]
     }
   },
   "routes": {

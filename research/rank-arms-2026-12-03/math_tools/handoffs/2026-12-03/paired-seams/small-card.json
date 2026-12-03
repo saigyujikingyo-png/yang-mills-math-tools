@@ -1,0 +1,42 @@
+{
+  "refs": [
+    "wilson",
+    "multilevel"
+  ],
+  "reproduce": [
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-03/paired-seams/check.py --full --lean",
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-03/paired-seams/check.py --replay --jobs 2",
+    "python3 -B math_tools/handoffs/2026-12-03/paired-seams/transport.py collar 2510363/1000000 6"
+  ],
+  "title": "Wilson 邻片不动时整组交换的规范不变面积损失",
+  "kind": "原作用有限格上界和旧链回溯",
+  "assumes": "四维各向同性 SU(2) 普通圆，偶空间各边≥4，h,l≥2。某一待换端的第一邻片及跨接时间键保持原坐标，允许只按端片选取规范配准。",
+  "gives": "整片提议的亲和度和接受率≤exp(−κV)/X，κ 为 β^−3 量级。只换一对弧时 2a≤exp(−κV)/√X。原坐标双树上界 6³ β=2.510363 小于 10^−30。",
+  "next_step": "运输贴身邻片及连接时间键，先在两根中圆读 2b。固定邻片而只更换深部仍受上界限制。",
+  "skeptic": [
+    "依赖被积分的邻片或时间键拟合的配准要重证。不能给树配准直接用错接树上界。",
+    "4+8 与 6+6 均为同一旧档，只有 16 和 8 个独立链对。对数功的 SE 不给接受概率的置信端。"
+  ],
+  "falsifiers": [
+    "同长两根普通圆完整对换时 X=1 且接受恒一。极小的局部换片率不能推出纯度低。",
+    "旧 2304 对帧一次树配准后，正向经验均值仍有 97% 以上来自一帧。"
+  ],
+  "open": "未测到可靠重叠。对改变相邻投影的路径和指定物理族仍需单独估计。",
+  "notes": [
+    "math_tools/handoffs/2026-12-03/paired-seams/README.md",
+    "math_tools/handoffs/2026-12-03/paired-seams/COLLAR.md",
+    "math_tools/handoffs/2026-12-03/paired-seams/MEASURE.md",
+    "math_tools/handoffs/2026-12-03/paired-seams/SOURCES.md"
+  ],
+  "code": [
+    "math_tools/handoffs/2026-12-03/paired-seams/collar.cpp",
+    "math_tools/handoffs/2026-12-03/paired-seams/replay.py",
+    "math_tools/handoffs/2026-12-03/paired-seams/sample.py",
+    "math_tools/handoffs/2026-12-03/paired-seams/sample.json",
+    "math_tools/handoffs/2026-12-03/paired-seams/seams.csv",
+    "math_tools/handoffs/2026-12-03/paired-seams/transport.py",
+    "math_tools/handoffs/2026-12-03/paired-seams/tests.py",
+    "math_tools/handoffs/2026-12-03/paired-seams/check.py",
+    "math_tools/handoffs/2026-12-03/paired-seams/Seams.lean"
+  ]
+}

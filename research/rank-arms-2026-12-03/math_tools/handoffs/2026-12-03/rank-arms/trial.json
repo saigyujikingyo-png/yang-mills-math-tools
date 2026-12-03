@@ -1,0 +1,64 @@
+{
+  "posterior": {
+    "M": 256,
+    "Q": 65536,
+    "h": 1,
+    "low": -64,
+    "high": 32,
+    "U": "1",
+    "grouped_lower": [
+      [
+        1,
+        "1"
+      ]
+    ],
+    "same_lower_h1": [
+      [
+        1,
+        "1"
+      ]
+    ]
+  },
+  "output": {
+    "Q": 4,
+    "theta": "64",
+    "K": 3,
+    "F_table_norm": 2,
+    "error_F": 0,
+    "error_G": 0,
+    "low": "1/1024",
+    "table_small_tail_norm": "1/30",
+    "steps": [
+      [
+        1,
+        [
+          [
+            0,
+            "1/1000000"
+          ]
+        ]
+      ],
+      [
+        1024,
+        [
+          [
+            0,
+            "1/1000000000"
+          ]
+        ]
+      ]
+    ]
+  },
+  "endpoint": {
+    "Q": 4,
+    "theta": 1,
+    "K": "1/8388608",
+    "R": 4,
+    "two_tau_over_P": "1/2",
+    "shift_factor": 2,
+    "phi_table": "5/281474976710656",
+    "word_bound": 1,
+    "word_error": 0,
+    "root_error": 0
+  }
+}

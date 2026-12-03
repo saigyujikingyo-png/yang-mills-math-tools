@@ -476,3 +476,5 @@ The research host checks for changes every minute while its monitor is running. 
 [双倍圆的对角预测与长圆二元检验](research/face-matching-2026-12-03/README.md)
 
 [Wilson 半弧换接与一层邻片的面积障碍](research/paired-seams-2026-12-03/README.md)
+
+[一个普通热圆的独立重抽与局域源输出](research/rank-arms-2026-12-03/README.md)

@@ -1,0 +1,39 @@
+{
+  "refs": [
+    "wilson",
+    "multilevel"
+  ],
+  "reproduce": [
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-03/circle-pins/check.py --full --lean",
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-03/circle-pins/check.py --replay --jobs 5"
+  ],
+  "title": "三圆端片与原长圆移位的逐弦条件均值平方",
+  "kind": "原场相对熵分解、单边有界交乘、稀有前缀和强耦合上端",
+  "assumes": "普通周期 SU(2)，同空间同裸端点，N,t 均偶。P,Q 为长短圆相对端片律，移位作用在长圆第二端。当前弦及全部未来量必须按共同前缀分别积分。",
+  "gives": "M=2N³+1。D≤1−exp(−2MȲ_D)，δ≤MȲ_z/4，两平均均可只用普通长圆为外层，单次交乘绝对值≤48β。真中间圆的两条不等长弧给精确 −log(1−D)。固定 β≤.60 有 δ≤2exp(−.03017N)。",
+  "next_step": "以同一支撑真空按原顺序上控 Ȳ_D=o(N⁻³) 和 Ȳ_z=O(N⁻³Q_box⁻²)，可接 thermal-return 的 3/C。优先逐块评估真实内均值及其余项。",
+  "skeptic": [
+    "树和弦地址必须随移位一起变换。混合中间圆两段弧不等长。长圆外层仍需相同前缀下短圆的真实后验。",
+    "两组内样本条件独立。加场后须改变隐藏场权。单次有界无法单独支付三维弦数。截断放在真实逐前缀期望后。"
+  ],
+  "falsifiers": [
+    "偶奇乘积差的正转移在所有低阶边际完全相同，完整 D=81/14965、δ=1/365。",
+    "稀有共同标志后连续计费，未截断的局部和可无界而总损失任意小。"
+  ],
+  "open": "固定格强耦合结果不覆盖指定格族。尚无真实细化的共同幂次或不同周期裸端接近性。",
+  "notes": [
+    "math_tools/handoffs/2026-12-03/circle-pins/README.md",
+    "math_tools/handoffs/2026-12-03/circle-pins/PINS.md",
+    "math_tools/handoffs/2026-12-03/circle-pins/ROW.md",
+    "math_tools/handoffs/2026-12-03/circle-pins/CAP.md",
+    "math_tools/handoffs/2026-12-03/circle-pins/AUDIT.md",
+    "math_tools/handoffs/2026-12-03/circle-pins/SOURCES.md"
+  ],
+  "code": [
+    "math_tools/handoffs/2026-12-03/circle-pins/pins.py",
+    "math_tools/handoffs/2026-12-03/circle-pins/check.py",
+    "math_tools/handoffs/2026-12-03/circle-pins/audit.py",
+    "math_tools/handoffs/2026-12-03/circle-pins/radial.py",
+    "math_tools/handoffs/2026-12-03/circle-pins/CirclePins.lean"
+  ]
+}

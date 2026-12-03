@@ -1,0 +1,39 @@
+{
+  "refs": [
+    "wilson",
+    "multilevel"
+  ],
+  "reproduce": [
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-03/paired-seams/check.py --full --lean",
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-03/paired-seams/check.py --replay --jobs 2"
+  ],
+  "title": "交换一对 Wilson 半弧并用两根中圆分离路径误差",
+  "kind": "有限格正反恒等式、分段运输条件与保 Haar 上下界",
+  "assumes": "普通全迹、同一空间和耦合。短长周期 2h、2l，h+l=N。正向两对端片各仅改一条弧。反向用两个独立 N 圆，功含提议密度和必要的雅可比，更新倒序取平稳伴随。",
+  "gives": "X=Z₂ₕ Z₂ₗ/Z_N²。两方向实际功的 logistic 总体均值 a,b 满足 X=b/a、2a≤1/X。K≥192βV 时每内节点中心化 L² 减半或作用方向偏差平方和≤1/2 即有 2a≥1/(2X)。整片条件运输的最佳接受率只损失对数量级。",
+  "next_step": "沿原格族先细化再扩盒，下控 2a 的逆幂即可接 real-crossing。同一中圆先诊断 2b。",
+  "skeptic": [
+    "未动的另一对弧始终保留，磁端各半。不得把双弧全换的作用平方当作半弧后验。",
+    "L² 收缩是额外假设。全 Haar 强制刷新成本仍随四维体积指数增长。"
+  ],
+  "falsifiers": [
+    "三态非可逆环流中将伴随换成正向核，24 组转移表全部给错误比值。",
+    "原格原坐标两项经验均值直接相除给 X<1，反例针对代入估计。"
+  ],
+  "open": "没有指定四维格族的共同逆幂下端，未证质量间隙。",
+  "notes": [
+    "math_tools/handoffs/2026-12-03/paired-seams/README.md",
+    "math_tools/handoffs/2026-12-03/paired-seams/BARKER.md",
+    "math_tools/handoffs/2026-12-03/paired-seams/WHOLE.md",
+    "math_tools/handoffs/2026-12-03/paired-seams/MIX.md",
+    "math_tools/handoffs/2026-12-03/paired-seams/SOURCES.md"
+  ],
+  "code": [
+    "math_tools/handoffs/2026-12-03/paired-seams/tests.py",
+    "math_tools/handoffs/2026-12-03/paired-seams/transport.py",
+    "math_tools/handoffs/2026-12-03/paired-seams/check.py",
+    "math_tools/handoffs/2026-12-03/paired-seams/Seams.lean",
+    "math_tools/handoffs/2026-12-03/paired-seams/inputs.sha256",
+    "math_tools/handoffs/2026-12-03/paired-seams/report.json"
+  ]
+}
