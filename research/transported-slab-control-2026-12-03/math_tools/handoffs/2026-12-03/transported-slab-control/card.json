@@ -1,0 +1,42 @@
+{
+  "title": "定向跨片更新、时间链接双奇偶控制与正磁弱耦合证书",
+  "kind": "原 Wilson 条件保测变换、定量局部剪切证书、训练矩阵与物理半宽必要条件",
+  "assumes": "两臂同一中心和端片，时间边平均按偶空间周期。跨片扫沿时间向外。正下端另取立方空间真空、βt=24d、0≤βsβt≤10^−8、m=4d，局部两张互换方环的归一迹差。",
+  "gives": "真实权下各次定向更新保持同一响应，附加奇偶时间边控制有非负下降公式。指定正弱磁格族直接可执行的平均得分支付 V_m(P^dz)/||z||²>0.26075。要支付四分之一，局部零端均值得分必须触及 r/d>1.568。原两盒 69 系数训练重算，当前词库最大拟合降幅约 11.01%/11.06%。",
+  "next_step": "冻结四位置、时间控制 t=3/2 的三词组合，在独立外链检验。跨细化令位置数与 d 成比例，优先更换基础传播场并分辨原磁误差和传输误差的联合平方。",
+  "skeptic": [
+    "原时间边与真实空间边都必须保留在明确定义的条件律里。给定中心和两端，各差均值为零才可分臂相加。不能拆开原完整力平方。",
+    "定向变换一般非自伴，逆要反序。纯电群元不能交换顺序。两色节省使用平均及半差平方，不能把两个独立投影收益直接相加。",
+    "真空预测上端套入有限圆训练矩阵仅作筛查。原两盒事件不合并，三词、固定时间范围和既有 J 不给全场结论。"
+  ],
+  "falsifiers": [
+    "仅保留 r=o(d) 物理可达层的零端点条件得分至多给 o(1)。一维可逆高斯链使半宽上界取等。",
+    "把控制算子在初始位置的方差当作整条轨道方差在逐帧上相等会失败。四格盒最大差约 3.48 个整链标准误。强磁下不能按弱磁的绝对扰动预算推断正下端。"
+  ],
+  "reproduce": [
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-03/transported-slab-control/check.py --lean",
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-03/transported-slab-control/check.py --fixture --replay --jobs 4"
+  ],
+  "open": "没有核准各向同性真空真实 r1 的正余量、全部晚阶、指定相、联合大体积及空间细化。数据均为已有训练外链的新增读数。",
+  "notes": [
+    "math_tools/handoffs/2026-12-03/transported-slab-control/README.md",
+    "math_tools/handoffs/2026-12-03/transported-slab-control/PROOF.md",
+    "math_tools/handoffs/2026-12-03/transported-slab-control/WEAK.md",
+    "math_tools/handoffs/2026-12-03/transported-slab-control/AUDIT.md"
+  ],
+  "code": [
+    "math_tools/handoffs/2026-12-03/transported-slab-control/sweep.cpp",
+    "math_tools/handoffs/2026-12-03/transported-slab-control/replay.py",
+    "math_tools/handoffs/2026-12-03/transported-slab-control/analysis.py",
+    "math_tools/handoffs/2026-12-03/transported-slab-control/wide.py",
+    "math_tools/handoffs/2026-12-03/transported-slab-control/constants.py",
+    "math_tools/handoffs/2026-12-03/transported-slab-control/algebra.py",
+    "math_tools/handoffs/2026-12-03/transported-slab-control/fixture.py",
+    "math_tools/handoffs/2026-12-03/transported-slab-control/check.py",
+    "math_tools/handoffs/2026-12-03/transported-slab-control/SlabControl.lean"
+  ],
+  "refs": [
+    "wilson",
+    "multilevel"
+  ]
+}

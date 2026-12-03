@@ -438,3 +438,5 @@ The research host checks for changes every minute while its monitor is running. 
 [有限 Wilson 圆的双端波函数与好窗长度](research/finite-circle-wall-2026-12-03/README.md)
 
 [固定物理整片桥的单场判据与纯电分离](research/whole-bridge-score-2026-12-03/README.md)
+
+[定向跨片更新和时间链接控制](research/transported-slab-control-2026-12-03/README.md)
