@@ -2000,6 +2000,75 @@
         "math_tools/handoffs/2026-12-03/transverse-annulus/Annulus.lean",
         "math_tools/handoffs/2026-12-03/transverse-annulus/check.py"
       ]
+    },
+    "wilson-axis-prediction": {
+      "refs": [
+        "wilson",
+        "multilevel"
+      ],
+      "title": "以同一空间预测约去两臂振幅并隔离不变激发",
+      "kind": "普通 Wilson 原作用条件变分等式、两种正前缀上界、秩一标量控制",
+      "assumes": "同一普通偶热圆、完整 Gauss 投影及严格正的半圆核。正试词 H 同时平移不变，h=H/ΠH。对每个固定 X 采用同一个群不变参考概率 g。",
+      "gives": "令 Zₓ=∫pₓ/hₓ，则 r−D=inf_g Eρ Zₓ[1−A(pₓ/(Zₓhₓ),hₓg)²]。可在一份独立普通圆取 g 或改用逆得分边缘。另一条两片路线用相反预测比直接控制 C*−D，保留两个未归一总质量之差。",
+      "next_step": "按取样合同在真实 Wilson 中一侧固定 X，另一侧用独立普通圆，整片改权后再条件积分未读边。与同一个得分组成单一扩盒行。",
+      "skeptic": [
+        "Π√p 与 √Πp 不同。参考密度不能按各 X 自选。预测随待测边变化，须重算全部涂抹及归一项。",
+        "两片法在最外层须付归一费用，消耗 q−D 后不得重复扣除。"
+      ],
+      "falsifiers": [
+        "四态精确方向模型仍可漏掉 .3791367 的群不变激发。",
+        "另一个四态例中只付改权后的两臂条件成本仍小于真实 r−D，漏的是空前缀总质量差。"
+      ],
+      "open": "32 链只有端片特征，没有两种方案需要的改权条件前缀。未证生产点扩盒或连续正隙。",
+      "reproduce": [
+        "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-03/axis-prediction/check.py --lean",
+        "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-03/axis-prediction/check.py --lean --replay --jobs 6",
+        "python3 -B math_tools/handoffs/2026-12-03/axis-prediction/audit.py"
+      ],
+      "notes": [
+        "math_tools/handoffs/2026-12-03/axis-prediction/README.md",
+        "math_tools/handoffs/2026-12-03/axis-prediction/PREDICTION.md",
+        "math_tools/handoffs/2026-12-03/axis-prediction/ROOT.md"
+      ],
+      "code": [
+        "math_tools/handoffs/2026-12-03/axis-prediction/audit.py",
+        "math_tools/handoffs/2026-12-03/axis-prediction/Prediction.lean",
+        "math_tools/handoffs/2026-12-03/axis-prediction/check.py"
+      ]
+    },
+    "wilson-axis-joint-centre": {
+      "refs": [
+        "wilson",
+        "multilevel"
+      ],
+      "title": "三轴平移与偶数中心翻转的联合重数和角点审计",
+      "kind": "普通热权的三至四十八重预算、同帧得分和实格回溯",
+      "assumes": "立方周期、偶平移步长整除边长、原空间全动量轨道。三维空间中偶数个中心翻转按物理空间的翻转群计算。换轴保留普通全迹。",
+      "gives": "N=6 的粗角点最少八重。G 不可见而偶数中心翻转可见的热权至少三重，两档系数可用 .215/.105，并与原六至四十八重系数联合。12³×6 的 16 对旧链得分合计回溯均值 .00192719859。",
+      "next_step": "用同一对片的 d_G−S₀ 及单侧正条件前缀，或保留 δ 的两片行。只在各自同一工作事件做总量上界。",
+      "skeptic": [
+        "两个群可能看见同一激发。使用嵌套差分及同一乘积得分，保留交叉。",
+        "32 个整链的旧确认下端与 16 对链的新回溯分别记账。未知的真实前缀不能取零。"
+      ],
+      "falsifiers": [
+        "原格全 π 角点允许一重，奇步平移不能声称六重。",
+        "两个公平号上的正核给 D_GF−D_G=1/323，而实际 q_GF−q_G=0。"
+      ],
+      "open": "中心增量只作回溯。β=2.299188 起始充分条件未闭合，细格未判正。",
+      "reproduce": [
+        "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-03/axis-prediction/check.py --lean",
+        "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-03/axis-prediction/check.py --lean --replay --jobs 6",
+        "python3 -B math_tools/handoffs/2026-12-03/axis-prediction/response.py"
+      ],
+      "notes": [
+        "math_tools/handoffs/2026-12-03/axis-prediction/MULTIPLICITY.md",
+        "math_tools/handoffs/2026-12-03/axis-prediction/MEASURE.md"
+      ],
+      "code": [
+        "math_tools/handoffs/2026-12-03/axis-prediction/audit.py",
+        "math_tools/handoffs/2026-12-03/axis-prediction/response.py",
+        "math_tools/handoffs/2026-12-03/axis-prediction/Prediction.lean"
+      ]
     }
   },
   "routes": {

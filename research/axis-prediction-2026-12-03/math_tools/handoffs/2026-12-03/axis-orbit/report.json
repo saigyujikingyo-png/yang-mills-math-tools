@@ -1,0 +1,82 @@
+{
+  "stats": {
+    "chains": 32,
+    "frames": 12288,
+    "mean": 0.004611838789103003,
+    "se": 0.0004732670975650086,
+    "lower95": 0.0038094055329013546,
+    "cold": 0.004673720738502012,
+    "hot": 0.004549956839703994,
+    "min": 2.1926583660243783e-05,
+    "max": 0.009541761766476347
+  },
+  "criteria": {
+    "finite": {
+      "charged_cap": "0.0470640834",
+      "curvature": "2.2590289715",
+      "log_slack": "0.0000062846"
+    },
+    "fine": {
+      "charged_cap": "0.0388156626",
+      "curvature": "1.6745925528",
+      "log_slack": "0.0000471920"
+    },
+    "growth": {
+      "L": 12,
+      "N": 512,
+      "p": null,
+      "C": ".03158",
+      "initial_y_lower": "6.8462837372",
+      "y_lower": "7.7649993194",
+      "tail_cost_upper": "6.4029208196",
+      "lattice_rate_lower": "0.0026358843",
+      "seed_length_times_rate_lower": "0.0316306123",
+      "verified_axes": 1500
+    },
+    "uniform": {
+      "L": 1000000,
+      "N": 1000000,
+      "p": null,
+      "C": ".032217",
+      "initial_y_lower": "6.8050272500",
+      "y_lower": "6.8050272500",
+      "tail_cost_upper": "6.8045339460",
+      "lattice_rate_lower": "4E-10",
+      "seed_length_times_rate_lower": "0.0004864996",
+      "verified_axes": 0
+    },
+    "data_vertex_log_slack": [
+      "0.0139943197",
+      "0.0050497987",
+      "0.0000147409"
+    ],
+    "conditional_C": ".0344",
+    "per_chord": "0.0000099508",
+    "conditional_pure": ".9336",
+    "necessary_per_chord": "0.0000010992",
+    "purity_cap": "0.9924168467",
+    "old_exploration_factor": 16.528567
+  },
+  "controls": {
+    "sizes": {
+      "12": [
+        6,
+        8,
+        12,
+        24,
+        48
+      ],
+      "24": [
+        6,
+        8,
+        12,
+        24,
+        48
+      ]
+    },
+    "variational_checks": 432,
+    "common_weight": 0.008185498088207127,
+    "good_p": 0.9837071122298281,
+    "bad_p": 0.5378965806234934
+  }
+}

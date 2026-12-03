@@ -462,3 +462,5 @@ The research host checks for changes every minute while its monitor is running. 
 [Wilson 空间带的尺度、立方体预测与单臂八角点](research/slab-scale-2026-12-03/README.md)
 
 [Wilson 横向动量环带、共同时间截断与五距离检验](research/transverse-annulus-2026-12-03/README.md)
+
+[Wilson 普通两片的空间预测、归一费与角点重数](research/axis-prediction-2026-12-03/README.md)

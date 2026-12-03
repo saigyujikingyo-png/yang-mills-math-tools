@@ -1,0 +1,35 @@
+{
+  "refs": [
+    "wilson",
+    "multilevel"
+  ],
+  "title": "以同一空间预测约去两臂振幅并隔离不变激发",
+  "kind": "普通 Wilson 原作用条件变分等式、两种正前缀上界、秩一标量控制",
+  "assumes": "同一普通偶热圆、完整 Gauss 投影及严格正的半圆核。正试词 H 同时平移不变，h=H/ΠH。对每个固定 X 采用同一个群不变参考概率 g。",
+  "gives": "令 Zₓ=∫pₓ/hₓ，则 r−D=inf_g Eρ Zₓ[1−A(pₓ/(Zₓhₓ),hₓg)²]。可在一份独立普通圆取 g 或改用逆得分边缘。另一条两片路线用相反预测比直接控制 C*−D，保留两个未归一总质量之差。",
+  "next_step": "按取样合同在真实 Wilson 中一侧固定 X，另一侧用独立普通圆，整片改权后再条件积分未读边。与同一个得分组成单一扩盒行。",
+  "skeptic": [
+    "Π√p 与 √Πp 不同。参考密度不能按各 X 自选。预测随待测边变化，须重算全部涂抹及归一项。",
+    "两片法在最外层须付归一费用，消耗 q−D 后不得重复扣除。"
+  ],
+  "falsifiers": [
+    "四态精确方向模型仍可漏掉 .3791367 的群不变激发。",
+    "另一个四态例中只付改权后的两臂条件成本仍小于真实 r−D，漏的是空前缀总质量差。"
+  ],
+  "open": "32 链只有端片特征，没有两种方案需要的改权条件前缀。未证生产点扩盒或连续正隙。",
+  "reproduce": [
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-03/axis-prediction/check.py --lean",
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-03/axis-prediction/check.py --lean --replay --jobs 6",
+    "python3 -B math_tools/handoffs/2026-12-03/axis-prediction/audit.py"
+  ],
+  "notes": [
+    "math_tools/handoffs/2026-12-03/axis-prediction/README.md",
+    "math_tools/handoffs/2026-12-03/axis-prediction/PREDICTION.md",
+    "math_tools/handoffs/2026-12-03/axis-prediction/ROOT.md"
+  ],
+  "code": [
+    "math_tools/handoffs/2026-12-03/axis-prediction/audit.py",
+    "math_tools/handoffs/2026-12-03/axis-prediction/Prediction.lean",
+    "math_tools/handoffs/2026-12-03/axis-prediction/check.py"
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "title": "从普通 Wilson 对片辨别非平凡平移热权，扣减扩盒损失",
+  "kind": "原作用变分不等式、32 链单目标验收、附强耦合定量证书",
+  "assumes": "各向同性完整普通周期 Wilson 迹，偶步平移。统计工作事件依赖平衡和整链 Student 近似。",
+  "gives": "12³×6 的 32 条新链给 D_H 工作下端 .0038094。同事件若另证 C≤.0344 或 p₆≥.9336，即可扩盒。独立强耦合 β≤.60 有格点率>.03017。",
+  "next_step": "在同一原短圆上联合估 C−αD_H，细格目标 C−.17D_H≤.032217。",
+  "skeptic": ["细格未检出。原 24 根探索与新 32 链不能合成预置联合置信界。","热迹扇区与平移观测的粗网格须区分。"],
+  "falsifiers": ["相同移位信号的两个严格正可逆模型有不同的普通纯度。","一步平移可检出一维角点，不能套用六重计数。"],
+  "reproduce": ["OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-03/axis-orbit/check.py --lean"],
+  "open": "同物理起始长度下跨裸耦合和格距的充分上界仍未证明。",
+  "notes": ["math_tools/handoffs/2026-12-03/axis-orbit/README.md","math_tools/handoffs/2026-12-03/axis-orbit/PROOF.md","math_tools/handoffs/2026-12-03/axis-orbit/PLAN.md","math_tools/handoffs/2026-12-03/adaptive-seed/README.md","math_tools/handoffs/2026-12-03/adaptive-seed/MAGNETIC.md","math_tools/handoffs/2026-12-03/adaptive-seed/GROWTH.md"],
+  "code": ["math_tools/handoffs/2026-12-03/axis-orbit/check.py","math_tools/handoffs/2026-12-03/axis-orbit/bounds.py","math_tools/handoffs/2026-12-03/axis-orbit/orbit.py","math_tools/handoffs/2026-12-03/axis-orbit/run.py","math_tools/handoffs/2026-12-03/axis-orbit/Orbit.lean","math_tools/handoffs/2026-12-03/axis-orbit/chains.csv","math_tools/handoffs/2026-12-03/axis-orbit/report.json","math_tools/handoffs/2026-12-03/adaptive-seed/seed.py","math_tools/handoffs/2026-12-03/adaptive-seed/verify.json"],
+  "refs": ["wilson","ai-math-215","multilevel"]
+}

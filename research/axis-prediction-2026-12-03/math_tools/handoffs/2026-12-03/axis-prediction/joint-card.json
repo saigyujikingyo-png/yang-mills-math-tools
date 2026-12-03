@@ -1,0 +1,34 @@
+{
+  "refs": [
+    "wilson",
+    "multilevel"
+  ],
+  "title": "三轴平移与偶数中心翻转的联合重数和角点审计",
+  "kind": "普通热权的三至四十八重预算、同帧得分和实格回溯",
+  "assumes": "立方周期、偶平移步长整除边长、原空间全动量轨道。三维空间中偶数个中心翻转按物理空间的翻转群计算。换轴保留普通全迹。",
+  "gives": "N=6 的粗角点最少八重。G 不可见而偶数中心翻转可见的热权至少三重，两档系数可用 .215/.105，并与原六至四十八重系数联合。12³×6 的 16 对旧链得分合计回溯均值 .00192719859。",
+  "next_step": "用同一对片的 d_G−S₀ 及单侧正条件前缀，或保留 δ 的两片行。只在各自同一工作事件做总量上界。",
+  "skeptic": [
+    "两个群可能看见同一激发。使用嵌套差分及同一乘积得分，保留交叉。",
+    "32 个整链的旧确认下端与 16 对链的新回溯分别记账。未知的真实前缀不能取零。"
+  ],
+  "falsifiers": [
+    "原格全 π 角点允许一重，奇步平移不能声称六重。",
+    "两个公平号上的正核给 D_GF−D_G=1/323，而实际 q_GF−q_G=0。"
+  ],
+  "open": "中心增量只作回溯。β=2.299188 起始充分条件未闭合，细格未判正。",
+  "reproduce": [
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-03/axis-prediction/check.py --lean",
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-03/axis-prediction/check.py --lean --replay --jobs 6",
+    "python3 -B math_tools/handoffs/2026-12-03/axis-prediction/response.py"
+  ],
+  "notes": [
+    "math_tools/handoffs/2026-12-03/axis-prediction/MULTIPLICITY.md",
+    "math_tools/handoffs/2026-12-03/axis-prediction/MEASURE.md"
+  ],
+  "code": [
+    "math_tools/handoffs/2026-12-03/axis-prediction/audit.py",
+    "math_tools/handoffs/2026-12-03/axis-prediction/response.py",
+    "math_tools/handoffs/2026-12-03/axis-prediction/Prediction.lean"
+  ]
+}
