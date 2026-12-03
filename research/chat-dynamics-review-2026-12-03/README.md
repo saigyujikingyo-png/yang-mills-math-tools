@@ -1,23 +1,30 @@
 # Chat 动力学审阅与文献接入 · 2026-12-03
 
-独立研究交接包，核查到 `buffer-residual` 的 18:21 UTC 发行版。
+独立研究交接包，本次输入冻结到 propagated-pair 的 19:38:40 UTC 发行版。
 
 - [交接入口与适用范围](math_tools/handoffs/2026-12-03/chat-dynamics-review/README.md)
-- [18:06 / 18:21 两包增量审阅](math_tools/handoffs/2026-12-03/chat-dynamics-review/UPDATE-1821.md)
-- [截至17:55的完整研究报告](math_tools/handoffs/2026-12-03/chat-dynamics-review/REVIEW-1755.md)
-- [验证与来源审计](math_tools/handoffs/2026-12-03/chat-dynamics-review/AUDIT.md)
-- [固定输入清单](math_tools/handoffs/2026-12-03/chat-dynamics-review/inputs.json)
-- [17:55完整离线审阅包](archives/review-1755.zip)
+- [19:35 / 19:38 晚态与增长时间表](math_tools/handoffs/2026-12-03/chat-dynamics-review/UPDATE-1938.md)
+- [19:12 全空间审阅与文献接口](math_tools/handoffs/2026-12-03/chat-dynamics-review/UPDATE-1912.md)
+- [18:06 / 18:21 增量](math_tools/handoffs/2026-12-03/chat-dynamics-review/UPDATE-1821.md)
+- [截至 17:55 的完整报告](math_tools/handoffs/2026-12-03/chat-dynamics-review/REVIEW-1755.md)
+- [本轮来源和复算审计](math_tools/handoffs/2026-12-03/chat-dynamics-review/AUDIT-1938.md)
+- [固定输入](math_tools/handoffs/2026-12-03/chat-dynamics-review/inputs.json)
+- [17:55 冻结离线包](archives/review-1755.zip)
 
-本包提供条件推导、方法比较、反向模型与有限代数复算。尚未证明各向同性连续 Wilson 族的共同动力学下界或质量间隙。上游 Wilson 统计结论保留原工作事件；本包未重跑生产链。
+全空间观测成本和晚态逼近有实质推进；各向同性连续 Wilson 族的共同动力学余量和质量间隙尚未证明。上游无限维分析仍须独立评阅；统计结论保留各自工作事件。
 
-从本目录运行：
+## 复算
+
+需要 Python 3.10 或更新版本。从本目录运行：
 
 ```sh
-sha256sum --quiet -c SHA256SUMS
+python3 -m pip install -r requirements.txt
+python3 verify_hashes.py
 python3 -B math_tools/handoffs/2026-12-03/chat-dynamics-review/check.py
 ```
 
-复算依赖 Python 3 与 SymPy；只做有限代数/模型检查，不调用生产采样、Lean 或主控。检查器使用临时目录，不覆盖归档结果。
+verify_hashes.py 仅用 Python 标准库，亦可用 GNU `sha256sum --quiet -c SHA256SUMS`。依赖固定为本轮实际使用的 SymPy 1.14.0。
+
+八组检查覆盖有限代数/模型和已发布端点。检查器会比较提交结果、显示子进程失败原因，并防止 PYTHONOPTIMIZE 静默删除断言；只有显式 --record 会重写结果基线。原始 Wilson 采样、完整 Green 表生成与无限维证明不在统一复算范围内。
 
 此交接由用户明确授权直接写入 GitHub。独立分支与公开 PR 供后续读取和评审；发布不等于主控或其他线程已经接收、吸收。

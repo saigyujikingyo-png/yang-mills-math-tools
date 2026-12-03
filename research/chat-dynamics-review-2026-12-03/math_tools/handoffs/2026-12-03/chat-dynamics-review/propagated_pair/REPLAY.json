@@ -1,0 +1,93 @@
+{
+  "status": "passed",
+  "checks": [
+    {
+      "script": "rank.py",
+      "published_json_match": true,
+      "output": {
+        "sparse": 1308,
+        "adjacent": 491,
+        "old_checks": 1064,
+        "uniform_n1000": "500750000/251503253001",
+        "two_point_score": "1",
+        "polar_nodes": "2^(-j)",
+        "polar_trace_upper": "1",
+        "old_distance_bits": [
+          1021,
+          1001
+        ]
+      }
+    },
+    {
+      "script": "contour.py",
+      "published_json_match": true,
+      "output": {
+        "exact": {
+          "cosets": 36,
+          "independent_tails": 144,
+          "quotients": 132
+        },
+        "free_modes": 160,
+        "nested": {
+          "panels": 128,
+          "pairs": 5,
+          "agreement": "1e-10",
+          "one_contour_mismatch": ">0.02"
+        }
+      }
+    },
+    {
+      "script": "rod.py",
+      "published_json_match": true,
+      "output": {
+        "order": 82,
+        "total_degree": 163,
+        "nonzero_characters": 1722,
+        "unnormalised_jump": "23384026197294446691258957323460528314494920687616/60368131263165035710140849621395736382612279448175",
+        "haar_square_bits": 319,
+        "costs": [
+          {
+            "beta": "574797/250000",
+            "character_bound_bits": 3900,
+            "energy_loss_bits": 3986,
+            "residual_bits": 4014,
+            "determinant_bits": 4070
+          },
+          {
+            "beta": "2510363/1000000",
+            "character_bound_bits": 3817,
+            "energy_loss_bits": 3903,
+            "residual_bits": 3931,
+            "determinant_bits": 3987
+          }
+        ]
+      }
+    },
+    {
+      "script": "box.py",
+      "published_json_match": true,
+      "output": {
+        "private": [
+          16,
+          2,
+          0,
+          2
+        ],
+        "induced": [
+          24,
+          0,
+          0,
+          6
+        ],
+        "degrees": [
+          1900,
+          1300
+        ],
+        "inverse_upper_bits": 33200,
+        "box_radius_bits": 75000,
+        "error_norm_bits": -2130,
+        "relative_square_lower_bits": -4020
+      }
+    }
+  ]
+}

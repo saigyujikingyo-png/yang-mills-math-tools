@@ -261,6 +261,180 @@
         ],
         "scope": "Only published endpoint arithmetic and two algebraic identities; no Monte Carlo replay or statistical certification."
       }
+    },
+    {
+      "script": "mirror_width/frame_bridge_check.py",
+      "status": "passed",
+      "result": {
+        "inverse_moment_matrix": [
+          [
+            "9/16",
+            "1/4"
+          ],
+          [
+            "1/4",
+            "13/32"
+          ]
+        ],
+        "full_cross_schur_checks": 3,
+        "physical_step_compression_checks": 1040,
+        "gapped_continuous_spectrum_lambda_interval": [
+          "1/4",
+          "1/2"
+        ],
+        "rank_one_response": [
+          {
+            "n": 8,
+            "response_float": 0.41811821714571623,
+            "n_times_response_float": 3.34494573716573
+          },
+          {
+            "n": 32,
+            "response_float": 0.11937557389323418,
+            "n_times_response_float": 3.8200183645834938
+          },
+          {
+            "n": 128,
+            "response_float": 0.03088756685295355,
+            "n_times_response_float": 3.9536085571780544
+          },
+          {
+            "n": 512,
+            "response_float": 0.007789671275872158,
+            "n_times_response_float": 3.988311693246545
+          }
+        ],
+        "scope": "exact finite algebra controls; no Wilson response, continuum, or field-theory proof"
+      }
+    },
+    {
+      "script": "literature_fullspace/gram_angle_check.py",
+      "status": "passed",
+      "result": {
+        "scope": "finite-dimensional exact counterexample only",
+        "checks": [
+          {
+            "N": 2,
+            "single_word_prediction": "1/2",
+            "collective_prediction": "1",
+            "projection_exact": true
+          },
+          {
+            "N": 4,
+            "single_word_prediction": "1/4",
+            "collective_prediction": "1",
+            "projection_exact": true
+          },
+          {
+            "N": 9,
+            "single_word_prediction": "1/9",
+            "collective_prediction": "1",
+            "projection_exact": true
+          },
+          {
+            "N": 25,
+            "single_word_prediction": "1/25",
+            "collective_prediction": "1",
+            "projection_exact": true
+          }
+        ],
+        "passed": true
+      }
+    },
+    {
+      "script": "dyadic_bridge/check.py",
+      "status": "passed",
+      "result": {
+        "status": "passed",
+        "exact_telescopes": 84,
+        "identical_gapped_gapless_ratios": 99,
+        "tail_coefficients": [
+          {
+            "J": 0,
+            "constant": "1",
+            "linear": "1"
+          },
+          {
+            "J": 1,
+            "constant": "1/2",
+            "linear": "1"
+          },
+          {
+            "J": 2,
+            "constant": "1/4",
+            "linear": "3/4"
+          },
+          {
+            "J": 3,
+            "constant": "1/8",
+            "linear": "1/2"
+          },
+          {
+            "J": 4,
+            "constant": "1/16",
+            "linear": "5/16"
+          },
+          {
+            "J": 5,
+            "constant": "1/32",
+            "linear": "3/16"
+          },
+          {
+            "J": 6,
+            "constant": "1/64",
+            "linear": "7/64"
+          },
+          {
+            "J": 7,
+            "constant": "1/128",
+            "linear": "1/16"
+          },
+          {
+            "J": 8,
+            "constant": "1/256",
+            "linear": "9/256"
+          },
+          {
+            "J": 9,
+            "constant": "1/512",
+            "linear": "5/256"
+          }
+        ],
+        "uniform_prefix_absolute_error": "1/1208925819614629174706176",
+        "contaminated_spectrum_diagnostics": [
+          {
+            "n": 1,
+            "effective_slope": 0.6931471805599453,
+            "relative_defect": 0.5
+          },
+          {
+            "n": 16,
+            "effective_slope": 0.6931471805599453,
+            "relative_defect": 0.49999999999999994
+          },
+          {
+            "n": 64,
+            "effective_slope": 0.6931471768919676,
+            "relative_defect": 0.007692307692533317
+          },
+          {
+            "n": 128,
+            "effective_slope": 0.4711842722590378,
+            "relative_defect": 0.003875968992248062
+          },
+          {
+            "n": 256,
+            "effective_slope": 0.23828457238160486,
+            "relative_defect": 0.0019455252918287938
+          },
+          {
+            "n": 512,
+            "effective_slope": 0.12049228572259062,
+            "relative_defect": 0.0009746588693957114
+          }
+        ],
+        "scope": "Exact scalar spectral controls only. The tiny positive uniform spectral tail makes the contaminated model gapless for every epsilon>0."
+      }
     }
   ]
 }

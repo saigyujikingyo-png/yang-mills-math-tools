@@ -1,0 +1,41 @@
+{
+  "inverse_moment_matrix": [
+    [
+      "9/16",
+      "1/4"
+    ],
+    [
+      "1/4",
+      "13/32"
+    ]
+  ],
+  "full_cross_schur_checks": 3,
+  "physical_step_compression_checks": 1040,
+  "gapped_continuous_spectrum_lambda_interval": [
+    "1/4",
+    "1/2"
+  ],
+  "rank_one_response": [
+    {
+      "n": 8,
+      "response_float": 0.41811821714571623,
+      "n_times_response_float": 3.34494573716573
+    },
+    {
+      "n": 32,
+      "response_float": 0.11937557389323418,
+      "n_times_response_float": 3.8200183645834938
+    },
+    {
+      "n": 128,
+      "response_float": 0.03088756685295355,
+      "n_times_response_float": 3.9536085571780544
+    },
+    {
+      "n": 512,
+      "response_float": 0.007789671275872158,
+      "n_times_response_float": 3.988311693246545
+    }
+  ],
+  "scope": "exact finite algebra controls; no Wilson response, continuum, or field-theory proof"
+}

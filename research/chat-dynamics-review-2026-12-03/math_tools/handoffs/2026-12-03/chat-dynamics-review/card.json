@@ -2,13 +2,17 @@
   "id": "chat-dynamics-review-2026-12-03",
   "kind": "independent_research_review",
   "formal_stage_number": null,
-  "source_cutoff_utc": "2026-12-03T18:21:29Z",
+  "source_cutoff_utc": "2026-12-03T19:38:40Z",
   "status": "conditional_interfaces_and_scoped_exact_controls",
   "forward_linkage": [
     "Weighted block Schur comparison for the actual physical transfer defect.",
     "Source-weighted replica connectivity plus a separate localization residual.",
     "Common-buffer finite-degree approximation under an original-norm budget.",
-    "Six-moment Schur residual test at fixed physical time."
+    "Six-moment Schur residual test at fixed physical time.",
+    "All-space inverse-moment frame bounds for the physical transfer defect, with full cross terms.",
+    "Physical-step compression retaining the original Gram cost.",
+    "Width-to-time contraction and dyadic logarithmic tail budgets.",
+    "Late-table angle transport and conditional MONIC plus BLOCKS growing-table approximation."
   ],
   "skeptical_checks": [
     "Same source, phase, normalization, support and buffer.",
@@ -19,15 +23,19 @@
   "falsifiers": [
     "Gapless positive source with all Toeplitz costs bounded below.",
     "Rare Bernoulli source carrying all its variance on a rare event.",
-    "Gapped three-atom model whose additional word has zero response at one buffer."
+    "Gapped three-atom model whose additional word has zero response at one buffer.",
+    "Massless sign-difference source passes finite early-table full-cube prediction.",
+    "Gapped continuous-threshold spectrum can defeat a fixed finite-rank frame.",
+    "Small individual prediction diagonals can hide a perfectly predictable collective mode.",
+    "Identical angle or dyadic ratios can occur for gapped and gapless spectra."
   ],
   "reproduce": "python3 -B check.py",
-  "reproduction_scope": "Five finite algebra/model and published endpoint checks; no field sampling or full analysis formalization.",
+  "reproduction_scope": "Eight finite algebra/model and published endpoint checks with committed-output comparison; additional scoped upstream replays documented separately. No field sampling or full analysis formalization.",
   "open_inputs": [
     "Uniform isotropic Wilson late-state response.",
     "Original-norm budgets, physical spatial coverage and normalized momentum control.",
     "Cross-block tails and common continuum/volume limits.",
     "Matched vacuum, source normalization and full physical spectral coverage."
-  ]
+  ],
+  "latest_report": "UPDATE-1938.md"
 }
-

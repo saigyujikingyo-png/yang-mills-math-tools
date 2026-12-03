@@ -1,35 +1,43 @@
 # 同源动力学估计：公开交接入口
 
-## 当前结论
+## 当前判断
 
-最新两包将下一步收紧为：**在同一正物理缓冲、同一旧残差与原始成本预算下，构造能取得净增益的空间词，并证明这一增益在扩盒、细化及晚时保留。** 只增加非线性次数，不能代替空间覆盖和时间匹配。
+**无限格、整旧半空间、平方可和的全空间观测及晚态时间表均有实质推进。统一的晚态物理损失仍未取得。** 最新结果允许依态次指数空间增宽；在首一多项式下端的研究证明成立时，可进一步把真实块估计接到整张增长时间表。两者均可与无质量模型相容。
 
-优先阅读 [UPDATE-1821.md](UPDATE-1821.md)，再看冻结的 [17:55报告](REVIEW-1755.md)。后者记录上一轮推导与建议，18:21增量明确补充其适用范围。历史报告中的“未提交远端”等状态，指该轮完成且尚未获得本次写入授权的时点。
+优先阅读 [19:35 / 19:38 最新增量](UPDATE-1938.md)，再读 [19:12 全空间与文献报告](UPDATE-1912.md)。冻结的 [18:21 增量](UPDATE-1821.md) 和 [17:55 报告](REVIEW-1755.md) 保留原截止时点；其中“未提交远端”等叙述指当时的交付状态。
 
-## 四项交接
+## 最新接口
 
-|项目|本包内容|后续需要|
+|接口|已整理内容|仍需的输入|
 |---|---|---|
-|正向衔接|真实损失的加权块 Schur 判据；源加权副本连接；新增信息的局部覆盖余项；同源滤子校准；有限预算截断夹逼|原 Wilson 上的新块下端、交叉尾、源加权连接及归一预算|
-|怀疑派核查|区分普通 Gram 成本、同源响应、无界物理稳定性；保持源、相、分母、空间可测性、缓冲和统计事件|不把有限盒正号迭代；不把单面加性词扩大为跨面联合函数|
-|反向对照|统一 Toeplitz 下端与无隙共存；稀有事件可承担全部源方差；正缓冲可以改变闭空间逼近；无质量滤子校准|新候选应排除明确反例，或明确不适用的假设|
-|复算入口|`python3 -B check.py`，固定输入和输出摘要，外层 SHA256SUMS|复算覆盖有限模型代数，不覆盖 Wilson 测度、平衡偏差或连续极限|
+|全空间观测正算子|受限逆矩推出 AA*≤C(I−P)；保留完整交叉的 Schur 下界|同一晚态响应或稳定展开系数成本|
+|整旧半空间|两步中央近似与 .082 旧预测上端的同源组合|晚阶和固定物理尺度上的共同预算|
+|晚态时间窗|行列式转角、密度一平方根窗口、依态空间增宽|窗口内第一笔统一物理损失|
+|增长时间表|条件 MONIC + BLOCKS 的完整相对 Gram 预算|上游复轮廓论证独立审阅，更合理的空间宽度|
+|倍增时距|正谱对数望远式和有限前缀加无限尾证书|覆盖全部后续尺度的合法动力学尾预算|
 
-## 文件导航
+一般 Hilbert 空间引理不主张原创。无限维研究推导、有限精确检查、工作事件统计和连续理论结论分开标注。
 
-- [band/REVIEW.md](band/REVIEW.md)：固定时间带、线性过去能力上限、块 Schur 与有限核心证书。
-- [geometry/REVIEW.md](geometry/REVIEW.md)：三朝向残差、空间支撑、滤子预算及独立的谱集中条件。
-- [line_window/REVIEW.md](line_window/REVIEW.md)：同一有限盒的谱窗与新空间带。
-- [line_innovation/REVIEW.md](line_innovation/REVIEW.md)：原面表成本、双墙、早时两列与正谱反例。
-- [buffered_face/REVIEW.md](buffered_face/REVIEW.md)：同缓冲下的有限预算次数截断与二次线残差。
-- [buffer_residual/REVIEW.md](buffer_residual/REVIEW.md)：任意次数单层范围、窄带限制和新残差数据。
-- [literature/targeted_dynamics_sources.md](literature/targeted_dynamics_sources.md)：五篇论文的可移植机制及未付前提。
-- [AUDIT.md](AUDIT.md)、[inputs.json](inputs.json)、[check-results.json](check-results.json)。
+## 最新专题
 
-## 建议分析侧接收的三个问题
+- [mirror_axis/REVIEW.md](mirror_axis/REVIEW.md)：指定态、整半空间、宽度到时间接口。
+- [mirror_width/REVIEW.md](mirror_width/REVIEW.md)：810 逆矩、真实时间块、全空间框架及物理步长压缩。
+- [mirror_width/CROSS_PACKAGE.md](mirror_width/CROSS_PACKAGE.md)：保留同一中央片 L² 的整半空间组合。
+- [sign_width/REVIEW.md](sign_width/REVIEW.md)：七边非退化、晚态转角与空间增宽。
+- [propagated_pair/REVIEW.md](propagated_pair/REVIEW.md)：真实传播余项、首一下端和整表空间成本。
+- [dyadic_bridge/REVIEW.md](dyadic_bridge/REVIEW.md)：倍增尾预算、微小无隙谱尾反例。
+- [literature_fullspace/REVIEW.md](literature_fullspace/REVIEW.md)：八篇主要原文、具体接口和不可免费使用的前提。
+- [AUDIT-1938.md](AUDIT-1938.md)、[inputs.json](inputs.json)、[check-results.json](check-results.json)。
 
-1. 固定物理时距，以 `P^(2n)p` 为目标、`P^n p` 为旧列、`P^n g` 为新列，在同一六项反射表中认证 Schur 残差增益；不要把微步 n=1 的常数直接沿用。
-2. 对单面加性词先记录原始范数预算，再由四边积分选截断次数；超出这一类的跨面乘积或完整带函数另立输入。
-3. 分别控制旧边界记忆和新增带未覆盖误差。副本交换、稳定分解、块比较矩阵可以分工，但各自仍须取得同源、同尺度常数。
+## 此前专题
+
+- [band](band/REVIEW.md)、[geometry](geometry/REVIEW.md)：时间带、Schur 比较、空间支撑与滤子预算。
+- [line_window](line_window/REVIEW.md)、[line_innovation](line_innovation/REVIEW.md)：有限盒新带、原面表成本与早时两列。
+- [buffered_face](buffered_face/REVIEW.md)、[buffer_residual](buffer_residual/REVIEW.md)：有限预算次数截断、窄带限制与新残差。
+- [此前五篇文献](literature/targeted_dynamics_sources.md)、[原审计](AUDIT.md)。
+
+## 复算
+
+从外层研究目录安装 requirements.txt 后运行本目录的 `python3 -B check.py`，或使用外层 README 的完整命令。统一入口运行八组有限代数/模型检查，并与提交的 JSON 结果比较；仅显式 `--record` 会更新基线。检查器在临时目录运行，忽略继承的 Python 优化环境，不执行 Wilson 生产链、Lean 或主控。
 
 本包不分配正式阶段编号，不修改既有工具库的验收状态，也不宣称已经写入研究机的本地主控队列。
