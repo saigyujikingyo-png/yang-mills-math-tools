@@ -1,0 +1,42 @@
+{
+  "title": "四分之一圆斜切、矩形配分与指定相质量下界",
+  "kind": "原格证明与条件性全谱结论，含正反例及单空间纯度入口",
+  "assumes": "同裸耦合普通 SU(2) Wilson 周期格族，采用原提取分离矩、先细化再扩盒和相支撑。N=P/a，Z(u,v) 为 uN,vN,N,N 盒配分。W⁶=Z(1/4,2)⁴Z(3,1)/Z(1,1)⁵。另需同空间热权与形状的增长条件。",
+  "gives": "at~C log L，L=1+P。若 1+limsup_a log W≤L^(ρ+o(1))，ρ<1，且三圆 X 至多任意固定幂或相对端片亏量 D→0，则所有指定支撑相局域隙≥3(1−ρ)/C。若 D≤L^(−d+o(1))，则再加 d/C。无需长圆动量假设。",
+  "next_step": "优先上控原格式(19)的带符号熵差及短圆端片未揭示信息。两种矩形代价可取小。",
+  "skeptic": [
+    "普通方环面斜切的远缝保留半周期扭转。解析实轴插值须先细化。",
+    "每个簇数只用固定有限阶矩。取完原极限再开根提高阈值。"
+  ],
+  "falsifiers": [
+    "逐层独立的冻结自旋有 X=1 而 log W 随格数线性增长。",
+    "整数 Ising 斜圆去扭转迹严格大于原迹。解析条带指数模型保留对数代价。"
+  ],
+  "reproduce": [
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-03/diagonal-return/check.py --full --lean"
+  ],
+  "open": "真实各向同性指定格族的短圆与形状联合增长尚未证明。",
+  "refs": [
+    "wilson",
+    "multilevel"
+  ],
+  "notes": [
+    "math_tools/handoffs/2026-12-03/diagonal-return/README.md",
+    "math_tools/handoffs/2026-12-03/diagonal-return/GAP.md",
+    "math_tools/handoffs/2026-12-03/diagonal-return/RECTANGLE.md",
+    "math_tools/handoffs/2026-12-03/diagonal-return/DIAGONAL.md",
+    "math_tools/handoffs/2026-12-03/diagonal-return/ENTROPY.md",
+    "math_tools/handoffs/2026-12-03/corner-team/seed4-proof.md",
+    "math_tools/handoffs/2026-12-03/corner-team/seed4-explore.md",
+    "math_tools/handoffs/2026-12-03/corner-team/seed4-sources.md"
+  ],
+  "code": [
+    "math_tools/handoffs/2026-12-03/diagonal-return/control.py",
+    "math_tools/handoffs/2026-12-03/diagonal-return/check.py",
+    "math_tools/handoffs/2026-12-03/diagonal-return/Diagonal.lean",
+    "math_tools/handoffs/2026-12-03/diagonal-return/report.json",
+    "math_tools/handoffs/2026-12-03/corner-team/seed4-proof.py",
+    "math_tools/handoffs/2026-12-03/corner-team/seed4-explore.py",
+    "math_tools/handoffs/2026-12-03/corner-team/seed4-sources.py"
+  ]
+}
