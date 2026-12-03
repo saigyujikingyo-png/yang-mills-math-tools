@@ -1,0 +1,9 @@
+{
+  "title": "Wilson 盒内交换与局部墙预测",
+  "kind": "四维原作用，充分大耦合参数下的条件相关上界",
+  "assumes": "纯 SU(2)，各向同性，空间周期至少 max(4,β^(1/20))，固定有限空间先取真空，n≥24。立方盒顶点边长 R+1，保留边界。",
+  "next_step": "对同一物理源检验不同平移墙预测的共同慢分量，或证明式 (8) 的重标条件方差占比有统一下界。",
+  "skeptic": ["定端桥费用含归一化，共 8βm。", "有界词省掉该费用的式 (10) 不可直接代入任意 L² 态。", "局部条件配对与墙的协方差分别结算。"],
+  "falsifiers": ["刷新内链配慢墙时交比为一，原场仍有慢相关。", "秩三固定墙不服从逐墙统一快混合。"],
+  "reproduce": ["python3 -B -m scalar.shear_exchange_energy", "python3 -B -m scalar.shear_cyclic_gain", "python3 -B -m scalar.shear_bridge_purity controls"]
+}
