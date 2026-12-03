@@ -1,0 +1,132 @@
+{
+  "actual_Wilson_bounds": {
+    "574797/250000": [
+      {
+        "arm_lattice_steps": 2,
+        "one_arm_corr_upper": "0.759709272",
+        "two_end_retained_lower": "0.178795206",
+        "one_end_dirichlet_factor_lower": "0.240290728"
+      },
+      {
+        "arm_lattice_steps": 4,
+        "one_arm_corr_upper": "0.577158178",
+        "two_end_retained_lower": "0.444740188",
+        "one_end_dirichlet_factor_lower": "0.422841822"
+      },
+      {
+        "arm_lattice_steps": 8,
+        "one_arm_corr_upper": "0.333111563",
+        "two_end_retained_lower": "0.790386230",
+        "one_end_dirichlet_factor_lower": "0.666888437"
+      },
+      {
+        "arm_lattice_steps": 12,
+        "one_arm_corr_upper": "0.192258063",
+        "two_end_retained_lower": "0.927439950",
+        "one_end_dirichlet_factor_lower": "0.807741937"
+      },
+      {
+        "arm_lattice_steps": 16,
+        "one_arm_corr_upper": "0.110963313",
+        "two_end_retained_lower": "0.975525892",
+        "one_end_dirichlet_factor_lower": "0.889036687"
+      },
+      {
+        "arm_lattice_steps": 24,
+        "one_arm_corr_upper": "0.036963163",
+        "two_end_retained_lower": "0.997269315",
+        "one_end_dirichlet_factor_lower": "0.963036837"
+      },
+      {
+        "arm_lattice_steps": 32,
+        "one_arm_corr_upper": "0.012312857",
+        "two_end_retained_lower": "0.999696810",
+        "one_end_dirichlet_factor_lower": "0.987687143"
+      }
+    ],
+    "2510363/1000000": [
+      {
+        "arm_lattice_steps": 2,
+        "one_arm_corr_upper": "0.816186279",
+        "two_end_retained_lower": "0.111449118",
+        "one_end_dirichlet_factor_lower": "0.183813721"
+      },
+      {
+        "arm_lattice_steps": 4,
+        "one_arm_corr_upper": "0.666160041",
+        "two_end_retained_lower": "0.309392702",
+        "one_end_dirichlet_factor_lower": "0.333839959"
+      },
+      {
+        "arm_lattice_steps": 8,
+        "one_arm_corr_upper": "0.443769201",
+        "two_end_retained_lower": "0.644919653",
+        "one_end_dirichlet_factor_lower": "0.556230799"
+      },
+      {
+        "arm_lattice_steps": 12,
+        "one_arm_corr_upper": "0.295621309",
+        "two_end_retained_lower": "0.832853438",
+        "one_end_dirichlet_factor_lower": "0.704378691"
+      },
+      {
+        "arm_lattice_steps": 16,
+        "one_arm_corr_upper": "0.196931104",
+        "two_end_retained_lower": "0.923940313",
+        "one_end_dirichlet_factor_lower": "0.803068896"
+      },
+      {
+        "arm_lattice_steps": 24,
+        "one_arm_corr_upper": "0.087391959",
+        "two_end_retained_lower": "0.984783620",
+        "one_end_dirichlet_factor_lower": "0.912608041"
+      },
+      {
+        "arm_lattice_steps": 32,
+        "one_arm_corr_upper": "0.038781860",
+        "two_end_retained_lower": "0.996994196",
+        "one_end_dirichlet_factor_lower": "0.961218140"
+      }
+    ]
+  },
+  "controls": {
+    "exact_two_column_rows": 144,
+    "soft_prior_mse_upper": "700423/3276800",
+    "inapplicable_product_lower": "9/16",
+    "four_colour_geometry": {
+      "4": {
+        "released": 48,
+        "retained_rectangle_edges": 6
+      },
+      "6": {
+        "released": 162,
+        "retained_rectangle_edges": 6
+      },
+      "8": {
+        "released": 384,
+        "retained_rectangle_edges": 6
+      }
+    }
+  },
+  "independent_archive_replay": {
+    "fresh_archive": "8ef5f20da2bbaecf299e148a839decef2852eaf4770b8a9b49c25f4f551bea93",
+    "original_primary": [
+      -5.158985897279945e-05,
+      -2.5433943530306852e-05
+    ],
+    "missing_square_additive_lower": 2.54339e-05,
+    "W3_extra_coefficient": "3/80",
+    "separate_retrospective_scale_event": {
+      "linear_interval": [
+        -1.1107993877748097e-05,
+        1.520894453431393e-05
+      ],
+      "cost_lower": 3.8535122315998865e-05,
+      "only_possible_positive_scales": [
+        -0.2882563544669566,
+        0.39467746876722737
+      ],
+      "max_unnormalized_score_upper": 1.5006569328560449e-06
+    }
+  }
+}
