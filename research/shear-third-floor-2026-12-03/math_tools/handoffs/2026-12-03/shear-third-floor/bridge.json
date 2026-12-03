@@ -1,0 +1,44 @@
+{
+  "bridge": {
+    "bridge_threshold": "4283/55601",
+    "centers": [
+      "47/64",
+      "49/64",
+      "51/64",
+      "53/64",
+      "55/64",
+      "57/64",
+      "59/64",
+      "61/64",
+      "63/64"
+    ],
+    "quadratic_bonus": "343/2197",
+    "rational_two_atom_cases": 18513,
+    "raw_cap_hi_1e12": 78980367256,
+    "raw_cap_lo_1e12": 78980367255,
+    "raw_margin_after_grid_floor_1e12": 43070244,
+    "tangent_grid": 1025,
+    "unshifted_false_positive": {
+      "K": "1/640",
+      "T_peak": "2164211/2938000",
+      "bridge_lower_floor_1e12": 78937525620,
+      "compressed_T": "1469/2000",
+      "wrong_threshold": "4283/55601"
+    }
+  },
+  "finite_cells": {
+    "bounded_only": "243/6724",
+    "charged_color_average": "9/82",
+    "finite_refresh_cases": 429,
+    "right_hand_coefficient": "17132/166803",
+    "second_moment": "9/82"
+  },
+  "spectators": {
+    "12_spins_purity_ceil_1e12": 801796022,
+    "T_top": "256/625",
+    "bad_extra_triplet_T": "130321/160000",
+    "one_spin_purity": "19721/35721",
+    "product_double_count": "2 vs 1",
+    "two_color_floor": "9/82"
+  }
+}

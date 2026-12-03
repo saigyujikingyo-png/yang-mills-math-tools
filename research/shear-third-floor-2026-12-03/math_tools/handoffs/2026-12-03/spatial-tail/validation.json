@@ -1,0 +1,172 @@
+{
+  "training_sha256": "15e553c3fc6bfa8c20f3a043f0d53cd8832099939ad8a7cd227ee5c8884e23ce",
+  "fit_sha256": "34008b35c5bb3c61392b940f1014ec3b078367b33d447e72c810a93765e5109a",
+  "holdout_sha256": "d5682ffda173a2a12b9349c44b04a87f1dfedec59197d8ec87b312ed20c1ea8c",
+  "working_joint_with_old": 0.915,
+  "critical_one_sided": 2.788161237418512,
+  "norm_bounds": [
+    "10910847839/200000000000",
+    "27980328167/500000000000"
+  ],
+  "benchmark": {
+    "third_only": "52993128125/26290422300288",
+    "sharp_primal_lower": "460106977384230946952630981535249/231515662944437376665115846917488640",
+    "root_upper": "230053488692115473476318595610853/115757831472218688332557923458744320",
+    "rational_cubic_upper": "1995711770466840189537761435798998230164393/1004198058921856703242167960561322150426164393",
+    "tangent": "2439913/100000000",
+    "bulk_primal_node": "28187773248777427193189588319692732/1155277779835265728590816079679766955",
+    "feasible_primal_second": "1032120786758170200986825316305710292118915584/553104451786792508557800663831983390325111437375",
+    "normalized_old_moments": [
+      [
+        "12419372914/478763169725",
+        "16949043925/410787848442"
+      ],
+      [
+        "237470576/478763169725",
+        "768163225/205393924221"
+      ],
+      [
+        "0",
+        "423945025/410787848442"
+      ]
+    ],
+    "rounded": {
+      "third_only": 0.002015681890527087,
+      "sharp": 0.001987368679650216,
+      "bulk": 0.024399130443586305
+    }
+  },
+  "rows": [
+    {
+      "name": "fixed_M",
+      "kind": "contact",
+      "row_mean": -1.69092878234752e-07,
+      "hot_cold_means": {
+        "cold": -2.528276482966507e-07,
+        "hot": -8.535810817285336e-08
+      },
+      "paid_endpoint": "0",
+      "raw_endpoint_before_physical_clamp": -6.189424017308867e-07,
+      "thermal_and_numeric_allowance": 3.529591645331198e-10,
+      "signed_gram_cross_mean": 0.0,
+      "relative_mass_deduction": "0",
+      "tail_upper": "1995711770466840189537761435798998230164393/1004198058921856703242167960561322150426164393",
+      "tail_upper_decimal": 0.001987368679650216
+    },
+    {
+      "name": "quadratic_2",
+      "kind": "contact",
+      "row_mean": 2.138711147069468e-07,
+      "hot_cold_means": {
+        "cold": 2.994943755360779e-07,
+        "hot": 1.2824785387781568e-07
+      },
+      "paid_endpoint": "4781939/100000000000000",
+      "raw_endpoint_before_physical_clamp": 4.781939930784497e-08,
+      "thermal_and_numeric_allowance": 3.4033665928481193e-10,
+      "signed_gram_cross_mean": 2.698902077766994e-07,
+      "relative_mass_deduction": "109677500000000000000000000/65535612982932986136237641187211",
+      "tail_upper": "55793647045156608115719863213485572329851914498357631/28097791233297952765664592409038907296330218619230357631",
+      "tail_upper_decimal": 0.001985695123929778
+    },
+    {
+      "name": "quadratic_4",
+      "kind": "contact",
+      "row_mean": 2.6691455931063093e-07,
+      "hot_cold_means": {
+        "cold": 3.8785007073441463e-07,
+        "hot": 1.4597904788684725e-07
+      },
+      "paid_endpoint": "0",
+      "raw_endpoint_before_physical_clamp": -2.2797936287778593e-08,
+      "thermal_and_numeric_allowance": 1.1303640203960056e-09,
+      "signed_gram_cross_mean": 1.967736524541073e-06,
+      "relative_mass_deduction": "0",
+      "tail_upper": "1995711770466840189537761435798998230164393/1004198058921856703242167960561322150426164393",
+      "tail_upper_decimal": 0.001987368679650216
+    },
+    {
+      "name": "weighted_2",
+      "kind": "contact",
+      "row_mean": -2.744645322769324e-06,
+      "hot_cold_means": {
+        "cold": 2.7185248558096605e-06,
+        "hot": -8.207815501348309e-06
+      },
+      "paid_endpoint": "0",
+      "raw_endpoint_before_physical_clamp": -1.9937854472125735e-05,
+      "thermal_and_numeric_allowance": 3.1986681357787155e-08,
+      "signed_gram_cross_mean": 1.1348210260343582e-05,
+      "relative_mass_deduction": "0",
+      "tail_upper": "1995711770466840189537761435798998230164393/1004198058921856703242167960561322150426164393",
+      "tail_upper_decimal": 0.001987368679650216
+    },
+    {
+      "name": "weighted_4",
+      "kind": "contact",
+      "row_mean": -0.00010331066400398668,
+      "hot_cold_means": {
+        "cold": -5.41943174143416e-05,
+        "hot": -0.00015242701059363178
+      },
+      "paid_endpoint": "0",
+      "raw_endpoint_before_physical_clamp": -0.00021243073214095225,
+      "thermal_and_numeric_allowance": 3.6033545635896964e-07,
+      "signed_gram_cross_mean": 0.0008585541259471044,
+      "relative_mass_deduction": "0",
+      "tail_upper": "1995711770466840189537761435798998230164393/1004198058921856703242167960561322150426164393",
+      "tail_upper_decimal": 0.001987368679650216
+    },
+    {
+      "name": "ritz_1",
+      "kind": "ritz",
+      "row_mean": 0.00029233116872493556,
+      "hot_cold_means": {
+        "cold": 0.0005784670262907062,
+        "hot": 6.195311159164912e-06
+      },
+      "paid_endpoint": "35380212193/25000000000000",
+      "raw_endpoint_before_physical_clamp": 0.0014152084877125284,
+      "thermal_and_numeric_allowance": 1.5404814226787765e-06,
+      "signed_gram_cross_mean": 0.0,
+      "relative_mass_deduction": "0",
+      "tail_upper": "35380212193/1363855979875",
+      "tail_upper_decimal": 0.025941311043885047
+    },
+    {
+      "name": "ritz_2",
+      "kind": "ritz",
+      "row_mean": 0.0002935882951292431,
+      "hot_cold_means": {
+        "cold": 0.0005804610555297193,
+        "hot": 6.7155347287669274e-06
+      },
+      "paid_endpoint": "35435129131/25000000000000",
+      "raw_endpoint_before_physical_clamp": 0.0014174051652384237,
+      "thermal_and_numeric_allowance": 1.5404959413905937e-06,
+      "signed_gram_cross_mean": 0.0007839581031553288,
+      "relative_mass_deduction": "0",
+      "tail_upper": "35435129131/1363855979875",
+      "tail_upper_decimal": 0.025981576980179166
+    },
+    {
+      "name": "ritz_4",
+      "kind": "ritz",
+      "row_mean": 6.771614548280419e-05,
+      "hot_cold_means": {
+        "cold": 0.0003522918649235783,
+        "hot": -0.00021685957395796993
+      },
+      "paid_endpoint": "23829073013/20000000000000",
+      "raw_endpoint_before_physical_clamp": 0.001191453650643223,
+      "thermal_and_numeric_allowance": 1.5625723876386253e-06,
+      "signed_gram_cross_mean": 0.00634140898076177,
+      "relative_mass_deduction": "0",
+      "tail_upper": "23829073013/1091084783900",
+      "tail_upper_decimal": 0.0218397995871822
+    }
+  ],
+  "best": "quadratic_2",
+  "best_upper": 0.001985695123929778,
+  "strict_improvement_over_feasible_old_witness": true
+}

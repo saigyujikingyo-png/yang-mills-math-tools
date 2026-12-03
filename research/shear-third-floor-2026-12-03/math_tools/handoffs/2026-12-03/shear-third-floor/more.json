@@ -1,0 +1,87 @@
+{
+  "circle_bounds": 1536,
+  "extra_bond": {
+    "barrier": "11/8",
+    "constant_log": 54,
+    "crossover_vs_previous": 64,
+    "derivative_slack": "607/25200",
+    "moves_per_side": 10560000,
+    "path_cap": 50000000
+  },
+  "orders": {
+    "binary_angle_cases": 768,
+    "box8_J256_cross_ratio_upper": "[4.757906160, 4.757906161]e-132",
+    "box8_J256_omitted_fraction_upper": "[6.001255997, 6.001255998]e-550",
+    "cartan_pairs": 13824,
+    "crystals": [
+      {
+        "box": 4,
+        "hits": 4,
+        "limit_J1_over_U": "0",
+        "limit_U_over_norm": "1/32",
+        "m": 1,
+        "terms": 128
+      },
+      {
+        "box": 8,
+        "hits": 4,
+        "limit_J1_over_U": "7/8",
+        "limit_U_over_norm": "1/4",
+        "m": 8,
+        "terms": 128
+      },
+      {
+        "box": 12,
+        "hits": 4,
+        "limit_J1_over_U": "26/27",
+        "limit_U_over_norm": "27/32",
+        "m": 27,
+        "terms": 128
+      },
+      {
+        "box": 16,
+        "hits": 4,
+        "limit_J1_over_U": "63/64",
+        "limit_U_over_norm": "2",
+        "m": 64,
+        "terms": 128
+      },
+      {
+        "box": 20,
+        "hits": 4,
+        "limit_J1_over_U": "124/125",
+        "limit_U_over_norm": "125/32",
+        "m": 125,
+        "terms": 128
+      }
+    ],
+    "integer_cases": 16384
+  },
+  "prefix_cases": 4608,
+  "same_source": {
+    "W4_minus_W5_lower": "[1.325214318, 1.325214319]e-8",
+    "adjacent_ratio_lower": "26535215009/1000000000000",
+    "atom_moments": [
+      "12419372914/478763169725",
+      "339971993109717273/478763169725000000000",
+      "6911759660623961049/239381584862500000000000"
+    ],
+    "moment_counterexample": [
+      [
+        "0",
+        "511886246584727/12926605582575000"
+      ],
+      [
+        "27/1000",
+        "49658360279737789/51706422330300000"
+      ],
+      [
+        "999/1000",
+        "1/100000"
+      ]
+    ],
+    "one_difference_lower": "[9.838725933, 9.838725934]e-9",
+    "tuned_lower": "[1.098851320, 1.098851321]e-8",
+    "unfiltered_negative_magnitude": "[8.064903295, 8.064903296]e-9"
+  }
+}

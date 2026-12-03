@@ -446,3 +446,5 @@ The research host checks for changes every minute while its monitor is running. 
 [同一传播态的四阶矩与三向交叉项](research/reflected-fourth-2026-12-03/README.md)
 
 [曲墙规范、平移墙与共同低能预测](research/translated-walls-2026-12-03/README.md)
+
+[原 Wilson 超阶损失、球帽余量和倍圆旋转](research/shear-third-floor-2026-12-03/README.md)

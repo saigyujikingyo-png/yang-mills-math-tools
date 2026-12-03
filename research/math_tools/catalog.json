@@ -1477,6 +1477,66 @@
         "wilson",
         "multilevel"
       ]
+    },
+    "wilson-shear-third-floor": {
+      "title": "Wilson 超阶损失、球帽余量、倍圆旋转和第三项热权",
+      "kind": "原作用解析估计、有限谱反例、同源条件判据、可复现切换试验",
+      "assumes": "有限普通 SU(2) Wilson 真空，诱导匹配留四根时间链接。球帽用端点真实六钉边缘。旋转倍圆以同一立方盒、全部三向中性投影和等先验三标签另读。",
+      "gives": "Jr≤F/(2r−1)，物理损失≥4d(cL−F/r)/((r+1)N)。两步B下端 .249272695/.191465477，四步 .436408514/.346271926。额外外电键路径指数11/8。真实第三遗漏热权、无整盒纯度的局部物理桥、完整倍圆旋转切换和区间检验。",
+      "next_step": "先对同一慢剪切传播波读单边总量和成对混合差平方。若双端测量较贵，可用同波低阶交叉角和空间余项。旋转先估倍圆，在预留风险后再付短圆。",
+      "skeptic": [
+        "边际单片、后验匹配、整墙、未积分中片及物理厚桥的信息各不相同。必须同一源、同一N和同一采样事件。",
+        "零中心三位扭转须全保留。共轭的两条奇偶轨道仅在积分后相等。换标、跨梯往返和达到平衡分别记录。",
+        "外部下限与保留字典按不变子空间分离。球帽及体积条件须核真先验。不得把31/400或弱磁例移到生产耦合。"
+      ],
+      "falsifiers": [
+        "原格Cartan背景的集中剪切波使所有合格掩码失明，整墙方差仍趋一。此波的平滑保留率衰失。",
+        "三矩和已付空间余项相同约束下，十万分之一慢谱权可使无支撑的五次行翻负。",
+        "两条细格常规梯顶端合计310次换标，留出期零端刷新后无一次到达。局部接受率不保证混合。"
+      ],
+      "reproduce": [
+        "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-03/shear-third-floor/check.py --lean --numeric",
+        "python3 -B math_tools/handoffs/2026-12-03/shear-third-floor/pilot.py --rebuild --jobs 4",
+        "python3 -B math_tools/handoffs/2026-12-03/shear-third-floor/rotation.py --purity 3/25 --double-label-low 106/175",
+        "python3 -B math_tools/handoffs/2026-12-03/shear-third-floor/upstream.py --fetch"
+      ],
+      "open": "未取得新标签的联合置信下端，旧确认档 Pz₂ 仍可为零。跨扩盒、各向同性细化和同一晚阶 Ward 源的物理正余量仍缺。",
+      "notes": [
+        "math_tools/handoffs/2026-12-03/shear-third-floor/README.md",
+        "math_tools/handoffs/2026-12-03/shear-third-floor/ORDER.md",
+        "math_tools/handoffs/2026-12-03/shear-third-floor/CONCENTRATION.md",
+        "math_tools/handoffs/2026-12-03/shear-third-floor/ANGLES.md",
+        "math_tools/handoffs/2026-12-03/shear-third-floor/CAPS.md",
+        "math_tools/handoffs/2026-12-03/shear-third-floor/EXTRA.md",
+        "math_tools/handoffs/2026-12-03/shear-third-floor/ROTATION.md",
+        "math_tools/handoffs/2026-12-03/shear-third-floor/SWITCH.md",
+        "math_tools/handoffs/2026-12-03/shear-third-floor/WILSON.md",
+        "math_tools/handoffs/2026-12-03/shear-third-floor/BRIDGE.md",
+        "math_tools/handoffs/2026-12-03/shear-third-floor/LOCAL.md",
+        "math_tools/handoffs/2026-12-03/shear-third-floor/PREFIX.md",
+        "math_tools/handoffs/2026-12-03/shear-third-floor/CIRCLE.md",
+        "math_tools/handoffs/2026-12-03/shear-third-floor/MOMENTS.md",
+        "math_tools/handoffs/2026-12-03/shear-third-floor/AUDIT.md"
+      ],
+      "code": [
+        "math_tools/handoffs/2026-12-03/shear-third-floor/match.py",
+        "math_tools/handoffs/2026-12-03/shear-third-floor/caps.py",
+        "math_tools/handoffs/2026-12-03/shear-third-floor/rotation.py",
+        "math_tools/handoffs/2026-12-03/shear-third-floor/seam.py",
+        "math_tools/handoffs/2026-12-03/shear-third-floor/seam_pilot.cpp",
+        "math_tools/handoffs/2026-12-03/shear-third-floor/seam_temper.cpp",
+        "math_tools/handoffs/2026-12-03/shear-third-floor/pilot.py",
+        "math_tools/handoffs/2026-12-03/shear-third-floor/more.py",
+        "math_tools/handoffs/2026-12-03/shear-third-floor/floors.py",
+        "math_tools/handoffs/2026-12-03/shear-third-floor/bridge.py",
+        "math_tools/handoffs/2026-12-03/shear-third-floor/check.py",
+        "math_tools/handoffs/2026-12-03/shear-third-floor/upstream.py",
+        "math_tools/handoffs/2026-12-03/shear-third-floor/Third.lean"
+      ],
+      "refs": [
+        "wilson",
+        "multilevel"
+      ]
     }
   },
   "routes": {
