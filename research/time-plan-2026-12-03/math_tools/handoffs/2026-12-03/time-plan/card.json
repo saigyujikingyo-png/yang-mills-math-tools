@@ -1,0 +1,49 @@
+{
+  "title": "晚移同波的七边回拉、局部扫数与部分时间预测",
+  "kind": "Wilson 条件方差、同波时间成本、Hankel 行列式与 Toeplitz 前缀",
+  "assumes": "普通各向同性 SU(2) 时间真空，固定正 β、同一态，整片时间规 Markov、正转移与局部 DLR，D1>0。窗口另取 k 个正内部谱点且无 1 原子。前缀另用可积平稳正矩。",
+  "gives": "七边余项条件方差除同一 W 的 n 次根趋 1。旧信息可再加中央符号，固定 k 列统一。一次局部反热，固定 β 的额外组合扫数 o(n)。全表偏自协方差在 m²a_n 和 M²a_n 之间，读 k/n→θ 的前缀时根率 b^θ B^(1−θ)，b>0。",
+  "next_step": "核原作用双臂、延迟费用与首次越过前缀。用同一物理时间和分母检验 A_n/||Y||，保留真实 S 的正臂交叉。",
+  "skeptic": [
+    "指数率相同允许相对份额趋零。固定 β 扫数不控制独立样本量。",
+    "给定过去、完整热圆、平稳线性预测和物理投影各自计费。",
+    "Lean 只核有理标量。"
+  ],
+  "falsifiers": [
+    "无隙高斯原矩给一步相对损失 (16n+44)/((2n+7)(2n+9))。",
+    "等权 0 与 4/5 的谱只读一半时间，根率为 sqrt(2/5)。单正原子在第一片后可全消。"
+  ],
+  "open": "缺同一真实物理晚阶相对下端、稠密源和指定提取。无新 Wilson 链。",
+  "refs": [
+    "wilson",
+    "multilevel"
+  ],
+  "notes": [
+    "math_tools/handoffs/2026-12-03/time-plan/README.md",
+    "math_tools/handoffs/2026-12-03/time-plan/CUT.md",
+    "math_tools/handoffs/2026-12-03/time-plan/LIMITS.md",
+    "math_tools/handoffs/2026-12-03/time-plan/PREFIX.md",
+    "math_tools/handoffs/2026-12-03/time-plan/SCAN.md",
+    "math_tools/handoffs/2026-12-03/time-plan/SEVEN.md",
+    "math_tools/handoffs/2026-12-03/time-plan/WINDOW.md"
+  ],
+  "code": [
+    "math_tools/handoffs/2026-12-03/time-plan/TimePlan.lean",
+    "math_tools/handoffs/2026-12-03/time-plan/check.py",
+    "math_tools/handoffs/2026-12-03/time-plan/controls.json",
+    "math_tools/handoffs/2026-12-03/time-plan/controls.py",
+    "math_tools/handoffs/2026-12-03/time-plan/inputs.json",
+    "math_tools/handoffs/2026-12-03/time-plan/prefix.json",
+    "math_tools/handoffs/2026-12-03/time-plan/prefix.py",
+    "math_tools/handoffs/2026-12-03/time-plan/scan.json",
+    "math_tools/handoffs/2026-12-03/time-plan/scan.py",
+    "math_tools/handoffs/2026-12-03/time-plan/timeplan.json",
+    "math_tools/handoffs/2026-12-03/time-plan/timeplan.py",
+    "math_tools/handoffs/2026-12-03/time-plan/window.json",
+    "math_tools/handoffs/2026-12-03/time-plan/window.py"
+  ],
+  "reproduce": [
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-03/time-plan/check.py --lean",
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-03/time-plan/check.py --lean --upstream"
+  ]
+}
