@@ -1,0 +1,30 @@
+{
+  "title": "同一时间圆的有符号热修正",
+  "kind": "有限格推导及 208 个二态圆的有理复核",
+  "assumes": "普通 2n 圆，0<2s<n，同一两端波函数 F 有第四矩。全背景取 J，坏段算子代价配截断预测器。",
+  "gives": "热修正上端可由 Δ√M₄ 收紧到 Δ√(M₄−t²)，截断时改用 t/(1+Δ)。保留负投影项还可收紧。",
+  "next_step": "对同一个 F 测独立长臂 G、第四矩和传播范数，分别报告原周期损失与重标误差。",
+  "skeptic": [
+    "原圆上的 E|G|² 不等于传播范数 t。",
+    "绝对值恒定或相对第四矩集中均须另证。"
+  ],
+  "falsifiers": [
+    "二态 F=1/K 的传播损失为零，实际热项为正。"
+  ],
+  "reproduce": [
+    "python3 -B -m scalar.shear_circle_center"
+  ],
+  "open": "原 Wilson 真空的相对第四矩和无界物理尺度的统一估计。",
+  "notes": [
+    "scalar/shear_circle_center.md",
+    "math_tools/handoffs/2026-12-03/circle-center/README.md"
+  ],
+  "code": [
+    "scalar/shear_circle_center.py",
+    "math_tools/handoffs/2026-12-03/circle-center/shear_circle_center.json"
+  ],
+  "refs": [
+    "wilson",
+    "multilevel"
+  ]
+}
