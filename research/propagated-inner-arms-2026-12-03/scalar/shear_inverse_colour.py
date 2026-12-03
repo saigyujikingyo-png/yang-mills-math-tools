@@ -28,16 +28,36 @@ def bound(beta):
     L0=4*s/(3+12*beta)
     assert L>=L0>=t*t/27
     # Two marked edges determine a unique face. The first derivative is a signed staple sum.
-    N= min(24*t,72*t*t)+48*t*t+128*t**3+128*t**4
-    assert N<=216*t*t
+    assert beta>=2
+    Nraw=24*t+48*t*t+128*t**3+128*t**4
+    if beta<=3:
+        assert Nraw<=216*t*t
+    mu=1-Q(3,2)*t
+    radial=beta*mu/(beta+2)
+    xy=8*beta*(1-2*radial*mu+radial**2)+16*radial**2
+    z=16*beta*(1-mu**2)
+    assert xy==40-98/(beta+2) and z==48-36*t<=min(16*beta,48)
+    F=xy+z+48+128*t+128*t**2
+    N=F*t*t
+    assert (379-2*F)*(beta+2)*beta**2==(beta-2)*(107*beta**2+440*beta+256)
+    assert F<=Q(379,2) and N<=Nraw
+    general=2*xy+24+64*t+64*t*t
+    assert (104-general)*(beta+2)*beta**2==132*(beta-2)**2+336*(beta-2)+16
+    assert general<104
+    assert (486*beta**2*L-19)*(4+6*beta)*(3+12*beta)**2==18*(beta-2)*(384*beta**2+190*beta+19)
+    assert beta**2*L>=Q(19,486)
     x=L/N
+    assert x>=Q(19,92097) and x/(1+x)>=Q(19,92116)
+    raw=L/Nraw
     cs=[]
     for k in [0,1,2,4]:
         p=L*x**(2*k+1)/(1+x)
         cs.append([k,down(p,48)])
     return dict(beta=str(beta),degree_one_factor=str(C),cubic_parameter=str(lam),
                 Bz_floor_1em12=down(L),noise_upper=str(N),H2_over_noise_floor_1em12=down(x),
-                gaussian_floor_1em48=cs)
+                gaussian_floor_1em48=cs,radial_parameter=str(radial),scaled_noise_cap=str(F),
+                raw_multiaffine=dict(noise_upper=str(Nraw),H2_over_noise_floor_1em12=down(raw),
+                    gaussian_floor_1em48=[[k,down(L*raw**(2*k+1)/(1+raw),48)] for k in (0,1,2,4)]))
 
 def wick():
     # Hermite coefficients for U(3+6t-|U|^2)/2 on the axis e0.
@@ -76,6 +96,7 @@ def geometry():
             return (i,(sum(x)-x[i])%2)
         pairs=set()
         support={}
+        signed={}
         for x in product(range(L),repeat=3):
             for i,j in combinations(range(3),2):
                 F=face(x,i,j)
@@ -83,6 +104,7 @@ def geometry():
                 if j==2:
                     for e in F:
                         support[e]=support.get(e,0)+1
+                        signed[e]=signed.get(e,0)+(1 if i==0 else -1)
                     for a,b in combinations(F,2):
                         z=frozenset([a,b])
                         assert z not in pairs
@@ -90,6 +112,8 @@ def geometry():
             near=[(sh(x,i,t),2) for t in (-1,1) for i in (0,1)]
             assert len(set(near))==4 and all(color(e)!=color((x,2)) for e in near)
         assert sum(m*m for m in support.values())==24*L**3 and len(pairs)==12*L**3
+        assert len(signed)==3*L**3 and all(k==(2,-2,0)[e[1]] for e,k in signed.items())
+        assert sum(k*k for k in signed.values())==8*L**3
         out[L]=len(pairs)
     return out
 
@@ -127,8 +151,17 @@ def stress():
             assert (1+x)**k-1==sum(comb(k,j)*x**j for j in range(1,k+1))
             n+=1
     return n
+def staple_checks():
+    b=Q(32)
+    lo=8*b*(1-Q(3,2)/b)**2
+    assert lo==Q(3721,16)>216
+    for i in range(401):
+        bound(Q(2)+Q(i,10))
+    assert Q(379,6)<64 and Q(379,12)<32
+    return dict(signed_sums=[2,-2,0],raw_scaled_first_floor_beta32=str(lo),beta_checks=401,
+                face_lower="19/1458",face_upper=104,gate=379,gram_cap="379/2")
 if __name__=='__main__':
     print(json.dumps(dict(geometry=geometry(),wick=wick(),electric=electric(),scalar=stress(),
                           production=[bound(Q(b)) for b in ['2.299188','2.510363']],
-                          uniform_limit='beta>=2',uniform_conditional_ratio='1/5832',
-                          uniform_half_step='1/5833'),indent=2))
+                          staple=staple_checks(),uniform_limit='beta>=2',uniform_conditional_ratio='19/92097',
+                          uniform_half_step='19/92116'),indent=2))

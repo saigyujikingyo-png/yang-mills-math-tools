@@ -31,6 +31,12 @@ def measure(u):
     assert np.max(abs(avg(dot(gx,u[...,1,:])+dot(gy,u[...,2,:]))*np.sqrt(vol)/2-m))<3e-13
     total=avg(dot(gx,gx)+dot(gy,gy)+dot(g,g))
     trial_noise=total/beta+48/beta**2+128/beta**3+128/beta**4
+    lam=(beta-1.5)/(beta+2)
+    ax=gx-2*lam*u[...,1,:]
+    ay=gy+2*lam*u[...,2,:]
+    corrected=avg(dot(ax,ax)+dot(ay,ay)+dot(g,g))/beta+(48+16*lam**2)/beta**2+128/beta**3+128/beta**4
+    cross=avg(dot(x1+y1,z))
+    assert np.max(abs((corrected-trial_noise)*beta**2-(-8*lam*beta*cross+8*lam**2*(beta+2))))<2e-12
     plus,minus=staple(u,0,3)
     dM=np.roll(m,-1)-np.roll(m,1)
     H=dM*dM/2
@@ -44,7 +50,7 @@ def measure(u):
         return np.exp(-x*x/2)/np.sqrt(2*np.pi)
     out=np.stack([H,trial_noise,total,dM*(p-q)/2,dM*(a-b)/2,
                   1+(p-q)**2/2,1-a*b,(p-q)*(a-b)/2+phi(p)+phi(q),
-                  (p-q)**2/2,(a-b)**2/2,(p-q)*(a-b)/2],axis=1)
+                  (p-q)**2/2,(a-b)**2/2,(p-q)*(a-b)/2,corrected],axis=1)
     return out
 def main():
     sha=hashlib.sha256()
@@ -81,7 +87,7 @@ def main():
         assert np.linalg.det(cost)>0 and 0<=sol@j<=mean[0]+1e-12
         checks[name]=dict(linear=rnd(j[0]**2/a),threshold=rnd(j[1]**2/b),
                           combination=rnd(sol@j),fitted=rnd(sol))
-    print(json.dumps(dict(sha256=sha.hexdigest(),columns='H2 N first Jlin Jsign Clin Csign Ccross rawlin rawsign rawcross'.split(),
+    print(json.dumps(dict(sha256=sha.hexdigest(),columns='H2 N first Jlin Jsign Clin Csign Ccross rawlin rawsign rawcross N_radial'.split(),
                           mean=rnd(mean),chain_se=rnd(results.std(axis=0,ddof=1)/np.sqrt(8)),
                           chains=rnd(results),descriptive_only=checks),indent=2))
 if __name__=='__main__':

@@ -18,8 +18,8 @@ if __name__=='__main__':
     if '--lean' in sys.argv:
         src=(base/'Inverse.lean').read_text()
         names=re.findall(r'^theorem (\w+)',src,re.M)
-        assert len(names)==15
+        assert len(names)==23
         src+=''.join('\n#print axioms InverseColour.'+x for x in names)+'\n'
         audit=sp.check_output(['lean','-DwarningAsError=true','--stdin'],input=src,text=True,cwd=root/'math_tools/lean')
         assert 'sorryAx' not in audit and all('InverseColour.'+x in audit for x in names)
-        print('15 Lean scalar identities OK')
+        print('23 Lean scalar identities OK')
