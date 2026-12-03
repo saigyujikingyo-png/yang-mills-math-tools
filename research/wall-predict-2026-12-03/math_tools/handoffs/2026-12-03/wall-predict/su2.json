@@ -1,0 +1,28 @@
+{
+  "checks": [
+    "basis",
+    "gauge",
+    "Haar",
+    "cost",
+    "single J"
+  ],
+  "max_errors": [
+    7.771561172376096e-16,
+    1.7763568394002505e-15,
+    1.3322676295501878e-15,
+    2.220446049250313e-15,
+    2.220446049250313e-15
+  ],
+  "single_columns": 48,
+  "preferred_cost_tests": 288,
+  "two_bond": 48,
+  "negative": 22,
+  "strict_loss_from_absolute": 42,
+  "example": {
+    "beta": 2.299188,
+    "trial": 2,
+    "signed": -0.717441739477137,
+    "unsigned": 0.7382293170984893,
+    "quarter": -0.422865679377597
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "title": "原核有符号交换、双端局部墙预测与同态四阶矩",
+  "kind": "Wilson 时间真空、固定端点交换链、预测差、三向同帧复算",
+  "assumes": "严格正原核、给定外部后的独立定端桥。指数估计还要求 757b7b76 的空间周期、取向压力和曲墙规范比较，充分大 β、n≥24。真实局部预测按正确的外部边缘取条件平均。",
+  "gives": "固定两端后至多一键优配率低于一半。双桥非负下界允许任意正确外部耦合。真局部预测及同态四阶协方差可免端点费，自由 Haar 预测的有界词误差降至 4p。多墙局部预测差 D/N≤t(1−t) 可反解加权墙方差。 式 (11) 允许同一平衡原场出发的两支独立有限更新，给保留符号与试词平方成本的下界。",
+  "next_step": "同一平滑态和同一物理 h 上，固定两张平移墙，在同一帧用两份独立无偏预测读交叉差，或直接用真实定端桥的非负半差。对照两次内流与同态等时四阶矩。",
+  "skeptic": [
+    "无序条件下的键独立要求开放两种末端配对。定端后有奇偶约束。",
+    "外部完全共享时可以测式 (6) 的桥方差，式 (5) 的误差需要给定局部墙的独立外部。自由 Haar 权仍须端点费用。",
+    "旧外链上三向重放只作描述。真实四阶矩、生产点压力起效和连续极限的墙下端尚未支付。"
+  ],
+  "falsifiers": [
+    "四键定端例的末键优配率仅 305/872。六面真实原核加四点中间求和的带符号值可为 −.71744，提前取绝对值后为 .73823。",
+    "相关外部例的局部真均值 5051/47199 与自由端均值 35/4692 不同。",
+    "两张墙都能完整读取慢变量时，预测差为零，释放单元可同时完全重抽。"
+  ],
+  "reproduce": [
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-03/wall-predict/check.py --lean",
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-03/wall-predict/check.py --sources math_tools/handoffs/2026-12-03 --lean"
+  ],
+  "open": "同一无界传播族上 D/||z||² 至少为 n/d 量级，或其他等强的实际墙方差下界。",
+  "notes": [
+    "math_tools/handoffs/2026-12-03/wall-predict/README.md",
+    "math_tools/handoffs/2026-12-03/wall-predict/PROOF.md",
+    "math_tools/handoffs/2026-12-03/wall-predict/MEASURE.md"
+  ],
+  "code": [
+    "math_tools/handoffs/2026-12-03/wall-predict/predict.py",
+    "math_tools/handoffs/2026-12-03/wall-predict/exchange.py",
+    "math_tools/handoffs/2026-12-03/wall-predict/su2.py",
+    "math_tools/handoffs/2026-12-03/wall-predict/axes.py",
+    "math_tools/handoffs/2026-12-03/wall-predict/fractions_audit.py",
+    "math_tools/handoffs/2026-12-03/wall-predict/check.py",
+    "math_tools/handoffs/2026-12-03/wall-predict/Wall.lean",
+    "math_tools/handoffs/2026-12-03/wall-predict/predict.json",
+    "math_tools/handoffs/2026-12-03/wall-predict/exchange.json",
+    "math_tools/handoffs/2026-12-03/wall-predict/su2.json",
+    "math_tools/handoffs/2026-12-03/wall-predict/axes.json",
+    "math_tools/handoffs/2026-12-03/wall-predict/fractions_audit.json",
+    "math_tools/handoffs/2026-12-03/wall-predict/axis_chains.npz",
+    "math_tools/handoffs/2026-12-03/wall-predict/contrast_chains.npz"
+  ],
+  "refs": [
+    "wilson",
+    "multilevel"
+  ]
+}

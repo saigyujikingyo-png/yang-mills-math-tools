@@ -1,0 +1,77 @@
+{
+  "rates": {
+    "columns": [
+      {
+        "r": 1,
+        "w": 450,
+        "margin_1e12_floor": 4670112223,
+        "intercept": "8/125",
+        "rate": "467/100000"
+      },
+      {
+        "r": 2,
+        "w": 500,
+        "margin_1e12_floor": 4456044208,
+        "intercept": "3/50",
+        "rate": "89/20000"
+      },
+      {
+        "r": 4,
+        "w": 600,
+        "margin_1e12_floor": 4098347130,
+        "intercept": "1/20",
+        "rate": "409/100000"
+      }
+    ],
+    "cube_after_one_extra_drop": 52080,
+    "cube_slope": 10960
+  },
+  "signed": {
+    "endpoint_pairs": 36,
+    "negative": 6,
+    "wrong_absolute": 7,
+    "negative_paths": 45,
+    "example": {
+      "endpoints": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          2
+        ]
+      ],
+      "signed": "-336073/2228027",
+      "unsigned": "368857/2228027"
+    }
+  },
+  "parity": {
+    "rows": 1250,
+    "one_bad": 316,
+    "example": {
+      "t": [
+        "-4/5",
+        "-4/5",
+        "-4/5",
+        "-1/4"
+      ],
+      "p": -1,
+      "bad_index": 3,
+      "preferred_probability": "305/872"
+    }
+  },
+  "correlated_exterior": {
+    "true_predictor": "5051/47199",
+    "free_predictor": "35/4692",
+    "variance": "17314450644313423/137832937189295040",
+    "conditional_budget": "32502001394085206172640644590808617469398427732685448980904543599/79085624850966208292707420859862921275156355401839958732582883600",
+    "bridge_pairs": 256
+  },
+  "contrast": {
+    "tests": 162,
+    "independent_wall_example": "D/W=1/4, B/W=1/2",
+    "blind_example": "Both retained walls reveal f: D=B=0 regardless of released mixing."
+  },
+  "posterior_tests": 256
+}

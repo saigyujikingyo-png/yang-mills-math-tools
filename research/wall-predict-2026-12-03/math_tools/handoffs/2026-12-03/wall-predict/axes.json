@@ -1,0 +1,171 @@
+{
+  "a": {
+    "A": [
+      {
+        "mean": 1.664000667849808e-05,
+        "chain_se": 1.094236232534241e-08
+      },
+      {
+        "mean": 1.875688749732805e-07,
+        "chain_se": 8.723039201430108e-09
+      },
+      {
+        "mean": 9.477689105850198e-09,
+        "chain_se": 7.3591851836641e-09
+      },
+      {
+        "mean": -5.5918824750258766e-09,
+        "chain_se": 8.064755516493678e-09
+      },
+      {
+        "mean": -1.0293009478965687e-09,
+        "chain_se": 8.33464774735439e-09
+      }
+    ],
+    "gain": {
+      "mean": 1.759926057594377e-09,
+      "chain_se": 1.6676521342807416e-08
+    },
+    "trace_only": {
+      "mean": 2.0541163344495277e-07,
+      "chain_se": 5.476795510601935e-08
+    },
+    "gain_minus_trace": {
+      "mean": -2.0365170738735836e-07,
+      "chain_se": 5.359362092927689e-08
+    },
+    "cost27": {
+      "variance": 2.7810636409711133e-16,
+      "diagonal_cost": 9.058087344642665e-16,
+      "off_diagonal_cost": -6.277023703671551e-16,
+      "se_ratio_to_false_independence": 0.5540988024544298
+    }
+  },
+  "4a": {
+    "4": {
+      "W": {
+        "mean": 0.00015240969392691145,
+        "chain_se": 6.979945454471404e-05
+      },
+      "equal": {
+        "averaged_squares": {
+          "mean": 1.495102504532397e-05,
+          "chain_se": 2.3256646566537054e-05
+        },
+        "trace": {
+          "mean": 3.900995857807234e-05,
+          "chain_se": 3.140709509226973e-05
+        },
+        "trace_minus_average": {
+          "mean": 2.405893353274836e-05,
+          "chain_se": 1.5542888978852247e-05
+        },
+        "threshold": 49.36,
+        "paired_tangent": {
+          "mean": -1.3940036546878458e-05,
+          "chain_se": 2.3185127044638555e-05
+        },
+        "full_cost": {
+          "variance": 5.375501160760301e-10,
+          "diagonal_cost": 2.1470513728032262e-10,
+          "off_diagonal_cost": 3.228449787957075e-10,
+          "se_ratio_to_false_independence": 1.5822979375269877
+        }
+      },
+      "delayed": {
+        "averaged_squares": {
+          "mean": 8.69038759047741e-06,
+          "chain_se": 1.9025691070418008e-05
+        },
+        "trace": {
+          "mean": 7.826439644596933e-06,
+          "chain_se": 2.651917662168621e-05
+        },
+        "trace_minus_average": {
+          "mean": -8.639479458804759e-07,
+          "chain_se": 1.5716673266239234e-05
+        },
+        "threshold": 5.63,
+        "paired_tangent": {
+          "mean": -8.575074275116267e-06,
+          "chain_se": 1.9046179371407345e-05
+        },
+        "full_cost": {
+          "variance": 3.627569486478227e-10,
+          "diagonal_cost": 1.9665461258231588e-10,
+          "off_diagonal_cost": 1.6610233606550682e-10,
+          "se_ratio_to_false_independence": 1.358175216648048
+        }
+      },
+      "equal_minus_delayed": {
+        "mean": 6.260637454846565e-06,
+        "chain_se": 3.0148344056333872e-05
+      }
+    },
+    "6": {
+      "W": {
+        "mean": 0.00010796268046055088,
+        "chain_se": 8.346036715284352e-05
+      },
+      "equal": {
+        "averaged_squares": {
+          "mean": -2.588978897248876e-05,
+          "chain_se": 2.7113611081819084e-05
+        },
+        "trace": {
+          "mean": -3.273206273612418e-05,
+          "chain_se": 3.382095744791117e-05
+        },
+        "trace_minus_average": {
+          "mean": -6.842273763635416e-06,
+          "chain_se": 1.4717407470766357e-05
+        },
+        "threshold": 108.71,
+        "paired_tangent": {
+          "mean": 2.7150013571063712e-05,
+          "chain_se": 2.742788156935126e-05
+        },
+        "full_cost": {
+          "variance": 7.522886873823585e-10,
+          "diagonal_cost": 2.697108846225002e-10,
+          "off_diagonal_cost": 4.825778027598583e-10,
+          "se_ratio_to_false_independence": 1.6701021258183537
+        }
+      },
+      "delayed": {
+        "averaged_squares": {
+          "mean": 4.355387320447099e-06,
+          "chain_se": 2.1795190274062074e-05
+        },
+        "trace": {
+          "mean": 6.268855730729144e-06,
+          "chain_se": 2.7293367349143184e-05
+        },
+        "trace_minus_average": {
+          "mean": 1.913468410282043e-06,
+          "chain_se": 1.7819916295711906e-05
+        },
+        "threshold": 11.13,
+        "paired_tangent": {
+          "mean": -4.2263623937421924e-06,
+          "chain_se": 2.1831430598820592e-05
+        },
+        "full_cost": {
+          "variance": 4.766113619911199e-10,
+          "diagonal_cost": 2.4932225063013287e-10,
+          "off_diagonal_cost": 2.2728911136098706e-10,
+          "se_ratio_to_false_independence": 1.3826163120300867
+        }
+      },
+      "equal_minus_delayed": {
+        "mean": -3.024517629293586e-05,
+        "chain_se": 3.176284827891839e-05
+      }
+    }
+  },
+  "max_frame_trace_errors": [
+    6.245004513516506e-17,
+    1.6653345369377348e-16
+  ],
+  "status": "Paired descriptive replay. M0 and M4 only have population upper estimators."
+}
