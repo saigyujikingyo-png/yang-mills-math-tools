@@ -1,0 +1,15 @@
+{
+  "target": "Isotropic SU(2) Wilson beta=2.299188, spatial sides 4 and 6 separately, 288 time slices, h=4a d=1. Same vacuum v=E[F_0|X_0], w=(I-P^4)v, z2=P^8 v-u w, u=<P^8v,w>/||w||^2. Target the x-colour field-dependent D(Pz2) via the plaquette Haar divergence. Pv is a separate early diagnostic.",
+  "schedule": {
+    "chains": 36,
+    "frames": 64,
+    "warmup": 432,
+    "stride": 6,
+    "draws": 4,
+    "outer": 681457209631007,
+    "inner": 293831461204793
+  },
+  "schema": "17 columns. W_0,W_2,...,W_22 = <v,P^k v>, r1,r5,r9 = <P^j v,S>, C=E sum S_e^2 times inverse field rate, saving=constant-rate cost minus C. Raw all time origins and cuts every 16 with offset (chain+frame)%16. Both transverse parities and three rotations of the x colour, acting on the first direction i of the shear i-j. Combine raw 7/8 and layered 1/8 per frame. Force costs are raw for both.",
+  "separation": "Only pair F_(j) with past force and -F_(-j-2) with future force. Given all cuts, each inner slab uses a separate stream and its original stationary draw. C uses both original neighbours, never a product of the arm and same-side conditional force. Hit probability for common direction coin is .2402907280+.019 max(0,||H_sp||^2-1/64-1e-9). No second count for ordinary wall or time square.",
+  "inference": "For each box separately, one working event. Reuse same-box .015 one-sided heat-purity event once. Each of 12 W intervals two-sided .0015, each of three response intervals two-sided .004, upper C .003, lower saving .002. Whole-chain Student intervals. Thermal envelope (s^floor((288-26)/N)+s^floor(288/N)) times a bound plus 1e-10 per primitive, (N,s)=(8,.43),(6,.27). Bounds 36V,6V(3+6 beta),2(3+6 beta)^2/.2402907280. Use simultaneous (u,r1,r5,r9) interval projection. Report both the lower for D and two-step loss it pays, while field, plain wall and time remainder remain separate. No old variance intervals pooled."
+}

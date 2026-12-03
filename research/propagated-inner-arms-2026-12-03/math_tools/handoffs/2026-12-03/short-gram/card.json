@@ -1,0 +1,30 @@
+{
+  "title": "短时剪切波的正配对与相同刷新 Gram 反例",
+  "kind": "谱不等式、两盒既有统计事件和正可逆乘积链的有理检验",
+  "assumes": "h=4a，固定同一 v 和 z₂。x=P² 有支撑上端 b<1，A=I−P²，0≤D≤A。两盒各用自己的工作事件。",
+  "gives": "f=Pz₂，g=P³v 时 A(f,g)≥kN。两盒可取 k=.70586、1.66570。7k²N−8A(g)+7D(g)≥0 足以给 2D(f)≥N/4。",
+  "next_step": "先查 A(g)≤7k²N 是否有可能。保留同一组的 D(f,g) 和完整分母，双端均值差用独立内臂交乘。",
+  "skeptic": [
+    "A 正配对不强制 D 有同一符号。",
+    "投影常数依赖谱支撑。模型落入旧区间是回溯检查。"
+  ],
+  "falsifiers": [
+    "两套墙上 Pv、P³v 的无限列和四步刷新 Gram 可同时相等，目标仍在四分之一两侧。后一对分母极小。"
+  ],
+  "reproduce": [
+    "OPENBLAS_NUM_THREADS=1 python3 -B -m scalar.shear_short_gram"
+  ],
+  "open": "原 Wilson 的同态短波与交叉读数、细化及扩盒统一相对下界。",
+  "notes": [
+    "scalar/shear_short_gram.md",
+    "math_tools/handoffs/2026-12-03/short-gram/README.md"
+  ],
+  "code": [
+    "scalar/shear_short_gram.py",
+    "math_tools/handoffs/2026-12-03/short-gram/shear_short_gram.json"
+  ],
+  "refs": [
+    "wilson",
+    "multilevel"
+  ]
+}
