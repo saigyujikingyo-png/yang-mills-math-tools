@@ -1,0 +1,9 @@
+{
+  "source": "r1 = P^4 (P^4 v -(M+R)/64) at h=4a, beta=2.299188, d=1. Two independent boxes, periodic time 288. Keep the corrected 7b62ed15 baseline.",
+  "rulers": "For each selected x link use the two xz magnetic staples g, p=U.g, and the primitive with derivative (p/2)^k, k=0..4. Keep the single-link tangential Laplacian term. Translate y+z parity and rotate x and y, with the shear sign, for variance reduction. Each of the four separate colours is equivalent to the same x-even target. Costs average their separate singleton squares.",
+  "split": "32 new training chains and 96 disjoint retained chains per box. 96 measured frames after 320 sweeps, stride 5, all 288 origins; alternately cold and Haar hot.",
+  "seed": "92716648372617+1000000007*side+1000003*chain for training; 283477727111917+1000000007*side+1000003*chain for retention.",
+  "fit": "For each volume separately, combine the five signed opposite-arm response rows by solving (Sigma+.04*diag(Sigma))w=training mean; Sigma is their whole-chain sample covariance. Normalize by the L1 sum and round to signed multiples of 1/256, then divide by the L1 sum of the integer coefficients. Freeze these integer rulers before opening retained chains.",
+  "endpoints": "On retained data take the one-sided lower endpoint of the signed response and the one-sided upper endpoint of the positive score cost, each at .01/2, with 95 degrees of freedom. Use the squared positive lower response divided by the upper cost for B_x(r1). For the disjoint validation of r1 this is a separate .01 working event plus the same .015 time-purity charge per box. No direction or sign reselection. No norm assumption or division by an estimated r1 norm.",
+  "diagnostic": "Record the full five-dimensional means for later independent training. The finite word family does not bound the unobserved part of the response."
+}
