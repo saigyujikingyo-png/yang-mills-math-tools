@@ -1,0 +1,51 @@
+{
+  "title": "同一最弱时间组合的局部成本与空间带宽",
+  "kind": "Wilson 原回拉、辅助高斯墙、空间平移与时间差预测",
+  "assumes": "普通 SU(2) 时间真空，正转移与条件独立。面成本另需 β≥2、偶空间周期至少四或相应无限格。空间上端采用无限格三轴联合锥。物理版另需有限平移表和两时距差匹配、正权标签稠密及相覆盖。",
+  "gives": "时间鞅差一次并列两行，反射臂交乘降低整片成本。高斯墙两端平均的逐边和及整块分母可取 1767/23、2043/23。受限试词的三轴带宽上端与管长无关。真实高斯单边和至多 180k η_m^(1/4) D_m。原块按跨组面数分割。物理时间差的固定宽度门槛为 π c²/(2b²)。",
+  "next_step": "核八路径交叉、后验 Hessian 和物理差分母。按同一最弱列分开验收增长空间带、四角命中尾和两臂整片投影。",
+  "skeptic": [
+    "整片创新的额外收益不保证原局部条件方差。高斯噪声须共用，逐边和不能当作整块。",
+    "广义最弱向量须固定，有限真空和同长热圆分开。",
+    "Lean 只核标量算术，真实物理正行未付。"
+  ],
+  "falsifiers": [
+    "有理核对照中逐层原 D 与整管次序可以反转。",
+    "谱锥模型三格读数消失，宽度正比时间尺度的空间盒仍能支付四成。"
+  ],
+  "open": "无新增 Wilson 采样，未证明原格提取下的晚时共同正比例。",
+  "refs": [
+    "wilson",
+    "multilevel"
+  ],
+  "notes": [
+    "math_tools/handoffs/2026-12-03/current-band/README.md",
+    "math_tools/handoffs/2026-12-03/current-band/BAND.md",
+    "math_tools/handoffs/2026-12-03/current-band/GRAM.md",
+    "math_tools/handoffs/2026-12-03/current-band/NOISE.md",
+    "math_tools/handoffs/2026-12-03/current-band/ORIGINAL.md",
+    "math_tools/handoffs/2026-12-03/current-band/PHYSICAL.md",
+    "math_tools/handoffs/2026-12-03/current-band/WALL.md"
+  ],
+  "code": [
+    "math_tools/handoffs/2026-12-03/current-band/CurrentBand.lean",
+    "math_tools/handoffs/2026-12-03/current-band/band.json",
+    "math_tools/handoffs/2026-12-03/current-band/band.py",
+    "math_tools/handoffs/2026-12-03/current-band/bounds.json",
+    "math_tools/handoffs/2026-12-03/current-band/bounds.py",
+    "math_tools/handoffs/2026-12-03/current-band/check.py",
+    "math_tools/handoffs/2026-12-03/current-band/geometry.json",
+    "math_tools/handoffs/2026-12-03/current-band/geometry.py",
+    "math_tools/handoffs/2026-12-03/current-band/gram.json",
+    "math_tools/handoffs/2026-12-03/current-band/gram.py",
+    "math_tools/handoffs/2026-12-03/current-band/inputs.json",
+    "math_tools/handoffs/2026-12-03/current-band/noise.json",
+    "math_tools/handoffs/2026-12-03/current-band/noise.py",
+    "math_tools/handoffs/2026-12-03/current-band/physical.json",
+    "math_tools/handoffs/2026-12-03/current-band/physical.py"
+  ],
+  "reproduce": [
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-03/current-band/check.py --lean",
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-03/current-band/check.py --lean --upstream"
+  ]
+}
