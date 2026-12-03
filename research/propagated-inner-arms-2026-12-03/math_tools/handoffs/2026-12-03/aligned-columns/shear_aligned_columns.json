@@ -1,0 +1,60 @@
+{
+  "bare": {
+    "bivector_states": 4096,
+    "bounds": {
+      "2.299188": {
+        "full_color_floor_1e12": 4394985547,
+        "nearest_pins": 6,
+        "unpropagated": true
+      },
+      "2.510363": {
+        "full_color_floor_1e12": 4141713085,
+        "nearest_pins": 6,
+        "unpropagated": true
+      }
+    },
+    "second_moment": "9"
+  },
+  "caps": {
+    "b_at_20000": 79,
+    "good_refresh": "2/3",
+    "lower_if_field_only": "0.05073196",
+    "retained_one": "480795981/500000000",
+    "retained_pair": "738021/800000",
+    "tested_m": 512
+  },
+  "controls": {
+    "sparse_blind_control": {
+      "1024": {
+        "active_order": 1024,
+        "aligned_score": "0",
+        "fail_each": "1/1024",
+        "shifted_millionths": 999999,
+        "uniform_millionths": 632300
+      },
+      "2": {
+        "active_order": 2,
+        "aligned_score": "0",
+        "fail_each": "1/2",
+        "shifted_millionths": 888888,
+        "uniform_millionths": 750000
+      },
+      "64": {
+        "active_order": 64,
+        "aligned_score": "0",
+        "fail_each": "1/64",
+        "shifted_millionths": 999999,
+        "uniform_millionths": 635013
+      },
+      "8": {
+        "active_order": 8,
+        "aligned_score": "0",
+        "fail_each": "1/8",
+        "shifted_millionths": 999847,
+        "uniform_millionths": 656391
+      }
+    },
+    "uniform_overclaim_rejected": true,
+    "varying_noncommuting_grams": 243
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "title": "对齐列的固定刷新与六钉外积",
+  "kind": "有限空间真空的原作用比较，另有两档等时裸磁面证书",
+  "assumes": "原各向同性 SU(2) Wilson。整墙每个空间面只含至多一条选边。合格窗显式充分条件 β≥20000。等时六钉比较另用横向偶周期且各周期至少四。",
+  "gives": "合格列以 2/3 刷新，中央热浴保留至少 91% 整列响应，8d 倍读数下控物理损失。裸 M 的普通整色方差在两档分别大于 .004394985547、.004141713085。",
+  "next_step": "用原真空波函数和独立内臂测同分母的热浴半差。优先控制不合格活跃列上的质量损失，并缩小合格窗常数。",
+  "skeptic": [
+    "生产耦合不能使用 β≥20000 的门槛。",
+    "合格列的数量不能替代其谱响应。",
+    "完整桥与单片测量分别计费。"
+  ],
+  "falsifiers": [
+    "稀有失败块的符号乘积具有总方差一且在合格列上完全不可见。",
+    "把合格时间的常数用于整段，在非对易 Gram 测试上可失败。"
+  ],
+  "reproduce": [
+    "python3 -B -m scalar.shear_aligned_columns"
+  ],
+  "open": "同一物理态、所有晚阶及细化扩盒的共同正下界与全谱覆盖。",
+  "notes": [
+    "scalar/shear_aligned_columns.md",
+    "math_tools/handoffs/2026-12-03/aligned-columns/README.md"
+  ],
+  "code": [
+    "scalar/shear_aligned_columns.py",
+    "math_tools/handoffs/2026-12-03/aligned-columns/shear_aligned_columns.json"
+  ],
+  "refs": [
+    "wilson",
+    "multilevel"
+  ]
+}
