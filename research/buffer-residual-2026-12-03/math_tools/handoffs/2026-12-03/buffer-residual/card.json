@@ -1,0 +1,53 @@
+{
+  "title": "同源两步残差与任意次数的单层预测上限",
+  "kind": "原 Wilson 反射与谱测度比较、有限带上端、双端导数和同源新外链验收",
+  "assumes": "四维普通 SU(2) Wilson，偶周期至少四。单层推论沿用 face-tower 的紧性、上下端及固定源次数，首段时距为正。窄带要求目标反射奇且无同轴常数项。新链沿用本盒旧纯度、平衡及整链工作模型。",
+  "gives": "允许单个 y 间隙的任意反射偶函数先联合预测再作两格差，早段仍留正份额。任意宽 w 对称空间带的总解释率及旧残差新增率至多 L/floor(L/w) 乘 sqrt(1−c₊²)。原裸幂在增长电截断阶 N≥256β 下有 Cⱼ exp(14β−N) 余项。新 6³×132 法向零频保留 p,Pp 后，等时二次词对 P²p 残差的工作下端 .1898501049%。",
+  "next_step": "固定物理缓冲和同一源，保留新旧全交叉。先取 Pⁿp、Pⁿg 对 P²ⁿp 的六个配对，同时付归一位移差。分离物理带增长、源次数增长和预测次数增长。",
+  "skeptic": [
+    "频率正锥要求先在一张间隙上取反射偶函数，再作两格差。若两层一起取非线性，应使用窄带界。",
+    "紧性条件控制的是实际目标归一后的物理动量，不能从绝对误差或原场分子趋零推出。",
+    "旧普通纯度梯未重跑。新旧两事件分列，未把固定格步当成固定物理时距。"
+  ],
+  "falsifiers": [
+    "三频有理例通过全部两点比较仍被三点有符号行排除。误换双端反热的导数坐标会错过六个显式对照。",
+    "缓冲后的新增列 Pg 两项均未检出。等时 g 在两个旧空间中响应异号，不能混用。"
+  ],
+  "open": "尚无生产点归一空间紧性、固定物理缓冲下传播词的共同正回收率、任意源次数或稠密真空的统一谱隙。",
+  "refs": [
+    "wilson",
+    "multilevel"
+  ],
+  "notes": [
+    "math_tools/handoffs/2026-12-03/buffer-residual/README.md",
+    "math_tools/handoffs/2026-12-03/buffer-residual/AUDIT.md",
+    "math_tools/handoffs/2026-12-03/buffer-residual/CUTOFF.md",
+    "math_tools/handoffs/2026-12-03/buffer-residual/DATA.md",
+    "math_tools/handoffs/2026-12-03/buffer-residual/DUAL.md",
+    "math_tools/handoffs/2026-12-03/buffer-residual/PLAN.md",
+    "math_tools/handoffs/2026-12-03/buffer-residual/SLAB.md",
+    "math_tools/handoffs/2026-12-03/buffer-residual/UNBOUNDED.md"
+  ],
+  "code": [
+    "math_tools/handoffs/2026-12-03/buffer-residual/BufferResidual.lean",
+    "math_tools/handoffs/2026-12-03/buffer-residual/algebra.json",
+    "math_tools/handoffs/2026-12-03/buffer-residual/algebra.py",
+    "math_tools/handoffs/2026-12-03/buffer-residual/check.py",
+    "math_tools/handoffs/2026-12-03/buffer-residual/dual.json",
+    "math_tools/handoffs/2026-12-03/buffer-residual/dual.py",
+    "math_tools/handoffs/2026-12-03/buffer-residual/fresh.py",
+    "math_tools/handoffs/2026-12-03/buffer-residual/fresh6.npz",
+    "math_tools/handoffs/2026-12-03/buffer-residual/frozen.sha256",
+    "math_tools/handoffs/2026-12-03/buffer-residual/inputs.json",
+    "math_tools/handoffs/2026-12-03/buffer-residual/measure.json",
+    "math_tools/handoffs/2026-12-03/buffer-residual/measure.py",
+    "math_tools/handoffs/2026-12-03/buffer-residual/position.json",
+    "math_tools/handoffs/2026-12-03/buffer-residual/position.py",
+    "math_tools/handoffs/2026-12-03/buffer-residual/previous.json",
+    "math_tools/handoffs/2026-12-03/buffer-residual/previous.py"
+  ],
+  "reproduce": [
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-03/buffer-residual/check.py --lean --fixture",
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-03/buffer-residual/check.py --replay --jobs 3"
+  ]
+}
