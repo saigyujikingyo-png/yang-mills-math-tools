@@ -1,0 +1,32 @@
+{
+  "title": "Wilson 相邻列的一步相关与四点筛选",
+  "kind": "无限时间、有限空间原作用上界，条件阶数的必要检验",
+  "assumes": "整墙每个空间面至多含一条选中边。真空归一 P，f=P^d z，同一非零分母。低阶消失另用 field-order 的格族条件。",
+  "gives": "一步相关损失至少 exp(−46) β^(−6) exp(−3β/2)。中间阶上截断的指数由 2 降到 3/2。四角差读实际刷新，成对保留交叉给 w_I t^k。",
+  "next_step": "独立复核外端先验的真空适用性。按同一方向币重抽与成对保留，给波函数配置独立内臂，先算齐次差。",
+  "skeptic": [
+    "两档生产耦合仍由旧项控制。",
+    "中间阶下端以刷新单独达到四分之一为条件。",
+    "回绕热弧和时间余项分别计费。"
+  ],
+  "falsifiers": [
+    "对称两原子先验阻止在任意端权类中进一步降低指数。",
+    "指定格族成对保留量下极限低于 .02430 可排除刷新单独支付四分之一。"
+  ],
+  "reproduce": [
+    "OPENBLAS_NUM_THREADS=1 python3 -B -m scalar.shear_prior_step"
+  ],
+  "open": "真实中间阶的正下界、全阶同一物理源与指定相的覆盖。",
+  "notes": [
+    "scalar/shear_prior_step.md",
+    "math_tools/handoffs/2026-12-03/prior-step/README.md"
+  ],
+  "code": [
+    "scalar/shear_prior_step.py",
+    "math_tools/handoffs/2026-12-03/prior-step/shear_prior_step.json"
+  ],
+  "refs": [
+    "wilson",
+    "multilevel"
+  ]
+}

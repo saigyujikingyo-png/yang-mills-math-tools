@@ -1,0 +1,37 @@
+{
+  "noncommuting_cases": 52,
+  "alternating_cases": 55,
+  "universal": {
+    "cap": 0.241519343534,
+    "necessary_middle": ">0.008480656466 minus the vanishing low tail",
+    "exact": "coth(1)/(2e)"
+  },
+  "beta": {
+    "2.299188": {
+      "d_one": {
+        "first": 91,
+        "cap": 0.249049959801,
+        "preceding_formula_lower": 0.2507203269
+      },
+      "all_d": {
+        "first": 94,
+        "cap": 0.2491843476,
+        "preceding_formula_lower": 0.2507525297
+      },
+      "universal_K": 100
+    },
+    "2.510363": {
+      "d_one": {
+        "first": 138,
+        "cap": 0.249949699102,
+        "preceding_formula_lower": 0.2510559579
+      },
+      "all_d": {
+        "first": 143,
+        "cap": 0.249595206366,
+        "preceding_formula_lower": 0.2506257177
+      },
+      "universal_K": 152
+    }
+  }
+}
