@@ -1,0 +1,36 @@
+{
+  "title": "高斯中点分箱的相对损失和真实长距谱比较",
+  "kind": "有限空间时间真空定理、有限非对易反例、第 265 阶段旧档复算",
+  "assumes": "SU(2) Wilson 正电耦合。每一步用独立共同 Haar 标架和独立噪声。分箱覆盖全部坐标及尾区。原场传播与标签链的幂分别计算。",
+  "gives": "原转移 P 与分箱 Q 满足 0≤P−Q≤ε(I−P)。保留中间 n−1 个真实步时，等谱正压缩误差≤ε/n。相邻三片构造的辅助链逐幂误差≤ε/√(1+ε)。 第 265 阶段热圆可另以球面小箱的联合直方图乘显式因子下控真实纯度。",
+  "next_step": "把同一源的标签平方和按逐块揭示拆开，优先控制尚未读入的空间块对长距配对的贡献。",
+  "skeptic": [
+    "标签数随体积增长。单词或少量标签通过只给所选子空间的读数。",
+    "有限周期补弧会破坏给定中点的独立性。原标签链不得直接替代真实多步联合律。"
+  ],
+  "falsifiers": [
+    "四个有理模型均在第 16 步出现原幂减分箱幂的不定方向。",
+    "把所有标签合成一个能把任意慢的二态链误报为无慢模。"
+  ],
+  "reproduce": [
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-03/midpoint-cells/check.py --lean"
+  ],
+  "open": "在指定相的原始 Wilson 细化和扩盒序列上，证明同一物理时距的标签算子收缩，或稠密局域词的完整预测平方和有共同指数上界。",
+  "notes": [
+    "scalar/shear_midpoint_cells.md",
+    "math_tools/handoffs/2026-12-03/midpoint-cells/README.md",
+    "scalar/shear_gaussian_innovation.md",
+    "scalar/mixed_paired_spatial_clipped_probe.md"
+  ],
+  "code": [
+    "scalar/shear_midpoint_cells.py",
+    "math_tools/handoffs/2026-12-03/midpoint-cells/check.py",
+    "math_tools/handoffs/2026-12-03/midpoint-cells/Cells.lean",
+    "math_tools/handoffs/2026-12-03/midpoint-cells/report.json",
+    "scalar/mixed_paired_spatial_clipped_probe_data/results.json"
+  ],
+  "refs": [
+    "wilson",
+    "multilevel"
+  ]
+}
