@@ -1537,6 +1537,52 @@
         "wilson",
         "multilevel"
       ]
+    },
+    "wilson-innovation-strata": {
+      "title": "Wilson 高斯半步的电面截断与同源分组阈值",
+      "kind": "时间真空理论、分母有理界、同一旧档独立读取和回溯诊断",
+      "assumes": "普通 SU(2) Wilson 时间真空、有限偶周期空间，真正时间链接运输到共同框。两盒数值另用 β=2.299188、d=1 和原各自事件。",
+      "gives": "整片电面权 q_D 只用两切口即有 0≤I(f)−(A−2B+C)≤[1−q_D(3βL³)]||f||²。原 8192 帧事件下两盒所有 Pz_n 除 N_n 的有限字典下端为 2.17849e−8、9.41282e−9。另重建 6144 帧的分组及双切口行。",
+      "next_step": "先固定同一 z 和物理 h，以 rows.py 反求允许精度，读原电面及相邻切口乘积。对每个试词用同帧 4d(2rJ−r²C)−κN 检验，低截断与零阶对照另列。",
+      "skeptic": [
+        "先确认高斯空间密度平方根及偶顶点中心翻转有效。只在原真空内应用外臂条件独立，短圆另付补弧。",
+        "分组只能读中央 Y。两端上相同线性和三个阈值共用噪声，跨臂独立。直接读 Pz₂ 时中心线性得分须配 P²z₂。",
+        "原 8192 帧名义联合事件与 6144 帧回溯分列，每盒单独估计。误差先乘 ||Pzₙ||² 再转 Nₙ。勘误只用 50ab41f5。"
+      ],
+      "falsifiers": [
+        "分组八维的全 u 方向 t 上端为 3.638、3.669，均在相应名义联合零椭球内。两盒原 N₂ 的直接估值可为负，禁用点估计相除。",
+        "非均匀四点先验给 K 与 P 不对易。漏掉 b 或同侧阈值方差时独立高斯求积不再匹配。",
+        "即使截断误差随 d 趋零，固定 h 的慢谱仍可能使 4dI/||z||² 趋零。"
+      ],
+      "reproduce": [
+        "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-03/innovation-strata/check.py --lean",
+        "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-03/innovation-strata/check.py --fetch --replay full --jobs 12",
+        "python3 -B math_tools/handoffs/2026-12-03/innovation-strata/rows.py budget 6 2.299188 1 1/50000000",
+        "python3 -B math_tools/handoffs/2026-12-03/innovation-strata/rows.py row 4 0 --kappa 1/4"
+      ],
+      "open": "没有检出真实 Pz₂ 的新增响应或统一物理正余量。固定截断误差控制不提供晚阶信号强度。",
+      "notes": [
+        "math_tools/handoffs/2026-12-03/innovation-strata/README.md",
+        "math_tools/handoffs/2026-12-03/innovation-strata/CUT.md",
+        "math_tools/handoffs/2026-12-03/innovation-strata/POSTERIOR.md",
+        "math_tools/handoffs/2026-12-03/innovation-strata/MEASURE.md",
+        "math_tools/handoffs/2026-12-03/innovation-strata/SOURCES.md"
+      ],
+      "code": [
+        "math_tools/handoffs/2026-12-03/innovation-strata/rows.py",
+        "math_tools/handoffs/2026-12-03/innovation-strata/bounds.py",
+        "math_tools/handoffs/2026-12-03/innovation-strata/analyze.py",
+        "math_tools/handoffs/2026-12-03/innovation-strata/verify_formula.py",
+        "math_tools/handoffs/2026-12-03/innovation-strata/replay.py",
+        "math_tools/handoffs/2026-12-03/innovation-strata/strata.hpp",
+        "math_tools/handoffs/2026-12-03/innovation-strata/even.hpp",
+        "math_tools/handoffs/2026-12-03/innovation-strata/Strata.lean",
+        "math_tools/handoffs/2026-12-03/innovation-strata/check.py"
+      ],
+      "refs": [
+        "wilson",
+        "multilevel"
+      ]
     }
   },
   "routes": {

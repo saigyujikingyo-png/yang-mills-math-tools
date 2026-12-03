@@ -1,0 +1,17 @@
+{
+  "beta": 2.299188,
+  "sides": [4, 6],
+  "period": 288,
+  "chains": 32,
+  "frames": 128,
+  "warmup": 384,
+  "stride": 6,
+  "base_seed": 9803612457301,
+  "seed_rule": "base_seed + 1000000007*side + 1000003*chain, even cold and odd independent Haar",
+  "source": "The same sqrt(volume)-normalized x-minus-y Wilson shear O_t and its time difference, reflected on the same slice. The spatial word U is the xz-minus-yz height-two rectangle R minus 17/16 times the analogous elementary plaquette M.",
+  "target": "Pay a positive single-step source spectral variance in each finite volume, then propagate it to a homogeneous lower bound on the projected norm for every ordinary power. The projected color fraction is a separate target.",
+  "rows_lower": ["<U,Pv>", "<U,Pv>-<U,v>/10", "W0/10-W1", "W0", "W1-W0/64"],
+  "rows_upper": ["<U,U>", "W0"],
+  "working_event": "Each of the 14 directed endpoints has one-sided Student tail .02/14, based on the 32 whole-chain means per box. Add separately the two archived .015 purity events for the thermal-to-vacuum change. The last lag-one lower is optional and uses its own listed tail. Report each box and each failed sign. Do not pool earlier chains, boxes, or initialization groups.",
+  "design_origin": "Same word, ruler and seven endpoints in both boxes, selected after looking at the older 224/288 time circles. New seeds and outputs are independent of that selection under the working chain model. For the projected norm propagation use the maximum of the unconditional variance power bound and the mean/variance moment-ratio bound when the optional last endpoint passes."
+}
