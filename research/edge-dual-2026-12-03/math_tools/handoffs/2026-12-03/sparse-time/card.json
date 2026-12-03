@@ -1,0 +1,46 @@
+{
+  "title": "稀疏时间表的逆能量、短带质量与双磁面净响应",
+  "kind": "物理谱等价判据、固定格动力学下端及反例",
+  "assumes": "物理部分要求同一真空的平面零角词、正谱及分离支架。固定格部分要求普通各向同性 SU(2) Wilson，有限 β≥2，时间真空后扩空间。",
+  "gives": "从单壳排序得到短时间带上可见质量平方的精确下确界。对任意 k 个原格时间方向给逆 k 次幂的一步损失下端。",
+  "next_step": "在同一正时距响应中先扣除旧空间词，再验收带交叉成本的全表正余量。",
+  "skeptic": [
+    "零质量参考本身严格衰减。单张表只给质量上端。",
+    "固定格的扩盒次序不能直接替代指定真空极限。"
+  ],
+  "falsifiers": [
+    "无隙标量谱可同时逼近每个固定列数的最坏幂次。",
+    "试词的非加性范数不保证对传播源的净响应。"
+  ],
+  "reproduce": [
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-03/sparse-time/check.py --full --lean"
+  ],
+  "open": "未给指定真空、全部所需源及无界时间表共同的正质量余量。",
+  "refs": [
+    "wilson",
+    "multilevel"
+  ],
+  "notes": [
+    "math_tools/handoffs/2026-12-03/sparse-time/README.md",
+    "math_tools/handoffs/2026-12-03/sparse-time/TAIL.md",
+    "math_tools/handoffs/2026-12-03/sparse-time/SPARSE.md",
+    "math_tools/handoffs/2026-12-03/sparse-time/CONE.md",
+    "math_tools/handoffs/2026-12-03/sparse-time/PHYSICAL.md",
+    "math_tools/handoffs/2026-12-03/sparse-time/ORDER.md",
+    "math_tools/handoffs/2026-12-03/sparse-time/EXCESS.md",
+    "math_tools/handoffs/2026-12-03/sparse-time/SHARP.md",
+    "math_tools/handoffs/2026-12-03/sparse-time/NET.md",
+    "math_tools/handoffs/2026-12-03/corner-team/seed29-proof.md",
+    "math_tools/handoffs/2026-12-03/corner-team/seed29-explore.md",
+    "math_tools/handoffs/2026-12-03/corner-team/seed29-sources.md"
+  ],
+  "code": [
+    "math_tools/handoffs/2026-12-03/sparse-time/check.py",
+    "math_tools/handoffs/2026-12-03/sparse-time/report.json",
+    "math_tools/handoffs/2026-12-03/sparse-time/Tail.lean",
+    "math_tools/handoffs/2026-12-03/sparse-time/order.py",
+    "math_tools/handoffs/2026-12-03/corner-team/seed29-proof.py",
+    "math_tools/handoffs/2026-12-03/corner-team/seed29-explore.py",
+    "math_tools/handoffs/2026-12-03/corner-team/seed29-sources.py"
+  ]
+}
