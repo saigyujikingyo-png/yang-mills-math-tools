@@ -1,0 +1,35 @@
+{
+  "refs": [
+    "wilson",
+    "multilevel"
+  ],
+  "reproduce": [
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-03/band-loss/check.py --full --lean",
+    "python3 -B math_tools/handoffs/2026-12-03/band-loss/band.py --degree 3 --q 1/3 --r 3/4"
+  ],
+  "title": "固定物理时间带的单行低窗上端与极值谱",
+  "kind": "正谱矩极值、可加密的相对收缩检验与热折返反例",
+  "assumes": "同一非零正谱，归一用原始总量。端点式需先去真空并匹配固定宽度 L 的全部物理配对。R 为奇数，q=1/(1+c/R)。",
+  "gives": "Γ_R=E[1+T_R(2X/q−1)]/2。一行 Γ_R≤1 达到整块 qA−H 半正定所强制的锐闭窗上端。log max(1,Γ_R)/√R→2√(c−LΔ_v)₊。允许任意无界子列上的亚 √R 指数增长。",
+  "next_step": "直接上控同一物理缓冲未归一 Γ_R，有界总权下逐个保住稠密源。先以同帧三阶五阶行检验热修正。",
+  "skeptic": [
+    "单行不能倒推全部压缩矩阵。交错系数绝对和增长约 (3+2√2)^R。",
+    "固定 R 先取原细化、扩盒，最后放大 R。受测单源是否覆盖指定相低能窗要另付。"
+  ],
+  "falsifiers": [
+    "同一无隙正谱前 841 个奇阶均通过，2601 阶失败。",
+    "热圆上仅一条反向跃迁就足以令有隙二态的读数出现正增长率。"
+  ],
+  "open": "各向同性 Wilson 同一物理源的无界阶共同上端及实际误差控制。",
+  "notes": [
+    "math_tools/handoffs/2026-12-03/band-loss/BAND.md",
+    "math_tools/handoffs/2026-12-03/band-loss/TABLES.md",
+    "math_tools/handoffs/2026-12-03/band-loss/AUDIT.md"
+  ],
+  "code": [
+    "math_tools/handoffs/2026-12-03/band-loss/band.py",
+    "math_tools/handoffs/2026-12-03/band-loss/band.json",
+    "math_tools/handoffs/2026-12-03/band-loss/BandLoss.lean",
+    "math_tools/handoffs/2026-12-03/band-loss/check.py"
+  ]
+}

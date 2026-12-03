@@ -1,0 +1,43 @@
+{
+  "refs": [
+    "wilson",
+    "multilevel"
+  ],
+  "reproduce": [
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-03/band-loss/check.py --full --lean",
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-03/band-loss/check.py --replay --jobs 2"
+  ],
+  "title": "全法向空间表的频率限制与任意时间表的相消费用",
+  "kind": "原 Wilson 删面和空间正转移估计、一般正谱比较与两盒回溯",
+  "assumes": "普通四维 SU(2)，固定 β≥2，偶空间至少四，面内差 F。固定时间表的原作用共同下端需法向 |sin(k/2)|≥σ₀>0。任意多时间节点另给各初始模式 d 步矩上端 ε 及合成波相消费用 C。",
+  "gives": "远离零角的所有模式同时有空间体积一致的并表 Gram 下端和真空相对损失。任意节点数且 C 可控的一步上端为 (εC²)^(1/d)。旧种子两盒全法向两时间上端 .28/.31，五步比 <1/25000，C≤10 时任意节点数一步 <1/3，限回溯。",
+  "next_step": "按同一合成源检查费用 C，尤其低动量与物理时间缓冲。需独立外链验收时先冻结七个模式的全部端点和相消量。",
+  "skeptic": [
+    "删面权先保留对径，再用整圆单一均值归一。x 转移的交叉谱需保留符号与两种比值。",
+    "同帧回溯 49 个单尾与两次旧缝合纯度，未校正事后选参。全法向只指 F 的法向平移。"
+  ],
+  "falsifiers": [
+    "按对径片分别归一的二态权在九个圆都错。",
+    "只保留六个位置中的三处时，后移时间表可把最大谱比从 7/8 降到 4/5 以下。任意扩表若不付相消费用，可放大任意薄的近一尾。"
+  ],
+  "open": "同一物理带的低动量、逐相重整化源、随格距与阶数变化的统一相对量。",
+  "notes": [
+    "math_tools/handoffs/2026-12-03/band-loss/README.md",
+    "math_tools/handoffs/2026-12-03/band-loss/AUDIT.md",
+    "math_tools/handoffs/2026-12-03/band-loss/DATA.md",
+    "math_tools/handoffs/2026-12-03/band-loss/MOMENTUM.md",
+    "math_tools/handoffs/2026-12-03/band-loss/TABLES.md"
+  ],
+  "code": [
+    "math_tools/handoffs/2026-12-03/band-loss/check.py",
+    "math_tools/handoffs/2026-12-03/band-loss/kernel.py",
+    "math_tools/handoffs/2026-12-03/band-loss/kernel.json",
+    "math_tools/handoffs/2026-12-03/band-loss/BandLoss.lean",
+    "math_tools/handoffs/2026-12-03/band-loss/replay.py",
+    "math_tools/handoffs/2026-12-03/band-loss/fourier.py",
+    "math_tools/handoffs/2026-12-03/band-loss/fourier.json",
+    "math_tools/handoffs/2026-12-03/band-loss/extended4.npz",
+    "math_tools/handoffs/2026-12-03/band-loss/extended6.npz",
+    "math_tools/handoffs/2026-12-03/band-loss/inputs.sha256"
+  ]
+}

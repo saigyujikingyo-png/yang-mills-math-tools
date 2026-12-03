@@ -1,0 +1,29 @@
+{
+  "title": "Wilson 固定空间与时间表的联合收缩",
+  "kind": "时间真空原作用界及同帧回溯",
+  "assumes": "四维各向同性 SU(2)，β≥2，偶空间周期至少四，同向 yz 面内差，不同法向位移，固定有限时间表。",
+  "gives": "每个固定时空表在相容空间盒上共同严格收缩。两个时间有显式常数。4³ 全四位置、6³ 三相邻位置和时间 0,1，q=1/3 的同帧回溯通过。",
+  "next_step": "独立确认最弱方向，扩表时追踪同一物理步长的归一余量。",
+  "skeptic": [
+    "热谱反向比值不可直接用真空算子序。",
+    "新读法事后选取，依赖平衡与旧梯。"
+  ],
+  "falsifiers": [
+    "有限表的 q 不能连乘，连续无隙谱也逐表严格收缩。"
+  ],
+  "notes": [
+    "math_tools/handoffs/2026-12-03/forward-loss/README.md"
+  ],
+  "code": [
+    "math_tools/handoffs/2026-12-03/forward-loss/check.py",
+    "math_tools/handoffs/2026-12-03/forward-loss/result.json"
+  ],
+  "refs": [
+    "wilson",
+    "multilevel"
+  ],
+  "reproduce": [
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-03/forward-loss/check.py"
+  ],
+  "open": "没有稠密时间表、细化与指定相上的共同下端。"
+}

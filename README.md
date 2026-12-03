@@ -488,3 +488,5 @@ The research host checks for changes every minute while its monitor is running. 
 [时间表的最窄可见带与旋转源合计](research/mirror-aperture-2026-12-03/README.md)
 
 [三朝向时间缓冲与局部可见份额](research/angle-buffer-2026-12-03/README.md)
+
+[同一物理时间带的相对收缩与扩表代价](research/band-loss-2026-12-03/README.md)
