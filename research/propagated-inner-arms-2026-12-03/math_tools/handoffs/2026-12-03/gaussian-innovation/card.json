@@ -1,0 +1,14 @@
+{
+  "title":"倍圆旋转排除线与 Wilson 半步的三片方差",
+  "kind":"分型热迹容量、原场高斯观测、重读确认档与试词反例",
+  "assumes":"同一立方盒中性扇区，普通真空及标准二维类型。三片公式单用指定无限时间真空、同一规范框和真实外臂。",
+  "gives":"纯度与倍圆旋转给锐的非负分型列表上界。链接条件协方差在 [0,β] 的平方积分恰为 P(I−P) 配对，三片阈值行免算基态波函数，附固定物理时步误差。",
+  "next_step":"倍圆检验切换，原三片对 Pf 和 f 分别核对一步后再用增长的剪切阈值词，付无界阶的共同下端。",
+  "skeptic":["旧中心三位不能估计旋转标签。倍圆单比用下端，两圈简式的短圆比需要上端。","三片成本保留阈值噪声，原圆转真空仍须单独控制。"],
+  "falsifiers":["六态对照通过倍圆排除而短圆上界未分辨。","有隙双点等长核的低次高斯多项式份额趋零，单阈值份额趋一。"],
+  "reproduce":["OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-03/gaussian-innovation/check.py --archive --lean"],
+  "open":"实际旋转接缝统计及真空物理波在扩盒、细化、晚阶的一致相对下界。",
+  "notes":["scalar/shear_rotation_pair.md","scalar/shear_gaussian_innovation.md","math_tools/handoffs/2026-12-03/gaussian-innovation/README.md"],
+  "code":["scalar/shear_rotation_pair.py","scalar/shear_gaussian_innovation.py","math_tools/handoffs/2026-12-03/gaussian-innovation/check.py","math_tools/handoffs/2026-12-03/gaussian-innovation/Innovation.lean","math_tools/handoffs/2026-12-03/gaussian-innovation/report.json","math_tools/handoffs/2026-12-03/gaussian-innovation/seams.json","math_tools/handoffs/2026-12-03/gaussian-innovation/archive.json"],
+  "refs":["wilson","multilevel"]
+}
