@@ -1,0 +1,44 @@
+{
+  "title": "中性扇区逐相支配与四个不增长圆长的检验",
+  "kind": "Wilson 原格换轴比较、条件共同谱隙与强耦合有限上端",
+  "assumes": "同一原运行、全迹或中性一致选择，t~C log P、q~A log P、D=(P−t)/q。B=−log[Z(P−D)/(Z(P)^(1−1/q) Z(t)^(1/q))] 有界，Z(P) Z(P−2D)/Z(P−D)²→1。",
+  "gives": "中性相测度至少为原测度的八分之一。若 limsup B≤B*，任意 j≥1 给共同下端 (2j+1−A B*)₊/(C 4^((j−1)(j+2)/2))。两对端片和受限正能带另有直接判据。",
+  "next_step": "以两个时长的原单边均力差估计前缀损失，并独立检验固定局域探针的空间平方和。",
+  "skeptic": [
+    "每一扭转的总迹正不保证其每个相权均非负。",
+    "两种不同时长的对径片不套用同长圆旧测量。原场强耦合校准要求 9β<1。"
+  ],
+  "falsifiers": [
+    "16 态正转移的全扭转相内值可达 −1/3。",
+    "若一相有能谱低于 E 且 CE<3，短长圆的对径片亲和度不能趋一。"
+  ],
+  "reproduce": [
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-03/neutral-tilt/check.py --full --lean",
+    "python3 -B math_tools/handoffs/2026-12-03/neutral-tilt/control.py"
+  ],
+  "open": "缺少各向同性原运行跨细化及扩盒的短长圆上端。",
+  "refs": [
+    "wilson",
+    "multilevel"
+  ],
+  "notes": [
+    "math_tools/handoffs/2026-12-03/neutral-tilt/README.md",
+    "math_tools/handoffs/2026-12-03/neutral-tilt/NEUTRAL.md",
+    "math_tools/handoffs/2026-12-03/neutral-tilt/SHORTER.md",
+    "math_tools/handoffs/2026-12-03/neutral-tilt/FACES.md",
+    "math_tools/handoffs/2026-12-03/neutral-tilt/BAND.md",
+    "math_tools/handoffs/2026-12-03/neutral-tilt/LOCAL.md",
+    "math_tools/handoffs/2026-12-03/corner-team/seed9-explore.md",
+    "math_tools/handoffs/2026-12-03/corner-team/seed9-proof.md",
+    "math_tools/handoffs/2026-12-03/corner-team/seed9-sources.md"
+  ],
+  "code": [
+    "math_tools/handoffs/2026-12-03/neutral-tilt/control.py",
+    "math_tools/handoffs/2026-12-03/neutral-tilt/check.py",
+    "math_tools/handoffs/2026-12-03/neutral-tilt/NeutralTilt.lean",
+    "math_tools/handoffs/2026-12-03/neutral-tilt/report.json",
+    "math_tools/handoffs/2026-12-03/corner-team/seed9-proof.py",
+    "math_tools/handoffs/2026-12-03/corner-team/seed9-explore.py",
+    "math_tools/handoffs/2026-12-03/corner-team/seed9-sources.py"
+  ]
+}
