@@ -1,0 +1,47 @@
+{
+  "title": "一个 Wilson 热圆的概率序号增长与磁作用比较",
+  "kind": "原支撑相的条件谱隙，同序号不等式和各向异性 Wilson 正对照",
+  "assumes": "原构造同一空间、运行与提取。按普通圆完整热权抽序号 i，存在固定 E>0、M≤P^(b+o(1))，使 E_(Mi)−E_i≤E 的概率先细化再扩盒趋零。",
+  "gives": "各支撑相共同正谱下端≥E/4^((j−1)(j+2)/2)，任一 j≥1 且 2j+1>b。对径片平方预算可直接上控概率。小正磁作用的各向异性家族满足序号条件而三圆比发散。",
+  "next_step": "从原对径片亲和度的多秩试核控制积分，或对局域源实际像空间分能窗估计共同覆盖。",
+  "skeptic": [
+    "一次热权尾不能由同秩的平方残差直接替换。",
+    "同序号比较不要求共享本征向量。小磁正例没有各向同性提取保证。"
+  ],
+  "falsifiers": [
+    "二态4/9反例否决同倍率取整余差。",
+    "微小总权分散到指数多方向可使固定次数的能量损失出现。"
+  ],
+  "reproduce": [
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-03/rank-shift/check.py --full --lean",
+    "python3 -B math_tools/handoffs/2026-12-03/rank-shift/budget.py math_tools/handoffs/2026-12-03/rank-shift/trial.json --detail"
+  ],
+  "open": "各向同性原序列的序号增长概率或局域输出覆盖仍待证明。",
+  "refs": [
+    "wilson",
+    "multilevel"
+  ],
+  "notes": [
+    "math_tools/handoffs/2026-12-03/rank-shift/README.md",
+    "math_tools/handoffs/2026-12-03/rank-shift/RANK.md",
+    "math_tools/handoffs/2026-12-03/rank-shift/DICTIONARY.md",
+    "math_tools/handoffs/2026-12-03/rank-shift/ELECTRIC.md",
+    "math_tools/handoffs/2026-12-03/rank-shift/TILT.md",
+    "math_tools/handoffs/2026-12-03/corner-team/seed7-binary.md",
+    "math_tools/handoffs/2026-12-03/corner-team/seed7-explore.md",
+    "math_tools/handoffs/2026-12-03/corner-team/seed7-proof.md",
+    "math_tools/handoffs/2026-12-03/corner-team/seed7-sources.md"
+  ],
+  "code": [
+    "math_tools/handoffs/2026-12-03/rank-shift/control.py",
+    "math_tools/handoffs/2026-12-03/rank-shift/check.py",
+    "math_tools/handoffs/2026-12-03/rank-shift/budget.py",
+    "math_tools/handoffs/2026-12-03/rank-shift/tilt.py",
+    "math_tools/handoffs/2026-12-03/rank-shift/trial.json",
+    "math_tools/handoffs/2026-12-03/rank-shift/RankShift.lean",
+    "math_tools/handoffs/2026-12-03/rank-shift/report.json",
+    "math_tools/handoffs/2026-12-03/corner-team/seed7-proof.py",
+    "math_tools/handoffs/2026-12-03/corner-team/seed7-explore.py",
+    "math_tools/handoffs/2026-12-03/corner-team/seed7-sources.py"
+  ]
+}
