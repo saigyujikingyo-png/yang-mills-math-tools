@@ -1,0 +1,57 @@
+{
+  "title": "单圆位移的有向面积、双片秩障碍与半份验收",
+  "kind": "有限格不等式、逐相条件推论、受限字典反例、两批独立 Wilson 统计",
+  "assumes": "保测度平移、逐实标签和原反射总分母。连续结论沿固定角和物理布局、先细化后扩盒、逐相稠密与联合位置极限。有限盒统计依赖平衡和整链 Student 近似。",
+  "gives": "任意整数 j,k 有 (c_{k-j}−c_{k+j})²≤(128/9)(1−c_j)(V_k+(1−c_j)/3)。d=Δs² 时最优事件下极限≥9d exp(−d)/16，单片遗漏平方份额 r 至多扣 25r/16。6³×8 新独立 32×64 近片 H−D/2 名义工作下端大于 7.31897e−7。",
+  "next_step": "复核有限原格有向面积式与两片分离秩。先在同一物理源读较长时距的交乘和标签，再以正交投影或同向差核算旧片漏项，保留全分母。",
+  "skeptic": [
+    "给定 d 的反向事件保证不提供实际正 d。只检验受限家族不能作反向排除。",
+    "有限 Wilson 反例的插入横跨两内部片，不能直接代替固定物理小球的源。",
+    "两批名义风险单列，各两层未检出，不合并同帧不同标签或旧事件。"
+  ],
+  "falsifiers": [
+    "同一动量表可使全部单片事件严格为零，任意预定分离秩上端任意小。",
+    "普通单模权另归一可在真实总事件消失时仍给固定读数。",
+    "保持四分之一可见预测平方仍可使可见事件全盲。"
+  ],
+  "open": "各向同性原提取中物理晚阶的实际归一事件下端，固定小球源的单片代价，以及跨格匹配和统计平衡。",
+  "refs": [
+    "wilson",
+    "multilevel"
+  ],
+  "notes": [
+    "math_tools/handoffs/2026-12-03/event-area/README.md",
+    "math_tools/handoffs/2026-12-03/event-area/AREA.md",
+    "math_tools/handoffs/2026-12-03/event-area/VISIBLE.md",
+    "math_tools/handoffs/2026-12-03/event-area/BLIND.md",
+    "math_tools/handoffs/2026-12-03/event-area/PLAN.md",
+    "math_tools/handoffs/2026-12-03/event-area/CONFIRM.md",
+    "math_tools/handoffs/2026-12-03/event-area/DATA.md",
+    "math_tools/handoffs/2026-12-03/event-area/AUDIT.md"
+  ],
+  "code": [
+    "math_tools/handoffs/2026-12-03/event-area/EventArea.lean",
+    "math_tools/handoffs/2026-12-03/event-area/area.json",
+    "math_tools/handoffs/2026-12-03/event-area/area.py",
+    "math_tools/handoffs/2026-12-03/event-area/blind.json",
+    "math_tools/handoffs/2026-12-03/event-area/blind.py",
+    "math_tools/handoffs/2026-12-03/event-area/block.npz",
+    "math_tools/handoffs/2026-12-03/event-area/check.py",
+    "math_tools/handoffs/2026-12-03/event-area/confirm.sha256",
+    "math_tools/handoffs/2026-12-03/event-area/event.cpp",
+    "math_tools/handoffs/2026-12-03/event-area/fixture.py",
+    "math_tools/handoffs/2026-12-03/event-area/frozen.sha256",
+    "math_tools/handoffs/2026-12-03/event-area/generate.py",
+    "math_tools/handoffs/2026-12-03/event-area/independent.py",
+    "math_tools/handoffs/2026-12-03/event-area/inputs.json",
+    "math_tools/handoffs/2026-12-03/event-area/rows.npz",
+    "math_tools/handoffs/2026-12-03/event-area/sample.json",
+    "math_tools/handoffs/2026-12-03/event-area/sample.py",
+    "math_tools/handoffs/2026-12-03/event-area/visible.json",
+    "math_tools/handoffs/2026-12-03/event-area/visible.py"
+  ],
+  "reproduce": [
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-03/event-area/check.py --lean --fixture",
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-03/event-area/check.py --replay --jobs 4"
+  ]
+}
