@@ -1,0 +1,56 @@
+{
+  "inputs": {
+    "math_tools/handoffs/2026-12-03/common-k2/design.json": "cf6983046cccc60a86da88487583496d94a5be952bb47debb96170d0bd71ca12",
+    "scalar/shear_common_k2.py": "b8dcf40667dc718957ace23dc13d214d45de7e02deba2360a3df7357c6291339",
+    "scalar/shear_ordered_arm_row.inc": "b304f8ea47414be4bbdba715ae2513b915a8b020c5030e1a7fc280d506a61b71",
+    "scalar/shear_propagated_inner.cpp": "aa6ad35f5c21d589a429f7df16794f7ec8f5d7d3bc4049b4adcefa08cc1933e9",
+    "scalar/shear_spatial_tail.cpp": "2574cc34846ae468ef347a2724809caa6419823666333204a6869bae67629ade",
+    "scalar/mixed_paired_free_arc_boundary.cpp": "b87406f16e901e7202102de9a3d218458dec152c30fc329bc688fdcaf32cdd78",
+    "slabs/heatbath.cpp": "15437179b5587d753cb1ce443591df84257c486abf50d03f0a4cc2343b512fe6",
+    "scalar/shear_propagated_inner.py": "d633d8e141b001f7543c3d4b735a77f685ee5dd29def7e04455fa5dd85bcd676"
+  },
+  "controls": {
+    "left_W4_nodes": [
+      -4,
+      -3,
+      -2
+    ],
+    "right_W4_nodes": [
+      2,
+      3,
+      4
+    ],
+    "fixed_spatial_cuts": [
+      -4,
+      0,
+      4
+    ],
+    "pure_electric": {
+      "1/2": {
+        "D2": "652287/549755813888",
+        "W4": "65025/34359738368"
+      },
+      "9/10": {
+        "D2": "-916948633197947200087049089281/12800000000000000000000000000000000",
+        "W4": "6010597093436420511985649089281/800000000000000000000000000000000"
+      }
+    },
+    "spin": {
+      "1/3": {
+        "W4": "16/6561",
+        "mixed_cost_2": "-2/9",
+        "checked": 12
+      },
+      "3/4": {
+        "W4": "3969/262144",
+        "mixed_cost_2": "-9/8",
+        "checked": 12
+      }
+    }
+  },
+  "same_field": {
+    "raw_12_max_error": 8.326672684688674e-17,
+    "archived_6_max_error": 4.163336342344337e-17,
+    "wrong_W4_reflection_absolute_error": 0.2461708693836215
+  }
+}

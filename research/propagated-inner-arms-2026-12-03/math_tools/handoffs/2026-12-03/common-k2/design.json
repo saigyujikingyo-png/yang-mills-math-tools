@@ -1,0 +1,15 @@
+{
+  "base": "f91af355842c94eec07e84aeda52b12cea201a1b",
+  "target": "Single unnormalized multilevel N2((M+R)/64) - W4/16, both signs. No training, selection, optional stopping, joint k=1 claim or second primary.",
+  "side": 4, "period": 224, "beta": "2.299188", "k": 2, "eta": "1/16", "weights_M_R": ["1/64","1/64"],
+  "source": "The same volume-normalized Wilson bond-centered shear O_t - O_(t+1), positive half conditional on the starting spatial slice. Three cubic rotations averaged in a frame. h=a with P the original one-step transfer.",
+  "chains": 128, "frames": 96, "warmup": 480, "stride": 6, "inner_observations": 24, "slab_width": 4,
+  "outer_seed": 375820619744331, "inner_stream_base": 925340817263117,
+  "rng": "outer_seed+1000003*chain. Even cold, odd Haar. Independent inner streams keyed by inner_base+10^9*chain+10^5*frame+1000*offset+slab. Seed ranges disjoint from both fixed k=1 batches. All four offsets per frame.",
+  "bracket": "For cut c and arm distance i or j, left source -F[c-i-2], right F[c+j]. For W4 exactly (i,j)=(2,2), supports [c-4,c-2] and [c+2,c+4]. The two outer spatial slices are fixed. All time links inside the slabs are sampled. Independent slab chains conditional on common cut fields; use the outer initial state and 23 local sweeps. Whole chains are the statistical units.",
+  "primitive_order": ["B3_M","B3_R","B4_M","B4_R","G2_MM","G2_MR","G2_RR","G3_MM","G3_MR","G3_RR","W3","W4"],
+  "estimators": ["same_frame_all_origin_raw","four_cut_conditional_mean_products"],
+  "inference": "One two-sided whole-chain Student interval with total .035, plus the same box's pre-existing single .015 S8<.43 purity input. Do not merge signed or same-sign k=1 events. No division by W4. W3,W4,hot/cold,bare SE,source response,signed diagonal and mixed costs are descriptive only.",
+  "thermal": "Max support width 8 exactly. For each primitive use (1024 for B,256 for G,4096 for W) times (.43^27+.43^28), summed by absolute row coefficients. Numerical margin (1+sum abs w)*1e-11. Finite outer equilibration and Student approximation are assumptions.",
+  "preflight": "Before any new-chain draw, verify rational spin paths versus conditional-product rows, pure-electric signs with these same coefficients, endpoint signs and exact support, same-field raw twelve columns via direct original oriented loops and uncut products, and six shared archived columns. Publish the frozen plan and implementation before launching production."
+}
