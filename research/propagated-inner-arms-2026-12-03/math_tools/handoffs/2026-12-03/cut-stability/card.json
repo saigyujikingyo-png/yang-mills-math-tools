@@ -1,0 +1,38 @@
+{
+  "title": "原空切口改动的连续稳定性与电表示零标签",
+  "kind": "原 Wilson 周期积分的分析推导，条件于固定格族场词输入",
+  "assumes": "SU(2)，固定物理周期下先细化，偶时间层。光滑分离词离两空切口有固定物理距离，使用原校准和新配分。",
+  "gives": "任意固定数量、允许相邻的单层电面减弱或删除不改连续配对。给出面数增长范围、电标签联合极限和稀有零标签系数。",
+  "next_step": "对剩余原作用估计同一光滑源的单臂时间差减 m 倍配对，目标是对稠密词取得共同 m>0。",
+  "skeptic": [
+    "电标签全零的概率不是物理零能谱权。",
+    "单层复制用偶次迹，有限格与连续极限的量词必须分开。"
+  ],
+  "falsifiers": [
+    "共边两星的 11 面全删衰减幂为 27/2，逐面独立会给 33/2。",
+    "正条目对称核可使奇次迹替代 Schatten 范数失败。"
+  ],
+  "reproduce": [
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-03/cut-stability/check.py --lean"
+  ],
+  "open": "尚无剩余作用所需的同一正指数。研究推导未全形式化。",
+  "notes": [
+    "scalar/shear_cut_stability.md",
+    "math_tools/handoffs/2026-12-03/cut-stability/README.md",
+    "math_tools/handoffs/2026-12-03/cut-stability/PRESSURE.md",
+    "math_tools/handoffs/2026-12-03/cut-stability/GROWTH.md",
+    "math_tools/handoffs/2026-12-03/cut-stability/FLUX.md"
+  ],
+  "code": [
+    "math_tools/handoffs/2026-12-03/cut-stability/check.py",
+    "math_tools/handoffs/2026-12-03/cut-stability/flux.py",
+    "math_tools/handoffs/2026-12-03/cut-stability/audit.py",
+    "math_tools/handoffs/2026-12-03/cut-stability/Stability.lean",
+    "math_tools/handoffs/2026-12-03/cut-stability/flux.json",
+    "math_tools/handoffs/2026-12-03/cut-stability/audit.json"
+  ],
+  "refs": [
+    "wilson",
+    "multilevel"
+  ]
+}
