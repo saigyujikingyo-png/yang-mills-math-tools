@@ -1,0 +1,52 @@
+{
+  "title": "普通 Wilson 压力余项与长短圆联合读数",
+  "kind": "普通热圆的有限比较、必要障碍、同盒旧场复算与条件谱界",
+  "assumes": "SU(2) 普通周期。两种耦合的两端片各自等距提升，真实平衡起点与伴随反向路径。长短圆用同一耦合、空间和末端投影。指定相结论保留原四词及限序。",
+  "gives": "若普通行 M 段每隔五个倍距的合法费用均至多 .0209078，则 H≤5(M−1)+13/2。H 无界迫使连续倍距在同一缩短的重标耦合区间跌落。10×12³ 的三端片给两轴有符号行。同耦合长短圆交换加随机平移以一次有界读数联合控制三圆与动量亏量。",
+  "next_step": "短轴固定三片并保留第二圆完整回返弧，长轴同帧计 F 及逐项平方，冻结系数后用独立平衡圆对取联合上端。跨耦合先验证两片树统计的运输幅度。",
+  "skeptic": [
+    "旧 16 链只作回溯，补算二矩和更改 λ 不产生新的验收样本。",
+    "重标耦合小段接近零端时未必有小的裸耦合长度。相邻两段分别用真实律，不能拼内场。",
+    "三圆与平移的充分条件尚无生产格渐近上端。"
+  ],
+  "falsifiers": [
+    "10×12³ 从零耦合到 2.299188，保留两张片的树面和使亲和度平方小于 10 的负 415 次方。",
+    "三端片校正 b 若额外读 x，三态核把实际亏量 48/121 误报为至多 64/165。",
+    "正循环核的未平移亏量约 .000027 而均匀平移亏量约 .8571。"
+  ],
+  "open": "H 的跨物理盒共同上端、两轴 .003968、原 12³×6 的 .0611654072 及长短圆平均亏量趋零均未证。",
+  "refs": [
+    "wilson",
+    "multilevel"
+  ],
+  "notes": [
+    "math_tools/handoffs/2026-12-03/pressure-passage/README.md",
+    "math_tools/handoffs/2026-12-03/pressure-passage/PASSAGE.md",
+    "math_tools/handoffs/2026-12-03/pressure-passage/OVERLAP.md",
+    "math_tools/handoffs/2026-12-03/pressure-passage/FOREST.md",
+    "math_tools/handoffs/2026-12-03/pressure-passage/THREE.md",
+    "math_tools/handoffs/2026-12-03/pressure-passage/MERGE.md"
+  ],
+  "code": [
+    "math_tools/handoffs/2026-12-03/pressure-passage/Passage.lean",
+    "math_tools/handoffs/2026-12-03/pressure-passage/check.py",
+    "math_tools/handoffs/2026-12-03/pressure-passage/extra.csv",
+    "math_tools/handoffs/2026-12-03/pressure-passage/forest.json",
+    "math_tools/handoffs/2026-12-03/pressure-passage/forest.py",
+    "math_tools/handoffs/2026-12-03/pressure-passage/inputs.json",
+    "math_tools/handoffs/2026-12-03/pressure-passage/merge.json",
+    "math_tools/handoffs/2026-12-03/pressure-passage/merge.py",
+    "math_tools/handoffs/2026-12-03/pressure-passage/models.json",
+    "math_tools/handoffs/2026-12-03/pressure-passage/models.py",
+    "math_tools/handoffs/2026-12-03/pressure-passage/passage.json",
+    "math_tools/handoffs/2026-12-03/pressure-passage/passage.py",
+    "math_tools/handoffs/2026-12-03/pressure-passage/replay.py",
+    "math_tools/handoffs/2026-12-03/pressure-passage/three.json",
+    "math_tools/handoffs/2026-12-03/pressure-passage/three.py"
+  ],
+  "reproduce": [
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-03/pressure-passage/check.py --lean",
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-03/pressure-passage/check.py --lean --replay --jobs 2",
+    "python3 -B math_tools/handoffs/2026-12-03/pressure-passage/passage.py"
+  ]
+}
