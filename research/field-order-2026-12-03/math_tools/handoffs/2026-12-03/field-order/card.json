@@ -1,0 +1,50 @@
+{
+  "title": "场刷新在条件阶数两端的上界与八角测量",
+  "kind": "真空正转移的交替时间和、固定长度好窗、真实场率与条件正交分量的联合检验",
+  "assumes": "真实同一 f=P^d z，N=||z||²>0。高阶上端适用于任意有限相容体积的 SU(2) Wilson 时间真空。低阶改善另用偶空间格、列数至多多项式、固定物理 h 和 β/log(1/a)→c>0。",
+  "gives": "2d D_{k≥⌈exp(2β)⌉}/N≤coth(1)/(2e)<.241519343534。所有 J=o(exp(β/2)) 的低阶合计趋零。若 D 单独付 1/4，中段下极限须大于 .008480656466。八角量 G 读出真实场权乘 1−2^(1−k)，满足 G≤D_{≥2}≤2G，D−G≤(1−q(4β))B。",
+  "next_step": "在原墙上对同一中央波函数测互斥两色和真实场掩码的交叉，先验收 D(f,g) 与分母。不同角的内臂估计采用两套独立差。利用十二个偶矩合成高阶的二维矩阵上界。",
+  "skeptic": [
+    "上界针对整列场刷新，时间余项能独立贡献。未取得原 Wilson 高阶正下界。",
+    "固定好窗数目的常数很大。不得用渐近低阶式给当前两盒定号。",
+    "有限热圆不能直接当作时间真空。新样本与双端重抽均未在本轮采集。"
+  ],
+  "falsifiers": [
+    "同一正可逆转移、投影态、全部均匀刷新和场率直方图，在不同排列下归一 D 分别趋零和约 .07034293。该抽象构造不具备 Wilson 局部面权。",
+    "旧 162 态两对全部为一次分量，完整 D 可跨门槛，高阶却均为零。同两个均匀刷新矩也可容许尾质量从零到 .9806086。"
+  ],
+  "reproduce": [
+    "python3 -B -m scalar.shear_wall_screening",
+    "python3 -B -m scalar.shear_field_order",
+    "python3 -B -m scalar.shear_order_time",
+    "python3 -B -m scalar.shear_order_filter",
+    "python3 -B -m scalar.shear_order_pair",
+    "python3 -B -m scalar.shear_order_gram",
+    "lean -DwarningAsError=true math_tools/handoffs/2026-12-03/field-order/Order.lean"
+  ],
+  "open": "中间阶的原场强与条件方差质量是否重叠，跨格与扩盒的晚阶物理下界，以及时间余项和通道覆盖。",
+  "notes": [
+    "math_tools/handoffs/2026-12-03/field-order/README.md",
+    "math_tools/handoffs/2026-12-03/field-order/PROOF.md",
+    "math_tools/handoffs/2026-12-03/field-order/MEASURE.md",
+    "math_tools/handoffs/2026-12-03/field-order/PAIR.md"
+  ],
+  "code": [
+    "scalar/shear_field_order.py",
+    "scalar/shear_order_time.py",
+    "scalar/shear_order_filter.py",
+    "scalar/shear_order_pair.py",
+    "scalar/shear_order_gram.py",
+    "math_tools/handoffs/2026-12-03/field-order/parent.json",
+    "math_tools/handoffs/2026-12-03/field-order/window.json",
+    "math_tools/handoffs/2026-12-03/field-order/time.json",
+    "math_tools/handoffs/2026-12-03/field-order/filter.json",
+    "math_tools/handoffs/2026-12-03/field-order/pair.json",
+    "math_tools/handoffs/2026-12-03/field-order/gram.json",
+    "math_tools/handoffs/2026-12-03/field-order/Order.lean"
+  ],
+  "refs": [
+    "wilson",
+    "multilevel"
+  ]
+}
