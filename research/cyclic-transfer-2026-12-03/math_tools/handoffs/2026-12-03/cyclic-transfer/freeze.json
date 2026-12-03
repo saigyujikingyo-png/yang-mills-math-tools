@@ -1,0 +1,27 @@
+{
+  "inputs": {
+    "math_tools/handoffs/2026-12-03/cyclic-transfer/design.json": "c69b4d2a08674988efaebd806ec57e5b3b51a1eddd4d75a9bf9cd00e2c8f28e1",
+    "scalar/shear_cyclic_transfer.cpp": "a9046db5229b1930c9a2a2c7ed4f3cd476706510ba192342531dfd9d911afdd9",
+    "scalar/shear_cyclic_transfer.py": "4da4755da141638ab0ecdd58023fbcea87adf92ddbb0d9c0283d173fb98712f3",
+    "scalar/shear_propagated_inner.cpp": "aa6ad35f5c21d589a429f7df16794f7ec8f5d7d3bc4049b4adcefa08cc1933e9",
+    "scalar/mixed_paired_free_arc_boundary.cpp": "b87406f16e901e7202102de9a3d218458dec152c30fc329bc688fdcaf32cdd78",
+    "slabs/heatbath.cpp": "15437179b5587d753cb1ce443591df84257c486abf50d03f0a4cc2343b512fe6",
+    "scalar/shear_cyclic_fixture.py": "73663c68b42142947da764ae2029b5aa01f3cc6d324e96f42f60300db3d438c6"
+  },
+  "controls": {
+    "cold": {
+      "links": 6144,
+      "force_max": 2.7755575615628914e-16,
+      "static_max": 7.216449660063518e-16,
+      "rate_max": 2.220446049250313e-16,
+      "ten_raw_max": 1.509903313490213e-14
+    },
+    "hot": {
+      "links": 6144,
+      "force_max": 3.3306690738754696e-16,
+      "static_max": 1.1102230246251565e-15,
+      "rate_max": 2.220446049250313e-16,
+      "ten_raw_max": 2.4868995751603507e-14
+    }
+  }
+}
