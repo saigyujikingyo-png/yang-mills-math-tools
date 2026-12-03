@@ -1266,6 +1266,44 @@
         "wilson",
         "multilevel"
       ]
+    },
+    "wilson-whole-bridge-score": {
+      "title": "固定物理整片桥的单场判据、纯电分离和有限圆交叉成本",
+      "kind": "确定性比较、SU(2) 纯电反例、两盒三词训练档诊断、闭圆取样合同",
+      "assumes": "时间真空取有限空间的光滑正可逆转移。f=P^d z，W=||z||²，m=4d。单片切场仅依赖自己时片，时间链接在给定保留空间片后积分。闭圆版本用同一三片和原外弧。纯电对照 βs=0, βt=24d。",
+      "gives": "全时间消元有统一正份额等价于一个空间场同时满足 d|J|²≥c GW、d²(G+2H)≤B G。纯电方环及矩形线性包的完整桥下端超过 .27657095，单片得分即使精确积分时间链接仍可在扩盒细化中趋零。有限圆的差平方需加 4C_T≥0。",
+      "next_step": "在同一传播态和固定物理厚度下保留左端、中心、右端，直接用两套独立内臂测平均力平方。先用同阶跨边场做训练，冻结后核对全空间交叉成本与响应。另以三片正交见证筛除单片得分族。",
+      "skeptic": [
+        "先确认被积分的是时间链接，还是两条物理臂的一切内部变量。单片切场任意增长也不等于读整条历程。",
+        "只有同一场的响应和成本同时过线才计入。有限周期保留原外弧，热修正、独立条件内臂与传播分母各自核准。",
+        "真实档只有原时间链接及单奇偶类成本。三词诊断没有核准同源响应或真空误差，不可外推到全部空间场。"
+      ],
+      "falsifiers": [
+        "纯电 SU(2) 的方环及矩形在所有方向扩盒时完整桥有余量，所有单片场的最佳证书趋零。伴随环另有固定体积检验。",
+        "圆群 T=6,m=2 的交叉差额为 12/731。将一侧条件传播改 1% 即能破坏另一个圆群见证的正交性。"
+      ],
+      "reproduce": [
+        "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-03/whole-bridge-score/check.py --lean",
+        "python3 -B math_tools/handoffs/2026-12-03/whole-bridge-score/bounds.py"
+      ],
+      "open": "各向同性生产点的原完整内臂平方未测。全阶慢谱、细化、扩盒及指定真空的统一正余量仍缺。",
+      "notes": [
+        "math_tools/handoffs/2026-12-03/whole-bridge-score/README.md",
+        "math_tools/handoffs/2026-12-03/whole-bridge-score/PROOF.md",
+        "math_tools/handoffs/2026-12-03/whole-bridge-score/ELECTRIC.md",
+        "math_tools/handoffs/2026-12-03/whole-bridge-score/AUDIT.md"
+      ],
+      "code": [
+        "math_tools/handoffs/2026-12-03/whole-bridge-score/bounds.py",
+        "math_tools/handoffs/2026-12-03/whole-bridge-score/controls.py",
+        "math_tools/handoffs/2026-12-03/whole-bridge-score/pilot.py",
+        "math_tools/handoffs/2026-12-03/whole-bridge-score/check.py",
+        "math_tools/handoffs/2026-12-03/whole-bridge-score/ScoreBridge.lean"
+      ],
+      "refs": [
+        "wilson",
+        "multilevel"
+      ]
     }
   },
   "routes": {
