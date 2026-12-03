@@ -1,0 +1,44 @@
+{
+  "reproduce": [
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-03/arm-plaquette/check.py --lean",
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-03/arm-plaquette/check.py --fetch --replay full --jobs 10"
+  ],
+  "refs": [
+    "wilson",
+    "multilevel"
+  ],
+  "title": "Wilson 双臂四边积分、合法时间更新及局部噪声下限",
+  "kind": "原条件积分、固定耦合限制、旧链双重重建和有理统计核验",
+  "assumes": "同一普通 Wilson 截面，单星原权和条件权，臂内每项释放的边与对侧及切口分开。测量沿用 8e742267 两盒 64×96 旧链。",
+  "gives": "四边积分后合用第 0、4、8 次更新，两盒 Pz₂ 条件 12 阶一步和四步的整链标准误按原参数全区间缩小 36.61 至 66.68 倍。原面、逐边平均和四边积分的全部线性时间平移组合仍有固定耦合单路径方差下限。",
+  "next_step": "以 h(其余场) 乘逐边残差，扩展空间依赖和高阶表示。在源臂先控制二阶矩，再看实际双臂的同帧差。把原 12 减积分 12 一直保留。",
+  "skeptic": [
+    "对近臂 j=1 只能直接用四边积分。其他更新按影响域逐项倒推，检查不读取被积分的时间键。",
+    "原圆 288 层、原 u 和两盒分开。所有同帧交叉保留。降噪倍数是旧样本上的标准误之比。",
+    "固定空间读数下限只针对单路径和相应独立臂的单项乘积。系数须固定或由外部训练确定。"
+  ],
+  "falsifiers": [
+    "训练后单臂二阶矩更小仍可增大部分双臂行的标准误。6³ 一步的分层零方向在 u=0 约 2.056 个标准误。",
+    "42 列在小盒全负、大盒全正，两个最优绝对 t 分别不到 1.100、1.851。不能按均值方向判真空。"
+  ],
+  "open": "未得 Pz₂ 或无界阶的真实统一正响应。下限不蕴含连续极限噪声常数。",
+  "notes": [
+    "math_tools/handoffs/2026-12-03/arm-plaquette/README.md",
+    "math_tools/handoffs/2026-12-03/arm-plaquette/MEASURE.md",
+    "math_tools/handoffs/2026-12-03/arm-plaquette/FLOOR.md"
+  ],
+  "code": [
+    "math_tools/handoffs/2026-12-03/arm-plaquette/arms.cpp",
+    "math_tools/handoffs/2026-12-03/arm-plaquette/engine.py",
+    "math_tools/handoffs/2026-12-03/arm-plaquette/linear.py",
+    "math_tools/handoffs/2026-12-03/arm-plaquette/measure.py",
+    "math_tools/handoffs/2026-12-03/arm-plaquette/strides.cpp",
+    "math_tools/handoffs/2026-12-03/arm-plaquette/mix.py",
+    "math_tools/handoffs/2026-12-03/arm-plaquette/contrast.py",
+    "math_tools/handoffs/2026-12-03/arm-plaquette/support.py",
+    "math_tools/handoffs/2026-12-03/arm-plaquette/cross.cpp",
+    "math_tools/handoffs/2026-12-03/arm-plaquette/cross.py",
+    "math_tools/handoffs/2026-12-03/arm-plaquette/Arms.lean",
+    "math_tools/handoffs/2026-12-03/arm-plaquette/check.py"
+  ]
+}

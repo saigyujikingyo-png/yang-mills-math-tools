@@ -1,0 +1,33 @@
+{
+  "title": "四钉预算的加强与两种径向试词",
+  "kind": "原 Wilson 全耦合 β≥2 的有限空间时间真空估计",
+  "assumes": "普通各向同性 SU(2)，相容偶盒，M 为零动量 xz−yz 磁面差。下端要求字典包含相应二次径向试词。",
+  "gives": "单面比值下界 68/157 将原径向试词准入改为 ℛ/370，新径向为 ℛ/369。完整半步相对比至少 19/89686。",
+  "next_step": "按同一早晚阶矩估计 Gram 行和与准入读数，分别记录实际采用的径向系数。",
+  "skeptic": [
+    "不能将原多仿射试词与任一径向试词混用。",
+    "不推断基本面试词覆盖完整物理谱。"
+  ],
+  "falsifiers": [
+    "β=32 的原多仿射一阶乘 β² 已至少 3721/16。",
+    "Gram 行绝对和≤2 时，一般试词至多 61 个阶各自支付四分之一。"
+  ],
+  "reproduce": [
+    "python3 -B math_tools/handoffs/2026-12-03/radial-cap/check.py --lean"
+  ],
+  "open": "同一物理源在晚阶、体积、格距上的统一相对下端仍缺。",
+  "notes": [
+    "scalar/shear_radial_cap.md",
+    "math_tools/handoffs/2026-12-03/radial-cap/README.md",
+    "scalar/shear_face_gate.md"
+  ],
+  "code": [
+    "math_tools/handoffs/2026-12-03/radial-cap/cap.py",
+    "math_tools/handoffs/2026-12-03/radial-cap/check.py",
+    "math_tools/handoffs/2026-12-03/radial-cap/Cap.lean",
+    "math_tools/handoffs/2026-12-03/radial-cap/report.json"
+  ],
+  "refs": [
+    "wilson"
+  ]
+}

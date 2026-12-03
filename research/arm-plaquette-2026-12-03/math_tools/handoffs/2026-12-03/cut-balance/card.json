@@ -1,0 +1,43 @@
+{
+  "title": "单星电面切口的保留率与两时距谱底检验",
+  "kind": "有限格真空定理、物理极限条件归约、原热圆旧样本回溯",
+  "assumes": "空间周期偶且至少四，同一真空正转移。对每个中心化源先固定物理时间和传播阶，再取匹配的细化与体积极限。切口保留率有共同正下端。",
+  "gives": "单星积分到 12 或 14 次在两档耦合均保证至少一半。晚阶的 4d(A−B₁)/A 与 (A−B₄d)/A 分别趋向 h mᵥ 与 1−exp(−h mᵥ)。两盒旧档的 42 个非负方向联合优化有精确上端。",
+  "next_step": "优先在原全臂上独立降噪，按相同物理缓冲检验固定晚阶的全步齐次差。用未积分减积分的零均值方向监测选择偏差。",
+  "skeptic": [
+    "保留率只保护慢态上的分母，热圆未给真空长距符号。",
+    "单星截断通常仍为无限秩。整层成功链的平稳测度随接受率改变。"
+  ],
+  "falsifiers": [
+    "严格正三态可逆模型的第一行通过，下一阶失败。",
+    "4³ 和 6³ 上，旧投影剪切的非负组合最大绝对整链 t 分别低于 .995037 与 1.637770。"
+  ],
+  "reproduce": [
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-03/cut-balance/check.py --lean"
+  ],
+  "open": "同一真空及稠密规范不变词族上证明同一个严格正门槛，另付热圆误差、相选择与原场匹配。",
+  "notes": [
+    "scalar/shear_cut_balance.md",
+    "math_tools/handoffs/2026-12-03/cut-balance/README.md",
+    "math_tools/handoffs/2026-12-03/innovation-strata/CUT.md",
+    "scalar/mixed_paired_spatial_resumed_checkpoint.md"
+  ],
+  "code": [
+    "scalar/shear_cut_balance.py",
+    "scalar/shear_cut_read.py",
+    "math_tools/handoffs/2026-12-03/cut-balance/Balance.lean",
+    "math_tools/handoffs/2026-12-03/cut-balance/star_read.py",
+    "math_tools/handoffs/2026-12-03/cut-balance/control.py",
+    "math_tools/handoffs/2026-12-03/cut-balance/check.py",
+    "math_tools/handoffs/2026-12-03/cut-balance/replay.py",
+    "math_tools/handoffs/2026-12-03/cut-balance/star.hpp",
+    "math_tools/handoffs/2026-12-03/cut-balance/star.json",
+    "math_tools/handoffs/2026-12-03/cut-balance/bounds.json",
+    "math_tools/handoffs/2026-12-03/cut-balance/rows.json",
+    "math_tools/handoffs/2026-12-03/cut-balance/control.json"
+  ],
+  "refs": [
+    "wilson",
+    "multilevel"
+  ]
+}

@@ -1,0 +1,158 @@
+{
+  "geometry": [
+    {
+      "q": 2,
+      "spatial": 54,
+      "boundary_time": 26,
+      "internal": 0,
+      "crossing": 6,
+      "largest_fills": [
+        4,
+        12
+      ]
+    },
+    {
+      "q": 3,
+      "spatial": 144,
+      "boundary_time": 56,
+      "internal": 12,
+      "crossing": 24,
+      "largest_fills": [
+        6,
+        31
+      ]
+    },
+    {
+      "q": 4,
+      "spatial": 300,
+      "boundary_time": 98,
+      "internal": 54,
+      "crossing": 54,
+      "largest_fills": [
+        8,
+        58
+      ]
+    },
+    {
+      "q": 5,
+      "spatial": 540,
+      "boundary_time": 152,
+      "internal": 144,
+      "crossing": 96,
+      "largest_fills": [
+        10,
+        93
+      ]
+    },
+    {
+      "q": 6,
+      "spatial": 882,
+      "boundary_time": 218,
+      "internal": 300,
+      "crossing": 150,
+      "largest_fills": [
+        12,
+        136
+      ]
+    },
+    {
+      "q": 7,
+      "spatial": 1344,
+      "boundary_time": 296,
+      "internal": 540,
+      "crossing": 216,
+      "largest_fills": [
+        14,
+        187
+      ]
+    },
+    {
+      "q": 8,
+      "spatial": 1944,
+      "boundary_time": 386,
+      "internal": 882,
+      "crossing": 294,
+      "largest_fills": [
+        16,
+        246
+      ]
+    },
+    {
+      "q": 9,
+      "spatial": 2700,
+      "boundary_time": 488,
+      "internal": 1344,
+      "crossing": 384,
+      "largest_fills": [
+        18,
+        313
+      ]
+    },
+    {
+      "q": 10,
+      "spatial": 3630,
+      "boundary_time": 602,
+      "internal": 1944,
+      "crossing": 486,
+      "largest_fills": [
+        20,
+        388
+      ]
+    }
+  ],
+  "exponents": {
+    "scalar_grid": 1001,
+    "linear_boundary_exponent": "-3/250",
+    "upstream_growth_limit_for_power_test": "1/17",
+    "new_little_o_power": "1/10",
+    "total_weight_coefficient_strict": "1/108"
+  },
+  "bessel_checks": 19845,
+  "mixture_checks": {
+    "laws": 80,
+    "patterns": 2560,
+    "unweighted_normalization_failed": 80
+  },
+  "hidden_label": [
+    {
+      "N": 100,
+      "one_face_gap_at_most": "1/100",
+      "all_faces_float_diagnostic": [
+        0.33185250181,
+        0.40373260448
+      ]
+    },
+    {
+      "N": 10000,
+      "one_face_gap_at_most": "1/10000",
+      "all_faces_float_diagnostic": [
+        0.36674394479,
+        0.36898155076
+      ]
+    },
+    {
+      "N": 1000000,
+      "one_face_gap_at_most": "1/1000000",
+      "all_faces_float_diagnostic": [
+        0.3678566214,
+        0.36790189446
+      ]
+    },
+    {
+      "N": 100000000,
+      "one_face_gap_at_most": "1/100000000",
+      "all_faces_float_diagnostic": [
+        0.36787905949,
+        0.36787981917
+      ]
+    },
+    {
+      "N": 10000000000,
+      "one_face_gap_at_most": "1/10000000000",
+      "all_faces_float_diagnostic": [
+        0.36787943543,
+        0.36787944688
+      ]
+    }
+  ]
+}

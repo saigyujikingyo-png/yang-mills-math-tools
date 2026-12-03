@@ -452,3 +452,5 @@ The research host checks for changes every minute while its monitor is running. 
 [原 Wilson 高斯半步的电面截断和同源阈值](research/innovation-strata-2026-12-03/README.md)
 
 [Wilson 同源空间块上端和热圆角度求积](research/midpoint-block-upper-2026-12-03/README.md)
+
+[电面切口的总减弱量与外臂降噪](research/arm-plaquette-2026-12-03/README.md)
