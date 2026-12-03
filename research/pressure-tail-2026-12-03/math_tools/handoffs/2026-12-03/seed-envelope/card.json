@@ -1,0 +1,43 @@
+{
+  "title": "四维 Wilson 压力和的有界超额与窄带响应",
+  "kind": "条件全谱传递、原作用压力必要下端、有限盒新入口",
+  "assumes": "四维各向同性普通周期 SU(2)。反向下端使用原斜率、非零时间差配对和共同分离词界。",
+  "gives": "有符号加权压力减 log₂(D/256) 若一致不超过 A，物理隙至少 .175·2^(−A−1/2)。已有非平凡性要求指定窄带的积分内最大熵导数正部的平均下极限超过 .0759731。",
+  "next_step": "保留真实端点 β 与格距，研究加权压力的有界超额。另可测同一个 10×12³ 普通盒的两向碰撞组合。",
+  "skeptic": [
+    "积分内最大尺寸可以随耦合改变。",
+    "首项正确仍未控制加性余量。"
+  ],
+  "falsifiers": [
+    "对称四维乘积链分别有物理隙 1 和趋零物理隙，同有相同的积分对数首项。",
+    "逐格有界带词仍可保留热激发行。"
+  ],
+  "reproduce": [
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-03/seed-envelope/check.py --full --lean"
+  ],
+  "open": "待证同一真实格族有符号超额的共同有限上端，或另一条足够的跨体积动力学比较。",
+  "notes": [
+    "math_tools/handoffs/2026-12-03/seed-envelope/README.md",
+    "math_tools/handoffs/2026-12-03/seed-envelope/CLOCK.md",
+    "math_tools/handoffs/2026-12-03/seed-envelope/BAND.md",
+    "math_tools/handoffs/2026-12-03/corner-team/seed2-proof.md",
+    "math_tools/handoffs/2026-12-03/corner-team/seed2-audit.md",
+    "math_tools/handoffs/2026-12-03/corner-team/seed2-explore.md",
+    "math_tools/handoffs/2026-12-03/corner-team/seed2-sources.md"
+  ],
+  "code": [
+    "math_tools/handoffs/2026-12-03/seed-envelope/Envelope.lean",
+    "math_tools/handoffs/2026-12-03/seed-envelope/audit_control.py",
+    "math_tools/handoffs/2026-12-03/seed-envelope/check.py",
+    "math_tools/handoffs/2026-12-03/seed-envelope/control.py",
+    "math_tools/handoffs/2026-12-03/seed-envelope/envelope.py",
+    "math_tools/handoffs/2026-12-03/seed-envelope/explore_control.py",
+    "math_tools/handoffs/2026-12-03/seed-envelope/proof_control.py",
+    "math_tools/handoffs/2026-12-03/seed-envelope/report.json",
+    "math_tools/handoffs/2026-12-03/seed-envelope/sources_control.py"
+  ],
+  "refs": [
+    "wilson",
+    "multilevel"
+  ]
+}

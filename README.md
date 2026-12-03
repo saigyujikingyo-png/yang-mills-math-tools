@@ -466,3 +466,5 @@ The research host checks for changes every minute while its monitor is running. 
 [Wilson 普通两片的空间预测、归一费与角点重数](research/axis-prediction-2026-12-03/README.md)
 
 [Wilson 普通双圆的双向棋盘界、四分支与路径运输](research/arm-transport-2026-12-03/README.md)
+
+[普通 Wilson 压力余项与短圆零频证书](research/pressure-tail-2026-12-03/README.md)

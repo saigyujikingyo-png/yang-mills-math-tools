@@ -1,0 +1,37 @@
+{
+  "refs": [
+    "wilson",
+    "multilevel"
+  ],
+  "reproduce": [
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-03/pressure-tail/check.py --full --lean",
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-03/pressure-tail/check.py --replay --jobs 5"
+  ],
+  "title": "普通 Wilson 压力余项的逐尺寸倒数和",
+  "kind": "有限格严格归约、强耦合确定性区间及四轴正转移反例",
+  "assumes": "同一裸端点的普通周期各向同性 SU(2)。m₀ 为首个不小于 D 的原 256 倍距，2mᵢ≤PD。谱角带用 θ=1601/1681 和 p*=75690001/75707401，所有尺寸共享倒数积分至多 1 的耦合权。",
+  "gives": "漏掉的尺寸满足 Σ1/Bᵢ<50000/841。Bᵢ 为短圆零频方差乘 (48mᵢ⁴)² 后的加权积分上端。若前 r+1 项达到门槛，则 H≤r+6.5，原真空传递条件下共同物理率≥.0875·2^(−r)。mᵢ≥512 时 v≤.60 可确定性剔除，C₀≤4352 exp(−mᵢ/80)。",
+  "next_step": "在 v>.60 以固定比例时距的短圆平方上控各尺寸 Bᵢ，可容许任意共同 C 乘 i+1。给出固定前缀后先细化再扩盒。",
+  "skeptic": [
+    "长短圆比较只用同一次提取的裸端点。角带同时至多五个活跃，原反向 BAND 的最大值仍留在积分内。",
+    "扩三轴时保持原时间对并用整个热迹，不能只用一个谱隙。U 形回头仍按总长度付费。"
+  ],
+  "falsifiers": [
+    "四轴对称正核在权 1+β−v 下每项成本≤3，固定 P 先细化后全部漏掉。",
+    "平方权下允许 C(i+1)^(1+ε) 也可全漏。同一反例仅检验热迹和路径，没有 Wilson 局部作用。"
+  ],
+  "open": "未证明普通四维物理提取在 .60 至实际裸端点的一致预算。没有指定真空质量隙的无条件结论。",
+  "notes": [
+    "math_tools/handoffs/2026-12-03/pressure-tail/README.md",
+    "math_tools/handoffs/2026-12-03/pressure-tail/TAIL.md",
+    "math_tools/handoffs/2026-12-03/pressure-tail/STRONG.md",
+    "math_tools/handoffs/2026-12-03/pressure-tail/OBSTRUCTION.md",
+    "math_tools/handoffs/2026-12-03/pressure-tail/SOURCES.md"
+  ],
+  "code": [
+    "math_tools/handoffs/2026-12-03/pressure-tail/check.py",
+    "math_tools/handoffs/2026-12-03/pressure-tail/pressure.py",
+    "math_tools/handoffs/2026-12-03/pressure-tail/audit.py",
+    "math_tools/handoffs/2026-12-03/pressure-tail/PressureTail.lean"
+  ]
+}

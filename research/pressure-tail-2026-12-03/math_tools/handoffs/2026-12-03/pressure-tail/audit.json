@@ -1,0 +1,75 @@
+{
+  "clocks": 6578,
+  "common_moments": {
+    "mass": [
+      "0",
+      "1/5"
+    ],
+    "near_zero_tests": 24,
+    "same_moments": [
+      1,
+      3,
+      19
+    ]
+  },
+  "floating_only": [
+    {
+      "beta": 16,
+      "missed_in_first_12": 2,
+      "weight": "linear"
+    },
+    {
+      "beta": 16,
+      "missed_in_first_12": 7,
+      "weight": "square"
+    },
+    {
+      "beta": 256,
+      "missed_in_first_12": 3,
+      "weight": "linear"
+    },
+    {
+      "beta": 256,
+      "missed_in_first_12": 12,
+      "weight": "square"
+    },
+    {
+      "beta": 4096,
+      "missed_in_first_12": 4,
+      "weight": "linear"
+    },
+    {
+      "beta": 4096,
+      "missed_in_first_12": 12,
+      "weight": "square"
+    }
+  ],
+  "orbit": {
+    "heat_lists": 8620,
+    "orbits": 2
+  },
+  "strong": {
+    "coefficient": 4352,
+    "exponents": [
+      34,
+      272
+    ],
+    "time_comparisons": 1794
+  },
+  "thresholds": {
+    "box_upper": 0.003967287351325477,
+    "example": {
+      "H_upper": "131/2",
+      "conditional_gap": "7/46116860184273879040",
+      "min_physical_box": 2305843009213693952,
+      "prefix_last": 59
+    },
+    "reciprocal_cut": "50000/841",
+    "theta": "1601/1681",
+    "upper_band": "75690001/75707401"
+  },
+  "transfer": {
+    "degenerate_blocks": 18,
+    "matrix_geometries": 108
+  }
+}
