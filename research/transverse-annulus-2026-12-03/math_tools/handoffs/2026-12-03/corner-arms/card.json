@@ -1,0 +1,43 @@
+{
+  "title": "旋度八角点的严格超额与两内臂检测",
+  "kind": "原 Wilson 解析下界、独立热圆统计、连续条件判据",
+  "assumes": "原格裸旋度，β≥2，偶周期≥4。物理推论另需匹配同相径向应力和逐相 Ward 比较。",
+  "gives": "原裸量 D−(2197/26973)H 在允许时距严格为正。新 6³×8 在 2 格步的 D−2H/5 联合工作下端 .0008898176423，4 格步未决。",
+  "next_step": "固定物理源下检验横向热平均 Q(t,ℓt) 的相对损失与有符号环带对比。",
+  "skeptic": [
+    "原格超额随格步衰减。高频定量非零不能传为物理正隙。",
+    "热圆与指定相真空分别计费，四格步未归一。"
+  ],
+  "falsifiers": [
+    "横向 π 模在偶移位混叠，加入少量非零第一轴动量仍可低于 2/5。",
+    "单个热平均损失不控制任意平移谱的逆矩。"
+  ],
+  "reproduce": [
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-03/corner-arms/check.py --lean"
+  ],
+  "open": "物理尺度的同源晚阶共同损失仍未证明。",
+  "notes": [
+    "scalar/shear_corner_floor.md",
+    "math_tools/handoffs/2026-12-03/corner-arms/GREEN.md",
+    "math_tools/handoffs/2026-12-03/corner-arms/README.md",
+    "math_tools/handoffs/2026-12-03/corner-arms/PLAN.md"
+  ],
+  "code": [
+    "scalar/shear_corner_arms.cpp",
+    "math_tools/handoffs/2026-12-03/corner-arms/bounds.py",
+    "math_tools/handoffs/2026-12-03/corner-arms/bounds.json",
+    "math_tools/handoffs/2026-12-03/corner-arms/Floor.lean",
+    "math_tools/handoffs/2026-12-03/corner-arms/produce.py",
+    "math_tools/handoffs/2026-12-03/corner-arms/check.py",
+    "math_tools/handoffs/2026-12-03/corner-arms/fixture.py",
+    "math_tools/handoffs/2026-12-03/corner-arms/fixture.json",
+    "math_tools/handoffs/2026-12-03/corner-arms/report.py",
+    "math_tools/handoffs/2026-12-03/corner-arms/report.json",
+    "math_tools/handoffs/2026-12-03/corner-arms/chains.csv",
+    "math_tools/handoffs/2026-12-03/corner-arms/frozen.sha256"
+  ],
+  "refs": [
+    "wilson",
+    "multilevel"
+  ]
+}

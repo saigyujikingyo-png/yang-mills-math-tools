@@ -1,0 +1,33 @@
+{
+  "refs": [
+    "wilson",
+    "multilevel"
+  ],
+  "title": "径向物理剪切的有限时间环带分布和五距离无同点检验",
+  "kind": "正时间谱的精确混合表示、条件质量判据、有理 Bernstein 证书和无隙对照",
+  "assumes": "固定同一物理 h 和非负 O(4) 径向光滑旋度源，支撑半径小于 h/4。正剪切时间谱无零能原子，各固定 j 先匹配再取晚阶，全谱用同相 Ward 比较。",
+  "gives": "Y=ht|p⊥|² 是形状二 Gamma 尺度混合。Y(Y−2)(7−Y)e^(−Y/4) 无界子列非负推出 hΔ>.25408501。另用 20C₁−32C₂−16C₄+24C₅+4C₉ 非负可给 hΔ>.2590712。",
+  "next_step": "只读五个距离的 24 个同源平移，保留逐链组间协方差。若已匹配全空间谱，可另走有界连续乘子。",
+  "skeptic": [
+    "零谱底时必须用 E dν 的倾斜均值控制趋零分母。辅助时间变量不能当作真实联合能量测量。",
+    "有限位移有频率折返。真横向动量环带和有限步离散乘子的端点各自标定。"
+  ],
+  "falsifiers": [
+    "四维无质量点应力第 2、3、4 阶五距离式会通过，第 8 阶起全负。",
+    "把五距离检验的晶格符号误换成 Y，端点 2、6 的极限按 Y 加权后恰为 −12(z−1)²。"
+  ],
+  "open": "未证明各向同性 Wilson 在任一行的无界阶正号。可用的物理谱底上端同样要核查原源和相。",
+  "reproduce": [
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-03/transverse-annulus/check.py --lean",
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-03/transverse-annulus/physical.py"
+  ],
+  "notes": [
+    "math_tools/handoffs/2026-12-03/transverse-annulus/README.md",
+    "math_tools/handoffs/2026-12-03/transverse-annulus/ANNULUS.md"
+  ],
+  "code": [
+    "math_tools/handoffs/2026-12-03/transverse-annulus/physical.py",
+    "math_tools/handoffs/2026-12-03/transverse-annulus/Annulus.lean",
+    "math_tools/handoffs/2026-12-03/transverse-annulus/check.py"
+  ]
+}

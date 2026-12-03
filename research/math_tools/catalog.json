@@ -1932,6 +1932,74 @@
         "math_tools/handoffs/2026-12-03/slab-scale/hybrid.py",
         "math_tools/handoffs/2026-12-03/slab-scale/SlabScale.lean"
       ]
+    },
+    "wilson-transverse-annulus": {
+      "refs": [
+        "wilson",
+        "multilevel"
+      ],
+      "title": "共同能量截断与三向和零给出的六格环带下端",
+      "kind": "原 Wilson 时间与空间转移估计、216 个动量的有理半正定核查、既有整链事件推论",
+      "assumes": "原裸旋度，三向共用动量和时间行。微观下端在 β≥2 的相容偶周期及固定空间时间真空。数值只取 6³×8、β=2.299188、R=2 与同一整链八端点事件。",
+      "gives": "两格步横向 λ=2 到 7 的绝对权 >.0001426018456、相对权 >.04624163095，Q(2,2)/H<.049969735。两种局部协方差预算下，n=2 全盒严格超额 >3.6374e−54、>1.6384e−53。",
+      "next_step": "同一组矩阵元先截能量，再按三向和零合并热行。若要下控真空行，另付非真空起点的插入范数和短迹。",
+      "skeptic": [
+        "原观测按 32 个整链均值计算。反向跃迁与非真空起点必须分开，四格步分母未分辨。",
+        "第三轴正转移仅用于未截的等时 E₃。每个方向使用同一动量的三分量，含 x>1 的热权。"
+      ],
+      "falsifiers": [
+        "单分量在 k=(1,4,4) 有负的对角余量，放弃三向和零会推翻加强式。",
+        "三组许可动量可以逼近相对下端。不能把绝对权的极值分母当作 H 上端。"
+      ],
+      "open": "微观下端按格步指数衰失。有限盒环带没有得到指定连续真空的正下端。",
+      "reproduce": [
+        "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-03/transverse-annulus/check.py --lean",
+        "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-03/transverse-annulus/check.py --lean --replay --jobs 6",
+        "python3 -B math_tools/handoffs/2026-12-03/transverse-annulus/finite.py"
+      ],
+      "notes": [
+        "math_tools/handoffs/2026-12-03/transverse-annulus/README.md",
+        "math_tools/handoffs/2026-12-03/transverse-annulus/CUTOFF.md",
+        "math_tools/handoffs/2026-12-03/transverse-annulus/CIRCLE.md"
+      ],
+      "code": [
+        "math_tools/handoffs/2026-12-03/transverse-annulus/finite.py",
+        "math_tools/handoffs/2026-12-03/transverse-annulus/Annulus.lean",
+        "math_tools/handoffs/2026-12-03/transverse-annulus/check.py"
+      ]
+    },
+    "wilson-physical-annulus": {
+      "refs": [
+        "wilson",
+        "multilevel"
+      ],
+      "title": "径向物理剪切的有限时间环带分布和五距离无同点检验",
+      "kind": "正时间谱的精确混合表示、条件质量判据、有理 Bernstein 证书和无隙对照",
+      "assumes": "固定同一物理 h 和非负 O(4) 径向光滑旋度源，支撑半径小于 h/4。正剪切时间谱无零能原子，各固定 j 先匹配再取晚阶，全谱用同相 Ward 比较。",
+      "gives": "Y=ht|p⊥|² 是形状二 Gamma 尺度混合。Y(Y−2)(7−Y)e^(−Y/4) 无界子列非负推出 hΔ>.25408501。另用 20C₁−32C₂−16C₄+24C₅+4C₉ 非负可给 hΔ>.2590712。",
+      "next_step": "只读五个距离的 24 个同源平移，保留逐链组间协方差。若已匹配全空间谱，可另走有界连续乘子。",
+      "skeptic": [
+        "零谱底时必须用 E dν 的倾斜均值控制趋零分母。辅助时间变量不能当作真实联合能量测量。",
+        "有限位移有频率折返。真横向动量环带和有限步离散乘子的端点各自标定。"
+      ],
+      "falsifiers": [
+        "四维无质量点应力第 2、3、4 阶五距离式会通过，第 8 阶起全负。",
+        "把五距离检验的晶格符号误换成 Y，端点 2、6 的极限按 Y 加权后恰为 −12(z−1)²。"
+      ],
+      "open": "未证明各向同性 Wilson 在任一行的无界阶正号。可用的物理谱底上端同样要核查原源和相。",
+      "reproduce": [
+        "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-03/transverse-annulus/check.py --lean",
+        "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-03/transverse-annulus/physical.py"
+      ],
+      "notes": [
+        "math_tools/handoffs/2026-12-03/transverse-annulus/README.md",
+        "math_tools/handoffs/2026-12-03/transverse-annulus/ANNULUS.md"
+      ],
+      "code": [
+        "math_tools/handoffs/2026-12-03/transverse-annulus/physical.py",
+        "math_tools/handoffs/2026-12-03/transverse-annulus/Annulus.lean",
+        "math_tools/handoffs/2026-12-03/transverse-annulus/check.py"
+      ]
     }
   },
   "routes": {

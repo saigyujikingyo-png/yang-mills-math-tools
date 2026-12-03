@@ -1,0 +1,43 @@
+{
+  "annulus": {
+    "alias_control_z2": -12,
+    "hm2_upper": 1.1244830382,
+    "smooth_positive_at_z2": "2/3 after tilt and size bias",
+    "ward_lower": 0.25408501153
+  },
+  "checks": {
+    "absolute_difference_below": "3e-13",
+    "kernel_tests": 36
+  },
+  "massless": {
+    "negative_for_all_j_at_least": 8,
+    "point_ratio": {
+      "1": -0.6247834294,
+      "2": 2.79226757,
+      "3": 3.950574109,
+      "4": 1.016382081,
+      "5": -1.469994246,
+      "6": -2.746644838,
+      "7": -3.205240978,
+      "8": -3.234452812,
+      "32": -0.4453130063,
+      "512": -0.001830688015
+    },
+    "positive_early": [
+      2,
+      3,
+      4
+    ],
+    "smooth_negative_for_all_j_at_least": 9
+  },
+  "stencil": 24,
+  "threshold": {
+    "degree": 31,
+    "large_argument_bound": 0.887664871,
+    "lower_excluded_through": "323839/1250000",
+    "max_bernstein": -2.977376133e-06,
+    "positive_at": "2590713/10000000",
+    "positive_lower_at_half": "128/25",
+    "upper_excluded_from": "9/5"
+  }
+}
