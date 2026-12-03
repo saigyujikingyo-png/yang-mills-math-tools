@@ -1,0 +1,11 @@
+{
+  "input_design": "color-participation-2026-12-03, 4^3 and 6^3 x 288 at beta=2.299188, 12 chains x 64; reuse the original seeds and fields as a new exploratory analysis",
+  "beta": 2.299188, "sides": [4,6], "period": 288, "chains": 12, "frames": 64, "warmup": 320, "stride": 5, "seed": 813492176503,
+  "seed_rule": "seed + 1000000007*side + 1000003*chain; even cold, odd Haar",
+  "words": ["M, xz minus yz elementary plaquettes", "R, xz minus yz rectangles of height two along z"],
+  "conditional_observation": "Average over the two x+y parities for z-links at the center. Replace each selected link by its six-staple tilted Haar mean, using conjugation for reverse links. Squared predicted words and squared residuals are separate rows.",
+  "targets": "v = conditional boundary value of F=O_t-O_(t+1), P^j v and (I-Pi_w)P^j v, w=(1-P^2)v, j=1,5,9. No pooling of source vectors. Use both fixed cuts on the circle.",
+  "witness_directions": [[1,0],[0,1],[2,-1],[2,1],[1,-1],[1,1]],
+  "fit": "One Bonferroni two-sided 0.05 working rectangle over all 62 coordinates (31 raw means in each spatial box). Use each whole chain as the unit, allow intervals spanning zero. Each box separately relies on its prior 0.015 thermal purity endpoint. Both boxes plus these events have nominal working coverage at least 0.92. Six directions can be evaluated without any additional inference under the rectangle.",
+  "status": "Existing fields with known one-point and short-time summaries; no independent confirmation claimed for this exploratory extension."
+}

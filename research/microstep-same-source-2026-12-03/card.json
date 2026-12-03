@@ -1,0 +1,35 @@
+{
+  "title": "同源微步剪切、全阶分母与固定一色",
+  "kind": "全阶谱不等式、原作用有限盒界与独立链验收",
+  "assumes": "普通SU(2) Wilson时间真空，同一剪切、两端和 h=4da。立方对称与横向偶周期用于固定颜色。",
+  "gives": "用独立空间配对在两盒排除单谱点；投影余弦单调给所有n共同的平滑比例。预定x色的响应在六色平均的1/2到3/2之间。",
+  "next_step": "在固定物理步与同一Ward源上控制预定x色的条件方差，替换随空间体积指数衰减的比较。",
+  "skeptic": [
+    "补矩旧批名义.92，独立新批两盒名义.95，各自计费。",
+    "固定z色的直接三试词仍容许零；极小正下端针对预定x色和完整桥。"
+  ],
+  "falsifiers": [
+    "两个双自旋模型的非零投影均落进旧19项纯时间矩；真实重标桥份额近零或近.68629150。"
+  ],
+  "reproduce": [
+    "python3 -B -m scalar.shear_microstep_same_source exact",
+    "python3 -B -m scalar.shear_microstep_same_source archive",
+    "python3 -B -m scalar.shear_microstep_same_source confirm"
+  ],
+  "open": "指定真空及四维格族的空间参与量一致性。",
+  "notes": [
+    "math_tools/CARD-microstep-same-source.md",
+    "scalar/shear_microstep_same_source.md"
+  ],
+  "code": [
+    "scalar/shear_microstep_same_source.py",
+    "scalar/shear_microstep_confirm.cpp",
+    "scalar/shear_microstep_confirm_design.json",
+    "scalar/shear_microstep_extra.npz",
+    "scalar/shear_microstep_confirm_frames.npz"
+  ],
+  "refs": [
+    "wilson",
+    "multilevel"
+  ]
+}
