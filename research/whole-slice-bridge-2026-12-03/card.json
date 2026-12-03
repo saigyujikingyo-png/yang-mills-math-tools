@@ -1,0 +1,38 @@
+{
+  "title": "普通 Wilson 整片方差、时间细化与三片剪切",
+  "kind": "原作用耦合定理、真空传递、冷热链工作区间",
+  "assumes": "普通 SU(2) Wilson、空间周期至少4；确定性区间和时间细化轨迹见正文。",
+  "gives": "小正磁耦合、任意空间体积与所有切片函数的整片双端条件方差下端。相同物理16τ的时间细化族给0.84255136及质量下界log(2)/(4τ)。",
+  "next_step": "在指定各向同性细化序列控制实际空间反馈，对同一g_n测全色方差和非加性预测。",
+  "skeptic": [
+    "时间细化保留空间格距；生产点不在所证小磁耦合区间。",
+    "224层同一批旧链仅给有限盒工作区间。"
+  ],
+  "falsifiers": [
+    "全阶同源矩与所有整数周期纯度相同的两模型，整片晚阶方差比仍可相差多个数量级。"
+  ],
+  "reproduce": [
+    "python3 -B -m scalar.shear_whole_bridge",
+    "python3 -B -m scalar.shear_three_slice electric",
+    "python3 -B -m scalar.shear_three_slice archive",
+    "python3 -B -m scalar.shear_blind_edge"
+  ],
+  "open": "空间去截止、生产耦合与指定四维相的统一相对覆盖。",
+  "notes": [
+    "math_tools/CARD-whole-slice-bridge.md",
+    "scalar/shear_whole_bridge.md",
+    "scalar/shear_three_slice.md",
+    "scalar/shear_blind_edge.md"
+  ],
+  "code": [
+    "scalar/shear_whole_bridge.py",
+    "scalar/shear_three_slice.py",
+    "scalar/shear_three_slice.cpp",
+    "scalar/shear_three_slice_frames.npz",
+    "scalar/shear_blind_edge.py"
+  ],
+  "refs": [
+    "wilson",
+    "multilevel"
+  ]
+}

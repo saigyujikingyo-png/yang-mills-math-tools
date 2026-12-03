@@ -1,0 +1,51 @@
+{
+  "degree": 12,
+  "coefficient_l1": 8.485281374238571,
+  "combined_deterministic_padding_on_purity_event": 4.131677548151445e-06,
+  "two_responses": [
+    {
+      "source": "plaquette",
+      "mean": 0.00013633274431683996,
+      "chain_se": 0.00030101828431696825,
+      "vacuum_working_interval": [
+        -0.0006511930865995722,
+        0.0009238585752332523
+      ]
+    },
+    {
+      "source": "rectangle",
+      "mean": 0.0001620042867878524,
+      "chain_se": 0.0002930020027509091,
+      "vacuum_working_interval": [
+        -0.0006046593293137552,
+        0.0009286679028894601
+      ]
+    }
+  ],
+  "magnetic_half_relative_squared_error_upper": 0.06903786774910481,
+  "source_magnetic_squared_overlap_lower": 0.9309621322508952,
+  "descriptive_surrogates": {
+    "plaquette": {
+      "norm": 0.16653918560411732,
+      "raw_mixed_v_lags_0_1_2_5": [
+        0.09528826028080903,
+        0.0028060679281212636,
+        0.0006205134509906505,
+        0.00035711219845725105
+      ],
+      "raw_projected_at_n0": 0.0016186371739515446,
+      "raw_projected_at_n1": -0.003011755719516799
+    },
+    "rectangle": {
+      "norm": 0.38983494704982474,
+      "raw_mixed_v_lags_0_1_2_5": [
+        0.10192901148317537,
+        0.004546929359273965,
+        0.000815074167299944,
+        -0.0002793608769646249
+      ],
+      "raw_projected_at_n0": 0.0032786431386258846,
+      "raw_projected_at_n1": -0.0038776243921600398
+    }
+  }
+}
