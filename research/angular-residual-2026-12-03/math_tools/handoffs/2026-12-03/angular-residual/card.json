@@ -1,0 +1,61 @@
+{
+  "title": "三朝向余项、负时间试词的空间范围与两盒实测",
+  "kind": "物理条件推导、原作用小耦合推论、两盒新链统计与反例",
+  "assumes": "普通 SU(2) Wilson 周期圆，两张时间截面。物理表需稠密母词、旋转标签、逐相支撑和原极限匹配。局部宽度上端需时间和空间两轴反射配对。小正耦合使用 seed13 低带差商。有限盒工作事件需平衡和整链 Student 近似。",
+  "gives": "原 ANGLE (7)–(8) 的试词保留同侧成本。固定跨度的正部新增为 o(R²D/(2T))。全角正权、正隙分支，若跨度系数 a 满足 a²Δ≤64/25，未解释比例大于 1/7。充分小正耦合时保留固定份额所需原边数为 Θ(T^(3/2))。T=4,R=3 两盒的 B−C−9D/32 工作行均正。",
+  "next_step": "复核 TRANSLATE (18)–(21) 的同步角标移动和 32 次常项。用 PACKET (13) 与同一物理源测多档 √T 宽度的正交增量，保留原负侧成本及全源分母。",
+  "skeptic": [
+    "三个原始朝向不能直接套全角频率系数。跨轴反射未匹配的微观词另审。",
+    "第八项小盒未过。正交新增取同事件内的确定性推论，不能再与固定第一把增量相加。",
+    "两个热圆的整数近似不享有连续旋转。小盒冷热差达 2.73 个分组标准误。没有热化偏差上端。"
+  ],
+  "falsifiers": [
+    "同正臂乘积能在真波零时造出单位响应。负时间词用反射平方代替原平方会漏掉条件方差。",
+    "单质量极点和连续阈值可同有正隙，后者的单字母平移方案仍可能失效。",
+    "正反热跃迁合出的秩不能推出真空中的两个激发。"
+  ],
+  "open": "连续原族上同一稠密源的增长空间试词能否给出统一 B−C≥δw，仍缺成本上端及原真空动力学实测。",
+  "refs": [
+    "wilson",
+    "multilevel"
+  ],
+  "notes": [
+    "math_tools/handoffs/2026-12-03/angular-residual/README.md",
+    "math_tools/handoffs/2026-12-03/angular-residual/ANGLE.md",
+    "math_tools/handoffs/2026-12-03/angular-residual/AUDIT.md",
+    "math_tools/handoffs/2026-12-03/angular-residual/DATA.md",
+    "math_tools/handoffs/2026-12-03/angular-residual/GAIN.md",
+    "math_tools/handoffs/2026-12-03/angular-residual/HARMONIC.md",
+    "math_tools/handoffs/2026-12-03/angular-residual/PACKET.md",
+    "math_tools/handoffs/2026-12-03/angular-residual/PLAN.md",
+    "math_tools/handoffs/2026-12-03/angular-residual/TRANSLATE.md",
+    "math_tools/handoffs/2026-12-03/angular-residual/VOLUME.md",
+    "math_tools/handoffs/2026-12-03/angular-residual/WIDTH.md"
+  ],
+  "code": [
+    "math_tools/handoffs/2026-12-03/angular-residual/AngularResidual.lean",
+    "math_tools/handoffs/2026-12-03/angular-residual/angle.json",
+    "math_tools/handoffs/2026-12-03/angular-residual/angle.py",
+    "math_tools/handoffs/2026-12-03/angular-residual/audit.json",
+    "math_tools/handoffs/2026-12-03/angular-residual/audit.py",
+    "math_tools/handoffs/2026-12-03/angular-residual/check.py",
+    "math_tools/handoffs/2026-12-03/angular-residual/fixture.py",
+    "math_tools/handoffs/2026-12-03/angular-residual/fresh12.npz",
+    "math_tools/handoffs/2026-12-03/angular-residual/fresh8.npz",
+    "math_tools/handoffs/2026-12-03/angular-residual/frozen.sha256",
+    "math_tools/handoffs/2026-12-03/angular-residual/generate.py",
+    "math_tools/handoffs/2026-12-03/angular-residual/inputs.json",
+    "math_tools/handoffs/2026-12-03/angular-residual/measure.json",
+    "math_tools/handoffs/2026-12-03/angular-residual/measure.py",
+    "math_tools/handoffs/2026-12-03/angular-residual/packet.json",
+    "math_tools/handoffs/2026-12-03/angular-residual/packet.py",
+    "math_tools/handoffs/2026-12-03/angular-residual/volume.json",
+    "math_tools/handoffs/2026-12-03/angular-residual/volume.py",
+    "math_tools/handoffs/2026-12-03/angular-residual/width.json",
+    "math_tools/handoffs/2026-12-03/angular-residual/width.py"
+  ],
+  "reproduce": [
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-03/angular-residual/check.py --lean --fixture",
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-03/angular-residual/check.py --replay --jobs 4"
+  ]
+}
