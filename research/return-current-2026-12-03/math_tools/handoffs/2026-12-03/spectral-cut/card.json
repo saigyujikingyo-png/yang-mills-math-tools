@@ -1,0 +1,29 @@
+{
+  "title": "双时距原剪切符号的宽切口和振荡试词",
+  "kind": "SU(2) Wilson 原作用局部配对及有理常数",
+  "assumes": "两档各向同性耦合的时间真空，空间立方周期至少 4。更强一项要求无限格斜反射。",
+  "gives": "同一七边内把试词切口放宽到 1/1000，早期两列最弱取回份额下端 10⁻³⁸，指定平移不变无限格 Gibbs 律下端 5×10⁻²⁵。",
+  "next_step": "用另一种在首列传播后仍保留的区别代替符号跳跃。",
+  "skeptic": [
+    "第一列是原中央片符号。",
+    "未在普通有限周期使用斜反射。"
+  ],
+  "falsifiers": [
+    "若第一列也已传播，原跳跃判据失效。"
+  ],
+  "reproduce": [
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-03/spectral-cut/check.py --full --lean"
+  ],
+  "open": "两个方向均已传播时的晚阶相对取回份额仍待证。",
+  "refs": [
+    "wilson",
+    "multilevel"
+  ],
+  "notes": [
+    "math_tools/handoffs/2026-12-03/spectral-cut/README.md"
+  ],
+  "code": [
+    "math_tools/handoffs/2026-12-03/spectral-cut/check.py",
+    "math_tools/handoffs/2026-12-03/spectral-cut/report.json"
+  ]
+}
