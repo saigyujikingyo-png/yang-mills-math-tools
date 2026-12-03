@@ -1,0 +1,45 @@
+{
+  "title": "三分量横向热平均与热核随机角点",
+  "kind": "有限热圆动量矩阵、同事件端点与全体积二次型比较",
+  "assumes": "三分量同源循环差，保留正反臂、实际周期和完整动量符号。六格数值限 3cc8a1a4 的裸旋度与原八项工作事件。",
+  "gives": "同事件两格步 Q/H<.049969735，H/20−Q>.0000078403528，独立热位移角点 Dbar−.4H>.00020919552。任意空间体积 Dbar−d₀H 与 H−Q 双向一致可比。",
+  "next_step": "固定物理 u=ℓt，在同一截面、同一标定和分母上取得无界晚阶的共同热损失。扩盒先核实际频率，不能沿用六格三点上平面。",
+  "skeptic": [
+    "FFT 单臂平方可检查正性，原估计用条件独立的两臂交乘。逐帧严禁截负。",
+    "四格步 H 跨零，保留四个原差。6144 帧复算统计，独立波函数逐模抽查仅每链首帧。",
+    "同一事件的新推论不增加样本。裸热圆和匹配的径向真空条件另列。"
+  ],
+  "falsifiers": [
+    "(1,4,4)、(3,4,4) 单分量上平面会失败，循环差零和不可撤掉。",
+    "八格横环的 2−√2 频率击破原六格端点弦。固定偶位移会漏掉 π 模。"
+  ],
+  "open": "尚无真实物理源无界晚阶的共同正份额。",
+  "refs": [
+    "wilson",
+    "multilevel"
+  ],
+  "notes": [
+    "math_tools/handoffs/2026-12-03/heat-mode/README.md",
+    "math_tools/handoffs/2026-12-03/heat-mode/PLANE.md",
+    "math_tools/handoffs/2026-12-03/heat-mode/WALK.md",
+    "math_tools/handoffs/2026-12-03/heat-mode/AUDIT.md"
+  ],
+  "code": [
+    "math_tools/handoffs/2026-12-03/heat-mode/HeatMode.lean",
+    "math_tools/handoffs/2026-12-03/heat-mode/check.py",
+    "math_tools/handoffs/2026-12-03/heat-mode/inputs.json",
+    "math_tools/handoffs/2026-12-03/heat-mode/modes.py",
+    "math_tools/handoffs/2026-12-03/heat-mode/modes.json",
+    "math_tools/handoffs/2026-12-03/heat-mode/frozen.py",
+    "math_tools/handoffs/2026-12-03/heat-mode/frozen.json",
+    "math_tools/handoffs/2026-12-03/heat-mode/walk.py",
+    "math_tools/handoffs/2026-12-03/heat-mode/walk.json",
+    "math_tools/handoffs/2026-12-03/heat-mode/first.py",
+    "math_tools/handoffs/2026-12-03/heat-mode/first.json"
+  ],
+  "reproduce": [
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-03/heat-mode/check.py --lean --first --jobs 2",
+    "python3 -B math_tools/handoffs/2026-12-03/heat-mode/modes.py",
+    "python3 -B math_tools/handoffs/2026-12-03/heat-mode/walk.py"
+  ]
+}
