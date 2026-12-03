@@ -1,0 +1,62 @@
+{
+  "title": "同一切口的高斯簇、两次全迹和三轴带预测",
+  "kind": "全谱有限尺度判据、条件高斯平方权与原臂配对",
+  "assumes": "每轴同一正转移全迹。高斯切口须保留物理源平方权。空间判据沿同一归一、径向平滑应力旋度，t=j²h、R=bjh，先固定 j 匹配再取晚阶。",
+  "gives": "Q≥75/76 足以在倍增横截面给格隙 log(2)/n。单切口高斯小球两档上端 .038319714/.035930250。三向二阶行将原误差放大从 12.2772 降到 8.8976，另一档同 2/5 预测可给 hΔ>.264/b²。",
+  "next_step": "在真实相容参考盒上保全迹并控制遗漏，或在同一物理源上以成组交乘和真实分臂取得晚阶下端。先核镜像条件再移用小球界。",
+  "skeptic": [
+    "三轴的支撑和奇性须逐轴保留，未经旋转匹配不得按壳归并。",
+    "有限周期 W2 保留补弧。反向热跃迁可使有符号时间行变负。",
+    "同一旧八链复用。H 跨零，未以样本 H 作除数。"
+  ],
+  "falsifiers": [
+    "十单元圆 m=4，x=3/5 时把六单元常数照搬会漏掉 647881/397186 的比值。",
+    "不对称两取向模型中小球响应可超过 .996，镜像指数常数不到 .00024。",
+    "无质量自由应力的前 30 个交替矩匹配有限正谱，第 31 个排除指定窗。"
+  ],
+  "open": "实际全迹起点或同源无界晚阶正余量均未确立。相、尺度和稠密源匹配仍须独立控制。",
+  "refs": [
+    "wilson",
+    "multilevel"
+  ],
+  "notes": [
+    "math_tools/handoffs/2026-12-03/odd-band/README.md",
+    "math_tools/handoffs/2026-12-03/odd-band/PURITY.md",
+    "math_tools/handoffs/2026-12-03/odd-band/MIRROR.md",
+    "math_tools/handoffs/2026-12-03/odd-band/CUBE.md",
+    "math_tools/handoffs/2026-12-03/odd-band/SLAB.md",
+    "math_tools/handoffs/2026-12-03/odd-band/PRODUCT.md",
+    "math_tools/handoffs/2026-12-03/odd-band/FREE.md"
+  ],
+  "code": [
+    "math_tools/handoffs/2026-12-03/odd-band/OddBand.lean",
+    "math_tools/handoffs/2026-12-03/odd-band/check.py",
+    "math_tools/handoffs/2026-12-03/odd-band/inputs.json",
+    "math_tools/handoffs/2026-12-03/odd-band/wrap.py",
+    "math_tools/handoffs/2026-12-03/odd-band/wrap.json",
+    "math_tools/handoffs/2026-12-03/odd-band/row.py",
+    "math_tools/handoffs/2026-12-03/odd-band/row.json",
+    "math_tools/handoffs/2026-12-03/odd-band/free.py",
+    "math_tools/handoffs/2026-12-03/odd-band/free.json",
+    "math_tools/handoffs/2026-12-03/odd-band/purity.py",
+    "math_tools/handoffs/2026-12-03/odd-band/purity.json",
+    "math_tools/handoffs/2026-12-03/odd-band/mirror.py",
+    "math_tools/handoffs/2026-12-03/odd-band/mirror.json",
+    "math_tools/handoffs/2026-12-03/odd-band/radial.py",
+    "math_tools/handoffs/2026-12-03/odd-band/radial.json",
+    "math_tools/handoffs/2026-12-03/odd-band/slab.py",
+    "math_tools/handoffs/2026-12-03/odd-band/slab.json",
+    "math_tools/handoffs/2026-12-03/odd-band/circles.py",
+    "math_tools/handoffs/2026-12-03/odd-band/circles.json",
+    "math_tools/handoffs/2026-12-03/odd-band/cube.py",
+    "math_tools/handoffs/2026-12-03/odd-band/cube.json",
+    "math_tools/handoffs/2026-12-03/odd-band/cubefields.py",
+    "math_tools/handoffs/2026-12-03/odd-band/cubefields.json"
+  ],
+  "reproduce": [
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-03/odd-band/check.py --lean",
+    "python3 -B math_tools/handoffs/2026-12-03/odd-band/radial.py --ball 2.299188 2.299188",
+    "python3 -B math_tools/handoffs/2026-12-03/odd-band/cube.py --profile budget --geometry 4 12 12 12",
+    "python3 -B math_tools/handoffs/2026-12-03/odd-band/row.py --level 1 --flat upper"
+  ]
+}

@@ -1,0 +1,102 @@
+{
+  "model": "massless free scalar stress at separated points",
+  "fits": [
+    {
+      "t": 1,
+      "difference": false,
+      "scaled_error": 251173473521887545927210,
+      "last_index": 30,
+      "positive_minor_bits": [
+        240,
+        464,
+        678,
+        882,
+        1077,
+        1263,
+        1441,
+        1609,
+        1769,
+        1920,
+        2063,
+        2197,
+        2322,
+        2438,
+        2544
+      ]
+    },
+    {
+      "t": 1,
+      "difference": true,
+      "scaled_error": 1004693894087550183708840,
+      "last_index": 32,
+      "positive_minor_bits": [
+        240,
+        464,
+        678,
+        882,
+        1076,
+        1262,
+        1439,
+        1608,
+        1767,
+        1918,
+        2060,
+        2194,
+        2318,
+        2434,
+        2540
+      ]
+    },
+    {
+      "t": 2,
+      "difference": true,
+      "scaled_error": 1004693894087550183708840,
+      "last_index": 33,
+      "positive_minor_bits": [
+        230,
+        449,
+        657,
+        857,
+        1047,
+        1228,
+        1401,
+        1565,
+        1720,
+        1867,
+        2004,
+        2134,
+        2254,
+        2365,
+        2459
+      ]
+    }
+  ],
+  "violations": [
+    {
+      "t": 2,
+      "difference": false,
+      "m": 54,
+      "latest": 31,
+      "kp": 0.005178442817640026,
+      "central": -1.0739879419707499e-42,
+      "gram_budget": 5.683768884658342e-43,
+      "naive_budget": 2.8197050001451596e-42,
+      "upper_grid_e50": -50561105,
+      "upper_per_gram_e49": -2073959235,
+      "lower_per_gram_e49": -2073959285
+    },
+    {
+      "t": 1,
+      "difference": true,
+      "m": 55,
+      "latest": 34,
+      "kp": 0.016845772909798967,
+      "central": -3.2453033810313493e-43,
+      "gram_budget": 3.1723185914613124e-43,
+      "naive_budget": 1.9333061861882976e-42,
+      "upper_grid_e50": -729847,
+      "upper_per_gram_e49": -192647911,
+      "lower_per_gram_e49": -192647961
+    }
+  ]
+}
