@@ -1,0 +1,45 @@
+{
+  "title": "同一 y 的相邻面乘积导数、整墙可变矩形与正交成本",
+  "kind": "原 Wilson 解析下界、保持条件均值的成本分解、先冻结后独立验收及另列的回溯量",
+  "assumes": "普通各向同性 SU(2)，横向偶周期，各空间周期至少四。h=a，J=(M+R)/64，y=P(Pv−J)，同一颜色整列。双边项要求两端取同一双线性词的梯度。变系数只读整墙。实测 4³×224、β=2.299188。",
+  "gives": "固定乘积系数 1，共同矩形系数下成本≥128/[5(4+6β)²]。逐对任意墙可测高二钉时成本≥52/[3(4+6β)²]，命中版再除命中率上端。80 新链的中央原场正交余量平方工作区间 [2.98352,3.24812]，新增投影平方在 [0,2.6625768e−7]。保原得分重分配及改变原得分的条件投影使成本从 6.22547 依次降至 5.75593 和 5.61209。冻结响应跨零，D 下端零。",
+  "next_step": "以两端虚切向空间的无迹对称块检查新词能否覆盖乘积余量。对保持 y 的跨片候选另测真实交叉响应并冻结全 Gram。原 N₂ 中只加回有效下界的一半。",
+  "skeptic": [
+    "确定权、给墙可测权和读取中央边的权有不同求导项。改变条件均值 g 后须重测响应。",
+    "未掩码原场的正交增量、六钉条件投影和给定整墙的联合命中成本分别计算。共享币、同色异边和两端混合项全部保留。",
+    "16 条训练链沿用旧档，80 条保留链用新种子。两种切向下界按回溯量报告。工作区间依赖外场平衡、热迹输入及整链近似，不能与其他盒、其他源或旧事件拼接。"
+  ],
+  "falsifiers": [
+    "公平号 X,Y,T 的新词 X+2Y+(1+T/2)XY 对旧两词留下 5/4 的正交平方。目标 X 给零新增响应，目标 XY 给单位响应。",
+    "同一组公平号的五种成本为 15/8、5/3、17/12、3/2、4/3。把重分配等同于原场条件投影会给出错误数值。",
+    "若切向混合导数仅有标量及反对称部分，则无法消除式 (6) 的五维分量。解析常数在 β 发散时趋零。"
+  ],
+  "reproduce": [
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-03/k2-adjacent-product/check.py --lean --fixture",
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-03/k2-adjacent-product/check.py --replay --jobs 8"
+  ],
+  "open": "未检出本方向正下端。没有全 D 上端、生产点统一晚阶下界、扩盒或空间去截止结论。",
+  "notes": [
+    "math_tools/handoffs/2026-12-03/k2-adjacent-product/README.md",
+    "math_tools/handoffs/2026-12-03/k2-adjacent-product/PROOF.md",
+    "math_tools/handoffs/2026-12-03/k2-adjacent-product/FLOOR.md",
+    "math_tools/handoffs/2026-12-03/k2-adjacent-product/WALL.md",
+    "math_tools/handoffs/2026-12-03/k2-adjacent-product/AUDIT.md"
+  ],
+  "code": [
+    "math_tools/handoffs/2026-12-03/k2-adjacent-product/product.cpp",
+    "math_tools/handoffs/2026-12-03/k2-adjacent-product/sample.py",
+    "math_tools/handoffs/2026-12-03/k2-adjacent-product/fixture.py",
+    "math_tools/handoffs/2026-12-03/k2-adjacent-product/inference.py",
+    "math_tools/handoffs/2026-12-03/k2-adjacent-product/tangent.cpp",
+    "math_tools/handoffs/2026-12-03/k2-adjacent-product/tangent.py",
+    "math_tools/handoffs/2026-12-03/k2-adjacent-product/wide.py",
+    "math_tools/handoffs/2026-12-03/k2-adjacent-product/controls.py",
+    "math_tools/handoffs/2026-12-03/k2-adjacent-product/check.py",
+    "math_tools/handoffs/2026-12-03/k2-adjacent-product/Product.lean"
+  ],
+  "refs": [
+    "wilson",
+    "multilevel"
+  ]
+}

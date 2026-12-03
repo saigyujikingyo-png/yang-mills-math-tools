@@ -1,0 +1,41 @@
+{
+  "title": "二阶剪切传播的双边掩码成本与任意时间平移上端",
+  "kind": "原 Wilson 条件方差恒等式、乘积掩码锐界、有限盒独立保留链与回溯诊断",
+  "assumes": "普通各向同性 SU(2) 真空，h=a，J=(M+R)/64，y=P(Pv−J)。墙固定同一方向、同一颜色的整列以外的链接。条件刷新率在 [6/25,109/200] 内。实格工作事件另要求原外链平衡、整链近似及同盒热迹输入。",
+  "gives": "对每项至多含两条同色边的得分，联合命中可省至少 91/291 乘总异边交叉成本的绝对值。任意多边得分的掩码最小二阶矩有精确分解，时间控制仅需 G±2H。两把冻结尺规的 D(y) 工作下端为 0。4³×224 的事后工作上端给该两词及全部时间平移可加回原行的半份至多 2.2316748e−7。",
+  "next_step": "保持 y 与颜色不变，增加相邻空间面乘积的切向导数，先对旧两词正交化，再对新增的响应和同层、邻层成本作独立验收。完整物理桥另测。",
+  "skeptic": [
+    "源半边与邻片时间力必须取相反方向，跨边共用方向币必须支付交叉项。六钉热浴条件化与给定整墙的乘积律分开。",
+    "时间上端限于原场条件均值落在给定得分时移闭包中的证书。实际 D(y)、原行、L(t)、h=4a 的 z2 以及不同盒不共用统计事件。"
+  ],
+  "falsifiers": [
+    "独立公平号 XY 的双边真方差 3/4，删掉全部交叉项会报 1。",
+    "独立公平号 X,Y 的加性得分在任意平移上均看不见 XY，加入乘积后可达真实刷新方差 31/48。"
+  ],
+  "reproduce": [
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-03/k2-rectangle-mask/check.py verify",
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-03/k2-rectangle-mask/run.py fixture",
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-03/k2-rectangle-mask/run.py replay --all --jobs 8"
+  ],
+  "open": "同一 y 的实际正余量未测出，两盒 z2 的 κ=.25 仍待判定。各向同性细化、扩盒、真空匹配和无界阶统一动力学界仍开放。",
+  "notes": [
+    "math_tools/handoffs/2026-12-03/k2-rectangle-mask/README.md",
+    "math_tools/handoffs/2026-12-03/k2-rectangle-mask/PROOF.md"
+  ],
+  "code": [
+    "math_tools/handoffs/2026-12-03/k2-rectangle-mask/measure.cpp",
+    "math_tools/handoffs/2026-12-03/k2-rectangle-mask/run.py",
+    "math_tools/handoffs/2026-12-03/k2-rectangle-mask/fixture.py",
+    "math_tools/handoffs/2026-12-03/k2-rectangle-mask/analyze.py",
+    "math_tools/handoffs/2026-12-03/k2-rectangle-mask/pair_controls.py",
+    "math_tools/handoffs/2026-12-03/k2-rectangle-mask/pair_report.py",
+    "math_tools/handoffs/2026-12-03/k2-rectangle-mask/time_controls.py",
+    "math_tools/handoffs/2026-12-03/k2-rectangle-mask/cap.py",
+    "math_tools/handoffs/2026-12-03/k2-rectangle-mask/margin.py",
+    "math_tools/handoffs/2026-12-03/k2-rectangle-mask/check.py"
+  ],
+  "refs": [
+    "wilson",
+    "multilevel"
+  ]
+}

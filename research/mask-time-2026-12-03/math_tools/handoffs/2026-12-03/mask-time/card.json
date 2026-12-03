@@ -1,0 +1,43 @@
+{
+  "title": "中央命中罚项与任意时间消元后的扩词正交余量",
+  "kind": "有限及无限时间二次型、奇异 Gram、共享方向币、条件投影和三词证书复算",
+  "assumes": "固定空间颜色、带符号原得分，G±2H 半正定，非中央层在给定 W,X 后均值为零。三词工作读数限 4³×224、β=2.299188、h=a、y=P(Pv−J)、J=(M+R)/64。",
+  "gives": "先消两臂再加一次中央罚项。扩词精确分为非中央层降成本和中央 Schur 增量。整墙罚项由同一双边切向下界与可实现的联合命中单边控制夹住。积分奇层后重新包住邻层交叉项。在单列回溯事件上，原三词左右各一层后剩余相对增益≤1.9232e−7。",
+  "next_step": "固定同一传播态，优先增加改变中央条件配对的混合导数。若需精确重算积分奇层后的时间成本，测给定偶层后两邻分数对共用奇层的条件协方差 C。",
+  "skeptic": [
+    "三词回溯使用既有 80 条扩词保留链，旧两词保留链不进入该事件。全部响应下端仍容许零。",
+    "整体合法掩码罚项只被上下夹住。按六钉重分配不等于已经积分了整墙。",
+    "工作上端约束同一词库证书，不能限制真实 D(y)，不得与 N₂、L(t) 或另一物理步的 z₂ 合并。"
+  ],
+  "falsifiers": [
+    "同一公平币的联合命中为 31/48，换独立币得到 61/96。",
+    "新增中央响应为零时，仅非中央新增方向也可增加 1/4。重复词不增加任何份额。",
+    "二态链投影前后全时间成本同为 64/289，替换 G 而沿用旧 H 会产生不定成本。"
+  ],
+  "reproduce": [
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-03/mask-time/controls.py",
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-03/mask-time/audit.py",
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-03/mask-time/envelope.py",
+    "lean -DwarningAsError=true math_tools/handoffs/2026-12-03/mask-time/MaskTime.lean"
+  ],
+  "open": "原 Wilson 扩词的正响应、跨片新得分的同源全成本以及物理尺度的一致下端。",
+  "notes": [
+    "math_tools/handoffs/2026-12-03/mask-time/README.md",
+    "math_tools/handoffs/2026-12-03/mask-time/PROOF.md",
+    "math_tools/handoffs/2026-12-03/mask-time/MEASURE.md"
+  ],
+  "code": [
+    "math_tools/handoffs/2026-12-03/mask-time/eliminate.py",
+    "math_tools/handoffs/2026-12-03/mask-time/audit.py",
+    "math_tools/handoffs/2026-12-03/mask-time/envelope.py",
+    "math_tools/handoffs/2026-12-03/mask-time/controls.py",
+    "math_tools/handoffs/2026-12-03/mask-time/MaskTime.lean",
+    "math_tools/handoffs/2026-12-03/mask-time/audit.json",
+    "math_tools/handoffs/2026-12-03/mask-time/envelope.json",
+    "math_tools/handoffs/2026-12-03/mask-time/controls.json"
+  ],
+  "refs": [
+    "wilson",
+    "multilevel"
+  ]
+}
