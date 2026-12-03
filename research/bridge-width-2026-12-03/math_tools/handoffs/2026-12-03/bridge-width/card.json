@@ -1,0 +1,43 @@
+{
+  "title": "普通 Wilson 热迹下界和固定端片换接带宽",
+  "kind": "原作用谱计数、正卷积消去、64 份原梯复读",
+  "assumes": "各向同性 SU(2)，周期至少四。整圈稀疏计数用边长为六的倍数。换接只比较固定端片。",
+  "gives": "β≥2 时按 V/6 个方环得 Z_m≥(1+533^(-m))^(V/6)。固定 β 的特定对数迭代厚度内四端片仍有亲和度障碍。",
+  "next_step": "在平衡普通双圆上连同端片作整场中点更新，保留实际换接得分与路径权。",
+  "skeptic": [
+    "固定格步扩大体积与固定物理厚度细化不同。",
+    "试验空间给热迹下端，单独不能证明质量。"
+  ],
+  "falsifiers": [
+    "移动四张端片超出固定端片的比较范围。",
+    "原梯反向倒纯度估值低于一，不能代替真实端点。"
+  ],
+  "reproduce": [
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-03/bridge-width/check.py --full --lean"
+  ],
+  "open": "原作用的物理尺度统一动力学上界与真空相匹配。",
+  "notes": [
+    "math_tools/handoffs/2026-12-03/bridge-width/README.md",
+    "math_tools/handoffs/2026-12-03/bridge-width/TOWER.md",
+    "math_tools/handoffs/2026-12-03/bridge-width/CONE.md",
+    "math_tools/handoffs/2026-12-03/corner-team/bridge-proof.md",
+    "math_tools/handoffs/2026-12-03/corner-team/bridge-verify.md",
+    "math_tools/handoffs/2026-12-03/corner-team/bridge-explore.md",
+    "math_tools/handoffs/2026-12-03/corner-team/bridge-sources.md"
+  ],
+  "code": [
+    "math_tools/handoffs/2026-12-03/bridge-width/Width.lean",
+    "math_tools/handoffs/2026-12-03/bridge-width/check.py",
+    "math_tools/handoffs/2026-12-03/bridge-width/cone.py",
+    "math_tools/handoffs/2026-12-03/bridge-width/explore_control.py",
+    "math_tools/handoffs/2026-12-03/bridge-width/proof_control.py",
+    "math_tools/handoffs/2026-12-03/bridge-width/report.json",
+    "math_tools/handoffs/2026-12-03/bridge-width/sources_control.py",
+    "math_tools/handoffs/2026-12-03/bridge-width/tower.py",
+    "math_tools/handoffs/2026-12-03/bridge-width/verify_control.py"
+  ],
+  "refs": [
+    "wilson",
+    "multilevel"
+  ]
+}
