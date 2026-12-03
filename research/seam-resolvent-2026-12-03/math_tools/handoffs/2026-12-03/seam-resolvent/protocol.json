@@ -1,0 +1,36 @@
+{
+  "beta": 2.299188,
+  "L": 12,
+  "T": 6,
+  "anchor": [
+    0,
+    3
+  ],
+  "pairs": [
+    0,
+    1
+  ],
+  "draw": 16,
+  "grid": 16384,
+  "block": 8,
+  "branches": 4,
+  "nodes": [
+    8,
+    4096,
+    8192,
+    12288,
+    16376
+  ],
+  "last_lag": 128,
+  "seed": 227107684912,
+  "credit": "mean of the two pre-relabelled orbit scores",
+  "coefficient": "32483391617/50325000000",
+  "threshold": "0.0611654072",
+  "primary": "apply Phi after averaging all 4^4 crossed signed posterior means",
+  "secondary": [
+    "diagonal S4",
+    "diagonal V2",
+    "half product clipped at minus one"
+  ],
+  "scope": "Retrospective fixed-root comparison only. Chosen before computing this grid. Two old roots cannot establish a population bound. There is no external validation event."
+}

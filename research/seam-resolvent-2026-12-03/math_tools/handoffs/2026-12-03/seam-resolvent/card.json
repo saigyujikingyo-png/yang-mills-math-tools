@@ -1,0 +1,61 @@
+{
+  "title": "Wilson 双圆的有限路径逆费用和同源净损失",
+  "kind": "方向上界、正逆扫描矩、有限格对照与同源旧场复算",
+  "assumes": "同一普通热圆的平衡起点、四端与真实内场，公平重标。中间权由有向前缀和伴随扫序恢复。物理差分与跨尺度判据各有原序假设。",
+  "gives": "合并反射后以切面大小上控原 W。有限路径移位逆费用可用 128 阶精确矩或 129 项非负平方。12³×6 的八组旧场净均值 .03243378。压力选带至多三个尺度。另有旋度差分比的条件加强。",
+  "next_step": "固定 65536 段、四分支和有符号扣除，在独立完整平衡链对上取同源净行的单侧上端。对实际网格补齐节点及条件分母费用。",
+  "skeptic": [
+    "六组追加来自旧链，段数经过探索。四臂交叉的 256 个组合相关。",
+    "生产点只在 16384 段抽查五个中间节点，未移位逆费用的严格上端仍过宽。",
+    "小耦合对照、原热圆净读数和同相真空差分分别计费。"
+  ],
+  "falsifiers": [
+    "同一有限阶矩可使原逆费用趋于无穷。三态例省去真实前缀权会改变二矩。",
+    "一对链的均值为 .08785990。无质量自由例在有限距离的差分比也可明显为正。"
+  ],
+  "open": "未取得生产点 .0611654072 的总体上端、无界时距的空间差分比下端或跨物理盒的共同压力上端。",
+  "refs": [
+    "wilson",
+    "multilevel"
+  ],
+  "notes": [
+    "math_tools/handoffs/2026-12-03/seam-resolvent/README.md",
+    "math_tools/handoffs/2026-12-03/seam-resolvent/DIRECTION.md",
+    "math_tools/handoffs/2026-12-03/seam-resolvent/WILSON.md",
+    "math_tools/handoffs/2026-12-03/seam-resolvent/AUDIT.md",
+    "math_tools/handoffs/2026-12-03/seam-resolvent/PRESSURE.md",
+    "math_tools/handoffs/2026-12-03/seam-resolvent/SOURCE.md"
+  ],
+  "code": [
+    "math_tools/handoffs/2026-12-03/seam-resolvent/SeamResolvent.lean",
+    "math_tools/handoffs/2026-12-03/seam-resolvent/allroots.json",
+    "math_tools/handoffs/2026-12-03/seam-resolvent/allroots.py",
+    "math_tools/handoffs/2026-12-03/seam-resolvent/arms.csv",
+    "math_tools/handoffs/2026-12-03/seam-resolvent/bounds.json",
+    "math_tools/handoffs/2026-12-03/seam-resolvent/bounds.py",
+    "math_tools/handoffs/2026-12-03/seam-resolvent/check.py",
+    "math_tools/handoffs/2026-12-03/seam-resolvent/identities.json",
+    "math_tools/handoffs/2026-12-03/seam-resolvent/identities.py",
+    "math_tools/handoffs/2026-12-03/seam-resolvent/inputs.json",
+    "math_tools/handoffs/2026-12-03/seam-resolvent/long.csv",
+    "math_tools/handoffs/2026-12-03/seam-resolvent/moments.json",
+    "math_tools/handoffs/2026-12-03/seam-resolvent/moments.py",
+    "math_tools/handoffs/2026-12-03/seam-resolvent/node.cpp",
+    "math_tools/handoffs/2026-12-03/seam-resolvent/pack.cpp",
+    "math_tools/handoffs/2026-12-03/seam-resolvent/pack.py",
+    "math_tools/handoffs/2026-12-03/seam-resolvent/pressure.json",
+    "math_tools/handoffs/2026-12-03/seam-resolvent/pressure.py",
+    "math_tools/handoffs/2026-12-03/seam-resolvent/protocol.json",
+    "math_tools/handoffs/2026-12-03/seam-resolvent/replay.py",
+    "math_tools/handoffs/2026-12-03/seam-resolvent/rest.csv",
+    "math_tools/handoffs/2026-12-03/seam-resolvent/rows.json",
+    "math_tools/handoffs/2026-12-03/seam-resolvent/rows.py",
+    "math_tools/handoffs/2026-12-03/seam-resolvent/source.json",
+    "math_tools/handoffs/2026-12-03/seam-resolvent/source.py"
+  ],
+  "reproduce": [
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-03/seam-resolvent/check.py --lean",
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-03/seam-resolvent/check.py --lean --replay --jobs 2",
+    "python3 -B math_tools/handoffs/2026-12-03/seam-resolvent/allroots.py"
+  ]
+}
