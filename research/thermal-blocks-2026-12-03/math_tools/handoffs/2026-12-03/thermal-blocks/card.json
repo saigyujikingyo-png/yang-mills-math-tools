@@ -1,0 +1,55 @@
+{
+  "title": "普通 Wilson 逐块亲和度与带符号参考片",
+  "kind": "有限格双向比较、长短圆预测、原场复算和条件谱界",
+  "assumes": "同一空间、裸作用与末端投影。两种真实端片律的公平混合，一次选择全部外层。各块同一已读前缀，未读真内场先积分。指定相及四词限序沿用上游。",
+  "gives": "条件亲和度乘积亏量 B 满足 B≤D≤4B 及 B/2≤δ≤2B，分别用于长短圆和移位。AFFINITY (18) 的两项余量可在根号内相加。带符号参考片可化为两个正振幅方向。两份独立长圆可验收互逆正读数。旧三档横移差降噪 3.06、3.67、5.77 倍。",
+  "next_step": "对同一真实前缀先同周期同地址，再平移，最后改时长。两边各从真实条件平衡场起步，检查拟合噪声后增加分块。长圆互逆试词另行冻结并以独立链对验收。",
+  "skeptic": [
+    "端片角度截断的统一误差不覆盖获取条件矩、同前缀真实起点和采样的误差。",
+    "第一组绕线亏量只给全片下端。48 链是原数据，删一误差及后八链复算均属回溯。",
+    "短圆的条件预测与长圆纯度表方向不同。真实后验和训练表不能混用。"
+  ],
+  "falsifiers": [
+    "在严格正的有限实验极限，D/B 可以逼近 4。两阶段共用拟合币可把 3/4 误读成 1/2。",
+    "三维向量的带符号最优余量为零，仅用正锥得到 11/372。",
+    "相同两律各取独立的强度 2 单场时，拟合亏量期望仍有 .185660496，不能判为真实差。"
+  ],
+  "open": "缺指定格族同一裸端点上完整的 B_D=o(1)、B_z=O(Q^−2) 或替代的低秩联合验收。无跨盒质量下界。",
+  "refs": [
+    "wilson",
+    "multilevel"
+  ],
+  "notes": [
+    "math_tools/handoffs/2026-12-03/thermal-blocks/README.md",
+    "math_tools/handoffs/2026-12-03/thermal-blocks/AUDIT.md",
+    "math_tools/handoffs/2026-12-03/thermal-blocks/PRODUCT.md",
+    "math_tools/handoffs/2026-12-03/thermal-blocks/PROFILES.md",
+    "math_tools/handoffs/2026-12-03/thermal-blocks/RAYS.md",
+    "math_tools/handoffs/2026-12-03/thermal-blocks/LINES.md"
+  ],
+  "code": [
+    "math_tools/handoffs/2026-12-03/thermal-blocks/Blocks.lean",
+    "math_tools/handoffs/2026-12-03/thermal-blocks/blocks.csv",
+    "math_tools/handoffs/2026-12-03/thermal-blocks/characters.json",
+    "math_tools/handoffs/2026-12-03/thermal-blocks/characters.py",
+    "math_tools/handoffs/2026-12-03/thermal-blocks/check.py",
+    "math_tools/handoffs/2026-12-03/thermal-blocks/cutoff.json",
+    "math_tools/handoffs/2026-12-03/thermal-blocks/cutoff.py",
+    "math_tools/handoffs/2026-12-03/thermal-blocks/inputs.json",
+    "math_tools/handoffs/2026-12-03/thermal-blocks/pins.cpp",
+    "math_tools/handoffs/2026-12-03/thermal-blocks/prefix.json",
+    "math_tools/handoffs/2026-12-03/thermal-blocks/prefix.py",
+    "math_tools/handoffs/2026-12-03/thermal-blocks/profiles.json",
+    "math_tools/handoffs/2026-12-03/thermal-blocks/profiles.py",
+    "math_tools/handoffs/2026-12-03/thermal-blocks/rays.json",
+    "math_tools/handoffs/2026-12-03/thermal-blocks/rays.py",
+    "math_tools/handoffs/2026-12-03/thermal-blocks/readouts.json",
+    "math_tools/handoffs/2026-12-03/thermal-blocks/readouts.py",
+    "math_tools/handoffs/2026-12-03/thermal-blocks/replay.py"
+  ],
+  "reproduce": [
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-03/thermal-blocks/check.py --lean",
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-03/thermal-blocks/check.py --lean --replay --jobs 3",
+    "python3 -B math_tools/handoffs/2026-12-03/thermal-blocks/prefix.py"
+  ]
+}
