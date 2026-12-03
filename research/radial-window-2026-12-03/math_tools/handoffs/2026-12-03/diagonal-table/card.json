@@ -1,0 +1,40 @@
+{
+  "title": "原 Wilson 显式第三把空间试词与有限物理时间表",
+  "kind": "固定格距的原作用下端，连续分离配对的联合时间界",
+  "assumes": "普通各向同性 SU(2)，固定耦合先取时间真空再扩盒。物理表另需同一平面中心、同阶导数与分离配对。",
+  "gives": "旧两词的盲方向由半径二三四的三对面差至少一对补足。固定 k 的物理表可跨词混合，不需最小时间间隔。",
+  "next_step": "比较不同表长的原场响应与实际成本，针对最弱方向保留全交叉。",
+  "skeptic": [
+    "局部输入之外仍有精确旧半墙投影。限态常数未核定有限生产盒的起效尺寸。",
+    "裸面源与极限物理词分别证明。"
+  ],
+  "falsifiers": [
+    "单频乘积正谱缺斜反射。",
+    "无质量自由场的短带最坏损失可按时间点数的倒数下降。"
+  ],
+  "reproduce": [
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-03/diagonal-table/check.py --full --lean"
+  ],
+  "open": "各向同性物理族尚缺无界时间表的共同正量和指定相的完整谱排除。",
+  "refs": [
+    "wilson",
+    "multilevel"
+  ],
+  "notes": [
+    "math_tools/handoffs/2026-12-03/diagonal-table/README.md",
+    "math_tools/handoffs/2026-12-03/diagonal-table/LOCAL.md",
+    "math_tools/handoffs/2026-12-03/diagonal-table/WILSON.md",
+    "math_tools/handoffs/2026-12-03/diagonal-table/PHYSICAL.md",
+    "math_tools/handoffs/2026-12-03/corner-team/seed26-proof.md",
+    "math_tools/handoffs/2026-12-03/corner-team/seed26-explore.md",
+    "math_tools/handoffs/2026-12-03/corner-team/seed26-sources.md"
+  ],
+  "code": [
+    "math_tools/handoffs/2026-12-03/diagonal-table/check.py",
+    "math_tools/handoffs/2026-12-03/diagonal-table/report.json",
+    "math_tools/handoffs/2026-12-03/diagonal-table/Table.lean",
+    "math_tools/handoffs/2026-12-03/corner-team/seed26-proof.py",
+    "math_tools/handoffs/2026-12-03/corner-team/seed26-explore.py",
+    "math_tools/handoffs/2026-12-03/corner-team/seed26-sources.py"
+  ]
+}

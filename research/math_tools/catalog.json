@@ -3907,6 +3907,90 @@
         "math_tools/handoffs/2026-12-03/diagonal-return-cost/check.py",
         "math_tools/handoffs/2026-12-03/diagonal-return-cost/inputs.sha256"
       ]
+    },
+    "wilson-radial-window": {
+      "title": "同一三列的原面交叉与电接触上端",
+      "kind": "固定格距 Wilson 时间真空和全表正估计",
+      "assumes": "普通各向同性四维 SU(2)，时间真空后各空间轴扩盒。原三列只用 2≤β≤3，十二次横差及 Z421 旧表。电矩分支按固定 β 和偶周期另计。",
+      "gives": "三列任意方向单把 >1.0962e−25。旧漏向单把 >3.6653e−25，按同系数合成 >1.0995e−24。正交换子配棋盘得 D≤2D00 I，Casimir 单端范数<21。全 x 模板可用半频带时间估计。",
+      "next_step": "同一波保留新词成本和旧校正余项，查半频带以内最坏方向。大耦合替换只在两格配对中做一次，再用原面矩传播。",
+      "skeptic": [
+        "第二次条件化固定目标边再打开另五边。单把和合成是两个界。",
+        "逆矩中同边接触保留，y 轴切口正负臂需对应。旧墙投影的次数不等于热浴数。",
+        "β≥2.18e15 是解析充分范围，不能直接套用到生产点。"
+      ],
+      "falsifiers": [
+        "把二阶时间交叉的一阶开路误作两个独立端点，会多计一个收缩因子。相邻顶点共用一张电面。",
+        "全体 x 模板的时间损失下端含指数小的格步因子，固定物理时距细化时趋零。"
+      ],
+      "open": "无固定物理缓冲下的共同正下端，也无指定生产盒起效尺寸。",
+      "reproduce": [
+        "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-03/radial-window/check.py --full --lean",
+        "python3 -B math_tools/handoffs/2026-12-03/radial-window/uniform.py",
+        "python3 -B math_tools/handoffs/2026-12-03/radial-window/electric.py"
+      ],
+      "refs": [
+        "wilson",
+        "multilevel"
+      ],
+      "notes": [
+        "math_tools/handoffs/2026-12-03/radial-window/README.md",
+        "math_tools/handoffs/2026-12-03/radial-window/WILSON.md",
+        "math_tools/handoffs/2026-12-03/radial-window/MERGE.md",
+        "math_tools/handoffs/2026-12-03/radial-window/ELECTRIC.md",
+        "math_tools/handoffs/2026-12-03/radial-window/AUDIT.md"
+      ],
+      "code": [
+        "math_tools/handoffs/2026-12-03/radial-window/uniform.py",
+        "math_tools/handoffs/2026-12-03/radial-window/uniform.json",
+        "math_tools/handoffs/2026-12-03/radial-window/electric.py",
+        "math_tools/handoffs/2026-12-03/radial-window/electric.json",
+        "math_tools/handoffs/2026-12-03/radial-window/verify_sphere.py",
+        "math_tools/handoffs/2026-12-03/radial-window/verify_sphere.json",
+        "math_tools/handoffs/2026-12-03/radial-window/check.py",
+        "math_tools/handoffs/2026-12-03/radial-window/inputs.sha256",
+        "math_tools/handoffs/2026-12-03/radial-window/Radial.lean"
+      ]
+    },
+    "wilson-bessel-scales": {
+      "title": "固定物理圈表的多距离低能检验",
+      "kind": "同一分母上正壳函数、正反射平方及无隙校准",
+      "assumes": "零角平面、同一母词、去真空、充分分离，按指定先后提取。统一时距 T，倍率 a 固定，q=a²，全交叉分母 A=C1。",
+      "gives": "P_m(z)=∏(1−q^(−j) z)²，0≤j<m。归一乘子严格递增且为 B_m x^(2m) 的渐近等价。全表下端 η 给 T mY≥(η/B_m)^(1/(2m))。无质量自由表的固定 m 最坏份额按 (log k)^(−2m) 衰失。",
+      "next_step": "先验 q=2、m=2 的五位置有符号组合和双臂平面 Laplace 平方，保留同一词及旧 A。要读所有相需稠密总权和支撑传递。",
+      "skeptic": [
+        "先传每个有限表的真实反射配对，再取连续导数、角积分和阶数极限。有限圆三项可为负。",
+        "系数绝对和控制要求相对同一 A 的误差。不同位置不能各除自身范数。"
+      ],
+      "falsifiers": [
+        "位移比 a_k=√log k 时，旧双距离检验即使无隙也可趋于 1/2。",
+        "原有限平移相位 π/3 在 q=3 时三项乘子为 −1/2。真实线性组合不能按若干对角拆开。"
+      ],
+      "open": "尚未证明真实 Wilson 在无界圈表上的共同下端。",
+      "reproduce": [
+        "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-03/radial-window/check.py --full --lean",
+        "python3 -B math_tools/handoffs/2026-12-03/radial-window/radial.py --q 2 --m 2 --k 12 --l 3",
+        "python3 -B math_tools/handoffs/2026-12-03/radial-window/kernel.py"
+      ],
+      "refs": [
+        "wilson"
+      ],
+      "notes": [
+        "math_tools/handoffs/2026-12-03/radial-window/README.md",
+        "math_tools/handoffs/2026-12-03/radial-window/SCALES.md",
+        "math_tools/handoffs/2026-12-03/radial-window/RATE.md",
+        "math_tools/handoffs/2026-12-03/radial-window/MERGE.md",
+        "math_tools/handoffs/2026-12-03/radial-window/AUDIT.md"
+      ],
+      "code": [
+        "math_tools/handoffs/2026-12-03/radial-window/radial.py",
+        "math_tools/handoffs/2026-12-03/radial-window/radial.json",
+        "math_tools/handoffs/2026-12-03/radial-window/kernel.py",
+        "math_tools/handoffs/2026-12-03/radial-window/kernel.json",
+        "math_tools/handoffs/2026-12-03/radial-window/check.py",
+        "math_tools/handoffs/2026-12-03/radial-window/inputs.sha256",
+        "math_tools/handoffs/2026-12-03/radial-window/Radial.lean"
+      ]
     }
   },
   "routes": {
