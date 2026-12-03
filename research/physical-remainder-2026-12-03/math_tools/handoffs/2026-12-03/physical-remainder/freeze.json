@@ -1,0 +1,37 @@
+{
+  "inputs": {
+    "math_tools/handoffs/2026-12-03/physical-remainder/design.json": "c20f0dc7a87a5efd7fdf9b42aa3fa6e1942f3b10e3df578bf5c3d9d790cd3d9c",
+    "scalar/shear_physical_refresh.py": "0dcec01691c83f941fe064742fe8f50053a36d3b56fc73f4d271553c48ca97bc",
+    "scalar/shear_physical_refresh.cpp": "df3441448fe8d4564ff295f855b159666d7a647881138758f6eea52db67a2869",
+    "scalar/shear_physical_refresh_fixture.py": "56d7e2a8554c812366193c241d38ecf0649122870b0b073cacc346f7d3b1c968",
+    "scalar/shear_propagated_inner.cpp": "aa6ad35f5c21d589a429f7df16794f7ec8f5d7d3bc4049b4adcefa08cc1933e9",
+    "scalar/mixed_paired_free_arc_boundary.cpp": "b87406f16e901e7202102de9a3d218458dec152c30fc329bc688fdcaf32cdd78",
+    "slabs/heatbath.cpp": "15437179b5587d753cb1ce443591df84257c486abf50d03f0a4cc2343b512fe6"
+  },
+  "controls": {
+    "4": {
+      "cold": {
+        "links": 6144,
+        "pin_error": 1.5543122344752192e-15,
+        "row_error": 4.973799150320701e-14
+      },
+      "hot": {
+        "links": 6144,
+        "pin_error": 1.1102230246251565e-15,
+        "row_error": 6.039613253960852e-14
+      }
+    },
+    "6": {
+      "cold": {
+        "links": 20736,
+        "pin_error": 1.1102230246251565e-15,
+        "row_error": 5.3290705182007514e-14
+      },
+      "hot": {
+        "links": 20736,
+        "pin_error": 8.326672684688674e-16,
+        "row_error": 5.1514348342607263e-14
+      }
+    }
+  }
+}
