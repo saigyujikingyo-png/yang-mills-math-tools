@@ -1,0 +1,40 @@
+{
+  "title": "两个空间位置的剪切配对与带内预测",
+  "kind": "径向剪切条件归约、有限周期反射不等式与修正裸面检验",
+  "assumes": "同一固定物理 h 和径向旋度剪切，逐个有限行匹配，原时间圆与空间方向均用偶周期。传至全谱另需应力 Ward 荷与逐相条件。",
+  "gives": "n[1−C(nh,h)/H(nh)]→hm₂。沿无界偶 j，时间 j²h 时宽 h 空间带内预测份额≥γ/j 足以给 hΔ≥γ²/4。",
+  "next_step": "用同一格族上的两个时间截面测带内非线性预测，先看宽 jh 的固定份额，保留两侧符号和真实分母。",
+  "skeptic": [
+    "空间带内的试词不得读取带外变量。有限格只用反射，径向恒等式限连续极限。",
+    "修正四钉后通用面估计只给裸面指数下端，未传给物理剪切。"
+  ],
+  "falsifiers": [
+    "无质量自由标量旋度每个固定时距的空间损失都正，乘 n 后仍趋零。",
+    "旧档同点均值为负且误差更大，不能用来估比例。"
+  ],
+  "reproduce": [
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-03/parabolic-slab/check.py --lean",
+    "python3 -B math_tools/handoffs/2026-12-03/parabolic-slab/row.py 4"
+  ],
+  "open": "实际各向同性格族的带内预测与同一物理晚阶下界未证明。",
+  "notes": [
+    "scalar/shear_parabolic_slab.md",
+    "math_tools/handoffs/2026-12-03/parabolic-slab/README.md",
+    "math_tools/handoffs/2026-12-03/parabolic-slab/WILSON.md"
+  ],
+  "code": [
+    "math_tools/handoffs/2026-12-03/parabolic-slab/Slab.lean",
+    "math_tools/handoffs/2026-12-03/parabolic-slab/check.py",
+    "math_tools/handoffs/2026-12-03/parabolic-slab/fields.json",
+    "math_tools/handoffs/2026-12-03/parabolic-slab/fields.py",
+    "math_tools/handoffs/2026-12-03/parabolic-slab/proof.json",
+    "math_tools/handoffs/2026-12-03/parabolic-slab/proof.py",
+    "math_tools/handoffs/2026-12-03/parabolic-slab/row.py",
+    "math_tools/handoffs/2026-12-03/parabolic-slab/shell.json",
+    "math_tools/handoffs/2026-12-03/parabolic-slab/shell.py"
+  ],
+  "refs": [
+    "wilson",
+    "multilevel"
+  ]
+}
