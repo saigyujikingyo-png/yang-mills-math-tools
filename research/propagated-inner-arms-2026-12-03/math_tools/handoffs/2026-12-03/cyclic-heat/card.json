@@ -1,0 +1,31 @@
+{
+  "title": "原剪切第五矩、早期源矩与同扇区热迹",
+  "kind": "固定四立方盒的统计工作下界及正转移模型的精确补全",
+  "assumes": "原盒 β=2.299188，h=a，键心剪切的一次时间差。同事件八层纯度、归一第一矩、源范数及空间环旧验收。补全模型另计。",
+  "gives": "完整目标 15W₄/16−W₅ 大于 2.4134137294e−8，沿用原 .915 事件。两份 99 态对照先补四列取得整块纯度补八列提升的 97% 以上。",
+  "next_step": "新链优先同帧补 a₁ 两项、W₂ 和 W₃，联合训练后独立验收固定行。",
+  "skeptic": [
+    "完整目标不同于已选试词的下界。",
+    "一般 23 列的下一矩补全不能默认为固定了更早源矩。"
+  ],
+  "falsifiers": [
+    "若全扇区纯度不足，额外热权能反向提高纯度。",
+    "原 72 链四词事后读数跨零。"
+  ],
+  "reproduce": [
+    "python3 -B -m scalar.shear_cyclic_heat"
+  ],
+  "open": "新列独立原场验收与固定物理尺度的无界族估计。",
+  "notes": [
+    "scalar/shear_cyclic_heat.md",
+    "math_tools/handoffs/2026-12-03/cyclic-heat/README.md"
+  ],
+  "code": [
+    "scalar/shear_cyclic_heat.py",
+    "math_tools/handoffs/2026-12-03/cyclic-heat/shear_cyclic_heat.json"
+  ],
+  "refs": [
+    "wilson",
+    "multilevel"
+  ]
+}
