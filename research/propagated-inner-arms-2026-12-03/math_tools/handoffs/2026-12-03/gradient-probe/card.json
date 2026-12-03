@@ -1,0 +1,55 @@
+{
+  "title": "时间链接对空间得分平移的统一上界与同帧条件消元",
+  "kind": "原 Wilson 的解析限制、两盒三词的训练档回放与可逆链反例",
+  "assumes": "SU(2) 普通 Wilson 时间真空，偶空间周期至少四。每项得分的切场只读取本层空间片。对任意半宽和全部内部时间平移，用 f=P^d z 与同一分母 ||z||²。",
+  "gives": "令 s=1/(4+6β)，c=3s/(3+12β)，ρ=1/(1+2βc(s+c))。任意增长空间词库的平移证书至多为 ||z||²/(2ed√(1−ρ²))。固定物理 h=4da 的标准细化全族趋零。两盒同帧梯度法把邻层标准误缩小约 101 至 389 倍。",
+  "next_step": "消除时间链接的条件涨落。对同一组合测量条件积分前后的成本比，用原稿式 (4) 筛选，再测全桥和跨片词的真实同源响应。",
+  "skeptic": [
+    "该界约束只读本片的空间切场得分及其平移，不上控完整物理桥，也不排除另有重标的微步拼接。",
+    "两盒重用训练样本。梯度和一次奇偶积分的读数均为描述数，不能代入连续真空。"
+  ],
+  "falsifiers": [
+    "对称二态链 p=1−1/(4d) 的单片证书趋零，半宽 4d 的平移组合仍超过 3/4。必须使用原 Wilson 时间链接涨落。"
+  ],
+  "reproduce": [
+    "python3 -B -m scalar.shear_temporal_noise",
+    "OPENBLAS_NUM_THREADS=1 python3 -B -m scalar.shear_gradient_probe report",
+    "OPENBLAS_NUM_THREADS=1 python3 -B -m scalar.shear_gradient_probe fixture",
+    "OPENBLAS_NUM_THREADS=1 python3 -B -m scalar.shear_gradient_probe replay --jobs 8"
+  ],
+  "open": "同一物理源在去掉全部时间链接条件噪声后，能否沿无界传播阶、细化及扩盒保有真空桥正余量。",
+  "notes": [
+    "scalar/shear_temporal_noise.md",
+    "math_tools/handoffs/2026-12-03/gradient-probe/README.md"
+  ],
+  "code": [
+    "scalar/shear_temporal_noise.py",
+    "scalar/shear_gradient_probe.cpp",
+    "scalar/shear_gradient_probe.py",
+    "math_tools/handoffs/2026-12-03/gradient-probe/pilot-parity.npz"
+  ],
+  "refs": [
+    "wilson",
+    "multilevel"
+  ],
+  "changed": [
+    "scalar/shear_temporal_noise.md",
+    "math_tools/handoffs/2026-12-03/gradient-probe/README.md",
+    "scalar/shear_temporal_noise.py",
+    "scalar/shear_gradient_probe.cpp",
+    "scalar/shear_gradient_probe.py",
+    "math_tools/handoffs/2026-12-03/gradient-probe/pilot-parity.npz"
+  ],
+  "sources": {
+    "wilson": [
+      "Lüscher 1977，Wilson 时间正转移矩阵",
+      "https://bib-pubdb1.desy.de/record/396349/files/7611148.pdf",
+      "正转移的物理时间、规范投影和内积。"
+    ],
+    "multilevel": [
+      "Lüscher、Weisz，局域分层估计",
+      "https://arxiv.org/abs/hep-lat/0108014",
+      "与固定外层、内部重复更新的取样方法对照。"
+    ]
+  }
+}
