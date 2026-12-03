@@ -1,0 +1,57 @@
+{
+  "title": "有限热圆的时间差修正与整条空间线的局域输出上界",
+  "kind": "原格矩阵不等式、十层锐界、局域输出和两批独立统计",
+  "assumes": "同一反射自伴词表、同一普通周期的归一完整热迹或不被源改变的统一投影，两能量次序齐全。实交叉，所有移位合法分离。统计另需外链平衡、整链 Student 近似和内臂条件独立。",
+  "gives": "固定最晚原距 t 和时步 h，j=(P/2−t)/h−1≥0，后退至 L。最小统一修正 L/[(2j+1)(j+L)] 恢复时间差矩阵正性，能由更早矩阵上控后一步及补足秩。十层三矩另有单方向锐上端。10⁴ β=2.510363、独立48×72帧的六频率事件给 3C₃/4−C₄≥2.85691e−7 I₁₀ 的工作下端。",
+  "next_step": "在同一物理相和源上增加第二个时间方向，冲击第四和第五频率的两时间列全矩阵。保持同一普通圆、真实逆向、联合风险与早移试词，核准式 (1)–(8) 和十层锐性。",
+  "skeptic": [
+    "单向选择器一般打破正负能差配对。独立旁观系统只在空传播、归一与扇区选择相容时消去。",
+    "各列逐项相减无法保证矩阵序。不可省略修正、选后取小或更换方向费用。",
+    "两个有限热圆事件分开，未控制平衡误差、无界物理时间和逐相极限。"
+  ],
+  "falsifiers": [
+    "168 个单频对照在遗漏修正时出现负行列式。",
+    "保持严格内点前三矩不动仍可给源任意慢的正频率。",
+    "所有空间方向通过、两时间偏移即失败的可逆热圆族，真实两列第4、5模也未分辨。"
+  ],
+  "open": "还缺各向同性物理格族上完整时间表和局域稠密源的共同收缩，以及原序号或其他动力学输入。",
+  "refs": [
+    "wilson",
+    "multilevel"
+  ],
+  "notes": [
+    "math_tools/handoffs/2026-12-03/phase-difference/README.md",
+    "math_tools/handoffs/2026-12-03/phase-difference/DIFFERENCE.md",
+    "math_tools/handoffs/2026-12-03/phase-difference/WINDOW.md",
+    "math_tools/handoffs/2026-12-03/phase-difference/SHARP.md",
+    "math_tools/handoffs/2026-12-03/phase-difference/REVIEW.md",
+    "math_tools/handoffs/2026-12-03/phase-difference/DATA.md",
+    "math_tools/handoffs/2026-12-03/phase-difference/PLAN.md",
+    "math_tools/handoffs/2026-12-03/phase-difference/LINES.md",
+    "math_tools/handoffs/2026-12-03/phase-difference/SOURCES.md"
+  ],
+  "code": [
+    "math_tools/handoffs/2026-12-03/phase-difference/Difference.lean",
+    "math_tools/handoffs/2026-12-03/phase-difference/check.py",
+    "math_tools/handoffs/2026-12-03/phase-difference/circle.cpp",
+    "math_tools/handoffs/2026-12-03/phase-difference/circle.csv",
+    "math_tools/handoffs/2026-12-03/phase-difference/controls.json",
+    "math_tools/handoffs/2026-12-03/phase-difference/controls.py",
+    "math_tools/handoffs/2026-12-03/phase-difference/fixture.py",
+    "math_tools/handoffs/2026-12-03/phase-difference/frozen.sha256",
+    "math_tools/handoffs/2026-12-03/phase-difference/inputs.json",
+    "math_tools/handoffs/2026-12-03/phase-difference/kernel.py",
+    "math_tools/handoffs/2026-12-03/phase-difference/line.cpp",
+    "math_tools/handoffs/2026-12-03/phase-difference/lines.npz",
+    "math_tools/handoffs/2026-12-03/phase-difference/lines.py",
+    "math_tools/handoffs/2026-12-03/phase-difference/produce.py",
+    "math_tools/handoffs/2026-12-03/phase-difference/sample.json",
+    "math_tools/handoffs/2026-12-03/phase-difference/sample.py",
+    "math_tools/handoffs/2026-12-03/phase-difference/sharp.json",
+    "math_tools/handoffs/2026-12-03/phase-difference/sharp.py"
+  ],
+  "reproduce": [
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-03/phase-difference/check.py --lean --fixture",
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-03/phase-difference/check.py --replay --jobs 8"
+  ]
+}
