@@ -1,0 +1,47 @@
+{
+  "title": "两次传播后的七边响应、固定时间表与偏自协方差",
+  "kind": "原 Wilson 条件损失、弱耦合固定表和物理谱端判据",
+  "assumes": "四维纯 SU(2) 普通正转移与指定旋转奇符号源。无限格全空间另用斜反射，普通周期盒按 PERIOD。",
+  "gives": "两生产耦合对旧符号盲向有七边条件损失，连同外部读取原符号仍大于 10⁻²⁷⁸。固定 N 可统一到任意 β≥2，具体空间范围见正文。",
+  "next_step": "把回拉成本改为同一传播波分母下的相对量，验证无界阶的同相指数上端。",
+  "skeptic": [
+    "平均条件方差与逐外场下端分列。",
+    "物理时间固定时格步数会增长，局部弱极限没有统一反卷积代价。"
+  ],
+  "falsifiers": [
+    "有界正弦高斯源有五阶逆矩且各固定阶都通过，仍然无隙。",
+    "三步不同空间模板的有限压缩可能奇异。"
+  ],
+  "reproduce": [
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-03/propagated-cut/check.py --full --lean"
+  ],
+  "open": "稠密物理源的统一正指数和指定真空匹配仍开放。",
+  "refs": [
+    "wilson",
+    "multilevel"
+  ],
+  "notes": [
+    "math_tools/handoffs/2026-12-03/propagated-cut/README.md",
+    "math_tools/handoffs/2026-12-03/propagated-cut/INNOVATION.md",
+    "math_tools/handoffs/2026-12-03/propagated-cut/BLOCK.md",
+    "math_tools/handoffs/2026-12-03/propagated-cut/ARRAY.md",
+    "math_tools/handoffs/2026-12-03/propagated-cut/UNIFORM.md",
+    "math_tools/handoffs/2026-12-03/propagated-cut/PERIOD.md",
+    "math_tools/handoffs/2026-12-03/propagated-cut/HALF.md",
+    "math_tools/handoffs/2026-12-03/propagated-cut/FOUR.md",
+    "math_tools/handoffs/2026-12-03/propagated-cut/PREDICT.md",
+    "math_tools/handoffs/2026-12-03/propagated-cut/PREFIX.md",
+    "math_tools/handoffs/2026-12-03/propagated-cut/CONTROL.md",
+    "math_tools/handoffs/2026-12-03/corner-team/seed21-proof.md",
+    "math_tools/handoffs/2026-12-03/corner-team/seed21-explore.md",
+    "math_tools/handoffs/2026-12-03/corner-team/seed21-sources.md"
+  ],
+  "code": [
+    "math_tools/handoffs/2026-12-03/propagated-cut/check.py",
+    "math_tools/handoffs/2026-12-03/propagated-cut/report.json",
+    "math_tools/handoffs/2026-12-03/propagated-cut/PropagatedCut.lean",
+    "math_tools/handoffs/2026-12-03/corner-team/seed21-proof.py",
+    "math_tools/handoffs/2026-12-03/corner-team/seed21-explore.py",
+    "math_tools/handoffs/2026-12-03/corner-team/seed21-sources.py"
+  ]
+}

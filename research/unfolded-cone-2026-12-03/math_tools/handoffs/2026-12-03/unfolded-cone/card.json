@@ -1,0 +1,43 @@
+{
+  "title": "从完整时间方向检验空间成本与双磁面响应",
+  "kind": "原格正响应、失效估计及物理谱等价判据",
+  "assumes": "原格固定有限 β≥2，普通时间真空后取全空间局域聚点。物理部分独立要求指定相的前向锥、相对论协变及正能覆盖。",
+  "gives": "同系数单词在等距 Ritz 表上捕获指数衰减。扣净以前各时刻的整条 x 线后，两面词对新层严格有效。三层平移行的全族下确界读出谱底。",
+  "next_step": "在同一慢方向保留新旧交叉，直接求校正后的全表响应与时间损失。",
+  "skeptic": [
+    "固定阶净响应不提供跨阶正下界。空间平方和时间损失必须分别支付。",
+    "四维标量短距读数可以在极高精度下兼容不同谱底。"
+  ],
+  "falsifiers": [
+    "同系数空间单词在真实 Wilson 表上失效。",
+    "无隙三阶横导数场有明确四百零八列反向见证，另一有隙场在整带距离上与它相差不到 10^−169。"
+  ],
+  "reproduce": [
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-03/unfolded-cone/check.py --full --lean"
+  ],
+  "open": "指定真空和同一物理尺度上全部时间方向共同的严格正余量仍缺。",
+  "refs": [
+    "wilson",
+    "multilevel"
+  ],
+  "notes": [
+    "math_tools/handoffs/2026-12-03/unfolded-cone/README.md",
+    "math_tools/handoffs/2026-12-03/unfolded-cone/UNFOLD.md",
+    "math_tools/handoffs/2026-12-03/unfolded-cone/PRICE.md",
+    "math_tools/handoffs/2026-12-03/unfolded-cone/PHYSICAL.md",
+    "math_tools/handoffs/2026-12-03/unfolded-cone/PRECISION.md",
+    "math_tools/handoffs/2026-12-03/corner-team/seed28-proof.md",
+    "math_tools/handoffs/2026-12-03/corner-team/seed28-explore.md",
+    "math_tools/handoffs/2026-12-03/corner-team/seed28-sources.md"
+  ],
+  "code": [
+    "math_tools/handoffs/2026-12-03/unfolded-cone/check.py",
+    "math_tools/handoffs/2026-12-03/unfolded-cone/report.json",
+    "math_tools/handoffs/2026-12-03/unfolded-cone/witness.py",
+    "math_tools/handoffs/2026-12-03/unfolded-cone/witness.json",
+    "math_tools/handoffs/2026-12-03/unfolded-cone/Cone.lean",
+    "math_tools/handoffs/2026-12-03/corner-team/seed28-proof.py",
+    "math_tools/handoffs/2026-12-03/corner-team/seed28-explore.py",
+    "math_tools/handoffs/2026-12-03/corner-team/seed28-sources.py"
+  ]
+}
