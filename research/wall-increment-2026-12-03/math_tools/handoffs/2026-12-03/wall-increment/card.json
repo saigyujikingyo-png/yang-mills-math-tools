@@ -1,0 +1,52 @@
+{
+  "title": "补墙后的线性增益与两时间相消",
+  "kind": "原 Wilson 空间反射、同目标交叉、有限阶条件平均和斜轴谱支撑",
+  "assumes": "普通 SU(2) 偶空间，站点两张完整四维切向墙或明示的辅助键心墙，给定负侧信息。两小盒沿用 46aea603 的首试和验收，旧梯、平衡及整链误差模型。谱行要求同一相和源。",
+  "gives": "反射奇目标在补墙后的线性增量等于奇差表预测平方的一半。原 Pq 目标先在正侧添 p 再添 q，站点奇模新增工作下端 .6746588327%，辅助键心奇模 .0130942374%。原旧表残差七模下端 .0195952715%。仅 6³ 先去 π，三模全固定校正 .7398264258%。Pq−q/2 相消仍有相对有符号行下端 .000007826022。",
+  "next_step": "保留固定物理宽度与正缓冲，测同一原词的六个内积，用完整墙只计墙外第二词的增量，另验二差母词与同相斜向谱式。逐固定物理时距先细化再扩盒，最后读晚时间。",
+  "skeptic": [
+    "全局传播词 Pp 不作局部半侧读数。补墙、加旧正侧、加新正侧三项分开。",
+    "6³ 乘数为事后选择，仅去 π 后成立。两事件各自名义 95%，共同按 93% 口径，未新增验收。",
+    "固定物理厚度的有向数值只用自由场。原变量键心版本须另给贴边修正，条件核次数不等于扫数。"
+  ],
+  "falsifiers": [
+    "两点谱可满足两条移位正性但时间相消后变负。原四列全表 0/7，三列 5/7。",
+    "4³ 三模及 6³ π 模各自 H²≤UY，现有端点支付不了旧预测也固定的增益。"
+  ],
+  "open": "缺生产点的固定物理缓冲、归一带外增量及晚时共同下界。未给一般 β 指定态的斜向比较，未给连续隙。",
+  "refs": [
+    "wilson",
+    "multilevel"
+  ],
+  "notes": [
+    "math_tools/handoffs/2026-12-03/wall-increment/README.md",
+    "math_tools/handoffs/2026-12-03/wall-increment/GAIN.md",
+    "math_tools/handoffs/2026-12-03/wall-increment/MIRROR.md",
+    "math_tools/handoffs/2026-12-03/wall-increment/PHYSICAL.md",
+    "math_tools/handoffs/2026-12-03/wall-increment/TIME.md",
+    "math_tools/handoffs/2026-12-03/wall-increment/WILSON.md"
+  ],
+  "code": [
+    "math_tools/handoffs/2026-12-03/wall-increment/WallIncrement.lean",
+    "math_tools/handoffs/2026-12-03/wall-increment/check.py",
+    "math_tools/handoffs/2026-12-03/wall-increment/endpoints.json",
+    "math_tools/handoffs/2026-12-03/wall-increment/endpoints.py",
+    "math_tools/handoffs/2026-12-03/wall-increment/gain_audit.json",
+    "math_tools/handoffs/2026-12-03/wall-increment/gain_audit.py",
+    "math_tools/handoffs/2026-12-03/wall-increment/independent.json",
+    "math_tools/handoffs/2026-12-03/wall-increment/independent.py",
+    "math_tools/handoffs/2026-12-03/wall-increment/inputs.json",
+    "math_tools/handoffs/2026-12-03/wall-increment/mirror.json",
+    "math_tools/handoffs/2026-12-03/wall-increment/mirror.py",
+    "math_tools/handoffs/2026-12-03/wall-increment/physical.json",
+    "math_tools/handoffs/2026-12-03/wall-increment/physical.py",
+    "math_tools/handoffs/2026-12-03/wall-increment/time_filter.json",
+    "math_tools/handoffs/2026-12-03/wall-increment/time_filter.py",
+    "math_tools/handoffs/2026-12-03/wall-increment/wall.json",
+    "math_tools/handoffs/2026-12-03/wall-increment/wall.py"
+  ],
+  "reproduce": [
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-03/wall-increment/check.py --lean",
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-03/wall-increment/check.py --lean --upstream --sample --jobs 3"
+  ]
+}
