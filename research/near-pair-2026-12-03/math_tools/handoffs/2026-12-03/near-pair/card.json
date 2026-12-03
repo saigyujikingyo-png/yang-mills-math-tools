@@ -1,0 +1,29 @@
+{
+  "title": "近端两时间响应与热圆正反单比排除",
+  "kind": "热谱恒等式与回溯检验",
+  "assumes": "普通正转移、同一自伴源、时间周期 8n。",
+  "gives": "J=(v1+3v3)v3−(v2+v4)^2 介于零和两倍正向行列式之间，单独一个正反对恰给零。",
+  "next_step": "独立验收同一源的近端 Gram 及 J。",
+  "skeptic": [
+    "同批回溯不能计入八尾确认。",
+    "正向热谱包含激发态。"
+  ],
+  "falsifiers": [
+    "单比可使近端原行列式为正，同时 J=0。"
+  ],
+  "notes": [
+    "math_tools/handoffs/2026-12-03/near-pair/README.md"
+  ],
+  "code": [
+    "math_tools/handoffs/2026-12-03/near-pair/check.py",
+    "math_tools/handoffs/2026-12-03/near-pair/result.json"
+  ],
+  "refs": [
+    "wilson",
+    "multilevel"
+  ],
+  "reproduce": [
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-03/near-pair/check.py"
+  ],
+  "open": "未扣激发态，未检验原指定物理格族。"
+}
