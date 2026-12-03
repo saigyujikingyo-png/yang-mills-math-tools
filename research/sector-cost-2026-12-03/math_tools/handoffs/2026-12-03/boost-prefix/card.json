@@ -1,0 +1,43 @@
+{
+  "title": "原 Wilson 两时距的有符号收缩与快度相位",
+  "kind": "确定性有限格原作用估计、两轴反射与条件谱检验",
+  "assumes": "空间偶周期至少四，普通各向同性 SU(2) Wilson，2≤β≤3。时间真空与有限热圆分开。连续相位版另需原分离矩和相支撑匹配。",
+  "gives": "固定十二次面差源任意两个固定时间方向有扩盒一致的向前损失。扣除旧半墙后两词有正相对增量。另有纯相位调制后的单侧预测上端。",
+  "next_step": "在第三个时间方向上构造不落入旧响应行张成空间的局域词，保留全部交叉项，并核查时距和格距依赖。",
+  "skeptic": [
+    "有限原作用证书使用新裸源，物理时距的统一正下端仍缺。",
+    "条件投影的次数不等于热浴扫数。补齐另一半空间与向前损失分别计费。"
+  ],
+  "falsifiers": [
+    "同一无隙逆矩模型通过全部两时距保证。",
+    "有隙的独立两粒子族能让半墙试验失明。"
+  ],
+  "reproduce": [
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-03/boost-prefix/check.py --full --lean"
+  ],
+  "open": "未得实际各向同性连续族的晚时符号，未证明指定相正质量间隙。",
+  "refs": [
+    "wilson",
+    "multilevel"
+  ],
+  "notes": [
+    "math_tools/handoffs/2026-12-03/boost-prefix/README.md",
+    "math_tools/handoffs/2026-12-03/boost-prefix/TIME.md",
+    "math_tools/handoffs/2026-12-03/boost-prefix/TWELVE.md",
+    "math_tools/handoffs/2026-12-03/boost-prefix/FOURTEEN.md",
+    "math_tools/handoffs/2026-12-03/boost-prefix/PROJECT.md",
+    "math_tools/handoffs/2026-12-03/boost-prefix/PHASE.md",
+    "math_tools/handoffs/2026-12-03/boost-prefix/REAL.md",
+    "math_tools/handoffs/2026-12-03/corner-team/seed25-proof.md",
+    "math_tools/handoffs/2026-12-03/corner-team/seed25-explore.md",
+    "math_tools/handoffs/2026-12-03/corner-team/seed25-sources.md"
+  ],
+  "code": [
+    "math_tools/handoffs/2026-12-03/boost-prefix/check.py",
+    "math_tools/handoffs/2026-12-03/boost-prefix/report.json",
+    "math_tools/handoffs/2026-12-03/boost-prefix/Boost.lean",
+    "math_tools/handoffs/2026-12-03/corner-team/seed25-proof.py",
+    "math_tools/handoffs/2026-12-03/corner-team/seed25-explore.py",
+    "math_tools/handoffs/2026-12-03/corner-team/seed25-sources.py"
+  ]
+}

@@ -1,0 +1,53 @@
+{
+  "title": "时间漏向的两笔成本与径向无隙检验",
+  "kind": "普通 SU(2) Wilson 斜反射、单尺度 Gram、物理零角谱",
+  "assumes": "原三列沿用普通各向同性 Wilson 的时间真空、三轴扩盒聚点、2≤β≤3 及上游私边和反射估计。标量试验以同一旧投影和完整分母为准。物理多位移另用固定正缓冲零角源、指定分离次序与稠密覆盖。",
+  "gives": "旧 Z421 漏向上同时省两次表长，24 次新词精确条件投影的单位置与合成份额分别超过 1.13947e−26、3.41843e−26。单实尺度等式保留零成本分支。四位置及绝对可和无穷位移按同分母读出覆盖谱底，给出自由无质量表长渐近。",
+  "next_step": "核对同一旧漏向、有限校正误差、时间最弱方向与两个轴的 Poisson 成本。检验实际 R_t、R_x、X、K⁻、H 和完整校正交叉。物理阈值按位置组合分别校准。",
+  "skeptic": [
+    "根的约束按方向使用。各向独立的下端不自动成为矩阵序。",
+    "半墙校正用真实条件期望。空间份额不能叠加为时间损失。",
+    "新 Lean 只做标量核验，未形式化解析极限及 Wilson 动力学。"
+  ],
+  "falsifiers": [
+    "非零成本方向全部得到一而零成本方向为零。",
+    "两个实参数在实方向可失效。热圆漏向自由合成可远强于同系数。",
+    "固定无质量源的四位置检验，前三千个任意半径仍能给 .0248606811。"
+  ],
+  "open": "无新增 Wilson 样本。格步、表长与体积同时增长的统一物理下端仍缺。",
+  "refs": [
+    "wilson",
+    "multilevel"
+  ],
+  "notes": [
+    "math_tools/handoffs/2026-12-03/sector-cost/README.md",
+    "math_tools/handoffs/2026-12-03/sector-cost/COMMON.md",
+    "math_tools/handoffs/2026-12-03/sector-cost/ORDER.md",
+    "math_tools/handoffs/2026-12-03/sector-cost/RADIAL.md",
+    "math_tools/handoffs/2026-12-03/sector-cost/ROOTS.md",
+    "math_tools/handoffs/2026-12-03/sector-cost/SCALE.md",
+    "math_tools/handoffs/2026-12-03/sector-cost/TORUS.md"
+  ],
+  "code": [
+    "math_tools/handoffs/2026-12-03/sector-cost/SectorCost.lean",
+    "math_tools/handoffs/2026-12-03/sector-cost/check.py",
+    "math_tools/handoffs/2026-12-03/sector-cost/common.json",
+    "math_tools/handoffs/2026-12-03/sector-cost/common.py",
+    "math_tools/handoffs/2026-12-03/sector-cost/free.json",
+    "math_tools/handoffs/2026-12-03/sector-cost/free.py",
+    "math_tools/handoffs/2026-12-03/sector-cost/inputs.json",
+    "math_tools/handoffs/2026-12-03/sector-cost/rational.py",
+    "math_tools/handoffs/2026-12-03/sector-cost/roots.json",
+    "math_tools/handoffs/2026-12-03/sector-cost/roots.py",
+    "math_tools/handoffs/2026-12-03/sector-cost/scale.json",
+    "math_tools/handoffs/2026-12-03/sector-cost/scale.py",
+    "math_tools/handoffs/2026-12-03/sector-cost/stencil.json",
+    "math_tools/handoffs/2026-12-03/sector-cost/stencil.py",
+    "math_tools/handoffs/2026-12-03/sector-cost/torus.json",
+    "math_tools/handoffs/2026-12-03/sector-cost/torus.py"
+  ],
+  "reproduce": [
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-03/sector-cost/check.py --lean",
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-03/sector-cost/check.py --lean --upstream"
+  ]
+}

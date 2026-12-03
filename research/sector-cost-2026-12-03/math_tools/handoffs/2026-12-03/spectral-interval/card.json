@@ -1,0 +1,41 @@
+{
+  "title": "Wilson 双时距的新空间试词、低能支撑和固定盒宽限制",
+  "kind": "原作用推导、谱检验与反例",
+  "assumes": "固定正耦合的时间真空，空间立方周期至少 4。谱延拓另取四维各向同性无限格平移不变 Gibbs 律。物理表另需指定正能协变真空及稠密局域源匹配。",
+  "gives": "两档耦合的起始两列由一项新切口读回旧符号漏掉的方向，份额下端 10⁻⁵⁶，扩空间盒不变。无限格有限支架词的正时间能量在 2.430658 以下无内部空档。固定宽度盒无法一致覆盖无界列数。",
+  "next_step": "同一源的相邻晚阶残差，按真实条件响应与全成本下控时间损失，确定充分的空间增长尺度。",
+  "skeptic": [
+    "本轮体积一致的新切口只给固定格步，未通过物理细化。",
+    "有限宽初始表与稠密物理标签分开，反射及复解析推导还需独立审核。"
+  ],
+  "falsifiers": [
+    "两点谱使孤立顶端的行误报，加入极小连续权后有限前缀仍会误判。",
+    "自由格中无质量的二阶差也可有六次低能幂。"
+  ],
+  "reproduce": [
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-03/spectral-interval/check.py --full --lean"
+  ],
+  "open": "指定真空、真实 Wilson 连续极限和稠密物理源上的共同正收缩待证。",
+  "refs": [
+    "wilson",
+    "multilevel"
+  ],
+  "notes": [
+    "math_tools/handoffs/2026-12-03/spectral-interval/README.md",
+    "math_tools/handoffs/2026-12-03/spectral-interval/PAIR.md",
+    "math_tools/handoffs/2026-12-03/spectral-interval/INTERVAL.md",
+    "math_tools/handoffs/2026-12-03/spectral-interval/RESIDUAL.md",
+    "math_tools/handoffs/2026-12-03/spectral-interval/PHYSICAL.md",
+    "math_tools/handoffs/2026-12-03/corner-team/seed20-proof.md",
+    "math_tools/handoffs/2026-12-03/corner-team/seed20-explore.md",
+    "math_tools/handoffs/2026-12-03/corner-team/seed20-sources.md"
+  ],
+  "code": [
+    "math_tools/handoffs/2026-12-03/spectral-interval/check.py",
+    "math_tools/handoffs/2026-12-03/spectral-interval/report.json",
+    "math_tools/handoffs/2026-12-03/spectral-interval/SpectralInterval.lean",
+    "math_tools/handoffs/2026-12-03/corner-team/seed20-proof.py",
+    "math_tools/handoffs/2026-12-03/corner-team/seed20-explore.py",
+    "math_tools/handoffs/2026-12-03/corner-team/seed20-sources.py"
+  ]
+}
