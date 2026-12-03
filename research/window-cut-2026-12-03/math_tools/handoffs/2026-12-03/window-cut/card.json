@@ -1,0 +1,54 @@
+{
+  "title": "双窗投影上界与八阶源的平移半盒",
+  "kind": "普通 Wilson 热圆、两对端点最大相关与应力源半空间预测",
+  "assumes": "普通四维 SU(2) 周期原场与真实对跖两墙。时间双窗须共同外部、固定法向键、每组至多 b 列且不同组不共面。交换上端另需保留三边。空间半盒沿用 quarter-plane 的分离矩与单分量八阶正壳，指定相另需满支撑和 Ward 覆盖。",
+  "gives": "两窗完整分母和迹上端。各色独立列的双窗系数 O(exp(4β)/l²)，没有列数因子。原场平均另给固定小组 O(a² log²) 加预定幂余项。保留其余列的长臂估计分列旧预测校正。快度偶性给八阶源旧半盒上端 .6998，独立补全给双臂同帧行与低份额位移差。",
+  "next_step": "核双段交比、保留三边的交换号、快度 cos² 和两频率归一。冻结仅凭平移半盒输入的补全程序，先检验原双臂联合行与有符号位移差，单列真实分母。",
+  "skeptic": [
+    "双窗绝对上端转相对量要付弱方向真分母。未覆盖全体共面空间边或释放时间键。",
+    "两张墙只用移动半盒，补全随机数独立于未给的原场。合成场不当原场。",
+    "无新增 Wilson 样本和物理正下端。Lean 只核标量。"
+  ],
+  "falsifiers": [
+    "窗末噪声在差方向保持正份额，尽管绝对上端消失。",
+    "两份补全若偷看原臂，在原场目标为零的对照可伪报 1/2。",
+    "四维无质量标量的同源八阶平移在 T/s²≥267 时无法达到 .90。"
+  ],
+  "open": "沿指定原格细化、扩盒和晚时序列的归一平移响应未获证。",
+  "refs": [
+    "wilson",
+    "multilevel"
+  ],
+  "notes": [
+    "math_tools/handoffs/2026-12-03/window-cut/README.md",
+    "math_tools/handoffs/2026-12-03/window-cut/EVEN.md",
+    "math_tools/handoffs/2026-12-03/window-cut/HALF.md",
+    "math_tools/handoffs/2026-12-03/window-cut/LAG.md",
+    "math_tools/handoffs/2026-12-03/window-cut/PREDICT.md",
+    "math_tools/handoffs/2026-12-03/window-cut/SWAP.md",
+    "math_tools/handoffs/2026-12-03/window-cut/WINDOW.md"
+  ],
+  "code": [
+    "math_tools/handoffs/2026-12-03/window-cut/WindowCut.lean",
+    "math_tools/handoffs/2026-12-03/window-cut/check.py",
+    "math_tools/handoffs/2026-12-03/window-cut/circle.json",
+    "math_tools/handoffs/2026-12-03/window-cut/circle.py",
+    "math_tools/handoffs/2026-12-03/window-cut/even.json",
+    "math_tools/handoffs/2026-12-03/window-cut/even.py",
+    "math_tools/handoffs/2026-12-03/window-cut/half.json",
+    "math_tools/handoffs/2026-12-03/window-cut/half.py",
+    "math_tools/handoffs/2026-12-03/window-cut/inputs.json",
+    "math_tools/handoffs/2026-12-03/window-cut/inputs24.json",
+    "math_tools/handoffs/2026-12-03/window-cut/predict.json",
+    "math_tools/handoffs/2026-12-03/window-cut/predict.py",
+    "math_tools/handoffs/2026-12-03/window-cut/rational.py",
+    "math_tools/handoffs/2026-12-03/window-cut/swap.json",
+    "math_tools/handoffs/2026-12-03/window-cut/swap.py",
+    "math_tools/handoffs/2026-12-03/window-cut/window.json",
+    "math_tools/handoffs/2026-12-03/window-cut/window.py"
+  ],
+  "reproduce": [
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-03/window-cut/check.py --lean",
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-03/window-cut/check.py --lean --upstream"
+  ]
+}
