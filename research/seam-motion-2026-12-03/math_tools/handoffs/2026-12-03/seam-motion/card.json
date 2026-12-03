@@ -1,0 +1,50 @@
+{
+  "title": "普通 Wilson 双圆换接的面积界和四分支路径估计",
+  "kind": "有限格有理证书、保平衡路径核、条件误差界与旧场诊断",
+  "assumes": "普通双圆在平衡起点公平重排并保留全部内场。固定其余坐标的一色积分界与改变内部场的路径更新各自使用。",
+  "gives": "有序星权使一色积分的亲和度指数达到 j(4L−1)L²/80。四次分叉可用两矩界或后验平均的凸函数上控纯度损失，路径相对损失由换接方向的正逆扫费用与残差控制。",
+  "next_step": "在真实中间权下核对搬运后的正逆扫矩和残差，以新平衡双圆预选一条同根净行独立验收。",
+  "skeptic": [
+    "旧 24 根没有完整内部轨迹。本轮另用 16 份旧场，两次读数共用原链。",
+    "反向路径使用平稳伴随。确定性反射需合并节点或单列残差。",
+    "最长两根的净均值只作路径诊断，不拼接旧事件。两矩比值不自动具有统计覆盖。"
+  ],
+  "falsifiers": [
+    "两处分离换接配分相等，固定坐标时接受率仍可极低。",
+    "强制从公平小块起步会把 .4 误读为零。三状态正扫代替伴随会改变标签均值。"
+  ],
+  "open": "生产点方向费用、热纯度阈值、同一物理尺度及指定真空均未闭合。",
+  "refs": [
+    "wilson",
+    "multilevel"
+  ],
+  "notes": [
+    "math_tools/handoffs/2026-12-03/seam-motion/README.md",
+    "math_tools/handoffs/2026-12-03/seam-motion/COLOUR.md",
+    "math_tools/handoffs/2026-12-03/seam-motion/PATH.md",
+    "math_tools/handoffs/2026-12-03/seam-motion/AUDIT.md"
+  ],
+  "code": [
+    "math_tools/handoffs/2026-12-03/seam-motion/SeamMotion.lean",
+    "math_tools/handoffs/2026-12-03/seam-motion/check.py",
+    "math_tools/handoffs/2026-12-03/seam-motion/colour.json",
+    "math_tools/handoffs/2026-12-03/seam-motion/colour.py",
+    "math_tools/handoffs/2026-12-03/seam-motion/endpoint.json",
+    "math_tools/handoffs/2026-12-03/seam-motion/endpoint.py",
+    "math_tools/handoffs/2026-12-03/seam-motion/inputs.json",
+    "math_tools/handoffs/2026-12-03/seam-motion/long.csv",
+    "math_tools/handoffs/2026-12-03/seam-motion/mixed.csv",
+    "math_tools/handoffs/2026-12-03/seam-motion/motion.cpp",
+    "math_tools/handoffs/2026-12-03/seam-motion/reading.json",
+    "math_tools/handoffs/2026-12-03/seam-motion/reading.py",
+    "math_tools/handoffs/2026-12-03/seam-motion/replay.py",
+    "math_tools/handoffs/2026-12-03/seam-motion/transport.json",
+    "math_tools/handoffs/2026-12-03/seam-motion/transport.py",
+    "math_tools/handoffs/2026-12-03/seam-motion/work.csv"
+  ],
+  "reproduce": [
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-03/seam-motion/check.py --lean",
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-03/seam-motion/check.py --lean --replay --jobs 2",
+    "python3 -B math_tools/handoffs/2026-12-03/seam-motion/colour.py"
+  ]
+}
