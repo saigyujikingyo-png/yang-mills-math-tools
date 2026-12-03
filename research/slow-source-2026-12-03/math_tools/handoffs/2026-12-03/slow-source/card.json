@@ -1,0 +1,37 @@
+{
+  "reproduce": [
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-03/slow-source/check.py --lean",
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-03/slow-source/circles.py"
+  ],
+  "refs": [
+    "wilson",
+    "multilevel"
+  ],
+  "title": "带源慢跃迁在 Wilson 原矩阵与电表示截断间的双向比较",
+  "kind": "条件谱论、原作用压力估计、旧链回溯",
+  "assumes": "普通 SU(2) 周期作用，固定分离源，带源臂及其伴随保留原积分。两个空弧为正，Z 始终为原迹。K 只须正且受 T 支配，误差使用同周期 Schatten 范数。",
+  "gives": "在阈值留 δ 后带源慢权可双向比较，复幂费用不含逆本征值。固定周期的各向异性每格余项为 O(β^(−1/6)(log β)^(2/3))。原格裸面和单次差分有慢窗上端。",
+  "next_step": "用同一原 Wilson 反射配对检验慢窗。固定时距先细化再扩盒。需对重整化后同一源并覆盖不同空间平移的相对权给出一致动力学估计。",
+  "skeptic": [
+    "保留全部反向及整个等能块。零特征值只有在两条空弧均为正时直接省略。",
+    "时间平移的反射 Gram 与原路径平方不同，谱差比较须把物理单位 1/a 和阈值余量都计入。",
+    "两盒 64 条旧链只测未改动的 T。两套统计的分母和时距独立声明。"
+  ],
+  "falsifiers": [
+    "T=diag(1,q)、K=diag(1,q−ξ) 令 ξ→0，正好位于阈值的原子仍可整个移出。",
+    "在已知精确反射 Gram 时，任意非负时间滤子被相邻两项逐点支配。二态旁观因子允许任意慢动力学。"
+  ],
+  "open": "没有固定物理的共同质量门槛或生产点的显式截断误差。",
+  "notes": [
+    "math_tools/handoffs/2026-12-03/slow-source/README.md",
+    "math_tools/handoffs/2026-12-03/slow-source/PRESSURE.md",
+    "math_tools/handoffs/2026-12-03/slow-source/WINDOW.md",
+    "math_tools/handoffs/2026-12-03/slow-source/SOURCE.md"
+  ],
+  "code": [
+    "math_tools/handoffs/2026-12-03/slow-source/check.py",
+    "math_tools/handoffs/2026-12-03/slow-source/audit.py",
+    "math_tools/handoffs/2026-12-03/slow-source/circles.py",
+    "math_tools/handoffs/2026-12-03/slow-source/Slow.lean"
+  ]
+}

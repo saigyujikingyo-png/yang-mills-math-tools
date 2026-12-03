@@ -1,0 +1,37 @@
+{
+  "reproduce": [
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-03/slow-source/check.py --lean",
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-03/slow-source/magnetic.py"
+  ],
+  "refs": [
+    "wilson",
+    "multilevel"
+  ],
+  "title": "Wilson 带荷逆矩、横向差分和零动量响应",
+  "kind": "有限周期精确不等式、体积代价和同一磁剪切旧档检验",
+  "assumes": "偶周期至少四，β≥2。单片磁面表，实际热均值中心化。换轴时磁面必须垂直于新时间方向。",
+  "gives": "横向差分 G 的整圆 χ_G≤104Σf²。任意表低频质量≤tanh(b/2)χ_G/tanh(Nb/2)。固定 k 的时间差含全部反向，原逆矩只按平方和付费。",
+  "next_step": "同一作用另核压力 Hessian 或实际零频 χ。连接压缩矩阵先留窄带，沿同一真空序列检验慢权。",
+  "skeptic": [
+    "每个空间面只列一次。修正的同边径向 Hessian 不能消去。",
+    "对压力精确配分比取二阶导，在有余项的渐近上端上切勿求导。",
+    "零动量不能用非零 Fourier 模除法。实际磁面响应与混合差分源不拼分母。"
+  ],
+  "falsifiers": [
+    "共同两态随机信号满足同量级压力、逆矩和交换子上端，零动量慢权仍可为 ηV。",
+    "固定格步时间差的 k² 价格在固定物理厚度时可能发散。"
+  ],
+  "open": "一般重整化零动量源的同相响应尚无统一上端。",
+  "notes": [
+    "math_tools/handoffs/2026-12-03/slow-source/README.md",
+    "math_tools/handoffs/2026-12-03/slow-source/VOLUME.md",
+    "math_tools/handoffs/2026-12-03/slow-source/PRESSURE.md",
+    "math_tools/handoffs/2026-12-03/slow-source/WINDOW.md"
+  ],
+  "code": [
+    "math_tools/handoffs/2026-12-03/slow-source/check.py",
+    "math_tools/handoffs/2026-12-03/slow-source/circles.py",
+    "math_tools/handoffs/2026-12-03/slow-source/magnetic.py",
+    "math_tools/handoffs/2026-12-03/slow-source/Slow.lean"
+  ]
+}

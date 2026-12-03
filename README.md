@@ -454,3 +454,5 @@ The research host checks for changes every minute while its monitor is running. 
 [Wilson 同源空间块上端和热圆角度求积](research/midpoint-block-upper-2026-12-03/README.md)
 
 [电面切口的总减弱量与外臂降噪](research/arm-plaquette-2026-12-03/README.md)
+
+[Wilson 带源慢跃迁与空间体积代价](research/slow-source-2026-12-03/README.md)
