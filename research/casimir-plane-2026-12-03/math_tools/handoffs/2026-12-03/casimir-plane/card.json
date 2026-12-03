@@ -1,0 +1,57 @@
+{
+  "title": "原 Wilson 全平面时间表的耦合一致收缩与新词响应",
+  "kind": "原作用估计、两套独立外链工作检验、无隙对照",
+  "assumes": "四维普通各向同性 SU(2)，β≥2，偶周期至少四。时间真空，y 周期充分大。系数平方和为一，固定整数首段保持正份额。",
+  "gives": "球面微分面差在所有耦合和整张空间平面上有共同收缩。原半迹面差的一次时间差同样成立，指定裸轨迹上原源还可保留任意 β 固定幂数目的 x,t 对以及所有 z。两个有限盒独立新外链检出原时间残差的正交增量。",
+  "next_step": "攻归一时间系数离开任何固定首段后的相对损失，检验同一物理缓冲及相覆盖。",
+  "skeptic": [
+    "整数首段不是固定物理缓冲。",
+    "第二逆步要保留双端高斯导数交乘。",
+    "热修正复用旧纯度，两个验收事件各自计费。"
+  ],
+  "falsifiers": [
+    "零接触、二阶逆步有限却无隙的高斯正谱。",
+    "同帧未分层初始收缩行均未获正下端。"
+  ],
+  "reproduce": [
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-03/casimir-plane/check.py --full --lean",
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-03/casimir-plane/innovation_checked.py --generate"
+  ],
+  "open": "归一化晚传播、稠密重整化词和指定真空仍缺共同物理余量。",
+  "refs": [
+    "wilson",
+    "multilevel"
+  ],
+  "notes": [
+    "math_tools/handoffs/2026-12-03/casimir-plane/DATA.md",
+    "math_tools/handoffs/2026-12-03/casimir-plane/HOLD.md",
+    "math_tools/handoffs/2026-12-03/casimir-plane/LIMIT.md",
+    "math_tools/handoffs/2026-12-03/casimir-plane/NODES.md",
+    "math_tools/handoffs/2026-12-03/casimir-plane/PLAN.md",
+    "math_tools/handoffs/2026-12-03/casimir-plane/RAW.md",
+    "math_tools/handoffs/2026-12-03/casimir-plane/README.md",
+    "math_tools/handoffs/2026-12-03/casimir-plane/SECOND.md",
+    "math_tools/handoffs/2026-12-03/casimir-plane/UNIFORM.md",
+    "math_tools/handoffs/2026-12-03/corner-team/seed17-explore.md",
+    "math_tools/handoffs/2026-12-03/corner-team/seed17-proof.md",
+    "math_tools/handoffs/2026-12-03/corner-team/seed17-sources.md"
+  ],
+  "code": [
+    "math_tools/handoffs/2026-12-03/casimir-plane/CasimirPlane.lean",
+    "math_tools/handoffs/2026-12-03/casimir-plane/check.py",
+    "math_tools/handoffs/2026-12-03/casimir-plane/circle.cpp",
+    "math_tools/handoffs/2026-12-03/casimir-plane/control.py",
+    "math_tools/handoffs/2026-12-03/casimir-plane/fixture.py",
+    "math_tools/handoffs/2026-12-03/casimir-plane/generate.py",
+    "math_tools/handoffs/2026-12-03/casimir-plane/innovation.json",
+    "math_tools/handoffs/2026-12-03/casimir-plane/innovation.py",
+    "math_tools/handoffs/2026-12-03/casimir-plane/innovation_checked.py",
+    "math_tools/handoffs/2026-12-03/casimir-plane/measure.py",
+    "math_tools/handoffs/2026-12-03/casimir-plane/replay.py",
+    "math_tools/handoffs/2026-12-03/casimir-plane/report.json",
+    "math_tools/handoffs/2026-12-03/casimir-plane/sample.json",
+    "math_tools/handoffs/2026-12-03/corner-team/seed17-explore.py",
+    "math_tools/handoffs/2026-12-03/corner-team/seed17-proof.py",
+    "math_tools/handoffs/2026-12-03/corner-team/seed17-sources.py"
+  ]
+}
