@@ -1,0 +1,52 @@
+{
+  "title": "镜奇词的旧预测、整块拼接与两时间显式宽度",
+  "kind": "Wilson 整片预测、条件 Fourier 尾、有限熵比较和质量为零的全盒对照",
+  "assumes": "接受 mirror-state 对同一无限格态的普通整片 Markov、时间规高斯键墙和斜向锥。ODD 有限 β，显式两时间用 2≤β≤3 和同起点符号剪切。先固定耦合取无限格。",
+  "gives": "逆矩常数 810，法向 z 旧半空间隔 4W 时预测平方小于 .082。固定表 1 至 J 每列绝对平方误差至多 (2J+3) R^(-1/2^(7J+4))，起效按 BLOCKS (5)。同源 Pv,P²v 对全部相消的 1% 范数充分宽度 2^3023656976385。无质量自由标量的符号差两时间在 1% 平方门槛最小立方半径为 5。",
+  "next_step": "核对整块重接的全相位条件熵和接缝反演，优先以真实同相的 2×2 预测 Gram 替代一般反演范数。长表须另控最小特征值、格距和重整化词。",
+  "skeptic": [
+    "普通、斜面和相覆盖取主控证明为输入。未独立形式化 DLR。",
+    "数值宽度是充分上端，不能实际枚举。相隔 4W 不能用于贴身旧域。",
+    "真实块内单独保留各臂。重复一步压缩不产生真实两列交叉。"
+  ],
+  "falsifiers": [
+    "六态严格正转移有二步差 1/720 和四步差 −1/5184。",
+    "四维无质量格场也能在半径五以小于 1% 平方误差读出两时间符号源的全部方向。"
+  ],
+  "open": "生产 Wilson 的可用最小半径、增长表相消分母、先细化的指定真空及晚时共同质量隙仍缺。",
+  "refs": [
+    "wilson",
+    "multilevel"
+  ],
+  "notes": [
+    "math_tools/handoffs/2026-12-03/mirror-width/README.md",
+    "math_tools/handoffs/2026-12-03/mirror-width/BLOCKS.md",
+    "math_tools/handoffs/2026-12-03/mirror-width/GRAM.md",
+    "math_tools/handoffs/2026-12-03/mirror-width/ODD.md",
+    "math_tools/handoffs/2026-12-03/mirror-width/TEST.md",
+    "math_tools/handoffs/2026-12-03/mirror-width/WIDTH.md"
+  ],
+  "code": [
+    "math_tools/handoffs/2026-12-03/mirror-width/MirrorWidth.lean",
+    "math_tools/handoffs/2026-12-03/mirror-width/blocks.json",
+    "math_tools/handoffs/2026-12-03/mirror-width/blocks.py",
+    "math_tools/handoffs/2026-12-03/mirror-width/check.py",
+    "math_tools/handoffs/2026-12-03/mirror-width/finite.json",
+    "math_tools/handoffs/2026-12-03/mirror-width/finite.py",
+    "math_tools/handoffs/2026-12-03/mirror-width/free.json",
+    "math_tools/handoffs/2026-12-03/mirror-width/free.py",
+    "math_tools/handoffs/2026-12-03/mirror-width/gram.json",
+    "math_tools/handoffs/2026-12-03/mirror-width/gram.py",
+    "math_tools/handoffs/2026-12-03/mirror-width/heat.json",
+    "math_tools/handoffs/2026-12-03/mirror-width/heat.py",
+    "math_tools/handoffs/2026-12-03/mirror-width/inputs.json",
+    "math_tools/handoffs/2026-12-03/mirror-width/odd.json",
+    "math_tools/handoffs/2026-12-03/mirror-width/odd.py",
+    "math_tools/handoffs/2026-12-03/mirror-width/width.json",
+    "math_tools/handoffs/2026-12-03/mirror-width/width.py"
+  ],
+  "reproduce": [
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-03/mirror-width/check.py --lean",
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-03/mirror-width/check.py --lean --upstream"
+  ]
+}
