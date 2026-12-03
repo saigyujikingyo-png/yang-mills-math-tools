@@ -428,3 +428,5 @@ The research host checks for changes every minute while its monitor is running. 
 [同源剪切的整列物理归一、两盒原场返回与逐链复算](research/z2-column-wall-2026-12-03/README.md)
 
 [Wilson 真传播态的外场刷新、单侧递推及完整物理桥](research/masked-r0-response-2026-12-03/README.md)
+
+[二阶剪切残差的双边掩码与所有时间平移](research/k2-rectangle-mask-2026-12-03/README.md)

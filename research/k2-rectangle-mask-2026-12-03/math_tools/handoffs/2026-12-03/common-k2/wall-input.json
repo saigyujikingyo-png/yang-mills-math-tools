@@ -1,0 +1,62 @@
+{
+  "hashes": {
+    "wall.npz": "b7bde6d796919e365beb4cb890642b6551c95acce4143335cd61e8f8db60eb52",
+    "wall-design.json": "e8880eb5ef8ead0fe3690f271206db7d2652f0eb383f9493b6f807f1ed7dbd76",
+    "wall.py": "9158d9aa5a5aad5d282a935c573eea78f11bfb34ec57d58d1039420615601142",
+    "wall-results.json": "17b9f478878b921195dd56cdb1cc5129e6761c4c670dde6280fda1b8f2edc365",
+    "reference.json": "9bd9f51aa4696258e54a6ba8422fb59d4cd2f2c8060be6fc57454b4b90f86d2d"
+  },
+  "reference_commit": "f2a6223398f5ac0e0e7c8f19bba80a4705204a29",
+  "old_archives": {
+    "source-bridge-frames.npz": "b9c42b56f6230df0b3983192a94b4247be59b6ad5104e1a78ceb3ba2802aaf51",
+    "shear_microstep_extra.npz": "96f08f8a35eab4f77219c8271ffdf12f239d39845a5146d32f2bfa107956ea01",
+    "shear_microstep_confirm_frames.npz": "5245255a719761009459ba3eca36f90192212b2b392e9d46a7410089d9bf6e55"
+  },
+  "beta": "2.299188",
+  "d": 1,
+  "kappa": "1/4",
+  "boxes": {
+    "4": {
+      "w": [
+        "1.2398008738918328e-38",
+        "0.004565562634052246"
+      ],
+      "u": [
+        "0.0",
+        "0.011744138"
+      ],
+      "wall_lower": "0.0",
+      "tube_m": 4,
+      "tube4_lower": "0.0",
+      "tube4_upper": "0.0017430197959094592",
+      "f_upper": "0.0017430197959094592",
+      "rows": 65,
+      "inherited_risks": {
+        "moments": 0.025,
+        "denominator": 0.01,
+        "purity": 0.015
+      }
+    },
+    "6": {
+      "w": [
+        "1.420350475715815e-40",
+        "0.005841684674301222"
+      ],
+      "u": [
+        "0.0",
+        "0.00999876"
+      ],
+      "wall_lower": "0.0",
+      "tube_m": 4,
+      "tube4_lower": "0.0",
+      "tube4_upper": "0.0014110017627499125",
+      "f_upper": "0.0014110017627499125",
+      "rows": 65,
+      "inherited_risks": {
+        "moments": 0.025,
+        "denominator": 0.01,
+        "purity": 0.015
+      }
+    }
+  }
+}
