@@ -1,0 +1,103 @@
+{
+  "designs": [
+    {
+      "L": 4,
+      "beta": "574797/250000",
+      "m": 66,
+      "R": 11,
+      "step": "1/171",
+      "per_coordinate": 3764,
+      "dimension": 768,
+      "log10_cells_ceiling": 2747,
+      "epsilon": "1/64"
+    },
+    {
+      "L": 6,
+      "beta": "2510363/1000000",
+      "m": 66,
+      "R": 11,
+      "step": "1/328",
+      "per_coordinate": 7218,
+      "dimension": 2592,
+      "log10_cells_ceiling": 10002,
+      "epsilon": "1/64"
+    },
+    {
+      "L": 12,
+      "beta": "574797/250000",
+      "m": 66,
+      "R": 12,
+      "step": "1/887",
+      "per_coordinate": 21290,
+      "dimension": 20736,
+      "log10_cells_ceiling": 89750,
+      "epsilon": "1/64"
+    }
+  ],
+  "exact": {
+    "lag_principal_minors": 672,
+    "indefinite_step16": 4,
+    "noncommuting_models": 4,
+    "steps_per_model": 16,
+    "exact_principal_minors": 504
+  },
+  "gaussian": [
+    {
+      "width": 1.0,
+      "relative_max": 0.0572961179,
+      "certified_formula_display": 4.4871026239
+    },
+    {
+      "width": 0.5,
+      "relative_max": 0.0141961615,
+      "certified_formula_display": 0.388567294
+    },
+    {
+      "width": 0.25,
+      "relative_max": 0.0035408863,
+      "certified_formula_display": 0.077299031
+    },
+    {
+      "width": 0.125,
+      "relative_max": 0.0008847082,
+      "certified_formula_display": 0.0182967132
+    }
+  ],
+  "archive": {
+    "per_chord": 7.865096387931464e-06,
+    "roots": 24,
+    "T4": {
+      "upper": 0.0031363156136,
+      "over_budget": 398.763786
+    },
+    "T4_cell_upper": {
+      "upper": 0.0039732312151,
+      "over_budget": 505.172603
+    }
+  },
+  "thermal": {
+    "geometry": [
+      {
+        "L": 4,
+        "beta": "2.299188",
+        "max_chord": "1/1425",
+        "negative_log_cap": "293681414408/293781554171875"
+      },
+      {
+        "L": 6,
+        "beta": "2.510363",
+        "max_chord": "1/2858",
+        "negative_log_cap": "510455713733289/510509779306937500"
+      },
+      {
+        "L": 12,
+        "beta": "2.299188",
+        "max_chord": "1/7404",
+        "negative_log_cap": "7929398189016/7931019835421875"
+      }
+    ],
+    "sufficient_binned_purity": "0.947308",
+    "toy_purity": "304287443489/307644387649",
+    "toy_coarse_display": 0.9995758881
+  }
+}

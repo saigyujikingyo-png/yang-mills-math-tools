@@ -450,3 +450,5 @@ The research host checks for changes every minute while its monitor is running. 
 [原 Wilson 超阶损失、球帽余量和倍圆旋转](research/shear-third-floor-2026-12-03/README.md)
 
 [原 Wilson 高斯半步的电面截断和同源阈值](research/innovation-strata-2026-12-03/README.md)
+
+[Wilson 同源空间块上端和热圆角度求积](research/midpoint-block-upper-2026-12-03/README.md)

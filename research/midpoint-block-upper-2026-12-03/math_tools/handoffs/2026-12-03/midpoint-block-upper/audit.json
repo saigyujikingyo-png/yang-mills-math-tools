@@ -1,0 +1,72 @@
+{
+  "geometry": [
+    {
+      "face_count": 192,
+      "full_neighbors": 12,
+      "chords": 129,
+      "chord_degree": 11,
+      "one_face_crossing": 3,
+      "one_face_internal_neighbors": 3,
+      "side": 4,
+      "beta": "2.299188",
+      "full_reciprocal": 1425,
+      "tree_reciprocal": 1168
+    },
+    {
+      "face_count": 648,
+      "full_neighbors": 12,
+      "chords": 433,
+      "chord_degree": 11,
+      "one_face_crossing": 3,
+      "one_face_internal_neighbors": 3,
+      "side": 6,
+      "beta": "2.510363",
+      "full_reciprocal": 2858,
+      "tree_reciprocal": 2337
+    },
+    {
+      "face_count": 5184,
+      "full_neighbors": 12,
+      "chords": 3457,
+      "chord_degree": 11,
+      "one_face_crossing": 3,
+      "one_face_internal_neighbors": 3,
+      "side": 12,
+      "beta": "2.299188",
+      "full_reciprocal": 7404,
+      "tree_reciprocal": 6046
+    }
+  ],
+  "controls": {
+    "duals": 4000,
+    "dilution": [
+      [
+        4,
+        "3/4",
+        "503/512"
+      ],
+      [
+        16,
+        "15/16",
+        "130847/131072"
+      ],
+      [
+        64,
+        "63/64",
+        "33550463/33554432"
+      ],
+      [
+        256,
+        "255/256",
+        "8589869567/8589934592"
+      ]
+    ]
+  },
+  "mixed": 1536,
+  "integration": {
+    "full_nodes_per_axis": 1000,
+    "full_log_error_upper": 0.0008857193039523216,
+    "angular_interior_nodes": 383,
+    "angular_log_error_upper": 6.380948803246827e-20
+  }
+}

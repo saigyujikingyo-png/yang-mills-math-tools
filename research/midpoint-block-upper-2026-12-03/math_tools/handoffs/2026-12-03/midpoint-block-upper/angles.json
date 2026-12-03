@@ -1,0 +1,72 @@
+{
+  "quadrature": [
+    {
+      "order": 96,
+      "plugin": 0.9999999997813,
+      "illustrative": 0.06582
+    },
+    {
+      "order": 192,
+      "plugin": 0.9999999997813,
+      "illustrative": 0.06582
+    },
+    {
+      "order": 384,
+      "plugin": 0.9999999997813,
+      "illustrative": 0.06582
+    },
+    {
+      "order": 512,
+      "plugin": 0.9999999997813,
+      "illustrative": 0.06582
+    }
+  ],
+  "h": "9186d8b9a221b50823d28de5e673fb8b5655d1f3951141043da0ca6897edaad4",
+  "draws": 16,
+  "argument_checks": 2464,
+  "degree": 80,
+  "relative_fourier_tail_lt": 1e-30,
+  "raw_M": [
+    -0.011806199098,
+    0.015676085088
+  ],
+  "integrated_M": [
+    -0.00995019374,
+    0.010136434329
+  ],
+  "second_moment": 0.455334383298,
+  "scale": 6912,
+  "rows": [
+    {
+      "bins": 64,
+      "plugin": 0.99999999978231,
+      "after_width": 0.79510793032709,
+      "illustrative_bound": 2400.575794467
+    },
+    {
+      "bins": 243,
+      "plugin": 0.9999999997814,
+      "after_width": 0.98422171753895,
+      "illustrative_bound": 565.803551444
+    },
+    {
+      "bins": 485,
+      "plugin": 0.99999999978135,
+      "after_width": 0.99601552498707,
+      "illustrative_bound": 281.796148971
+    },
+    {
+      "bins": 970,
+      "plugin": 0.99999999978134,
+      "after_width": 0.99900238923517,
+      "illustrative_bound": 140.687121335
+    },
+    {
+      "bins": 1940,
+      "plugin": 0.99999999978134,
+      "after_width": 0.99975050378795,
+      "illustrative_bound": 70.31725429
+    }
+  ],
+  "scope": "same thermal circle, plug-in only, no testing or vacuum inference"
+}

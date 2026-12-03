@@ -1,0 +1,42 @@
+{
+  "title": "Wilson 同源空间块上端和热圆角度求积",
+  "kind": "真空传播上界、普通热圆确定性插值、旧链回溯",
+  "assumes": "对空间块差值，真实中段外臂有相同真空条件均值 P^k f。对式 (9)，普通 SU(2) 空间周期至少四，半圈至少两步。角核须可各放开一只互不共面的单次边。",
+  "gives": "C_(2k+b)≤C_(2k)−E[(F_L−F_R)T]+E T²/2，余项恰为半差平方，b=1 直接上控完整标签和。热圆插值保留四片，12³ 树规范后弦直径 1/6046 足以控制 .001。383 个角内点在 β=2.299188 时四角解析对数误差小于 6.39e−20。",
+  "next_step": "冻结同源、同一物理块及系数，直接读 L(T_j)−δ C_(2jb)，长阶增词且保留所有空间交叉。另用粗高斯标签的预测下端扣掉已覆盖部分。",
+  "skeptic": [
+    "插值按两个真实箱内后验，四片磁势各计一次。局部块不可漏掉跨界面。树换元要处理入射时间键。",
+    "时间中段试词不得读取外臂。保留 k 和分母。角度法须乘回两臂绝对系数和的乘积，误差区分求积、浮点和总体抽样。",
+    "288 层链只做旧档回溯。12³×6 角度与 4³、6³ 两盒真空数不合并。"
+  ],
+  "falsifiers": [
+    "独立二态乘积链的同源相关趋一，随机选格的交换亲和度也趋一，漏乘体积会误判。",
+    "上游 4 个例子在第 16 步反号。六词 Pz₂ 四组的十二个 Bernstein 区间仍含零。"
+  ],
+  "reproduce": [
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-03/midpoint-block-upper/check.py --lean",
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-03/midpoint-block-upper/check.py --fetch --replay full --jobs 12"
+  ],
+  "open": "缺少晚阶的同源相对下端、体积与细化一致性。树直方图 .947308 未测，局部角表不给整圆纯度下端。",
+  "notes": [
+    "math_tools/handoffs/2026-12-03/midpoint-block-upper/README.md",
+    "math_tools/handoffs/2026-12-03/midpoint-block-upper/CELLS.md",
+    "math_tools/handoffs/2026-12-03/midpoint-block-upper/SOURCE.md",
+    "math_tools/handoffs/2026-12-03/midpoint-block-upper/QUADRATURE.md",
+    "math_tools/handoffs/2026-12-03/midpoint-block-upper/MEASURE.md"
+  ],
+  "code": [
+    "math_tools/handoffs/2026-12-03/midpoint-block-upper/audit.py",
+    "math_tools/handoffs/2026-12-03/midpoint-block-upper/measure.py",
+    "math_tools/handoffs/2026-12-03/midpoint-block-upper/budget.py",
+    "math_tools/handoffs/2026-12-03/midpoint-block-upper/angles.py",
+    "math_tools/handoffs/2026-12-03/midpoint-block-upper/replay.py",
+    "math_tools/handoffs/2026-12-03/midpoint-block-upper/blocks.hpp",
+    "math_tools/handoffs/2026-12-03/midpoint-block-upper/Blocks.lean",
+    "math_tools/handoffs/2026-12-03/midpoint-block-upper/check.py"
+  ],
+  "refs": [
+    "wilson",
+    "multilevel"
+  ]
+}
