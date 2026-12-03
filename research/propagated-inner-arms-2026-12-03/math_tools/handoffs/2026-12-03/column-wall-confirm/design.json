@@ -1,0 +1,22 @@
+{
+  "beta": "2.299188",
+  "side": 4,
+  "period": 224,
+  "transfer_step": "one temporal lattice spacing",
+  "weights_M_R": ["1/64", "1/64"],
+  "k": 1,
+  "eta": "1/16",
+  "selection": "The previous 32 x 96 multilevel cohort is training only. Its descriptive two-word maximizer was roughly (0.01526, 0.01407). Round both coefficients to the same dyadic value. Only the new multilevel contrast enters the primary interval.",
+  "chains": 128,
+  "frames": 96,
+  "warmup": 480,
+  "stride": 6,
+  "inner_observations": 12,
+  "slab_width": 4,
+  "outer_seed": 812790364251901,
+  "inner_stream_base": 617984026351781,
+  "sampler": "scalar/shear_propagated_inner.cpp, the ordinary Wilson action and the previous twelve primitive rows, four cut offsets. Even chains cold and odd chains Haar. Distinct external samples from the earlier cohorts.",
+  "primary": "N1((M+R)/64) - W3/16. Keep the signed Gram cross term. One two-sided whole-chain Student interval with total .035 plus the earlier .015 purity S8<.43 counted once. No optional stopping or pooling after selection. Report either sign or both endpoints if inconclusive.",
+  "bias": "Multiply the absolute row by insertion caps 1024 for four source/word primitives, 256 for six word/word primitives and 4096 for the final two source primitives. Multiply by .43^27+.43^28. Add (1+sum |coefficients|)*1e-11.",
+  "scope": "A finite box and fixed bare source. Even a positive result at k=1 does not establish the late-order, physical spacing or phase quantifiers."
+}
