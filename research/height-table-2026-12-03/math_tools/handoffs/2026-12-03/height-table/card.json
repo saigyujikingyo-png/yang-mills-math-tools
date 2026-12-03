@@ -1,0 +1,50 @@
+{
+  "title": "实际高度总和、三格补词与同源校正成本",
+  "kind": "普通 SU(2) Wilson 斜反射、负半墙和物理高度 Gram",
+  "assumes": "固定格距三列沿用普通各向同性 Wilson 的时间真空及三轴扩盒聚点，β 在 [2,3]。物理高度表另用平面零角源统一 x 导数、规定分离极限。高度和反向提取用同源正谱与近零范数幂增长。",
+  "gives": "原三把已校正空间试词至少一把补旧漏向超过 3.0361e−44。负侧只退三格，旧表保持不动，新词可用 32 次精确条件投影。物理表损失至少 αh/(2Σr+αh)，同一源且 Σr 趋无穷时提取真实谱底。合流标准表给最坏 1/k 的首项。",
+  "next_step": "独立核查短交叉中的一半、三格负侧与好频弧，检查有限高度迹和圆盘逼近。优先用同一物理源的完整分母、实际高度和全部校正交叉筛查总高度增长表。",
+  "skeptic": [
+    "斜谱下端限固定格距扩盒聚点。有限折扣没有首个生产盒长。",
+    "空间捕获和时间损失分列，真实半侧校正须精确取条件均值，不能代为同次数热浴。",
+    "新 Lean 仅核标量，极限与解析证明待独立核验。"
+  ],
+  "falsifiers": [
+    "无质量标量的二进高度和有界，能保住共同损失但漏低能。",
+    "合流标准表由 Laguerre 首根给出精确退化阶。",
+    "两个热圆的三列都违反真空的一步次序。完整旧侧校正不保证每个方向的增益单调。"
+  ],
+  "open": "无新增 Wilson 样本，真实总高度无界表及指定相的统一质量下端仍缺。",
+  "refs": [
+    "wilson",
+    "multilevel"
+  ],
+  "notes": [
+    "math_tools/handoffs/2026-12-03/height-table/README.md",
+    "math_tools/handoffs/2026-12-03/height-table/CIRCLE.md",
+    "math_tools/handoffs/2026-12-03/height-table/COST.md",
+    "math_tools/handoffs/2026-12-03/height-table/EDGE.md",
+    "math_tools/handoffs/2026-12-03/height-table/HEIGHT.md",
+    "math_tools/handoffs/2026-12-03/height-table/SHORT.md"
+  ],
+  "code": [
+    "math_tools/handoffs/2026-12-03/height-table/HeightTable.lean",
+    "math_tools/handoffs/2026-12-03/height-table/check.py",
+    "math_tools/handoffs/2026-12-03/height-table/circle.json",
+    "math_tools/handoffs/2026-12-03/height-table/circle.py",
+    "math_tools/handoffs/2026-12-03/height-table/edge.json",
+    "math_tools/handoffs/2026-12-03/height-table/edge.py",
+    "math_tools/handoffs/2026-12-03/height-table/height.json",
+    "math_tools/handoffs/2026-12-03/height-table/height.py",
+    "math_tools/handoffs/2026-12-03/height-table/inputs.json",
+    "math_tools/handoffs/2026-12-03/height-table/price.json",
+    "math_tools/handoffs/2026-12-03/height-table/price.py",
+    "math_tools/handoffs/2026-12-03/height-table/rational.py",
+    "math_tools/handoffs/2026-12-03/height-table/short.json",
+    "math_tools/handoffs/2026-12-03/height-table/short.py"
+  ],
+  "reproduce": [
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-03/height-table/check.py --lean",
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-03/height-table/check.py --lean --upstream"
+  ]
+}
