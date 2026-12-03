@@ -1,0 +1,49 @@
+{
+  "flat_first_order": {
+    "2.299188": {
+      "smooth_exponential": [
+        "262301399/200000000",
+        "327876749/250000000"
+      ],
+      "single_plaquette_three_windings": [
+        "1403890479/1000000000",
+        "17548631/12500000"
+      ],
+      "single_plaquette_one_winding": [
+        "308964167/1000000000",
+        "38620521/125000000"
+      ]
+    },
+    "2.510363": {
+      "smooth_exponential": [
+        "1315118789/1000000000",
+        "131511879/100000000"
+      ],
+      "single_plaquette_three_windings": [
+        "689218847/500000000",
+        "275687539/200000000"
+      ],
+      "single_plaquette_one_winding": [
+        "56902059/200000000",
+        "35563787/125000000"
+      ]
+    }
+  },
+  "full_bridge": {
+    "31/400": {
+      "row_per_neighbour_upper": "37057688381/1000000000000",
+      "endpoint_discrepancy_upper": "417085043/3125000000",
+      "relative_variance_lower": "982186502851/1000000000000"
+    },
+    "1/7": {
+      "row_per_neighbour_upper": "69467086231/1000000000000",
+      "endpoint_discrepancy_upper": "104370775483/125000000000",
+      "relative_variance_lower": "151415719203/500000000000"
+    },
+    "73/500": {
+      "row_per_neighbour_upper": "71041214239/1000000000000",
+      "endpoint_discrepancy_upper": "120404405879/125000000000",
+      "relative_variance_lower": "577422871/8000000000"
+    }
+  }
+}

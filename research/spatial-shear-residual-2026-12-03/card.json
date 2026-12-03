@@ -1,0 +1,39 @@
+{
+  "title": "空间 Wilson 词在三个固定时距的谱权残差",
+  "kind": "精确变分公式、原作用强耦合定理与有限盒统计",
+  "assumes": "同一真空、同一源和固定物理步。精确下确界要求切片词稠密；任一有限上界无需稠密假设。",
+  "gives": "只用0,h,2h的有符号残差行。真实单边核的强耦合整片下界及两生产点三绕电面反例。原键心变分与正频率平方。",
+  "next_step": "在各向同性族上按阶增长空间词，压低同源逼近与单步传播的联合上端。",
+  "skeptic": [
+    "4³的16条224层原链为旧链新增19列。288层两盒沿用资料侧自己的统计口径。",
+    "平坦场单边反例只排除最坏背景逐坐标收缩。"
+  ],
+  "falsifiers": [
+    "初始词可完全覆盖源，同时固定而任意小的残差仍容许无隙正谱。",
+    "两个短空间词未分辨真实g1与g2的投影。"
+  ],
+  "reproduce": [
+    "python3 -B -m scalar.wilson_flat_heatbath",
+    "python3 -B -m scalar.wilson_shear_strain",
+    "python3 -B -m scalar.wilson_spatial_ritz archive",
+    "python3 -B -m scalar.wilson_spatial_ritz row"
+  ],
+  "open": "原指定四维家族的共同残差与真空匹配。",
+  "notes": [
+    "math_tools/CARD-spatial-shear-residual.md",
+    "scalar/wilson_flat_heatbath.md",
+    "scalar/wilson_shear_strain.md",
+    "scalar/wilson_spatial_ritz.md"
+  ],
+  "code": [
+    "scalar/wilson_flat_heatbath.py",
+    "scalar/wilson_shear_strain.py",
+    "scalar/wilson_spatial_ritz.py",
+    "scalar/wilson_spatial_ritz.inc",
+    "scalar/wilson_spatial_ritz_frames.npz"
+  ],
+  "refs": [
+    "wilson",
+    "multilevel"
+  ]
+}
