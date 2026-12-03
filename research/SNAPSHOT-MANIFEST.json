@@ -139,8 +139,8 @@
     {
       "path": "math_tools/catalog.json",
       "carrier": "git",
-      "bytes": 71615,
-      "sha256": "59f50a81a6415949edc69cdaefe7672cea34a69446977ed8346abd9a1b2c3f7d"
+      "bytes": 73273,
+      "sha256": "e5103888f0d94b32260d30d0796df88746a008a11a8d305063f00e06bf8fa8d1"
     },
     {
       "path": "math_tools/check_paired_wilson.py",
@@ -318,9 +318,9 @@
     },
     {
       "path": "math_tools/handoffs/2026-12-02/README.md",
-      "bytes": 3286,
+      "bytes": 3462,
       "carrier": "git",
-      "sha256": "7aeceee8a9731bb3d938d0246d490c8ef9a0d9ef4965c03a3cebe44aa6367bfb"
+      "sha256": "89c2c9645e18e9b66d54532add39ad586bf9be2c29acec075246aaa7d6f8923d"
     },
     {
       "path": "math_tools/handoffs/2026-12-02/REFERENCES.json",
@@ -1025,6 +1025,36 @@
       "sha256": "70e2a9b6dc3f212b7f63a090b350ad3628bfcbda7386307066bab4a5addf1c33"
     },
     {
+      "path": "math_tools/handoffs/2026-12-03/microstep-review.zip",
+      "carrier": "git",
+      "bytes": 15553,
+      "sha256": "ef9091cd41917e123096c6c7cdc9e8c09c030aea5f5c56aebfd8b3684a891135"
+    },
+    {
+      "path": "math_tools/handoffs/2026-12-03/microstep-review/README.md",
+      "carrier": "git",
+      "bytes": 6510,
+      "sha256": "a330446c2a5acbe69ab759e436a6e999db211d0dbce4dbc6580556b60c1117b6"
+    },
+    {
+      "path": "math_tools/handoffs/2026-12-03/microstep-review/check.py",
+      "carrier": "git",
+      "bytes": 3525,
+      "sha256": "1f211585dea04f3640e3b0ee4937f5311e97d12e86703defd6e20abe6f903055"
+    },
+    {
+      "path": "math_tools/handoffs/2026-12-03/microstep-review/results.json",
+      "carrier": "git",
+      "bytes": 1531,
+      "sha256": "99dba78ff958482d3946dd7e13d8951285c9accb59223b3318a3580405f568be"
+    },
+    {
+      "path": "math_tools/handoffs/2026-12-03/source-bridge/sources.json",
+      "carrier": "git",
+      "bytes": 45874,
+      "sha256": "82878e9d56ce5e7c285fc50c75fa5a5de08176f467c8cf0745adad47aabd32c0"
+    },
+    {
       "path": "math_tools/lean/Audit.lean",
       "bytes": 6206,
       "sha256": "e2a0a796905533d03ec40c89d42c2a7e036a30b027a7dfea85627828006b5dcd",
@@ -1081,8 +1111,8 @@
     {
       "path": "math_tools/revisions.json",
       "carrier": "git",
-      "bytes": 13171,
-      "sha256": "cb6ff5207c409301f823cde215452d0f63ea892a7dc7574a23431ef20fd9a0b5"
+      "bytes": 13432,
+      "sha256": "1cc09fb908262e36bc41d46da9ee9fab1ca0ab9b1710790473f09817799f2587"
     },
     {
       "path": "math_tools/test_math_tools.py",
@@ -40423,5 +40453,12 @@
     "bytes": 262660,
     "sha256": "c9e28a675701b110ca94f4efb30780ae7a94296112baeca1f08fae26f0250132",
     "scope": "Color heat-bath bound in isotropic Wilson theory, volume-uniform bare magnetic shear, conditional physical-source criterion, replay of 768 frames and genuinely gapped/gapless Gaussian bridge countercontrols. The late physical relative bound remains open."
+  },
+  "microstep_review": {
+    "date_london": "2026-12-03",
+    "standalone_bundle": "math_tools/handoffs/2026-12-03/microstep-review.zip",
+    "sha256": "ef9091cd41917e123096c6c7cdc9e8c09c030aea5f5c56aebfd8b3684a891135",
+    "entries": 8,
+    "bytes": 15553
   }
 }

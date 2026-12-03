@@ -172,6 +172,33 @@
     ]
   },
   "cards": {
+    "microstep-review": {
+      "title": "固定物理块的微步投影、三矩端片预测与截断预算",
+      "kind": "评审讨论、同源谱恒等式、尺度一致误差与两盒冻结时间矩核查",
+      "assumes": "平稳可逆真空 P=exp(−aH)，h=4da 固定，T=P^(4d)，w′=(I−T)v 非零。微步下端测 P^d z，分母使用 z 的同一真空范数。",
+      "gives": "投影输入 z0=z1。两端算术平均超出最优加性预测的重标误差至多 δ_d=2d(d/(d+2))^(2d)(2/(d+2))^4。测量算子范数平方≤2/e，可放宽截断误差预算。",
+      "next_step": "同一g′2先以三矩建立加性上端，再与同截面整色下端作齐次比较。d=1的当前档案共缺W15、W16、W19、W20。",
+      "skeptic": [
+        "中心片外场含±a。两侧只可同时使用同一平滑、投影与分母。工作区间按原事件解释；二点加性误差的界不下控真实空间参与。"
+      ],
+      "falsifiers": [
+        "有隙两模Gaussian的未重标单片量随a趋零。两个空间盒的15个纯时间矩工作区间各自容纳同一单谱点，投影首态的归一分母可为零。"
+      ],
+      "reproduce": [
+        "python3 -B math_tools/handoffs/2026-12-03/microstep-review/check.py"
+      ],
+      "open": "生产点各向同性细化、扩盒与无界阶下真实整色相对正份额，以及Ward源到全谱的覆盖。",
+      "notes": [
+        "math_tools/handoffs/2026-12-03/microstep-review/README.md"
+      ],
+      "code": [
+        "math_tools/handoffs/2026-12-03/microstep-review/check.py"
+      ],
+      "refs": [
+        "wilson",
+        "multilevel"
+      ]
+    },
     "midpoint-gap-tools": {
       "title": "中点 Wilson 空间参与、整组重抽及正谱投影后的长距覆盖",
       "kind": "原作用整组不等式、裸磁剪切体积一致下界、条件谱归约、探索性有限盒和匹配反例",
