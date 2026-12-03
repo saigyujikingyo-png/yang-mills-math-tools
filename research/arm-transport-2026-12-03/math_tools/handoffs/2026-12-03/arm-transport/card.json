@@ -1,0 +1,41 @@
+{
+  "refs": [
+    "wilson",
+    "multilevel"
+  ],
+  "title": "普通双圆的双向棋盘界和完整同起点四分支",
+  "kind": "有限 Wilson 亲和度上界、有理区间、原始种子重建与同根统计回溯",
+  "assumes": "普通等先验双圆。一个或两个不共端片的真实换接。面积界只限保持全部指定坐标。四分支须从公平重排的完整平衡场出发，共同端片、独立分支及平稳伴随。",
+  "gives": "12³×6、β=2.299188 直接单缝接受率小于 10^−209。先积分一色再用有序权，单缝小于 9.03×10^−19、双缝小于 8.15×10^−37。24 个原双圆重建，1024 层四分支净均值 .986545，目标 .0611654072。",
+  "next_step": "将同一固定净行用于移动整个内部场的方案。重标前记录两个普通圆的原得分，以独立外根验收。",
+  "skeptic": [
+    "两次规范旋转各在对应的积分律下做。双缝按真实几何排成两条圆。不能把所有错配星当作独立。",
+    "每根四臂共用一个物理起点。终点标签只对整条双缝路径判一次。积分色后若继续更新必须补抽。"
+  ],
+  "falsifiers": [
+    "配分比正好为一的双缝仍有极小接受率。",
+    "四分支若共币固定一个负号，单臂边缘均正确仍可给 V₂=−1/2。64 个非可逆模型误用正扫替代伴随都改变亲和度。"
+  ],
+  "open": "原场为既有有限预热的回溯。两根最深试验不能支持概率结论。尚无粗格扩盒验收、连续尺度或指定相共同正隙。",
+  "reproduce": [
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-03/arm-transport/check.py --lean",
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-03/arm-transport/check.py --replay --jobs 7",
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-03/arm-transport/check.py --original"
+  ],
+  "notes": [
+    "math_tools/handoffs/2026-12-03/arm-transport/README.md",
+    "math_tools/handoffs/2026-12-03/arm-transport/SEAM.md",
+    "math_tools/handoffs/2026-12-03/arm-transport/MEASURE.md",
+    "math_tools/handoffs/2026-12-03/arm-transport/SOURCES.md"
+  ],
+  "code": [
+    "math_tools/handoffs/2026-12-03/arm-transport/check.py",
+    "math_tools/handoffs/2026-12-03/arm-transport/audit.py",
+    "math_tools/handoffs/2026-12-03/arm-transport/Transport.lean",
+    "math_tools/handoffs/2026-12-03/arm-transport/geometry.py",
+    "math_tools/handoffs/2026-12-03/arm-transport/measure.py",
+    "math_tools/handoffs/2026-12-03/arm-transport/replay.py",
+    "math_tools/handoffs/2026-12-03/arm-transport/roots.cpp",
+    "math_tools/handoffs/2026-12-03/arm-transport/transport.cpp"
+  ]
+}

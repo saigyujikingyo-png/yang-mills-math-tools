@@ -2069,6 +2069,86 @@
         "math_tools/handoffs/2026-12-03/axis-prediction/response.py",
         "math_tools/handoffs/2026-12-03/axis-prediction/Prediction.lean"
       ]
+    },
+    "wilson-arm-transport": {
+      "refs": [
+        "wilson",
+        "multilevel"
+      ],
+      "title": "普通双圆的双向棋盘界和完整同起点四分支",
+      "kind": "有限 Wilson 亲和度上界、有理区间、原始种子重建与同根统计回溯",
+      "assumes": "普通等先验双圆。一个或两个不共端片的真实换接。面积界只限保持全部指定坐标。四分支须从公平重排的完整平衡场出发，共同端片、独立分支及平稳伴随。",
+      "gives": "12³×6、β=2.299188 直接单缝接受率小于 10^−209。先积分一色再用有序权，单缝小于 9.03×10^−19、双缝小于 8.15×10^−37。24 个原双圆重建，1024 层四分支净均值 .986545，目标 .0611654072。",
+      "next_step": "将同一固定净行用于移动整个内部场的方案。重标前记录两个普通圆的原得分，以独立外根验收。",
+      "skeptic": [
+        "两次规范旋转各在对应的积分律下做。双缝按真实几何排成两条圆。不能把所有错配星当作独立。",
+        "每根四臂共用一个物理起点。终点标签只对整条双缝路径判一次。积分色后若继续更新必须补抽。"
+      ],
+      "falsifiers": [
+        "配分比正好为一的双缝仍有极小接受率。",
+        "四分支若共币固定一个负号，单臂边缘均正确仍可给 V₂=−1/2。64 个非可逆模型误用正扫替代伴随都改变亲和度。"
+      ],
+      "open": "原场为既有有限预热的回溯。两根最深试验不能支持概率结论。尚无粗格扩盒验收、连续尺度或指定相共同正隙。",
+      "reproduce": [
+        "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-03/arm-transport/check.py --lean",
+        "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-03/arm-transport/check.py --replay --jobs 7",
+        "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-03/arm-transport/check.py --original"
+      ],
+      "notes": [
+        "math_tools/handoffs/2026-12-03/arm-transport/README.md",
+        "math_tools/handoffs/2026-12-03/arm-transport/SEAM.md",
+        "math_tools/handoffs/2026-12-03/arm-transport/MEASURE.md",
+        "math_tools/handoffs/2026-12-03/arm-transport/SOURCES.md"
+      ],
+      "code": [
+        "math_tools/handoffs/2026-12-03/arm-transport/check.py",
+        "math_tools/handoffs/2026-12-03/arm-transport/audit.py",
+        "math_tools/handoffs/2026-12-03/arm-transport/Transport.lean",
+        "math_tools/handoffs/2026-12-03/arm-transport/geometry.py",
+        "math_tools/handoffs/2026-12-03/arm-transport/measure.py",
+        "math_tools/handoffs/2026-12-03/arm-transport/replay.py",
+        "math_tools/handoffs/2026-12-03/arm-transport/roots.cpp",
+        "math_tools/handoffs/2026-12-03/arm-transport/transport.cpp"
+      ]
+    },
+    "wilson-arm-work": {
+      "refs": [
+        "wilson",
+        "multilevel"
+      ],
+      "title": "Wilson 中间权的方向费用、逐星消元和体积必要阶",
+      "kind": "正反路径条件亲和度、真实中间核和指定方案的反向限制",
+      "assumes": "固定四张真实端片，两个内部共键缝，线性正权及平稳伴随。体积限制针对指定局域全扫热浴，固定 β≥2，预定网格及每层至少一遍。",
+      "gives": "路径损失上偏精确等于 ∫AB(1−A路径)。相邻方向最低成本可用一次扫两端的条件均值差给出。完整路径的奇点损失精确为对数配分的中点偏差和。即使消除此项，指定边缘路径在 K=o(V) 时亲和度仍一致趋零。",
+      "next_step": "对真实内部空间键作可逆运输，把雅可比计入正反对数比。固定四端重算亲和度和同一净行，或以同方向条件表示支付逆二次型。",
+      "skeptic": [
+        "前后两次奇点刷新分别付条件律。额外路径变量只在似然比对它们可测消元时才能略去。",
+        "四端依赖的条件估计按 AB 积分。有限词的逆成本下界不能用作上界。体积必要阶常数随 β 迅速衰减。"
+      ],
+      "falsifiers": [
+        "恒等内核使网格任意加密后亲和度不变。",
+        "同向内插的一次局域全扫即使已积分一色仍有 24 键局部对数比反差。最深两根的对数比一负一正，不能给验收率。"
+      ],
+      "open": "未获生产点会随体积和细化保留的有用方向费用。未限制非局部预配准或更新不同保留变量的方案。",
+      "reproduce": [
+        "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-03/arm-transport/check.py --lean",
+        "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-03/arm-transport/check.py --replay --jobs 7",
+        "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-03/arm-transport/check.py --original"
+      ],
+      "notes": [
+        "math_tools/handoffs/2026-12-03/arm-transport/WORK.md",
+        "math_tools/handoffs/2026-12-03/arm-transport/OBSTRUCTION.md",
+        "math_tools/handoffs/2026-12-03/arm-transport/MEASURE.md",
+        "math_tools/handoffs/2026-12-03/arm-transport/SOURCES.md"
+      ],
+      "code": [
+        "math_tools/handoffs/2026-12-03/arm-transport/audit.py",
+        "math_tools/handoffs/2026-12-03/arm-transport/Transport.lean",
+        "math_tools/handoffs/2026-12-03/arm-transport/transport.cpp",
+        "math_tools/handoffs/2026-12-03/arm-transport/measure.py",
+        "math_tools/handoffs/2026-12-03/arm-transport/replay.py",
+        "math_tools/handoffs/2026-12-03/arm-transport/check.py"
+      ]
     }
   },
   "routes": {

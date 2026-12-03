@@ -1,0 +1,39 @@
+{
+  "refs": [
+    "wilson",
+    "multilevel"
+  ],
+  "title": "Wilson 中间权的方向费用、逐星消元和体积必要阶",
+  "kind": "正反路径条件亲和度、真实中间核和指定方案的反向限制",
+  "assumes": "固定四张真实端片，两个内部共键缝，线性正权及平稳伴随。体积限制针对指定局域全扫热浴，固定 β≥2，预定网格及每层至少一遍。",
+  "gives": "路径损失上偏精确等于 ∫AB(1−A路径)。相邻方向最低成本可用一次扫两端的条件均值差给出。完整路径的奇点损失精确为对数配分的中点偏差和。即使消除此项，指定边缘路径在 K=o(V) 时亲和度仍一致趋零。",
+  "next_step": "对真实内部空间键作可逆运输，把雅可比计入正反对数比。固定四端重算亲和度和同一净行，或以同方向条件表示支付逆二次型。",
+  "skeptic": [
+    "前后两次奇点刷新分别付条件律。额外路径变量只在似然比对它们可测消元时才能略去。",
+    "四端依赖的条件估计按 AB 积分。有限词的逆成本下界不能用作上界。体积必要阶常数随 β 迅速衰减。"
+  ],
+  "falsifiers": [
+    "恒等内核使网格任意加密后亲和度不变。",
+    "同向内插的一次局域全扫即使已积分一色仍有 24 键局部对数比反差。最深两根的对数比一负一正，不能给验收率。"
+  ],
+  "open": "未获生产点会随体积和细化保留的有用方向费用。未限制非局部预配准或更新不同保留变量的方案。",
+  "reproduce": [
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-03/arm-transport/check.py --lean",
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-03/arm-transport/check.py --replay --jobs 7",
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-03/arm-transport/check.py --original"
+  ],
+  "notes": [
+    "math_tools/handoffs/2026-12-03/arm-transport/WORK.md",
+    "math_tools/handoffs/2026-12-03/arm-transport/OBSTRUCTION.md",
+    "math_tools/handoffs/2026-12-03/arm-transport/MEASURE.md",
+    "math_tools/handoffs/2026-12-03/arm-transport/SOURCES.md"
+  ],
+  "code": [
+    "math_tools/handoffs/2026-12-03/arm-transport/audit.py",
+    "math_tools/handoffs/2026-12-03/arm-transport/Transport.lean",
+    "math_tools/handoffs/2026-12-03/arm-transport/transport.cpp",
+    "math_tools/handoffs/2026-12-03/arm-transport/measure.py",
+    "math_tools/handoffs/2026-12-03/arm-transport/replay.py",
+    "math_tools/handoffs/2026-12-03/arm-transport/check.py"
+  ]
+}
