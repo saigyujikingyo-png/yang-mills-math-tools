@@ -480,3 +480,5 @@ The research host checks for changes every minute while its monitor is running. 
 [一个普通热圆的独立重抽与局域源输出](research/rank-arms-2026-12-03/README.md)
 
 [部分热权与局域输出的有界谱窗](research/phase-filter-2026-12-03/README.md)
+
+[跨周期的条件标签与单圆的空间事件](research/prefix-label-2026-12-03/README.md)

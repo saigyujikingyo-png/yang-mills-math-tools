@@ -1,0 +1,45 @@
+{
+  "refs": [
+    "wilson",
+    "multilevel"
+  ],
+  "reproduce": [
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-03/prefix-label/check.py --full --lean",
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-03/prefix-label/check.py --replay --jobs 2",
+    "python3 -B math_tools/handoffs/2026-12-03/prefix-label/window.py truncation 15"
+  ],
+  "title": "跨周期的真实中圆前缀与二至四阶标签",
+  "kind": "有限 Wilson 条件积分、双向对数预算和重建对照",
+  "assumes": "同一空间、裸耦合及完整或中性转移。两臂分别投影。中圆按两段各自的半长取片。按真实中圆前缀先 X 后 Y，固定前缀后公平选两标签。",
+  "gives": "2S2+2S3/3≤−2log A≤2S2+2S3/3+Cβ S4。留一次目标边对数插值，N≥2 的相对截断至多 8/(4N²−1)。随机化精确单项有界，未计真实条件抽样耗时。",
+  "next_step": "在 (P,t) 与 (P,(P+t)/2) 两对上分别上控 S2+βS4 为 O(log P) 和 o(1)。以完整原矩链核对三份条件力。",
+  "skeptic": [
+    "条件于同一 h,v 后，每次额外标签独立重选圆、抽全场。首个标签与生成 v 的圆一致。",
+    "只读粗表的 KL 不能给真对片的上端。有限链没有共同置信事件。"
+  ],
+  "falsifiers": [
+    "互反二点偏置使二阶量有界、对数损失无界。",
+    "4、8 层中圆在 6 层隔 3 格会读错补项。两个半臂共用同一个中心标签会漏算投影。"
+  ],
+  "open": "各向同性原提取中的累计损失、条件采样误差及扩盒预算。",
+  "notes": [
+    "math_tools/handoffs/2026-12-03/prefix-label/README.md",
+    "math_tools/handoffs/2026-12-03/prefix-label/AUDIT.md",
+    "math_tools/handoffs/2026-12-03/prefix-label/LABEL.md",
+    "math_tools/handoffs/2026-12-03/prefix-label/DATA.md",
+    "math_tools/handoffs/2026-12-03/prefix-label/SOURCES.md"
+  ],
+  "code": [
+    "math_tools/handoffs/2026-12-03/prefix-label/check.py",
+    "math_tools/handoffs/2026-12-03/prefix-label/window.py",
+    "math_tools/handoffs/2026-12-03/prefix-label/tests.py",
+    "math_tools/handoffs/2026-12-03/prefix-label/report.json",
+    "math_tools/handoffs/2026-12-03/prefix-label/PrefixLabel.lean",
+    "math_tools/handoffs/2026-12-03/prefix-label/sample.py",
+    "math_tools/handoffs/2026-12-03/prefix-label/sample.json",
+    "math_tools/handoffs/2026-12-03/prefix-label/circles.csv",
+    "math_tools/handoffs/2026-12-03/prefix-label/capture.inc",
+    "math_tools/handoffs/2026-12-03/prefix-label/replay.py",
+    "math_tools/handoffs/2026-12-03/prefix-label/inputs.sha256"
+  ]
+}

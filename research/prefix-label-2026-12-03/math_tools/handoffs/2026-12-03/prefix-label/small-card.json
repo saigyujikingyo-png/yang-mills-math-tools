@@ -1,0 +1,42 @@
+{
+  "refs": [
+    "wilson",
+    "multilevel"
+  ],
+  "reproduce": [
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-03/prefix-label/check.py --full --lean",
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-03/prefix-label/check.py --replay --jobs 2",
+    "python3 -B math_tools/handoffs/2026-12-03/prefix-label/shift.py --bound 1 1 .25",
+    "python3 -B math_tools/handoffs/2026-12-03/prefix-label/window.py gaussian 1 .4"
+  ],
+  "title": "单圆空间事件、双边随机平移和带的频率检验",
+  "kind": "正向位移下端、完整事件反向判别与受限字典反例",
+  "assumes": "两张原相对片与实虚分标签。用原 D 归一。沿固定 R 取 q 角旋转表，先细化、后扩盒、最后增大 q。共用独立随机位移 J。正向只需合法事件，反向须能取全体事件上确界。",
+  "gives": "固定 s,λ>0 给事件加尺度 λ√T 的双边几何平移后，上确界下极限正仍等价于正隙。κ=1−exp(−s/(2λ))，任意同源归一下端 η>0 给 Δ≥−(κ/s)² log(1−η²/κ²)。另有正高斯带份额 η 给 Δ≥η²/[4λ²(1−η²)]。",
+  "next_step": "同一原圆读取被移位事件乘两臂积，按原总分母做齐次扣除。优先试宽度 b√T 的模板，保留所有未选标签成本。",
+  "skeptic": [
+    "原累计带增量和有界事件是两个判据。频率法要求协变正算子，部分逐点下端只喂给正权。",
+    "内臂独立且保持相同截面。单一有界事件的负结果不足以反证。"
+  ],
+  "falsifiers": [
+    "有隙标量模型中第一片可见空间带宽 o(√T) 时，即使加整张对面片也会全盲。",
+    "原六层绕圈差的首对动量自归一约 .55133，按完整 D 的代入贡献仅 .22128。"
+  ],
+  "open": "同一 Wilson 稠密源与真实保留事件的晚阶正份额，及物理细化、扩盒后的统一下端。",
+  "notes": [
+    "math_tools/handoffs/2026-12-03/prefix-label/SHIFT.md",
+    "math_tools/handoffs/2026-12-03/prefix-label/BLIND.md",
+    "math_tools/handoffs/2026-12-03/prefix-label/FOURIER.md",
+    "math_tools/handoffs/2026-12-03/prefix-label/EVENTS.md",
+    "math_tools/handoffs/2026-12-03/prefix-label/README.md"
+  ],
+  "code": [
+    "math_tools/handoffs/2026-12-03/prefix-label/shift.py",
+    "math_tools/handoffs/2026-12-03/prefix-label/shift.json",
+    "math_tools/handoffs/2026-12-03/prefix-label/events.csv",
+    "math_tools/handoffs/2026-12-03/prefix-label/event.inc",
+    "math_tools/handoffs/2026-12-03/prefix-label/replay.py",
+    "math_tools/handoffs/2026-12-03/prefix-label/window.py",
+    "math_tools/handoffs/2026-12-03/prefix-label/check.py"
+  ]
+}

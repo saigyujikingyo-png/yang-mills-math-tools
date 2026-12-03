@@ -2707,6 +2707,93 @@
         "math_tools/handoffs/2026-12-03/phase-filter/check.py",
         "math_tools/handoffs/2026-12-03/phase-filter/PhaseFilter.lean"
       ]
+    },
+    "wilson-prefix-label": {
+      "refs": [
+        "wilson",
+        "multilevel"
+      ],
+      "reproduce": [
+        "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-03/prefix-label/check.py --full --lean",
+        "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-03/prefix-label/check.py --replay --jobs 2",
+        "python3 -B math_tools/handoffs/2026-12-03/prefix-label/window.py truncation 15"
+      ],
+      "title": "跨周期的真实中圆前缀与二至四阶标签",
+      "kind": "有限 Wilson 条件积分、双向对数预算和重建对照",
+      "assumes": "同一空间、裸耦合及完整或中性转移。两臂分别投影。中圆按两段各自的半长取片。按真实中圆前缀先 X 后 Y，固定前缀后公平选两标签。",
+      "gives": "2S2+2S3/3≤−2log A≤2S2+2S3/3+Cβ S4。留一次目标边对数插值，N≥2 的相对截断至多 8/(4N²−1)。随机化精确单项有界，未计真实条件抽样耗时。",
+      "next_step": "在 (P,t) 与 (P,(P+t)/2) 两对上分别上控 S2+βS4 为 O(log P) 和 o(1)。以完整原矩链核对三份条件力。",
+      "skeptic": [
+        "条件于同一 h,v 后，每次额外标签独立重选圆、抽全场。首个标签与生成 v 的圆一致。",
+        "只读粗表的 KL 不能给真对片的上端。有限链没有共同置信事件。"
+      ],
+      "falsifiers": [
+        "互反二点偏置使二阶量有界、对数损失无界。",
+        "4、8 层中圆在 6 层隔 3 格会读错补项。两个半臂共用同一个中心标签会漏算投影。"
+      ],
+      "open": "各向同性原提取中的累计损失、条件采样误差及扩盒预算。",
+      "notes": [
+        "math_tools/handoffs/2026-12-03/prefix-label/README.md",
+        "math_tools/handoffs/2026-12-03/prefix-label/AUDIT.md",
+        "math_tools/handoffs/2026-12-03/prefix-label/LABEL.md",
+        "math_tools/handoffs/2026-12-03/prefix-label/DATA.md",
+        "math_tools/handoffs/2026-12-03/prefix-label/SOURCES.md"
+      ],
+      "code": [
+        "math_tools/handoffs/2026-12-03/prefix-label/check.py",
+        "math_tools/handoffs/2026-12-03/prefix-label/window.py",
+        "math_tools/handoffs/2026-12-03/prefix-label/tests.py",
+        "math_tools/handoffs/2026-12-03/prefix-label/report.json",
+        "math_tools/handoffs/2026-12-03/prefix-label/PrefixLabel.lean",
+        "math_tools/handoffs/2026-12-03/prefix-label/sample.py",
+        "math_tools/handoffs/2026-12-03/prefix-label/sample.json",
+        "math_tools/handoffs/2026-12-03/prefix-label/circles.csv",
+        "math_tools/handoffs/2026-12-03/prefix-label/capture.inc",
+        "math_tools/handoffs/2026-12-03/prefix-label/replay.py",
+        "math_tools/handoffs/2026-12-03/prefix-label/inputs.sha256"
+      ]
+    },
+    "wilson-band-harmonic": {
+      "refs": [
+        "wilson",
+        "multilevel"
+      ],
+      "reproduce": [
+        "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-03/prefix-label/check.py --full --lean",
+        "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-03/prefix-label/check.py --replay --jobs 2",
+        "python3 -B math_tools/handoffs/2026-12-03/prefix-label/shift.py --bound 1 1 .25",
+        "python3 -B math_tools/handoffs/2026-12-03/prefix-label/window.py gaussian 1 .4"
+      ],
+      "title": "单圆空间事件、双边随机平移和带的频率检验",
+      "kind": "正向位移下端、完整事件反向判别与受限字典反例",
+      "assumes": "两张原相对片与实虚分标签。用原 D 归一。沿固定 R 取 q 角旋转表，先细化、后扩盒、最后增大 q。共用独立随机位移 J。正向只需合法事件，反向须能取全体事件上确界。",
+      "gives": "固定 s,λ>0 给事件加尺度 λ√T 的双边几何平移后，上确界下极限正仍等价于正隙。κ=1−exp(−s/(2λ))，任意同源归一下端 η>0 给 Δ≥−(κ/s)² log(1−η²/κ²)。另有正高斯带份额 η 给 Δ≥η²/[4λ²(1−η²)]。",
+      "next_step": "同一原圆读取被移位事件乘两臂积，按原总分母做齐次扣除。优先试宽度 b√T 的模板，保留所有未选标签成本。",
+      "skeptic": [
+        "原累计带增量和有界事件是两个判据。频率法要求协变正算子，部分逐点下端只喂给正权。",
+        "内臂独立且保持相同截面。单一有界事件的负结果不足以反证。"
+      ],
+      "falsifiers": [
+        "有隙标量模型中第一片可见空间带宽 o(√T) 时，即使加整张对面片也会全盲。",
+        "原六层绕圈差的首对动量自归一约 .55133，按完整 D 的代入贡献仅 .22128。"
+      ],
+      "open": "同一 Wilson 稠密源与真实保留事件的晚阶正份额，及物理细化、扩盒后的统一下端。",
+      "notes": [
+        "math_tools/handoffs/2026-12-03/prefix-label/SHIFT.md",
+        "math_tools/handoffs/2026-12-03/prefix-label/BLIND.md",
+        "math_tools/handoffs/2026-12-03/prefix-label/FOURIER.md",
+        "math_tools/handoffs/2026-12-03/prefix-label/EVENTS.md",
+        "math_tools/handoffs/2026-12-03/prefix-label/README.md"
+      ],
+      "code": [
+        "math_tools/handoffs/2026-12-03/prefix-label/shift.py",
+        "math_tools/handoffs/2026-12-03/prefix-label/shift.json",
+        "math_tools/handoffs/2026-12-03/prefix-label/events.csv",
+        "math_tools/handoffs/2026-12-03/prefix-label/event.inc",
+        "math_tools/handoffs/2026-12-03/prefix-label/replay.py",
+        "math_tools/handoffs/2026-12-03/prefix-label/window.py",
+        "math_tools/handoffs/2026-12-03/prefix-label/check.py"
+      ]
     }
   },
   "routes": {

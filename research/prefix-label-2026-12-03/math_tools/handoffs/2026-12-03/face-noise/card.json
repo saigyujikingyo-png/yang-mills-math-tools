@@ -1,0 +1,44 @@
+{
+  "title": "跨周期截面的有限热流、闭环截断与局部带响应",
+  "kind": "原 Wilson 恒等式和截断、共同隙条件、反向饱和对照",
+  "assumes": "相同几何、参数、全迹或中性核。两张未固定树的对径片有 M=6N³ 根边，N≥4。中圆按两段各自长度读取。辅助热时间 T=log(10^9 M b)/24，b≥1。",
+  "gives": "三种后验均力的积分 Ξ 满足 Ξ≤−2log A≤Ξ/(1−1/(4√b))。不要求小耦合。四环与绕圈给弱外场亏量的第八阶系数。有限旋转的空间带检验独立。",
+  "next_step": "取 t~C log P，原两对长度 (P,t) 与 (P,(P+t)/2) 上证明 Ξ=O(log P)、o(1)，或在局部带证明相对保留。",
+  "skeptic": [
+    "中圆两臂长度一般不同，平滑后不能改用两种片律的几何均值。",
+    "热时间只控制辅助观测。分母、条件均值独立重抽与真实动力学须分开。"
+  ],
+  "falsifiers": [
+    "不共边基本面的两种规范不变混合使较短辅助热时漏掉几乎全部相对熵。",
+    "片上非局域重编码能保留二点却丢掉局部带响应。"
+  ],
+  "reproduce": [
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-03/face-noise/check.py --full --lean",
+    "python3 -B math_tools/handoffs/2026-12-03/face-noise/control.py"
+  ],
+  "open": "原各向同性格族未得到共同均力预算或局部带下端。",
+  "refs": [
+    "wilson",
+    "multilevel"
+  ],
+  "notes": [
+    "math_tools/handoffs/2026-12-03/face-noise/README.md",
+    "math_tools/handoffs/2026-12-03/face-noise/RADIAL.md",
+    "math_tools/handoffs/2026-12-03/face-noise/LOOPS.md",
+    "math_tools/handoffs/2026-12-03/face-noise/MIDDLE.md",
+    "math_tools/handoffs/2026-12-03/face-noise/HEAT.md",
+    "math_tools/handoffs/2026-12-03/corner-team/seed10-explore.md",
+    "math_tools/handoffs/2026-12-03/corner-team/seed10-proof.md",
+    "math_tools/handoffs/2026-12-03/corner-team/seed10-sources.md"
+  ],
+  "code": [
+    "math_tools/handoffs/2026-12-03/face-noise/control.py",
+    "math_tools/handoffs/2026-12-03/face-noise/kl_check.py",
+    "math_tools/handoffs/2026-12-03/face-noise/check.py",
+    "math_tools/handoffs/2026-12-03/face-noise/FaceNoise.lean",
+    "math_tools/handoffs/2026-12-03/face-noise/report.json",
+    "math_tools/handoffs/2026-12-03/corner-team/seed10-proof.py",
+    "math_tools/handoffs/2026-12-03/corner-team/seed10-explore.py",
+    "math_tools/handoffs/2026-12-03/corner-team/seed10-sources.py"
+  ]
+}
