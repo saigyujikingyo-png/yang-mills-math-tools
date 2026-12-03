@@ -1,0 +1,96 @@
+{
+  "couplings": {
+    "2.299188": {
+      "q_min_lower": 0.444613870067,
+      "wall_by_microsteps": {
+        "2": {
+          "simple_extra_lower": 0.000593819947,
+          "extra_lower": 0.000593819947,
+          "total_lower": 0.240884547971
+        },
+        "4": {
+          "simple_extra_lower": 0.005356882981,
+          "extra_lower": 0.005440033285,
+          "total_lower": 0.428281855358
+        },
+        "6": {
+          "simple_extra_lower": 0.008286110662,
+          "extra_lower": 0.009452930548,
+          "total_lower": 0.57098051138
+        },
+        "8": {
+          "simple_extra_lower": 0.009062131845,
+          "extra_lower": 0.011913384628,
+          "total_lower": 0.67880182228
+        },
+        "16": {
+          "simple_extra_lower": 0.004846379404,
+          "extra_lower": 0.01127131753,
+          "total_lower": 0.90030800456
+        }
+      },
+      "new_uniform_wall_d1_ratio_cap": 0.365718365041
+    },
+    "2.510363": {
+      "q_min_lower": 0.485720531668,
+      "wall_by_microsteps": {
+        "2": {
+          "simple_extra_lower": 0.000360681659,
+          "extra_lower": 0.000360681659,
+          "total_lower": 0.184174403295
+        },
+        "4": {
+          "simple_extra_lower": 0.004143359587,
+          "extra_lower": 0.004189728861,
+          "total_lower": 0.338029687871
+        },
+        "6": {
+          "simple_extra_lower": 0.007248756517,
+          "extra_lower": 0.008072953095,
+          "total_lower": 0.464362268444
+        },
+        "8": {
+          "simple_extra_lower": 0.008880667821,
+          "extra_lower": 0.01116333494,
+          "total_lower": 0.567394134728
+        },
+        "16": {
+          "simple_extra_lower": 0.007064531566,
+          "extra_lower": 0.014987904152,
+          "total_lower": 0.818056801095
+        }
+      },
+      "new_uniform_wall_d1_ratio_cap": 0.300508384934
+    }
+  },
+  "old_z2_event_by_box": {
+    "4": {
+      "old_wall_margin": [
+        -0.0011413906585130615,
+        0.0005255062490870131
+      ],
+      "improved_wall_margin": [
+        -0.001141390659,
+        0.000528319444
+      ],
+      "whole_mask_margin": [
+        -0.001141390659,
+        0.001141390659
+      ]
+    },
+    "6": {
+      "old_wall_margin": [
+        -0.0014604211685753056,
+        0.0006723906882023066
+      ],
+      "improved_wall_margin": [
+        -0.001460421169,
+        0.0006759902
+      ],
+      "whole_mask_margin": [
+        -0.001460421169,
+        0.001460421169
+      ]
+    }
+  }
+}

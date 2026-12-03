@@ -1,0 +1,14 @@
+{
+  "title": "单侧外场刷新、同源两盒残差与完整物理桥的增长得分",
+  "kind": "体积一致的原 Wilson 整列系数、两盒原场统计工作下端、完整桥的条件归约和无隙对照",
+  "assumes": "各向同性 SU(2) Wilson 时间真空，所选 x 列满足 y+z 偶，y 与 z 周期为偶且各空间周期至少四。原场取同一 v，d=1，h=4a，T=P^4，J=(M+R)/64。",
+  "gives": "由反色原六钉热浴和单侧条件化逐奇片递推，所有中央 f 的四步损失至少为 .428281855358 或 .338029687871 乘 B墙(f)。β=2.299188 的两盒 r0 四步工作下端 1.00482e−5、7.82380e−6。完整桥下端可写成源平方减去空间拟合误差和时间力差平方。",
+  "next_step": "对同一 r1 和晚阶传播态增长跨边空间词。测试全空间原得分的正反臂响应、全交叉 Gram 和两侧力差，并在固定物理厚度内用三对角成本消元。",
+  "skeptic": ["同一掩码的不同下界只能取最大一次。跨列共用邻边，只有给定外部后固定一列的不同奇时片可按本证明分解。", "两盒 r0 工作风险各 .070，r1 另列。仅确认档 8e742267 用于原 z2 归一。第一步的收益不能移用到再传播一步的 r1。"],
+  "falsifiers": ["无隙可逆乘积链每个有限阶的单坐标方差都为正，其相对份额仍趋零。", "两个环境的平均权乘平均方差给 1/8，实际增量为零。由五个局部试词训练的两个固定方向在独立保留链上均未检出正号。"],
+  "reproduce": ["OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-03/masked-r0-response/check.py verify", "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-03/masked-r0-response/check.py replay --all --jobs 16"],
+  "open": "确定性系数乘在原列条件份额上。同一 r1 的可测正余量、z2 的 κ=.25、晚阶、物理细化、扩盒与真空匹配尚待解决。",
+  "notes": ["math_tools/handoffs/2026-12-03/masked-r0-response/README.md", "math_tools/handoffs/2026-12-03/masked-r0-response/PROOF.md"],
+  "code": ["math_tools/handoffs/2026-12-03/masked-r0-response/pin_bounds.py", "math_tools/handoffs/2026-12-03/masked-r0-response/one_sided.py", "math_tools/handoffs/2026-12-03/masked-r0-response/check.py", "math_tools/handoffs/2026-12-03/masked-r0-response/observe.cpp", "math_tools/handoffs/2026-12-03/masked-r0-response/analyze.py", "math_tools/handoffs/2026-12-03/masked-r0-response/growing.py", "math_tools/handoffs/2026-12-03/masked-r0-response/growing.cpp", "math_tools/handoffs/2026-12-03/masked-r0-response/controls.py"],
+  "refs": ["wilson", "multilevel"]
+}

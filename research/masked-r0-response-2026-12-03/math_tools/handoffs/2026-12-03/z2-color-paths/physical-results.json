@@ -1,0 +1,139 @@
+{
+  "normalization": "4d/(Z+1), d=1",
+  "betas": {
+    "2.299188": {
+      "r_lower": 0.120145364012,
+      "r_upper": 0.120145364013,
+      "scaled_cap_upper": 0.3651021881,
+      "q_upper": 0.759709271976,
+      "tube4_factor_lower": 0.444740188275
+    },
+    "2.510363": {
+      "r_lower": 0.091906860818,
+      "r_upper": 0.091906860819,
+      "scaled_cap_upper": 0.30005247475,
+      "q_upper": 0.816186278364,
+      "tube4_factor_lower": 0.309392702634
+    }
+  },
+  "boxes": {
+    "4": {
+      "finite_tube": {
+        "PM": {
+          "one_slice_floor": 8.973808866976916e-06,
+          "tube4_lower": 8.977333951635663e-06,
+          "full_column_lower": 8.977333951635689e-06
+        },
+        "PR": {
+          "one_slice_floor": 1.4450361554197375e-05,
+          "tube4_lower": 1.4455816414927123e-05,
+          "full_column_lower": 1.445581641492716e-05
+        },
+        "P4M": {
+          "one_slice_floor": 0.0,
+          "tube4_lower": 0.0,
+          "full_column_lower": 0.0
+        },
+        "P4R": {
+          "one_slice_floor": 0.0,
+          "tube4_lower": 0.0,
+          "full_column_lower": 0.0
+        },
+        "r0": {
+          "one_slice_floor": 1.4417956189527042e-05,
+          "tube4_lower": 1.4423398817569703e-05,
+          "full_column_lower": 1.442339881756974e-05
+        },
+        "r1": {
+          "one_slice_floor": 0.0,
+          "tube4_lower": 0.0,
+          "full_column_lower": 0.0
+        },
+        "Pz2": {
+          "one_slice_floor": 0.0,
+          "tube4_lower": 0.0,
+          "full_column_lower": 0.0
+        }
+      },
+      "Pz2_tube4": [
+        0.0,
+        0.0017430197959094592
+      ],
+      "column_from_tube_upper": 0.00391918662145208,
+      "physical_scaled_fraction": [
+        0.0,
+        0.3651021881
+      ],
+      "signed_physical_margin": [
+        -0.0011413906585130615,
+        0.0005255062490870131
+      ],
+      "analytic_fixed_x_scaled_fraction_floor_multiplier": 0.120145364012,
+      "analytic_fixed_x_scaled_fraction_floor_power": -1170,
+      "analytic_note": "Multiply the stated power of ten by r_lower, since Bwall >= Bx.",
+      "separate_microstep_margin": [
+        -0.0011413906585130615,
+        0.001991916174589747
+      ]
+    },
+    "6": {
+      "finite_tube": {
+        "PM": {
+          "one_slice_floor": 9.117025476861278e-06,
+          "tube4_lower": 9.12072731716112e-06,
+          "full_column_lower": 9.120727317161151e-06
+        },
+        "PR": {
+          "one_slice_floor": 1.476782280982858e-05,
+          "tube4_lower": 1.4773407958930474e-05,
+          "full_column_lower": 1.477340795893051e-05
+        },
+        "P4M": {
+          "one_slice_floor": 0.0,
+          "tube4_lower": 0.0,
+          "full_column_lower": 0.0
+        },
+        "P4R": {
+          "one_slice_floor": 0.0,
+          "tube4_lower": 0.0,
+          "full_column_lower": 0.0
+        },
+        "r0": {
+          "one_slice_floor": 1.252741357629282e-05,
+          "tube4_lower": 1.2532151408916198e-05,
+          "full_column_lower": 1.253215140891623e-05
+        },
+        "r1": {
+          "one_slice_floor": 0.0,
+          "tube4_lower": 0.0,
+          "full_column_lower": 0.0
+        },
+        "Pz2": {
+          "one_slice_floor": 0.0,
+          "tube4_lower": 0.0,
+          "full_column_lower": 0.0
+        }
+      },
+      "Pz2_tube4": [
+        0.0,
+        0.0014110017627499125
+      ],
+      "column_from_tube_upper": 0.003172642814724528,
+      "physical_scaled_fraction": [
+        0.0,
+        0.3651021881
+      ],
+      "signed_physical_margin": [
+        -0.0014604211685753056,
+        0.0006723906882023066
+      ],
+      "analytic_fixed_x_scaled_fraction_floor_multiplier": 0.120145364012,
+      "analytic_fixed_x_scaled_fraction_floor_power": -3903,
+      "analytic_note": "Multiply the stated power of ten by r_lower, since Bwall >= Bx.",
+      "separate_microstep_margin": [
+        -0.0014604211685753056,
+        0.0025486773750086032
+      ]
+    }
+  }
+}
