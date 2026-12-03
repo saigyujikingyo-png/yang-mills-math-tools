@@ -516,3 +516,5 @@ The research host checks for changes every minute while its monitor is running. 
 [正起点的双磁面响应、局部时间管与共同试词](research/ritz-tube-2026-12-03/README.md)
 
 [扣净全部单面的两步响应与短带质量平方](research/two-faces-2026-12-03/README.md)
+
+[四臂原场、全部基本面与两个传播时距](research/trace-star-2026-12-03/README.md)

@@ -1,0 +1,38 @@
+{
+  "title": "现成四臂得分的单边分拆与完整成本",
+  "kind": "真空标架比较、已发表原场的回溯计算",
+  "assumes": "第 31 轮真空对偶 U*Z=I，耦合至少二。按空间正方形对称性校准时还需相同空间立方对称统计律。",
+  "gives": "逐臂计算两个旧面系数与三类四边对偶，冻结校准后逐帧保留新旧交叉。统一分拆分母 16686，生产两档分别可取 15192、14457。",
+  "next_step": "在独立的长圆或真空提取上同时付校准泄漏、全交叉、两个正时距的真实分母。",
+  "skeptic": [
+    "响应只用反向加倍力；完整成本用原双臂。",
+    "估计的旧系数与真实条件正交之间需显式校准误差。",
+    "12³×6 的负 Gram 点估不能作真空分母。"
+  ],
+  "falsifiers": [
+    "完整四臂对任何中央面迹函数严格零旧分量。",
+    "同一 16 场拆分后四个时距响应均在一个整链标准误内含零。"
+  ],
+  "open": "尚无生产点统一物理余量或四个新响应的正号。",
+  "reproduce": [
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-03/trace-star/check.py --full --lean --raw",
+    "python3 -B math_tools/handoffs/2026-12-03/trace-star/angle.py",
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-03/trace-star/split.py --raw --compare"
+  ],
+  "refs": [
+    "wilson"
+  ],
+  "notes": [
+    "math_tools/handoffs/2026-12-03/trace-star/SPLIT.md",
+    "math_tools/handoffs/2026-12-03/trace-star/AUDIT.md",
+    "math_tools/handoffs/2026-12-03/trace-star/README.md"
+  ],
+  "code": [
+    "math_tools/handoffs/2026-12-03/trace-star/split.py",
+    "math_tools/handoffs/2026-12-03/trace-star/split.json",
+    "math_tools/handoffs/2026-12-03/trace-star/angle.py",
+    "math_tools/handoffs/2026-12-03/trace-star/angle.json",
+    "math_tools/handoffs/2026-12-03/trace-star/TraceStar.lean",
+    "math_tools/handoffs/2026-12-03/trace-star/check.py"
+  ]
+}

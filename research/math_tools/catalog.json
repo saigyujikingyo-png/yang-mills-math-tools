@@ -4154,6 +4154,89 @@
         "math_tools/handoffs/2026-12-03/two-faces/inputs.sha256",
         "math_tools/handoffs/2026-12-03/two-faces/Faces.lean"
       ]
+    },
+    "wilson-trace-star": {
+      "title": "四臂原 Wilson 得分扣净全部联合面迹",
+      "kind": "固定格距原作用定理、强耦合两时距推论与热圆否证对照",
+      "assumes": "四维普通 SU(2) Wilson，空间各周期至少八。两时距幂次使用小正耦合真空及固定六环展开的同盒余项。",
+      "gives": "四臂共因子给既定六边环在全部基本面迹和其他时间层之后的统一方差下端。对 Pv、P²v 最弱相对份额为 Θ((β/4)^8)。第 30 轮两时距 NET 同积分乘子另由 1/373248 加至 5/192。",
+      "next_step": "保持同一物理波真空分母，在扩盒和细化中估带符号的新增响应以及完整得分成本。",
+      "skeptic": [
+        "核共同信息是否包括外部全部时间层，十一行是否取所有触星空间面。",
+        "同一六环的翻转只在独立 Haar 比较中消交叉，Wilson 成本保留完整 Gram。",
+        "强耦合幂次需上游几乎完全的六环覆盖和其体积一致误差。"
+      ],
+      "falsifiers": [
+        "独立无隙自旋乘积有唯一真空、每一固定二时距表严格正，晚时比趋零。",
+        "两基本面半迹的乘积沿四臂导数逐点为零，不能代替简单六边环。"
+      ],
+      "open": "生产两档与物理长时距的同源统一正下端开放。",
+      "reproduce": [
+        "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-03/trace-star/check.py --full --lean --raw",
+        "python3 -B math_tools/handoffs/2026-12-03/trace-star/star.py",
+        "python3 -B math_tools/handoffs/2026-12-03/trace-star/fibre.py"
+      ],
+      "refs": [
+        "wilson"
+      ],
+      "notes": [
+        "math_tools/handoffs/2026-12-03/trace-star/README.md",
+        "math_tools/handoffs/2026-12-03/trace-star/STAR.md",
+        "math_tools/handoffs/2026-12-03/trace-star/FIBRE.md",
+        "math_tools/handoffs/2026-12-03/trace-star/AUDIT.md"
+      ],
+      "code": [
+        "math_tools/handoffs/2026-12-03/trace-star/star.py",
+        "math_tools/handoffs/2026-12-03/trace-star/star.json",
+        "math_tools/handoffs/2026-12-03/trace-star/frames.py",
+        "math_tools/handoffs/2026-12-03/trace-star/frames.json",
+        "math_tools/handoffs/2026-12-03/trace-star/fibre.py",
+        "math_tools/handoffs/2026-12-03/trace-star/fibre.json",
+        "math_tools/handoffs/2026-12-03/trace-star/control.py",
+        "math_tools/handoffs/2026-12-03/trace-star/control.json",
+        "math_tools/handoffs/2026-12-03/trace-star/TraceStar.lean",
+        "math_tools/handoffs/2026-12-03/trace-star/check.py",
+        "math_tools/handoffs/2026-12-03/trace-star/inputs.sha256",
+        "math_tools/handoffs/2026-12-03/trace-star/feeds.json"
+      ]
+    },
+    "wilson-edge-components": {
+      "title": "现成四臂得分的单边分拆与完整成本",
+      "kind": "真空标架比较、已发表原场的回溯计算",
+      "assumes": "第 31 轮真空对偶 U*Z=I，耦合至少二。按空间正方形对称性校准时还需相同空间立方对称统计律。",
+      "gives": "逐臂计算两个旧面系数与三类四边对偶，冻结校准后逐帧保留新旧交叉。统一分拆分母 16686，生产两档分别可取 15192、14457。",
+      "next_step": "在独立的长圆或真空提取上同时付校准泄漏、全交叉、两个正时距的真实分母。",
+      "skeptic": [
+        "响应只用反向加倍力；完整成本用原双臂。",
+        "估计的旧系数与真实条件正交之间需显式校准误差。",
+        "12³×6 的负 Gram 点估不能作真空分母。"
+      ],
+      "falsifiers": [
+        "完整四臂对任何中央面迹函数严格零旧分量。",
+        "同一 16 场拆分后四个时距响应均在一个整链标准误内含零。"
+      ],
+      "open": "尚无生产点统一物理余量或四个新响应的正号。",
+      "reproduce": [
+        "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-03/trace-star/check.py --full --lean --raw",
+        "python3 -B math_tools/handoffs/2026-12-03/trace-star/angle.py",
+        "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-03/trace-star/split.py --raw --compare"
+      ],
+      "refs": [
+        "wilson"
+      ],
+      "notes": [
+        "math_tools/handoffs/2026-12-03/trace-star/SPLIT.md",
+        "math_tools/handoffs/2026-12-03/trace-star/AUDIT.md",
+        "math_tools/handoffs/2026-12-03/trace-star/README.md"
+      ],
+      "code": [
+        "math_tools/handoffs/2026-12-03/trace-star/split.py",
+        "math_tools/handoffs/2026-12-03/trace-star/split.json",
+        "math_tools/handoffs/2026-12-03/trace-star/angle.py",
+        "math_tools/handoffs/2026-12-03/trace-star/angle.json",
+        "math_tools/handoffs/2026-12-03/trace-star/TraceStar.lean",
+        "math_tools/handoffs/2026-12-03/trace-star/check.py"
+      ]
     }
   },
   "routes": {
