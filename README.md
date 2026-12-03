@@ -420,3 +420,5 @@ The research host checks for changes every minute while its monitor is running. 
 [保留场收缩、原 Wilson 时间面响应与接触反例](research/math_tools/handoffs/2026-12-02/wilson-return-review/GAMMA.md) · [可复算数据与工具补包](research/math_tools/handoffs/2026-12-02/wilson-gamma-supplement.zip)
 
 [全空间原 Wilson 双块数据与单个物理中点的锐对角界](research/math_tools/handoffs/2026-12-02/spatial-midpoint-return/README.md) · [独立复算包](research/math_tools/handoffs/2026-12-02/spatial-midpoint-return.zip)
+
+[原 Wilson 整组重抽、裸磁剪切扩盒下界与长距余项](research/math_tools/handoffs/2026-12-02/midpoint-gap-tools/README.md) · [离线复算包](research/math_tools/handoffs/2026-12-02/midpoint-gap-tools.zip)

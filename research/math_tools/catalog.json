@@ -172,6 +172,43 @@
     ]
   },
   "cards": {
+    "midpoint-gap-tools": {
+      "title": "中点 Wilson 空间参与、整组重抽及正谱投影后的长距覆盖",
+      "kind": "原作用整组不等式、裸磁剪切体积一致下界、条件谱归约、探索性有限盒和匹配反例",
+      "assumes": "同相去零能的物理源、固定 h 和真空两端。原格颜色每个基本面至多含一条所选边。裸磁例横向两周期为偶且各周期至少 4。",
+      "gives": "V≥(2m I1−2 I2)/(m(m+1))。两档裸磁剪切绝对方差至少 .000713592195/.000555314562。正谱单独支付 (1−P²)v；余项的共同正份额即可给源隙。",
+      "next_step": "同一长距余项按空间位移计入真实单边、双边混合差，给成对上端及尾误差，证明余量在原极限和无界子列上为正。",
+      "skeptic": [
+        "区分单片裸磁的体积归一与长距 Ward 波函数相对方差。两次热浴使用同一冻结外部和相同混合边值。固定源、相、h 及极限次序；交叉矩和上界的方向均需保留。"
+      ],
+      "falsifiers": [
+        "有隙、无隙两高斯桥均严格落入两盒低阶矩及224层29项工作区间，两试词可同时只响应已控制方向。64边乘积使单边影响之和等于总方差的64倍。"
+      ],
+      "reproduce": [
+        "python3 -B math_tools/handoffs/2026-12-02/midpoint-gap-tools/wilson_leaf.py",
+        "python3 -B math_tools/handoffs/2026-12-02/midpoint-gap-tools/color_pairs.py",
+        "python3 -B math_tools/handoffs/2026-12-02/midpoint-gap-tools/coverage.py",
+        "python3 -B math_tools/handoffs/2026-12-02/midpoint-gap-tools/long_circle.py report"
+      ],
+      "open": "真实各向同性 Wilson 真空在细化、扩盒、无界阶后对同一长距余项的共同正份额，以及物理源匹配。",
+      "notes": [
+        "math_tools/handoffs/2026-12-02/midpoint-gap-tools/README.md",
+        "math_tools/handoffs/2026-12-02/midpoint-gap-tools/PROOF.md"
+      ],
+      "code": [
+        "math_tools/handoffs/2026-12-02/midpoint-gap-tools/color_pairs.py",
+        "math_tools/handoffs/2026-12-02/midpoint-gap-tools/wilson_leaf.py",
+        "math_tools/handoffs/2026-12-02/midpoint-gap-tools/coverage.py",
+        "math_tools/handoffs/2026-12-02/midpoint-gap-tools/long_circle.py",
+        "math_tools/handoffs/2026-12-02/midpoint-gap-tools/two_scores.cpp",
+        "math_tools/handoffs/2026-12-02/midpoint-gap-tools/BridgeCoverage.lean"
+      ],
+      "refs": [
+        "wilson",
+        "multilevel",
+        "finite-wilson-bootstrap"
+      ]
+    },
     "spatial-midpoint-return": {
       "title": "全空间 Wilson 条件均值差及一个物理中点的锐对角行",
       "kind": "原作用反射不等式、可控环多项式逼近、两个独立新样本、无隙反例及物理块条件归约",

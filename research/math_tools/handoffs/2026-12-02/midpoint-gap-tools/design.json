@@ -1,0 +1,7 @@
+{
+  "parent": "../signed-shift-audit/seam-design.json",
+  "existing_15_frame_columns_sha256": "ca41055c51351d1605dbd407fddb2198a42eca35547a8b0daabe8af105af6919",
+  "purpose": "Exploratory secondary read of all 16 existing chains, 48 frames each. The original 15 columns have already been read. Retain all outcomes and cross-calibrate them frame by frame. No independent validation claim.",
+  "added": "W1,W3,W5,W7; second response K0,...,K7; common costs B12,B22. Multiply each old local color score and each contact term by the same (|g|^2-4)/16. The multiplier only uses the frozen spatial staples. Average the two original legal colors.",
+  "test": "Using all 29 columns, Bonferroni .05/58 per directed whole-chain endpoint; add the separate .015 existing purity risk. Test normalized response of g_n=(I-project_w)P^(4n+1)v, w=(1-P^2)v at n=0 and n=1. Use both individual scores and their combinations (1,k/4) for -32<=k<=32, as well as the second score alone. Record zero lower endpoints. Report cost independence separately from source coverage."
+}
