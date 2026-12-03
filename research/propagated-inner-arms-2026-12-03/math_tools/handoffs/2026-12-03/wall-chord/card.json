@@ -1,0 +1,34 @@
+{
+  "title": "真实前缀的常数 3 与第 265 阶段的重配限制",
+  "kind": "平方 Hellinger 链式不等式、同圆中性热迹条件界与原格实际八库对照",
+  "assumes": "等价概率，前缀按第一个联合律采样。中性双墙沿用同扇区、同圆两接缝及原重建误差。原弦仅在普通 12³×6 的同一前缀内重配。",
+  "gives": "单侧链常数 3，二叉比值 2.95865594。两侧墙给 u≥[1−9D−√(2ξ)]₊⁴。有限八库逐对计费的平均下端 421115/14043119616，超过第 265 阶段原弦预算 3.8127 倍。",
+  "next_step": "在真前缀上先混合单链接的条件密度，再做独立差的交乘。优先用双墙总和 D 核对同扇区的物理尺度衰减。",
+  "skeptic": [
+    "单侧的下例不证明双侧系数最优。",
+    "逐对成本的下端不能转成混合后距离的下端。",
+    "旧探针的平均约束不带两次前缀链常数，不能改除 196/36。"
+  ],
+  "falsifiers": [
+    "5200 步全正二叉实验严格排除单侧常数 2.95。",
+    "48 组冻结前缀逐组排除仅靠重配原八库点并逐对支付预算。"
+  ],
+  "reproduce": [
+    "OPENBLAS_NUM_THREADS=1 python3 -B -m scalar.shear_wall_chord"
+  ],
+  "open": "原中性双墙的统一指数估计，以及指定真空相中同一稠密局域词族的转接。",
+  "notes": [
+    "scalar/shear_wall_chord.md",
+    "math_tools/handoffs/2026-12-03/wall-chord/README.md"
+  ],
+  "code": [
+    "scalar/shear_wall_chord.py",
+    "math_tools/handoffs/2026-12-03/wall-chord/report.json",
+    "math_tools/handoffs/2026-12-03/wall-chord/cells.gz"
+  ],
+  "refs": [
+    "foster",
+    "jayramwu",
+    "wilson"
+  ]
+}
