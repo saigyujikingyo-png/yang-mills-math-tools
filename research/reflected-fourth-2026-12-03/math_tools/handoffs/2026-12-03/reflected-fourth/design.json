@@ -1,0 +1,23 @@
+{
+  "scope": "Retrospective only. Use old 48 x 64 outer sequences in each box for joint-field/bridge-validation. Original working intervals remain unchanged. No independent confirmation claim. Same h=4a, r1=P^8 v-P^4 J, J=(M+R)/64. Full cyclic direction Gram, true reflected strips. Extra h=a quantities are short pairs only.",
+  "period": 288,
+  "sites": [
+    4,
+    6
+  ],
+  "centers_per_frame": 6,
+  "strip": 12,
+  "draws": 11,
+  "inner_seed": 3456367401221903,
+  "filter": [
+    "mean of squares",
+    "square of mean",
+    "exclude lags below 2",
+    "exclude lags below 4",
+    "two blocks each length 4 and gap 4",
+    "lag 10"
+  ],
+  "offset": "c=(17 frame+5 chain) modulo 48, plus all 6 multiples of 48. From c read the forward and reflected backward strip. Also from c-8 read the reflected backward strip. Mutually independent inner streams. Each update uses a fair mixture of a systematic Wilson heat bath and its reverse. No time-edge fixing.",
+  "old": "d715ea8371c4570fa3eae410ffdebedbbf6e3b3b347d8297f82bc3f8ad0bc6dd",
+  "measures": "For each filter and lag 0 or 8, the diagonal three-axis average, alternating part, doublet and all interference terms in the fourth pair. Same original wave. Also every entry of the raw reflected 3x3 wave Gram; Abar 0..4; genuine time slice g=M,R,R-U,U,M+R and its square pairs. Statistical summaries descriptive only."
+}

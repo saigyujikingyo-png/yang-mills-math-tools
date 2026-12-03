@@ -442,3 +442,5 @@ The research host checks for changes every minute while its monitor is running. 
 [定向跨片更新和时间链接控制](research/transported-slab-control-2026-12-03/README.md)
 
 [相邻磁面乘积导数、整墙可变矩形与正交余量](research/k2-adjacent-product-2026-12-03/README.md)
+
+[同一传播态的四阶矩与三向交叉项](research/reflected-fourth-2026-12-03/README.md)

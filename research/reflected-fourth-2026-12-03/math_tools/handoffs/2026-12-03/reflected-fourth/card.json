@@ -1,0 +1,45 @@
+{
+  "title": "同一传播态四阶矩、三向交叉及端片热迹分摊",
+  "kind": "真空桥有理充分条件、有限圆反射上界、原 Wilson 外链回溯及负谱对照",
+  "assumes": "普通周期 SU(2) 真空，m=4，P 正自伴且保正，热迹有限。原 J=(M+R)/64，r₁=P⁸v−P⁴J。轴带符号置换。p₈≥.583473007 或 p₆≥.675653956 分盒使用。测量须给定完整空间端片、内部平衡、可逆更新和独立反射臂。",
+  "gives": "同片先做三向平方均值 H，归一 EH=1。6³ 的 ||P⁴H||²≤11.13 或 EH²≤108.71 可得完整桥占比>1/4。4³ 相应 5.63 或 49.36 给>1/10；若另证交替份额≤1/4，4.96 或 15.63 给>1/4。有限圆反射配对上控同态四阶矩。真实样本尚未判正。",
+  "next_step": "同一原态检验 W−4Ā₁ 及 2wW−w² 的切线。先按等时上界调节内部轨迹长度与条带宽度，再以独立外链核准全行。区分条件混合残差、远切片涨落和外链误差。",
+  "skeptic": [
+    "三向平均矩形后作时间配对与三向平方均值的两臂乘积是两种不同读数。原定向矩形的交替分量不能删。",
+    "正扫和逆扫必须严格互为伴随，偶次起的配对权重覆盖负谱。两臂不共享内流。单次可以为负，不能截成上端。",
+    "已查看的 192 链和两盒 48 链仅用于回溯。保留原验收区间和首次内扫偏离。旧真空纯度、固定盒与同一波条件不能外推。"
+  ],
+  "falsifiers": [
+    "对特征值 −3/4 的均匀二态链，11 个读数只删除同点的 55 对权重乘子为 −4675647/57671680，会低估四阶矩。",
+    "三向波 (3,0,0) 的三次混合项为 8。若以纯双重态公式代入将漏掉它。",
+    "一格原始矩形只看对角会把时间收益读作 205.4×10⁻⁹，保留九项得到 1.76×10⁻⁹。"
+  ],
+  "reproduce": [
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-03/reflected-fourth/check.py --lean --fixture",
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-03/reflected-fourth/check.py --replay --jobs 8"
+  ],
+  "open": "同态四阶上界的标准误仍超过目标预算。没有新的完整桥正余量、跨体积或细化证明。",
+  "notes": [
+    "math_tools/handoffs/2026-12-03/reflected-fourth/README.md",
+    "math_tools/handoffs/2026-12-03/reflected-fourth/DUAL.md",
+    "math_tools/handoffs/2026-12-03/reflected-fourth/MEASURE.md",
+    "math_tools/handoffs/2026-12-03/reflected-fourth/AUDIT.md"
+  ],
+  "code": [
+    "math_tools/handoffs/2026-12-03/reflected-fourth/certify.py",
+    "math_tools/handoffs/2026-12-03/reflected-fourth/controls.py",
+    "math_tools/handoffs/2026-12-03/reflected-fourth/moment.cpp",
+    "math_tools/handoffs/2026-12-03/reflected-fourth/measure.py",
+    "math_tools/handoffs/2026-12-03/reflected-fourth/cyclic.py",
+    "math_tools/handoffs/2026-12-03/reflected-fourth/orbit.py",
+    "math_tools/handoffs/2026-12-03/reflected-fourth/refresh.py",
+    "math_tools/handoffs/2026-12-03/reflected-fourth/analysis.py",
+    "math_tools/handoffs/2026-12-03/reflected-fourth/fixture.py",
+    "math_tools/handoffs/2026-12-03/reflected-fourth/check.py",
+    "math_tools/handoffs/2026-12-03/reflected-fourth/Reflected.lean"
+  ],
+  "refs": [
+    "wilson",
+    "multilevel"
+  ]
+}
