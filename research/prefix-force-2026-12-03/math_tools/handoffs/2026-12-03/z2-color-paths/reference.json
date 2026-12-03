@@ -1,0 +1,100 @@
+{
+  "commit": "f2a6223398f5ac0e0e7c8f19bba80a4705204a29",
+  "input_sha256": {
+    "source-bridge-frames.npz": "b9c42b56f6230df0b3983192a94b4247be59b6ad5104e1a78ceb3ba2802aaf51",
+    "shear_microstep_extra.npz": "96f08f8a35eab4f77219c8271ffdf12f239d39845a5146d32f2bfa107956ea01",
+    "shear_microstep_confirm_frames.npz": "5245255a719761009459ba3eca36f90192212b2b392e9d46a7410089d9bf6e55"
+  },
+  "boxes": {
+    "4": {
+      "u": [
+        0.0,
+        0.011744138
+      ],
+      "u_old_rectangle": [
+        -0.06558000073476854,
+        0.2737497628332888
+      ],
+      "mean_P_upper_rational": "6637/100000",
+      "u_moment_upper_rational": "5872069/500000000",
+      "wprime_norm": [
+        0.0424243510363075,
+        0.07567618982079621
+      ],
+      "b2": [
+        -0.0027821889721331237,
+        0.011613656034545365
+      ],
+      "z2_norm_sq": [
+        1.2398008738918328e-38,
+        0.004565562634052246
+      ],
+      "old_scaled_endpoint": [
+        -0.125677287441755,
+        0.15597866185651393
+      ],
+      "old_scaled_fraction_cap": 0.68629150101524,
+      "log10_fixed_x_floor": -1170,
+      "reference_two_spin_controls": {
+        "rare_fast": {
+          "x": "1/1000000",
+          "normalized_scaled_whole_bridge": 3.100349125644816e-11
+        },
+        "rare_interior": {
+          "x": "321797/500000",
+          "normalized_scaled_whole_bridge": 0.6862914963235045
+        }
+      },
+      "old_box_risks": {
+        "moments": 0.025,
+        "denominator": 0.01,
+        "purity": 0.015
+      }
+    },
+    "6": {
+      "u": [
+        0.0,
+        0.00999876
+      ],
+      "u_old_rectangle": [
+        -0.22336370615232845,
+        0.2106114421955297
+      ],
+      "mean_P_upper_rational": "11411/200000",
+      "u_moment_upper_rational": "249969/25000000",
+      "wprime_norm": [
+        0.03788238131913125,
+        0.06909955602561296
+      ],
+      "b2": [
+        -0.00846154908931689,
+        0.007978462963423225
+      ],
+      "z2_norm_sq": [
+        1.420350475715815e-40,
+        0.005841684674301222
+      ],
+      "old_scaled_endpoint": [
+        -0.11456908984991329,
+        0.09659778102108328
+      ],
+      "old_scaled_fraction_cap": 0.68629150101524,
+      "log10_fixed_x_floor": -3903,
+      "reference_two_spin_controls": {
+        "rare_fast": {
+          "x": "1/1000000",
+          "normalized_scaled_whole_bridge": 3.100349125644816e-11
+        },
+        "rare_interior": {
+          "x": "321797/500000",
+          "normalized_scaled_whole_bridge": 0.6862914963235045
+        }
+      },
+      "old_box_risks": {
+        "moments": 0.025,
+        "denominator": 0.01,
+        "purity": 0.015
+      }
+    }
+  }
+}

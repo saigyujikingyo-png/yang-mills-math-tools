@@ -1,0 +1,75 @@
+{
+  "title": "同源传播的逐列响应、整组替换与全阶平滑",
+  "kind": "原 Wilson 时间真空、谱投影、三片高斯阈值、联合成本与倍圆标签",
+  "assumes": "正自伴收缩、固定真空和同一归一源。原作用用普通 SU(2)、偶边长立方空间。两盒全阶数字沿用 8192 帧工作事件。288 层回溯和 224 层独立试验与此分列。",
+  "gives": "全阶 ||Pᵈzₙ||²/Nₙ≥Varᵥ(Pᵈ)/D。给出同一有限盒高斯分箱字典的全波误差界、两步整组有符号成本、合法逐列 1≤p≤2 下界及倍圆非整数门槛。已独立重建两组种子。",
+  "next_step": "同一 Pz₂ 先验收三片嵌套阈值和合法分组。按整链结算完整交叉与分母。用原作用约束控制有限小字典未覆盖的条件方差。",
+  "skeptic": [
+    "全阶分箱字典大小随空间维数急增。系数可随波变化，数值下端沿用旧统计输入。",
+    "反向力需要无接触的原臂。固定未来的同一读数相减会漏项。高斯线性得分比目标多一步。",
+    "不同盒、时间步、统计事件、热圆和真空分列。四词、五词和 Pz₂ 的旧得分均未排除零。"
+  ],
+  "falsifiers": [
+    "二值高斯阈值去掉同侧方差会报出 3/4，超过完整量 1/4。",
+    "四个公平符号乘积的真实逐列绝对差预算为 1，读取后续列可误报 4。",
+    "每层证书稳定、算子范数误差可求和仍可有无隙极限。"
+  ],
+  "reproduce": [
+    "python3 -B math_tools/handoffs/2026-12-03/prefix-force/check.py",
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-03/prefix-force/check.py --full --lean",
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-03/prefix-force/check.py --replay full --jobs 6"
+  ],
+  "open": "固定物理尺度、扩盒及细化后的真实晚态共同余量。待取得可计算的小字典响应、同事件倍圆标签及跨层匹配。",
+  "refs": [
+    "wilson",
+    "multilevel"
+  ],
+  "notes": [
+    "math_tools/handoffs/2026-12-03/prefix-force/README.md",
+    "math_tools/handoffs/2026-12-03/prefix-force/BUFFER.md",
+    "math_tools/handoffs/2026-12-03/prefix-force/CYCLIC.md",
+    "math_tools/handoffs/2026-12-03/prefix-force/ISP.md",
+    "math_tools/handoffs/2026-12-03/prefix-force/MEASURE.md",
+    "math_tools/handoffs/2026-12-03/prefix-force/PHYSICAL.md",
+    "math_tools/handoffs/2026-12-03/prefix-force/POSTERIOR.md",
+    "math_tools/handoffs/2026-12-03/prefix-force/PROOF.md",
+    "math_tools/handoffs/2026-12-03/prefix-force/SOURCES.md"
+  ],
+  "code": [
+    "math_tools/handoffs/2026-12-03/prefix-force/Prefix.lean",
+    "math_tools/handoffs/2026-12-03/prefix-force/analysis-plan.json",
+    "math_tools/handoffs/2026-12-03/prefix-force/audit.json",
+    "math_tools/handoffs/2026-12-03/prefix-force/audit.py",
+    "math_tools/handoffs/2026-12-03/prefix-force/buffer.json",
+    "math_tools/handoffs/2026-12-03/prefix-force/buffer.py",
+    "math_tools/handoffs/2026-12-03/prefix-force/check.py",
+    "math_tools/handoffs/2026-12-03/prefix-force/controls.json",
+    "math_tools/handoffs/2026-12-03/prefix-force/controls.py",
+    "math_tools/handoffs/2026-12-03/prefix-force/cyclic-plan.json",
+    "math_tools/handoffs/2026-12-03/prefix-force/cyclic.json",
+    "math_tools/handoffs/2026-12-03/prefix-force/cyclic.py",
+    "math_tools/handoffs/2026-12-03/prefix-force/envelope.json",
+    "math_tools/handoffs/2026-12-03/prefix-force/envelope.py",
+    "math_tools/handoffs/2026-12-03/prefix-force/extra.hpp",
+    "math_tools/handoffs/2026-12-03/prefix-force/extra.npz",
+    "math_tools/handoffs/2026-12-03/prefix-force/fit224.json",
+    "math_tools/handoffs/2026-12-03/prefix-force/fixture.cpp",
+    "math_tools/handoffs/2026-12-03/prefix-force/fixture.json",
+    "math_tools/handoffs/2026-12-03/prefix-force/fixture.py",
+    "math_tools/handoffs/2026-12-03/prefix-force/held224.npz",
+    "math_tools/handoffs/2026-12-03/prefix-force/measure.json",
+    "math_tools/handoffs/2026-12-03/prefix-force/measure.py",
+    "math_tools/handoffs/2026-12-03/prefix-force/physical.json",
+    "math_tools/handoffs/2026-12-03/prefix-force/physical.py",
+    "math_tools/handoffs/2026-12-03/prefix-force/replay.py",
+    "math_tools/handoffs/2026-12-03/prefix-force/row.json",
+    "math_tools/handoffs/2026-12-03/prefix-force/row.py",
+    "math_tools/handoffs/2026-12-03/prefix-force/seed-cyclic.json",
+    "math_tools/handoffs/2026-12-03/prefix-force/seed-force.json",
+    "math_tools/handoffs/2026-12-03/prefix-force/signed.json",
+    "math_tools/handoffs/2026-12-03/prefix-force/signed.py",
+    "math_tools/handoffs/2026-12-03/prefix-force/threshold.json",
+    "math_tools/handoffs/2026-12-03/prefix-force/threshold.py",
+    "math_tools/handoffs/2026-12-03/prefix-force/train224.npz"
+  ]
+}

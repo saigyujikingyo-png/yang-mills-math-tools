@@ -1,0 +1,45 @@
+{
+  "tensor": {
+    "positive_matrices": 37,
+    "noncommuting": true,
+    "rate": "3/4",
+    "optimum_control": "335905244/876928933",
+    "cost": "353840216789975348/107924579467481511",
+    "uncontrolled": "500000000/123071067"
+  },
+  "gaussian": {
+    "single": 0.17933982024,
+    "nested": 0.230838768458,
+    "omitted_variance": "3/4",
+    "full": "1/4"
+  },
+  "seam": {
+    "first": 7,
+    "integer": "106/175",
+    "fractional": "1446/2425",
+    "candidate": "2937/24649",
+    "directed_upper": "6339557177871734/10635235673650225",
+    "decimal_ceiling_nano": 596089958
+  },
+  "transport": {
+    "unsigned": "5/8",
+    "grouped": "3/8",
+    "joint": "1/16",
+    "grid": [
+      {
+        "L": 4,
+        "z": "419/500000000",
+        "Pz": "109/50000000000",
+        "axes": 768,
+        "bins_per_axis": 92160000
+      },
+      {
+        "L": 6,
+        "z": "233/500000000",
+        "Pz": "943/1000000000000",
+        "axes": 2592,
+        "bins_per_axis": 311040000
+      }
+    ]
+  }
+}

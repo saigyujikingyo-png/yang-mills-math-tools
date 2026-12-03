@@ -1,0 +1,15 @@
+{
+  "geometry": "Independent 4^3 x 224 Wilson, beta 2.299188 h=a. Same ordered M,R-U,PM,P(R-U) and unchanged v. No prior 72 chains, prior 288 data or heat event from spatial-tail used for fitting or validation.",
+  "train": 8,
+  "held": 32,
+  "frames": 48,
+  "warmup": 480,
+  "stride": 6,
+  "draws": 8,
+  "outer": 6903274115051201,
+  "inner": 8225719449003510,
+  "primary": "Original four-word row (-4/10000,1/10000,1/64+176/10000,1/64-70/10000). Whole-chain Student two-sided risk .02.",
+  "secondary": "Same four plus d Pv. Choose d=j/1000, -100<=j<=100, maximize training mean minus 0.5 chain SE. Ties smaller |j| then j. Joint signed costs. Freeze before held. Whole-chain Student two-sided risk .015.",
+  "thermal": "Single shared same-geometry S8<.43 input, .015; absolute signed support bound per primitive x(.43^27+.43^28)+1e-10. The finite circle experiment is separate from all other working events.",
+  "scope": "Local design lock, reproducible from seeds. If both rows coincide, still charge both. Same-frame raw readings diagnostic, never combined with panels."
+}
