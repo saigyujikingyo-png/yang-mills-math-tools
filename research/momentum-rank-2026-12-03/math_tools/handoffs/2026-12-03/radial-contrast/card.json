@@ -1,0 +1,40 @@
+{
+  "title": "同系数空间试词和固定半径的完整谱检验",
+  "kind": "Wilson 原格估计与分离配对的物理谱判据",
+  "assumes": "原格先取普通时间真空再扩盒，保持指定的轴向和斜向反射。连续部分另用同相物理词与平面零角覆盖。",
+  "gives": "三列旧盲向有显式可选补词。单一实尺度的全表验收等价于逐方向优化。固定几何的任意圈表读出所覆盖的谱底。",
+  "next_step": "在旧表未覆盖的方向测校正后响应及交叉成本，使词的相对位移种类随时间表增长。",
+  "skeptic": [
+    "原格全耦合有限步下端随最晚格步指数衰减。",
+    "单源阈值需另作 Ward 传递，指定相需支撑与连续性。"
+  ],
+  "falsifiers": [
+    "有隙自由场中固定种类的空间平移可漏掉时间方向。",
+    "固定三阶导的无隙自由场，三千个任意半径全组合仍有超过 33% 的空间差份额。"
+  ],
+  "reproduce": [
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-03/radial-contrast/check.py --full --lean"
+  ],
+  "open": "尚缺对任意表长、同一物理源和指定真空相的共同正份额。",
+  "refs": [
+    "wilson",
+    "multilevel"
+  ],
+  "notes": [
+    "math_tools/handoffs/2026-12-03/radial-contrast/README.md",
+    "math_tools/handoffs/2026-12-03/radial-contrast/SECTOR.md",
+    "math_tools/handoffs/2026-12-03/radial-contrast/FIXED.md",
+    "math_tools/handoffs/2026-12-03/radial-contrast/ORDER.md",
+    "math_tools/handoffs/2026-12-03/corner-team/seed27-proof.md",
+    "math_tools/handoffs/2026-12-03/corner-team/seed27-explore.md",
+    "math_tools/handoffs/2026-12-03/corner-team/seed27-sources.md"
+  ],
+  "code": [
+    "math_tools/handoffs/2026-12-03/radial-contrast/check.py",
+    "math_tools/handoffs/2026-12-03/radial-contrast/report.json",
+    "math_tools/handoffs/2026-12-03/radial-contrast/Contrast.lean",
+    "math_tools/handoffs/2026-12-03/corner-team/seed27-proof.py",
+    "math_tools/handoffs/2026-12-03/corner-team/seed27-explore.py",
+    "math_tools/handoffs/2026-12-03/corner-team/seed27-sources.py"
+  ]
+}
