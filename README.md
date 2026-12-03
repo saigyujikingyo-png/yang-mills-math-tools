@@ -440,3 +440,5 @@ The research host checks for changes every minute while its monitor is running. 
 [固定物理整片桥的单场判据与纯电分离](research/whole-bridge-score-2026-12-03/README.md)
 
 [定向跨片更新和时间链接控制](research/transported-slab-control-2026-12-03/README.md)
+
+[相邻磁面乘积导数、整墙可变矩形与正交余量](research/k2-adjacent-product-2026-12-03/README.md)
