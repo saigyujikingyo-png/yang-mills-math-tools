@@ -1,0 +1,46 @@
+{
+  "title": "同一 Wilson 圆上的位移事件、位置 Gram 与共同能隙",
+  "kind": "原格反射恒等式、谱底条件等价、有限盒误判对照",
+  "assumes": "反射固定的两片，原源实虚分开并保留原分母。先按固定 q 细化和扩盒，再使 q 增大。极限依赖小球稠密源、正能锥、旋转协变和相支撑。",
+  "gives": "预定 s>0，平移 s√T 的带标签两片总变差下极限为正等价于共同正隙。任一合法检验的相对差下端 η 给 Δ≥−log(1−η²)/s²。平移 Gram 的最优共同命中率另给锐常数。",
+  "next_step": "对同一格族和固定 s，以原闭环多项式或有界截面事件证明一条未归一差减 ηD 的无界时距下端。保留全表分母和训练外确认。",
+  "skeptic": [
+    "归一化不得改用一个动量模的范数。",
+    "单侧中央厚带不含两张对径片，所证只有正向。原场负样本范数不能用于取比。"
+  ],
+  "falsifiers": [
+    "普通有限 Wilson 盒单取第一动量并单独归一得到与时间无关的 1/π。",
+    "只保留复模平方可使事件响应全为零。逐项 Gram 收敛也可能漏掉高频尾。"
+  ],
+  "reproduce": [
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-03/strip-gram/check.py --full --lean",
+    "python3 -B math_tools/handoffs/2026-12-03/strip-gram/control.py --shift 1"
+  ],
+  "open": "还缺实际各向同性 Wilson 族在固定物理布局随长时推进的同源正下端。",
+  "refs": [
+    "wilson",
+    "multilevel"
+  ],
+  "notes": [
+    "math_tools/handoffs/2026-12-03/strip-gram/README.md",
+    "math_tools/handoffs/2026-12-03/strip-gram/PACKING.md",
+    "math_tools/handoffs/2026-12-03/strip-gram/LIMIT.md",
+    "math_tools/handoffs/2026-12-03/strip-gram/SHARP.md",
+    "math_tools/handoffs/2026-12-03/strip-gram/EVENT.md",
+    "math_tools/handoffs/2026-12-03/strip-gram/ONE_SHIFT.md",
+    "math_tools/handoffs/2026-12-03/strip-gram/MODES.md",
+    "math_tools/handoffs/2026-12-03/strip-gram/THICK.md",
+    "math_tools/handoffs/2026-12-03/corner-team/seed11-explore.md",
+    "math_tools/handoffs/2026-12-03/corner-team/seed11-proof.md",
+    "math_tools/handoffs/2026-12-03/corner-team/seed11-sources.md"
+  ],
+  "code": [
+    "math_tools/handoffs/2026-12-03/strip-gram/control.py",
+    "math_tools/handoffs/2026-12-03/strip-gram/check.py",
+    "math_tools/handoffs/2026-12-03/strip-gram/StripGram.lean",
+    "math_tools/handoffs/2026-12-03/strip-gram/report.json",
+    "math_tools/handoffs/2026-12-03/corner-team/seed11-proof.py",
+    "math_tools/handoffs/2026-12-03/corner-team/seed11-explore.py",
+    "math_tools/handoffs/2026-12-03/corner-team/seed11-sources.py"
+  ]
+}
