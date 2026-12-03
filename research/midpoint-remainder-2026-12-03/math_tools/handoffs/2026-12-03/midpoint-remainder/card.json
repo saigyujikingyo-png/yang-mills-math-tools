@@ -1,0 +1,49 @@
+{
+  "title": "高斯中点的未列标签上端与固定截面反射扣除",
+  "kind": "原 Wilson 时间真空、条件投影、有限时间臂、前缀平方和与真实奇数时距",
+  "assumes": "同一有限空间 SU(2) Wilson 时间真空与平稳路径，G 给定时两臂条件独立。所有尾箱保留，分支给定起点独立，更新保留实际标签及原条件律。反射行固定距源 r 步的同一外截面。",
+  "gives": "完整标签平方和 S_B≤E[F₁F₂]，未揭示余项≤E[(F₁−h)(F₂−h)]。上游原三网格的理想一、两轮偏差系数<1.15e−4、2.7e−8。单行 D(C_n−ρⁿC₀)≤U−[1−ε(ρ⁻¹−1)]ρⁿC₀。固定外截面后原上端≥C₂ᵣ，扣原反射配对给 (I−P²ʳ)f 的上端及指数率传递。",
+  "next_step": "在同一物理源、正物理缓冲和实际截面先比较保 G、保 B 两种独立双支。先确认源到所固定截面间没有额外未动截面，再预冻扫数，按同帧完整差及原分母独立验收。",
+  "skeptic": [
+    "理想条件积分的箱内衰减系数不适用于任意短扫。全场实际交乘每帧可为负，外样本统计仍须另核。",
+    "先积分后缀。辅助标签矩阵取幂不等于真传播。保 B 的上端要用时间判据，只有保 G 才可直接给原配对。",
+    "扣除项对应差分源。跨格保持 ra>0 的物理极限，另排不动分量。未在真实各向同性生产点测得长距上端。"
+  ],
+  "falsifiers": [
+    "坏块加权上端 9/800，换无条件平均误报 9/80000，真遗漏 9/2500。",
+    "六位公平奇偶号全部增量落在末位。反向共币可把均值平方 1/4 读作 0。",
+    "x=.8、n=41、r=1 的公平号模型，原上端约 .6400137824，修正上端 1.37824e−5 只给差分源。锁住更近截面仍有不可消的下限。"
+  ],
+  "reproduce": [
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-03/midpoint-remainder/check.py --lean",
+    "python3 -B math_tools/handoffs/2026-12-03/midpoint-remainder/target.py --row 9 4/5 1/64"
+  ],
+  "open": "同一相、同一物理缓冲的长期交乘衰减及外场误差，生产点有效的有限臂更新，稠密源共同指数界和不动空间排除。",
+  "refs": [
+    "wilson",
+    "multilevel"
+  ],
+  "notes": [
+    "math_tools/handoffs/2026-12-03/midpoint-remainder/README.md",
+    "math_tools/handoffs/2026-12-03/midpoint-remainder/BUDGET.md",
+    "math_tools/handoffs/2026-12-03/midpoint-remainder/PROOF.md",
+    "math_tools/handoffs/2026-12-03/midpoint-remainder/REFLECTION.md",
+    "math_tools/handoffs/2026-12-03/midpoint-remainder/TARGET.md"
+  ],
+  "code": [
+    "math_tools/handoffs/2026-12-03/midpoint-remainder/Remainder.lean",
+    "math_tools/handoffs/2026-12-03/midpoint-remainder/arms.json",
+    "math_tools/handoffs/2026-12-03/midpoint-remainder/arms.py",
+    "math_tools/handoffs/2026-12-03/midpoint-remainder/budget.json",
+    "math_tools/handoffs/2026-12-03/midpoint-remainder/budget.py",
+    "math_tools/handoffs/2026-12-03/midpoint-remainder/check.py",
+    "math_tools/handoffs/2026-12-03/midpoint-remainder/observed.json",
+    "math_tools/handoffs/2026-12-03/midpoint-remainder/observed.py",
+    "math_tools/handoffs/2026-12-03/midpoint-remainder/posterior.json",
+    "math_tools/handoffs/2026-12-03/midpoint-remainder/posterior.py",
+    "math_tools/handoffs/2026-12-03/midpoint-remainder/reflection.json",
+    "math_tools/handoffs/2026-12-03/midpoint-remainder/reflection.py",
+    "math_tools/handoffs/2026-12-03/midpoint-remainder/target.json",
+    "math_tools/handoffs/2026-12-03/midpoint-remainder/target.py"
+  ]
+}
