@@ -1,0 +1,39 @@
+{
+  "title": "普通双圆接缝的面积障碍与同根净损失",
+  "kind": "四维 Wilson 原作用上界、有限步保守读数、原 24 根回读",
+  "assumes": "普通独立平衡双圆，直接改变一处或两处不共端片的接缝，保持剩余坐标不变。统计另依赖工作模型。",
+  "gives": "12³×6 β=2.299188 直接一缝接受率<10⁻¹⁰⁴，积分一色后<10⁻⁷。四臂读数上控真实热纯度亏损。同根平移扣减后旧预算工作上端 .561517。",
+  "next_step": "在同一真实平衡起点保留内部路径，试验改变保留坐标的整臂运输与中间权，测两臂及四臂净上端。",
+  "skeptic": [
+    "旧 24 根只留端片，不能据此构造平稳内路径。",
+    "方差下界估值只针对真实分母下的固定二次交乘。"
+  ],
+  "falsifiers": [
+    "两切口等配分仍能有指数小接受率。",
+    "公平两态翻转使连续两符号乘积负，不能代替独立分支。"
+  ],
+  "reproduce": [
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-03/net-orbit/check.py --lean"
+  ],
+  "open": "尚无生产耦合下真实净预算达标、扩盒与细化一致的动力学输入。",
+  "notes": [
+    "math_tools/handoffs/2026-12-03/net-orbit/README.md",
+    "math_tools/handoffs/2026-12-03/net-orbit/PROOF.md",
+    "math_tools/handoffs/2026-12-03/net-orbit/SEAM.md",
+    "math_tools/handoffs/2026-12-03/corner-team/net-proof.md",
+    "math_tools/handoffs/2026-12-03/corner-team/net-explore.md",
+    "math_tools/handoffs/2026-12-03/corner-team/net-sources.md"
+  ],
+  "code": [
+    "math_tools/handoffs/2026-12-03/net-orbit/check.py",
+    "math_tools/handoffs/2026-12-03/net-orbit/net.py",
+    "math_tools/handoffs/2026-12-03/net-orbit/seam.py",
+    "math_tools/handoffs/2026-12-03/net-orbit/extract.py",
+    "math_tools/handoffs/2026-12-03/net-orbit/Net.lean",
+    "math_tools/handoffs/2026-12-03/net-orbit/report.json"
+  ],
+  "refs": [
+    "wilson",
+    "multilevel"
+  ]
+}
