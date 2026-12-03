@@ -1,0 +1,16 @@
+{
+  "base": "36c0938ceb586dd1e8f58e972c4b0c3d5ca21b9c",
+  "primary": "N1 - W3/16, unnormalized. Single two-sided working interval. No fit or optional stopping.",
+  "weights_M_R": ["26151/131072", "-123747/1048576"],
+  "side": 4, "period": 224, "beta": 2.299188, "k": 1, "eta": "1/16",
+  "step": "One temporal lattice spacing in the archived propagating row. The separate fixed-physical-block two-word cap uses h=4a and d=1.",
+  "chains": 32, "frames": 96, "warmup": 480, "stride": 6,
+  "outer_seed": 194730826051461, "outer_chain_stride": 1000003,
+  "inner_stream_base": 524710369485271, "inner_observations": 12, "slab_width": 4,
+  "arms": "All four cut offsets on every outer frame. Conditional chains start in their own outer slab. Sample the initial state and the next eleven conditional Wilson sweeps. Independent keyed random streams for distinct slabs. Outer stream never consumes inner draws. Multiply means on opposite slabs only; common cut space links stay fixed. Average cuts and three cubic rotations. Equal weight for reflections and the two odd-lag decompositions.",
+  "primitive_order": ["B2_M","B2_R","B3_M","B3_R","G1_MM","G1_MR","G1_RR","G2_MM","G2_MR","G2_RR","W2","W3"],
+  "estimators": ["all_origin_bare_same_frames","all_offset_conditional_arm_product"],
+  "inference": "Each chain is one unit. For the multilevel primary only, two-sided Student with total .035, plus the preexisting .015 four-cube S8<.43 purity event used once. No old Wilson measurement events enter. No physical sign clamping. Separate descriptive chain SEs for components, hot/cold and the raw comparator. If primary interval crosses zero report both ends. Upper endpoint below zero excludes this ruler only.",
+  "bias": "For span <=8 in period 224, multiply .43^27+.43^28 by absolute coefficient sum with envelopes B=1024,G=256,W=4096; add (1+sum |coefficient|)*1e-11 for numerical allowance.",
+  "controls_before_new_chains": "Pure-electric Wilson rational positive and negative benchmarks with the frozen weights. Two-sided cut enumeration, source reflection minus, signed polarized cost and four-offset raw frame compared entrywise to the original 50-column field observer. No new word."
+}

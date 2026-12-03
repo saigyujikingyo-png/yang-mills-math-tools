@@ -1,0 +1,29 @@
+{
+  "design_sha256": "ac1f0bba2198413098dbc957cdcf15f2d7dded780b3071cb61e6695269001cb3",
+  "sampler_sha256": "aa6ad35f5c21d589a429f7df16794f7ec8f5d7d3bc4049b4adcefa08cc1933e9",
+  "exact": {
+    "pure_electric": {
+      "1/2": {
+        "primary_exact": "-8208398439927/9007199254740992",
+        "primary": -0.000911315294330417,
+        "W2": "65025/134217728",
+        "W3": "65025/2147483648"
+      },
+      "4/5": {
+        "primary_exact": "33830508334785254085620331/20000000000000000000000000000",
+        "primary": 0.0016915254167392626,
+        "W2": "865753972088832/59604644775390625",
+        "W3": "221633016854740992/37252902984619140625"
+      }
+    },
+    "two_cut_spins": {
+      "1/3": "-2351239806203/1202315964973056",
+      "3/4": "-11099865483/17592186044416"
+    },
+    "checked": "12 raw/conditional/analytic entries for each two-state transfer, nonzero MR cost"
+  },
+  "same_field": {
+    "primitive_max_error": 4.163336342344337e-17,
+    "unconditioned_signed_row_error": 1.8709888610979913e-17
+  }
+}
