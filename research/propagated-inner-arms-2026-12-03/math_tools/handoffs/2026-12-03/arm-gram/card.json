@@ -1,0 +1,32 @@
+{
+  "title": "固定三片的单臂更新和整桥成本矩阵",
+  "kind": "有限格条件方差下界、正收缩矩补全及原训练档诊断",
+  "assumes": "同一三片和真实条件平稳起点。中央得分按左右臂相加，给定三片后两臂独立。一次选边、自伴正条件更新。",
+  "gives": "只随机更新一臂，原全空间成本减去整份得分差平方仍上控三片条件均值成本。多扫数的最小矩阵上端在一般正收缩类中可达到。",
+  "next_step": "保留整组三片、起点、选侧和各扫数全向量差。先训练系数，再在独立链验收同一波函数的齐次差。",
+  "skeptic": [
+    "未平衡的外链不能用有限扫公式消除初值偏差。",
+    "一般固定顺序扫描未必自伴。",
+    "训练档没有三片整臂差。"
+  ],
+  "falsifiers": [
+    "左右公平号乘积不满足加性，照搬全额扣除会给出负成本。",
+    "对称翻转的奇数滞后可为负。"
+  ],
+  "reproduce": [
+    "OPENBLAS_NUM_THREADS=1 python3 -B -m scalar.shear_arm_gram"
+  ],
+  "open": "各向同性 Wilson 生产点的同源整桥响应、真空匹配及统一余量。",
+  "notes": [
+    "scalar/shear_arm_gram.md",
+    "math_tools/handoffs/2026-12-03/arm-gram/README.md"
+  ],
+  "code": [
+    "scalar/shear_arm_gram.py",
+    "math_tools/handoffs/2026-12-03/arm-gram/shear_arm_gram.json"
+  ],
+  "refs": [
+    "wilson",
+    "multilevel"
+  ]
+}
