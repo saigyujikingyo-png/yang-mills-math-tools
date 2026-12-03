@@ -1,0 +1,49 @@
+{
+  "lattices": [
+    {
+      "shape": [
+        4,
+        4,
+        4
+      ],
+      "distinct_pairs": 64,
+      "max_overlap": 12
+    },
+    {
+      "shape": [
+        6,
+        6,
+        6
+      ],
+      "distinct_pairs": 216,
+      "max_overlap": 12
+    },
+    {
+      "shape": [
+        4,
+        6,
+        8
+      ],
+      "distinct_pairs": 192,
+      "max_overlap": 12
+    }
+  ],
+  "quadrature": [
+    "1/75",
+    "1/3",
+    "12/25"
+  ],
+  "bounds": {
+    "d0": "2197/26973",
+    "axis_control": "22087/269730",
+    "n2_floor": "13/11807427615209058572697600000000000000000000000000000000000000000000",
+    "n2_decimal": 1.1010018798044375e-66,
+    "scaled_noise": 11676,
+    "cut_fraction": "478249/960000"
+  },
+  "disk_checks": 4,
+  "chord": {
+    "heat_ratio_upper": 0.05026746165285168,
+    "difference_lower": 0.00033308098372785496
+  }
+}
