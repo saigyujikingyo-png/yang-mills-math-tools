@@ -1,0 +1,40 @@
+{
+  "tests": 216,
+  "example": {
+    "order": 1,
+    "stride": 1,
+    "reference": 2,
+    "reverse_reference": 10,
+    "original_half_arm_shifts": {
+      "1": "9/2",
+      "2": "-9/2"
+    },
+    "physical_pairings": {
+      "4": "81/4",
+      "5": "-81/2",
+      "6": "81/4"
+    },
+    "input_abs_sum": "81",
+    "reverse_coefficient": "4/9"
+  },
+  "data": {
+    "2": 1,
+    "4": "1/4",
+    "5": "1/8",
+    "6": "1/16",
+    "10": "1/256"
+  },
+  "answer": {
+    "band_norm_sq": [
+      "81/64",
+      "81/64"
+    ],
+    "reverse_upper": "1/576",
+    "inner_closed": [
+      "2/5",
+      "3/5"
+    ],
+    "inner_mass_upper": "1",
+    "open_third_to_two_thirds_mass_lower": "152/153"
+  }
+}

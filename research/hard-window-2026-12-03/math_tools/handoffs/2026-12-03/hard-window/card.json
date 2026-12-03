@@ -1,0 +1,55 @@
+{
+  "title": "硬修改归一、倍距能窗与带荷逆半步",
+  "kind": "固定切口、电表示、差分谱窗、高斯极分解、同圆矩阵矩",
+  "assumes": "普通 SU(2) Wilson。空切口沿用主控固定张数稳定性和原光滑分离词输入。传播取同一正转移、同一带源核、相同原分母。带荷费用 β≥2，空间偶周期至少四。",
+  "gives": "指定位置软边指数矩保留硬修改分母 b。允许小幅增强。原差分臂对 K 的残余用三项配对控制，倍距 9x(1−x)/2 检验覆盖全部正低能带。全态交换子平方系数从 336 降到 224.2。固定 λ* 裸 M 的带荷上端 145.1，六层两档 W1−W3 下端 4.28533019589e−6 与 3.72406581551e−6。给出整组同圆矩阵条件。",
+  "next_step": "同一组原词先用六层块矩阵联合优化。物理词固定 h 后直接累计单臂差分再反射，先付外弧与相同分母误差。",
+  "skeptic": [
+    "每个独立硬模式保留一次 b。单边未加权尾不能取代硬模式联合尾。",
+    "原臂在截断 K 上的差分一般尚有等能项。有限圆必须计算反向，原序列先细化、扩盒，再放大阶数。",
+    "高斯极分解只保证逆平方根。单个交叉收缩允许为负。同点和带荷费用各自入式。",
+    "六层绝对下界、真实传播相对下界与物理间隙分列。完整能量与试词行不能相加。"
+  ],
+  "falsifiers": [
+    "千分之一慢原子在示例中到第30阶才超标。",
+    "存在所有方向标量尖点均通过的表，两种方向交乘的块矩阵给 −3/8。",
+    "单 SU(2) 类函数上 gT 的像可在逆平方根定义域内却超出完整逆的定义域。"
+  ],
+  "reproduce": [
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-03/hard-window/check.py --lean",
+    "python3 -B math_tools/handoffs/2026-12-03/hard-window/row.py 1 --layers 24",
+    "python3 -B math_tools/handoffs/2026-12-03/hard-window/block.py 6"
+  ],
+  "open": "尚未对同一重整化物理源的所有尺度与无界阶证明倍距上端。原相传递与全谱覆盖仍依赖上游输入。",
+  "refs": [
+    "wilson",
+    "multilevel"
+  ],
+  "notes": [
+    "math_tools/handoffs/2026-12-03/hard-window/README.md",
+    "math_tools/handoffs/2026-12-03/hard-window/BANDS.md",
+    "math_tools/handoffs/2026-12-03/hard-window/CIRCLE-BLOCK.md",
+    "math_tools/handoffs/2026-12-03/hard-window/HARD.md",
+    "math_tools/handoffs/2026-12-03/hard-window/INVERSE.md"
+  ],
+  "code": [
+    "math_tools/handoffs/2026-12-03/hard-window/HardWindow.lean",
+    "math_tools/handoffs/2026-12-03/hard-window/bands.json",
+    "math_tools/handoffs/2026-12-03/hard-window/bands.py",
+    "math_tools/handoffs/2026-12-03/hard-window/bessel.json",
+    "math_tools/handoffs/2026-12-03/hard-window/bessel.py",
+    "math_tools/handoffs/2026-12-03/hard-window/block.json",
+    "math_tools/handoffs/2026-12-03/hard-window/block.py",
+    "math_tools/handoffs/2026-12-03/hard-window/charged.json",
+    "math_tools/handoffs/2026-12-03/hard-window/charged.py",
+    "math_tools/handoffs/2026-12-03/hard-window/check.py",
+    "math_tools/handoffs/2026-12-03/hard-window/frames.json",
+    "math_tools/handoffs/2026-12-03/hard-window/frames.py",
+    "math_tools/handoffs/2026-12-03/hard-window/hard.json",
+    "math_tools/handoffs/2026-12-03/hard-window/hard.py",
+    "math_tools/handoffs/2026-12-03/hard-window/inverse.json",
+    "math_tools/handoffs/2026-12-03/hard-window/inverse.py",
+    "math_tools/handoffs/2026-12-03/hard-window/row.json",
+    "math_tools/handoffs/2026-12-03/hard-window/row.py"
+  ]
+}
