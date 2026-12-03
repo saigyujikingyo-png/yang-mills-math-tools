@@ -1,0 +1,24 @@
+{
+  "title": "两根时间链接的确定性积分和双端桥的有界方向",
+  "kind": "原 Wilson 跨体积的单边界、匹配上的阶数预算与两套冻结流的回溯",
+  "assumes": "普通 SU(2) 时间真空，空间周期至少四。保留两根时间链接的积分，指定端片在至少一步之外。使用有界臂桥下端时另需同盒有限热迹。原档 β=2.299188、h=4a、r₁=P⁸v−P⁴J。",
+  "gives": "生产两档完整双端桥≥.027316896864/.016103383463 倍单边真空条件方差。诱导匹配可按阶数求和。R⁴≤VW D(D+S)，直接能量行≥2tR−t²D。公平标签双端率≥u²/(1+(1−u)²)。",
+  "next_step": "对同一物理传播态下控空间单边之和并上控超阶损失，或直接在随阶变化的有界试词上付同分母的能量行。指定相的局域奇投影稠密覆盖见正文。",
+  "skeptic": [
+    "单边比较没有给出原波空间参与份额。整墙已冻结两根时间链接时不得使用这个常数。",
+    "两次内扫共享外链，合并流在归一化前相加。波范数和试词损失的负样本估计均保留。"
+  ],
+  "falsifiers": [
+    "128 颗独立自旋，第一颗的局部翻号保留 .64，整体翻号仅约 6.19e−14。",
+    "稀有三态链的单端真方差份额近 .75，双端小于 .001。"
+  ],
+  "reproduce": [
+    "python3 -B math_tools/handoffs/2026-12-03/bounded-arm/check.py --lean",
+    "python3 -B -m scalar.shear_pin_ratio",
+    "OPENBLAS_NUM_THREADS=1 python3 -B -m scalar.shear_bounded_arm"
+  ],
+  "open": "生产耦合的同波归一响应，细化、体积与晚阶共同的正余量及指定相匹配。",
+  "notes": ["scalar/shear_pin_ratio.md","scalar/shear_bounded_arm.md","math_tools/handoffs/2026-12-03/bounded-arm/README.md"],
+  "code": ["scalar/shear_pin_ratio.py","scalar/shear_bounded_arm.py","math_tools/handoffs/2026-12-03/bounded-arm/check.py","math_tools/handoffs/2026-12-03/bounded-arm/replay.py","math_tools/handoffs/2026-12-03/bounded-arm/Bounded.lean","math_tools/handoffs/2026-12-03/bounded-arm/report.json","math_tools/handoffs/2026-12-03/bounded-arm/pins.json"],
+  "refs": ["wilson","multilevel"]
+}
