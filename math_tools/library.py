@@ -17,7 +17,7 @@ STATE = HERE / ".runtime"
 CATALOG = HERE / "catalog.json"
 LINK = re.compile(r"(?<!!)\[([^\[\]\n]+)\]\(")
 STAGE = re.compile(r"(?:[零〇一二两三四五六七八九十百千万]+|\d+)")
-CODE = {".py", ".cpp", ".cc", ".hpp", ".lean", ".jl", ".ipynb", ".wl"}
+CODE = {".py", ".cpp", ".cc", ".hpp", ".inc", ".lean", ".jl", ".ipynb", ".wl"}
 CARD_REVIEW = {"next_step": "正向衔接", "skeptic": "怀疑派核查",
                "falsifiers": "反例或否证条件", "reproduce": "复算入口"}
 
