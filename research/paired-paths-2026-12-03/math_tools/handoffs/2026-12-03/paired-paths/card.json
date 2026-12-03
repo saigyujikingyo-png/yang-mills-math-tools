@@ -1,0 +1,62 @@
+{
+  "title": "普通 Wilson 三圆配对运输与删格序号界",
+  "kind": "有限格路径恒等式、真实中间权扫描矩、空间标签、条件谱判据与原场复测",
+  "assumes": "同一空间与裸耦合，普通完整热迹。两对对径片和两根正确切开的中圆，真平衡起点、固定四片、正逆协议与顺序币配对。物理传递保持原极限次序。",
+  "gives": "整片半角均值 XH_o=H_c，半弧 Barker 读数 XB_o=B_c，H_o≤B_o≤1/X。有限正逆扫描矩支付内部损失。短圆预测份额 c 给 X≤(r u_N)^(1−m/N)/c，长圆删格后用真实概率平方根直接上控异常序号。6³ 两批各 32 对新场，4096 段的路径对照。",
+  "next_step": "同空间同步测跨盒 H_o、H_c 与半弧读数，保持不同弧长的顺序币配对。在条件平稳中间权上测有限阶余项。对长圆表先给删去的真实概率上界，再约束余下矩阵。",
+  "skeptic": [
+    "有限次冷热预热未证平衡。两个比值复用同一批数据，不能当成独立确认。",
+    "短圆同组要按真后验，长圆标签独立掷币，热圆切片不能更换。",
+    "三圆、序号和第 265 阶段普通纯度分别计费。正逆扫矩仅在真实条件中间权下有效。"
+  ],
+  "falsifiers": [
+    "单臂故意用原次序代替伴随后有 9216 个逐路概率不符。",
+    "同一枚币和独立币可把条件亲和度乘积从 5/8 改为 9/16。",
+    "一个消失的热原子加指数多重背景可使 X 超任意幂，删格序号界仍可用。"
+  ],
+  "open": "同一原四维提取上的逆幂重叠下端、起点偏差和异常序号消失均未证。无跨盒质量间隙结论。",
+  "refs": [
+    "wilson",
+    "multilevel"
+  ],
+  "notes": [
+    "math_tools/handoffs/2026-12-03/paired-paths/README.md",
+    "math_tools/handoffs/2026-12-03/paired-paths/PATHS.md",
+    "math_tools/handoffs/2026-12-03/paired-paths/COMPARISON.md",
+    "math_tools/handoffs/2026-12-03/paired-paths/SCAN.md",
+    "math_tools/handoffs/2026-12-03/paired-paths/LABELS.md",
+    "math_tools/handoffs/2026-12-03/paired-paths/MEASURE.md",
+    "math_tools/handoffs/2026-12-03/paired-paths/PLAN.md",
+    "math_tools/handoffs/2026-12-03/paired-paths/MIDDLE_PLAN.md",
+    "math_tools/handoffs/2026-12-03/paired-paths/SOURCES.md"
+  ],
+  "code": [
+    "math_tools/handoffs/2026-12-03/paired-paths/Paths.lean",
+    "math_tools/handoffs/2026-12-03/paired-paths/check.py",
+    "math_tools/handoffs/2026-12-03/paired-paths/comparison.json",
+    "math_tools/handoffs/2026-12-03/paired-paths/comparison.py",
+    "math_tools/handoffs/2026-12-03/paired-paths/confirm.py",
+    "math_tools/handoffs/2026-12-03/paired-paths/fixture.json",
+    "math_tools/handoffs/2026-12-03/paired-paths/fixture.py",
+    "math_tools/handoffs/2026-12-03/paired-paths/fresh.csv",
+    "math_tools/handoffs/2026-12-03/paired-paths/frozen.sha256",
+    "math_tools/handoffs/2026-12-03/paired-paths/inputs.json",
+    "math_tools/handoffs/2026-12-03/paired-paths/labels.json",
+    "math_tools/handoffs/2026-12-03/paired-paths/labels.py",
+    "math_tools/handoffs/2026-12-03/paired-paths/middle.csv",
+    "math_tools/handoffs/2026-12-03/paired-paths/middle.py",
+    "math_tools/handoffs/2026-12-03/paired-paths/moments.json",
+    "math_tools/handoffs/2026-12-03/paired-paths/moments.py",
+    "math_tools/handoffs/2026-12-03/paired-paths/paired_test.json",
+    "math_tools/handoffs/2026-12-03/paired-paths/paired_test.py",
+    "math_tools/handoffs/2026-12-03/paired-paths/paths.cpp",
+    "math_tools/handoffs/2026-12-03/paired-paths/paths.csv",
+    "math_tools/handoffs/2026-12-03/paired-paths/replay_paths.py",
+    "math_tools/handoffs/2026-12-03/paired-paths/sample.json",
+    "math_tools/handoffs/2026-12-03/paired-paths/sample.py"
+  ],
+  "reproduce": [
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-03/paired-paths/check.py --lean --fixture",
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-03/paired-paths/check.py --replay --jobs 3"
+  ]
+}
