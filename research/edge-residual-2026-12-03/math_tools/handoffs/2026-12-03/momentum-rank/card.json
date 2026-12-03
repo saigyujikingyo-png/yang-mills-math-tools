@@ -1,0 +1,42 @@
+{
+  "title": "全空间三向基本面扣旧与正时距响应",
+  "kind": "固定格真空定理、有限联合矩检验及反例",
+  "assumes": "普通四维各向同性纯 SU(2) Wilson 时间真空，正紧耦合区间、偶立方空间、固定非空有限正时距表，源为基本面横差或同起点剪切。",
+  "gives": "扣掉中央片全空间三个取向的基本面半迹线性表仍有共同正的相对平方下端。给出两时距联合误差检验。",
+  "next_step": "用同一传播源的真空配对，验收可实现的短词及随物理尺度变化的下端。",
+  "skeptic": [
+    "全空间线性表尚未扩至全部单面函数。",
+    "高能非共振不排除任意低能尾。"
+  ],
+  "falsifiers": [
+    "不同质量底的四维广义自由场可以有相同的有限多时距读数。",
+    "扣净一条线后有响应的具体双面词在扩大旧表后可能失明。"
+  ],
+  "reproduce": [
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-03/momentum-rank/check.py --full --lean"
+  ],
+  "open": "无界物理时间表、细化扩盒与指定真空中完整局域源的共同正余量仍然开放。",
+  "refs": [
+    "wilson",
+    "multilevel"
+  ],
+  "notes": [
+    "math_tools/handoffs/2026-12-03/momentum-rank/README.md",
+    "math_tools/handoffs/2026-12-03/momentum-rank/FIBRE.md",
+    "math_tools/handoffs/2026-12-03/momentum-rank/NET.md",
+    "math_tools/handoffs/2026-12-03/momentum-rank/BOX.md",
+    "math_tools/handoffs/2026-12-03/momentum-rank/CUBES.md",
+    "math_tools/handoffs/2026-12-03/corner-team/seed30-proof.md",
+    "math_tools/handoffs/2026-12-03/corner-team/seed30-explore.md",
+    "math_tools/handoffs/2026-12-03/corner-team/seed30-sources.md"
+  ],
+  "code": [
+    "math_tools/handoffs/2026-12-03/momentum-rank/check.py",
+    "math_tools/handoffs/2026-12-03/momentum-rank/pair.py",
+    "math_tools/handoffs/2026-12-03/momentum-rank/report.json",
+    "math_tools/handoffs/2026-12-03/momentum-rank/Rank.lean",
+    "math_tools/handoffs/2026-12-03/corner-team/seed30-proof.py",
+    "math_tools/handoffs/2026-12-03/corner-team/seed30-explore.py",
+    "math_tools/handoffs/2026-12-03/corner-team/seed30-sources.py"
+  ]
+}
