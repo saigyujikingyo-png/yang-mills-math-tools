@@ -1,0 +1,39 @@
+{
+  "title": "指定 Wilson 态的镜面反射与固定时间表的新增空间响应",
+  "kind": "无限格原作用推导、几何与谱反例",
+  "assumes": "四维各向同性纯 SU(2)。固定有限 β 的平移不变无限格 Gibbs 律，逐相扣除零能。时间表增益另取正耦合紧区间。",
+  "gives": "任意局域词的旧半空间预测平方上端按距离二次反幂下降，镜奇剪切为四次反幂。固定符号剪切及固定有限时间表，在宽度自适应且隔开 64 倍宽度的新带中有大于 .83 的同分母新增份额。",
+  "next_step": "控制最坏时间组合需要的空间宽度及分隔，核对先细化的原真空传递。",
+  "skeptic": [
+    "无限格定理未控制有限普通圆的斜向扭转。",
+    "试词支架与最小时间 Gram 根可随时间表恶化。"
+  ],
+  "falsifiers": [
+    "无质量格高斯差分达到四次低能幂，谱底仍为零。",
+    "单个无限平带可对趋零能波保留趋一份额。"
+  ],
+  "reproduce": [
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-03/mirror-state/check.py --full --lean"
+  ],
+  "open": "共同物理宽度、指定连续相及稠密源族的正质量下界仍待证。",
+  "refs": [
+    "wilson",
+    "multilevel"
+  ],
+  "notes": [
+    "math_tools/handoffs/2026-12-03/mirror-state/README.md",
+    "math_tools/handoffs/2026-12-03/mirror-state/DIAGONAL.md",
+    "math_tools/handoffs/2026-12-03/mirror-state/SPECTRUM.md",
+    "math_tools/handoffs/2026-12-03/mirror-state/LOCAL.md",
+    "math_tools/handoffs/2026-12-03/mirror-state/ODD.md",
+    "math_tools/handoffs/2026-12-03/mirror-state/INNOVATION.md",
+    "math_tools/handoffs/2026-12-03/mirror-state/COMMON.md",
+    "math_tools/handoffs/2026-12-03/mirror-state/TIME.md",
+    "math_tools/handoffs/2026-12-03/mirror-state/SELECT.md"
+  ],
+  "code": [
+    "math_tools/handoffs/2026-12-03/mirror-state/check.py",
+    "math_tools/handoffs/2026-12-03/mirror-state/report.json",
+    "math_tools/handoffs/2026-12-03/mirror-state/MirrorState.lean"
+  ]
+}
