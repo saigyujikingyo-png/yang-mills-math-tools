@@ -1,0 +1,14 @@
+{
+  "title": "同色多键条件方差、裸剪切全体积下界与传播源读数",
+  "kind": "条件乘积正交分解、单键热浴几何、原作用半边响应与有限盒统计",
+  "assumes": "活键不共面。Wilson 定量行使用各向同性 SU(2)、无自重基本面、偶数周期空间盒 L≥4。",
+  "gives": "给定 I、K 的锐整色方差下界。裸磁剪切的体积缩放条件方差在两档耦合严格大于 .000716754192 和 .000557576303。新 288 层两盒普通幂 n=0 有正工作下端。",
+  "next_step": "对同一真空、物理源与无界传播阶，估整色独立重抽差的平方或 I、K 的共同相对界。先固定 n 处理去格距和扩盒。",
+  "skeptic": ["裸磁面的严格绝对界和传播剪切的归一方差属于不同输入。两个有限盒都在同一裸耦合。", "谱边偏移可使命中快空间坐标的响应随传播阶消失。"],
+  "falsifiers": ["M 个符号的纯乘积有 I=M B。忽略高阶交互的逐键求和可高估 M 倍。", "n=1,2 的两盒三响应矩形均容许零；两项近邻乘子未取得晚阶正下端。"],
+  "reproduce": ["python3 -B -m scalar.shear_color_participation", "python3 -B -m scalar.shear_color_participation --budget 7/4 1 --links 3", "python3 -B -m scalar.shear_color_fields fixture", "python3 -B -m scalar.shear_color_fields archive", "python3 -B -m scalar.shear_color_samples report", "lean -DwarningAsError=true math_tools/handoffs/2026-12-02/color-participation/ColorParticipation.lean"],
+  "open": "无界 n 的传播源空间覆盖、跨极限共同下界以及全谱源族推广。",
+  "notes": ["math_tools/CARD-color-participation.md", "math_tools/handoffs/2026-12-02/color-participation/README.md", "math_tools/handoffs/2026-12-02/color-participation/REVIEW-2026-12-03.md"],
+  "code": ["scalar/shear_color_participation.py", "scalar/shear_color_participation.cpp", "scalar/shear_color_samples.py", "scalar/shear_color_fields.py", "scalar/shear_color_cutoff.py", "math_tools/handoffs/2026-12-02/color-participation/ColorParticipation.lean", "math_tools/handoffs/2026-12-02/color-participation/design.json", "math_tools/handoffs/2026-12-02/color-participation/exact.json", "math_tools/handoffs/2026-12-02/color-participation/archive.json", "math_tools/handoffs/2026-12-02/color-participation/fixture.json", "math_tools/handoffs/2026-12-02/color-participation/cutoff.json", "math_tools/handoffs/2026-12-02/color-participation/color-frames.npz", "math_tools/handoffs/2026-12-02/color-participation/samples.json"],
+  "refs": ["wilson", "multilevel", "iterated-jackknives-color"]
+}

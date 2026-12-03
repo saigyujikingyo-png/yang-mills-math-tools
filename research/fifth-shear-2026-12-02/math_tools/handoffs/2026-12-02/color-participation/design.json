@@ -1,0 +1,18 @@
+{
+  "beta": 2.299188,
+  "spatial_sides": [4, 6],
+  "period": 288,
+  "chains_per_box": 12,
+  "frames": 64,
+  "warmup": 320,
+  "stride": 5,
+  "seed": 813492176503,
+  "seed_formula": "seed + 1000000007*L + 1000003*chain",
+  "initialization": "even identity, odd independent Haar",
+  "source": "The same x-minus-y spatially averaged shear bond difference F as in shear_seam_signed. Positive read j=1+4n, reflected read -F[-j-2]. Same bare beta and h=4a for both boxes.",
+  "j": [1, 5, 9],
+  "color": "central z links grouped by (x+y) modulo 2. Average the two separate color trials with equal weight.",
+  "scores": "Joint divergence scores with trial multipliers 1, (d[-z]*y[-z]+d[+z]*y[+z])/2, y[-z]*y[+z], y=(u dot (Sx-Sy))/4, d=(|Sx|^2-|Sy|^2)/4.",
+  "report": "Explore a joint two-sided rectangular Student working event over 18 means per volume in both volumes (72 one-sided endpoints total, tail .05/72). Count chains only. Report norm, all signed response intervals, best individual and a simultaneous-rectangle lower bound for joint trials. A zero working lower endpoint is admissible. Separately account for any conditional thermal-to-vacuum comparison. This is an exploration at a single bare coupling.",
+  "analytic_checks": "Independent rational finite product check, explicit high-degree obstruction, zero-dilution additive test, covariance Gram, independent array implementation on one field."
+}
