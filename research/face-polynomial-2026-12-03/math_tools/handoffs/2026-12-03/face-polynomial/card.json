@@ -1,0 +1,46 @@
+{
+  "title": "两列 Wilson 截面事件、全 Haar 压缩和有限步单片正号",
+  "kind": "反射恒等式、相对截断和有限格原作用下界",
+  "assumes": "同一真空扇区与物理格族，两对径片和全源反射分母。共同谱底依赖稠密源、旋转协变和逐相支撑。有限步原场界适用于四维 SU(2) 各向同性 β≥2、相容偶盒。",
+  "gives": "双列最优读数介于 (1−c₂)/2 和 √(1−c₁²)。每边次数 O(β+log M) 的原环试验给相对误差可消失的有限行。裸磁面差在每个固定 n 的单片带参照事件严格为正。",
+  "next_step": "在同一物理源上为随时距增长的矩阵多项式或单缝双插入给出相对总反射量的共同正差。",
+  "skeptic": [
+    "全 Haar 低阶空间要保留两列交叉项。",
+    "物理时距固定时 n 随细化增长。热圆反射分母很小时不作样本除法。"
+  ],
+  "falsifiers": [
+    "平移使实均值翻号时，所有平方矩阵试验可为零。",
+    "分离矩和固定减时迹比不足以从两片移到单片。"
+  ],
+  "reproduce": [
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-03/face-polynomial/check.py --full --lean",
+    "python3 -B math_tools/handoffs/2026-12-03/face-polynomial/control.py --cut 384 2.299188 1/1000000"
+  ],
+  "open": "仍缺真实物理源随细化、扩盒和无界时距的统一下端。",
+  "refs": [
+    "wilson",
+    "multilevel"
+  ],
+  "notes": [
+    "math_tools/handoffs/2026-12-03/face-polynomial/README.md",
+    "math_tools/handoffs/2026-12-03/face-polynomial/PAIR.md",
+    "math_tools/handoffs/2026-12-03/face-polynomial/LAGS.md",
+    "math_tools/handoffs/2026-12-03/face-polynomial/BAND.md",
+    "math_tools/handoffs/2026-12-03/face-polynomial/WILSON.md",
+    "math_tools/handoffs/2026-12-03/face-polynomial/SEAM.md",
+    "math_tools/handoffs/2026-12-03/corner-team/seed12-explore.md",
+    "math_tools/handoffs/2026-12-03/corner-team/seed12-proof.md",
+    "math_tools/handoffs/2026-12-03/corner-team/seed12-sources.md"
+  ],
+  "code": [
+    "math_tools/handoffs/2026-12-03/face-polynomial/control.py",
+    "math_tools/handoffs/2026-12-03/face-polynomial/sample.py",
+    "math_tools/handoffs/2026-12-03/face-polynomial/check.py",
+    "math_tools/handoffs/2026-12-03/face-polynomial/FacePolynomial.lean",
+    "math_tools/handoffs/2026-12-03/face-polynomial/report.json",
+    "math_tools/handoffs/2026-12-03/face-polynomial/sample.json",
+    "math_tools/handoffs/2026-12-03/corner-team/seed12-proof.py",
+    "math_tools/handoffs/2026-12-03/corner-team/seed12-explore.py",
+    "math_tools/handoffs/2026-12-03/corner-team/seed12-sources.py"
+  ]
+}
