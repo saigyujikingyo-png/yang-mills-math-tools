@@ -1,0 +1,38 @@
+{
+  "title": "四钉勘误的合并上界与弯六边转动",
+  "kind": "有限 Wilson 推导、全耦合有理包围和旧档逐路径核对",
+  "assumes": "各向同性 SU(2)，β≥2，偶周期至少四。真空配方先在固定空间取时间极限。",
+  "gives": "x、y、z 有符号和为 2、−2、0 再除以根体积。原建议径向试词给 ℛ/299，调参给 ℛ/298，完整物理半步给 ℛ/263。六层 W₁−W₃ 两档下端约 2.5220 和 2.2700 乘 10⁻⁶。",
+  "next_step": "保留同源两时距的有符号响应，分开核查物理平滑、空间扩盒与晚阶极限。",
+  "skeptic": [
+    "未修正多仿射不适用全 β 常数。",
+    "弯六边跨起点的双边项只用范数。高斯试词的同点成本不可换为跨片费。"
+  ],
+  "falsifiers": [
+    "β=32 的原一阶噪声乘 β² 至少 3721/16。",
+    "同一无隙谱的逆矩可有限，不能由相对两步损失定隙。"
+  ],
+  "reproduce": [
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-03/loop-score/check.py --lean"
+  ],
+  "open": "缺指定物理源在无界传播阶、细化和扩盒中的共同正响应。",
+  "notes": [
+    "scalar/shear_loop_score.md",
+    "math_tools/handoffs/2026-12-03/loop-score/README.md",
+    "math_tools/handoffs/2026-12-03/inverse-colour/ERRATUM.md"
+  ],
+  "code": [
+    "math_tools/handoffs/2026-12-03/loop-score/bounds.py",
+    "math_tools/handoffs/2026-12-03/loop-score/bounds.json",
+    "math_tools/handoffs/2026-12-03/loop-score/geometry.py",
+    "math_tools/handoffs/2026-12-03/loop-score/geometry.json",
+    "math_tools/handoffs/2026-12-03/loop-score/frames.py",
+    "math_tools/handoffs/2026-12-03/loop-score/frames.json",
+    "math_tools/handoffs/2026-12-03/loop-score/LoopScore.lean",
+    "math_tools/handoffs/2026-12-03/loop-score/check.py"
+  ],
+  "refs": [
+    "wilson",
+    "multilevel"
+  ]
+}

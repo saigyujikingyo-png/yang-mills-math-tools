@@ -1,0 +1,41 @@
+{
+  "refs": [
+    "wilson",
+    "multilevel"
+  ],
+  "title": "普通 Wilson 反射奇剪切、带荷双边下端与两条对角缝",
+  "kind": "原作用解析估计、严格区间、条件预测及有限圆旧场诊断",
+  "assumes": "普通各向同性四维 SU(2) 半迹，β≥2，偶周期各至少四，x 与 y 等长时作交换。保留时间链接积分、径向修正和同边二阶。真空先固定空间，物理归一 h=4da，f=P^d z。",
+  "gives": "两边电卷积在压缩前下控原量 (I₂/I₁)² 倍。对向两张面用四边得分及条件二矩，径向两把和完整积分依次给 ℛ/288、ℛ/287、ℛ/247。χπ<30.292。普通环面 χ₀−χπ 是两条对角缝的半周期奇偶预测平方之差的两倍和。",
+  "next_step": "对真实两缝同一起点分两臂读条件上端，另用两缝见证扣除偶预测。若相应有符号和是 o(d²)，则 ℛ≤18χ₂d/(e²d²) 使这族裸面准入量消失。要靠这一族付费须独立找到物理晚阶 ℛ 正下端。",
+  "skeptic": [
+    "正序保留整个坐标和后再作规范压缩。未投影真空和热圆两端分支不混用，三份界择一。",
+    "远缝沿两轴各平移 L/2，普通闭合的边缘是 H(a,b)H(a,Sb)/Z。两种预测平方不可分别改用 H²。",
+    "交替读数与零动量不同。旧 8 链未消交叉有明显漂移，没有联合置信承诺。"
+  ],
+  "falsifiers": [
+    "β=2，n=m=1，反转一根虚部的符号使最小特征值约 −.09586。",
+    "严格正闭链保留反射奇性及条件独立，两种闭合的空间修正可异号。只读一条缝的见证与目标奇预测正交。"
+  ],
+  "open": "普通 Wilson 真缝联合预测在空间和细化时的增长率未知。没有同一重整化源晚阶正号或质量下界。",
+  "reproduce": [
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-03/odd-seam/check.py --lean",
+    "python3 -B math_tools/handoffs/2026-12-03/odd-seam/opposite.py",
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-03/odd-seam/fields.py"
+  ],
+  "notes": [
+    "math_tools/handoffs/2026-12-03/odd-seam/README.md",
+    "math_tools/handoffs/2026-12-03/odd-seam/PINS.md",
+    "math_tools/handoffs/2026-12-03/odd-seam/OPPOSITE.md",
+    "math_tools/handoffs/2026-12-03/odd-seam/SEAM.md"
+  ],
+  "code": [
+    "math_tools/handoffs/2026-12-03/odd-seam/check.py",
+    "math_tools/handoffs/2026-12-03/odd-seam/spin.py",
+    "math_tools/handoffs/2026-12-03/odd-seam/bounds.py",
+    "math_tools/handoffs/2026-12-03/odd-seam/opposite.py",
+    "math_tools/handoffs/2026-12-03/odd-seam/fields.py",
+    "math_tools/handoffs/2026-12-03/odd-seam/seam.py",
+    "math_tools/handoffs/2026-12-03/odd-seam/OddSeam.lean"
+  ]
+}

@@ -1782,6 +1782,80 @@
         "math_tools/handoffs/2026-12-03/slow-source/magnetic.py",
         "math_tools/handoffs/2026-12-03/slow-source/Slow.lean"
       ]
+    },
+    "wilson-odd-seam": {
+      "refs": [
+        "wilson",
+        "multilevel"
+      ],
+      "title": "普通 Wilson 反射奇剪切、带荷双边下端与两条对角缝",
+      "kind": "原作用解析估计、严格区间、条件预测及有限圆旧场诊断",
+      "assumes": "普通各向同性四维 SU(2) 半迹，β≥2，偶周期各至少四，x 与 y 等长时作交换。保留时间链接积分、径向修正和同边二阶。真空先固定空间，物理归一 h=4da，f=P^d z。",
+      "gives": "两边电卷积在压缩前下控原量 (I₂/I₁)² 倍。对向两张面用四边得分及条件二矩，径向两把和完整积分依次给 ℛ/288、ℛ/287、ℛ/247。χπ<30.292。普通环面 χ₀−χπ 是两条对角缝的半周期奇偶预测平方之差的两倍和。",
+      "next_step": "对真实两缝同一起点分两臂读条件上端，另用两缝见证扣除偶预测。若相应有符号和是 o(d²)，则 ℛ≤18χ₂d/(e²d²) 使这族裸面准入量消失。要靠这一族付费须独立找到物理晚阶 ℛ 正下端。",
+      "skeptic": [
+        "正序保留整个坐标和后再作规范压缩。未投影真空和热圆两端分支不混用，三份界择一。",
+        "远缝沿两轴各平移 L/2，普通闭合的边缘是 H(a,b)H(a,Sb)/Z。两种预测平方不可分别改用 H²。",
+        "交替读数与零动量不同。旧 8 链未消交叉有明显漂移，没有联合置信承诺。"
+      ],
+      "falsifiers": [
+        "β=2，n=m=1，反转一根虚部的符号使最小特征值约 −.09586。",
+        "严格正闭链保留反射奇性及条件独立，两种闭合的空间修正可异号。只读一条缝的见证与目标奇预测正交。"
+      ],
+      "open": "普通 Wilson 真缝联合预测在空间和细化时的增长率未知。没有同一重整化源晚阶正号或质量下界。",
+      "reproduce": [
+        "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-03/odd-seam/check.py --lean",
+        "python3 -B math_tools/handoffs/2026-12-03/odd-seam/opposite.py",
+        "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-03/odd-seam/fields.py"
+      ],
+      "notes": [
+        "math_tools/handoffs/2026-12-03/odd-seam/README.md",
+        "math_tools/handoffs/2026-12-03/odd-seam/PINS.md",
+        "math_tools/handoffs/2026-12-03/odd-seam/OPPOSITE.md",
+        "math_tools/handoffs/2026-12-03/odd-seam/SEAM.md"
+      ],
+      "code": [
+        "math_tools/handoffs/2026-12-03/odd-seam/check.py",
+        "math_tools/handoffs/2026-12-03/odd-seam/spin.py",
+        "math_tools/handoffs/2026-12-03/odd-seam/bounds.py",
+        "math_tools/handoffs/2026-12-03/odd-seam/opposite.py",
+        "math_tools/handoffs/2026-12-03/odd-seam/fields.py",
+        "math_tools/handoffs/2026-12-03/odd-seam/seam.py",
+        "math_tools/handoffs/2026-12-03/odd-seam/OddSeam.lean"
+      ]
+    },
+    "wilson-weighted-curl": {
+      "refs": [
+        "wilson",
+        "multilevel"
+      ],
+      "title": "轴向反射奇旋度的倒数逼近与有限补弧",
+      "kind": "有理空间行、标量最佳逼近、有限圆反例和无质量应力对照",
+      "assumes": "同一物理非对角应力旋度，固定 h、空间步 2h，轴向奇与正转移，−Cₙ(k) 的矩表示总变差≤K。有限圆保留补弧。传到全谱另需相同的真空提取、Ward 荷和截面校准。",
+      "gives": "无限线二阶以上用 1225Tₘ−420Tₘ₋₁+36Tₘ₋₂ 重排同一列，截断误差低于原来 73.1%，绝对系数和的预算增加不足 .086。六单元空间圆二阶用 −26/27、1/2，截断上端 2K/27。",
+      "next_step": "固定 n 先匹配物理行，按同一相控制输入误差。原 odd-curl 假设下沿无界子列 Aₙ≤5⁻ⁿH₁ 或 Aₙ≥4⁻ⁿHₙ 可接相应正隙判据。",
+      "skeptic": [
+        "无限线的逼近对象包含 1/(1+x)。周期两号的补弧另算。六单元指空间单元数。",
+        "左右位移各保留一个配对，原始区间须同时有效。裸方环旋度只检验实现。"
+      ],
+      "falsifiers": [
+        "十单元圆 m=4、x=3/4，直接套无限线保证会低估逾 1.92 倍。",
+        "四维无质量应力点对照在第 2–144 阶两行同时过线，第 145 阶相对行失败，第 773 阶绝对行失败。"
+      ],
+      "open": "指定各向同性 Wilson 相上无界子列符号及其同源配对误差尚未证明。",
+      "reproduce": [
+        "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-03/odd-seam/check.py --lean",
+        "python3 -B math_tools/handoffs/2026-12-03/odd-seam/window.py 2"
+      ],
+      "notes": [
+        "math_tools/handoffs/2026-12-03/odd-seam/README.md",
+        "math_tools/handoffs/2026-12-03/odd-seam/WINDOW.md"
+      ],
+      "code": [
+        "math_tools/handoffs/2026-12-03/odd-seam/check.py",
+        "math_tools/handoffs/2026-12-03/odd-seam/window.py",
+        "math_tools/handoffs/2026-12-03/odd-seam/OddSeam.lean"
+      ]
     }
   },
   "routes": {
