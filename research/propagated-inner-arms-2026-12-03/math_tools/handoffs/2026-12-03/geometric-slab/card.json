@@ -1,0 +1,32 @@
+{
+  "title": "定向整片桥的几何时间权",
+  "kind": "弱磁各向异性原作用的解析下界与独立训练档诊断",
+  "assumes": "同一局部普通迹剪切差，βt=24d，m=4d，正整数 d，空间格距固定，立方周期至少四。",
+  "gives": "基态单边曲率代价下确界 2√(βs(βt+βs))。原 σ≤10⁻⁸ 下端 .29006。八边 σ≤3.6×10⁻⁷ 得 .25122，共边七边 σ≤4.8×10⁻⁷ 得 .25049。",
+  "next_step": "在原两臂同一控制中核对时间力与磁力的联合余项，独立重测训练档定位的第三词对角项。",
+  "skeptic": [
+    "几何权只用于基态曲率。实际定向扫仍按原位置等权平均。",
+    "7 边改进要求实际共享边。",
+    "翻号敏感性未证明整链联合对称。"
+  ],
+  "falsifiers": [
+    "各向同性时曲率上端随耦合增大，当前弱磁比较失效。",
+    "四格盒逐一删链后原第三词偏差仍超过三个标准误。"
+  ],
+  "reproduce": [
+    "OPENBLAS_NUM_THREADS=1 python3 -B -m scalar.shear_geometric_slab"
+  ],
+  "open": "各向同性的传播态、指定真空和扩盒去截止的统一估计。",
+  "notes": [
+    "scalar/shear_geometric_slab.md",
+    "math_tools/handoffs/2026-12-03/geometric-slab/README.md"
+  ],
+  "code": [
+    "scalar/shear_geometric_slab.py",
+    "math_tools/handoffs/2026-12-03/geometric-slab/report.json"
+  ],
+  "refs": [
+    "wilson",
+    "multilevel"
+  ]
+}
