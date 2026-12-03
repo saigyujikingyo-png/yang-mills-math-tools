@@ -1,0 +1,10 @@
+{
+  "question": "Original infinitely long x-even columns, physical h=4a, separately at sides 4 and 6. Test the genuine integer-propagated remainder for J=(M+R)/64 and the same z2 source.",
+  "parent": "f91af355842c94eec07e84aeda52b12cea201a1b",
+  "seed": 37415296139171, "chains": 48, "frames": 96, "warmup": 320, "stride": 5, "time_period": 288, "beta": 2.299188,
+  "score_rulers": [[1,0,0],[0,1,0],[0,0,1],[1,1,0],[1,-1,0]],
+  "endpoint_rulers": [[1,0],[0,1],[1,1],[1,-1]],
+  "wave_fields": ["PM","PR","P4M","P4R","r0=P4v-J","r1=P8v-P4J","P9v","P5v-Pv"],
+  "estimator": "Use the signed true original arms, all time origins, fixed x-even in the original orientation. No finite pinned waves in the score response. The two nonzero time diagonals of the column-score covariance determine the infinite-length ruler cost. Relative target keeps N=||z2||^2. The physical endpoint predictor reads both slices at +/-4a. The parent W15/16/19/20 are inputs only.",
+  "confidence": "Each box gets .035 chainwise Student Bonferroni risk with a maximum of 220 ratios' component rows, plus .015 own purity for just this batch of local rows. u,N and old analytic bounds are charged separately. No mixing of outer chains or statistics with either former batch."
+}

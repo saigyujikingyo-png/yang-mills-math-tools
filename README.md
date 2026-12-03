@@ -424,3 +424,5 @@ The research host checks for changes every minute while its monitor is running. 
 [原 Wilson 整组重抽、裸磁剪切扩盒下界与长距余项](research/math_tools/handoffs/2026-12-02/midpoint-gap-tools/README.md) · [离线复算包](research/math_tools/handoffs/2026-12-02/midpoint-gap-tools.zip)
 
 [微步投影的首阶重复、两端平均误差和截断预算](research/math_tools/handoffs/2026-12-03/microstep-review/README.md) · [可复算资料](research/math_tools/handoffs/2026-12-03/microstep-review.zip)
+
+[同源剪切的整列物理归一、两盒原场返回与逐链复算](research/z2-column-wall-2026-12-03/README.md)

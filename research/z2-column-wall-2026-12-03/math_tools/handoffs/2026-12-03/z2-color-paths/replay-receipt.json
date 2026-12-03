@@ -1,0 +1,14 @@
+{
+  "study_date_london": "2026-12-03",
+  "compiler": "g++ (Ubuntu 13.3.0-6ubuntu2~24.04.1) 13.3.0, x86_64",
+  "flags": ["-std=c++17", "-O3", "-ffp-contract=off", "-fno-tree-vectorize"],
+  "numeric_environment": {"numpy": "1.26.4", "scipy": "1.11.4"},
+  "command": "OPENBLAS_NUM_THREADS=1 python3 -B check.py replay --all --workers 12",
+  "chains_rebuilt": 200, "frames_compared": 16640, "differing_archived_values": 0,
+  "tangent_fixture_maximum_error": 6.01740879347e-14,
+  "temporal_score_reflection_maximum_error": 0,
+  "wave_reflection_maximum_error": 6.66133814775e-16,
+  "generation": "New temporary executables and initial Wilson fields for every seed; all archived double values compared elementwise.",
+  "withdrawn_development_confirmation": "9106755eac725636a50192cbc7df7d2dd74c4e8880e924daf891997c028a136c",
+  "retained_confirmation": "8e742267693728248afff24fed86afd823ff981e5a0cfa44578570654a278476"
+}

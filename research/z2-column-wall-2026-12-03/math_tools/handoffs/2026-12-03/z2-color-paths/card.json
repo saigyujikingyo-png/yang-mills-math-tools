@@ -1,0 +1,14 @@
+{
+  "title": "固定同一 z2 的整色、整列和物理桥验收",
+  "kind": "原 Wilson 两盒工作上下端、原链接积分分部、无限列尺规成本与有理反例",
+  "assumes": "同一时间真空，零动量键心一次差；h=4da，生产试验 d=1，Pz2 的分母为 ||z2||²。各盒分别使用原纯度、分母和新的整链工作事件。",
+  "gives": "从真空正反臂估计实际传播后 M,R 的真整色 Gram。在真实时间列，任意长度的标量得分成本下确界为 sqrt(g²-4c²)，只需相邻与同刻成本。两盒固定 r0=Tv-J 的列方差为正；r1 和 Pz2 的直接下端仍容许零。",
+  "next_step": "用不同的、经验证的中央空间试词提高同一 r1 和 Pz2 的真列响应，或降低同一完整厚桥的实测预测误差。新归一在 d=1 的普适比例上端为两档 .365102188100 和 .300052474750。",
+  "skeptic": ["单片 x 色、整条同 x 色、四分之一列和全片厚桥各有自己的条件信息。旧 h=a 的试词成本不可转入 h=4a。", "独立内路径测有限程序均值的乘积，真误差另用正反原臂。已弃用本机原生优化下未通过切向导数核验的档案。"],
+  "falsifiers": ["两种乘积链保持同源谱和两个真尺规方差，但同一目标的整色份额是 0 与 .5014661。增词仍要覆盖实际源的遗漏量。", "线性波与乘积波可有相同整色方差并分别给 I2=0 与 1。尺度归一的上端低于事前阈值才淘汰该常数。"],
+  "reproduce": ["OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-03/z2-color-paths/check.py verify", "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-03/z2-color-paths/check.py replay --all --workers 8"],
+  "open": "原 x 墙在 r1、Pz2 上的可分辨信号，固定物理 h 的各向同性细化、扩盒、逐相真空和无界阶一致性。",
+  "notes": ["math_tools/handoffs/2026-12-03/z2-color-paths/README.md","math_tools/handoffs/2026-12-03/z2-color-paths/PROOF.md"],
+  "code": ["math_tools/handoffs/2026-12-03/z2-color-paths/check.py","math_tools/handoffs/2026-12-03/z2-color-paths/physical.py","math_tools/handoffs/2026-12-03/z2-color-paths/wall.py","math_tools/handoffs/2026-12-03/z2-color-paths/observe.cpp","math_tools/handoffs/2026-12-03/z2-color-paths/confirm.cpp","math_tools/handoffs/2026-12-03/z2-color-paths/wall.cpp"],
+  "refs": ["wilson","multilevel"]
+}
