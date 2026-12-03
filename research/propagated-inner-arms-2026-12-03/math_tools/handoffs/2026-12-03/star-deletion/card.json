@@ -1,0 +1,39 @@
+{
+  "title": "原 Wilson 六面星删点与有符号反射配对",
+  "kind": "有限热圆严格界及指定格族的条件指数比较",
+  "assumes": "原各向同性 SU(2)，固定物理支撑远离两个切口，中心最大范数距离至少四格。先细化再扩盒，再增长时距。",
+  "gives": "每颗降耦合星至多付固定乘性成本 D。k=o(t) 保留原源指数。两档裸磁剪切的一步偶次保留下端为 .248231468 和 .316405305。",
+  "next_step": "用允许删去的稀疏切口控制原源在剩余相互作用中的长距配对。",
+  "skeptic": [
+    "未归一化次数权和实际改作用配对分别计算。",
+    "上游场词收敛、相连续与稠密性是指定真空应用所需的输入。"
+  ],
+  "falsifiers": [
+    "纯电贴切口基本面原配对严格正，删除相交星后为零。",
+    "整张电层同时删除不满足稀疏量词。"
+  ],
+  "reproduce": [
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-03/star-deletion/check.py --lean"
+  ],
+  "open": "仍要证明切后作用对稠密词有同一正指数。",
+  "notes": [
+    "scalar/shear_star_deletion.md",
+    "math_tools/handoffs/2026-12-03/star-deletion/README.md",
+    "math_tools/handoffs/2026-12-03/star-deletion/SOURCE.md",
+    "math_tools/handoffs/2026-12-03/star-deletion/THERMAL.md"
+  ],
+  "code": [
+    "math_tools/handoffs/2026-12-03/star-deletion/check.py",
+    "math_tools/handoffs/2026-12-03/star-deletion/thermal.py",
+    "math_tools/handoffs/2026-12-03/star-deletion/geometry.py",
+    "math_tools/handoffs/2026-12-03/star-deletion/read.py",
+    "math_tools/handoffs/2026-12-03/star-deletion/Deletion.lean",
+    "math_tools/handoffs/2026-12-03/star-deletion/thermal.json",
+    "math_tools/handoffs/2026-12-03/star-deletion/geometry.json",
+    "math_tools/handoffs/2026-12-03/star-deletion/read.json"
+  ],
+  "refs": [
+    "wilson",
+    "multilevel"
+  ]
+}
