@@ -1,0 +1,91 @@
+{
+  "quadrature_tests": 42,
+  "exact_saturations": 90,
+  "spectrum_for_examples": "1/4 at 1/20, 1/2 at 1/2, 1/4 at 9/10",
+  "examples": [
+    {
+      "d": "1",
+      "three_atoms": {
+        "time_lower": 0.353125,
+        "time_upper": 0.353125,
+        "old_four": 0.353125,
+        "two_d_D_upper": 0.31875,
+        "two_step_budget_lower": 0.31875,
+        "loss": 0.671875
+      },
+      "m_4_over_5_threshold_ceiling": 0.1
+    },
+    {
+      "d": "2",
+      "three_atoms": {
+        "time_lower": 0.28605284881501225,
+        "time_upper": 0.3019123072371541,
+        "old_four": 0.2458359375,
+        "two_d_D_upper": 0.38582215118498775,
+        "two_step_budget_lower": 0.3699626927628459,
+        "loss": 0.671875
+      },
+      "m_4_over_5_threshold_ceiling": 0.13333333333333333
+    },
+    {
+      "d": "3",
+      "three_atoms": {
+        "time_lower": 0.25583520625856204,
+        "time_upper": 0.2823231598550271,
+        "old_four": 0.19981018518518517,
+        "two_d_D_upper": 0.41603979374143796,
+        "two_step_budget_lower": 0.3895518401449729,
+        "loss": 0.671875
+      },
+      "m_4_over_5_threshold_ceiling": 0.14801579002102536
+    },
+    {
+      "d": "4",
+      "three_atoms": {
+        "time_lower": 0.23874071262611393,
+        "time_upper": 0.2719975421015213,
+        "old_four": 0.174873046875,
+        "two_d_D_upper": 0.43313428737388604,
+        "two_step_budget_lower": 0.3998774578984787,
+        "loss": 0.671875
+      },
+      "m_4_over_5_threshold_ceiling": 0.15620971670050798
+    },
+    {
+      "d": "8",
+      "three_atoms": {
+        "time_lower": 0.2101888458429661,
+        "time_upper": 0.2558042104455219,
+        "old_four": 0.13506201171875,
+        "two_d_D_upper": 0.4616861541570339,
+        "two_step_budget_lower": 0.4160707895544781,
+        "loss": 0.671875
+      },
+      "m_4_over_5_threshold_ceiling": 0.16971049039603783
+    },
+    {
+      "d": "32",
+      "three_atoms": {
+        "time_lower": 0.18616343067701535,
+        "time_upper": 0.24307640533848118,
+        "old_four": 0.10330953979492187,
+        "two_d_D_upper": 0.48571156932298465,
+        "two_step_budget_lower": 0.4287985946615188,
+        "loss": 0.671875
+      },
+      "m_4_over_5_threshold_ceiling": 0.1808926690194191
+    },
+    {
+      "d": "limit",
+      "three_atoms": {
+        "time_lower": 0.1776008596110817,
+        "time_upper": 0.2387182356983205,
+        "old_four": 0.09236458333333333,
+        "two_d_D_upper": 0.49427414038891826,
+        "two_step_budget_lower": 0.4331567643016795,
+        "loss": 0.671875
+      },
+      "m_4_over_5_threshold_ceiling": 0.18483924814931874
+    }
+  ]
+}

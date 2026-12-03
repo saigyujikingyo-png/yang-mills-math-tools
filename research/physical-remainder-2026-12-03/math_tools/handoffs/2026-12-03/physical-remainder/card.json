@@ -1,0 +1,59 @@
+{
+  "title": "同一剪切波的场刷新、双端重抽与四时距界",
+  "kind": "Wilson 两盒独立得分检验、有限时间列的上下界、同一物理步的正谱矩约束",
+  "assumes": "同一真空与中央剪切波函数，原 Wilson 的无共面整列和给定墙后的独立坐标。实测 β=2.299188，4³、6³ 各 288 层，h=4a。双端界另覆盖 β=2.510363。",
+  "gives": "各盒 36×64 新样本的 D(Pv) 工作下端 1.22218e−6、1.50698e−6，D(Pz₂) 的得分下端均为零。各四步双端测量可夹住完整 D，上测量的固定概率为 .837 和 .961。四个精确时距给时间余项的标量锐界。",
+  "next_step": "同一真空条件下独立重抽前后四步，优先测 D(P³v) 及与 Pz₂ 的交叉，联合核算 I−P² 夹角。带噪波函数差用独立叉积。",
+  "skeptic": [
+    "普通整墙与 D 都占用两步损失。时间余项可与 D 相加，不能重复添加普通墙。",
+    "每盒名义 95% 事件分别依赖旧梯纯度和整链 Student 近似。六层旧梯有漂移，近期两盒没有重抽旧梯。",
+    "四步上下测量尚未实做。上测量仅给 D 的上端，得分未检出不能排除完整方差。"
+  ],
+  "falsifiers": [
+    "162 态两个墙选择匹配同一真空、源、得分和 17 列，却让实际 2D(Pz₂)/N 位于四分之一两侧。对照仅涉及指定信息。",
+    "按同盒旧梯谱端，4³ 的 d≥7、6³ 的 d≥4，完整场刷新单项也不足四分之一。时间余项与固定物理尺度另论。"
+  ],
+  "reproduce": [
+    "python3 -B -m scalar.shear_physical_refresh fixture",
+    "python3 -B -m scalar.shear_physical_refresh report",
+    "python3 -B -m scalar.shear_refresh_audit",
+    "python3 -B -m scalar.shear_refresh_blind",
+    "python3 -B -m scalar.shear_remainder_envelope",
+    "python3 -B -m scalar.shear_mask_tube",
+    "python3 -B -m scalar.shear_time_remainder",
+    "python3 -B -m scalar.shear_two_arm_retention",
+    "python3 -B math_tools/handoffs/2026-12-03/masked-r0-response/pin_bounds.py certify",
+    "lean -DwarningAsError=true math_tools/handoffs/2026-12-03/physical-remainder/Physical.lean",
+    "python3 -B -m scalar.shear_physical_refresh replay --jobs 8"
+  ],
+  "open": "真实各向同性的晚阶场参与度，固定物理步跨格与扩盒的一致下界，原剪切态以外的谱覆盖。",
+  "notes": [
+    "math_tools/handoffs/2026-12-03/physical-remainder/README.md",
+    "math_tools/handoffs/2026-12-03/physical-remainder/TUBE.md",
+    "math_tools/handoffs/2026-12-03/physical-remainder/MOMENTS.md"
+  ],
+  "code": [
+    "scalar/shear_physical_refresh.cpp",
+    "scalar/shear_physical_refresh.py",
+    "scalar/shear_physical_refresh_fixture.py",
+    "scalar/shear_refresh_audit.py",
+    "scalar/shear_refresh_blind.py",
+    "scalar/shear_remainder_envelope.py",
+    "scalar/shear_mask_tube.py",
+    "math_tools/handoffs/2026-12-03/physical-remainder/Physical.lean",
+    "math_tools/handoffs/2026-12-03/physical-remainder/audit.json",
+    "math_tools/handoffs/2026-12-03/physical-remainder/blind.json",
+    "math_tools/handoffs/2026-12-03/physical-remainder/design.json",
+    "math_tools/handoffs/2026-12-03/physical-remainder/envelope.json",
+    "math_tools/handoffs/2026-12-03/physical-remainder/freeze.json",
+    "math_tools/handoffs/2026-12-03/physical-remainder/physical.npz",
+    "math_tools/handoffs/2026-12-03/physical-remainder/pins.json",
+    "math_tools/handoffs/2026-12-03/physical-remainder/replay.json",
+    "math_tools/handoffs/2026-12-03/physical-remainder/results.json",
+    "math_tools/handoffs/2026-12-03/physical-remainder/tube.json"
+  ],
+  "refs": [
+    "wilson",
+    "multilevel"
+  ]
+}
