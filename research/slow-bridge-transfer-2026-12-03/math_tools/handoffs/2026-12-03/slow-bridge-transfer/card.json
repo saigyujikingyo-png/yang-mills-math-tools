@@ -1,0 +1,37 @@
+{
+  "title": "完整物理桥的五时距余项和跨格距的遗漏方向检验",
+  "kind": "真空正转移算子恒等式、相邻尺度条件归约、有限盒纯度复算与有理反例",
+  "assumes": "同一物理 h=4da，T=P^(4d)，正可逆真空截面律。两张完整端片给定。粗细空间词按各自等时真空 Gram 正交归一。数值另依赖 SU(2) 中心中性剪切双重态、名义温标、原梯平衡及整梯误差工作模型。",
+  "gives": "目标 T≤3I/4 下，五时距 0,h,5h,10h,15h 读出时间项，给原半宽 h/4 或长半宽 5h/4 的完整条件桥保留至多 781/34560。粗格锚点、A_f−3A_c/4≤7I/80、传播泄漏 K≤I/640 和全部遗漏方向 L_f≥17I/64 足以同阈值推到下一格。按此分解只有均值在 (24599/34560,47/64] 的遗漏方向可能需要补桥，仍须排除更慢方向。原中性双圆 32 梯在名义同体积的两个格距通过条件检查，细格已由本身的纯度工作上端控制。",
+  "next_step": "在同一物理尺度的后一格，用预定空间词的 0,h,2h 反射配对检验联合矩阵行。分别证明遗漏方向的粗上端和窄区间的完整桥下端，或直接上控该正交补的压缩转移。逐级验证相同阈值，扩盒另验。",
+  "skeptic": [
+    "先区分完整双端与部分端点、真空与热圆。两种桥只能择一，中心传播值另需两套条件独立臂。只在不变空间上使用时间项与原阈值的等价。",
+    "压缩基底的 Gram、泄漏平方和未保留空间必须一致。给定遗漏方向精确平均值即可直接检查真实损失，时间项和桥用于分别控制两种来源。",
+    "两格同名义尺度的中性纯度和同耦合两盒的普通纯度分列。细格冷热差约 2.10 个标准误。两点通过不提供未知细格的预测。"
+  ],
+  "falsifiers": [
+    "两个 Gaussian OU 模旋转到斜基底，时间下端 .2648700958 加完整桥 .0007549042 恰达 17/64。单独增加泄漏平方 1/10000 使目标失效。",
+    "独立符号过程保留原方向的全部时间矩和 K=0，遗漏方向可有 T=(15/16)^4>3/4。逐级添加可令谱隙趋零。"
+  ],
+  "reproduce": [
+    "python3 -B math_tools/handoffs/2026-12-03/slow-bridge-transfer/check.py verify",
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-03/slow-bridge-transfer/check.py full --lean",
+    "python3 -B math_tools/handoffs/2026-12-03/slow-bridge-transfer/lift.py --input math_tools/handoffs/2026-12-03/slow-bridge-transfer/example.json"
+  ],
+  "open": "未测出未知细格上的完整 Wilson 桥下端或所有遗漏方向的低能上界。无界层数、空间扩盒、指定真空和全谱覆盖仍须独立证明。",
+  "notes": [
+    "math_tools/handoffs/2026-12-03/slow-bridge-transfer/README.md",
+    "math_tools/handoffs/2026-12-03/slow-bridge-transfer/PROOF.md"
+  ],
+  "code": [
+    "math_tools/handoffs/2026-12-03/slow-bridge-transfer/transfer.py",
+    "math_tools/handoffs/2026-12-03/slow-bridge-transfer/neutral_replay.py",
+    "math_tools/handoffs/2026-12-03/slow-bridge-transfer/lift.py",
+    "math_tools/handoffs/2026-12-03/slow-bridge-transfer/SlowBridge.lean",
+    "math_tools/handoffs/2026-12-03/slow-bridge-transfer/check.py"
+  ],
+  "refs": [
+    "wilson",
+    "multilevel"
+  ]
+}

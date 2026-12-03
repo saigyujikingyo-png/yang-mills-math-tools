@@ -1,0 +1,168 @@
+{
+  "wilson": {
+    "2.299188": [
+      {
+        "steps": 1,
+        "old_lower": 0.00155818346,
+        "lower": 0.01167,
+        "upper_of_universal": 0.011676688938,
+        "bernstein_target": ".01167",
+        "leaves": 712,
+        "depth": 21
+      },
+      {
+        "steps": 2,
+        "old_lower": 0.178795206494,
+        "lower": 0.26671,
+        "upper_of_universal": 0.266718552962,
+        "bernstein_target": ".26671",
+        "leaves": 280,
+        "depth": 23
+      },
+      {
+        "steps": 3,
+        "old_lower": 0.198581165921,
+        "lower": 0.28596,
+        "upper_of_universal": 0.28597291197,
+        "bernstein_target": ".28596",
+        "leaves": 286,
+        "depth": 22
+      },
+      {
+        "steps": 4,
+        "old_lower": 0.444740188275,
+        "lower": 0.500249533864,
+        "upper_of_universal": 0.500249533865,
+        "bernstein_target": ".50024",
+        "leaves": 142,
+        "depth": 22
+      },
+      {
+        "steps": 6,
+        "old_lower": 0.652447037805,
+        "lower": 0.677489180508,
+        "upper_of_universal": 0.677489180509,
+        "bernstein_target": ".67748",
+        "leaves": 110,
+        "depth": 21
+      },
+      {
+        "steps": 8,
+        "old_lower": 0.790386230886,
+        "lower": 0.800239464842,
+        "upper_of_universal": 0.800239464844,
+        "bernstein_target": ".80023",
+        "leaves": 102,
+        "depth": 20
+      },
+      {
+        "steps": 16,
+        "old_lower": 0.975525892792,
+        "lower": 0.975673811229,
+        "upper_of_universal": 0.97567381123,
+        "bernstein_target": ".97567",
+        "leaves": 74,
+        "depth": 15
+      }
+    ],
+    "2.510363": [
+      {
+        "steps": 1,
+        "old_lower": 0.000678805799,
+        "lower": 0.00674,
+        "upper_of_universal": 0.006743590319,
+        "bernstein_target": ".00674",
+        "leaves": 992,
+        "depth": 24
+      },
+      {
+        "steps": 2,
+        "old_lower": 0.111449118232,
+        "lower": 0.19501,
+        "upper_of_universal": 0.195018649989,
+        "bernstein_target": ".19501",
+        "leaves": 260,
+        "depth": 23
+      },
+      {
+        "steps": 3,
+        "old_lower": 0.1233386496,
+        "lower": 0.20854,
+        "upper_of_universal": 0.208543768192,
+        "bernstein_target": ".20854",
+        "leaves": 300,
+        "depth": 24
+      },
+      {
+        "steps": 4,
+        "old_lower": 0.309392702634,
+        "lower": 0.385262962881,
+        "upper_of_universal": 0.385262962882,
+        "bernstein_target": ".38525",
+        "leaves": 174,
+        "depth": 22
+      },
+      {
+        "steps": 6,
+        "old_lower": 0.496149340896,
+        "lower": 0.543660934504,
+        "upper_of_universal": 0.543660934505,
+        "bernstein_target": ".54365",
+        "leaves": 128,
+        "depth": 22
+      },
+      {
+        "steps": 8,
+        "old_lower": 0.64491965324,
+        "lower": 0.670939952094,
+        "upper_of_universal": 0.670939952096,
+        "bernstein_target": ".67093",
+        "leaves": 110,
+        "depth": 21
+      },
+      {
+        "steps": 16,
+        "old_lower": 0.923940313913,
+        "lower": 0.925332043486,
+        "upper_of_universal": 0.925332043487,
+        "bernstein_target": ".92532",
+        "leaves": 84,
+        "depth": 17
+      }
+    ]
+  },
+  "wall_screen": {
+    "4": {
+      "source_upper": "803728741/1000000000",
+      "purity_lower": "583473007/1000000000",
+      "critical_purity_upper": 0.768979237518,
+      "descriptive_one_sided_p": 0.9954717820958606,
+      "wall_ratio_upper": 0.310445955687,
+      "relative_margin_upper": 0.060445955687,
+      "excluded_for_all_d_from": 6,
+      "tail_ratio_upper": 0.209523261,
+      "absolute_margin_upper": 0.000163098727,
+      "tube_only_wall_upper": 0.00348430069,
+      "smoothed_norm_upper": "0.0017430197959094592"
+    },
+    "6": {
+      "source_upper": "69884031/100000000",
+      "purity_lower": "168913489/250000000",
+      "critical_purity_upper": 0.633012432534,
+      "descriptive_one_sided_p": 0.0023453464385700938,
+      "wall_ratio_upper": 0.234705304077,
+      "relative_margin_upper": -0.015294695923,
+      "excluded_for_all_d_from": 1,
+      "tail_ratio_upper": 0.234705304077,
+      "absolute_margin_upper": -2.172382e-42,
+      "tube_only_wall_upper": 0.002820595858,
+      "smoothed_norm_upper": "0.0014110017627499125"
+    }
+  },
+  "stage265": {
+    "roots": 24,
+    "budget": 7.865096387931464e-06,
+    "combined_upper": 0.00016447287008502351,
+    "ratio": 20.911742459685254
+  }
+}
