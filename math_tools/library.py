@@ -150,7 +150,7 @@ def inventory():
     for card in catalog["cards"].values():
         files = card["notes"] + card["code"]
         for p in files:
-            if p not in hashes and (ROOT / p).is_file() and (p.startswith("math_tools/") or Path(p).suffix in {".json", ".gz"}):
+            if p not in hashes and (ROOT / p).is_file() and (p.startswith("math_tools/") or Path(p).suffix in {".json", ".gz", ".npz"}):
                 hashes[p] = digest((ROOT / p).read_bytes())
         card["changed"] = [p for p in files if hashes.get(p) != baseline.get(p) or
                            p not in hashes or p not in baseline]
