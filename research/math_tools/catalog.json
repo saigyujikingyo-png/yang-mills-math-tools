@@ -3497,6 +3497,84 @@
         "math_tools/handoffs/2026-12-03/propagated-pair/PropagatedPair.lean",
         "math_tools/handoffs/2026-12-03/propagated-pair/check.py"
       ]
+    },
+    "wilson-half-budget": {
+      "refs": [
+        "wilson",
+        "multilevel"
+      ],
+      "reproduce": [
+        "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-03/half-budget/check.py --full --lean"
+      ],
+      "title": "固定七边的时间余项和旧符号条件校正",
+      "kind": "原 Wilson 时间真空条件积分、固定表与晚阶谱率",
+      "assumes": "普通各向同性 SU(2) 时间真空，固定有限 β≥2，单点同起点面差符号 v。至少 k+1 个不同正支撑点。末列扣 k 个等步旧列，正交检验从 r=0 到 n 中任一起点开始。",
+      "gives": "旧信息为严格过去、中央七边外部及 v。剩余方差、未给 v 的剩余方差与局部两片预测平方分别取 1/(2n) 次幂，都趋于第 k+1 个正支撑点。非孤立顶端时为原谱顶。原两档特定两列加读 v 后剩余下端分别 4.8e-259、1.5e-259 乘系数平方和。",
+      "next_step": "用同一余项的 J、N、T₂ 排七边投影的阶数，按 KERNEL (2) 和 (3) 各自验收。再检查固定物理时距、Ward 源及随格距变化的相对费用。",
+      "skeptic": [
+        "n≥2 时第 1 片不读，投影内保留两张完整磁面、两张双边外场和真实十四边分母。n=1 走原 23 阶估计。",
+        "给旧符号的两档下端要求 |a|≥2e-7|b|，对外部取条件后仍平均符号。",
+        "固定表弱极限只沿同一支架和态，异模板主压缩仍可能失效。"
+      ],
+      "falsifiers": [
+        "二点谱把时间斜率改成 17/26 时 J=0，N>0。孤立顶端可以被拟合去掉。",
+        "八态隐藏符号乘未读片时，原平均误差为零而未归一带符号误差为 −96。"
+      ],
+      "open": "根极限相同允许比例衰失。未证各向同性细化下的共同正余量。",
+      "notes": [
+        "math_tools/handoffs/2026-12-03/half-budget/README.md",
+        "math_tools/handoffs/2026-12-03/half-budget/AUDIT.md",
+        "math_tools/handoffs/2026-12-03/half-budget/ROW.md",
+        "math_tools/handoffs/2026-12-03/half-budget/KERNEL.md",
+        "math_tools/handoffs/2026-12-03/half-budget/SIGN.md"
+      ],
+      "code": [
+        "math_tools/handoffs/2026-12-03/half-budget/row.py",
+        "math_tools/handoffs/2026-12-03/half-budget/row.json",
+        "math_tools/handoffs/2026-12-03/half-budget/half.py",
+        "math_tools/handoffs/2026-12-03/half-budget/half.json",
+        "math_tools/handoffs/2026-12-03/half-budget/sign.py",
+        "math_tools/handoffs/2026-12-03/half-budget/sign.json",
+        "math_tools/handoffs/2026-12-03/half-budget/kernel.py",
+        "math_tools/handoffs/2026-12-03/half-budget/kernel.json",
+        "math_tools/handoffs/2026-12-03/half-budget/HalfBudget.lean",
+        "math_tools/handoffs/2026-12-03/half-budget/check.py",
+        "math_tools/handoffs/2026-12-03/half-budget/inputs.sha256"
+      ]
+    },
+    "wilson-muntz-grid": {
+      "refs": [
+        "wilson",
+        "multilevel"
+      ],
+      "reproduce": [
+        "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-03/half-budget/check.py --full --lean"
+      ],
+      "title": "任意物理时间子表的 Müntz 余项校准",
+      "kind": "连续正谱的条件判据与有理原矩行",
+      "assumes": "指定相正能 Lorentz 协变，固定物理 h，可数稠密正权源去真空，公共系数。固定每行先做物理匹配。单行预定多项式另只需有限正谱。",
+      "gives": "任意 E⊂{0,…,L−1}，末列扣 E 的最小平方残差除以 U=∏[(L−j)/(L+j+1)]²/(2L+1)，取 1/(2L) 次幂趋于谱顶。源标签前缀允许任意慢地增大。预定有理行给阈值外显式权重上端。",
+      "next_step": "grid.py 指定旧时距和 q，导出合并时距后的 Wilson 正平方及系数误差放大，选择同一正权聚合测度逐行验证。",
+      "skeptic": [
+        "Remez 传递需要几乎处处正密度，来源是正能联合谱、连续 boost 与稠密正权。",
+        "向量和时距表的系数必须共用。有限原子表可完全拟合。"
+      ],
+      "falsifiers": [
+        "无隙均匀谱扣全表，漏掉 U 后根趋 1/4。单原子 4/5 用常数已可精确拟合。"
+      ],
+      "open": "预定表或拟合表在实际 Wilson 物理真空的无界行上端仍缺。",
+      "notes": [
+        "math_tools/handoffs/2026-12-03/half-budget/GRID.md",
+        "math_tools/handoffs/2026-12-03/half-budget/README.md",
+        "math_tools/handoffs/2026-12-03/half-budget/AUDIT.md"
+      ],
+      "code": [
+        "math_tools/handoffs/2026-12-03/half-budget/grid.py",
+        "math_tools/handoffs/2026-12-03/half-budget/grid.json",
+        "math_tools/handoffs/2026-12-03/half-budget/row.py",
+        "math_tools/handoffs/2026-12-03/half-budget/check.py",
+        "math_tools/handoffs/2026-12-03/half-budget/inputs.sha256"
+      ]
     }
   },
   "routes": {

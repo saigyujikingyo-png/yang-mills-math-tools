@@ -1,0 +1,34 @@
+{
+  "refs": [
+    "wilson",
+    "multilevel"
+  ],
+  "reproduce": [
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-03/half-budget/check.py --full --lean"
+  ],
+  "title": "任意物理时间子表的 Müntz 余项校准",
+  "kind": "连续正谱的条件判据与有理原矩行",
+  "assumes": "指定相正能 Lorentz 协变，固定物理 h，可数稠密正权源去真空，公共系数。固定每行先做物理匹配。单行预定多项式另只需有限正谱。",
+  "gives": "任意 E⊂{0,…,L−1}，末列扣 E 的最小平方残差除以 U=∏[(L−j)/(L+j+1)]²/(2L+1)，取 1/(2L) 次幂趋于谱顶。源标签前缀允许任意慢地增大。预定有理行给阈值外显式权重上端。",
+  "next_step": "grid.py 指定旧时距和 q，导出合并时距后的 Wilson 正平方及系数误差放大，选择同一正权聚合测度逐行验证。",
+  "skeptic": [
+    "Remez 传递需要几乎处处正密度，来源是正能联合谱、连续 boost 与稠密正权。",
+    "向量和时距表的系数必须共用。有限原子表可完全拟合。"
+  ],
+  "falsifiers": [
+    "无隙均匀谱扣全表，漏掉 U 后根趋 1/4。单原子 4/5 用常数已可精确拟合。"
+  ],
+  "open": "预定表或拟合表在实际 Wilson 物理真空的无界行上端仍缺。",
+  "notes": [
+    "math_tools/handoffs/2026-12-03/half-budget/GRID.md",
+    "math_tools/handoffs/2026-12-03/half-budget/README.md",
+    "math_tools/handoffs/2026-12-03/half-budget/AUDIT.md"
+  ],
+  "code": [
+    "math_tools/handoffs/2026-12-03/half-budget/grid.py",
+    "math_tools/handoffs/2026-12-03/half-budget/grid.json",
+    "math_tools/handoffs/2026-12-03/half-budget/row.py",
+    "math_tools/handoffs/2026-12-03/half-budget/check.py",
+    "math_tools/handoffs/2026-12-03/half-budget/inputs.sha256"
+  ]
+}
