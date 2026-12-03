@@ -1,0 +1,14 @@
+{
+  "title": "真空原作用的逐列揭示和固定短步能量下界",
+  "kind": "条件交换、单取向压力、有限扫与有理反例",
+  "assumes": "四维各向同性 SU(2) Wilson 时间真空，整墙给定后各列独立。固定 57r 步的常数使用最短空间周期至少 max(4,β^(1/20)) 和上游充分大 β 压力界。",
+  "gives": "同一 f=P^d z 的物理损失 ≥ 2d 𝒥_{2r/(r+1)}(f)/(57r+252) 加三次余项。𝒥 是按固定次序每列新增差的 Lp 范数平方和。原等时裸磁剪切另有每体积共同下端。",
+  "next_step": "用不见后续列的前缀试词和原反射配对下控 d𝒥₁(P^dz) 与 ||z||² 的同态比。分别检查扩盒、细化、晚阶及指定相。",
+  "skeptic": ["必须用真空开放路径的真实端点及同一滤过。未经校正的有限热圆交换键有闭合约束。","充分大 β 尚无起效点。两生产耦合的裸等时下端没有传播。"],
+  "falsifiers": ["三颗公平符号的乘积若允许每个试词读后续列，会报 3/2 大于真实能量 1。","归一稀有事件的整墙方差是一，逐列平均绝对差的平方仍可趋零。"],
+  "reproduce": ["python3 -B math_tools/handoffs/2026-12-03/wall-martingale/check.py --lean","python3 -B -m scalar.shear_wall_martingale"],
+  "open": "同一传播真空态的体积、格距及晚阶一致参与下端和全谱覆盖。",
+  "notes": ["scalar/shear_wall_martingale.md","scalar/shear_exchange_energy.md","math_tools/handoffs/2026-12-03/wall-martingale/README.md"],
+  "code": ["scalar/shear_wall_martingale.py","math_tools/handoffs/2026-12-03/wall-martingale/check.py","math_tools/handoffs/2026-12-03/wall-martingale/Martingale.lean","math_tools/handoffs/2026-12-03/wall-martingale/report.json"],
+  "refs": ["wilson","multilevel"]
+}
