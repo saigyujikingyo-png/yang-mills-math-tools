@@ -1,0 +1,51 @@
+{
+  "title": "双磁面满秩响应与同一慢子空间的时间损失",
+  "kind": "普通 SU(2) Wilson 双面接触、Ritz 首系数、原时间逆成本",
+  "assumes": "固定有限 β≥2，普通各向同性 Wilson 时间真空后扩三空间边。固定表构造依赖上游双面接触、磁面逆矩、反射和斜谱。夹逼使用真实同源目标、梯度及其原词的各时距交叉和测度锥。",
+  "gives": "162 组原行列式与 162 组精确本征对照。单位步长将首系数估计的指数 4n 降到 2n。对任意固定非负格步表用具有真实传播像的同一对双磁面构造满秩响应。逆成本单调夹逼宽度至多 cJ₀/(2m+1)²，并可冻结启用线性检验。",
+  "next_step": "复核双面接触到正起点满秩的倒序逼近。对同一物理表先查增补试词的秩和可付上端，再读真正 K、J 时距和冻结的联合余量。全旧线与半墙校正单独计费。",
+  "skeptic": [
+    "单词逐本征线非零不保证最小空间份额。传播像不保证只读中央空间窄带。",
+    "原同源空间份额和时间损失分列，试词上端不是真时间损失的上端。",
+    "未知半墙校正可能破坏梯度布局。Lean 只覆盖标量代数。"
+  ],
+  "falsifiers": [
+    "同一慢平面单把词最小份额为零。跨两臂误用绝对时距差将非对角响应误作单位阵。",
+    "一列空间读满仍允许时间损失趋零。重复试词不增加响应。"
+  ],
+  "open": "未新开 Wilson 链。无表长、格距与扩盒一致的共同物理正下端，亦未完成指定真空和稠密源传递。",
+  "refs": [
+    "wilson",
+    "multilevel"
+  ],
+  "notes": [
+    "math_tools/handoffs/2026-12-03/ritz-frame/README.md",
+    "math_tools/handoffs/2026-12-03/ritz-frame/BARE.md",
+    "math_tools/handoffs/2026-12-03/ritz-frame/DET.md",
+    "math_tools/handoffs/2026-12-03/ritz-frame/ENERGY.md",
+    "math_tools/handoffs/2026-12-03/ritz-frame/FRAME.md",
+    "math_tools/handoffs/2026-12-03/ritz-frame/SANDWICH.md"
+  ],
+  "code": [
+    "math_tools/handoffs/2026-12-03/ritz-frame/RitzFrame.lean",
+    "math_tools/handoffs/2026-12-03/ritz-frame/budget.json",
+    "math_tools/handoffs/2026-12-03/ritz-frame/budget.py",
+    "math_tools/handoffs/2026-12-03/ritz-frame/check.py",
+    "math_tools/handoffs/2026-12-03/ritz-frame/determinants.json",
+    "math_tools/handoffs/2026-12-03/ritz-frame/determinants.py",
+    "math_tools/handoffs/2026-12-03/ritz-frame/frozen.json",
+    "math_tools/handoffs/2026-12-03/ritz-frame/frozen.py",
+    "math_tools/handoffs/2026-12-03/ritz-frame/inputs.json",
+    "math_tools/handoffs/2026-12-03/ritz-frame/models.json",
+    "math_tools/handoffs/2026-12-03/ritz-frame/models.py",
+    "math_tools/handoffs/2026-12-03/ritz-frame/price.json",
+    "math_tools/handoffs/2026-12-03/ritz-frame/price.py",
+    "math_tools/handoffs/2026-12-03/ritz-frame/rational.py",
+    "math_tools/handoffs/2026-12-03/ritz-frame/sandwich.json",
+    "math_tools/handoffs/2026-12-03/ritz-frame/sandwich.py"
+  ],
+  "reproduce": [
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-03/ritz-frame/check.py --lean",
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-03/ritz-frame/check.py --lean --upstream"
+  ]
+}
