@@ -1,0 +1,14 @@
+{
+  "title": "空间 Wilson 词整色条件均值、同源非加性上界与晚阶覆盖",
+  "kind": "严格正交投影判据、原场热浴编译、同截面上下端与有限盒统计",
+  "assumes": "有理判据只用实 Hilbert 空间正交投影。原场重放用各向同性 SU(2)、偶周期空间与同一时间真空。",
+  "gives": "正下界的有理负方向判据和双端乘积的非加性上界。β=2.299188 两盒初始 v 的整色方差比例工作下端 .19519525、.17289605。",
+  "next_step": "对随 n 增长的空间词族，同一 g_n 的投影覆盖比例超过其条件可预测比例时，以独立留出链和原作用约束核实正余量。",
+  "skeptic": ["上下端使用相同目标和两端截面；g_n 的正范数和持久空间响应仍开放。", "两盒各 12 链 ×64 帧为已用场的新列，联合工作口径 .90。", "固定空间格连续时间的全桥定理使用小磁耦合，与各向同性生产点分列。"],
+  "falsifiers": ["独立二符号中单词都允许零而组合强制 1。", "若谱顶无原子，固定有限空间词的最佳强制下端随传播阶趋零。", "三态链在排除全部加性预测后仍有严格的额外可解释份额，原两盒该项的工作下端可为零。"],
+  "reproduce": ["python3 -B -m scalar.shear_word_gram math_tools/handoffs/2026-12-03/source-bridge/sign-example.json", "python3 -B -m scalar.shear_source_bridge_checks exact", "python3 -B -m scalar.shear_source_bridge_checks fixture", "python3 -B -m scalar.shear_source_bridge report", "python3 -B -m scalar.shear_source_endpoints report", "lean -DwarningAsError=true math_tools/handoffs/2026-12-03/source-bridge/SourceBridge.lean"],
+  "open": "生产点投影余项沿无界阶的动力学下端、扩盒、空间去截止和物理源族覆盖。",
+  "notes": ["math_tools/CARD-source-bridge.md","math_tools/handoffs/2026-12-03/source-bridge/README.md"],
+  "code": ["scalar/shear_word_gram.py","scalar/shear_source_bridge.cpp","scalar/shear_source_bridge.py","scalar/shear_source_endpoints.cpp","scalar/shear_source_endpoints.py","scalar/shear_source_bridge_checks.py","math_tools/handoffs/2026-12-03/source-bridge/SourceBridge.lean","math_tools/handoffs/2026-12-03/source-bridge/design.json","math_tools/handoffs/2026-12-03/source-bridge/endpoint-design.json","math_tools/handoffs/2026-12-03/source-bridge/sign-example.json","math_tools/handoffs/2026-12-03/source-bridge/sources.json","math_tools/handoffs/2026-12-03/source-bridge/endpoints.json","math_tools/handoffs/2026-12-03/source-bridge/exact.json","math_tools/handoffs/2026-12-03/source-bridge/fixture.json","math_tools/handoffs/2026-12-03/source-bridge/source-bridge-frames.npz","math_tools/handoffs/2026-12-03/source-bridge/endpoint-frames.npz"],
+  "refs": ["wilson","multilevel","blossier-spatial-basis"]
+}

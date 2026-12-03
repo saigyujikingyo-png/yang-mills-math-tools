@@ -1,0 +1,237 @@
+{
+  "source_sha256": "b9c42b56f6230df0b3983192a94b4247be59b6ad5104e1a78ceb3ba2802aaf51",
+  "endpoint_sha256": "f2e7ce384252a8895962cde4b80bbbc49ac912140f72179bd25bcbea7c1930be",
+  "joint_nominal_working_coverage": 0.9,
+  "boxes": {
+    "4": {
+      "observable_means": [
+        0.1678507656929408,
+        0.3909697019725554,
+        0.03628526538018424,
+        0.08397840934560889,
+        -0.00016703439459986934,
+        -0.00034308207099190824,
+        0.0037964361683208866,
+        -0.0005183029216505928,
+        2.1883318206705082e-05,
+        0.00028931372974692795,
+        -0.000419791270856491
+      ],
+      "joint_rectangle": [
+        [
+          0.1665495598698339,
+          0.1691519715160477
+        ],
+        [
+          0.3881928871348618,
+          0.39374651681024897
+        ],
+        [
+          0.03579846992237495,
+          0.03677206083799354
+        ],
+        [
+          0.08288221237895645,
+          0.08507460631226134
+        ],
+        [
+          -0.0013723718219743777,
+          0.0010383030327746389
+        ],
+        [
+          -0.002829103845405621,
+          0.0021429397034218043
+        ],
+        [
+          0.002463138003389086,
+          0.005129734333252687
+        ],
+        [
+          -0.002577020827069659,
+          0.0015404149837684737
+        ],
+        [
+          -0.0019005447891147277,
+          0.0019443114255281377
+        ],
+        [
+          -0.0021435604399555235,
+          0.0027221878994493796
+        ],
+        [
+          -0.002576761221069418,
+          0.001737178679356436
+        ]
+      ],
+      "kM_interval": [
+        -0.0013723718219743777,
+        0.0010383030327746389
+      ],
+      "kR_interval": [
+        -0.002829103845405621,
+        0.0021429397034218043
+      ],
+      "thermal_padding": 1.265040237402072e-07,
+      "inverse_error": 3.3316050588710166e-07,
+      "states": {
+        "v": {
+          "whole_color_lower": 0.19519525961819784,
+          "additive_explained_fraction_lower": 0.001179682876119104,
+          "extra_fully_nonadditive_fraction_lower": 0.0,
+          "whole_bridge_upper": 0.9988203171238809
+        },
+        "ordinary_n0": {
+          "whole_color_lower": 0.0,
+          "additive_explained_fraction_lower": 0.0,
+          "extra_fully_nonadditive_fraction_lower": 0.0,
+          "whole_bridge_upper": 1.0
+        },
+        "residual_n0": {
+          "whole_color_lower": 0.0,
+          "additive_explained_fraction_lower": 0.0,
+          "extra_fully_nonadditive_fraction_lower": 0.0,
+          "whole_bridge_upper": 1.0
+        },
+        "ordinary_n1": {
+          "whole_color_lower": 0.0,
+          "additive_explained_fraction_lower": 0.0,
+          "extra_fully_nonadditive_fraction_lower": 0.0,
+          "whole_bridge_upper": 1.0
+        },
+        "residual_n1": {
+          "whole_color_lower": 0.0,
+          "additive_explained_fraction_lower": 0.0,
+          "extra_fully_nonadditive_fraction_lower": 0.0,
+          "whole_bridge_upper": 1.0
+        },
+        "ordinary_n2": {
+          "whole_color_lower": 0.0,
+          "additive_explained_fraction_lower": 0.0,
+          "extra_fully_nonadditive_fraction_lower": 0.0,
+          "whole_bridge_upper": 1.0
+        },
+        "residual_n2": {
+          "whole_color_lower": 0.0,
+          "additive_explained_fraction_lower": 0.0,
+          "extra_fully_nonadditive_fraction_lower": 0.0,
+          "whole_bridge_upper": 1.0
+        }
+      }
+    },
+    "6": {
+      "observable_means": [
+        0.16929458113873527,
+        0.3929727793536429,
+        0.03593168750205608,
+        0.08463661659372705,
+        -0.00036261150583667885,
+        -0.0006699540229178888,
+        0.0032631597777621427,
+        -9.660529262200566e-05,
+        -0.0002724930289482138,
+        0.0004995651143406462,
+        9.073909119133266e-05
+      ],
+      "joint_rectangle": [
+        [
+          0.16786263799288395,
+          0.1707265242845866
+        ],
+        [
+          0.38921030158604003,
+          0.39673525712124574
+        ],
+        [
+          0.03567807896630731,
+          0.036185296037804855
+        ],
+        [
+          0.08351200888586598,
+          0.08576122430158813
+        ],
+        [
+          -0.0016322003511385743,
+          0.0009069773394652166
+        ],
+        [
+          -0.0023205765171724737,
+          0.0009806684713366963
+        ],
+        [
+          0.0012899474408515723,
+          0.005236372114672714
+        ],
+        [
+          -0.002385416534412865,
+          0.0021922059491688538
+        ],
+        [
+          -0.001943553098846318,
+          0.0013985670409498905
+        ],
+        [
+          -0.00169287766798397,
+          0.0026920078966652626
+        ],
+        [
+          -0.0017834546267466965,
+          0.001964932809129362
+        ]
+      ],
+      "kM_interval": [
+        -0.0016322003511385743,
+        0.0009069773394652166
+      ],
+      "kR_interval": [
+        -0.0023205765171724737,
+        0.0009806684713366963
+      ],
+      "thermal_padding": 1.265040237402072e-07,
+      "inverse_error": 1.1244167073689681e-06,
+      "states": {
+        "v": {
+          "whole_color_lower": 0.1728960586627324,
+          "additive_explained_fraction_lower": 0.00031779182195440915,
+          "extra_fully_nonadditive_fraction_lower": 0.0,
+          "whole_bridge_upper": 0.9996822081780455
+        },
+        "ordinary_n0": {
+          "whole_color_lower": 0.0,
+          "additive_explained_fraction_lower": 0.0,
+          "extra_fully_nonadditive_fraction_lower": 0.0,
+          "whole_bridge_upper": 1.0
+        },
+        "residual_n0": {
+          "whole_color_lower": 0.0,
+          "additive_explained_fraction_lower": 0.0,
+          "extra_fully_nonadditive_fraction_lower": 0.0,
+          "whole_bridge_upper": 1.0
+        },
+        "ordinary_n1": {
+          "whole_color_lower": 0.0,
+          "additive_explained_fraction_lower": 0.0,
+          "extra_fully_nonadditive_fraction_lower": 0.0,
+          "whole_bridge_upper": 1.0
+        },
+        "residual_n1": {
+          "whole_color_lower": 0.0,
+          "additive_explained_fraction_lower": 0.0,
+          "extra_fully_nonadditive_fraction_lower": 0.0,
+          "whole_bridge_upper": 1.0
+        },
+        "ordinary_n2": {
+          "whole_color_lower": 0.0,
+          "additive_explained_fraction_lower": 0.0,
+          "extra_fully_nonadditive_fraction_lower": 0.0,
+          "whole_bridge_upper": 1.0
+        },
+        "residual_n2": {
+          "whole_color_lower": 0.0,
+          "additive_explained_fraction_lower": 0.0,
+          "extra_fully_nonadditive_fraction_lower": 0.0,
+          "whole_bridge_upper": 1.0
+        }
+      }
+    }
+  }
+}
