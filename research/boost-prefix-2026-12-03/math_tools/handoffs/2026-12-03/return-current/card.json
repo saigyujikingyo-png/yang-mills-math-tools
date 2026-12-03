@@ -1,0 +1,42 @@
+{
+  "title": "单边重抽的晚时指数与旧符号预测",
+  "kind": "原 Wilson 固定格定理、同源时间余项和响应覆盖的上端",
+  "assumes": "普通四维纯 SU(2) Wilson 时间真空、局部 DLR 与正转移。无限格使用整片 Markov 性，空间分散上端另用三方向联合谱锥。",
+  "gives": "在源支架上，真实单边条件方差和的 2n 次根趋于该局域源的激发谱顶。两列最佳余项读次端。加入有限旧标签后整块仍读出同一指数。",
+  "next_step": "沿同一物理跨度，检验增长空间带的时距差配对、完整成本和同相上端，跟踪细化和扩盒。",
+  "skeptic": [
+    "全外部含支架内标签时重新付预测费。有限温圆不能直接当作真空。",
+    "同一指数并不保证固定比例。空间积分、真空选择与无界阶次序分开核对。"
+  ],
+  "falsifiers": [
+    "连续无隙正谱有有限五阶逆矩而局部指数为一。",
+    "有孤立顶原子时两时刻最佳余项丢掉首个指数。"
+  ],
+  "reproduce": [
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-03/return-current/check.py --full --lean"
+  ],
+  "open": "未取得各向同性 Wilson 家族在固定物理跨度的共同正指数，也未完成指定真空覆盖。",
+  "refs": [
+    "wilson",
+    "multilevel"
+  ],
+  "notes": [
+    "math_tools/handoffs/2026-12-03/return-current/README.md",
+    "math_tools/handoffs/2026-12-03/return-current/LOCAL.md",
+    "math_tools/handoffs/2026-12-03/return-current/GRAM.md",
+    "math_tools/handoffs/2026-12-03/return-current/RESIDUAL.md",
+    "math_tools/handoffs/2026-12-03/return-current/LABELS.md",
+    "math_tools/handoffs/2026-12-03/return-current/WALL.md",
+    "math_tools/handoffs/2026-12-03/corner-team/seed22-proof.md",
+    "math_tools/handoffs/2026-12-03/corner-team/seed22-explore.md",
+    "math_tools/handoffs/2026-12-03/corner-team/seed22-sources.md"
+  ],
+  "code": [
+    "math_tools/handoffs/2026-12-03/return-current/check.py",
+    "math_tools/handoffs/2026-12-03/return-current/report.json",
+    "math_tools/handoffs/2026-12-03/return-current/Current.lean",
+    "math_tools/handoffs/2026-12-03/corner-team/seed22-proof.py",
+    "math_tools/handoffs/2026-12-03/corner-team/seed22-explore.py",
+    "math_tools/handoffs/2026-12-03/corner-team/seed22-sources.py"
+  ]
+}
