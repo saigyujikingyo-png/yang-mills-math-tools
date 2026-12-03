@@ -1,0 +1,116 @@
+{
+  "design": "b0a2885b148b7ac09837ba2e55e8d9c36692f537ccb5134c2dd2dc1ac2268abb",
+  "raw": "b306da9b4f41b269a72e2e056b8e07fe354161bdc488520a164c1983a74e15c3",
+  "t_one_sided": 2.5719823554477665,
+  "risks_per_box": {
+    "new_three_rows": 0.02,
+    "archived_purity": 0.015,
+    "old_wall_rows": 0.035
+  },
+  "boxes": {
+    "4": {
+      "chain_count": 48,
+      "score": {
+        "mean": -0.01559769027474471,
+        "whole_chain_se": 0.0014407258859458238,
+        "thermal_fp_padding": 6.645462677712305e-09,
+        "upper": -0.011892162071592521
+      },
+      "inverse_cost_one": {
+        "mean": 49.62556228738766,
+        "whole_chain_se": 0.01862480734270102,
+        "thermal_fp_padding": 3.3582910065773506e-08,
+        "upper": 49.67346499682961
+      },
+      "inverse_cost_both": {
+        "mean": 35.77501618779862,
+        "whole_chain_se": 0.013099915102681013,
+        "thermal_fp_padding": 3.3582910065773506e-08,
+        "upper": 35.80870897188348
+      },
+      "descriptive": {
+        "mean_score_cost": 8.106695807711477,
+        "avg_lower_weight_one": 0.17030125108430827,
+        "avg_lower_weight_two": 0.22974768600653564,
+        "raw_pin_squared": 8.992062367332586,
+        "conditional_lower_pin_squared": 8.978848741332014,
+        "cold_hot_J": [
+          -0.01856992029374729,
+          -0.012625460255742132
+        ]
+      },
+      "old_Bx_lower": 1.4417956189527042e-05,
+      "old_Bwall_lower": 1.442339881756974e-05,
+      "dirichlet_by_steps": {
+        "2": {
+          "old_wall_base": 3.4658090024543334e-06,
+          "uniform_multiplier": 0.01504338212,
+          "old_data_only_extra": 2.1689482434847444e-07,
+          "fresh_score_extra": 2.8470636937860086e-06,
+          "joint_lower": 6.312872696240342e-06,
+          "percent_over_old_certified_baseline": 82.14716078612074
+        },
+        "4": {
+          "old_wall_base": 6.0988162365167816e-06,
+          "uniform_multiplier": 0.02263089041124553,
+          "old_data_only_extra": 3.262911864793257e-07,
+          "fresh_score_extra": 3.949416854097353e-06,
+          "joint_lower": 1.0048233090614135e-05,
+          "percent_over_old_certified_baseline": 64.75710532890207
+        }
+      }
+    },
+    "6": {
+      "chain_count": 48,
+      "score": {
+        "mean": -0.01381736751588293,
+        "whole_chain_se": 0.0016720441304469186,
+        "thermal_fp_padding": 2.0053436537279028e-08,
+        "upper": -0.009516879461406913
+      },
+      "inverse_cost_one": {
+        "mean": 49.87074122039405,
+        "whole_chain_se": 0.009239471607916262,
+        "thermal_fp_padding": 3.3582910065773506e-08,
+        "upper": 49.89450501192618
+      },
+      "inverse_cost_both": {
+        "mean": 35.85778964081419,
+        "whole_chain_se": 0.006363062547201204,
+        "thermal_fp_padding": 3.3582910065773506e-08,
+        "upper": 35.87415535899511
+      },
+      "descriptive": {
+        "mean_score_cost": 8.060568029545939,
+        "avg_lower_weight_one": 0.16888666174872344,
+        "avg_lower_weight_two": 0.2280777201148724,
+        "raw_pin_squared": 8.917289764366283,
+        "conditional_lower_pin_squared": 8.904396671038075,
+        "cold_hot_J": [
+          -0.013264928076113925,
+          -0.014369806955651931
+        ]
+      },
+      "old_Bx_lower": 1.252741357629282e-05,
+      "old_Bwall_lower": 1.253215140891623e-05,
+      "dirichlet_by_steps": {
+        "2": {
+          "old_wall_base": 3.0113597857554782e-06,
+          "uniform_multiplier": 0.01504338212,
+          "old_data_only_extra": 1.8845466940344867e-07,
+          "fresh_score_extra": 1.8152498889667258e-06,
+          "joint_lower": 4.826609674722204e-06,
+          "percent_over_old_certified_baseline": 60.28007339253629
+        },
+        "4": {
+          "old_wall_base": 5.2991177362495755e-06,
+          "uniform_multiplier": 0.02263089041124553,
+          "old_data_only_extra": 2.8350652378143227e-07,
+          "fresh_score_extra": 2.5246864707084706e-06,
+          "joint_lower": 7.823804206958046e-06,
+          "percent_over_old_certified_baseline": 47.64352475956318
+        }
+      }
+    }
+  }
+}

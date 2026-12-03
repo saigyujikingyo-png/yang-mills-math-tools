@@ -1,0 +1,46 @@
+{
+  "static_only": [
+    {
+      "static_shape": [
+        24,
+        4,
+        4,
+        4,
+        4,
+        4
+      ],
+      "relative_tolerance": 2e-12,
+      "passed": [
+        "complex16",
+        "gauge",
+        "reflection",
+        "split"
+      ],
+      "nonzero_noise": true,
+      "nonzero_signed_residual_cross": true,
+      "bridge_baseline": true,
+      "paired_full_cost": true
+    },
+    {
+      "static_shape": [
+        24,
+        6,
+        6,
+        6,
+        4,
+        4
+      ],
+      "relative_tolerance": 2e-12,
+      "passed": [
+        "complex16",
+        "gauge",
+        "reflection",
+        "split"
+      ],
+      "nonzero_noise": true,
+      "nonzero_signed_residual_cross": true,
+      "bridge_baseline": true,
+      "paired_full_cost": true
+    }
+  ]
+}

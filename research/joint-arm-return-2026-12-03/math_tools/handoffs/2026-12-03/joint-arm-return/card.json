@@ -1,0 +1,44 @@
+{
+  "title": "同一传播态的四步外场、双端保留率与带符号得分",
+  "kind": "原 Wilson 整列方差分解、双端交比实验、单端能量和完整桥的联合复算",
+  "assumes": "普通各向同性 SU(2) 时间真空，空间周期至少四，y,z 偶，x 偶色整列。两档 β=2.299188/2.510363。原得分只读中央空间切场，先全空间求和，保留两侧时间力。",
+  "gives": "记 B 为给定整墙的方差，T 为其中至少两列的质量。四步能量 ≥ .428381834200 B+.038917439413 T 或 .338100757954 B+.029738144828 T。完整 ±4 桥 ≥ .503448592919 B+.103681487121 T 或 .387450003633 B+.116571874489 T。给出原得分到单端能量的精确分解和完整桥的余项比较。",
+  "next_step": "重用三片内臂安排，测同一传播态的反向响应、全空间带符号叉积和实际多列余项。只有一个线性新词时，直接并入原得分可支配经墙余项间接代入。",
+  "skeptic": [
+    "所有小数乘在真实整墙条件方差或多列质量上。它们不直接给源归一份额。",
+    "旧联合 16 列缺两侧力分拆和独立内臂，四步单端能量的正项不能搬给双端桥。",
+    "同一外场增量只结算一次。有限圆的三片成本保留原外弧，给定中央片的真空独立性另有量词。"
+  ],
+  "falsifiers": [
+    "六层二态闭圆漏掉外弧时少扣 4665600/106275481。两盒词间交叉成本符号相反。",
+    "仅旧最大边丢失而其他列仍保留时，投影后的第二个增量可以反向变大。式 (A) 单列了这笔损失。"
+  ],
+  "reproduce": [
+    "python3 -B -m scalar.shear_threshold_return",
+    "python3 -B -m scalar.shear_binary_erasure",
+    "python3 -B -m scalar.shear_projected_arm",
+    "python3 -B -m scalar.shear_arm_split_read",
+    "lean -DwarningAsError=true math_tools/handoffs/2026-12-03/joint-arm-return/Arm.lean"
+  ],
+  "open": "指定同源 r1 的定量正下端、z₂ 的四分之一行、扩盒去格距与无界传播阶的一致余量。",
+  "notes": [
+    "math_tools/handoffs/2026-12-03/joint-arm-return/README.md",
+    "math_tools/handoffs/2026-12-03/joint-arm-return/PROOF.md",
+    "math_tools/handoffs/2026-12-03/joint-arm-return/MEASURE.md"
+  ],
+  "code": [
+    "scalar/shear_threshold_return.py",
+    "scalar/shear_binary_erasure.py",
+    "scalar/shear_projected_arm.py",
+    "scalar/shear_arm_split_read.py",
+    "math_tools/handoffs/2026-12-03/joint-arm-return/threshold.json",
+    "math_tools/handoffs/2026-12-03/joint-arm-return/binary.json",
+    "math_tools/handoffs/2026-12-03/joint-arm-return/archive.json",
+    "math_tools/handoffs/2026-12-03/joint-arm-return/fixture.json",
+    "math_tools/handoffs/2026-12-03/joint-arm-return/Arm.lean"
+  ],
+  "refs": [
+    "wilson",
+    "multilevel"
+  ]
+}
