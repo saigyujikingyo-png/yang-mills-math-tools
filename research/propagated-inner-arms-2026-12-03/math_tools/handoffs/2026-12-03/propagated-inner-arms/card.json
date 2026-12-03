@@ -1,0 +1,14 @@
+{
+  "title": "同源共同传播的独立内臂与冻结尺规的负上端",
+  "kind": "各向同性 SU(2) 原场有限盒独立验收、纯电严格对照、词空间信息上端",
+  "assumes": "固定 4³×224、β=2.299188、同一键心时间差源和原一格时间转移；统计解释使用整链平衡和 Student 近似。热圆到真空用同盒原 .015 纯度事件。",
+  "gives": "32 条新链各 96 帧。对 36c0938c 的 k=1 冻结词，N1−W3/16 的名义 95% 工作区间为 [−5.15899e−5,−2.54339e−5]。分层的主行整链 SE 比同帧裸估计小 15.34 倍。",
+  "next_step": "保留两臂条件乘积及同帧符号，改词须另用新训练与新验收。续攻无界 k 时保持真空、源和物理步长一致。",
+  "skeptic": ["W3 的工作读数容许零，主行逐帧作未归一差。", "4.3% 和 4.6% 是 h=4a、两词 Gram 能认证的份额天花板，各用单独旧矩形。", "同外场重复和内臂状态之间的相关性按整链计；降噪倍数是固定外帧数的结果。"],
+  "falsifiers": ["固定词在纯电 u=1/2 和 4/5 的精确结果分别为负和正。", "本盒冻结尺规的负上端排除其 k=1 不等式；不同的 J_k 及物理谱隙仍开放。"],
+  "reproduce": ["python3 -B -m scalar.shear_propagated_inner controls","python3 -B -m scalar.shear_propagated_inner fixture","python3 -B -m scalar.shear_propagated_inner report","python3 -B -m scalar.shear_word_cap_replay","lean -DwarningAsError=true math_tools/handoffs/2026-12-03/propagated-inner-arms/SignChecks.lean"],
+  "open": "生产点无界时距上有共同正比例的同源空间近似，以及扩盒、去空间格距和全源覆盖。",
+  "notes": ["math_tools/handoffs/2026-12-03/propagated-inner-arms/README.md"],
+  "code": ["scalar/shear_propagated_inner.cpp","scalar/shear_propagated_inner.py","scalar/shear_word_cap_replay.py","math_tools/handoffs/2026-12-03/propagated-inner-arms/SignChecks.lean","math_tools/handoffs/2026-12-03/propagated-inner-arms/design.json","math_tools/handoffs/2026-12-03/propagated-inner-arms/fresh.npz","math_tools/handoffs/2026-12-03/propagated-inner-arms/preflight.json","math_tools/handoffs/2026-12-03/propagated-inner-arms/analysis.json","math_tools/handoffs/2026-12-03/propagated-inner-arms/word-caps.json"],
+  "refs": ["wilson","multilevel"]
+}
