@@ -1,0 +1,32 @@
+{
+  "title": "固定物理时距的净响应与线性成本预算",
+  "kind": "时间正转移、分部积分得分与同源变分比较",
+  "assumes": "时间真空 0≤P≤I。Y 无零能分量，J 上控 Y*P(I−P)⁻¹Y，普通 Wilson 中可取 net-time 完整得分的交替成本。目标与试词使用同一原分母及完整交叉。",
+  "gives": "粗步成本≤K+J/b。净空间份额至少 η，且 X*JX≤αbA，即可给同一目标全部方向正时间损失。四色综合同取向每点四词可取 J=4(4+13β)I。允许列数增长。",
+  "next_step": "对同一固定物理高度表检验净空间份额和每步归一费用。先真实定价，再加内部位移，不按最小试词特征值一票否决。",
+  "skeptic": [
+    "J 是额外逆成本上端，不是单纯的空间范数。所有列须用同一目标分母。",
+    "原热圆的有限时间符号和不能替代真空交替价格。1/64 是粗步损失，不是慢窗质量。"
+  ],
+  "falsifiers": [
+    "平稳 AR(1) 完整条件得分允许空间读满、额外预算超线性而粗步损失趋零。不能反向排除 Wilson。"
+  ],
+  "open": "尚无各向同性指定物理族在无界时间和稠密表上的共同净响应及成本输入。",
+  "refs": [
+    "wilson",
+    "multilevel"
+  ],
+  "notes": [
+    "math_tools/handoffs/2026-12-03/net-step/README.md"
+  ],
+  "code": [
+    "math_tools/handoffs/2026-12-03/net-step/NetStep.lean",
+    "math_tools/handoffs/2026-12-03/net-step/check.py",
+    "math_tools/handoffs/2026-12-03/net-step/inputs.json",
+    "math_tools/handoffs/2026-12-03/net-step/step.json",
+    "math_tools/handoffs/2026-12-03/net-step/step.py"
+  ],
+  "reproduce": [
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-03/net-step/check.py --lean"
+  ]
+}
