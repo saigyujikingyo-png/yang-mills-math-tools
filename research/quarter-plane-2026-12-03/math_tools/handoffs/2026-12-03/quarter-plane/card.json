@@ -1,0 +1,48 @@
+{
+  "title": "同一物理时间表的空间半侧响应",
+  "kind": "两轴 Wilson 原反射行、整个时间表的统一份额和条件质量判据",
+  "assumes": "同一原切片与规范不变分离词，固定布局先细化后扩盒，时间与空间两种反射矩匹配同一物理提取。应力版使用守恒正壳，稠密版使用零角重构。",
+  "gives": "负半侧给定后补齐两张时间墙，固定同一应力 33 分量的时间差表保留超过 10.38% 原反射平方。固定八阶横向导数给出超过 25.1%。K 列零角导数表另有 1/(42K²)。",
+  "next_step": "取同源平移后的单侧词在固定物理位移 s√T 上支付预测份额大于 .749，或证明新增平方的时间指数上端。",
+  "skeptic": [
+    "任意多时间方向逐表传递。不同应力分量混用要另算角度干涉。",
+    "新增空间半侧和前向时间损失分开。半盒不能直接缩为有限带。"
+  ],
+  "falsifiers": [
+    "无质量点源两时距、两组各 64 点的完整时间表下端超过 .1229。",
+    "远端稀有双墙可以有趋零概率并保留非零权。"
+  ],
+  "reproduce": [
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-03/quarter-plane/check.py --full --lean"
+  ],
+  "open": "原各向同性无界物理时距的移动半侧门槛未付，尚无指定相质量间隙证明。",
+  "refs": [
+    "wilson",
+    "multilevel"
+  ],
+  "notes": [
+    "math_tools/handoffs/2026-12-03/quarter-plane/README.md",
+    "math_tools/handoffs/2026-12-03/quarter-plane/PROJECTION.md",
+    "math_tools/handoffs/2026-12-03/quarter-plane/SHELL.md",
+    "math_tools/handoffs/2026-12-03/quarter-plane/RADIAL.md",
+    "math_tools/handoffs/2026-12-03/quarter-plane/MIXED.md",
+    "math_tools/handoffs/2026-12-03/quarter-plane/TRANSVERSE.md",
+    "math_tools/handoffs/2026-12-03/quarter-plane/DENSE.md",
+    "math_tools/handoffs/2026-12-03/quarter-plane/GAP.md",
+    "math_tools/handoffs/2026-12-03/quarter-plane/FINITE.md",
+    "math_tools/handoffs/2026-12-03/corner-team/seed24-proof.md",
+    "math_tools/handoffs/2026-12-03/corner-team/seed24-explore.md",
+    "math_tools/handoffs/2026-12-03/corner-team/seed24-sources.md"
+  ],
+  "code": [
+    "math_tools/handoffs/2026-12-03/quarter-plane/check.py",
+    "math_tools/handoffs/2026-12-03/quarter-plane/angles.py",
+    "math_tools/handoffs/2026-12-03/quarter-plane/freeze.py",
+    "math_tools/handoffs/2026-12-03/quarter-plane/frozen.json",
+    "math_tools/handoffs/2026-12-03/quarter-plane/report.json",
+    "math_tools/handoffs/2026-12-03/quarter-plane/Quarter.lean",
+    "math_tools/handoffs/2026-12-03/corner-team/seed24-proof.py",
+    "math_tools/handoffs/2026-12-03/corner-team/seed24-explore.py",
+    "math_tools/handoffs/2026-12-03/corner-team/seed24-sources.py"
+  ]
+}
