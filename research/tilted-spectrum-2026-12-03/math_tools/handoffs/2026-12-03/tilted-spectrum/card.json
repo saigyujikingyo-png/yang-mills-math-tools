@@ -1,0 +1,40 @@
+{
+  "title": "同一面词的两时间预测与轴向、斜向谱传递",
+  "kind": "Wilson 原作用推导、两盒独立外链与强耦合匹配",
+  "assumes": "普通 SU(2) 半迹作用。实测 β=2.299188，单格传播与指定线性旧表。解析部分须分别核对反射、谱、真空及支撑。",
+  "gives": "七个动量的新增二次词取回旧预测残差平方共同工作下端 0.0183326%。强耦合 β≤0.60 的正 β 时间柱聚点给斜移一步格点隙大于 0.0426664。",
+  "next_step": "对有物理厚度的新带验完整时间表，先核补齐旧墙后的预测成本。",
+  "skeptic": [
+    "四列扩表未过，三个均值有负方向。",
+    "有限格上的增益没有控制物理源的全部晚时间方向。"
+  ],
+  "falsifiers": [
+    "两原子有隙谱通过两个移位，合成一步滤子后严格为负。",
+    "分别对两个普通轴反射为正，仍可违背斜向给出的色散界。"
+  ],
+  "reproduce": [
+    "python3 -B math_tools/handoffs/2026-12-03/tilted-spectrum/check.py --full --lean"
+  ],
+  "open": "指定相的斜反射匹配、零动量质量及跨尺度统一动力学仍待证明。",
+  "refs": [
+    "wilson",
+    "multilevel"
+  ],
+  "notes": [
+    "math_tools/handoffs/2026-12-03/tilted-spectrum/README.md",
+    "math_tools/handoffs/2026-12-03/tilted-spectrum/ANNULUS.md",
+    "math_tools/handoffs/2026-12-03/tilted-spectrum/WILSON.md",
+    "math_tools/handoffs/2026-12-03/tilted-spectrum/DATA.md",
+    "math_tools/handoffs/2026-12-03/tilted-spectrum/GAIN.md",
+    "math_tools/handoffs/2026-12-03/tilted-spectrum/RESULT.md",
+    "math_tools/handoffs/2026-12-03/tilted-spectrum/ROUTE.md"
+  ],
+  "code": [
+    "math_tools/handoffs/2026-12-03/tilted-spectrum/check.py",
+    "math_tools/handoffs/2026-12-03/tilted-spectrum/report.json",
+    "math_tools/handoffs/2026-12-03/tilted-spectrum/gain.py",
+    "math_tools/handoffs/2026-12-03/tilted-spectrum/gain_check.py",
+    "math_tools/handoffs/2026-12-03/tilted-spectrum/readout.py",
+    "math_tools/handoffs/2026-12-03/tilted-spectrum/TiltedSpectrum.lean"
+  ]
+}
