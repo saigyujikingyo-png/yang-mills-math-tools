@@ -468,3 +468,5 @@ The research host checks for changes every minute while its monitor is running. 
 [Wilson 普通双圆的双向棋盘界、四分支与路径运输](research/arm-transport-2026-12-03/README.md)
 
 [普通 Wilson 压力余项与短圆零频证书](research/pressure-tail-2026-12-03/README.md)
+
+[三圆端片亲和度与长圆平移的逐弦条件积分](research/circle-pins-2026-12-03/README.md)
