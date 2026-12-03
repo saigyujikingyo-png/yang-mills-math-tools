@@ -1,0 +1,45 @@
+{
+  "title": "单星切口外臂平均与对向三边路径的四钉估计",
+  "kind": "原 Wilson 时间真空、径向试词、真实切口与有限热圆分层重放",
+  "assumes": "解析部分为普通四维各向同性 SU(2)，偶立方周期至少四，β≥2。原场诊断采用 8e742267 的 β=2.299188、288 层投影 Pz₂，外臂的更新不能接触原切口权，逐项保持反射符号。",
+  "gives": "对向钉的条件三边旋转加开路正性给 β²H₂(M)≤β²𝒩λ<167，两把修正径向均给 ℛ/334 和 19/81181。行和≤2 时三类最多 27、20、14 个阶单付 1/4。同源外臂可平均 2、6、10 次。原 6144 帧四条整链 SE 缩小 4.6242–6.8405 倍，平均后均 |t|<.492。",
+  "next_step": "在同一旧外场比较独立路径间的条件交乘与臂内误差。固定工作量，训练另付。先审查对向路径的独立与沿中心边的规范投影，再接同一真空普通幂。",
+  "skeptic": [
+    "平均动力学在逐单项不读原权时保均值。时间层、帧、取向和路径中间点不能当成独立链。",
+    "反热修正同边二阶仍付 16λ²。未修正的多仿射式无全 β 的旧上端。行和条件与实际 ℛ 均须另证。",
+    "有限圆诊断不能代替原普通幂的真空比值。完整热权、原投影分母与长距极限分别保留。"
+  ],
+  "falsifiers": [
+    "私自多扫一层时有 45/54 种支撑碰到保护区。公平相关号的均值 3/10 会错读为 27/250。",
+    "原 12 阶减积分 12 的零均值对照在原 4³ 四步偏约 −2.71 SE。末次单读在 6³ 一步可偏 +2.80 SE。平均后四行 |t|<1.196。"
+  ],
+  "reproduce": [
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-03/cut-arm-average/check.py --lean --fixture",
+    "python3 -B math_tools/handoffs/2026-12-03/cut-arm-average/check.py --replay --jobs 8"
+  ],
+  "open": "独立外场验收，真实波范数及热修正，普通幂同一物理序列的晚阶相对正号，稠密族统一谱底。",
+  "refs": [
+    "wilson",
+    "multilevel"
+  ],
+  "notes": [
+    "math_tools/handoffs/2026-12-03/cut-arm-average/README.md",
+    "math_tools/handoffs/2026-12-03/cut-arm-average/ARMS.md",
+    "math_tools/handoffs/2026-12-03/cut-arm-average/RADIAL.md"
+  ],
+  "code": [
+    "math_tools/handoffs/2026-12-03/cut-arm-average/CutArm.lean",
+    "math_tools/handoffs/2026-12-03/cut-arm-average/analysis.json",
+    "math_tools/handoffs/2026-12-03/cut-arm-average/analysis.py",
+    "math_tools/handoffs/2026-12-03/cut-arm-average/arms.cpp",
+    "math_tools/handoffs/2026-12-03/cut-arm-average/arms.npz",
+    "math_tools/handoffs/2026-12-03/cut-arm-average/check.py",
+    "math_tools/handoffs/2026-12-03/cut-arm-average/cones.json",
+    "math_tools/handoffs/2026-12-03/cut-arm-average/cones.py",
+    "math_tools/handoffs/2026-12-03/cut-arm-average/geometry.json",
+    "math_tools/handoffs/2026-12-03/cut-arm-average/geometry.py",
+    "math_tools/handoffs/2026-12-03/cut-arm-average/radial.json",
+    "math_tools/handoffs/2026-12-03/cut-arm-average/radial.py",
+    "math_tools/handoffs/2026-12-03/cut-arm-average/replay.py"
+  ]
+}
