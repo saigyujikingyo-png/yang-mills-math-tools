@@ -434,3 +434,5 @@ The research host checks for changes every minute while its monitor is running. 
 [慢谱余项、完整物理桥和跨格距检验](research/slow-bridge-transfer-2026-12-03/README.md)
 
 [利用短圆纯度约束遗漏慢谱的四项检验](research/slow-bridge-purity-2026-12-03/README.md)
+
+[有限 Wilson 圆的双端波函数与好窗长度](research/finite-circle-wall-2026-12-03/README.md)

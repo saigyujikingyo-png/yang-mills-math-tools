@@ -1,0 +1,37 @@
+{
+  "title": "同一有限时间圆的双端波函数、热修正和最坏端点好窗",
+  "kind": "确定性原作用比较、平坦背景的最坏交比下界、有限盒既有工作输入与可逆链反例",
+  "assumes": "普通 Wilson 偶时间圆 2n，0<2s<n。固定两对片 U=(0,n)、V=(−s,n+s) 与完整墙。每单元短弧有最坏端权的交比证书，坏段由墙可测。平铺和概率并界各按自身假设。热系数仅在对应盒的原纯度工作事件使用。",
+  "gives": "F=E[O|U]、G=E[O|V] 时，H−E|G|² 控制原周期墙后方差。有限相对误差版坏段付 4p_op H，另保留有符号热修正。β=2.299188、288 层、s=4 全背景系数下端 .66688841。平坦墙最坏交比窗长首项为 logβ/log(3+2√2)，原公差下改进充分系数为 .568098。",
+  "next_step": "在原时间圆独立生成同一 V 下的两条长弧，对增长的剪切词测 H−E|G|²。保留独立整片桥，若继续寻常数，改查真空端权下的相关而非任意端权。",
+  "skeptic": [
+    "交替平铺的算子范数界和同一圆的坏概率输入应分别核准。两弧同属原圆，外移之后不能把长弧复制成新热圆。",
+    "每根列或盒先处理两条补弧，再张量化。内部群投影及周期 holonomy 须保留。",
+    "两端传播测能量和，反射词的共同时间平移测能量差。热修正经 d/s 放大后不保证消失。生产点两份纯度各自计费。"
+  ],
+  "falsifiers": [
+    "空墙二态链取 F=1/K_n。两端核波函数为常数，传播损失为零但墙后方差为正。",
+    "平坦墙上端点选取垂直于钉的反足对，任意固定好窗长度的最坏交比无界；此例不排除真空权下常数。"
+  ],
+  "reproduce": [
+    "python3 -B math_tools/handoffs/2026-12-03/finite-circle-wall/check.py",
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-03/finite-circle-wall/check.py --source --lean"
+  ],
+  "open": "未新增原格外移波函数平方或四阶矩的测量。全部慢谱方向统一的原作用正下端、指定相、任意细化和扩盒仍待证明。",
+  "notes": [
+    "math_tools/handoffs/2026-12-03/finite-circle-wall/README.md",
+    "math_tools/handoffs/2026-12-03/finite-circle-wall/PROOF.md",
+    "math_tools/handoffs/2026-12-03/finite-circle-wall/AUDIT.md",
+    "math_tools/handoffs/2026-12-03/finite-circle-wall/WINDOW.md"
+  ],
+  "code": [
+    "math_tools/handoffs/2026-12-03/finite-circle-wall/circle.py",
+    "math_tools/handoffs/2026-12-03/finite-circle-wall/window.py",
+    "math_tools/handoffs/2026-12-03/finite-circle-wall/check.py",
+    "math_tools/handoffs/2026-12-03/finite-circle-wall/CircleWall.lean"
+  ],
+  "refs": [
+    "wilson",
+    "multilevel"
+  ]
+}
