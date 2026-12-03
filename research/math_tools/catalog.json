@@ -2302,6 +2302,81 @@
         "math_tools/handoffs/2026-12-03/circle-pins/audit.py",
         "math_tools/handoffs/2026-12-03/circle-pins/CirclePins.lean"
       ]
+    },
+    "wilson-cycle-entropy": {
+      "refs": [
+        "wilson",
+        "multilevel"
+      ],
+      "reproduce": [
+        "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-03/cycle-entropy/check.py --full --lean",
+        "python3 -B math_tools/handoffs/2026-12-03/cycle-entropy/budget.py 256 2510363/1000000 1/1000"
+      ],
+      "title": "原 Wilson 循环相对熵、矩形有符号组合与末端未揭示量",
+      "kind": "有限格恒等式、原作用逐弦上端和条件抽样合同",
+      "assumes": "同裸端点，普通周期，8 整除 N，横截面逐项固定。外层取一条 kn 长圆的 2k 张等距片，参照取 k 条独立 n 圆的相对片。树和各叶地址同一几何。",
+      "gives": "Lk=KL(长圆||独立短圆)=k log Zn−log Zkn。log W=L4/3−2Lx/3−L3/6。每弦振幅 r≤βh(4+12h)，B=Σr²。形状分箱上端只多付 B4/24。−log(1−D) 分箱尾≤BD/16，真实中间圆 KL 法尾≤BD/4。βN^(3/2)h→0 足以消掉未读量。",
+      "next_step": "先在固定 P 上控离散有符号期望和真中间圆的两 KL 和，再要求 P 上增长次线性及亏量趋零，接 diagonal-return。负号项可由单端翻转或独立验收的有界试词下控。",
+      "skeptic": [
+        "等距弧、同一端片坐标、完整隐藏场积分。取反向 KL 或把最末一半片丢弃均会改值。",
+        "按真实条件律模拟下一位，整链与内抽样风险另付。高维地址仍长，分箱误差不控制红外增长。"
+      ],
+      "falsifiers": [
+        "二态 K=((4,1),(1,2)) 的正反 KL 分别 .22625 与 .31509，删半片漏 .16025。",
+        "积倾斜族每弦漏量约 β²h²/24，单弦趋零不能替代全片求和。"
+      ],
+      "open": "指定物理 Wilson 族上的分箱熵上端、D 衰失及有可证误差的可用条件抽样器仍缺。",
+      "notes": [
+        "math_tools/handoffs/2026-12-03/cycle-entropy/README.md",
+        "math_tools/handoffs/2026-12-03/cycle-entropy/CYCLES.md",
+        "math_tools/handoffs/2026-12-03/cycle-entropy/TAIL.md",
+        "math_tools/handoffs/2026-12-03/cycle-entropy/BITS.md",
+        "math_tools/handoffs/2026-12-03/cycle-entropy/AUDIT.md",
+        "math_tools/handoffs/2026-12-03/cycle-entropy/SOURCES.md"
+      ],
+      "code": [
+        "math_tools/handoffs/2026-12-03/cycle-entropy/budget.py",
+        "math_tools/handoffs/2026-12-03/cycle-entropy/audit.py",
+        "math_tools/handoffs/2026-12-03/cycle-entropy/pins.py",
+        "math_tools/handoffs/2026-12-03/cycle-entropy/check.py",
+        "math_tools/handoffs/2026-12-03/cycle-entropy/CycleEntropy.lean"
+      ]
+    },
+    "wilson-cell-tail": {
+      "refs": [
+        "wilson",
+        "multilevel"
+      ],
+      "reproduce": [
+        "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-03/cycle-entropy/check.py --full --lean",
+        "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-03/cycle-entropy/check.py --replay --jobs 2"
+      ],
+      "title": "普通圆一端中心翻转给 Rényi 熵负项下端",
+      "kind": "原场谱不等式、二态等号与原 Wilson 80 链重放",
+      "assumes": "kn 偶，普通正转移，对合 J 保持基准且与 T 对易。长圆两相对片上的 G 在只翻第一片时为奇。二阶矩按各起点先平方。",
+      "gives": "r=(EG)²/EG²，τ=Tr(J T^(kn))/Zkn，τ²≤1−r。k=2 时 u_n≤1/(1+√r)。6³ β=2.510363 八层旧档为 .634999 回溯代入，未给总体上端。",
+      "next_step": "在 N/4×N×N 横截面的 x 长 2N 圆及普通长 3N 圆分别用合格绕圈词，按独立风险下控 Lx、L3，接有符号形状上端。",
+      "skeptic": [
+        "零中心投影与普通全热迹分开。第二端也一同翻转会使试词变偶。",
+        "三种旧几何不能混成同一矩形组合。只有一端奇试词的二矩，不能代替正项上端。"
+      ],
+      "falsifiers": [
+        "二态交换和 G(x,y)=xy 各阶锐。取偶常数会在趋向秩一时假报 log2。",
+        "单个对合最多给 (k−1)log2，在熵发散时不能单独支付大尺度预算。"
+      ],
+      "open": "指定矩形几何尚无生产验收，旧五圆仅作回溯。",
+      "notes": [
+        "math_tools/handoffs/2026-12-03/cycle-entropy/CENTER.md",
+        "math_tools/handoffs/2026-12-03/cycle-entropy/README.md",
+        "math_tools/handoffs/2026-12-03/cycle-entropy/CYCLES.md"
+      ],
+      "code": [
+        "math_tools/handoffs/2026-12-03/cycle-entropy/budget.py",
+        "math_tools/handoffs/2026-12-03/cycle-entropy/audit.py",
+        "math_tools/handoffs/2026-12-03/cycle-entropy/pins.py",
+        "math_tools/handoffs/2026-12-03/cycle-entropy/check.py",
+        "math_tools/handoffs/2026-12-03/cycle-entropy/CycleEntropy.lean"
+      ]
     }
   },
   "routes": {

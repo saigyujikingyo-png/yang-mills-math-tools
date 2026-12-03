@@ -470,3 +470,5 @@ The research host checks for changes every minute while its monitor is running. 
 [普通 Wilson 压力余项与短圆零频证书](research/pressure-tail-2026-12-03/README.md)
 
 [三圆端片亲和度与长圆平移的逐弦条件积分](research/circle-pins-2026-12-03/README.md)
+
+[普通 Wilson 矩形的有符号熵与端片尾项](research/cycle-entropy-2026-12-03/README.md)

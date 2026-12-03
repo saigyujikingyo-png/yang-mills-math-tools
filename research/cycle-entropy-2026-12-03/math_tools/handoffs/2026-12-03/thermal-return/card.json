@@ -1,0 +1,43 @@
+{
+  "title": "同字符四词压缩与真实端片的三圆亲和度",
+  "kind": "原周期格、局域全谱的条件估计及五圆对照",
+  "assumes": "沿原提取，普通各向同性 SU(2) 转移，固定物理网距的粗平移，任意固定分离词的一致矩。正向另需三圆曲率或亲和度及移位的联合渐近界。",
+  "gives": "t 的物理时长为 C log Q。若 X(Q⁻²+δ)^(3/2)≤Q^(−η+o(1))，或以端片亲和亏量 D 替代 X 且 D=o(1)，则指定支撑相的局域物理谱隙≥η/C。",
+  "next_step": "同空间同作用读真实长圆固定物理平移与三圆相对端片，先证未揭示分块余量上界。",
+  "skeptic": [
+    "(4) 中必须先对四点位置独立分组，再估计短弧。",
+    "固定格小盒及三套异质旧摘要只作诊断，不能取幂率。"
+  ],
+  "falsifiers": [
+    "无质量自由场的动量亏量同样可为 Q⁻²，三圆曲率则爆炸。",
+    "有隙局域场附加指数多的旁观态仍过线，全局首隙却趋零。"
+  ],
+  "reproduce": [
+    "python3 -B math_tools/handoffs/2026-12-03/thermal-return/check.py --full --lean"
+  ],
+  "open": "尚缺指定原 Wilson 裸端点上共同正幂次。",
+  "refs": [
+    "wilson",
+    "multilevel"
+  ],
+  "notes": [
+    "math_tools/handoffs/2026-12-03/thermal-return/README.md",
+    "math_tools/handoffs/2026-12-03/thermal-return/GRAM.md",
+    "math_tools/handoffs/2026-12-03/thermal-return/CHORD.md",
+    "math_tools/handoffs/2026-12-03/thermal-return/SHIFT.md",
+    "math_tools/handoffs/2026-12-03/thermal-return/AFFINITY.md",
+    "math_tools/handoffs/2026-12-03/thermal-return/TESTS.md",
+    "math_tools/handoffs/2026-12-03/corner-team/seed3-proof.md",
+    "math_tools/handoffs/2026-12-03/corner-team/seed3-sources.md",
+    "math_tools/handoffs/2026-12-03/corner-team/seed3-explore.md"
+  ],
+  "code": [
+    "math_tools/handoffs/2026-12-03/thermal-return/check.py",
+    "math_tools/handoffs/2026-12-03/thermal-return/control.py",
+    "math_tools/handoffs/2026-12-03/thermal-return/Return.lean",
+    "math_tools/handoffs/2026-12-03/thermal-return/report.json",
+    "math_tools/handoffs/2026-12-03/corner-team/seed3-explore.py",
+    "math_tools/handoffs/2026-12-03/corner-team/seed3-proof-check.py",
+    "math_tools/handoffs/2026-12-03/corner-team/seed3-sources-check.py"
+  ]
+}
