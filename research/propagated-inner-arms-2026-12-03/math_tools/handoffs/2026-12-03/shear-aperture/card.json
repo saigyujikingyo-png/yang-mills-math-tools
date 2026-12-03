@@ -1,0 +1,40 @@
+{
+  "title": "自由应力的最优空间带预测与 Wilson 有界符号行",
+  "kind": "有隙和无隙高斯模型的渐近定理、原场条件归约与旧档实现",
+  "assumes": "同一物理剪切旋度，径向平滑。原格使用时间切片，保持完整空间支撑、奇反射和同源标定。全谱另需指定相与应力荷。",
+  "gives": "有隙模型固定宽度最佳平方份额仍仅为 t⁻²。宽 bjh、时间 j²h 时改为固定正份额。若 Wilson 原场符号份额在无界阶≥2/5，则 hΔ≥1/(24b²)。",
+  "next_step": "在原格上用严格留在空间立方体内的粗化标量，测行列式符号与正半边配对，独立估同一反射平方上端。",
+  "skeptic": [
+    "标量高斯的两粒子公式不能搬给 Wilson。原裸面在细化时可能由短程噪声主导。",
+    "原 16 份旧场的 H 均值跨零，不能用来归一。"
+  ],
+  "falsifiers": [
+    "有正隙的自由平移应力，即使允许全部带内非线性词，也不满足固定带 γ/j 的要求。",
+    "无质量整带在平方根宽度下的最佳份额仍趋零。"
+  ],
+  "reproduce": [
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-03/shear-aperture/check.py --lean",
+    "python3 -B math_tools/handoffs/2026-12-03/shear-aperture/row.py -- -3/4 -2/3 1 6"
+  ],
+  "open": "真实各向同性格族的晚阶响应、各固定配对的极限与指定相的统一下界仍待证明。",
+  "notes": [
+    "scalar/shear_aperture.md",
+    "math_tools/handoffs/2026-12-03/shear-aperture/README.md",
+    "math_tools/handoffs/2026-12-03/shear-aperture/WILSON.md"
+  ],
+  "code": [
+    "math_tools/handoffs/2026-12-03/shear-aperture/Aperture.lean",
+    "math_tools/handoffs/2026-12-03/shear-aperture/calibrate.json",
+    "math_tools/handoffs/2026-12-03/shear-aperture/calibrate.py",
+    "math_tools/handoffs/2026-12-03/shear-aperture/check.py",
+    "math_tools/handoffs/2026-12-03/shear-aperture/fields.json",
+    "math_tools/handoffs/2026-12-03/shear-aperture/fields.py",
+    "math_tools/handoffs/2026-12-03/shear-aperture/planes.json",
+    "math_tools/handoffs/2026-12-03/shear-aperture/planes.py",
+    "math_tools/handoffs/2026-12-03/shear-aperture/row.py"
+  ],
+  "refs": [
+    "wilson",
+    "multilevel"
+  ]
+}
