@@ -1,0 +1,44 @@
+{
+  "refs": [
+    "wilson",
+    "multilevel"
+  ],
+  "reproduce": [
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-03/propagated-pair/check.py --full --lean"
+  ],
+  "title": "两列同时传播的谱矩与旧域校正",
+  "kind": "固定耦合下的原作用估计、同源条件投影和解析核查",
+  "assumes": "普通 SU(2) 时间真空，两档 β=2.299188、2.510363，空间立方周期至少 4，或原无限格平移不变态。v 为同起点两面半迹差的符号，旧线只取 Pv，目标 P²v。旧半空间另限无限格。",
+  "gives": "r=P²v−(C₃/C₂)Pv。按真实分母 ||r||²，中央 v 的相对读数下端分别为 2^(−4014)、2^(−3931)。前后列均扣中间列，平方相关 η_n=D_(2n−1)²/(D_(2n−2)D_(2n)) 趋一。中央盒宽 2^75001 格的两列真实预测共同份额至少 2^(−4020)，有体积前提。",
+  "next_step": "在同一源、同一相以五个时距检验前后残差并迁移已有动力学行。用两侧独立臂估中央预测，实付旧列、全交叉和缩放的归一费用。",
+  "skeptic": [
+    "七边跨缝前的 p_−、p_+ 各自归一，外侧联合 W 仍在。82 阶导数取负，逆电共同边付一次。",
+    "旧域条件校正只允中央片任意旧信息加一条传播线。盒内反演须完整十二边，七边有两张外部双边磁面。",
+    "同一行的乘积矩比不能跨前缀相乘。前一列须用真实传播态。"
+  ],
+  "falsifiers": [
+    "均匀 [0,B] 即使 B=1 也满足 η_n→1，原 v 的单独份额仍按 2/n 衰失。",
+    "两点谱给每阶 η_n=1，上一列的成功不能排除孤立上端。"
+  ],
+  "open": "解析下端数值无法采样，中央盒远超可实际生成范围。固定物理时距及连续晚阶共同正号尚缺。",
+  "notes": [
+    "math_tools/handoffs/2026-12-03/propagated-pair/README.md",
+    "math_tools/handoffs/2026-12-03/propagated-pair/RODRIGUES.md",
+    "math_tools/handoffs/2026-12-03/propagated-pair/PREVIOUS.md",
+    "math_tools/handoffs/2026-12-03/propagated-pair/BOX.md",
+    "math_tools/handoffs/2026-12-03/propagated-pair/AUDIT.md"
+  ],
+  "code": [
+    "math_tools/handoffs/2026-12-03/propagated-pair/rod.py",
+    "math_tools/handoffs/2026-12-03/propagated-pair/rod.json",
+    "math_tools/handoffs/2026-12-03/propagated-pair/cut.py",
+    "math_tools/handoffs/2026-12-03/propagated-pair/cut.json",
+    "math_tools/handoffs/2026-12-03/propagated-pair/box.py",
+    "math_tools/handoffs/2026-12-03/propagated-pair/box.json",
+    "math_tools/handoffs/2026-12-03/propagated-pair/rank.py",
+    "math_tools/handoffs/2026-12-03/propagated-pair/rank.json",
+    "math_tools/handoffs/2026-12-03/propagated-pair/PropagatedPair.lean",
+    "math_tools/handoffs/2026-12-03/propagated-pair/check.py",
+    "math_tools/handoffs/2026-12-03/propagated-pair/inputs.sha256"
+  ]
+}

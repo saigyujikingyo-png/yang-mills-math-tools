@@ -3416,6 +3416,87 @@
         "math_tools/handoffs/2026-12-03/mirror-axis/MirrorAxis.lean",
         "math_tools/handoffs/2026-12-03/mirror-axis/check.py"
       ]
+    },
+    "wilson-propagated-pair": {
+      "refs": [
+        "wilson",
+        "multilevel"
+      ],
+      "reproduce": [
+        "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-03/propagated-pair/check.py --full --lean"
+      ],
+      "title": "两列同时传播的谱矩与旧域校正",
+      "kind": "固定耦合下的原作用估计、同源条件投影和解析核查",
+      "assumes": "普通 SU(2) 时间真空，两档 β=2.299188、2.510363，空间立方周期至少 4，或原无限格平移不变态。v 为同起点两面半迹差的符号，旧线只取 Pv，目标 P²v。旧半空间另限无限格。",
+      "gives": "r=P²v−(C₃/C₂)Pv。按真实分母 ||r||²，中央 v 的相对读数下端分别为 2^(−4014)、2^(−3931)。前后列均扣中间列，平方相关 η_n=D_(2n−1)²/(D_(2n−2)D_(2n)) 趋一。中央盒宽 2^75001 格的两列真实预测共同份额至少 2^(−4020)，有体积前提。",
+      "next_step": "在同一源、同一相以五个时距检验前后残差并迁移已有动力学行。用两侧独立臂估中央预测，实付旧列、全交叉和缩放的归一费用。",
+      "skeptic": [
+        "七边跨缝前的 p_−、p_+ 各自归一，外侧联合 W 仍在。82 阶导数取负，逆电共同边付一次。",
+        "旧域条件校正只允中央片任意旧信息加一条传播线。盒内反演须完整十二边，七边有两张外部双边磁面。",
+        "同一行的乘积矩比不能跨前缀相乘。前一列须用真实传播态。"
+      ],
+      "falsifiers": [
+        "均匀 [0,B] 即使 B=1 也满足 η_n→1，原 v 的单独份额仍按 2/n 衰失。",
+        "两点谱给每阶 η_n=1，上一列的成功不能排除孤立上端。"
+      ],
+      "open": "解析下端数值无法采样，中央盒远超可实际生成范围。固定物理时距及连续晚阶共同正号尚缺。",
+      "notes": [
+        "math_tools/handoffs/2026-12-03/propagated-pair/README.md",
+        "math_tools/handoffs/2026-12-03/propagated-pair/RODRIGUES.md",
+        "math_tools/handoffs/2026-12-03/propagated-pair/PREVIOUS.md",
+        "math_tools/handoffs/2026-12-03/propagated-pair/BOX.md",
+        "math_tools/handoffs/2026-12-03/propagated-pair/AUDIT.md"
+      ],
+      "code": [
+        "math_tools/handoffs/2026-12-03/propagated-pair/rod.py",
+        "math_tools/handoffs/2026-12-03/propagated-pair/rod.json",
+        "math_tools/handoffs/2026-12-03/propagated-pair/cut.py",
+        "math_tools/handoffs/2026-12-03/propagated-pair/cut.json",
+        "math_tools/handoffs/2026-12-03/propagated-pair/box.py",
+        "math_tools/handoffs/2026-12-03/propagated-pair/box.json",
+        "math_tools/handoffs/2026-12-03/propagated-pair/rank.py",
+        "math_tools/handoffs/2026-12-03/propagated-pair/rank.json",
+        "math_tools/handoffs/2026-12-03/propagated-pair/PropagatedPair.lean",
+        "math_tools/handoffs/2026-12-03/propagated-pair/check.py",
+        "math_tools/handoffs/2026-12-03/propagated-pair/inputs.sha256"
+      ]
+    },
+    "wilson-monic-trace": {
+      "refs": [
+        "wilson",
+        "multilevel"
+      ],
+      "reproduce": [
+        "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-03/propagated-pair/check.py --full --lean"
+      ],
+      "title": "斜向两支分离与时间压缩迹的线性下端",
+      "kind": "指定无限格上的解析延拓研究推导、有限秩宽度障碍",
+      "assumes": "全平移不变无限格等时交换奇源，正裸耦合在固定紧区间。一阶矩共同正下端、平移谱密度上端、联合锥和普通与斜向的两条交叉尾。",
+      "gives": "某个统一 δ>0 使任意 N 次首一多项式 ||A(P)v||≥δ^N。任意 n≥2 个互异正时距有 Tr[(G⁻)⁻¹G]≥(n−1)δ^(1+1/(n−1))。共同份额不衰失要求 W=Ω((log n)^(1/3))。固定圈秩 d≥1 的最弱份额至多 exp[−c_d n^(1/(3d))log n]。",
+      "next_step": "独立核 MONIC 第 4–6 节的实切向频率范围、两次 Cauchy 积分及坏点费用。再以同源实矩替换非数值 δ，检验实际空间预算。",
+      "skeptic": [
+        "第二个折叠表是时间平移一个格步的交叉表。D_j 只对实 k 定义。只对有限和 S 作第二次延拓。",
+        "最高与最低支撑、固定阶数和增长表的最弱方向不同。有限周期先固定比较阶再取无限格极限。"
+      ],
+      "falsifiers": [
+        "正节点 2^(−j) 带权 2^(−j) 有无限秩而迹至多 1，首一范数可以超指数小。",
+        "单个乘积型正转移核有非实斜极点。嵌套轮廓对照中只做一次积分会错过固定实频率。"
+      ],
+      "open": "δ 无实用数值。一致衰失限固定空间盒的最弱方向，不排除增长盒、单列或全空间动力学。",
+      "notes": [
+        "math_tools/handoffs/2026-12-03/propagated-pair/README.md",
+        "math_tools/handoffs/2026-12-03/propagated-pair/MONIC.md",
+        "math_tools/handoffs/2026-12-03/propagated-pair/RANK.md",
+        "math_tools/handoffs/2026-12-03/propagated-pair/AUDIT.md"
+      ],
+      "code": [
+        "math_tools/handoffs/2026-12-03/propagated-pair/rank.py",
+        "math_tools/handoffs/2026-12-03/propagated-pair/rank.json",
+        "math_tools/handoffs/2026-12-03/propagated-pair/contour.py",
+        "math_tools/handoffs/2026-12-03/propagated-pair/contour.json",
+        "math_tools/handoffs/2026-12-03/propagated-pair/PropagatedPair.lean",
+        "math_tools/handoffs/2026-12-03/propagated-pair/check.py"
+      ]
     }
   },
   "routes": {

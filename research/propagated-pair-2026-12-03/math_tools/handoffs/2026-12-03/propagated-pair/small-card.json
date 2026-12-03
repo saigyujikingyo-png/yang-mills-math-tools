@@ -1,0 +1,37 @@
+{
+  "refs": [
+    "wilson",
+    "multilevel"
+  ],
+  "reproduce": [
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-03/propagated-pair/check.py --full --lean"
+  ],
+  "title": "斜向两支分离与时间压缩迹的线性下端",
+  "kind": "指定无限格上的解析延拓研究推导、有限秩宽度障碍",
+  "assumes": "全平移不变无限格等时交换奇源，正裸耦合在固定紧区间。一阶矩共同正下端、平移谱密度上端、联合锥和普通与斜向的两条交叉尾。",
+  "gives": "某个统一 δ>0 使任意 N 次首一多项式 ||A(P)v||≥δ^N。任意 n≥2 个互异正时距有 Tr[(G⁻)⁻¹G]≥(n−1)δ^(1+1/(n−1))。共同份额不衰失要求 W=Ω((log n)^(1/3))。固定圈秩 d≥1 的最弱份额至多 exp[−c_d n^(1/(3d))log n]。",
+  "next_step": "独立核 MONIC 第 4–6 节的实切向频率范围、两次 Cauchy 积分及坏点费用。再以同源实矩替换非数值 δ，检验实际空间预算。",
+  "skeptic": [
+    "第二个折叠表是时间平移一个格步的交叉表。D_j 只对实 k 定义。只对有限和 S 作第二次延拓。",
+    "最高与最低支撑、固定阶数和增长表的最弱方向不同。有限周期先固定比较阶再取无限格极限。"
+  ],
+  "falsifiers": [
+    "正节点 2^(−j) 带权 2^(−j) 有无限秩而迹至多 1，首一范数可以超指数小。",
+    "单个乘积型正转移核有非实斜极点。嵌套轮廓对照中只做一次积分会错过固定实频率。"
+  ],
+  "open": "δ 无实用数值。一致衰失限固定空间盒的最弱方向，不排除增长盒、单列或全空间动力学。",
+  "notes": [
+    "math_tools/handoffs/2026-12-03/propagated-pair/README.md",
+    "math_tools/handoffs/2026-12-03/propagated-pair/MONIC.md",
+    "math_tools/handoffs/2026-12-03/propagated-pair/RANK.md",
+    "math_tools/handoffs/2026-12-03/propagated-pair/AUDIT.md"
+  ],
+  "code": [
+    "math_tools/handoffs/2026-12-03/propagated-pair/rank.py",
+    "math_tools/handoffs/2026-12-03/propagated-pair/rank.json",
+    "math_tools/handoffs/2026-12-03/propagated-pair/contour.py",
+    "math_tools/handoffs/2026-12-03/propagated-pair/contour.json",
+    "math_tools/handoffs/2026-12-03/propagated-pair/PropagatedPair.lean",
+    "math_tools/handoffs/2026-12-03/propagated-pair/check.py"
+  ]
+}
