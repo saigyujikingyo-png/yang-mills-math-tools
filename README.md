@@ -494,3 +494,5 @@ The research host checks for changes every minute while its monitor is running. 
 [整线时间尾的锐谱窗与空间新增预测](research/line-window-2026-12-03/README.md)
 
 [固定物理缓冲的归一残差与增词覆盖](research/buffered-face-2026-12-03/README.md)
+
+[两时间表的正交校正与物理厚带](research/tilted-cross-2026-12-03/README.md)

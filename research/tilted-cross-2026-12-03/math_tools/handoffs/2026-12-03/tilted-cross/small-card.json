@@ -1,0 +1,38 @@
+{
+  "refs": [
+    "wilson",
+    "multilevel"
+  ],
+  "reproduce": [
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-03/tilted-cross/check.py --full --lean"
+  ],
+  "title": "反射墙以外的新增平方与固定物理带",
+  "kind": "原场条件正交、有限盒工作端点和正谱条件检验",
+  "assumes": "给定完整的两面空间墙后两侧条件独立且经反射对应，旧信息只读对侧和墙。物理版另须指定真空的守恒应力壳权及分离配对匹配。",
+  "gives": "原奇目标、正侧词 h，补墙后新增平方为 |〈m,h−Sh〉|²/(2||h−Sh||²)。两盒残差份额分别至少 0.38886%、1.10335%。物理版分离份额在所有晚倍距下控 cT^(−7+ε) 即得源有隙。",
+  "next_step": "固定厚度、切向 √T 展宽，同一指定相测 B_T²−2cT^(−7+ε)V_TD_T。对允许底原子的方向另查无界子列 T^(7/2) 倍的份额。",
+  "skeptic": [
+    "半格须保留全部辅助高斯及时间切向键，正侧词不可偷用 Pp。原点前缀残差是目标，未把整线当作旧条件信息。",
+    "接触费用 W_T 可用分离 V_T 下控，所得份额是实际线性增量的上端。转到全谱仍需相内 Ward 覆盖。"
+  ],
+  "falsifiers": [
+    "零质量原子给分离份额恰为 T^(−7) 量级，临界幂需要另付条件。",
+    "正底连续阈可以有隙却无 T^(−7/2) 级份额。"
+  ],
+  "open": "未测得四维各向同性 Wilson 在连续极限的倍距输入。原两盒数值仅限训练和留出工作模型。",
+  "notes": [
+    "math_tools/handoffs/2026-12-03/tilted-cross/README.md",
+    "math_tools/handoffs/2026-12-03/tilted-cross/MIRROR.md",
+    "math_tools/handoffs/2026-12-03/tilted-cross/THICK.md",
+    "math_tools/handoffs/2026-12-03/tilted-cross/AUDIT.md"
+  ],
+  "code": [
+    "math_tools/handoffs/2026-12-03/tilted-cross/thick.py",
+    "math_tools/handoffs/2026-12-03/tilted-cross/thick.json",
+    "math_tools/handoffs/2026-12-03/tilted-cross/signed.py",
+    "math_tools/handoffs/2026-12-03/tilted-cross/cancellation.py",
+    "math_tools/handoffs/2026-12-03/tilted-cross/inputs.sha256",
+    "math_tools/handoffs/2026-12-03/tilted-cross/TiltedCross.lean",
+    "math_tools/handoffs/2026-12-03/tilted-cross/check.py"
+  ]
+}

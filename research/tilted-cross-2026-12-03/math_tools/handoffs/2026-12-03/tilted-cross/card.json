@@ -1,0 +1,40 @@
+{
+  "refs": [
+    "wilson",
+    "multilevel"
+  ],
+  "reproduce": [
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-03/tilted-cross/check.py --full --lean"
+  ],
+  "title": "保留交叉符号的同源两时间校正",
+  "kind": "精确矩关系、Wilson 有限盒端点、可逆反向对照",
+  "assumes": "普通 SU(2) β=2.299188，沿 x 整条旧线 p,Pp，目标 Pq。保持同一两盒、原验收 105 尾和两组旧纯度端点。",
+  "gives": "同样七模和同一真实最佳旧预测，第三行乘 14867/10⁸ 后新增改善至少 0.0863882681%。原点只加一个 q 也有 0.7709639475%。均为整链工作下端。",
+  "next_step": "以式 (1) 线性约束对同一物理缓冲后各列做有符号消元。若增加 Pq 的整表检验，须保留第四时距。",
+  "skeptic": [
+    "完整旧表的交叉代价同时改变分子和分母。分母取上端，只有式 (3) 允许再次扣除。",
+    "校正加在总体最佳旧预测上。冻结整套预测时仍需另付拟合残差。"
+  ],
+  "falsifiers": [
+    "逐模等谱链满足所有旧验收端点且 C0 到 C3 一致，第四时距可使完整四列一正一负。",
+    "4³ π 模首批 Schur 补与同方向留出点估计异号。"
+  ],
+  "open": "有限格步单面交叉不保证晚时间或固定物理缓冲下的统一下端。",
+  "notes": [
+    "math_tools/handoffs/2026-12-03/tilted-cross/README.md",
+    "math_tools/handoffs/2026-12-03/tilted-cross/SIGNED.md",
+    "math_tools/handoffs/2026-12-03/tilted-cross/CANCEL.md",
+    "math_tools/handoffs/2026-12-03/tilted-cross/AUDIT.md"
+  ],
+  "code": [
+    "math_tools/handoffs/2026-12-03/tilted-cross/signed.py",
+    "math_tools/handoffs/2026-12-03/tilted-cross/signed.json",
+    "math_tools/handoffs/2026-12-03/tilted-cross/time_row.py",
+    "math_tools/handoffs/2026-12-03/tilted-cross/time_row.json",
+    "math_tools/handoffs/2026-12-03/tilted-cross/cancellation.py",
+    "math_tools/handoffs/2026-12-03/tilted-cross/cancellation.json",
+    "math_tools/handoffs/2026-12-03/tilted-cross/inputs.sha256",
+    "math_tools/handoffs/2026-12-03/tilted-cross/TiltedCross.lean",
+    "math_tools/handoffs/2026-12-03/tilted-cross/check.py"
+  ]
+}
