@@ -1,0 +1,36 @@
+{
+  "title": "三空间反射的八角点剪切检验",
+  "kind": "原 Wilson 反射界、径向剪切条件判据、旧圆实现",
+  "assumes": "物理旋度与径向涂抹固定。先传固定配对，再放大时距 j²h，位移 bjh。若用试词，支撑须在三个轴都受限并分别反射奇。",
+  "gives": "立方体份额 2/5 或直接八角点 D≥2H/5 在无界子列成立，结合逐相 Ward 比较给 hΔ>1/(4b²)。小份额 η 给 hΔ>(η/2)^(2/3)/(2b²)。",
+  "next_step": "在同一两时间片的内臂交叉前先做八角点有符号组合，比较 D 与 H 的同帧齐次差。",
+  "skeptic": [
+    "完整斜位移必须保留。第一轴与另外两轴的壳乘子不同。",
+    "保留三种绕回费用，不能用单格圆的运动学解释连续谱。"
+  ],
+  "falsifiers": [
+    "无隙时 D/H 仍有严格正基线，单独证明正号无效。",
+    "无限横带不能用三个轴的反射增益。"
+  ],
+  "reproduce": [
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-03/shear-corners/check.py --lean",
+    "python3 -B math_tools/handoffs/2026-12-03/shear-corners/corners.py --periods 3 3 3"
+  ],
+  "open": "未得到真实 Wilson 的任一无界阶下端。",
+  "notes": [
+    "scalar/shear_corners.md",
+    "math_tools/handoffs/2026-12-03/shear-corners/README.md"
+  ],
+  "code": [
+    "math_tools/handoffs/2026-12-03/shear-corners/Corners.lean",
+    "math_tools/handoffs/2026-12-03/shear-corners/check.py",
+    "math_tools/handoffs/2026-12-03/shear-corners/corners.json",
+    "math_tools/handoffs/2026-12-03/shear-corners/corners.py",
+    "math_tools/handoffs/2026-12-03/shear-corners/frames3.json",
+    "math_tools/handoffs/2026-12-03/shear-corners/frames3.py"
+  ],
+  "refs": [
+    "wilson",
+    "multilevel"
+  ]
+}
