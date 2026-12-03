@@ -1,0 +1,45 @@
+{
+  "refs": [
+    "wilson",
+    "multilevel"
+  ],
+  "reproduce": [
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-03/face-shift/check.py --full --lean",
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-03/face-shift/check.py --replay --jobs 2",
+    "python3 -B math_tools/handoffs/2026-12-03/face-shift/cut.py --bound 384 2.299188 1/1000000"
+  ],
+  "title": "带符号双列密度的逐边 Haar 截断",
+  "kind": "任意可见边集的积分迹范数与有界矩阵行",
+  "assumes": "普通 Wilson 两片。两端至少各留一个空步，N 为四的倍数。用原实标签反射核乘积，所有未读边在 Haar 密度中积分。全程保留 B 和 D。",
+  "gives": "三球类角投影尾恰为两个边界 Fourier 项及两倍后续尾。按共面高频边集的连通分量控制容斥。M=384、β=2.299188，每边最高权 32 的积分迹范数误差小于 5.332e−9 B。",
+  "next_step": "同一物理平移的两列用逐点收缩原像或直接计算截断密度的积分迹范数。建立有界截面参照的齐次下端，另付截断费。",
+  "skeptic": [
+    "有界原像的投影与仅在完整低阶空间通过矩阵收缩不是同一可行性条件。",
+    "端片源远离外端，两步的绝对值只用于无源核。带符号乘积移线时保留实转置的解析延拓。"
+  ],
+  "falsifiers": [
+    "对低阶函数作单边最高权投影再简单相乘会漏掉同阶高频相乘的常量。",
+    "只读局部边集后得到正向试验，受限字典失明不能消除全场可见权。"
+  ],
+  "open": "逐相全表同源正余量及其无界传播，完整张量维度的计算代价。",
+  "notes": [
+    "math_tools/handoffs/2026-12-03/face-shift/README.md",
+    "math_tools/handoffs/2026-12-03/face-shift/DENSITY.md",
+    "math_tools/handoffs/2026-12-03/face-shift/AUDIT.md",
+    "math_tools/handoffs/2026-12-03/face-shift/SAMPLE.md"
+  ],
+  "code": [
+    "math_tools/handoffs/2026-12-03/face-shift/check.py",
+    "math_tools/handoffs/2026-12-03/face-shift/tests.py",
+    "math_tools/handoffs/2026-12-03/face-shift/report.json",
+    "math_tools/handoffs/2026-12-03/face-shift/FaceShift.lean",
+    "math_tools/handoffs/2026-12-03/face-shift/cut.py",
+    "math_tools/handoffs/2026-12-03/face-shift/cut.json",
+    "math_tools/handoffs/2026-12-03/face-shift/pair.inc",
+    "math_tools/handoffs/2026-12-03/face-shift/pair.csv",
+    "math_tools/handoffs/2026-12-03/face-shift/pair.json",
+    "math_tools/handoffs/2026-12-03/face-shift/replay.py",
+    "math_tools/handoffs/2026-12-03/face-shift/sample.py",
+    "math_tools/handoffs/2026-12-03/face-shift/inputs.sha256"
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "refs": [
+    "wilson",
+    "multilevel"
+  ],
+  "reproduce": [
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-03/face-shift/check.py --full --lean",
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-03/face-shift/check.py --replay --jobs 2",
+    "python3 -B math_tools/handoffs/2026-12-03/face-shift/seam.py 1/2 --s 1 --terms 32"
+  ],
+  "title": "同缝插入差的弦长反演与单片局部 Chebyshev 恢复",
+  "kind": "同一普通圆的有符号差上端与裸磁面固定格步下端",
+  "assumes": "同一条平移缝，带源臂的两个相对位置。分母为原普通反射总量。各 q 先细化再扩盒。单片部分独立用 β≥2、偶周期、四私有边和近片距离。",
+  "gives": "缝差有下端 y 则 Δ≥π y²/(2s²)。32 项有理反演在示例 s=1,y=1/2 得 Δ>.42114957。单片参照的全 β 公共下端 Q^j/[5130(32j+48)]，Q=1/2881。",
+  "next_step": "测原同缝两插入，保持普通热迹的分母。八层双列在固定近片用交叉项复核。物理候选需同一稠密源上无界位移的齐次下端。",
+  "skeptic": [
+    "将缝移动穿过插入时须平移整臂的源。有缝归一需乘回配分比。",
+    "单片参照分母 D+A²，双列分母 4D。较强的两生产档直接界单列。"
+  ],
+  "falsifiers": [
+    "实对称秩一插入可令所有边缘缝差为零，但保持非平凡普通位移 Gram。",
+    "独立旁观因子稀释同一缝上所有插入位置。单片下端随格步趋零。"
+  ],
+  "open": "实际两种位置的归一缝差、物理真空及统一晚阶下端。",
+  "notes": [
+    "math_tools/handoffs/2026-12-03/face-shift/SEAM.md",
+    "math_tools/handoffs/2026-12-03/face-shift/INVERSE.md",
+    "math_tools/handoffs/2026-12-03/face-shift/SAMPLE.md",
+    "math_tools/handoffs/2026-12-03/face-shift/README.md"
+  ],
+  "code": [
+    "math_tools/handoffs/2026-12-03/face-shift/seam.py",
+    "math_tools/handoffs/2026-12-03/face-shift/cut.py",
+    "math_tools/handoffs/2026-12-03/face-shift/tests.py",
+    "math_tools/handoffs/2026-12-03/face-shift/FaceShift.lean",
+    "math_tools/handoffs/2026-12-03/face-shift/sample.py",
+    "math_tools/handoffs/2026-12-03/face-shift/check.py"
+  ]
+}

@@ -2794,6 +2794,90 @@
         "math_tools/handoffs/2026-12-03/prefix-label/window.py",
         "math_tools/handoffs/2026-12-03/prefix-label/check.py"
       ]
+    },
+    "wilson-face-shift": {
+      "refs": [
+        "wilson",
+        "multilevel"
+      ],
+      "reproduce": [
+        "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-03/face-shift/check.py --full --lean",
+        "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-03/face-shift/check.py --replay --jobs 2",
+        "python3 -B math_tools/handoffs/2026-12-03/face-shift/cut.py --bound 384 2.299188 1/1000000"
+      ],
+      "title": "带符号双列密度的逐边 Haar 截断",
+      "kind": "任意可见边集的积分迹范数与有界矩阵行",
+      "assumes": "普通 Wilson 两片。两端至少各留一个空步，N 为四的倍数。用原实标签反射核乘积，所有未读边在 Haar 密度中积分。全程保留 B 和 D。",
+      "gives": "三球类角投影尾恰为两个边界 Fourier 项及两倍后续尾。按共面高频边集的连通分量控制容斥。M=384、β=2.299188，每边最高权 32 的积分迹范数误差小于 5.332e−9 B。",
+      "next_step": "同一物理平移的两列用逐点收缩原像或直接计算截断密度的积分迹范数。建立有界截面参照的齐次下端，另付截断费。",
+      "skeptic": [
+        "有界原像的投影与仅在完整低阶空间通过矩阵收缩不是同一可行性条件。",
+        "端片源远离外端，两步的绝对值只用于无源核。带符号乘积移线时保留实转置的解析延拓。"
+      ],
+      "falsifiers": [
+        "对低阶函数作单边最高权投影再简单相乘会漏掉同阶高频相乘的常量。",
+        "只读局部边集后得到正向试验，受限字典失明不能消除全场可见权。"
+      ],
+      "open": "逐相全表同源正余量及其无界传播，完整张量维度的计算代价。",
+      "notes": [
+        "math_tools/handoffs/2026-12-03/face-shift/README.md",
+        "math_tools/handoffs/2026-12-03/face-shift/DENSITY.md",
+        "math_tools/handoffs/2026-12-03/face-shift/AUDIT.md",
+        "math_tools/handoffs/2026-12-03/face-shift/SAMPLE.md"
+      ],
+      "code": [
+        "math_tools/handoffs/2026-12-03/face-shift/check.py",
+        "math_tools/handoffs/2026-12-03/face-shift/tests.py",
+        "math_tools/handoffs/2026-12-03/face-shift/report.json",
+        "math_tools/handoffs/2026-12-03/face-shift/FaceShift.lean",
+        "math_tools/handoffs/2026-12-03/face-shift/cut.py",
+        "math_tools/handoffs/2026-12-03/face-shift/cut.json",
+        "math_tools/handoffs/2026-12-03/face-shift/pair.inc",
+        "math_tools/handoffs/2026-12-03/face-shift/pair.csv",
+        "math_tools/handoffs/2026-12-03/face-shift/pair.json",
+        "math_tools/handoffs/2026-12-03/face-shift/replay.py",
+        "math_tools/handoffs/2026-12-03/face-shift/sample.py",
+        "math_tools/handoffs/2026-12-03/face-shift/inputs.sha256"
+      ]
+    },
+    "wilson-seam-chord": {
+      "refs": [
+        "wilson",
+        "multilevel"
+      ],
+      "reproduce": [
+        "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-03/face-shift/check.py --full --lean",
+        "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-03/face-shift/check.py --replay --jobs 2",
+        "python3 -B math_tools/handoffs/2026-12-03/face-shift/seam.py 1/2 --s 1 --terms 32"
+      ],
+      "title": "同缝插入差的弦长反演与单片局部 Chebyshev 恢复",
+      "kind": "同一普通圆的有符号差上端与裸磁面固定格步下端",
+      "assumes": "同一条平移缝，带源臂的两个相对位置。分母为原普通反射总量。各 q 先细化再扩盒。单片部分独立用 β≥2、偶周期、四私有边和近片距离。",
+      "gives": "缝差有下端 y 则 Δ≥π y²/(2s²)。32 项有理反演在示例 s=1,y=1/2 得 Δ>.42114957。单片参照的全 β 公共下端 Q^j/[5130(32j+48)]，Q=1/2881。",
+      "next_step": "测原同缝两插入，保持普通热迹的分母。八层双列在固定近片用交叉项复核。物理候选需同一稠密源上无界位移的齐次下端。",
+      "skeptic": [
+        "将缝移动穿过插入时须平移整臂的源。有缝归一需乘回配分比。",
+        "单片参照分母 D+A²，双列分母 4D。较强的两生产档直接界单列。"
+      ],
+      "falsifiers": [
+        "实对称秩一插入可令所有边缘缝差为零，但保持非平凡普通位移 Gram。",
+        "独立旁观因子稀释同一缝上所有插入位置。单片下端随格步趋零。"
+      ],
+      "open": "实际两种位置的归一缝差、物理真空及统一晚阶下端。",
+      "notes": [
+        "math_tools/handoffs/2026-12-03/face-shift/SEAM.md",
+        "math_tools/handoffs/2026-12-03/face-shift/INVERSE.md",
+        "math_tools/handoffs/2026-12-03/face-shift/SAMPLE.md",
+        "math_tools/handoffs/2026-12-03/face-shift/README.md"
+      ],
+      "code": [
+        "math_tools/handoffs/2026-12-03/face-shift/seam.py",
+        "math_tools/handoffs/2026-12-03/face-shift/cut.py",
+        "math_tools/handoffs/2026-12-03/face-shift/tests.py",
+        "math_tools/handoffs/2026-12-03/face-shift/FaceShift.lean",
+        "math_tools/handoffs/2026-12-03/face-shift/sample.py",
+        "math_tools/handoffs/2026-12-03/face-shift/check.py"
+      ]
     }
   },
   "routes": {
