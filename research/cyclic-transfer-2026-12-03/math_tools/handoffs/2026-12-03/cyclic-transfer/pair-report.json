@@ -1,0 +1,169 @@
+{
+  "chain": {
+    "states": 90,
+    "entry_min": "37/10000",
+    "eigenvalues_desc": [
+      0.667,
+      0.3,
+      0.07,
+      0.06,
+      0.025,
+      0.02,
+      0.015,
+      0.01155,
+      0.002,
+      0.0001
+    ],
+    "multiplicity": [
+      8,
+      9,
+      9,
+      9,
+      9,
+      9,
+      9,
+      9,
+      9,
+      9
+    ],
+    "copies_sign_standard": [
+      [
+        0,
+        3
+      ],
+      [
+        0,
+        3
+      ],
+      [
+        0,
+        3
+      ],
+      [
+        0,
+        3
+      ],
+      [
+        0,
+        3
+      ],
+      [
+        0,
+        3
+      ],
+      [
+        0,
+        3
+      ],
+      [
+        3,
+        3
+      ],
+      [
+        0,
+        3
+      ],
+      [
+        0,
+        3
+      ]
+    ],
+    "S8": 0.31398881255970024,
+    "purities_8_24": [
+      0.5862949926543473,
+      0.9990388001006014
+    ],
+    "common_input_rescaling": "1/256"
+  },
+  "cyclic": {
+    "angular_moments": [
+      0.0681,
+      0.000786555,
+      9.08471025e-06,
+      1.049284033875e-07,
+      1.211923059125625e-09
+    ],
+    "time_increment": 2.5337640619777376e-09,
+    "five_column_distance_sq": 2.144330840727085,
+    "working_survival_lower": 0.351874193065305,
+    "new_signed_pairing": "-718382547729/5120000000000000000"
+  },
+  "controls": {
+    "negative": {
+      "two_k1_rows": [
+        -4.197767752487142e-05,
+        5.022864435142748e-06
+      ],
+      "k2": "-1/160000000",
+      "old_Y": [
+        "0",
+        "0"
+      ],
+      "four_cohorts": [
+        {
+          "distance_squared": 14.958391882178605,
+          "tested_upper": "374/25",
+          "survival_lower": 0.6433874238999054
+        },
+        {
+          "distance_squared": 25.138960503418538,
+          "tested_upper": "1257/50",
+          "survival_lower": 0.03944635983875834
+        },
+        {
+          "distance_squared": 25.135330756475078,
+          "tested_upper": "1257/50",
+          "survival_lower": 0.03944635983875834
+        },
+        {
+          "distance_squared": 23.919458450138762,
+          "tested_upper": "598/25",
+          "survival_lower": 0.039598235232696705
+        }
+      ],
+      "best_time_P_M_R_U": 1.2368372328888068e-09,
+      "angular_two_step_half": 1.1088254793628996e-09,
+      "combined_increment": 2.3456627122517062e-09,
+      "after_combined": -3.9043372877482935e-09,
+      "actual_15W4_over16_minus_W5": 2.4005460300739274e-06
+    },
+    "positive": {
+      "two_k1_rows": [
+        -4.197767752487142e-05,
+        5.022864435142748e-06
+      ],
+      "k2": "1/160000000",
+      "old_Y": [
+        "0",
+        "0"
+      ],
+      "four_cohorts": [
+        {
+          "distance_squared": 14.958391882178605,
+          "tested_upper": "374/25",
+          "survival_lower": 0.6433874238999054
+        },
+        {
+          "distance_squared": 25.138960503418538,
+          "tested_upper": "1257/50",
+          "survival_lower": 0.03944635983875834
+        },
+        {
+          "distance_squared": 25.138959109622935,
+          "tested_upper": "1257/50",
+          "survival_lower": 0.03944635983875834
+        },
+        {
+          "distance_squared": 23.902948338898913,
+          "tested_upper": "2391/100",
+          "survival_lower": 0.03969962031469348
+        }
+      ],
+      "best_time_P_M_R_U": 1.2368372328888068e-09,
+      "angular_two_step_half": 1.1088254793628996e-09,
+      "combined_increment": 2.3456627122517062e-09,
+      "after_combined": 8.595662712251706e-09,
+      "actual_15W4_over16_minus_W5": 2.409866030073927e-06
+    }
+  }
+}
