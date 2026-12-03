@@ -1,0 +1,45 @@
+{
+  "title": "跨周期双圆的反向试路径与局部带有限扫描",
+  "kind": "有限格耗散上界、预测角度下端、二维 Wilson 和相关有限环对照",
+  "assumes": "同一空间格、裸参数、正转移和统一扇区。逆向熵常数用完整两片逐站规范不变律。局部带用两反射片的真实条件投影和保前缀后验的更新。真实条件起点与独立分支。",
+  "gives": "从独立 Haar 起步任意反向漂移付两圆误差平方，−2log A≤C(v)+2e−5/B，最优差也至多这笔费用。固定 B 下趋零另有无加性误差的上端。空间带只读原场响应与旧前缀查询，有限步给线性下端且可恢复最优投影角。",
+  "next_step": "在同一物理格族上用同一观测比较两圆后验。分别攻 (P,t) 的成本随 log P 有界增长和 (P,(P+t)/2) 的成本趋零。局部带另用预置试词与同起点两支扫描验收。",
+  "skeptic": [
+    "两端漂移不可先用验收数据调参。均力差要计全部边，改变漂移必须追加误差。",
+    "只在未固定树的完整片使用逆熵常数。中性要两臂分别投影。",
+    "有限步扫描有证据方向仍需真实平稳起点，输入含零不能作正。两个目标各自计费。"
+  ],
+  "falsifiers": [
+    "共同扭转的首例质量变成 712/607，补归一仍偏。",
+    "二维普通圆最优漂移只读差项会低报真实亏量，中性零漂移也低报。",
+    "已读前缀就确定的试词有响应却没有新增带质量。"
+  ],
+  "open": "四维各向同性实际物理格族沿先细化后扩盒的两项试路径费用及晚阶局部带下端均未得到。",
+  "refs": [
+    "wilson",
+    "multilevel"
+  ],
+  "notes": [
+    "math_tools/handoffs/2026-12-03/reverse-force/README.md",
+    "math_tools/handoffs/2026-12-03/reverse-force/ENDPOINT.md",
+    "math_tools/handoffs/2026-12-03/reverse-force/TRIAL.md",
+    "math_tools/handoffs/2026-12-03/reverse-force/PREFIX.md",
+    "math_tools/handoffs/2026-12-03/reverse-force/AUDIT.md"
+  ],
+  "code": [
+    "math_tools/handoffs/2026-12-03/reverse-force/ReverseForce.lean",
+    "math_tools/handoffs/2026-12-03/reverse-force/audit.json",
+    "math_tools/handoffs/2026-12-03/reverse-force/audit.py",
+    "math_tools/handoffs/2026-12-03/reverse-force/check.py",
+    "math_tools/handoffs/2026-12-03/reverse-force/constants.json",
+    "math_tools/handoffs/2026-12-03/reverse-force/constants.py",
+    "math_tools/handoffs/2026-12-03/reverse-force/inputs.json",
+    "math_tools/handoffs/2026-12-03/reverse-force/prefix.json",
+    "math_tools/handoffs/2026-12-03/reverse-force/prefix.py",
+    "math_tools/handoffs/2026-12-03/reverse-force/wilson.json",
+    "math_tools/handoffs/2026-12-03/reverse-force/wilson.py"
+  ],
+  "reproduce": [
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-03/reverse-force/check.py --lean"
+  ]
+}

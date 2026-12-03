@@ -1,0 +1,60 @@
+{
+  "neutral": {
+    "initial_KL": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "loss": 0.0014915681,
+    "min_cost": 0.0014915681,
+    "trials": {
+      "best": {
+        "cost": 0.0014915681,
+        "difference": 0.0014909492,
+        "middle_slack": 0.0,
+        "trial_error": 6.19e-07
+      },
+      "sum": {
+        "cost": 0.0014921875,
+        "difference": 0.0014921875,
+        "middle_slack": 6.194e-07,
+        "trial_error": 0.0
+      },
+      "zero": {
+        "cost": 0.0029634951,
+        "difference": 0.0014772923,
+        "middle_slack": 0.0014719269,
+        "trial_error": 0.0014862027
+      }
+    }
+  },
+  "ordinary": {
+    "initial_KL": [
+      9.7e-06,
+      8.07e-08,
+      3.1151e-06
+    ],
+    "loss": 0.0704559749,
+    "min_cost": 0.0704524246,
+    "trials": {
+      "best": {
+        "cost": 0.0704524246,
+        "difference": 0.0700922556,
+        "middle_slack": 0.0,
+        "trial_error": 0.0003601689
+      },
+      "sum": {
+        "cost": 0.0708151581,
+        "difference": 0.0708151581,
+        "middle_slack": 0.0003627335,
+        "trial_error": 0.0
+      },
+      "zero": {
+        "cost": 0.1857280137,
+        "difference": 0.0774562798,
+        "middle_slack": 0.1152755891,
+        "trial_error": 0.1082717339
+      }
+    }
+  }
+}
