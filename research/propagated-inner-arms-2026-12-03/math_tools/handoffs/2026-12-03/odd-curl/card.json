@@ -1,0 +1,47 @@
+{
+  "title": "反射奇剪切的单轴交替和与无隙基准",
+  "kind": "物理剪切条件归约、有限 Wilson 反射界、原档程序与精确自由场反例",
+  "assumes": "共同的非对角应力截面与校准。固定物理 h、空间步 2h，逐个有限行按原提取匹配。全谱比较另依赖真实平移 Ward 荷。",
+  "gives": "一次分离配对 K 控制截断误差 2K/Tₙ(3)。沿无界子列，Aₙ≤5⁻ⁿH₁ 或 Aₙ≥4⁻ⁿHₙ 分别足以给 hΔ>0.174 或 >0.097。",
+  "next_step": "在同一物理源上估计空间交替行，核早期斜率与运动学底线 π/2 的差。压低相关误差时保留左右时空配对。",
+  "skeptic": [
+    "有限热圆保留补弧。单盒动量阈值不能代替相对论色散。",
+    "旧档方环旋度只验实现。指定格上不能丢校准后再比较绝对误差。"
+  ],
+  "falsifiers": [
+    "四维无质量自由标量的守恒应力从第 2 至 144 阶连续通过两行。",
+    "少一个奇方向可在该方向复制，平方和上界丢失。"
+  ],
+  "reproduce": [
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-03/odd-curl/check.py --lean",
+    "python3 -B math_tools/handoffs/2026-12-03/odd-curl/row.py 2"
+  ],
+  "open": "各向同性 Wilson 的任一无界阶符号仍未知。未证明正质量间隙。",
+  "notes": [
+    "scalar/shear_odd_curl.md",
+    "math_tools/handoffs/2026-12-03/odd-curl/README.md",
+    "math_tools/handoffs/2026-12-03/odd-curl/WILSON.md",
+    "math_tools/handoffs/2026-12-03/odd-curl/CONTROLS.md"
+  ],
+  "code": [
+    "math_tools/handoffs/2026-12-03/odd-curl/Odd.lean",
+    "math_tools/handoffs/2026-12-03/odd-curl/audit.json",
+    "math_tools/handoffs/2026-12-03/odd-curl/audit.py",
+    "math_tools/handoffs/2026-12-03/odd-curl/check.py",
+    "math_tools/handoffs/2026-12-03/odd-curl/controls.json",
+    "math_tools/handoffs/2026-12-03/odd-curl/controls.py",
+    "math_tools/handoffs/2026-12-03/odd-curl/frames.json",
+    "math_tools/handoffs/2026-12-03/odd-curl/frames.py",
+    "math_tools/handoffs/2026-12-03/odd-curl/free.json",
+    "math_tools/handoffs/2026-12-03/odd-curl/free.py",
+    "math_tools/handoffs/2026-12-03/odd-curl/plane.json",
+    "math_tools/handoffs/2026-12-03/odd-curl/plane.py",
+    "math_tools/handoffs/2026-12-03/odd-curl/row.py",
+    "math_tools/handoffs/2026-12-03/odd-curl/shell.json",
+    "math_tools/handoffs/2026-12-03/odd-curl/shell.py"
+  ],
+  "refs": [
+    "wilson",
+    "multilevel"
+  ]
+}
