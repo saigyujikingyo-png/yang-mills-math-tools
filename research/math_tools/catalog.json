@@ -3832,6 +3832,81 @@
         "math_tools/handoffs/2026-12-03/character-shift/sample.json",
         "math_tools/handoffs/2026-12-03/character-shift/shell.py"
       ]
+    },
+    "wilson-diagonal-return-cost": {
+      "title": "斜谱线性响应和同一三把空间试词",
+      "kind": "固定格距 Wilson 原作用与旧半墙条件校正",
+      "assumes": "普通各向同性四维 SU(2)，2≤β≤3，时间真空后空间三轴扩盒。十二次面差的前三个正时间，旧两词和 Z421 保持。",
+      "gives": "斜锥使任意实时间表 W≤2√2 J。三列校正后的盲方向用三把中的至少一把取回相对平方 >2.93069e−28。",
+      "next_step": "保留实际 p、空间 G 和带旧半墙的全交叉，测同一物理波 J²/(WK)，随物理时距增长核算分母。",
+      "skeptic": [
+        "x=−5 可放 q，x=−3 仅放 p，交叉付一半。键反射右臂校正不得换侧。",
+        "固定表局部矩传回有限柱不要求旧墙条件期望收敛。盒长尚无显式门槛。",
+        "只在基本面上支付 319/4 的逆矩。旧表零方向按校正后的响应选取。"
+      ],
+      "falsifiers": [
+        "仅有正规谱单位盘，取 4/5±3i/5 及一次实多项式，W/(2J)=5/3>√2。",
+        "无质量自由场即使满足线性比较，也不能把三列空间份额换作统一时间隙。"
+      ],
+      "open": "晚时试词分母、格距细化、重整化词及指定真空仍未控制。",
+      "reproduce": [
+        "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-03/diagonal-return-cost/check.py --full --lean",
+        "python3 -B math_tools/handoffs/2026-12-03/diagonal-return-cost/price.py",
+        "python3 -B math_tools/handoffs/2026-12-03/diagonal-return-cost/cone.py"
+      ],
+      "refs": [
+        "wilson",
+        "multilevel"
+      ],
+      "notes": [
+        "math_tools/handoffs/2026-12-03/diagonal-return-cost/README.md",
+        "math_tools/handoffs/2026-12-03/diagonal-return-cost/CONE.md",
+        "math_tools/handoffs/2026-12-03/diagonal-return-cost/PRICE.md",
+        "math_tools/handoffs/2026-12-03/diagonal-return-cost/AUDIT.md"
+      ],
+      "code": [
+        "math_tools/handoffs/2026-12-03/diagonal-return-cost/price.py",
+        "math_tools/handoffs/2026-12-03/diagonal-return-cost/price.json",
+        "math_tools/handoffs/2026-12-03/diagonal-return-cost/cone.py",
+        "math_tools/handoffs/2026-12-03/diagonal-return-cost/cone.json",
+        "math_tools/handoffs/2026-12-03/diagonal-return-cost/Cost.lean",
+        "math_tools/handoffs/2026-12-03/diagonal-return-cost/check.py",
+        "math_tools/handoffs/2026-12-03/diagonal-return-cost/inputs.sha256"
+      ]
+    },
+    "wilson-cone-price": {
+      "title": "合流时间表与增长导数的无隙校验",
+      "kind": "分离连续极限的能量矩阵和阶数对照",
+      "assumes": "零角、同一中心、正高度 r≤L、共同 x 导数、全交叉。k 为不同高度数，α 为标准权指数，h/L 固定为正。",
+      "gives": "若 α/√k→c，最坏标准向前比趋 exp(−h c²/(8L))。一阶导数 h=L 的三高度最坏损失为 32.38473056%。",
+      "next_step": "固定原源并记录导数阶与 k 的关系。按真实高度解 Gram，用下降的权指数核验近零质量保留。",
+      "skeptic": [
+        "增长导数改变谱权。最小均能下端不能独自控制整个指数平均。",
+        "合流表是互异高度的极限。重复同一时刻不会增加维数。"
+      ],
+      "falsifiers": [
+        "四维无质量标量取 ceil(√k) 阶导数，h=L 时真实最坏损失仍趋 1−exp(−1/2)。"
+      ],
+      "open": "从变阶物理证书转回固定词需要共同低能权比较。",
+      "reproduce": [
+        "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-03/diagonal-return-cost/check.py --full --lean",
+        "python3 -B math_tools/handoffs/2026-12-03/diagonal-return-cost/height.py --heights 1/2,3/4,1 --alpha 2 --h 1",
+        "python3 -B math_tools/handoffs/2026-12-03/diagonal-return-cost/height.py --tail 65536 512 16 1/2"
+      ],
+      "refs": [
+        "wilson"
+      ],
+      "notes": [
+        "math_tools/handoffs/2026-12-03/diagonal-return-cost/README.md",
+        "math_tools/handoffs/2026-12-03/diagonal-return-cost/HEIGHT.md",
+        "math_tools/handoffs/2026-12-03/diagonal-return-cost/AUDIT.md"
+      ],
+      "code": [
+        "math_tools/handoffs/2026-12-03/diagonal-return-cost/height.py",
+        "math_tools/handoffs/2026-12-03/diagonal-return-cost/height.json",
+        "math_tools/handoffs/2026-12-03/diagonal-return-cost/check.py",
+        "math_tools/handoffs/2026-12-03/diagonal-return-cost/inputs.sha256"
+      ]
     }
   },
   "routes": {

@@ -1,0 +1,34 @@
+{
+  "title": "合流时间表与增长导数的无隙校验",
+  "kind": "分离连续极限的能量矩阵和阶数对照",
+  "assumes": "零角、同一中心、正高度 r≤L、共同 x 导数、全交叉。k 为不同高度数，α 为标准权指数，h/L 固定为正。",
+  "gives": "若 α/√k→c，最坏标准向前比趋 exp(−h c²/(8L))。一阶导数 h=L 的三高度最坏损失为 32.38473056%。",
+  "next_step": "固定原源并记录导数阶与 k 的关系。按真实高度解 Gram，用下降的权指数核验近零质量保留。",
+  "skeptic": [
+    "增长导数改变谱权。最小均能下端不能独自控制整个指数平均。",
+    "合流表是互异高度的极限。重复同一时刻不会增加维数。"
+  ],
+  "falsifiers": [
+    "四维无质量标量取 ceil(√k) 阶导数，h=L 时真实最坏损失仍趋 1−exp(−1/2)。"
+  ],
+  "open": "从变阶物理证书转回固定词需要共同低能权比较。",
+  "reproduce": [
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-03/diagonal-return-cost/check.py --full --lean",
+    "python3 -B math_tools/handoffs/2026-12-03/diagonal-return-cost/height.py --heights 1/2,3/4,1 --alpha 2 --h 1",
+    "python3 -B math_tools/handoffs/2026-12-03/diagonal-return-cost/height.py --tail 65536 512 16 1/2"
+  ],
+  "refs": [
+    "wilson"
+  ],
+  "notes": [
+    "math_tools/handoffs/2026-12-03/diagonal-return-cost/README.md",
+    "math_tools/handoffs/2026-12-03/diagonal-return-cost/HEIGHT.md",
+    "math_tools/handoffs/2026-12-03/diagonal-return-cost/AUDIT.md"
+  ],
+  "code": [
+    "math_tools/handoffs/2026-12-03/diagonal-return-cost/height.py",
+    "math_tools/handoffs/2026-12-03/diagonal-return-cost/height.json",
+    "math_tools/handoffs/2026-12-03/diagonal-return-cost/check.py",
+    "math_tools/handoffs/2026-12-03/diagonal-return-cost/inputs.sha256"
+  ]
+}
