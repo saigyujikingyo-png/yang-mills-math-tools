@@ -2377,6 +2377,84 @@
         "math_tools/handoffs/2026-12-03/cycle-entropy/check.py",
         "math_tools/handoffs/2026-12-03/cycle-entropy/CycleEntropy.lean"
       ]
+    },
+    "wilson-face-matching": {
+      "refs": [
+        "wilson",
+        "multilevel"
+      ],
+      "reproduce": [
+        "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-03/face-matching/check.py --full --lean",
+        "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-03/face-matching/check.py --replay --jobs 2",
+        "python3 -B math_tools/handoffs/2026-12-03/face-matching/matching.py short 9.99 10 0.0001"
+      ],
+      "title": "普通双倍圆的对角细分夹逼短圆预测",
+      "kind": "有限格两侧估计、逐弦余项和八组至六十四组原场复算",
+      "assumes": "同一空间裸参数，m 偶。2m 普通圆取相对片，B 为两端同标签对角概率的平方根之和。粗组 a 至多 r 个，细标 C 为逐弦箱，Γ 为近片全弦条件 log 比振幅上界的平方和。",
+      "gives": "1−B_a/B_C≤η_a≤1−exp(−Γ/8)(B_a/B_C)^2。B_C 递增至 u_m^(−1/2)。βN^(3/2)h→0 即付分辨率尾项。6³ 八层旧档读四层纯度上端的代入 .219722、八组误差下端代入 .125181。",
+      "next_step": "沿指定族先上控 2log(B_C/B_a)+Γ/8≤log(1+exp(−amE₀))，再接原 face-library 长圆计数或新的二元检验。",
+      "skeptic": [
+        "同组后验抽一次组再独立抽两片，拒绝异组会平方组权。细分倍率的父权按对角概率开方。",
+        "2m 标签对角下端控制原短圆上端时还要纯度下端或细分校准。统计频数开方有偏，有限链仅作回溯。"
+      ],
+      "falsifiers": [
+        "附加独立未读的等权旁观因子保留所有粗标签联合表而改变纯度。",
+        "四层和八层原外圆的六十四组对角增益均明显非零。否决特定粗组须另付联合风险，不能否决其它同秩基底。"
+      ],
+      "open": "实际粗细两表剩余增益在细化扩盒下的上端，特别是指数小的短圆误差仍未证。",
+      "notes": [
+        "math_tools/handoffs/2026-12-03/face-matching/README.md",
+        "math_tools/handoffs/2026-12-03/face-matching/SHORT.md",
+        "math_tools/handoffs/2026-12-03/face-matching/PREFIX.md",
+        "math_tools/handoffs/2026-12-03/face-matching/WILSON.md",
+        "math_tools/handoffs/2026-12-03/face-matching/SOURCES.md"
+      ],
+      "code": [
+        "math_tools/handoffs/2026-12-03/face-matching/matching.py",
+        "math_tools/handoffs/2026-12-03/face-matching/archive.py",
+        "math_tools/handoffs/2026-12-03/face-matching/labels.inc",
+        "math_tools/handoffs/2026-12-03/face-matching/sample.py",
+        "math_tools/handoffs/2026-12-03/face-matching/tests.py",
+        "math_tools/handoffs/2026-12-03/face-matching/check.py",
+        "math_tools/handoffs/2026-12-03/face-matching/FaceMatch.lean"
+      ]
+    },
+    "wilson-long-test": {
+      "refs": [
+        "wilson",
+        "multilevel"
+      ],
+      "reproduce": [
+        "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-03/face-matching/check.py --full --lean",
+        "python3 -B math_tools/handoffs/2026-12-03/face-matching/matching.py long 0.001 0.00001 10000 100"
+      ],
+      "title": "长圆真假相对片二元检验与一次双倍圆的谱逼近",
+      "kind": "原式 (8) 审查、平滑谱计数、稀有热态对照和近似降温",
+      "assumes": "J 为长 N 圆两相对片律，ρ 为单片边缘，试验 g∈[0,1]。e=E_J(1−g)²，q=E_{ρ⊗ρ}g²。",
+      "gives": "s_A=Σ_{p_i>A/(2r)}p_i 满足 √s_A≤√e+(2rqs_A/A)^(1/4)。因此 e=o(1)、rq≤L^(b+o(1)) 可替代 ru_N 多项式输入。也可用同一 2m 表逐项开方的奇异值归一化降温，需同组误差预算。",
+      "next_step": "有均匀标签时先控真实漏判，独立误中用对称性。允许放弃低总热权的难标签。接原四词热端坏集和 3k(1−ρ)>b。",
+      "skeptic": [
+        "独立样本须同空间同裸端、真正独立。零次误中不给零上端。",
+        "粗表必须先证明同组均值误差，才能按 N/m 取奇异值幂并归一。"
+      ],
+      "falsifiers": [
+        "严格正可逆核一重态热权 1/P，总秩 exp(√P)，原 r u_N 超多项式，丢掉一态后的新检验通过。",
+        "产品两端有 √e+√q≥1。新条件与旧纯度预算是两条独立的充分路线。"
+      ],
+      "open": "真实指定 Wilson 族中既高召回又低独立误中的判别事件仍待证明。",
+      "notes": [
+        "math_tools/handoffs/2026-12-03/face-matching/README.md",
+        "math_tools/handoffs/2026-12-03/face-matching/LONG.md",
+        "math_tools/handoffs/2026-12-03/face-matching/COOL.md",
+        "math_tools/handoffs/2026-12-03/face-matching/SHORT.md",
+        "math_tools/handoffs/2026-12-03/face-matching/SOURCES.md"
+      ],
+      "code": [
+        "math_tools/handoffs/2026-12-03/face-matching/matching.py",
+        "math_tools/handoffs/2026-12-03/face-matching/tests.py",
+        "math_tools/handoffs/2026-12-03/face-matching/check.py",
+        "math_tools/handoffs/2026-12-03/face-matching/FaceMatch.lean"
+      ]
     }
   },
   "routes": {
