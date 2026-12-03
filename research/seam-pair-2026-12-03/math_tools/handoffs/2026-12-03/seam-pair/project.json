@@ -1,0 +1,62 @@
+{
+  "cut": [
+    {
+      "J": 14,
+      "M": 1296,
+      "arms_m1": {
+        "J": 38,
+        "abs_error_ceil_1e12": 588451577,
+        "after_two_ceil_1e12": 34
+      },
+      "arms_m4": {
+        "J": 163,
+        "abs_error_ceil_1e12": 310593777,
+        "after_two_ceil_1e12": 5
+      },
+      "beta": "574797/250000",
+      "r_over_B_ceil_1e12": 607592083
+    },
+    {
+      "J": 16,
+      "M": 10368,
+      "arms_m1": {
+        "J": 40,
+        "abs_error_ceil_1e12": 316612119,
+        "after_two_ceil_1e12": 6
+      },
+      "arms_m4": {
+        "J": 167,
+        "abs_error_ceil_1e12": 644178223,
+        "after_two_ceil_1e12": 45
+      },
+      "beta": "574797/250000",
+      "r_over_B_ceil_1e12": 341770547
+    },
+    {
+      "J": 17,
+      "M": 24576,
+      "arms_m1": {
+        "J": 43,
+        "abs_error_ceil_1e12": 309055528,
+        "after_two_ceil_1e12": 5
+      },
+      "arms_m4": {
+        "J": 179,
+        "abs_error_ceil_1e12": 628202850,
+        "after_two_ceil_1e12": 42
+      },
+      "beta": "2510363/1000000",
+      "r_over_B_ceil_1e12": 293454081
+    }
+  ],
+  "polynomial": {
+    "degree": 6858,
+    "odd_recurrences": 4160,
+    "prefactor": "1273/1000"
+  },
+  "tests": {
+    "negative_pairs": 135,
+    "powers": 169,
+    "projected_pairs": 243
+  }
+}

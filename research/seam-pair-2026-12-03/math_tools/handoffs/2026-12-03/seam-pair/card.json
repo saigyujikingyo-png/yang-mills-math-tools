@@ -1,0 +1,60 @@
+{
+  "title": "双臂 Haar 投影、两种移缝与近片多项式检验",
+  "kind": "有符号投影、条件谱界、有限格反例、两批独立 Wilson 工作统计",
+  "assumes": "普通 SU(2) Wilson 周期圆，两片实标签和原反射总分母。物理推论依赖原稠密源、逐相支撑及全部固定位置的联合极限。统计依赖外场平衡和整链 Student 近似。",
+  "gives": "双臂同投影有 (1−c₂)/2−r_P≤Λ_P≤√(1−c₁²)。一倍和三倍缝差满足 Δ≥(2π/3s²)(limsup |A₁+A₃/18|)²。新 6³×8 一格处加长预热的冷热两组 H−H_binary−D/20 工作下端 >1.82069e−7 与 >4.97423e−7。",
+  "next_step": "保留同一带标签物理源与两臂内积，复核双投影分子的 L 因子和各自缝比。两格优先降分母及近片投影遗漏，勿沿用单格正号。",
+  "skeptic": [
+    "只做压缩矩阵检查而仍读原分子时要付旧尾项。双臂投影的原圆分子含两项权重。",
+    "一倍与三倍缝各自重归一会丢掉共同普通分母。自伴插入可使所有这类缝差为零。",
+    "第一批交叉行冷热差 3.26 个标准误。第二批分组另计，两格没有正下端。"
+  ],
+  "falsifiers": [
+    "真有限 Wilson 插入同时遮蔽每种边缘移缝和所有单片双列事件，保留完整位置 Gram。",
+    "两处缝的单边迹对方向不敏感，联合移位误换方向可由两重 Fourier 核检出。",
+    "两格总量接近零时单点或单模比值不足为证。"
+  ],
+  "open": "各向同性原序列上的同源物理晚阶下端、实际掩码漏项与缝比及统计混合误差。",
+  "refs": [
+    "wilson",
+    "multilevel"
+  ],
+  "notes": [
+    "math_tools/handoffs/2026-12-03/seam-pair/README.md",
+    "math_tools/handoffs/2026-12-03/seam-pair/SANDWICH.md",
+    "math_tools/handoffs/2026-12-03/seam-pair/SEAMS.md",
+    "math_tools/handoffs/2026-12-03/seam-pair/BLIND.md",
+    "math_tools/handoffs/2026-12-03/seam-pair/POLYNOMIAL.md",
+    "math_tools/handoffs/2026-12-03/seam-pair/PLAN.md",
+    "math_tools/handoffs/2026-12-03/seam-pair/STRATA.md",
+    "math_tools/handoffs/2026-12-03/seam-pair/DATA.md",
+    "math_tools/handoffs/2026-12-03/seam-pair/AUDIT.md"
+  ],
+  "code": [
+    "math_tools/handoffs/2026-12-03/seam-pair/SeamPair.lean",
+    "math_tools/handoffs/2026-12-03/seam-pair/blind.json",
+    "math_tools/handoffs/2026-12-03/seam-pair/blind.py",
+    "math_tools/handoffs/2026-12-03/seam-pair/check.py",
+    "math_tools/handoffs/2026-12-03/seam-pair/fixture.py",
+    "math_tools/handoffs/2026-12-03/seam-pair/frozen.sha256",
+    "math_tools/handoffs/2026-12-03/seam-pair/generate.py",
+    "math_tools/handoffs/2026-12-03/seam-pair/groups.json",
+    "math_tools/handoffs/2026-12-03/seam-pair/groups.py",
+    "math_tools/handoffs/2026-12-03/seam-pair/inputs.json",
+    "math_tools/handoffs/2026-12-03/seam-pair/pair.inc",
+    "math_tools/handoffs/2026-12-03/seam-pair/project.json",
+    "math_tools/handoffs/2026-12-03/seam-pair/project.py",
+    "math_tools/handoffs/2026-12-03/seam-pair/rows.npz",
+    "math_tools/handoffs/2026-12-03/seam-pair/sample.json",
+    "math_tools/handoffs/2026-12-03/seam-pair/sample.py",
+    "math_tools/handoffs/2026-12-03/seam-pair/seams.json",
+    "math_tools/handoffs/2026-12-03/seam-pair/seams.py",
+    "math_tools/handoffs/2026-12-03/seam-pair/strata.npz",
+    "math_tools/handoffs/2026-12-03/seam-pair/strata.py",
+    "math_tools/handoffs/2026-12-03/seam-pair/strata.sha256"
+  ],
+  "reproduce": [
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-03/seam-pair/check.py --lean --fixture",
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-03/seam-pair/check.py --replay --jobs 4"
+  ]
+}
