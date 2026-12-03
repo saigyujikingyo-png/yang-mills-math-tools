@@ -1,0 +1,40 @@
+{
+  "title": "原热圆两扇时间窗的同号检验与细线失效",
+  "kind": "Wilson 有限热圆条件投影上端和同一时间矩阵",
+  "assumes": "普通各向同性 SU(2) 热圆，分离源，双墙外移，最大补弧保留正物理长度。试词对同一最大释放域外部为零均值，只放事前指定的不共面空间列，固定法向键。",
+  "gives": "对互不重叠的等宽终点窗，若按真实 G 全方向支付 α，须 α l tr G≤B 且 α l² ΣG≤(2exp(2β)−1)B。G 来自同一 d_j。固定物理窗下，k 列联合绝对平方至多 O(k a^(7/2−4c₊) log⁴)，固定物理直线给 o(a^(3/4))。",
+  "next_step": "先用 losses 读真实分母，用同号行筛查共同外部。若相对份额仍可行，用更宽的非共面带或改变共同外部的试词，补上其外部预测的成本与响应。",
+  "skeptic": [
+    "旧墙须保留，最大释放域覆盖全部试词。只能按条件列的两端对比较，不能把未条件化的列视为独立。",
+    "输入 q 不低于 tanh β，预算 B 是同一布局的上端。通过预检不能推出存在合格试词。",
+    "光滑分离源在固定物理周期有全部测试的有界反射配对与多项式上确界。绝对量转相对量另付同一分母。"
+  ],
+  "falsifiers": [
+    "l=10，q=1/2，G=(1,1,5/4)，预算12，份额1/4时单位阵和取迹均通过，同号行要求预算至少85/4。",
+    "两个20层二态热圆中完整外部可读的 F0 与目标仍有非零配对。换成普通前缀将破坏条件投影上端。"
+  ],
+  "open": "固定硬截时刻、共面耦合带和改动法向键的真试词尚未解决。缺指定物理真空的共同正下端。",
+  "reproduce": [
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-03/return-width/check.py --full --lean",
+    "python3 -B math_tools/handoffs/2026-12-03/return-width/windows.py --window 10 --q 1/2 --budget 12 --gram 1 1 5/4 --share 1/4"
+  ],
+  "refs": [
+    "wilson",
+    "multilevel"
+  ],
+  "notes": [
+    "math_tools/handoffs/2026-12-03/return-width/README.md",
+    "math_tools/handoffs/2026-12-03/return-width/AUDIT.md",
+    "math_tools/handoffs/2026-12-03/return-width/CIRCLE.md",
+    "math_tools/handoffs/2026-12-03/return-width/SPHERE.md"
+  ],
+  "code": [
+    "math_tools/handoffs/2026-12-03/return-width/windows.py",
+    "math_tools/handoffs/2026-12-03/return-width/windows.json",
+    "math_tools/handoffs/2026-12-03/return-width/sphere.py",
+    "math_tools/handoffs/2026-12-03/return-width/sphere.json",
+    "math_tools/handoffs/2026-12-03/return-width/ReturnWidth.lean",
+    "math_tools/handoffs/2026-12-03/return-width/check.py",
+    "math_tools/handoffs/2026-12-03/return-width/inputs.sha256"
+  ]
+}

@@ -502,3 +502,5 @@ The research host checks for changes every minute while its monitor is running. 
 [两列同时传播的谱矩与旧域校正](research/propagated-pair-2026-12-03/README.md)
 
 [固定七边与任意时间表的余项校准](research/half-budget-2026-12-03/README.md)
+
+[两窗同号检验与空间带宽](research/return-width-2026-12-03/README.md)

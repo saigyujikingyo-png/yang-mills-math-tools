@@ -1,0 +1,45 @@
+{
+  "title": "同一传播波的空间宽度与有限旧标签费用",
+  "kind": "Wilson 时间真空两臂分部积分、三轴联合锥与条件标签",
+  "assumes": "原柱或平移不变时间真空的双臂。全外部不共面原边用单球 Poincaré 下端3。差频宽度另需无限格三轴联合锥与 β≥2。",
+  "gives": "同一波 u 的 m 层逐层整块损失之和除以 D_m，原不共面 k 边至多 4β k^(2/3)η_m，辅助墙至多 3χβ^(1/3) k^(2/3)η_m。旧标签条件取值数≤M，V′(Pf)≥V(Pf)²/(800 M² B0 √k v_f)，同一实际损失 v_f。",
+  "next_step": "按同一余项方向从五矩估 η。筛查固定物理缓冲的必要边数。对改变共同外部的候选分别测 B 与 V，并保留整组和单边的区别。",
+  "skeptic": [
+    "原片整块只付一次高斯活跃边，只有逐根单边和能除活跃边数。标签后不能直接张量化。",
+    "脉冲高能尾可能支付全部一阶 η。给定旧信息须含过去整片才能在原链接行用收缩。",
+    "用原谱顶 B 和去顶 b 分支处理孤立原子。无限格三轴证书不能直接用于短热圆。"
+  ],
+  "falsifiers": [
+    "两点谱中去掉孤立原子后只读次高谱顶。只有一个正谱点时余项全零。",
+    "均匀区间 M 个等宽标签只剩原方差的 M⁻²。同一两点快尾使局部损失与 d 之比为 η/2。"
+  ],
+  "open": "固定 k 的根指数保留与相对份额趋零可以同时发生。没有证明晚阶原传播波的真实活跃边下端。",
+  "reproduce": [
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-03/return-width/check.py --full --lean"
+  ],
+  "refs": [
+    "wilson",
+    "multilevel"
+  ],
+  "notes": [
+    "math_tools/handoffs/2026-12-03/return-width/README.md",
+    "math_tools/handoffs/2026-12-03/return-width/AUDIT.md",
+    "math_tools/handoffs/2026-12-03/return-width/ARMS.md",
+    "math_tools/handoffs/2026-12-03/return-width/LABEL.md",
+    "math_tools/handoffs/2026-12-03/return-width/WIDTH.md",
+    "math_tools/handoffs/2026-12-03/return-width/SPHERE.md"
+  ],
+  "code": [
+    "math_tools/handoffs/2026-12-03/return-width/labels.py",
+    "math_tools/handoffs/2026-12-03/return-width/labels.json",
+    "math_tools/handoffs/2026-12-03/return-width/check_wall.py",
+    "math_tools/handoffs/2026-12-03/return-width/check_wall.json",
+    "math_tools/handoffs/2026-12-03/return-width/sphere.py",
+    "math_tools/handoffs/2026-12-03/return-width/sphere.json",
+    "math_tools/handoffs/2026-12-03/return-width/width.py",
+    "math_tools/handoffs/2026-12-03/return-width/width.json",
+    "math_tools/handoffs/2026-12-03/return-width/ReturnWidth.lean",
+    "math_tools/handoffs/2026-12-03/return-width/check.py",
+    "math_tools/handoffs/2026-12-03/return-width/inputs.sha256"
+  ]
+}
