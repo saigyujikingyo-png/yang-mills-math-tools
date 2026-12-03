@@ -432,3 +432,5 @@ The research host checks for changes every minute while its monitor is running. 
 [二阶剪切残差的双边掩码与所有时间平移](research/k2-rectangle-mask-2026-12-03/README.md)
 
 [慢谱余项、完整物理桥和跨格距检验](research/slow-bridge-transfer-2026-12-03/README.md)
+
+[利用短圆纯度约束遗漏慢谱的四项检验](research/slow-bridge-purity-2026-12-03/README.md)

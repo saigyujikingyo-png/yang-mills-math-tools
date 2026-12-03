@@ -1,0 +1,33 @@
+{
+  "title": "从短圆纯度扣除已知真空词，限制遗漏低能方向",
+  "kind": "正迹类转移算子的条件证明、四项有理检验、有限可逆反例与同盒读回",
+  "assumes": "有限物理体积，给定同一扇区、同一真空与热时距 ℓ。已知扇区纯度下端、保留词真空 Gram 以及 ℓ、2ℓ 压缩矩。用 g=2 时要求遗漏剪切保持双重态。",
+  "gives": "任意剩余热权可由四个有理数的最大值上控。空字典时在 ℓ=3h/4 的同扇区纯度严格超过 57/169 即推出 T剪切≤3I/4。非空字典时可覆盖部分纯度低于 1/3 的模型。若短圆遗漏上端 u、泄漏平方上端 k，则物理平均转移的立方不超过 min(u³,u²(u²+k))。",
+  "next_step": "对名义同体积的后一格先核短圆纯度。若不足，冻结成套剪切词，用 0,ℓ,2ℓ 真空配对上控两迹及 K，并检验 A+K/(v−u)≤vI 或交回物理厚桥的遗漏条件。",
+  "skeptic": [
+    "纯度和真空矩必须来自同一几何、同一投影和同一联合事件。只有保持目标对称性才能使用双重态。",
+    "两倍泄漏迹必须计入。压缩与取幂不交换。未知其余热权可提高纯度，不能一概删去。"
+  ],
+  "falsifiers": [
+    "独立三色链保留两个词的全部时间矩和泄漏，第二链改变使遗漏上端由 .1 变 .9。",
+    "五态循环链若删去两倍泄漏迹会错误排除实际 .735303125 的遗漏方向。两个符号模给物理平均立方为朴素幂次界两倍。"
+  ],
+  "reproduce": [
+    "python3 -B math_tools/handoffs/2026-12-03/slow-bridge-purity/check.py --lean",
+    "python3 -B math_tools/handoffs/2026-12-03/slow-bridge-purity/omitted.py --bound 187/768 12/5 99/50 24599/34560 --three-quarters 0"
+  ],
+  "open": "原 Wilson 两格只复核空字典。后续物理格上的非空遗漏估计、联合误差、体积稳定性、指定真空和全谱覆盖未得。",
+  "notes": [
+    "math_tools/handoffs/2026-12-03/slow-bridge-purity/README.md",
+    "math_tools/handoffs/2026-12-03/slow-bridge-purity/PROOF.md"
+  ],
+  "code": [
+    "math_tools/handoffs/2026-12-03/slow-bridge-purity/omitted.py",
+    "math_tools/handoffs/2026-12-03/slow-bridge-purity/Omitted.lean",
+    "math_tools/handoffs/2026-12-03/slow-bridge-purity/check.py"
+  ],
+  "refs": [
+    "wilson",
+    "multilevel"
+  ]
+}

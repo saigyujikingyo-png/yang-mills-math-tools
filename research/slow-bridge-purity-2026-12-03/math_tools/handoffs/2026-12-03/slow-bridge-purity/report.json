@@ -1,0 +1,113 @@
+{
+  "positive": {
+    "purity_lower": "187/768",
+    "s_lower": "12/5",
+    "c_upper": "99/50",
+    "heat_minimum": "24599/34560",
+    "multiplicity": 2,
+    "excluded": true,
+    "worst_x": "1",
+    "other_ones": 0,
+    "purity_ceiling": "199/968",
+    "ceiling_out": 0.205578512397,
+    "claim": "Only a strict pass excludes an omitted eigenvalue at or above heat_minimum."
+  },
+  "positive_heat_cap": "281954480439/1000000000000",
+  "true_omitted": "1/10",
+  "noncommuting_power": {
+    "heat_upper": "4/27",
+    "squared_leakage": "16/729",
+    "physical_cubed_upper": "512/531441",
+    "time_suffices": true,
+    "full_loss_suffices": true
+  },
+  "short_sufficient_purity_strict": "57/169",
+  "same_retained_slow": {
+    "purity_lower": "1441/12544",
+    "s_lower": "12/5",
+    "c_upper": "99/50",
+    "heat_minimum": "24599/34560",
+    "multiplicity": 2,
+    "excluded": false,
+    "worst_x": "1",
+    "other_ones": 0,
+    "purity_ceiling": "199/968",
+    "ceiling_out": 0.205578512397,
+    "claim": "Only a strict pass excludes an omitted eigenvalue at or above heat_minimum."
+  },
+  "rotation": {
+    "true_omitted": "235297/320000",
+    "K_per_component": "25694761/4096000000",
+    "correct": {
+      "purity_lower": "13601174539/66274798806",
+      "s_lower": "395297/160000",
+      "c_upper": "107849416259/51200000000",
+      "heat_minimum": "47/64",
+      "multiplicity": 2,
+      "excluded": false,
+      "worst_x": "1",
+      "other_ones": 0,
+      "purity_ceiling": "210249416259/1023299596418",
+      "ceiling_out": 0.205462229239,
+      "claim": "Only a strict pass excludes an omitted eigenvalue at or above heat_minimum."
+    },
+    "deleting_cross_term_gives_false_pass": {
+      "purity_lower": "13601174539/66274798806",
+      "s_lower": "395297/160000",
+      "c_upper": "106564678209/51200000000",
+      "heat_minimum": "47/64",
+      "multiplicity": 2,
+      "excluded": true,
+      "worst_x": "1",
+      "other_ones": 0,
+      "purity_ceiling": "208964678209/1023299596418",
+      "ceiling_out": 0.2042067435,
+      "claim": "Only a strict pass excludes an omitted eigenvalue at or above heat_minimum."
+    }
+  },
+  "integer_tail": {
+    "s": "8",
+    "c": "17/10",
+    "minimum": "1/3",
+    "maximizer": "1",
+    "ones": 3,
+    "ceiling": "67/1690"
+  },
+  "exact_comparisons": 18144,
+  "old_neutral_32": {
+    "3": {
+      "short_upper": "122881992553/1000000000000",
+      "empty_retained": {
+        "purity_lower": "26552779/40000000",
+        "s_lower": "1",
+        "c_upper": "1",
+        "heat_minimum": "24599/34560",
+        "multiplicity": 2,
+        "excluded": true,
+        "worst_x": "24599/34560",
+        "other_ones": 0,
+        "purity_ceiling": "1202307601/3507701282",
+        "ceiling_out": 0.342762254919,
+        "claim": "Only a strict pass excludes an omitted eigenvalue at or above heat_minimum."
+      },
+      "operational": "S=T^(3/4). Here the empty space commutes with T. For a noncommuting projection do not raise the bound to 4/3."
+    },
+    "6": {
+      "short_upper": "145286337677/1000000000000",
+      "empty_retained": {
+        "purity_lower": "31286927/50000000",
+        "s_lower": "1",
+        "c_upper": "1",
+        "heat_minimum": "24599/34560",
+        "multiplicity": 2,
+        "excluded": true,
+        "worst_x": "24599/34560",
+        "other_ones": 0,
+        "purity_ceiling": "1202307601/3507701282",
+        "ceiling_out": 0.342762254919,
+        "claim": "Only a strict pass excludes an omitted eigenvalue at or above heat_minimum."
+      },
+      "operational": "S=T^(3/4). Here the empty space commutes with T. For a noncommuting projection do not raise the bound to 4/3."
+    }
+  }
+}
