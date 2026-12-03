@@ -1,0 +1,47 @@
+{
+  "title": "同一圆弧四点奇差的门槛反演",
+  "kind": "条件质量下界与两臂小分母检验",
+  "assumes": "固定奇阶 r，保持两张时间墙及所有原臂，正壳 33 应力和同一 Ward 覆盖。各 T 的角表按原限序匹配。",
+  "gives": "平移 s√T 后旧半侧的晚时上端为 G_r(2s√m)，无隙至多一半。三阶四点如有真实下端 .55，则 Δ s²>.354138。",
+  "next_step": "先把旧侧 g、四个插入和其反射臂按同一帧测量。只用联合得分减 pD_r。无质量压力测试要同时记录 D_r/D。",
+  "skeptic": [
+    "奇差内部的不同时间偏移必须保留，全 16 个乘积都计入。",
+    "原源与奇差分母不可互换。无质量分支须在奇差本身上证明平移连续。",
+    "名义示例 .55 未在实际 Wilson 真空验证。"
+  ],
+  "falsifiers": [
+    "无质量 T=65536 的三阶对照中 D_r/D 约 1.41e−22，未归一误差会掩盖整个目标。",
+    "八条旧链有正得分和负分母点估计，不能报告预测份额。"
+  ],
+  "open": "未控制真实归一得分的无界子列，也未把裸面识别为应力。",
+  "reproduce": [
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-03/half-shift/check.py --full --lean",
+    "python3 -B math_tools/handoffs/2026-12-03/half-shift/gate.py --order 3 --share 11/20"
+  ],
+  "refs": [
+    "wilson",
+    "multilevel"
+  ],
+  "notes": [
+    "math_tools/handoffs/2026-12-03/half-shift/README.md",
+    "math_tools/handoffs/2026-12-03/half-shift/AUDIT.md",
+    "math_tools/handoffs/2026-12-03/half-shift/ANGLE.md",
+    "math_tools/handoffs/2026-12-03/half-shift/RAW.md",
+    "math_tools/handoffs/2026-12-03/half-shift/FREE.md",
+    "math_tools/handoffs/2026-12-03/half-shift/EVEN.md"
+  ],
+  "code": [
+    "math_tools/handoffs/2026-12-03/half-shift/gate.py",
+    "math_tools/handoffs/2026-12-03/half-shift/gate.json",
+    "math_tools/handoffs/2026-12-03/half-shift/stencil.py",
+    "math_tools/handoffs/2026-12-03/half-shift/stencil.json",
+    "math_tools/handoffs/2026-12-03/half-shift/archive.py",
+    "math_tools/handoffs/2026-12-03/half-shift/archive.json",
+    "math_tools/handoffs/2026-12-03/half-shift/even.py",
+    "math_tools/handoffs/2026-12-03/half-shift/even.json",
+    "math_tools/handoffs/2026-12-03/half-shift/HalfShift.lean",
+    "math_tools/handoffs/2026-12-03/half-shift/check.py",
+    "math_tools/handoffs/2026-12-03/half-shift/inputs.sha256",
+    "math_tools/handoffs/2026-12-03/half-shift/massive.py"
+  ]
+}

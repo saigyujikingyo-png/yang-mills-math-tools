@@ -1,0 +1,44 @@
+{
+  "title": "同一八阶应力源的半侧预测门槛",
+  "kind": "原格两反射与连续快度角权",
+  "assumes": "两张对跖时间墙的同一闭半盒，正能 T33 或去迹 33 的八阶 z 导，逐固定布局匹配。读谱另需同一相 Ward 覆盖。",
+  "gives": "未平移任意有限时间组合的旧侧份额≤.58593433。单个原插入在无隙时平移 s√T 后上极限≤612467/1048576。真实同分母得分严格越过后可用标准正态分位数反演。",
+  "next_step": "在两片的同一半侧使用联合 g，读 2Re E g*O−E|g|²，按完整两臂交乘作分母。先在原布局上检查，再沿无界时距取极限。",
+  "skeptic": [
+    "两反射按各自完整界面作条件积分，不交换投影。",
+    "任意时间表和单点的上端各有其适用范围。混合应力分量时重新检查角权。",
+    "每一张表先匹配并去零能。固定某一有限 T 越过晚时门槛不提供质量下界。"
+  ],
+  "falsifiers": [
+    "无质量自由标量十阶横导数达到单点分数。对数能量截断波可趋近任意时间表的包络。",
+    "若同时读取两个空间半盒，取完整条件均值即可得一，原上端不再适用。"
+  ],
+  "open": "指定 Wilson 源的实际单侧下端未证。自由场锐性只覆盖给定的壳和反射前提。",
+  "reproduce": [
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-03/half-shift/check.py --full --lean",
+    "python3 -B math_tools/handoffs/2026-12-03/half-shift/gate.py --order 0 --share 3/5"
+  ],
+  "refs": [
+    "wilson",
+    "multilevel"
+  ],
+  "notes": [
+    "math_tools/handoffs/2026-12-03/half-shift/README.md",
+    "math_tools/handoffs/2026-12-03/half-shift/AUDIT.md",
+    "math_tools/handoffs/2026-12-03/half-shift/EVEN.md",
+    "math_tools/handoffs/2026-12-03/half-shift/FREE.md",
+    "math_tools/handoffs/2026-12-03/half-shift/ANGLE.md"
+  ],
+  "code": [
+    "math_tools/handoffs/2026-12-03/half-shift/even.py",
+    "math_tools/handoffs/2026-12-03/half-shift/even.json",
+    "math_tools/handoffs/2026-12-03/half-shift/gaussian.py",
+    "math_tools/handoffs/2026-12-03/half-shift/gaussian.json",
+    "math_tools/handoffs/2026-12-03/half-shift/gate.py",
+    "math_tools/handoffs/2026-12-03/half-shift/gate.json",
+    "math_tools/handoffs/2026-12-03/half-shift/HalfShift.lean",
+    "math_tools/handoffs/2026-12-03/half-shift/check.py",
+    "math_tools/handoffs/2026-12-03/half-shift/inputs.sha256",
+    "math_tools/handoffs/2026-12-03/half-shift/massive.py"
+  ]
+}
