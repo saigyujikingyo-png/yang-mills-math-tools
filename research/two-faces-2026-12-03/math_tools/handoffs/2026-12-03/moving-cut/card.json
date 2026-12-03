@@ -1,0 +1,42 @@
+{
+  "title": "原热圆双切面外移与细列的响应上端",
+  "kind": "普通 Wilson 有限圆上端、物理缩放与固定格时间指数",
+  "assumes": "四维纯 SU(2) 原热圆，正弧内分离源。细化时需光滑平移的反射矩有界、源上确界至多多项式、原耦合上端及固定物理补弧。",
+  "gives": "原热圆逐次外移的双墙梯度预算。补弧上同时重抽一条固定物理直线各边的时间列，只能取得趋零的累计单步平方响应。另证固定格半空间柱词的两片读数保留源指数。 同一组列配光滑时间权可直接控制完整时间矩阵，含奇异成本。",
+  "next_step": "对同源的宽空间带或整片揭示，直接核对新响应、旧预测及完整时间矩阵，检验统一相对下端。",
+  "skeptic": [
+    "重抽列预先指定且互不共面。保持全部法向链接。按现场场值挑列或释放整块另证。",
+    "固定格取长时间与固定物理周期先细化有不同量词。相对结论另付分母，跨步拟合要核实完整成本。"
+  ],
+  "falsifiers": [
+    "谱顶等于一时固定格时间指数可保留而绝对响应衰失。",
+    "任意非线性组内见证仍受外弧上端约束，未约束所有跨步联合见证。"
+  ],
+  "reproduce": [
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-03/moving-cut/check.py --full --lean"
+  ],
+  "open": "尚未取得物理源在指定相、无界体积及细化下的共同正指数。",
+  "refs": [
+    "wilson",
+    "multilevel"
+  ],
+  "notes": [
+    "math_tools/handoffs/2026-12-03/moving-cut/README.md",
+    "math_tools/handoffs/2026-12-03/moving-cut/ARC.md",
+    "math_tools/handoffs/2026-12-03/moving-cut/PHYSICAL.md",
+    "math_tools/handoffs/2026-12-03/moving-cut/COLUMNS.md",
+    "math_tools/handoffs/2026-12-03/moving-cut/OUTER.md",
+    "math_tools/handoffs/2026-12-03/moving-cut/JOINT.md",
+    "math_tools/handoffs/2026-12-03/corner-team/seed23-proof.md",
+    "math_tools/handoffs/2026-12-03/corner-team/seed23-explore.md",
+    "math_tools/handoffs/2026-12-03/corner-team/seed23-sources.md"
+  ],
+  "code": [
+    "math_tools/handoffs/2026-12-03/moving-cut/check.py",
+    "math_tools/handoffs/2026-12-03/moving-cut/report.json",
+    "math_tools/handoffs/2026-12-03/moving-cut/Moving.lean",
+    "math_tools/handoffs/2026-12-03/corner-team/seed23-proof.py",
+    "math_tools/handoffs/2026-12-03/corner-team/seed23-explore.py",
+    "math_tools/handoffs/2026-12-03/corner-team/seed23-sources.py"
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "title": "短带时间差与二阶能量直接读质量平方",
+  "kind": "指定真空的条件谱论等价式与有理壳门槛",
+  "assumes": "同一平面零角源，固定物理横差和正反射缓冲，高度有内聚点，逐固定布局先细化再扩盒。",
+  "gives": "最小二阶能量商扣去同布局无质量壳，沿嵌套表取下确界恰为可见质量平方。两段不等时间差可经反函数作同一比较。",
+  "next_step": "对同一相的稠密正能覆盖源族，用全部交叉检验无界子列的共同矩阵下端；任一严格负向量可否证给定门槛。",
+  "skeptic": [
+    "单壳所有广义根的排序不逐个传给混合。",
+    "二阶形式需图范数稠密。先完成真空匹配，原热圆不可直接求导。",
+    "低阶通过仅给质量上端。"
+  ],
+  "falsifiers": [
+    "两点动量对照升至六次差，极限有效质量平方导数的三次方仅 2048383/2239488。",
+    "零质量壳三高度参考二阶最小商仍大于 .048622174814。"
+  ],
+  "open": "未核定任何指定物理 Wilson 源的无界表共同正号。",
+  "reproduce": [
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-03/two-faces/check.py --full --lean",
+    "python3 -B math_tools/handoffs/2026-12-03/two-faces/square.py"
+  ],
+  "refs": [
+    "wilson"
+  ],
+  "notes": [
+    "math_tools/handoffs/2026-12-03/two-faces/README.md",
+    "math_tools/handoffs/2026-12-03/two-faces/SQUARE.md",
+    "math_tools/handoffs/2026-12-03/two-faces/AUDIT.md"
+  ],
+  "code": [
+    "math_tools/handoffs/2026-12-03/two-faces/square.py",
+    "math_tools/handoffs/2026-12-03/two-faces/square.json",
+    "math_tools/handoffs/2026-12-03/two-faces/check.py",
+    "math_tools/handoffs/2026-12-03/two-faces/inputs.sha256",
+    "math_tools/handoffs/2026-12-03/two-faces/Faces.lean"
+  ]
+}

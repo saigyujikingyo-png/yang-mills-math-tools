@@ -1,0 +1,67 @@
+{
+  "couplings": {
+    "2510363/1000000": {
+      "finite": [
+        {
+          "J": 107,
+          "d": 2,
+          "side": 4,
+          "squared_cost_upper_in_units_1e-15": 136,
+          "through_tail": 106
+        },
+        {
+          "J": 107,
+          "d": 2,
+          "side": 6,
+          "squared_cost_upper_in_units_1e-15": 459,
+          "through_tail": 106
+        },
+        {
+          "J": 108,
+          "d": 2,
+          "side": 12,
+          "squared_cost_upper_in_units_1e-15": 73,
+          "through_tail": 107
+        }
+      ],
+      "infinite": {
+        "J": 4913,
+        "half_shift": 1,
+        "integer_decay": 63,
+        "squared_cost_upper_in_units_1e-15": 671
+      }
+    },
+    "574797/250000": {
+      "finite": [
+        {
+          "J": 99,
+          "d": 2,
+          "side": 4,
+          "squared_cost_upper_in_units_1e-15": 67,
+          "through_tail": 98
+        },
+        {
+          "J": 99,
+          "d": 2,
+          "side": 6,
+          "squared_cost_upper_in_units_1e-15": 227,
+          "through_tail": 98
+        },
+        {
+          "J": 100,
+          "d": 2,
+          "side": 12,
+          "squared_cost_upper_in_units_1e-15": 36,
+          "through_tail": 99
+        }
+      ],
+      "infinite": {
+        "J": 4563,
+        "half_shift": 1,
+        "integer_decay": 63,
+        "squared_cost_upper_in_units_1e-15": 671
+      }
+    }
+  },
+  "target_squared": "1/1000000000000"
+}

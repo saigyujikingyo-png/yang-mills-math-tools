@@ -4074,6 +4074,86 @@
         "math_tools/handoffs/2026-12-03/ritz-tube/inputs.sha256",
         "math_tools/handoffs/2026-12-03/ritz-tube/Tube.lean"
       ]
+    },
+    "wilson-two-faces": {
+      "title": "共边矩形和双面乘积扣净任意单面",
+      "kind": "普通四维 Wilson 时间真空的强耦合展开及截断预算",
+      "assumes": "先时间真空，普通各向同性 SU(2)，偶空间周期≥8，固定法向半移 h 使副本不同。耦合充分小且正。旧表含全部位置方向及任意次数的单面函数闭线性包。",
+      "gives": "x=β/4，面半迹或十二次词的 Pv、P²v 对两试词响应行列式为 x^22/8+O(x^23)，最弱净预测平方相对原 Gram 为 x^10/3+O(x^11)。任一合格有限盒仅可能在离散耦合失去满秩。另有有限盒和无限格旧表次数预算。",
+      "next_step": "用平面共边的两列和同一完整旧表测两个正时间，保留投影交叉与原分母。用 TRUNCATE (7) 或 (10) 验误差。",
+      "skeptic": [
+        "电核二阶表示付 2/3，真空分母付 −1。共边不能按两条独立边计。",
+        "真实旧投影依赖 β。先在有限支架除等时条件密度，才可统一所有位置与次数。",
+        "离散例外不能预先排除两生产耦合，时间真空和热圆各自计费。"
+      ],
+      "falsifiers": [
+        "折面布局存在恰共两边的第三张面，平面六环消去不能直接照搬。",
+        "把共边当独立边会把主项错误算成零。七边独立转移直接给 1/8。"
+      ],
+      "open": "小耦合范围未数值优化。生产耦合、任意时间表与连续真空统一余量仍缺。",
+      "reproduce": [
+        "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-03/two-faces/check.py --full --lean",
+        "python3 -B math_tools/handoffs/2026-12-03/two-faces/geometry.py",
+        "python3 -B math_tools/handoffs/2026-12-03/two-faces/ladder.py",
+        "python3 -B math_tools/handoffs/2026-12-03/two-faces/budget.py"
+      ],
+      "refs": [
+        "wilson",
+        "multilevel"
+      ],
+      "notes": [
+        "math_tools/handoffs/2026-12-03/two-faces/README.md",
+        "math_tools/handoffs/2026-12-03/two-faces/WILSON.md",
+        "math_tools/handoffs/2026-12-03/two-faces/TRUNCATE.md",
+        "math_tools/handoffs/2026-12-03/two-faces/AUDIT.md"
+      ],
+      "code": [
+        "math_tools/handoffs/2026-12-03/two-faces/geometry.py",
+        "math_tools/handoffs/2026-12-03/two-faces/geometry.json",
+        "math_tools/handoffs/2026-12-03/two-faces/ladder.py",
+        "math_tools/handoffs/2026-12-03/two-faces/ladder.json",
+        "math_tools/handoffs/2026-12-03/two-faces/budget.py",
+        "math_tools/handoffs/2026-12-03/two-faces/budget.json",
+        "math_tools/handoffs/2026-12-03/two-faces/check.py",
+        "math_tools/handoffs/2026-12-03/two-faces/inputs.sha256",
+        "math_tools/handoffs/2026-12-03/two-faces/Faces.lean"
+      ]
+    },
+    "wilson-square-excess": {
+      "title": "短带时间差与二阶能量直接读质量平方",
+      "kind": "指定真空的条件谱论等价式与有理壳门槛",
+      "assumes": "同一平面零角源，固定物理横差和正反射缓冲，高度有内聚点，逐固定布局先细化再扩盒。",
+      "gives": "最小二阶能量商扣去同布局无质量壳，沿嵌套表取下确界恰为可见质量平方。两段不等时间差可经反函数作同一比较。",
+      "next_step": "对同一相的稠密正能覆盖源族，用全部交叉检验无界子列的共同矩阵下端；任一严格负向量可否证给定门槛。",
+      "skeptic": [
+        "单壳所有广义根的排序不逐个传给混合。",
+        "二阶形式需图范数稠密。先完成真空匹配，原热圆不可直接求导。",
+        "低阶通过仅给质量上端。"
+      ],
+      "falsifiers": [
+        "两点动量对照升至六次差，极限有效质量平方导数的三次方仅 2048383/2239488。",
+        "零质量壳三高度参考二阶最小商仍大于 .048622174814。"
+      ],
+      "open": "未核定任何指定物理 Wilson 源的无界表共同正号。",
+      "reproduce": [
+        "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-03/two-faces/check.py --full --lean",
+        "python3 -B math_tools/handoffs/2026-12-03/two-faces/square.py"
+      ],
+      "refs": [
+        "wilson"
+      ],
+      "notes": [
+        "math_tools/handoffs/2026-12-03/two-faces/README.md",
+        "math_tools/handoffs/2026-12-03/two-faces/SQUARE.md",
+        "math_tools/handoffs/2026-12-03/two-faces/AUDIT.md"
+      ],
+      "code": [
+        "math_tools/handoffs/2026-12-03/two-faces/square.py",
+        "math_tools/handoffs/2026-12-03/two-faces/square.json",
+        "math_tools/handoffs/2026-12-03/two-faces/check.py",
+        "math_tools/handoffs/2026-12-03/two-faces/inputs.sha256",
+        "math_tools/handoffs/2026-12-03/two-faces/Faces.lean"
+      ]
     }
   },
   "routes": {
