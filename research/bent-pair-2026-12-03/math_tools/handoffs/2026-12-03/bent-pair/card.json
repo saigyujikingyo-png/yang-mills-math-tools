@@ -1,0 +1,45 @@
+{
+  "title": "两链接正比较与弯六边的跨起点费用",
+  "kind": "有限 Wilson 核算子序、径向余量与逆矩预算",
+  "assumes": "普通 SU(2) Wilson，半迹。两链接插入保留端点投影与正补弧。全套费用要求 β≥2 各向同性、各周期偶数至少四。时间真空在固定空间另取。",
+  "gives": "两个不同横向钉的平均内积至少 (I₂/I₁)²。原积分分部保留径向方差，跨起点混合导数精确读三条路径。两把原试词分母均低于 289，完整量分母低于 250。六层同圆两档 W₁−W₃>4.96877314e−6/4.31653384e−6。",
+  "next_step": "筛选同一转移切口上的带符号环，优先检查插入后的补弧正性。若适用，将成对负交叉项在一阶统一扣除。",
+  "skeptic": [
+    "两链接比较只在积分算子序上成立。共点横边须在积 Haar 空间保持独立坐标。",
+    "跨起点的两轴不同。对边的两张时间面共用作用，不能独立相乘。",
+    "单把试词按 N+B、完整物理量按 2B。原波响应未由成本上界支付。"
+  ],
+  "falsifiers": [
+    "U₁=U₆=C=1，D=i，转轴 j。实际费用零而错合并给 4。",
+    "把两生成元乘积改成负号，β=2 的 (1,1) 零总自旋系数为负。"
+  ],
+  "open": "仍缺原物理传播态的统一长时间相对响应。单个有限圆的裸 M 和连续质量间隙分列。",
+  "refs": [
+    "wilson",
+    "multilevel"
+  ],
+  "notes": [
+    "math_tools/handoffs/2026-12-03/bent-pair/README.md",
+    "math_tools/handoffs/2026-12-03/bent-pair/PAIR.md",
+    "math_tools/handoffs/2026-12-03/bent-pair/ROOT.md",
+    "math_tools/handoffs/2026-12-03/bent-pair/COST.md"
+  ],
+  "code": [
+    "math_tools/handoffs/2026-12-03/bent-pair/BentPair.lean",
+    "math_tools/handoffs/2026-12-03/bent-pair/check.py",
+    "math_tools/handoffs/2026-12-03/bent-pair/inputs.json",
+    "math_tools/handoffs/2026-12-03/bent-pair/corner.py",
+    "math_tools/handoffs/2026-12-03/bent-pair/corner.json",
+    "math_tools/handoffs/2026-12-03/bent-pair/cost.py",
+    "math_tools/handoffs/2026-12-03/bent-pair/cost.json",
+    "math_tools/handoffs/2026-12-03/bent-pair/fields.py",
+    "math_tools/handoffs/2026-12-03/bent-pair/fields.json",
+    "math_tools/handoffs/2026-12-03/bent-pair/spin.py",
+    "math_tools/handoffs/2026-12-03/bent-pair/spin.json"
+  ],
+  "reproduce": [
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-03/bent-pair/check.py --lean",
+    "python3 -B math_tools/handoffs/2026-12-03/bent-pair/spin.py",
+    "python3 -B math_tools/handoffs/2026-12-03/bent-pair/cost.py"
+  ]
+}
