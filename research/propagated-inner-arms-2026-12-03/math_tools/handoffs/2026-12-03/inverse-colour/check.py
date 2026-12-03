@@ -10,6 +10,7 @@ if __name__=='__main__':
     assert run('-m','scalar.shear_inverse_colour')==(base/'report.json').read_bytes()
     assert run(str(base/'jets.py'))==(base/'jets.json').read_bytes()
     assert run(str(base/'faces.py'))==(base/'faces.json').read_bytes()
+    assert run(str(base/'gate.py'))==(base/'gate.json').read_bytes()
     print('inverse comparison, radial derivatives, electric and gapless controls OK')
     if '--archive' in sys.argv:
         assert run('-m','scalar.shear_inverse_frames')==(base/'frames.json').read_bytes()

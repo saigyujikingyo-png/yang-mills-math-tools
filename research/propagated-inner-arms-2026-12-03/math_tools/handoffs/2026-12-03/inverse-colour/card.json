@@ -1,14 +1,41 @@
 {
-  "title":"整色反向控制、Wilson 逆一步能量与空间面数门槛",
-  "kind":"真实无限时间有限空间定理、纯电反例、六层档案回读",
-  "assumes":"普通各向同性 SU(2)，β≥2，空间周期偶且至少四。表中时间真空与有限圆分开。固定次数的空间环，可处处平移并带任意符号。",
-  "gives":"有限次空间多项式的两步损失与整色条件方差一致可比。全基本面二次型在系数平方和的 1/(81β²) 到 152/β² 之间。有效面数 m 的无偏高斯试词单付份额至多 8m/(7d)。",
-  "next_step":"测试整片零动量与改变条件均值的非线性方向。将固定次数空间近似的误差按同一真空两步损失计费。",
-  "skeptic":["次数常数随环长衰失，不能把传播波直接当成固定次数。","12³×6 的原臂重读只检圆上差分，三片真空配方另须控制回绕。"],
-  "falsifiers":["纯电多枚不交面乘积的逆能量随长度指数增长。","无隙正谱可有所有逆一步矩和有限五阶逆能矩，半步与两步之比始终大于等于三分之一。"],
-  "reproduce":["OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-03/inverse-colour/check.py --archive --lean"],
-  "open":"稠密重整化场和无界阶的物理时间损失相对于传播波范数的一致下端。",
-  "notes":["scalar/shear_inverse_colour.md","scalar/shear_face_budget.md","math_tools/handoffs/2026-12-03/inverse-colour/README.md"],
-  "code":["scalar/shear_inverse_colour.py","scalar/shear_inverse_frames.py","math_tools/handoffs/2026-12-03/inverse-colour/check.py","math_tools/handoffs/2026-12-03/inverse-colour/Inverse.lean","math_tools/handoffs/2026-12-03/inverse-colour/jets.py","math_tools/handoffs/2026-12-03/inverse-colour/faces.py","math_tools/handoffs/2026-12-03/inverse-colour/report.json","math_tools/handoffs/2026-12-03/inverse-colour/frames.json"],
-  "refs":["wilson","multilevel"]
+  "title": "整色反向控制、Wilson 逆一步能量与空间面数门槛",
+  "kind": "真实无限时间有限空间定理、纯电反例、六层档案回读",
+  "assumes": "普通各向同性 SU(2)，β≥2，空间周期偶且至少四。表中时间真空与有限圆分开。固定次数的空间环，可处处平移并带任意符号。",
+  "gives": "有限次空间多项式的两步损失与整色条件方差一致可比。全基本面二次型在系数平方和的 1/(81β²) 到 152/β² 之间。有效面数 m 的无偏高斯试词单付份额至多 8m/(7d)。 零动量下 R/432≤最优份额≤R/24，固定配对极限的非零晚阶份额要求正的谱底原子。",
+  "next_step": "测试整片零动量与改变条件均值的非线性方向。将固定次数空间近似的误差按同一真空两步损失计费。",
+  "skeptic": [
+    "次数常数随环长衰失，不能把传播波直接当成固定次数。",
+    "12³×6 的原臂重读只检圆上差分，三片真空配方另须控制回绕。"
+  ],
+  "falsifiers": [
+    "纯电多枚不交面乘积的逆能量随长度指数增长。",
+    "无隙正谱可有所有逆一步矩和有限五阶逆能矩，半步与两步之比始终大于等于三分之一。"
+  ],
+  "reproduce": [
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-03/inverse-colour/check.py --archive --lean"
+  ],
+  "open": "稠密重整化场和无界阶的物理时间损失相对于传播波范数的一致下端。",
+  "notes": [
+    "scalar/shear_inverse_colour.md",
+    "scalar/shear_face_budget.md",
+    "math_tools/handoffs/2026-12-03/inverse-colour/README.md",
+    "scalar/shear_face_gate.md"
+  ],
+  "code": [
+    "scalar/shear_inverse_colour.py",
+    "scalar/shear_inverse_frames.py",
+    "math_tools/handoffs/2026-12-03/inverse-colour/check.py",
+    "math_tools/handoffs/2026-12-03/inverse-colour/Inverse.lean",
+    "math_tools/handoffs/2026-12-03/inverse-colour/jets.py",
+    "math_tools/handoffs/2026-12-03/inverse-colour/faces.py",
+    "math_tools/handoffs/2026-12-03/inverse-colour/report.json",
+    "math_tools/handoffs/2026-12-03/inverse-colour/frames.json",
+    "math_tools/handoffs/2026-12-03/inverse-colour/gate.py",
+    "math_tools/handoffs/2026-12-03/inverse-colour/gate.json"
+  ],
+  "refs": [
+    "wilson",
+    "multilevel"
+  ]
 }
