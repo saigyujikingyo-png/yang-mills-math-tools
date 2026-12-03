@@ -1,0 +1,32 @@
+{
+  "title": "两条稀疏墙带的循环交换与热权比较",
+  "kind": "有限格不等式、原 Wilson 盒内重建及条件式连续极限",
+  "assumes": "原各向同性纯 SU(2)，普通或零中心电通量，同一空间格。重建用充分大 β 的原作用估计，双向比较允许移动物理长度趋零的圆周。",
+  "gives": "稀疏墙交换夹住热纯度。二阶选圆后，墙联合律的有序奇异值平方列在 ℓ² 中逼近热权。对数时间圆的多项式热迹目标化为前缀后验累计损失。",
+  "next_step": "估计调和平均前缀下的下一块条件似然振幅，并控制最后未读部分。",
+  "skeptic": [
+    "固定同一个圆周不保证双向近似。",
+    "二阶读数只能选圆，单凭它不能恢复全部谱权。",
+    "已训练分类器的误差方向不能认证后验平方损失上界。"
+  ],
+  "falsifiers": [
+    "2^n 个独立自旋使同圆纯度趋 exp(−2)，带交换趋零。",
+    "奇偶模型的前六步完全盲。第 265 阶段八库工作上端仍为预算的 20.91 倍。"
+  ],
+  "reproduce": [
+    "OPENBLAS_NUM_THREADS=1 python3 -B -m scalar.shear_wall_cycles"
+  ],
+  "open": "在原格族、目标扇区及指定真空重构条件下证明剩余墙的总对数损失为 O(log L)。",
+  "notes": [
+    "scalar/shear_wall_cycles.md",
+    "math_tools/handoffs/2026-12-03/wall-cycles/README.md"
+  ],
+  "code": [
+    "scalar/shear_wall_cycles.py",
+    "math_tools/handoffs/2026-12-03/wall-cycles/shear_wall_cycles.json"
+  ],
+  "refs": [
+    "wilson",
+    "multilevel"
+  ]
+}
