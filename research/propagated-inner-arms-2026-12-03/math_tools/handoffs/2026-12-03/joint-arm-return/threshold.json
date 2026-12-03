@@ -1,0 +1,75 @@
+{
+  "coefficients": {
+    "2.299188": {
+      "recovered": {
+        "2": 0.240884547971,
+        "4": 0.428281855358,
+        "6": 0.57098051138,
+        "8": 0.67880182228,
+        "16": 0.90030800456
+      },
+      "lambda_lower": 0.01504338212,
+      "cap": 0.303703125,
+      "retention": [
+        0.039473832599296425,
+        0.4456244673724739
+      ],
+      "two": 0.240884547971,
+      "two_order_bonus": 0.110144428638,
+      "four": 0.4283818342,
+      "four_order_bonus": 0.038917439413,
+      "four_increment_over_original": 9.9978842e-05,
+      "multiplicity_floor": 0.087926407599,
+      "conditional_leak_ceiling": 0.0511331533,
+      "bridge_from_1b": 0.503390860514,
+      "bridge": 0.503448592919,
+      "bridge_order_bonus": 0.103681487121,
+      "bridge_comparison_floor": 0.500249533863,
+      "bridge_merge_reserve": 0.131981530494
+    },
+    "2.510363": {
+      "recovered": {
+        "2": 0.184174403295,
+        "4": 0.338029687871,
+        "6": 0.464362268444,
+        "8": 0.567394134728,
+        "16": 0.818056801095
+      },
+      "lambda_lower": 0.013843671561,
+      "cap": 0.303703125,
+      "retention": [
+        0.02605390181533374,
+        0.35119602731156685
+      ],
+      "two": 0.184174403295,
+      "two_order_bonus": 0.09455272019,
+      "four": 0.338100757954,
+      "four_order_bonus": 0.029738144828,
+      "four_increment_over_original": 7.1070083e-05,
+      "multiplicity_floor": 0.087679387145,
+      "conditional_leak_ceiling": 0.059842816006,
+      "bridge_from_1b": 0.387413523815,
+      "bridge": 0.387450003633,
+      "bridge_order_bonus": 0.116571874489,
+      "bridge_comparison_floor": 0.38526296288,
+      "bridge_merge_reserve": 0.14631274232
+    }
+  },
+  "checks": 2040,
+  "r0": {
+    "4": {
+      "old_r0_working": 1.0048233090614135e-05,
+      "r0_threshold_only": 6.178722040868637e-06,
+      "r1_from_held_word": 0,
+      "comparator": "maximum, not sum",
+      "risk_per_box": 0.07
+    },
+    "6": {
+      "old_r0_working": 7.823804206958046e-06,
+      "r0_threshold_only": 5.368546007023649e-06,
+      "r1_from_held_word": 0,
+      "comparator": "maximum, not sum",
+      "risk_per_box": 0.07
+    }
+  }
+}

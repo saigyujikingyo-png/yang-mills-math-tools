@@ -1,0 +1,31 @@
+{
+  "title": "中间片热浴与双臂多列增益",
+  "kind": "两档普通各向同性 SU(2) Wilson 真空的解析下界",
+  "assumes": "有限空间各周期至少四，横向两周期偶，时间无限。整墙固定所有时间链接及未选空间列。B 含 T。",
+  "gives": "四步能量两档分别至少 .429871315370 B+.248117029103 T 和 .339983249150 B+.226476637856 T。完整 ±4 桥分别至少 .503576464129 B+.251926389807 T 和 .388059815568 B+.238695551144 T。",
+  "next_step": "在同一个传播余项上测整墙及互斥红蓝四角差。用新系数替换旧整墙行，仍保留时间力扣除。",
+  "skeptic": [
+    "T 已包含在 B 内，两系数来自保留多列基线的单次分解。",
+    "先按揭示后的同一新支撑合并，平方以后才积分反色边。",
+    "一步真空推导不能忽略有限圆的另一条弧。"
+  ],
+  "falsifiers": [
+    "两列仅一列在单片有正增量时，直接把 q⁴ 的增量改成 q² 会超过真实乘积权。"
+  ],
+  "reproduce": [
+    "python3 -B -m scalar.shear_joint_pins"
+  ],
+  "open": "真实传播态的整墙及多列相对份额，物理时间固定时的扩盒、细化与指定真空。",
+  "notes": [
+    "scalar/shear_joint_pins.md",
+    "math_tools/handoffs/2026-12-03/joint-pins/README.md"
+  ],
+  "code": [
+    "scalar/shear_joint_pins.py",
+    "math_tools/handoffs/2026-12-03/joint-pins/report.json"
+  ],
+  "refs": [
+    "wilson",
+    "multilevel"
+  ]
+}
