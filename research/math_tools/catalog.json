@@ -3193,6 +3193,77 @@
         "math_tools/handoffs/2026-12-03/line-window/LineWindow.lean",
         "math_tools/handoffs/2026-12-03/line-window/check.py"
       ]
+    },
+    "wilson-buffered-face": {
+      "refs": [
+        "wilson",
+        "multilevel"
+      ],
+      "reproduce": [
+        "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-03/buffered-face/check.py --full --lean"
+      ],
+      "title": "四条原边的条件积分与缓冲后单面增词",
+      "kind": "原作用确定界、带罚残差、无限维反例",
+      "assumes": "普通各向同性 SU(2) Wilson，偶周期至少四，时间真空。基面位于同 y 的 x,z 表。每个单面函数作两格差，所有列和目标同缓冲。",
+      "gives": "原始范数 K 倍预算下，每臂至少一格时的相对范数误差至多 K√(8n) exp(6β) Σ_{l>D}(l+1)²[I_{l+1}(5β)/I₁(5β)]⁴。短缓冲有 Hölder 版。可把任意阶带罚误差下端交给有限 D 的同源 Gram。",
+      "next_step": "同一 h、τ 先固定原始范数预算，按格距选 D，测真实整张交叉表的距离下端。对无预算的全表另找有逆范数上端的正交见证。",
+      "skeptic": [
+        "单面去中心作用后，四条边各有至多五个外钉。必须放回真实条件配分，删面零表示只用于积分逆分母一次。",
+        "原始范数不等于缓冲后的范数。半迹的带权正交截断不保证原始范数不增加。"
+      ],
+      "falsifiers": [
+        "闭超平面在 P 的每个正幂后可有稠密像，任意固定维表仍漏掉目标。",
+        "不同面相乘不满足逐张单面相加的假设。若 β、预算和 n 同时增长，不能固定 D。"
+      ],
+      "open": "同一物理 h、τ 的高次 Gram 仍未测得。没有去预算、全局域词或连续极限的质量下界。",
+      "notes": [
+        "math_tools/handoffs/2026-12-03/buffered-face/README.md",
+        "math_tools/handoffs/2026-12-03/buffered-face/COVERAGE.md",
+        "math_tools/handoffs/2026-12-03/buffered-face/AUDIT.md"
+      ],
+      "code": [
+        "math_tools/handoffs/2026-12-03/buffered-face/coverage.py",
+        "math_tools/handoffs/2026-12-03/buffered-face/coverage.json",
+        "math_tools/handoffs/2026-12-03/buffered-face/BufferedFace.lean",
+        "math_tools/handoffs/2026-12-03/buffered-face/inputs.sha256",
+        "math_tools/handoffs/2026-12-03/buffered-face/check.py"
+      ]
+    },
+    "wilson-face-coverage": {
+      "refs": [
+        "wilson",
+        "multilevel"
+      ],
+      "reproduce": [
+        "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-03/buffered-face/check.py --full --lean",
+        "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-03/buffered-face/check.py --replay --jobs 4"
+      ],
+      "title": "同源两臂半格缓冲的二次整线残差",
+      "kind": "有限 Wilson 原档回溯与任意实缓冲插值",
+      "assumes": "4³×224 与 6³×132，β=2.299188，完整普通真空，两份旧纯度梯，80 条整链各 56 帧。新旧线、局域目标共用 P^(s/2)，d=1。",
+      "gives": "s=1 新增两格预测相对旧整线最佳平方误差至少改善 .9105% 和 1.9905%。完整二次整线仍漏掉目标至少 11.24% 和 23.00%。同 86 尾延伸到 s=1±1/1024。",
+      "next_step": "独立冻结真实 h 和 τ，按 a 换算所需时刻。先保留所有同一模式交叉和外链冷热诊断，再付共同端点。",
+      "skeptic": [
+        "六格最高模 s=1 的经验 Schur 行列式为负，端点用线性读数及真实正性。非独立确认，冷热差可近三 SE。",
+        "同一局域源的空间平移可用，任意 Fourier 叠加未共同通过。不可与两份原 95% 事件合并。"
+      ],
+      "falsifiers": [
+        "正三原子谱在 s=0,1,2 的新方向取回比例为 3/28、0、7/57。",
+        "一格中心的实数区间不包括 s=2。两个格盒同一耦合不验证固定物理缓冲的细化。"
+      ],
+      "open": "新旧列接近共线时要付完整逆矩成本，固定次数的漏项未延伸到无界阶。",
+      "notes": [
+        "math_tools/handoffs/2026-12-03/buffered-face/BUFFER.md",
+        "math_tools/handoffs/2026-12-03/buffered-face/README.md"
+      ],
+      "code": [
+        "math_tools/handoffs/2026-12-03/buffered-face/buffer.py",
+        "math_tools/handoffs/2026-12-03/buffered-face/buffer.json",
+        "math_tools/handoffs/2026-12-03/buffered-face/coverage.py",
+        "math_tools/handoffs/2026-12-03/buffered-face/coverage.json",
+        "math_tools/handoffs/2026-12-03/buffered-face/check.py",
+        "math_tools/handoffs/2026-12-03/buffered-face/inputs.sha256"
+      ]
     }
   },
   "routes": {

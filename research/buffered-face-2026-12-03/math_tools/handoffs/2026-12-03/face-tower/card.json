@@ -1,0 +1,34 @@
+{
+  "title": "联合面多项式的整平面收缩与两格局部预测",
+  "kind": "Wilson 原作用推导、有限盒工作端点推论、四态反例",
+  "assumes": "普通四维各向同性 SU(2)，β≥2，偶周期至少四。有限空间先取普通时间真空。固定多项式次数 D 与整数格步前缀，系数总平方归一且前缀份额有正下端，y 周期充分大。",
+  "gives": "面差微分列及裸幂面差的一次时间差联合收缩。任意等时固定次数裸幂表无法完全复原一步传播。两盒旧工作事件下，两格局部预测比整线旧词最优残差平方至少减去 1.3606006002%。",
+  "next_step": "在固定物理缓冲检验实际传播后归一响应，次数随尺度增长时单独控制条件数。",
+  "skeptic": [
+    "接触块可消失，需时间反射和一致紧性。",
+    "不可误用面差的平方替代平方的面差。",
+    "局部预测是已有同时端点的事后推论。"
+  ],
+  "falsifiers": [
+    "四态正转移固定全部原时间矩，新增二次词的捕获率可为零。",
+    "无隙高斯独立拷贝保留固定次数前缀下端。"
+  ],
+  "reproduce": [
+    "python3 -B math_tools/handoffs/2026-12-03/face-tower/check.py --full --lean"
+  ],
+  "open": "整组向晚格步移动、同时增加次数、去截止及指定相的共同正余量仍开放。",
+  "refs": [
+    "wilson",
+    "multilevel"
+  ],
+  "notes": [
+    "math_tools/handoffs/2026-12-03/face-tower/LOCAL.md",
+    "math_tools/handoffs/2026-12-03/face-tower/POWERS.md",
+    "math_tools/handoffs/2026-12-03/face-tower/README.md"
+  ],
+  "code": [
+    "math_tools/handoffs/2026-12-03/face-tower/check.py",
+    "math_tools/handoffs/2026-12-03/face-tower/FaceTower.lean",
+    "math_tools/handoffs/2026-12-03/face-tower/report.json"
+  ]
+}
