@@ -1,0 +1,55 @@
+{
+  "title": "固定物理时间带的扩表损失和近端试词上端",
+  "kind": "正转移比较、Wilson 原作用复核、有限盒回溯与反例",
+  "assumes": "同一时间真空、正自伴归一转移，真实负臂同侧代价。有限偶热圆保持两端并折入反向跃迁。连续迹界另需能量一矩，有限盒读数另需整链平衡与相应的旧纯度工作输入。",
+  "gives": "新增列去旧空间后按双方实际损失归一，交叉平方可和加一致新块下端可保扩表收缩。M=h=256、64时刻每字母至少两维的同字母原负臂线性解释比小于9.78e-16。前四矩给近端后所有时间平移的正交增量上端，旧两盒F两时间最大商方向近端占总解释比至少99.8644%和99.9675%，限回溯。",
+  "next_step": "按 EXTEND (13) 在同一物理步和正时间带，先测两端，再加中点、四分点。保留临界旧空间到新增列的带符号交叉和同侧全成本。另核 BAND §6 的双节点因子及 RESET (12) 的线性倾斜。",
+  "skeptic": [
+    "最小解释比的上端不能当成最慢传播方向的上端，近端占总解释比也不能当作相对真实损失。",
+    "热圆的单边差未必正，删面权必须按整圆归一。独立臂门槛不套有限条件扫。",
+    "纯度来自原旧梯，未重新生成。三组读法互不并账，未证明选定相或统一物理下端。"
+  ],
+  "falsifiers": [
+    "保留一对倒数原子，单边损失为负而折叠损失为正。逐对径片归一在有限群上改变配对。",
+    "Jacobi 链的每批新增坐标损失为1/2，整表下端仍可趋零。另有真正正隙的链不满足平方可和。"
+  ],
+  "open": "同一物理稠密表的新方向损失以及临界旧空间与新余项交叉的统一预算仍缺。原 Wilson 各向同性连续极限及晚阶未取得共同正号。",
+  "refs": [
+    "wilson",
+    "multilevel"
+  ],
+  "notes": [
+    "math_tools/handoffs/2026-12-03/past-loss/README.md",
+    "math_tools/handoffs/2026-12-03/past-loss/AUDIT.md",
+    "math_tools/handoffs/2026-12-03/past-loss/BAND.md",
+    "math_tools/handoffs/2026-12-03/past-loss/CIRCLE.md",
+    "math_tools/handoffs/2026-12-03/past-loss/DATA.md",
+    "math_tools/handoffs/2026-12-03/past-loss/EXTEND.md",
+    "math_tools/handoffs/2026-12-03/past-loss/FOLD.md",
+    "math_tools/handoffs/2026-12-03/past-loss/PHYSICAL.md",
+    "math_tools/handoffs/2026-12-03/past-loss/RESET.md"
+  ],
+  "code": [
+    "math_tools/handoffs/2026-12-03/past-loss/PastLoss.lean",
+    "math_tools/handoffs/2026-12-03/past-loss/band.json",
+    "math_tools/handoffs/2026-12-03/past-loss/band.py",
+    "math_tools/handoffs/2026-12-03/past-loss/check.py",
+    "math_tools/handoffs/2026-12-03/past-loss/cut.json",
+    "math_tools/handoffs/2026-12-03/past-loss/cut.py",
+    "math_tools/handoffs/2026-12-03/past-loss/extend.json",
+    "math_tools/handoffs/2026-12-03/past-loss/extend.py",
+    "math_tools/handoffs/2026-12-03/past-loss/fold.json",
+    "math_tools/handoffs/2026-12-03/past-loss/fold.py",
+    "math_tools/handoffs/2026-12-03/past-loss/inputs.json",
+    "math_tools/handoffs/2026-12-03/past-loss/joint.json",
+    "math_tools/handoffs/2026-12-03/past-loss/joint.py",
+    "math_tools/handoffs/2026-12-03/past-loss/measure.json",
+    "math_tools/handoffs/2026-12-03/past-loss/measure.py",
+    "math_tools/handoffs/2026-12-03/past-loss/physical.json",
+    "math_tools/handoffs/2026-12-03/past-loss/physical.py"
+  ],
+  "reproduce": [
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-03/past-loss/check.py --lean --fixture",
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-03/past-loss/check.py --replay --jobs 3"
+  ]
+}
