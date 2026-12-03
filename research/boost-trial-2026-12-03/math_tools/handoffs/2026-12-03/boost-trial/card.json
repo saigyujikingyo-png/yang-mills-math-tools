@@ -1,0 +1,54 @@
+{
+  "title": "十二次面词的固定时间表与单平移半盒检验",
+  "kind": "普通 SU(2) Wilson 同臂、局部去键、球谐递推和半侧校准",
+  "assumes": "普通周期四维 SU(2) Wilson。空间各偶周期至少四，固定有限格时表和正耦合紧区间。局部去键的延拓使用第 21 轮三球非共振引理。平移另需同一物理零角源、正能非空、原两轴反射和分离矩匹配。逐相读谱另需 Ward 和覆盖。",
+  "gives": "同臂负号和有限圆第三方向。用十二阶法向球谐降阶及三钉迫使非零，推得预定固定表的时间损失与热圆补列。物理半侧上端 D(√(T²+4r²)) 允许时距校准后只用一次真实平移，另给居中八阶单分量空间补齐份额大于 .40462。",
+  "next_step": "独立复核共同重权、法向最低移位及第 21 轮非共振衔接。在同一源和真实分母上冻结半盒补全，联合检查 D(T)/16−D(T+h) 与单平移旧侧得分减 D(T)/8。",
+  "skeptic": [
+    "固定表常数依赖格步、耦合和表。尚无三列数值常数，不能无限迭代。",
+    "半侧比较投影只给上端。试词只能读取两张真实时间墙的给定半侧，重建随机数与未给部分独立。",
+    "新 Lean 仅核标量，解析引理和原格极限未形式化。"
+  ],
+  "falsifiers": [
+    "正反向两节点圆的两列全正，三阶行列式为零。",
+    "正谱连续尾到一可通过所有固定格时间表而无隙。",
+    "无质量标量八阶源 T≥64 时两项不能联合过线。有隙两粒子模型也可能半侧失明。"
+  ],
+  "open": "无新增 Wilson 样本。尚缺指定物理真空的晚时联合正行。",
+  "refs": [
+    "wilson",
+    "multilevel"
+  ],
+  "notes": [
+    "math_tools/handoffs/2026-12-03/boost-trial/README.md",
+    "math_tools/handoffs/2026-12-03/boost-trial/EVEN.md",
+    "math_tools/handoffs/2026-12-03/boost-trial/NORMAL.md",
+    "math_tools/handoffs/2026-12-03/boost-trial/SHIFT.md",
+    "math_tools/handoffs/2026-12-03/boost-trial/STRIP.md",
+    "math_tools/handoffs/2026-12-03/boost-trial/TABLE.md",
+    "math_tools/handoffs/2026-12-03/boost-trial/TIME.md",
+    "math_tools/handoffs/2026-12-03/boost-trial/TRIAL.md"
+  ],
+  "code": [
+    "math_tools/handoffs/2026-12-03/boost-trial/BoostTrial.lean",
+    "math_tools/handoffs/2026-12-03/boost-trial/check.py",
+    "math_tools/handoffs/2026-12-03/boost-trial/geometry.json",
+    "math_tools/handoffs/2026-12-03/boost-trial/geometry.py",
+    "math_tools/handoffs/2026-12-03/boost-trial/inputs.json",
+    "math_tools/handoffs/2026-12-03/boost-trial/normal.json",
+    "math_tools/handoffs/2026-12-03/boost-trial/normal.py",
+    "math_tools/handoffs/2026-12-03/boost-trial/rational.py",
+    "math_tools/handoffs/2026-12-03/boost-trial/shell.json",
+    "math_tools/handoffs/2026-12-03/boost-trial/shell.py",
+    "math_tools/handoffs/2026-12-03/boost-trial/time_rows.json",
+    "math_tools/handoffs/2026-12-03/boost-trial/time_rows.py",
+    "math_tools/handoffs/2026-12-03/boost-trial/total.json",
+    "math_tools/handoffs/2026-12-03/boost-trial/total.py",
+    "math_tools/handoffs/2026-12-03/boost-trial/trial.json",
+    "math_tools/handoffs/2026-12-03/boost-trial/trial.py"
+  ],
+  "reproduce": [
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-03/boost-trial/check.py --lean",
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-03/boost-trial/check.py --lean --upstream"
+  ]
+}
