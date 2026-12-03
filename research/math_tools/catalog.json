@@ -3116,6 +3116,83 @@
         "math_tools/handoffs/2026-12-03/band-loss/BandLoss.lean",
         "math_tools/handoffs/2026-12-03/band-loss/check.py"
       ]
+    },
+    "wilson-line-window": {
+      "refs": [
+        "wilson",
+        "multilevel"
+      ],
+      "reproduce": [
+        "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-03/line-window/check.py --full --lean"
+      ],
+      "title": "五字符接触、最小有符号漏项与晚时线性上端",
+      "kind": "原 Wilson 条件积分、Stieltjes 频率极值和裸面预测上界",
+      "assumes": "普通四维 SU(2) Wilson，偶周期均至少四。y 转移的电面插入和接触，原 t 为片内坐标。生产点五字符证书取 β=2.299188、2.510363。晚时算子序用时间真空。",
+      "gives": "两档同边负接触 ≥2.88303604e−6、1.42626752e−6。指定正节点的最小漏项为 1/Σ√(uᵢ(B−uᵢ))，Σarcsin√(uᵢ/B)=π/4。α=1 的充分宽度 7541850、22408922。整张裸面线性表 J 个原时间的捕获份额≤CJδ/γ。",
+      "next_step": "核验五根平行补路的条件二矩、同一截面的谱总质量和权重代价。对于首段消失的慢序列，保留靠墙的非线性空间试词与真实分母。",
+      "skeptic": [
+        "删面四条边先积，随后只对一个边际放回目标边并重抽五根中边。四组不能当作独立。",
+        "接触只认同一电边和原时刻。总质量稀疏不保证每个谱集合稀疏，恢复面差后还要付权和及正交合并费用。"
+      ],
+      "falsifiers": [
+        "若只用最大钉强度 5β，五阶两档比均超过 1。四阶粗格需用分数幂。",
+        "双轴正高斯对照可有隙或无隙，晚时裸线性读数都趋零，而完整列预测可恒为 1。"
+      ],
+      "open": "系数向晚时逃逸后，真实靠墙非线性带在各向同性物理族的相对下端。",
+      "notes": [
+        "math_tools/handoffs/2026-12-03/line-window/README.md",
+        "math_tools/handoffs/2026-12-03/line-window/CONTACT.md",
+        "math_tools/handoffs/2026-12-03/line-window/FILTER.md",
+        "math_tools/handoffs/2026-12-03/line-window/TAIL.md",
+        "math_tools/handoffs/2026-12-03/line-window/AUDIT.md"
+      ],
+      "code": [
+        "math_tools/handoffs/2026-12-03/line-window/contact_width.py",
+        "math_tools/handoffs/2026-12-03/line-window/contact_width.json",
+        "math_tools/handoffs/2026-12-03/line-window/tails.py",
+        "math_tools/handoffs/2026-12-03/line-window/tails.json",
+        "math_tools/handoffs/2026-12-03/line-window/check.py",
+        "math_tools/handoffs/2026-12-03/line-window/LineWindow.lean",
+        "math_tools/handoffs/2026-12-03/line-window/inputs.sha256"
+      ]
+    },
+    "wilson-line-orbit": {
+      "refs": [
+        "wilson",
+        "multilevel"
+      ],
+      "reproduce": [
+        "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-03/line-window/check.py --full --lean",
+        "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-03/line-window/check.py --replay --jobs 4"
+      ],
+      "title": "面内差的热轨道排窗与首段缺失后的空间带",
+      "kind": "立方热权定理、七模式既有事件及独立列出的回溯检验",
+      "assumes": "同立方、同耦合、未投影普通短圆。面差消掉 y 的零与半周期字符。空间带在 x 正半侧，旧信息在负侧，镜像保留两道完整四维墙。",
+      "gives": "原 28 端点复出 .0122316566、.0122675879。原两份普通纯度工作下端结合至少六重热权给 P<.694448/.579370。任意 F 时空组合的 [3/4,1] 真空权重为零。另列回溯的一层新增预测，PF>.59、P²F>.10。",
+      "next_step": "分别保持热迹与镜像事件，先核两个旧梯的平衡，再独立冻结第三个传播态与带内非线性词。",
+      "skeptic": [
+        "轨道重数按整个普通热迹计。指定扇区或非立方空间要重新核算。",
+        "14 个事后端点中 C₂ 付两尾，第三波 C₆ 由有符号切线付费。未与上一组 28 端点合并。"
+      ],
+      "falsifiers": [
+        "不作面内差的纯标量可在零动量单重，不能使用六重。固定压缩 1/3 不可直接迭代。",
+        "4³ 的 P³F 新增预测仍无正下端。第三波在 6³ 的下端仅 .00009151，不能据此推到任意晚阶。"
+      ],
+      "open": "增大体积时纯度可下降，固定有限盒不决定共同物理质量。",
+      "notes": [
+        "math_tools/handoffs/2026-12-03/line-window/ORBIT.md",
+        "math_tools/handoffs/2026-12-03/line-window/INNOVATION.md",
+        "math_tools/handoffs/2026-12-03/line-window/TAIL.md",
+        "math_tools/handoffs/2026-12-03/line-window/AUDIT.md"
+      ],
+      "code": [
+        "math_tools/handoffs/2026-12-03/line-window/orbit.py",
+        "math_tools/handoffs/2026-12-03/line-window/orbit.json",
+        "math_tools/handoffs/2026-12-03/line-window/innovation.py",
+        "math_tools/handoffs/2026-12-03/line-window/innovation.json",
+        "math_tools/handoffs/2026-12-03/line-window/LineWindow.lean",
+        "math_tools/handoffs/2026-12-03/line-window/check.py"
+      ]
     }
   },
   "routes": {

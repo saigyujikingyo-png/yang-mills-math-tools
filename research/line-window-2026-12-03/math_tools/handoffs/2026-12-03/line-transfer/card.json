@@ -1,0 +1,53 @@
+{
+  "title": "原 Wilson 整线收缩、整平面逆能矩与任意长时间尾",
+  "kind": "原作用估计、独立新外链及无隙反向对照",
+  "assumes": "普通四维各向同性 SU(2)，β≥2，偶周期至少四。立方盒固定有限时间表，或 y 足够大的平面表并保留固定时间前缀。",
+  "gives": "原方环面内差在整条法向线上联合收缩。平面全时空上端和逆能矩一致，晚尾可任意增长但需初始系数份额。两生产盒两时距全线 1/3 独立外链工作检验通过。",
+  "next_step": "攻击时间系数向晚层逃逸和固定物理缓冲下的尺度损失。",
+  "skeptic": [
+    "反向热比不得使用真空序。",
+    "接触数不等于原响应，频率费用及起效宽度均须计。"
+  ],
+  "falsifiers": [
+    "有接触项和稀疏总质量的高斯无隙例逐表通过。",
+    "同帧未分层七频率均未获正下端。"
+  ],
+  "reproduce": [
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-03/line-transfer/check.py --full --lean",
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-03/line-transfer/replay.py --all"
+  ],
+  "open": "格距细化、晚时间前缀衰失、稠密词和指定相仍缺共同正下端。",
+  "refs": [
+    "wilson",
+    "multilevel"
+  ],
+  "notes": [
+    "math_tools/handoffs/2026-12-03/line-transfer/CHECK_LIMIT.md",
+    "math_tools/handoffs/2026-12-03/line-transfer/CONTACT.md",
+    "math_tools/handoffs/2026-12-03/line-transfer/DATA.md",
+    "math_tools/handoffs/2026-12-03/line-transfer/FILTER.md",
+    "math_tools/handoffs/2026-12-03/line-transfer/PLAN.md",
+    "math_tools/handoffs/2026-12-03/line-transfer/PLANE.md",
+    "math_tools/handoffs/2026-12-03/line-transfer/README.md",
+    "math_tools/handoffs/2026-12-03/corner-team/seed16-explore.md",
+    "math_tools/handoffs/2026-12-03/corner-team/seed16-proof.md",
+    "math_tools/handoffs/2026-12-03/corner-team/seed16-sources.md"
+  ],
+  "code": [
+    "math_tools/handoffs/2026-12-03/line-transfer/control.py",
+    "math_tools/handoffs/2026-12-03/line-transfer/contact.py",
+    "math_tools/handoffs/2026-12-03/line-transfer/measure.py",
+    "math_tools/handoffs/2026-12-03/line-transfer/fixture.py",
+    "math_tools/handoffs/2026-12-03/line-transfer/generate.py",
+    "math_tools/handoffs/2026-12-03/line-transfer/replay.py",
+    "math_tools/handoffs/2026-12-03/line-transfer/circle.cpp",
+    "math_tools/handoffs/2026-12-03/line-transfer/check.py",
+    "math_tools/handoffs/2026-12-03/line-transfer/LineTransfer.lean",
+    "math_tools/handoffs/2026-12-03/line-transfer/report.json",
+    "math_tools/handoffs/2026-12-03/line-transfer/sample.json",
+    "math_tools/handoffs/2026-12-03/line-transfer/contact.json",
+    "math_tools/handoffs/2026-12-03/corner-team/seed16-proof.py",
+    "math_tools/handoffs/2026-12-03/corner-team/seed16-explore.py",
+    "math_tools/handoffs/2026-12-03/corner-team/seed16-sources.py"
+  ]
+}
