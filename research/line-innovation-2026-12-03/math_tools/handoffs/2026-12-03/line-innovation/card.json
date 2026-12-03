@@ -1,0 +1,58 @@
+{
+  "title": "时间首项后移与空间带新增预测",
+  "kind": "原 Wilson 双边条件方差、反射估计、频率核查及固定盒独立验收",
+  "assumes": "普通各向同性 SU(2) Wilson 偶周期至少四，原场下端用 β≥2，时间真空保留原正转移。空间反射保留两张完整切向墙，同一总反射分母。统计另依赖旧纯度、平衡和整链工作模型。",
+  "gives": "带内各标签沿 x 零和时，镜像成本至多为 M/(4d+M) 倍同侧成本。全时空平行面表 βp 方差至少为系数平方和的9/5600。新6³×132独立32链中 PF 与 P²F 的空间新增份额在联合工作事件上单项超过1/2、1/16，两列任意组合超过1/1024。两旧盒的面内差凭普通纯度和六重轨道排除真空窗[3/4,1]。",
+  "next_step": "优先用同一旋转稠密总源，在宽度与时间平方根同阶的空间带上读零和非线性词。维持原分母，分层前后与不同起步成对诊断。核对外场共边的方差成本和真实传播态的区别。",
+  "skeptic": [
+    "旧纯度只控制各自有限盒，原热圆需要反向弧。七步后有符号尾仍须有同一未移走的前部。",
+    "冷热交叉差2.48个整链标准误，原场与分层配对差最高2.62。工作事件不代表严格概率保证。",
+    "线性族上端不约束整个条件预测。零和条件作用于试词，不丢原源的零模式。"
+  ],
+  "falsifiers": [
+    "二态正核的非零和试词随等能极限使镜像比趋1，零和端点差达到纸面几何上端。",
+    "同一基本面正反向若分作两列，反号系数使原成本为零。未分层新矩阵不通过预置下端。"
+  ],
+  "open": "尚无实际物理长时间的同源空间零和响应下端。固定时距先细化、再扩盒和稠密真空相覆盖均需保留。",
+  "refs": [
+    "wilson",
+    "multilevel"
+  ],
+  "notes": [
+    "math_tools/handoffs/2026-12-03/line-innovation/README.md",
+    "math_tools/handoffs/2026-12-03/line-innovation/AUDIT.md",
+    "math_tools/handoffs/2026-12-03/line-innovation/DATA.md",
+    "math_tools/handoffs/2026-12-03/line-innovation/ESCAPE.md",
+    "math_tools/handoffs/2026-12-03/line-innovation/FILTER.md",
+    "math_tools/handoffs/2026-12-03/line-innovation/ORBIT.md",
+    "math_tools/handoffs/2026-12-03/line-innovation/PAIRS.md",
+    "math_tools/handoffs/2026-12-03/line-innovation/PLAN.md",
+    "math_tools/handoffs/2026-12-03/line-innovation/STRIP.md"
+  ],
+  "code": [
+    "math_tools/handoffs/2026-12-03/line-innovation/LineInnovation.lean",
+    "math_tools/handoffs/2026-12-03/line-innovation/check.py",
+    "math_tools/handoffs/2026-12-03/line-innovation/contact.json",
+    "math_tools/handoffs/2026-12-03/line-innovation/contact.py",
+    "math_tools/handoffs/2026-12-03/line-innovation/escape.json",
+    "math_tools/handoffs/2026-12-03/line-innovation/escape.py",
+    "math_tools/handoffs/2026-12-03/line-innovation/fresh.py",
+    "math_tools/handoffs/2026-12-03/line-innovation/fresh6.npz",
+    "math_tools/handoffs/2026-12-03/line-innovation/frozen.sha256",
+    "math_tools/handoffs/2026-12-03/line-innovation/independent.json",
+    "math_tools/handoffs/2026-12-03/line-innovation/independent.py",
+    "math_tools/handoffs/2026-12-03/line-innovation/inputs.json",
+    "math_tools/handoffs/2026-12-03/line-innovation/measure.json",
+    "math_tools/handoffs/2026-12-03/line-innovation/measure.py",
+    "math_tools/handoffs/2026-12-03/line-innovation/orbit.json",
+    "math_tools/handoffs/2026-12-03/line-innovation/orbit.py",
+    "math_tools/handoffs/2026-12-03/line-innovation/pairs.json",
+    "math_tools/handoffs/2026-12-03/line-innovation/pairs.py",
+    "math_tools/handoffs/2026-12-03/line-innovation/strip.json",
+    "math_tools/handoffs/2026-12-03/line-innovation/strip.py"
+  ],
+  "reproduce": [
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-03/line-innovation/check.py --lean --fixture",
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-03/line-innovation/check.py --replay --jobs 3"
+  ]
+}
