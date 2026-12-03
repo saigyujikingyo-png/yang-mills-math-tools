@@ -1,0 +1,50 @@
+{
+  "haar": {
+    "1/3": 1,
+    "1/2": 2,
+    "5/9": 7,
+    "3/4": 1,
+    "5/6": 6,
+    "8/9": 5,
+    "10/9": 3
+  },
+  "series": 65,
+  "geometry": {
+    "divergence": 1872,
+    "signed_density_counterexample": {
+      "entrywise": "9/13",
+      "actual": "1",
+      "input_ratio": "13"
+    }
+  },
+  "conditional_copies": 125,
+  "examples": [
+    {
+      "beta": "574797/250000",
+      "ratio_assumed": 2,
+      "chi": "15625000000/3898219820881",
+      "min_eigen": "62500/1974391",
+      "mixed_ratio_assumed": 12,
+      "gradient_eigen": "125000/7048173",
+      "gradient_chi": "7812500000/49676742637929"
+    },
+    {
+      "beta": "2510363/1000000",
+      "ratio_assumed": 2,
+      "chi": "250000000000/72779479525921",
+      "min_eigen": "250000/8531089",
+      "mixed_ratio_assumed": 12,
+      "gradient_eigen": "500000/30093267",
+      "gradient_chi": "125000000000/905604718733289"
+    },
+    {
+      "beta": "3",
+      "ratio_assumed": 2,
+      "chi": "1/400",
+      "min_eigen": "1/40",
+      "mixed_ratio_assumed": 12,
+      "gradient_eigen": "1/69",
+      "gradient_chi": "1/9522"
+    }
+  ]
+}

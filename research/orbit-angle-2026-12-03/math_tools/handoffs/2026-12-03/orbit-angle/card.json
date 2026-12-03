@@ -1,0 +1,50 @@
+{
+  "title": "普通热圆的分档空间扣除与两环梯度估计",
+  "kind": "有限格正核、完整热谱、同源梯度成本与反例",
+  "assumes": "普通各向同性 SU(2) 原量、等步长偶平移、两个同基点环各有一根只出现一次且不共面的私有边。真空与有限热圆分列。",
+  "gives": "按 6、8、12、24、48 重数进行带符号扣除，原 32 链回溯下端 .0015512844。在 β≤3、首步矩比≤2 时所有传播阶 χ 下端 1/400。时间损失权免矩比给 3/121。实际梯度有混合导数比及局部绕行两种比较。",
+  "next_step": "同一前缀原场联合读取净损失。对照实际梯度的混合导数成本、时间损失和空间连接能量。",
+  "skeptic": [
+    "分档读数是回溯结果，原冻结事件只给均匀平移。两批样本不可拼接。",
+    "梯度权、原波平方权和时间差权有各自的分母。角向下端不能直接推出物理质量隙。",
+    "粗动量的符号重合不会抹掉原格动量重数，奇步平移不满足同一假设。"
+  ],
+  "falsifiers": [
+    "强取 τ=1 时 (0,1,3) 位移的二次型对角可为负。平移不变的旁观链改变全迹。",
+    "原正核逐元界不能直接推到有符号输入的相对算子序。独立慢态允许刚性角向积分与任意小间隙共存。"
+  ],
+  "open": "起始前缀净上限、同源梯度向时间能量的比较和物理细化仍待证。",
+  "refs": [
+    "wilson",
+    "multilevel"
+  ],
+  "notes": [
+    "math_tools/handoffs/2026-12-03/orbit-angle/README.md",
+    "math_tools/handoffs/2026-12-03/orbit-angle/ORBIT.md",
+    "math_tools/handoffs/2026-12-03/orbit-angle/ANGLE.md",
+    "math_tools/handoffs/2026-12-03/orbit-angle/BRIDGE.md",
+    "math_tools/handoffs/2026-12-03/orbit-angle/AUDIT.md"
+  ],
+  "code": [
+    "math_tools/handoffs/2026-12-03/orbit-angle/OrbitAngle.lean",
+    "math_tools/handoffs/2026-12-03/orbit-angle/check.py",
+    "math_tools/handoffs/2026-12-03/orbit-angle/inputs.json",
+    "math_tools/handoffs/2026-12-03/orbit-angle/sectors.py",
+    "math_tools/handoffs/2026-12-03/orbit-angle/sectors.json",
+    "math_tools/handoffs/2026-12-03/orbit-angle/angle.py",
+    "math_tools/handoffs/2026-12-03/orbit-angle/angle.json",
+    "math_tools/handoffs/2026-12-03/orbit-angle/bridge.py",
+    "math_tools/handoffs/2026-12-03/orbit-angle/bridge.json",
+    "math_tools/handoffs/2026-12-03/orbit-angle/prefix.py",
+    "math_tools/handoffs/2026-12-03/orbit-angle/prefix.json",
+    "math_tools/handoffs/2026-12-03/orbit-angle/reading.py",
+    "math_tools/handoffs/2026-12-03/orbit-angle/reading.json",
+    "math_tools/handoffs/2026-12-03/orbit-angle/old.json",
+    "math_tools/handoffs/2026-12-03/orbit-angle/seeds.json"
+  ],
+  "reproduce": [
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-03/orbit-angle/check.py --lean",
+    "python3 -B math_tools/handoffs/2026-12-03/orbit-angle/sectors.py",
+    "python3 -B math_tools/handoffs/2026-12-03/orbit-angle/bridge.py"
+  ]
+}

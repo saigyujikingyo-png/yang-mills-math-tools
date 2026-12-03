@@ -1,0 +1,63 @@
+{
+  "two_arm_inequalities": 1408,
+  "geometries": 63,
+  "paths": [
+    {
+      "s": 1,
+      "longest": 4,
+      "max_congestion": 4,
+      "cap": 8
+    },
+    {
+      "s": 2,
+      "longest": 28,
+      "max_congestion": 96,
+      "cap": 448
+    },
+    {
+      "s": 3,
+      "longest": 52,
+      "max_congestion": 540,
+      "cap": 2808
+    },
+    {
+      "s": 4,
+      "longest": 76,
+      "max_congestion": 1792,
+      "cap": 9728
+    },
+    {
+      "s": 5,
+      "longest": 100,
+      "max_congestion": 4500,
+      "cap": 25000
+    },
+    {
+      "s": 6,
+      "longest": 124,
+      "max_congestion": 9504,
+      "cap": 53568
+    },
+    {
+      "s": 7,
+      "longest": 148,
+      "max_congestion": 17836,
+      "cap": 101528
+    }
+  ],
+  "spectator_losses": [
+    "7/16",
+    "15/64",
+    "31/256",
+    "63/1024",
+    "127/4096",
+    "255/16384",
+    "511/65536",
+    "1023/262144",
+    "2047/1048576",
+    "4095/4194304",
+    "8191/16777216",
+    "16383/67108864",
+    "32767/268435456"
+  ]
+}
