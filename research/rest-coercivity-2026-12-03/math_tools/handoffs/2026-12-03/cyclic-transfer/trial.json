@@ -1,0 +1,14 @@
+{
+  "target": "Follow-up on the 90-state counterpair. Fresh original isotropic Wilson 4^3 x 224 beta 2.299188 h=a, same v, J=(M+R)/64 and y=P(Pv-J). Keep all terms of S=N2(J)-W4/16, add exact angular Dirichlet energy and the fixed unpropagated doublet trial (3(R-U)-5M)/10000. Model selected, no coefficient search on these chains.",
+  "schedule": {
+    "chains": 72,
+    "frames": 64,
+    "warmup": 480,
+    "stride": 6,
+    "draws": 8,
+    "outer": 839220314701351,
+    "inner": 586112973988643
+  },
+  "columns": "All oriented G0..3 (MM MR RR), a2..4 (Mv Rv), W4, A0..3 of U. Half-sources with signed reflection split between independent four-step panels. Each panel stream and both offsets follow the first frozen design. Preserve raw negative observations. Preflight replays the earlier chain 0 for A0..3 and compares every split with independent matrix arithmetic on synthetic arrays.",
+  "inference": "Independent working family. Primary full S+trial+angular .015 two-sided. Cost H of 3(R-U)-5M .010 two-sided. Affine trial alone .006 two-sided. Angular Dirichlet term alone .004 two-sided. Shared S8<.43 .015. Thermal and 1e-10 numerical pad per primitive as in the cyclic run, bounds 256,1024,4096,256 on the four types. Whole outer chains as Student observations. No pooling."
+}

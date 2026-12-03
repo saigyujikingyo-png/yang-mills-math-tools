@@ -1,0 +1,45 @@
+{
+  "title": "静止剪切的长方环新增响应与物理缓冲后的旧面成本",
+  "kind": "真实原作用估计、有限箱后验工作区间与同矩反查",
+  "assumes": "普通四维 SU(2) Wilson。生产读数为同耦合有限立方盒、时间真空校正的工作事件。镜奇逆矩部分先固定格距取无限空间。",
+  "gives": "4³ 和 6³ 中同一格步传播后长方环读出扣净基本面之外的响应。给固定物理时间损失的旧剪切费用上端与三窗相对读法。",
+  "next_step": "在有限周期盒同源测 C_k 与缓冲后的多时间原响应，独立验收共边外圈和共边二阶项，保留全交叉。",
+  "skeptic": [
+    "同耦合两个盒只改变空间体积。",
+    "原数据回溯、人为选词、热迹及链平衡假设须单列。等时加性表与损失线性表不同。"
+  ],
+  "falsifiers": [
+    "所有空间盒上，有限两词矩及严格正的新增读数可同时容许有隙、无隙的可逆转移。"
+  ],
+  "reproduce": [
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-03/rest-coercivity/check.py --full --lean"
+  ],
+  "open": "固定物理源在指定相的全体积、全格距、稠密局域时间方向仍缺同一正下端。",
+  "refs": [
+    "wilson",
+    "multilevel"
+  ],
+  "notes": [
+    "math_tools/handoffs/2026-12-03/rest-coercivity/README.md",
+    "math_tools/handoffs/2026-12-03/rest-coercivity/APERTURE.md",
+    "math_tools/handoffs/2026-12-03/rest-coercivity/SMOOTH.md",
+    "math_tools/handoffs/2026-12-03/rest-coercivity/MEASURE.md",
+    "math_tools/handoffs/2026-12-03/rest-coercivity/physical-window.md",
+    "math_tools/handoffs/2026-12-03/rest-coercivity/CONTROL.md",
+    "math_tools/handoffs/2026-12-03/corner-team/seed32-wilson.md",
+    "math_tools/handoffs/2026-12-03/corner-team/seed32-probe.md",
+    "math_tools/handoffs/2026-12-03/corner-team/seed32-evidence.md",
+    "math_tools/handoffs/2026-12-03/corner-team/seed32-audit.md"
+  ],
+  "code": [
+    "math_tools/handoffs/2026-12-03/rest-coercivity/check.py",
+    "math_tools/handoffs/2026-12-03/rest-coercivity/control.py",
+    "math_tools/handoffs/2026-12-03/rest-coercivity/readback.py",
+    "math_tools/handoffs/2026-12-03/rest-coercivity/Rest.lean",
+    "math_tools/handoffs/2026-12-03/rest-coercivity/report.json",
+    "math_tools/handoffs/2026-12-03/corner-team/seed32-probe.py",
+    "math_tools/handoffs/2026-12-03/corner-team/seed32-evidence.py",
+    "math_tools/handoffs/2026-12-03/corner-team/seed32-evidence.cpp",
+    "math_tools/handoffs/2026-12-03/corner-team/seed32-evidence-chains.json"
+  ]
+}
