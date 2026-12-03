@@ -1,0 +1,51 @@
+{
+  "title": "Wilson 跨片整列反演与共面双列等作用切场",
+  "kind": "固定双端的轨道投影、中央梯度响应和原得分筛查",
+  "assumes": "有限空间 SU(2) Wilson，周期至少四。平移上界另需偶周期，传播用时间真空。双角响应也适用于保留外弧的有限圆，m≥2。弱磁行固定空间格，βt=24d，βs=σ/βt，m=4d。",
+  "gives": "在同一中央函数 f 上，双角 T 保持全部电面与磁面总量，E[(Tf)²|X0]≥4cs³(|∇i f|²+|∇j f|²)。二元联合轨道给共边局部剪切的 V_m(P^dz)/||z||²≥.250401190089，限 σ≤2.5e−6。保留整个中央条件响应的原词，首阶四分之一要求 Y/G 上界至少 .4。",
+  "next_step": "用同一 f=P^dz、同一真空和分母，测新证人 −T²u 的带符号交叉响应及整组平方成本。先对照零响应方向 u=M，再增加共面边对。",
+  "skeptic": [
+    "严格梯度回报和证人平方成本须分列。没有生产点上固定物理厚度的一致正比例。",
+    "单色受整墙上界限制。七边弱磁结论不可逐点相加成全空间结论。",
+    "两盒各两张旧帧，双角比例分母是局部裸剪切的轨道方差。三词 y 的旧档代入没有真空预算。"
+  ],
+  "falsifiers": [
+    "总磁量 M 满足 TM=T²M=0。改变中央响应后不能沿用原词的配对。",
+    "旧帧 m 从 4 加到 8 时，双角保留率提升而绝对证书下降。"
+  ],
+  "reproduce": [
+    "python3 -B -m scalar.shear_temporal_noise",
+    "python3 -B math_tools/handoffs/2026-12-03/electric-orbit/screen.py",
+    "python3 -B math_tools/handoffs/2026-12-03/electric-orbit/bounds.py",
+    "python3 -B math_tools/handoffs/2026-12-03/electric-orbit/fixture.py",
+    "python3 -B math_tools/handoffs/2026-12-03/electric-orbit/tangent.py",
+    "python3 -B math_tools/handoffs/2026-12-03/electric-orbit/replay.py",
+    "lean -DwarningAsError=true math_tools/handoffs/2026-12-03/electric-orbit/Orbit.lean"
+  ],
+  "open": "各向同性同源传播态的联合交叉成本、无界阶覆盖、扩盒和空间去截止。",
+  "notes": [
+    "math_tools/handoffs/2026-12-03/electric-orbit/README.md",
+    "math_tools/handoffs/2026-12-03/electric-orbit/PROOF.md",
+    "math_tools/handoffs/2026-12-03/electric-orbit/SCREEN.md",
+    "math_tools/handoffs/2026-12-03/electric-orbit/TANGENT.md"
+  ],
+  "code": [
+    "math_tools/handoffs/2026-12-03/electric-orbit/bounds.py",
+    "math_tools/handoffs/2026-12-03/electric-orbit/screen.py",
+    "math_tools/handoffs/2026-12-03/electric-orbit/fixture.py",
+    "math_tools/handoffs/2026-12-03/electric-orbit/replay.py",
+    "math_tools/handoffs/2026-12-03/electric-orbit/orbit.py",
+    "math_tools/handoffs/2026-12-03/electric-orbit/coupled.py",
+    "math_tools/handoffs/2026-12-03/electric-orbit/tangent.py",
+    "math_tools/handoffs/2026-12-03/electric-orbit/bounds.json",
+    "math_tools/handoffs/2026-12-03/electric-orbit/screen.json",
+    "math_tools/handoffs/2026-12-03/electric-orbit/fixture.json",
+    "math_tools/handoffs/2026-12-03/electric-orbit/isotropic.json",
+    "math_tools/handoffs/2026-12-03/electric-orbit/tangent.json",
+    "math_tools/handoffs/2026-12-03/electric-orbit/Orbit.lean"
+  ],
+  "refs": [
+    "wilson",
+    "multilevel"
+  ]
+}
