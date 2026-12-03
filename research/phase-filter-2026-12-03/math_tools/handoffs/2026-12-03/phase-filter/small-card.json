@@ -1,0 +1,37 @@
+{
+  "refs": [
+    "wilson",
+    "multilevel"
+  ],
+  "reproduce": [
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-03/phase-filter/check.py --full --lean",
+    "python3 -B math_tools/handoffs/2026-12-03/phase-filter/window.py blocks math_tools/handoffs/2026-12-03/phase-filter/blocks.json"
+  ],
+  "title": "部分热行的共同选择与指定相邻域覆盖",
+  "kind": "有限块极小极大与原序列条件推论",
+  "assumes": "共同 J 与 H、平移对易且为正压缩。每个固定检验的低窗、余项与原四词按同一几何支付。先细化再扩盒，保留相聚类及全部有限深度原布局。",
+  "gives": "各个费用无需对易。max_J[TrγJ−L max_a TrγJZ_a] 等于最坏概率混合的正部热迹。改用指定相局域反射平方可检验邻域。独立旁观系统在试词上仅空传播时，两种最优值都不变。",
+  "next_step": "给同一批固定检验找共同可行 J。向主控传回保留质量、最坏费用和指定邻域误差，限制扇区时仍用全迹。",
+  "skeptic": [
+    "固定一个混合只给最大保留的上端。简并块内不应随意去掉非对角元。",
+    "宏观换站前必须先回未筛选热圆。中性扇区 ν/8 由主控边界翻转加强给出，仍需保留该扇区的相质量。"
+  ],
+  "falsifiers": [
+    "两对角费用各自可留一半，L≥2 时共同值却为零。",
+    "同一个一半质量目标可以完全遗漏指定邻域。八个独立等权旁观态把全序号检验由 1 改至 9/16。"
+  ],
+  "open": "未证无限族联合下端或任何真实指定邻域的输入。",
+  "notes": [
+    "math_tools/handoffs/2026-12-03/phase-filter/AUDIT.md",
+    "math_tools/handoffs/2026-12-03/phase-filter/SELECTOR.md",
+    "math_tools/handoffs/2026-12-03/phase-filter/COVER.md",
+    "math_tools/handoffs/2026-12-03/phase-filter/FILTER.md"
+  ],
+  "code": [
+    "math_tools/handoffs/2026-12-03/phase-filter/blocks.json",
+    "math_tools/handoffs/2026-12-03/phase-filter/window.py",
+    "math_tools/handoffs/2026-12-03/phase-filter/tests.py",
+    "math_tools/handoffs/2026-12-03/phase-filter/check.py",
+    "math_tools/handoffs/2026-12-03/phase-filter/PhaseFilter.lean"
+  ]
+}

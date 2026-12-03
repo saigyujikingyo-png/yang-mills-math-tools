@@ -478,3 +478,5 @@ The research host checks for changes every minute while its monitor is running. 
 [Wilson 半弧换接与一层邻片的面积障碍](research/paired-seams-2026-12-03/README.md)
 
 [一个普通热圆的独立重抽与局域源输出](research/rank-arms-2026-12-03/README.md)
+
+[部分热权与局域输出的有界谱窗](research/phase-filter-2026-12-03/README.md)

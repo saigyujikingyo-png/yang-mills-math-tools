@@ -2626,6 +2626,87 @@
         "math_tools/handoffs/2026-12-03/rank-arms/check.py",
         "math_tools/handoffs/2026-12-03/rank-arms/RankArms.lean"
       ]
+    },
+    "wilson-phase-filter": {
+      "refs": [
+        "wilson",
+        "multilevel"
+      ],
+      "reproduce": [
+        "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-03/phase-filter/check.py --full --lean",
+        "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-03/phase-filter/check.py --replay --jobs 2",
+        "python3 -B math_tools/handoffs/2026-12-03/phase-filter/window.py plan 256 1 2 8 5 3/4"
+      ],
+      "title": "同圆单向低窗、局域标签 Gram 与反向修正",
+      "kind": "有限热圆上端、投影余项及原六层回放",
+      "assumes": "同一原圆同一自伴带源，标签在正反两臂共用。单调阈值 φ 在 ω≤E 至少 κ，负差截平。以 K 计真实抽样四词。插入位于同一半圆并有原分离余量。",
+      "gives": "K_B≤4K。用标签 Gram、带符号双臂残差和负差误差支付低窗，免 e^(PE/2) 的表误差系数。任意 r 个标签方向只付 √(rK)。比例试词另有对径修正，六层 n=2,l=1,u=1/20 的平方余项只加 .07038 C3。",
+      "next_step": "保留每一张合格子表的剩余热块矩阵，或按物理尺度上控未覆盖方向。同一固定输入送共同选择器。",
+      "skeptic": [
+        "反向配对由全圆未选自伴谱支付，截平与原有符号滤子须分开。",
+        "每臂先求完整带符号和再交乘。对径修正限于比例词。各向同性连续源不可直接用等时裸词。"
+      ],
+      "falsifiers": [
+        "删去一个小矩阵元可以把 S4 四次方从 26881/4096 增至 7。",
+        "均匀无隙谱给正的滤后质量。旧两批 6⁴ 余量均未判定，64 链 C3 点估甚至为负。"
+      ],
+      "open": "未得物理盒与细化共同的余项上端、指定相覆盖或正质量隙。",
+      "notes": [
+        "math_tools/handoffs/2026-12-03/phase-filter/README.md",
+        "math_tools/handoffs/2026-12-03/phase-filter/FILTER.md",
+        "math_tools/handoffs/2026-12-03/phase-filter/FOLD.md",
+        "math_tools/handoffs/2026-12-03/phase-filter/WILSON.md",
+        "math_tools/handoffs/2026-12-03/phase-filter/SOURCES.md"
+      ],
+      "code": [
+        "math_tools/handoffs/2026-12-03/phase-filter/window.py",
+        "math_tools/handoffs/2026-12-03/phase-filter/sample.py",
+        "math_tools/handoffs/2026-12-03/phase-filter/replay.py",
+        "math_tools/handoffs/2026-12-03/phase-filter/tests.py",
+        "math_tools/handoffs/2026-12-03/phase-filter/modes.csv",
+        "math_tools/handoffs/2026-12-03/phase-filter/sample.json",
+        "math_tools/handoffs/2026-12-03/phase-filter/report.json",
+        "math_tools/handoffs/2026-12-03/phase-filter/PhaseFilter.lean",
+        "math_tools/handoffs/2026-12-03/phase-filter/check.py",
+        "math_tools/handoffs/2026-12-03/phase-filter/inputs.sha256"
+      ]
+    },
+    "wilson-row-selector": {
+      "refs": [
+        "wilson",
+        "multilevel"
+      ],
+      "reproduce": [
+        "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-03/phase-filter/check.py --full --lean",
+        "python3 -B math_tools/handoffs/2026-12-03/phase-filter/window.py blocks math_tools/handoffs/2026-12-03/phase-filter/blocks.json"
+      ],
+      "title": "部分热行的共同选择与指定相邻域覆盖",
+      "kind": "有限块极小极大与原序列条件推论",
+      "assumes": "共同 J 与 H、平移对易且为正压缩。每个固定检验的低窗、余项与原四词按同一几何支付。先细化再扩盒，保留相聚类及全部有限深度原布局。",
+      "gives": "各个费用无需对易。max_J[TrγJ−L max_a TrγJZ_a] 等于最坏概率混合的正部热迹。改用指定相局域反射平方可检验邻域。独立旁观系统在试词上仅空传播时，两种最优值都不变。",
+      "next_step": "给同一批固定检验找共同可行 J。向主控传回保留质量、最坏费用和指定邻域误差，限制扇区时仍用全迹。",
+      "skeptic": [
+        "固定一个混合只给最大保留的上端。简并块内不应随意去掉非对角元。",
+        "宏观换站前必须先回未筛选热圆。中性扇区 ν/8 由主控边界翻转加强给出，仍需保留该扇区的相质量。"
+      ],
+      "falsifiers": [
+        "两对角费用各自可留一半，L≥2 时共同值却为零。",
+        "同一个一半质量目标可以完全遗漏指定邻域。八个独立等权旁观态把全序号检验由 1 改至 9/16。"
+      ],
+      "open": "未证无限族联合下端或任何真实指定邻域的输入。",
+      "notes": [
+        "math_tools/handoffs/2026-12-03/phase-filter/AUDIT.md",
+        "math_tools/handoffs/2026-12-03/phase-filter/SELECTOR.md",
+        "math_tools/handoffs/2026-12-03/phase-filter/COVER.md",
+        "math_tools/handoffs/2026-12-03/phase-filter/FILTER.md"
+      ],
+      "code": [
+        "math_tools/handoffs/2026-12-03/phase-filter/blocks.json",
+        "math_tools/handoffs/2026-12-03/phase-filter/window.py",
+        "math_tools/handoffs/2026-12-03/phase-filter/tests.py",
+        "math_tools/handoffs/2026-12-03/phase-filter/check.py",
+        "math_tools/handoffs/2026-12-03/phase-filter/PhaseFilter.lean"
+      ]
     }
   },
   "routes": {

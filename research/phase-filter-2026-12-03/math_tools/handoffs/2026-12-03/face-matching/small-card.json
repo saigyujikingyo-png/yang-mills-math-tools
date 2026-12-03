@@ -1,0 +1,37 @@
+{
+  "refs": [
+    "wilson",
+    "multilevel"
+  ],
+  "reproduce": [
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-03/face-matching/check.py --full --lean",
+    "python3 -B math_tools/handoffs/2026-12-03/face-matching/matching.py long 0.001 0.00001 10000 100"
+  ],
+  "title": "长圆真假相对片二元检验与一次双倍圆的谱逼近",
+  "kind": "原式 (8) 审查、平滑谱计数、稀有热态对照和近似降温",
+  "assumes": "J 为长 N 圆两相对片律，ρ 为单片边缘，试验 g∈[0,1]。e=E_J(1−g)²，q=E_{ρ⊗ρ}g²。",
+  "gives": "s_A=Σ_{p_i>A/(2r)}p_i 满足 √s_A≤√e+(2rqs_A/A)^(1/4)。因此 e=o(1)、rq≤L^(b+o(1)) 可替代 ru_N 多项式输入。也可用同一 2m 表逐项开方的奇异值归一化降温，需同组误差预算。",
+  "next_step": "有均匀标签时先控真实漏判，独立误中用对称性。允许放弃低总热权的难标签。接原四词热端坏集和 3k(1−ρ)>b。",
+  "skeptic": [
+    "独立样本须同空间同裸端、真正独立。零次误中不给零上端。",
+    "粗表必须先证明同组均值误差，才能按 N/m 取奇异值幂并归一。"
+  ],
+  "falsifiers": [
+    "严格正可逆核一重态热权 1/P，总秩 exp(√P)，原 r u_N 超多项式，丢掉一态后的新检验通过。",
+    "产品两端有 √e+√q≥1。新条件与旧纯度预算是两条独立的充分路线。"
+  ],
+  "open": "真实指定 Wilson 族中既高召回又低独立误中的判别事件仍待证明。",
+  "notes": [
+    "math_tools/handoffs/2026-12-03/face-matching/README.md",
+    "math_tools/handoffs/2026-12-03/face-matching/LONG.md",
+    "math_tools/handoffs/2026-12-03/face-matching/COOL.md",
+    "math_tools/handoffs/2026-12-03/face-matching/SHORT.md",
+    "math_tools/handoffs/2026-12-03/face-matching/SOURCES.md"
+  ],
+  "code": [
+    "math_tools/handoffs/2026-12-03/face-matching/matching.py",
+    "math_tools/handoffs/2026-12-03/face-matching/tests.py",
+    "math_tools/handoffs/2026-12-03/face-matching/check.py",
+    "math_tools/handoffs/2026-12-03/face-matching/FaceMatch.lean"
+  ]
+}

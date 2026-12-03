@@ -1,0 +1,43 @@
+{
+  "title": "部分 Wilson 热权的相覆盖与两电通量扇区检验",
+  "kind": "条件谱下端、相分解和热权序号",
+  "assumes": "同一原场、运行与提取。取 E>0、M≤P^(b+o(1))，在全迹或各不变电通量扇区内保留 E_(Mi)−E_i>E 的谱行。",
+  "gives": "保留相测度由 Δ≥E/4^((j−1)(j+2)/2) 的原相测度支配，其中 j≥1、2j+1>b。中性与任一奇重量扇区共同支配原相测度的四分之一。",
+  "next_step": "用片上试表上控两个扇区的坏序号，另以原局域源对径差分 Gram 检验旁观态的损失。",
+  "skeptic": [
+    "保留正热权未必覆盖指定相。只在相测度为点质量时自动足够。",
+    "多站联合测度没有乘积或同相假设。"
+  ],
+  "falsifiers": [
+    "四个奇重量通量均匀分布在 1/4 取等，单凭六个扭曲正性不足以保证中性扇区。",
+    "头部热权配调和尾可保留正质量而坏行概率不趋零。"
+  ],
+  "reproduce": [
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-03/phase-rank/check.py --full --lean",
+    "python3 -B math_tools/handoffs/2026-12-03/phase-rank/control.py"
+  ],
+  "open": "原各向同性细化与扩盒尚无所需热权及指定相覆盖证明。",
+  "refs": [
+    "wilson",
+    "multilevel"
+  ],
+  "notes": [
+    "math_tools/handoffs/2026-12-03/phase-rank/README.md",
+    "math_tools/handoffs/2026-12-03/phase-rank/DISINTEGRATE.md",
+    "math_tools/handoffs/2026-12-03/phase-rank/TREE.md",
+    "math_tools/handoffs/2026-12-03/phase-rank/TOPOLOGY.md",
+    "math_tools/handoffs/2026-12-03/phase-rank/PLATEAU.md",
+    "math_tools/handoffs/2026-12-03/corner-team/seed8-explore.md",
+    "math_tools/handoffs/2026-12-03/corner-team/seed8-proof.md",
+    "math_tools/handoffs/2026-12-03/corner-team/seed8-sources.md"
+  ],
+  "code": [
+    "math_tools/handoffs/2026-12-03/phase-rank/control.py",
+    "math_tools/handoffs/2026-12-03/phase-rank/check.py",
+    "math_tools/handoffs/2026-12-03/phase-rank/PhaseRank.lean",
+    "math_tools/handoffs/2026-12-03/phase-rank/report.json",
+    "math_tools/handoffs/2026-12-03/corner-team/seed8-proof.py",
+    "math_tools/handoffs/2026-12-03/corner-team/seed8-explore.py",
+    "math_tools/handoffs/2026-12-03/corner-team/seed8-sources.py"
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "title": "实时间轴交叉、局部空间反射与三圆热迹的任意固定幂",
+  "kind": "原 Wilson 支撑相的条件谱隙，双圆等价目标与对照",
+  "assumes": "同一裸参数、原空间 P=Na，先细化再扩盒。t~C log P。同一完整转移的 X=Z_t Z_(2P−t)/Z_P² 至多 P^(b+o(1))，b 为任意固定有限数。",
+  "gives": "任一整数 i≥1 且 2i+1>b，各支撑相共同正谱下端≥(2i+1−b)/(C·4^((i−1)(i+2)/2))。两种对径片的有界读数 J 满足 1/J≤X≤2/J。",
+  "next_step": "用同一空间两种长度的半弧条件核，控制双圆的对数比值差。另可只在偶长度估计加权双缝协方差。",
+  "skeptic": [
+    "单叶微观位置均匀独立。宏布局先固定再估碰撞，反射复制次序不同。",
+    "整词导数不能直接排除零原子。组合阶段需沿空间轴隔离求导叶。"
+  ],
+  "falsifiers": [
+    "去零模无质量振子 X 超多项式。",
+    "两缝后验标签不能强行均匀混合。压缩片数据会抬高亲和度。"
+  ],
+  "reproduce": [
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-03/real-crossing/check.py --full --lean"
+  ],
+  "open": "指定运行上三圆热迹比的固定幂上端没有证明。",
+  "refs": [
+    "wilson",
+    "multilevel"
+  ],
+  "notes": [
+    "math_tools/handoffs/2026-12-03/real-crossing/README.md",
+    "math_tools/handoffs/2026-12-03/real-crossing/AMPLIFY.md",
+    "math_tools/handoffs/2026-12-03/real-crossing/SPECTRUM.md",
+    "math_tools/handoffs/2026-12-03/real-crossing/SEAMS.md",
+    "math_tools/handoffs/2026-12-03/corner-team/seed6-proof.md",
+    "math_tools/handoffs/2026-12-03/corner-team/seed6-explore.md",
+    "math_tools/handoffs/2026-12-03/corner-team/seed6-sources.md",
+    "math_tools/handoffs/2026-12-03/corner-team/seed6-chess.md"
+  ],
+  "code": [
+    "math_tools/handoffs/2026-12-03/real-crossing/control.py",
+    "math_tools/handoffs/2026-12-03/real-crossing/check.py",
+    "math_tools/handoffs/2026-12-03/real-crossing/Crossing.lean",
+    "math_tools/handoffs/2026-12-03/real-crossing/report.json",
+    "math_tools/handoffs/2026-12-03/corner-team/seed6-proof.py",
+    "math_tools/handoffs/2026-12-03/corner-team/seed6-explore.py",
+    "math_tools/handoffs/2026-12-03/corner-team/seed6-sources.py"
+  ]
+}
