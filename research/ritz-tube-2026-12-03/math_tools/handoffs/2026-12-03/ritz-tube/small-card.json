@@ -1,0 +1,39 @@
+{
+  "title": "隔格双面单角色、Ritz 共同顶点和扣旧上端",
+  "kind": "固定格距净响应反查与可计算时间费用",
+  "assumes": "同一无限格 Wilson 真空聚点，F 为普通或十二次面，第二张面沿 z 隔一格。顶点法需首一实根在 [0,1]，净上端另需旧域避开第二面指定私边。",
+  "gives": "高阶单角色按一边条件积分。任意正起点用交叉矩阵末列对偶读每条本征线。有向公共试词只查 d+1 个顶点。固定正表净响应有阶乘上端。",
+  "next_step": "按同一 G、W、全交叉 E 与 J 同时报告总捕获、扣旧增量和支付逆时间成本的损失。优先检验未靠平凡角色的内部形状。",
+  "skeptic": [
+    "一把试词对所有本征线为正不能推出任意时间组合的正下端。",
+    "单角色版本没有零次绕行但保留 Haar 平凡角色。单面线和全部单面信息不可互换。",
+    "未知交叉需独立误差上端。比较原全波与扣旧残波时不能改用另一分母。"
+  ],
+  "falsifiers": [
+    "仅取顶点响应的绝对值时，中间根可使一把试词响应为零。",
+    "同一基本面三列 β=2.299188 在角色 88 时整组下端 6.2915e−55，扣原线后净上端 3.844e−55。"
+  ],
+  "open": "无对无界表的共同动力学下端，未测有限生产盒的实际成本。",
+  "reproduce": [
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-03/ritz-tube/check.py --full --lean",
+    "python3 -B math_tools/handoffs/2026-12-03/ritz-tube/spatial.py"
+  ],
+  "refs": [
+    "wilson",
+    "multilevel"
+  ],
+  "notes": [
+    "math_tools/handoffs/2026-12-03/ritz-tube/README.md",
+    "math_tools/handoffs/2026-12-03/ritz-tube/SPATIAL.md",
+    "math_tools/handoffs/2026-12-03/ritz-tube/NET.md",
+    "math_tools/handoffs/2026-12-03/ritz-tube/AUDIT.md"
+  ],
+  "code": [
+    "math_tools/handoffs/2026-12-03/ritz-tube/algebra.py",
+    "math_tools/handoffs/2026-12-03/ritz-tube/spatial.py",
+    "math_tools/handoffs/2026-12-03/ritz-tube/spatial.json",
+    "math_tools/handoffs/2026-12-03/ritz-tube/check.py",
+    "math_tools/handoffs/2026-12-03/ritz-tube/inputs.sha256",
+    "math_tools/handoffs/2026-12-03/ritz-tube/Tube.lean"
+  ]
+}

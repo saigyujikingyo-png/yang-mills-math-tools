@@ -512,3 +512,5 @@ The research host checks for changes every minute while its monitor is running. 
 [斜谱线性响应与增长导数的无隙对照](research/diagonal-return-cost-2026-12-03/README.md)
 
 [原面交叉成本、Casimir 电矩与多距离低能检验](research/radial-window-2026-12-03/README.md)
+
+[正起点的双磁面响应、局部时间管与共同试词](research/ritz-tube-2026-12-03/README.md)
