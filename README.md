@@ -458,3 +458,5 @@ The research host checks for changes every minute while its monitor is running. 
 [Wilson 带源慢跃迁与空间体积代价](research/slow-source-2026-12-03/README.md)
 
 [Wilson 反射奇性、两条对角缝与原场带权测线](research/odd-seam-2026-12-03/README.md)
+
+[Wilson 空间带的尺度、立方体预测与单臂八角点](research/slab-scale-2026-12-03/README.md)

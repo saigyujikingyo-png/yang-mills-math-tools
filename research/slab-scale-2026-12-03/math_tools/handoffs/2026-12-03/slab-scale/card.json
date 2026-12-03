@@ -1,0 +1,37 @@
+{
+  "refs": [
+    "wilson",
+    "multilevel"
+  ],
+  "title": "自由应力的整带对数、立方体十次幂和固定带障碍",
+  "kind": "连续高斯空间的解析投影、正质量与无质量对照、独立格点数值重建",
+  "assumes": "四维自由实标量真实应力的非对角旋度，非负非零径向光滑小支撑测试，真空时间零片，所有带内或立方体内可测函数。t=j²h，R 是全宽。",
+  "gives": "m>0 固定宽的最优平方份额为 Θ(j⁻⁴)，宽 bjh 则趋 pq，立方体趋 (pq)³。m=0、δ=R/t→0 时整带 Θ(δ²/log(1/δ))，立方体为 c*δ¹⁰(1+o(1))。轴对称立方体的四变量行列式取符号在有限 t 保留其平方份额的一半。",
+  "next_step": "用宽 bjh 的立方体和三反射检验。自由模型提供阳性和阴性对照，真实 Wilson 只使用原切片响应及估计的成本。",
+  "skeptic": [
+    "两条腿都必须投影，在带内取全部非线性函数。齐次投影的加权范数不能直接用空间截断代替。",
+    "无限横带的对数来自一条偶腿。立方体要将六个空间坐标一同缩放。行列式的符号折半仅相对于该行列式。"
+  ],
+  "falsifiers": [
+    "有隙真实应力的 m₂=2m，固定带内所有预测仍只有 j⁻⁴ 量级，无法保证 γ/j。",
+    "去掉轴交换或高斯独立性就失去乘积同方差，不能向 Wilson 转移二分之一。"
+  ],
+  "open": "不能从自由标量推出 Wilson 的谱阈或立方体份额。未算最优立方体常数的精确值。",
+  "reproduce": [
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-03/slab-scale/check.py --lean",
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-03/slab-scale/massive.py",
+    "python3 -B math_tools/handoffs/2026-12-03/slab-scale/cube.py"
+  ],
+  "notes": [
+    "math_tools/handoffs/2026-12-03/slab-scale/README.md",
+    "math_tools/handoffs/2026-12-03/slab-scale/AUDIT.md",
+    "math_tools/handoffs/2026-12-03/slab-scale/MASSIVE.md",
+    "math_tools/handoffs/2026-12-03/slab-scale/CUBE.md"
+  ],
+  "code": [
+    "math_tools/handoffs/2026-12-03/slab-scale/check.py",
+    "math_tools/handoffs/2026-12-03/slab-scale/massive.py",
+    "math_tools/handoffs/2026-12-03/slab-scale/cube.py",
+    "math_tools/handoffs/2026-12-03/slab-scale/SlabScale.lean"
+  ]
+}

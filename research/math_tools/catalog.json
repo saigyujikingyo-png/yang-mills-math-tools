@@ -1856,6 +1856,82 @@
         "math_tools/handoffs/2026-12-03/odd-seam/window.py",
         "math_tools/handoffs/2026-12-03/odd-seam/OddSeam.lean"
       ]
+    },
+    "wilson-slab-scale": {
+      "refs": [
+        "wilson",
+        "multilevel"
+      ],
+      "title": "自由应力的整带对数、立方体十次幂和固定带障碍",
+      "kind": "连续高斯空间的解析投影、正质量与无质量对照、独立格点数值重建",
+      "assumes": "四维自由实标量真实应力的非对角旋度，非负非零径向光滑小支撑测试，真空时间零片，所有带内或立方体内可测函数。t=j²h，R 是全宽。",
+      "gives": "m>0 固定宽的最优平方份额为 Θ(j⁻⁴)，宽 bjh 则趋 pq，立方体趋 (pq)³。m=0、δ=R/t→0 时整带 Θ(δ²/log(1/δ))，立方体为 c*δ¹⁰(1+o(1))。轴对称立方体的四变量行列式取符号在有限 t 保留其平方份额的一半。",
+      "next_step": "用宽 bjh 的立方体和三反射检验。自由模型提供阳性和阴性对照，真实 Wilson 只使用原切片响应及估计的成本。",
+      "skeptic": [
+        "两条腿都必须投影，在带内取全部非线性函数。齐次投影的加权范数不能直接用空间截断代替。",
+        "无限横带的对数来自一条偶腿。立方体要将六个空间坐标一同缩放。行列式的符号折半仅相对于该行列式。"
+      ],
+      "falsifiers": [
+        "有隙真实应力的 m₂=2m，固定带内所有预测仍只有 j⁻⁴ 量级，无法保证 γ/j。",
+        "去掉轴交换或高斯独立性就失去乘积同方差，不能向 Wilson 转移二分之一。"
+      ],
+      "open": "不能从自由标量推出 Wilson 的谱阈或立方体份额。未算最优立方体常数的精确值。",
+      "reproduce": [
+        "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-03/slab-scale/check.py --lean",
+        "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-03/slab-scale/massive.py",
+        "python3 -B math_tools/handoffs/2026-12-03/slab-scale/cube.py"
+      ],
+      "notes": [
+        "math_tools/handoffs/2026-12-03/slab-scale/README.md",
+        "math_tools/handoffs/2026-12-03/slab-scale/AUDIT.md",
+        "math_tools/handoffs/2026-12-03/slab-scale/MASSIVE.md",
+        "math_tools/handoffs/2026-12-03/slab-scale/CUBE.md"
+      ],
+      "code": [
+        "math_tools/handoffs/2026-12-03/slab-scale/check.py",
+        "math_tools/handoffs/2026-12-03/slab-scale/massive.py",
+        "math_tools/handoffs/2026-12-03/slab-scale/cube.py",
+        "math_tools/handoffs/2026-12-03/slab-scale/SlabScale.lean"
+      ]
+    },
+    "wilson-corner-prediction": {
+      "refs": [
+        "wilson",
+        "multilevel"
+      ],
+      "title": "原 Wilson 单臂八角点、正交预测与反射相对行",
+      "kind": "原作用齐次下端、逐相条件传递、有理行和旧场回溯",
+      "assumes": "原四维普通偶周期、同一正时间臂和真实反射切片。立方体三轴奇且有合法支架时用绕回 W。传质量要求原径向应力的反射匹配、同一提取、逐相连续满支撑及真实 Ward 平移。",
+      "gives": "八角点 Q 与 Y=Q^{−*}g 由 cD≥2sB−s²H+2z(b−sL)−z²K 合用，紧支版用 Y=g 重算全部交叉。单臂 B−.393414H 在无界阶按 H 相对通过则 hΔ>1/(4b_geom²)。轴向相对行 A+εK 半正定，可用较短时距投影。",
+      "next_step": "先固定 j 取原物理极限，再检验 B、扣掉 .2197 的八角点响应或相对行的单侧下端。保留同一实际 H，按联合风险合用。",
+      "skeptic": [
+        "K、L 为同一逆臂及交叉。不要同时加上两条未正交的单项最优值。空间和时间反射的成本分别计。",
+        "斜向衰减指数含三个方向，多项式只含第二三方向。映回单相须先将混合正窗严格清零。",
+        "六单元空间圆另付倒序项，旧帧的 H 容许零，不能归一。"
+      ],
+      "falsifiers": [
+        "若 Y=f，简单相加把一个方向算两次。八维有理轨道上两单项比例 .46308、.11966，真实联合 .55420。",
+        "四维无质量应力也给严格正的 D/H 极限，未扣除常数的正号不能排除无隙。"
+      ],
+      "open": "16 份旧配置的两条相对行和三种合并见证均未判明实际正号。真实各向同性 Wilson 的无界阶下端仍缺。",
+      "reproduce": [
+        "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-03/slab-scale/check.py --lean",
+        "python3 -B math_tools/handoffs/2026-12-03/slab-scale/row.py 4 --r 2 --z 1/8",
+        "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-03/slab-scale/hybrid.py"
+      ],
+      "notes": [
+        "math_tools/handoffs/2026-12-03/slab-scale/README.md",
+        "math_tools/handoffs/2026-12-03/slab-scale/AUDIT.md",
+        "math_tools/handoffs/2026-12-03/slab-scale/HYBRID.md",
+        "math_tools/handoffs/2026-12-03/slab-scale/LOWER.md"
+      ],
+      "code": [
+        "math_tools/handoffs/2026-12-03/slab-scale/check.py",
+        "math_tools/handoffs/2026-12-03/slab-scale/row.py",
+        "math_tools/handoffs/2026-12-03/slab-scale/relative.py",
+        "math_tools/handoffs/2026-12-03/slab-scale/hybrid.py",
+        "math_tools/handoffs/2026-12-03/slab-scale/SlabScale.lean"
+      ]
     }
   },
   "routes": {
