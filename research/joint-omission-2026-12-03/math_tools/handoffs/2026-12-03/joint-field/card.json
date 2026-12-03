@@ -1,0 +1,73 @@
+{
+  "title": "同源二阶遗漏、交替矩形与完整桥四阶矩判据",
+  "kind": "各向同性 SU(2) 的三条独立冻结下界、完整桥方差不等式与扩词成本",
+  "assumes": "β=2.299188。一格取 4³×224 的 y=P(Pv−J)。物理行取 4³/6³×288，h=4a，r₁=P⁸v−P⁴J。J=(M+R)/64 使用原定向矩形。纯度按同盒工作事件结算。",
+  "gives": "192×96 一格合成区间 [−1.839893,6.252008]×10⁻⁶。两盒各 48×64 的 r₁ 见证均跨零。6³ 在 p₆≥.675653956 上，延时归一四阶矩≤7.81 或等时≤43 即给完整桥份额>1/4。定向矩形三向均值提供三项同源时间平方增益。",
+  "next_step": "每片先平均三个定向矩形，补二、三、四步混合配对。对同一 r₁ 冻结真实切片词，测四个传播响应和平方词八步配对，按 PURITY_BRIDGE 式 (4) 联合结算。",
+  "skeptic": [
+    "原 128 链的 k=2 事件独立保留。外场得分见证只覆盖半差平方的一部分。",
+    "七层训练的九个非中央系数舍入为零。验收正端只约束所选下界。",
+    "开发数据 9106755e 已撤下。正式档仅用 7b62ed15 的 8e742267 确认数据。"
+  ],
+  "falsifiers": [
+    "中心取值的真实 SU(2) 组态使三向定向矩形差的循环和为 −4/L。原 J 含一维交替分量。",
+    "稀有态三态链在主特征值和纯度近乎固定时令完整桥份额趋零，延时四阶矩同时发散。",
+    "非对称二态链的真实桥份额可高于同一得分纯时间平移的锐上端。"
+  ],
+  "reproduce": [
+    "python3 -B -m scalar.shear_joint_field report",
+    "python3 -B -m scalar.shear_joint_audit micro",
+    "python3 -B -m scalar.shear_r1_bridge report",
+    "python3 -B -m scalar.shear_joint_audit physical",
+    "python3 -B -m scalar.shear_bridge_purity controls",
+    "python3 -B -m scalar.shear_cyclic_gain",
+    "python3 -B -m scalar.shear_bridge_time_cap controls",
+    "python3 -B -m scalar.shear_local_score_cost controls",
+    "python3 -B -m scalar.shear_bridge_neighbor fixture",
+    "lean -DwarningAsError=true math_tools/handoffs/2026-12-03/joint-field/Joint.lean"
+  ],
+  "open": "同一传播态的四阶矩或可见原响应需另验。真实正份额的跨阶、扩盒和细化一致性及 Ward 源匹配仍开放。",
+  "notes": [
+    "math_tools/handoffs/2026-12-03/joint-field/README.md",
+    "math_tools/handoffs/2026-12-03/joint-field/TIME_CAP.md",
+    "math_tools/handoffs/2026-12-03/joint-field/LOCAL_COST.md",
+    "math_tools/handoffs/2026-12-03/joint-field/PURITY_BRIDGE.md"
+  ],
+  "code": [
+    "scalar/shear_joint_field.cpp",
+    "scalar/shear_joint_field.py",
+    "scalar/shear_r1_bridge.cpp",
+    "scalar/shear_r1_bridge.py",
+    "math_tools/handoffs/2026-12-03/joint-field/pilot.npz",
+    "math_tools/handoffs/2026-12-03/joint-field/design.json",
+    "math_tools/handoffs/2026-12-03/joint-field/preflight.json",
+    "math_tools/handoffs/2026-12-03/joint-field/frozen.json",
+    "math_tools/handoffs/2026-12-03/joint-field/bridge-pilot.npz",
+    "math_tools/handoffs/2026-12-03/joint-field/bridge-design.json",
+    "math_tools/handoffs/2026-12-03/joint-field/bridge-preflight.json",
+    "math_tools/handoffs/2026-12-03/joint-field/bridge-frozen.json",
+    "scalar/shear_joint_audit.py",
+    "scalar/shear_bridge_time_cap.py",
+    "scalar/shear_local_score_cost.py",
+    "scalar/shear_bridge_neighbor.py",
+    "scalar/shear_bridge_purity.py",
+    "math_tools/handoffs/2026-12-03/joint-field/Joint.lean",
+    "math_tools/handoffs/2026-12-03/joint-field/time-caps.json",
+    "math_tools/handoffs/2026-12-03/joint-field/local-cost.json",
+    "math_tools/handoffs/2026-12-03/joint-field/neighbor-fixture.json",
+    "math_tools/handoffs/2026-12-03/joint-field/purity-controls.json",
+    "math_tools/handoffs/2026-12-03/joint-field/validation.npz",
+    "math_tools/handoffs/2026-12-03/joint-field/analysis.json",
+    "math_tools/handoffs/2026-12-03/joint-field/audit.json",
+    "math_tools/handoffs/2026-12-03/joint-field/bridge-validation.npz",
+    "math_tools/handoffs/2026-12-03/joint-field/bridge-analysis.json",
+    "math_tools/handoffs/2026-12-03/joint-field/bridge-audit.json",
+    "math_tools/handoffs/2026-12-03/joint-field/cold-check.json",
+    "scalar/shear_cyclic_gain.py",
+    "math_tools/handoffs/2026-12-03/joint-field/cyclic-controls.json"
+  ],
+  "refs": [
+    "wilson",
+    "multilevel"
+  ]
+}
