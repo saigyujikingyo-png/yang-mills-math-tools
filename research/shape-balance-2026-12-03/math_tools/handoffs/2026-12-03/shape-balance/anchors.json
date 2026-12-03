@@ -1,0 +1,75 @@
+{
+  "global_label": [
+    {
+      "epsilon": 0.01,
+      "full_edge_jensen": 3.8947976704,
+      "labels": 8,
+      "true_and_pinned": 7.7034670592e-05
+    },
+    {
+      "epsilon": 0.0001,
+      "full_edge_jensen": 6.585655163,
+      "labels": 8,
+      "true_and_pinned": 7.2956781521e-09
+    },
+    {
+      "epsilon": 1e-08,
+      "full_edge_jensen": 11.958404662,
+      "labels": 8,
+      "true_and_pinned": 7.2916670677e-17
+    },
+    {
+      "epsilon": 1e-16,
+      "full_edge_jensen": 22.703801767,
+      "labels": 8,
+      "true_and_pinned": 7.2916666667e-33
+    }
+  ],
+  "ising": [
+    {
+      "after_two_labels": 0.0,
+      "configurations": 65536,
+      "different_weight": 1,
+      "equal_weight": 1,
+      "pinned_upper": 0.0,
+      "shape": 0.0,
+      "time_H4": -0.0,
+      "time_entropy2": -0.0,
+      "unseen_slack": 0.0
+    },
+    {
+      "after_two_labels": 1.1880382762,
+      "configurations": 65536,
+      "different_weight": 1,
+      "equal_weight": 2,
+      "pinned_upper": 1.1890854475,
+      "shape": 1.1863662712,
+      "time_H4": 1.2116897827,
+      "time_entropy2": 1.5839306349,
+      "unseen_slack": 0.0016720049832
+    },
+    {
+      "after_two_labels": 0.44623106581,
+      "configurations": 65536,
+      "different_weight": 2,
+      "equal_weight": 3,
+      "pinned_upper": 0.4466864592,
+      "shape": 0.44622692087,
+      "time_H4": 0.44632152544,
+      "time_entropy2": 0.64994523837,
+      "unseen_slack": 4.1449326171e-06
+    },
+    {
+      "after_two_labels": 0.94965565161,
+      "configurations": 65536,
+      "different_weight": 1,
+      "equal_weight": 3,
+      "pinned_upper": 1.0729730997,
+      "shape": 0.77657526803,
+      "time_H4": 1.1486022333,
+      "time_entropy2": 1.3587691953,
+      "unseen_slack": 0.17308038358
+    }
+  ],
+  "pinned_cases": 24
+}

@@ -1,0 +1,152 @@
+{
+  "exact_cap_cases": 455,
+  "models": [
+    {
+      "carried": {
+        "root_caps": [
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        "root_infinite": 1.0,
+        "single": 1.0
+      },
+      "fixed": {
+        "root_caps": [
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        "root_infinite": 1.0,
+        "single": 1.0
+      },
+      "paths": 4096,
+      "periods": [
+        4,
+        8
+      ],
+      "same_weight": 1,
+      "truth": 1.0
+    },
+    {
+      "carried": {
+        "root_caps": [
+          0.8264272755,
+          0.8694132177,
+          0.8904230247,
+          0.8928891022
+        ],
+        "root_infinite": 0.8928940463,
+        "single": 0.8264272755
+      },
+      "fixed": {
+        "root_caps": [
+          0.6917649421,
+          0.7535089241,
+          0.7871694651,
+          0.794304015
+        ],
+        "root_infinite": 0.7956861754,
+        "single": 0.6917649421
+      },
+      "paths": 4096,
+      "periods": [
+        4,
+        8
+      ],
+      "same_weight": 2,
+      "truth": 0.9903658165
+    },
+    {
+      "carried": {
+        "root_caps": [
+          0.6954828805,
+          0.7183625187,
+          0.7431546489,
+          0.7531785276
+        ],
+        "root_infinite": 0.7595499067,
+        "single": 0.6954828805
+      },
+      "fixed": {
+        "root_caps": [
+          0.4257133342,
+          0.4525284726,
+          0.4818743446,
+          0.4945578722
+        ],
+        "root_infinite": 0.5054465887,
+        "single": 0.4257133342
+      },
+      "paths": 4096,
+      "periods": [
+        4,
+        8
+      ],
+      "same_weight": 4,
+      "truth": 0.9537825087
+    },
+    {
+      "carried": {
+        "root_caps": [
+          0.9375462484,
+          0.9378592677,
+          0.9384891647,
+          0.9395354749
+        ],
+        "root_infinite": 0.9409056878,
+        "single": 0.9375462484
+      },
+      "fixed": {
+        "root_caps": [
+          0.4728327163,
+          0.4731502152,
+          0.4737891596,
+          0.4748507447
+        ],
+        "root_infinite": 0.476309092,
+        "single": 0.4728327163
+      },
+      "paths": 4096,
+      "periods": [
+        4,
+        8
+      ],
+      "same_weight": 16,
+      "truth": 0.9864650668
+    },
+    {
+      "carried": {
+        "root_caps": [
+          0.999725474,
+          0.9997254794,
+          0.9997254908,
+          0.9997255143
+        ],
+        "root_infinite": 0.9997264245,
+        "single": 0.999725474
+      },
+      "fixed": {
+        "root_caps": [
+          0.4998779983,
+          0.4998780037,
+          0.4998780152,
+          0.4998780387
+        ],
+        "root_infinite": 0.4998789501,
+        "single": 0.4998779983
+      },
+      "paths": 4096,
+      "periods": [
+        4,
+        8
+      ],
+      "same_weight": 256,
+      "truth": 0.9999390002
+    }
+  ],
+  "scope": "Fully enumerated ferromagnetic Ising cycles, not a Wilson measurement.",
+  "stationary_controls": 640
+}

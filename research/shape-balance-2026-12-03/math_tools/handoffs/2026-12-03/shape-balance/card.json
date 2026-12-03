@@ -1,0 +1,58 @@
+{
+  "title": "普通 Wilson 矩形熵的有限扫上界与双圆换标",
+  "kind": "有限格熵比较、正逆扫描矩、路径换标、原场回放与条件谱判据",
+  "assumes": "普通各向同性纯 SU(2)，同空间与裸作用，真实时间投影。给定相同前缀，两种隐藏场的真条件起点，或完整独立双圆公平排列的四端片。物理传递限序沿用原稿。",
+  "gives": "矩形 W 的五组给定首片比较，KL 余量由正确加权下的有限正逆扫矩上控。时长 t 和 2N−t 两圆在固定四片时，正核翻标概率的两倍至多 1/X。首次异号读数随分支对数增加，截断误差≤√(2/(2n+1))，两项热输入各自可用。六格立方 128 对旧场换标比较。",
+  "next_step": "固定四片，先以同时长整弧交换校零。再在配准和偶点积分后的真实两端上做分段正逆路径，记录全部过渡权。独立侧在真中间圆上估算下一根条件弦的熵费用。",
+  "skeptic": [
+    "有限分支的根号误差不支付条件核混合时间。辅助核的谱不是时间转移谱。",
+    "正项需要全链的上端。首块变分值、同盒旧链、拟合系数均不作联合确认。",
+    "带符号判据只在同一约定的几何和归一化下使用。原单弦 265 阶段预算不合并。"
+  ],
+  "falsifiers": [
+    "八个近冻结标签可使二十个片直接比较的 Jensen 上端发散，先逐圈固定一片并积分则等号。",
+    "有限条件检验中有 227 项未加权读数偏低。公平互斥的分支可以把 1 错读成 2。",
+    "四层与八层的真实中间圆应取 2 与 4 两弧。逐边插值使换标概率更低。"
+  ],
+  "open": "同一原格族的 log W 次线性增长、log X 对数上端或 D 真实尾项仍未支付。无扩盒和细化后的质量下界。",
+  "refs": [
+    "wilson",
+    "multilevel"
+  ],
+  "notes": [
+    "math_tools/handoffs/2026-12-03/shape-balance/README.md",
+    "math_tools/handoffs/2026-12-03/shape-balance/AUDIT.md",
+    "math_tools/handoffs/2026-12-03/shape-balance/ANCHOR.md",
+    "math_tools/handoffs/2026-12-03/shape-balance/SCAN.md",
+    "math_tools/handoffs/2026-12-03/shape-balance/CIRCLES.md",
+    "math_tools/handoffs/2026-12-03/shape-balance/RETURN.md",
+    "math_tools/handoffs/2026-12-03/shape-balance/TRANSPORT.md",
+    "math_tools/handoffs/2026-12-03/shape-balance/SOURCES.md"
+  ],
+  "code": [
+    "math_tools/handoffs/2026-12-03/shape-balance/Balance.lean",
+    "math_tools/handoffs/2026-12-03/shape-balance/anchors.json",
+    "math_tools/handoffs/2026-12-03/shape-balance/anchors.py",
+    "math_tools/handoffs/2026-12-03/shape-balance/check.py",
+    "math_tools/handoffs/2026-12-03/shape-balance/geometry.json",
+    "math_tools/handoffs/2026-12-03/shape-balance/geometry.py",
+    "math_tools/handoffs/2026-12-03/shape-balance/heat.json",
+    "math_tools/handoffs/2026-12-03/shape-balance/heat.py",
+    "math_tools/handoffs/2026-12-03/shape-balance/inputs.json",
+    "math_tools/handoffs/2026-12-03/shape-balance/middle.csv",
+    "math_tools/handoffs/2026-12-03/shape-balance/rebuild.py",
+    "math_tools/handoffs/2026-12-03/shape-balance/return_test.json",
+    "math_tools/handoffs/2026-12-03/shape-balance/return_test.py",
+    "math_tools/handoffs/2026-12-03/shape-balance/scan.json",
+    "math_tools/handoffs/2026-12-03/shape-balance/scan.py",
+    "math_tools/handoffs/2026-12-03/shape-balance/transport.csv",
+    "math_tools/handoffs/2026-12-03/shape-balance/transport.json",
+    "math_tools/handoffs/2026-12-03/shape-balance/transport.py",
+    "math_tools/handoffs/2026-12-03/shape-balance/visible.json",
+    "math_tools/handoffs/2026-12-03/shape-balance/visible.py"
+  ],
+  "reproduce": [
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-03/shape-balance/check.py --lean --upstream",
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-03/shape-balance/check.py --lean --replay --jobs 2"
+  ]
+}

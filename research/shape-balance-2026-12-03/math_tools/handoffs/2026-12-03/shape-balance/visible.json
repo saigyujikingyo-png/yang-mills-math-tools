@@ -1,0 +1,112 @@
+{
+  "additional_coefficients": 1568,
+  "additional_frame_entries": 6144,
+  "arcs": [
+    [
+      2,
+      2
+    ],
+    [
+      2,
+      4
+    ],
+    [
+      4,
+      4
+    ]
+  ],
+  "chains": 16,
+  "delete_chain_se": {
+    "coarse_log_loss": 7.1218364296e-05,
+    "extra_kl_twice": 9.5511361149e-05,
+    "first_D": 7.119774015e-05,
+    "middle_D_lower_formula": 0.00013609324416,
+    "middle_log_loss": 0.00013614886732
+  },
+  "frames_each": 96,
+  "layers": [
+    4,
+    6,
+    8
+  ],
+  "old_values_replayed": 13824,
+  "opposite_6": {
+    "cold": 0.091461294507,
+    "hot": 0.092656910426,
+    "mean": 0.092059102466,
+    "se": 0.003445081032
+  },
+  "paired_6_change": {
+    "cold": 0.0098673213125,
+    "hot": 0.0097016687639,
+    "mean": 0.0097844950382,
+    "se": 0.00026539485389
+  },
+  "plug_in": {
+    "coarse_log_loss": 0.00029300973319,
+    "extra_kl_twice": 0.00011911839617,
+    "first_D": 0.00029296681003,
+    "middle_D_lower_formula": 0.00041204321622,
+    "middle_log_loss": 0.00041212812936
+  },
+  "response": [
+    {
+      "cold": 0.10816158469,
+      "hot": 0.10871817426,
+      "mean": 0.10843987947,
+      "se": 0.0022668798478
+    },
+    {
+      "cold": 0.10132861582,
+      "hot": 0.10235857919,
+      "mean": 0.1018435975,
+      "se": 0.0032601787972
+    },
+    {
+      "cold": 0.07437042883,
+      "hot": 0.075677185005,
+      "mean": 0.075023806917,
+      "se": 0.0042522908303
+    }
+  ],
+  "scope": "One winding-line pair. Retrospective. No new chains or validated upper sign.",
+  "test": {
+    "chains_later": 8,
+    "chains_selected": 8,
+    "coefficients": [
+      -0.00830078125,
+      0.0302734375
+    ],
+    "denominator": 4096,
+    "lower_formula": 0.00023990729403,
+    "nominal_se": 0.00012733169462,
+    "polynomial_tail": 2.1821898003e-22,
+    "terms": [
+      {
+        "cold": 0.0022088005603,
+        "hot": 0.0023404982289,
+        "mean": 0.0022746493946,
+        "se": 7.9600091743e-05
+      },
+      {
+        "cold": 0.00087399855468,
+        "hot": 0.00085494159197,
+        "mean": 0.00086447007332,
+        "se": 3.3964352855e-05
+      },
+      {
+        "cold": -0.0029527043709,
+        "hot": -0.002845719977,
+        "mean": -0.0028992121739,
+        "se": 9.3400260084e-05
+      }
+    ]
+  },
+  "wrong_middle_diagnostic": {
+    "coarse_log_loss": 0.00029300973319,
+    "extra_kl_twice": 3.3189745431e-05,
+    "first_D": 0.00029296681003,
+    "middle_D_lower_formula": 0.00032614628135,
+    "middle_log_loss": 0.00032619947862
+  }
+}
