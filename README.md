@@ -444,3 +444,5 @@ The research host checks for changes every minute while its monitor is running. 
 [相邻磁面乘积导数、整墙可变矩形与正交余量](research/k2-adjacent-product-2026-12-03/README.md)
 
 [同一传播态的四阶矩与三向交叉项](research/reflected-fourth-2026-12-03/README.md)
+
+[曲墙规范、平移墙与共同低能预测](research/translated-walls-2026-12-03/README.md)

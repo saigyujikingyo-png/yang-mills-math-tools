@@ -1436,6 +1436,47 @@
         "wilson",
         "multilevel"
       ]
+    },
+    "wilson-translated-walls": {
+      "title": "曲墙规范对齐、三张平移墙与记忆步数",
+      "kind": "确定性原作用估计、条件渐近上界、有限 Wilson 双副本核查",
+      "assumes": "普通四维各向同性 SU(2) Wilson。记忆率沿用上游 757b7b76 的真空、非自绕盒、空间周期下界与充分大 β 的压力。交替投影预先定序。平移覆盖 R≥3 用三张对角网格，R=2 用四个偶端点网格。",
+      "gives": "D₀≤40R²E，积分记忆指数≤770R⁵。在 h=4da、n=ceil(a^−ε)、R⁵≤εlog(1/a)/1600 下，4d B(Pᵈz)/(n||z||²) 一致趋零。固定格覆盖给 e^(−2βN) 方差份额和四维奇取向行。两盒裸磁剪切方差和严格大于 .000086110686/.000034019036。",
+      "next_step": "先固定格点盒宽 R，在上游式(8)中用同一个较短的 n* 及相应的 4d/n*，对真实 Pᵈz 的局部跨墙条件方差或全取向能量取下界。盒宽发散时，指数 770 再筛会排除按 800 定的步数。",
+      "skeptic": [
+        "共用 Haar 割点，幂映射与对数须共轭等变。端片换规范时内部时间链接也要左右换元。",
+        "原作用积分和逐墙最坏情形分开。固定树只用于规范不变源的无条件计算，不能改变固定端片。",
+        "取向半差不在固定外场下中心化。两份独立外链不能当成同端点的两条条件桥。旧统计事件与裸 M 下界不转给传播波。"
+      ],
+      "falsifiers": [
+        "取向权比 1999 比 1 时，真商 1999/1000000，错误中心化后为 1。",
+        "原长分母下 o(n/n*) 次交替投影也失效。整组交换的小系数不能推出完整 B 很小。",
+        "16 组曲墙中只动端片而固定内部时间链接会使一项动电代价变化超过 16。"
+      ],
+      "reproduce": [
+        "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-03/translated-walls/check.py --lean --fixture",
+        "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-03/translated-walls/check.py --replay --jobs 6"
+      ],
+      "open": "尚缺更短分母下同一传播态的跨体积、细化及无界阶真实下端。上游压力起效耦合未量化。",
+      "notes": [
+        "math_tools/handoffs/2026-12-03/translated-walls/README.md",
+        "math_tools/handoffs/2026-12-03/translated-walls/GAUGE.md",
+        "math_tools/handoffs/2026-12-03/translated-walls/WALLS.md",
+        "math_tools/handoffs/2026-12-03/translated-walls/AUDIT.md"
+      ],
+      "code": [
+        "math_tools/handoffs/2026-12-03/translated-walls/orbit.py",
+        "math_tools/handoffs/2026-12-03/translated-walls/local.py",
+        "math_tools/handoffs/2026-12-03/translated-walls/audit.py",
+        "math_tools/handoffs/2026-12-03/translated-walls/replay.py",
+        "math_tools/handoffs/2026-12-03/translated-walls/extract.cpp",
+        "math_tools/handoffs/2026-12-03/translated-walls/check.py",
+        "math_tools/handoffs/2026-12-03/translated-walls/Walls.lean"
+      ],
+      "refs": [
+        "wilson",
+        "multilevel"
+      ]
     }
   },
   "routes": {
