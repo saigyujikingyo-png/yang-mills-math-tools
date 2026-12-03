@@ -1,0 +1,66 @@
+{
+  "title": "时间表的坏方向、旋转正权与空间带的平移交叉",
+  "kind": "小耦合条件推导、物理谱底换算、反例、两批独立 Wilson 工作统计",
+  "assumes": "普通 SU(2) Wilson 周期圆，两张时间片，同一原反射总量。物理行沿用逐相覆盖和稠密旋转源的联合极限。小正耦合结果另用 seed13 的低带和热圆余项。统计依赖外场平衡和整链 Student 近似。",
+  "gives": "每张 K 点表的最小径向频率商夹在 ξ_K/t_max 与 ξ_K/t_min 之间。正权合计用同一前缀平均，若宽 s√T 的物理份额达 1/3，则 s²Δ>.185526。固定充分小正耦合，四个近片词在 14√(κT) 给 >.99999。8⁴ 加长预热分组中，近片 1/6 与双片 1/3 的工作行均正。",
+  "next_step": "独立核按共同左端组合的式 (14)–(15) 和频率绕回式 (17)。对原物理旋转源先攻一张正权合计的镜像行，时间压缩单独付费。",
+  "skeptic": [
+    "旧信息只能位于负半侧。只验收一个前缀不能套平均上端。",
+    "内部角度必须相干交乘，标签间才作正权相加。只验逐元非负半正定权表不能声称全部带符号组合。",
+    "8 层有限圆两批工作事件分开。第一批三项冷热差超过 2.86 个标准误。两批均未控制热化误差。"
+  ],
+  "falsifiers": [
+    "每张固定大 K 表都可构造差方向。固定谱双原子的有符号残差在代表投影上可完全消失。",
+    "稀疏有隙谱可使未选择窗口的端点重叠长期偏离一。",
+    "单角对角替代完整角平均会漏掉四次旋转的原交叉。有限热圆强信号仍不能代入连续下界。"
+  ],
+  "open": "原各向同性连续族上稠密旋转源的晚阶统一镜像行，实际带符号相消费用及热化误差。",
+  "refs": [
+    "wilson",
+    "multilevel"
+  ],
+  "notes": [
+    "math_tools/handoffs/2026-12-03/mirror-cone/README.md",
+    "math_tools/handoffs/2026-12-03/mirror-cone/ALL_TABLES.md",
+    "math_tools/handoffs/2026-12-03/mirror-cone/APERTURE.md",
+    "math_tools/handoffs/2026-12-03/mirror-cone/AUDIT.md",
+    "math_tools/handoffs/2026-12-03/mirror-cone/DATA.md",
+    "math_tools/handoffs/2026-12-03/mirror-cone/FOUR.md",
+    "math_tools/handoffs/2026-12-03/mirror-cone/FOURIER.md",
+    "math_tools/handoffs/2026-12-03/mirror-cone/PLAN.md",
+    "math_tools/handoffs/2026-12-03/mirror-cone/ROTATION.md",
+    "math_tools/handoffs/2026-12-03/mirror-cone/STARTS.md",
+    "math_tools/handoffs/2026-12-03/mirror-cone/WELL.md",
+    "math_tools/handoffs/2026-12-03/mirror-cone/WINDOW.md"
+  ],
+  "code": [
+    "math_tools/handoffs/2026-12-03/mirror-cone/MirrorCone.lean",
+    "math_tools/handoffs/2026-12-03/mirror-cone/audit.json",
+    "math_tools/handoffs/2026-12-03/mirror-cone/audit.py",
+    "math_tools/handoffs/2026-12-03/mirror-cone/check.py",
+    "math_tools/handoffs/2026-12-03/mirror-cone/fixture.py",
+    "math_tools/handoffs/2026-12-03/mirror-cone/four.json",
+    "math_tools/handoffs/2026-12-03/mirror-cone/four.py",
+    "math_tools/handoffs/2026-12-03/mirror-cone/frozen.sha256",
+    "math_tools/handoffs/2026-12-03/mirror-cone/generate.py",
+    "math_tools/handoffs/2026-12-03/mirror-cone/inputs.json",
+    "math_tools/handoffs/2026-12-03/mirror-cone/measure.json",
+    "math_tools/handoffs/2026-12-03/mirror-cone/measure.py",
+    "math_tools/handoffs/2026-12-03/mirror-cone/read.inc",
+    "math_tools/handoffs/2026-12-03/mirror-cone/rows.npz",
+    "math_tools/handoffs/2026-12-03/mirror-cone/starts.json",
+    "math_tools/handoffs/2026-12-03/mirror-cone/starts.npz",
+    "math_tools/handoffs/2026-12-03/mirror-cone/starts.py",
+    "math_tools/handoffs/2026-12-03/mirror-cone/starts.sha256",
+    "math_tools/handoffs/2026-12-03/mirror-cone/table.json",
+    "math_tools/handoffs/2026-12-03/mirror-cone/table.py",
+    "math_tools/handoffs/2026-12-03/mirror-cone/well.json",
+    "math_tools/handoffs/2026-12-03/mirror-cone/well.py",
+    "math_tools/handoffs/2026-12-03/mirror-cone/window.json",
+    "math_tools/handoffs/2026-12-03/mirror-cone/window.py"
+  ],
+  "reproduce": [
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-03/mirror-cone/check.py --lean --fixture",
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-03/mirror-cone/check.py --replay --jobs 4"
+  ]
+}
