@@ -1,0 +1,53 @@
+{
+  "title": "七边电核、相邻时间余项与空间增宽",
+  "kind": "Wilson 七边似然、反射矩、两列投影和无质量全立方对照",
+  "assumes": "普通四维各向同性 SU(2) Wilson，固定 β≥2，空间至少四的立方柱时间真空或同一平移不变无限格态。采用主控的时间规整片 Markov、键反射。斜反射加强限无限格。时间窗另只用正收缩、同源 D1 正。",
+  "gives": "振荡试词有限柱共同 2e-32、无限格 1e-23。七边电核给 D1>exp(-820β)，两档 2^-1701 和 2^-1658。相邻晚阶分母和余项可读。多数平方根时间窗可复用同一空间投影。两档两时间 1% 范数的充分宽度 2^20000001。无质量格自由场的四张表在 1% 平方阈值最小半径 5、8、11、14。",
+  "next_step": "核 TRANSFER 式 (3) 与 (5) 及 SPACE 的两层真实熵预算。用同一相、同源矩检验 LATE 的窗口费用和动力学损失。",
+  "skeptic": [
+    "新七边逆试词通过键镜支付成本。它未声明同名中央词能补起所有传播余项。",
+    "固定时间真空和原连续提取分开。空间宽度是理论上端。",
+    "Lean 仅作标量复核，未形式化物理重建。"
+  ],
+  "falsifiers": [
+    "缩放整谱不改两个转角，但可改变间隙。",
+    "非孤立谱顶可有稀疏坏窗。无质量自由场在全部四张短表能达到 1% 平方误差。"
+  ],
+  "open": "固定物理时间、指定真空覆盖、实际可用空间半径及晚阶正损失仍缺。",
+  "refs": [
+    "wilson",
+    "multilevel"
+  ],
+  "notes": [
+    "math_tools/handoffs/2026-12-03/sign-width/README.md",
+    "math_tools/handoffs/2026-12-03/sign-width/CUT.md",
+    "math_tools/handoffs/2026-12-03/sign-width/FREE.md",
+    "math_tools/handoffs/2026-12-03/sign-width/LATE.md",
+    "math_tools/handoffs/2026-12-03/sign-width/SPACE.md",
+    "math_tools/handoffs/2026-12-03/sign-width/TRANSFER.md"
+  ],
+  "code": [
+    "math_tools/handoffs/2026-12-03/sign-width/SignWidth.lean",
+    "math_tools/handoffs/2026-12-03/sign-width/angular.json",
+    "math_tools/handoffs/2026-12-03/sign-width/angular.py",
+    "math_tools/handoffs/2026-12-03/sign-width/bounds.py",
+    "math_tools/handoffs/2026-12-03/sign-width/check.py",
+    "math_tools/handoffs/2026-12-03/sign-width/cut.json",
+    "math_tools/handoffs/2026-12-03/sign-width/cut.py",
+    "math_tools/handoffs/2026-12-03/sign-width/free.json",
+    "math_tools/handoffs/2026-12-03/sign-width/free.py",
+    "math_tools/handoffs/2026-12-03/sign-width/heat.json",
+    "math_tools/handoffs/2026-12-03/sign-width/heat.py",
+    "math_tools/handoffs/2026-12-03/sign-width/inputs.json",
+    "math_tools/handoffs/2026-12-03/sign-width/jump.json",
+    "math_tools/handoffs/2026-12-03/sign-width/jump.py",
+    "math_tools/handoffs/2026-12-03/sign-width/late.json",
+    "math_tools/handoffs/2026-12-03/sign-width/late.py",
+    "math_tools/handoffs/2026-12-03/sign-width/scale.json",
+    "math_tools/handoffs/2026-12-03/sign-width/scale.py"
+  ],
+  "reproduce": [
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-03/sign-width/check.py --lean",
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-03/sign-width/check.py --lean --full --upstream"
+  ]
+}
