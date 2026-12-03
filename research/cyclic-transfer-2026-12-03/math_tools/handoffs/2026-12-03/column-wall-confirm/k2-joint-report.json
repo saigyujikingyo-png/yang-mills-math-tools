@@ -1,0 +1,86 @@
+{
+  "common_markov_input_perturbation": "1/128",
+  "common_markov_input_k2_abs": "3/20480000000",
+  "states": 61,
+  "nonvacuum_eigenvalue_max": 0.67,
+  "S8": 0.3057353299871448,
+  "u8": 0.5926627770545532,
+  "u24": 0.9991861813346348,
+  "matched_v_moments": [
+    0,
+    1,
+    2,
+    3
+  ],
+  "positive_minus_negative_W4": "-3/5000000",
+  "controls": {
+    "negative": {
+      "exact_k2": "-3/160000000",
+      "scores": [
+        -4.206591059639971e-05,
+        4.967801664958038e-06,
+        -1.875e-08
+      ],
+      "derivative_pairings": [
+        "0",
+        "0"
+      ],
+      "source_norms_squared": [
+        0.137344639779,
+        0.229907808834,
+        0.05297167976685594
+      ],
+      "full_12_coordinate_checks": [
+        {
+          "distance_squared": 16.58937623800012,
+          "tested_integer_upper": 17,
+          "survival_lower": 0.5506606275585977
+        },
+        {
+          "distance_squared": 24.862386619165473,
+          "tested_integer_upper": 25,
+          "survival_lower": 0.04077087279817253
+        },
+        {
+          "distance_squared": 23.12259319351696,
+          "tested_integer_upper": 24,
+          "survival_lower": 0.05151353024918823
+        }
+      ]
+    },
+    "positive": {
+      "exact_k2": "3/160000000",
+      "scores": [
+        -4.206591059639971e-05,
+        4.967801664958038e-06,
+        1.875e-08
+      ],
+      "derivative_pairings": [
+        "0",
+        "0"
+      ],
+      "source_norms_squared": [
+        0.137344639779,
+        0.229907808834,
+        0.05297167976685594
+      ],
+      "full_12_coordinate_checks": [
+        {
+          "distance_squared": 16.58937623800012,
+          "tested_integer_upper": 17,
+          "survival_lower": 0.5506606275585977
+        },
+        {
+          "distance_squared": 24.862386619165473,
+          "tested_integer_upper": 25,
+          "survival_lower": 0.04077087279817253
+        },
+        {
+          "distance_squared": 23.143788996874612,
+          "tested_integer_upper": 24,
+          "survival_lower": 0.05151353024918823
+        }
+      ]
+    }
+  }
+}

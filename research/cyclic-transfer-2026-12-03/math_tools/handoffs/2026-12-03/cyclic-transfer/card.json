@@ -1,0 +1,69 @@
+{
+  "title": "三向矩形、原场刷新响应和下一矩的锐区间",
+  "kind": "同一 y 的时间与两步能量分解、有限正转移矩补全、Wilson 两批独立检验",
+  "assumes": "各向同性 SU(2) 的 4³×224、β=2.299188、h=a、原 J=(M+R)/64。抽象补全另取 0≤P≤ρI 和可行的精确输入，只固定指定 Gram 与源矩。",
+  "gives": "同一 80×64 工作事件内，〈PU,(I−P)y〉<−1.14994e−7，六色平均场方差下端 1.85681e−10，匹配色仍为零。独立 72×64 的中央试词合成行跨零。二十三个精确矩给出 W₅ 锐区间。",
+  "next_step": "同一四词 M、R−U、PM、P(R−U) 按 extension.json 的带符号行取独立验收。加强原 W₄ 与响应的联合精度，显式保留等时成本。",
+  "skeptic": [
+    "两批统计事件不合并。一次原链回放只能核对实现，有限热化和 Student 工作模型仍是假设。",
+    "交替增益修复原 J 的成本。六色平均见证不能代替匹配墙或完整条件重抽。",
+    "对照拟合矩和对称性，未拟合 Wilson 条件场。固定盒 h=a 不覆盖同一物理 h 的跨格长距。"
+  ],
+  "falsifiers": [
+    "61 态逐能级容量不足。90 态通过四批与三向矩，新中央成本却与独立数据冲突。",
+    "99 态经低节点插值进入 23 列工作椭球。优化中央双重态二词仍容许异号，加入一步词才对这两条对照得到同号下界。"
+  ],
+  "reproduce": [
+    "python3 -B -m scalar.shear_cyclic_transfer report",
+    "python3 -B -m scalar.shear_cyclic_audit",
+    "python3 -B -m scalar.shear_cyclic_control",
+    "python3 -B -m scalar.shear_cyclic_pair",
+    "python3 -B -m scalar.shear_cyclic_trial report",
+    "python3 -B -m scalar.shear_cyclic_trial_audit",
+    "python3 -B -m scalar.shear_cyclic_extension",
+    "python3 -B -m scalar.shear_cyclic_completion",
+    "lean -DwarningAsError=true math_tools/handoffs/2026-12-03/cyclic-transfer/Cyclic.lean"
+  ],
+  "open": "精确矩区间尚需与实测误差集合相交，原二阶合成行的符号、固定物理尺度的晚阶双重态及扩盒去格距仍待证。",
+  "notes": [
+    "math_tools/handoffs/2026-12-03/cyclic-transfer/README.md",
+    "math_tools/handoffs/2026-12-03/cyclic-transfer/PROOF.md",
+    "math_tools/handoffs/2026-12-03/cyclic-transfer/COMPLETION.md"
+  ],
+  "code": [
+    "scalar/shear_cyclic_transfer.cpp",
+    "scalar/shear_cyclic_transfer.py",
+    "scalar/shear_cyclic_fixture.py",
+    "scalar/shear_cyclic_control.py",
+    "scalar/shear_cyclic_pair.py",
+    "scalar/shear_cyclic_audit.py",
+    "scalar/shear_cyclic_trial.cpp",
+    "scalar/shear_cyclic_trial.py",
+    "scalar/shear_cyclic_trial_audit.py",
+    "scalar/shear_cyclic_extension.py",
+    "scalar/shear_cyclic_completion.py",
+    "math_tools/handoffs/2026-12-03/cyclic-transfer/Cyclic.lean",
+    "math_tools/handoffs/2026-12-03/cyclic-transfer/design.json",
+    "math_tools/handoffs/2026-12-03/cyclic-transfer/freeze.json",
+    "math_tools/handoffs/2026-12-03/cyclic-transfer/validation.npz",
+    "math_tools/handoffs/2026-12-03/cyclic-transfer/analysis.json",
+    "math_tools/handoffs/2026-12-03/cyclic-transfer/audit.json",
+    "math_tools/handoffs/2026-12-03/cyclic-transfer/replay.json",
+    "math_tools/handoffs/2026-12-03/cyclic-transfer/pins.json",
+    "math_tools/handoffs/2026-12-03/cyclic-transfer/control.json",
+    "math_tools/handoffs/2026-12-03/cyclic-transfer/pair.json",
+    "math_tools/handoffs/2026-12-03/cyclic-transfer/pair-report.json",
+    "math_tools/handoffs/2026-12-03/cyclic-transfer/trial.json",
+    "math_tools/handoffs/2026-12-03/cyclic-transfer/trial-freeze.json",
+    "math_tools/handoffs/2026-12-03/cyclic-transfer/trial.npz",
+    "math_tools/handoffs/2026-12-03/cyclic-transfer/trial-report.json",
+    "math_tools/handoffs/2026-12-03/cyclic-transfer/trial-audit.json",
+    "math_tools/handoffs/2026-12-03/cyclic-transfer/trial-replay.json",
+    "math_tools/handoffs/2026-12-03/cyclic-transfer/extension.json",
+    "math_tools/handoffs/2026-12-03/cyclic-transfer/completion.json"
+  ],
+  "refs": [
+    "wilson",
+    "multilevel"
+  ]
+}
