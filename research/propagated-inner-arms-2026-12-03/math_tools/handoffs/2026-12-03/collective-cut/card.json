@@ -1,0 +1,35 @@
+{
+  "title": "电标签局部平均、单层减弱预算与有限矩阵慢窗",
+  "kind": "周期 Wilson 积分分析推导，条件使用固定格族配对与相输入",
+  "assumes": "普通 SU(2)，光滑分离词。固定物理周期先细化，β趋无穷且为格距倒数对数的 O 量，时间层数是四的倍数。",
+  "gives": "同向电标签导数在每个空间小盒可限到 3/4 附近。所有空传播步采用有限秩正算子，固定词的绝对误差小于每个格距幂。另证单切口减弱量总和有界不改极限。",
+  "next_step": "在有限 Gram 矩阵中估计固定参考时距的带源慢跃迁总权，对所有所需的词寻找共同正阈值。",
+  "skeptic": [
+    "保留全部反向和零能差。核的正算子性不能推得逐点正。",
+    "按原提取先细化再扩盒，最后才可取无界时距。"
+  ],
+  "falsifiers": [
+    "张量一个任意小正能的二态系统，截断相对误差完全不变。",
+    "原多仿射裸 M 在 β=32 的一阶噪声乘 β² 已至少 3721/16。"
+  ],
+  "reproduce": [
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-03/collective-cut/check.py --lean"
+  ],
+  "open": "尚无保留矩阵低能跃迁权消失的共同原作用估计，分析推导未全形式化。",
+  "notes": [
+    "scalar/shear_collective_cut.md",
+    "math_tools/handoffs/2026-12-03/collective-cut/README.md",
+    "math_tools/handoffs/2026-12-03/collective-cut/DYNAMICS.md",
+    "math_tools/handoffs/2026-12-03/collective-cut/BUDGET.md"
+  ],
+  "code": [
+    "math_tools/handoffs/2026-12-03/collective-cut/audit.py",
+    "math_tools/handoffs/2026-12-03/collective-cut/audit.json",
+    "math_tools/handoffs/2026-12-03/collective-cut/check.py",
+    "math_tools/handoffs/2026-12-03/collective-cut/Collective.lean"
+  ],
+  "refs": [
+    "wilson",
+    "multilevel"
+  ]
+}
