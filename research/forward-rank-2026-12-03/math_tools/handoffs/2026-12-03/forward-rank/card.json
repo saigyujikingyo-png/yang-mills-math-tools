@@ -1,0 +1,53 @@
+{
+  "title": "从单面字符到 Wilson 近端时间表的新增响应",
+  "kind": "原作用解析界、独立统计确认和离线对照",
+  "assumes": "普通四维各向同性 SU(2)，固定 β≥2，偶空间周期至少四，时间真空或容纳固定时间表的偶热圆。",
+  "gives": "单面字符给 ||Pf−rf||>exp(−300β)。两张固定时间表的交叉行列式和旧词盲方向的新增投影平方都有空间盒一致正下端。四盒另作统计确认。",
+  "next_step": "在同一物理时间方向上比较向前一步损失，扣除旧前缀预测。",
+  "skeptic": [
+    "热圆比值可大于一，删面权须整圆统一归一。",
+    "固定表常数依赖耦合、最晚时距及方向数。"
+  ],
+  "falsifiers": [
+    "连续无隙密度 (1−x)^6 有五阶逆能矩且全部固定表满秩。",
+    "单个正反跃迁对可制造热圆上的表观二阶秩。"
+  ],
+  "reproduce": [
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-03/forward-rank/check.py --full --lean",
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-03/forward-rank/replay.py --all"
+  ],
+  "open": "各向同性物理细化、扩盒、指定相及稠密词的统一收缩未获。",
+  "refs": [
+    "wilson",
+    "multilevel"
+  ],
+  "notes": [
+    "math_tools/handoffs/2026-12-03/forward-rank/README.md",
+    "math_tools/handoffs/2026-12-03/forward-rank/PLAN.md",
+    "math_tools/handoffs/2026-12-03/forward-rank/CHARACTER.md",
+    "math_tools/handoffs/2026-12-03/forward-rank/NEAR.md",
+    "math_tools/handoffs/2026-12-03/forward-rank/CIRCLE.md",
+    "math_tools/handoffs/2026-12-03/forward-rank/VOLUME.md",
+    "math_tools/handoffs/2026-12-03/forward-rank/DATA.md",
+    "math_tools/handoffs/2026-12-03/corner-team/seed15-explore.md",
+    "math_tools/handoffs/2026-12-03/corner-team/seed15-proof.md",
+    "math_tools/handoffs/2026-12-03/corner-team/seed15-sources.md",
+    "math_tools/handoffs/2026-12-03/corner-team/seed15-window.md"
+  ],
+  "code": [
+    "math_tools/handoffs/2026-12-03/forward-rank/control.py",
+    "math_tools/handoffs/2026-12-03/forward-rank/tables.py",
+    "math_tools/handoffs/2026-12-03/forward-rank/measure.py",
+    "math_tools/handoffs/2026-12-03/forward-rank/fixture.py",
+    "math_tools/handoffs/2026-12-03/forward-rank/generate.py",
+    "math_tools/handoffs/2026-12-03/forward-rank/replay.py",
+    "math_tools/handoffs/2026-12-03/forward-rank/circle.cpp",
+    "math_tools/handoffs/2026-12-03/forward-rank/check.py",
+    "math_tools/handoffs/2026-12-03/forward-rank/ForwardRank.lean",
+    "math_tools/handoffs/2026-12-03/forward-rank/report.json",
+    "math_tools/handoffs/2026-12-03/forward-rank/sample.json",
+    "math_tools/handoffs/2026-12-03/corner-team/seed15-proof.py",
+    "math_tools/handoffs/2026-12-03/corner-team/seed15-explore.py",
+    "math_tools/handoffs/2026-12-03/corner-team/seed15-sources.py"
+  ]
+}
