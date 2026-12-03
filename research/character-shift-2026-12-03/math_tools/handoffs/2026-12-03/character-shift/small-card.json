@@ -1,0 +1,38 @@
+{
+  "title": "从同源正时间配对核算快度相位的整表误差",
+  "kind": "平面正壳上的 Abel 积分与相对误差",
+  "assumes": "同一零角源，去真空、正时间缓冲，E=M cosh u，p=M sinh u，M>0。固定真实布局先匹配，实表仅向前平移。",
+  "gives": "相位与实平移的交叉等于 e^(αφ) 乘 Bα 对负 dD 的积分。整表交差按同一 D 核算，网格工具显式支付尾端。",
+  "next_step": "以同一候选表在两墙负半侧取得真实 g 的联合得分，扣除整表误差后才转给相位目标。",
+  "skeptic": [
+    "输出未乘 e^(αφ)，负 x 会改变该因子。Stieltjes 权必须非负，所有 D 同时同归一。",
+    "不能把有限热圆直接径向化，叠加列要保留全交叉及 D(T)。"
+  ],
+  "falsifiers": [
+    "无质量时，固定 b√T 实位移与 δ√T 快度相位的全空间相对平方差趋 2。",
+    "有隙多粒模型的楔投影可非零而旧半侧实际失明，逼近相位不足以支付检出力。"
+  ],
+  "open": "实际可测 g 的晚时正下端和指定真空原场匹配仍待证。",
+  "reproduce": [
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-03/character-shift/check.py --full --lean",
+    "python3 -B math_tools/handoffs/2026-12-03/character-shift/abel.py --input math_tools/handoffs/2026-12-03/character-shift/sample.json"
+  ],
+  "refs": [
+    "wilson",
+    "multilevel"
+  ],
+  "notes": [
+    "math_tools/handoffs/2026-12-03/character-shift/README.md",
+    "math_tools/handoffs/2026-12-03/character-shift/AUDIT.md",
+    "math_tools/handoffs/2026-12-03/character-shift/ABEL.md"
+  ],
+  "code": [
+    "math_tools/handoffs/2026-12-03/character-shift/abel.py",
+    "math_tools/handoffs/2026-12-03/character-shift/abel.json",
+    "math_tools/handoffs/2026-12-03/character-shift/Shift.lean",
+    "math_tools/handoffs/2026-12-03/character-shift/check.py",
+    "math_tools/handoffs/2026-12-03/character-shift/inputs.sha256",
+    "math_tools/handoffs/2026-12-03/character-shift/sample.json",
+    "math_tools/handoffs/2026-12-03/character-shift/shell.py"
+  ]
+}

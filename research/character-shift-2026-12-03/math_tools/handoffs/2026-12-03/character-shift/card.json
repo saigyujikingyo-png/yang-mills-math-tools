@@ -1,0 +1,43 @@
+{
+  "title": "十二次面词的同臂夹角与第三方向",
+  "kind": "普通有限热圆的原作用下端和真空三列损失",
+  "assumes": "普通各向同性 SU(2)，β 在 [2,3]，空间偶周期至少四。x=±1 的同一 yz 半迹差加十二绕行差除 44。两片热圆 N≥3，三列 N≥4，时间真空另计。",
+  "gives": "旧负半墙校正后两列 J=58 已付 10^-85。三列 J=58000 已付 10^-87453。真空时间 0、1、2 的相对损失≥10^-87402。手段为热圆对称行列式、同臂补角、四边字符与稳定递推。",
+  "next_step": "给定校正前最小奇异值平方下端选 J。在近似旧域消元中，从同一平衡起点独立更新两路，用交乘上控实际误差，保留所有原臂交叉。",
+  "skeptic": [
+    "同臂用 v1，反向比值可能大于一。J 是 S 多项式次数，末次扣除另计。",
+    "扣除旧半墙后须重新取响应零空间，旧两词的线性遗漏不能代表旧域条件预测。",
+    "三列的第三输入 F2 是真实后验。有限步热浴只在残差读法中使用。"
+  ],
+  "falsifiers": [
+    "等重节点 1、2、3 给 J0、J1、J2 为 6、20、76，缺少热圆反射就不能比较 J2≤J1。",
+    "两个原子有正两列行列式、零三列行列式。第二次同臂试词若改配 v0 则恰为零。"
+  ],
+  "open": "所得严格下端极小。固定格时距和有限表无法支付未证明的指定物理真空晚时预算。",
+  "reproduce": [
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-03/character-shift/check.py --full --lean",
+    "python3 -B math_tools/handoffs/2026-12-03/character-shift/bounds.py --squared 2.02749e-85 --target 1e-85"
+  ],
+  "refs": [
+    "wilson",
+    "multilevel"
+  ],
+  "notes": [
+    "math_tools/handoffs/2026-12-03/character-shift/README.md",
+    "math_tools/handoffs/2026-12-03/character-shift/AUDIT.md",
+    "math_tools/handoffs/2026-12-03/character-shift/ANGLE.md",
+    "math_tools/handoffs/2026-12-03/character-shift/CHARACTER.md",
+    "math_tools/handoffs/2026-12-03/character-shift/SWEEP.md"
+  ],
+  "code": [
+    "math_tools/handoffs/2026-12-03/character-shift/bounds.py",
+    "math_tools/handoffs/2026-12-03/character-shift/bounds.json",
+    "math_tools/handoffs/2026-12-03/character-shift/moments.py",
+    "math_tools/handoffs/2026-12-03/character-shift/moments.json",
+    "math_tools/handoffs/2026-12-03/character-shift/sweep.py",
+    "math_tools/handoffs/2026-12-03/character-shift/sweep.json",
+    "math_tools/handoffs/2026-12-03/character-shift/Shift.lean",
+    "math_tools/handoffs/2026-12-03/character-shift/check.py",
+    "math_tools/handoffs/2026-12-03/character-shift/inputs.sha256"
+  ]
+}
