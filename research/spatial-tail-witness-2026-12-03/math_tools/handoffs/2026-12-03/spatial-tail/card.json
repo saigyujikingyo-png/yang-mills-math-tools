@@ -1,0 +1,14 @@
+{
+  "title": "三矩极值谱、带符号空间剪切扣除与一段闭窗",
+  "kind": "极值矩分布、原作用空间 Gram、独立验收、有理 Bernstein 区间",
+  "assumes": "三矩和空间配对来自同一真空、同一去真空源和同一正转移。原场试验固定 4³、β=2.299188、224 个时间格步。",
+  "gives": "窗边 .8 处旧三矩的最优上端约 .001987369，新增独立验收二词行后的工作上端 .001985695124。全 [.74,.80] 同时至少改进 10^-6。",
+  "next_step": "把消去极值谱的空间配对搬到相同物理尺度的更大盒和细化族，直接对小无隙尾检验持续扣除。",
+  "skeptic": ["新数值依赖 64 条验收链、旧三矩与同一纯度的联合工作事件 .915。", "另一单侧 .05 的纯度事件已能排空本盒 .8 闭窗。", "初始 v 的有限盒窗权上端仍为正，投影余项晚阶与四维连续谱隙仍开放。"],
+  "falsifiers": ["显式二点谱达到旧三矩上界。消去多项式对这个模型的每个空间词响应都为零。", "训练选四词的原 Ritz 行上端 .021839800，独立验收中的固定单 M、扩至四词的二次扣除和两行加权试词均容许零。"],
+  "reproduce": ["python3 -B -m scalar.shear_tail_benchmark benchmark","python3 -B -m scalar.shear_tail_checks","python3 -B -m scalar.shear_tail_experiment fixture","python3 -B -m scalar.shear_tail_benchmark fit","python3 -B -m scalar.shear_tail_benchmark validate","python3 -B -m scalar.shear_tail_profile","lean -DwarningAsError=true math_tools/handoffs/2026-12-03/spatial-tail/SpatialTail.lean"],
+  "open": "同物理尺度扩盒、空间去截止、无界阶或完备源族的动力学覆盖。",
+  "notes": ["math_tools/CARD-spatial-tail.md","math_tools/handoffs/2026-12-03/spatial-tail/README.md"],
+  "code": ["scalar/shear_spatial_tail.cpp","scalar/shear_tail_benchmark.py","scalar/shear_tail_experiment.py","scalar/shear_tail_checks.py","scalar/shear_tail_profile.py","math_tools/handoffs/2026-12-03/spatial-tail/SpatialTail.lean","math_tools/handoffs/2026-12-03/spatial-tail/design.json","math_tools/handoffs/2026-12-03/spatial-tail/training.npz","math_tools/handoffs/2026-12-03/spatial-tail/holdout.npz","math_tools/handoffs/2026-12-03/spatial-tail/fit.json","math_tools/handoffs/2026-12-03/spatial-tail/validation.json","math_tools/handoffs/2026-12-03/spatial-tail/profile.json","math_tools/handoffs/2026-12-03/spatial-tail/benchmark.json","math_tools/handoffs/2026-12-03/spatial-tail/exact.json","math_tools/handoffs/2026-12-03/spatial-tail/fixture.json"],
+  "refs": ["wilson","optimal-moment-bounds"]
+}
