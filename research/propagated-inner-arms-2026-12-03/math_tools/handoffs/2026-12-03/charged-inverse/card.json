@@ -1,0 +1,39 @@
+{
+  "title": "真实热圆的磁面逆一步、规范荷和全态交换子",
+  "kind": "有限 Wilson 算子推导、同圆时距锐界、旧场复算",
+  "assumes": "普通周期 SU(2)，β≥2，空间偶周期至少四，时间圆偶层至少四。压缩慢带另需最短边长和足够大的 β。",
+  "gives": "任意磁面表有 ‖βP^(−1/2)[g,P]‖²≤336‖a‖²。裸磁剪切带荷逆矩上端 162/β²，真空径向试词给 2ℛ/693，完整物理量给 ℛ/324。热圆中心前各时距有只用两个端点的锐下界。",
+  "next_step": "检验重整化词的低频总权能否按平方和而非系数一范数计费，保持同一物理缓冲与极限顺序。",
+  "skeptic": [
+    "同一高斯的两端噪声必须交乘。试词成本仍用同点平方。",
+    "近端与远端条件损失相减。衰减不太快不能提供指数衰减上界。"
+  ],
+  "falsifiers": [
+    "三态六层模型两端损失同为正且净差为零。",
+    "小振幅二态翻转有任意小正能，归一后不会因绝对慢权变小而定隙。"
+  ],
+  "reproduce": [
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-03/charged-inverse/check.py --lean"
+  ],
+  "open": "尚缺指定相的重整化分离词在物理慢窗中的统一消失。分析尚未全形式化。",
+  "notes": [
+    "scalar/shear_charged_inverse.md",
+    "math_tools/handoffs/2026-12-03/charged-inverse/README.md",
+    "math_tools/handoffs/2026-12-03/charged-inverse/CHARGES.md",
+    "math_tools/handoffs/2026-12-03/charged-inverse/CIRCLE.md"
+  ],
+  "code": [
+    "math_tools/handoffs/2026-12-03/charged-inverse/audit.py",
+    "math_tools/handoffs/2026-12-03/charged-inverse/audit.json",
+    "math_tools/handoffs/2026-12-03/charged-inverse/bounds.py",
+    "math_tools/handoffs/2026-12-03/charged-inverse/bounds.json",
+    "math_tools/handoffs/2026-12-03/charged-inverse/frames.py",
+    "math_tools/handoffs/2026-12-03/charged-inverse/frames.json",
+    "math_tools/handoffs/2026-12-03/charged-inverse/check.py",
+    "math_tools/handoffs/2026-12-03/charged-inverse/Charged.lean"
+  ],
+  "refs": [
+    "wilson",
+    "multilevel"
+  ]
+}
