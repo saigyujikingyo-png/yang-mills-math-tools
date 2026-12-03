@@ -1,0 +1,33 @@
+{
+  "title": "双列角度定位与真实平滑态的限制",
+  "kind": "相容 Wilson 原场的解析双向界及两盒四个旧起步的长带诊断",
+  "assumes": "空间周期至少四，同一对共面 x,z 列，时间输运固定。有限热圆需 2m<Nt。平滑态的渐近上界要求时间真空、m=4d、各向同性 β=O(log d) 且趋无穷。",
+  "gives": "原切场自响应下界增至 8Mₒcs³ 乘局部梯度能量。固定耦合的成本上界为 O(m³E+m²H)。整对含反序反射的轨道重标 4dV(Pᵈz)/||z||² 为 O(β⁵/d)，对任意 z 统一。",
+  "next_step": "同一真空态上检验改变不变信息的分段或稠密跨列控制，须保留跨段成本。单一轨道内调系数不能克服此限制。",
+  "skeptic": [
+    "两盒旧帧只读裸局部剪切，轨道份额的分母不是完整桥。",
+    "上界只约束对应轨道的条件零均值得分。",
+    "多个列对的和需要不同对之间无共边、无共磁面。"
+  ],
+  "falsifiers": [
+    "固定空间弱磁序列 βt=24d 不满足各向同性假设，原正例保留。",
+    "m=128 两盒旧帧得分份额都超过 99%，但轨道绝对方差不足 .0007。"
+  ],
+  "reproduce": [
+    "OPENBLAS_NUM_THREADS=1 python3 -B -m scalar.shear_orbit_localization"
+  ],
+  "open": "稠密相互作用的全空间更新与真实晚阶整桥的相对下端，指定相的稠密词覆盖。",
+  "notes": [
+    "scalar/shear_orbit_localization.md",
+    "math_tools/handoffs/2026-12-03/orbit-localization/README.md"
+  ],
+  "code": [
+    "scalar/shear_orbit_localization.py",
+    "math_tools/handoffs/2026-12-03/orbit-localization/report.json",
+    "math_tools/handoffs/2026-12-03/orbit-localization/angles.npy"
+  ],
+  "refs": [
+    "wilson",
+    "multilevel"
+  ]
+}
