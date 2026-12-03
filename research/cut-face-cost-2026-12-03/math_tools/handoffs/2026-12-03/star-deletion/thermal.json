@@ -1,0 +1,75 @@
+{
+  "cube_constant": "32768000000000000000000000000000000000000000000/1144561273430837494885949696427",
+  "adjacent_spin_checks": 1071,
+  "odd_pairs": 51,
+  "data": [
+    {
+      "beta": "2.299188",
+      "D": 12,
+      "thermal_W0_floor": 0.007708428241,
+      "thermal_W1_floor": 1.702112877e-06,
+      "signed_cost_upper": 2264.870461,
+      "deletion_factor": [
+        0.002478264626,
+        0.002478264627
+      ],
+      "flat_cut_floor": 0.590387728873,
+      "all_states_ceiling": 0.962706975857,
+      "M": [
+        {
+          "volume_at_least": 64,
+          "alpha": "229/1000",
+          "ratio_lower": 0.248231468,
+          "absolute_lower": 4.22517979e-07
+        },
+        {
+          "volume_at_least": 216,
+          "alpha": "467/1000",
+          "ratio_lower": 0.402316455,
+          "absolute_lower": 6.84788019e-07
+        }
+      ],
+      "full_deletion": {
+        "volume_at_least": 262144,
+        "alpha": "1/20",
+        "zero_order_probability_lower": 6.741618506e-05,
+        "zero_order_ratio_lower": 1.7051832e-06,
+        "normalized_deletion_ratio_lower": 6.268369e-05
+      }
+    },
+    {
+      "beta": "2.510363",
+      "D": 14,
+      "thermal_W0_floor": 0.006621772991,
+      "thermal_W1_floor": 1.497362799e-06,
+      "signed_cost_upper": 2211.645153,
+      "deletion_factor": [
+        0.001485680462,
+        0.001485680463
+      ],
+      "flat_cut_floor": 0.657281615799,
+      "all_states_ceiling": 0.972418701303,
+      "M": [
+        {
+          "volume_at_least": 64,
+          "alpha": "241/1000",
+          "ratio_lower": 0.316405305,
+          "absolute_lower": 4.73773534e-07
+        },
+        {
+          "volume_at_least": 216,
+          "alpha": "117/250",
+          "ratio_lower": 0.472773962,
+          "absolute_lower": 7.07914143e-07
+        }
+      ],
+      "full_deletion": {
+        "volume_at_least": 884736,
+        "alpha": "1/20",
+        "zero_order_probability_lower": 2.16105172e-05,
+        "zero_order_ratio_lower": 1.0416508e-06,
+        "normalized_deletion_ratio_lower": 7.1611444e-05
+      }
+    }
+  ]
+}

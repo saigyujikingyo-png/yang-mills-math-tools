@@ -1,0 +1,49 @@
+{
+  "title": "原 Wilson 切口的零标签、整层微调与同源配对",
+  "kind": "Gauss 投影、电面次数、有限热圆、条件稳定性、双支估计与整数游走",
+  "assumes": "有限热圆采用原各向同性 SU(2)、无外部色荷、空键心反射切口和完整规范投影。连续比较采用 8a0a208b 的固定张数稳定性和同一光滑分离词。真空条件投影要求正可逆 Markov 转移。",
+  "gives": "相邻整星外围十面与全部十一面的零事件在有限格严格相同。两星常数夹在 23087.45310080185437 和 23087.45310116881348 之间。有限热圆 V≥64 的 12/14 阶下端 .289957650827/.358988447357。固定正耦合总改量 Σ(β/b−1) 有界时任意多张改面仍得条件稳定。真空中差分源条件平方 Jτ 具有与真实配对平方相同的长距指数。",
+  "next_step": "优先独立核查叶边强制与行列式消元、整层微调的一致可积性、同一反射差乘积的双支上端。固定时距先取极限。",
+  "skeptic": [
+    "十一面 Gram 行列式 35，十面为 10。相同首项需靠 Gauss 条件或 Haar 积分，不能只用相同幂。含环自由方向另证。",
+    "有限热圆裸 M 的次数权和改作用配分各自归一。电表示零事件不等于能量零态。",
+    "完整条件信息可带入无关慢模。Jτ 的真空上端不能用于有限热圆，真实双支需在完整共同起点下条件独立。",
+    "整层微调不含完全删零。有限张数稳定性本身未在本卡重证，未得到质量间隙。"
+  ],
+  "falsifiers": [
+    "原 12 阶减积分权与实际删星分开。带符号乘积可使逐点成功率至少 1/2 而真实反射平均只有 1/4。",
+    "三态正模型完整条件上端在 n=41 比真配对大 1.3386e23 倍。误用第一支的分母使 1/14 的目标读成 −1/40。"
+  ],
+  "reproduce": [
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-03/cut-face-cost/check.py --lean",
+    "python3 -B math_tools/handoffs/2026-12-03/cut-face-cost/walk.py"
+  ],
+  "open": "同一原真空的实际谱导数正号、联合估计的长距统计成本、固定物理序列和稠密源共同衰减率。",
+  "refs": [
+    "wilson",
+    "multilevel"
+  ],
+  "notes": [
+    "math_tools/handoffs/2026-12-03/cut-face-cost/README.md",
+    "math_tools/handoffs/2026-12-03/cut-face-cost/DENSE.md",
+    "math_tools/handoffs/2026-12-03/cut-face-cost/FLUX-AUDIT.md",
+    "math_tools/handoffs/2026-12-03/cut-face-cost/SOURCE-PAIR.md",
+    "math_tools/handoffs/2026-12-03/cut-face-cost/THERMAL.md"
+  ],
+  "code": [
+    "math_tools/handoffs/2026-12-03/cut-face-cost/FaceCost.lean",
+    "math_tools/handoffs/2026-12-03/cut-face-cost/budget.json",
+    "math_tools/handoffs/2026-12-03/cut-face-cost/budget.py",
+    "math_tools/handoffs/2026-12-03/cut-face-cost/check.py",
+    "math_tools/handoffs/2026-12-03/cut-face-cost/electric.json",
+    "math_tools/handoffs/2026-12-03/cut-face-cost/electric.py",
+    "math_tools/handoffs/2026-12-03/cut-face-cost/frames.json",
+    "math_tools/handoffs/2026-12-03/cut-face-cost/frames.py",
+    "math_tools/handoffs/2026-12-03/cut-face-cost/geometry.json",
+    "math_tools/handoffs/2026-12-03/cut-face-cost/geometry.py",
+    "math_tools/handoffs/2026-12-03/cut-face-cost/source_pair.json",
+    "math_tools/handoffs/2026-12-03/cut-face-cost/source_pair.py",
+    "math_tools/handoffs/2026-12-03/cut-face-cost/walk.json",
+    "math_tools/handoffs/2026-12-03/cut-face-cost/walk.py"
+  ]
+}
