@@ -474,3 +474,5 @@ The research host checks for changes every minute while its monitor is running. 
 [普通 Wilson 矩形的有符号熵与端片尾项](research/cycle-entropy-2026-12-03/README.md)
 
 [双倍圆的对角预测与长圆二元检验](research/face-matching-2026-12-03/README.md)
+
+[Wilson 半弧换接与一层邻片的面积障碍](research/paired-seams-2026-12-03/README.md)

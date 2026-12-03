@@ -2455,6 +2455,87 @@
         "math_tools/handoffs/2026-12-03/face-matching/check.py",
         "math_tools/handoffs/2026-12-03/face-matching/FaceMatch.lean"
       ]
+    },
+    "wilson-paired-seams": {
+      "refs": [
+        "wilson",
+        "multilevel"
+      ],
+      "reproduce": [
+        "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-03/paired-seams/check.py --full --lean",
+        "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-03/paired-seams/check.py --replay --jobs 2"
+      ],
+      "title": "交换一对 Wilson 半弧并用两根中圆分离路径误差",
+      "kind": "有限格正反恒等式、分段运输条件与保 Haar 上下界",
+      "assumes": "普通全迹、同一空间和耦合。短长周期 2h、2l，h+l=N。正向两对端片各仅改一条弧。反向用两个独立 N 圆，功含提议密度和必要的雅可比，更新倒序取平稳伴随。",
+      "gives": "X=Z₂ₕ Z₂ₗ/Z_N²。两方向实际功的 logistic 总体均值 a,b 满足 X=b/a、2a≤1/X。K≥192βV 时每内节点中心化 L² 减半或作用方向偏差平方和≤1/2 即有 2a≥1/(2X)。整片条件运输的最佳接受率只损失对数量级。",
+      "next_step": "沿原格族先细化再扩盒，下控 2a 的逆幂即可接 real-crossing。同一中圆先诊断 2b。",
+      "skeptic": [
+        "未动的另一对弧始终保留，磁端各半。不得把双弧全换的作用平方当作半弧后验。",
+        "L² 收缩是额外假设。全 Haar 强制刷新成本仍随四维体积指数增长。"
+      ],
+      "falsifiers": [
+        "三态非可逆环流中将伴随换成正向核，24 组转移表全部给错误比值。",
+        "原格原坐标两项经验均值直接相除给 X<1，反例针对代入估计。"
+      ],
+      "open": "没有指定四维格族的共同逆幂下端，未证质量间隙。",
+      "notes": [
+        "math_tools/handoffs/2026-12-03/paired-seams/README.md",
+        "math_tools/handoffs/2026-12-03/paired-seams/BARKER.md",
+        "math_tools/handoffs/2026-12-03/paired-seams/WHOLE.md",
+        "math_tools/handoffs/2026-12-03/paired-seams/MIX.md",
+        "math_tools/handoffs/2026-12-03/paired-seams/SOURCES.md"
+      ],
+      "code": [
+        "math_tools/handoffs/2026-12-03/paired-seams/tests.py",
+        "math_tools/handoffs/2026-12-03/paired-seams/transport.py",
+        "math_tools/handoffs/2026-12-03/paired-seams/check.py",
+        "math_tools/handoffs/2026-12-03/paired-seams/Seams.lean",
+        "math_tools/handoffs/2026-12-03/paired-seams/inputs.sha256",
+        "math_tools/handoffs/2026-12-03/paired-seams/report.json"
+      ]
+    },
+    "wilson-frozen-collar": {
+      "refs": [
+        "wilson",
+        "multilevel"
+      ],
+      "reproduce": [
+        "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-03/paired-seams/check.py --full --lean",
+        "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-03/paired-seams/check.py --replay --jobs 2",
+        "python3 -B math_tools/handoffs/2026-12-03/paired-seams/transport.py collar 2510363/1000000 6"
+      ],
+      "title": "Wilson 邻片不动时整组交换的规范不变面积损失",
+      "kind": "原作用有限格上界和旧链回溯",
+      "assumes": "四维各向同性 SU(2) 普通圆，偶空间各边≥4，h,l≥2。某一待换端的第一邻片及跨接时间键保持原坐标，允许只按端片选取规范配准。",
+      "gives": "整片提议的亲和度和接受率≤exp(−κV)/X，κ 为 β^−3 量级。只换一对弧时 2a≤exp(−κV)/√X。原坐标双树上界 6³ β=2.510363 小于 10^−30。",
+      "next_step": "运输贴身邻片及连接时间键，先在两根中圆读 2b。固定邻片而只更换深部仍受上界限制。",
+      "skeptic": [
+        "依赖被积分的邻片或时间键拟合的配准要重证。不能给树配准直接用错接树上界。",
+        "4+8 与 6+6 均为同一旧档，只有 16 和 8 个独立链对。对数功的 SE 不给接受概率的置信端。"
+      ],
+      "falsifiers": [
+        "同长两根普通圆完整对换时 X=1 且接受恒一。极小的局部换片率不能推出纯度低。",
+        "旧 2304 对帧一次树配准后，正向经验均值仍有 97% 以上来自一帧。"
+      ],
+      "open": "未测到可靠重叠。对改变相邻投影的路径和指定物理族仍需单独估计。",
+      "notes": [
+        "math_tools/handoffs/2026-12-03/paired-seams/README.md",
+        "math_tools/handoffs/2026-12-03/paired-seams/COLLAR.md",
+        "math_tools/handoffs/2026-12-03/paired-seams/MEASURE.md",
+        "math_tools/handoffs/2026-12-03/paired-seams/SOURCES.md"
+      ],
+      "code": [
+        "math_tools/handoffs/2026-12-03/paired-seams/collar.cpp",
+        "math_tools/handoffs/2026-12-03/paired-seams/replay.py",
+        "math_tools/handoffs/2026-12-03/paired-seams/sample.py",
+        "math_tools/handoffs/2026-12-03/paired-seams/sample.json",
+        "math_tools/handoffs/2026-12-03/paired-seams/seams.csv",
+        "math_tools/handoffs/2026-12-03/paired-seams/transport.py",
+        "math_tools/handoffs/2026-12-03/paired-seams/tests.py",
+        "math_tools/handoffs/2026-12-03/paired-seams/check.py",
+        "math_tools/handoffs/2026-12-03/paired-seams/Seams.lean"
+      ]
     }
   },
   "routes": {

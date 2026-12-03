@@ -1,0 +1,36 @@
+{
+  "refs": [
+    "wilson",
+    "multilevel"
+  ],
+  "reproduce": [
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-03/cycle-entropy/check.py --full --lean",
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-03/cycle-entropy/check.py --replay --jobs 2"
+  ],
+  "title": "普通圆一端中心翻转给 Rényi 熵负项下端",
+  "kind": "原场谱不等式、二态等号与原 Wilson 80 链重放",
+  "assumes": "kn 偶，普通正转移，对合 J 保持基准且与 T 对易。长圆两相对片上的 G 在只翻第一片时为奇。二阶矩按各起点先平方。",
+  "gives": "r=(EG)²/EG²，τ=Tr(J T^(kn))/Zkn，τ²≤1−r。k=2 时 u_n≤1/(1+√r)。6³ β=2.510363 八层旧档为 .634999 回溯代入，未给总体上端。",
+  "next_step": "在 N/4×N×N 横截面的 x 长 2N 圆及普通长 3N 圆分别用合格绕圈词，按独立风险下控 Lx、L3，接有符号形状上端。",
+  "skeptic": [
+    "零中心投影与普通全热迹分开。第二端也一同翻转会使试词变偶。",
+    "三种旧几何不能混成同一矩形组合。只有一端奇试词的二矩，不能代替正项上端。"
+  ],
+  "falsifiers": [
+    "二态交换和 G(x,y)=xy 各阶锐。取偶常数会在趋向秩一时假报 log2。",
+    "单个对合最多给 (k−1)log2，在熵发散时不能单独支付大尺度预算。"
+  ],
+  "open": "指定矩形几何尚无生产验收，旧五圆仅作回溯。",
+  "notes": [
+    "math_tools/handoffs/2026-12-03/cycle-entropy/CENTER.md",
+    "math_tools/handoffs/2026-12-03/cycle-entropy/README.md",
+    "math_tools/handoffs/2026-12-03/cycle-entropy/CYCLES.md"
+  ],
+  "code": [
+    "math_tools/handoffs/2026-12-03/cycle-entropy/budget.py",
+    "math_tools/handoffs/2026-12-03/cycle-entropy/audit.py",
+    "math_tools/handoffs/2026-12-03/cycle-entropy/pins.py",
+    "math_tools/handoffs/2026-12-03/cycle-entropy/check.py",
+    "math_tools/handoffs/2026-12-03/cycle-entropy/CycleEntropy.lean"
+  ]
+}

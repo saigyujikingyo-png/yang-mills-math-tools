@@ -1,0 +1,41 @@
+{
+  "title": "条件端片逼近、热权计数与相内质量下界",
+  "kind": "热转移条件定理，原格端片输入与反例",
+  "assumes": "同一 Wilson 格族先细化再扩盒。m≤N/4 为偶数。保留斜切的分离矩条件。短圆 m 的至多 r 维端片平方根逼近误差≤1/(1+exp(am E0))，log r≤L^(ρ+o(1))，ρ<1，长圆 r u_N≤L^(b+o(1))。",
+  "gives": "任一固定二次幂 k 满足 3k(1−ρ)>b，则原支撑相的局域谱隙≥E0/k。多留 r 维使降温尾界无额外秩因子。可直接按同组前缀和长圆标签读数给出输入。",
+  "next_step": "在同一裸参数的热圆上识别长寿标签，控制组内条件亲和度及独立两片的粗表纯度，或按三圆前缀测局部相对熵。",
+  "skeptic": [
+    "升温与降温需要同一个空间转移。长圆用纯度上端。",
+    "参考片须共用有限维包。接触项假设只在另一条交叉对称性探索中使用。"
+  ],
+  "falsifiers": [
+    "均匀 r+1 态保留 r 态时不能原样降温。",
+    "24 根的回溯单侧上端仍为旧预算 20.91 倍。正转移可在所有真子块隐去热差。"
+  ],
+  "reproduce": [
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-03/face-library/check.py --full --lean"
+  ],
+  "open": "指定四维 Wilson 连续提取上的短圆尾量、长圆热集中和秩增长联合条件仍缺。",
+  "refs": [
+    "wilson",
+    "multilevel"
+  ],
+  "notes": [
+    "math_tools/handoffs/2026-12-03/face-library/README.md",
+    "math_tools/handoffs/2026-12-03/face-library/TRANSFER.md",
+    "math_tools/handoffs/2026-12-03/face-library/LIBRARY.md",
+    "math_tools/handoffs/2026-12-03/corner-team/seed5-proof.md",
+    "math_tools/handoffs/2026-12-03/corner-team/seed5-explore.md",
+    "math_tools/handoffs/2026-12-03/corner-team/seed5-sources.md",
+    "math_tools/handoffs/2026-12-03/corner-team/seed5-jets.md"
+  ],
+  "code": [
+    "math_tools/handoffs/2026-12-03/face-library/control.py",
+    "math_tools/handoffs/2026-12-03/face-library/check.py",
+    "math_tools/handoffs/2026-12-03/face-library/Face.lean",
+    "math_tools/handoffs/2026-12-03/face-library/report.json",
+    "math_tools/handoffs/2026-12-03/corner-team/seed5-proof.py",
+    "math_tools/handoffs/2026-12-03/corner-team/seed5-explore.py",
+    "math_tools/handoffs/2026-12-03/corner-team/seed5-sources.py"
+  ]
+}

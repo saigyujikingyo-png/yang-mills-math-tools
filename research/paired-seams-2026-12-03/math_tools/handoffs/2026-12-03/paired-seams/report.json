@@ -1,0 +1,39 @@
+{
+  "transfer_tables": 24,
+  "paths": 10476,
+  "wrong_reverse_failures": 24,
+  "sorting_instances": 48,
+  "permutations_per_instance": 120,
+  "envelope_numerical": 200,
+  "pressure_numerical": 40,
+  "collars": [
+    {
+      "beta": "574797/250000",
+      "side": 12,
+      "c_lower": "0.005511083954691",
+      "j_lower": "0.000298191472897",
+      "kappa_lower": "0.00000005135303090015",
+      "exponent_lower": "0.000088738037395",
+      "raw_factor_upper": "756560277173/1000000000000",
+      "raw_power": 1727,
+      "annealing_intervals": 95352,
+      "raw_less_than": "1e-209"
+    },
+    {
+      "beta": "2510363/1000000",
+      "side": 6,
+      "c_lower": "0.004751177882745",
+      "j_lower": "0.000285867304378",
+      "kappa_lower": "0.00000004244243380520",
+      "exponent_lower": "0.000009167565701",
+      "raw_factor_upper": "723723907439/1000000000000",
+      "raw_power": 215,
+      "annealing_intervals": 13014,
+      "raw_less_than": "1e-30"
+    }
+  ],
+  "tracking_cases_and_paths_numerical": [
+    12,
+    29484
+  ]
+}
