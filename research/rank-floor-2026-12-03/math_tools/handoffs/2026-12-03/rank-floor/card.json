@@ -1,0 +1,44 @@
+{
+  "title": "遗漏热权的容量预检与第三个方向",
+  "kind": "短圆热纯度、按对称类型的谱下限、原 Wilson 三个方向与三轴循环接缝",
+  "assumes": "同一含真空的中性扇区、同一真空和联合事件。g=2 要求剪切标准表示。新排序词取各向同性 SU(2)、立方空间 L≥3、β≥1、n≥1。其锚点版在含全部动量的中性扇区使用。",
+  "gives": "秩 r 的上游列表放宽通过必须 p₀>57/(169+57r)，并有更精确的两端最小化。不同类型的强制权无需删除。原作用三向排序词 G₀=I，K 在三维严格正。若 p₀=.30，交替词 G₂−.18G₁>0 或中性三轴循环缝比≥.14 均可排除目标双重态。",
+  "next_step": "扩盒先用纯度和有效秩预检。在低纯度目标测试三轴循环接缝的同事件下端。若已有中性长圆，先在同一帧测交替词的两时距差并扣真空回绕费用。",
+  "skeptic": [
+    "新两盒非零时距只有区间。正下端极小，旧梯不含逐片方向或轴循环标签。",
+    "假设双重态能占用同类型的遗漏下限。一个词只能按完整谱或压缩剩余计一次。",
+    "保留块与传播不对易。两盒仅各用自己中性 .025 事件。细格冷热差约 2.10 个标准误。",
+    "秩门槛限于保留矩给出的下限表。额外外部下限要用扩充预检，能否正向合并另查独立方向。"
+  ],
+  "falsifiers": [
+    "十二态正可逆例真纯度 1105/3888，未分类门槛 551/1859，分类后 53509/196249。",
+    "把三态核本有的双重态错误重复作另一种类型，门槛会从 57/169 降成 41/162 并误报。",
+    "p₀=.12 时三个方向无法通过原列表放宽。"
+  ],
+  "reproduce": [
+    "python3 -B math_tools/handoffs/2026-12-03/rank-floor/check.py",
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-03/rank-floor/check.py --full --lean"
+  ],
+  "open": "有实际判别力的非零时距真空矩或中性循环缝读数，统一扩盒、细格与同源低能控制。",
+  "notes": [
+    "math_tools/handoffs/2026-12-03/rank-floor/README.md",
+    "math_tools/handoffs/2026-12-03/rank-floor/PROOF.md",
+    "math_tools/handoffs/2026-12-03/rank-floor/WILSON.md",
+    "math_tools/handoffs/2026-12-03/rank-floor/MEASURE.md",
+    "math_tools/handoffs/2026-12-03/rank-floor/SOURCES.md"
+  ],
+  "code": [
+    "math_tools/handoffs/2026-12-03/rank-floor/capacity.py",
+    "math_tools/handoffs/2026-12-03/rank-floor/wilson.py",
+    "math_tools/handoffs/2026-12-03/rank-floor/audit.py",
+    "math_tools/handoffs/2026-12-03/rank-floor/check.py",
+    "math_tools/handoffs/2026-12-03/rank-floor/Rank.lean",
+    "math_tools/handoffs/2026-12-03/rank-floor/capacity.json",
+    "math_tools/handoffs/2026-12-03/rank-floor/wilson.json",
+    "math_tools/handoffs/2026-12-03/rank-floor/audit.json"
+  ],
+  "refs": [
+    "wilson",
+    "multilevel"
+  ]
+}
