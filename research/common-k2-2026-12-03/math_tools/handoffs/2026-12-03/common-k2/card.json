@@ -1,0 +1,14 @@
+{
+  "title": "冻结同号剪切的二阶传播、物理整墙与跨阶余量",
+  "kind": "各向同性 SU(2) 两种实际尺度、条件谱不等式、双侧工作区间及有理对照",
+  "assumes": "一格新链用 4³×224、β=2.299188、同一 Wilson 键心剪切 v、J=(M+R)/64、η=1/16。物理行另用 h=4a、两盒的同一投影 z₂、κ=1/4。方差与范数须来自同一波函数和切面。",
+  "gives": "独立128×96的 N₂−W₄/16 区间 [−1.435535,8.406047]×10⁻⁶。物理尺度上 γB墙−W/4 的两盒正端收紧至 .000264082、.000213779。提供跨阶传递的齐次行与空间词的免矩阵求逆判据。",
+  "next_step": "一格筛查的主要误差来自 W₄，使用独立的同截面估计复核该源矩。物理线用整片桥的同端点预测与原色下界约束同一 g_n，追求无界阶上的共同正余量。",
+  "skeptic": ["两种工作区间都跨零。前一阶的独立同号正行不能决定二阶。", "真 W₄ 非负，当前内臂均值为负；冻结主行保留全协方差和带符号的两个混合成本。", "两种 β 都有解析权，实际墙数据只在 β=2.299188 的两个盒。"],
+  "falsifiers": ["两原子有隙谱用完全匹配的 J 仍能出现 D₁>0>D₂。均匀无隙谱用完全匹配的 J 能同时通过前两阶。", "在 β/log(1/a) 有固定小于 1/2 的渐近斜率、固定物理 h 时，未重标的整列方差比有趋零一致上端。"],
+  "reproduce": ["python3 -B -m scalar.shear_common_k2 preflight", "python3 -B -m scalar.shear_common_k2 report", "python3 -B -m scalar.shear_common_k2_audit", "python3 -B -m scalar.shear_common_k2_audit --rebuild-four", "python3 -B -m scalar.shear_physical_wall_margin report", "python3 -B -m scalar.shear_physical_wall_margin controls", "python3 -B -m scalar.shear_common_margin controls", "lean -DwarningAsError=true math_tools/handoffs/2026-12-03/common-k2/Margin.lean"],
+  "open": "生产参数同一真空同一物理源的无界阶方差预算、扩盒与空间去截止、源谱到应力谱的匹配。",
+  "notes": ["math_tools/handoffs/2026-12-03/common-k2/README.md"],
+  "code": ["scalar/shear_common_k2.py", "scalar/shear_ordered_arm_row.inc", "scalar/shear_common_k2_audit.py", "scalar/shear_physical_wall_margin.py", "scalar/shear_common_margin.py", "math_tools/handoffs/2026-12-03/common-k2/Margin.lean", "math_tools/handoffs/2026-12-03/common-k2/design.json", "math_tools/handoffs/2026-12-03/common-k2/preflight.json", "math_tools/handoffs/2026-12-03/common-k2/fresh.npz", "math_tools/handoffs/2026-12-03/common-k2/analysis.json", "math_tools/handoffs/2026-12-03/common-k2/audit.json", "math_tools/handoffs/2026-12-03/common-k2/replay-four.json", "math_tools/handoffs/2026-12-03/common-k2/wall-input.json", "math_tools/handoffs/2026-12-03/common-k2/wall-scaled.json", "math_tools/handoffs/2026-12-03/common-k2/margin-controls.json"],
+  "refs": ["wilson", "multilevel"]
+}
