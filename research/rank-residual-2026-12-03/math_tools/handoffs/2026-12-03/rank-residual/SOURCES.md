@@ -1,0 +1,7 @@
+# 2026 年 12 月 3 日来源与证据
+
+* [主控 rank-shift](https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/e2c617d29aff02b4fd3e1e716840210550b139c7/research/rank-shift-2026-12-03/math_tools/handoffs/2026-12-03/rank-shift/README.md)，离线包 SHA256 121579b90be438b962fad18985b9e005e9ece68d3cf7bb169a36308630fcdfd6。核 [序号费用](../rank-shift/RANK.md)、[阈值表](../rank-shift/DICTIONARY.md) 和 [入端投影](../corner-team/seed7-explore.md)。原包完整检查和 16 条标量检查已通过。保留两倍率取整反例。各向异性 [TILT](../rank-shift/TILT.md) 不作各向同性输入。
+* [资料侧 rank-arms](https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/f1f4130af902ae939cd38fa6a0d712574773bedb/research/rank-arms-2026-12-03/math_tools/handoffs/2026-12-03/rank-arms/README.md)，离线包 SHA256 ec1f884e43bbf25b1b18e5ba00a077e627c0ab16d0c35ca483ee5a56339fea35。上游完整入口和 21 条 Lean 标量已过。[后验法](../rank-arms/POSTERIOR.md) 保留一张对片的标号，在真实条件场上重抽。本卡剖为两条完整 N 步弧，换两个终止界面。[局域输出](../rank-arms/OUTPUT.md) 跨热权阈值积分，本卡另检验一组有符号的同圆传播词。两套估计不可直接相加。
+* [上一轮 paired-paths](https://github.com/saigyujikingyo-png/yang-mills-math-tools/commit/5181aea599d5b00c8c595567ed0e834f30513335) 提供旧场、热浴、规范配准、正逆工作定义与显式四元数积分。复用 [中圆数据](../paired-paths/middle.csv) 的起点和普通几何，旧路径读数没有进入本批统计。
+* [Nilmeier 等](https://arxiv.org/pdf/1105.2278) 的正反路径配对要求逆序使用伴随，保平衡核不要求一步完全刷新。以本卡开弧边缘权复算 320 个中间积分。该方法不保证预热偏差或跨格一致的工作方差。[Lüscher 和 Weisz](https://arxiv.org/abs/hep-lat/0108014) 使用格点作用局部性分层平均。这里切片后双臂独立来自原作用的条件分解。热核估计另需两根独立的圆。
+* 本轮来源索引处于同一个 48 小时窗口，摘要 b71e20bdfda07edd564dabe5806dc7616fb2344bcc40a232b0d765f577ab7413。未引进外部模型未公开的推理或新的公理假设。23 个直接输入见[散列表](inputs.json)，已与固定包对照。标量核验与有限矩阵测试没有形式化无限维结论。

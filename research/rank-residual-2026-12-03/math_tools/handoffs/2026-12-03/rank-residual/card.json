@@ -1,0 +1,57 @@
+{
+  "title": "原普通圆的核差交乘、局域输出费用与双端反射差",
+  "kind": "有限格双弧恒等式、序号阈值、输出投影与统计检验",
+  "assumes": "同一原空间与裸耦合，普通完整热迹，条件起点须平衡。热核外片来自独立圆，局域输出两片来自同圆。原时间切口、源方向和权重都保留。",
+  "gives": "两条 N 步开弧只换终止端，有限协议 E exp(−W)=A²。共享真起点时两支有界读数交乘上控恒定残差，接分层试核。带源半圆 D 的 Schatten 4/3 费用消去独立旁观因子。双端反射差在 6⁴ 给 7C₂/8−C₃≥(C₁−C₂)/24−C₀/2304−C₂/8，新 64 链工作下端 1.54491537e−5。",
+  "next_step": "用非接触 r>0 的多时距 Gram 检验同源方向，保留所有交叉与归一。同步攻近零热权尾和局域带符号预测误差，按原两极限次序检验增长。",
+  "skeptic": [
+    "同起点交乘只是单向上端。保留负样本，不能把终止换接功的指数均值直接当成 A。",
+    "有限热圆裸剪切方向不支付连续局域词族与真空对应。两个验收事件各自计费，均缺严格平衡误差界。",
+    "有符号滤波在负能差上也必须非负。旁观因子只在真正独立时消去。"
+  ],
+  "falsifiers": [
+    "原两倍率取整反例 4/9>1/3 已复核。八组 t 的实测积分未优于平凡上端。",
+    "32 条链的联合工作事件下，1/32 缩小残差，但所有同一末片实倍数的通用费用不能改善零试词。",
+    "直接晚阶差下端含零，按早时距反射差的保守下端为正。"
+  ],
+  "open": "未证各向同性 ε→0、局域输出余项或统一下限。没有从短圆推得物理谱隙。",
+  "refs": [
+    "wilson",
+    "multilevel"
+  ],
+  "notes": [
+    "math_tools/handoffs/2026-12-03/rank-residual/README.md",
+    "math_tools/handoffs/2026-12-03/rank-residual/RESIDUAL.md",
+    "math_tools/handoffs/2026-12-03/rank-residual/OUTPUT.md",
+    "math_tools/handoffs/2026-12-03/rank-residual/ODD.md",
+    "math_tools/handoffs/2026-12-03/rank-residual/DATA.md",
+    "math_tools/handoffs/2026-12-03/rank-residual/PLAN.md",
+    "math_tools/handoffs/2026-12-03/rank-residual/SOURCE_PLAN.md",
+    "math_tools/handoffs/2026-12-03/rank-residual/SOURCE_CHECK.md",
+    "math_tools/handoffs/2026-12-03/rank-residual/ODD_PLAN.md",
+    "math_tools/handoffs/2026-12-03/rank-residual/SOURCES.md"
+  ],
+  "code": [
+    "math_tools/handoffs/2026-12-03/rank-residual/Residual.lean",
+    "math_tools/handoffs/2026-12-03/rank-residual/audit.json",
+    "math_tools/handoffs/2026-12-03/rank-residual/audit.py",
+    "math_tools/handoffs/2026-12-03/rank-residual/check.py",
+    "math_tools/handoffs/2026-12-03/rank-residual/cut.cpp",
+    "math_tools/handoffs/2026-12-03/rank-residual/frozen.sha256",
+    "math_tools/handoffs/2026-12-03/rank-residual/hold.csv",
+    "math_tools/handoffs/2026-12-03/rank-residual/holdout.py",
+    "math_tools/handoffs/2026-12-03/rank-residual/inputs.json",
+    "math_tools/handoffs/2026-12-03/rank-residual/odd.csv",
+    "math_tools/handoffs/2026-12-03/rank-residual/odd.py",
+    "math_tools/handoffs/2026-12-03/rank-residual/pairs.csv",
+    "math_tools/handoffs/2026-12-03/rank-residual/produce.py",
+    "math_tools/handoffs/2026-12-03/rank-residual/source.csv",
+    "math_tools/handoffs/2026-12-03/rank-residual/source.py",
+    "math_tools/handoffs/2026-12-03/rank-residual/tables.json",
+    "math_tools/handoffs/2026-12-03/rank-residual/tables.py"
+  ],
+  "reproduce": [
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-03/rank-residual/check.py --lean --fixture",
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-03/rank-residual/check.py --replay --jobs 3"
+  ]
+}
