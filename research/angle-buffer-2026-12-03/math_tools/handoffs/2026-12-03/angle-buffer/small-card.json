@@ -1,0 +1,40 @@
+{
+  "refs": [
+    "wilson",
+    "multilevel"
+  ],
+  "reproduce": [
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-03/angle-buffer/check.py --full --lean",
+    "python3 -B math_tools/handoffs/2026-12-03/angle-buffer/cycle.py --q 32 --width 11"
+  ],
+  "title": "三朝向的有理随机权与局部词缓冲反例",
+  "kind": "条件谱归约、四维自由场饱和例及误判筛查",
+  "assumes": "同一母词正权、相支撑及原旋转匹配。每次随机化一个中心，三个朝向连同标签旋转。固定 q 先细化再扩盒。",
+  "gives": "两份几何差卷积令 Cπ=a(Dπ−D_G) 且 |Cπ|≤aDπ，a=1/[2w(w−1)]。√q≪w≪q 时扣项为 o(Dπ/T)。有质量两空间差的局部立方体净系数为 m[3p_B k/(k+exp(2mr)−1)−2]。",
+  "next_step": "用原作用局部响应下端直接检验 ANGLES (8)，另给稀有角对总分母和统计风险的成本。",
+  "skeptic": [
+    "同角位置和标签的旋转必须在左簇反射之前。只由一个角的数据无法识别总体正权。",
+    "固定的有限 k 先过时间极限，任意强精确条件投影另论。空间立方体公式只适用于自由标量。"
+  ],
+  "falsifiers": [
+    "单份全空间过去在 m=r=1 有隙模型的净系数仍为 3exp(−2)−2。",
+    "无质量两差的正有限读数按 1/T 衰减。任意对所有非负表有效的中心权，其朝向上扣项若为 o(1/q)，便不能集中在 O(√q) 个角标。"
+  ],
+  "open": "同一连续 Wilson 源在稠密正权表上的净动态响应及实际成本。",
+  "notes": [
+    "math_tools/handoffs/2026-12-03/angle-buffer/README.md",
+    "math_tools/handoffs/2026-12-03/angle-buffer/ANGLES.md",
+    "math_tools/handoffs/2026-12-03/angle-buffer/PACKET.md",
+    "math_tools/handoffs/2026-12-03/angle-buffer/BUFFER.md",
+    "math_tools/handoffs/2026-12-03/angle-buffer/AUDIT.md"
+  ],
+  "code": [
+    "math_tools/handoffs/2026-12-03/angle-buffer/check.py",
+    "math_tools/handoffs/2026-12-03/angle-buffer/AngleBuffer.lean",
+    "math_tools/handoffs/2026-12-03/angle-buffer/cycle.py",
+    "math_tools/handoffs/2026-12-03/angle-buffer/cycle.json",
+    "math_tools/handoffs/2026-12-03/angle-buffer/packet.py",
+    "math_tools/handoffs/2026-12-03/angle-buffer/packet.json",
+    "math_tools/handoffs/2026-12-03/angle-buffer/inputs.sha256"
+  ]
+}

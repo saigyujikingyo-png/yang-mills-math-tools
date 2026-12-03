@@ -1,0 +1,40 @@
+{
+  "refs": [
+    "wilson",
+    "multilevel"
+  ],
+  "reproduce": [
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-03/angle-buffer/check.py --full --lean",
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-03/angle-buffer/check.py --replay --jobs 2"
+  ],
+  "title": "两时间漏向的内移、负臂条件投影与成本上端",
+  "kind": "有限普通 Wilson 原作用界、真实两盒回溯及独立负臂估计",
+  "assumes": "原对径两片、最邻 Wilson 作用。内移下端需普通 SU(2)、β≥2、8n 层、偶空间≥4，面差与横差同原始定义。调和上端限于旧负弧与后移负弧交集上的单份词及其条件独立平均。",
+  "gives": "远端向内移 s≤n。精确条件投影仍给 2870^(−4n)D/1260²，k 份多付 1+[(v₂ₙ/v₂ₙ₊ₛ)²−1]/k。移切口得上端 min(A,kAA_r/[A+(k−1)A_r])。8³、12³ 原档回溯的 512、2048 份理论行分别过 D/64、D/32。",
+  "next_step": "同一物理布局先以移切口平方作淘汰，再用交叉反射读 K_c，保留未解释平方。另取独立外链冻结复核两盒系数。",
+  "skeptic": [
+    "改变切口要同时移动两张端片，时间链接归臂。投影引入原端片信息。",
+    "独立平均的理论成本由原热矩算出，80 次内扫不作 80 份独立抽样。两盒回溯不合并旧事件。"
+  ],
+  "falsifiers": [
+    "不读近片一格的任意单份词在共同回溯事件不能过两时间表 D/64。",
+    "同一四把线性词，即使允许近片，在 8³ 至多 11 份及 12³ 至多 25 份时仍付不起 D/64。"
+  ],
+  "open": "实际各向同性连续族同一重整化源的未解释平方、跨体积与任意晚时共同正下端。",
+  "notes": [
+    "math_tools/handoffs/2026-12-03/angle-buffer/README.md",
+    "math_tools/handoffs/2026-12-03/angle-buffer/BUFFER.md",
+    "math_tools/handoffs/2026-12-03/angle-buffer/INWARD.md",
+    "math_tools/handoffs/2026-12-03/angle-buffer/WILSON.md",
+    "math_tools/handoffs/2026-12-03/angle-buffer/AUDIT.md"
+  ],
+  "code": [
+    "math_tools/handoffs/2026-12-03/angle-buffer/check.py",
+    "math_tools/handoffs/2026-12-03/angle-buffer/AngleBuffer.lean",
+    "math_tools/handoffs/2026-12-03/angle-buffer/wilson.py",
+    "math_tools/handoffs/2026-12-03/angle-buffer/wilson.json",
+    "math_tools/handoffs/2026-12-03/angle-buffer/inward.py",
+    "math_tools/handoffs/2026-12-03/angle-buffer/inward.json",
+    "math_tools/handoffs/2026-12-03/angle-buffer/inputs.sha256"
+  ]
+}

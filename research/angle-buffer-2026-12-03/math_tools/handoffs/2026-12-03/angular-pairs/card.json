@@ -1,0 +1,49 @@
+{
+  "title": "双端词补足 Wilson 两时间漏向与三朝向传播差",
+  "kind": "原作用解析估计、有限盒联合工作试验、旋转条件判据",
+  "assumes": "普通四维 SU(2)，空间偶周期至少四，β≥2，时间周长8n。公共谱底另需固定物理布局逐行匹配、满支撑及稠密局域词。",
+  "gives": "横向差第二端点词严格补足第一端点的盲方向，下端 2870^(−4n)/451²。两盒冻结试验通过 D/64。三朝向交叉消去角度变化，保留真实残差。",
+  "next_step": "在同一稠密物理源上用负臂局部词测 ANGLE (8)，与全角正权路线分别核对。",
+  "skeptic": [
+    "有限时间圆上另一端点的响应会随周长改变。",
+    "角度必须旋转标签，旋转关系只在逐行原极限成立。"
+  ],
+  "falsifiers": [
+    "单近片仍有准确零方向。",
+    "质量 2 的欧氏自由场不通过过强的稀疏门槛。"
+  ],
+  "reproduce": [
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-03/angular-pairs/check.py --full --lean",
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-03/angular-pairs/generate.py 12"
+  ],
+  "open": "同一物理源的旋转校正后响应在细化、扩盒和无界距离上尚无共同正下端。",
+  "refs": [
+    "wilson",
+    "multilevel"
+  ],
+  "notes": [
+    "math_tools/handoffs/2026-12-03/angular-pairs/README.md",
+    "math_tools/handoffs/2026-12-03/angular-pairs/PLAN.md",
+    "math_tools/handoffs/2026-12-03/angular-pairs/ODD.md",
+    "math_tools/handoffs/2026-12-03/angular-pairs/BARE.md",
+    "math_tools/handoffs/2026-12-03/angular-pairs/ANGLE.md",
+    "math_tools/handoffs/2026-12-03/angular-pairs/MEASURE.md",
+    "math_tools/handoffs/2026-12-03/corner-team/seed14-explore.md",
+    "math_tools/handoffs/2026-12-03/corner-team/seed14-proof.md",
+    "math_tools/handoffs/2026-12-03/corner-team/seed14-sources.md"
+  ],
+  "code": [
+    "math_tools/handoffs/2026-12-03/angular-pairs/control.py",
+    "math_tools/handoffs/2026-12-03/angular-pairs/measure.py",
+    "math_tools/handoffs/2026-12-03/angular-pairs/fixture.py",
+    "math_tools/handoffs/2026-12-03/angular-pairs/generate.py",
+    "math_tools/handoffs/2026-12-03/angular-pairs/circle.cpp",
+    "math_tools/handoffs/2026-12-03/angular-pairs/check.py",
+    "math_tools/handoffs/2026-12-03/angular-pairs/AngularPairs.lean",
+    "math_tools/handoffs/2026-12-03/angular-pairs/report.json",
+    "math_tools/handoffs/2026-12-03/angular-pairs/sample.json",
+    "math_tools/handoffs/2026-12-03/corner-team/seed14-proof.py",
+    "math_tools/handoffs/2026-12-03/corner-team/seed14-explore.py",
+    "math_tools/handoffs/2026-12-03/corner-team/seed14-sources.py"
+  ]
+}
