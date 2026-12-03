@@ -1,0 +1,50 @@
+{
+  "title": "两时间 Wilson 新带响应、旧信息反射上界及时间表的限度",
+  "kind": "原作用解析估计、有限盒整链工作检验及有隙反例",
+  "assumes": "普通四维 SU(2) 各向同性，截面旧信息在负 x 侧。固定格步结论用 β≥2、时周8n 及足够大 x。长时定量结果用固定格距和充分小正 β。",
+  "gives": "站点反射给旧预测 Gram 上界。两个时距的矩阵检验保留全部交叉。强耦合每张有限表有正下端，所有 K 点表共用的最低份额至多为 s√(7/[κ(4K+10)])。",
+  "next_step": "以固定物理布局的旋转正权总量检验反射代价，单列新增时间词查盲方向。",
+  "skeptic": [
+    "两片同位置和近片两位置的源位置不同。",
+    "热圆半步矩阵不能外推至真空。固定格步的正数随细化衰失。"
+  ],
+  "falsifiers": [
+    "固定宽度系数时，足够密的时间表在有隙小耦合区也可使统一常数为零。",
+    "热缝分母趋零时取比可能把零谱底误读为正。"
+  ],
+  "reproduce": [
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-03/mirror-prefix/check.py --full --lean",
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-03/mirror-prefix/generate.py 12"
+  ],
+  "open": "生产耦合的指定物理源在细化、扩盒及无界时距上的共同正余量仍开放。",
+  "refs": [
+    "wilson",
+    "multilevel"
+  ],
+  "notes": [
+    "math_tools/handoffs/2026-12-03/mirror-prefix/README.md",
+    "math_tools/handoffs/2026-12-03/mirror-prefix/PLAN.md",
+    "math_tools/handoffs/2026-12-03/mirror-prefix/MIRROR.md",
+    "math_tools/handoffs/2026-12-03/mirror-prefix/FIXED.md",
+    "math_tools/handoffs/2026-12-03/mirror-prefix/COVERAGE.md",
+    "math_tools/handoffs/2026-12-03/mirror-prefix/MEASURE.md",
+    "math_tools/handoffs/2026-12-03/corner-team/seed13-explore.md",
+    "math_tools/handoffs/2026-12-03/corner-team/seed13-innovation.md",
+    "math_tools/handoffs/2026-12-03/corner-team/seed13-proof.md",
+    "math_tools/handoffs/2026-12-03/corner-team/seed13-sources.md"
+  ],
+  "code": [
+    "math_tools/handoffs/2026-12-03/mirror-prefix/control.py",
+    "math_tools/handoffs/2026-12-03/mirror-prefix/measure.py",
+    "math_tools/handoffs/2026-12-03/mirror-prefix/fixture.py",
+    "math_tools/handoffs/2026-12-03/mirror-prefix/generate.py",
+    "math_tools/handoffs/2026-12-03/mirror-prefix/circle.cpp",
+    "math_tools/handoffs/2026-12-03/mirror-prefix/check.py",
+    "math_tools/handoffs/2026-12-03/mirror-prefix/MirrorPrefix.lean",
+    "math_tools/handoffs/2026-12-03/mirror-prefix/report.json",
+    "math_tools/handoffs/2026-12-03/mirror-prefix/sample.json",
+    "math_tools/handoffs/2026-12-03/corner-team/seed13-proof.py",
+    "math_tools/handoffs/2026-12-03/corner-team/seed13-explore.py",
+    "math_tools/handoffs/2026-12-03/corner-team/seed13-sources.py"
+  ]
+}

@@ -2878,6 +2878,86 @@
         "math_tools/handoffs/2026-12-03/face-shift/sample.py",
         "math_tools/handoffs/2026-12-03/face-shift/check.py"
       ]
+    },
+    "wilson-mirror-aperture": {
+      "refs": [
+        "wilson",
+        "multilevel"
+      ],
+      "reproduce": [
+        "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-03/mirror-aperture/check.py --full --lean",
+        "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-03/mirror-aperture/check.py --replay --jobs 2",
+        "python3 -B math_tools/handoffs/2026-12-03/mirror-aperture/width.py --k 8 --s 1 --kappa 1"
+      ],
+      "title": "小耦合完整空间带的时间表极值及尖锐常数",
+      "kind": "有条件的原 Wilson 热圆极限、全部时间方向与正权合计",
+      "assumes": "固定格距，采用 seed13 的局域低带展开、9β<1、T=2n、N≥64T、居中裸磁面垂差及完整新带。K 固定后先送 T，再送 K。",
+      "gives": "完整坐标前缀的新增预测等于低带形状的空间截断。最差时间表全部并到 2n，固定 s 的最差份额渐近 3s/(8√(2κK))。逐元非负的半正定时间合计有与 K 无关的下端。",
+      "next_step": "在物理旋转源另测镜像净响应，先合计标签，再检查时间抵消。原 8⁴ 的单片单词可用于设计新的验收。",
+      "skeptic": [
+        "旧坐标先钉，新带再比较。旧信息被压缩后只保留公共下端。",
+        "真实完整带重建使用 J 局域修饰。裸面线性词保留其自身响应损失。固定 K 的结论没有跨越生产耦合。"
+      ],
+      "falsifiers": [
+        "任意给定 K 点极限表都有随 K 增大能见度下降的带符号方向。",
+        "在旧八层数据中未分层第二时距跨零。一把试词存在精确响应零方向。"
+      ],
+      "open": "各向同性连续族跨格距的共同比例，原旋转源和全时间交叉的真实估计。",
+      "notes": [
+        "math_tools/handoffs/2026-12-03/mirror-aperture/README.md",
+        "math_tools/handoffs/2026-12-03/mirror-aperture/WIDTH.md",
+        "math_tools/handoffs/2026-12-03/mirror-aperture/SLAB.md",
+        "math_tools/handoffs/2026-12-03/mirror-aperture/WEIGHTS.md",
+        "math_tools/handoffs/2026-12-03/mirror-aperture/AUDIT.md"
+      ],
+      "code": [
+        "math_tools/handoffs/2026-12-03/mirror-aperture/check.py",
+        "math_tools/handoffs/2026-12-03/mirror-aperture/MirrorAperture.lean",
+        "math_tools/handoffs/2026-12-03/mirror-aperture/width.py",
+        "math_tools/handoffs/2026-12-03/mirror-aperture/width.json",
+        "math_tools/handoffs/2026-12-03/mirror-aperture/rows.py",
+        "math_tools/handoffs/2026-12-03/mirror-aperture/rows.json",
+        "math_tools/handoffs/2026-12-03/mirror-aperture/inputs.sha256"
+      ]
+    },
+    "wilson-rotated-difference": {
+      "refs": [
+        "wilson",
+        "multilevel"
+      ],
+      "reproduce": [
+        "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-03/mirror-aperture/check.py --full --lean",
+        "python3 -B math_tools/handoffs/2026-12-03/mirror-aperture/contrast.py --td 65536 256"
+      ],
+      "title": "旋转源的带符号时间合计与临界差分",
+      "kind": "物理极限的条件判据与无质量有理反例",
+      "assumes": "原正权稠密旋转源、同一时间表、相干角平均、谱锥与逐相支撑，先按 q 固定布局细化再扩盒。T/q 有界时使用 Lorentz 谱协变。",
+      "gives": "多个精确旋转零点使径向微分误差指数小。两臂各作 d=o(√T) 次固定物理时间差仍有高斯位移律。临界 d/√T→c、2cs<π/2 时镜像份额须越过 sin(2cs) 才能直接用此充分检验。",
+      "next_step": "按同一差分后总量验收式 (8)。一般带符号矩阵另控 log Γ=o(T) 和 T/u 加权矩 I。",
+      "skeptic": [
+        "时间导数先乘回实际总时距，每个角度转动位置和标签。",
+        "过强相消会放大统计误差。临界上端不声称必要，标量延时比不能替代所有方向的时间矩阵。"
+      ],
+      "falsifiers": [
+        "无质量四维标量保留 y 垂差，d=√T、s=h=1 的空间比趋 .65309666，时间比趋一。",
+        "只挑有隙标签并单独归一可漏掉无隙支撑。"
+      ],
+      "open": "同一真实原 Wilson 长时镜像行的下端及相消后的误差控制。",
+      "notes": [
+        "math_tools/handoffs/2026-12-03/mirror-aperture/README.md",
+        "math_tools/handoffs/2026-12-03/mirror-aperture/ROTATED.md",
+        "math_tools/handoffs/2026-12-03/mirror-aperture/DIFFERENCES.md",
+        "math_tools/handoffs/2026-12-03/mirror-aperture/AUDIT.md"
+      ],
+      "code": [
+        "math_tools/handoffs/2026-12-03/mirror-aperture/check.py",
+        "math_tools/handoffs/2026-12-03/mirror-aperture/MirrorAperture.lean",
+        "math_tools/handoffs/2026-12-03/mirror-aperture/contrast.py",
+        "math_tools/handoffs/2026-12-03/mirror-aperture/contrast.json",
+        "math_tools/handoffs/2026-12-03/mirror-aperture/rows.py",
+        "math_tools/handoffs/2026-12-03/mirror-aperture/rows.json",
+        "math_tools/handoffs/2026-12-03/mirror-aperture/inputs.sha256"
+      ]
     }
   },
   "routes": {

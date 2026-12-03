@@ -1,0 +1,41 @@
+{
+  "refs": [
+    "wilson",
+    "multilevel"
+  ],
+  "reproduce": [
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-03/mirror-aperture/check.py --full --lean",
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-03/mirror-aperture/check.py --replay --jobs 2",
+    "python3 -B math_tools/handoffs/2026-12-03/mirror-aperture/width.py --k 8 --s 1 --kappa 1"
+  ],
+  "title": "小耦合完整空间带的时间表极值及尖锐常数",
+  "kind": "有条件的原 Wilson 热圆极限、全部时间方向与正权合计",
+  "assumes": "固定格距，采用 seed13 的局域低带展开、9β<1、T=2n、N≥64T、居中裸磁面垂差及完整新带。K 固定后先送 T，再送 K。",
+  "gives": "完整坐标前缀的新增预测等于低带形状的空间截断。最差时间表全部并到 2n，固定 s 的最差份额渐近 3s/(8√(2κK))。逐元非负的半正定时间合计有与 K 无关的下端。",
+  "next_step": "在物理旋转源另测镜像净响应，先合计标签，再检查时间抵消。原 8⁴ 的单片单词可用于设计新的验收。",
+  "skeptic": [
+    "旧坐标先钉，新带再比较。旧信息被压缩后只保留公共下端。",
+    "真实完整带重建使用 J 局域修饰。裸面线性词保留其自身响应损失。固定 K 的结论没有跨越生产耦合。"
+  ],
+  "falsifiers": [
+    "任意给定 K 点极限表都有随 K 增大能见度下降的带符号方向。",
+    "在旧八层数据中未分层第二时距跨零。一把试词存在精确响应零方向。"
+  ],
+  "open": "各向同性连续族跨格距的共同比例，原旋转源和全时间交叉的真实估计。",
+  "notes": [
+    "math_tools/handoffs/2026-12-03/mirror-aperture/README.md",
+    "math_tools/handoffs/2026-12-03/mirror-aperture/WIDTH.md",
+    "math_tools/handoffs/2026-12-03/mirror-aperture/SLAB.md",
+    "math_tools/handoffs/2026-12-03/mirror-aperture/WEIGHTS.md",
+    "math_tools/handoffs/2026-12-03/mirror-aperture/AUDIT.md"
+  ],
+  "code": [
+    "math_tools/handoffs/2026-12-03/mirror-aperture/check.py",
+    "math_tools/handoffs/2026-12-03/mirror-aperture/MirrorAperture.lean",
+    "math_tools/handoffs/2026-12-03/mirror-aperture/width.py",
+    "math_tools/handoffs/2026-12-03/mirror-aperture/width.json",
+    "math_tools/handoffs/2026-12-03/mirror-aperture/rows.py",
+    "math_tools/handoffs/2026-12-03/mirror-aperture/rows.json",
+    "math_tools/handoffs/2026-12-03/mirror-aperture/inputs.sha256"
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "refs": [
+    "wilson",
+    "multilevel"
+  ],
+  "reproduce": [
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-03/mirror-aperture/check.py --full --lean",
+    "python3 -B math_tools/handoffs/2026-12-03/mirror-aperture/contrast.py --td 65536 256"
+  ],
+  "title": "旋转源的带符号时间合计与临界差分",
+  "kind": "物理极限的条件判据与无质量有理反例",
+  "assumes": "原正权稠密旋转源、同一时间表、相干角平均、谱锥与逐相支撑，先按 q 固定布局细化再扩盒。T/q 有界时使用 Lorentz 谱协变。",
+  "gives": "多个精确旋转零点使径向微分误差指数小。两臂各作 d=o(√T) 次固定物理时间差仍有高斯位移律。临界 d/√T→c、2cs<π/2 时镜像份额须越过 sin(2cs) 才能直接用此充分检验。",
+  "next_step": "按同一差分后总量验收式 (8)。一般带符号矩阵另控 log Γ=o(T) 和 T/u 加权矩 I。",
+  "skeptic": [
+    "时间导数先乘回实际总时距，每个角度转动位置和标签。",
+    "过强相消会放大统计误差。临界上端不声称必要，标量延时比不能替代所有方向的时间矩阵。"
+  ],
+  "falsifiers": [
+    "无质量四维标量保留 y 垂差，d=√T、s=h=1 的空间比趋 .65309666，时间比趋一。",
+    "只挑有隙标签并单独归一可漏掉无隙支撑。"
+  ],
+  "open": "同一真实原 Wilson 长时镜像行的下端及相消后的误差控制。",
+  "notes": [
+    "math_tools/handoffs/2026-12-03/mirror-aperture/README.md",
+    "math_tools/handoffs/2026-12-03/mirror-aperture/ROTATED.md",
+    "math_tools/handoffs/2026-12-03/mirror-aperture/DIFFERENCES.md",
+    "math_tools/handoffs/2026-12-03/mirror-aperture/AUDIT.md"
+  ],
+  "code": [
+    "math_tools/handoffs/2026-12-03/mirror-aperture/check.py",
+    "math_tools/handoffs/2026-12-03/mirror-aperture/MirrorAperture.lean",
+    "math_tools/handoffs/2026-12-03/mirror-aperture/contrast.py",
+    "math_tools/handoffs/2026-12-03/mirror-aperture/contrast.json",
+    "math_tools/handoffs/2026-12-03/mirror-aperture/rows.py",
+    "math_tools/handoffs/2026-12-03/mirror-aperture/rows.json",
+    "math_tools/handoffs/2026-12-03/mirror-aperture/inputs.sha256"
+  ]
+}

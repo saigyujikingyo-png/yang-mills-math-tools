@@ -484,3 +484,5 @@ The research host checks for changes every minute while its monitor is running. 
 [跨周期的条件标签与单圆的空间事件](research/prefix-label-2026-12-03/README.md)
 
 [带符号端片密度、移缝弦长与单片反演](research/face-shift-2026-12-03/README.md)
+
+[时间表的最窄可见带与旋转源合计](research/mirror-aperture-2026-12-03/README.md)
