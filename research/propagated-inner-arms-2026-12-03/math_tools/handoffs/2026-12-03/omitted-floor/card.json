@@ -1,0 +1,30 @@
+{
+  "title": "同一对真空矩给出的遗漏热权下限",
+  "kind": "有限空间正迹类收缩、真空压缩矩和带重数的纯度上界",
+  "assumes": "同一含真空扇区，正交去真空的成套保留词，同事件纯度下端、两条迹预算与遗漏本征值下端。",
+  "gives": "用 K−tA 正方向数给遗漏热权逐项下限。十二态可逆对照门槛从 .32358 降到 .25894，真实纯度 .29412。空字典保持 57/169。",
+  "next_step": "测同一真空 0、ℓ、2ℓ 的成套 Gram，先看下限表的一般位置 g+1 及以后。",
+  "skeptic": [
+    "两倍交叉迹不可删除。",
+    "压缩后取物理分数幂须另控泄漏。"
+  ],
+  "falsifiers": [
+    "若 4(d+g)p₀≤1，该放宽必无检出力。",
+    "未去交替分量的定向矩形不能直接使用 g=2。"
+  ],
+  "reproduce": [
+    "python3 -B -m scalar.shear_omitted_floor"
+  ],
+  "open": "真实 Wilson 非空词的真空矩和多级一致误差仍待证。",
+  "notes": [
+    "scalar/shear_omitted_floor.md",
+    "math_tools/handoffs/2026-12-03/omitted-floor/README.md"
+  ],
+  "code": [
+    "scalar/shear_omitted_floor.py",
+    "math_tools/handoffs/2026-12-03/omitted-floor/shear_omitted_floor.json"
+  ],
+  "refs": [
+    "wilson"
+  ]
+}
