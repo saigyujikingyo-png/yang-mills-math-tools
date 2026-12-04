@@ -1,0 +1,26 @@
+{
+  "key": "local-plane-score-site-validation",
+  "parent_design": "e29ad6bc1108ca93788fab29d517e350802a56c6",
+  "reason": "After the primary run we separated a tangent plane average from retaining the same tangent coordinate on both conditional arms. This independent cohort measures the full local old projection on two strictly local words.",
+  "boxes": [
+    4,
+    6
+  ],
+  "time": 288,
+  "beta": 2.299188,
+  "chains_per_box": 16,
+  "frames_per_chain": 12,
+  "warm": {
+    "4": 320,
+    "6": 384
+  },
+  "stride": 6,
+  "outer_seed": 1694361050279131,
+  "inner_seed": 138594107316721,
+  "outer_offset": "paired::stream_offset(L,chain)",
+  "inner_offset": "splitmix64(inner_seed+stream_offset+1000*frame+2*cut+leg)",
+  "cuts": "Same four deterministic cuts, eight sweeps and reads 4,6,8 as primary, pin actual complete old plane A and spatial ends at +/-14. Each arm returns two g values for each individual tangent origin.",
+  "rows": "At a fixed old plane, for each identical tangent origin x take cross-arm g1g1, sym g1g2 and g2g2. Only after this multiplication average over x. All-t and all-space same-site raw cost Gram C uses the same two original words. Also record the three tangent-averaged branch products separately for diagnostics, no cost share from same-arm squares.",
+  "uncertainty": "Protect 3 same-site old Gram entries, 3 tangent-averaged old Gram entries and 3 true onsite moments, in each of two boxes, in 18 two-sided whole-chain Student intervals, Bonferroni total .01. Old short purity per volume .015 already charged in primary. No new f-star acceptance statistic. Use positive-semidefinite order at all covariance-interval corners, finite-ell=96 correction for all test coefficients.",
+  "goals": "Check if the fraction left after the full old plane in the fixed two-dimensional local dictionary exceeds .95 in both volumes. Publish the obtained bounds regardless. No mass or temporal contraction claim."
+}
