@@ -1,0 +1,45 @@
+{
+  "title": "立方体亏量的整色条件方差与热圆真空分母",
+  "kind": "原 Wilson 确定性界、谱条件推论、真实有限圆反例与回溯统计",
+  "assumes": "普通各向同性 SU(2)，β≥2，相容偶周期至少四。旧信息不读释放边。有限盒的时间损失先取时间真空。动量临界尺度另用同一圆的对径幂上端。",
+  "gives": "单立方体同端同前缀 43/2654208，全空间唯一边对的 Gram 下端，固定格步全缓冲时间损失。六格亏量词第一列空间下端 .05437435。临界 log L 模式的锐相对系数。",
+  "next_step": "同一缓冲剪切上以固定外场的两次独立内臂估双边条件响应交乘和真实分母，按全部时间方向验收。",
+  "skeptic": [
+    "真空时间损失、带时间端点的空间增量和原热圆空间镜像行使用不同条件律。",
+    "有限原格的缓冲下端随格步衰失；无限格空间密度不能给独立有限周期零模赋值。",
+    "新八行和六热圆十八行各有独立回溯名义风险。"
+  ],
+  "falsifiers": [
+    "严格正四态模型的中央波有正份额，一步缓冲后旧前缀可精确预测。",
+    "具有多项式真空概率的有限转移链在热圆 W₂ 有界、同源真空 W₂ 随 L 增长。",
+    "六格旧秩二表仍落入八个新矩区间且恰好消去 c★。"
+  ],
+  "open": "全缓冲最弱剪切在实际物理尺度、细化、扩盒与指定相上的统一份额。",
+  "reproduce": [
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-04/cube-colour/check.py --full --lean"
+  ],
+  "refs": [
+    "wilson"
+  ],
+  "notes": [
+    "math_tools/handoffs/2026-12-04/cube-colour/README.md",
+    "math_tools/handoffs/2026-12-04/cube-colour/CUBE.md",
+    "math_tools/handoffs/2026-12-04/cube-colour/BRIDGE.md",
+    "math_tools/handoffs/2026-12-04/cube-colour/RATE.md",
+    "math_tools/handoffs/2026-12-04/cube-colour/MEASURE.md",
+    "math_tools/handoffs/2026-12-04/cube-colour/SOURCES.md"
+  ],
+  "code": [
+    "math_tools/handoffs/2026-12-04/cube-colour/check.py",
+    "math_tools/handoffs/2026-12-04/cube-colour/cube.py",
+    "math_tools/handoffs/2026-12-04/cube-colour/links.py",
+    "math_tools/handoffs/2026-12-04/cube-colour/old_field.py",
+    "math_tools/handoffs/2026-12-04/cube-colour/circle.py",
+    "math_tools/handoffs/2026-12-04/cube-colour/measure.py",
+    "math_tools/handoffs/2026-12-04/cube-colour/blind.py",
+    "math_tools/handoffs/2026-12-04/cube-colour/CubeColour.lean",
+    "math_tools/handoffs/2026-12-04/cube-colour/report.json",
+    "math_tools/handoffs/2026-12-04/cube-colour/inputs.sha256",
+    "math_tools/handoffs/2026-12-04/cube-colour/source-scan.json"
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "beta": 2.299188,
+  "geometries": [
+    [
+      4,
+      48
+    ],
+    [
+      6,
+      48
+    ],
+    [
+      8,
+      48
+    ],
+    [
+      10,
+      48
+    ],
+    [
+      8,
+      4
+    ],
+    [
+      8,
+      96
+    ]
+  ],
+  "chains": 16,
+  "frames": 32,
+  "short_frames": 128,
+  "warmup": 960,
+  "stride": 7,
+  "inner_draws": 8,
+  "outer_seed": 580192648337019,
+  "inner_seed": 385697132643109,
+  "justification": "Designed after viewing the first frozen cohort. All six Q0 late-minus-early means were positive in that cohort, with a noisier short-circle estimate. This independent holdout triples the burn-in, lengthens sampling strides and collects 128 frames on the short circle. The original 20-chain cohort keeps its original report.",
+  "observables": "Same ordinary SU(2) Wilson fields, six geometries, magnetic words, volume normalization, Fourier modes, and width-two conditional estimator as design.json; same independent stream offset rule with the new seed bases. No optional stopping or pooling. Entire outer chains are the inference units.",
+  "confirmatory": "Five two-sided whole-chain Student rows (df=15) with Bonferroni total alpha=.05: (1) Q0(8,4)-Q0(8,48); (2) L Gamma_H(4,48); (3) the equally weighted mean across the five N>=48 geometries of Q0(last 16 frames)-Q0(first 16 frames); (4) Q0(10,48)-Q0(4,48); (5) Q0(8,96)-Q0(8,48). Preassign a common chain index between independent geometries. Each unsigned primitive W carries an absolute pad of 1e-9, multiplied by beta^2 and the row's coefficient L1 norm. Report a resolution test: call the pooled long-circle half drift smaller than 0.00030 only if its whole simultaneous two-sided interval lies inside [-0.00030,0.00030]. All individual means and diagnostics are descriptive. Interpret every negative or inconclusive outcome.",
+  "budget": "These nominal 95% working intervals apply to the independent holdout conditional on the frozen rows. Joint use with earlier 95% families needs an explicit union budget. The scheduled frame and chain counts do not depend on the observations."
+}

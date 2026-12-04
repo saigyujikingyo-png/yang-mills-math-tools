@@ -538,3 +538,5 @@ The research host checks for changes every minute while its monitor is running. 
 [同一三时间剪切的严格等时近墙与两端条件行列式](research/instant-shear-2026-12-04/README.md)
 
 [双间距磁剪切的最优两矩界与第二空间近邻](research/shear-dilation-2026-12-04/README.md)
+
+[立方体亏量的整色条件方差与热圆真空分母](research/cube-colour-2026-12-04/README.md)
