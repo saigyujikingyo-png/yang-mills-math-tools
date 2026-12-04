@@ -60,3 +60,11 @@ Then use the project's original local-word flux restriction and thermal-limit un
 
 ## References / scope
 Grover uses a related sum-over-twists construction for finite Abelian symmetries and toric code; his hypotheses do not automatically cover this 4D one-form selector. The pairing is known discrete theta structure; no novelty claim for the phase itself. The combined Q4 use is the research candidate.
+
+## 6. A measurement identity that avoids treating the signed selector as a probability
+
+Use the positive ensemble of all 64 twist backgrounds (sample twist and links with weight Z(w), or integrate relative twist ratios with one common baseline). Write
+    r(n)=E_{positive twist ensemble}[(-1)^Pf(w)]=Z_-(n)/Z_+(n)>0
+when the original neutral sector is nonempty. Then exactly
+    Q_{-,i}(n)=Q_{+,i}(n) r(D_i n)/r(n)^2.
+This separates a positive seam-ratio experiment from a bounded sign observable. It does not remove overlap, finite-chain bias, or sign error when r is tiny. At β=0, r=1/8, Q_+=1/8, so Q_-=1 (and the normalized trace's degeneracy has been handled algebraically, not ignored). A useful physical conjecture is that r stays comparable to 1/8 near the large-volume confining regime; the literature's small magnetic twist free energies and electric flux cost motivate it but do not prove it along the required refining trajectory. For a certified seed, use simultaneous intervals on all three factors with a positive lower bound on the relevant r, and retain the independent target sector checkpoint. 
