@@ -1,0 +1,60 @@
+{
+  "title": "两个正时距的双面净响应与时间成本",
+  "kind": "普通 Wilson 原场双奇试词、时间交替和与物理短带逆成本",
+  "assumes": "原时间正转移。中央空间边上的切场为两轴反射奇，完整得分逐边条件中心化。统计表另限普通 4³×224、β=2.299188 的原工作模型及同盒旧纯度。连续短带另需指定真空同一零角横差布局。",
+  "gives": "交替时间和得 2C−K≤G₀−G₁−G₁*，四色给体积一致价格。扣净所有加性单面，旧 40 链与追加 64 链的两列最小空间份额下端分别为零与 7.90056e−7。单壳比较推广至离散逆成本，复出原向前根。",
+  "next_step": "冻结不同相对位置的低阶共边词，在更大盒和同一物理时距保留真实完整得分平方、相邻片有符号成本与全部交叉。独立核对交替和、旧表正交及冷热差。",
+  "skeptic": [
+    "不把加性单面的正交当作全旧信息正交。投影后的中央条件像未必单边中心化。",
+    "四格投影、回溯批、热修正和时间真空分开。两批不合并，旧梯最低完整往返数为零。",
+    "标量 Lean 项不证明算子结论。"
+  ],
+  "falsifiers": [
+    "一阶自回归例空间捕获一而时间损失任意小，复制三次仍不增益。",
+    "首批 40 链预定行列式区间跨零。追加 64 链不能追认首批。"
+  ],
+  "open": "没有新链确认。未获固定物理时距、无界表长、扩盒、细化和全源共同正隙。",
+  "refs": [
+    "wilson",
+    "multilevel"
+  ],
+  "notes": [
+    "math_tools/handoffs/2026-12-03/net-time/README.md",
+    "math_tools/handoffs/2026-12-03/net-time/DATA.md",
+    "math_tools/handoffs/2026-12-03/net-time/EDGE.md",
+    "math_tools/handoffs/2026-12-03/net-time/PLAN.md",
+    "math_tools/handoffs/2026-12-03/net-time/PRICE.md",
+    "math_tools/handoffs/2026-12-03/net-time/SECOND.md",
+    "math_tools/handoffs/2026-12-03/net-time/SHELL.md"
+  ],
+  "code": [
+    "math_tools/handoffs/2026-12-03/net-time/NetTime.lean",
+    "math_tools/handoffs/2026-12-03/net-time/alternate.json",
+    "math_tools/handoffs/2026-12-03/net-time/alternate.py",
+    "math_tools/handoffs/2026-12-03/net-time/audit.json",
+    "math_tools/handoffs/2026-12-03/net-time/audit.py",
+    "math_tools/handoffs/2026-12-03/net-time/box.npz",
+    "math_tools/handoffs/2026-12-03/net-time/check.py",
+    "math_tools/handoffs/2026-12-03/net-time/circle.npz",
+    "math_tools/handoffs/2026-12-03/net-time/collect.py",
+    "math_tools/handoffs/2026-12-03/net-time/combine.json",
+    "math_tools/handoffs/2026-12-03/net-time/combine.py",
+    "math_tools/handoffs/2026-12-03/net-time/fixture.py",
+    "math_tools/handoffs/2026-12-03/net-time/hold.npz",
+    "math_tools/handoffs/2026-12-03/net-time/inputs.json",
+    "math_tools/handoffs/2026-12-03/net-time/net.hpp",
+    "math_tools/handoffs/2026-12-03/net-time/net.json",
+    "math_tools/handoffs/2026-12-03/net-time/net.py",
+    "math_tools/handoffs/2026-12-03/net-time/rational.py",
+    "math_tools/handoffs/2026-12-03/net-time/second.json",
+    "math_tools/handoffs/2026-12-03/net-time/second.py",
+    "math_tools/handoffs/2026-12-03/net-time/second.sha256",
+    "math_tools/handoffs/2026-12-03/net-time/selected.sha256",
+    "math_tools/handoffs/2026-12-03/net-time/shell.json",
+    "math_tools/handoffs/2026-12-03/net-time/shell.py"
+  ],
+  "reproduce": [
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-03/net-time/check.py --lean",
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-03/net-time/check.py --lean --upstream"
+  ]
+}

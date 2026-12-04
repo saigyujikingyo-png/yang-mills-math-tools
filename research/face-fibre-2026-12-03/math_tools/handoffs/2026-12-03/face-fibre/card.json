@@ -1,0 +1,67 @@
+{
+  "title": "六根平行边的全基本面条件方差与两时距分拆",
+  "kind": "普通 Wilson 的有限支架解析证明、两时间完整成本及回溯原场检验",
+  "assumes": "原 SU(2) 各向同性有限边 Wilson 条件律，空间偶周期至少四。旧面分拆与工作读数另取普通四格立方、224 层、β=2.299188，以及该盒原纯度梯和平衡误差模型。",
+  "gives": "固定块外及全部等时基本面仍有六边矩形的严格条件方差。40/64 链同源两时间方向的完整时间损失工作下端 .00005778780/.00012404667。另复算全空间线性旧表及同一六边非线性试词的两臂响应。",
+  "interface": "分组回传每组中央标签、同源带号两列响应、完整成本上端、同一总分母及联合误差。对已知旧空间以三张真实得分合成，保留旧新交叉。",
+  "skeptic": [
+    "六边矩形自响应不能替代任何 Pʲv 响应。",
+    "平方在旧线性表外仍可被全基本面观测完全预测。",
+    "结果是既有种子的回溯，两批单独计费，原纯度梯存在零往返。"
+  ],
+  "falsifiers": [
+    "主表的三种中央短词在两时距的最弱方向都允许零。",
+    "一次释放一根边时，外部和全部基本面几乎必然锁定该边。",
+    "实际六边试词在两批的加权传播响应均小于两个整链标准误。"
+  ],
+  "open": "缺实际同一物理时距的晚阶相对下端、全源指定相覆盖和细化扩盒的一致性。",
+  "refs": [
+    "wilson",
+    "multilevel"
+  ],
+  "notes": [
+    "math_tools/handoffs/2026-12-03/face-fibre/DATA.md",
+    "math_tools/handoffs/2026-12-03/face-fibre/DESIGN.md",
+    "math_tools/handoffs/2026-12-03/face-fibre/FIBRE.md",
+    "math_tools/handoffs/2026-12-03/face-fibre/FIBRE_RUN.md",
+    "math_tools/handoffs/2026-12-03/face-fibre/INNER.md",
+    "math_tools/handoffs/2026-12-03/face-fibre/README.md",
+    "math_tools/handoffs/2026-12-03/face-fibre/RESPONSES.md",
+    "math_tools/handoffs/2026-12-03/face-fibre/SPLIT.md"
+  ],
+  "code": [
+    "math_tools/handoffs/2026-12-03/face-fibre/FaceFibre.lean",
+    "math_tools/handoffs/2026-12-03/face-fibre/audit.json",
+    "math_tools/handoffs/2026-12-03/face-fibre/audit.py",
+    "math_tools/handoffs/2026-12-03/face-fibre/bins.json",
+    "math_tools/handoffs/2026-12-03/face-fibre/bins.py",
+    "math_tools/handoffs/2026-12-03/face-fibre/bounds.py",
+    "math_tools/handoffs/2026-12-03/face-fibre/box-local.npz",
+    "math_tools/handoffs/2026-12-03/face-fibre/box-nested.npz",
+    "math_tools/handoffs/2026-12-03/face-fibre/box.npz",
+    "math_tools/handoffs/2026-12-03/face-fibre/check.py",
+    "math_tools/handoffs/2026-12-03/face-fibre/collect.py",
+    "math_tools/handoffs/2026-12-03/face-fibre/design.sha256",
+    "math_tools/handoffs/2026-12-03/face-fibre/fibre.json",
+    "math_tools/handoffs/2026-12-03/face-fibre/fibre.py",
+    "math_tools/handoffs/2026-12-03/face-fibre/fixture.py",
+    "math_tools/handoffs/2026-12-03/face-fibre/hold-local.npz",
+    "math_tools/handoffs/2026-12-03/face-fibre/hold-nested.npz",
+    "math_tools/handoffs/2026-12-03/face-fibre/hold.npz",
+    "math_tools/handoffs/2026-12-03/face-fibre/inputs.json",
+    "math_tools/handoffs/2026-12-03/face-fibre/local_arms.json",
+    "math_tools/handoffs/2026-12-03/face-fibre/local_arms.py",
+    "math_tools/handoffs/2026-12-03/face-fibre/measure.hpp",
+    "math_tools/handoffs/2026-12-03/face-fibre/measure.json",
+    "math_tools/handoffs/2026-12-03/face-fibre/measure.py",
+    "math_tools/handoffs/2026-12-03/face-fibre/nonlinear.json",
+    "math_tools/handoffs/2026-12-03/face-fibre/nonlinear.py",
+    "math_tools/handoffs/2026-12-03/face-fibre/select-local.npz",
+    "math_tools/handoffs/2026-12-03/face-fibre/select-nested.npz",
+    "math_tools/handoffs/2026-12-03/face-fibre/select.npz"
+  ],
+  "reproduce": [
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-03/face-fibre/check.py --lean --fixture",
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-03/face-fibre/check.py --lean --upstream"
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "title": "四面校正、单边传播响应和统一时间损失比较",
+  "kind": "原 Wilson 固定格响应定理、全时间比较、强耦合试词与反例",
+  "assumes": "普通各向同性四维纯 SU(2) Wilson，偶空间周期至少四，先时间真空。固定表的统一性取立方盒及正紧耦合区间。两项比较对 β≥2。",
+  "gives": "仅按每根边邻接的四张磁面校正，即对全空间基本面线性表正交。固定有限时距存在实际条件方差下端。两项之和与真时间损失在所有时间表及格距上可比。",
+  "next_step": "对同一最弱物理时间方向分别下控旧面响应和新增条件响应，保留全交叉，检查其累计相对原分母的下端。",
+  "skeptic": [
+    "时间损失的一致比较允许两项同时为零。",
+    "固定盒纯高能也能给满秩。明示六环首项只在充分小正耦合证明。"
+  ],
+  "falsifiers": [
+    "增加时间幂能逼近旧面，纯新增份额必失。",
+    "只把双侧得分同未来原词相乘会误得零响应。"
+  ],
+  "reproduce": [
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-03/edge-residual/check.py --full --lean"
+  ],
+  "open": "物理细化及扩盒下，指定真空的完整源族尚无共同正余量。",
+  "refs": [
+    "wilson",
+    "multilevel"
+  ],
+  "notes": [
+    "math_tools/handoffs/2026-12-03/edge-residual/README.md",
+    "math_tools/handoffs/2026-12-03/edge-residual/EDGE.md",
+    "math_tools/handoffs/2026-12-03/edge-residual/NET.md",
+    "math_tools/handoffs/2026-12-03/edge-residual/TEST.md",
+    "math_tools/handoffs/2026-12-03/edge-residual/SPLIT.md",
+    "math_tools/handoffs/2026-12-03/edge-residual/JENSEN.md",
+    "math_tools/handoffs/2026-12-03/corner-team/seed31-proof.md",
+    "math_tools/handoffs/2026-12-03/corner-team/seed31-explore.md",
+    "math_tools/handoffs/2026-12-03/corner-team/seed31-sources.md"
+  ],
+  "code": [
+    "math_tools/handoffs/2026-12-03/edge-residual/check.py",
+    "math_tools/handoffs/2026-12-03/edge-residual/cert.py",
+    "math_tools/handoffs/2026-12-03/edge-residual/report.json",
+    "math_tools/handoffs/2026-12-03/edge-residual/Edge.lean",
+    "math_tools/handoffs/2026-12-03/corner-team/seed31-proof.py",
+    "math_tools/handoffs/2026-12-03/corner-team/seed31-explore.py",
+    "math_tools/handoffs/2026-12-03/corner-team/seed31-sources.py"
+  ]
+}
