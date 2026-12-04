@@ -4237,6 +4237,102 @@
         "math_tools/handoffs/2026-12-03/trace-star/TraceStar.lean",
         "math_tools/handoffs/2026-12-03/trace-star/check.py"
       ]
+    },
+    "wilson-joint-rectangle": {
+      "title": "六边条件积分与磁面—长方环三减五配对",
+      "kind": "原作用条件恒等式、有限热圆统计与可逆反例",
+      "assumes": "普通各向同性 SU(2)、空间周期至少四，数值 β=2.299188，原静止剪切的同一旋转极化。真空下端另用同盒短圆事件与整链统计模型。",
+      "gives": "两组三边 SU(2) 路径均值给矩形的六边条件投影。288 层两盒 h₃ 分别为 (31.41±12.21)、(38.59±15.16)×10⁻⁶。224 层为 (51.74±12.20)×10⁻⁶。净响应行列式三档仍容许零。",
+      "next_step": "以冻结近抵消方向读第二行与全成本，或对前缀条件余项使用同一截面独立的两条路径。",
+      "skeptic": [
+        "一格两端可能共电面，只做单端积分。零格成本用原矩。",
+        "每个时距和极化保留全部交叉。同源六边读者与原四边读者不可算作独立样本。",
+        "两短圆纯度及源选择分别计费，独立小试的时间五读数仍跨零。"
+      ],
+      "falsifiers": [
+        "正可逆三态链在 36 个圆上逐行观测精度内可使净行列式为正、负和精确零，同时保持实际成本正定。",
+        "同一轨迹上，将已分离的源乘六边条件余项可恒零，分臂交乘则可能为正。"
+      ],
+      "open": "指定物理尺度、随细化增长的时间表及逐相共同下端仍待证明。",
+      "refs": [
+        "wilson"
+      ],
+      "reproduce": [
+        "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-04/joint-rectangle/check.py --full --lean",
+        "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-04/joint-rectangle/check.py --full --lean --raw --jobs 8"
+      ],
+      "notes": [
+        "math_tools/handoffs/2026-12-04/joint-rectangle/README.md",
+        "math_tools/handoffs/2026-12-04/joint-rectangle/GROUP.md",
+        "math_tools/handoffs/2026-12-04/joint-rectangle/GRAM.md",
+        "math_tools/handoffs/2026-12-04/joint-rectangle/CONTROL.md",
+        "math_tools/handoffs/2026-12-04/joint-rectangle/AUDIT.md",
+        "math_tools/handoffs/2026-12-04/joint-rectangle/DESIGN.md",
+        "math_tools/handoffs/2026-12-04/joint-rectangle/CONTRAST.md",
+        "math_tools/handoffs/2026-12-04/joint-rectangle/HOLDOUT.md"
+      ],
+      "code": [
+        "math_tools/handoffs/2026-12-04/joint-rectangle/observer.cpp",
+        "math_tools/handoffs/2026-12-04/joint-rectangle/probe.cpp",
+        "math_tools/handoffs/2026-12-04/joint-rectangle/reader224.cpp",
+        "math_tools/handoffs/2026-12-04/joint-rectangle/reader-pilot.cpp",
+        "math_tools/handoffs/2026-12-04/joint-rectangle/replay.py",
+        "math_tools/handoffs/2026-12-04/joint-rectangle/extract.py",
+        "math_tools/handoffs/2026-12-04/joint-rectangle/holdout.py",
+        "math_tools/handoffs/2026-12-04/joint-rectangle/pilot.py",
+        "math_tools/handoffs/2026-12-04/joint-rectangle/pilot33.json",
+        "math_tools/handoffs/2026-12-04/joint-rectangle/chains.json",
+        "math_tools/handoffs/2026-12-04/joint-rectangle/hold224.json",
+        "math_tools/handoffs/2026-12-04/joint-rectangle/analysis.py",
+        "math_tools/handoffs/2026-12-04/joint-rectangle/results.json",
+        "math_tools/handoffs/2026-12-04/joint-rectangle/hold-result.json",
+        "math_tools/handoffs/2026-12-04/joint-rectangle/kernel.py",
+        "math_tools/handoffs/2026-12-04/joint-rectangle/control.py",
+        "math_tools/handoffs/2026-12-04/joint-rectangle/control-models.json",
+        "math_tools/handoffs/2026-12-04/joint-rectangle/control-result.json",
+        "math_tools/handoffs/2026-12-04/joint-rectangle/JointRow.lean",
+        "math_tools/handoffs/2026-12-04/joint-rectangle/check.py",
+        "math_tools/handoffs/2026-12-04/joint-rectangle/inputs.sha256",
+        "math_tools/handoffs/2026-12-04/joint-rectangle/feeds.json"
+      ]
+    },
+    "wilson-shifted-coverage": {
+      "title": "双传播源的纯空间覆盖与有限周期块修正",
+      "kind": "同源回溯工作下端、有限群投影及周期反例",
+      "assumes": "P 是同盒真空转移，旧损失投影为 DM，两源为 PM 和 P²M。块推广另用空间平移、原归一热迹和相同耦合。",
+      "gives": "18 个冻结行得原波平方上的全系数下端 3.3505e-5/7.1786e-6，224 层另 1.38686e-4。对正时距旧空间和，块 B 将局域周期费用 V 改为 V/|B| 并允许投掉子群非平凡分量。",
+      "next_step": "相同物理时距上测块的异点交叉、同一盒真空归一以及指定源的损失比。",
+      "skeptic": [
+        "保留 DM 的两词见证与扣旧后的两词秩分别验收。",
+        "须先在每个固定物理盒取细化，联动扩盒要控制带 V/|B| 的乘积。",
+        "旧前缀投影与完整时间损失有不同的原分母。"
+      ],
+      "falsifiers": [
+        "共享慢色变量给 β²δ_w=Θ_d(a²)，局部固定格步极限相同，β²aW 仍趋 exp(−τ)。",
+        "独立二点读者上，同臂配对零、异臂配对 3/8。"
+      ],
+      "open": "原 Wilson 的带内分臂响应和随体积、格距的工作余量未定。",
+      "refs": [
+        "wilson"
+      ],
+      "reproduce": [
+        "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-04/joint-rectangle/check.py --full --lean",
+        "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-04/joint-rectangle/check.py --full --lean --raw --jobs 8"
+      ],
+      "notes": [
+        "math_tools/handoffs/2026-12-04/joint-rectangle/README.md",
+        "math_tools/handoffs/2026-12-04/joint-rectangle/GRAM.md",
+        "math_tools/handoffs/2026-12-04/joint-rectangle/PERIODIC.md",
+        "math_tools/handoffs/2026-12-04/joint-rectangle/AUDIT.md"
+      ],
+      "code": [
+        "math_tools/handoffs/2026-12-04/joint-rectangle/analysis.py",
+        "math_tools/handoffs/2026-12-04/joint-rectangle/results.json",
+        "math_tools/handoffs/2026-12-04/joint-rectangle/hold-result.json",
+        "math_tools/handoffs/2026-12-04/joint-rectangle/periodic.py",
+        "math_tools/handoffs/2026-12-04/joint-rectangle/check.py",
+        "math_tools/handoffs/2026-12-04/joint-rectangle/JointRow.lean"
+      ]
     }
   },
   "routes": {

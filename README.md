@@ -518,3 +518,5 @@ The research host checks for changes every minute while its monitor is running. 
 [扣净全部单面的两步响应与短带质量平方](research/two-faces-2026-12-03/README.md)
 
 [四臂原场、全部基本面与两个传播时距](research/trace-star-2026-12-03/README.md)
+
+[六边 Wilson 条件积分、双传播剪切与有限周期块修正](research/joint-rectangle-2026-12-04/README.md)
