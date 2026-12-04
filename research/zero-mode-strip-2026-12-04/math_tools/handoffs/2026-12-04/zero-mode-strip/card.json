@@ -1,0 +1,44 @@
+{
+  "title": "给两张真端片后同一剪切两时间表的零动量误差",
+  "kind": "确定性条件投影、真 Wilson 有限盒工作事件、有隙盲向对照",
+  "assumes": "普通 SU(2)，β=2.299188，周期 4³/6³ 各先取本盒时间真空。中央给定旧有向面及两张完整 ℓ≥96 的时间端片，再读两层。原时间多项式与全源范数固定。",
+  "gives": "旧面两平移精确消去零模旧预测。六格两把可收缩面词对冻结 f⋆ 的 e/α<.9999999983601，原整布局实际新增份额>2.64e−144。PM 两盒分别 <.69343/.65662。固定双面词仍容许两个精确秩一响应。四格旧绕圈另有全表 <.999735。",
+  "next_step": "在新的独立样本上固定六格 f⋆+.000857712 PM，加具有不同时间响应比的可收缩空间词并读完整 3×2 符号响应、单切面 Gram 与旧层预测。物理带宽和时间滤子另行匹配。",
+  "skeptic": [
+    "所有平移同时作用于两张端片，固定端点值会破坏等距性。",
+    "零动量误差与单布局成本分别核准；分母保留相同裸源及所有时间交叉。",
+    "每盒 .035，两盒合计 .070。历史四格绕圈另有原事件。整链统计、旧纯度平衡、条件校正费用及体积量词均须保留。"
+  ],
+  "falsifiers": [
+    "同一正可逆 gapped 链的局域母源经 p⋆ 后只余完整层奇偶积，任意三层条件读取在远端极限完全失明。",
+    "相同四项响应椭球内的有理秩一表分别消去 f⋆−.000363809 PM、f⋆+.000857712 PM 附近的精确方向。"
+  ],
+  "open": "在跨物理尺度的支架和时间源上控制真实校正成本与最弱方向，扩盒并配到指定真空。",
+  "refs": [
+    "wilson"
+  ],
+  "reproduce": [
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-04/zero-mode-strip/check.py --full --lean",
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-04/zero-mode-strip/replay.py --jobs 12"
+  ],
+  "notes": [
+    "math_tools/handoffs/2026-12-04/zero-mode-strip/README.md",
+    "math_tools/handoffs/2026-12-04/zero-mode-strip/PROOF.md",
+    "math_tools/handoffs/2026-12-04/zero-mode-strip/MEASURE.md",
+    "math_tools/handoffs/2026-12-04/zero-mode-strip/SOURCES.md"
+  ],
+  "code": [
+    "math_tools/handoffs/2026-12-04/zero-mode-strip/design.json",
+    "math_tools/handoffs/2026-12-04/zero-mode-strip/observe.cpp",
+    "math_tools/handoffs/2026-12-04/zero-mode-strip/replay.py",
+    "math_tools/handoffs/2026-12-04/zero-mode-strip/analyze.py",
+    "math_tools/handoffs/2026-12-04/zero-mode-strip/exact.py",
+    "math_tools/handoffs/2026-12-04/zero-mode-strip/check.py",
+    "math_tools/handoffs/2026-12-04/zero-mode-strip/report.json",
+    "math_tools/handoffs/2026-12-04/zero-mode-strip/ZeroModeStrip.lean",
+    "math_tools/handoffs/2026-12-04/zero-mode-strip/samples4.npz",
+    "math_tools/handoffs/2026-12-04/zero-mode-strip/samples6.npz",
+    "math_tools/handoffs/2026-12-04/zero-mode-strip/inputs.sha256",
+    "math_tools/handoffs/2026-12-04/zero-mode-strip/source-scan.json"
+  ]
+}
