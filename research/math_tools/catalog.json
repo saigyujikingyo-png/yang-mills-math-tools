@@ -4470,6 +4470,40 @@
         "math_tools/handoffs/2026-12-04/odd-physical/OddPhysical.lean",
         "math_tools/handoffs/2026-12-04/odd-physical/inputs.sha256"
       ]
+    },
+    "wilson-trace-shift-cost": {
+      "title": "固定空间位移的三个纯时间配对与指定真迹短距检验",
+      "kind": "正标量壳的分部积分、同源有理行、无隙反例及有限盒复核",
+      "assumes": "四维真空中具有正质量壳表示的标量点源，以固定 h 做时间差，位移 R>0、正侧传播 r 固定。原格每个物理分离配对须按原限序匹配。",
+      "gives": "用 D(T−d)、D(T)、D(T+d) 的线性行下控 TL_T(r)/R²。一次时间差的四动量余项系数为 42/5；短距0.504的同一极限最弱值在 [.504620400548,.504620400549]。",
+      "next_step": "在同一指定真迹上估该原线性行减 γD 的真实晚时联合端点。覆盖全谱还要原相与稠密源的一致输入。",
+      "skeptic": [
+        "两侧传播插入的归一为同一完整母波平方；瞬时墙上的条件局部性另证。",
+        "标量壳的角均匀及能量权的非减条件不可搬给任意有符号组合。两时间全表保留交叉的两侧端点。",
+        "固定 d,h,R,r 后才放大 T；单次正号及近紫外的0.504都不能提供无界阶的正数。"
+      ],
+      "falsifiers": [
+        "同四维无隙核 (t²+x²)^−4 以一次真实时间差通过0.504，并有 T²L/(R²D)→110/9，而 TL/(R²D)→0。",
+        "纯零空间动量磁剪切的位移差为零；两盒原瞬时墙的数据无法给此行添加标量原配对。"
+      ],
+      "open": "同一原场固定物理源上的无界时距正余量、指定相和全谱覆盖。",
+      "reproduce": [
+        "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-04/trace-shift-cost/check.py --full --lean",
+        "python3 -B math_tools/handoffs/2026-12-04/trace-shift-cost/row.py --T 64 --step 1 --h 1 --R 1 --r 3 --target 1/100"
+      ],
+      "refs": [
+        "wilson"
+      ],
+      "notes": [
+        "math_tools/handoffs/2026-12-04/trace-shift-cost/README.md",
+        "math_tools/handoffs/2026-12-04/trace-shift-cost/CONTROL.md"
+      ],
+      "code": [
+        "math_tools/handoffs/2026-12-04/trace-shift-cost/check.py",
+        "math_tools/handoffs/2026-12-04/trace-shift-cost/row.py",
+        "math_tools/handoffs/2026-12-04/trace-shift-cost/TraceShift.lean",
+        "math_tools/handoffs/2026-12-04/trace-shift-cost/inputs.sha256"
+      ]
     }
   },
   "routes": {
