@@ -1,0 +1,20 @@
+# Ramanujan Monte Carlo × frontier model mathematical distillation — 02:14 round
+
+2026-12-04. User authorized creative parallel exploration. Frozen progress: weak-plane 9a4559e45a0be42b790200b460fa71a29abdee44 (02:07:32 UTC), translated-predictor 9adbb734371a7a39d72da8b2c978c047688e73b3 (02:06:20 UTC), PR #1 updated 02:10:02 UTC. Previous [bundle](../ramanujan-bundle-1204/README.md) posted at 02:10:02, comment 7398649595. No public independent audit of that package observed at start. Public OpenAI/math and anthropics/formal-math remained at pinned heads at start. No main-branch changes.
+
+The latest real Ward data show first-time-direction connected physical-width ring innovation (3.733%, 3.197% work lower bounds), but frozen two-time cancellation still undecided. Translated-predictor has a genuine finite-layer area bound with tiny coefficients decaying under enlargement. We focus on four independent interfaces:
+
+- [RMC-01 Reference-box defect transport](REFERENCE-DEFECT.md). Full technical O(3) comparison/trace and Laughlin relative transfer section reading. Use signed trace's uniformly bounded average phase (prior bundle, pending independent audit) to pay twist-weighted *integrated* RG error with bulk cancellation. Finite physical reference seed plus summable tail budget suffices. The genuine 4D twist-aware δ_k remains open.
+- [RMC-02 Positive polynomial tensor certificate](POSITIVE-TENSOR.md). Positive-type finite-rank exponential polynomial and explicit rational cutoff tail; Haar monomial tensors, six-bit cycle parity, Pfaffian self-dual Fourier selector. Can compute all twist sums in one parity-tracking tensor network. No actual 4D contraction or measured seed; computational scaling unresolved. 
+- [RMC-03 Layer resolvent](LAYER-RESOLVENT.md). For same stationary target in same three-layer J, move old layer to middle (equal old prediction Gram), symmetric lazy translation T and R*R≤T(I−T). Source-adaptive correction exactly retains numerator. Restricted near-one spectrum governs old cost, not worst-case global area. Actual conditional T/response and relative cost still open.
+- [RMC-04 Block-degree aggregation](BLOCK-DEGREE.md). Genuine product conditional law inside separated Wilson blocks; commuting conditional projections, degree moments, matrix Schur, color averaging, and Bernoulli thinning. Conditional mass criterion if first moment and relative second moment budgets uniform on actual physical target. Not shown for true late states.
+
+Distillation: new method capsules M18–M22 appended in these files, based on pinned public technical proof artifacts, standard mathematics and project tools. The actual new derived combinations are conditional statements/finite algebra, not a proof of physical seed or full mass gap.
+
+[UPSTREAM-RG-NAVIGATION.md](UPSTREAM-RG-NAVIGATION.md) records what was read in October OpenAI YM source and what still needs proof. [INDEPENDENT-TICKETS.md](INDEPENDENT-TICKETS.md) gives eight concrete independent research/validation contracts for Codex. No subagents were spawned in this chat; no model/reasoning setting for other workers was changed.
+
+## Verification
+
+Run node check.mjs (Node >=18). The same JS function was executed in the current turn: 6,946 exact rational/finite checks, zero failures (390 reference, 549 polynomial, 433 Haar, 64 Pfaffian, 3,220 layer, 2,270 block-degree, 20 double-difference); stored source is actual function toString. This is finite algebra/model verification only; no separate Node invocation, Lean run, Wilson production chains, 4D tensor contraction, proof of a uniform physical seed or world-first novelty assessment. Use independent replay and cold review.
+
+Priority P0: a genuine finite physical seed plus unnormalized RG transport; independently audit prior paired flux and matching. Parallel local dynamics: use RMC-03 to attack the current weak target, and RMC-04 to determine whether physically coarse block interaction order is bounded. Do not declare the whole proof nearly finished on the basis of these conditional reductions.
