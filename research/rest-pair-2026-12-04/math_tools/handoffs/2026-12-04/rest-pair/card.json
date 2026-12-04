@@ -1,0 +1,65 @@
+{
+  "title": "静止磁剪切的三步减五步、两时间成本和旧半侧",
+  "kind": "普通有限 Wilson 原场同源验收、精确时间圆恒等式与周期盒上界",
+  "assumes": "每盒 β=2.299188，普通 4³/6³×288，原归一 M、R−U、条件平衡与原短圆纯度；周期投影按同一真空和裸参数。",
+  "gives": "新 48×48 链双盒确认三步减五步为正。对 PM、P²M 的完整投影工作份额分别大于 .0012847/.0019372。另返回扣掉磁面的二阶行列式、旧半侧门槛及块平均体积因子。",
+  "interface": "带完整同帧成本的 0 至 6 步 MM、MR′、R′R′ 矩；另有同一两截面的响应、全源 Gram 和镜像成本。",
+  "skeptic": [
+    "主差正仍可在 h₃=h₃* 处退秩。",
+    "首批、复验、事后标量和空间半侧分计事件。",
+    "周期点误差与扩盒体积因子需原 Wilson 上端。"
+  ],
+  "falsifiers": [
+    "同全部自矩及六个交叉矩的七节点可逆对照使扣旧行列式变号。",
+    "冻结净秩区间与同源半侧首关两盒均可为零。",
+    "一点 O(a²) 的周期改正可保留有限的零动量慢波。"
+  ],
+  "open": "6³ 净秩的独立确认、旧半侧原范数上端、指定相和全源的物理一致估计。",
+  "refs": [
+    "wilson",
+    "multilevel"
+  ],
+  "notes": [
+    "math_tools/handoffs/2026-12-04/rest-pair/DATA.md",
+    "math_tools/handoffs/2026-12-04/rest-pair/DESIGN.md",
+    "math_tools/handoffs/2026-12-04/rest-pair/FINAL_DESIGN.md",
+    "math_tools/handoffs/2026-12-04/rest-pair/JOINT_DESIGN.md",
+    "math_tools/handoffs/2026-12-04/rest-pair/MATH.md",
+    "math_tools/handoffs/2026-12-04/rest-pair/PERIOD.md",
+    "math_tools/handoffs/2026-12-04/rest-pair/PREFIX.md",
+    "math_tools/handoffs/2026-12-04/rest-pair/PREFIX_DESIGN.md",
+    "math_tools/handoffs/2026-12-04/rest-pair/README.md",
+    "math_tools/handoffs/2026-12-04/rest-pair/SOURCES.md"
+  ],
+  "code": [
+    "math_tools/handoffs/2026-12-04/rest-pair/RestPair.lean",
+    "math_tools/handoffs/2026-12-04/rest-pair/analysis.py",
+    "math_tools/handoffs/2026-12-04/rest-pair/check.py",
+    "math_tools/handoffs/2026-12-04/rest-pair/exact.py",
+    "math_tools/handoffs/2026-12-04/rest-pair/final.npz",
+    "math_tools/handoffs/2026-12-04/rest-pair/fit.py",
+    "math_tools/handoffs/2026-12-04/rest-pair/fitted.json",
+    "math_tools/handoffs/2026-12-04/rest-pair/frames.npz",
+    "math_tools/handoffs/2026-12-04/rest-pair/hybrid.cpp",
+    "math_tools/handoffs/2026-12-04/rest-pair/inputs.json",
+    "math_tools/handoffs/2026-12-04/rest-pair/joint.npz",
+    "math_tools/handoffs/2026-12-04/rest-pair/layout.py",
+    "math_tools/handoffs/2026-12-04/rest-pair/lean-toolchain",
+    "math_tools/handoffs/2026-12-04/rest-pair/mirror.cpp",
+    "math_tools/handoffs/2026-12-04/rest-pair/pivot.py",
+    "math_tools/handoffs/2026-12-04/rest-pair/prefix.cpp",
+    "math_tools/handoffs/2026-12-04/rest-pair/prefix.npz",
+    "math_tools/handoffs/2026-12-04/rest-pair/prefix.py",
+    "math_tools/handoffs/2026-12-04/rest-pair/refitted.json",
+    "math_tools/handoffs/2026-12-04/rest-pair/replay.py",
+    "math_tools/handoffs/2026-12-04/rest-pair/report.json",
+    "math_tools/handoffs/2026-12-04/rest-pair/spectra.py",
+    "math_tools/handoffs/2026-12-04/rest-pair/verify.py",
+    "math_tools/handoffs/2026-12-04/rest-pair/witness-freeze.json",
+    "math_tools/handoffs/2026-12-04/rest-pair/witness.py"
+  ],
+  "reproduce": [
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-04/rest-pair/check.py --lean",
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-04/rest-pair/check.py --replay --jobs 8"
+  ]
+}
