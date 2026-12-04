@@ -1,0 +1,41 @@
+{
+  "title": "同一两时间剪切的真实新带、旧预测成本与固定物理端片",
+  "kind": "原作用有限条件下界、两盒工作事件、分离源的条件投影纸面估计",
+  "assumes": "普通各向同性 SU(2)。有限盒为 4³、6³×288，β=2.299188；物理推论沿十月原格族，插入和端片有固定物理间隔。",
+  "gives": "两盒整张两时间源表的新带条件份额工作下端，显式整层面积费用；四格的冻结镜像失败。固定模板词全部平移和分离切片的全部张量组合有物理投影上端。",
+  "next_step": "在同一源上以真实旧域预测校正有物理厚度的新词，联合验收最弱时间方向，寻找能替代整层面积费用的同源估计。",
+  "skeptic": [
+    "原外链工作模型未处理任意非平衡偏差。面积指数在细化、扩盒时不能给质量下界。",
+    "多个固定微观模板乘积须分居彼此分离的切片，物理波还须和指定真空匹配。"
+  ],
+  "falsifiers": [
+    "四格两个冻结弱方向排除旧镜像证书；两态不可约模型的热带重合趋零而指定真空为 8/11。"
+  ],
+  "reproduce": [
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-04/local-word-angle/check.py"
+  ],
+  "open": "同一物理源表、稠密局部词、无界体积、格距与指定真空上的共同正余量。",
+  "refs": [
+    "wilson",
+    "multilevel"
+  ],
+  "notes": [
+    "math_tools/handoffs/2026-12-04/local-word-angle/CORRECTOR.md",
+    "math_tools/handoffs/2026-12-04/local-word-angle/CUTS.md",
+    "math_tools/handoffs/2026-12-04/local-word-angle/README.md",
+    "math_tools/handoffs/2026-12-04/local-word-angle/SPATIAL.md",
+    "math_tools/handoffs/2026-12-04/filter35-measure/PROOF.md",
+    "math_tools/handoffs/2026-12-04/filter35-measure/README.md",
+    "math_tools/handoffs/2026-12-04/filter35-proof/README.md",
+    "math_tools/handoffs/2026-12-04/filter35-sources/README.md"
+  ],
+  "code": [
+    "math_tools/handoffs/2026-12-04/local-word-angle/check.py",
+    "math_tools/handoffs/2026-12-04/filter35-measure/archive.py",
+    "math_tools/handoffs/2026-12-04/filter35-measure/check.py",
+    "math_tools/handoffs/2026-12-04/filter35-measure/observations.npz",
+    "math_tools/handoffs/2026-12-04/filter35-measure/report.json",
+    "math_tools/handoffs/2026-12-04/filter35-proof/check.py",
+    "math_tools/handoffs/2026-12-04/filter35-sources/check.py"
+  ]
+}

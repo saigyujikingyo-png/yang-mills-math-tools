@@ -1,0 +1,14 @@
+{
+  "title": "同一两时间剪切的镜像费用和真实两层新带",
+  "date": "2026-12-04",
+  "parent_round": 35,
+  "scope": "普通 SU(2) Wilson β=2.299188，L=4、6，N=288，两对径切片的条件波。",
+  "positive_transfer": "有限 Wilson 边际的公共密度和可揭示的一格平移给 V≥exp(−40βL²)||P_Jm||²/4；两把真实 J 内的试词对全部两时间系数同时给正的工作下端。相同弱波在四格盒的原镜像费用 C²−DH 严格为负。",
+  "checks": "两种训练方向各自保留，对应48链的完整时间和空间交叉；单步反射见证只定完整源范数。小域同时含整平面及局部矩形，六格不含原整条带。四标准误固定源事件、六标准误整表事件及小域混合事件分列。",
+  "counterexample": "两自旋严格正联合律下，不动源 X+Y 有真实 V/D=(1−r)/2；r→1 可使此份额任意小；源 X 已在旧域内时增量为零。",
+  "limits": "有限盒面积因子、外链平衡、Student/Hotelling 条件模型、格步缓冲、指定真空与连续极限。三片厚管的原统计筛选对四个固定源均跨零。",
+  "recompute": "python3 -B check.py",
+  "original_comparison": "python3 -B archive.py",
+  "inputs": "observations.npz",
+  "outputs": "report.json"
+}
