@@ -47,3 +47,7 @@ Anthropic public process sources:
 ## Ramanujan-style bundle 2026-12-04
 
 [四项新工具及交接](ramanujan-bundle-1204/README.md)：扭曲迹真空支配与有界符号、正缝合单种子协议、同源 pinned Krylov 分母上界、物理管条件创新与热圆根范数传递。69,654 项精确有限检查；真实物理种子与统一晚态界仍开放。
+
+## 02:14 Ramanujan Monte Carlo × 数学能力蒸馏
+
+[研究总入口](ramanujan-mc-0214/README.md)：参考盒缺损 RG 传递、正多项式 Pfaffian 张量、受限谱层校正、条件分块交互阶数；新增 M18–M22 方法胶囊、八个独立任务合同、6,946 个精确有限检查。无实际子智能体启动、Wilson 生产链或 Lean 重放；统一物理种子与晚态界仍未证明。
