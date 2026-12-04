@@ -1,0 +1,49 @@
+{
+  "title": "六格剪切分母、两层绕圈与有符号旧面成本",
+  "kind": "普通 Wilson 时间真空、多层条件积分、空间反射与共同方向正交化",
+  "assumes": "周期 6³×288，β=2.299188，f⋆=(P−44P²+256P³)M/256。先取同盒时间真空，端片半宽至少96格。统计工作端点依赖整链和本盒短梯平衡。",
+  "gives": "六格32条新时间链给 A<4.050350e−7。24条独立空间链给 Q(1,2)−h₀/16 的旧预测平方上端 .005055571，原接触区间 [−.72902,3.86450]e−6，新增份额下端0。扣去共同旧向使该布局误差半径从45.2514降至30.7815个1e−6。",
+  "interface": "analysis.study() 读取全部时间因子和全交叉空间矩阵。orthogonal.enclosed() 输入同一事件中的 H、K、G、接触、母波平方及反射成本，返回真实旧预测与新层配对区间。",
+  "skeptic": [
+    "六格对径空间墙在3，Q(1,2)的镜像是Q(−2,−1)。公共墙、分母及各布局成本要保持同盒。",
+    "同一有符号接触的绝对值六格至多为四格的约5%，其对应的绕圈长度亦随盒长增长。该比较另计 .0455 风险。",
+    "六格远布局反射成本的冷热组差为2.59个组间标准误。所有切口和三偏振均在外链内先平均。"
+  ],
+  "falsifiers": [
+    "六点二态圆中平移读者的全波接触相同，给旧面后一个新增配对为零，另一个为正。",
+    "对本轮六格冻结区间，单独缩紧分母仍容许接触为零。固定现有分母与反射上端时，旧面误差超过能容许的最大原接触11.70倍。"
+  ],
+  "open": "还缺六格同一旧面上 f⋆ 与 Q₁−h₀/16 的直接有符号共同预测，以及无界物理时距、去格距、扩盒和指定真空下的统一动力学余量。",
+  "refs": [
+    "wilson",
+    "multilevel"
+  ],
+  "notes": [
+    "math_tools/handoffs/2026-12-04/six-strip-response/README.md",
+    "math_tools/handoffs/2026-12-04/six-strip-response/MATH.md"
+  ],
+  "code": [
+    "math_tools/handoffs/2026-12-04/six-strip-response/SixStrip.lean",
+    "math_tools/handoffs/2026-12-04/six-strip-response/analysis.py",
+    "math_tools/handoffs/2026-12-04/six-strip-response/comparison.json",
+    "math_tools/handoffs/2026-12-04/six-strip-response/comparison.py",
+    "math_tools/handoffs/2026-12-04/six-strip-response/controls.py",
+    "math_tools/handoffs/2026-12-04/six-strip-response/design.json",
+    "math_tools/handoffs/2026-12-04/six-strip-response/lean-toolchain",
+    "math_tools/handoffs/2026-12-04/six-strip-response/orthogonal-report.json",
+    "math_tools/handoffs/2026-12-04/six-strip-response/orthogonal.py",
+    "math_tools/handoffs/2026-12-04/six-strip-response/pins.json",
+    "math_tools/handoffs/2026-12-04/six-strip-response/report.json",
+    "math_tools/handoffs/2026-12-04/six-strip-response/sample.py",
+    "math_tools/handoffs/2026-12-04/six-strip-response/six.cpp",
+    "math_tools/handoffs/2026-12-04/six-strip-response/space.npz",
+    "math_tools/handoffs/2026-12-04/six-strip-response/time.npz",
+    "math_tools/handoffs/2026-12-04/six-strip-response/upstream-report.json",
+    "math_tools/handoffs/2026-12-04/six-strip-response/upstream.py",
+    "math_tools/handoffs/2026-12-04/six-strip-response/verify.py"
+  ],
+  "reproduce": [
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-04/six-strip-response/verify.py --upstream --lean --fixture",
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-04/six-strip-response/verify.py --seeds --jobs 12"
+  ]
+}

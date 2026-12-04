@@ -1,0 +1,64 @@
+{
+  "G": [
+    0.7707698559351012,
+    0.7744930501410496
+  ],
+  "added_lower_tail": 0.005,
+  "status": "supplementary, not a fresh confirmation",
+  "far": {
+    "valid": true,
+    "old_residual_product_interval": [
+      -3.1070290364248764e-05,
+      3.079722544632666e-05
+    ],
+    "orthogonal_cost_radius": 3.07814805891362e-05,
+    "source_orthogonal_upper": 4.0503496702140186e-07,
+    "reader_orthogonal_upper": 0.0023393030834528,
+    "net_interval": [
+      -3.1526239275564785e-05,
+      3.4934788403091464e-05
+    ],
+    "K": {
+      "mean": -0.047046002641733524,
+      "se": 0.00038001261848884363,
+      "high": -0.04586644250299513,
+      "risk": 0.005,
+      "pad": 2.125e-09,
+      "cold": -0.04680522695423689,
+      "hot": -0.047286778329230165,
+      "hot_minus_cold_se": 0.0007702948246858248,
+      "hot_minus_cold_t": -0.6251520321322209,
+      "low": -0.048225562780471916
+    },
+    "risk_with_primary_layout": 0.0565,
+    "net_share_lower": 0.0
+  },
+  "near": {
+    "valid": true,
+    "old_residual_product_interval": [
+      -7.6901826457595e-05,
+      7.607169270135492e-05
+    ],
+    "orthogonal_cost_radius": 7.602382738954392e-05,
+    "source_orthogonal_upper": 4.0503496702140186e-07,
+    "reader_orthogonal_upper": 0.014269440422534623,
+    "net_interval": [
+      -7.691605793488426e-05,
+      8.00633720464827e-05
+    ],
+    "K": {
+      "mean": -0.14506189571157868,
+      "se": 0.000498296246478136,
+      "high": -0.14351518317577416,
+      "risk": 0.005,
+      "pad": 2.5e-09,
+      "cold": -0.14438386284780133,
+      "hot": -0.14573992857535603,
+      "hot_minus_cold_se": 0.000977115594583871,
+      "hot_minus_cold_t": -1.3878252840005227,
+      "low": -0.1466086082473832
+    },
+    "risk_with_primary_layout": 0.0535,
+    "net_share_lower": 0.0
+  }
+}
