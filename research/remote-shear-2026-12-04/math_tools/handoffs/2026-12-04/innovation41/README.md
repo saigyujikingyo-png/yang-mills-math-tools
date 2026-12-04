@@ -33,3 +33,5 @@ python3 -B math_tools/handoffs/2026-12-04/innovation41/rank.py
 python3 -B math_tools/handoffs/2026-12-04/innovation41/geometry.py
 python3 -B math_tools/handoffs/2026-12-04/innovation41/replay.py /tmp/ym41-winding-clean --jobs 8
 ~~~
+
+第二个空目录已从相同种子重新预热并复演全部 2048 帧，两个盒的全部 110592 个 binary64 数逐位相同。四格裸数组 SHA-256 为 `136edd0d18803ebf27ee8a68ee9e620dd7f1a3a5c7babb6ebd64edf12900ce96`，六格为 `b494e77ef16e9081b9404fd33d00cb4edef64e546993a4577c90de67d6165b1f`。另设两层平坦 holonomy，使局部 \(M,B\) 及旧 \(h\) 同时为零、\(Q=-L\)。实际观测器在两盒都复现此值，并检验切口外替换和顶点规范变换。[实际场几何测试](field_check.cpp)

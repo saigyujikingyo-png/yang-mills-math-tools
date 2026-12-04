@@ -216,6 +216,7 @@ Row frame(const Geometry& g,const Lattice& box,const Field& parent,int chain,int
 }
 }
 
+#ifndef WINDING_READER_LIBRARY
 int main(int argc,char** argv){
     if(argc!=5)return 2;
     const int side=std::stoi(argv[1]),chain=std::stoi(argv[2]),frames=std::stoi(argv[3]);
@@ -234,3 +235,4 @@ int main(int argc,char** argv){
     }
     return std::cout.good()?0:3;
 }
+#endif

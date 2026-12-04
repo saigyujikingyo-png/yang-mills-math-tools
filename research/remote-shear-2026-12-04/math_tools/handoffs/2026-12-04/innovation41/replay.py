@@ -34,8 +34,11 @@ def build(work):
                 out.parent.mkdir(exist_ok=True, parents=True)
                 out.write_bytes(data)
     exe = work / "wind"
-    subprocess.run(["g++", "-std=c++17", "-O3", "-ffp-contract=off", "-fno-tree-vectorize",
-                    "-I", str(work), str(HERE / "observe.cpp"), "-o", str(exe)], check=True)
+    options = ["g++", "-std=c++17", "-O3", "-ffp-contract=off", "-fno-tree-vectorize", "-I", str(work)]
+    subprocess.run([*options, str(HERE / "observe.cpp"), "-o", str(exe)], check=True)
+    proof = work / "holonomy"
+    subprocess.run([*options, str(HERE / "field_check.cpp"), "-o", str(proof)], check=True)
+    subprocess.run([str(proof)], check=True)
     return exe
 
 
