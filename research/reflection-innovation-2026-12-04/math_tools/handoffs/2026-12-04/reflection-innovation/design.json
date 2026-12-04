@@ -1,0 +1,16 @@
+{
+  "beta": 2.299188,
+  "L": [
+    4,
+    6
+  ],
+  "Nt": 288,
+  "seed": 593620411938127,
+  "warmup": 320,
+  "stride": 5,
+  "chains": 12,
+  "frames": 12,
+  "primary": "One-sided new plane J, old layer by origins z=0. Source is the propagated local z-odd shear u=g(0)-g(-1). Measure C=<g(0),u at time 1>, D=<u(-1),u(1)>, W=E[g(0)^2]; report C^2/(W D), same wave and raw period. Cost of old projection is zero by gauge symmetry and reflection.",
+  "secondary": "Two-time m1,m2; costs from the original signed rows g(0) and mean transverse +x,-x,+y,-y neighbours, all at z=0. No fitting. Include G and all time cross terms. All independent chains retained; four entries of response matrix, G11 G22 G12, D11 D12 D22 give 10 two-sided endpoints per box, Student Bonferroni total .05 across both boxes conditional on chain model. Other moments and raw anchors descriptive.",
+  "checks": "One archived frame per box on the previous seed, same old W,C,D shadow; duplicate C1,D11 and C2,D11 via distinct Rao-Blackwell readings reported. New seed and all parameters set before data extraction."
+}

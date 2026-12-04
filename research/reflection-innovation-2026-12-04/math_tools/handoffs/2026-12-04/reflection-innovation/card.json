@@ -1,0 +1,62 @@
+{
+  "title": "用空间反射分开局部 Wilson 磁剪切的两个时间方向",
+  "kind": "原格证明、两盒独立整链验收、物理时间双源对照",
+  "assumes": "普通周期各向同性 SU(2) Wilson；短距解析输入为项目内充分大 β 的有限裸面二矩比较。",
+  "gives": "反射奇源的非线性旧预测为零；固定一、两格传播的整张时间表具备体积一致的严格下界 .0015。两盒生产耦合分别给工作下端。物理双时间自由对照及同母波空间位移平方为比较目标。",
+  "next_step": "保留固定物理时距，使用同一原母波，扩大有物理支架的试词并支付最弱有符号时间方向。",
+  "skeptic": [
+    "格步时间随细化趋零，尚未给出实际物理质量。",
+    "局部空间差的零动量分量精确为零。两盒统计依赖整链平衡，独立批次各自计费。"
+  ],
+  "falsifiers": [
+    "纯电 Wilson 的奇源自身归一份额为一半而物理能量可趋零。",
+    "固定微观有限次数模板即使平移覆盖整个有界四维物理块，其分离源投影在原律下仍可一致趋零。"
+  ],
+  "reproduce": [
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-04/reflection-innovation/check.py"
+  ],
+  "open": "固定物理时距、稠密时间和局部词、细化扩盒及指定真空上的同源正余量。",
+  "refs": [
+    "wilson",
+    "multilevel"
+  ],
+  "notes": [
+    "math_tools/handoffs/2026-12-04/innovation36-audit/BRIDGE.md",
+    "math_tools/handoffs/2026-12-04/innovation36-audit/PHASE.md",
+    "math_tools/handoffs/2026-12-04/innovation36-audit/README.md",
+    "math_tools/handoffs/2026-12-04/innovation36-audit/THICK.md",
+    "math_tools/handoffs/2026-12-04/innovation36-audit/WILSON.md",
+    "math_tools/handoffs/2026-12-04/innovation36-measure/README.md",
+    "math_tools/handoffs/2026-12-04/innovation36-proof/ODD.md",
+    "math_tools/handoffs/2026-12-04/innovation36-proof/README.md",
+    "math_tools/handoffs/2026-12-04/innovation36-proof/TRANSLATION.md",
+    "math_tools/handoffs/2026-12-04/reflection-innovation/CONTROLS.md",
+    "math_tools/handoffs/2026-12-04/reflection-innovation/MEASURE.md",
+    "math_tools/handoffs/2026-12-04/reflection-innovation/ODD.md",
+    "math_tools/handoffs/2026-12-04/reflection-innovation/README.md"
+  ],
+  "code": [
+    "math_tools/handoffs/2026-12-04/innovation36-audit/check.py",
+    "math_tools/handoffs/2026-12-04/innovation36-measure/check.py",
+    "math_tools/handoffs/2026-12-04/innovation36-measure/frames.npz",
+    "math_tools/handoffs/2026-12-04/innovation36-measure/integrate.cpp",
+    "math_tools/handoffs/2026-12-04/innovation36-measure/integrated.npz",
+    "math_tools/handoffs/2026-12-04/innovation36-measure/observe.cpp",
+    "math_tools/handoffs/2026-12-04/innovation36-measure/replay.py",
+    "math_tools/handoffs/2026-12-04/innovation36-measure/report.json",
+    "math_tools/handoffs/2026-12-04/innovation36-proof/check.py",
+    "math_tools/handoffs/2026-12-04/innovation36-proof/maxwell.py",
+    "math_tools/handoffs/2026-12-04/reflection-innovation/analyze.py",
+    "math_tools/handoffs/2026-12-04/reflection-innovation/check.py",
+    "math_tools/handoffs/2026-12-04/reflection-innovation/design.json",
+    "math_tools/handoffs/2026-12-04/reflection-innovation/direct-design.json",
+    "math_tools/handoffs/2026-12-04/reflection-innovation/direct-frames.npz",
+    "math_tools/handoffs/2026-12-04/reflection-innovation/direct-report.json",
+    "math_tools/handoffs/2026-12-04/reflection-innovation/direct.cpp",
+    "math_tools/handoffs/2026-12-04/reflection-innovation/direct.py",
+    "math_tools/handoffs/2026-12-04/reflection-innovation/odd-frames.npz",
+    "math_tools/handoffs/2026-12-04/reflection-innovation/odd.cpp",
+    "math_tools/handoffs/2026-12-04/reflection-innovation/produce.py",
+    "math_tools/handoffs/2026-12-04/reflection-innovation/report.json"
+  ]
+}

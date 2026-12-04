@@ -1,0 +1,21 @@
+{
+  "title": "原两层新带上复两时间剪切的非面积份额与横向矩形",
+  "kind": "有限 Wilson 普通热圆、回溯同帧试验和条件投影",
+  "assumes": "β=2.299188、4³/6³×288、两完整时间墙、旧层0和新增层1,2。误差端点依赖平衡和整链 Student 模型。",
+  "gives": "Re(conj(c1)c2)≥0 时两盒 V/D 同时不低于 .0007860、.0003765；一般复系数在相消圆盘外也获显式下端。横向单片矩形在四格两个冻结相消方向上具正响应。",
+  "interface": "响应、同热圆分母、两深度保旧成本，单片与单厚层矩形完整空间镜像。四格单片的保旧成本上端门槛为 8.8717e-6、5.7183e-6。",
+  "skeptic": [
+    "两个冻结相消源落在未由本轮非面积下端覆盖的区域。",
+    "跨单时间步只积矩形一端；双积分的两端相隔至少两格且无共作用面。",
+    "每盒原32链的新读者与独立48链读取同一有限热圆；场指纹不增加独立样本量。"
+  ],
+  "falsifiers": [
+    "相同 J 的原链接可配上旁路和 6I 或 4I；全场单边热浴余项一般不是 J 内试词。",
+    "把外边六边积分的裸平方当作空间对径真镜像会将六格单片成本从约 2.9e-6 提到约 .00509。"
+  ],
+  "open": "冻结相消方向的非面积保旧价格，整张两时间表、物理时间及细化扩盒的一致比较。",
+  "refs": ["wilson", "multilevel"],
+  "notes": ["math_tools/handoffs/2026-12-04/innovation36-measure/README.md"],
+  "code": ["math_tools/handoffs/2026-12-04/innovation36-measure/check.py", "math_tools/handoffs/2026-12-04/innovation36-measure/replay.py", "math_tools/handoffs/2026-12-04/innovation36-measure/observe.cpp", "math_tools/handoffs/2026-12-04/innovation36-measure/integrate.cpp"],
+  "data": ["math_tools/handoffs/2026-12-04/innovation36-measure/frames.npz", "math_tools/handoffs/2026-12-04/innovation36-measure/integrated.npz", "math_tools/handoffs/2026-12-04/innovation36-measure/report.json"]
+}
