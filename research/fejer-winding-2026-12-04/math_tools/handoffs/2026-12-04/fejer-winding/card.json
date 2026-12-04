@@ -1,0 +1,44 @@
+{
+  "title": "正缓冲立方体的微步逆谱费用与真实两端绕圈预测",
+  "kind": "Wilson 原条件方差、时间滤子、双端后验配对及分盒回溯",
+  "assumes": "普通各向同性 SU(2)、β≥2，原立方体能由新旧信息之并读取，旧层避开私有边。两端统计使用相同时间真空的零动量弱向、同盒短圆及原外场平衡模型。",
+  "gives": "逆一步费用15040，Fejér 支撑不超过10749k、份额41/(11010816r)。原四格 .017 事件上两端和旧层后的份额从半步52起大于8.19e−70。一格真实端点交叉有两个分盒包围。",
+  "interface": "algebra.additive_coeffs(n) 输出任意阶带符号双端读数；rows.analyze 在同一帧先差分，分盒返回加性、互作、完整双端与扣后配对。",
+  "skeptic": [
+    "两张真实端片的互作协方差可取正负。一次条件平稳短扫留有误差，以分支交乘作上端。",
+    "有限格的有符号 Fejér 组合有指数系数费用。涂抹 Ward 源和无界物理时距的匹配仍开放。"
+  ],
+  "falsifiers": [
+    "三态可逆模型在相同真两端有非零带符号互作。",
+    "4³ 与 6³ 各自一格半步的扣后配对回溯均含零。"
+  ],
+  "open": "同一缓冲弱源与单切面绕圈的双端互作有符号交乘，独立验收，再控制扩盒和细化。",
+  "refs": [
+    "wilson",
+    "multilevel"
+  ],
+  "notes": [
+    "math_tools/handoffs/2026-12-04/fejer-winding/README.md",
+    "math_tools/handoffs/2026-12-04/fejer-winding/FILTER.md",
+    "math_tools/handoffs/2026-12-04/fejer-winding/ENDPOINTS.md",
+    "math_tools/handoffs/2026-12-04/fejer-winding/DATA.md"
+  ],
+  "code": [
+    "math_tools/handoffs/2026-12-04/fejer-winding/measure.py",
+    "math_tools/handoffs/2026-12-04/fejer-winding/bridge.inc",
+    "math_tools/handoffs/2026-12-04/fejer-winding/algebra.py",
+    "math_tools/handoffs/2026-12-04/fejer-winding/derivatives.py",
+    "math_tools/handoffs/2026-12-04/fejer-winding/rows.py",
+    "math_tools/handoffs/2026-12-04/fejer-winding/verify.py",
+    "math_tools/handoffs/2026-12-04/fejer-winding/FejerWinding.lean",
+    "math_tools/handoffs/2026-12-04/fejer-winding/lean-toolchain",
+    "math_tools/handoffs/2026-12-04/fejer-winding/design.json",
+    "math_tools/handoffs/2026-12-04/fejer-winding/report.json",
+    "math_tools/handoffs/2026-12-04/fejer-winding/anchors.npz",
+    "math_tools/handoffs/2026-12-04/fejer-winding/frames.npz"
+  ],
+  "reproduce": [
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-04/fejer-winding/verify.py --lean --upstream",
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-04/fejer-winding/verify.py --seeds --jobs 8"
+  ]
+}

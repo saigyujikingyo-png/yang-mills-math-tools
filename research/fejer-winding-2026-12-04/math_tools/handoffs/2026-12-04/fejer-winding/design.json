@@ -1,0 +1,10 @@
+{
+  "action": "Plain periodic SU(2) Wilson, beta=2.299188, temporal length 288, ell=1, same zero-momentum magnetic wave at times 1,2,3 with coefficients (1,-44,256)/256",
+  "four": {"L":4,"chains":8,"frames":12,"warmup":480,"stride":6,"draws":16,"outer":882705136149331,"inner":423687913502761,"archive":"measure44"},
+  "six": {"L":6,"chains":8,"frames":12,"warmup":320,"stride":5,"draws":12,"outer":425613094147157,"inner":927421602140361,"archive":"innovation41"},
+  "design": "Retrospective extension on the first eight archived chains in each box. Independently randomize two new conditional arms for every retained center. No new independent equilibrium-cohort claim. Keep the complete signed frozen wave; select no cutoff or row based on its sign.",
+  "affinity_degree": 5,
+  "center_spacing": 12,
+  "sweeps_recorded": [4,8,12],
+  "testing": "Per box eight two-sided Bonferroni Student rows on eight full-chain means, total .035 plus the box's own historical .015 short-circle purity. Retain all directional and temporal cross terms. The original four-box .017 long-arm event and this retrospective family are separate."
+}

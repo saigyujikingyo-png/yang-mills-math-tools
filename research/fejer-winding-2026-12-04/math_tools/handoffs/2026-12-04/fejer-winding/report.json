@@ -1,0 +1,240 @@
+{
+  "filters": {
+    "inverse_budget": 15040,
+    "n_inherited_J": 13439,
+    "n": 7166,
+    "support_factor": 10749,
+    "relative_fraction": "41/11010816",
+    "improvement": "492/59",
+    "coefficient_log10_floor_k1": 5477,
+    "coefficient_log10_floor_k2": 16434
+  },
+  "endpoints": {
+    "nonadditive_signed_cross_fixture": [
+      "-6881061265/315510313536",
+      "6881061265/315510313536"
+    ],
+    "degree5": [
+      "0",
+      "6724/3363",
+      "-2208/1121",
+      "5824/3363",
+      "-3584/3363",
+      "1024/3363"
+    ],
+    "denominator5": 3363,
+    "absolute_coeff_cost5": "23780/3363"
+  },
+  "quaternion_coordinate_checks": 60,
+  "rational_true_bridge_checks": 30,
+  "long_arm_4": {
+    "first_positive": 41,
+    "first_above_old_target": 52,
+    "lower": {
+      "40": 0.0,
+      "41": 2.6234611682544084e-71,
+      "44": 3.0719269535921554e-70,
+      "48": 6.42487552767122e-70,
+      "52": 8.197866460169327e-70,
+      "96": 9.616345960774102e-70
+    }
+  },
+  "near": {
+    "4": {
+      "independent_chain_count": 8,
+      "frames_per_chain": 12,
+      "risk_working": 0.05,
+      "critical": 4.135270638139786,
+      "primitive": {
+        "raw_fg": {
+          "mean": 4.0635138390032256e-05,
+          "chain_se": 1.4650350302982367e-05,
+          "interval": [
+            -1.9950391244721608e-05,
+            0.00010122066802478612
+          ],
+          "thermal_and_numerical_padding": 2.366188368572952e-09
+        },
+        "additive_polynomial_fg": {
+          "mean": -0.00013743982560023824,
+          "chain_se": 0.00021515090519046555,
+          "interval": [
+            -0.0010271638219917917,
+            0.0007522841707913151
+          ],
+          "thermal_and_numerical_padding": 1.6775388224361532e-08
+        },
+        "signed_raw_minus_polynomial": {
+          "mean": 0.00017807496399027052,
+          "chain_se": 0.000213252383918819,
+          "interval": [
+            -0.0007038004993191277,
+            0.0010599504272996686
+          ],
+          "thermal_and_numerical_padding": 1.9141576592934486e-08
+        },
+        "interaction_upper_row": {
+          "mean": 0.0017070366295797814,
+          "chain_se": 0.00016852939222058427,
+          "interval": [
+            0.0010100877591542267,
+            0.002403985500005336
+          ],
+          "thermal_and_numerical_padding": 3.4223112229098984e-08
+        },
+        "wave_norm_sq": {
+          "mean": -1.0988206995471972e-05,
+          "chain_se": 9.060195500422247e-06,
+          "interval": [
+            -4.8457360038811794e-05,
+            2.6480946047867853e-05
+          ],
+          "thermal_and_numerical_padding": 2.792614637502781e-09
+        },
+        "mean_winding_norm_sq": {
+          "mean": 0.14755986411822908,
+          "chain_se": 0.0008841899065186121,
+          "interval": [
+            0.14390349755138598,
+            0.15121623068507217
+          ],
+          "thermal_and_numerical_padding": 2.0078771105778916e-09
+        },
+        "one_endpoint_norm_sq": {
+          "mean": 0.0022243855623025324,
+          "chain_se": 9.153810060406897e-05,
+          "interval": [
+            0.0018458487337473701,
+            0.002602922390857695
+          ],
+          "thermal_and_numerical_padding": 2.0088560700929963e-09
+        },
+        "two_scan_cost_upper_row": {
+          "mean": 0.0058896178632577055,
+          "chain_se": 0.00013993361924128554,
+          "interval": [
+            0.005310934467464515,
+            0.006468301259050896
+          ],
+          "thermal_and_numerical_padding": 2.0008856070092997e-08
+        }
+      },
+      "polynomial_truncation": 5.950303051551018e-07,
+      "interaction_cross_budget": 0.00025230895807620054,
+      "full_true_endpoints_cross": [
+        -0.0004138680184095921,
+        0.0004138680184095921
+      ],
+      "signed_central_minus_true_endpoints_cross": [
+        -0.0004338184096543137,
+        0.0005150886864343782
+      ],
+      "additive_true_cross": [
+        -0.00026254113468005317,
+        0.00026254113468005317
+      ],
+      "scan_only_absolute_cap": 0.0004138680184095921,
+      "nonadditive_variance_upper": 0.002403985500005336,
+      "one_endpoint_floor": 0.0018458487337473701,
+      "no_independent_confirmation": true
+    },
+    "6": {
+      "independent_chain_count": 8,
+      "frames_per_chain": 12,
+      "risk_working": 0.05,
+      "critical": 4.135270638139786,
+      "primitive": {
+        "raw_fg": {
+          "mean": 2.2622007553227556e-06,
+          "chain_se": 5.523629092735381e-06,
+          "interval": [
+            -2.058185201034057e-05,
+            2.510625352098608e-05
+          ],
+          "thermal_and_numerical_padding": 2.3515625e-09
+        },
+        "additive_polynomial_fg": {
+          "mean": -8.256378978425377e-05,
+          "chain_se": 0.00010122357306857857,
+          "interval": [
+            -0.0005011672874395101,
+            0.0003360397078710026
+          ],
+          "thermal_and_numerical_padding": 1.6628057166220637e-08
+        },
+        "signed_raw_minus_polynomial": {
+          "mean": 8.482599053957651e-05,
+          "chain_se": 0.00010037873722161341,
+          "interval": [
+            -0.0003302862338061768,
+            0.0004999382148853299
+          ],
+          "thermal_and_numerical_padding": 1.897961966622064e-08
+        },
+        "interaction_upper_row": {
+          "mean": 0.00014398311913820167,
+          "chain_se": 5.2048797047605644e-05,
+          "interval": [
+            -7.128688097429319e-05,
+            0.00035925311925069653
+          ],
+          "thermal_and_numerical_padding": 3.413793103448276e-08
+        },
+        "wave_norm_sq": {
+          "mean": 5.957415752890636e-06,
+          "chain_se": 1.130415109158234e-05,
+          "interval": [
+            -4.079107326832132e-05,
+            5.270590477410259e-05
+          ],
+          "thermal_and_numerical_padding": 2.7649230957031253e-09
+        },
+        "mean_winding_norm_sq": {
+          "mean": 0.14628834318291867,
+          "chain_se": 0.000653030126513475,
+          "interval": [
+            0.1435878848749268,
+            0.14898880149091054
+          ],
+          "thermal_and_numerical_padding": 2e-09
+        },
+        "one_endpoint_norm_sq": {
+          "mean": 8.097160298851653e-05,
+          "chain_se": 1.0765191876507316e-05,
+          "interval": [
+            3.6452621107654894e-05,
+            0.00012549058486937818
+          ],
+          "thermal_and_numerical_padding": 2e-09
+        },
+        "two_scan_cost_upper_row": {
+          "mean": 0.0002631914456599945,
+          "chain_se": 4.2732698459611623e-05,
+          "interval": [
+            8.646017243148131e-05,
+            0.0004399227188885077
+          ],
+          "thermal_and_numerical_padding": 2e-08
+        }
+      },
+      "polynomial_truncation": 8.332581737027021e-07,
+      "interaction_cross_budget": 0.0001376036361911506,
+      "full_true_endpoints_cross": [
+        -0.0001522712216070456,
+        0.0001522712216070456
+      ],
+      "signed_central_minus_true_endpoints_cross": [
+        -0.00017285307361738616,
+        0.00017737747512803166
+      ],
+      "additive_true_cross": [
+        -8.132708537856183e-05,
+        8.132708537856183e-05
+      ],
+      "scan_only_absolute_cap": 0.0001522712216070456,
+      "nonadditive_variance_upper": 0.00035925311925069653,
+      "one_endpoint_floor": 3.6452621107654894e-05,
+      "no_independent_confirmation": true
+    }
+  }
+}
