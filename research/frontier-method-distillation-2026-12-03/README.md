@@ -87,3 +87,7 @@ Anthropic public process sources:
 ## 12-04 正式非微扰循环 COL-24–26
 
 [研究入口](gauge-orbit-fibre-1204/README.md)：M37–41 真实公开证明深读及方法融合；偶规范星形轨道的秩四 Gram 正似然与 exact collective variance；Ward–Hardy 消除偶规范 vertical tensor 的体积代价；固定两片和的原 S² 纤维更新与自由谱。23,323 有限检查，6 实际短热圆诊断链48配置96读数。未证原统一 K_w、水平张量预算、连续物理质量隙。
+
+## 完整规范几何与回路信息循环 COL-27–29（12-04）
+
+[研究入口](full-gauge-cycles-1204/README.md)：M42–45 定向公开证明蒸馏；原高斯全规范连接逆的 uniform-in-t 局部小球/逆矩（源平方重权有效），shifted Gaussian Hardy 直接支付 inverse-gradient correlation 到有限邻域 Hessian；全规范回路支撑展开与四阶角向起始响应；完整 sum fibre 与 D1 双向价及交换对称性 reserve。8,153 有理有限检查，65,536 固定信号 Gaussian geometry 诊断（非 Wilson 生产）。原统一 K_w、局部和水平集体张量、径向/角向真实统一强制性未证。
