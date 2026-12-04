@@ -88,6 +88,11 @@ def six_bounds(archive):
     assert F.from_float(row["near"]["rows"]["K"]["low"])>F(".04337933")
     difference=(F(".04337933")-F(".00545225"))**2/ghi
     assert difference>F(".00183248")
+    # Precision for a future direct measurement after conditioning on the old plane and both ends.
+    norm_cap,reader_cap,contact=map(F,("0.000003998680",".7661644",".00001751"))
+    assert F.from_float(archive["source_vacuum_cap"])<norm_cap
+    assert all(F.from_float(rr["rows"]["B"]["high"])<reader_cap for rr in row.values())
+    assert contact**2>norm_cap*reader_cap/F(10000)
     model,mass,trace=controls()
     for key in model:
         for obs,val in model[key].items():
@@ -96,6 +101,7 @@ def six_bounds(archive):
     assert mass<F.from_float(archive["source_vacuum_cap"])
     return {"reader_remaining":{k:float(v) for k,v in out.items()},
             "projected_near_far_difference_squared_lower":float(difference),
+            "contact_sufficient_for_one_in_ten_thousand":str(contact),
             "control":{"norm":str(mass),"S6":str(trace),
                        "rows":{k:{n:str(x) for n,x in r.items()} for k,r in model.items()}}}
 
