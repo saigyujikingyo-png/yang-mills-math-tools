@@ -1,0 +1,49 @@
+{
+  "title": "两个空间近邻独立换滤子的角下界与近墙伴随剪切",
+  "kind": "连续应力正壳有理不等式、两盒独立原 Wilson 链、同盒单墙真空与近墙秩二对照",
+  "assumes": "连续端固定一个已匹配相、点剪切 T11−T22、第三轴位移与纯时间滤子。格点端为 β=2.299188、4³/6³×288 的普通 SU(2)，真空传递另取同盒短纯度。",
+  "gives": "在指定角壳上，任意两近邻独立改时间滤子的最优剩余介于等权平方的 4/9 和 1 倍。四格原近墙伴随磁词对 c⋆ 给负区间，同盒单墙真空增量相对下端 4.92e−82。六格和近墙全三列表仍未检出，给出同时通过原边际和新 12 维响应的共同秩二见证。",
+  "next_step": "沿无界物理 t 对同相点剪切实测 3D−4F_R+F_2R−2ηD 的正下端。近墙三时间另须覆盖移动的核向量 (15,−708,4096)/4096。",
+  "skeptic": [
+    "近墙平方磁词和同盒单墙真空各付原分母，短圆纯度及整链模型单独记账。四格主响应靠近区间上端，后半批均值较负。",
+    "角比较允许任意纯时间系数，沿固定横向轴、同一张量分量和同一点源。有限格零动量源不满足这组物理角条件。",
+    "逐固定物理行先细化、扩盒和逐相匹配。选择全表方向需保留全交叉误差，强度不可从有限格步直接传到晚时间。"
+  ],
+  "falsifiers": [
+    "原 88/94 个有符号区间加 12 维新响应椭球及预冻主区间，仍有消去邻近核的两张有理秩二表。",
+    "无质量改进应力在 b=α=1 每个整数 1≤t≤42 都过 1/20，第43层起对全部实时距失败。",
+    "沿轴两点动量能完全预测中央波而等权平方仍非零，反查角壳前提。"
+  ],
+  "open": "四维各向同性原 Wilson 在同一物理臂宽、指定真空与无界时距的正相对线性行。",
+  "reproduce": [
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-04/conditional-shear/check.py --full --lean",
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-04/conditional-shear/check.py --full --raw --jobs 6"
+  ],
+  "refs": [
+    "wilson"
+  ],
+  "notes": [
+    "math_tools/handoffs/2026-12-04/conditional-shear/README.md",
+    "math_tools/handoffs/2026-12-04/conditional-shear/ANGULAR.md",
+    "math_tools/handoffs/2026-12-04/conditional-shear/WILSON.md",
+    "math_tools/handoffs/2026-12-04/conditional-shear/VACUUM.md",
+    "math_tools/handoffs/2026-12-04/conditional-shear/RANK.md",
+    "math_tools/handoffs/2026-12-04/conditional-shear/DESIGN.md",
+    "math_tools/handoffs/2026-12-04/conditional-shear/SOURCES.md"
+  ],
+  "code": [
+    "math_tools/handoffs/2026-12-04/conditional-shear/angular.py",
+    "math_tools/handoffs/2026-12-04/conditional-shear/observe.cpp",
+    "math_tools/handoffs/2026-12-04/conditional-shear/replay.py",
+    "math_tools/handoffs/2026-12-04/conditional-shear/measured.py",
+    "math_tools/handoffs/2026-12-04/conditional-shear/bounds.py",
+    "math_tools/handoffs/2026-12-04/conditional-shear/rank.py",
+    "math_tools/handoffs/2026-12-04/conditional-shear/transfer.py",
+    "math_tools/handoffs/2026-12-04/conditional-shear/check.py",
+    "math_tools/handoffs/2026-12-04/conditional-shear/ConditionalShear.lean",
+    "math_tools/handoffs/2026-12-04/conditional-shear/rank-witness.json",
+    "math_tools/handoffs/2026-12-04/conditional-shear/report.json",
+    "math_tools/handoffs/2026-12-04/conditional-shear/inputs.sha256",
+    "math_tools/handoffs/2026-12-04/conditional-shear/frames.npz"
+  ]
+}
