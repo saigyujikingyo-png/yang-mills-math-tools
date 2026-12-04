@@ -1,0 +1,52 @@
+{
+  "title": "双局域面在同一两时间剪切表上的净响应、成本与振幅筛选",
+  "kind": "普通 SU(2) Wilson 条件投影、同源平移恒等式、独立内臂及整表统计",
+  "assumes": "β=2.299188，周期空间4³、6³，先取各盒时间真空。PM 标量份额适用 ℓ≥6，完整有符号表适用 ℓ≥96。各盒使用自己的普通短梯和母波分母。",
+  "gives": "新独立旧面与全交叉成本接原24组时间矩，PM新增工作份额>6.7889%/3.5207%。两种局域读者扣旧后的成本均正定，f⋆行跨零。六格冻结弱列的零动量强度超过逼近允许上端6.0307倍，原尺度被该候选检验排除。",
+  "interface": "analysis.study() 给逐元有符号残差、完整单布局成本、全部法向交乘及其统计事件。calibration.analyze() 读取两盒原档，返回同波分母门槛。",
+  "skeptic": [
+    "新设计、训练冻结和确认外链独立；条件分支固定旧面及近时间壁，有限扫给旧预测的正块上界。",
+    "F*B=F*F/√L 是滤后层的平移恒等式。新带读取的实际中央试词还须为零动量误差与单次布局成本付费。",
+    "原短热梯四格曾无完整往返，六格亦有未完成往返。风险依赖平衡与整链统计。"
+  ],
+  "falsifiers": [
+    "六格冻结弱列的任意重标若要通过原相对误差，须 |λ|<.40721，这是必要条件。",
+    "16态严格正可逆链在同一组时间滤子下，源、读者成本均满秩，弱源净响应整行严格为零。"
+  ],
+  "open": "未知的是两盒弱源对新带的实际净符号和全表的共同正份额。指定相在固定物理支撑、扩盒、细化及无界时距的统一时间动力学下端仍缺。",
+  "refs": [
+    "wilson",
+    "multilevel"
+  ],
+  "notes": [
+    "math_tools/handoffs/2026-12-04/face-filter-matrix/README.md",
+    "math_tools/handoffs/2026-12-04/face-filter-matrix/MATH.md",
+    "math_tools/handoffs/2026-12-04/face-filter-matrix/TABLES.md",
+    "math_tools/handoffs/2026-12-04/face-filter-matrix/SOURCES.md"
+  ],
+  "code": [
+    "math_tools/handoffs/2026-12-04/face-filter-matrix/FaceFilter.lean",
+    "math_tools/handoffs/2026-12-04/face-filter-matrix/analysis.py",
+    "math_tools/handoffs/2026-12-04/face-filter-matrix/calibration.py",
+    "math_tools/handoffs/2026-12-04/face-filter-matrix/controls.py",
+    "math_tools/handoffs/2026-12-04/face-filter-matrix/measure.cpp",
+    "math_tools/handoffs/2026-12-04/face-filter-matrix/observables.py",
+    "math_tools/handoffs/2026-12-04/face-filter-matrix/sample.py",
+    "math_tools/handoffs/2026-12-04/face-filter-matrix/tables.py",
+    "math_tools/handoffs/2026-12-04/face-filter-matrix/verify.py",
+    "math_tools/handoffs/2026-12-04/face-filter-matrix/design.json",
+    "math_tools/handoffs/2026-12-04/face-filter-matrix/weights.json",
+    "math_tools/handoffs/2026-12-04/face-filter-matrix/engine.zip",
+    "math_tools/handoffs/2026-12-04/face-filter-matrix/report.json",
+    "math_tools/handoffs/2026-12-04/face-filter-matrix/calibration.json",
+    "math_tools/handoffs/2026-12-04/face-filter-matrix/lean-toolchain",
+    "math_tools/handoffs/2026-12-04/face-filter-matrix/train-4.npz",
+    "math_tools/handoffs/2026-12-04/face-filter-matrix/train-6.npz",
+    "math_tools/handoffs/2026-12-04/face-filter-matrix/confirm-4.npz",
+    "math_tools/handoffs/2026-12-04/face-filter-matrix/confirm-6.npz"
+  ],
+  "reproduce": [
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-04/face-filter-matrix/verify.py --lean --fixture --upstream",
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-04/face-filter-matrix/verify.py --seeds --jobs 8"
+  ]
+}
