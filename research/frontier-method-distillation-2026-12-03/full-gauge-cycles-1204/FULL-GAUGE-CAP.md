@@ -118,3 +118,46 @@ Using the same independent three-loop anchor argument in §3, we may everywhere 
     Pr(alpha_v/t<=delta | original path) <=min(1,(6144 delta)^2),
     E[(t/alpha_v)^p | original path] <= [2/(2-p)] 6144^p, 0<p<2.
 The inverse block, source-square reweighted and cap-rank statements of §4 now have no polynomial t factor; e.g. E^w[t ||(F_z^-1)vv||op]<=12288. The constants remain conservative. This still does NOT pay the actual tensor energy in near-null gauge directions or the horizontal collective rate. In particular no independence of c(z) and alpha_v is used. The uniform inverse moments are genuine partial geometric inputs to the attack, not a claim of physical coercivity.
+
+## 7. New weighted local Hardy comparison: pay the correlation of the inverse and the gradient
+
+The uniform inverse moments in §6 are not enough to multiply by a random posterior-gradient energy. We can nevertheless obtain a *true weighted form comparison*, at the price of local derivatives of that gradient. This uses the same Gaussian noise and the same three rooted loops, without an additional moment assumption on w.
+
+For one v, fix an anchor loop i whose |b_i| is largest, and let j,k be the other two. The two-vector bound of §3 applied to (i,j) and (i,k) and added gives
+    alpha_v >= (1/4)(|Proj_(b_i^perp)b_j|²+|Proj_(b_i^perp)b_k|²).
+On each of the two non-anchor loops select its minimum-radius edge e_j,e_k. On the region of these choices, b_j is the imaginary part of a unit left/right multiplication (possibly conjugation) of the UNNORMALIZED quaternion z_(e_j), since its radius equals m_j. Similarly for b_k. Therefore the two transverse squares in the lower bound for alpha_v are exactly squared lengths of two rank-two real orthogonal linear projections of z_(e_j),z_(e_k). Their projection frames depend only on the anchor and all other edges, not on the two selected variables. This last property is why the edge-disjoint loop choice matters.
+
+For a smooth scalar or vector f(z), on each of the 3*4²=48 possible regions,
+    |f|²/alpha_v <=4 |f|²/|u|²,
+where u comprises the four projected real coordinates of those two private edges. Drop the region indicator on the right when integrating; it is a nonnegative upper. Conditional on the entire true hidden path, all other observed edges and the complementary two coordinates of each private edge, u is exactly a four-dimensional Gaussian with covariance t I and arbitrary mean mu. No conditional independence of f and alpha is asserted.
+
+For any smooth F on R^4 (scalar or vector), the ordinary Euclidean Hardy inequality in dimension 4, applied to F times the square root of the Gaussian density, gives
+    ∫ |F(u)|²/|u|² dN(mu,t I)
+      <= ∫ |grad_u F|² dN(mu,t I)
+          +(2/t) ∫ |F|² dN(mu,t I).
+For clarity, the Euclidean Hardy constant is 1, directly by integrating div(u/|u|²)=2/|u|² and Cauchy. The exact square-root density differentiation identity is
+    ∫ |grad(F sqrt p)|² du
+       = ∫ [|grad F|² + (2/t)|F|²
+                           - |u-mu|² |F|²/(4t²)] p du.
+Discard only the nonpositive term. This proves the shifted Gaussian version with a constant independent of mu. By closure/truncation it holds on the weighted Sobolev domain; actual posterior derivatives at finite volume have sufficient Gaussian-tail integrability. The integration is legitimate even if f concentrates on the region of small alpha. No inverse-moment/gradient independence or bounded source assumption is used.
+
+Each edge in the 12-edge loop set of v is a private edge in exactly 8 of the 48 possibilities (two other choices of anchor, four choices on the remaining loop). Thus summing the region bounds gives the following actual local relative form inequality:
+    E[|f(z)|²/alpha_v]
+       <= 32 sum_(e in loopset(v)) E|grad_e f|²
+          +(384/t) E|f|².                              (WH)
+It holds conditional on every true hidden path, and hence also for the actual observed distribution or under any source-square reweighted path law. The source f may be a posterior derivative (a function of z), not a fixed independent probe. This pays precisely the previously missing correlation in the inverse moment estimate, by transferring its cost to nearby Hessian blocks.
+
+In particular put f=c_e for each e incident to v, use the actual full Ward trace bound in §4, and define
+    N={(e,f): some v is incident to e and f belongs to loopset(v)}.
+Each ordered edge pair in N occurs at most twice in the sum over v (the two endpoints of output edge e). With T_{ef} the 4x4 mixed block of the actual Hessian,
+    E||T V_full||_HS²
+        <=384 E sum_((e,f) in N)||T_{ef}||_HS²
+             +(4608/t) R_w(t).                         (FV)
+Therefore the entire tensor satisfies
+    E||T||_HS²
+       <= E||T H_full||_HS²
+           +384 E sum_N ||T_{ef}||_HS²
+           +(4608/t) R_w(t),
+where H_full=I-V_full now really is the full gauge-horizontal projection. There is NO factor of spatial volume. The paid geometry leaves a finite-neighborhood mixed tensor production and a genuinely full-horizontal production, rather than the random reciprocal gauge-Laplacian times the same gradient.
+
+This is a different tradeoff from COL-25. The large constants in (FV), especially 4608/t, are conservative; one cannot absorb the local tensor term into the left merely because its support is finite range. Nor can one integrate the displayed Riccati drift from zero using t^-4608 as if the initial g=O(t) sufficed. Use (FV) away from zero, or a separately paid early regime (e.g. the even-subgroup Ward-Hardy and angular cycle selection). For a volume-independent bound on the actual local mixed blocks, even a finite-neighborhood coefficient could be useful, but that remaining source-relative bound is not proved. This section is a substantive full-gauge weighted estimate, not closure of the original K_w bound.
