@@ -35,3 +35,7 @@ Anthropic public process sources:
 当前 Yang–Mills 主线需要真实各向同性 Wilson 族的统一晚态物理损失。优先分析全谱覆盖、非微扰重整化、谱隙、传递矩阵、局部可测观测族、最弱方向、带符号比较、归一误差、解析递推的具体证明。领域标签只决定阅读优先级，不排除其他数学领域。
 
 首批方法分析见 METHOD-CARDS.md；候选数学接口见 YM-TRANSFER.md；全量家族与稿件索引见 openai-families.tsv 和 openai-manuscripts.tsv（如果后续提交成功）。没有声称所有成果已经逐篇独立审阅，也没有证明新 Wilson 质量间隙。
+
+## 2026-12-04 工具融合
+
+[Codex 交接入口](fusion-1204/README.md)：四轴纯度自举、多个切向方向的精确 Jacobian 证书、条件化物理逆成本。保留独立分支及既有方法卡；未声称真实 Wilson 统一种子或晚态响应已得到。
