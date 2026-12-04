@@ -57,3 +57,15 @@ The large-beta exponent is optimal in a universal arbitrary-field bound: A=B=0 h
 As in COL-04/05/09/12 and the reviewed 09:14 innovation protocol, freeze the actual complete two-slice exterior of a spatial conflict color in the original ordinary finite-space Perron vacuum. Genuine pairs are independent. Tensorization gives D2=I-P²≥c_lin T_pair for arbitrary L² central physical functions. More precisely use the heterogeneous product mask with c_e=max(c_lin,c_chord,sech²β,valid strong-field price). On each conditional ANOVA sector S its cumulative price is 1-∏(1-c_e). This lowers the asymptotic joint degree for order-one all-bad price to O(beta), and the uniform-pair innovation sufficiency scale from a beta² to a beta. It does NOT show that actual late states have that innovation or those degrees. The central-only release has price 1 but a different innovation; do not equate them. The log-concave disk structure was proved for an adjacent pair with linear external fields, not arbitrary long-column messages.
 
 In the actual low band E≤E0, <w,T_pair w>≤(1-e^-2aE0)/c_lin ||w||². To obtain a mass lower one still needs the matching opposite lower on all necessary actual nonvacuum low/late states. No global spatial mixing assumed, no continuum/phase coverage, no new production chain or Lean proof. Use the weighted chord proof for independent mathematical review.
+
+## 5. Certified rational improvement of the constant: 83 in place of 161
+
+The original elementary bound C<161 is valid. A sharper finite rational certificate reduces it to C<83, without any floating-point special-function assertion. For α=1/4 or 3/4, let
+    J_α=Σ_(k=0)^20 [(1-α)_k/k!] 2^-k/(k+α) + 2^-20/(21+α).
+By the binomial series, symmetry and 0<(1-α)_k/k!≤1,
+    B(α,α)=2∫_0^(1/2) t^(α-1)(1-t)^(α-1)dt ≤ 2·2^-α J_α.
+Use rational upper endpoints 2^-1/4<840897/1000000, 2^-3/4<594604/1000000, 1/√2<707107/1000000 (verify by fourth/square powers). The script check.mjs computes
+    I_bound=2*(840897/10^6)*J_(1/4)+4*(594604/10^6)*J_(3/4),
+and verifies I_bound≤10.806 and (707107/10^6) I_bound²≤83 exactly in rational arithmetic. The decimal display of the latter bound is 82.55577347035. Thus all statements with 161 in the elementary proof can be strengthened to
+    c_lin(β)=1/(1+83β).
+The analytic constant (3) is unchanged. This is an explicit improvement in the sufficient lower, not a claim that 83 is optimal. [CHECKS.json](CHECKS.json) contains the actually executed checks. The first attempted tighter integral decimal check used too coarse root endpoints and failed; the rational endpoints above were then refined and the complete suite passed.
