@@ -1,0 +1,22 @@
+{
+  "quantity": "Ordinary isotropic pure SU(2), beta=2.299188, 6^3 x 288, local time vacuum in THIS spatial box. Each normal n has a=(n+1)%3, b=(n+2)%3. M_n=sum(p_(na)-p_(nb))/sqrt(216). Same f_star c=(1,-44,256)/256 at offsets (1,2,3). No re-fit.",
+  "cohort": {
+    "chains": 24,
+    "frames": 12,
+    "warm": 440,
+    "stride": 8,
+    "epochs": 16,
+    "middle_draws": 3,
+    "width": 6,
+    "period": 288,
+    "outer_seed": 861967048022117,
+    "inner_seed": 573504804190771,
+    "hot": "odd chains",
+    "thermal_check": "S_j <= .256^floor(j/6) .797^(j mod 6), inherited one-sided risk .015."
+  },
+  "roots": "Pin all complete space slices t=(chain+frame) mod 6 then every 6. Each of 48 slabs retains separate conditional randomness from the equilibrium parent. Read four-edge conditional M at five interior times, nested at the midpoint with three reads per epoch. Form facing source arms before squaring or pairing. Retain three polarizations individually within every product.",
+  "spatial": "At each central wall time, on the untouched parent take h_0 (within old z layer), Q1 (parallel winding lines in z+1,z+2) and Q0 (z,z+1) over every cut and normal. Reflection z->2*z0-z fixes full spacetime walls z0,z0+3. Its reflected Q1 is at z-2,z-1; Q0 at z-1,z. Only h0 is used as a fitted old word, the full oriented old plane is conditioned. Use alpha1=1/16 and alpha0=1/4. Save all h_z,Q_z for all cuts. No cross-geometry data exchange.",
+  "statistics": "One raw source upper (one-sided .020), and for each geometry simultaneous whole-chain intervals on H=<f,h>, C=<f,Q-h/2>, G=<h^2>, K=<h,Q>, B=<Q^2>, U=<theta(Q-alpha h)(Q-alpha h)>. For six scalars per geometry allow total .020 by .020/12 each (duplicates shared, conservative). C,H,K two-sided, G,B two-sided to allow Schur denominators, U upper. Source padding 2e-9 per separated moment times (301/256)^2, contacts 2e-9 times (301/256) per raw reader bound relative to 12, spatial 2e-9 times sup product. Report a nonpositive upper as a failed row, warm/cold and parent vs nested separately. Joint six-box .055 including inherited .015. For same source six preliminary responses that cannot exclude zero keep lower zero. No historical pooling, optional sampling or mixing 4^3 denominators. Positive result when the frozen signed raw contact outside old+end uncertainty is nonzero, normalized by this box's positive A upper. No threshold imported from four.",
+  "comparison": "Independent frozen four-grid raw tables reproduced separately. In prospective six also report a Schur bound using the measured old h-Q cross and full old h norm, and determine the maximum A compatible with a sign certificate on these intervals. A four-grid re-analysis is retrospective and any additional scalar endpoint risk will be specified. Distinguish total projection and net addition.",
+  "replay": "Record per-frame parent ids, 48 x two independent facing interior arms (as complete slab averages) and every original wall plane data. Regenerate from disclosed seeds, compare with separately evaluated bare loop and gauge/old-wall fixtures. Spatial-only endpoints rely on stationarity, full-space sampling and whole chain error model. Publication contains enough upstream code for standalone replay."
+}
