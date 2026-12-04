@@ -1,0 +1,47 @@
+{
+  "scope": "Cold audit and self-contained finite-volume derivations. External papers named in the upstream documents were not used as proof inputs or reported as read.",
+  "upstream_commit": "3c85acf919d9da3eb99f232b8b5387fcf49ab72c",
+  "sources": [
+    {
+      "file": "COLLECTIVE-FISHER.md",
+      "url": "https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/3c85acf919d9da3eb99f232b8b5387fcf49ab72c/research/frontier-method-distillation-2026-12-03/collective-dynamics-0315/COLLECTIVE-FISHER.md",
+      "github_reported_blob_sha": "079612b6cce0e59dfdf7265a23fb7b68b8039f86",
+      "read_scope": "Full file, including marginal Hessian, complete score, negative Sobolev estimate, and B_beta comparison."
+    },
+    {
+      "file": "ONE-ARM.md",
+      "url": "https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/3c85acf919d9da3eb99f232b8b5387fcf49ab72c/research/frontier-method-distillation-2026-12-03/collective-dynamics-0315/ONE-ARM.md",
+      "github_reported_blob_sha": "277d029fbda616409f0fdd4f809858d1833be53f",
+      "read_scope": "Full file. Section 1 finite transfer, normalization, and physical identification used directly."
+    },
+    {
+      "file": "WEIGHTED-BERNSTEIN.md",
+      "url": "https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/3c85acf919d9da3eb99f232b8b5387fcf49ab72c/research/frontier-method-distillation-2026-12-03/dynamics-perimeter-bernstein-1204/WEIGHTED-BERNSTEIN.md",
+      "github_reported_blob_sha": "1a205a67d382827387ae1bc9f41d42cc3d3b1092",
+      "read_scope": "Full file, including one-link orthogonal polynomials, conflict colors, complete-score Bochner, and reflection caveat."
+    },
+    {
+      "file": "COMMON-TRUNK.md",
+      "url": "https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/3c85acf919d9da3eb99f232b8b5387fcf49ab72c/research/frontier-method-distillation-2026-12-03/dynamics-perimeter-bernstein-1204/COMMON-TRUNK.md",
+      "github_reported_blob_sha": "e9f4c07515758b27e865c7d81ba98a2dd9716cc4",
+      "read_scope": "Full file, particularly section 3 finite-volume low-band electric differentiation."
+    },
+    {
+      "file": "review8/sol_fibre_operators/REVIEW.md",
+      "read_scope": "Full local prior report, used matching support, signed Jacobian, and cofactor score normalization."
+    },
+    {
+      "file": "review8/sol_response_mechanism/REVIEW.md",
+      "read_scope": "Full local prior report, used distinction between complete scores, endpoints, and temporal Toeplitz control."
+    },
+    {
+      "file": "review7/conditional_response/REVIEW.md",
+      "read_scope": "Full section 3, including zero and alternating frequency, kernel step, and coarse b price."
+    },
+    {
+      "file": "review7/capability_updates/upstream/0f4b09d3-fusion-1204/MULTI-FIBRE.md",
+      "read_scope": "Line-matched definitions of original matching active edges, rectangle ranks, complete score, and strict response."
+    }
+  ],
+  "collaboration": "The one-arm mean identity and inverse-free update were suggested by the root review. This report independently verifies the signs and constants and proves all-fixed-positive-coupling strictness for the original matching cofactor table."
+}

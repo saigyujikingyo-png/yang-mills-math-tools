@@ -1,0 +1,50 @@
+{
+  "scope": "Exact four-state positive reversible gauge-symmetric model; no Wilson sampling.",
+  "states": 4,
+  "three_slice_paths": 64,
+  "transition_eigenvalues": [
+    "1",
+    "1/4",
+    "1/4",
+    "1/8"
+  ],
+  "physical_bridge_variance": "15/17",
+  "raw_bridge_variance": "412563/468160",
+  "orientation_prediction_gram": "8829/7958720",
+  "plus_plus_physical_prediction": "8/17",
+  "raw_predictions": {
+    "(-1, -1)": "10/19",
+    "(-1, 1)": "2/5",
+    "(1, -1)": "2/5",
+    "(1, 1)": "10/19"
+  },
+  "single_endpoint_predictions_identical": true,
+  "scan": {
+    "1": {
+      "loss_exact": "137521/468160",
+      "loss_display": 0.29374786397812713
+    },
+    "2": {
+      "loss_exact": "137521/280896",
+      "loss_display": 0.4895797732968786
+    },
+    "4": {
+      "loss_exact": "65406259859/92463940800",
+      "loss_display": 0.7073704548292409
+    },
+    "8": {
+      "loss_exact": "3860022114942512686157/4554108850283685000000",
+      "loss_display": 0.8475910967086489
+    },
+    "16": {
+      "loss_exact": "856473345147359222699770061754223222273499/972183160323383776795545805276171875000000",
+      "loss_display": 0.8809794081009023
+    },
+    "32": {
+      "loss_exact": "4675978138492342035129094070284900234129386334930907692382881371100785322100909059/5299454791509207484338930866238888392810714128761472665445983409881591796875000000",
+      "loss_display": 0.8823507931389847
+    }
+  },
+  "endpoint_refresh_leaves_central_source_pointwise": true,
+  "failures": 0
+}

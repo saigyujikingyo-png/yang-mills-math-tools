@@ -1,0 +1,81 @@
+{
+  "audit_repository": "saigyujikingyo-png/yang-mills-math-tools",
+  "audit_commit": "3c85acf919d9da3eb99f232b8b5387fcf49ab72c",
+  "repository_reads": [
+    {
+      "path": "research/frontier-method-distillation-2026-12-03/collective-dynamics-0315/ONE-ARM.md",
+      "blob": "277d029fbda616409f0fdd4f809858d1833be53f",
+      "scope": "全文，辅助 Perron 转移、正则条件域、Hellinger 常数、粗步及低能投影。"
+    },
+    {
+      "path": "research/frontier-method-distillation-2026-12-03/collective-dynamics-0315/COLLECTIVE-ROTATION.md",
+      "blob": "6e53edffaa4c8ec92757ecf7c3911248acd03939",
+      "scope": "全文，18β 半凸、Haar、1/4 谐均、无权界和 Z 比。"
+    },
+    {
+      "path": "research/frontier-method-distillation-2026-12-03/collective-dynamics-0315/README.md",
+      "blob": "3e41e4932a7705455cea1c1c899e15fd9b26586c",
+      "scope": "全文，核任务和已有有限检查范围。COL-02 的卷册证明不在本报告审阅范围。"
+    },
+    {
+      "path": "review8/sol_crossdomain_bounds/REVIEW.md",
+      "scope": "全文，尤其是原 Wilson 条件核、稀有分箱及热圈重新条件独立配对。本文不假设两臂热浴等于单臂。"
+    }
+  ],
+  "october_construction": {
+    "repository": "yang-mills-group/OpenAI-YM-20261028",
+    "commit": "3456e5e75cf8d4cd558955a5c7638fba2d68f464",
+    "read_scope": "定向源文件审查及定义计算。没有检查未读上游证明、全依赖、环境公理或做 Lean 重放。",
+    "files": [
+      {"path": "HierarchyBridge.lean", "blob": "5c3f29983a2d8f5376f3df2c9e34ea96cadf45dd", "scope": "imports、regular 命题和证体全文至 hierarchy 定义开头。"},
+      {"path": "YM/Pert/Asymptotics/RawAxis.lean", "blob": "c9d2cbce135518f87fb4d5f6024a1f8f93693ff4", "scope": "文件全文，重点 b0_normalizes 及依赖 hc.wilson.running 的 zeroUp_bound。"},
+      {"path": "YM/Gauge/Colors.lean", "blob": "b220cc11047cb318a16a67eacc898ccb7763cc8f", "scope": "文件全文，包括 trace_color、colorMat_ad、casimir、slopeConstant。"},
+      {"path": "YM/Gauge/Casimir.lean", "blob": "7748386393894e6ab42fa6c40a91f48db75807ba", "scope": "开头至 minusKilling 定义，检 ad 的约定。Casimir 数值由正文重新计算。"},
+      {"path": "PublicWilson.lean", "blob": "ccf44de9da2ff0010c02be77deff03e447a720bc", "scope": "1–62 行，Wilson 权、概率 Haar、周期配置、bare beta 和 spacing。"},
+      {"path": "WilsonBridge.lean", "blob": "e5452589dc52378ccb2e92d0f8e8b537651e4144", "scope": "文件全文，wilsonFamily、energy_eq、law_eq、moment_eq。"},
+      {"path": "YM/Source/Construction.lean", "blob": "a038ae8fbb47685de7f2dad12bbfda61c5c7e056", "scope": "25–56 行，Family 端点 beta 和 Makes.wilson。"},
+      {"path": "YM/RG/History.lean", "blob": "33365810cb4e12dac569e2e3b8d5436268614c0f", "scope": "其中 Transfer、Running、Selected 及 hatBeta 定义的定向读取。"},
+      {"path": "YM/Lattice/Scale.lean", "blob": "4efad799c5afc57f59cda001d6708a6f88de80df", "scope": "69 行以内 denominator/side 及 99–115 行 a 和 scale 的定位及定义。"},
+      {"path": "Construction.lean", "blob": "bc1efd87404a5157687cf1a639ef436071c93fdd", "scope": "文件全文，constructed 消费 Nonperturbative.existence、给出 Makes 与 regular。"},
+      {"path": "ChallengeSpec.lean", "blob": "b161625f436a8c5c9f5a8241df916ab7612d6276", "scope": "WilsonRegularity.running 声明与 public 条件。"},
+      {"path": "Solution.lean", "blob": "840270835f3ef60e74d461c83631dc380a859aa4", "scope": "jointExistence 到 constructed 的入口。"},
+      {"path": "YM/Independent/ConstructionRun.lean", "blob": "5a4bb340449f93c8f7b2c86a73e234b7379900ce", "scope": "文件全文，选择 fundedRun 的声明与依赖入口，未追到证明叶。"}
+    ]
+  },
+  "primary_literature": [
+    {
+      "author": "Martin Lüscher",
+      "title": "Construction of a Selfadjoint, Strictly Positive Transfer Matrix for Euclidean Lattice Gauge Theories",
+      "doi": "10.1007/BF01614090",
+      "url": "https://bib-pubdb1.desy.de/record/396349/files/7611148.pdf",
+      "read_scope": "DESY 原预印本摘要，PDF 第 6–8 页（1 起算）中 II A 末的剩余规范变换、II B 式(17),(20)–(23) 及 Proposition 1、II C 式(24)–(30) 和 Proposition 2 附近。本文给纯 SU(2) Perron 态和投影的直接验证，不援引含费米子的一般真空唯一性。"
+    },
+    {
+      "authors": ["K. Osterwalder", "E. Seiler"],
+      "title": "Gauge field theories on a lattice",
+      "doi": "10.1016/0003-4916(78)90039-8",
+      "url": "https://www.sciencedirect.com/science/article/pii/0003491678900398",
+      "read_scope": "出版方检索索引的摘要和书目信息。正文未能获取，不用作额外证明。"
+    },
+    {
+      "authors": ["M. Nauenberg", "T. Schalk", "R. Brower"],
+      "title": "Finite-size scaling and asymptotic freedom of the SU(2) lattice gauge model",
+      "doi": "10.1103/PhysRevD.24.548",
+      "url": "https://journals.aps.org/prd/abstract/10.1103/PhysRevD.24.548",
+      "read_scope": "APS 摘要及其 b0，全文受限。仅用于核对卡片所写常规一圈约定，不为十月同表提供非微扰证明。"
+    },
+    {
+      "author": "O. A. Mogilevsky",
+      "title": "Peculiar Properties of SU(2) Gauge Field Thermodynamics on a Finite Lattice. Calculation of Beta-function",
+      "url": "https://arxiv.org/pdf/hep-lat/0512038",
+      "read_scope": "摘要及前两页式(1)–(4)、有限格与非微扰标度讨论的开头。只核对 β=4/g² 与 b0 约定。"
+    }
+  ],
+  "execution": {
+    "finite_control_script": "check.py",
+    "wilson_production_or_sampling": false,
+    "lean_replay": false,
+    "published_or_contacted_external": false,
+    "worldwide_priority_claim": false
+  }
+}

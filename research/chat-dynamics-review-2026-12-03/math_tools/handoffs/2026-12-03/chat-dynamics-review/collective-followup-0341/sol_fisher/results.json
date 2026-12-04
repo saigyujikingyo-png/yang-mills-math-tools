@@ -1,0 +1,180 @@
+{
+  "scope": "Exact algebra, pure electric control and Wilson proof constants. No chain sampling.",
+  "schur_and_galerkin": {
+    "b": 4,
+    "b_beta": [
+      [
+        "29/54",
+        "1/9"
+      ],
+      [
+        "1/9",
+        "83/240"
+      ]
+    ],
+    "galerkin_over_b": [
+      [
+        "14/69",
+        "1/46"
+      ],
+      [
+        "1/46",
+        "15/92"
+      ]
+    ],
+    "exact_over_b": [
+      [
+        "4567/22503",
+        "160/7501"
+      ],
+      [
+        "160/7501",
+        "1247/7501"
+      ]
+    ],
+    "residual_gram_error_bound_over_b": [
+      [
+        "9/67712",
+        "-141/135424"
+      ],
+      [
+        "-141/135424",
+        "2209/270848"
+      ]
+    ]
+  },
+  "ridge_schur": {
+    "gauge_block": [
+      [
+        "2",
+        "0"
+      ],
+      [
+        "0",
+        "0"
+      ]
+    ],
+    "original": [
+      [
+        "3",
+        "0"
+      ],
+      [
+        "0",
+        "4"
+      ]
+    ],
+    "ridge": [
+      [
+        "63/25",
+        "0"
+      ],
+      [
+        "0",
+        "4"
+      ]
+    ],
+    "schur_limit": [
+      [
+        "5/2",
+        "0"
+      ],
+      [
+        "0",
+        "4"
+      ]
+    ],
+    "ridge_decrease": [
+      [
+        "12/25",
+        "0"
+      ],
+      [
+        "0",
+        "0"
+      ]
+    ]
+  },
+  "pure_electric_control": {
+    "z_at_rational_point": [
+      "0",
+      "0",
+      "0",
+      "96/65"
+    ],
+    "haar_z_energy": "3/2",
+    "g_score_gram": "9/4",
+    "original_gamma_coefficient": "9/2",
+    "adjusted_gamma_coefficient": "3/2"
+  },
+  "one_arm_ward_and_fixed_step": {
+    "ward_edge_pairing": "-84/65",
+    "fixed_step": "1/8",
+    "exact_covariance_cost_drop": [
+      [
+        "7/16",
+        "21/32"
+      ],
+      [
+        "21/32",
+        "63/64"
+      ]
+    ],
+    "certified_cost_drop": [
+      [
+        "1/4",
+        "3/8"
+      ],
+      [
+        "3/8",
+        "9/16"
+      ]
+    ],
+    "approximate_control_cost_drop": [
+      [
+        "7/16",
+        "9/16"
+      ],
+      [
+        "9/16",
+        "11/16"
+      ]
+    ],
+    "approximate_control_certified_drop": [
+      [
+        "35/144",
+        "35/96"
+      ],
+      [
+        "35/96",
+        "31/64"
+      ]
+    ]
+  },
+  "small_coupling": {
+    "beta_times_number_of_links_cap": "1/96",
+    "density_upper": "8/7",
+    "fixed_control_step": "7/192",
+    "complete_cost_decrease_per_beta_sq_field_energy": "7/384"
+  },
+  "compression_counterexample": {
+    "wrong_jensen_direction": "3/4",
+    "true_compressed_filter": "7/10",
+    "two_moment_lower_bound": "2/3"
+  },
+  "approximate_right_inverse": {
+    "residual": [
+      [
+        "0",
+        "-1/3"
+      ],
+      [
+        "-1/8",
+        "0"
+      ]
+    ],
+    "eta": "3/8",
+    "cost_squared": "9",
+    "inf_sup_lower": "25/576"
+  }
+}

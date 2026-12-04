@@ -1,7 +1,7 @@
 {
   "repository": "saigyujikingyo-png/yang-mills-math-tools",
   "base_commit": "930c434a1ea313c1067c5296d7ee076a83f9df9b",
-  "source_cutoff_utc": "2026-12-04T02:37:46Z",
+  "source_cutoff_utc": "2026-12-04T03:58:36Z",
   "releases": [
     {
       "tag": "prefix-label-2026-12-03",
@@ -266,6 +266,36 @@
       "commit": "9e3ae742f389eeead7418fd02a315a04e0c4207c",
       "published_at": "2026-12-04T02:37:46Z",
       "url": "https://github.com/saigyujikingyo-png/yang-mills-math-tools/releases/tag/parent-shear-2026-12-04"
+    },
+    {
+      "tag": "odd-physical-2026-12-04",
+      "commit": "ee65e86232d8e5a03a5726591d99e18437626d87",
+      "published_at": "2026-12-04T02:43:02Z",
+      "url": "https://github.com/saigyujikingyo-png/yang-mills-math-tools/releases/tag/odd-physical-2026-12-04"
+    },
+    {
+      "tag": "trace-shift-cost-2026-12-04",
+      "commit": "97f938555fad0b548b5bb05ca557bf6c295eea36",
+      "published_at": "2026-12-04T02:53:13Z",
+      "url": "https://github.com/saigyujikingyo-png/yang-mills-math-tools/releases/tag/trace-shift-cost-2026-12-04"
+    },
+    {
+      "tag": "rest-shear-events-2026-12-04",
+      "commit": "fadb228e52f1b7b175a636a3c6364e399e62de2e",
+      "published_at": "2026-12-04T02:56:43Z",
+      "url": "https://github.com/saigyujikingyo-png/yang-mills-math-tools/releases/tag/rest-shear-events-2026-12-04"
+    },
+    {
+      "tag": "third-shear-gate-2026-12-04",
+      "commit": "ff9443786f0309aa00754264dd4137344aff6eeb",
+      "published_at": "2026-12-04T03:40:23Z",
+      "url": "https://github.com/saigyujikingyo-png/yang-mills-math-tools/releases/tag/third-shear-gate-2026-12-04"
+    },
+    {
+      "tag": "same-bridge-2026-12-04",
+      "commit": "1b1687ba1865c6ad342e87192634b3ed10502d40",
+      "published_at": "2026-12-04T03:46:27Z",
+      "url": "https://github.com/saigyujikingyo-png/yang-mills-math-tools/releases/tag/same-bridge-2026-12-04"
     }
   ],
   "primary_literature": [
@@ -319,14 +349,14 @@
     }
   ],
   "additional_literature_manifest": "literature_fullspace/SOURCES.json",
-  "latest_manifest": "sol-exploration-0217/sources.json",
+  "latest_manifest": "collective-followup-0341/sources.json",
   "post_cutoff_initial_read": {
     "tag": "face-fibre-2026-12-03",
     "commit": "3ac1cbca87e090a8d636a2f5831f2f712ff0bc32",
     "published_at": "2026-12-04T00:04:58Z",
     "status": "initial targeted read, separate addendum"
   },
-  "latest_audit": "sol-exploration-0217/AUDIT.md",
+  "latest_audit": "collective-followup-0341/AUDIT.md",
   "creative_round_2026_12_04": {
     "previous_branch_head": "26bf8c5d833ce8783c861a80f3457c8ab7ff13fb",
     "fixed_inputs": [
@@ -358,6 +388,19 @@
     "capability_final_targeted_commit": "a31838ebdf28c820fb9b5e067556e5a9e445e09a",
     "manifest": "sol-exploration-0217/sources.json",
     "audit": "sol-exploration-0217/AUDIT.md",
+    "delegation": {
+      "model": "gpt-6.2-sol",
+      "reasoning_effort": "ultra",
+      "agents": 3,
+      "user_authorized": true
+    }
+  },
+  "collective_followup_2026_12_04": {
+    "previous_branch_head": "cbce755870741202810346065bad93207ac4e287",
+    "capability_primary_commit": "3c85acf919d9da3eb99f232b8b5387fcf49ab72c",
+    "capability_final_targeted_commit": "eb998a04c979c0b4f5338809d4b64bad5815cfa3",
+    "manifest": "collective-followup-0341/sources.json",
+    "audit": "collective-followup-0341/AUDIT.md",
     "delegation": {
       "model": "gpt-6.2-sol",
       "reasoning_effort": "ultra",

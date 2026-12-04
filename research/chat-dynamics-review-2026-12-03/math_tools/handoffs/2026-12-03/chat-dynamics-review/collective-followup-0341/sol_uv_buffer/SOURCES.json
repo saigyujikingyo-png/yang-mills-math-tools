@@ -1,0 +1,63 @@
+{
+  "repository": "saigyujikingyo-png/yang-mills-math-tools",
+  "targeted_repository_reads": [
+    {
+      "commit": "3c85acf919d9da3eb99f232b8b5387fcf49ab72c",
+      "directory": "research/frontier-method-distillation-2026-12-03/dynamics-perimeter-bernstein-1204",
+      "files": ["PERIMETER-DYNAMICS.md", "COMMON-TRUNK.md"],
+      "read_scope": "两文全文。DYN-01 的一步、低带、Gershgorin、正半时 multihit 归上游。DYN-03 的干线方差常数、相对投影、逐边转移协方差导数归上游。"
+    },
+    {
+      "commit": "ee65e86232d8e5a03a5726591d99e18437626d87",
+      "directory": "research/odd-physical-2026-12-04/math_tools/handoffs/2026-12-04/odd-physical",
+      "files": ["README.md", "DESIGN.md", "MEASURE.md", "HALFSPACE.md", "APERTURE.md", "BLIND.md", "PHASE.md"],
+      "read_scope": "README 与设计、测量及分拆数学文件全文。指定 MATH.md 路径返回 404，此提交使用分开的数学文件。确认四个原连通词单环与双环布局、任意同系数完整偶母分母、两项单环扣除的范围以及自由场分母。未重放原实测。"
+    },
+    {
+      "commit": "ff9443786f0309aa00754264dd4137344aff6eeb",
+      "directory": "research/third-shear-gate-2026-12-04/math_tools/handoffs/2026-12-04/third-shear-gate",
+      "files": ["README.md", "MATH.md"],
+      "read_scope": "两文全文。核对两墙分母、层化响应、反向弧密度、冻结同源 s/i 系数、旧层成本与真空创新的区别。原 Wilson 档案及高斯控制未重跑。"
+    }
+  ],
+  "primary_literature": [
+    {
+      "authors": ["Barry Simon", "Laurence G. Yaffe"],
+      "title": "Rigorous perimeter law upper bound on Wilson loops",
+      "year": 1982,
+      "doi": "10.1016/0370-2693(82)90815-2",
+      "url": "https://citeseerx.ist.psu.edu/document?doi=0e299f8ac9bfde25f669ee60233a97bb0e5f1bf6&repid=rep1&type=pdf",
+      "read_scope": "原研究三页扫描，摘要和非平凡规范表示谱值比引理，矩形应用式 (9)–(14)，包括换极限次序的假设。只比对经典周长上界的对象。"
+    },
+    {
+      "authors": ["Martin Lüscher"],
+      "title": "Construction of a Selfadjoint, Strictly Positive Transfer Matrix for Euclidean Lattice Gauge Theories",
+      "year": 1977,
+      "doi": "10.1007/BF01614090",
+      "url": "https://bib-pubdb1.desy.de/record/396349/files/7611148.pdf?version=1",
+      "read_scope": "DESY 76/54 原文摘要、时间规范与规范变换、式 (17),(20)–(23) 和 Proposition 1 证明、重构式 (25)–(29)。本文普通有限空间纯规范 Perron 表示另逐链计算，未把原文一般含费米子的真空退化问题当成已证界。"
+    },
+    {
+      "authors": ["Martin Lüscher", "Peter Weisz"],
+      "title": "Locality and exponential error reduction in numerical lattice gauge theory",
+      "year": 2001,
+      "url": "https://arxiv.org/pdf/hep-lat/0108014",
+      "read_scope": "摘要、§1 的 multihit、§3.2–3.3 的边界固定积分与式 (3.6)–(3.9)、§4.1 和 §5 的数值对象。原数值主要是 SU(3) Polyakov 相关，未假定迁移为本文的计算复杂度。"
+    },
+    {
+      "authors": ["Martin Lüscher"],
+      "title": "Properties and uses of the Wilson flow in lattice QCD",
+      "year": 2010,
+      "url": "https://arxiv.org/pdf/1006.4518",
+      "read_scope": "摘要与 §1 式 (1.1),(1.4)，§2.2–2.3 传播与热核部分，包括式 (2.13),(2.18)。只用作说明空间和物理时间支架的不同，未假设流后原墙预测相等。"
+    }
+  ],
+  "execution": {
+    "command": "python3 -B review9/sol_uv_buffer/check.py",
+    "scope": "标准库 Fraction 有限矩阵、枚举二态纤维、非均匀球面边际的精确例、常数复算",
+    "new_wilson_chains": false,
+    "repository_writes": false,
+    "continuum_theorem": false,
+    "worldwide_priority_claim": false
+  }
+}

@@ -1,5 +1,18 @@
 # Chat 动力学审阅与文献接入 · 2026-12-03
 
+## 2026-12-04：整色动力学与端点规范修补
+
+固定读至03:58能力卡与03:46 same-bridge。新增真实单臂均值的规范得分降价、物理双端桥与原始端片之间的差额证明，以及局部端点规范刷新构造。修改后的整色扫描与物理桥同域，达到共同份额的步数仍待证明。
+
+- [本轮主报告](math_tools/handoffs/2026-12-03/chat-dynamics-review/collective-followup-0341/README.md)
+- [双端条件域、反例与扫描修补](math_tools/handoffs/2026-12-03/chat-dynamics-review/collective-followup-0341/ENDPOINT_ALIGNMENT.md)
+- [新上游与文献](math_tools/handoffs/2026-12-03/chat-dynamics-review/collective-followup-0341/UPSTREAM.md)
+- [实际复算和待付输入](math_tools/handoffs/2026-12-03/chat-dynamics-review/collective-followup-0341/AUDIT.md)
+
+统一入口：python3 -I -B math_tools/handoffs/2026-12-03/chat-dynamics-review/collective-followup-0341/check.py。四套上游29,709条有限检查、三套新子检查及根的端域/扫描反例。没有新Wilson生产链，统一质量间隙尚未证明。下文保留历史轮次及其原时间范围。
+
+---
+
 ## 最新：2026-12-04 三路 Sol 动力学探索
 
 实际使用三名 gpt-6.2-sol / ultra，得到原 Wilson 局部矩形的多项式耦合下界、完整端点得分的时间抵消价格、稀有时间缝的源加权桥核估计。根独立重推并交叉审核，接入能力卡 02:36 更新和 parent-shear 02:37 发行。

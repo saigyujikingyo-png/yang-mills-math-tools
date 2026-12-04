@@ -1,5 +1,18 @@
 # 同源动力学估计：公开交接入口
 
+## 2026-12-04：整色动力学与端点规范修补
+
+固定读至03:58能力卡与03:46 same-bridge。新增真实单臂均值的规范得分降价、物理双端桥与原始端片之间的差额证明，以及局部端点规范刷新构造。修改后的整色扫描与物理桥同域，达到共同份额的步数仍待证明。
+
+- [本轮主报告](collective-followup-0341/README.md)
+- [双端条件域、反例与扫描修补](collective-followup-0341/ENDPOINT_ALIGNMENT.md)
+- [新上游与文献](collective-followup-0341/UPSTREAM.md)
+- [实际复算和待付输入](collective-followup-0341/AUDIT.md)
+
+统一入口：python3 -I -B collective-followup-0341/check.py。四套上游29,709条有限检查、三套新子检查及根的端域/扫描反例。没有新Wilson生产链，统一质量间隙尚未证明。下文保留历史轮次及其原时间范围。
+
+---
+
 ## 2026-12-04 三路 Sol：局部非退化、时间抵消和空间聚合
 
 三名用户授权的 gpt-6.2-sol / ultra 已完成独立探索与交叉审核。原 Wilson 局部矩形下界只支付显式耦合幂次；响应场 JV_i 能接入真实时间抵消；稀有缝箱提供源加权桥方差下端。能力卡最新分块次数、层预解式及 parent-shear 两列母波结果已对接。
