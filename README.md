@@ -540,3 +540,5 @@ The research host checks for changes every minute while its monitor is running. 
 [双间距磁剪切的最优两矩界与第二空间近邻](research/shear-dilation-2026-12-04/README.md)
 
 [立方体亏量的整色条件方差与热圆真空分母](research/cube-colour-2026-12-04/README.md)
+
+[给定近端片后真实 Wilson 剪切的空间份额](research/endpoint-covariance-2026-12-04/README.md)

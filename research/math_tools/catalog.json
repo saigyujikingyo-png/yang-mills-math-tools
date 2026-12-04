@@ -4768,6 +4768,48 @@
         "math_tools/handoffs/2026-12-04/cube-colour/inputs.sha256",
         "math_tools/handoffs/2026-12-04/cube-colour/source-scan.json"
       ]
+    },
+    "wilson-endpoint-covariance": {
+      "title": "真实双端共同预测与四格全缓冲剪切的一格空间余量",
+      "kind": "固定盒真空投影估计、有理有界核证书、历史工作事件与精确反例",
+      "assumes": "普通各向同性 SU(2) 四格空间，β=2.299188，同盒先取真空。源 c=(1,-44,256)/256，成本用真实单切面。统计依赖平衡链及整链方差。",
+      "gives": "原 .017 事件保持原数值到半宽 27。三独立档单项回溯 .047 给所有整数半宽≥1 的双端扣旧空间份额>7.60e-68。一格加性与非加性交叉分离。",
+      "next_step": "在独立冻结原格数据上直接估带同端点、同旧前缀的有符号差交乘，或以独立反射范数复验 A。",
+      "skeptic": [
+        "两历史批的直接分母均值为负，标准误增加3.44%即失去一格判号。",
+        "单切面成本与平移平均成本、最佳加性端点与双端条件交互、原热圆与同盒真空分别付费。",
+        "三档的单项风险不覆盖所有历史搜索。"
+      ],
+      "falsifiers": [
+        "六态同一热谱和读者二点在所有圆长完全相同，近端条件协方差为1/945和−1/2835。",
+        "同源无隙尾保留原签名，有限空间证书可与任意低能支撑并存。",
+        "固定更严格 .0125 的分母上端，现档一格行返回零。"
+      ],
+      "open": "一格独立确认、所有弱方向、扩盒、固定物理尺度与指定相质量间隙。",
+      "refs": [
+        "wilson"
+      ],
+      "reproduce": [
+        "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-04/endpoint-covariance/check.py --full --lean"
+      ],
+      "notes": [
+        "math_tools/handoffs/2026-12-04/endpoint-covariance/README.md",
+        "math_tools/handoffs/2026-12-04/endpoint-covariance/ANGLE.md",
+        "math_tools/handoffs/2026-12-04/endpoint-covariance/ONE-STEP.md",
+        "math_tools/handoffs/2026-12-04/endpoint-covariance/PREFIX.md",
+        "math_tools/handoffs/2026-12-04/endpoint-covariance/SOURCES.md"
+      ],
+      "code": [
+        "math_tools/handoffs/2026-12-04/endpoint-covariance/check.py",
+        "math_tools/handoffs/2026-12-04/endpoint-covariance/bounds.py",
+        "math_tools/handoffs/2026-12-04/endpoint-covariance/observations.py",
+        "math_tools/handoffs/2026-12-04/endpoint-covariance/one_step.py",
+        "math_tools/handoffs/2026-12-04/endpoint-covariance/replicas.py",
+        "math_tools/handoffs/2026-12-04/endpoint-covariance/EndpointCovariance.lean",
+        "math_tools/handoffs/2026-12-04/endpoint-covariance/report.json",
+        "math_tools/handoffs/2026-12-04/endpoint-covariance/source-scan.json",
+        "math_tools/handoffs/2026-12-04/endpoint-covariance/inputs.sha256"
+      ]
     }
   },
   "routes": {
