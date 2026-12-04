@@ -1,0 +1,53 @@
+{
+  "counts": {
+    "geometry_cases": 4,
+    "reservoir_conflict_pairs_checked": 445662,
+    "pair_blocks_checked": 73953,
+    "product_fibre_checks": 4096,
+    "conditional_rejection_checks": 6144,
+    "trace_purity_checks": 4800,
+    "trace_backwards_checks": 12480,
+    "chebyshev_grid_checks": 984
+  },
+  "geometry": [
+    {
+      "b": 4,
+      "L": 12,
+      "paths": 81,
+      "internal_edges": 162,
+      "blocks": 5103,
+      "actual_max_conflict_degree": 22,
+      "greedy_colors": 8
+    },
+    {
+      "b": 5,
+      "L": 15,
+      "paths": 81,
+      "internal_edges": 243,
+      "blocks": 10044,
+      "actual_max_conflict_degree": 22,
+      "greedy_colors": 9
+    },
+    {
+      "b": 6,
+      "L": 18,
+      "paths": 81,
+      "internal_edges": 324,
+      "blocks": 17415,
+      "actual_max_conflict_degree": 22,
+      "greedy_colors": 8
+    },
+    {
+      "b": 8,
+      "L": 24,
+      "paths": 81,
+      "internal_edges": 486,
+      "blocks": 41391,
+      "actual_max_conflict_degree": 22,
+      "greedy_colors": 9
+    }
+  ],
+  "total_finite_assertions": 548123,
+  "failures": 0,
+  "scope": "Exact finite spatial incidence checks, Q8 group/disintegration toy checks, rational positive-spectrum and Chebyshev grid controls. No Wilson path simulation, no proof of uniform fibre gap, no full trace ratio data."
+}
