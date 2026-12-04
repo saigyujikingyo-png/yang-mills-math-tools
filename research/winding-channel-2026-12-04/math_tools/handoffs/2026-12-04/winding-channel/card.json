@@ -1,0 +1,56 @@
+{
+  "title": "扣除旧空间面和两端片后的裸绕圈预测，及六格同源剪切的有符号原场检验",
+  "kind": "原 Wilson 条件密度与物理能谱估计、实际格统计、尺度反例",
+  "assumes": "四维基本表示 SU(2) Wilson 偶格，每个有限空间盒先取时间真空；统计按各自真实平衡整链工作事件。",
+  "gives": "基本面平均对同一 PM 的两盒新增份额各超 1.49123% 和 1.27267%；真实旧面和端片下裸绕圈的极限上界；六格弱源尚未过线。",
+  "next_step": "以同一传播面在新空间带中的可测近似，检验两个时间方向所有混合的带源残差；按物理尺度细化和扩盒。",
+  "skeptic": [
+    "中央试词与可任意读取两端片的试词须按各自投影付费。",
+    "读者自身留存不决定它与指定源的有符号配对。"
+  ],
+  "falsifiers": [
+    "零耦合 Haar 中心圈本身可完全读出，一步移位损失必须保留。",
+    "相邻双圈的单态矩阵元排除将两色次数全部相乘。"
+  ],
+  "open": "局域试词的动力学剩余及指定真空的共同正质量下界。",
+  "refs": [
+    "wilson",
+    "multilevel"
+  ],
+  "notes": [
+    "math_tools/handoffs/2026-12-04/winding-channel/README.md",
+    "math_tools/handoffs/2026-12-04/winding-channel/WILSON.md",
+    "math_tools/handoffs/2026-12-04/winding-channel/READERS.md",
+    "math_tools/handoffs/2026-12-04/winding-channel/LOCAL.md",
+    "math_tools/handoffs/2026-12-04/sym49/README.md",
+    "math_tools/handoffs/2026-12-04/six49/README.md",
+    "math_tools/handoffs/2026-12-04/infra49/README.md",
+    "math_tools/handoffs/2026-12-04/winding-channel/FACE.md"
+  ],
+  "code": [
+    "math_tools/handoffs/2026-12-04/winding-channel/check.py",
+    "math_tools/handoffs/2026-12-04/sym49/check.py",
+    "math_tools/handoffs/2026-12-04/six49/check.py",
+    "math_tools/handoffs/2026-12-04/infra49/check.py",
+    "math_tools/handoffs/2026-12-04/winding-channel/face.py",
+    "math_tools/handoffs/2026-12-04/time42/check.py"
+  ],
+  "data": [
+    "math_tools/handoffs/2026-12-04/six49/design.json",
+    "math_tools/handoffs/2026-12-04/six49/two-times.json",
+    "math_tools/handoffs/2026-12-04/six49/frames.npz",
+    "math_tools/handoffs/2026-12-04/six49/report.json",
+    "math_tools/handoffs/2026-12-04/time42/inputs.json",
+    "math_tools/handoffs/2026-12-04/local-plane-score/site-frames.npz",
+    "math_tools/handoffs/2026-12-04/six49/confirmation.json",
+    "math_tools/handoffs/2026-12-04/six49/confirmation.npz",
+    "math_tools/handoffs/2026-12-04/six49/holdout.json",
+    "math_tools/handoffs/2026-12-04/six49/old-span-report.json",
+    "math_tools/handoffs/2026-12-04/time42/report.json",
+    "math_tools/handoffs/2026-12-04/rest-pair/final.npz",
+    "math_tools/handoffs/2026-12-04/rest-pair/joint.npz",
+    "math_tools/handoffs/2026-12-04/paired-prefix/source.npz",
+    "math_tools/handoffs/2026-12-04/physical39-measure/frames.npz",
+    "math_tools/handoffs/2026-12-04/physical39-measure/rank.npz"
+  ]
+}

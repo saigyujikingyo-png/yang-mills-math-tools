@@ -1,0 +1,15 @@
+{
+  "title": "六格远层双绕圈的独立净签名和全体旧词系数的反射费用极限",
+  "kind": "固定有限 Wilson 改良估计、条件积分恒等式、整链统计认证和同盒占用预算的否证",
+  "assumes": "普通周期6³×288，beta=2.299188，同盒时间真空，中央有向旧面，端片半宽至少96，六格原短热圆.015事件及平衡独立整链Student工作模型。",
+  "gives": "独立24×20确认批，远Q1对PM扣旧和两端后的净配对>0.0002698027，新增份额>0.000388114。相同读者对固定f★=(P-44P²+256P³)M/256的工作下端为零。两行全表名义风险.050。另列.0495的事件，在4.050350e-7的同盒已付源上端上，所有实alpha都不能借Q1-alpha*h0的反射Cauchy费过弱源门；真实接触平方与反射成本之比共同小于3.472621e-8。",
+  "next_step": "在不扩大知情域的条件下估计真旧面签名或更紧的完整旧预测平方。单用当前A和原Q需绝对接触下端超过15.2002e-6，同盒原时臂给绝对接触上端4.1530e-6。",
+  "skeptic": ["同切口远、反射绕圈的套内十二边积分可相乘，开端与真正在不同三格内弧的两读数才可用不相干的条件轨迹相乘。","首批用于选择alpha=0，主结论完全由独立确认档验收。两端之外PM的正净配对不能替换f★或二维最小奇异值。","同一高精度六格原时臂的A上端不等于真实A，真旧预测平方可能小于完整两反射墙的费用。","短梯有标签未完成往返，整条双精度热浴路径和热化误差未获严格证书。"],
+  "falsifiers": ["在双边外极点为零时，真实混合矩是g1(beta)I/4；把共享作用面的两边作为独立变量会给零。","第一批原alpha=1/16把六格反射费用增至0.003397710上端。","第二批源f★的原接触区间[-2.0953,5.6333]e-6含零。"],
+  "open": "f★在真旧面及端片之外的有符号响应，同一新增空间对全部二维时间源的一致正份额，物理支架固定后的扩盒、去截止和无界时间传递。",
+  "refs": ["wilson","multilevel"],
+  "notes": ["math_tools/handoffs/2026-12-04/six49/README.md","math_tools/handoffs/2026-12-04/six49/MATH.md"],
+  "code": ["math_tools/handoffs/2026-12-04/six49/check.py","math_tools/handoffs/2026-12-04/six49/holdout.py","math_tools/handoffs/2026-12-04/six49/old_span.py","math_tools/handoffs/2026-12-04/six49/purity.py","math_tools/handoffs/2026-12-04/six49/produce.py","math_tools/handoffs/2026-12-04/six49/parents.cpp","math_tools/handoffs/2026-12-04/six49/observe.cpp","math_tools/handoffs/2026-12-04/six49/cell.hpp","math_tools/handoffs/2026-12-04/six49/fixtures.hpp"],
+  "data": ["math_tools/handoffs/2026-12-04/six49/design.json","math_tools/handoffs/2026-12-04/six49/confirmation.json","math_tools/handoffs/2026-12-04/six49/two-times.json","math_tools/handoffs/2026-12-04/six49/old-span.json","math_tools/handoffs/2026-12-04/six49/frames.npz","math_tools/handoffs/2026-12-04/six49/confirmation.npz","math_tools/handoffs/2026-12-04/six49/six-time.npz","math_tools/handoffs/2026-12-04/six49/purity.zip","math_tools/handoffs/2026-12-04/six49/inputs.zip","math_tools/handoffs/2026-12-04/six49/report.json","math_tools/handoffs/2026-12-04/six49/holdout.json","math_tools/handoffs/2026-12-04/six49/old-span-report.json"],
+  "reproduce": ["python3 -B math_tools/handoffs/2026-12-04/six49/check.py --purity"]
+}
