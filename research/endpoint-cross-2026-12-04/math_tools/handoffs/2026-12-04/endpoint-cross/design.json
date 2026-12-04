@@ -1,0 +1,35 @@
+{
+  "version": 1,
+  "upstream": "e6787818c11e3718eb6a129cdd1afcfc92b86779",
+  "engine_sha256": "fa1712db4bab9ae8d60cfb81e9eb2117a58abe9b0cf9c1a337d7d139a3929339",
+  "action": "ordinary periodic isotropic SU(2) Wilson, beta=2.299188, L=4,6; no retuning",
+  "scale": "h=4a at this fixed bare coupling for both boxes; no value of a or continuum identification assumed",
+  "halfwidths": [
+    4,
+    16
+  ],
+  "time_period": "8q for the specified halfwidth q in lattice units; compare volumes at fixed q only",
+  "sampling": {
+    "chains": 12,
+    "frames": 24,
+    "warm_sweeps": 320,
+    "stride": 6,
+    "seed": 714520894176031,
+    "offset": "1000000007*L+1000003*chain+4789307959*q; even cold odd hot",
+    "stop": "fixed counts irrespective of signs"
+  },
+  "readers": {
+    "locations": "Mark each arc in turn by all spacetime translations, fixed z normal. Four full time slices at t+2iq, four centers at t+(2i+1)q. Use a site x on old plane, new cube at x+e_z; translate raw products together before averaging. No winding and no volume scaling of local readers.",
+    "magnetic": "m=pxz-pyz at new cube base (half traces); M=sum m/sqrt(L^3) at each time",
+    "cube": "g=((1-pxz)(1-pxz at +y)-(1-pyz)(1-pyz at +x))/4, all at new cube",
+    "end": "a=(pxz+pyz)/2, b=m/2 at new cube base on each endpoint; S=((a0-a2)(b1-b3)+(b0-b2)(a1-a3))/8",
+    "old": "B=sign of tangent 2x1 minus 1x2 rectangle half-traces at old site on the same center. Use I=1 and separately I=all four centers' B equal. A tie gets +1.",
+    "filters": "c=(1,-44,256)/256, times h,2h,3h. For q=16 only, read symmetric time preparations (both signs averaged) inside the marked arc for M and m. For the true vacuum wave use the different proxy M/64, its error read from reflected (c0=-1/64,c) powers on the original circle."
+  },
+  "statistics": {
+    "per_gate": "mean I, E[I S²], E[I S m], E[I S g], E[I S M], E[I S(b0+b1)] (additive null), and at q=16 also two E[I S path-filter] (local and volume). Also m²,g²,M² at center, and q=16 reflected proxy-error and reflected original norm.",
+    "unit": "independent complete external chain means, all translations inside one frame and frames inside one chain",
+    "controls": "two-sided Student working intervals with each two-sided failure budget .05/128 for every reported scalar; means and hot/cold stratification descriptive. Additional historical heat-trace risks separate. Signs from simultaneous intervals; for a signed shared component multiply both numerator intervals and divide by a positive squared cost. Zero-compatible results reported.",
+    "target": "preassigned identically on 4^3 and 6^3: signed rank-one contribution E[m S I] E[g S I]/E[S² I] for true finite-circle two-endpoint interaction after arbitrary per-end prediction with optional local old bit. Separately path weak direction, full-minus-additive remainder and true-central vacuum proxy error. No admission from endpoint-only null. No retuning, pooling geometries or substituting the single bit for the complete old layer."
+  }
+}
