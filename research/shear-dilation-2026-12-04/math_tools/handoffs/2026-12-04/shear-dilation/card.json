@@ -1,0 +1,44 @@
+{
+  "title": "双间距磁剪切的最优两矩界与第二空间近邻",
+  "kind": "原 Wilson 确定性界、可取等的矩问题、连续点应力必要行及原热圆复算",
+  "assumes": "普通 SU(2) 原动作及 M 的两个真空矩界。连续角行使用同一真空横向点应力、固定时间臂与正壳分解。四热圆读数另用冻结取样与整链误差。",
+  "gives": "任意 d,m≥1 的最优两矩绝对下界 g Φ(r^d) Σr^(2j)，首项 2.4931171410185e−14。双时间布局与原传播波的相对损失对任意尺度可比。第二空间近邻的角行在无隙 Maxwell 给 −.03004595D。四个原热圆已复读。",
+  "next_step": "对固定物理布局测同源未差分的 W₂，或直接控制近谱顶总权。三空间位置保留原时间臂并对短带最弱准备联合计费。",
+  "skeptic": [
+    "极值锐性只就两项已知矩；可逆二态自旋不含 Wilson 全部作用。",
+    "两个间距以分子和与范数和计，单布局的盲根仍在；绝对下端随 d 衰失。",
+    "三空间位置在原圆和指定连续真空有不同的条件，四盒 D 的工作区间均含零；另列两套统计事件。"
+  ],
+  "falsifiers": [
+    "14 项精确损失矩及双布局分子相同，真实可逆链的相对损失可到 4.26e−58 以下。",
+    "真实 Maxwell 单时间准备上一阶角行通过，第二近邻行严格为负。均匀无隙转移谱通过所有有限晚时正损失检验。"
+  ],
+  "open": "指定相固定物理尺度的归一、所有时间准备的共同余量、先细化再扩盒及全源覆盖。",
+  "reproduce": [
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-04/shear-dilation/check.py --full --lean",
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-04/shear-dilation/check.py --full --raw --jobs 4"
+  ],
+  "refs": [
+    "wilson"
+  ],
+  "notes": [
+    "math_tools/handoffs/2026-12-04/shear-dilation/README.md",
+    "math_tools/handoffs/2026-12-04/shear-dilation/DILATIONS.md",
+    "math_tools/handoffs/2026-12-04/shear-dilation/ANGLE.md",
+    "math_tools/handoffs/2026-12-04/shear-dilation/DENOMINATOR.md",
+    "math_tools/handoffs/2026-12-04/shear-dilation/MEASURE.md",
+    "math_tools/handoffs/2026-12-04/shear-dilation/SOURCES.md"
+  ],
+  "code": [
+    "math_tools/handoffs/2026-12-04/shear-dilation/check.py",
+    "math_tools/handoffs/2026-12-04/shear-dilation/spectral.py",
+    "math_tools/handoffs/2026-12-04/shear-dilation/angular.py",
+    "math_tools/handoffs/2026-12-04/shear-dilation/counterexample.py",
+    "math_tools/handoffs/2026-12-04/shear-dilation/measure.py",
+    "math_tools/handoffs/2026-12-04/shear-dilation/extend.py",
+    "math_tools/handoffs/2026-12-04/shear-dilation/ShearDilation.lean",
+    "math_tools/handoffs/2026-12-04/shear-dilation/inputs.sha256",
+    "math_tools/handoffs/2026-12-04/shear-dilation/report.json",
+    "math_tools/handoffs/2026-12-04/shear-dilation/second-neighbour.npz"
+  ]
+}

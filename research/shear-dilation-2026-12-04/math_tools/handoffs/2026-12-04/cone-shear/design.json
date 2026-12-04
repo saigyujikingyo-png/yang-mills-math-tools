@@ -1,0 +1,36 @@
+{
+  "boxes": [
+    [
+      4,
+      16,
+      1,
+      2.299188
+    ],
+    [
+      6,
+      16,
+      1,
+      2.299188
+    ],
+    [
+      8,
+      32,
+      2,
+      2.510363
+    ],
+    [
+      12,
+      32,
+      2,
+      2.510363
+    ]
+  ],
+  "chains": 16,
+  "frames": 16,
+  "warm": 384,
+  "stride": 8,
+  "seed": 42076456892133,
+  "source": "All sites and cyclic permutations of the spatial axes. Site-centred clover of physical extent d in each direction, O=C_xt-C_yt+C_xz-C_yz, z coordinate shift. Same source in each pair, time filters with step d. Compare nominal coarse h=a_c and fine h=2a_f using the external SU(2) Tc calibration. Heat circles always 16 h. Sizes are 4 h or 6 h. Uniform source factors cancel within each geometry.",
+  "quantities": "Save W(nh,0) and W(nh,±h) for n=2..6 and both improved and raw estimators. Same-frame F_j=W_j-2W_(j+1)+W_(j+2), A=F_2(0), B=F_3(0), C=F_4(0), Q=2(F_3(0)-F_3(h)). At candidate exp(h mu)=2 and 4 take A-2(B+1.5Q), A+C-2.5B-3Q, A-4(B+Q), A+C-4.25B-4Q. The symmetric coefficient 3 for log2 is rounded down from 3*sinh(log2)/log2. Test alongside A and A-4B (six two-sided rows each box). Actual signs on bare thermal lattices are empirical diagnostics only. Full set of 24 paired Student-t working intervals with Bonferroni nominal .05 on 16 independent equilibrated whole-chain means per geometry, numerical allowance 2e-9 per raw W times the exact combined l1 coefficient. Report both signs, hot/cold for all and the old unsplit raw chain SE. Rebuild deterministic samples with a separate run; no insertion or threshold tuning from the new frames.",
+  "sampling": "Even chains start cold and odd chains Haar hot. Nominal total risk does not include scale-setting error or vacuum and Ward matching. Distinct streams for every box and chain. No fuel or early break based on samples."
+}

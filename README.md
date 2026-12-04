@@ -536,3 +536,5 @@ The research host checks for changes every minute while its monitor is running. 
 [近墙伴随剪切、单墙真空与两个独立时间滤子的空间预测](research/conditional-shear-2026-12-04/README.md)
 
 [同一三时间剪切的严格等时近墙与两端条件行列式](research/instant-shear-2026-12-04/README.md)
+
+[双间距磁剪切的最优两矩界与第二空间近邻](research/shear-dilation-2026-12-04/README.md)
