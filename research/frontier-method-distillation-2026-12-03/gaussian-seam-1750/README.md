@@ -1,0 +1,30 @@
+# 17:50 Nonperturbative attack — exact Gaussian seam and collective susceptibility (COL-21–23)
+
+2026-12-04. Chat-side continuation of COL-01–20 and the reviewed 09:14 Codex physical late-Gram contract. Initial repository check: latest production release zero-mode-strip 09:52:35 UTC, 7b655810; PR #1 updated 13:35:16 and still identifies the missing uniform actual late innovation. No live Codex execution inferred, no extra subagents spawned. Main remains unchanged.
+
+## New exact original-action tools
+
+1. [GAUSSIAN-SEAM.md](GAUSSIAN-SEAM.md) — COL-21. K(x,y)=e^(beta x·y)=e^(-beta n) E exp(sqrt(beta) z·(x+y)). Factor ordinary T=MKM=A*A through Gaussian space; AA* has the same nonzero spectrum on the corresponding gauge-invariant spaces. Ground-state transform P=Q*Q gives actual one-step loss <w,(I-P)w>=E Var(w|Z). Hold the actual pair fixed, observe Z_t=t(X+Y)+B_t until t=beta. Exact source variance clock -V'=R=E||Cov(w,X+Y|Z_t)||², V(beta)/V(0)=exp(-integral R/V). Gauge horizontal covariance, first-order response zero and fixed-volume second-order electric-plaquette overlap expansion. No uniform clock rate proved. The aligned collective binary model shows exact positive Gaussian factorization alone is insufficient.
+
+2. [ALL-LINK-AUX.md](ALL-LINK-AUX.md) — COL-22. Two-stage real quaternion Hubbard–Stratonovich spatial plaquette split (known general auxiliary-field idea, specific implementation and comparisons derived). One Gaussian electric seam plus all magnetic Q,R leaves the entire central slice conditionally independent vMF, no spatial color needed. True compressed conditional loss 0<=L_aux<=I-P. For every original central-only conflict color T_I, an arbitrary-tilt Gaussian observation lemma, adaptive Brownian bridge Blackwell comparison and a uniform conditional rare-tail bound give L_aux >= T_I/(5000 beta²), beta>=1. The all-link operator itself has price 1; do not multiply the comparison factor again. The conditional-product raw-plaquette ANOVA formula retains all shared-edge cross terms. No collective lower for actual late W_N obtained.
+
+3. [COLLECTIVE-SUSCEPTIBILITY.md](COLLECTIVE-SUSCEPTIBILITY.md) — COL-23. At every localization t, split BOTH spatial magnetic slices and the nonnegative residual electric coupling beta-t, conditioning on actual exterior. Given augmented F_t, all X,Y links independent. Signal covariance = block local (<=I/2) plus covariance of explicit conditional means m. For w(X) the local cross covariance pays only 1/4: R_w/V_w <= (0.5 sqrt(1-r_w)+sqrt(K_w r_w))² <= 1/4+K_w, where r_w is the actual fraction of posterior variance in auxiliary means, and K_w is their gauge-horizontal covariance norm weighted by that same source's collective posterior variance. Hence D1/||w||² >= exp[-beta/4-integral K_w]. The genuine nonperturbative target is a uniform bound on this integrated **collective** susceptibility (or sharper r_w version), not a local price or good-event occupancy. No such bound, full future-world sampler, or uniform mass gap proved.
+
+## Actual executed original Wilson diagnostic
+
+[AUX-PILOT.json](AUX-PILOT.json) and [aux-pilot.mjs](aux-pilot.mjs). Finite ordinary periodic 4³×8 Wilson, beta 2.299188/4/8, two cold/hot chains each, 48 burn sweeps, 10 configurations/chain, stride 3, two time origins. 6 completed chains, 60 configurations, 120 local seam/auxiliary readouts. 24 floating action/staple checks, max error 3.6416e-14. All-link conditional variance of bare raw magnetic shear computed by exact analytic formula (binary64 evaluation) and independent new link draws; six-color old central conditional variance computed with vMF covariance. Mean all-link/six-color ratio 1.41407/1.59537/1.72692; degree>=2 share .20285/.20701/.21646. This is an exploratory short heat-circle pilot, not a late-state test, not actual Perron vacuum, not rigorous equilibration/interval/statistical inference. Separate from prior adjacent-pair mask and production chain evidence. All rows archived; no bitwise cross-platform guarantee.
+
+## Finite validation
+
+[CHECKS.json](CHECKS.json), [check.mjs](check.mjs): 5,329 actually executed exact finite rational/finite-group assertions, zero failures. Counts: 2,048 quaternion split, 65 Gaussian price arithmetic, 2,304 deterministic Gaussian bridge covariance, 288 finite dual trace, 96 conditional Gram, 480 collective covariance split, 48 overlapping plaquette ANOVA. The stored function is the one executed. The adaptive observation argument and localization martingale proof are analytic, not checked by Lean or this finite suite. No independent proof replay or new late Wilson production samples.
+
+## Source/method boundaries
+
+[Vairinhos–de Forcrand 2014](https://doi.org/10.1007/JHEP12(2014)038), [Chen–Eldan 2022](https://arxiv.org/abs/2203.04163). Public source abstracts and localization framework reviewed, no new private-model access. Auxiliary Gaussian reformulation and stochastic localization are prior art; contribution is the precise ordinary physical transfer factorization, original-action all-link price, adaptive observation budget and source-relative split proposed here. No worldwide originality assertion.
+
+## Next research gates
+
+- Cold-audit finite physical gauge-projected spectrum and augmentation; preserve orbit/thermal matching and every source cross term. 
+- Investigate actual conditional correlations of latent means m_e=u(|h_e|)h_e/|h_e|, horizontal covariance and source-weighted relative variance across t. Seek a real multiscale estimate on integral K_w, or use actual slow modes to falsify an overly strong bound. Do not assume that independent links conditional on auxiliaries imply independent auxiliaries.
+- Run the reviewed late-Gram experiment with new L_aux (price 1) and same frozen mother table, true independent future worlds and honest relative error. Raw static shear pilot is only a validation of the local construction.
+- Retain full trace seed and fibre strategies as independent lines; none has paid the actual uniform physical lower. All nonvacuum spectrum and matched continuum phase remain to be established.
