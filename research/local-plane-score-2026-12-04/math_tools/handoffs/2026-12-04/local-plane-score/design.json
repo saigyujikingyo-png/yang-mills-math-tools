@@ -1,0 +1,32 @@
+{
+  "key": "local-plane-score",
+  "upstream": "a763a63fc6332116611451ce44c1b58cae43ec63",
+  "family": "pure isotropic SU(2) ordinary periodic Wilson, beta=2.299188, N=288, L=4 and 6 separately",
+  "observable": "z-normal cut, M=sum(p_xz-p_yz)/sqrt(L^3); c=(1,-44,256)/256; F_d plus/minus=sum c_j M(t +/- jd), j=1,2,3; same f_star d=1, d=4 separate layout",
+  "words": [
+    "g1=(p_xz-p_yz)/2 at z0+1",
+    "g2=(Rx(z0+1)Rx(z0+2)-Ry(z0+1)Ry(z0+2))/2; Rx is 2x1 xy and Ry is 1x2 xy with same tangent origin",
+    "b=(Rx(z0)-Ry(z0))/2. Record sign(Rx-Ry) separately; sign(0)=0."
+  ],
+  "grouping": "Use tangent means within the same oriented plane for signed old-conditional pairs. No normal-reflection pooling. Use unaveraged local same-site costs for either reader's local Gram. Only for parent raw products translation-average cuts. Old controls on each plane fixed before data: gamma=(1/8,1/4); separately also bare gamma=0. f is unchanged.",
+  "cohorts": {
+    "4": {
+      "chains": 16,
+      "frames": 12,
+      "warm": 320,
+      "stride": 6
+    },
+    "6": {
+      "chains": 16,
+      "frames": 12,
+      "warm": 384,
+      "stride": 6
+    }
+  },
+  "initialization": "cold even, Haar odd; outer seed 861962773093901 + paired::stream_offset(L,chain); fresh exact single-link Wilson heatbaths, no training data",
+  "fork": "Four central cuts per frame at t=(chain+frame)%72+72*i, z=(chain+2*frame+i)%L. Pin all three positive spatial links rooted on oriented plane at central t; also pin complete spatial ends t+-14. Two independent conditional-heatbath branches from exactly the same root; integrate all free time keys and free spatial links of 28-layer slab. Eight deterministic full sweeps each; average reads after 4,6,8. Fork seed splitmix64(573501421811307+paired::stream_offset(L,chain)+1000*frame+2*i+leg). Keep both signed branches, parent ID and raw old orientation bit.",
+  "measure": "Anchor R_d=<f_d,g_i>, signed old-control <f_d,b>, A_d=<F_d^-,F_d^+> by all 288 real central time translates and complete spatial plane averages. Integrated forms may replace magnetic insertions using one exact single-link conditional integral per term at distinct times; raw version used otherwise. Preserve local cost g_i*g_j before tangent averaging. Output each d separately.",
+  "analysis": "Identical two-branch cross-matrix dominates the squared conditional projection for the actual oriented old plane. For each d, all primary directions (1,0),(0,1),(1,1),(1,-1), bare or with frozen subtraction; sharp capped two-dimensional Loewner interval. Supplement a transparent Cauchy enclosure. All time, old-coefficient and local cost cross terms retained. No directional scan or acceptance threshold determined from data.",
+  "risk": "Bonferroni two-sided .04 across all predeclared scalar intervals in both boxes, unit=independent whole chain, Student working intervals; thermal transfer costs via previously reported per-box .015 ordinary-purity events. Independent historical A upper 5.101674e-6 optional only for L4 and d=1, costing additional .025. Never substitute failed prior 3.7637543e-7 gate. No positive sign required to finish.",
+  "verification": "Gauge and rotation fixtures, exact positive two-branch examples and counterexamples, replay from fixed seeds, track distinct local costs and signed-prediction inputs."
+}
