@@ -1,0 +1,42 @@
+{
+  "title": "同源两时间剪切、周期全盒格点内窗与新空间带读数",
+  "kind": "Wilson 原作用估计、条件证书、独立热圆试验",
+  "assumes": "普通偶立方空间盒，先时间真空，耦合属于固定正紧集。新统计为 β=2.299188 的 288 层普通热圆。",
+  "gives": "全动量两极化共同格点内窗、固定盒两片时间词满秩、旧前缀成本的锐门槛与显式单边验收候选。",
+  "next_step": "在同一物理缓冲和旧前缀上冻结最弱源方向，读新词响应及条件残差，检验正物理时距的旧表费用。",
+  "skeptic": [
+    "损失范数按系数平方和归一。固定耦合窗口随格距改变物理能量。",
+    "两盒新试验均未确认原长方环扣除后的第二响应方向。"
+  ],
+  "falsifiers": [
+    "连续无隙谱通过全部有限移位行及内部谱窗。周期空间斜反射允许严格负平方。"
+  ],
+  "reproduce": [
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-04/shear-shift/check.py"
+  ],
+  "open": "增长时间表、扩盒与连续细化的同一正动力学余量和指定相匹配仍开放。",
+  "refs": [
+    "wilson",
+    "multilevel"
+  ],
+  "notes": [
+    "math_tools/handoffs/2026-12-04/shear-shift/README.md",
+    "math_tools/handoffs/2026-12-04/shear-shift/RANGE.md",
+    "math_tools/handoffs/2026-12-04/shear-shift/TABLE.md",
+    "math_tools/handoffs/2026-12-04/shear-shift/PREFIX.md",
+    "math_tools/handoffs/2026-12-04/lag33-contact/README.md",
+    "math_tools/handoffs/2026-12-04/lag33-physics/README.md",
+    "math_tools/handoffs/2026-12-04/lag33-measure/README.md"
+  ],
+  "code": [
+    "math_tools/handoffs/2026-12-04/shear-shift/check.py",
+    "math_tools/handoffs/2026-12-04/shear-shift/measure.py",
+    "math_tools/handoffs/2026-12-04/shear-shift/tablecheck.py",
+    "math_tools/handoffs/2026-12-04/lag33-measure/check.py",
+    "math_tools/handoffs/2026-12-04/lag33-measure/produce.py",
+    "math_tools/handoffs/2026-12-04/lag33-measure/bridge.cpp",
+    "math_tools/handoffs/2026-12-04/lag33-measure/design.json",
+    "math_tools/handoffs/2026-12-04/lag33-measure/pilot.npz",
+    "math_tools/handoffs/2026-12-04/lag33-measure/summary.json"
+  ]
+}

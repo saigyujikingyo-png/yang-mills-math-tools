@@ -1,0 +1,14 @@
+{
+  "title": "双侧 Wilson 条件桥对三步减五步磁剪切交叉矩的独立试验",
+  "kind": "有限 Wilson 圆冻结小试、精确估计恒等式与旧链独立复算",
+  "assumes": "各向同性 SU(2)，β=2.299188，两盒时间圆长 288。条件无偏性及三阶无偏估计使用平衡外场和独立外链。",
+  "gives": "独立 8 链每盒，十六读桥的 h3 标准误为 151.55、198.67 乘 10^-6。相同外帧的原读分别为 1667.96、839.30 乘 10^-6。给出三条互异外链组合的无偏 ν0 det B。",
+  "next_step": "用独立外链联合收窄 h3 减去秩一阈值的误差，并检验两张真实损失 Gram 的下端。",
+  "skeptic": ["三、五步反射配对保留协方差。内抽样和时间平移均按外链聚类。8 条外链给出的方差比仅属可行性数据。", "冷、热初态热化误差与有限圆到真空的偏差另需估计。"],
+  "falsifiers": ["两盒 signed det B 的实测均与零相容，源 Gram 点估均出现负特征值。", "两态环同段条件均值之积与同段原配对有可复算的严格差异。"],
+  "reproduce": ["python3 -B math_tools/handoffs/2026-12-04/lag33-measure/check.py", "python3 -B math_tools/handoffs/2026-12-04/lag33-measure/produce.py /tmp/lag33-replay-local --jobs 2"],
+  "open": "PM、P²M 的第二个独立可读方向仍待检出，细化与扩盒的共同下端仍开放。",
+  "refs": ["wilson", "multilevel"],
+  "notes": ["math_tools/handoffs/2026-12-04/lag33-measure/README.md"],
+  "code": ["math_tools/handoffs/2026-12-04/lag33-measure/bridge.cpp", "math_tools/handoffs/2026-12-04/lag33-measure/produce.py", "math_tools/handoffs/2026-12-04/lag33-measure/check.py"]
+}
