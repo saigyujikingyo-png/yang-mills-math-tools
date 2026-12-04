@@ -1,0 +1,52 @@
+{
+  "title": "原 Wilson 双端接合、三时间源的空间带与物理小圆门槛",
+  "kind": "原格恒等式、有限盒统计、连续应力条件判据",
+  "assumes": "同一时间真空及其可逆转移。原场统计限定四格盒；物理门槛限定已匹配真空的点应力。",
+  "gives": "真端条件中央副本的接合证书，原弱剪切在近端的空间带工作下端，以及加入新试词后对完整时间表的验收式。",
+  "next_step": "直接测同源有向旧层的方向协方差，在相同物理步长与局域几何下独立扩盒。",
+  "skeptic": [
+    "原统计事件依赖整链平衡；少读一个方向位会改变旧观测。",
+    "有限热圆须保留原真空波函数，物理点应力与有限盒绕圈源各自匹配。"
+  ],
+  "falsifiers": [
+    "一个新试词单看原最弱方向可过线，而全时间表的行列式严格负。",
+    "无隙 Maxwell 应力用39个有符号时间平移即可翻转短带内单点的3/4符号。"
+  ],
+  "open": "指定真空中对细化、扩盒、时间表与稠密局域源共同成立的 Wilson 动力学余量。",
+  "refs": [
+    "wilson",
+    "multilevel"
+  ],
+  "notes": [
+    "math_tools/handoffs/2026-12-04/endpoint-sewing/README.md",
+    "math_tools/handoffs/2026-12-04/endpoint-sewing/SEWING.md",
+    "math_tools/handoffs/2026-12-04/endpoint-sewing/MIRROR.md",
+    "math_tools/handoffs/2026-12-04/endpoint-sewing/ORIENTATION.md",
+    "math_tools/handoffs/2026-12-04/endpoint-sewing/COVERAGE.md",
+    "math_tools/handoffs/2026-12-04/predict45/README.md",
+    "math_tools/handoffs/2026-12-04/strip45/README.md",
+    "math_tools/handoffs/2026-12-04/orbit45/README.md"
+  ],
+  "code": [
+    "math_tools/handoffs/2026-12-04/endpoint-sewing/check.py",
+    "math_tools/handoffs/2026-12-04/predict45/check.py",
+    "math_tools/handoffs/2026-12-04/strip45/check.py",
+    "math_tools/handoffs/2026-12-04/orbit45/check.py",
+    "math_tools/handoffs/2026-12-04/endpoint-sewing/mirror.py",
+    "math_tools/handoffs/2026-12-04/strip45/replay.py"
+  ],
+  "data": [
+    "math_tools/handoffs/2026-12-04/strip45/design.json",
+    "math_tools/handoffs/2026-12-04/strip45/width3-design.json",
+    "math_tools/handoffs/2026-12-04/strip45/legacy.npz",
+    "math_tools/handoffs/2026-12-04/strip45/frames.npz",
+    "math_tools/handoffs/2026-12-04/strip45/width3-frames.npz",
+    "math_tools/handoffs/2026-12-04/strip45/report.json"
+  ],
+  "reproduce": [
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-04/endpoint-sewing/check.py",
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-04/predict45/check.py",
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-04/strip45/check.py",
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-04/orbit45/check.py"
+  ]
+}

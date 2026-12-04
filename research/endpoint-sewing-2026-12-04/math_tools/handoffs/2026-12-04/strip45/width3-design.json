@@ -1,0 +1,7 @@
+{
+  "geometry": {"L":4,"N":288,"beta":"2.299188","half_width":3},
+  "sampling": {"chains":32, "frames":32, "warmup":480, "stride":6, "fork_burn":48, "fork_readings":48, "outer_seed":314897652038761, "fork_seed":715339548260871},
+  "freeze":"Registered after reading all first-cohort results for half-widths 1,2,4, before taking any half-width-3 observations. The raw fork distinguished 4, while 2 was unresolved. At 4 the last half was lower than the first half. Test the only remaining integer using fixed deeper branches and fresh parents. Complete the cohort independent of the sign; do not pool fathers with the first cohort.",
+  "estimand":"The same zero-momentum winding g and the same two full spatial endpoints E=(-3,+3); two independent fixed-wall branches from the same parent, at walls offset (chain+frame) modulo 6. Use the mean of the 48 post-burn readings on each branch and multiply across branches. Record the same raw single-cut and endpoint diagnostics, with zero template. The upstream response and source-cost events, and the single-cut cost from the first cohort, remain the inputs to the test.",
+  "testing":{"one_sided_upper":0.004,"pad":1e-8,"model":"Student df31 across the 32 whole-chain means. All individual polarizations, cuts, centers and inner sweeps are averaged within a chain. Also report adjacent cold-hot pairing as sensitivity. Add this event to the first cohort when quoting both."}
+}
