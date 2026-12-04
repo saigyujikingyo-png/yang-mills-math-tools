@@ -1,6 +1,6 @@
 # COL-06 — Relative boundary forgetting and certified finite transfer contraction for Wilson columns
 
-2026-12-04. This pays an actual conditional-law approximation, uniform in external Wilson fields, using the one-dimensional product representation in [COL-04](COLOR-TUBE.md). It is not an approximation of the entire four-dimensional Gibbs law or a global MCMC mixing result. The logarithmic contraction is a direct positive-kernel proof of the classical projective-metric/Birkhoff mechanism; see e.g. Birkhoff, 1957, https://doi.org/10.1090/S0002-9939-1957-0087058-9. No worldwide novelty claim. Motivation from OpenAI O(3) relative reference-box transport, Laughlin relative-form perturbation, and prior [positive polynomial cutoff](../ramanujan-mc-0214/POSITIVE-TENSOR.md).
+2026-12-04. This pays an actual conditional-law approximation, uniform in external Wilson fields, using the one-dimensional product representation in [COL-04](COLOR-TUBE.md). It is not an approximation of the entire four-dimensional Gibbs law or a global MCMC mixing result. The logarithmic contraction is a direct positive-kernel proof of the classical projective-metric/Birkhoff mechanism; see e.g. Birkhoff, 1957, https://doi.org/10.1090/S0002-9947-1957-0087058-6. No worldwide novelty claim. Motivation from OpenAI O(3) relative reference-box transport, Laughlin relative-form perturbation, and prior [positive polynomial cutoff](../ramanujan-mc-0214/POSITIVE-TENSOR.md).
 
 ## 1. Boundary forgetting in a MULTIPLICATIVE metric
 
@@ -64,3 +64,7 @@ This provides an implementable deterministic approximation to each independent c
 - Use two independent completions of the whole color at the wall; for each completion use independent future worlds conditioned on its own full walls. Estimate full covariance of target differences. Actual target conditional error and outer sampling coverage are separate from the uniform relative column integration budget.
 - If positive, compare same source to true-vacuum physical COL-04/COL-05 with original heat-to-vacuum and phase bounds. If not, test intercolor redundancy or use physical coarse blocks, not merely more bare loops.
 No new actual Wilson chains, no continuous sampler or 4D contraction implemented in this turn; no Lean. The new proved component is exact relative boundary/truncation control of the original conditional column law. Remaining collective spatial response/coverage is open.
+
+## 5. Conservative numerical scale (not a production observation)
+
+At β=2.299188, cβ≈0.0394738; with M=64 and ε=0.01, the conservative uniform arbitrary-boundary replacement radius from §2 is about 593 lattice steps. This exceeds the available half-circumference of the current 288-layer heat circles. Do not claim those samples already permit such a truncation. In the small-box pilot use the actual specified finite tube endpoints (no boundary replacement needed), and test exact polynomial transfer / relative polynomial tail. The asymptotic ar→0 statement is conditional on the running relation and is not an assertion that this conservative bound is already small at production β. 
