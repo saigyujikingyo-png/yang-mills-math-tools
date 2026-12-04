@@ -85,9 +85,9 @@ Here [x]_+=max(x,0). Lower-bound the first by dropping its sqrt(1+S_N) factor if
 ### Scale of error on the paired-prefix work event (illustrative, not new certification)
 
 Use its reported short trace budgets S_l≤r0 and hence S_j≤r0^floor(j/l). Take N=288, L=144, max time t=2, tube radius r=4, and the reported bound B=2(1+c)L_space^(3/2). For L_space=4, (l,r0)=(8,.43), c=.053988:
-    remote-wall root error d≈1.63e−5; root risk transfer error 2B e≈2.23e−5.
+    remote-wall root error d≈1.35e−5; root risk transfer error 2B e≈2.23e−5.
 For L_space=6, (l,r0)=(6,.27), c=.047070:
-    d≈3.45e−12; 2B e≈8.06e−12.
+    d≈2.60e−12; 2B e≈8.06e−12.
 These use the old trace-tail working events, not independently certified assumptions. The actual D gate square roots are about 4.56e−4 and 3.22e−4. Therefore the upper denominator precision remains the immediate challenge, especially in the 4³ box; do not claim the new thermal errors are automatically negligible in every weak direction. Report all actual risk and conditioning assumptions. No new production samples.
 
 ## 5. Acceptance
