@@ -524,3 +524,5 @@ The research host checks for changes every minute while its monitor is running. 
 [同一双截面旧前缀与十二边真实局部预测成本](research/rectangle-prefix-2026-12-04/README.md)
 
 [多层条件校正、低能带与物理宽度长环](research/weak-plane-2026-12-04/README.md)
+
+[单侧物理支架、最弱短时间表与指定相低 Gram 权](research/odd-physical-2026-12-04/README.md)

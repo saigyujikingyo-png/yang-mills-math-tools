@@ -4424,6 +4424,52 @@
         "math_tools/handoffs/2026-12-04/weak-plane/WeakPlane.lean",
         "math_tools/handoffs/2026-12-04/weak-plane/inputs.sha256"
       ]
+    },
+    "wilson-odd-physical": {
+      "title": "单侧物理支架、最弱时间组合与指定相低 Gram 权",
+      "kind": "有限 Wilson 留出测量、精确矩阵验收、自由场定理和指定相条件判据",
+      "assumes": "普通各向同性 SU(2)、镜面固定旧平面、两完整时间墙；Wilson 工作事件限 β=2.299188、4³/6³×288、固定两格短表。连续对照取独立的四维 Gaussian 真空、固定非零位移及完整母分母。",
+      "gives": "四个可扩支架词对完整两时间母表给两盒工作下端 .00023370/.00092396；一侧物理球对有质量一、二粒子两列给 Tη/R²>.30m/.50m 的渐近界；固定源表有可付系数成本的相邻域传递。",
+      "next_step": "同一最弱组合扣净两单环，改变内部相对位置与宽度，在固定物理 R 和时间缓冲重测全部交叉，保留指定相连续性的三项误差。",
+      "skeptic": [
+        "两片旧平面反射消悬边才使奇波旧预测为零；空间创新与时间桥条件方差分开。",
+        "归一用同一系数的完整偶母波；6³ 的样本母 Gram 有负特征值，验收只用真实正性和联合上端。",
+        "固定物理周期细化时环和位移的格数须随 a 改变；指标不随盒扩张改变原 R，统计事件按每组两盒单列。"
+      ],
+      "falsifiers": [
+        "有质量基本场的全正半侧最弱响应仍按 1/k 衰失；固定物理小支架可使时间加强失效。",
+        "质量均匀分布在 [1,2] 的单一广义自由场，整张等时片对奇波的 Tη/R² 也趋零。",
+        "两盒的双环乘积扣净两项单环后下端均为零。指定相秩降允许平均份额一而该相零。"
+      ],
+      "open": "各向同性连续极限、指定相、稠密源在无界时距上是否保留共同正余量。",
+      "reproduce": [
+        "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-04/odd-physical/check.py --full --lean",
+        "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-04/odd-physical/check.py --raw --jobs 8"
+      ],
+      "refs": [
+        "wilson"
+      ],
+      "notes": [
+        "math_tools/handoffs/2026-12-04/odd-physical/README.md",
+        "math_tools/handoffs/2026-12-04/odd-physical/DESIGN.md",
+        "math_tools/handoffs/2026-12-04/odd-physical/MEASURE.md",
+        "math_tools/handoffs/2026-12-04/odd-physical/HALFSPACE.md",
+        "math_tools/handoffs/2026-12-04/odd-physical/APERTURE.md",
+        "math_tools/handoffs/2026-12-04/odd-physical/BLIND.md",
+        "math_tools/handoffs/2026-12-04/odd-physical/PHASE.md",
+        "math_tools/handoffs/2026-12-04/odd-physical/SOURCES.md"
+      ],
+      "code": [
+        "math_tools/handoffs/2026-12-04/odd-physical/check.py",
+        "math_tools/handoffs/2026-12-04/odd-physical/audit.py",
+        "math_tools/handoffs/2026-12-04/odd-physical/certificates.py",
+        "math_tools/handoffs/2026-12-04/odd-physical/sample.py",
+        "math_tools/handoffs/2026-12-04/odd-physical/odd.cpp",
+        "math_tools/handoffs/2026-12-04/odd-physical/control.py",
+        "math_tools/handoffs/2026-12-04/odd-physical/geometry.py",
+        "math_tools/handoffs/2026-12-04/odd-physical/OddPhysical.lean",
+        "math_tools/handoffs/2026-12-04/odd-physical/inputs.sha256"
+      ]
     }
   },
   "routes": {

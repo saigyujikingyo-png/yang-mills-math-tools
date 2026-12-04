@@ -1,0 +1,17 @@
+{
+  "L": [
+    4,
+    6
+  ],
+  "beta": 2.299188,
+  "Nt": 288,
+  "seed": 739361540052127,
+  "chains": 24,
+  "frames": 24,
+  "warmup": 320,
+  "stride": 5,
+  "columns": "W, W12, C11,C12,R1,R2,D11,D12,D22,C12-C11/32,R2-R1/32,anchorC,anchorD",
+  "primary": "same spatial probes b(0), b(ex) as the large-beta proof; same u1,u2. Actual W22=W11 by translation. Propagations >=2 grid steps integrate both ends with exact single-plaquette four-edge integral, preserving all spatial cross terms. For t=1 use raw trial and integrated arm, symmetrize reflection in time. D=reflected two-cut norm. Freeze 11 two-sided means per box W,W12,C11,C12,R1,R2,D11,D12,D22 and both corrected columns. Bonferroni total .05 for these two new boxes; separate event from first two-box trial. Bound det C using adjusted linear combinations before intervalization; exact cancellation of 1/32 times first column. If positive, use two trace denominators for conservative fractional lower bound. No use of other batches in pass/fail.",
+  "models": "Training in the 4D Maxwell proof; fresh Wilson seeds for the true production coupling; individual chain Student model depends on equilibrium.",
+  "checks": "Previous same-seed anchor for W,oldC,oldD; C12 = D11/2 in expectation only. Audit posterior independence at 2a. Retain all signed time directions, hot/cold split."
+}
