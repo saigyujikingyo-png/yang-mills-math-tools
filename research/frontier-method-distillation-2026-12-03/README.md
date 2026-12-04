@@ -55,3 +55,7 @@ Anthropic public process sources:
 ## 原 Wilson 动力学直接攻击（12-04）
 
 [研究入口](dynamics-perimeter-bernstein-1204/README.md)：全裸耦合下独立边周长传播抑制、低能 raw 字典盲区与相对共同主路径、加权 Bernstein/Bochner 原得分预算、真实低能态逐边导数界。10,209 项精确有限检查，未付真实统一集体强制性/质量隙，保留最新固定格点阳性事件。
+
+## 03:15 集体非微扰动力学强攻
+
+[COL-01–03](collective-dynamics-0315/README.md)：真 Wilson 单臂时间条件比较（有利 e^-2β 指数）、无次数限制的集体 Fisher/协变散度定价、几何均值取消与任意多边的 ℓ² 旋转物理差分。接入 Codex 03:05 三路 Sol 回件；18,071 项精确有限检查，统一集体源覆盖与物理隙仍开放。
