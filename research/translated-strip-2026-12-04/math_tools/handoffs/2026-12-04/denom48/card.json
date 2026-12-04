@@ -1,0 +1,24 @@
+{
+  "title": "双层时间积分独立压低三时间磁剪切的真空分母",
+  "kind": "固定有限 Wilson 盒的原场统计、无偏条件积分恒等和有理数值余项",
+  "assumes": "周期四格空间、β=2.299188、同盒时间真空、给定既有原八层纯度工作事件；外链平衡、各块独立理想随机流、整链 Student 工作覆盖及数值垫。",
+  "gives": "新 32 链独立 A<2.752611e-7。原 Q(1,2) 的旧预测 U1<-5.99169e-7，通过 2e-5 的门。半宽至少 96 时，端片及旧面之外新增份额大于 .00576082。加上旧面合计大于 .0458700，二者联合名义风险 .058。",
+  "next_step": "相邻 Q(0,1) 的同一套旧层费用要求 A<6.23066e-8，或者进一步降低其有向分支残余平方。扩盒或细化分别需同源真空端点。",
+  "skeptic": [
+    "同一侧三个插入可共用内链。两相向臂必须保持给定时间壁的独立性。",
+    "冻结的 32 条整链统计给 U1 严格负号。改按 16 对冷热成组，上端仍过原门，数值为正。",
+    "Q(1,2) 与 Q(0,1) 共用零动量接触，残余平方和正向成本均分布局计费。",
+    "旧短梯部分标签零往返，整条双精度热浴暂无严格后向误差证书。"
+  ],
+  "falsifiers": [
+    "共享相向随机位使模型双臂平方偏移 (213/256)^2。",
+    "在相同新父场上每个完整周期只取第一次中点读数，标准误为套内层的 2.8734 倍；该控制的机械上端出现负值。",
+    "真实相邻布局 U0 只到 6.72368e-5，高于拟检原门。"
+  ],
+  "open": "扩盒、裸耦合细化、相匹配的 Ward 源、相邻层旧预测和完整多源 Gram 的一致控制。",
+  "refs": ["wilson", "multilevel"],
+  "notes": ["math_tools/handoffs/2026-12-04/denom48/README.md", "math_tools/handoffs/2026-12-04/denom48/INTEGRAL.md"],
+  "code": ["math_tools/handoffs/2026-12-04/denom48/check.py", "math_tools/handoffs/2026-12-04/denom48/observe.cpp", "math_tools/handoffs/2026-12-04/denom48/replay.py", "math_tools/handoffs/2026-12-04/denom48/anchors.py", "math_tools/handoffs/2026-12-04/denom48/local_tile.hpp"],
+  "data": ["math_tools/handoffs/2026-12-04/denom48/design.json", "math_tools/handoffs/2026-12-04/denom48/frames.npz", "math_tools/handoffs/2026-12-04/denom48/prior.npz", "math_tools/handoffs/2026-12-04/denom48/report.json", "math_tools/handoffs/2026-12-04/denom48/wilson-inputs.zip", "math_tools/handoffs/2026-12-04/denom48/historical-purity.zip"],
+  "reproduce": ["python3 -B math_tools/handoffs/2026-12-04/denom48/check.py", "python3 -B math_tools/handoffs/2026-12-04/denom48/replay.py --jobs 12"]
+}

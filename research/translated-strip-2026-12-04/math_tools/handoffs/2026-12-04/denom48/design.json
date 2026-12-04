@@ -1,0 +1,18 @@
+{
+  "estimand": "A = ||(P/256 - 11 P^2/64 + P^3)M||^2, beta 2.299188, ordinary spatially periodic four-cube, same finite spatial box time vacuum. M is the 1/sqrt(64) zero-momentum difference of two elementary spatial plaquette half-traces with a common normal. The three cyclic polarizations are averaged after multiplication.",
+  "date_utc": "2026-12-04",
+  "chains": 32,
+  "frames": 16,
+  "warmup_full_sweeps": 640,
+  "stride": 8,
+  "outer_seed": 629000483170329,
+  "inner_seed": 819773480620967,
+  "period": 288,
+  "slab_width": 6,
+  "epochs": 96,
+  "middle_width": 2,
+  "middle_draws": 8,
+  "estimator": "Freeze complete spatial walls at (chain+frame) mod 6, then every six slices. The equilibrated parent interiors and inner seeds are conditionally independent across slabs. For each slab epoch make one full slab heatbath sweep. Read its interior spatial sources at distances 1,2,4,5 by joint four-edge plaquette integration. For the midpoint retain one joint four-edge reading, then make seven nested width-two conditional heatbath sweeps between positions 2,4 with a joint four-edge midpoint reading after each sweep. The last nested field can start the next epoch. Subaverage the eight midpoint readings; average each of the five positions over all 96 epochs. Opposite arms at distances 1,2,3 share all randomness within each slab and use distinct slab randomness across the facing wall. Each slab may be reused at both neighboring walls. Save the five averaged source vectors for all 48 slabs and the parent-field fingerprints. Also save the five vectors for epoch 1 and the averages using only the first midpoint reading of each epoch. They are precision diagnostics on the very same parents.",
+  "test": "One preregistered source upper only. Contract the two opposite arms first on each wall and polarization then average to a frame and chain. Also expand the six symmetric entries as a per-wall check. The upper is (mean + Student quantile .975 at df=31 times whole-chain SE + 1e-9*(301/256)^2)*(1+.420^36). Accept only 0 < upper < 6.38072e-7. When comparing the actual signed-wall upper to 2e-5 use the unrounded bound, original fixed alpha=1/16, original H lower, original D1 upper and their existing simultaneous event. Each individual physical claim lists the prior inputs it uses. The new source endpoint adds .025; the short-circle event costs .015 once. The improvement and hot/cold, first-epoch, and nonnested comparisons are descriptive. A nonpositive upper fails the test. No optional stopping, historical pooling, alternative source, or branch choice.",
+  "fixtures": "Check unintegrated M for all normals against independent oriented plaquette walks, gauge invariance and the defining four-edge integrator against its original version. Check full and nested wall pins, exterior independence across neighboring slabs and exact six-term reconstruction. Check new field IDs against all three historical source cohorts. Reference files and source data must be hash-pinned on release."
+}

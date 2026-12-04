@@ -1,0 +1,9 @@
+{
+  "source": "4^3 x 288 periodic isotropic SU(2) Wilson, beta=2.299188, same magnetic M and f=(P-44 P^2+256 P^3)M/256 as signed47",
+  "target": "Original oriented plane A_0, J adds z=1,2. Spatial site reflection z->-z fixes near/far walls at 0,2. Both old and new readers are on the central time slice. Time endpoint correction uses original ell>=96.",
+  "sampling": {"side":4,"time":288,"chains":24,"frames":20,"warm":480,"stride":6,"seed":4831807309152,"hot":"odd chain ids","workers":12},
+  "fields": "In each direction and plane, h_i are tangent neighbour winding pairs, Q_i are axial neighbour winding pairs. Basis on the closed positive half: h0,h1,h2,Q0,Q1. Record all 5x5 ordinary and 5x5 spatially reflected raw products. Average all t,axes,z; chain is statistical unit.",
+  "statistics": "Prospective primary three residual costs E[(h1-alpha h0)(h_-1-alpha h0)] for alpha=0,1/16,1/8 and a separate h1 squared cost. Individual Student one-sided .0025, joint .010. All three new signed contacts equal H*(1-alpha) exactly by translation (H from historical signed47). Rest of matrix is exploratory, or simultaneously protected by a separate Bonferroni over all distinct entries with signed coefficient costs. Keep cold/hot estimates. No pooling with earlier statistical replicates.",
+  "source_caps": "Historical original vacuum cap A<=5.516e-6; retrospective 3.011e-7 reported only for sensitivity. Original f-h lower 91.4789e-6. All h,Q bounded by 8 in this geometry. Buffer heat S_192<=.420^24. Re-evaluate bounds for each proposed joint coverage.",
+  "checks": "Independently reconstruct winding products by all bases, reflect correct indices Q_i->Q_{-1-i}, h_i->h_{-i}. Ordinary and reflected costs have same expectation under forward/reverse averaging. Positive half contains no shared interior links between its arms after the full spatial near/far walls are fixed. No reference to spatial ground-state or cooled temporal purity along z."
+}

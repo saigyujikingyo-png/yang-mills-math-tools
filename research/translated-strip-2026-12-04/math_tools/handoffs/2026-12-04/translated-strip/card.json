@@ -1,0 +1,49 @@
+{
+  "title": "原四格真空新增空间层读出剪切弱方向及完整两时间表",
+  "kind": "有限盒原作用统计、空间反射恒等式、极限及反例",
+  "assumes": "同一裸磁剪切、真空转移与原始端点。整链及短热圆按文内工作模型。",
+  "gives": "预冻结源分母通过门槛，扣尽旧面后的新增份额和全两时间响应；完整双空间墙及轴缝重权障碍。",
+  "next_step": "在六格盒重新取得同一弱方向的分母、原接触和校正费用，检验固定物理步长的源与支架。",
+  "skeptic": [
+    "两项单源路与整表风险分别计数。",
+    "两时间秩不能外推到增加时间方向后的最小特征值。"
+  ],
+  "falsifiers": [
+    "相邻层 Q0 沿用新分母仍未过旧符号门槛。",
+    "原数组换缝的全场重权具有随细化发散的二阶矩。"
+  ],
+  "open": "稠密源及指定相上跨体积、去截止的共同正质量下界。",
+  "refs": [
+    "wilson",
+    "multilevel"
+  ],
+  "notes": [
+    "math_tools/handoffs/2026-12-04/translated-strip/README.md",
+    "math_tools/handoffs/2026-12-04/translated-strip/MEASURE.md",
+    "math_tools/handoffs/2026-12-04/translated-strip/MATRIX.md",
+    "math_tools/handoffs/2026-12-04/translated-strip/TRANSFER.md",
+    "math_tools/handoffs/2026-12-04/denom48/README.md",
+    "math_tools/handoffs/2026-12-04/plane48/README.md",
+    "math_tools/handoffs/2026-12-04/seam48/README.md"
+  ],
+  "code": [
+    "math_tools/handoffs/2026-12-04/translated-strip/check.py",
+    "math_tools/handoffs/2026-12-04/translated-strip/paired.py",
+    "math_tools/handoffs/2026-12-04/translated-strip/transfer_check.py",
+    "math_tools/handoffs/2026-12-04/translated-strip/observe.cpp",
+    "math_tools/handoffs/2026-12-04/translated-strip/replay.py",
+    "math_tools/handoffs/2026-12-04/denom48/check.py",
+    "math_tools/handoffs/2026-12-04/plane48/check.py",
+    "math_tools/handoffs/2026-12-04/seam48/check.py"
+  ],
+  "data": [
+    "math_tools/handoffs/2026-12-04/translated-strip/design.json",
+    "math_tools/handoffs/2026-12-04/translated-strip/frames.npz",
+    "math_tools/handoffs/2026-12-04/denom48/design.json",
+    "math_tools/handoffs/2026-12-04/denom48/frames.npz",
+    "math_tools/handoffs/2026-12-04/denom48/prior.npz",
+    "math_tools/handoffs/2026-12-04/denom48/report.json",
+    "math_tools/handoffs/2026-12-04/sewn-source-norm/residual-design.json",
+    "math_tools/handoffs/2026-12-04/sewn-source-norm/residual.npz"
+  ]
+}
