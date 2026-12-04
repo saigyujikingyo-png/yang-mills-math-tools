@@ -1,0 +1,70 @@
+{
+  "upstream": "946190d622748abfec4055559618339f0e83fca9",
+  "slug": "face-filter-matrix-2026-12-04",
+  "side": [
+    4,
+    6
+  ],
+  "beta": 2.299188,
+  "period": 288,
+  "filters": [
+    [
+      0,
+      1,
+      0,
+      0
+    ],
+    [
+      0,
+      0.00390625,
+      -0.171875,
+      1
+    ]
+  ],
+  "old": "oriented central plane k and true temporal endpoints +/-ell, 96<=ell, vacuum",
+  "readers": [
+    "signed one-plaquette half traces in plane layer k+1, norm 1/L",
+    "same oriented plaquettes squared before differencing, norm 1/L"
+  ],
+  "old_proxy": "oriented difference of the two tangent 2-by-1 rectangle sums on k divided by L",
+  "columns": "original PM,f_star; regression uses 32*f_star for numerical units; full signed cross terms",
+  "geometry": "Eight central cuts separated by 36 steps, normal and base layer cyclically advanced by chain/frame/cut; all translated layouts retained in central measurements. Slabs +/- 6 and old fork radius 6.",
+  "train": {
+    "chains": 8,
+    "frames": 8,
+    "outer": 490743931260717,
+    "inner": 490791734215457,
+    "fork": 490824233140913
+  },
+  "confirm": {
+    "chains": 32,
+    "frames": 12,
+    "outer": 491037341204821,
+    "inner": 491087053120467,
+    "fork": 491129447290331
+  },
+  "warm": 384,
+  "stride": 8,
+  "temporal": {
+    "copies": 2,
+    "sweeps": 24,
+    "read_every": 3,
+    "times": [
+      1,
+      2,
+      3
+    ],
+    "faces": "both signs and their squares; single edge exact conditional first and second moments in temporal arms; opposite halves, cross streams"
+  },
+  "old_fork": {
+    "copies": 2,
+    "sweeps": 32,
+    "read_every": 4,
+    "read": "symmetrized raw source at +/-1,+/-2,+/-3 plus both raw band readers, fixed complete old spatial plane; independent streams conditional on same equilibrium parent; signed cross products"
+  },
+  "fit": "train once per box; gamma=E[O X]/E[O²]; fit Ybar D to alpha F, Y=X-O gamma, ridge=1e-6*trace of unsigned two-by-two predictor Gram; gamma,D rounded to 2^-16. Include raw two-reader matrices and transformed matrices.",
+  "event": "each box 0.030 simultaneous confirmation budget via two-sided Bonferroni t(31) over fixed matrix coordinates, plus same box .015 inherited purity. Each outer chain one unit; prior purity and other events charged separately. Report both signs and positive-part certificate even if zero; no pooled choice.",
+  "nuisance": "old only signed Loewner sandwich from shared-start independent forks, explicit large-ell bound using the ordinary thermal trace, source sup and all off-diagonals; no assumption of complete refresh or conditional independence after shortcutting the true future",
+  "fit_cutoff": "primary single-layout gain and zero-normal mismatch reported on both frozen two-source directions. Keep complete single-layout cost including off diagonal, projected mismatch only at normal momentum zero.",
+  "status": "pre-measurement design"
+}
