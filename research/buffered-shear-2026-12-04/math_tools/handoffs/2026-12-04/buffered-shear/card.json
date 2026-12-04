@@ -1,0 +1,55 @@
+{
+  "title": "正缓冲 Wilson 剪切的带增量、同源时间损失与小圆谱底",
+  "kind": "原作用定理、有限盒统计与连续应力谱判据",
+  "assumes": "普通四维 SU(2) Wilson 及其时间真空。物理结论在同一已匹配的正能真空。",
+  "gives": "固定弱时间方向取得同源有符号损失读数。强耦合和立方体选择滤子给真正双端带下端。固定正时距的圆平均对剪切谱底有锐 Bessel 校准。 生产四格盒同一预定弱源、双端距中央各至少96格，扣除真实旧层后新带份额工作下端大于7.99e-70。",
+  "next_step": "用同一弱源与旧前缀的真双端条件律估绕圈新增响应；在固定相匹配圆行并增加独立半径。",
+  "skeptic": [
+    "有限盒统计依赖独立平衡整链工作模型。",
+    "窄带双端条件投影需扣除旧空间前缀的预测。",
+    "逆格步滤子在细化时有指数系数费用。"
+  ],
+  "falsifiers": [
+    "纯电 Wilson 的固定两能级使双私有边读者在预定时间方向上精确失明。",
+    "自由 Maxwell 时间差源在全体圆行可有共同损失，同时真实理论无隙。"
+  ],
+  "open": "指定各向同性物理真空、格距、体积、无界表阶以及稠密局域词的共同动力学余量。",
+  "refs": [
+    "wilson",
+    "multilevel"
+  ],
+  "notes": [
+    "math_tools/handoffs/2026-12-04/buffered-shear/README.md",
+    "math_tools/handoffs/2026-12-04/buffered-shear/BUFFER.md",
+    "math_tools/handoffs/2026-12-04/buffered-shear/CONTROL.md",
+    "math_tools/handoffs/2026-12-04/buffered-shear/RINGS.md",
+    "math_tools/handoffs/2026-12-04/buffered-shear/STABLE.md",
+    "math_tools/handoffs/2026-12-04/buffered-shear/LINE.md",
+    "math_tools/handoffs/2026-12-04/buffered-shear/LOCAL.md",
+    "math_tools/handoffs/2026-12-04/wave44/README.md",
+    "math_tools/handoffs/2026-12-04/physical44/README.md",
+    "math_tools/handoffs/2026-12-04/measure44/README.md",
+    "math_tools/handoffs/2026-12-04/buffered-shear/STRIP.md"
+  ],
+  "code": [
+    "math_tools/handoffs/2026-12-04/buffered-shear/check.py",
+    "math_tools/handoffs/2026-12-04/wave44/check.py",
+    "math_tools/handoffs/2026-12-04/physical44/check.py",
+    "math_tools/handoffs/2026-12-04/measure44/check.py",
+    "math_tools/handoffs/2026-12-04/measure44/replay.py",
+    "math_tools/handoffs/2026-12-04/measure44/upstream.py"
+  ],
+  "data": [
+    "math_tools/handoffs/2026-12-04/measure44/frames.npz",
+    "math_tools/handoffs/2026-12-04/measure44/confirm-frames.npz",
+    "math_tools/handoffs/2026-12-04/measure44/report.json",
+    "math_tools/handoffs/2026-12-04/measure44/design.json",
+    "math_tools/handoffs/2026-12-04/measure44/confirm-design.json"
+  ],
+  "reproduce": [
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-04/buffered-shear/check.py",
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-04/wave44/check.py",
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-04/physical44/check.py",
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-04/measure44/check.py"
+  ]
+}
