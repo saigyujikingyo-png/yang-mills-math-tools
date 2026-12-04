@@ -1,0 +1,51 @@
+{
+  "title": "固定物理带、非线性旧层校正与有限盒磁剪切环",
+  "kind": "条件 Haar 与热谱的解析界、有限盒三层投影、同源外链验收",
+  "assumes": "普通各向同性 SU(2)，带估计取十月运行同一固定物理周期及分离插入。三层预测取真实旧层及两个空间平移，源在法向平移下不变。实测为 β=2.299188 的两个288层有限盒。",
+  "gives": "两张分离片的条件 Haar 界无空间维数损失；同片两块正距区域纯双词的投影平方 O(a^{25/4})。三层校正保原静止分子并给 exp(−8βb(L²+1))/3 的新增份额系数。独立真实长方环保留完整空间成本与两时间交叉。",
+  "next_step": "在同一物理厚带、固定物理时间、同一波上读真实旧预测的有限迭代残差及面积无关上端，逐次扩盒核对。",
+  "skeptic": [
+    "两墙热圆、同盒单墙时间真空与指定相分别匹配，真实中心化和缓冲不能用 Haar 均值或裸场替代。",
+    "旧层含出向法边，只有规范不变且其另一端没有已读链接时才能消去。低秩或稀疏表须先消除原零方向。",
+    "固定两时间的弱系数来自既有训练，完整最弱方向须做矩阵验收；同帧重读不增加独立样本。"
+  ],
+  "falsifiers": [
+    "三层公平号的第二组合可全盲，单个已检出的第一时距不付弱方向。",
+    "指定真空保留 8/11 而热窗趋零。取错中心会使双区方差伪下界超过真值。",
+    "若用两个远隔的固定微观词代替有连通物理支架的环，固定分离源上的纯双词投影上端趋零。"
+  ],
+  "open": "全体支撑相及随细化增加的 Ward 时间表上尚无共同物理正下端。",
+  "reproduce": [
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-04/weak-plane/check.py --full --lean",
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-04/weak-plane/check.py --raw --jobs 8"
+  ],
+  "refs": [
+    "wilson"
+  ],
+  "notes": [
+    "math_tools/handoffs/2026-12-04/weak-plane/README.md",
+    "math_tools/handoffs/2026-12-04/weak-plane/BAND.md",
+    "math_tools/handoffs/2026-12-04/weak-plane/LAYERS.md",
+    "math_tools/handoffs/2026-12-04/weak-plane/CUTS-CHECK.md",
+    "math_tools/handoffs/2026-12-04/weak-plane/MEASURE.md",
+    "math_tools/handoffs/2026-12-04/weak-plane/WIDE.md",
+    "math_tools/handoffs/2026-12-04/weak-plane/CHECKS.md",
+    "math_tools/handoffs/2026-12-04/weak-plane/SOURCES.md"
+  ],
+  "code": [
+    "math_tools/handoffs/2026-12-04/weak-plane/check.py",
+    "math_tools/handoffs/2026-12-04/weak-plane/controls.py",
+    "math_tools/handoffs/2026-12-04/weak-plane/slab_controls.py",
+    "math_tools/handoffs/2026-12-04/weak-plane/measure.cpp",
+    "math_tools/handoffs/2026-12-04/weak-plane/slab.cpp",
+    "math_tools/handoffs/2026-12-04/weak-plane/hit.cpp",
+    "math_tools/handoffs/2026-12-04/weak-plane/audit.py",
+    "math_tools/handoffs/2026-12-04/weak-plane/directions.py",
+    "math_tools/handoffs/2026-12-04/weak-plane/confirm_audit.py",
+    "math_tools/handoffs/2026-12-04/weak-plane/slab_audit.py",
+    "math_tools/handoffs/2026-12-04/weak-plane/hit_audit.py",
+    "math_tools/handoffs/2026-12-04/weak-plane/tail.py",
+    "math_tools/handoffs/2026-12-04/weak-plane/WeakPlane.lean",
+    "math_tools/handoffs/2026-12-04/weak-plane/inputs.sha256"
+  ]
+}

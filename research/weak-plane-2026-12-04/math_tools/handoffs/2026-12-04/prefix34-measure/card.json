@@ -1,0 +1,32 @@
+{
+  "title": "普通 Wilson 圆的同源空间新带实测",
+  "kind": "有限格精确条件恒等式、事前冻结的原场统计与分支对照",
+  "assumes": "各向同性 SU(2)，β=2.299188，空间 4³、6³，时间周期 288。两张对径片联合切开普通圆。四边配对与分支交叉的一致性使用平衡外场。",
+  "gives": "局部裸磁剪切传播一步的解析单边 C²−DH 在两盒为 (8.897±0.384)、(9.405±0.131)×10⁻⁶。三时间片更新在四个真实原矩均落入各自四标准误区间时给局部 V/D 下端 0.6022、0.6391。完整零动量原源与整平面试词另有同口径下端 0.0341、0.0191。",
+  "next_step": "将同一原格时间反射分母和保律前缀更新用于更远距离及最弱的第二个时间方向，逐帧保留完整空间响应矩阵与交叉成本。",
+  "skeptic": [
+    "每盒 12 条独立外链；同帧多个平移、四支内臂、两种更新区域及各误差项共用外构形。四标准误只是工作口径，冷热初态烧入和真空极限另需界。",
+    "两层、一步源未给细化族和长物理传播。反射配对同时给定两张端片。6³ 局部厚管成本冷热差约 2.94 个标准误。整平面附测与局部表共用外链与支路。"
+  ],
+  "falsifiers": [
+    "周期 8 两态圆的反射积与双端片条件范数均为 68/257，用单片得到 16900/66049。",
+    "同支末读平方估计单边 H1。厚管成本须取同一原场不同分支末读的交乘。局部两盒的同支读接近 0.08，异支读的量级约 10⁻⁴。",
+    "整平面试词在单色更新下 10⁶(C²−DH) 为 −15.46±3.25、−15.10±1.82。4³ 整平面厚管成本的负交乘点值保留。"
+  ],
+  "reproduce": [
+    "python3 -B math_tools/handoffs/2026-12-04/prefix34-measure/check.py",
+    "python3 -B math_tools/handoffs/2026-12-04/prefix34-measure/produce.py /tmp/prefix34-replay-example --jobs 3",
+    "python3 -B math_tools/handoffs/2026-12-04/prefix34-measure/plane.py check",
+    "python3 -B math_tools/handoffs/2026-12-04/prefix34-measure/plane.py produce /tmp/prefix34-plane-replay-example --jobs 3"
+  ],
+  "open": "指定真空、固定物理带宽与长传播、扩盒和连续极限的一致非零份额；完整源表最弱方向。",
+  "refs": ["wilson", "multilevel"],
+  "notes": ["math_tools/handoffs/2026-12-04/prefix34-measure/README.md", "math_tools/handoffs/2026-12-04/prefix34-measure/PLANE.md"],
+  "code": [
+    "math_tools/handoffs/2026-12-04/prefix34-measure/observe.cpp",
+    "math_tools/handoffs/2026-12-04/prefix34-measure/produce.py",
+    "math_tools/handoffs/2026-12-04/prefix34-measure/check.py",
+    "math_tools/handoffs/2026-12-04/prefix34-measure/plane.cpp",
+    "math_tools/handoffs/2026-12-04/prefix34-measure/plane.py"
+  ]
+}

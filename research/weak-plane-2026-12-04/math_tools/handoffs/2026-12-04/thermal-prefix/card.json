@@ -1,0 +1,49 @@
+{
+  "title": "原热圆的低能跃迁、旧磁面夹角与同一剪切的新带份额",
+  "kind": "Wilson 原作用的纸面估计、有限热圆统计、反例",
+  "assumes": "普通各向同性 SU(2)；原热圆夹角沿十月固定格族先固定物理周期。有限盒读数取 β=2.299188 和 288 层周期。",
+  "gives": "全三向基本面损失列在有限正物理能差带上的投影范数平方为 O_D,E(a^(33/8))；两盒实测局部及零动量剪切的新带份额；逐根有限步比较及固定次数费用。",
+  "next_step": "冻结同一源表的最弱时间方向，按完整早时距分母实测新带响应与旧预测上端，按物理厚度复查。",
+  "skeptic": [
+    "工作下端条件于四个边际均在四倍整链标准误以内，联合概率未校准，冷热与内支路诊断已保留。",
+    "物理带上界针对升能热跃迁的旧线性列，完整非线性前缀及指定真空须另验。"
+  ],
+  "falsifiers": [
+    "固定相邻片的校正器可在物理尺度丧失全部份额。高重数模型使所有有限阶热矩消失而同盒时间真空保留非零矩。"
+  ],
+  "reproduce": [
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-04/thermal-prefix/check.py"
+  ],
+  "open": "细化、扩盒、稠密局部词的共同收缩及原指定真空匹配。",
+  "refs": [
+    "wilson",
+    "multilevel"
+  ],
+  "notes": [
+    "math_tools/handoffs/2026-12-04/thermal-prefix/BAND.md",
+    "math_tools/handoffs/2026-12-04/thermal-prefix/DEGREE.md",
+    "math_tools/handoffs/2026-12-04/thermal-prefix/README.md",
+    "math_tools/handoffs/2026-12-04/prefix34-wilson/README.md",
+    "math_tools/handoffs/2026-12-04/prefix34-physical/BLOCK.md",
+    "math_tools/handoffs/2026-12-04/prefix34-physical/README.md",
+    "math_tools/handoffs/2026-12-04/prefix34-measure/PLANE.md",
+    "math_tools/handoffs/2026-12-04/prefix34-measure/README.md"
+  ],
+  "code": [
+    "math_tools/handoffs/2026-12-04/thermal-prefix/check.py",
+    "math_tools/handoffs/2026-12-04/prefix34-wilson/check.py",
+    "math_tools/handoffs/2026-12-04/prefix34-physical/sources.sha256",
+    "math_tools/handoffs/2026-12-04/prefix34-physical/verify.py",
+    "math_tools/handoffs/2026-12-04/prefix34-measure/check.py",
+    "math_tools/handoffs/2026-12-04/prefix34-measure/design.json",
+    "math_tools/handoffs/2026-12-04/prefix34-measure/frames.npz",
+    "math_tools/handoffs/2026-12-04/prefix34-measure/observe.cpp",
+    "math_tools/handoffs/2026-12-04/prefix34-measure/plane-design.json",
+    "math_tools/handoffs/2026-12-04/prefix34-measure/plane-frames.npz",
+    "math_tools/handoffs/2026-12-04/prefix34-measure/plane-results.json",
+    "math_tools/handoffs/2026-12-04/prefix34-measure/plane.cpp",
+    "math_tools/handoffs/2026-12-04/prefix34-measure/plane.py",
+    "math_tools/handoffs/2026-12-04/prefix34-measure/produce.py",
+    "math_tools/handoffs/2026-12-04/prefix34-measure/results.json"
+  ]
+}
