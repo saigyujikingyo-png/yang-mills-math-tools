@@ -1,0 +1,8 @@
+{
+  "trigger": "Round 43 analysis-side request. The fixed original cohort has finished. Only file lists, run counts and archive SHA-256 were read. New Wilson observable values have not been opened. The full second raw-field replay is running.",
+  "baseline_design_sha256": "f560afcded42b10666709be3d1a4a509908f850ca02125400783d804b1383dcc",
+  "frozen_frames_sha256": "b02756a77bdacb881ae4edc6bcb2891d6f2f616cc373689d85946d7196df1a0e",
+  "scope": "For every one of the six frozen geometries define H=L/2 and D=L Gamma_H=Q_0+2 sum_{m=1}^{H-1} (-1)^m Q_m+(-1)^H Q_H at time lag two, Q_m=beta^2 W_2(2*pi*m/L), with the same magnetic source and the preselected interior-averaged estimator. Keep all Nyquist signs. Report D, D/L, working SE, endpoints, and signed hot/cold means even if intervals cross zero.",
+  "inference": "Append six diameter rows to the original 23 and construct a single two-sided Student-Bonferroni family at alpha=.05/29 for each complete chain mean, df=19. The original 23-at-.05 family can also be reconstructed separately. Numerical allowance for D = beta^2*L*1e-9; D/L divides the same endpoints by L. No model fitting or subsequent data-dependent choice of rows.",
+  "interpretation": "The inverse discrete transform recovers the half-box separation for the plane-summed two-time covariance (averaged over normal axes); the Fourier modes and rotations share the same field. An upper bound on D does not by itself bound the zero-mode susceptibility unless additional hypotheses pay for the rest of the spectrum and the passage to the time vacuum."
+}

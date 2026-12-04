@@ -1,0 +1,16 @@
+{
+  "beta": 2.299188,
+  "geometries": [[4,48],[6,48],[8,48],[10,48],[8,4],[8,96]],
+  "chains": 20,
+  "frames": 24,
+  "warmup": 320,
+  "stride": 5,
+  "inner_draws": 8,
+  "outer_seed": 353748261947035,
+  "inner_seed": 713825948306119,
+  "stream": "outer_seed + 10000000019*N + 1000000007*L + 1000003*chain. Even chains start cold, odd chains start Haar. The inner stream in each two-slice block has its own mixed seed depending on geometry, outer chain, frame and block. Fixed full cohort, independent of observed signs.",
+  "observable": "Q_m = beta^2 <Re[conj(M_m(t))*M_m(t+2)]> with M_m = L^(-3/2) sum_x exp(2*pi*i*m*x_n/L) [P_an(x)-P_bn(x)], (n,a,b) cyclic. Each face is its anchored elementary SU(2) half-trace. Average the three rotated autocorrelations after multiplication. Keep the true zero mode and all axial momenta m=0,...,L/2. No per-frame or sample-mean subtraction in Q_m. The cubic symmetries center the population.",
+  "estimator": "Freeze alternate full spatial slices. Distinct width-two interiors factor conditional on these boundaries. For each participating free time slice average the four-link plaquette conditional integral over eight successive stationary inner configurations including the original draw. Form adjacent block products and average all cuts of the selected parity. Parity = (chain+frame) mod 2. Save paired products of outer unsmoothed words and one four-link draw, a time-slice-subtracted zero-mode check, raw time-zero costs, spatial plaquette mean and the parent fingerprint. Each frame retains all signs and phases. Different polarizations and inner draws do not increase the number of outer chains.",
+  "inference": "The confirmatory rows are the six Q_0, six Q_1, six Q_0-Q_1 and five cross-geometry differences. The differences are Q_0(6,48)-Q_0(4,48), Q_0(8,48)-Q_0(6,48), Q_0(10,48)-Q_0(8,48), Q_0(8,4)-Q_0(8,48) and Q_0(8,96)-Q_0(8,48). Total 23 two-sided rows. Bonferroni family alpha=.05, df=19, entire independent outer chains. For differences pair the preassigned chain indices between independent streams. Each unscaled W primitive has a working 1e-9 absolute numerical allowance. All remaining modes, hot/cold, early/late, alternative estimators and extrapolations are exploratory. Previously archived N=288 cohorts are retrospective and carry their own risk including the original short-circle purity.",
+  "limits": "All fresh rows are ordinary finite thermal circles. A time-length comparison is a finite-circle contrast. Use only each spatial box's own independent trace estimates for transfer to the time vacuum. Honor every row crossing zero. A fixed-beta finite list of boxes cannot certify the uniform time-vacuum upper bound."
+}

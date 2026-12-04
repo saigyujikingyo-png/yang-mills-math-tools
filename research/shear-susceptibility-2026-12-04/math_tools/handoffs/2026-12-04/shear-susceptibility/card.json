@@ -1,0 +1,49 @@
+{
+  "title": "从空间带响应到同源时间损失，以及两格磁剪切的零模分母",
+  "kind": "原作用估计、固定格局部试验及参数一致性检验",
+  "assumes": "普通四维各向同性 SU(2)，有限偶空间盒的时间真空；十月格族固定物理周期的热圆单列。",
+  "gives": "零模两格一致有界等价于首非零动量与对径项各自有界。原立方热圆上的归一近距分母为 o(1/(a log(1/a)))。用真实双端点条件化可把空间新增响应接入时间损失。 双端点同一立方体亏量乘积差的带份额在所有相容盒至少为 1/559872。",
+  "next_step": "在相同端点和同一弱时间组合上验证新增响应；独立上控原零源分母。",
+  "skeptic": [
+    "全时片外源的平均不能代替零源。",
+    "固定盒和固定时间表的试词收益依赖源方向。"
+  ],
+  "falsifiers": [
+    "二态正转移允许单位空间增量和很小的条件时间损失。",
+    "有完整补弧的二态圆实现无界分母，同时通过全部固定时距的热分离上端。"
+  ],
+  "open": "指定相、固定物理时距、无界体积及稠密源的统一正下界。",
+  "refs": [
+    "wilson",
+    "multilevel"
+  ],
+  "notes": [
+    "math_tools/handoffs/2026-12-04/shear-susceptibility/README.md",
+    "math_tools/handoffs/2026-12-04/shear-susceptibility/CUBE.md",
+    "math_tools/handoffs/2026-12-04/pressure43/README.md",
+    "math_tools/handoffs/2026-12-04/momenta43/README.md",
+    "math_tools/handoffs/2026-12-04/measure43/README.md",
+    "math_tools/handoffs/2026-12-04/shear-susceptibility/CONDITIONING.md",
+    "math_tools/handoffs/2026-12-04/shear-susceptibility/RATE.md",
+    "math_tools/handoffs/2026-12-04/momenta43/SHARP.md"
+  ],
+  "code": [
+    "math_tools/handoffs/2026-12-04/shear-susceptibility/check.py",
+    "math_tools/handoffs/2026-12-04/pressure43/check.py",
+    "math_tools/handoffs/2026-12-04/momenta43/check.py",
+    "math_tools/handoffs/2026-12-04/measure43/check.py",
+    "math_tools/handoffs/2026-12-04/momenta43/sharp.py",
+    "math_tools/handoffs/2026-12-04/measure43/replay.py"
+  ],
+  "data": [
+    "math_tools/handoffs/2026-12-04/measure43/frames.npz",
+    "math_tools/handoffs/2026-12-04/measure43/report.json"
+  ],
+  "reproduce": [
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-04/shear-susceptibility/check.py",
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-04/pressure43/check.py",
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-04/momenta43/check.py",
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-04/measure43/check.py",
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-04/momenta43/sharp.py"
+  ]
+}
