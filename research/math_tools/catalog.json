@@ -4504,6 +4504,43 @@
         "math_tools/handoffs/2026-12-04/trace-shift-cost/TraceShift.lean",
         "math_tools/handoffs/2026-12-04/trace-shift-cost/inputs.sha256"
       ]
+    },
+    "wilson-same-bridge": {
+      "title": "同一两墙剪切的真空三片损失与第三时间列的盲方向",
+      "kind": "原三片条件核、有限热尾和有理正转移反例",
+      "assumes": "普通 SU(2) 时间真空及同盒完整偶圆。两盒数值使用 β=2.299188、N=288、完整纯度与两列 Gram 的工作事件。",
+      "gives": "在同一 ±64 格时间桥，四格、六格真空相对条件方差分别大于 .8697286、.9999999999999。原两墙波保留远墙后的对应下端 .6654663、.99799998。",
+      "next_step": "固定物理桥宽，在指定相对同一缓冲母波支付源加权的两端预测或比较误差。第三列先测经真实旧两行校正的响应，再合全表。",
+      "skeptic": [
+        "空间旧前缀和时间外端生成不同的信息。每个几何用自己的母波分母，原热圆保留远墙。",
+        "四、六格的时间联合工作事件 .045264，另一个空间事件 .037575。第三列的留出分析属回溯。",
+        "真空单侧、真空两端及原圆两端加远墙逐项记账。格步半宽须在细化后重新给出物理控制。"
+      ],
+      "falsifiers": [
+        "严格正可逆三轴对称模型同时通过两盒各自的 21 维误差椭球、短圆纯度下端与原两列 13/75 条时间行，第三时间列的指定三试词可有精确零方向。",
+        "时间探针 PM 或 P(R′−23M/16) 的四个留出全表均未认证正 Schur 余量。"
+      ],
+      "open": "指定真空、固定物理半宽和无界晚时的共同正下端；第三个局域空间试词对同源全表的严格正余量。",
+      "reproduce": [
+        "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-04/same-bridge/check.py --full --lean",
+        "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-04/same-bridge/rows.py"
+      ],
+      "refs": [
+        "wilson"
+      ],
+      "notes": [
+        "math_tools/handoffs/2026-12-04/same-bridge/README.md",
+        "math_tools/handoffs/2026-12-04/same-bridge/SCHUR.md",
+        "math_tools/handoffs/2026-12-04/same-bridge/SOURCES.md"
+      ],
+      "code": [
+        "math_tools/handoffs/2026-12-04/same-bridge/bridge.py",
+        "math_tools/handoffs/2026-12-04/same-bridge/rows.py",
+        "math_tools/handoffs/2026-12-04/same-bridge/controls.py",
+        "math_tools/handoffs/2026-12-04/same-bridge/check.py",
+        "math_tools/handoffs/2026-12-04/same-bridge/SameBridge.lean",
+        "math_tools/handoffs/2026-12-04/same-bridge/inputs.sha256"
+      ]
     }
   },
   "routes": {

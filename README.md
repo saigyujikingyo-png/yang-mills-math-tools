@@ -528,3 +528,5 @@ The research host checks for changes every minute while its monitor is running. 
 [单侧物理支架、最弱短时间表与指定相低 Gram 权](research/odd-physical-2026-12-04/README.md)
 
 [三个时间配对的固定空间位移检验](research/trace-shift-cost-2026-12-04/README.md)
+
+[原热圆两墙与同盒真空的三片损失](research/same-bridge-2026-12-04/README.md)
