@@ -90,3 +90,31 @@ Indeed each edge row of D_c F^-1/2 has two endpoint contributions; use squared t
 ## 5. Meaning for nonperturbative research
 
 We have now actually paid local inverse singularity moments of the COMPLETE noisy gauge orbit under every source-square tilted law, using only original Gaussian channel and quaternion geometry. This is a genuine quantitative advance over assuming a good angle between even/odd vertical subspaces. It is NOT a physical gap, a uniform bound on the original K_w, or a bound on the remaining horizontal/near-null tensor. It isolates a real possible route: separate a spectrally small unresolved gauge part, prove its actual aligned tensor cost, and apply Riccati negative drift. All original physical, thermal/phase and continuum identifications remain as in COL-21. No new Wilson production chain or Lean in this note.
+
+## 6. Stronger uniform-in-t small-ball price (supersedes the polynomial constant in §3)
+
+The previous C(t) is valid, but the dependence on t is unnecessary. The key is to use a TWO-DIMENSIONAL CENTERED small ball on S³, not the maximum four-coordinate density, and select the edge of minimum radius AFTER conditioning on the radii (before sampling directions).
+
+### Tilted sphere projected small ball
+Let q have law exp(h·q)/Z4(kappa) on S³, kappa=|h|. For any 2D linear subspace E, 
+    Pr(|Proj_E q|²<=x) <= min(1,256(1+kappa)x), x>=0.        (SB)
+Indeed the un-tilted projection u is uniform on the unit disk. Write a=|Proj_E h|, b=|Proj_(E^perp) h|. Its tilted disk density relative to uniform disk is exp(h_E·u) I0(b sqrt(1-|u|²))/Z4(kappa), with I0(s) the normalized circle integral. For |u|<=1/2:
+- If b>=kappa/4, put s=b sqrt(1-|u|²)>=kappa/8. The elementary circle bound I0(s)<=2 e^s/sqrt(1+s) follows from 1-cos theta>=2 theta²/pi² on [0,pi] and the Gaussian integral (combine with I0<=e^s for small s). Thus numerator <=6 exp(kappa)/sqrt(1+kappa) by Cauchy in the 2D norm pair.
+- If b<kappa/4, numerator <=exp(3kappa/4).
+The cap bound from §3 gives Z4(kappa)>= exp(kappa)/[32(1+kappa)^3/2]. Since sqrt(1+kappa) exp(-kappa/4)<=2 (elementary derivative), both density bounds on the central half-disk are <=256(1+kappa). Its uniform-disk probability for squared radius x<=1/4 is exactly x. For x>1/4 use probability<=1. This proves (SB). A density upper of order 1+kappa on the ENTIRE disk would be false; only the centered small ball was needed.
+
+### Adaptive private edge and exact noncentral inverse moment
+Condition on all radii of one four-edge loop. Select e* attaining their minimum (deterministic ties). Given the other three directions and the hidden signal, Proj_(a^perp) Im U is a two-coordinate orthogonal projection of the chosen unit quaternion. Apply (SB) with kappa=|mu_e*| R_e* and x=delta/R_e*². This selection depends only on the already conditioned radii, so the chosen direction still has its genuine tilted Haar law. Thus
+    Pr(|Proj_(a^perp)b_loop|²<=t delta | original path)
+      <=256 delta E[R_*^-2 + |mu_*|/R_*].
+In dimension four the same Laplace integral in §3 evaluates exactly:
+    E R_e^-2 = (1-exp(-|mu_e|²/2))/|mu_e|²
+with limit 1/2 at zero. In particular |mu_e| E R_e^-1 <=1 by Cauchy, and E R_e^-2<=1/2. Bounding the chosen-edge expectation by sum over four edges gives
+    Pr(|Proj_(a^perp)b_loop|²<=t delta | original path)
+      <=min(1,1536 delta).
+This constant is UNIFORM in t, in the signal, and in the bare beta. The radius scale of the smallest edge precisely compensates the angular tilt. In this argument the Gaussian noise is genuine conditional on the hidden path, not an assumed distribution of normalized links in the original Wilson action.
+
+Using the same independent three-loop anchor argument in §3, we may everywhere replace C(t) by C0=1536 and B(t) by B0=6144. In particular
+    Pr(alpha_v/t<=delta | original path) <=min(1,(6144 delta)^2),
+    E[(t/alpha_v)^p | original path] <= [2/(2-p)] 6144^p, 0<p<2.
+The inverse block, source-square reweighted and cap-rank statements of §4 now have no polynomial t factor; e.g. E^w[t ||(F_z^-1)vv||op]<=12288. The constants remain conservative. This still does NOT pay the actual tensor energy in near-null gauge directions or the horizontal collective rate. In particular no independence of c(z) and alpha_v is used. The uniform inverse moments are genuine partial geometric inputs to the attack, not a claim of physical coercivity.
