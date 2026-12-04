@@ -1,0 +1,21 @@
+{
+  "title": "第三时间列的同帧响应、原分母与旧层成本",
+  "kind": "Wilson 有限热圆统计、反向弧分母不等式与有理可辨识性对照",
+  "assumes": "普通各向同性 SU(2)，β=2.299188、4³/6³×288，同一对径两墙，早期三时间体积磁剪切。训练在既有批完成，确认按每盒 24 条独立平衡外链的 Student 工作模型。",
+  "gives": "两个冻结近盲方向的单矩形和校正矩形首关均含零。在同一 66 边际事件上，有限热圆反向弧给 D_c>2.39e−209/6.02e−259。每盒两个真实高斯热圆通过所有工作端点，第三响应相差 1e−6/√L 即可改变秩和门槛符号。",
+  "interface": "两把旧词和第三读者对三时间的九个带符号配对，母波五矩与直接反射积，六项全片异臂、六项裸 Gram 及 33×33 整链均值协方差。可在同一精确盲方向用单参数和联合 Schur 补比较旧与新读者成本。",
+  "skeptic": [
+    "训练方向经过舍入。确认保留两旧行的真实带符号剩余响应。",
+    "同一确认外帧分流到源与成本，合计每盒 24 条外链。两列旧份额与真空时间损失各需自己的物理比较。",
+    "热圆分母下端使用反向跃迁与实测矩，随圆长退化。"
+  ],
+  "falsifiers": [
+    "每盒保持母波 Gram、预测成本与全部第二列以前的响应，热圆模态可使三把词在冻结方向同时失明。",
+    "单独优化两项 Schur 补可低估同一读者的联合成本。"
+  ],
+  "open": "同一冻结方向的空间净响应与真实三片的时间成本，以及固定物理尺度、细化和扩盒后的共同正下端。",
+  "refs": ["wilson", "multilevel"],
+  "notes": ["math_tools/handoffs/2026-12-04/third-shear-gate/README.md", "math_tools/handoffs/2026-12-04/third-shear-gate/DESIGN.md", "math_tools/handoffs/2026-12-04/third-shear-gate/MATH.md"],
+  "code": ["math_tools/handoffs/2026-12-04/third-shear-gate/analyze.py", "math_tools/handoffs/2026-12-04/third-shear-gate/controls.py", "math_tools/handoffs/2026-12-04/third-shear-gate/cost.cpp", "math_tools/handoffs/2026-12-04/third-shear-gate/replay.py", "math_tools/handoffs/2026-12-04/third-shear-gate/verify.py", "math_tools/handoffs/2026-12-04/third-shear-gate/ThirdGate.lean", "math_tools/handoffs/2026-12-04/third-shear-gate/lean-toolchain", "math_tools/handoffs/2026-12-04/third-shear-gate/inputs.json", "math_tools/handoffs/2026-12-04/third-shear-gate/report.json"],
+  "reproduce": ["OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-04/third-shear-gate/verify.py --lean"]
+}
