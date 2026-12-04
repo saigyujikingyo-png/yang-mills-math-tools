@@ -1,0 +1,38 @@
+{
+  "title": "双传播源的纯空间覆盖与有限周期块修正",
+  "kind": "同源回溯工作下端、有限群投影及周期反例",
+  "assumes": "P 是同盒真空转移，旧损失投影为 DM，两源为 PM 和 P²M。块推广另用空间平移、原归一热迹和相同耦合。",
+  "gives": "18 个冻结行得原波平方上的全系数下端 3.3505e-5/7.1786e-6，224 层另 1.38686e-4。对正时距旧空间和，块 B 将局域周期费用 V 改为 V/|B| 并允许投掉子群非平凡分量。",
+  "next_step": "相同物理时距上测块的异点交叉、同一盒真空归一以及指定源的损失比。",
+  "skeptic": [
+    "保留 DM 的两词见证与扣旧后的两词秩分别验收。",
+    "须先在每个固定物理盒取细化，联动扩盒要控制带 V/|B| 的乘积。",
+    "旧前缀投影与完整时间损失有不同的原分母。"
+  ],
+  "falsifiers": [
+    "共享慢色变量给 β²δ_w=Θ_d(a²)，局部固定格步极限相同，β²aW 仍趋 exp(−τ)。",
+    "独立二点读者上，同臂配对零、异臂配对 3/8。"
+  ],
+  "open": "原 Wilson 的带内分臂响应和随体积、格距的工作余量未定。",
+  "refs": [
+    "wilson"
+  ],
+  "reproduce": [
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-04/joint-rectangle/check.py --full --lean",
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-04/joint-rectangle/check.py --full --lean --raw --jobs 8"
+  ],
+  "notes": [
+    "math_tools/handoffs/2026-12-04/joint-rectangle/README.md",
+    "math_tools/handoffs/2026-12-04/joint-rectangle/GRAM.md",
+    "math_tools/handoffs/2026-12-04/joint-rectangle/PERIODIC.md",
+    "math_tools/handoffs/2026-12-04/joint-rectangle/AUDIT.md"
+  ],
+  "code": [
+    "math_tools/handoffs/2026-12-04/joint-rectangle/analysis.py",
+    "math_tools/handoffs/2026-12-04/joint-rectangle/results.json",
+    "math_tools/handoffs/2026-12-04/joint-rectangle/hold-result.json",
+    "math_tools/handoffs/2026-12-04/joint-rectangle/periodic.py",
+    "math_tools/handoffs/2026-12-04/joint-rectangle/check.py",
+    "math_tools/handoffs/2026-12-04/joint-rectangle/JointRow.lean"
+  ]
+}

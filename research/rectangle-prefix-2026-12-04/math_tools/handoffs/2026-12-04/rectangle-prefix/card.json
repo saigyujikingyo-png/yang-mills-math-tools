@@ -1,0 +1,40 @@
+{
+  "title": "同一旧半侧与十二边条件成本的静止剪切上端",
+  "kind": "普通热圆的空间投影上界、全系数代数与有限盒回溯",
+  "assumes": "普通各向同性 SU(2)，指定两个不共面的 1×2 环及两组成面，固定时间两端和空间负半侧，真实静止剪切类型。数值为 β=2.299188 的两个有限盒。",
+  "gives": "对所有同类型静止源和任意两词组合，三组长圆 C²/(DH) 工作上端 .344/.096/.344，第 33 轮小试另 .383/.123。现有十二边积分成本使该首关无法通过。",
+  "next_step": "测更紧的旧半侧投影，或把六边余项投到允许的新域，以同一截面独立两臂支付真实分子和全部交叉。",
+  "skeptic": [
+    "H 是给定十二边以外完整四维原场后得到的旧预测上端。",
+    "用同一有限圆双墙的 D，不把负的点估倒数当真。",
+    "空间平均连旧域同时平移；去轴循环平均只在所述剪切类型使用。"
+  ],
+  "falsifiers": [
+    "严格正的四位置自旋对照有真实新增份额 1/4，而固定计费的 C²−DH 为 −5/16。",
+    "另一个更紧的旧成本若低于已选同向 C²/D，此次排除不适用。"
+  ],
+  "open": "指定真空、固定物理尺度的真实旧成本与无界时间表仍待测。",
+  "reproduce": [
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-04/rectangle-prefix/check.py --full --lean",
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-04/rectangle-prefix/check.py --raw --jobs 8"
+  ],
+  "refs": [
+    "wilson"
+  ],
+  "notes": [
+    "math_tools/handoffs/2026-12-04/rectangle-prefix/README.md",
+    "math_tools/handoffs/2026-12-04/rectangle-prefix/PROOF.md",
+    "math_tools/handoffs/2026-12-04/rectangle-prefix/NEGATIVE.md",
+    "math_tools/handoffs/2026-12-04/rectangle-prefix/DESIGN.md"
+  ],
+  "code": [
+    "math_tools/handoffs/2026-12-04/rectangle-prefix/cost.cpp",
+    "math_tools/handoffs/2026-12-04/rectangle-prefix/audit.py",
+    "math_tools/handoffs/2026-12-04/rectangle-prefix/read.py",
+    "math_tools/handoffs/2026-12-04/rectangle-prefix/chains.json",
+    "math_tools/handoffs/2026-12-04/rectangle-prefix/report.json",
+    "math_tools/handoffs/2026-12-04/rectangle-prefix/PrefixCost.lean",
+    "math_tools/handoffs/2026-12-04/rectangle-prefix/check.py",
+    "math_tools/handoffs/2026-12-04/rectangle-prefix/inputs.sha256"
+  ]
+}
