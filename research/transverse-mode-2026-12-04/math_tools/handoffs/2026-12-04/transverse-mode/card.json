@@ -1,0 +1,67 @@
+{
+  "title": "两盒同一新增空间词、全两时间表与横向剪切的两个动量",
+  "kind": "原作用有限格定理、有限热圆工作区间及连续谱判据",
+  "assumes": "普通各向同性 SU(2) Wilson，原格定理取偶空间周期至少四、β≥2；数值两盒采用平衡整链模型；连续物理行需匹配同相守恒应力。",
+  "gives": "两盒相同两把词覆盖全复两时间组合，V/D 工作下端 1.49445e−5。两移动非零动量的真空剪切比读出不变质量阈值。",
+  "next_step": "增加第三原时间源时先求旧两行的共同零方向；测同一物理分母上的中央时间损失或移动动量的晚时行。",
+  "skeptic": [
+    "两外墙空间预测增量与三片真空 Markov 时间损失各有自己的条件场。",
+    "几格距离的预算及两盒工作事件均须在规定物理极限顺序下重新取得。"
+  ],
+  "falsifiers": [
+    "稀疏无隙谱同时满足全部逆矩，却可让双端差的零动量比较失效。",
+    "两把固定标量试词在三个独立时间源中有共同盲方向。"
+  ],
+  "reproduce": [
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-04/transverse-mode/check.py",
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-04/physical38-measure/check.py",
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-04/physical38-proof/check.py",
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-04/physical38-audit/check.py"
+  ],
+  "open": "稠密物理源、扩盒、去截止及指定相上的共同红外正余量。",
+  "refs": [
+    "wilson",
+    "multilevel"
+  ],
+  "notes": [
+    "math_tools/handoffs/2026-12-04/transverse-mode/README.md",
+    "math_tools/handoffs/2026-12-04/transverse-mode/REVIEW.md",
+    "math_tools/handoffs/2026-12-04/transverse-mode/WILSON.md",
+    "math_tools/handoffs/2026-12-04/transverse-mode/MODES.md",
+    "math_tools/handoffs/2026-12-04/transverse-mode/MEASURE.md",
+    "math_tools/handoffs/2026-12-04/physical38-measure/README.md",
+    "math_tools/handoffs/2026-12-04/physical38-measure/DESIGN.md",
+    "math_tools/handoffs/2026-12-04/physical38-proof/README.md",
+    "math_tools/handoffs/2026-12-04/physical38-proof/RAY.md",
+    "math_tools/handoffs/2026-12-04/physical38-proof/LIMITS.md",
+    "math_tools/handoffs/2026-12-04/physical38-audit/PROOF.md",
+    "math_tools/handoffs/2026-12-04/physical38-audit/WILSON.md",
+    "math_tools/handoffs/2026-12-04/physical38-audit/DESIGN.md"
+  ],
+  "code": [
+    "math_tools/handoffs/2026-12-04/transverse-mode/check.py",
+    "math_tools/handoffs/2026-12-04/transverse-mode/analyze.py",
+    "math_tools/handoffs/2026-12-04/transverse-mode/design.json",
+    "math_tools/handoffs/2026-12-04/transverse-mode/paired-design.json",
+    "math_tools/handoffs/2026-12-04/transverse-mode/frames.npz",
+    "math_tools/handoffs/2026-12-04/transverse-mode/paired.npz",
+    "math_tools/handoffs/2026-12-04/transverse-mode/observe.cpp",
+    "math_tools/handoffs/2026-12-04/transverse-mode/paired.cpp",
+    "math_tools/handoffs/2026-12-04/transverse-mode/replay.py",
+    "math_tools/handoffs/2026-12-04/transverse-mode/paired.py",
+    "math_tools/handoffs/2026-12-04/transverse-mode/report.json",
+    "math_tools/handoffs/2026-12-04/physical38-measure/check.py",
+    "math_tools/handoffs/2026-12-04/physical38-measure/field_check.cpp",
+    "math_tools/handoffs/2026-12-04/physical38-measure/frames.npz",
+    "math_tools/handoffs/2026-12-04/physical38-measure/report.json",
+    "math_tools/handoffs/2026-12-04/physical38-measure/replay.py",
+    "math_tools/handoffs/2026-12-04/physical38-proof/check.py",
+    "math_tools/handoffs/2026-12-04/physical38-audit/check.py",
+    "math_tools/handoffs/2026-12-04/physical38-audit/exact.py",
+    "math_tools/handoffs/2026-12-04/physical38-audit/analysis.py",
+    "math_tools/handoffs/2026-12-04/physical38-audit/archive.npz",
+    "math_tools/handoffs/2026-12-04/physical38-audit/frames.npz",
+    "math_tools/handoffs/2026-12-04/physical38-audit/observe.cpp",
+    "math_tools/handoffs/2026-12-04/physical38-audit/replay.py"
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "beta": 2.299188,
+  "Nt": 288,
+  "sides": [
+    4,
+    6
+  ],
+  "seed": 948270641132639,
+  "chains": 24,
+  "frames": 32,
+  "warmup": 320,
+  "stride": 5,
+  "mode": "original magnetic Bxz-Byz; transverse planes summed, longitudinal momentum 0 and 2*pi/L, volume-normalized. No time or electric matching presumed.",
+  "times": "1,2,L^2/4. One forward difference b=1. Last pair has common T*p^2=pi^2 in lattice units.",
+  "endpoints": "per box and time F0,Fp,Fp-F0/4. 18 two-sided means, Student tail .05/36, 1e-9 outward pad; full chain units. Predefined ratios only with positive joint F0 lower. Lag 1 one integrated end, lags >=2 both integrated. Last three original local zero-distance anchors independently compared to prefix34 fresh at its seed."
+}

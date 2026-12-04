@@ -1,0 +1,21 @@
+{
+  "title": "六格原两墙的冻结薄层成本确认与跨两盒的共同试词",
+  "kind": "有限普通 Wilson 热圆、预登记新样、同起点独立内臂、投影与同时统计界",
+  "assumes": "β=2.299188，6³×288，原两完整时间墙、旧层0、新增层1及2，两个原冻结时间源。统计工作端点依赖平衡、独立外链和整链 Student 模型。",
+  "gives": "六格薄层仅换成本即通过两冻结方向，分别≥6.39244e-5、1.65789e-5。全部非零复两时间系数统一≥3.05379e-5。若四、六格同用半径.016、内圆B−3M/8及外区M，两盒同时≥1.49445e-5。",
+  "interface": "32×32新六格场，12条同起点内臂和真实保旧核。六项全异臂Gram、六项裸Gram、原源和分母及固定系数直接接原两层新增带。各盒允许不同见证时两盒均≥3.0048e-5。",
+  "skeptic": [
+    "首关只替换薄层成本，旧响应、分母和裸词平方固定。六格单片两原响应区间仍含零。",
+    "真实异臂的跨空间项和不同词交叉全数保留。六格全复事件名义失败上端.031507，两盒全事件为.037575。",
+    "两盒均在同一裸耦合和时间周期。两格距时间、两个盒长不能提供连续格距、指定真空或无界体积的量词。"
+  ],
+  "falsifiers": [
+    "六格薄层取同横向坐标的异臂点估为36.331e-6，真实全平面为5.866e-6；前者点估已超过原SVD冻结门槛29.9761e-6。",
+    "单片成本上端3.68797e-6仍无法支付两个跨零的原响应。在六格原档复算全符号Gram、时间矩或旧场指纹失配时中止。"
+  ],
+  "open": "增加体积和格距的一致性，指定物理时间与真空极限；六格单片若需独立验收仍须更精确的时间响应。",
+  "refs": ["wilson","multilevel"],
+  "notes": ["math_tools/handoffs/2026-12-04/physical38-measure/DESIGN.md","math_tools/handoffs/2026-12-04/physical38-measure/README.md"],
+  "code": ["math_tools/handoffs/2026-12-04/physical38-measure/check.py","math_tools/handoffs/2026-12-04/physical38-measure/replay.py","math_tools/handoffs/2026-12-04/physical38-measure/field_check.cpp"],
+  "data": ["math_tools/handoffs/2026-12-04/physical38-measure/frames.npz","math_tools/handoffs/2026-12-04/physical38-measure/report.json"]
+}
