@@ -1,0 +1,52 @@
+{
+  "project_repository": "saigyujikingyo-png/yang-mills-math-tools",
+  "project_base_head": "075bad7ecf1adbb38c9a92b0b8db938b8d0e5406",
+  "project_base_read": [
+    "research/chat-dynamics-review-2026-12-03/math_tools/handoffs/2026-12-03/chat-dynamics-review/creative-0026/README.md",
+    "research/chat-dynamics-review-2026-12-03/math_tools/handoffs/2026-12-03/chat-dynamics-review/creative-0026/conditional_response/REVIEW.md",
+    "research/chat-dynamics-review-2026-12-03/math_tools/handoffs/2026-12-03/chat-dynamics-review/creative-0026/cold_audit/REVIEW.md",
+    "research/chat-dynamics-review-2026-12-03/math_tools/handoffs/2026-12-03/chat-dynamics-review/creative-0026/DISCOVERY_PROTOCOL.md"
+  ],
+  "project_update_read": [
+    {
+      "files": [
+        "../upstream/weak-plane-2026-12-04/edge-residual/EDGE.md",
+        "../upstream/weak-plane-2026-12-04/edge-residual/SPLIT.md"
+      ],
+      "scope": "全文。对照已有四面线性扣除、单臂配对、旧梯度的物理等距表示。"
+    },
+    {
+      "head": "b136ee3868a87ba7b0cba83e566cc7b6157442bc",
+      "files": [
+        "../upstream/capability/fusion-0106/BRIDGE-OPERATOR.md",
+        "../upstream/capability/ramanujan-bundle-1204/PINNED-KRYLOV.md"
+      ],
+      "scope": "全文。对照中央刷新压缩的函数过滤与辅助条件核的有限 Krylov 上界。"
+    }
+  ],
+  "external_primary_sources": [
+    {
+      "citation": "M. Lüscher, Construction of a Selfadjoint, Strictly Positive Transfer Matrix for Euclidean Lattice Gauge Theories, Commun. Math. Phys. 54 (1977), 283–292.",
+      "doi": "10.1007/BF01614090",
+      "url": "https://bib-pubdb1.desy.de/record/396349/files/7611148.pdf",
+      "copy": "DESY 76/54 preprint",
+      "read": "第 II 节等时 Haar 表示、式 (17)、(20)–(21) 的核因子及 Proposition 1 开头的作用量和 positivity 段落。",
+      "use": "核对有限格物理转移的正性、空间权与相邻时间键因子。本文按纯规范条件路径另行推导联合端点条件身份。"
+    },
+    {
+      "citation": "M. Jerrum, J.-B. Son, P. Tetali and E. Vigoda, Elementary Bounds on Poincaré and Log-Sobolev Constants for Decomposable Markov Chains, Ann. Appl. Probab. 14 (2004), 1741–1765.",
+      "doi": "10.1214/105051604000000639",
+      "url": "https://www.math.cmu.edu/~af1p/Teaching/MCC17/Papers/Decompose.pdf",
+      "read": "第 2 节划分块、投影链、限制链和 Dirichlet 形式的定义，邻块条件后验 hat pi_i^j 的定义及式 (18)–(21)。",
+      "use": "独立出处用于识别条件在目标旧块上改变原块内分布的对象。这里取该后验的反对称差作物理见证，未调用文中的混合常数。"
+    },
+    {
+      "citation": "K. D. Elworthy and X.-M. Li, Formulae for the Derivatives of Heat Semigroups, J. Funct. Anal. 125 (1994), 252–286.",
+      "doi": "10.1006/jfan.1994.1124",
+      "url": "https://www.xuemei.org/formulae.pdf",
+      "read": "导言 Bismut 型公式与 §2 Theorem 2.1 (6)–(9) 及其鞅、完整性和椭圆性条件。",
+      "use": "时间分布的原始方法类比。Wilson 端点控制只用原得分的联合条件零均值与双边三对角有限成本。"
+    }
+  ],
+  "scope": "局部数学审核和可重放的有限精确模型。无 GitHub 写入、无 Wilson 生产链、无连续或全物理谱认证。"
+}

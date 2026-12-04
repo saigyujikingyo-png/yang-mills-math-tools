@@ -1,0 +1,18 @@
+{
+  "repository": "saigyujikingyo-png/yang-mills-math-tools",
+  "base_review_head": "075bad7ecf1adbb38c9a92b0b8db938b8d0e5406",
+  "targeted_repository_reads": [
+    {"paths": ["creative-0026/README.md", "creative-0026/DISCOVERY_PROTOCOL.md", "creative-0026/conditional_response/REVIEW.md", "ward_geometry/LATEST.md"], "read_scope": "指定全文和公式，特别是完整成本、反例、joint-rectangle 的条件域与正时间协方差合同"},
+    {"path": "review8/upstream/capability/fusion-0106/BRIDGE-OPERATOR.md", "commit": "b136ee3868a87ba7b0cba83e566cc7b6157442bc", "read_scope": "全文。桥算子 k_b 函数演算、二矩下界、热圈条件方差实验都属继承"},
+    {"paths": ["review8/upstream/capability/ramanujan-bundle-1204/TUBE-THERMAL.md", "review8/upstream/capability/ramanujan-bundle-1204/PINNED-KRYLOV.md"], "read_scope": "两篇全文。真空桥线性预测、热圈段平方根密度预算、同条件世界的绝对根误差、Krylov 小分母上界均归上游"}
+  ],
+  "primary_literature": [
+    {"authors": ["Jun S. Liu", "Wing Hung Wong", "Augustine Kong"], "title": "Covariance structure of the Gibbs sampler with applications to the comparisons of estimators and augmentation schemes", "doi": "10.1093/biomet/81.1.27", "url": "https://www2.stat.duke.edu/~scs/Courses/Stat376/Papers/ConvergeRates/GibbsSampling/LiuWongKongBiometrika1994.pdf", "read_scope": "摘要；第2节前向算子、式(6)最大相关；第3节式(7)附近两分量条件转移、详细平衡和一滞后协方差；第3节最大相关/谱半径推导。借用标准数据增广核，物理桥比较沿用项目。"},
+    {"authors": ["Persi Diaconis", "Laurent Saloff-Coste"], "title": "Comparison Theorems for Reversible Markov Chains", "year": 1993, "url": "https://pi.math.cornell.edu/~lsc/papers/comp-rev.pdf", "read_scope": "作者论文导言、§2A 式(2.1) 及 §2B Theorem 2.3 路径流的 Dirichlet 比较。正文二跳路径是直接连续比较，不援引该论文为 Wilson 谱隙定理。"},
+    {"authors": ["Michael Creutz"], "title": "Gauge fixing, the transfer matrix, and confinement on a lattice", "doi": "10.1103/PhysRevD.15.1128", "url": "https://journals.aps.org/prd/abstract/10.1103/PhysRevD.15.1128", "read_scope": "APS 原页摘要及出版信息，全文受限。给原 Wilson/规范固定的背景，未用以推定具体物理真空条件接缝合同。"},
+    {"authors": ["Lucien Le Cam", "Grace Lo Yang"], "title": "Asymptotics in Statistics: Some Basic Concepts", "doi": "10.1007/978-1-4612-1166-2", "url": "https://link.springer.com/book/10.1007/978-1-4612-1166-2", "read_scope": "出版方书目及 Chapters 2–4 目录；未读正文，未引用其中结论。本文 Hellinger 弦界、稀有箱商及重新配对均给完整代数证明。"},
+    {"authors": ["Gene H. Golub", "Gérard Meurant"], "title": "Matrices, moments and quadrature", "url": "https://gerard-meurant.fr/mmq_1993.pdf", "read_scope": "作者留档版摘要、§§1–3 的矩阵函数、Stieltjes 积分及 Gauss/Radau/Lobatto 组织，§5 的矩阵逆入口。作为路线筛选，Krylov 留给已发布 PINNED-KRYLOV。"},
+    {"authors": ["Vladimir Koltchinskii", "Shahar Mendelson"], "title": "Bounding the smallest singular value of a random matrix without concentration", "url": "https://arxiv.org/pdf/1312.3580", "read_scope": "摘要与 Theorem 2.2 附近小球/Paley–Zygmund 实质条件。作为路线筛选，未将作者独立观测模型搬到 Wilson。"}
+  ],
+  "execution": {"scope": "标准库有理数有限代数及显式可逆正 Markov 模型", "new_wilson_samples": false, "production_runs": false, "external_messages_or_repo_writes": false, "worldwide_priority_claim": false}
+}

@@ -1,0 +1,114 @@
+{
+  "scope": "finite rational controls only, no Wilson data",
+  "binary": {
+    "rho": "1/2",
+    "adjacent_complete_score_covariance": "-2/3",
+    "lags": {
+      "1": {
+        "C": "5/3",
+        "G": "1",
+        "H": "1",
+        "physical_loss": "1/2",
+        "inward_arm_cost": "4/3",
+        "edge_cost": "2",
+        "edge_gain": "1/2",
+        "old_flow_cost": "0",
+        "old_flow_gain": "0",
+        "old_flow_pairing_times_sqrt_two": "0",
+        "two_frequency_gain": null
+      },
+      "2": {
+        "C": "5/3",
+        "G": "1",
+        "H": "1",
+        "physical_loss": "3/4",
+        "inward_arm_cost": "4/3",
+        "edge_cost": "4/3",
+        "edge_gain": "3/4",
+        "old_flow_cost": "0",
+        "old_flow_gain": "0",
+        "old_flow_pairing_times_sqrt_two": "0",
+        "two_frequency_gain": "3/4"
+      },
+      "3": {
+        "C": "5/3",
+        "G": "1",
+        "H": "1",
+        "physical_loss": "7/8",
+        "inward_arm_cost": "4/3",
+        "edge_cost": "8/7",
+        "edge_gain": "7/8",
+        "old_flow_cost": "0",
+        "old_flow_gain": "0",
+        "old_flow_pairing_times_sqrt_two": "0",
+        "two_frequency_gain": "9/11"
+      },
+      "4": {
+        "C": "5/3",
+        "G": "1",
+        "H": "1",
+        "physical_loss": "15/16",
+        "inward_arm_cost": "4/3",
+        "edge_cost": "16/15",
+        "edge_gain": "15/16",
+        "old_flow_cost": "0",
+        "old_flow_gain": "0",
+        "old_flow_pairing_times_sqrt_two": "0",
+        "two_frequency_gain": "6/7"
+      },
+      "8": {
+        "C": "5/3",
+        "G": "1",
+        "H": "1",
+        "physical_loss": "255/256",
+        "inward_arm_cost": "4/3",
+        "edge_cost": "256/255",
+        "edge_gain": "255/256",
+        "old_flow_cost": "0",
+        "old_flow_gain": "0",
+        "old_flow_pairing_times_sqrt_two": "0",
+        "two_frequency_gain": "12/13"
+      }
+    },
+    "b4_control_costs_at_padding_0_1_2_5": [
+      "7/5",
+      "23/20",
+      "87/80",
+      "5463/5120"
+    ]
+  },
+  "six_state": {
+    "C": "472818587/1152824400",
+    "G": "223557416212676569/1329004097235360000",
+    "H": "472818587/1152824400",
+    "physical_loss": "3/4",
+    "inward_arm_cost": "35667831057965671/126571818784320000",
+    "edge_cost": "52572157253226073277039/217403806242149130240000",
+    "edge_gain": "36570416373734483863296/52572157253226073277039",
+    "old_flow_cost": "143/288",
+    "old_flow_gain": "4/143",
+    "old_flow_pairing_times_sqrt_two": "1/6",
+    "two_frequency_gain": "945637174/1625642987"
+  },
+  "matched_finite_moments": {
+    "matched_through": 6,
+    "moments": [
+      "7",
+      "2",
+      "5/7",
+      "2/7",
+      "167/1372",
+      "37/686",
+      "46205/1882384"
+    ],
+    "slow_weight": "31250000000/1373830459517961",
+    "slow_pole": "99/100",
+    "late_power": 52,
+    "late_slow_share_gt": "99/100"
+  },
+  "su2_variation": {
+    "scope": "finite rational quaternion trace sign control",
+    "configurations": 243
+  },
+  "checks": 387
+}

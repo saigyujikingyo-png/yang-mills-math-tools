@@ -1,7 +1,7 @@
 {
   "repository": "saigyujikingyo-png/yang-mills-math-tools",
   "base_commit": "930c434a1ea313c1067c5296d7ee076a83f9df9b",
-  "source_cutoff_utc": "2026-12-04T00:45:36Z",
+  "source_cutoff_utc": "2026-12-04T02:37:46Z",
   "releases": [
     {
       "tag": "prefix-label-2026-12-03",
@@ -230,6 +230,42 @@
       "commit": "1e59238356907f24bf07adcb818929eeb8799218",
       "published_at": "2026-12-03T23:52:04Z",
       "url": "https://github.com/saigyujikingyo-png/yang-mills-math-tools/releases/tag/trace-star-2026-12-03"
+    },
+    {
+      "tag": "rest-pair-2026-12-04",
+      "commit": "62d5cdb473553dc31e9c5d890ff8cb06d5307531",
+      "published_at": "2026-12-04T00:56:31Z",
+      "url": "https://github.com/saigyujikingyo-png/yang-mills-math-tools/releases/tag/rest-pair-2026-12-04"
+    },
+    {
+      "tag": "rectangle-prefix-2026-12-04",
+      "commit": "00a9d5dbe3fcc9b9332ee066f53f9fc5d33249e4",
+      "published_at": "2026-12-04T01:02:02Z",
+      "url": "https://github.com/saigyujikingyo-png/yang-mills-math-tools/releases/tag/rectangle-prefix-2026-12-04"
+    },
+    {
+      "tag": "paired-prefix-2026-12-04",
+      "commit": "397d913fa0d49c9376f6b7ad15bddb072e36c2c2",
+      "published_at": "2026-12-04T01:31:37Z",
+      "url": "https://github.com/saigyujikingyo-png/yang-mills-math-tools/releases/tag/paired-prefix-2026-12-04"
+    },
+    {
+      "tag": "translated-predictor-2026-12-04",
+      "commit": "9adbb734371a7a39d72da8b2c978c047688e73b3",
+      "published_at": "2026-12-04T02:06:20Z",
+      "url": "https://github.com/saigyujikingyo-png/yang-mills-math-tools/releases/tag/translated-predictor-2026-12-04"
+    },
+    {
+      "tag": "weak-plane-2026-12-04",
+      "commit": "9a4559e45a0be42b790200b460fa71a29abdee44",
+      "published_at": "2026-12-04T02:07:32Z",
+      "url": "https://github.com/saigyujikingyo-png/yang-mills-math-tools/releases/tag/weak-plane-2026-12-04"
+    },
+    {
+      "tag": "parent-shear-2026-12-04",
+      "commit": "9e3ae742f389eeead7418fd02a315a04e0c4207c",
+      "published_at": "2026-12-04T02:37:46Z",
+      "url": "https://github.com/saigyujikingyo-png/yang-mills-math-tools/releases/tag/parent-shear-2026-12-04"
     }
   ],
   "primary_literature": [
@@ -283,14 +319,14 @@
     }
   ],
   "additional_literature_manifest": "literature_fullspace/SOURCES.json",
-  "latest_manifest": "followup-2352/sources.json",
+  "latest_manifest": "sol-exploration-0217/sources.json",
   "post_cutoff_initial_read": {
     "tag": "face-fibre-2026-12-03",
     "commit": "3ac1cbca87e090a8d636a2f5831f2f712ff0bc32",
     "published_at": "2026-12-04T00:04:58Z",
     "status": "initial targeted read, separate addendum"
   },
-  "latest_audit": "followup-2352/AUDIT.md",
+  "latest_audit": "sol-exploration-0217/AUDIT.md",
   "creative_round_2026_12_04": {
     "previous_branch_head": "26bf8c5d833ce8783c861a80f3457c8ab7ff13fb",
     "fixed_inputs": [
@@ -315,5 +351,18 @@
     ],
     "manifest": "creative-0026/sources.json",
     "audit": "creative-0026/AUDIT.md"
+  },
+  "sol_exploration_2026_12_04": {
+    "previous_branch_head": "075bad7ecf1adbb38c9a92b0b8db938b8d0e5406",
+    "capability_primary_commit": "b136ee3868a87ba7b0cba83e566cc7b6157442bc",
+    "capability_final_targeted_commit": "a31838ebdf28c820fb9b5e067556e5a9e445e09a",
+    "manifest": "sol-exploration-0217/sources.json",
+    "audit": "sol-exploration-0217/AUDIT.md",
+    "delegation": {
+      "model": "gpt-6.2-sol",
+      "reasoning_effort": "ultra",
+      "agents": 3,
+      "user_authorized": true
+    }
   }
 }

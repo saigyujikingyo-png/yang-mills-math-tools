@@ -1,5 +1,19 @@
 # Chat 动力学审阅与文献接入 · 2026-12-03
 
+## 最新：2026-12-04 三路 Sol 动力学探索
+
+实际使用三名 gpt-6.2-sol / ultra，得到原 Wilson 局部矩形的多项式耦合下界、完整端点得分的时间抵消价格、稀有时间缝的源加权桥核估计。根独立重推并交叉审核，接入能力卡 02:36 更新和 parent-shear 02:37 发行。
+
+- [主报告与下一项可辨别实验](math_tools/handoffs/2026-12-03/chat-dynamics-review/sol-exploration-0217/README.md)
+- [六个发行包和能力卡接口](math_tools/handoffs/2026-12-03/chat-dynamics-review/sol-exploration-0217/UPSTREAM.md)
+- [审计与统一复算](math_tools/handoffs/2026-12-03/chat-dynamics-review/sol-exploration-0217/AUDIT.md)
+
+运行 python3 -I -B math_tools/handoffs/2026-12-03/chat-dynamics-review/sol-exploration-0217/check.py。387条端点控制、877条桥核控制、四块精确有理几何及纤维对照通过；没有新Wilson生产链，未证明共同质量隙。
+
+以下保留前轮报告的日期和范围。
+
+---
+
 ## 最新：2026-12-04 条件响应与算子构造
 
 本轮固定追踪到能力融合稿00:43及 joint-rectangle 00:45发行版，新增两频物理定价、全旧面最优权、有界有限流与多向保 Haar 构造。
