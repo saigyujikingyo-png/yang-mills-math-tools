@@ -1,0 +1,22 @@
+{
+  "title": "四格原两时间复剪切的全系数新增带下端",
+  "kind": "有限普通 Wilson 热圆、两独立新外链批、保旧条件核与投影不等式",
+  "assumes": "β=2.299188，4³×288，原两完整时间墙、旧层0、新增层1及2。工作端点依赖平衡、独立外链和 Student 整链模型。",
+  "gives": "对每个非零复两时间系数，V/D至少3.0048e-5。原镜盲和矩形 SVD 方向用同一三词分别至少4.4801e-5、4.4370e-5。首批预置单片、薄层各自也通过两条冻结方向。",
+  "interface": "保原两墙旧边的真实条件热浴与微正则反射，12条同起点独立内臂、八末端读数及六边/四边积分。完整三词域内的旧预测上界 Gram 可接任意复时间系数，外区用 M，内圆用 B+7P/8−M/2。",
+  "skeptic": [
+    "两批各32整链×32帧。1536次单帧读数不增加外链自由度，名义联合失败上端.032603。",
+    "扫描得到的三词系数靠同时矩阵区间收费；每个有限深度核只上控旧预测。裸空间词才要求属于原新增带。",
+    "结果依赖固定四格盒、热圆和两列格距时间。六格、一致格距或指定真空需要另外的估计。"
+  ],
+  "falsifiers": [
+    "把首批 PB 的全平面异臂交乘换成同坐标异臂乘，均值由7.195e-6变为−6.494e-6。",
+    "单片 P 同臂平方约630.6e-6，真实不同臂乘约1.274e-6。混用将丢失冻结方向的验收。",
+    "逐链接旁路不匹配、任一旧边变化、旧场指纹或原观测量复算失配均中止重演。"
+  ],
+  "open": "六格薄层两个冻结响应已经为正，单测保旧成本的严格充分上端分别为58.7283e-6、29.9761e-6；单片两响应区间含零。还缺六格完整相消区、指定物理时间、真空及体积格距的一致控制。",
+  "refs": ["wilson","multilevel"],
+  "notes": ["math_tools/handoffs/2026-12-04/physical37-measure/README.md","math_tools/handoffs/2026-12-04/physical37-measure/DESIGN.md","math_tools/handoffs/2026-12-04/physical37-measure/MAGNETIC_DESIGN.md"],
+  "code": ["math_tools/handoffs/2026-12-04/physical37-measure/check.py","math_tools/handoffs/2026-12-04/physical37-measure/replay.py","math_tools/handoffs/2026-12-04/physical37-measure/branch.cpp","math_tools/handoffs/2026-12-04/physical37-measure/magnetic.cpp"],
+  "data": ["math_tools/handoffs/2026-12-04/physical37-measure/frames.npz","math_tools/handoffs/2026-12-04/physical37-measure/magnetic.npz","math_tools/handoffs/2026-12-04/physical37-measure/report.json"]
+}

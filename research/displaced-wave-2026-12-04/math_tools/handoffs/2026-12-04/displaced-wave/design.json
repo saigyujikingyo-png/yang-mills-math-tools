@@ -1,0 +1,26 @@
+{
+  "beta": 2.299188,
+  "Nt": 288,
+  "sides": [
+    4,
+    6
+  ],
+  "seed": 823715912106521,
+  "chains": 32,
+  "frames": 24,
+  "warmup": 320,
+  "stride": 5,
+  "channel": "g=Bxz-Byz at a common lattice point, all temporal and spatial origins, original ordinary circle; use original simultaneous four-edge integration at differences >=2 time steps.",
+  "lags": [
+    2,
+    3,
+    4
+  ],
+  "distances": [
+    0,
+    1,
+    2
+  ],
+  "convention": "D=matrix at R0, C1,C2=real symmetric matrices at R=a,2a. Frozen original same-parent direction and all signed linear combinations. U_r means translation in z normal, R=r=a. Score g=positive-side copy of m, and shifted difference with r=R. If convergence improves with R=2a, independent analytic row also tested.",
+  "endpoints": "Nine paired C's, six entries of D-C1,D-C2, three entries of 6C1-2C2-4D; two boxes together total 36 two-sided frozen intervals. Student .05/72 tails; 1e-9 numeric pad. Extra outputs raw first three anchors old W,C,D on checked same-seed source. No frame independence. Report interval via principal determinants of Q-eta D on fixed grid 0.001 for Q=D-Ci; for shifted difference include signed intervals. No comparison with other independent samples at joint 95%."
+}

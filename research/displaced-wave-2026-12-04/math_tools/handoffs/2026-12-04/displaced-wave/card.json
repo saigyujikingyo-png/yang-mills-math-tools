@@ -1,0 +1,59 @@
+{
+  "title": "原 Wilson 两时间剪切的新增响应与固定物理迹的时间损失",
+  "kind": "有限原格工作区间、连续迹短距推论、锐反例",
+  "assumes": "普通周期 SU(2) Wilson；生产点用平衡外链的 Student 工作模型。连续迹推论用指定真空的标量正谱与原短距首项。",
+  "gives": "四格盒零动量两时间完整复表的新增份额工作下端 3.0048e−5。正侧两个传播迹试词在充分小的固定物理 h 直接支付全部两列时间组合 0.504 的平方损失份额。",
+  "next_step": "六格同源相消方向测旧预测成本；固定物理 h 后扩大原时空词表、固定 R 验收晚时有符号配对。",
+  "skeptic": [
+    "瞬时空间前缀和时间传播插入属于不同的观测。",
+    "两个源与固定步数不覆盖全部晚时和稠密词，扩盒后的工作下端独立验收。"
+  ],
+  "falsifiers": [
+    "严格有质量的自由场在固定短带上扩充轴向偏移时，无统一正的归一空间位移下端。",
+    "两盒最短时距固定平移差试词均给负的有符号上端。"
+  ],
+  "reproduce": [
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-04/displaced-wave/check.py"
+  ],
+  "open": "固定物理步长、全部格距体积与稠密源，在指定真空的共同红外正余量。",
+  "refs": [
+    "wilson",
+    "multilevel"
+  ],
+  "notes": [
+    "math_tools/handoffs/2026-12-04/displaced-wave/MEASURE.md",
+    "math_tools/handoffs/2026-12-04/displaced-wave/README.md",
+    "math_tools/handoffs/2026-12-04/displaced-wave/SHIFT.md",
+    "math_tools/handoffs/2026-12-04/displaced-wave/TIME.md",
+    "math_tools/handoffs/2026-12-04/displaced-wave/TRACE.md",
+    "math_tools/handoffs/2026-12-04/displaced-wave/TRANSFER.md",
+    "math_tools/handoffs/2026-12-04/physical37-audit/ANGLE.md",
+    "math_tools/handoffs/2026-12-04/physical37-audit/PAIR.md",
+    "math_tools/handoffs/2026-12-04/physical37-audit/PHASE.md",
+    "math_tools/handoffs/2026-12-04/physical37-audit/README.md",
+    "math_tools/handoffs/2026-12-04/physical37-audit/THRESHOLD.md",
+    "math_tools/handoffs/2026-12-04/physical37-measure/DESIGN.md",
+    "math_tools/handoffs/2026-12-04/physical37-measure/MAGNETIC_DESIGN.md",
+    "math_tools/handoffs/2026-12-04/physical37-measure/README.md",
+    "math_tools/handoffs/2026-12-04/physical37-proof/RADIAL.md",
+    "math_tools/handoffs/2026-12-04/physical37-proof/README.md"
+  ],
+  "code": [
+    "math_tools/handoffs/2026-12-04/displaced-wave/analyze.py",
+    "math_tools/handoffs/2026-12-04/displaced-wave/check.py",
+    "math_tools/handoffs/2026-12-04/displaced-wave/design.json",
+    "math_tools/handoffs/2026-12-04/displaced-wave/frames.npz",
+    "math_tools/handoffs/2026-12-04/displaced-wave/observe.cpp",
+    "math_tools/handoffs/2026-12-04/displaced-wave/replay.py",
+    "math_tools/handoffs/2026-12-04/displaced-wave/report.json",
+    "math_tools/handoffs/2026-12-04/physical37-audit/check.py",
+    "math_tools/handoffs/2026-12-04/physical37-measure/branch.cpp",
+    "math_tools/handoffs/2026-12-04/physical37-measure/check.py",
+    "math_tools/handoffs/2026-12-04/physical37-measure/frames.npz",
+    "math_tools/handoffs/2026-12-04/physical37-measure/magnetic.cpp",
+    "math_tools/handoffs/2026-12-04/physical37-measure/magnetic.npz",
+    "math_tools/handoffs/2026-12-04/physical37-measure/replay.py",
+    "math_tools/handoffs/2026-12-04/physical37-measure/report.json",
+    "math_tools/handoffs/2026-12-04/physical37-proof/check.py"
+  ]
+}
