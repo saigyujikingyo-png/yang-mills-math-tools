@@ -53,3 +53,22 @@ Equivalently use trace of P^s M_{Q(B|X)} P^s. The insertion on the right weights
 ## Preparation decision
 
 The original goal int K_w<=log(1/a)-beta/4+C is kept. The anisotropic clock, directional stopped contract, and source-weighted bad path estimates are additional ways to attempt it or weaker sufficient conditions for the same physical stage. They are not automatically implied by the finite positive price of individual links. No Lean or independent analytical cold audit in this preparatory round.
+
+## 4. Exact deterministic precision-step identities (Polchinski / spectral-cap interface)
+
+For the same fixed hidden pair law mu and deterministic precision B with 0<=B<=beta I, write
+    Phi_B(z)=log integral exp(z·S-S^T B S/2) dmu,
+    f_B(z)=E_{B,z}w,  v_B(z)=Var_{B,z}w,  C_B(z)=Hess Phi_B(z).
+These are exact original-pair quantities; C_B=Cov_{B,z}(S). For a deterministic positive definite increment D with B+D<=beta I, Gaussian integration gives
+    exp(Phi_B(z))= E_{G~N(0,D)} exp(Phi_(B+D)(z+G)).
+The true conditional law of the next observation increment g at parent (B,z) is
+    dnu(g)=exp(Phi_(B+D)(z+g)-Phi_B(z)) dN(0,D)(g).
+It is normalized by the identity. Let U=z+g. Then the exact covariance and mixed-response step identities, differentiating after changing the integration variable to U, are
+    C_B(z)=D^-1 Cov_nu(U) D^-1-D^-1,
+    grad f_B(z)=D^-1 Cov_nu(f_(B+D)(U),U),
+    v_B(z)=E_nu v_(B+D)(U)+Var_nu(f_(B+D)(U)).
+The second equality is in column convention for a scalar source. If D is singular, the first two identities in this form apply only on its range, using the inverse on that range; retain other directions separately. These equations are finite Gaussian algebra, with no new measure approximation. They are the precise mechanism behind the backward curvature recursion in the RG/Polchinski literature and the critical SK cap method.
+
+If one has independently proved a uniform child covariance upper C_(B+D)(u)<=L with D^-1-L positive definite, Brascamp–Lieb (strongly log-concave transition nu) gives
+    C_B(z)<= D^-1 (D^-1-L)^-1 D^-1-D^-1.
+Do not assume such a global child bound in the original Wilson posterior. One can instead seek controlled errors on selected caps and source-square-reweighted exceptional paths. A mere high-probability pointwise Hessian upper does not automatically give this BL inequality. The exact identities above can be used with true source-weighted covariance estimates instead. This is a lawful tool to transport a *proved* local-to-collective estimate across scales, not a completed initialization or closure.
