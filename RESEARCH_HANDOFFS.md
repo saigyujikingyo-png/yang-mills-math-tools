@@ -6,6 +6,6 @@ This branch adds a public index of independent research reviews. It records fixe
 
 |Date / cutoff|Handoff|Scope|Open input|
 |---|---|---|---|
-|2026-12-03, 19:38 UTC|[Chat dynamics review](research/chat-dynamics-review-2026-12-03/README.md)|Infinite-space inverse moments, physical observation frames, late-table angle transfer, conditional growing-table approximation, dyadic tail budgets, primary literature; eight scoped check groups|Uniform isotropic Wilson response across physical buffers, volume, cutoff and late time|
+|2026-12-03, 23:52 UTC + 00:04 initial read|[Chat dynamics review](research/chat-dynamics-review-2026-12-03/README.md)|Original-action score pricing, joint-face tangent observables, fixed-physical-step cost, late-state rate preservation and actual-height coverage; 12 upstream replays plus 4 new finite-control groups|Uniform isotropic Wilson response across physical buffers, volume, cutoff and late time|
 
-该条目保留17:55、18:21历史报告，新增19:12全空间审阅及19:35/19:38晚态增量。所有上游统计结论保留各自工作事件；有限模型检查不等于Wilson动力学认证。
+该条目保留17:55至19:38历史报告，新增23:52三路整合及00:04 face-fibre初读。旧八组检查本轮未重新运行。所有上游统计结论保留各自工作事件；有限模型检查不等于Wilson动力学认证。

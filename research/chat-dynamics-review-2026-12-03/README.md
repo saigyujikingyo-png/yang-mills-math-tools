@@ -1,7 +1,10 @@
 # Chat 动力学审阅与文献接入 · 2026-12-03
 
-独立研究交接包，本次输入冻结到 propagated-pair 的 19:38:40 UTC 发行版。
+独立研究交接包，主体输入现冻结到 trace-star 的 23:52:04 UTC 发行版；另附 face-fibre 于 2026-12-04 00:04:58 UTC 发行后的追加初读。
 
+- [23:52 最新跟进与 00:04 追加](math_tools/handoffs/2026-12-03/chat-dynamics-review/followup-2352/README.md)
+- [切向得分到固定物理步的共同预算](math_tools/handoffs/2026-12-03/chat-dynamics-review/followup-2352/STAR_TO_STEP.md)
+- [本轮原文检索与接口](math_tools/handoffs/2026-12-03/chat-dynamics-review/followup-2352/LITERATURE.md)
 - [交接入口与适用范围](math_tools/handoffs/2026-12-03/chat-dynamics-review/README.md)
 - [19:35 / 19:38 晚态与增长时间表](math_tools/handoffs/2026-12-03/chat-dynamics-review/UPDATE-1938.md)
 - [19:12 全空间审阅与文献接口](math_tools/handoffs/2026-12-03/chat-dynamics-review/UPDATE-1912.md)
@@ -11,9 +14,19 @@
 - [固定输入](math_tools/handoffs/2026-12-03/chat-dynamics-review/inputs.json)
 - [17:55 冻结离线包](archives/review-1755.zip)
 
-全空间观测成本和晚态逼近有实质推进；各向同性连续 Wilson 族的共同动力学余量和质量间隙尚未证明。上游无限维分析仍须独立评阅；统计结论保留各自工作事件。
+原作用逆时间定价、全部旧面联合信息之外的切向得分和实际高度谱底覆盖有实质推进；各向同性连续 Wilson 族的共同动力学余量和质量间隙尚未证明。上游无限维分析仍须独立评阅；统计结论保留各自工作事件。
 
-## 复算
+## 本轮独立复算
+
+四组、264条有理数精确控制只需 Python 标准库：
+
+```sh
+python3 -B math_tools/handoffs/2026-12-03/chat-dynamics-review/followup-2352/check.py
+```
+
+另有12个上游小型程序本轮独立重放，见本轮 AUDIT 与分项 REPLAY。新增初读不计入这些重放。
+
+## 历史统一复算
 
 需要 Python 3.10 或更新版本。从本目录运行：
 
@@ -25,6 +38,6 @@ python3 -B math_tools/handoffs/2026-12-03/chat-dynamics-review/check.py
 
 verify_hashes.py 仅用 Python 标准库，亦可用 GNU `sha256sum --quiet -c SHA256SUMS`。依赖固定为本轮实际使用的 SymPy 1.14.0。
 
-八组检查覆盖有限代数/模型和已发布端点。检查器会比较提交结果、显示子进程失败原因，并防止 PYTHONOPTIMIZE 静默删除断言；只有显式 --record 会重写结果基线。原始 Wilson 采样、完整 Green 表生成与无限维证明不在统一复算范围内。
+以下八组历史检查本轮未重新运行，入口保留。八组检查覆盖有限代数/模型和已发布端点。检查器会比较提交结果、显示子进程失败原因，并防止 PYTHONOPTIMIZE 静默删除断言；只有显式 --record 会重写结果基线。原始 Wilson 采样、完整 Green 表生成与无限维证明不在统一复算范围内。
 
 此交接由用户明确授权直接写入 GitHub。独立分支与公开 PR 供后续读取和评审；发布不等于主控或其他线程已经接收、吸收。
