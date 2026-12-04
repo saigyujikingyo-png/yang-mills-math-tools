@@ -83,3 +83,7 @@ Anthropic public process sources:
 ## 非微扰正式攻坚前准备（12-04）
 
 [研究入口](localization-prep-1204/README.md)：M30–36 深读 093/119/140/227 真实公开证明；PRE-01 固定终端局部价由物理 d 支付、额外 β/4 降至 O(log β)；PRE-02 混合协方差负漂移 Riccati、全阶 Hermite 物理能量恒等式；PRE-03 保终端谱的各向异性观测与平方重权停止预算；PRE-04 有隙旁观者反例。21,652 项精确有限检查。原 COL-23 统一集体命题及其较弱充分条件均尚未证；未执行新 Wilson 生产、Lean 或私有模型。
+
+## 12-04 正式非微扰循环 COL-24–26
+
+[研究入口](gauge-orbit-fibre-1204/README.md)：M37–41 真实公开证明深读及方法融合；偶规范星形轨道的秩四 Gram 正似然与 exact collective variance；Ward–Hardy 消除偶规范 vertical tensor 的体积代价；固定两片和的原 S² 纤维更新与自由谱。23,323 有限检查，6 实际短热圆诊断链48配置96读数。未证原统一 K_w、水平张量预算、连续物理质量隙。
