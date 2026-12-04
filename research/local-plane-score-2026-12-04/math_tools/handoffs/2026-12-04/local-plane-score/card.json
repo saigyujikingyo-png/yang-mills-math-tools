@@ -1,0 +1,50 @@
+{
+  "title": "完整旧平面的两把局域磁环与原三时间弱源",
+  "kind": "原 Wilson 条件预测上界、两批独立有限盒工作区间、同一正转移滤子稳定性与无隙反例",
+  "assumes": "普通各向同性 SU(2)、β=2.299188，固定 4³/6³ 盒与时间真空。真有限扫从平衡父场独立分两支。滤子比较在同一 Hilbert 空间使用一个正自伴近似转移。",
+  "gives": "两局域词全复组合在扣给定真实旧平面及两端后，留下自身平方至少 .978978621/.984928978。对切向平移不变波的归一旧交乘平方上端 .005720786/.001727343。两盒 f⋆ 的净有符号增量仍含零。第47轮多数滤子的算子误差线性依赖首格 k，真实三项弱源可按缓冲范数归一。",
+  "next_step": "在同一有限盒测 χ²=R* C⁻¹ R/A_f 的下端，再以同源范数比和真实条件投影检验固定物理时距。",
+  "skeptic": [
+    "同坐标先乘再平均与先切向平均后交乘分别归一。固定全部外部允许端片离中央至少14格。",
+    "首批与独立确认不合并估计误差。主控四格分母只用于同一 d=1 母波，带谱的历史事件另计。",
+    "滤子作用于镜奇源仍为零总动量投影；三项零模源需独立测带源原响应。"
+  ],
+  "falsifiers": [
+    "两公平符号的切向反号读者平均为零，而同坐标对旧域可预测到100%。",
+    "无隙独立慢自旋使两读者留满自身平方且指定弱波与两者正交。",
+    "在小盒中预定判断 χ² 或净交乘下端持续含零时，只能报告读者条件方差和有符号区间。"
+  ],
+  "open": "物理支撑、跨细化的源范数比、无界时距与指定真空所有低能窗的共同正量。",
+  "refs": [
+    "wilson"
+  ],
+  "reproduce": [
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-04/local-plane-score/check.py --full --lean",
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-04/local-plane-score/check.py --raw --jobs 6"
+  ],
+  "notes": [
+    "math_tools/handoffs/2026-12-04/local-plane-score/README.md",
+    "math_tools/handoffs/2026-12-04/local-plane-score/PROOF.md",
+    "math_tools/handoffs/2026-12-04/local-plane-score/MEASUREMENT.md",
+    "math_tools/handoffs/2026-12-04/local-plane-score/FILTER.md",
+    "math_tools/handoffs/2026-12-04/local-plane-score/SOURCES.md"
+  ],
+  "code": [
+    "math_tools/handoffs/2026-12-04/local-plane-score/design.json",
+    "math_tools/handoffs/2026-12-04/local-plane-score/site-design.json",
+    "math_tools/handoffs/2026-12-04/local-plane-score/observe.cpp",
+    "math_tools/handoffs/2026-12-04/local-plane-score/site.cpp",
+    "math_tools/handoffs/2026-12-04/local-plane-score/replay.py",
+    "math_tools/handoffs/2026-12-04/local-plane-score/analysis.py",
+    "math_tools/handoffs/2026-12-04/local-plane-score/bounds.py",
+    "math_tools/handoffs/2026-12-04/local-plane-score/matrix.py",
+    "math_tools/handoffs/2026-12-04/local-plane-score/filter47.py",
+    "math_tools/handoffs/2026-12-04/local-plane-score/check.py",
+    "math_tools/handoffs/2026-12-04/local-plane-score/LocalPlane.lean",
+    "math_tools/handoffs/2026-12-04/local-plane-score/frames.npz",
+    "math_tools/handoffs/2026-12-04/local-plane-score/site-frames.npz",
+    "math_tools/handoffs/2026-12-04/local-plane-score/report.json",
+    "math_tools/handoffs/2026-12-04/local-plane-score/inputs.sha256",
+    "math_tools/handoffs/2026-12-04/local-plane-score/source-scan.json"
+  ]
+}
