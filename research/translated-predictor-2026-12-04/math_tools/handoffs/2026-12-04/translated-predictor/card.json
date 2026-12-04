@@ -1,0 +1,48 @@
+{
+  "title": "同一三层磁剪切波的平移旧预测差与二维 Wilson 面积常数",
+  "kind": "热圆条件预测、规范轨道估计与独立整链验收",
+  "assumes": "普通各向同性 SU(2) 周期格，中心化静止规范源。新链为 β=2.299188、4³/6³×288，两时间表 h、2h 和同一三层 J。",
+  "gives": "两盒预测差最弱下端均为零。真实三层相对面积界在原范数事件给 V/D>7.36e−186、4.97e−409。",
+  "interface": "52 个冻结边际、两种异支成本与两时间全交叉矩阵、原始 98 列和两片二维配分函数的有理包络。",
+  "skeptic": [
+    "以 PJm 为源，在旧域使用 PAPJ=PA。",
+    "同支自乘含内臂方差。三次扫描的剩余成本按两处旧域各自扣除。",
+    "新链、上游范数、时间真空及细化有各自的前提。"
+  ],
+  "falsifiers": [
+    "四站严格正可逆对照使两处旧预测相同，但同一两时间波在三层内保留全部增量。",
+    "同支自乘的两个盒都可高出真实异支有限扫描估计两个数量级。"
+  ],
+  "open": "物理细化和扩盒上的共同相对下端。可检验同一抵消波对跨层乘积扣净两个旧预测后的响应。",
+  "refs": [
+    "wilson",
+    "multilevel"
+  ],
+  "notes": [
+    "math_tools/handoffs/2026-12-04/translated-predictor/AREA.md",
+    "math_tools/handoffs/2026-12-04/translated-predictor/DATA.md",
+    "math_tools/handoffs/2026-12-04/translated-predictor/DESIGN.md",
+    "math_tools/handoffs/2026-12-04/translated-predictor/PREDICT.md",
+    "math_tools/handoffs/2026-12-04/translated-predictor/README.md",
+    "math_tools/handoffs/2026-12-04/translated-predictor/SOURCES.md"
+  ],
+  "code": [
+    "math_tools/handoffs/2026-12-04/translated-predictor/TranslatedPredictor.lean",
+    "math_tools/handoffs/2026-12-04/translated-predictor/analysis.py",
+    "math_tools/handoffs/2026-12-04/translated-predictor/area.py",
+    "math_tools/handoffs/2026-12-04/translated-predictor/arms.npz",
+    "math_tools/handoffs/2026-12-04/translated-predictor/audit.py",
+    "math_tools/handoffs/2026-12-04/translated-predictor/check.py",
+    "math_tools/handoffs/2026-12-04/translated-predictor/exact.py",
+    "math_tools/handoffs/2026-12-04/translated-predictor/fixture.cpp",
+    "math_tools/handoffs/2026-12-04/translated-predictor/inputs.json",
+    "math_tools/handoffs/2026-12-04/translated-predictor/lean-toolchain",
+    "math_tools/handoffs/2026-12-04/translated-predictor/observe.cpp",
+    "math_tools/handoffs/2026-12-04/translated-predictor/replay.py",
+    "math_tools/handoffs/2026-12-04/translated-predictor/report.json"
+  ],
+  "reproduce": [
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-04/translated-predictor/check.py --lean --fixture --spot",
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-04/translated-predictor/check.py --replay --jobs 8"
+  ]
+}
