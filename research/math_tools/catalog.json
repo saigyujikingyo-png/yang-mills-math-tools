@@ -4636,6 +4636,49 @@
         "math_tools/handoffs/2026-12-04/conditional-shear/inputs.sha256",
         "math_tools/handoffs/2026-12-04/conditional-shear/frames.npz"
       ]
+    },
+    "wilson-instant-shear": {
+      "title": "三时间等时近墙与两端条件行列式",
+      "kind": "同盒真空及热圆统计工作界、条件最小二乘与有限副本恒等式、跨批秩二反查",
+      "assumes": "普通各向同性纯 SU(2)，β=2.299188。四格原288层整链椭球、成本与八层普通纯度。一般副本原理要求同一真实端点、独立中央片和正确的条件未来臂。",
+      "gives": "四格全部三时间复源的严格等时单墙空间增量>2.89844e-72；真空/288圆半宽64格的三读者贡献>3.08094e-9/1.07915e-9。六格两批及原94边际仍允许同一秩二表。四份中央片可读真实端点下扣旧两词的有符号增量，带可测的余项。",
+      "next_step": "固定物理宽度，在同端点的中央片复本实际检验 L_k 及 U_k，保留带源真空分母和跨相匹配。",
+      "skeptic": [
+        "时间桥先给定两端，热圆另保留对径墙。四格的整链工作风险与真实路径概率另计。",
+        "过去薄层压缩的特定余项尚未估计。四格第三词端点净量只对旧两行的真空核成立。",
+        "需使中心臂在同端点独立，不能将已有整链时距平均重新配对。"
+      ],
+      "falsifiers": [
+        "六格共同消去 c⋆ 的有理表通过原94边际、局部平方词和绕圈两独立十二维椭球。",
+        "真实三自旋条件增量6/25，有符号未加权四副本响应为零。独立慢自旋保留三列全部观测。"
+      ],
+      "refs": [
+        "wilson"
+      ],
+      "notes": [
+        "math_tools/handoffs/2026-12-04/instant-shear/README.md",
+        "math_tools/handoffs/2026-12-04/instant-shear/VACUUM.md",
+        "math_tools/handoffs/2026-12-04/instant-shear/BRIDGE.md",
+        "math_tools/handoffs/2026-12-04/instant-shear/REPLICAS.md",
+        "math_tools/handoffs/2026-12-04/instant-shear/SIX.md",
+        "math_tools/handoffs/2026-12-04/instant-shear/SOURCES.md"
+      ],
+      "code": [
+        "math_tools/handoffs/2026-12-04/instant-shear/check.py",
+        "math_tools/handoffs/2026-12-04/instant-shear/certificate.py",
+        "math_tools/handoffs/2026-12-04/instant-shear/six.py",
+        "math_tools/handoffs/2026-12-04/instant-shear/replicas.py",
+        "math_tools/handoffs/2026-12-04/instant-shear/InstantShear.lean",
+        "math_tools/handoffs/2026-12-04/instant-shear/inputs.sha256",
+        "math_tools/handoffs/2026-12-04/instant-shear/six-witness.json",
+        "math_tools/handoffs/2026-12-04/instant-shear/report.json",
+        "math_tools/handoffs/2026-12-04/instant-shear/replica_rows.py"
+      ],
+      "open": "指定真空、固定物理尺寸、增长源表及无界时距上的同分母桥余量。",
+      "reproduce": [
+        "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-04/instant-shear/check.py --full --lean",
+        "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-04/instant-shear/check.py --full --raw --jobs 4"
+      ]
     }
   },
   "routes": {
