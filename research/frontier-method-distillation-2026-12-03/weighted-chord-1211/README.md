@@ -1,0 +1,34 @@
+# Chat-side continuation — COL-15–17
+
+2026-12-04. The user reports Codex quota is exhausted. Continue on the independent Chat research branch; do not assume a live Codex worker or modify the accepted main proof. Baseline: the reviewed [09:14 dynamics report](https://github.com/saigyujikingyo-png/yang-mills-math-tools/tree/72a2d180eae5bd6bed1696e869f3694b406b08c6/research/chat-dynamics-review-2026-12-03/math_tools/handoffs/2026-12-03/chat-dynamics-review/dynamics-followup-0847), the latest audited [09:52 zero-mode-strip](https://github.com/saigyujikingyo-png/yang-mills-math-tools/releases/tag/zero-mode-strip-2026-12-04), and the previous 12:11 status query. No new production release assumed. The genuine remaining target is the same-source late physical innovation lower A_N >= κ a G_N and its continuum/volume/phase/full-spectrum coverage.
+
+## 1. COL-15 — [WEIGHTED-CHORD.md](WEIGHTED-CHORD.md)
+
+Rework the independently reviewed COL-12 chord Poincare proof using the full inverse base metric, not its smallest eigenvalue. At z=(1-t)x+ty, τ=t(1-t), u=1+e·z, G=I-zzᵀ, prove
+    (y-x)ᵀG^-1(y-x) <= min(τ^-1,u τ^-2) <= sqrt(u) τ^-3/2.
+Choose chord Cauchy weight τ^-3/4 (1+2sqrt(τ)). The disk density interpolation bound cancels the same weight. Lift to S³ with r(y)=|A+βy| and r/β >= sqrt(u/2). For the exact adjacent-pair marginal, Var g <= C E[(r/β)|∇g|²], and conditional covariance <=I/r cancels r. The initial elementary constant 161 is improved via an exact binomial-series Beta-integral enclosure to **83** (rational upper 82.55577347 displayed). Thus
+    c_lin(β)=1/(1+83β).
+The universal arbitrary-field large-β power improves from β^-2 to β^-1. The no-field fundamental mode has posterior relative variance <=4/β, so the exponent cannot be improved uniformly over all fields. This is a local comparison, not a mass theorem. At current β=2.299188 COL-12 is still numerically stronger; choose the maximum of proved same-domain constants (including good-field price when applicable). For the same heterogeneous product mask, the all-bad cumulative degree for a fixed price falls asymptotically from O(β²) to O(β); an actual uniform variance fraction there is NOT established. Adjacent pair only, not arbitrary long-column messages.
+
+## 2. COL-16 — [PAIR-SAMPLER.md](PAIR-SAMPLER.md)
+
+Exact reduction of the genuine central marginal of exp(βx·y+A·x+B·y) to one strictly log-concave density on (-1,1) and a conditional tilted S² angle. Give a simple mode/level-one secant envelope with at most coth(1/2)<2.165 mean candidate proposals independent of fields and β (ideal arithmetic; setup costs separate). Rejection sampling implements the central marginal needed by the reviewed heterogeneous noise operator, rather than pinning y and using the wrong one-link conditional. Standard log-concave sampling is known; this is a concrete Wilson pair implementation, no global novelty claim.
+
+Actually executed standalone binary64 pilot: 12 field cases, 4,096 pairs each, 49,152 draws. Mean central proposals 1.54170736, largest case average 1.63256836; four sample moments compared with one-dimensional Simpson integrals, max standardized difference 2.623619, two quadrature meshes max difference 4.78e-15. [PAIR-PILOT.json](PAIR-PILOT.json) stores all case values. [pair-pilot.mjs](pair-pilot.mjs) contains the actual executed function. No rigorous interval floating-point or statistical certificate; chosen finite fields are diagnostic fixtures, NOT four-dimensional Wilson equilibrium data. No new production chain, no independently regenerated propagated source worlds.
+
+## 3. COL-17 — [THERMAL-COARSE-RATIO.md](THERMAL-COARSE-RATIO.md)
+
+A complementary measurement of actual physical coarse loss, avoiding nested future reconstructions for this particular diagnostic. For the same polynomial source insertions O_i, F(s,m)=Tr(P^s O_i*P^m O_j) is PSD and its vacuum part is G(m)=W*P^m W. A verified *fixed-box* physical excited spectral cap q<1 gives
+    [F(s+t,m)-q^t F(s,m)]/(1-q^t) <= G(m) <= F(s+t,m).
+Use actual normalized thermal trace conversions, same P and fixed O_i, simultaneous Loewner intervals. Relative contamination measured by the insertion difference, not a supnorm divided by tiny late Gram. A direct ratio G_(N+b)<=r G_N (G_j=W*P^(2j)W), with b a→h>0, N a→∞ and r<1 uniform, gives the matched continuum visible source lower -log(r)/(2h) by log convexity. This is a sufficient criterion, and only pays the source's cyclic spectrum absent full coverage. It does not by itself prove uniformity from original action. Three thermal insertion tables at appropriate lengths can test the coarse ratio, without resolving an O(a) single-step difference. No such new Wilson time-circle data were collected. Keep this as an independent diagnostic of whether a failed L mask is simply an inadequate lower operator.
+
+## Validation / limits
+
+[CHECKS.json](CHECKS.json): 31,786 actually executed exact rational finite checks (22,540 chord geometry, 1,681 field weight, 5 Beta-integral, 1,800 thermal arc matrix, 5,760 coarse convexity), zero failures in final suite. An initial over-tight decimal integral assertion with coarser root enclosures failed; refined the rational endpoints and reran the entire suite. Source in check.mjs, not separately executed in Node. Finite checks are not 31,786 independent theorems or an independent proof review. No new actual 4D Wilson parent chains, exact continuous arithmetic sampler, full Lean verification, independent external audit, or physical gap proof. Main unchanged.
+
+## Next work
+
+1. Cold-audit weighted chord geometry, disk density and sphere metric, then integrate max(c_lin,c_chord,strong,...) into the same exterior-measurable cumulative noise pricing. At production beta do not replace a stronger old price by the weaker new bound.
+2. Upgrade the standalone pair sampler to a rigorous interval/rejection implementation and plug it into the original conditional central mask. Use actual Wilson exterior fields and verify orientation and time domain. This removes a concrete local integration bottleneck, but still need exact/controlled *independent* physical future conditional means after central changes; a shared finite sweep is not that.
+3. For the frozen original mother table and chosen additional time N, test the direct coarse ratio with properly normalized two outer arc lengths in parallel with the heterogeneous A_N. Distinguish loss of physical response from weak dictionary coverage; preserve full cross Gram and all statistical events.
+4. The real nonperturbative missing input remains a uniform same-source late-state response or actual physical contraction on the appropriate physical scales. Neither is claimed here. Archive for Codex to resume when available, with no claim it is running or has accepted these new tools.
