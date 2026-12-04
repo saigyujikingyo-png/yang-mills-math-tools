@@ -43,3 +43,7 @@ Anthropic public process sources:
 ## 01:06 后续融合
 
 [最新交接](fusion-0106/README.md)：公开证据确认 Codex 复算上一轮 Q4/几何工具及改进定价；新增单交错种子、中心通量配对选择器、直接条件桥算子。8,527 项精确检查，物理种子仍待求。
+
+## Ramanujan-style bundle 2026-12-04
+
+[四项新工具及交接](ramanujan-bundle-1204/README.md)：扭曲迹真空支配与有界符号、正缝合单种子协议、同源 pinned Krylov 分母上界、物理管条件创新与热圆根范数传递。69,654 项精确有限检查；真实物理种子与统一晚态界仍开放。
