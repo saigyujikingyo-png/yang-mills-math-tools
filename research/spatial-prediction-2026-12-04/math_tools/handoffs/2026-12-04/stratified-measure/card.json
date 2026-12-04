@@ -1,0 +1,32 @@
+{
+  "title": "同一旧片磁迹对三时间剪切的分层读者与共同盲向",
+  "kind": "两盒原 Wilson 整链统计、条件投影费用与有理秩对照",
+  "assumes": "周期普通各向同性 SU(2)，β=2.299188，4³/6³×288，同一对径两墙。一盒24条外链，平衡独立整链 Student 工作模型。源与读者均为指定裸磁剪切几何。",
+  "gives": "在两个旧片的切向半迹均值S上以3/5分层。T=(S−3/5)M对冻结三时间盲波的区间（10⁻⁶）为[−.730234,.867180]及[−.544024,.397890]。两旧词前两列确定秩二；每盒有一张同一盲向的精确秩二表满足全部八行的32个响应区间。两层在m1、m2上的V/D各达四格.1043305、.00085364和六格.0734879、.00046438。",
+  "interface": "同一旧层两壁上的S，SM和T的带符号三项，低高两层B、M的未归一响应、完整裸Gram及同起点异臂Gram，以及母波的五项时间矩和直接D(p)。可供相同域下的联合源分母、跨层矩阵筛选或有理秩测试。",
+  "skeptic": [
+    "新读者使用先前公开的确认外帧，外链与冻结盲向的训练档分离。S与去掉3/5旧行的基变换要在每次平移平均前计算。",
+    "两盒130个边际共用名义.05风险。链内时间、平面、三极化和四内臂均随整链平均。",
+    "C_E保留原时间响应，H_E支付旧预测；实际的逐层条件协方差仍需要旧投影输入。"
+  ],
+  "falsifiers": [
+    "两盒的共同盲向有理表把所有第三时间分量设为先前两列的同一线性组合。存在严格二阶子式且32个边际与所有层间恒等式均通过。",
+    "四、六格 T 的同臂平方点估分别为异臂H的联合上端的十倍以上。同臂混入会改变足够条件中的费用。"
+  ],
+  "open": "三时间原源在新增空间带上的统一正份额，具有可分辨剩余响应的实际试词；固定物理几何、指定真空相及Ward源匹配。",
+  "refs": ["wilson", "multilevel"],
+  "notes": ["math_tools/handoffs/2026-12-04/stratified-measure/README.md"],
+  "code": [
+    "math_tools/handoffs/2026-12-04/stratified-measure/observe.cpp",
+    "math_tools/handoffs/2026-12-04/stratified-measure/replay.py",
+    "math_tools/handoffs/2026-12-04/stratified-measure/analyze.py",
+    "math_tools/handoffs/2026-12-04/stratified-measure/check.py"
+  ],
+  "data": [
+    "math_tools/handoffs/2026-12-04/stratified-measure/design.json",
+    "math_tools/handoffs/2026-12-04/stratified-measure/frames.npz",
+    "math_tools/handoffs/2026-12-04/stratified-measure/report.json",
+    "math_tools/handoffs/2026-12-04/stratified-measure/inputs.sha256"
+  ],
+  "reproduce": ["python3 -B math_tools/handoffs/2026-12-04/stratified-measure/check.py"]
+}

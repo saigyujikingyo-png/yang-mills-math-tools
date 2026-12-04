@@ -1,0 +1,50 @@
+{
+  "title": "同一时间源的空间预测、分层响应及共同盲向",
+  "kind": "原 Wilson 格不等式、有限盒工作区间与连续应力谱判据",
+  "assumes": "普通四维各向同性 SU(2)，偶空间周期至少四、β≥2、共同时间滤子。统计采用各自的整链模型。物理判据要求同相、同一匹配 Ward 剪切和固定物理臂宽。",
+  "gives": "全空间线性预测中心磁面留下与体积无关的残差。旧片加权磁面能分辨第一时间源。两个有限盒的特定响应区间仍容许同一秩亏方向。物理距离 α√t 上两近邻的晚时剩余份额为 1−sech(α²m*)。",
+  "next_step": "在共同方向上冻结不同空间形状的试词与前缀校正，验收同源条件响应。另匹配两近邻三个配对。",
+  "skeptic": [
+    "全空间下界随时间格步指数下降。",
+    "一个秩二可行表只约束已检查的读数。"
+  ],
+  "falsifiers": [
+    "允许不同时间滤子时其他空间点可精确恢复中心。",
+    "无质量 Maxwell 真空在两个有限空间盒可给出相同方向的假阳性。"
+  ],
+  "reproduce": [
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-04/spatial-prediction/check.py",
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-04/stratified-proof/check.py",
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-04/stratified-audit/check.py",
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-04/stratified-measure/check.py"
+  ],
+  "open": "真实物理晚时正份额、不同时间或非线性预测、稠密源覆盖和细化扩盒。",
+  "refs": [
+    "wilson",
+    "multilevel"
+  ],
+  "notes": [
+    "math_tools/handoffs/2026-12-04/spatial-prediction/README.md",
+    "math_tools/handoffs/2026-12-04/stratified-proof/README.md",
+    "math_tools/handoffs/2026-12-04/stratified-audit/README.md",
+    "math_tools/handoffs/2026-12-04/stratified-measure/README.md",
+    "math_tools/handoffs/2026-12-04/spatial-prediction/LATTICE.md",
+    "math_tools/handoffs/2026-12-04/spatial-prediction/WARD.md",
+    "math_tools/handoffs/2026-12-04/spatial-prediction/CONTROLS.md",
+    "math_tools/handoffs/2026-12-04/spatial-prediction/MEASURE.md"
+  ],
+  "code": [
+    "math_tools/handoffs/2026-12-04/spatial-prediction/check.py",
+    "math_tools/handoffs/2026-12-04/stratified-proof/check.py",
+    "math_tools/handoffs/2026-12-04/stratified-audit/check.py",
+    "math_tools/handoffs/2026-12-04/stratified-measure/check.py",
+    "math_tools/handoffs/2026-12-04/spatial-prediction/replay.py",
+    "math_tools/handoffs/2026-12-04/spatial-prediction/analyze.py",
+    "math_tools/handoffs/2026-12-04/spatial-prediction/observe.cpp"
+  ],
+  "data": [
+    "math_tools/handoffs/2026-12-04/spatial-prediction/frames.npz",
+    "math_tools/handoffs/2026-12-04/spatial-prediction/report.json",
+    "math_tools/handoffs/2026-12-04/spatial-prediction/design.json"
+  ]
+}

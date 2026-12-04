@@ -1,0 +1,33 @@
+{
+  "title": "旧平面规范轨道上的生成树费用与三时间相消波",
+  "kind": "有限 Wilson 原作用不等式、已登记热圆工作事件及可解时间链反查",
+  "assumes": "普通各向同性 SU(2) 半迹作用，两张相隔 144 格的墙，旧一层和新两层。目标为规范不变、沿层轴平移不变的中心化源。数值证书继承原 48 条平衡独立整链及 Student 近似。",
+  "gives": "二维生成树和两棵诱导树给旧平面规范商的显式密度下端。四格冻结近盲 p 的真实空间份额至少 7.3419e-141。共同方向 u=m3-m2/20 在四格、六格分别至少 6.6357e-139、2.3544e-284。联合名义费用为先前的 .05。不同深度的同根分支另给真实条件协方差双侧区间。",
+  "next_step": "对冻结旧域和完整时间列读取同根异臂的源与试词联合成本，按分层矩阵验收式检查整个三维表。",
+  "skeptic": [
+    "响应使用真实时距 1、2、3 分别配对，并把体积读数除以空间边长的平方根。",
+    "提前一格整墙读者的响应不自动传给只含三层空间边的试词。固定有限面积下端需要另外控制细化和扩盒。"
+  ],
+  "falsifiers": [
+    "六格冻结近盲 p 的两条指定原响应在既有共同区间中均可为零。",
+    "可逆四符号模型的两层原配对同号，真实条件协方差严格异号，不分层的中心化响应为零。"
+  ],
+  "reproduce": [
+    "python3 -B math_tools/handoffs/2026-12-04/stratified-proof/check.py",
+    "python3 -B math_tools/handoffs/2026-12-04/stratified-proof/check.py --raw math_tools/handoffs/2026-12-04/rest-pair/final.npz"
+  ],
+  "open": "六格训练近盲向、真实两行共盲向及整张三时间表的空间份额。统一物理常数和指定真空的质量隙仍开放。",
+  "refs": [
+    "wilson",
+    "multilevel"
+  ],
+  "notes": [
+    "math_tools/handoffs/2026-12-04/stratified-proof/README.md",
+    "math_tools/handoffs/2026-12-04/stratified-proof/FORKS.md",
+    "math_tools/handoffs/2026-12-04/stratified-proof/WILSON.md"
+  ],
+  "code": [
+    "math_tools/handoffs/2026-12-04/stratified-proof/check.py",
+    "math_tools/handoffs/2026-12-04/stratified-proof/inputs.json"
+  ]
+}

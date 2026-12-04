@@ -1,0 +1,41 @@
+{
+  "title": "同一时间亏损的单平移读数、分层盲向与周期 Maxwell 双盒反例",
+  "kind": "连续点剪切比较、真空模型反例、Wilson 整链读数及联合有理证书",
+  "assumes": "几何比较需同一真空中已匹配的横向点应力。投影比较需真实平移与同源原范数。有限原框工作区间使用平衡整链 Student 模型。",
+  "gives": "原双端差位移配对介于 A f(t+h) 与 f(t+h)。三同点时距与一个真实位移可对原分母给有条件的正份额。原六格 t=2 的 D/4−F(t,2) 工作下端为正。两盒扩展联合响应约束分别有 88、94 个不同边际，都容许公共系数 (1/256,−11/64,1) 处在真实秩二的有理表核内。",
+  "next_step": "对固定物理 h,b 的 Ward 截面测原时间与位移配对，采用同一双端分母的余量，并在无界时距前完成原细化、扩盒及相匹配。",
+  "skeptic": [
+    "分层核验保留近墙、双墙、原冻结方向和体积到平面的归一。联合见证只检查列出的有符号响应、共享参数及线性恒等式。",
+    "有理响应表的精确盲向没有把实际 Wilson 空间增量置零。两体积对不同方向的收益不能替代两盒各自的统一下端。"
+  ],
+  "falsifiers": [
+    "真实无隙四维 Maxwell 点应力的周期盒 L,2L 在同一布局都通过四分之三行，先扩盒的无限体积比超过 0.9995。",
+    "在概率为 (7,1,1,7)/16 的两站平移上，条件投影读出 3/4，而原空间亏损为零。误差恰为原方差的 1/8。"
+  ],
+  "reproduce": ["OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-04/stratified-audit/check.py"],
+  "open": "在目标原 Wilson 族、同一真实 Ward 相得到无界物理时距的正归一余量。",
+  "refs": ["wilson"],
+  "notes": [
+    "math_tools/handoffs/2026-12-04/stratified-audit/README.md",
+    "math_tools/handoffs/2026-12-04/stratified-audit/TRANSFER.md",
+    "math_tools/handoffs/2026-12-04/stratified-audit/MAXWELL.md",
+    "math_tools/handoffs/2026-12-04/stratified-audit/STRATA.md",
+    "math_tools/handoffs/2026-12-04/stratified-audit/MEASURE.md",
+    "math_tools/handoffs/2026-12-04/stratified-audit/SOURCES.md"
+  ],
+  "code": [
+    "math_tools/handoffs/2026-12-04/stratified-audit/check.py",
+    "math_tools/handoffs/2026-12-04/stratified-audit/joint.py",
+    "math_tools/handoffs/2026-12-04/stratified-audit/joint.json",
+    "math_tools/handoffs/2026-12-04/stratified-audit/extended.py",
+    "math_tools/handoffs/2026-12-04/stratified-audit/extended.json",
+    "math_tools/handoffs/2026-12-04/stratified-audit/measure.py",
+    "math_tools/handoffs/2026-12-04/stratified-audit/measure.json",
+    "math_tools/handoffs/2026-12-04/oblique-shear/frames.npz",
+    "math_tools/handoffs/2026-12-04/stratified-measure/report.json",
+    "math_tools/handoffs/2026-12-04/stratified-measure/joint.py",
+    "math_tools/handoffs/2026-12-04/old-plane-strata/report.json",
+    "math_tools/handoffs/2026-12-04/physical39-measure/report.json",
+    "math_tools/handoffs/2026-12-04/third-shear-gate/report.json"
+  ]
+}
