@@ -1,0 +1,13 @@
+{
+  "label": "independent four-lattice-spacing extrapolation in volume at fixed bare scale",
+  "inherits": "7e62d5b59b8e931016da332200e1f93d176110b5e64f7fd33e7dcb2de4659f9f",
+  "previous_data": "The one-step cohort is already observed. No four-step readings or parent paths have been produced. Use a new outer and inner stream in every box.",
+  "boxes": [4,6,8],
+  "beta": "2.299188",
+  "time_period": 288,
+  "step": 4,
+  "time_step": "h=4a(2.299188) on all three native volumes. Insertions at 4,8,12. True endpoint pair at -4,4; the opposite slice stays at 144 on the thermal circle. This choice is a longer-distance candidate, without infinite-volume infrared calibration.",
+  "sampling": {"chains":16,"frames":16,"warmup":400,"stride":6,"outer_seed":390714863925017,"inner_seed":731920486510637,"centers_per_frame":6,"center_spacing":48,"sweeps_read":[4,8,12]},
+  "geometry": "Keep both local and winding spatial geometries, source coefficients, measurement order, reflections, all 13 signed rows, and the multiplier and sign of w from the frozen one-step cohort. Stretch all temporal durations in the source, the old-layer and the single-endpoint branches by exactly four. Six parent centers spaced by 48. Use the same y=o+e_n and local links for all volumes.",
+  "statistics": "Per box use 26 two-sided Bonferroni chain-t means with total nominal risk .035. Separately report preassigned cold/hot pairs. Vacuum conversion on 4 and 6 uses respectively its own short-circle input .015 and maximum inserted time span 32 steps. Report eight as thermal only. Neither combine cohorts nor reuse the historical one-step 2e-5 threshold for the new wave. Report the true signed nonadditive cross even when it contains zero, the direction Gram, the frozen witness gain and its weak-source denominator."
+}
