@@ -1,0 +1,57 @@
+{
+  "title": "局域时间表跨盒损失、双布局零动量剪切与两档物理布局",
+  "kind": "原 Wilson 作用推论、同盒时间真空的工作界和连续点应力判据",
+  "assumes": "普通四维 SU(2)；局域时间表取固定正紧耦合与有限支架。裸热圆和连续相分别取各自的观测域。",
+  "gives": "有限局域表在立方盒扩张中有共同正损失；零动量三时间剪切有确定性双布局绝对界。两盒在同分母上量化了三维时间损失，空间新词的一步收益与弱方向分别核验。",
+  "next_step": "上控同源零动量两格相关，测新词对最弱时间方向的条件正交响应，验证同一物理尺度与相的逐行匹配。",
+  "skeptic": [
+    "局域紧性常数随表与耦合区间改变。",
+    "等物理布局的原热圆仍有热反向项及 Ward 匹配误差。"
+  ],
+  "falsifiers": [
+    "六格秩二响应可同时通过新的空间读数。",
+    "自由 Maxwell 的短时间正表可被空间读数击破。"
+  ],
+  "open": "指定相、固定物理尺度、无限空间、去截止与稠密局域源上的共同正余量。",
+  "refs": [
+    "wilson",
+    "multilevel"
+  ],
+  "notes": [
+    "math_tools/handoffs/2026-12-04/cone-shear/README.md",
+    "math_tools/handoffs/2026-12-04/cone-shear/LOCAL.md",
+    "math_tools/handoffs/2026-12-04/cone-shear/PROOF.md",
+    "math_tools/handoffs/2026-12-04/cone-shear/MEASURE.md",
+    "math_tools/handoffs/2026-12-04/local42/README.md",
+    "math_tools/handoffs/2026-12-04/time42/README.md",
+    "math_tools/handoffs/2026-12-04/time42/VOLUME.md",
+    "math_tools/handoffs/2026-12-04/physical42/README.md"
+  ],
+  "code": [
+    "math_tools/handoffs/2026-12-04/cone-shear/check.py",
+    "math_tools/handoffs/2026-12-04/cone-shear/observe.cpp",
+    "math_tools/handoffs/2026-12-04/cone-shear/replay.py",
+    "math_tools/handoffs/2026-12-04/local42/check.py",
+    "math_tools/handoffs/2026-12-04/local42/point_check.py",
+    "math_tools/handoffs/2026-12-04/local42/witness.py",
+    "math_tools/handoffs/2026-12-04/time42/check.py",
+    "math_tools/handoffs/2026-12-04/physical42/check.py"
+  ],
+  "data": [
+    "math_tools/handoffs/2026-12-04/cone-shear/frames.npz",
+    "math_tools/handoffs/2026-12-04/cone-shear/design.json",
+    "math_tools/handoffs/2026-12-04/cone-shear/report.json",
+    "math_tools/handoffs/2026-12-04/local42/frames.npz",
+    "math_tools/handoffs/2026-12-04/local42/point.npz",
+    "math_tools/handoffs/2026-12-04/time42/inputs.json",
+    "math_tools/handoffs/2026-12-04/time42/report.json"
+  ],
+  "reproduce": [
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-04/cone-shear/check.py",
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-04/local42/check.py",
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-04/local42/point_check.py",
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-04/local42/witness.py",
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-04/time42/check.py",
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-04/physical42/check.py"
+  ]
+}

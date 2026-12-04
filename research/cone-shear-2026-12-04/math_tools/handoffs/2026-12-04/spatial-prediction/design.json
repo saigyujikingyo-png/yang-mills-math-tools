@@ -1,0 +1,21 @@
+{
+  "beta": 2.299188,
+  "N": 288,
+  "sides": [
+    4,
+    6
+  ],
+  "chains": 16,
+  "frames": 16,
+  "warmup": 320,
+  "stride": 5,
+  "seed": 620475103921787,
+  "steps": [
+    0,
+    1,
+    2
+  ],
+  "b": 1,
+  "source": "local positive xz minus yz spatial plaquette half trace; same transverse x,y at both endpoints; all z offsets, both orientations. In source products use two conditionally integrated ends at t>=2, one integrated end at t=1 and original at zero. Make both time differences before computing all eigenvalues of the real z-circulant. Lower prediction residual is the reciprocal harmonic mean, normalized by same original diagonal.",
+  "event": "Per box 3*(L/2+1) real eigenvalues, 21 two-sided endpoints total across the two boxes, whole chains with t(df=15) two-sided Bonferroni .05 and additive 1e-9. If a lower endpoint includes zero certify only 0 from the sample; positive deterministic lower budget and upper endpoints remain. Source unrenormalized, finite circle, no pooling. Include k=0 for direct equal-time calibration; it is eligible for the same analytic theorem. Additional stats only descriptive. New seeds, two independent rebuilds. Old thermal kernel originally used by stage39 cross-checked by three bare magnetic columns at common seed."
+}
