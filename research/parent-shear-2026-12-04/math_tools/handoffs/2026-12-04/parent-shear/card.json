@@ -1,0 +1,51 @@
+{
+  "title": "局部磁剪切同一母波的两物理时距检验与四格旧价格",
+  "kind": "原热圆矩阵、独立整链验收与单侧自由场对照",
+  "assumes": "普通各向同性 SU(2)。h、2h 插入，同一两张端片，R=h、T=2h。已测 a=h，β=2.299188，4³/6³×288。",
+  "gives": "母波归一的全表工作下端四格独立复验 .0000603699、六格首批 .0000523442，四格首批 0。两项零动量旧成本门槛均未定。充分大 β 固定一、两格在上游模板条件下 ≥.00182。有质量自由单粒子固定物理时间差与位移，单侧两形状的晚时下端 >.306m。",
+  "interface": "真实两弧与两位移的 W、C、母 D，先同时换基再计算伴随迹；三个原始数组、冻结合同、异支乘积与有理游走。",
+  "skeptic": [
+    "奇差的空间和逐配置为零。原热圆只在 d=1 测过，真空、细化和扩盒需要同源匹配。",
+    "四格复验在首批未过后另行冻结。不定的样本 Gram 只用于端点，真 Gram 结构正性由原场平方保证。",
+    "旧成本 H 与镜像尺规的成本有各自的上下界。异支乘积保留八支和全部扫数交叉。"
+  ],
+  "falsifiers": [
+    "共同平移不变的慢符号能改变母波分母，同时保持奇波 Gram 与两个空间响应。",
+    "四格首批九个区间允许秩一表。无质量点标量的固定 R 晚时缩放趋零。"
+  ],
+  "open": "沿同一物理格族，两个固定时间偏移、增长的实际传播时距及稠密源的 Tη/R² 统一正下端。",
+  "refs": [
+    "wilson",
+    "multilevel"
+  ],
+  "notes": [
+    "math_tools/handoffs/2026-12-04/parent-shear/CONFIRM.md",
+    "math_tools/handoffs/2026-12-04/parent-shear/DATA.md",
+    "math_tools/handoffs/2026-12-04/parent-shear/DESIGN.md",
+    "math_tools/handoffs/2026-12-04/parent-shear/FREE.md",
+    "math_tools/handoffs/2026-12-04/parent-shear/MOTHER.md",
+    "math_tools/handoffs/2026-12-04/parent-shear/README.md",
+    "math_tools/handoffs/2026-12-04/parent-shear/SOURCES.md"
+  ],
+  "code": [
+    "math_tools/handoffs/2026-12-04/parent-shear/ParentShear.lean",
+    "math_tools/handoffs/2026-12-04/parent-shear/audit.py",
+    "math_tools/handoffs/2026-12-04/parent-shear/check.py",
+    "math_tools/handoffs/2026-12-04/parent-shear/confirm.npz",
+    "math_tools/handoffs/2026-12-04/parent-shear/controls.py",
+    "math_tools/handoffs/2026-12-04/parent-shear/inputs.json",
+    "math_tools/handoffs/2026-12-04/parent-shear/lean-toolchain",
+    "math_tools/handoffs/2026-12-04/parent-shear/maxwell_parent.py",
+    "math_tools/handoffs/2026-12-04/parent-shear/measure.py",
+    "math_tools/handoffs/2026-12-04/parent-shear/parent.cpp",
+    "math_tools/handoffs/2026-12-04/parent-shear/parent.npz",
+    "math_tools/handoffs/2026-12-04/parent-shear/price.cpp",
+    "math_tools/handoffs/2026-12-04/parent-shear/price.npz",
+    "math_tools/handoffs/2026-12-04/parent-shear/replay.py",
+    "math_tools/handoffs/2026-12-04/parent-shear/report.json"
+  ],
+  "reproduce": [
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-04/parent-shear/check.py --lean --anchor --spot --jobs 2",
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-04/parent-shear/check.py --replay --jobs 6"
+  ]
+}
