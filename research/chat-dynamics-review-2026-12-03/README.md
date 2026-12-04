@@ -1,5 +1,19 @@
 # Chat 动力学审阅与文献接入 · 2026-12-03
 
+## 2026-12-04 09:05 追加：一次整色创新与物理时间回证
+
+本轮冻结 16 个发行并追加 COL-12–14、translated-strip 与 six-strip-response。任意外场双片价格提高到 β⁻²；晚态完整 Gram 的一次创新可回证之前整个物理时段，并在发散物理深度和同源谱匹配条件下控制极限谱尾。新有隙高斯对照说明旧快扫描门不是必要条件。四格新带已有独立工作正号，六格仍未确认。
+
+- [本轮报告](math_tools/handoffs/2026-12-03/chat-dynamics-review/dynamics-followup-0847/README.md)
+- [异质整色重抽与同源测量合同](math_tools/handoffs/2026-12-03/chat-dynamics-review/dynamics-followup-0847/INNOVATION_PROTOCOL.md)
+- [发布前能力卡和四格/六格更新](math_tools/handoffs/2026-12-03/chat-dynamics-review/dynamics-followup-0847/POST_CUTOFF.md)
+- [六套复算与证明范围](math_tools/handoffs/2026-12-03/chat-dynamics-review/dynamics-followup-0847/AUDIT.md)
+- [定向原文检索](math_tools/handoffs/2026-12-03/chat-dynamics-review/dynamics-followup-0847/LITERATURE.md)
+
+运行 `python3 -I -B math_tools/handoffs/2026-12-03/chat-dynamics-review/dynamics-followup-0847/check.py`。本轮没有新 Wilson 生产链、完整场论形式化或统一质量隙证明。物理热迹的端点用途明确限制为规范轨道。以下历史报告保留各自日期、输入和充分条件。
+
+---
+
 ## 2026-12-04：整色动力学与端点规范修补
 
 固定读至03:58能力卡与03:46 same-bridge。新增真实单臂均值的规范得分降价、物理双端桥与原始端片之间的差额证明，以及局部端点规范刷新构造。修改后的整色扫描与物理桥同域，达到共同份额的步数仍待证明。
@@ -83,3 +97,4 @@ verify_hashes.py 仅用 Python 标准库，亦可用 GNU `sha256sum --quiet -c S
 以下八组历史检查本轮未重新运行，入口保留。八组检查覆盖有限代数/模型和已发布端点。检查器会比较提交结果、显示子进程失败原因，并防止 PYTHONOPTIMIZE 静默删除断言；只有显式 --record 会重写结果基线。原始 Wilson 采样、完整 Green 表生成与无限维证明不在统一复算范围内。
 
 此交接由用户明确授权直接写入 GitHub。独立分支与公开 PR 供后续读取和评审；发布不等于主控或其他线程已经接收、吸收。
+

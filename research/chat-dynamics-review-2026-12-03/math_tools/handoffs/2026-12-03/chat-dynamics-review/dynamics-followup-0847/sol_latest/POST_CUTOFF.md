@@ -1,0 +1,18 @@
+# 截点后初读｜六格同源扩盒试验
+
+09:05:57 UTC，固定发行 [six-strip-response](https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/7575f1f511ac27ffac69a4f0742e8f399d86cb24/research/six-strip-response-2026-12-04/README.md)。本文只初读固定 README、证明、比较端点和它引用的四格固定稿，未复演原场或冷审完整发行。主报告仍固定 16 个发行至 08:34。这份补记另列 09:05 的扩盒输入。
+
+## 新六格结果
+
+固定 \(\beta=2.299188\)、普通 \(6^3\times288\) Wilson，同盒时间真空、原 \((P-44P^2+256P^3)M/256\) 和六格体积平方根归一。独立分母的工作上端 \(A_6<4.050350\times10^{-7}\)（单列名义 .0275），但旧面原接触 \(H\) 与远布局校正词 \(D_1=Q(1,2)-h_0/16\) 的有符号原接触都跨零。\(D_1\) 的区间为 \([-0.72902,3.86450]\times10^{-6}\)。给定半宽至少 96 格的物理轨道端点及有向旧面后，远布局净交乘区间为 \([-45.981,49.116]\times10^{-6}\)。邻层 \(Q(0,1)\) 和平移旧词 \(h_1\) 也都留新增平方的工作下端为零。主远布局和旧面两级正交和的名义并集为 .0465。区间含零留下功效不足的可能，真实响应仍待分辨。[六格统计表与合同](https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/7575f1f511ac27ffac69a4f0742e8f399d86cb24/research/six-strip-response-2026-12-04/math_tools/handoffs/2026-12-04/six-strip-response/report.json)
+
+六格远布局反射上端 \(B_1<.005055571\)，旧面扣除的方根费用为 \(45.2514\times10^{-6}\)。把母波与校正词各自对旧词 \(h_0\) 正交化，可保留已测的有符号共同分量，将这笔误差半径压到 \(30.7815\times10^{-6}\)。补算净区间仍是 \([-31.527,34.935]\times10^{-6}\)，并集 .0565。物理双端后验费小于 \(7.684\times10^{-16}\)。其短圆热迹估计适用于各真实端片的规范轨道。空间反射证明以两张实际空间墙为条件，控制的是完整旧面的预测平方。[空间反射和正交公式](https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/7575f1f511ac27ffac69a4f0742e8f399d86cb24/research/six-strip-response-2026-12-04/math_tools/handoffs/2026-12-04/six-strip-response/MATH.md)
+
+六格的 \(|H|\) 和 \(|\langle f_\star,D_1\rangle|\) 分别不超过四格正下端的 5.046% 和 5.005%，这两项裸交乘比较的名义联合风险 .0455。四、六格分别归一到自己的 \(A_f\)，绕圈也随盒长改变。裸交乘比例不能直接给归一新增份额比例或固定局域词的体积极限。[原比较及分母、残余成本的机会门槛](https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/7575f1f511ac27ffac69a4f0742e8f399d86cb24/research/six-strip-response-2026-12-04/math_tools/handoffs/2026-12-04/six-strip-response/comparison.json)
+
+## 与冻结四格结论的关系
+
+- 已有符号合词 \(h_0+(5/8)(Q(1,2)-h_0/2)\) 的 \(.0031372A_f\) 桥下端仍成立，适用四格和名义 .035 的原事件；这笔证据允许旧词进入。
+- 主体截点后的 [08:34:56 translated-strip](https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/1c06172c5d96b23a743ce01b3b9af533bafcf940/research/translated-strip-2026-12-04/math_tools/handoffs/2026-12-04/translated-strip/README.md) 已有另批预登记四格分母 \(A_4<2.752611\times10^{-7}\)，通过原 \(6.38072\times10^{-7}\) 门槛。其冻结主行使用原双分支和原真成本，在名义 .054 下给完整旧面之后的层 1、2 新增份额 \(>.00576082\)。同一分母与 08:34 三分支残余成本结合，在名义 .0585 下给旧面增量 \(>.0444750\)、新层增量 \(>.0169793\) 和相互正交的总份额 \(>.0614543\)。因此四格的完整旧面新带已有正工作下端。只说鲜分母未通过时，应明确特指前一张 sewn-source-norm 确认批。邻层 \(Q(0,1)\) 在这笔更精确的四格分母上仍可能为零。[同源真实布局与不同事件](https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/1c06172c5d96b23a743ce01b3b9af533bafcf940/research/translated-strip-2026-12-04/math_tools/handoffs/2026-12-04/translated-strip/MEASURE.md) · [预登记原主分母行](https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/1c06172c5d96b23a743ce01b3b9af533bafcf940/research/translated-strip-2026-12-04/math_tools/handoffs/2026-12-04/denom48/README.md)
+- 四格正交两级的和是 \(D_{E_{\rm orb}}(f_\star)\) 的下界，因此 [本轮谱不等式](REVIEW.md) 在另一名义 .0585 工作行可插入 \(D_{E_{\rm orb}}(f_\star)/A_f>.0614543\)。取 \(\ell=96\)，按原比较系数 \(1/97,\,2(\sqrt2-1),\,1\)，\(b=1,96,192\) 的相对动力学商可分别推出 \(>6.3354\times10^{-4}\)、\(>.0509104\)、\(>.0614543\)。这一步只用同一原四格源的嵌套投影，无须把两个工作事件同时当作一次验收。09:05 六格自身仍不给扩盒后的正响应、无界物理时距或指定相的共同下端。
+- 四格的一格端宽也有分开的工作行。translated-strip 将独立分母代回原式 (6)，共用原一格 \(R_{\rm lo},H_{1,\rm hi},C_{\rm hi}\) 和三层角度，给所有整数 \(\ell\ge1\) 的极小正下端。用公开的向外端点代入得到 \(V_{\ell,A,J}/A_f>1.56\times10^{-67}\)，名义 .047。近端这一行使用其原有夹角与端片预测成本，与半宽 96 的直接绕圈余量各自计费。[一格公式及输入](https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/0c23b3040c775615efbc007a06a25b3de8d9ad4b/research/endpoint-covariance-2026-12-04/math_tools/handoffs/2026-12-04/endpoint-covariance/ONE-STEP.md)
