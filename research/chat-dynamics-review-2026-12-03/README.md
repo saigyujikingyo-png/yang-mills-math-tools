@@ -1,5 +1,20 @@
 # Chat 动力学审阅与文献接入 · 2026-12-03
 
+## 最新：2026-12-04 条件响应与算子构造
+
+本轮固定追踪到能力融合稿00:43及 joint-rectangle 00:45发行版，新增两频物理定价、全旧面最优权、有界有限流与多向保 Haar 构造。
+
+- [主报告与实际剩余输入](math_tools/handoffs/2026-12-03/chat-dynamics-review/creative-0026/README.md)
+- [可直接产生候选的双世界损失](math_tools/handoffs/2026-12-03/chat-dynamics-review/creative-0026/DISCOVERY_PROTOCOL.md)
+- [能力卡线对接](math_tools/handoffs/2026-12-03/chat-dynamics-review/creative-0026/CAPABILITY_HANDOFF.md)
+- [精确检查与范围](math_tools/handoffs/2026-12-03/chat-dynamics-review/creative-0026/AUDIT.md)
+
+运行 python3 -B math_tools/handoffs/2026-12-03/chat-dynamics-review/creative-0026/check.py：12组625条有限精确控制。本轮没有新 Wilson 生产数据或统一质量隙证书。
+
+以下为上一轮发布说明，保留其历史时点与复算范围。
+
+---
+
 独立研究交接包，主体输入现冻结到 trace-star 的 23:52:04 UTC 发行版；另附 face-fibre 于 2026-12-04 00:04:58 UTC 发行后的追加初读。
 
 - [23:52 最新跟进与 00:04 追加](math_tools/handoffs/2026-12-03/chat-dynamics-review/followup-2352/README.md)

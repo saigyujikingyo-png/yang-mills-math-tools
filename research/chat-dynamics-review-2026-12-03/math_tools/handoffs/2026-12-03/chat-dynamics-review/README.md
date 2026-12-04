@@ -1,5 +1,19 @@
 # 同源动力学估计：公开交接入口
 
+## 2026-12-04 创造性构造与最新融合
+
+**新增全旧面条件响应模块、两频物理定价、有界有限流得分，以及由多纤维满秩证书产生多向保 Haar 场的接口。** 新 joint-rectangle 的有限传播两列表信号已定向核查；统一晚态与连续物理响应仍未取得。
+
+- [本轮主报告](creative-0026/README.md)
+- [双条件世界候选发生协议](creative-0026/DISCOVERY_PROTOCOL.md)
+- [能力卡具体回件](creative-0026/CAPABILITY_HANDOFF.md)
+- [独立冷审](creative-0026/cold_audit/REVIEW.md)与[流接口追加](creative-0026/cold_audit/FLOW_ADDENDUM.md)
+- [范围审计与12组625条精确控制](creative-0026/AUDIT.md)
+
+本轮入口：python3 -B creative-0026/check.py。以下正文保留上一轮截止时点，其“本轮”指历史报告所述轮次。
+
+---
+
 ## 当前判断
 
 **原 Wilson 得分的逆时间成本、全部中央面迹联合信息之外的新方向、正确扩表的谱底覆盖，已能连成一条明确接口。统一晚态物理损失仍未取得。**
