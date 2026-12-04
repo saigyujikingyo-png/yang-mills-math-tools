@@ -1,0 +1,49 @@
+{
+  "title": "真实双端非加性交乘与有向旧层费用的三盒复核",
+  "kind": "Wilson 时间真空和普通热圆的条件投影、分支采样与独立扩盒检验",
+  "assumes": "普通各向同性 SU(2)，端点正转移，两臂以真实补弧归一。有限格统计固定 β=2.299188、288 层和来源一致的物理时步，按每盒每批的整链模型记账。",
+  "gives": "两个条件独立分支包围真实非加性交乘 Γ。旧层有符号 Gram 与远端差界 32FG S_{2ℓ} 可对方向位费用定界。两组扩盒检验分列，其中较长时步的四格联合事件实测失败。",
+  "interface": "rows.study(archive,step) 返回两个几何各自的带符号边际、旧方位费用、Γ 和验收状态。rescan.study 返回固定母场 10 组内部扫描的 45 个交乘。",
+  "skeptic": [
+    "有限扫交乘 C 和真实 Γ 之间有源端及读数端两种误差。真空热尾须来自自己的盒。",
+    "冻定乘数的预测误差增加只否定该系数。新母波的范数下端含零，3/4 全表需要红外物理步、全源和指定真空的一致估计。"
+  ],
+  "falsifiers": [
+    "同臂有符号乘积为 −3 的公平隐藏位可有真实旧层方向费 +1。",
+    "4³、h=4a 绕圈的冻结方差上端为负，故同盒全部 26 个边际的联合事件失败。全母场副本复核及新内部随机数读数公开。"
+  ],
+  "open": "同一原一格四格绕圈在半宽 96 的方向位费用是否≤2×10⁻⁵，以及在增大的物理时间表上是否有正的同源归一余量。",
+  "refs": [
+    "wilson",
+    "multilevel"
+  ],
+  "notes": [
+    "math_tools/handoffs/2026-12-04/local-endpoint-cross/README.md",
+    "math_tools/handoffs/2026-12-04/local-endpoint-cross/PROJECTIONS.md",
+    "math_tools/handoffs/2026-12-04/local-endpoint-cross/ORIENTATION.md",
+    "math_tools/handoffs/2026-12-04/local-endpoint-cross/DATA.md",
+    "math_tools/handoffs/2026-12-04/local-endpoint-cross/DIAGNOSTIC.md"
+  ],
+  "code": [
+    "math_tools/handoffs/2026-12-04/local-endpoint-cross/observe.cpp",
+    "math_tools/handoffs/2026-12-04/local-endpoint-cross/measure.py",
+    "math_tools/handoffs/2026-12-04/local-endpoint-cross/rows.py",
+    "math_tools/handoffs/2026-12-04/local-endpoint-cross/audit.py",
+    "math_tools/handoffs/2026-12-04/local-endpoint-cross/rescan.cpp",
+    "math_tools/handoffs/2026-12-04/local-endpoint-cross/rescan.py",
+    "math_tools/handoffs/2026-12-04/local-endpoint-cross/verify.py",
+    "math_tools/handoffs/2026-12-04/local-endpoint-cross/LocalEndpointCross.lean",
+    "math_tools/handoffs/2026-12-04/local-endpoint-cross/lean-toolchain",
+    "math_tools/handoffs/2026-12-04/local-endpoint-cross/design.json",
+    "math_tools/handoffs/2026-12-04/local-endpoint-cross/four-step-design.json",
+    "math_tools/handoffs/2026-12-04/local-endpoint-cross/diagnostic-design.json",
+    "math_tools/handoffs/2026-12-04/local-endpoint-cross/frames.npz",
+    "math_tools/handoffs/2026-12-04/local-endpoint-cross/four-step-frames.npz",
+    "math_tools/handoffs/2026-12-04/local-endpoint-cross/rescan.npz",
+    "math_tools/handoffs/2026-12-04/local-endpoint-cross/report.json"
+  ],
+  "reproduce": [
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-04/local-endpoint-cross/verify.py --lean --upstream",
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-04/local-endpoint-cross/verify.py --seeds --jobs 8"
+  ]
+}
