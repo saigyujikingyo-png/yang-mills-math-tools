@@ -1,0 +1,43 @@
+{
+  "title": "普通六格同源剪切的原分母、两种空间绕圈及四格的两级投影",
+  "kind": "同盒原 Wilson 真空统计、确定性投影归约、有限正可逆反例",
+  "assumes": "β=2.299188 的周期立方 SU(2) Wilson，每盒先取同盒时间真空。固定三项零动量裸剪切、真实有向旧面、完整两端半宽至少 96。数值依赖平衡、整链 Student 工作模型和同盒短纯度。",
+  "gives": "四格原 .0585 事件新层份额 >.01746446、两级合计 >.07802876。另计 .0685 事件分别 >.0180538、>.08321463。六格 24 条独立新链给 A<3.998680e−6；两个布局的试词自身分别留 >.9828655、>.9646477，而各自对 f⋆ 的下端仍为零。",
+  "next_step": "同一六格母波上直接分辨给定旧面和真端点的有符号协方差，或取得扣去 h 方向的原配对正下端；改支架和物理步长后分别重算。",
+  "skeptic": [
+    "分母 A、未扣 h 的读者平方、与已扣 h 的残余范数分开。",
+    "空间反射法的对径墙在六格 z=3；Q(1,2) 与 Q(0,1) 各有自己的有符号费用。",
+    "四格的两级总量覆盖同源 f⋆ 一维，另列整表、扩大事件和物理极限。"
+  ],
+  "falsifiers": [
+    "有十三个公平位的局部平移、反射对称的正可逆模型同时落入本轮六格工作表，所有距离的给端点与旧面后的母波新增都为零。",
+    "六格有符号接触同时容许零时，单独上控 A 无法使该表获得严格正下端。"
+  ],
+  "open": "跨物理格距、无界体积、稠密 Ward 源及指定真空的相对动力学统一估计。",
+  "refs": [
+    "wilson"
+  ],
+  "reproduce": [
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-04/six-strip-audit/check.py --full --lean",
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-04/six-strip-audit/check.py --raw --jobs 6"
+  ],
+  "notes": [
+    "math_tools/handoffs/2026-12-04/six-strip-audit/README.md",
+    "math_tools/handoffs/2026-12-04/six-strip-audit/PROOF.md",
+    "math_tools/handoffs/2026-12-04/six-strip-audit/MEASURE.md",
+    "math_tools/handoffs/2026-12-04/six-strip-audit/SOURCES.md"
+  ],
+  "code": [
+    "math_tools/handoffs/2026-12-04/six-strip-audit/design.json",
+    "math_tools/handoffs/2026-12-04/six-strip-audit/observe.cpp",
+    "math_tools/handoffs/2026-12-04/six-strip-audit/replay.py",
+    "math_tools/handoffs/2026-12-04/six-strip-audit/analyze.py",
+    "math_tools/handoffs/2026-12-04/six-strip-audit/bounds.py",
+    "math_tools/handoffs/2026-12-04/six-strip-audit/check.py",
+    "math_tools/handoffs/2026-12-04/six-strip-audit/SixStrip.lean",
+    "math_tools/handoffs/2026-12-04/six-strip-audit/frames.npz",
+    "math_tools/handoffs/2026-12-04/six-strip-audit/report.json",
+    "math_tools/handoffs/2026-12-04/six-strip-audit/inputs.sha256",
+    "math_tools/handoffs/2026-12-04/six-strip-audit/source-scan.json"
+  ]
+}

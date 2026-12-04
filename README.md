@@ -546,3 +546,5 @@ The research host checks for changes every minute while its monitor is running. 
 [两盒四弧端片交乘与完整旧层的静态验收](research/endpoint-cross-2026-12-04/README.md)
 
 [有向旧平面、两把局域试词与三时间弱源](research/local-plane-score-2026-12-04/README.md)
+
+[六格同源剪切与两个空间绕圈的有符号成本](research/six-strip-audit-2026-12-04/README.md)
