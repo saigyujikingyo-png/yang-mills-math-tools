@@ -1,0 +1,35 @@
+{
+  "title": "静止磁剪切的四格两批与六格独立复测",
+  "kind": "原热圆事件登记与同源薄层成本复核",
+  "assumes": "β=2.299188，4³×288、6³×288，零动量体积归一磁剪切，一、两格时距和对径两墙。每个新增成本批使用 32 条新链×32 帧。",
+  "gives": "六格薄层旧成本上端 1.026569e−5，冻结镜盲与 SVD 方向新增份额 >6.39244e−5 / 1.65789e−5。四格续批单独用三词费用及此前源数据可付全表 >2.85934e−5，已发表的四格联合行 >3.00480e−5。",
+  "interface": "两份四格与一份六格原始帧、既有响应和分母、每个预算的新增边际、带符号的裸/预测 Gram 与复圆盘内外下端。",
+  "skeptic": [
+    "六格两个首关共用一个新增 BB，辅助圆盘另用十二个同时边际。",
+    "四格的混合词在已付联合事件上选择。续批单独估计只用其六项成本、六项裸 Gram 和既有两项斜率。",
+    "各新外链独立，两侧引用同一既有源事件。冷重放只用于核对。"
+  ],
+  "falsifiers": [
+    "正交投影可在两条冻结方向均正而在复圆盘中心精确为零。",
+    "首关只有 H_BB 的上端严格低于原 C²/D 门槛才得正份额。"
+  ],
+  "open": "物理固定 R、无界 T、指定真空与稠密源所需的同母波正下端。",
+  "refs": [
+    "wilson",
+    "multilevel"
+  ],
+  "notes": [
+    "math_tools/handoffs/2026-12-04/rest-shear-events/README.md"
+  ],
+  "code": [
+    "math_tools/handoffs/2026-12-04/rest-shear-events/Events.lean",
+    "math_tools/handoffs/2026-12-04/rest-shear-events/disk_bounds.py",
+    "math_tools/handoffs/2026-12-04/rest-shear-events/events.json",
+    "math_tools/handoffs/2026-12-04/rest-shear-events/inputs.json",
+    "math_tools/handoffs/2026-12-04/rest-shear-events/lean-toolchain",
+    "math_tools/handoffs/2026-12-04/rest-shear-events/verify.py"
+  ],
+  "reproduce": [
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-04/rest-shear-events/verify.py --check --lean"
+  ]
+}
