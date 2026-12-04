@@ -1,0 +1,15 @@
+{
+  "target": "One-sided independent replication of the upper bound on A=|| (P-44P^2+256P^3)M/256 ||^2 in the four-box time vacuum, using only measure44 column 56. All six opposite-arm cross terms. Same beta=2.299188, L=4, time circle 288.",
+  "chains": 32,
+  "frames": 48,
+  "warmup": 640,
+  "stride": 8,
+  "draws": 32,
+  "outer": 803271609284733,
+  "inner": 67390211582741,
+  "alpha_upper": 0.025,
+  "pad": "1e-9*(301/256)^2",
+  "trace": "Use 1+.420^36 for Z_288 on the old .015 short-purity event.",
+  "test": "Compare the fresh standalone A upper with (0.000045117)^2/.00540828. Old signed response R, H and C bounds each keep their original finite-box risk. A nonpositive upper is a model/tension diagnostic, never certify by replacing it with zero. Do not average the fresh result with either old batch; compare cold and hot descriptively. Small replicated signal-to-noise is expected; a null result will be kept.",
+  "observer": "Use the unmodified public measure44 replay.build and run_chain; fixed seeds, full chain as independent statistical unit, retain raw arm Gram and father fingerprints. No data-dependent stopping."
+}

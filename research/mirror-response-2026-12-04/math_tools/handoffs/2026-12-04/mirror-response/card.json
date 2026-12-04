@@ -1,0 +1,42 @@
+{
+  "title": "真实旧平面所读的剪切谱带与单侧镜奇响应",
+  "kind": "原作用不等式、有限 Wilson 统计、极限条件",
+  "assumes": "同一裸磁剪切和时间真空。固定两张端片。有理镜奇常数要求相容偶格和 β≥2。",
+  "gives": "四格旧层对时间谱带的有符号响应；单侧磁面和有限时间表的确定性份额；第三斜镜费用和换轴缝面能合同。",
+  "next_step": "在原三时间弱方向上按同一分母压低新带的剩余旧预测，再按真实耦合序列核换轴奇偶面能差。",
+  "skeptic": [
+    "异号时间系数可能扩大误差达 6000^k。",
+    "同一旧读者与带内波的配对、带内总权和新增层的条件份额使用不同投影。"
+  ],
+  "falsifiers": [
+    "独立源平方上端尚未通过新层门槛。",
+    "无质量改进自由标量在每个固定时距也有正的镜奇配对。"
+  ],
+  "open": "各向同性原作用对固定物理源、时间表、体积及格距的统一正余量。",
+  "refs": [
+    "wilson",
+    "multilevel"
+  ],
+  "notes": [
+    "math_tools/handoffs/2026-12-04/mirror-response/README.md",
+    "math_tools/handoffs/2026-12-04/mirror-response/BAND.md",
+    "math_tools/handoffs/2026-12-04/mirror-response/PROOF.md",
+    "math_tools/handoffs/2026-12-04/signed47/README.md",
+    "math_tools/handoffs/2026-12-04/force47/README.md",
+    "math_tools/handoffs/2026-12-04/mass47/README.md"
+  ],
+  "code": [
+    "math_tools/handoffs/2026-12-04/mirror-response/check.py",
+    "math_tools/handoffs/2026-12-04/mirror-response/band.py",
+    "math_tools/handoffs/2026-12-04/signed47/check.py",
+    "math_tools/handoffs/2026-12-04/force47/check.py",
+    "math_tools/handoffs/2026-12-04/mass47/check.py"
+  ],
+  "data": [
+    "math_tools/handoffs/2026-12-04/signed47/report.json",
+    "math_tools/handoffs/2026-12-04/signed47/legacy-h.npz",
+    "math_tools/handoffs/2026-12-04/signed47/frames.npz",
+    "math_tools/handoffs/2026-12-04/signed47/source-inputs.npz",
+    "math_tools/handoffs/2026-12-04/oriented-wilson/denominator-arms.npz"
+  ]
+}
