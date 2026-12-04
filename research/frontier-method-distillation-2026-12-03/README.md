@@ -59,3 +59,7 @@ Anthropic public process sources:
 ## 03:15 集体非微扰动力学强攻
 
 [COL-01–03](collective-dynamics-0315/README.md)：真 Wilson 单臂时间条件比较（有利 e^-2β 指数）、无次数限制的集体 Fisher/协变散度定价、几何均值取消与任意多边的 ℓ² 旋转物理差分。接入 Codex 03:05 三路 Sol 回件；18,071 项精确有限检查，统一集体源覆盖与物理隙仍开放。
+
+## 12-04 整颜色非微扰时间柱（COL-04–07）
+
+[研究入口](column-dynamics-1204/README.md)：真实 Wilson 同色一维链、任意阶目标的时间相关张量化、两片 SU(2) 对数凹多项式价格、相对边界遗忘与同源完整桥颜色扫描。接入 third-shear-gate 和 03:46 same-bridge；2,149 项精确有限检查，24 个非平稳近似核反例。未付统一空间集体恢复及真实物理谱。
