@@ -1,0 +1,57 @@
+{
+  "title": "三时间 Wilson 剪切的近墙、对径及短过去带检验",
+  "kind": "有限格原场证明、整链工作区间和连续相谱端判据",
+  "assumes": "普通各向同性 SU(2)。有限圆和同盒时间真空使用各自的观测域与分母。连续相公式要求相同的匹配应力和物理缓冲。",
+  "gives": "四格近墙三把冻结读者在新档的矩阵工作事件覆盖全三列，六格仍容许精确秩二响应。另由对径墙覆盖两个热圆；增广短过去带覆盖两个时间真空。",
+  "next_step": "控制严格等时近墙的投影残差，增加有条件正交增量的物理局部读者，检验同一时间 Gram 的最弱方向。",
+  "skeptic": [
+    "绕圈长度随盒长变化。",
+    "远墙响应在时间真空化过程中可衰减，过去带改变观测域。"
+  ],
+  "falsifiers": [
+    "真实无质量周期场可给出短时表观质量。",
+    "六格的冻结同侧新词仍容许零响应。"
+  ],
+  "open": "各向同性原 Wilson 族在同一物理尺度、无界体积、稠密时间源与指定相的共同正余量。",
+  "refs": [
+    "wilson",
+    "multilevel"
+  ],
+  "notes": [
+    "math_tools/handoffs/2026-12-04/remote-shear/README.md",
+    "math_tools/handoffs/2026-12-04/remote-shear/SPATIAL.md",
+    "math_tools/handoffs/2026-12-04/remote-shear/LATTICE.md",
+    "math_tools/handoffs/2026-12-04/remote-shear/MEASURE.md",
+    "math_tools/handoffs/2026-12-04/remote-shear/PAST.md",
+    "math_tools/handoffs/2026-12-04/temporal41/PROOF.md",
+    "math_tools/handoffs/2026-12-04/ir41-audit/README.md",
+    "math_tools/handoffs/2026-12-04/innovation41/DESIGN.md",
+    "math_tools/handoffs/2026-12-04/remote-shear/RESPONSE.md",
+    "math_tools/handoffs/2026-12-04/innovation41/README.md"
+  ],
+  "code": [
+    "math_tools/handoffs/2026-12-04/remote-shear/check.py",
+    "math_tools/handoffs/2026-12-04/remote-shear/past_check.py",
+    "math_tools/handoffs/2026-12-04/remote-shear/analyze.py",
+    "math_tools/handoffs/2026-12-04/remote-shear/observe.cpp",
+    "math_tools/handoffs/2026-12-04/remote-shear/replay.py",
+    "math_tools/handoffs/2026-12-04/temporal41/check.py",
+    "math_tools/handoffs/2026-12-04/innovation41/check.py",
+    "math_tools/handoffs/2026-12-04/ir41-audit/check.py",
+    "math_tools/handoffs/2026-12-04/innovation41/rank.py"
+  ],
+  "data": [
+    "math_tools/handoffs/2026-12-04/remote-shear/frames.npz",
+    "math_tools/handoffs/2026-12-04/remote-shear/report.json",
+    "math_tools/handoffs/2026-12-04/remote-shear/design.json",
+    "math_tools/handoffs/2026-12-04/innovation41/rank.json"
+  ],
+  "reproduce": [
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-04/remote-shear/check.py",
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-04/remote-shear/past_check.py",
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-04/temporal41/check.py",
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-04/innovation41/check.py",
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-04/ir41-audit/check.py",
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-04/innovation41/rank.py"
+  ]
+}

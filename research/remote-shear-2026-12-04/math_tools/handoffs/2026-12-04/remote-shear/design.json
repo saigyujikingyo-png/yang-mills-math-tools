@@ -1,0 +1,17 @@
+{
+  "sides": [
+    4,
+    6,
+    8
+  ],
+  "period": 48,
+  "beta": 2.299188,
+  "chains": 20,
+  "frames": 20,
+  "warm": 320,
+  "stride": 6,
+  "seed": 410716230658193,
+  "source": "Centered at each site, clover O=C_xt−C_yt+C_xz−C_yz. Use the z direction on every configuration; all elementary faces in each clover quadrant. Differences in time of width one at both ends. Spatial unit shift.",
+  "targets": "For lag k=2,3,4 and each box, U=2(F0−F1) and H=6F0−8F1+2F2−(4 sin²(π/L)+1/2)U. Read F from the same signed time differences. Register the 18 joint two-sided intervals for U and H with Student 19 Bonferroni .05 and outward propagated 1e−9 pad per W; means on 20 independent chains. Rebuild from seeds, audit corrected arms versus legacy same-source. Report per-frame original loose estimator and the compatible arm estimator. Always use the compatible arm estimator in main intervals. No sample-based choice of lag, sign or algorithm.",
+  "diagnostics": "Record the estimated excess Q2/Q1 above the periodic momentum floor as descriptive if U>0, and hot/cold and chain errors. Positive working H certifies the specified excess relative to the true same denominator on this finite circle. No vacuum replacement; clover support touches reflection plane when k=2. The required nonnegative momentum Gram at k=2 uses Wilson reflection about the central integer time slice. No across-cutoff identification."
+}
