@@ -1,0 +1,40 @@
+{
+  "title": "零动量磁剪切的倍距损失与横向应力的固定段曲率",
+  "kind": "原 Wilson 两矩锐界、可累加的分母判据、连续应力误差及四盒热圆重读",
+  "assumes": "普通 SU(2) 偶立方 L≥4，β≥2，有限空间先取时间真空，原 ν0 和 ν−1 两矩。连续行另用已匹配的同一横向点应力、纯时间准备及同一真空。",
+  "gives": "β²(E1,m+E2,m)≥2.49311714e−14。两矩约束下 m=1 可取等。同源 β²W2 有界等价于倍距正损失部分和一致有界，补一次 W1−W3 获得系数 31/250。",
+  "interface": "从每档七个原时距按同一三时间系数组装正损失，在有限截断保留 W2n。连续端读取同段内 J+1 个位置，R=h=1、J=8 的曲率误差 <5.691e−8 D(t)，全时间方向共用。",
+  "skeptic": [
+    "两布局合计和单布局占比有各自的分母。物理插入间距固定时双布局锐矩常数仍随格步衰失。",
+    "固定空间盒先取时间真空再累加倍距。四盒热圆的五条行在各自原时间圆上组成并收取同帧交叉。",
+    "网格加密有可计算的原点配对误差放大。指定连续相下全矩阵的符号还须从原场证明。"
+  ],
+  "falsifiers": [
+    "严格正的二态乘积核可同时满足两个原矩和逐层 O(1/k) 衰减，β²W2 沿盒族仍发散。",
+    "真实 Maxwell 两时间表在同乘子同段下，两个端点整表正定，加入空间中点即有精确负方向。",
+    "四盒直接空间修正 4Q(h)−Q(2h) 的联合工作区间全部含零。"
+  ],
+  "open": "由原各向同性关系给 β² 倍距损失的共同可和上界或控制长时尾；取得指定物理相的真应力配对、同源分母及全谱覆盖。",
+  "refs": ["wilson","multilevel"],
+  "notes": [
+    "math_tools/handoffs/2026-12-04/shear-two-scale/README.md",
+    "math_tools/handoffs/2026-12-04/shear-two-scale/MOMENTS.md",
+    "math_tools/handoffs/2026-12-04/shear-two-scale/APERTURE.md",
+    "math_tools/handoffs/2026-12-04/shear-two-scale/THERMAL.md",
+    "math_tools/handoffs/2026-12-04/shear-two-scale/DESIGN.md"
+  ],
+  "code": [
+    "math_tools/handoffs/2026-12-04/shear-two-scale/moments.py",
+    "math_tools/handoffs/2026-12-04/shear-two-scale/aperture.py",
+    "math_tools/handoffs/2026-12-04/shear-two-scale/measure.py",
+    "math_tools/handoffs/2026-12-04/shear-two-scale/readout.py",
+    "math_tools/handoffs/2026-12-04/shear-two-scale/verify.py",
+    "math_tools/handoffs/2026-12-04/shear-two-scale/TwoScale.lean",
+    "math_tools/handoffs/2026-12-04/shear-two-scale/lean-toolchain",
+    "math_tools/handoffs/2026-12-04/shear-two-scale/report.json",
+    "math_tools/handoffs/2026-12-04/shear-two-scale/two-h.npz"
+  ],
+  "reproduce": [
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-04/shear-two-scale/verify.py --lean --upstream"
+  ]
+}
