@@ -1,0 +1,92 @@
+{
+  "charts": {
+    "winding": {
+      "heat": 0.11353319334501503,
+      "vac": 0.11352386893864018,
+      "thermal_error": 9.324406374857012e-06,
+      "w": 1.13563027,
+      "d": 231103.31167307,
+      "two_w": 1.13563027,
+      "absolute": 1.0413848322842103e-12,
+      "eta": 4.9105624475014954e-08,
+      "three_wall": 2.713493001556889e-71,
+      "two_wall": 2.0351197511676666e-71
+    },
+    "old_winding": {
+      "heat": 0.11736622452351893,
+      "vac": 0.11735737464306864,
+      "thermal_error": 8.84988045029148e-06,
+      "w": 1.02853451,
+      "d": 233688.31324871,
+      "two_w": 1.2619177882840058,
+      "absolute": 1.2233818183662415e-12,
+      "eta": 5.730135728957857e-08,
+      "three_wall": 3.1663752095056707e-71,
+      "two_wall": 1.935581425046907e-71
+    }
+  },
+  "bridges": {
+    "4": {
+      "first": 54,
+      "share": 0.2987496241679104,
+      "previous": -0.35077543090906155,
+      "share_64": 0.9989852848336691
+    },
+    "6": {
+      "first": 44,
+      "share": 0.7439397045208483,
+      "previous": 0.1741000390535251,
+      "share_64": 0.9999999999825754
+    },
+    "circle_winding": {
+      "first": 86,
+      "first_share": 9.26102120584348e-12,
+      "best": 87,
+      "best_share": 1.1552607244353382e-11,
+      "share_80": 0.0
+    },
+    "circle_old_winding": {
+      "first": 83,
+      "first_share": 4.721170341349217e-12,
+      "best": 87,
+      "best_share": 4.749276339032231e-10,
+      "share_80": 0.0
+    },
+    "endpoint_schur": {
+      "first": 198,
+      "first_share": 3.5216735366099516e-09,
+      "share_256": 5.119922039698422e-06,
+      "old_floor": 0.15,
+      "raw_response_norm": 0.0016935655083504051,
+      "unconditional_cost": 0.5580713141575306
+    }
+  },
+  "six_completion": {
+    "old_distinct": 94,
+    "folded_margins": 16,
+    "winding_margins": 20,
+    "margin_checks": 130,
+    "old_min_absolute": 2.1218983404364848e-07,
+    "old_min_fraction": 0.14045980454451473,
+    "rank": 2,
+    "ellipsoid_distance_squared": 27.551841561912394
+  },
+  "frozen_winding_interval_micro": {
+    "4": [
+      26.429822354908456,
+      53.90701807317716
+    ],
+    "6": [
+      -2.974333550210131,
+      5.426622041574887
+    ]
+  },
+  "nominal_four_both_charts": 0.02498009530042503,
+  "nominal_six_vacuum": 0.04,
+  "nominal_both_vacuum": 0.06498009530042503,
+  "conditional_control_pairs": 64,
+  "pooled_controls": {
+    "pooled_only": 1,
+    "conditional_only": 1
+  }
+}

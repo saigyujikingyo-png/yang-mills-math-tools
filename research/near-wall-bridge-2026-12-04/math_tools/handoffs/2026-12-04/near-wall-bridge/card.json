@@ -1,0 +1,40 @@
+{
+  "title": "严格等时近墙、三时间完整桥及逐端点净响应",
+  "kind": "原 Wilson 两盒时间真空与固定热圆的条件投影、谱尾及精确秩对照",
+  "assumes": "普通各向同性 SU(2)，β=2.299188。空间四/六格、固定三个正格时和同一零动量母源。短圆纯度和归一矩依赖既有平衡整链统计事件。",
+  "gives": "四格时零旧层再加一层/两层的全三列净份额 >2.03511e-71 / 3.16637e-71。四、六格真空完整桥在半宽54/44给 >.29874/.74393。六格130项有符号检验和完整新椭球容许共同秩二表。",
+  "interface": "保留同一三时间分母和三项裸成本交叉。端点可变系数的真实第三 Schur 增量在四格真空半宽256的旧响应零线上 >5.11992e-6。",
+  "skeptic": [
+    "四格等时直接配对绕开了旧的过去压缩残差，那个算子上端仍待测。",
+    "热圆保留了原144片及长弧。纯度与椭球给工作下端，物理细化须另证。"
+  ],
+  "falsifiers": [
+    "六格所有历史约束及新完整椭球可由同一个精确秩二表实现。",
+    "全局汇总的 Schur 增益与逐端点增益可分别为0和1，反方向亦可。"
+  ],
+  "open": "固定物理时距、增大的时间表和指定相上，给最弱母波的真实桥或 qA−B 一个一致下端。六格严格等时近墙尚缺新的响应。",
+  "refs": [
+    "wilson",
+    "multilevel"
+  ],
+  "notes": [
+    "math_tools/handoffs/2026-12-04/near-wall-bridge/README.md",
+    "math_tools/handoffs/2026-12-04/near-wall-bridge/MATRIX.md",
+    "math_tools/handoffs/2026-12-04/near-wall-bridge/BRIDGE.md"
+  ],
+  "code": [
+    "math_tools/handoffs/2026-12-04/near-wall-bridge/matrix.py",
+    "math_tools/handoffs/2026-12-04/near-wall-bridge/bridge.py",
+    "math_tools/handoffs/2026-12-04/near-wall-bridge/completion.py",
+    "math_tools/handoffs/2026-12-04/near-wall-bridge/controls.py",
+    "math_tools/handoffs/2026-12-04/near-wall-bridge/verify.py",
+    "math_tools/handoffs/2026-12-04/near-wall-bridge/NearWall.lean",
+    "math_tools/handoffs/2026-12-04/near-wall-bridge/lean-toolchain",
+    "math_tools/handoffs/2026-12-04/near-wall-bridge/completion.json",
+    "math_tools/handoffs/2026-12-04/near-wall-bridge/inputs.json",
+    "math_tools/handoffs/2026-12-04/near-wall-bridge/report.json"
+  ],
+  "reproduce": [
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-04/near-wall-bridge/verify.py --lean"
+  ]
+}
