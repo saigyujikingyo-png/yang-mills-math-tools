@@ -4810,6 +4810,52 @@
         "math_tools/handoffs/2026-12-04/endpoint-covariance/source-scan.json",
         "math_tools/handoffs/2026-12-04/endpoint-covariance/inputs.sha256"
       ]
+    },
+    "wilson-endpoint-cross": {
+      "title": "两盒四弧有符号端片交乘与完整旧层的静态验收",
+      "kind": "有限体积真空引理、原热圆条件投影、预注册 Wilson 样本及严格正转移反例",
+      "assumes": "可逆时间转移、实际普通热圆；固定有限空间盒的正核。新链 β=2.299188、h=4a、q=4/16 与旧4³ 的 h=a、q=96 分别使用原源。",
+      "gives": "四条等长真弧消去任意单端预测。整项非加性交乘可按条件卡方支付，无旧层时≤6FG S_(4q)。原四格的静态完整旧层交乘若≤2e−5，原事件给新增份额>6.4077e−5。4³/6³ 的冻结真场秩一有符号项均容许零。",
+      "next_step": "对原弱源 f 和旧绕圈 g 在同一有向旧层上直接估静态预测交乘。扩展四弧读者时同时保护完整两时矩阵和余项成本。",
+      "skeptic": [
+        "同一热圆内的实际弧内时间准备与同盒真空中央传播使用各自的条件律和分母。",
+        "符号位由旧层切向两个矩形固定，完整旧层需要逐层逼近。",
+        "同耦合只扩空间体积，统计有效单位为独立外链；旧纯度梯另计。"
+      ],
+      "falsifiers": [
+        "四态正可逆链上单项交乘正而完整交乘负，加入旧位后中央传播和弧内准备异号。",
+        "2d 态的成对旧标签使条件卡方相对普通热迹放大约 d/2。",
+        "新盒短、长两种端距的指定读者均未检出工作正下端。"
+      ],
+      "open": "真实静态交乘、指定连续物理真空的共同余量及无界时距。",
+      "refs": [
+        "wilson"
+      ],
+      "reproduce": [
+        "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-04/endpoint-cross/check.py --full --lean",
+        "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-04/endpoint-cross/replay.py all --jobs 4"
+      ],
+      "notes": [
+        "math_tools/handoffs/2026-12-04/endpoint-cross/README.md",
+        "math_tools/handoffs/2026-12-04/endpoint-cross/SQUARE.md",
+        "math_tools/handoffs/2026-12-04/endpoint-cross/COST.md",
+        "math_tools/handoffs/2026-12-04/endpoint-cross/VACUUM.md",
+        "math_tools/handoffs/2026-12-04/endpoint-cross/SOURCES.md"
+      ],
+      "code": [
+        "math_tools/handoffs/2026-12-04/endpoint-cross/design.json",
+        "math_tools/handoffs/2026-12-04/endpoint-cross/observe.cpp",
+        "math_tools/handoffs/2026-12-04/endpoint-cross/replay.py",
+        "math_tools/handoffs/2026-12-04/endpoint-cross/observation.py",
+        "math_tools/handoffs/2026-12-04/endpoint-cross/exact.py",
+        "math_tools/handoffs/2026-12-04/endpoint-cross/conditional.py",
+        "math_tools/handoffs/2026-12-04/endpoint-cross/EndpointCross.lean",
+        "math_tools/handoffs/2026-12-04/endpoint-cross/check.py",
+        "math_tools/handoffs/2026-12-04/endpoint-cross/report.json",
+        "math_tools/handoffs/2026-12-04/endpoint-cross/frames.npz",
+        "math_tools/handoffs/2026-12-04/endpoint-cross/source-scan.json",
+        "math_tools/handoffs/2026-12-04/endpoint-cross/inputs.sha256"
+      ]
     }
   },
   "routes": {
