@@ -1,0 +1,42 @@
+{
+  "title": "磁剪切的反序七矩、同端点立方体与热圆分母",
+  "kind": "Wilson 条件方差、可测分母判据、有限热圆最优矩上界及旧链重读",
+  "assumes": "接触估计使用普通各向同性 SU(2)、β≥2、各相容偶盒及不含两根私有边的旧前缀。反序估计使用同一插入的正自伴转移热迹，N≥10d。分母优化另给同事件接触与分离上界。",
+  "gives": "立方体中央新增份额≥41/2752704。原七个时距倒序系数后，损失在 (213/256)^2 与 1 倍的两档原矩差之间；原顺序可用对径权校正反向项。",
+  "interface": "读取同一母源时距 2d 至 8d 的七个带符号原矩，用折叠谱求比值、在倍距档相加。cap.py 直接接受圆长、接触上限与多个同圆分离上限。",
+  "skeptic": [
+    "N=10d 时原顺序与倒序恰反号，两个系数方向的响应分别计费。",
+    "端点条件接触估计需要中央锚点。六格第一列空间试验与全缓冲三时间弱组合各用原归一。",
+    "16 条公开旧链的两盒回溯工作事件用 t7 和十二行联合预算。有限热圆与有限空间先取时间真空分别使用自己的权。"
+  ],
+  "falsifiers": [
+    "单谱点落在原滤子零点可使原真空行消失，反序行严格为正。",
+    "二态真实热圆给分母上界等号；可令归一分母按 1/[a log(1/a) ω(a)] 增大，所有固定距离仍比任意格距幂小。",
+    "六格三档合计的工作区间含零，两盒每档单列及端点余量均含零。"
+  ],
+  "open": "控制真实时间真空同源倍距和的跨盒跨细化上界，独立支付缓冲三时间方向，再匹配指定物理相和全谱。",
+  "refs": ["wilson", "multilevel"],
+  "notes": [
+    "math_tools/handoffs/2026-12-04/reciprocal-shear/README.md",
+    "math_tools/handoffs/2026-12-04/reciprocal-shear/CIRCLE.md",
+    "math_tools/handoffs/2026-12-04/reciprocal-shear/CONTACT.md",
+    "math_tools/handoffs/2026-12-04/reciprocal-shear/RATE.md",
+    "math_tools/handoffs/2026-12-04/reciprocal-shear/DESIGN.md"
+  ],
+  "code": [
+    "math_tools/handoffs/2026-12-04/reciprocal-shear/algebra.py",
+    "math_tools/handoffs/2026-12-04/reciprocal-shear/cap.py",
+    "math_tools/handoffs/2026-12-04/reciprocal-shear/measure.py",
+    "math_tools/handoffs/2026-12-04/reciprocal-shear/lags.inc",
+    "math_tools/handoffs/2026-12-04/reciprocal-shear/geometry.inc",
+    "math_tools/handoffs/2026-12-04/reciprocal-shear/rows.py",
+    "math_tools/handoffs/2026-12-04/reciprocal-shear/verify.py",
+    "math_tools/handoffs/2026-12-04/reciprocal-shear/Reciprocal.lean",
+    "math_tools/handoffs/2026-12-04/reciprocal-shear/lean-toolchain",
+    "math_tools/handoffs/2026-12-04/reciprocal-shear/report.json",
+    "math_tools/handoffs/2026-12-04/reciprocal-shear/frames.npz"
+  ],
+  "reproduce": [
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-04/reciprocal-shear/verify.py --lean --upstream"
+  ]
+}
