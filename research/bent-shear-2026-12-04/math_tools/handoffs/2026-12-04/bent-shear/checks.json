@@ -1,0 +1,108 @@
+{
+  "geometry": {
+    "boxes": {
+      "4": {
+        "independent_links": 16,
+        "orthogonal_pairs": 16,
+        "distinct_chairs": 64,
+        "valid_four_edge_integrals": 128
+      },
+      "6": {
+        "independent_links": 36,
+        "orthogonal_pairs": 36,
+        "distinct_chairs": 144,
+        "valid_four_edge_integrals": 288
+      },
+      "8": {
+        "independent_links": 64,
+        "orthogonal_pairs": 64,
+        "distinct_chairs": 256,
+        "valid_four_edge_integrals": 512
+      }
+    },
+    "floors": {
+      "574797/250000": "5467164062500000/3153291590251498657",
+      "2510363/1000000": "376295375000000000/250755950293223869323"
+    }
+  },
+  "history": {
+    "4": {
+      "original": 88,
+      "additional": 16,
+      "unchanged_original": true,
+      "folded_minus_M": [
+        "-29556523/25000000000",
+        "-15186467/250000000000",
+        "-186319659/32000000000000"
+      ],
+      "folded": [
+        "24814871243371/20000000000000000",
+        "6134675699067/100000000000000000",
+        "145851374542093/25600000000000000000"
+      ],
+      "minimum_new_relative_slack": 0.287301243305127
+    },
+    "6": {
+      "original": 94,
+      "additional": 16,
+      "unchanged_original": true,
+      "folded_minus_M": [
+        "-1035446417/1000000000000",
+        "-8734551/200000000000",
+        "-886154803/256000000000000"
+      ],
+      "folded": [
+        "94672880369323/100000000000000000",
+        "4159116236641/100000000000000000",
+        "88328234042881/25600000000000000000"
+      ],
+      "minimum_new_relative_slack": 0.21089954126990335
+    }
+  },
+  "neighbors": {
+    "4": {
+      "near": {
+        "lower": "57/500",
+        "intervals": 21,
+        "maximum_depth": 12,
+        "vertices": 168
+      },
+      "control": {
+        "time_direction": [
+          "-1/41",
+          "1"
+        ],
+        "full_line_upper": "1e-453",
+        "verified_original_moments": 9
+      }
+    },
+    "6": {
+      "near": {
+        "lower": "8/25",
+        "intervals": 21,
+        "maximum_depth": 11,
+        "vertices": 336
+      },
+      "control": {
+        "time_direction": [
+          "-1/39",
+          "1"
+        ],
+        "full_line_upper": "1e-447",
+        "verified_original_moments": 12
+      }
+    }
+  },
+  "two_pins": {
+    "substitutions": 64,
+    "actual_layouts": 8,
+    "uniform_math_tail": "502096953744/44875413635191255770951171875",
+    "tail_upper": 1.12e-17,
+    "pin_law_control": {
+      "enumerated_states": 64,
+      "quadrature_order": 42,
+      "tilted_absolute_error_below": 3e-14,
+      "bare_absolute_error_above": 0.001
+    }
+  }
+}

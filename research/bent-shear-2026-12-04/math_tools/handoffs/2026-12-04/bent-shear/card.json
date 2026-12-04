@@ -1,0 +1,45 @@
+{
+  "title": "折叠六边环、同源三时间响应与双近邻残余",
+  "kind": "原 Wilson 条件方差、相同热圆的多层估计与有理时间方向检验",
+  "assumes": "普通 SU(2) 偶空间立方盒，条件边对不共作用面。确认用 β=2.299188、时间 288 层、相同零动量母源及同一旧域。工作区间依赖整链模型与热化。",
+  "gives": "新六边环到切向单平面词加性闭包的原方差有体积一致下端。新链在同一 c⋆ 上的扣旧首关仍含零。既有线性秩二表精确扩至 104、110 个带符号边际。另在旧局部磁源两时间滤子上证明两近邻剩余至少 .114/.320。",
+  "interface": "逐切口导出局部和空间平均的有符号响应、裸 Gram、四支共同起点的异臂成本与原左右源 Gram。双辅助高斯钉提供两翼共同条件积分。",
+  "skeptic": [
+    "几何下端读试词本身；实际条件波的净响应须带回同一母波和旧费用。",
+    "预测旧域的有限扫分支可用异臂积，同支平方另有条件噪声。两近邻仅复用另批 21 个 Fourier 边际。"
+  ],
+  "falsifiers": [
+    "两盒的旧秩二表保留原全部坐标并加入新物理试词边际，仍可消去同一 c⋆。",
+    "两个真实高斯热圆满足局部原波的 21 个窗口，对于特定两时间滤子其整线剩余可小于 10^(-453)/10^(-447)。"
+  ],
+  "open": "在相同物理两端差、相同真空和相同原波上，同时收紧三时间分母、旧预测成本及有符号响应；完整两翼条件积分的实际方差收益待验。",
+  "refs": [
+    "wilson",
+    "multilevel"
+  ],
+  "notes": [
+    "math_tools/handoffs/2026-12-04/bent-shear/README.md",
+    "math_tools/handoffs/2026-12-04/bent-shear/PROOF.md",
+    "math_tools/handoffs/2026-12-04/bent-shear/DESIGN.md",
+    "math_tools/handoffs/2026-12-04/bent-shear/TWO-PINS.md",
+    "math_tools/handoffs/2026-12-04/bent-shear/NEIGHBORS.md"
+  ],
+  "code": [
+    "math_tools/handoffs/2026-12-04/bent-shear/analysis.py",
+    "math_tools/handoffs/2026-12-04/bent-shear/geometry.py",
+    "math_tools/handoffs/2026-12-04/bent-shear/history.py",
+    "math_tools/handoffs/2026-12-04/bent-shear/neighbors.py",
+    "math_tools/handoffs/2026-12-04/bent-shear/pins.py",
+    "math_tools/handoffs/2026-12-04/bent-shear/sample.cpp",
+    "math_tools/handoffs/2026-12-04/bent-shear/replay.py",
+    "math_tools/handoffs/2026-12-04/bent-shear/verify.py",
+    "math_tools/handoffs/2026-12-04/bent-shear/BentShear.lean",
+    "math_tools/handoffs/2026-12-04/bent-shear/lean-toolchain",
+    "math_tools/handoffs/2026-12-04/bent-shear/inputs.json",
+    "math_tools/handoffs/2026-12-04/bent-shear/checks.json",
+    "math_tools/handoffs/2026-12-04/bent-shear/report.json"
+  ],
+  "reproduce": [
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-04/bent-shear/verify.py --lean"
+  ]
+}
