@@ -1,0 +1,46 @@
+{
+  "title": "同一旧片的磁迹分层、三时间真空厚桥与远墙连通误差",
+  "kind": "有限 Wilson 原场测量、短热圆谱尾、条件投影及无质量点应力对照",
+  "assumes": "普通四维各向同性 SU(2)，β=2.299188，4³、6³空间和原288层热圆。时间真空用同盒短纯度和三个原时间源的工作事件。物理点源另需指定相的应力匹配。",
+  "gives": "1,920个原场上的五词三列原响应、全部裸和反射旧成本。六格真空及同圆远墙保留的64格半桥三列下端 .9993775、.9960493，四格128格真空下端 .9967593。六格冻结方向远墙分层连通响应小于7.532e-12。",
+  "next_step": "在同一旧场内扣除近墙预测，直接估计条件协方差的平方。沿固定物理桥长对同一重整化点剪切控制无界晚时的有限能窗。",
+  "skeptic": [
+    "远墙标签的连通响应扣去同圆均值乘第一行。第三读者的全部坐标变换须同步作用于完整成本。",
+    "四、六格三时间真空工作事件各 .040，联合 .080。空间两列的 .037575 单列。32条确认链与探索样本种子独立，但与原六格分母同源。",
+    "空间近盲方向、零动量体积源与连续有位移的局部点应力分别使用自己的分母。"
+  ],
+  "falsifiers": [
+    "严格正16态转移具有同一满秩三时间源与两条旧响应；独立旧标签使全部磁面分层失明，换乘积标签则三个读者保住1/3。",
+    "六格训练所得同位置负响应未在另外32条外链复现。无质量真实点应力的四分之三窗口可在连续四十个整数时距通过。"
+  ],
+  "open": "第三时间源在同一空间切口的正 Schur 余量；指定四维真空、固定物理尺度及无界晚时的共同正隙。",
+  "reproduce": [
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-04/stratified-shear/check.py --full --lean",
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-04/stratified-shear/check.py --full --raw --jobs 6"
+  ],
+  "refs": [
+    "wilson"
+  ],
+  "notes": [
+    "math_tools/handoffs/2026-12-04/stratified-shear/README.md",
+    "math_tools/handoffs/2026-12-04/stratified-shear/PROJECTION.md",
+    "math_tools/handoffs/2026-12-04/stratified-shear/TIME.md",
+    "math_tools/handoffs/2026-12-04/stratified-shear/POINT.md",
+    "math_tools/handoffs/2026-12-04/stratified-shear/DESIGN.md",
+    "math_tools/handoffs/2026-12-04/stratified-shear/SOURCES.md"
+  ],
+  "code": [
+    "math_tools/handoffs/2026-12-04/stratified-shear/observe.cpp",
+    "math_tools/handoffs/2026-12-04/stratified-shear/replay.py",
+    "math_tools/handoffs/2026-12-04/stratified-shear/measure.py",
+    "math_tools/handoffs/2026-12-04/stratified-shear/confirmation.py",
+    "math_tools/handoffs/2026-12-04/stratified-shear/strata_control.py",
+    "math_tools/handoffs/2026-12-04/stratified-shear/time_transfer.py",
+    "math_tools/handoffs/2026-12-04/stratified-shear/far_label.py",
+    "math_tools/handoffs/2026-12-04/stratified-shear/point_window.py",
+    "math_tools/handoffs/2026-12-04/stratified-shear/check.py",
+    "math_tools/handoffs/2026-12-04/stratified-shear/StratifiedShear.lean",
+    "math_tools/handoffs/2026-12-04/stratified-shear/report.json",
+    "math_tools/handoffs/2026-12-04/stratified-shear/inputs.sha256"
+  ]
+}

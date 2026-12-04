@@ -530,3 +530,5 @@ The research host checks for changes every minute while its monitor is running. 
 [三个时间配对的固定空间位移检验](research/trace-shift-cost-2026-12-04/README.md)
 
 [原热圆两墙与同盒真空的三片损失](research/same-bridge-2026-12-04/README.md)
+
+[旧片磁迹分层、第三时间源与完整厚桥](research/stratified-shear-2026-12-04/README.md)
