@@ -51,3 +51,7 @@ Anthropic public process sources:
 ## 02:14 Ramanujan Monte Carlo × 数学能力蒸馏
 
 [研究总入口](ramanujan-mc-0214/README.md)：参考盒缺损 RG 传递、正多项式 Pfaffian 张量、受限谱层校正、条件分块交互阶数；新增 M18–M22 方法胶囊、八个独立任务合同、6,946 个精确有限检查。无实际子智能体启动、Wilson 生产链或 Lean 重放；统一物理种子与晚态界仍未证明。
+
+## 原 Wilson 动力学直接攻击（12-04）
+
+[研究入口](dynamics-perimeter-bernstein-1204/README.md)：全裸耦合下独立边周长传播抑制、低能 raw 字典盲区与相对共同主路径、加权 Bernstein/Bochner 原得分预算、真实低能态逐边导数界。10,209 项精确有限检查，未付真实统一集体强制性/质量隙，保留最新固定格点阳性事件。
