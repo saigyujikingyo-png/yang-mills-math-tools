@@ -1,0 +1,63 @@
+{
+  "title": "第三时间源的原格分母、旧空间盲向及点剪切的斜向读数",
+  "kind": "有限热圆整链工作区间、全空间体积的原格不等式及连续应力谱判据",
+  "assumes": "原格确定性界取普通 SU(2) 时间真空、偶空间周期至少四及 β≥2。有限盒读数采用同一原热圆与平衡整链模型。连续行要求在同一物理相匹配横向 Ward 剪切。",
+  "gives": "四格与六格的三时间源 Gram 在联合工作事件内正定。相同两词在两时间表上给 2.9159e−5 空间增量份额。裸点磁剪切的双端差位移亏损有全空间体积下端 K r^k。连续点剪切的斜向位移比在晚时读出其谱底。",
+  "next_step": "在每个原切口按旧空间片给磁面加权，测三列原响应并支付同一试词的旧预测成本。",
+  "skeptic": [
+    "分母满秩与新空间带读到第三个时间组合需要两个证书。",
+    "短距斜向比可仅由应力几何限定，固定格裸源仍需物理匹配。"
+  ],
+  "falsifiers": [
+    "三个正原子可使源表满秩且两把读者有精确盲向。",
+    "四维无质量自由共形应力在指定的两个短时几何上也通过四分之三行。",
+    "固定周期空间内先取晚时极限可使正质量模型给出位移比一。"
+  ],
+  "reproduce": [
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-04/oblique-shear/check.py",
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-04/physical39-measure/check.py",
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-04/physical39-audit/check.py",
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-04/physical39-proof/check.py"
+  ],
+  "open": "第三个时间方向的原场新增空间响应，以及指定真空、稠密源、扩盒和细化的统一时间收缩。",
+  "refs": [
+    "wilson",
+    "multilevel"
+  ],
+  "notes": [
+    "math_tools/handoffs/2026-12-04/oblique-shear/FINITE.md",
+    "math_tools/handoffs/2026-12-04/oblique-shear/LOCAL.md",
+    "math_tools/handoffs/2026-12-04/oblique-shear/MEASURE.md",
+    "math_tools/handoffs/2026-12-04/oblique-shear/POINT.md",
+    "math_tools/handoffs/2026-12-04/oblique-shear/README.md",
+    "math_tools/handoffs/2026-12-04/physical39-audit/CONTROLS.md",
+    "math_tools/handoffs/2026-12-04/physical39-audit/README.md",
+    "math_tools/handoffs/2026-12-04/physical39-audit/WILSON.md",
+    "math_tools/handoffs/2026-12-04/physical39-measure/BRANCH_DESIGN.md",
+    "math_tools/handoffs/2026-12-04/physical39-measure/DESIGN.md",
+    "math_tools/handoffs/2026-12-04/physical39-measure/PROOF.md",
+    "math_tools/handoffs/2026-12-04/physical39-measure/RANK_DESIGN.md",
+    "math_tools/handoffs/2026-12-04/physical39-measure/README.md",
+    "math_tools/handoffs/2026-12-04/physical39-proof/README.md",
+    "math_tools/handoffs/2026-12-04/physical39-proof/WINDOWS.md"
+  ],
+  "code": [
+    "math_tools/handoffs/2026-12-04/oblique-shear/analyze.py",
+    "math_tools/handoffs/2026-12-04/oblique-shear/check.py",
+    "math_tools/handoffs/2026-12-04/oblique-shear/design.json",
+    "math_tools/handoffs/2026-12-04/oblique-shear/frames.npz",
+    "math_tools/handoffs/2026-12-04/oblique-shear/observe.cpp",
+    "math_tools/handoffs/2026-12-04/oblique-shear/replay.py",
+    "math_tools/handoffs/2026-12-04/oblique-shear/report.json",
+    "math_tools/handoffs/2026-12-04/physical39-audit/check.py",
+    "math_tools/handoffs/2026-12-04/physical39-audit/wilson.py",
+    "math_tools/handoffs/2026-12-04/physical39-measure/check.py",
+    "math_tools/handoffs/2026-12-04/physical39-measure/frames.npz",
+    "math_tools/handoffs/2026-12-04/physical39-measure/observe.cpp",
+    "math_tools/handoffs/2026-12-04/physical39-measure/rank.npz",
+    "math_tools/handoffs/2026-12-04/physical39-measure/rank_replay.py",
+    "math_tools/handoffs/2026-12-04/physical39-measure/replay.py",
+    "math_tools/handoffs/2026-12-04/physical39-measure/report.json",
+    "math_tools/handoffs/2026-12-04/physical39-proof/check.py"
+  ]
+}

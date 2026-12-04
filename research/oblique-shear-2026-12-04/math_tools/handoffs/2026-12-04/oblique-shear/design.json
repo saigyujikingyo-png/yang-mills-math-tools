@@ -1,0 +1,26 @@
+{
+  "beta": 2.299188,
+  "Nt": 288,
+  "sides": [
+    4,
+    6
+  ],
+  "seed": 329751501273491,
+  "chains": 16,
+  "frames": 16,
+  "warmup": 320,
+  "stride": 5,
+  "times": [
+    2,
+    3,
+    4
+  ],
+  "offsets": [
+    0,
+    1,
+    2
+  ],
+  "coeff": 0.75,
+  "target": "local site-centered clover sum (C10-C20)+(C13-C23). Each C is four unoriented face half-traces averaged at their corners. No assumed Ward matching. Correlate the same source at fixed z with both time arms differenced once; average signed z translations.",
+  "endpoints": "In each box and T in {2,3,4}, F(T,0),.75 F(T,0)-F(T,1),.75 F(T,0)-F(T,2): 18 two-sided simultaneous whole-chain intervals, t_{15,1-.05/36}, with 1e-9 pad. At lag2 both arms raw, lag3 symmetrized one integrated and one raw end, from lag4 two conditionally integrated ends. Other signs diagnostic; no pooling or claim of continuum symmetry. A fixed old seed crosschecks three original magnetic plaquette anchors."
+}

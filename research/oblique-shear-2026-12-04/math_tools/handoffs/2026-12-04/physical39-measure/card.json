@@ -1,0 +1,38 @@
+{
+  "title": "原两墙三时间裸磁剪切的完整分母与独立单片矩形试验",
+  "kind": "有限 Wilson 热圆、热谱逆矩、同源复矩阵下端、预置新样与历史重读",
+  "assumes": "SU(2)，β=2.299188，周期 4³×288 或 6³×288，两张对径切向时间墙。同一零动量裸磁源，精确正有限热圆转移及空间多项式逆一步。统计端点取平衡独立整链 Student 模型。",
+  "gives": "每一非零复三时间系数的原分母四格≥9.5513e-20||c||²、六格≥8.5768e-21||c||²。四格新独立直接分母 D(m3−m2/20)≥2.95299e-7。两个训练冻结拟盲向的同源分母分别≥7.0157e-11、1.5725e-13。 四格九维全菜单椭球加逐列逆矩成本后，选择保护的两盒界可分别取7.32569e-19和9.40744e-19。",
+  "interface": "可排除 M、B 两行在第三列的任何真正零响应方向只是原源零向量。原带的 P 新三阶交叉和原成本能够直接检验固定波的 C²−DH。六格独立32链和四格历史48链的提前一格Schur都保留带符号的两侧非对角项。",
+  "skeptic": [
+    "全部三列分母与新增带 V/D 的第三行是两项不同观察。两个训练拟盲向的 P 响应区间都含零。",
+    "四格完整三列数值属于旧48链回顾性工作界；六格用全新冻结的32链48帧16内读。两盒22项工作事件名义失败上端 .05。",
+    "原热圆谱包含反向跃迁。逆矩定理、统计模型和连续物理极限分别记账。"
+  ],
+  "falsifiers": [
+    "六格原48链提前一格的完整Schur仍跨零。",
+    "三个正有理谱点的有限例中，第三个冻结波有正分母而两个原读者和它们任一线性组合响应全部为零。",
+    "保留全周期裸面、两盒原种子首帧及单读和八/十六读双臂对照。"
+  ],
+  "open": "获得真双行零方向上的第三把带内可测试词响应，支付旧预测成本和与前两列的全部交叉。源表下端跨物理时间、格距、盒长和指定真空的一致性仍待建立。",
+  "refs": [
+    "wilson",
+    "multilevel"
+  ],
+  "notes": [
+    "math_tools/handoffs/2026-12-04/physical39-measure/README.md",
+    "math_tools/handoffs/2026-12-04/physical39-measure/PROOF.md",
+    "math_tools/handoffs/2026-12-04/physical39-measure/RANK_DESIGN.md"
+  ],
+  "code": [
+    "math_tools/handoffs/2026-12-04/physical39-measure/check.py",
+    "math_tools/handoffs/2026-12-04/physical39-measure/replay.py",
+    "math_tools/handoffs/2026-12-04/physical39-measure/rank_replay.py",
+    "math_tools/handoffs/2026-12-04/physical39-measure/observe.cpp"
+  ],
+  "data": [
+    "math_tools/handoffs/2026-12-04/physical39-measure/frames.npz",
+    "math_tools/handoffs/2026-12-04/physical39-measure/rank.npz",
+    "math_tools/handoffs/2026-12-04/physical39-measure/report.json"
+  ]
+}
