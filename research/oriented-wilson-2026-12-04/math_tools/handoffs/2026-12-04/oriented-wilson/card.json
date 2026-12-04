@@ -1,0 +1,44 @@
+{
+  "title": "完整有向旧层上的局域立方体、弱时间方向与有符号预测",
+  "kind": "原作用局域估计、独立有限盒复算、物理壳判据",
+  "assumes": "同一真空及条件律。原格两盒同一裸耦合，同一立方体和源表。物理应力线使用指定相的壳及旋转。",
+  "gives": "局域词在两盒中读出首时间列；用两个短矩形命名旧方向，以有限分支验收真有向旧预测。",
+  "next_step": "在冻结的弱时间组合上测新的局域词或有符号旧预测，并在同归一单位验完整时间表。",
+  "skeptic": [
+    "有限扫共起点的两个分支只上控旧预测平方。条件独立抽样公式要求真正的条件样本。",
+    "平均四份条件样本不控制单份的生成成本。纯度端点及有限盒统计不具有扩盒一致性。"
+  ],
+  "falsifiers": [
+    "两盒现有工作区间各容许一条32态正转移，在有范数的滤后源上新带增益恰为零。",
+    "32条新链对四格源平方的上端未通过旧一格Cauchy门槛。"
+  ],
+  "open": "同一物理h下跨格距、空间体积、时间表及源覆盖的各向同性动力学余量。",
+  "refs": [
+    "wilson",
+    "multilevel"
+  ],
+  "notes": [
+    "math_tools/handoffs/2026-12-04/oriented-wilson/README.md",
+    "math_tools/handoffs/2026-12-04/oriented-wilson/ORIENTATION.md",
+    "math_tools/handoffs/2026-12-04/oriented-wilson/SIGNED.md",
+    "math_tools/handoffs/2026-12-04/plane46/README.md",
+    "math_tools/handoffs/2026-12-04/reflect46/README.md",
+    "math_tools/handoffs/2026-12-04/shell46/README.md"
+  ],
+  "code": [
+    "math_tools/handoffs/2026-12-04/oriented-wilson/check.py",
+    "math_tools/handoffs/2026-12-04/oriented-wilson/denominator.py",
+    "math_tools/handoffs/2026-12-04/plane46/check.py",
+    "math_tools/handoffs/2026-12-04/reflect46/check.py",
+    "math_tools/handoffs/2026-12-04/shell46/check.py"
+  ],
+  "data": [
+    "math_tools/handoffs/2026-12-04/oriented-wilson/denominator-design.json",
+    "math_tools/handoffs/2026-12-04/oriented-wilson/denominator-arms.npz",
+    "math_tools/handoffs/2026-12-04/plane46/report.json"
+  ],
+  "reproduce": [
+    "python3 -B replay-all.py",
+    "python3 -B math_tools/handoffs/2026-12-04/oriented-wilson/denominator.py --generate --jobs 12"
+  ]
+}
