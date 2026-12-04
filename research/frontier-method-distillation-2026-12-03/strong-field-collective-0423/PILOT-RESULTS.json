@@ -1,0 +1,182 @@
+{
+  "scope": "Actual floating-point finite periodic Wilson pilot. First invocation with beta 2.299188,4,8 timed out after seven completed chains; beta=8 separately run with shorter settings. No sample selection by results. No rigorous mixing, equilibrium, intervals, true-vacuum, propagated or continuum claim.",
+  "results": [
+    {
+      "beta": 2.299188,
+      "parameters": {
+        "L": 4,
+        "Nt": 16,
+        "burn": 80,
+        "frames": 16,
+        "stride": 4,
+        "seed_offset": 0,
+        "chains_requested": 4,
+        "chains_completed": 4
+      },
+      "chains": [
+        {
+          "seed": 12040423,
+          "start": "cold",
+          "mean_plaquette": 0.6079889318542608,
+          "mean_raw": -0.029940215499183853,
+          "mean_raw_square": 0.17391667431279761,
+          "good_fraction": 0.076416015625,
+          "one_arm_var": 0.05964987721945621,
+          "good_one_arm_var": 0.0029252708096735034,
+          "mean_min_field_over_beta": 3.324686280640105
+        },
+        {
+          "seed": 12040424,
+          "start": "hot",
+          "mean_plaquette": 0.6039692353629289,
+          "mean_raw": -0.02334767415971376,
+          "mean_raw_square": 0.1306550679554293,
+          "good_fraction": 0.07560221354166667,
+          "one_arm_var": 0.05982069254591408,
+          "good_one_arm_var": 0.0031062759519654565,
+          "mean_min_field_over_beta": 3.303428576876482
+        },
+        {
+          "seed": 12040425,
+          "start": "cold",
+          "mean_plaquette": 0.6021286297508504,
+          "mean_raw": 0.038851987849216396,
+          "mean_raw_square": 0.11793616337812467,
+          "good_fraction": 0.06510416666666667,
+          "one_arm_var": 0.060400739587341525,
+          "good_one_arm_var": 0.0026147274472317025,
+          "mean_min_field_over_beta": 3.299257688284678
+        },
+        {
+          "seed": 12040426,
+          "start": "hot",
+          "mean_plaquette": 0.6059337918538263,
+          "mean_raw": -0.03478788951645504,
+          "mean_raw_square": 0.15334790673683965,
+          "good_fraction": 0.07470703125,
+          "one_arm_var": 0.05914896756218502,
+          "good_one_arm_var": 0.002829434601936254,
+          "mean_min_field_over_beta": 3.329468932349035
+        }
+      ],
+      "aggregate": {
+        "mean_plaquette": 0.6050051472054666,
+        "mean_raw": -0.012305947831534063,
+        "mean_raw_square": 0.14396395309579782,
+        "good_fraction": 0.07295735677083334,
+        "one_arm_var": 0.05975506922872421,
+        "good_one_arm_var": 0.002868927202701729,
+        "mean_min_field_over_beta": 3.3142103695375753,
+        "good_share_of_one_arm_raw_variance": 0.04801144471476301,
+        "good_one_arm_over_raw_second_moment": 0.019928094088890857
+      }
+    },
+    {
+      "beta": 4,
+      "parameters": {
+        "L": 4,
+        "Nt": 16,
+        "burn": 80,
+        "frames": 16,
+        "stride": 4,
+        "seed_offset": 10000,
+        "chains_requested": 4,
+        "chains_completed": 3
+      },
+      "chains": [
+        {
+          "seed": 12050423,
+          "start": "cold",
+          "mean_plaquette": 0.8011761571376167,
+          "mean_raw": 0.014413110122659858,
+          "mean_raw_square": 0.0437660508008962,
+          "good_fraction": 0.793701171875,
+          "one_arm_var": 0.016782087944524328,
+          "good_one_arm_var": 0.012373932578460764,
+          "mean_min_field_over_beta": 4.194131934370961
+        },
+        {
+          "seed": 12050424,
+          "start": "hot",
+          "mean_plaquette": 0.7994933092138279,
+          "mean_raw": 0.004638222124919495,
+          "mean_raw_square": 0.031151415413378097,
+          "good_fraction": 0.7941080729166667,
+          "one_arm_var": 0.01667775029991525,
+          "good_one_arm_var": 0.01245628054452726,
+          "mean_min_field_over_beta": 4.192257448852784
+        },
+        {
+          "seed": 12050425,
+          "start": "cold",
+          "mean_plaquette": 0.8012087412747645,
+          "mean_raw": -0.001824483496112422,
+          "mean_raw_square": 0.043217078871916705,
+          "good_fraction": 0.8005371093750001,
+          "one_arm_var": 0.016932238352614475,
+          "good_one_arm_var": 0.01274155808042094,
+          "mean_min_field_over_beta": 4.200371878796573
+        }
+      ],
+      "aggregate": {
+        "mean_plaquette": 0.8006260692087364,
+        "mean_raw": 0.005742282917155644,
+        "mean_raw_square": 0.039378181695397,
+        "good_fraction": 0.796115451388889,
+        "one_arm_var": 0.016797358865684685,
+        "good_one_arm_var": 0.012523923734469656,
+        "mean_min_field_over_beta": 4.1955870873401055,
+        "good_share_of_one_arm_raw_variance": 0.7455888651670575,
+        "good_one_arm_over_raw_second_moment": 0.31804220497904817
+      }
+    },
+    {
+      "beta": 8,
+      "parameters": {
+        "L": 4,
+        "Nt": 16,
+        "burn": 40,
+        "frames": 8,
+        "stride": 3,
+        "seed_offset": 0,
+        "chains_requested": 2,
+        "chains_completed": 2
+      },
+      "chains": [
+        {
+          "seed": 12040423,
+          "start": "cold",
+          "mean_plaquette": 0.9028716130843409,
+          "mean_raw": -0.012446982860054696,
+          "mean_raw_square": 0.008465241699627795,
+          "good_fraction": 0.99951171875,
+          "one_arm_var": 0.004061638093943208,
+          "good_one_arm_var": 0.00405871902511007,
+          "mean_min_field_over_beta": 4.61620575500012
+        },
+        {
+          "seed": 12040424,
+          "start": "hot",
+          "mean_plaquette": 0.902943098034509,
+          "mean_raw": 0.02832264098075952,
+          "mean_raw_square": 0.015023774735267418,
+          "good_fraction": 1,
+          "one_arm_var": 0.004083573066927325,
+          "good_one_arm_var": 0.004083573066927325,
+          "mean_min_field_over_beta": 4.618047126587176
+        }
+      ],
+      "aggregate": {
+        "mean_plaquette": 0.9029073555594249,
+        "mean_raw": 0.007937829060352411,
+        "mean_raw_square": 0.011744508217447606,
+        "good_fraction": 0.999755859375,
+        "one_arm_var": 0.004072605580435266,
+        "good_one_arm_var": 0.004071146046018697,
+        "mean_min_field_over_beta": 4.617126440793648,
+        "good_share_of_one_arm_raw_variance": 0.9996416214662229,
+        "good_one_arm_over_raw_second_moment": 0.3466425303335064
+      }
+    }
+  ]
+}
