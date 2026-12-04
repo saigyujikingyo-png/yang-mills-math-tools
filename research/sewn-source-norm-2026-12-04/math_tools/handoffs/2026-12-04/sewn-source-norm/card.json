@@ -1,0 +1,47 @@
+{
+  "title": "同一剪切弱波的独立分母、两种旧面残余和单立方体有符号配对",
+  "kind": "普通 Wilson 热迹、同时间距的控制变量与真实旧面的三分支条件预测",
+  "assumes": "周期 4³×288，β=2.299188，f=(P−44P²+256P³)M/256。同盒时间真空由原八层纯度工作事件控制。整链工作统计依赖平衡及误差模型。",
+  "gives": "40 条独立链给 A 上端 9.656613e−6。另 32 条链的三分支将 Q(1,2)−h/16 的旧面预测平方上端压至 .002378918，过门所需的 A 上端变为 1.5144049e−6。新分母与新残余支付的有符号费用上端 .000111545，门槛 .000020 未过。",
+  "interface": "analyze.study() 从两臂等时距原表返回 A 和两个旧残余的比较。residual.report() 从全部 12288 个切口返回各布局的三分支成本、同源联算、真实单立方体符号包围及风险。",
+  "skeptic": [
+    "给定真时间墙的同一分支自乘会保留内臂方差。两臂平均之后按同一方向成对，再平均所有方向及时间墙。",
+    "新层和相邻层的残余分别扣 h/16 和 h/4。有限扫有符号异支交乘与真实旧层配对之间仍有未删去的父场信息。",
+    "新分母的点估计为负，整链标准误 6.29626e−6。估计上端保持正，旧回溯分母未进入验收，两个盒或物理尺度的预算不能直接移用。"
+  ],
+  "falsifiers": [
+    "真实有限圆的 504 个拆分与 36 个热迹不等式用有理矩阵重建。独立公平隐藏位在同臂自乘与异臂交乘给 1 与 0。",
+    "掩码每个纵向坐标最多积分一条可动链接。将有直接作用的两条链接同时以各自条件均值替换，两态模型的 1/2 会被读成 1/8。",
+    "真旧面残余为零的隐藏位在有限扫后仍给 9/16 的交乘期望。正的有限扫残余点估计不能给真残余下端。"
+  ],
+  "open": "新层要求 A≤1.5144049e−6，或用此前独立 A 时，把真残余平方上端降至 .0007061692。单立方体的真实有符号预测仍跨零。指定真空、扩盒及固定物理时距的统一动力学余量待证。",
+  "refs": ["wilson","multilevel"],
+  "notes": [
+    "math_tools/handoffs/2026-12-04/sewn-source-norm/README.md",
+    "math_tools/handoffs/2026-12-04/sewn-source-norm/MATH.md"
+  ],
+  "code": [
+    "math_tools/handoffs/2026-12-04/sewn-source-norm/sample.py",
+    "math_tools/handoffs/2026-12-04/sewn-source-norm/observe.cpp",
+    "math_tools/handoffs/2026-12-04/sewn-source-norm/analyze.py",
+    "math_tools/handoffs/2026-12-04/sewn-source-norm/residual.cpp",
+    "math_tools/handoffs/2026-12-04/sewn-source-norm/residual.py",
+    "math_tools/handoffs/2026-12-04/sewn-source-norm/exact.py",
+    "math_tools/handoffs/2026-12-04/sewn-source-norm/masks.py",
+    "math_tools/handoffs/2026-12-04/sewn-source-norm/verify.py",
+    "math_tools/handoffs/2026-12-04/sewn-source-norm/SewnSourceNorm.lean",
+    "math_tools/handoffs/2026-12-04/sewn-source-norm/lean-toolchain",
+    "math_tools/handoffs/2026-12-04/sewn-source-norm/design.json",
+    "math_tools/handoffs/2026-12-04/sewn-source-norm/coefficients.json",
+    "math_tools/handoffs/2026-12-04/sewn-source-norm/residual-design.json",
+    "math_tools/handoffs/2026-12-04/sewn-source-norm/pilot.npz",
+    "math_tools/handoffs/2026-12-04/sewn-source-norm/confirmation.npz",
+    "math_tools/handoffs/2026-12-04/sewn-source-norm/residual.npz",
+    "math_tools/handoffs/2026-12-04/sewn-source-norm/report.json",
+    "math_tools/handoffs/2026-12-04/sewn-source-norm/residual-report.json"
+  ],
+  "reproduce": [
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-04/sewn-source-norm/verify.py --lean --upstream --fixture",
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-04/sewn-source-norm/verify.py --seeds --jobs 12"
+  ]
+}
