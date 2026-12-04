@@ -1,0 +1,21 @@
+{
+  "title": "旧片磁迹分层、完整三列响应与异臂条件成本",
+  "kind": "条件预测 Gram、普通 Wilson 有限热圆测量与精确热圆对照",
+  "assumes": "两张真实对径片、同一个旧域和扩展域，分层权只读旧片。实测为 β=2.299188 的 4³/6³×288。统计事件依赖外链平衡及整链 Student 模型。",
+  "gives": "在同源三列表上分裂一个旧标签区间，新增预测 Gram 恰是层内净响应成本比差的秩一外积。两盒首列分层创新下端 .0115192/.0060810。冻结近盲方向上的近片或双片平均磁迹权首关均含零，每盒全部有符号响应边际容许同一预定零方向。",
+  "interface": "逐切口存三列有符号响应、六项母波 Gram、两把旧词和加权读者的裸及异臂交叉成本。以分层原矩支付旧预测，支持权重之和、分层检验和全部矩阵顶点。",
+  "skeptic": [
+    "有理零方向见证满足原响应区间，联合 Wilson 概率律尚未构造。",
+    "不同时间的分母在同一旧标签下保留真实左右弧。单次内扫、同臂平方和各切口自身均无法增加外链自由度。",
+    "两组 .05 工作事件共用外场，同时引用时按 .10 计。有限裸热圆需要同一物理母波的桥才能转到真空损失。"
+  ],
+  "falsifiers": [
+    "两个正高斯 288 层热圆保留母源 Gram、两旧行与读者成本，磁迹标记后第三响应可满秩或为零。",
+    "若两层净响应与条件方差之比在预定方向相同，二分的净增益精确为零。"
+  ],
+  "open": "在真实三时间近盲方向上，以保留双端误差的条件内积分获得可定号的第三净响应，并传到同物理时距与规定斜向尺度。",
+  "refs": ["wilson", "multilevel"],
+  "notes": ["math_tools/handoffs/2026-12-04/old-plane-strata/README.md", "math_tools/handoffs/2026-12-04/old-plane-strata/MATH.md", "math_tools/handoffs/2026-12-04/old-plane-strata/DESIGN.md", "math_tools/handoffs/2026-12-04/old-plane-strata/TWO_WALL_DESIGN.md"],
+  "code": ["math_tools/handoffs/2026-12-04/old-plane-strata/analysis.py", "math_tools/handoffs/2026-12-04/old-plane-strata/controls.py", "math_tools/handoffs/2026-12-04/old-plane-strata/replay.py", "math_tools/handoffs/2026-12-04/old-plane-strata/sample.cpp", "math_tools/handoffs/2026-12-04/old-plane-strata/verify.py", "math_tools/handoffs/2026-12-04/old-plane-strata/Strata.lean", "math_tools/handoffs/2026-12-04/old-plane-strata/lean-toolchain", "math_tools/handoffs/2026-12-04/old-plane-strata/inputs.json", "math_tools/handoffs/2026-12-04/old-plane-strata/report.json", "math_tools/handoffs/2026-12-04/old-plane-strata/first-column.json"],
+  "reproduce": ["OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-04/old-plane-strata/verify.py --lean"]
+}
