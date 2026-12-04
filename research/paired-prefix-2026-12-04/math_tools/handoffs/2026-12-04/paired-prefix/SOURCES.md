@@ -1,0 +1,7 @@
+# 输入来源与可复用步骤
+
+- 第 34 轮普通 Wilson 热圆的两张固定端片、按起点归层的两层新带、整平面求和以及中央、三片更新决定本次几何与基线。原作者的两档四边际四标准误值单独复算为 .03414246、.01918753。补查原种子在八帧上的整平面及对角读数，不将原样本放入新验收。[固定研究包](https://github.com/saigyujikingyo-png/yang-mills-math-tools/tree/2731a24dcac6398d256e9c81671ff70d57f5679d/research/thermal-prefix-2026-12-04)
+- 上一份工具卡给四格分层、零动量 \(M,R'\) 和时间方向的固定方法。从其 24 条训练链分别重得 .05398751、.04706952，再按原预置取六位。新旧截面的旧信息范围不同，本卡只迁移这两个系数与同源时间矩的读法。[原冻结方向](https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/62d5cdb473553dc31e9c5d890ff8cb06d5307531/research/rest-pair-2026-12-04/math_tools/handoffs/2026-12-04/rest-pair/PREFIX_DESIGN.md)
+- 第 33 轮给 \(C^2>D\min(H,W)\) 的首关及旧预测上界的角公式。两变量采用同一波函数和同一热圆分母。两深度可仿射混合，是本卡额外的线性代数结果。[原前缀归约](https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/9847eeec883abb91df9c788ab34459161e2be420/research/shear-shift-2026-12-04/math_tools/handoffs/2026-12-04/shear-shift/PREFIX.md)
+- Lüscher 与 Weisz 的原始多层方法使用局部作用在给定边界下的条件分解。这里据此检查两段独立弧的乘积和八支共起点的交乘，把每个内块的整个空间平面求和后再计成本。Meyer 研究多层算法在纯规范关联函数中的统计表现，可对照本卡保留的原矩、单次积分和四格臂整链标准误。两篇原文均未给本卡这条两时间源的净响应下界。[Lüscher–Weisz](https://arxiv.org/abs/hep-lat/0108014) · [Meyer](https://arxiv.org/abs/hep-lat/0209145)
+- 项目本轮公开来源扫描覆盖 arXiv 数学物理、hep-lat、INSPIRE、独立格点代码与公开模型数学材料。本次验收未移用任何外部质量假设。上游原件 20 份的 SHA256 见清单，全部来自两份已发布固定包。新增外种子运行之前公开了几何、系数、外种子、样本量、联合决策和分账方式。[输入散列](inputs.json) · [公开预置提交](https://github.com/saigyujikingyo-png/yang-mills-math-tools/commit/2bb039bf31dc5a209c1a7d944f1791b59347920d)

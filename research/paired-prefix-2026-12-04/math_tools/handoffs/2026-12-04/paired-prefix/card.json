@@ -1,0 +1,53 @@
+{
+  "title": "冻结两时间磁剪切在同一空间新带的校正响应与交叉成本",
+  "kind": "有限 Wilson 热圆同源验收、条件核成本与整链区间",
+  "assumes": "普通 4³/6³×288，β=2.299188，同一对径片、两层新带，冻结的两时间源与八个条件分支；整链工作区间以近似平衡为前提。",
+  "gives": "矩形对两盒抵消方向的响应可分辨，四个冻结净余量仍含零。同源矩阵和两深度不同分支成本可供估计原波和改进试词。",
+  "interface": "(C,D,W,H) 边际与整链协方差，2×2 时间源矩阵，4×4 三片校正成本；36 个热圆对照与奇异 Gram 费用。",
+  "skeptic": [
+    "同一波的 D 允许负样本值，主验收保留两时间交叉。",
+    "试词能读到源；是否来自新带还需要旧信息成本与原波上端。",
+    "工作风险与原真空纯度分列；能窗没有参与。"
+  ],
+  "falsifiers": [
+    "两公平自旋给第一时间列通过而抵消列首关失败，完整新信息仍可读到目标。",
+    "只计算相同位置或同一内分支会改变冻结的成本。"
+  ],
+  "open": "取得冻结两时间方向的新带净下端；生产点的指定真空、扩盒、连续物理晚阶与稠密源覆盖。",
+  "refs": [
+    "wilson",
+    "multilevel"
+  ],
+  "notes": [
+    "math_tools/handoffs/2026-12-04/paired-prefix/DATA.md",
+    "math_tools/handoffs/2026-12-04/paired-prefix/DESIGN.md",
+    "math_tools/handoffs/2026-12-04/paired-prefix/METHOD.md",
+    "math_tools/handoffs/2026-12-04/paired-prefix/README.md",
+    "math_tools/handoffs/2026-12-04/paired-prefix/SOURCES.md",
+    "math_tools/handoffs/2026-12-04/paired-prefix/THERMAL.md"
+  ],
+  "code": [
+    "math_tools/handoffs/2026-12-04/paired-prefix/PairedPrefix.lean",
+    "math_tools/handoffs/2026-12-04/paired-prefix/analysis.py",
+    "math_tools/handoffs/2026-12-04/paired-prefix/anchor.cpp",
+    "math_tools/handoffs/2026-12-04/paired-prefix/anchor.py",
+    "math_tools/handoffs/2026-12-04/paired-prefix/bounds.py",
+    "math_tools/handoffs/2026-12-04/paired-prefix/check.py",
+    "math_tools/handoffs/2026-12-04/paired-prefix/cost.cpp",
+    "math_tools/handoffs/2026-12-04/paired-prefix/cost.npz",
+    "math_tools/handoffs/2026-12-04/paired-prefix/exact.py",
+    "math_tools/handoffs/2026-12-04/paired-prefix/field.hpp",
+    "math_tools/handoffs/2026-12-04/paired-prefix/inputs.json",
+    "math_tools/handoffs/2026-12-04/paired-prefix/lean-toolchain",
+    "math_tools/handoffs/2026-12-04/paired-prefix/mix.py",
+    "math_tools/handoffs/2026-12-04/paired-prefix/rank.py",
+    "math_tools/handoffs/2026-12-04/paired-prefix/replay.py",
+    "math_tools/handoffs/2026-12-04/paired-prefix/report.json",
+    "math_tools/handoffs/2026-12-04/paired-prefix/source.cpp",
+    "math_tools/handoffs/2026-12-04/paired-prefix/source.npz"
+  ],
+  "reproduce": [
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-04/paired-prefix/check.py --lean --anchor",
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-04/paired-prefix/check.py --replay --jobs 8"
+  ]
+}
