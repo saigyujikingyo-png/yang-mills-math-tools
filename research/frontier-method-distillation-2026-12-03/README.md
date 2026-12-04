@@ -1,0 +1,37 @@
+# Frontier mathematical research method distillation / 前沿科研方法蒸馏
+
+冻结日期：2026-12-03。独立研究分支；不修改质量间隙主证明或原有验收记录。
+
+## 目标与证据边界
+
+从公开的 OpenAI、Anthropic 内部研究模型产出的数学与邻近科学成果提取可迁移的方法、工具组合、失败经验和科研组织机制。不是复制模型参数、神经注意力权重或未公开思维链。公开过程记录、事后回顾、论文和机器核验证书分别保存；不得由其中之一推断完整内部过程。
+
+既有基线：[frontier-math-2026-12-02](https://github.com/saigyujikingyo-png/yang-mills-math-tools/releases/tag/frontier-math-2026-12-02)。原索引和校验回执不在此重复下载。新增索引用于逐篇、逐家族的分析覆盖账本；每个条目须明确是已索引、初读、方法抽取、局部推导核验还是完整独立复核，不可将索引覆盖写成证明核验覆盖。
+
+## 固定上游
+
+OpenAI/math commit `3344da59991ed94f9ba711217b29c1d760badfa6` (2026-11-25 UTC):
+- [CONTENTS.md](https://github.com/openai/math/blob/3344da59991ed94f9ba711217b29c1d760badfa6/CONTENTS.md), 730 稿件 / 375 家族
+- [overview.tex](https://github.com/openai/math/blob/3344da59991ed94f9ba711217b29c1d760badfa6/overview.tex)
+- [formalization catalogue](https://github.com/openai/math/blob/3344da59991ed94f9ba711217b29c1d760badfa6/lean/formalization.yaml)
+- [history](https://github.com/openai/math/blob/3344da59991ed94f9ba711217b29c1d760badfa6/history.md) — 记录撤回及修订
+- [reasoning summaries](https://github.com/openai/math/tree/3344da59991ed94f9ba711217b29c1d760badfa6/reasoning_traces)
+- [August reasoning walkthroughs](https://cdn.openai.com/pdf/reasoning-walkthroughs.pdf)
+- [Navier–Stokes](https://openai.com/index/navier-stokes-solution/), [Yang–Mills and other October results](https://openai.com/index/building-scientific-understanding-with-academic-communities/), [YM assessment and independent verification](https://github.com/yang-mills-group/YM)
+
+Anthropic public process sources:
+- [Riemann zeta](https://www.anthropic.com/research/riemann-zeta), [95-page retrospective](https://assets.claude.com/d7f3ecf1d01392d887f8bc974ca187e2a121b1ed.pdf), [116-page annotated working records](https://assets.claude.com/8a0d1add3c637b858a9a181e98c40e9548c3f44f.pdf).
+- [FLT formalization](https://www.anthropic.com/research/formalizing-fermats-last-theorem)
+- [Fable 5.2 follow-up and collaborative formalization](https://www.anthropic.com/claude-fable-and-mythos-5-2)
+- [Black hole research](https://www.anthropic.com/research/claude-black-hole-physics), [Hawking–Page](https://hexagonmath.org/2611.00175v1), [modular bootstrap](https://hexagonmath.org/2611.00174v1)
+- [Provable inference](https://www.anthropic.com/research/provable-inference), [Claude-shaped science](https://www.anthropic.com/research/claude-shaped-science).
+
+## 方法卡的必备字段
+
+来源固定版本与精确位置；原问题及量词；实际新结论；数学对象和工具；失败路线和识别信号；改变表示或证明方向的机制；成功条件和不适用范围；可迁移到 Yang–Mills 的具体新命题；反例/检验方法；证据等级及审阅状态。
+
+## 首要目标
+
+当前 Yang–Mills 主线需要真实各向同性 Wilson 族的统一晚态物理损失。优先分析全谱覆盖、非微扰重整化、谱隙、传递矩阵、局部可测观测族、最弱方向、带符号比较、归一误差、解析递推的具体证明。领域标签只决定阅读优先级，不排除其他数学领域。
+
+首批方法分析见 METHOD-CARDS.md；候选数学接口见 YM-TRANSFER.md；全量家族与稿件索引见 openai-families.tsv 和 openai-manuscripts.tsv（如果后续提交成功）。没有声称所有成果已经逐篇独立审阅，也没有证明新 Wilson 质量间隙。
