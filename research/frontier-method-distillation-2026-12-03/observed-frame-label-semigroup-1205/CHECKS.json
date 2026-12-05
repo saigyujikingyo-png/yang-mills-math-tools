@@ -1,0 +1,27 @@
+{
+  "status": "PASS",
+  "counts": {
+    "loop_tail_envelope": 240,
+    "scalar_energy": 1512,
+    "loss_paid_compression": 14,
+    "defect_identity": 56,
+    "relative_defect": 56,
+    "semigroup_telescope": 280,
+    "uniform_error": 280,
+    "noncommuting_control": 2,
+    "hermite_energy": 396,
+    "hypercontractive_control": 48,
+    "high_chaos_control": 10,
+    "gauge_label_residual": 140
+  },
+  "total": 3034,
+  "signed_power_countercontrol": {
+    "P": [
+      0.1,
+      0.9
+    ],
+    "Q": "I-(1/100)11^T",
+    "determinant_K3_minus_K1_cubed": "-1906108281/976562500000000"
+  },
+  "scope": "Exact rational finite Hermite and Gaussian polynomial moment controls, loss-paid noncommuting matrix compression, scalar energy telescope and gauge-label algebra. No Wilson production, proof audit, actual label table enclosure or Lean."
+}

@@ -1,0 +1,11 @@
+# M96–M99 — focused method reuse
+
+2026-12-05. Actual parent e89fc67af0db28268a638fd0974ae68c06d0cbf4; PR #1 53b26a35da57f8c63ce85313de5b66934588c851. Sources: previous Family 381 F381-01 and pinned M90–95; new label-dynamics-2026-12-05/root/PROOF.md, signed/PROOF.md, orbit/PROOF.md, blocks/PROOF.md opening and README. Read selected public descriptions of Nelson Gaussian hypercontractivity and Mori–Zwanzig projection formalism; no private model weights or reasoning.
+
+M96 — conditional Gaussian local frame: reuse three loops/multiplicity four, replace conditional hidden angular cap by direct observed shifted Gaussian conditional on S. Radius tail, conditional tilt and radius-dependent net give polynomial inverse moments without a whole-volume minimum.
+
+M97 — Hermite energy with genuine correlated weight: use Nelson OU hypercontractivity (L²->L^6 at rho=1/sqrt(5)) and Hölder to pay low chaos after random inverse frame. Reuse PRE-02 exact seam budget and latest gauge-invariant label residual; retain the unpaid high-chaos term and all signed cross terms. Background: O'Donnell, Analysis of Boolean Functions, section 11; standard Nelson inequality. No theorem asserting all orders are loss-paid.
+
+M98 — loss-priced projected dynamics: projection formalism and variational operator methods motivate exposing the missing-space term; derive exact defect QP^s(I-Q*Q)P^uQ* from the actual label theorem. Relative price and uniform repetition bound follow from two spectral energy telescopes, not an assumed Markov closure or a transported Mori–Zwanzig theorem. Public reference: Widder–Schilling, arXiv:2604.20453, abstract only.
+
+M99 — independent adversarial audit: test noncommuting Loewner sign, initial precision, true physical source weighting and gauge projection. Exact power norm approximation may justify discarding a certified fast spectral band but cannot justify discarding unmeasured labels. Prior finite label top-spectrum theorem and all-source coverage keep the proof goal fixed. No full independent paper audit.
