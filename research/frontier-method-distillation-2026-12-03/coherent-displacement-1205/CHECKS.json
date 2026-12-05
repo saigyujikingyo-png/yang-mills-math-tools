@@ -1,0 +1,71 @@
+{
+  "status": "PASS",
+  "counts": {
+    "hermite_gram": 300,
+    "cross_colour_gram": 300,
+    "barankin_response": 720,
+    "disjoint_stencil": 60,
+    "frame_orthogonality": 10156,
+    "cayley_geometry": 52224,
+    "frame_displacement_cap": 864,
+    "actual_plaquette_curvature": 40,
+    "actual_temporal_curvature": 240,
+    "reversible_resolvent": 6832,
+    "cap_comparisons": 1008,
+    "proxy_transfer": 168,
+    "gaussian_physical_budget": 32,
+    "gaussian_scale_control": 8
+  },
+  "total": 72952,
+  "gaussian_controls": [
+    {
+      "a": 0.1,
+      "family": "d=a (massive limit)",
+      "d_over_a": 1,
+      "noise_over_a": 0.47368421052631576
+    },
+    {
+      "a": 0.01,
+      "family": "d=a (massive limit)",
+      "d_over_a": 1,
+      "noise_over_a": 0.49748743718592964
+    },
+    {
+      "a": 0.001,
+      "family": "d=a (massive limit)",
+      "d_over_a": 1,
+      "noise_over_a": 0.49974987493746875
+    },
+    {
+      "a": 0.0001,
+      "family": "d=a (massive limit)",
+      "d_over_a": 1,
+      "noise_over_a": 0.4999749987499375
+    },
+    {
+      "a": 0.1,
+      "family": "d=a² (soft limit)",
+      "d_over_a": 0.1,
+      "noise_over_a": 0.04974874371859297
+    },
+    {
+      "a": 0.01,
+      "family": "d=a² (soft limit)",
+      "d_over_a": 0.01,
+      "noise_over_a": 0.004999749987499375
+    },
+    {
+      "a": 0.001,
+      "family": "d=a² (soft limit)",
+      "d_over_a": 0.001,
+      "noise_over_a": 0.000499999749999875
+    },
+    {
+      "a": 0.0001,
+      "family": "d=a² (soft limit)",
+      "d_over_a": 0.0001,
+      "noise_over_a": 0.00004999999975
+    }
+  ],
+  "scope": "Exact rational/integer finite Hermite, quaternion, orthogonal frame, reversible resolvent and Gaussian calibration controls. No actual Wilson equilibrium or late-source measurement, no independent continuous proof audit, no Lean."
+}
