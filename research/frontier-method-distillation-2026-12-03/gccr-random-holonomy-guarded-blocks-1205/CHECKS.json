@@ -1,0 +1,48 @@
+{
+  "status": "PASS",
+  "counts": {
+    "two_axis_tube": 800,
+    "actual_private_edges": 482,
+    "colour_exterior": 1120,
+    "loop_incidence": 487,
+    "scalar_block_anchor": 405,
+    "chart_constants": 60,
+    "riccati": 180,
+    "mask_support": 163,
+    "mask_guard": 243,
+    "mask_reversal": 1,
+    "conditional_covariance": 163,
+    "all_source_loss": 1,
+    "cap_geometry_arithmetic": 3
+  },
+  "total": 4108,
+  "geometry": [
+    {
+      "L": 4,
+      "spatial_colours": 16,
+      "time_parity_bound": 98
+    },
+    {
+      "L": 5,
+      "spatial_colours": 25,
+      "time_parity_bound": 98
+    },
+    {
+      "L": 6,
+      "spatial_colours": 36,
+      "time_parity_bound": 98
+    },
+    {
+      "L": 8,
+      "spatial_colours": 16,
+      "time_parity_bound": 98
+    },
+    {
+      "L": 10,
+      "spatial_colours": 32,
+      "time_parity_bound": 98
+    }
+  ],
+  "finite_mask_labels": 163,
+  "scope": "Exact rational two-axis tube algebra, actual plane private edge and conflict geometry, scalar block anchor, Hessian/recurrence scalar constants, finite adaptive-guard observation support and full Gram comparison. No verification of continuous tilted Haar integrals, analytic exponential chart derivatives, Wilson vacuum data, or uniform physical gap."
+}

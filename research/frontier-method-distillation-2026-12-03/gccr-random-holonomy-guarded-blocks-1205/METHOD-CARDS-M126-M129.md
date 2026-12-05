@@ -1,0 +1,11 @@
+# M126–129 — random adjoint anchors and local guarded elimination
+
+Parent add79c8db0e3bec1c9e11db37044541ab14c888a; Fable input 8f93d71c81ee8b4308a17ad64f68d5d1f96e5194; partner 128b02f6eb548897ac61da12434bedba21ef8d37. Public and project proof methods; no private weights/reasoning or automatic other-session invocation.
+
+M126 — codimension-two tube and two-axis rigidity. Reuse COL-78 tilted Haar cap and F381 local Gram, plus exact S³ projection to the disk. A direct two-vector cross-product inequality removes the need for a full direction net and gives the natural beta^-1 anchor scale in the actual private-link law. Do not multiply arbitrary source weights by unconditional probabilities.
+
+M127 — local anchor density plus diamagnetic block comparison. Related method context: Lange–Liu–Peyerimhoff–Post, Frustration index and Cheeger inequalities for discrete and continuous magnetic Laplacians, DOI 10.1007/s00526-015-0935-x (public abstract, https://link.springer.com/article/10.1007/s00526-015-0935-x). Derive actual adjoint loop telescope, scalar absolute-norm gradient and block Poincare with half the sites anchored. Pay true source-square bad-anchor event using COL-79 color projection. No theorem from the cited work is imported as an original Wilson gap.
+
+M128 — exponential chart curvature and quadratic transport form. True SU(2) Haar Jacobian on exponential ball, exact unit-quaternion derivative integrals, compare full edge Hessian using squared chord residual. Combine with Fable LC and prior time-message Riccati. Unlike COL-81 graph chart, Haar potential convex. Do not assign physical mass to an artificial coordinate cap.
+
+M129 — global good-set obstruction and guarded fallback. Actual tilted Haar complementary cap lower plus independent set at a time different from the source shows fixed-exterior whole-layer caps discard almost all source norm. Replace global good-output deletion with observed local flags and exact retained bad sites and neighbors. Check rectangular conditional support and variable temporal dimensions; all labels then have conditional separation. This avoids the unpaid global event but may preserve nearly all variables. Need actual nontrivial reduction and retained form before any mass claim.

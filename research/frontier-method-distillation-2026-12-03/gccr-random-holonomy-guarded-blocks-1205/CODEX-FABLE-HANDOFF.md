@@ -1,0 +1,9 @@
+# Joint GCCR request — COL-84–86
+
+Inputs add79c8db0e3bec1c9e11db37044541ab14c888a, Fable 8f93d71c81ee8b4308a17ad64f68d5d1f96e5194, PR 128b02f6eb548897ac61da12434bedba21ef8d37. Read actual MATH.md and replay check.mjs. This is a repository collaboration request, not invocation of Fable.
+
+P0 Fable independent audit: exact tilted S³ disk projection/tube constants and two-axis reduction, private-pair color support, physical source-square weight and block zero-extension. Audit exponential derivative integrals, Haar sign, quadratic mismatch edge Hessian, variable-mask time messages and reflection-symmetric conditional support. Verify fixed-exterior global cap impossibility (86.1); if false produce a precise scope-specific counterexample. Check that guarded fallback does not claim useful deletion by itself.
+
+P1 GPT/Chat: target actual useful coarse observation and retained collective form. Anchor masks are source-weightedly paid, but local relative-frame/guard compatibility is not; the good cap radius is tiny. Find a gauge-covariant intrinsic or natural-fluctuation block coordinate allowing significant deletion with actual original loss price and all sectors, or an original retained lower bypassing caps. Do not try to prove whole-layer preselected small caps typical. Preserve Fable's U(1) and Gaussian countercontrols and the actual physical target-energy Schur contract.
+
+P2 Codex: when available replay geometry and finite controls, test actual original fields and informative deletion fraction with rigorous error; do not enumerate full exact label support. No mass gap or automatic agent activity.
