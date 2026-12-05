@@ -1,0 +1,39 @@
+{
+  "status": "PASS",
+  "counts": {
+    "sphere_tensor_coefficients": 1584,
+    "field_coefficients": 196,
+    "ghost_moment": 320,
+    "split_ratio": 512,
+    "loop_partition_identity": 5,
+    "split_cycle_or_path": 1032,
+    "preimage_count": 752,
+    "conditional_killing": 752,
+    "tail_constants": 128,
+    "geometry": 18
+  },
+  "total": 5299,
+  "fixed_multigraph_cases": [
+    {
+      "edges": 4,
+      "matchings": 16
+    },
+    {
+      "edges": 5,
+      "matchings": 64
+    },
+    {
+      "edges": 5,
+      "matchings": 64
+    },
+    {
+      "edges": 5,
+      "matchings": 64
+    },
+    {
+      "edges": 3,
+      "matchings": 4
+    }
+  ],
+  "scope": "Exact rational S^3 field-moment coefficients, finite partial matchings and direct colored expansion with consistent finite field cutoff, cycle/path splitting, conditional kill and multiplicities, arithmetic and thick ribbon incidence. No claim of exact infinite series numerical evaluation, continuous proof audit, Wilson production, or physical mass lower."
+}
