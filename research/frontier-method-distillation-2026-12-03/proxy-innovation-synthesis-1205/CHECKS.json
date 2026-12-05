@@ -1,0 +1,49 @@
+{
+  "status": "PASS",
+  "counts": {
+    "conditional_product": 544,
+    "local_channel_cap": 272,
+    "proxy_and_noise": 697,
+    "conditional_ANOVA": 136,
+    "priced_tensor_sectors": 680,
+    "colour_noise_partition": 612,
+    "exact_physical_budget": 60,
+    "proxy_to_original": 12,
+    "counterexample": 21,
+    "radial_Poincare_arithmetic": 31
+  },
+  "total": 3065,
+  "controls": [
+    {
+      "coupling_weight": 2,
+      "proxy_variance": 0.295091839807287,
+      "uniform_priced_local_form": 0.07708521529659741,
+      "relative": 0.2612244897959184
+    },
+    {
+      "coupling_weight": 4,
+      "proxy_variance": 0.466128073304655,
+      "uniform_priced_local_form": 0.035812961214283213,
+      "relative": 0.07683073229291716
+    },
+    {
+      "coupling_weight": 8,
+      "proxy_variance": 0.5616030372409156,
+      "uniform_priced_local_form": 0.011284958990084333,
+      "relative": 0.020094191522762952
+    },
+    {
+      "coupling_weight": 16,
+      "proxy_variance": 0.5933848011186632,
+      "uniform_priced_local_form": 0.0030156934226629436,
+      "relative": 0.005082188517430319
+    },
+    {
+      "coupling_weight": 32,
+      "proxy_variance": 0.602001107284811,
+      "uniform_priced_local_form": 0.0007671094249124521,
+      "relative": 0.0012742658038825286
+    }
+  ],
+  "scope": "Exact finite rational controls of conditional product/noise ANOVA, posterior identities and a correlated positive binary model. Not a Wilson production run or verification of the continuous analytic theorem."
+}
