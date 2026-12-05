@@ -1,5 +1,20 @@
 # Chat 动力学审阅与文献接入 · 2026-12-03
 
+## 2026-12-05 追加：有限窗口、全源证书与对数物理预算
+
+加权 Wilson 条件窗口给出体积一致辅助谱隙；在所列边界条件下，\(\gamma\gtrsim a^2\) 即可推出正物理转移率。带符号响应补入正核截断、全源空间 Schur 延伸和真实物理损失提升。有限精度轨道分数与源加权径向界得到证明；新近稳定子反例说明半径控制不足。时间依赖的物理损失余项可按对数支付。
+
+- [综合报告与两条闭合路线](math_tools/handoffs/2026-12-03/chat-dynamics-review/collective-certificates-2026-12-05/README.md)
+- [原 Wilson 窗口到物理传播](math_tools/handoffs/2026-12-03/chat-dynamics-review/collective-certificates-2026-12-05/blocks/PROOF.md)
+- [全源证书与真实后验径向界](math_tools/handoffs/2026-12-03/chat-dynamics-review/collective-certificates-2026-12-05/signed/PROOF.md)
+- [轨道分数、正则框架与几何反例](math_tools/handoffs/2026-12-03/chat-dynamics-review/collective-certificates-2026-12-05/orbit/PROOF.md)
+- [对数预算证明](math_tools/handoffs/2026-12-03/chat-dynamics-review/collective-certificates-2026-12-05/root/PROOF.md)
+- [文献和公开模型方法](math_tools/handoffs/2026-12-03/chat-dynamics-review/collective-certificates-2026-12-05/LITERATURE.md) · [复算与审阅范围](math_tools/handoffs/2026-12-03/chat-dynamics-review/collective-certificates-2026-12-05/AUDIT.md)
+
+四路冻结检查通过；root 与 signed 共 5,930 项精确有理控制，轨道求积明确标记为浮点诊断。强耦合原场判据验证不等于目标弱耦合正余量。全空间、固定盒全源、连续全谱三个层级保留区分。本轮未启动 Wilson 生产链或执行 Lean。
+
+---
+
 ## 2026-12-05 追加：从公开模型方法到原 Wilson 集体估计
 
 本轮在真实 Wilson 强耦合区 β<1/14 给出完整混合张量的体积无关界。物理损失余项改为累计常数支付；新增联合后验的带符号 Schur 证书、初值预算和完整高斯/颜色 ANOVA。三类反例限制径向、软态及全精度自动抵消的用法。

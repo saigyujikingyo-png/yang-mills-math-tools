@@ -1,0 +1,52 @@
+{
+  "production_wilson_chains_used": false,
+  "weighted_tent_direct_identity_cases": 12,
+  "actual_wilson_shift_multiplicities": {
+    "0": 2,
+    "1": 10,
+    "2": 2
+  },
+  "exact_strong_coupling": {
+    "beta": "1/28",
+    "window_side": 34,
+    "torus_period_min": 36,
+    "weighted_gap_lower": "1/35",
+    "penalty": "6391/75398",
+    "auxiliary_gap_lower": "14/37699"
+  },
+  "exact_binary_bridge": {
+    "cumulative_loss": "203250421451645344/223274039599182781",
+    "raw_bridge_reserve": "7448/8177",
+    "six_step_transfer_cost": "14896/15625"
+  },
+  "exact_cyclic_binary_bridge": {
+    "periods": [
+      4,
+      8,
+      16
+    ],
+    "separation": 2,
+    "perron_correlation": "9/25"
+  },
+  "gaussian_massive_margin_identity_cases": 3,
+  "gaussian_microscopic_scan": [
+    {
+      "inverse_scale": 16,
+      "active_layers": 4,
+      "exact_bound_verified": true,
+      "rounded_loss": 0.14039819071885717
+    },
+    {
+      "inverse_scale": 64,
+      "active_layers": 16,
+      "exact_bound_verified": true,
+      "rounded_loss": 0.07043423359400257
+    },
+    {
+      "inverse_scale": 256,
+      "active_layers": 64,
+      "exact_bound_verified": true,
+      "rounded_loss": 0.03525044193410968
+    }
+  ]
+}
