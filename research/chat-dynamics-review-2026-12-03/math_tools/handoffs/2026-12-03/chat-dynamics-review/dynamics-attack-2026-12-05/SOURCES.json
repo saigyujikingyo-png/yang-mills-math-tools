@@ -1,0 +1,75 @@
+{
+  "date": "2026-12-05",
+  "baselines": [
+    {
+      "name": "r12_ours",
+      "sha": "7293175197511c9c6cc0c0e85f9de14cf6e1044c",
+      "commit_date": "2026-12-05T04:00:19Z",
+      "tree_sha": "5e7017b58eedbdf3dbcd6466c58d44467445cd68"
+    },
+    {
+      "name": "r12_sol",
+      "sha": "ee18eb92830e295ea9f9a25190a1da08c7e5d9f8",
+      "commit_date": "2026-12-04T20:51:47Z",
+      "tree_sha": "b101c20885b69baa7ace7acd8c14c693d5f8196c"
+    },
+    {
+      "name": "r12_openai",
+      "sha": "231fff3d84657fd4e36282e32c099d048bbe6b68",
+      "commit_date": "2026-12-05T01:03:54Z",
+      "tree_sha": "a5b0bb52896770a26d9f7f02c1e5f78238a4aff7"
+    },
+    {
+      "name": "r12_anthropic",
+      "sha": "6bb031d7ecd6f25331359cd20e5d4333f389da9b",
+      "commit_date": "2026-12-02T18:16:55Z",
+      "tree_sha": "2855a2c756dd3a374c3056cd2355fe550c1045d7"
+    }
+  ],
+  "root_primary_file_reads": [
+    {
+      "name": "r12_oa093_hierarchy",
+      "url": "https://github.com/openai/math/blob/3344da59991ed94f9ba711217b29c1d760badfa6/preprints/A-dimension-free-logarithmic-Sobolev-inequality-for-subgaussian-log-concave-measures-September-23-2026/build/sections/05-hierarchy.tex",
+      "blob_sha": "6dfc56011c0089f13fb2837fc384347460e22dde",
+      "read_scope": "Section 5 first 220 lines read; full file fetched; assumptions including Poincare and positive curvature not imported as Wilson facts."
+    },
+    {
+      "name": "r12_oa093_matrix",
+      "url": "https://github.com/openai/math/blob/3344da59991ed94f9ba711217b29c1d760badfa6/preprints/A-dimension-free-logarithmic-Sobolev-inequality-for-subgaussian-log-concave-measures-September-23-2026/build/sections/06-matrices.tex",
+      "blob_sha": "0a382d64f4717de03b644e8a9c678d2ad6c1b2b4",
+      "read_scope": "Section 6 first 170 lines read; full file fetched; matrix and reduced-density organization only."
+    },
+    {
+      "name": "r12_oa227_obs",
+      "url": "https://github.com/openai/math/blob/3344da59991ed94f9ba711217b29c1d760badfa6/preprints/A-spectral-gap-throughout-the-high-temperature-Sherrington-Kirkpatrick-phase-September-24-2026/build/sections/observation.tex",
+      "blob_sha": "c029d28b842066e692fa099a5499f5ef31824028",
+      "read_scope": "Full observation section (213 lines) read."
+    },
+    {
+      "name": "r12_isp_tex",
+      "url": "https://github.com/anthropics/formal-math/blob/6bb031d7ecd6f25331359cd20e5d4333f389da9b/isp-hilbert-spaces/paper.tex",
+      "blob_sha": "f38332bbbb8824f48afba362b784ec708e7b7aa2",
+      "read_scope": "Blocks, Multipliers, Reach/Split, construction and limit proof read; not a Lean execution."
+    },
+    {
+      "name": "r12_isp_deviations",
+      "url": "https://github.com/anthropics/formal-math/blob/6bb031d7ecd6f25331359cd20e5d4333f389da9b/isp-hilbert-spaces/DEVIATIONS.md",
+      "blob_sha": "b629dee3c278f52c2508430ea84495a3c7e9ce76",
+      "read_scope": "Full paper/Lean deviations file read; no assertion that the formal statement is stronger than reported."
+    },
+    {
+      "name": "r12_col15",
+      "url": "https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/ee18eb92830e295ea9f9a25190a1da08c7e5d9f8/research/frontier-method-distillation-2026-12-03/weighted-chord-1211/WEIGHTED-CHORD.md",
+      "blob_sha": "1b1b23163570dd21509d7b8f1d9acb53d93d5a11",
+      "read_scope": "Full weighted-chord proof read; existing 1/(1+83 beta) price used with D2=I-P^2; checker not replayed this round."
+    }
+  ],
+  "agent_reads": "See each agent SOURCES.md for passages, application and non-imported hypotheses.",
+  "web_primary_sources": [
+    "https://arxiv.org/pdf/math/0611635",
+    "https://www.anthropic.com/research/riemann-zeta",
+    "https://www.anthropic.com/research/claude-black-hole-physics"
+  ],
+  "search_scope": "Targeted SciSpace and primary-source searches; eight SciSpace records returned, no unverified mass-gap claim imported; not an exhaustive literature review.",
+  "capabilities": "Public artifacts only; no private internal model access or private reasoning logs."
+}

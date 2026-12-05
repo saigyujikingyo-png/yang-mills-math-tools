@@ -1,5 +1,18 @@
 # Chat 动力学审阅与文献接入 · 2026-12-03
 
+## 2026-12-05 追加：从公开模型方法到原 Wilson 集体估计
+
+本轮在真实 Wilson 强耦合区 β<1/14 给出完整混合张量的体积无关界。物理损失余项改为累计常数支付；新增联合后验的带符号 Schur 证书、初值预算和完整高斯/颜色 ANOVA。三类反例限制径向、软态及全精度自动抵消的用法。
+
+- [本轮研究报告](math_tools/handoffs/2026-12-03/chat-dynamics-review/dynamics-attack-2026-12-05/README.md)
+- [初值、物理损失与临界尺度校准](math_tools/handoffs/2026-12-03/chat-dynamics-review/dynamics-attack-2026-12-05/INTEGRATION.md)
+- [公开 OpenAI / Anthropic 方法的具体移用](math_tools/handoffs/2026-12-03/chat-dynamics-review/dynamics-attack-2026-12-05/METHODS.md)
+- [四套冻结复算与审阅范围](math_tools/handoffs/2026-12-03/chat-dynamics-review/dynamics-attack-2026-12-05/AUDIT.md)
+
+严格次临界率只作为指定低能带的排除判据；直接有限物理率需控制临界值上方的共同有界余量。一次微观颜色的共同正响应不是实际低能态的必要条件。弱耦合真实集体矩阵、物理尺度早段、连续匹配和完整谱覆盖仍开放。本轮没有新 Wilson 生产链。
+
+---
+
 ## 2026-12-05 追加：Sol 全规范几何、循环信息与交换耗散的合流
 
 冻结 Sol 能力索引 `ee18eb92830e295ea9f9a25190a1da08c7e5d9f8` 与 COL-27–29 正文 `5481dd799e8ec0e9a4586f20ca04286618bba294`。三路独立审阅补入两维高斯投影小球界、指定区域的擦除/2-core 比较、实际角轨道负漂移，以及从正时间接入全规范 Riccati 的条件定理。源平方加权局部逆矩从 12288 改为 `8√3`；两项原稀疏交叉能量各可由 `21ℓ` 支付。

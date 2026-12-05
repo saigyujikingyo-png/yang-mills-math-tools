@@ -1,0 +1,68 @@
+{
+  "scope": "Exact rational algebra and graph incidence only. No sampling, Wilson production, or Lean.",
+  "incidences": [
+    {
+      "spatial_shape": [
+        4,
+        4,
+        4
+      ],
+      "space_time_links": 768,
+      "weighted_row_sum_counts": {
+        "13": 384,
+        "14": 384
+      }
+    },
+    {
+      "spatial_shape": [
+        4,
+        6,
+        8
+      ],
+      "space_time_links": 2304,
+      "weighted_row_sum_counts": {
+        "13": 1152,
+        "14": 1152
+      }
+    },
+    {
+      "spatial_shape": [
+        6,
+        6,
+        6
+      ],
+      "space_time_links": 2592,
+      "weighted_row_sum_counts": {
+        "13": 1296,
+        "14": 1296
+      }
+    }
+  ],
+  "dense_quadratic_identity": {
+    "exact_resampling_pairs": 4096,
+    "half_squared_difference_sum": "27621599351/4978713600",
+    "upper_bound_from_matrix_action": "65456023/793800"
+  },
+  "four_edge_haar_contraction": {
+    "exact_coefficient": "1/256",
+    "reversal_patterns": 16,
+    "coordinate_expansion_terms_per_pattern": 256,
+    "one_plaquette_haar_variance": "1/4",
+    "four_incident_plaquettes_haar_variance": "1"
+  },
+  "scalar_accounting": {
+    "gamma_centered_third_moment_test": "21/4",
+    "sphere_moment_ratio_checks": 40,
+    "illustrative_beta": "1/28",
+    "tensor_ratio_bound_at_illustrative_beta": "32",
+    "initial_even_and_cubic_full_fractions": [
+      "1/8",
+      "1/4"
+    ]
+  },
+  "full_orbit_laplace_wick_accounting": {
+    "direct_variance": "8576728931/457228800",
+    "shifted_linear_variance": "1286747857/228614400",
+    "half_whitened_wick_norm_squared": "222341971/16934400"
+  }
+}

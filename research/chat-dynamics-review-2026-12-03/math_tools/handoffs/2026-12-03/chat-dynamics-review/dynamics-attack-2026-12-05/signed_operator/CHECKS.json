@@ -1,0 +1,23 @@
+{
+  "passed": 2009,
+  "checks": {
+    "source and feature Schur equivalence": 128,
+    "drift block Woodbury update": 128,
+    "drift block subtracts PSD": 128,
+    "exact normalized feature matrix": 128,
+    "exact tensor block extension": 73,
+    "accepting and rejecting matrices": 1,
+    "oriented terminal feature even": 18,
+    "symmetric source mean": 243,
+    "joint posterior tensor response": 243,
+    "joint posterior symmetric variance price": 243,
+    "active set damping with quadratic term": 198,
+    "initial price logarithmic absorption": 198,
+    "physical price charged via q derivative": 198,
+    "singular-start homogeneous controls": 36,
+    "repeated-bit exact soft eigenvector": 24,
+    "repeated-bit physical loss": 6,
+    "repeated-bit posterior variance numerator": 16
+  },
+  "scope": "Exact Fraction arithmetic. No Wilson chain or floating-point integration."
+}

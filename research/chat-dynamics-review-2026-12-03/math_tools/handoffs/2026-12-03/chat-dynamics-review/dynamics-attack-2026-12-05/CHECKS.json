@@ -1,0 +1,26 @@
+{
+  "suite_count": 4,
+  "suites": {
+    "gauge_drift": {
+      "status": "matches_frozen_result",
+      "script": "gauge_drift/check.py",
+      "baseline": "gauge_drift/CHECKS.json"
+    },
+    "innovation": {
+      "status": "matches_frozen_result",
+      "script": "innovation/check.py",
+      "baseline": "innovation/CHECKS.json"
+    },
+    "signed_operator": {
+      "status": "matches_frozen_result",
+      "script": "signed_operator/check.py",
+      "baseline": "signed_operator/CHECKS.json"
+    },
+    "root": {
+      "status": "matches_frozen_result",
+      "script": "root_check.py",
+      "baseline": "ROOT-CHECKS.json"
+    }
+  },
+  "scope": "Finite exact controls plus separately labelled illustrative deterministic quadrature. No Wilson production, Lean execution, continuum certificate or mass-gap proof."
+}

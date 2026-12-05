@@ -1,0 +1,26 @@
+{
+  "passed": 594,
+  "counts": {
+    "baseline_supersolution": 75,
+    "inverse_time_damping": 75,
+    "positive_constant_damping": 75,
+    "bernoulli_kernel_budget": 45,
+    "bernoulli_equation": 135,
+    "log_correction_argument": 135,
+    "cutoff_time_slope": 3,
+    "illustrative_budget_only": 1,
+    "true_small_beta_square": 1,
+    "true_small_beta_rational_price": 1,
+    "physical_rate_identity": 8,
+    "subcritical_band_contradiction_scale": 8,
+    "critical_slope_not_bounded_excess": 8,
+    "bounded_excess_pays_positive_rate": 24
+  },
+  "illustrative_rate_budget_not_a_Wilson_estimate": "94609/100000",
+  "derived_small_beta_Wilson_price": {
+    "beta": "1/28",
+    "d_lower": "96/97",
+    "analytic_input": "gauge_drift/PROOF.md section 1 and cosh(x)<=1/(1-x*x/2)"
+  },
+  "scope": "Exact rational controls of root integration lemma; no actual-source coefficients, Wilson chain, or continuum certification."
+}
