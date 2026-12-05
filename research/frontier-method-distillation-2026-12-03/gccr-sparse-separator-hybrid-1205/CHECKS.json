@@ -1,0 +1,41 @@
+{
+  "status": "PASS",
+  "counts": {
+    "reversible_kernel": 3,
+    "carrier_cross_ratio": 60,
+    "separator_covariance": 192,
+    "stationary_marginal": 2,
+    "reversal": 2,
+    "loss_price": 2,
+    "nested_observation": 1,
+    "relative_law": 44,
+    "spatial_geometry": 1191,
+    "pin_count": 9,
+    "center_intertwining": 1,
+    "hybrid": 2,
+    "ribbon_action": 48,
+    "twist_trace": 18
+  },
+  "total": 1575,
+  "geometry": [
+    {
+      "L": 4,
+      "active": 32,
+      "carriers": 8,
+      "component_size": 4
+    },
+    {
+      "L": 6,
+      "active": 108,
+      "carriers": 18,
+      "component_size": 6
+    },
+    {
+      "L": 8,
+      "active": 256,
+      "carriers": 32,
+      "component_size": 8
+    }
+  ],
+  "scope": "Small exact finite binary conditional kernel/covariance and loss checks, nested observations, relative law, real spatial incidence, center symmetry, hybrid algebra, actual quaternion ribbon and finite twisted-trace controls. Not continuous Wilson sampling or a proof of collective gap."
+}
