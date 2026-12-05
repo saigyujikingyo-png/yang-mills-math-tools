@@ -1,0 +1,58 @@
+{
+  "status": "PASS",
+  "counts": {
+    "primal_variation": 960,
+    "dual_variation": 480,
+    "compression": 144,
+    "coarse_power": 240,
+    "scalar_time_price": 987,
+    "bridge_projection": 24,
+    "full_score_centering": 128,
+    "one_path_cost": 20,
+    "one_path_response": 36,
+    "one_path_training": 60,
+    "frozen_certificate": 96,
+    "old_label_weight": 512,
+    "thermal_obstruction": 12
+  },
+  "total": 3699,
+  "periodic_controls": [
+    {
+      "period": 5,
+      "raw_cost_difference": 1,
+      "actual_central_score_norm": 0.8824609733700642,
+      "raw_response": 0.12121212121212122,
+      "vacuum_response": 0.25,
+      "raw_G2": 0.5454545454545454,
+      "vacuum_G2": 0.0625
+    },
+    {
+      "period": 6,
+      "raw_cost_difference": 1,
+      "actual_central_score_norm": 0.9394082840236686,
+      "raw_response": 0.18461538461538463,
+      "vacuum_response": 0.25,
+      "raw_G2": 0.3076923076923077,
+      "vacuum_G2": 0.0625
+    },
+    {
+      "period": 8,
+      "raw_cost_difference": 1,
+      "actual_central_score_norm": 0.984496358763948,
+      "raw_response": 0.23346303501945526,
+      "vacuum_response": 0.25,
+      "raw_G2": 0.1245136186770428,
+      "vacuum_G2": 0.0625
+    },
+    {
+      "period": 10,
+      "raw_cost_difference": 1,
+      "actual_central_score_norm": 0.9961013682331945,
+      "raw_response": 0.24585365853658536,
+      "vacuum_response": 0.25,
+      "raw_G2": 0.07804878048780488,
+      "vacuum_G2": 0.0625
+    }
+  ],
+  "scope": "Exact rational finite operator, positive reversible binary path, and periodic trace countercontrols. No continuous Wilson proof audit, Wilson production chain, late-state measurement or Lean."
+}
