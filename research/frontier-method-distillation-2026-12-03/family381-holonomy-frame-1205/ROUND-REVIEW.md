@@ -1,0 +1,7 @@
+# Round-end synthesis
+
+Actual new public release at 231fff3d84657fd4e36282e32c099d048bbe6b68; current branch advanced during work to 881827de8cf287444a96a939a7b5a2d8010aa954, containing completed parallel COL-60–62 / M86–89. Read back its README, method cards and review; no overwrite. PR #1 869f594c00bec34a475744507a4e9d99c687fa96 gives the actual weighted window and all-source Schur interfaces. The new publication review is prioritized.
+
+The useful direct method fusion is M91+M92. The real hidden posterior now has a local weighted inverse moment on its full gauge-frame Gram, not merely a lower radius. This addresses one geometric support point and avoids a global minimum. Observed-frame Ward cancellation, physical-loss weighting, collective λ_col and full spectral/continuum matching remain unpaid. No claim the overall problem is reduced to a single proved or routine lemma.
+
+Next attack: use F381-01 only if a legitimate shape-to-observation or shape-adapted score comparison can be derived, keeping the original source and all signed terms. If new weights cannot be charged to d or a leading physical constant, stop. M90/M93/M94 are candidates for boundary filtration and joint Schur coverage; require a concrete Wilson operator and genuine implication before extending. M95 is comparison discipline. Maintain COL-60–62 actual λ_col gate rather than repeat its conditional column proof. Six papers do not imply six separate attack lines. No new production or independent proof audit; 10295 finite checks are provenance only.

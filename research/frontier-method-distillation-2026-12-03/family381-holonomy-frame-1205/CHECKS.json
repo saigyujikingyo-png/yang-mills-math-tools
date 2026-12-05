@@ -1,0 +1,37 @@
+{
+  "status": "PASS",
+  "counts": {
+    "loop_incidence": 2835,
+    "private_colour": 1215,
+    "quaternion_transport": 2430,
+    "local_weighted_gram": 2430,
+    "global_multiplicity": 1215,
+    "global_form": 6,
+    "rank_countercontrol": 7,
+    "tail_constants": 120,
+    "partial_trace_identity": 30,
+    "filtration_control": 7
+  },
+  "total": 10295,
+  "geometry": [
+    {
+      "L": 4,
+      "vertices": 64,
+      "max_occurrences": 4,
+      "private_conflict_checks": 192
+    },
+    {
+      "L": 5,
+      "vertices": 125,
+      "max_occurrences": 4,
+      "private_conflict_checks": 375
+    },
+    {
+      "L": 6,
+      "vertices": 216,
+      "max_occurrences": 4,
+      "private_conflict_checks": 648
+    }
+  ],
+  "scope": "Exact rational checks of actual cubic loop incidence and conditional-private geometry, quaternion telescoping, weighted local/global forms, commuting-axis countercontrols and scalar/finite-matrix algebra. Not a verification of posterior angular densities, Haar measure tails, continuous proof or weak-coupling collective margin; no Wilson production or Lean."
+}
