@@ -1,5 +1,20 @@
 # Chat 动力学审阅与文献接入 · 2026-12-03
 
+## 2026-12-05 追加：有限标签保留低能信息与集体动力学矩阵
+
+在原 Wilson Perron 真空上，对全部物理源证明有限标签遗漏误差不超过 **(3789/2)〈w,(I−P)w〉**。规范投影后的独立双端点标签矩阵若有统一范数上界 r*<1，即给完整物理转移下界；本轮尚未取得目标矩阵的这一余量。实际源加权的共同共轭块另获水平 Hessian 与 R/t 价格；完整树余项仍开放。旧裁剪全源条件被真实带规范荷反例限制，替代为完整四维规范不变平均块及局部输入。
+
+- [综合报告与明确的剩余输入](math_tools/handoffs/2026-12-03/chat-dynamics-review/label-dynamics-2026-12-05/README.md)
+- [有限标签谱传递与双端点概率矩阵](math_tools/handoffs/2026-12-03/chat-dynamics-review/label-dynamics-2026-12-05/root/PROOF.md)
+- [原 Wilson 条件律与全源误差](math_tools/handoffs/2026-12-03/chat-dynamics-review/label-dynamics-2026-12-05/signed/PROOF.md)
+- [实际源的共同共轭块及树余项](math_tools/handoffs/2026-12-03/chat-dynamics-review/label-dynamics-2026-12-05/orbit/PROOF.md)
+- [规范不变块、平方根谱率与裁剪反例](math_tools/handoffs/2026-12-03/chat-dynamics-review/label-dynamics-2026-12-05/blocks/PROOF.md)
+- [文献、公开模型方法](math_tools/handoffs/2026-12-03/chat-dynamics-review/label-dynamics-2026-12-05/LITERATURE.md) · [交叉核查及复算范围](math_tools/handoffs/2026-12-03/chat-dynamics-review/label-dynamics-2026-12-05/AUDIT.md)
+
+四路冻结控制冷重放通过；root 与 signed 合计 **9,123** 项精确有理控制。常数统一不代表标签规模统一，也不代表集体矩阵已收缩。独立双窗口、单端 Haar 规范平均、罕见标签误差与矩形 Perron 极限的条件均已写明。没有新增生产 Wilson 链、Lean 运行或质量间隙证明。
+
+---
+
 ## 2026-12-05 追加：有限窗口、全源证书与对数物理预算
 
 加权 Wilson 条件窗口给出体积一致辅助谱隙；在所列边界条件下，\(\gamma\gtrsim a^2\) 即可推出正物理转移率。带符号响应补入正核截断、全源空间 Schur 延伸和真实物理损失提升。有限精度轨道分数与源加权径向界得到证明；新近稳定子反例说明半径控制不足。时间依赖的物理损失余项可按对数支付。

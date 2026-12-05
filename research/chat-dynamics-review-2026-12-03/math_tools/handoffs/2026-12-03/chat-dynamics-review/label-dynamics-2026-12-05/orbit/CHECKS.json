@@ -1,0 +1,55 @@
+{
+  "scope": "Deterministic floating-point Ward, spectral, and lattice geometry controls. No Wilson sampling.",
+  "horizontal_vector_field": [
+    {
+      "near_collinearity_ratio": 0.04,
+      "anchor_identity_error": 5.551115123125783e-17,
+      "anchor_average_over_alpha": 1.939199999999999,
+      "horizontal_pairing_error": 2.511692758210846e-16,
+      "vector_field_divergence_error": 1.3874441719963215e-06,
+      "alpha_times_divergence": 269.3148196436332
+    },
+    {
+      "near_collinearity_ratio": 0.17,
+      "anchor_identity_error": 1.1102230246251565e-16,
+      "anchor_average_over_alpha": 1.7415999999999996,
+      "horizontal_pairing_error": 5.8161503994458e-17,
+      "vector_field_divergence_error": 1.3834119272360113e-07,
+      "alpha_times_divergence": 225.45883361887448
+    },
+    {
+      "near_collinearity_ratio": 0.27,
+      "anchor_identity_error": 1.6653345369377348e-16,
+      "anchor_average_over_alpha": 1.5896000000000006,
+      "horizontal_pairing_error": 3.2852008791940624e-18,
+      "vector_field_divergence_error": 3.1895979191176593e-09,
+      "alpha_times_divergence": 103.95
+    },
+    {
+      "near_collinearity_ratio": 0.61,
+      "anchor_identity_error": 1.1102230246251565e-16,
+      "anchor_average_over_alpha": 1.0728,
+      "horizontal_pairing_error": 0.0,
+      "vector_field_divergence_error": 3.216939603589708e-09,
+      "alpha_times_divergence": 234.84999999999997
+    }
+  ],
+  "transported_tree": {
+    "vertices": 64,
+    "tree_links": 63,
+    "off_tree_links": 129,
+    "transport_error": 5.210875729499631e-15,
+    "tree_metric_residual_lower_eigenvalue": -3.66114911214988e-15,
+    "full_projection_split_error": 1.4923047093799706e-14,
+    "weighted_tree_inverse_error": 9.676574350348895e-12
+  },
+  "tilted_sphere_shape_scores": {
+    "shape_radii": [
+      0.7,
+      1.3,
+      1.9
+    ],
+    "maximum_ward_error": 3.6881012365394e-11
+  },
+  "minimum_box_initial_time_coefficient": "64/369"
+}

@@ -1,0 +1,65 @@
+{
+  "production_wilson_chains_used": false,
+  "clipped_raw_exteriors": [
+    {
+      "side": 4,
+      "active_links": 192,
+      "touching_plaquettes": 288,
+      "fully_interior_base_links": 24,
+      "electric_field_cancels": true
+    },
+    {
+      "side": 5,
+      "active_links": 375,
+      "touching_plaquettes": 525,
+      "fully_interior_base_links": 81,
+      "electric_field_cancels": true
+    },
+    {
+      "side": 7,
+      "active_links": 1029,
+      "touching_plaquettes": 1323,
+      "fully_interior_base_links": 375,
+      "electric_field_cancels": true
+    }
+  ],
+  "exact_examples_where_old_clipped_margin_is_negative": [
+    {
+      "window_side": 7,
+      "beta_as_power_of_two": 30,
+      "penalty": "847/586",
+      "weighted_gap_term_upper": "62937/4915724288"
+    },
+    {
+      "window_side": 31,
+      "beta_as_power_of_two": 34,
+      "penalty": "56891/561960",
+      "weighted_gap_term_upper": "6061957/25141664808960"
+    },
+    {
+      "window_side": 127,
+      "beta_as_power_of_two": 38,
+      "penalty": "3664107/572837024",
+      "weighted_gap_term_upper": "4991883717/1230158142008983552"
+    }
+  ],
+  "sparse_cube_geometry": {
+    "window_sides": [
+      2,
+      3,
+      7
+    ],
+    "dimension": 4,
+    "colors": 81,
+    "maximum_potentially_noncommuting_neighbors": 624
+  },
+  "gauge_star": {
+    "active_links": 8,
+    "plaquettes_in_star": 24,
+    "gauge_action_verified": true
+  },
+  "rooted_forest": {
+    "tree_edges": 2,
+    "non_tree_changes_only_its_coordinate": true
+  }
+}
