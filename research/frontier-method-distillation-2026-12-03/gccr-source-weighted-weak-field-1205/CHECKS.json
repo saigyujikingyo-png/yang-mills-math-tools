@@ -1,0 +1,43 @@
+{
+  "status": "PASS",
+  "counts": {
+    "actual_colouring": 10701,
+    "private_staple": 3168,
+    "finite_reversibility": 3,
+    "conditional_variance": 18,
+    "source_weighted_bad_event": 18,
+    "refined_good_labels": 18,
+    "empty_good_label": 9,
+    "scalar_smoothing": 525,
+    "scalar_relative_price": 1050,
+    "actual_slow_field_plaquette": 504,
+    "negative_path": 6,
+    "field_alignment_symmetry": 20,
+    "quadratic_normalizer_integrand": 320
+  },
+  "total": 16360,
+  "geometry": [
+    {
+      "L": 4,
+      "interior_times": 4,
+      "private_link_times": 128,
+      "colour_bound": 12,
+      "actual_colours": 8
+    },
+    {
+      "L": 6,
+      "interior_times": 4,
+      "private_link_times": 432,
+      "colour_bound": 12,
+      "actual_colours": 12
+    },
+    {
+      "L": 8,
+      "interior_times": 4,
+      "private_link_times": 1024,
+      "colour_bound": 12,
+      "actual_colours": 8
+    }
+  ],
+  "scope": "Exact rational finite controls of original spatial/time colouring and private staples, reversible binary path conditional variance and all-source bad-event/refined label Gram including empty branches, scalar smoothing price, rational slowly rotating SU(2) background and plane-rotation even integrand. Not an infinite-dimensional proof audit or Wilson production."
+}
