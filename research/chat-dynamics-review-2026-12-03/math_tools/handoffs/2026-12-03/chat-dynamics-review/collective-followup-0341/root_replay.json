@@ -1,0 +1,85 @@
+{
+  "scope": "Scoped finite algebra/model checks; no Wilson production, no Lean, no continuum proof.",
+  "suites": 8,
+  "upstream_reported_checks": 29709,
+  "new_one_arm_reported_checks": 2404,
+  "records": [
+    {
+      "name": "one_arm",
+      "script": "sol_one_arm/check.py",
+      "baseline": "sol_one_arm/results.json",
+      "script_sha256": "9512222150b7b4aa33b1cdd6f0290c02fd99b73665206dd911976649add47fa8",
+      "baseline_sha256": "ab3d1562d566c26df5bbdb90c44d7e13f0c43598de7f6f006e598299b0a1959d",
+      "baseline_match": true,
+      "exit_code": 0,
+      "finite_checks_reported": 2404
+    },
+    {
+      "name": "fisher",
+      "script": "sol_fisher/check.py",
+      "baseline": "sol_fisher/results.json",
+      "script_sha256": "a218fd3cfa69fa00ee9b42aa03485e2cb78caccf71789b032dca8c36d9be88e4",
+      "baseline_sha256": "c7f5b326561d24a6312c386727c52516d34740ecdf76f75a76e8d1c04fd3e018",
+      "baseline_match": true,
+      "exit_code": 0
+    },
+    {
+      "name": "uv_buffer",
+      "script": "sol_uv_buffer/check.py",
+      "baseline": "sol_uv_buffer/results.json",
+      "script_sha256": "201b33c52f098a04f6d4bc5bd0dc770e92a38de270ca2482eeb51a7218074957",
+      "baseline_sha256": "23a64c19a41e6df2474054e2bb8c74f735534a72806dd3bbec649d98a53012af",
+      "baseline_match": true,
+      "exit_code": 0
+    },
+    {
+      "name": "endpoint_alignment",
+      "script": "check_interface.py",
+      "baseline": "interface_results.json",
+      "script_sha256": "5839a988ad1909f84941a0491c983ce5e0a4ff5bf11ff8d4ebb4e3ad90de97b2",
+      "baseline_sha256": "2fa3d2a94f4cbcd98b61c75db6c5d7020b7252b5434955803bd237d64708e887",
+      "baseline_match": true,
+      "exit_code": 0
+    },
+    {
+      "name": "upstream_collective",
+      "script": "upstream_checks/collective-dynamics-0315/check.mjs",
+      "baseline": "upstream_checks/collective-dynamics-0315/CHECKS.json",
+      "script_sha256": "9b950cd05f0ef60afe34370eb8e3e7808f6df7d2bc78c1d315b0f74a16a10deb",
+      "baseline_sha256": "3a09be1c774a9e4a2876f8b0faf5c6fc5cf1388b35464e5e1d6ba3f9f511a735",
+      "baseline_match": true,
+      "exit_code": 0,
+      "finite_checks_reported": 18071
+    },
+    {
+      "name": "upstream_perimeter",
+      "script": "upstream_checks/dynamics-perimeter-bernstein-1204/check.mjs",
+      "baseline": "upstream_checks/dynamics-perimeter-bernstein-1204/CHECKS.json",
+      "script_sha256": "cf0e02a97860b6fedd15d731ac0d43d8fa493a78514299746f5edeccdfbb62b4",
+      "baseline_sha256": "4ae0af87cfd415ce9e1fbd68a966b2c4b0d7c58db44c6d1dee3b964e334c0505",
+      "baseline_match": true,
+      "exit_code": 0,
+      "finite_checks_reported": 7518
+    },
+    {
+      "name": "upstream_trunk",
+      "script": "upstream_checks/dynamics-perimeter-bernstein-1204/trunk-check.mjs",
+      "baseline": "upstream_checks/dynamics-perimeter-bernstein-1204/TRUNK-CHECKS.json",
+      "script_sha256": "91892237e60bf39a49e8f2330c5c13b0d3ccfa38666b6c11d28b8b589dba70d7",
+      "baseline_sha256": "b6f0b328d5c2ec8b59cac4cb247538e0c2783a146bb32f476e2769ead0078752",
+      "baseline_match": true,
+      "exit_code": 0,
+      "finite_checks_reported": 2691
+    },
+    {
+      "name": "upstream_column",
+      "script": "upstream_checks/column-dynamics-1204/check.mjs",
+      "baseline": "upstream_checks/column-dynamics-1204/CHECKS.json",
+      "script_sha256": "9ec2cac2274c5788ec27aa9243b64164e97e1f7c090265c6b61b2bb25886918d",
+      "baseline_sha256": "775be7e380aeaa19f22f4f8e65c3ba0f2a403315dbd3e32ac4dd30fab8232fa4",
+      "baseline_match": true,
+      "exit_code": 0,
+      "finite_checks_reported": 1429
+    }
+  ]
+}

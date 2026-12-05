@@ -1,0 +1,45 @@
+{
+  "status": "PASS",
+  "counts": {
+    "two_projection_angle": 16,
+    "weighted_defect": 720,
+    "projection_loss": 480,
+    "weighted_scan": 120,
+    "actual_conditional_gap": 8,
+    "actual_column_geometry": 960,
+    "retained_incidence": 8896,
+    "mesh_budget": 158,
+    "physical_price": 79,
+    "positive_trace_holder": 60,
+    "chain_return_cross_ratio": 270,
+    "local_action_telescope": 6,
+    "toron_plaquette": 1536,
+    "toron_exact_action": 1537,
+    "commutator_deficit": 200
+  },
+  "total": 15046,
+  "geometry": [
+    {
+      "R": 2,
+      "T": 9,
+      "active_columns": 16,
+      "maximum_interval_retained_incidence": 36,
+      "maximum_retained_to_interval_incidence": 4
+    },
+    {
+      "R": 3,
+      "T": 14,
+      "active_columns": 16,
+      "maximum_interval_retained_incidence": 60,
+      "maximum_retained_to_interval_incidence": 4
+    },
+    {
+      "R": 5,
+      "T": 24,
+      "active_columns": 16,
+      "maximum_interval_retained_incidence": 108,
+      "maximum_retained_to_interval_incidence": 4
+    }
+  ],
+  "scope": "Exact rational finite projection angles, weighted defect and scan, cubic Wilson incidence, mesh arithmetic, positive matrix Holder, finite open-chain cross ratios and telescopes, actual quaternion periodic flat-toron action and staple commutator controls. Not an independent continuous proof audit or actual Wilson gap computation."
+}

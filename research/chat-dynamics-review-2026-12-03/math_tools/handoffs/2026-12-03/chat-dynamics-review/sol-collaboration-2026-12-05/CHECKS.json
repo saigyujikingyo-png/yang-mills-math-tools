@@ -1,0 +1,76 @@
+{
+  "suites": [
+    {
+      "suite": "upstream_full",
+      "script": "upstream/full-gauge-cycles-1204/check.mjs",
+      "expected": "upstream/full-gauge-cycles-1204/CHECKS.json",
+      "matched": true,
+      "expected_sha256": "d1c98d81f0946b617c34c31b6cefb9f713969a5475a4a8326124310e9d5771f8"
+    },
+    {
+      "suite": "upstream_hardy",
+      "script": "upstream/full-gauge-cycles-1204/hardy-check.mjs",
+      "expected": "upstream/full-gauge-cycles-1204/HARDY-CHECKS.json",
+      "matched": true,
+      "expected_sha256": "e165528fcc56f64ef06fb427904c9d36f8608b2bd589b98437424c7e340c8ae5"
+    },
+    {
+      "suite": "gauge_hardy",
+      "script": "gauge_hardy/check_exact.py",
+      "expected": "gauge_hardy/CHECKS.json",
+      "matched": true,
+      "expected_sha256": "a52520fb31c8ed89aa1d29f1236954a4b0d873f019fba4306a0c23221af181be"
+    },
+    {
+      "suite": "cycle_localization",
+      "script": "cycle_localization/check.py",
+      "expected": "cycle_localization/CHECKS.json",
+      "matched": true,
+      "expected_sha256": "9e5a4cdf8178b00de9af5c11e9fade8e3ea53a94c9cbc35c20b605e1c173720f"
+    },
+    {
+      "suite": "swap_response",
+      "script": "swap_response/check.py",
+      "expected": "swap_response/CHECKS.json",
+      "matched": true,
+      "expected_sha256": "d2415c265a08c83ed63fe32cfb7a1b90882da1c6393683ea50884134395b9296"
+    },
+    {
+      "suite": "gaussian_pair",
+      "script": "root_controls.py",
+      "expected": "ROOT-CHECKS.json",
+      "matched": true,
+      "expected_sha256": "9b9def5659446cc668254063bd0b5034ea78fd5dec8a21a0fd7369db67f0f5d4"
+    },
+    {
+      "suite": "integration",
+      "script": "integration/check.py",
+      "expected": "integration/CHECKS.json",
+      "matched": true,
+      "expected_sha256": "6ac07d33ed7d7a7a0b179145f251ede0df1f857f20870f6f8af21def4a4cd4e5"
+    }
+  ],
+  "suite_count": 7,
+  "upstream_git_blobs_checked": 18,
+  "upstream_paths": [
+    "full-gauge-cycles-1204/FULL-GAUGE-CAP.md",
+    "full-gauge-cycles-1204/CYCLE-INFORMATION.md",
+    "full-gauge-cycles-1204/SWAP-RESERVE.md",
+    "full-gauge-cycles-1204/METHOD-CARDS-M42-M45.md",
+    "full-gauge-cycles-1204/check.mjs",
+    "full-gauge-cycles-1204/hardy-check.mjs",
+    "full-gauge-cycles-1204/CHECKS.json",
+    "full-gauge-cycles-1204/HARDY-CHECKS.json",
+    "gaussian-seam-1750/GAUSSIAN-SEAM.md",
+    "gaussian-seam-1750/COLLECTIVE-SUSCEPTIBILITY.md",
+    "localization-prep-1204/FIXED-TERMINAL.md",
+    "localization-prep-1204/RICCATI-HERMITE.md",
+    "localization-prep-1204/CLOCK-AND-STOP.md",
+    "localization-prep-1204/SPECTATOR-CONTROL.md",
+    "gauge-orbit-fibre-1204/WARD-HARDY.md",
+    "gauge-orbit-fibre-1204/SUM-FIBRE.md",
+    "gauge-orbit-fibre-1204/GAUGE-STAR-ORBIT.md",
+    "zero-mode-strip/README.md"
+  ],
+  "scope": "Finite exact controls and frozen upstream identity checks only. No Wilson sampling, complete Lean proof, or uniform physical mass certification."
+}

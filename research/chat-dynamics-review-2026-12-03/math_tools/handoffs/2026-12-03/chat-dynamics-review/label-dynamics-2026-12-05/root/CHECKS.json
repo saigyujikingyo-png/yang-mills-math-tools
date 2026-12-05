@@ -1,0 +1,68 @@
+{
+  "passed": 1194,
+  "counts": {
+    "sharp_binary_spectral_sandwich": 128,
+    "linear_gap_lower": 128,
+    "strict_candidate_exclusion": 768,
+    "noncommuting_observation_contraction": 20,
+    "noncommuting_loss_domination": 20,
+    "reversed_product_upper": 20,
+    "top_Ritz_lower": 20,
+    "one_endpoint_gauge_replica_identity": 12,
+    "joint_probability_and_marginals": 12,
+    "physical_coarse_spectrum": 12,
+    "finite_probability_matrix_certificate": 12,
+    "omitted_gauge_projection_changes_spectrum": 12,
+    "overlapping_iid_windows_are_not_replica": 1,
+    "shape_predictor_identity": 2,
+    "shape_internal_residual_is_observation_orthogonal": 14,
+    "shape_terminal_variance_split": 1,
+    "actual_conditional_independence_terminal_identity": 1,
+    "nonzero_shape_remainder_paid_by_loss": 1,
+    "fixed_physical_lag_half_mass_test": 5,
+    "physical_simple_bound": 5
+  },
+  "shape_control": {
+    "shape_residual": "20992/21675",
+    "physical_loss": "3328/289",
+    "model": "Finite exponential-mixture pair; not Wilson data."
+  },
+  "physical_scale_controls": [
+    {
+      "inverse_spacing": 16,
+      "lag_steps": 16,
+      "coarse_norm_rounded": 0.2670555978388446,
+      "simple_physical_lower_rounded": 0.5863555217289244,
+      "certified_test_mass_lower": "1/2"
+    },
+    {
+      "inverse_spacing": 32,
+      "lag_steps": 32,
+      "coarse_norm_rounded": 0.31679837809927697,
+      "simple_physical_lower_rounded": 0.6072903305784204,
+      "certified_test_mass_lower": "1/2"
+    },
+    {
+      "inverse_spacing": 64,
+      "lag_steps": 64,
+      "coarse_norm_rounded": 0.3421748664786632,
+      "simple_physical_lower_rounded": 0.6191295374318464,
+      "certified_test_mass_lower": "1/2"
+    },
+    {
+      "inverse_spacing": 128,
+      "lag_steps": 128,
+      "coarse_norm_rounded": 0.3549865372994736,
+      "simple_physical_lower_rounded": 0.6254676001944498,
+      "certified_test_mass_lower": "1/2"
+    },
+    {
+      "inverse_spacing": 256,
+      "lag_steps": 256,
+      "coarse_norm_rounded": 0.361422883721356,
+      "simple_physical_lower_rounded": 0.6287528529512802,
+      "certified_test_mass_lower": "1/2"
+    }
+  ],
+  "scope": "Exact rational finite controls, with labelled rounded illustrations. No Wilson production data or collective-matrix enclosure."
+}

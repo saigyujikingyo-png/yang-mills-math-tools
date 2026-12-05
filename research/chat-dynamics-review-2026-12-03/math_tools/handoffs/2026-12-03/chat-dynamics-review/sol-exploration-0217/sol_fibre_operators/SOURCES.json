@@ -1,0 +1,54 @@
+{
+  "scope": "Finite SU(2) Wilson rectangle geometry, polynomial coupling lower bound, and a coarea heat-bath construction. No Wilson chain, ODE, or conditional sampler was run.",
+  "upstream_geometry_commit": "0f4b09d3bb4370e4fbc6e118e623c6d9ac6c7924",
+  "sources": [
+    {
+      "path": "review7/capability_updates/upstream/0f4b09d3-fusion-1204/MULTI-FIBRE.md",
+      "url": "https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/0f4b09d3bb4370e4fbc6e118e623c6d9ac6c7924/research/frontier-method-distillation-2026-12-03/fusion-1204/MULTI-FIBRE.md",
+      "sha256": "b6a67e560b4a99c5aa762b24ee3532a07d13b0739356f0298b43c90ec61faae8",
+      "read_scope": "全文。使用活动块、旧面、矩形、秩见证、原成分的既有接口。"
+    },
+    {
+      "path": "review7/capability_updates/upstream/0f4b09d3-fusion-1204/fibre_rank.py",
+      "url": "https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/0f4b09d3bb4370e4fbc6e118e623c6d9ac6c7924/research/frontier-method-distillation-2026-12-03/fusion-1204/fibre_rank.py",
+      "sha256": "e45cc60a321bc05170b39756513d6831f759b63efe213e5891a4c7b881d68a76",
+      "read_scope": "全文。按其四元数生成器和右乘标架另算整数行与有理行列式，并核原双模残数。"
+    },
+    {
+      "path": "review7/capability_updates/LATEST.md",
+      "sha256": "c4460d3a53c998b0a28c393f8788e60961d7add4df2771d216a5ff6a2f0d94fc",
+      "read_scope": "全文。核已知余因子场、旧面不变性和三片支架的范围。"
+    },
+    {
+      "path": "review7/ward_geometry/REVIEW.md",
+      "sha256": "63a77d486f059c81a8aa4ea194045d0e1a5ebc797908b3d74976b19942867aa3",
+      "read_scope": "表示、有限保面流、分量覆盖相关段落。"
+    },
+    {
+      "path": "review7/cold_audit/FLOW_ADDENDUM.md",
+      "sha256": "8a8da4ef1b1c2c1b380579ead36ff9278de588ec5c055cae6c47da848f3a2de1",
+      "read_scope": "余因子构造、相对于 Haar 的 Jacobian、条件中心化和局部化限制。"
+    },
+    {
+      "path": "review7/conditional_response/REVIEW.md",
+      "sha256": "900312883cd9243c4d685f37ab2de26560ac95d8ea2dcb790328bac32339e631",
+      "read_scope": "第1至4节，尤其完整得分净时间身份、两频原转移预算式(7)与变分式(9)。"
+    },
+    {
+      "url": "https://dlmf.nist.gov/18.3#T1",
+      "publisher": "NIST Digital Library of Mathematical Functions",
+      "read_scope": "Table 18.3.1 中 Legendre 与 shifted Legendre 的两行，核对区间、权和平方范数。"
+    },
+    {
+      "url": "https://dlmf.nist.gov/18.5#ii",
+      "publisher": "NIST Digital Library of Mathematical Functions",
+      "read_scope": "式18.5.5及紧邻解释，核对 Rodrigues 形式。移位单项式系数与端点导数在本稿从该式直接导出。"
+    }
+  ],
+  "replay": {
+    "command": "python review8/sol_fibre_operators/check.py",
+    "dependencies": ["Python 3", "SymPy"],
+    "output": "review8/sol_fibre_operators/results.json",
+    "method": "Exact integer determinants with rational row denominators; modulo replay; finite lattice incidence graph; exact rational branch toy."
+  }
+}

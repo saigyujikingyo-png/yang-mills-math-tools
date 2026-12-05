@@ -1,0 +1,80 @@
+{
+  "checked_at_utc": "2026-12-05T12:25:27Z",
+  "repository": "saigyujikingyo-png/yang-mills-math-tools",
+  "parent_research_commit": "869f594c00bec34a475744507a4e9d99c687fa96",
+  "parent_tree": "e375d59f2b0acd1e0038655ef854154a4ae38028",
+  "main_observed": "930c434a1ea313c1067c5296d7ee076a83f9df9b",
+  "sol_branch_observed": "ee18eb92830e295ea9f9a25190a1da08c7e5d9f8",
+  "sol_proof_pin": "5481dd799e8ec0e9a4586f20ca04286618bba294",
+  "latest_release_observed": "zero-mode-strip-2026-12-04",
+  "public_model_repository_heads": {
+    "openai/math": "231fff3d84657fd4e36282e32c099d048bbe6b68",
+    "anthropics/formal-math": "6bb031d7ecd6f25331359cd20e5d4333f389da9b"
+  },
+  "actual_law_dependencies": [
+    {
+      "url": "https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/5481dd799e8ec0e9a4586f20ca04286618bba294/research/frontier-method-distillation-2026-12-03/gaussian-seam-1750/ALL-LINK-AUX.md",
+      "git_blob_sha": "d33412fc9ba13de6009dd7144f7ce1725b76ad1b"
+    },
+    {
+      "url": "https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/5481dd799e8ec0e9a4586f20ca04286618bba294/research/frontier-method-distillation-2026-12-03/localization-prep-1204/FIXED-TERMINAL.md",
+      "git_blob_sha": "161b8b437783cb5063f7248242490ff42aacb5df"
+    },
+    {
+      "url": "https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/5481dd799e8ec0e9a4586f20ca04286618bba294/research/frontier-method-distillation-2026-12-03/full-gauge-cycles-1204/FULL-GAUGE-CAP.md",
+      "git_blob_sha": "14f1b97f06e36bd6d1140d6c575570c12058e9f2"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Comparison Theorems for Gibbs Measures",
+      "url": "https://arxiv.org/abs/1308.4117",
+      "use": "Conditional comparison and influence path sums; actual finite argument reproduced in signed proof."
+    },
+    {
+      "title": "Poincare and transportation inequalities for Gibbs measures under the Dobrushin uniqueness condition",
+      "url": "https://arxiv.org/abs/math/0611635",
+      "use": "Conditional semigroup/spectral-gap antecedent."
+    },
+    {
+      "title": "Detectability lemma and Chebyshev propagation",
+      "urls": [
+        "https://arxiv.org/abs/1602.01210v3",
+        "https://arxiv.org/abs/1509.06360v3"
+      ],
+      "use": "Projection norm-loss and polynomial locality; reproduced on the relevant Wilson L2 spaces."
+    },
+    {
+      "title": "Estimating the eigenvalue error of Markov State Models",
+      "url": "https://publications.imp.fu-berlin.de/914/",
+      "use": "Abstract and bibliographic antecedent only; no theorem from access-restricted full text assumed."
+    },
+    {
+      "title": "One Cube Estimate Implies the Yang-Mills Mass Gap",
+      "url": "https://hexagonmath.org/pdf/2610.00341v7",
+      "sections": "X.F, Definition 62, Lemma 63, Theorem 64, Corollary 65",
+      "use": "Averaged gauge-invariant BP definition and prior correlation rate; required rectangular extension and weak-coupling input not claimed established."
+    },
+    {
+      "title": "On differentiating eigenvalues and eigenvectors",
+      "url": "https://www.janmagnus.nl/papers/JRM011.pdf",
+      "use": "Simple eigenvalue second differential, evaluated in the orbit proof."
+    },
+    {
+      "title": "Compact Lie group moment formulas",
+      "url": "https://arxiv.org/abs/2203.11607",
+      "use": "Haar integration by parts antecedent."
+    },
+    {
+      "title": "Public OpenAI family 325 structural source",
+      "url": "https://github.com/openai/math/blob/3344da59991ed94f9ba711217b29c1d760badfa6/preprints/The-complete-Crouzeix-theorem-September-23-2026/build/main.tex",
+      "use": "Positive auxiliary metric and signed constraint organization; not a Wilson theorem."
+    },
+    {
+      "title": "Public Anthropic finite extension source",
+      "url": "https://github.com/anthropics/formal-math/blob/6bb031d7ecd6f25331359cd20e5d4333f389da9b/isp-hilbert-spaces/paper.tex",
+      "use": "Finite extension with explicit perturbation margins; not access to private reasoning."
+    }
+  ],
+  "scope": "Targeted primary-source review; no exhaustive search claim, no new production chains, no Lean, no retained Wilson matrix enclosure or mass-gap proof."
+}

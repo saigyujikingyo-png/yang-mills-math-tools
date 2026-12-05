@@ -1,0 +1,61 @@
+{
+  "exact_wilson_exterior": {
+    "first_field_over_beta": [
+      "2",
+      "0"
+    ],
+    "second_field_over_beta": [
+      "-2",
+      "0"
+    ],
+    "pair_completion_checks": 16,
+    "quartic_deficit_checks": 4
+  },
+  "exact_product_ANOVA": {
+    "source_states": 16,
+    "reveal_patterns": 16,
+    "exact_variance": "94541/3430",
+    "common_rate_lower_bound": "3110896/117649"
+  },
+  "exact_correlated_angular_flags": {
+    "nonempty_ANOVA_supports": 7,
+    "largest_marginal_core_hit": "3/5"
+  },
+  "exact_finite_contraction_control": {
+    "channel_dobrushin": "13/30",
+    "composition_dobrushin": "3746/29341",
+    "source_checks": 125
+  },
+  "illustrative_deterministic_radial_quadrature_not_a_certificate": [
+    {
+      "beta": 16,
+      "source_variance": 0.1690427200049986,
+      "radius_conditional_variance": 0.0734319975521445,
+      "ratio": 0.4343990533870557
+    },
+    {
+      "beta": 64,
+      "source_variance": 0.13376676793511943,
+      "radius_conditional_variance": 0.03489067801335043,
+      "ratio": 0.26083218240178585
+    },
+    {
+      "beta": 256,
+      "source_variance": 0.1171424810018214,
+      "radius_conditional_variance": 0.016913012993069687,
+      "ratio": 0.1443798428070404
+    },
+    {
+      "beta": 1024,
+      "source_variance": 0.1091692398788281,
+      "radius_conditional_variance": 0.008316379372923005,
+      "ratio": 0.07617877876729501
+    },
+    {
+      "beta": 4096,
+      "source_variance": 0.10527507632529487,
+      "radius_conditional_variance": 0.0041223949897023875,
+      "ratio": 0.039158318698002056
+    }
+  ]
+}

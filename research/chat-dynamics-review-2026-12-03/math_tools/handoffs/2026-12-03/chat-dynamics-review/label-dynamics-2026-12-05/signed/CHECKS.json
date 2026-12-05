@@ -1,0 +1,28 @@
+{
+  "passed": 7929,
+  "checks": {
+    "actual rational unit quaternions": 256,
+    "Wilson plaquette mixed change square": 3072,
+    "nonzero mixed nearest-identity plaquette": 3,
+    "small-cell chord scale": 3,
+    "Chebyshev conditional separation bound": 72,
+    "universal time separation": 1,
+    "loss coefficient": 1,
+    "cell interdependence cap": 4,
+    "volume-rescaled cell cap": 4,
+    "relative exterior cap": 4,
+    "series envelope for exterior density ratio": 4,
+    "explicit SU2 example": 1,
+    "path sum across slab": 1025,
+    "influence cannot skip layers": 220,
+    "relative source mean error": 12,
+    "finite-label source loss decomposition": 12,
+    "exterior removal price": 12,
+    "physical pair loss without conditional stationarity": 48,
+    "bounded marked support variance": 1296,
+    "terminal sparse support constants": 1,
+    "signed Young preserves safe cross prices": 1875,
+    "full signed source uses center-shift covariance exactly": 3
+  },
+  "scope": "Exact Fraction checks, including rational SU(2) plaquette evaluations; no floating-point quadrature, sampling or collective matrix enclosure."
+}

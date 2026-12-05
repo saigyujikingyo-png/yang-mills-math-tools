@@ -4,6 +4,12 @@ Reusable Lean proofs, exact rational certificates and lattice calculations for s
 
 四维纯杨–米尔斯质量间隙的研究工具。可从[工具与路线](METHODS.md)选择命题，沿其假设查找能接入的上一步。形式化覆盖有限谱算术、有序环中的误差比较及通量投影。各向同性弱裸耦合上统一的红外衰减仍待建立。[十月构造的公开核验](https://github.com/yang-mills-group/YM)
 
+## Independent research handoffs
+
+[Public handoff index](RESEARCH_HANDOFFS.md) records fixed-source reviews, conditional tools and reproducible controls. These research notes retain their open physical inputs and are separate from accepted certificate scopes.
+
+[公开研究交接](RESEARCH_HANDOFFS.md)提供报告、固定来源与复算入口，分别标明条件归约、有限模型检查和待证动力学输入。
+
 ## Verify a certificate
 
 Install Git, Python 3.10 or later and elan. The package uses the Lean standard library and pins Lean 4.32.0. These commands run from the repository root. [Install elan](https://lean-lang.org/install/)
@@ -404,3 +410,4 @@ The research host checks for changes every minute while its monitor is running. 
 | 三百二十二 | [phase-test](methods/phase-test.md) | 假设和适用条件见相应工具卡 |
 | 三百二十七 | [phase-test](methods/phase-test.md) | 假设和适用条件见相应工具卡 |
 | 三百二十九 | [phase-test](methods/phase-test.md) | 假设和适用条件见相应工具卡 |
+

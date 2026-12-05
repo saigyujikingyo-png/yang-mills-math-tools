@@ -1,0 +1,97 @@
+{
+  "production_wilson_chains_used": false,
+  "uniform_quaternion_laplace_remainder": {
+    "unit_quaternion_expansion": true,
+    "residual_square": "265/3757"
+  },
+  "exact_center_geometry": [
+    {
+      "side": 4,
+      "negative_plaquettes": 64,
+      "chord_coefficient_exact": "4 - 2 sqrt(2)"
+    },
+    {
+      "side": 6,
+      "negative_plaquettes": 216,
+      "chord_coefficient_exact": "4 - 2 sqrt(2)"
+    }
+  ],
+  "all_straight_spacings": [
+    {
+      "side": 4,
+      "block": 2,
+      "negative_plaquettes": 64
+    },
+    {
+      "side": 6,
+      "block": 3,
+      "negative_plaquettes": 144
+    },
+    {
+      "side": 6,
+      "block": 6,
+      "negative_plaquettes": 216
+    },
+    {
+      "side": 10,
+      "block": 5,
+      "negative_plaquettes": 800
+    }
+  ],
+  "nonabelian_path_parity_geometry": [
+    {
+      "side": 4,
+      "block": 2,
+      "plaquette_rank": 126,
+      "path_rank": 24,
+      "hidden_flux_rank": 112
+    },
+    {
+      "side": 6,
+      "block": 3,
+      "plaquette_rank": 430,
+      "path_rank": 24,
+      "hidden_flux_rank": 416
+    }
+  ],
+  "low_magnetic_curvature_geometry": [
+    {
+      "period": 64,
+      "strip": 260,
+      "side": 780,
+      "square_side": 8,
+      "good_second_axis_origins": 600,
+      "total_second_axis_origins": 780
+    },
+    {
+      "period": 66,
+      "strip": 300,
+      "side": 900,
+      "square_side": 8,
+      "good_second_axis_origins": 624,
+      "total_second_axis_origins": 900
+    },
+    {
+      "period": 100,
+      "strip": 425,
+      "side": 1275,
+      "square_side": 10,
+      "good_second_axis_origins": 984,
+      "total_second_axis_origins": 1275
+    }
+  ],
+  "pivot_scope_controls": {
+    "beta": 64,
+    "volume": 64,
+    "exact_cap_lower": 1664,
+    "target_zeta": "999/1000",
+    "target_cap_upper": 22,
+    "small_plaquette_budget_certificate": true,
+    "binary_omitted_norm": "1/4",
+    "binary_cross_ratios": [
+      "264439/2295",
+      "17180458999/589815",
+      "1125900057837559/150994935"
+    ]
+  }
+}

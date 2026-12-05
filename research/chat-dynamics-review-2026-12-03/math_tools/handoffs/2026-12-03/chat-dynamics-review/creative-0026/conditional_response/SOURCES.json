@@ -1,0 +1,41 @@
+{
+  "scope": "Targeted original-source reading and self-contained conditional algebra; no Wilson production run.",
+  "repository_inputs": [
+    {
+      "path": "followup-2352/BINNING.md",
+      "commit": "26bf8c5d833ce8783c861a80f3457c8ab7ff13fb"
+    },
+    {
+      "path": "followup-2352/STAR_TO_STEP.md",
+      "commit": "26bf8c5d833ce8783c861a80f3457c8ab7ff13fb"
+    }
+  ],
+  "primary_sources": [
+    {
+      "title": "Kernel Conditional Moment Test via Maximum Moment Restriction",
+      "authors": [
+        "Krikamol Muandet",
+        "Wittawat Jitkrittum",
+        "Jonas M. Kuebler"
+      ],
+      "url": "https://proceedings.mlr.press/v124/muandet20a/muandet20a.pdf",
+      "year": 2020,
+      "read_scope": "Sections 2-3: conditional moments, kernels, assumptions, maximum moment representation."
+    },
+    {
+      "title": "Efficient Semiparametric Estimation via Moment Restrictions",
+      "author": "Whitney K. Newey",
+      "url": "https://doi.org/10.1111/j.1468-0262.2004.00557.x",
+      "year": 2004,
+      "read_scope": "Publisher abstract and metadata. MIT scanned precursor was accessible but did not expose full readable text; not treated as a full reading."
+    }
+  ],
+  "verification": {
+    "script": "check.py",
+    "result": "results.json",
+    "explicit_checks": 509,
+    "groups": 9,
+    "arithmetic": "fractions.Fraction",
+    "result_sha256": "1a8d6669385a00a5fe5fab2d85c044bdc9dd452f37c280cec991bfa68dc1ec5f"
+  }
+}

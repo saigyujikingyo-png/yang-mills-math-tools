@@ -1,0 +1,194 @@
+{
+  "original_source_cap": 5.516e-06,
+  "retrospective_source_cap": 3.011e-07,
+  "contact_lower": 3.7199e-05,
+  "inherited_risk": 0.017,
+  "joint_working_risk": 0.046,
+  "joint_with_retrospective_source": 0.071,
+  "target": 2e-05,
+  "far_endpoint_error": 3.2789191727454192e-06,
+  "cuts": 4096,
+  "new_parent_frames": 256,
+  "historical_H_frames": 3072,
+  "inherited_readback": {
+    "original_contact_recomputed": 3.719904030492369e-05,
+    "original_A_recomputed": 5.515205216667666e-06,
+    "retrospective_A_recomputed": 3.0101676966411164e-07,
+    "independent_A_replication_upper": 5.101673429650048e-06
+  },
+  "prior_H": {
+    "mean": 0.0001006357543848313,
+    "se": 3.3363330791533697e-06,
+    "lower": 9.147894313645276e-05,
+    "t": 2.7440419192941268,
+    "thermal": 9.750579048634669e-12,
+    "roundoff": 1.763671875e-09
+  },
+  "new_parent_raw_H_mean_se": [
+    -0.005385322614405398,
+    0.0035349317850416483
+  ],
+  "new_two_leg_F_square_mean_se": [
+    2.1729128487541043e-05,
+    4.229871026330871e-05
+  ],
+  "old_h_supplement": {
+    "h_cost": {
+      "mean": 0.6662361090452478,
+      "se": 0.018304594697640328,
+      "t": 3.0562996875109953,
+      "risk": 0.004,
+      "thermal": 3.5009380346185033e-12,
+      "roundoff": 1e-09,
+      "upper": 0.7221804371031623
+    },
+    "endpoint_pairing_abs_cap": 2.1859461151636127e-06,
+    "positive_endpoint_subtracted_contact": 8.929299702128915e-05,
+    "measured_cost_share": 0.002001542528423261,
+    "deterministic_cost_share": 2.2585544657144985e-05,
+    "original_denominator": 5.516e-06,
+    "old_measured_alone_union": 0.025,
+    "old_deterministic_alone_union": 0.021,
+    "union_with_main_measured": 0.05,
+    "h_times_original_g": {
+      "mean": -0.29575039486282284,
+      "se": 0.01448011310411823,
+      "t": 3.286038570084792,
+      "risk_two_sided": 0.005,
+      "lower": -0.34333260602739696,
+      "upper": -0.2481681836982487,
+      "thermal": 5.251407051927755e-12,
+      "roundoff": 1e-09
+    },
+    "h_component_signed_upper": -3.143558312915902e-05,
+    "endpoint_gh_abs_cap": 1.394357654855195e-06,
+    "endpoint_subtracted_h_component_signed_upper": -3.06842379589508e-05,
+    "union_main_including_gh": 0.055,
+    "union_retrospective_including_both": 0.08
+  },
+  "layouts": {
+    "innovation41_new_new": {
+      "alpha": 0.0625,
+      "lambda_fixed": 12,
+      "signed_old_H_contribution_upper": -4.0022037622198086e-05,
+      "two_leg_D_square": {
+        "mean": 0.004101834584891156,
+        "se": 0.0005052858983668929,
+        "t": 3.0562996875109953,
+        "risk": 0.004,
+        "thermal": 9.260939546048909e-12,
+        "roundoff": 1e-09,
+        "upper": 0.005646140727434543
+      },
+      "two_leg_plus_square": {
+        "mean": 0.0030139137588598704,
+        "se": 0.006037497277267416,
+        "t": 3.0562996875109953,
+        "risk": 0.004,
+        "thermal": 6.5734567705242365e-09,
+        "roundoff": 1e-08,
+        "upper": 0.02146633137417753
+      },
+      "fixed_forward_cost": {
+        "mean": 0.7131793807002578,
+        "se": 0.012518107352321341,
+        "t": 3.0562996875109953,
+        "risk": 0.004,
+        "thermal": 7.877110577891632e-12,
+        "roundoff": 1e-09,
+        "upper": 0.7514384692972637
+      },
+      "uncentered_g_fork_mean_se": [
+        0.1381938165661056,
+        0.005051482801261891
+      ],
+      "signed_F_D_fork_mean_se": [
+        -7.178285287055865e-05,
+        8.464419230544354e-05
+      ],
+      "forward_Q_times_h_mean_se": [
+        0.03736765965980106,
+        0.007685608043286698
+      ],
+      "norm_upper_by_polarization": 0.005326560805922185,
+      "norm_upper_by_Cauchy": 0.0001364549077631098,
+      "required_D_square_at_original_cap": 0.0006531263597390431,
+      "required_source_cap_at_measured_D_upper": 6.380721229308623e-07,
+      "required_plus_square": 0.00024008815048879234,
+      "original": {
+        "U_upper": 0.0001364549077631098,
+        "net_lower": -0.00010253482693585522,
+        "passes_requested_threshold": false,
+        "positive_fraction": 0.0
+      },
+      "retrospective": {
+        "U_upper": 1.2096610213278792e-06,
+        "net_lower": 3.2710419805926706e-05,
+        "passes_requested_threshold": true,
+        "positive_fraction": 0.00472898629757261
+      }
+    },
+    "strip45_old_new": {
+      "alpha": 0.25,
+      "lambda_fixed": 12,
+      "signed_old_H_contribution_upper": -2.286973578411319e-05,
+      "two_leg_D_square": {
+        "mean": 0.02691802256169311,
+        "se": 0.0008435995525263821,
+        "t": 3.0562996875109953,
+        "risk": 0.004,
+        "thermal": 1.2817909406296068e-11,
+        "roundoff": 1e-09,
+        "upper": 0.029496316623281813
+      },
+      "two_leg_plus_square": {
+        "mean": 0.0037136772470614202,
+        "se": 0.006076674292267303,
+        "t": 3.0562996875109953,
+        "risk": 0.004,
+        "thermal": 6.580715579324999e-09,
+        "roundoff": 1e-08,
+        "upper": 0.022285831568339656
+      },
+      "fixed_forward_cost": {
+        "mean": 0.5500645003724249,
+        "se": 0.012062163903967403,
+        "t": 3.0562996875109953,
+        "risk": 0.004,
+        "thermal": 7.877110577891632e-12,
+        "roundoff": 1e-09,
+        "upper": 0.586930089150704
+      },
+      "uncentered_g_fork_mean_se": [
+        0.06488262894420985,
+        0.00221777042648436
+      ],
+      "signed_F_D_fork_mean_se": [
+        0.00019887601631076536,
+        0.00014191567227175465
+      ],
+      "forward_Q_times_h_mean_se": [
+        0.18326253330739195,
+        0.01114538108900364
+      ],
+      "norm_upper_by_polarization": 0.0055485881563008006,
+      "norm_upper_by_Cauchy": 0.00038049323040641663,
+      "required_D_square_at_original_cap": 0.0003331787973530955,
+      "required_source_cap_at_measured_D_upper": 6.230656761899095e-08,
+      "required_plus_square": 0.00017147894313645275,
+      "original": {
+        "U_upper": 0.00038049323040641663,
+        "net_lower": -0.000346573149579162,
+        "passes_requested_threshold": false,
+        "positive_fraction": 0.0
+      },
+      "retrospective": {
+        "U_upper": 7.137113080395545e-05,
+        "net_lower": -3.745104997670087e-05,
+        "passes_requested_threshold": false,
+        "positive_fraction": 0.0
+      }
+    }
+  }
+}
+

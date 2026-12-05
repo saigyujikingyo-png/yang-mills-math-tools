@@ -1,0 +1,79 @@
+{
+  "scope": "Deterministic floating-point orbit quadrature and cubic geometry. No Wilson sampling.",
+  "noncommuting_quaternion_scores": {
+    "haar_quadrature_nodes": 24576,
+    "maximum_identity_error": 2.4425275789401475e-14,
+    "noncommuting_derivative_coefficient_gap": 4.5,
+    "orbit_variance": 0.17442395224337778,
+    "joint_score_certificate": 0.10729623144136585,
+    "gram_rank": 3,
+    "local_lower_bound": 0.005609684934786632,
+    "quaternion_off_diagonal_identity_error": 1.1102230246251565e-16
+  },
+  "circle_precision": [
+    {
+      "precision": 0.001,
+      "twice_scaled_orbit_variance": 9.999996250001037e-07,
+      "twice_scaled_second_score_bound": 9.999993750003546e-07
+    },
+    {
+      "precision": 1.0,
+      "twice_scaled_orbit_variance": 0.7086920649007125,
+      "twice_scaled_second_score_bound": 0.6030718060707032
+    },
+    {
+      "precision": 10.0,
+      "twice_scaled_orbit_variance": 1.059677520590272,
+      "twice_scaled_second_score_bound": 1.049121034396707
+    },
+    {
+      "precision": 100.0,
+      "twice_scaled_orbit_variance": 1.005076604429407,
+      "twice_scaled_second_score_bound": 1.004999296589512
+    },
+    {
+      "precision": 10000.0,
+      "twice_scaled_orbit_variance": 1.000050007501548,
+      "twice_scaled_second_score_bound": 1.0000499999992971
+    }
+  ],
+  "cubic_mixed_output": {
+    "vertices": 64,
+    "links": 192,
+    "rank": 192,
+    "mixed_output_controls": [
+      {
+        "excised_link_radius": 0,
+        "vertical_input_energy": 1.4651726979551216,
+        "vertical_output_energy": 0.0,
+        "vertical_output_share": 0.0
+      },
+      {
+        "excised_link_radius": 0.001,
+        "vertical_input_energy": 1.4651719823784592,
+        "vertical_output_energy": 7.155763127702107e-07,
+        "vertical_output_share": 4.883906608755878e-07
+      },
+      {
+        "excised_link_radius": 0.01,
+        "vertical_input_energy": 1.4651011437485906,
+        "vertical_output_energy": 7.155071205923896e-05,
+        "vertical_output_share": 4.8836704799895344e-05
+      }
+    ],
+    "singular_shape_controls": [
+      {
+        "precision": 16.0,
+        "constant_mode_error": 1.5554029576381315e-16,
+        "three_mode_scaled_lower_bound": 48.0,
+        "scaled_vertical_output_energy": 75.62718722399234
+      },
+      {
+        "precision": 64.0,
+        "constant_mode_error": 1.42743640294905e-16,
+        "three_mode_scaled_lower_bound": 192.0,
+        "scaled_vertical_output_energy": 217.0035616939438
+      }
+    ]
+  }
+}

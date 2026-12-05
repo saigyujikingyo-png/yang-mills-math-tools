@@ -1,0 +1,78 @@
+{
+  "scope": "published decimal inputs and independent exact finite examples, no Wilson trajectory replay",
+  "bridge_and_energy": {
+    "endpoint_domain": "individual_gauge_orbits_of_both_true_endpoints",
+    "trace_scope": "physical_gauge_invariant_transfer",
+    "half_width_minimum": 96,
+    "unconditioned_reader_cost_upper": "0.705501299375",
+    "residual_contact_h_lower": "0.0000892929538848363852633155178203895256391352",
+    "residual_contact_g_lower": "0.0000339200808272545778949732767305842884587028",
+    "joint_residual_contact_lower": "0.000110493004401870496447673815777004705925825",
+    "absolute_bridge_lower": "1.73050057208504101693094253768290604223223E-8",
+    "relative_bridge_lower": "0.00313723816549137240197777834967894496416285",
+    "old_only_relative_bridge_lower": "0.00200154058654924759589097283333161045609997",
+    "joint_over_old_factor": "1.56741171604225230792808270015610810481578",
+    "relative_energy_lower_b1": "0.0000323426614999110556904925603059685047851840",
+    "relative_energy_lower_b96": "0.00259897319308202973869647081480704769516808",
+    "relative_energy_lower_b192": "0.00313723816549137240197777834967894496416285",
+    "nominal_componentwise_union": "0.035",
+    "published_superset_nominal_union": "0.055"
+  },
+  "same_source_norm_gate": {
+    "confirmation_upper_from_report_inputs": "0.00000965661217301747449746231160252771966149860",
+    "same_absolute_bridge_renormalized": {
+      "fresh_independent_cap": {
+        "relative_lower": "0.00179203693912489223499834737383135706696508",
+        "nominal_union": "0.049"
+      },
+      "historical_independent_cap": {
+        "relative_lower": "0.00339202537353267165766585159269446623887271",
+        "nominal_union": "0.059"
+      }
+    },
+    "innovation41": {
+      "required_source_upper": "0.00000151440493965324210558517364510496141954442",
+      "fresh_U_upper": "0.000111544078096262437693389467992097214099019",
+      "historical_U_upper": "0.000070143574887020652193123449961260130011102",
+      "fresh_source_to_required": "6.37650599266308441369675757973987415984450",
+      "declared_joint_risk": "0.043",
+      "required_source_upper_for_positive_net_only": "0.00000229828734687384384962752647331562684705390",
+      "hypothetical_net_share_at_static_target": "0.0000467482680053298901493058712009074473279086"
+    },
+    "strip45": {
+      "required_source_upper": "7.65106979630626597300074493503043483205539E-8",
+      "fresh_U_upper": "0.000458747609851552794591875924867714180098509",
+      "historical_U_upper": "0.000327193136946449933486071384980197518261231",
+      "fresh_source_to_required": "126.212574582438547531004691590140902838587",
+      "declared_joint_risk": "0.038"
+    }
+  },
+  "exact_examples": {
+    "strictly_positive_reversible_gauge_example": {
+      "raw": {
+        "bridge": "3595/4141",
+        "endpoint_nonadditive": "1000/70397"
+      },
+      "orbit": {
+        "bridge": "15/17",
+        "endpoint_nonadditive": "0"
+      },
+      "additive_residual": "15/17",
+      "gauge_endpoint_gap": "1000/70397"
+    },
+    "negative_overlap_with_zero_new_innovation_example": {
+      "h_response": "25/42",
+      "g_response": "25/42",
+      "h_cost": "25/42",
+      "g_cost": "25/21",
+      "signed_cross": "-25/42",
+      "h_witness": "25/42",
+      "both_witness": "50/21",
+      "new_innovation": "0"
+    }
+  },
+  "thermal_spectral_square_example": {
+    "signed_thermal_numerator": "421430872702629439459649/680020773533228910772224",
+    "vacuum_norm_square": "2836201537/9663676416"
+  }
+}
