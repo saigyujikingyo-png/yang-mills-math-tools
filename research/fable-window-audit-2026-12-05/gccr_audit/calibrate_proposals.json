@@ -1,0 +1,1236 @@
+{
+ "script": "calibrate_proposals.py",
+ "numpy": "2.5.5",
+ "checks": [
+  {
+   "name": "S1 quadrature reproduces the exact free-link ratio I_2/I_1 to 1e-8 (h = 0, seven couplings)",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "S2 every pinned chain obeys the Birkhoff bound tanh(beta) used in COL-70/72/74",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "S3 the ratio tends to exp(-arccosh(1+h/2)): 2-sqrt(3) = 0.2679 for the ribbon (h=2), 3-2 sqrt(2) = 0.1716 for a column between coherent staples (h=4)",
+   "pass": true,
+   "detail": "h=0 b=2.29919: 0.4792; h=0 b=8: 0.8192; h=0 b=64: 0.9767; h=2 b=2.29919: 0.2399; h=2 b=8: 0.2608; h=2 b=64: 0.2671; h=4 b=2.29919: 0.1584; h=4 b=8: 0.1679; h=4 b=64: 0.1711"
+  },
+  {
+   "name": "S4 on the tested couplings the pinned ratios stay below 0.27 (h=2) and 0.18 (h=4), i.e. a memory of less than one lattice step, uniformly in beta",
+   "pass": true,
+   "detail": "{2.0: 0.2670850378235977, 4.0: 0.17112670893501503}"
+  },
+  {
+   "name": "S5 exact one-slice ribbon twist dependence lies in [0, epsilon_(beta,L)] of (74.1); it decays like r^L with r < 0.27",
+   "pass": true,
+   "detail": "b=1 L=8: 6.64e-06 (bound 2.9e+02); b=2.29919 L=8: 4.39e-05 (bound 5.8e+03); b=4 L=8: 6.70e-05 (bound 1.5e+04)"
+  },
+  {
+   "name": "S6 exact adjoint-charged ratio of (77.3) for one row: increasing in beta to 2-sqrt(3) (h=2) and 3-2 sqrt(2) (h=4), against the proved uniform bound sqrt(1-1/5000) = 0.99990",
+   "pass": true,
+   "detail": "h=2 b=1: 0.1895; h=2 b=2.29919: 0.2399; h=2 b=64: 0.2671; h=4 b=1: 0.1386; h=4 b=2.29919: 0.1584; h=4 b=64: 0.1711"
+  },
+  {
+   "name": "S7 exact twist dependence of the open one-row ribbon (h = 4 beta) lies in [0, epsilon] of (76.4); the bound is still capped at 1 for L <= 32 while the exact value is below 1e-5 from L = 8",
+   "pass": true,
+   "detail": "b=1 L=8: 5.44e-07; b=1 L=32: 1.37e-27; b=2.29919 L=8: 1.58e-06; b=2.29919 L=32: 9.78e-26; b=8 L=8: 2.53e-06; b=8 L=32: 6.42e-25"
+  },
+  {
+   "name": "S8 Abelian shadow: the U(1) link kernel has ratio I_1/I_0 = 1 - 1/(2 beta) - 1/(8 beta^2) + O(beta^-3) <= tanh(beta); memory 2 beta steps against 2 beta/3 for SU(2), the same power law",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "B1 Gaussian block pivots: theta_A <= theta_lin <= theta_can < 1 for B = 2,3,4, lags 1..4B, masses 1e-3 and 0.1",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "B2 the pivots do not depend on the volume (sides 6B and 12B agree to 5e-3) nor on the mass (massless limit)",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "B3 at lag s = 2B the block pivot is below 1/2 for every block size: the time separation contract is s ~ B lattice steps, not exp(2 beta)",
+   "pass": true,
+   "detail": "B=2: s=B 0.072, s=2B 0.015, s=4B 0.002; B=3: s=B 0.056, s=2B 0.015, s=4B 0.002; B=4: s=B 0.052, s=2B 0.015, s=4B 0.002"
+  },
+  {
+   "name": "B4 pivot law at short lag: theta_can(s=1) = exp(-eps(pi/B)), cosh eps(k) = 2 - cos k (massless limit), i.e. about exp(-pi s/B)",
+   "pass": true,
+   "detail": "B=2: 0.2679 vs 0.2679; B=3: 0.3820 vs 0.3820; B=4: 0.4734 vs 0.4734"
+  },
+  {
+   "name": "LC1 Lemma LC on 400 random convex non-Gaussian potentials: maximal correlation <= sup of the local canonical correlation |V_xy|/sqrt(V_xx V_yy)",
+   "pass": true,
+   "detail": "max excess -2.41e-08; best ratio true/bound 1.0000"
+  },
+  {
+   "name": "LC2 the bound is an equality for Gaussians",
+   "pass": true,
+   "detail": "0.635085 vs 0.635085"
+  },
+  {
+   "name": "LC3 without convexity the statement fails: double wells with |V_xy|/V_xx = 1/(8 lambda) at the minima have maximal correlation near tanh(1) = 0.76",
+   "pass": true,
+   "detail": "lam=2: 0.6831; lam=4: 0.7186; lam=8: 0.7432"
+  },
+  {
+   "name": "O4a with flat (pure gauge) frozen layers the plaquette Re(U_3 U_i U_3^-1 U_i^-1) is the O(4) bond s.s' of gauge-rotated spins (2000 random samples)",
+   "pass": true,
+   "detail": "max deviation 5.6e-16"
+  },
+  {
+   "name": "O4b infrared bound: (1/V) sum 1/E(p) -> 0.5055 (= 2 x 0.2527), so the unpinned released layer has slice correlations >= 1 - 1.011/beta - o(1) at every time distance (0.55 at beta = 2.3, 0.87 at beta = 8)",
+   "pass": true,
+   "detail": "L=32 b=2.29919: 0.568; L=32 b=4: 0.752; L=32 b=8: 0.876"
+  },
+  {
+   "name": "O4c with pinned end slices the spin-wave (Gaussian) correlation of slices 1 and n-1 is exactly 1/(n-1), independent of beta and of the volume",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "MK1 hierarchical SU(2) (Migdal-Kadanoff, d = 4, scale 2): the effective coupling decreases by a constant per step at weak coupling and reaches beta_eff < 1 after about beta0 steps",
+   "pass": true,
+   "detail": "decrement at beta0=16: 1.013, 1.023, 1.026, 1.029, 1.033; steps to beta_eff<1: {2.299188: 1, 4.0: 3, 8.0: 7, 16.0: 14}"
+  },
+  {
+   "name": "MK2 hierarchical U(1), same recursion: after the first step the effective coupling stays put at weak coupling (drift over 10 steps below 0.01 at beta0 = 8, 16): the group enters only through the Haar density",
+   "pass": true,
+   "detail": "b0=8: beta_eff(1)=8.1019, (2)=8.1081, (12)=8.1085; b0=16: beta_eff(1)=16.0970, (2)=16.1030, (12)=16.1034"
+  }
+ ],
+ "tables": {
+  "pinned_chain_spectral_ratio": [
+   {
+    "h": 0.0,
+    "beta": 1.0,
+    "ratio": 0.2401937238700901,
+    "tanh(beta)": 0.7615941559557649,
+    "gaussian limit exp(-gamma)": null,
+    "memory length -1/log(ratio)": 0.7011101034454809,
+    "Birkhoff memory length -1/log(tanh)": 3.6718609325109512,
+    "exact I2/I1": 0.2401937238700899
+   },
+   {
+    "h": 0.0,
+    "beta": 2.299188,
+    "ratio": 0.47916120193629114,
+    "tanh(beta)": 0.980064369008844,
+    "gaussian limit exp(-gamma)": null,
+    "memory length -1/log(ratio)": 1.359216069970598,
+    "Birkhoff memory length -1/log(tanh)": 49.65976404133149,
+    "exact I2/I1": 0.47916120193629147
+   },
+   {
+    "h": 0.0,
+    "beta": 4.0,
+    "ratio": 0.6580472673593609,
+    "tanh(beta)": 0.999329299739067,
+    "gaussian limit exp(-gamma)": null,
+    "memory length -1/log(ratio)": 2.389608936500726,
+    "Birkhoff memory length -1/log(tanh)": 1490.4789376104245,
+    "exact I2/I1": 0.6580472673593596
+   },
+   {
+    "h": 0.0,
+    "beta": 8.0,
+    "ratio": 0.819249410355621,
+    "tanh(beta)": 0.9999997749296758,
+    "gaussian limit exp(-gamma)": null,
+    "memory length -1/log(ratio)": 5.015882512584449,
+    "Birkhoff memory length -1/log(tanh)": 4443055.260253917,
+    "exact I2/I1": 0.8192494103556204
+   },
+   {
+    "h": 0.0,
+    "beta": 16.0,
+    "ratio": 0.9078148458807512,
+    "tanh(beta)": 0.9999999999999747,
+    "gaussian limit exp(-gamma)": null,
+    "memory length -1/log(ratio)": 10.339675354241812,
+    "Birkhoff memory length -1/log(tanh)": 39481480091340.34,
+    "exact I2/I1": 0.9078148458807506
+   },
+   {
+    "h": 0.0,
+    "beta": 32.0,
+    "ratio": 0.9535031514532268,
+    "tanh(beta)": 1.0,
+    "gaussian limit exp(-gamma)": null,
+    "memory length -1/log(ratio)": 21.002866368280205,
+    "Birkhoff memory length -1/log(tanh)": 3.1175745404058084e+27,
+    "exact I2/I1": 0.9535031514532271
+   },
+   {
+    "h": 0.0,
+    "beta": 64.0,
+    "ratio": 0.9766555133965141,
+    "tanh(beta)": 1.0,
+    "gaussian limit exp(-gamma)": null,
+    "memory length -1/log(ratio)": 42.33469862413785,
+    "Birkhoff memory length -1/log(tanh)": 1.9438542029972977e+55,
+    "exact I2/I1": 0.9766555133965145
+   },
+   {
+    "h": 2.0,
+    "beta": 1.0,
+    "ratio": 0.18947250743758404,
+    "tanh(beta)": 0.7615941559557649,
+    "gaussian limit exp(-gamma)": 0.26794919243112275,
+    "memory length -1/log(ratio)": 0.6011380705785059,
+    "Birkhoff memory length -1/log(tanh)": 3.6718609325109512
+   },
+   {
+    "h": 2.0,
+    "beta": 2.299188,
+    "ratio": 0.23989848322588941,
+    "tanh(beta)": 0.980064369008844,
+    "gaussian limit exp(-gamma)": 0.26794919243112275,
+    "memory length -1/log(ratio)": 0.7005060440404481,
+    "Birkhoff memory length -1/log(tanh)": 49.65976404133149
+   },
+   {
+    "h": 2.0,
+    "beta": 4.0,
+    "ratio": 0.2529376143550241,
+    "tanh(beta)": 0.999329299739067,
+    "gaussian limit exp(-gamma)": 0.26794919243112275,
+    "memory length -1/log(ratio)": 0.7274777944071451,
+    "Birkhoff memory length -1/log(tanh)": 1490.4789376104245
+   },
+   {
+    "h": 2.0,
+    "beta": 8.0,
+    "ratio": 0.26077374192676345,
+    "tanh(beta)": 0.9999997749296758,
+    "gaussian limit exp(-gamma)": 0.26794919243112275,
+    "memory length -1/log(ratio)": 0.7439910797141918,
+    "Birkhoff memory length -1/log(tanh)": 4443055.260253917
+   },
+   {
+    "h": 2.0,
+    "beta": 16.0,
+    "ratio": 0.264437819429319,
+    "tanh(beta)": 0.9999999999999747,
+    "gaussian limit exp(-gamma)": 0.26794919243112275,
+    "memory length -1/log(ratio)": 0.7517953949786292,
+    "Birkhoff memory length -1/log(tanh)": 39481480091340.34
+   },
+   {
+    "h": 2.0,
+    "beta": 32.0,
+    "ratio": 0.26621187285029463,
+    "tanh(beta)": 1.0,
+    "gaussian limit exp(-gamma)": 0.26794919243112275,
+    "memory length -1/log(ratio)": 0.7555935992844449,
+    "Birkhoff memory length -1/log(tanh)": 3.1175745404058084e+27
+   },
+   {
+    "h": 2.0,
+    "beta": 64.0,
+    "ratio": 0.2670850378235977,
+    "tanh(beta)": 1.0,
+    "gaussian limit exp(-gamma)": 0.26794919243112275,
+    "memory length -1/log(ratio)": 0.757467773905895,
+    "Birkhoff memory length -1/log(tanh)": 1.9438542029972977e+55
+   },
+   {
+    "h": 4.0,
+    "beta": 1.0,
+    "ratio": 0.13856939382060962,
+    "tanh(beta)": 0.7615941559557649,
+    "gaussian limit exp(-gamma)": 0.1715728752538099,
+    "memory length -1/log(ratio)": 0.5059745371092947,
+    "Birkhoff memory length -1/log(tanh)": 3.6718609325109512
+   },
+   {
+    "h": 4.0,
+    "beta": 2.299188,
+    "ratio": 0.15835661848280766,
+    "tanh(beta)": 0.980064369008844,
+    "gaussian limit exp(-gamma)": 0.1715728752538099,
+    "memory length -1/log(ratio)": 0.5426213584322875,
+    "Birkhoff memory length -1/log(tanh)": 49.65976404133149
+   },
+   {
+    "h": 4.0,
+    "beta": 4.0,
+    "ratio": 0.1641841815910916,
+    "tanh(beta)": 0.999329299739067,
+    "gaussian limit exp(-gamma)": 0.1715728752538099,
+    "memory length -1/log(ratio)": 0.5534749746076206,
+    "Birkhoff memory length -1/log(tanh)": 1490.4789376104245
+   },
+   {
+    "h": 4.0,
+    "beta": 8.0,
+    "ratio": 0.1679461966891195,
+    "tanh(beta)": 0.9999997749296758,
+    "gaussian limit exp(-gamma)": 0.1715728752538099,
+    "memory length -1/log(ratio)": 0.5605030510072984,
+    "Birkhoff memory length -1/log(tanh)": 4443055.260253917
+   },
+   {
+    "h": 4.0,
+    "beta": 16.0,
+    "ratio": 0.1697760290594206,
+    "tanh(beta)": 0.9999999999999747,
+    "gaussian limit exp(-gamma)": 0.1715728752538099,
+    "memory length -1/log(ratio)": 0.5639282653404444,
+    "Birkhoff memory length -1/log(tanh)": 39481480091340.34
+   },
+   {
+    "h": 4.0,
+    "beta": 32.0,
+    "ratio": 0.17067852149100698,
+    "tanh(beta)": 1.0,
+    "gaussian limit exp(-gamma)": 0.1715728752538099,
+    "memory length -1/log(ratio)": 0.5656193430071488,
+    "Birkhoff memory length -1/log(tanh)": 3.1175745404058084e+27
+   },
+   {
+    "h": 4.0,
+    "beta": 64.0,
+    "ratio": 0.17112670893501503,
+    "tanh(beta)": 1.0,
+    "gaussian limit exp(-gamma)": 0.1715728752538099,
+    "memory length -1/log(ratio)": 0.566459585051007,
+    "Birkhoff memory length -1/log(tanh)": 1.9438542029972977e+55
+   }
+  ],
+  "ribbon_twist_dependence": [
+   {
+    "beta": 1.0,
+    "L": 4,
+    "exact (Z(I)-Z(Omega))/Z(I), twist pi": 0.005137242355942966,
+    "bound (74.1)": 851.7761731390348,
+    "4 r^L": 0.005155191484763763
+   },
+   {
+    "beta": 1.0,
+    "L": 8,
+    "exact (Z(I)-Z(Omega))/Z(I), twist pi": 6.643967796716442e-06,
+    "bound (74.1)": 286.56285723884446,
+    "4 r^L": 6.643999811145203e-06
+   },
+   {
+    "beta": 1.0,
+    "L": 16,
+    "exact (Z(I)-Z(Omega))/Z(I), twist pi": 1.103568337253342e-11,
+    "bound (74.1)": 32.43461308925822,
+    "4 r^L": 1.1035683372624373e-11
+   },
+   {
+    "beta": 1.0,
+    "L": 32,
+    "exact (Z(I)-Z(Omega))/Z(I), twist pi": 3.044657687520452e-23,
+    "bound (74.1)": 0.4155146756725055,
+    "4 r^L": 3.044657687520452e-23
+   },
+   {
+    "beta": 2.299188,
+    "L": 4,
+    "exact (Z(I)-Z(Omega))/Z(I), twist pi": 0.013147653912341463,
+    "bound (74.1)": 6328.200140507309,
+    "4 r^L": 0.013248600356356196
+   },
+   {
+    "beta": 2.299188,
+    "L": 8,
+    "exact (Z(I)-Z(Omega))/Z(I), twist pi": 4.388012387037676e-05,
+    "bound (74.1)": 5838.464011295845,
+    "4 r^L": 4.388135285061037e-05
+   },
+   {
+    "beta": 2.299188,
+    "L": 16,
+    "exact (Z(I)-Z(Omega))/Z(I), twist pi": 4.813932818376461e-10,
+    "bound (74.1)": 4969.759934291737,
+    "4 r^L": 4.813932819999429e-10
+   },
+   {
+    "beta": 2.299188,
+    "L": 32,
+    "exact (Z(I)-Z(Omega))/Z(I), twist pi": 5.793487298866912e-20,
+    "bound (74.1)": 3600.8830497613635,
+    "4 r^L": 5.793487298866912e-20
+   },
+   {
+    "beta": 4.0,
+    "L": 4,
+    "exact (Z(I)-Z(Omega))/Z(I), twist pi": 0.016227544211461768,
+    "bound (74.1)": 15394.675121914004,
+    "4 r^L": 0.016372449655272795
+   },
+   {
+    "beta": 4.0,
+    "L": 8,
+    "exact (Z(I)-Z(Omega))/Z(I), twist pi": 6.701165861011263e-05,
+    "bound (74.1)": 15353.415803590206,
+    "4 r^L": 6.701427692861057e-05
+   },
+   {
+    "beta": 4.0,
+    "L": 16,
+    "exact (Z(I)-Z(Omega))/Z(I), twist pi": 1.122728327261198e-09,
+    "bound (74.1)": 15271.228608274203,
+    "4 r^L": 1.1227283280661267e-09
+   },
+   {
+    "beta": 4.0,
+    "L": 32,
+    "exact (Z(I)-Z(Omega))/Z(I), twist pi": 3.1512972466054004e-19,
+    "bound (74.1)": 15108.171712538777,
+    "4 r^L": 3.1512972466054004e-19
+   }
+  ],
+  "col77_charged_ratio_one_row": [
+   {
+    "h": 2.0,
+    "beta": 1.0,
+    "exact ||A(I-Pi_inv)||/lambda_0 (T=1)": 0.18947250743758404,
+    "gaussian limit": 0.26794919243112275,
+    "proved uniform bound (77.3)": 0.9998999949995
+   },
+   {
+    "h": 2.0,
+    "beta": 2.299188,
+    "exact ||A(I-Pi_inv)||/lambda_0 (T=1)": 0.23989848322588941,
+    "gaussian limit": 0.26794919243112275,
+    "proved uniform bound (77.3)": 0.9998999949995
+   },
+   {
+    "h": 2.0,
+    "beta": 4.0,
+    "exact ||A(I-Pi_inv)||/lambda_0 (T=1)": 0.2529376143550241,
+    "gaussian limit": 0.26794919243112275,
+    "proved uniform bound (77.3)": 0.9998999949995
+   },
+   {
+    "h": 2.0,
+    "beta": 8.0,
+    "exact ||A(I-Pi_inv)||/lambda_0 (T=1)": 0.26077374192676345,
+    "gaussian limit": 0.26794919243112275,
+    "proved uniform bound (77.3)": 0.9998999949995
+   },
+   {
+    "h": 2.0,
+    "beta": 16.0,
+    "exact ||A(I-Pi_inv)||/lambda_0 (T=1)": 0.264437819429319,
+    "gaussian limit": 0.26794919243112275,
+    "proved uniform bound (77.3)": 0.9998999949995
+   },
+   {
+    "h": 2.0,
+    "beta": 32.0,
+    "exact ||A(I-Pi_inv)||/lambda_0 (T=1)": 0.26621187285029463,
+    "gaussian limit": 0.26794919243112275,
+    "proved uniform bound (77.3)": 0.9998999949995
+   },
+   {
+    "h": 2.0,
+    "beta": 64.0,
+    "exact ||A(I-Pi_inv)||/lambda_0 (T=1)": 0.2670850378235977,
+    "gaussian limit": 0.26794919243112275,
+    "proved uniform bound (77.3)": 0.9998999949995
+   },
+   {
+    "h": 4.0,
+    "beta": 1.0,
+    "exact ||A(I-Pi_inv)||/lambda_0 (T=1)": 0.13856939382060962,
+    "gaussian limit": 0.1715728752538099,
+    "proved uniform bound (77.3)": 0.9998999949995
+   },
+   {
+    "h": 4.0,
+    "beta": 2.299188,
+    "exact ||A(I-Pi_inv)||/lambda_0 (T=1)": 0.15835661848280766,
+    "gaussian limit": 0.1715728752538099,
+    "proved uniform bound (77.3)": 0.9998999949995
+   },
+   {
+    "h": 4.0,
+    "beta": 4.0,
+    "exact ||A(I-Pi_inv)||/lambda_0 (T=1)": 0.1641841815910916,
+    "gaussian limit": 0.1715728752538099,
+    "proved uniform bound (77.3)": 0.9998999949995
+   },
+   {
+    "h": 4.0,
+    "beta": 8.0,
+    "exact ||A(I-Pi_inv)||/lambda_0 (T=1)": 0.1679461966891195,
+    "gaussian limit": 0.1715728752538099,
+    "proved uniform bound (77.3)": 0.9998999949995
+   },
+   {
+    "h": 4.0,
+    "beta": 16.0,
+    "exact ||A(I-Pi_inv)||/lambda_0 (T=1)": 0.1697760290594206,
+    "gaussian limit": 0.1715728752538099,
+    "proved uniform bound (77.3)": 0.9998999949995
+   },
+   {
+    "h": 4.0,
+    "beta": 32.0,
+    "exact ||A(I-Pi_inv)||/lambda_0 (T=1)": 0.17067852149100698,
+    "gaussian limit": 0.1715728752538099,
+    "proved uniform bound (77.3)": 0.9998999949995
+   },
+   {
+    "h": 4.0,
+    "beta": 64.0,
+    "exact ||A(I-Pi_inv)||/lambda_0 (T=1)": 0.17112670893501503,
+    "gaussian limit": 0.1715728752538099,
+    "proved uniform bound (77.3)": 0.9998999949995
+   }
+  ],
+  "col76_twist_one_row": [
+   {
+    "beta": 1.0,
+    "L": 4,
+    "exact (Z(I)-Z(Omega))/Z(I), twist pi, open row T=1": 0.0014734464411074021,
+    "epsilon of (76.4), capped": 1.0
+   },
+   {
+    "beta": 1.0,
+    "L": 8,
+    "exact (Z(I)-Z(Omega))/Z(I), twist pi, open row T=1": 5.437488690100315e-07,
+    "epsilon of (76.4), capped": 1.0
+   },
+   {
+    "beta": 1.0,
+    "L": 16,
+    "exact (Z(I)-Z(Omega))/Z(I), twist pi, open row T=1": 7.391576317716236e-14,
+    "epsilon of (76.4), capped": 1.0
+   },
+   {
+    "beta": 1.0,
+    "L": 32,
+    "exact (Z(I)-Z(Omega))/Z(I), twist pi, open row T=1": 1.365885011515736e-27,
+    "epsilon of (76.4), capped": 1.0
+   },
+   {
+    "beta": 2.299188,
+    "L": 4,
+    "exact (Z(I)-Z(Omega))/Z(I), twist pi, open row T=1": 0.0025118780286222608,
+    "epsilon of (76.4), capped": 1.0
+   },
+   {
+    "beta": 2.299188,
+    "L": 8,
+    "exact (Z(I)-Z(Omega))/Z(I), twist pi, open row T=1": 1.581791851297274e-06,
+    "epsilon of (76.4), capped": 1.0
+   },
+   {
+    "beta": 2.299188,
+    "L": 16,
+    "exact (Z(I)-Z(Omega))/Z(I), twist pi, open row T=1": 6.255175523384262e-13,
+    "epsilon of (76.4), capped": 1.0
+   },
+   {
+    "beta": 2.299188,
+    "L": 32,
+    "exact (Z(I)-Z(Omega))/Z(I), twist pi, open row T=1": 9.781805207094469e-26,
+    "epsilon of (76.4), capped": 1.0
+   },
+   {
+    "beta": 8.0,
+    "L": 4,
+    "exact (Z(I)-Z(Omega))/Z(I), twist pi, open row T=1": 0.0031770802503811243,
+    "epsilon of (76.4), capped": 1.0
+   },
+   {
+    "beta": 8.0,
+    "L": 8,
+    "exact (Z(I)-Z(Omega))/Z(I), twist pi, open row T=1": 2.5317498553438813e-06,
+    "epsilon of (76.4), capped": 1.0
+   },
+   {
+    "beta": 8.0,
+    "L": 16,
+    "exact (Z(I)-Z(Omega))/Z(I), twist pi, open row T=1": 1.6024436385524365e-12,
+    "epsilon of (76.4), capped": 1.0
+   },
+   {
+    "beta": 8.0,
+    "L": 32,
+    "exact (Z(I)-Z(Omega))/Z(I), twist pi, open row T=1": 6.419564036854404e-25,
+    "epsilon of (76.4), capped": 1.0
+   }
+  ],
+  "u1_shadow_link_kernel": [
+   {
+    "beta": 1.0,
+    "U(1) I_1/I_0": 0.4463899658965345,
+    "SU(2) I_2/I_1": 0.2401937238700899
+   },
+   {
+    "beta": 2.299188,
+    "U(1) I_1/I_0": 0.7412714240490296,
+    "SU(2) I_2/I_1": 0.47916120193629147
+   },
+   {
+    "beta": 4.0,
+    "U(1) I_1/I_0": 0.8635226110245507,
+    "SU(2) I_2/I_1": 0.6580472673593596
+   },
+   {
+    "beta": 8.0,
+    "U(1) I_1/I_0": 0.9352354935294387,
+    "SU(2) I_2/I_1": 0.8192494103556204
+   },
+   {
+    "beta": 16.0,
+    "U(1) I_1/I_0": 0.9682277554281599,
+    "SU(2) I_2/I_1": 0.9078148458807506
+   },
+   {
+    "beta": 32.0,
+    "U(1) I_1/I_0": 0.9842489155369871,
+    "SU(2) I_2/I_1": 0.9535031514532271
+   },
+   {
+    "beta": 64.0,
+    "U(1) I_1/I_0": 0.9921564935488115,
+    "SU(2) I_2/I_1": 0.9766555133965145
+   }
+  ],
+  "block_pivot_gaussian": [
+   {
+    "B": 2,
+    "mu": 0.001,
+    "lag s": 1,
+    "theta_A": 0.2679491150808775,
+    "theta_lin": 0.26794911508087754,
+    "theta_can": 0.26794911508087754,
+    "rate -log(theta_can)/s": 1.3169581855999033
+   },
+   {
+    "B": 2,
+    "mu": 0.001,
+    "lag s": 2,
+    "theta_A": 0.07179672827262534,
+    "theta_lin": 0.07179672827262536,
+    "theta_can": 0.07179672827262536,
+    "rate -log(theta_can)/s": 1.3169581855999033
+   },
+   {
+    "B": 2,
+    "mu": 0.001,
+    "lag s": 4,
+    "theta_A": 0.005154770190653201,
+    "theta_lin": 0.015346351979713992,
+    "theta_can": 0.01547316421704268,
+    "rate -log(theta_can)/s": 1.0421620240989022
+   },
+   {
+    "B": 2,
+    "mu": 0.001,
+    "lag s": 8,
+    "theta_A": 0.00023551051908527157,
+    "theta_lin": 0.001974754900686393,
+    "theta_can": 0.0019750243504512723,
+    "rate -log(theta_can)/s": 0.7783968189203302
+   },
+   {
+    "B": 2,
+    "mu": 0.1,
+    "lag s": 1,
+    "theta_A": 0.26717808737488874,
+    "theta_lin": 0.26717808737488874,
+    "theta_can": 0.2671780873748888,
+    "rate -log(theta_can)/s": 1.3198398490100252
+   },
+   {
+    "B": 2,
+    "mu": 0.1,
+    "lag s": 2,
+    "theta_A": 0.07138413037330368,
+    "theta_lin": 0.07138413037330368,
+    "theta_can": 0.07138413037330368,
+    "rate -log(theta_can)/s": 1.3198398490100254
+   },
+   {
+    "B": 2,
+    "mu": 0.1,
+    "lag s": 4,
+    "theta_A": 0.005095694069152817,
+    "theta_lin": 0.014917990096087137,
+    "theta_can": 0.015032307124396953,
+    "rate -log(theta_can)/s": 1.0493883964267057
+   },
+   {
+    "B": 2,
+    "mu": 0.1,
+    "lag s": 8,
+    "theta_A": 0.00022254642850695394,
+    "theta_lin": 0.0018496550151769538,
+    "theta_can": 0.0018498725836434593,
+    "rate -log(theta_can)/s": 0.7865798144962556
+   },
+   {
+    "B": 3,
+    "mu": 0.001,
+    "lag s": 1,
+    "theta_A": 0.38196584042980136,
+    "theta_lin": 0.38196584042980136,
+    "theta_can": 0.38196584042980153,
+    "rate -log(theta_can)/s": 0.9624240973326678
+   },
+   {
+    "B": 3,
+    "mu": 0.001,
+    "lag s": 2,
+    "theta_A": 0.14589790325524446,
+    "theta_lin": 0.14589790325524446,
+    "theta_can": 0.14589790325524452,
+    "rate -log(theta_can)/s": 0.9624240973326681
+   },
+   {
+    "B": 3,
+    "mu": 0.001,
+    "lag s": 3,
+    "theta_A": 0.055728015233835276,
+    "theta_lin": 0.055728015233835276,
+    "theta_can": 0.05572801523383528,
+    "rate -log(theta_can)/s": 0.9624240973326684
+   },
+   {
+    "B": 3,
+    "mu": 0.001,
+    "lag s": 6,
+    "theta_A": 0.0031056116819025764,
+    "theta_lin": 0.014804240310757546,
+    "theta_can": 0.014921021420488905,
+    "rate -log(theta_can)/s": 0.7008307044552495
+   },
+   {
+    "B": 3,
+    "mu": 0.001,
+    "lag s": 12,
+    "theta_A": 0.0002191655311786586,
+    "theta_lin": 0.001861518209199005,
+    "theta_can": 0.0018617477705126808,
+    "rate -log(theta_can)/s": 0.5238532975747193
+   },
+   {
+    "B": 3,
+    "mu": 0.1,
+    "lag s": 1,
+    "theta_A": 0.38026669827909865,
+    "theta_lin": 0.3802666982790986,
+    "theta_can": 0.3802666982790986,
+    "rate -log(theta_can)/s": 0.9668824348579468
+   },
+   {
+    "B": 3,
+    "mu": 0.1,
+    "lag s": 2,
+    "theta_A": 0.14460276182008702,
+    "theta_lin": 0.14460276182008702,
+    "theta_can": 0.144602761820087,
+    "rate -log(theta_can)/s": 0.9668824348579469
+   },
+   {
+    "B": 3,
+    "mu": 0.1,
+    "lag s": 3,
+    "theta_A": 0.054987614799363385,
+    "theta_lin": 0.05498761479936338,
+    "theta_can": 0.05498761479936337,
+    "rate -log(theta_can)/s": 0.9668824348579469
+   },
+   {
+    "B": 3,
+    "mu": 0.1,
+    "lag s": 6,
+    "theta_A": 0.0030236377813231668,
+    "theta_lin": 0.013880621571221372,
+    "theta_can": 0.013973082854399715,
+    "rate -log(theta_can)/s": 0.7117704088823879
+   },
+   {
+    "B": 3,
+    "mu": 0.1,
+    "lag s": 12,
+    "theta_A": 0.00019267165520345608,
+    "theta_lin": 0.0016057820765123737,
+    "theta_can": 0.0016059238704715108,
+    "rate -log(theta_can)/s": 0.5361713389812054
+   },
+   {
+    "B": 4,
+    "mu": 0.001,
+    "lag s": 1,
+    "theta_A": 0.4733974295312626,
+    "theta_lin": 0.47339742953126257,
+    "theta_can": 0.47339742953126296,
+    "rate -log(theta_can)/s": 0.7478200117199882
+   },
+   {
+    "B": 4,
+    "mu": 0.001,
+    "lag s": 2,
+    "theta_A": 0.22410512628680673,
+    "theta_lin": 0.2241051262868067,
+    "theta_can": 0.22410512628680684,
+    "rate -log(theta_can)/s": 0.7478200117199888
+   },
+   {
+    "B": 4,
+    "mu": 0.001,
+    "lag s": 4,
+    "theta_A": 0.05022310762802558,
+    "theta_lin": 0.05150442988603673,
+    "theta_can": 0.05181652457012642,
+    "rate -log(theta_can)/s": 0.7400115433608406
+   },
+   {
+    "B": 4,
+    "mu": 0.001,
+    "lag s": 8,
+    "theta_A": 0.002652706297885673,
+    "theta_lin": 0.014457460000446256,
+    "theta_can": 0.014569483652590347,
+    "rate -log(theta_can)/s": 0.5286032623104959
+   },
+   {
+    "B": 4,
+    "mu": 0.001,
+    "lag s": 16,
+    "theta_A": 0.0002090181496645035,
+    "theta_lin": 0.0018015491665628169,
+    "theta_can": 0.0018017634801791077,
+    "rate -log(theta_can)/s": 0.39493683640457544
+   },
+   {
+    "B": 4,
+    "mu": 0.1,
+    "lag s": 1,
+    "theta_A": 0.4705318664153939,
+    "theta_lin": 0.47053186641539396,
+    "theta_can": 0.4705318664153939,
+    "rate -log(theta_can)/s": 0.7538915934183285
+   },
+   {
+    "B": 4,
+    "mu": 0.1,
+    "lag s": 2,
+    "theta_A": 0.2214002373123541,
+    "theta_lin": 0.2214002373123541,
+    "theta_can": 0.22140023731235406,
+    "rate -log(theta_can)/s": 0.7538915934183286
+   },
+   {
+    "B": 4,
+    "mu": 0.1,
+    "lag s": 4,
+    "theta_A": 0.04901806508196672,
+    "theta_lin": 0.050011486987911205,
+    "theta_can": 0.05029071054362112,
+    "rate -log(theta_can)/s": 0.7474837249933541
+   },
+   {
+    "B": 4,
+    "mu": 0.1,
+    "lag s": 8,
+    "theta_A": 0.002501148830742012,
+    "theta_lin": 0.012899166996583665,
+    "theta_can": 0.012973421973638153,
+    "rate -log(theta_can)/s": 0.5431065597319266
+   },
+   {
+    "B": 4,
+    "mu": 0.1,
+    "lag s": 16,
+    "theta_A": 0.00016638850920575325,
+    "theta_lin": 0.0013881367810688779,
+    "theta_can": 0.0013882285451791707,
+    "rate -log(theta_can)/s": 0.4112329232838803
+   },
+   {
+    "B": 2,
+    "mu": 0.001,
+    "lag s": 2,
+    "volume check side": 24,
+    "theta_A": 0.07179672827262534,
+    "theta_lin": 0.07179672827262536,
+    "theta_can": 0.07179672827262536
+   },
+   {
+    "B": 2,
+    "mu": 0.001,
+    "lag s": 4,
+    "volume check side": 24,
+    "theta_A": 0.005154770190653201,
+    "theta_lin": 0.015647209270616403,
+    "theta_can": 0.016075959639389157
+   },
+   {
+    "B": 3,
+    "mu": 0.001,
+    "lag s": 3,
+    "volume check side": 36,
+    "theta_A": 0.055728015233835276,
+    "theta_lin": 0.05573500868679402,
+    "theta_can": 0.05580007131114225
+   }
+  ],
+  "bimodal_counterexample": [
+   {
+    "lambda": 2.0,
+    "maximal correlation": 0.6831473670643395,
+    "|V_xy|/V_xx at the wells": 0.0625,
+    "two-well prediction tanh(1)": 0.7615941559557649
+   },
+   {
+    "lambda": 4.0,
+    "maximal correlation": 0.7185548423614391,
+    "|V_xy|/V_xx at the wells": 0.03125,
+    "two-well prediction tanh(1)": 0.7615941559557649
+   },
+   {
+    "lambda": 8.0,
+    "maximal correlation": 0.7431819685989927,
+    "|V_xy|/V_xx at the wells": 0.015625,
+    "two-well prediction tanh(1)": 0.7615941559557649
+   }
+  ],
+  "o4_layer_infrared_bound": [
+   {
+    "T=L": 8,
+    "beta": 2.299188,
+    "(1/V) sum_{p!=0} 1/E(p)": 0.4492112507805541,
+    "lower bound on corr of slice magnetisations": 0.5914043886097577
+   },
+   {
+    "T=L": 8,
+    "beta": 4.0,
+    "(1/V) sum_{p!=0} 1/E(p)": 0.4492112507805541,
+    "lower bound on corr of slice magnetisations": 0.7651404683597229
+   },
+   {
+    "T=L": 8,
+    "beta": 8.0,
+    "(1/V) sum_{p!=0} 1/E(p)": 0.4492112507805541,
+    "lower bound on corr of slice magnetisations": 0.8825702341798615
+   },
+   {
+    "T=L": 16,
+    "beta": 2.299188,
+    "(1/V) sum_{p!=0} 1/E(p)": 0.47726063721003686,
+    "lower bound on corr of slice magnetisations": 0.5758184073920559
+   },
+   {
+    "T=L": 16,
+    "beta": 4.0,
+    "(1/V) sum_{p!=0} 1/E(p)": 0.47726063721003686,
+    "lower bound on corr of slice magnetisations": 0.7561816931137315
+   },
+   {
+    "T=L": 16,
+    "beta": 8.0,
+    "(1/V) sum_{p!=0} 1/E(p)": 0.47726063721003686,
+    "lower bound on corr of slice magnetisations": 0.8780908465568658
+   },
+   {
+    "T=L": 32,
+    "beta": 2.299188,
+    "(1/V) sum_{p!=0} 1/E(p)": 0.49135310237301677,
+    "lower bound on corr of slice magnetisations": 0.5680593762290607
+   },
+   {
+    "T=L": 32,
+    "beta": 4.0,
+    "(1/V) sum_{p!=0} 1/E(p)": 0.49135310237301677,
+    "lower bound on corr of slice magnetisations": 0.7517218252783353
+   },
+   {
+    "T=L": 32,
+    "beta": 8.0,
+    "(1/V) sum_{p!=0} 1/E(p)": 0.49135310237301677,
+    "lower bound on corr of slice magnetisations": 0.8758609126391677
+   }
+  ],
+  "pinned_layer_spin_wave": [
+   {
+    "slab n": 3,
+    "spin-wave maximal correlation of slices 1 and n-1": 0.5
+   },
+   {
+    "slab n": 5,
+    "spin-wave maximal correlation of slices 1 and n-1": 0.24999999999999997
+   },
+   {
+    "slab n": 9,
+    "spin-wave maximal correlation of slices 1 and n-1": 0.125
+   },
+   {
+    "slab n": 17,
+    "spin-wave maximal correlation of slices 1 and n-1": 0.0625
+   },
+   {
+    "slab n": 33,
+    "spin-wave maximal correlation of slices 1 and n-1": 0.03124999999999986
+   }
+  ],
+  "mk_hierarchical_flow": [
+   {
+    "group": "SU(2)",
+    "beta0": 2.299188,
+    "effective coupling after n steps": [
+     2.299188,
+     0.8367582755199595,
+     0.027354091501816592,
+     3.4987671433204366e-08,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ]
+   },
+   {
+    "group": "U(1)",
+    "beta0": 2.299188,
+    "effective coupling after n steps": [
+     2.299188,
+     2.254100717663729,
+     2.1505409062106464,
+     2.006023157101256,
+     1.7988713288101943,
+     1.478972728225308,
+     0.9615868437612787,
+     0.279899212263917,
+     0.0029519027848378893,
+     3.796467258548329e-11,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ]
+   },
+   {
+    "group": "SU(2)",
+    "beta0": 4.0,
+    "effective coupling after n steps": [
+     4.0,
+     2.8175296698406753,
+     1.3978550912544851,
+     0.1764171416793696,
+     6.02272870778583e-05,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ]
+   },
+   {
+    "group": "U(1)",
+    "beta0": 4.0,
+    "effective coupling after n steps": [
+     4.0,
+     4.120603222484319,
+     4.127871720319549,
+     4.1281404675137,
+     4.1279639607424174,
+     4.127758775266492,
+     4.127551609281543,
+     4.127344175171946,
+     4.127136582586289,
+     4.126928838353841,
+     4.126720942707144,
+     4.126512895455064,
+     4.126304696378855,
+     4.126096345257572,
+     4.125887841869679,
+     4.1256791859931,
+     4.1254703774052786,
+     4.125261415883252,
+     4.125052301203477,
+     4.124843033141932,
+     4.12463361147418,
+     4.124424035975207,
+     4.12421430641951,
+     4.124004422581158,
+     4.123794384233667
+    ]
+   },
+   {
+    "group": "SU(2)",
+    "beta0": 8.0,
+    "effective coupling after n steps": [
+     8.0,
+     7.058186199478445,
+     6.001334967985683,
+     4.914175817261139,
+     3.7773392774363397,
+     2.5204716037848462,
+     1.0644937964096033,
+     0.06699763456487849,
+     1.2583256659621374e-06,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ]
+   },
+   {
+    "group": "U(1)",
+    "beta0": 8.0,
+    "effective coupling after n steps": [
+     8.0,
+     8.101888057141222,
+     8.108106308993788,
+     8.108494429608395,
+     8.108518685021233,
+     8.108520200868714,
+     8.108520295501126,
+     8.108520301307568,
+     8.10852030156227,
+     8.108520301470136,
+     8.108520301356222,
+     8.108520301241086,
+     8.108520301125788,
+     8.108520301010477,
+     8.108520300895213,
+     8.108520300779919,
+     8.108520300664576,
+     8.108520300549232,
+     8.108520300434005,
+     8.10852030031872,
+     8.108520300203375,
+     8.108520300088056,
+     8.10852029997278,
+     8.108520299857423,
+     8.108520299742175
+    ]
+   },
+   {
+    "group": "SU(2)",
+    "beta0": 16.0,
+    "effective coupling after n steps": [
+     16.0,
+     15.11499936560058,
+     14.102179376255478,
+     13.079090826813236,
+     12.053078561398461,
+     11.024117975014452,
+     9.991493362929097,
+     8.95411506853283,
+     7.910294171340894,
+     6.857186330386498,
+     5.789391459463884,
+     4.694901332690798,
+     3.5421410486375744,
+     2.2473498001622003,
+     0.7839564425015945,
+     0.021363052689321923,
+     1.3016680063996242e-08,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ]
+   },
+   {
+    "group": "U(1)",
+    "beta0": 16.0,
+    "effective coupling after n steps": [
+     16.0,
+     16.097003229177027,
+     16.10301714470147,
+     16.103392828520928,
+     16.103416308034188,
+     16.10341777550083,
+     16.1034178672173,
+     16.103417872949912,
+     16.103417873308253,
+     16.103417873330258,
+     16.103417873331747,
+     16.103417873331747,
+     16.103417873331747,
+     16.103417873331736,
+     16.103417873331765,
+     16.103417873331747,
+     16.103417873331747,
+     16.103417873331736,
+     16.103417873331747,
+     16.10341787333183,
+     16.103417873331747,
+     16.103417873331765,
+     16.103417873331765,
+     16.103417873331765,
+     16.103417873331765
+    ]
+   }
+  ]
+ },
+ "summary": {
+  "total": 20,
+  "failed": 0
+ }
+}

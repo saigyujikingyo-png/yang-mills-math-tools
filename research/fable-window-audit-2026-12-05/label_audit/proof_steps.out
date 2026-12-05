@@ -1,0 +1,66 @@
+== (S1)-(S3): explicit fixed-label/fixed-exterior laws on small slabs ==
+  max over trials of  a_ij(actual)/(beta eta^2/4)          = 0.9996   (claim: <= 1)
+  min over hypothesis-trials of gap - (1 - alpha_actual)     = 0.0084   (Wu/coupling claim: >= 0)
+  min over hypothesis-trials of gap - (1 - alpha_formula)    = 0.0284   (eq. (2): >= 0)
+  min over all trials of  (1+gap/g^2)^-1 - ||Q_hb||^2_centred = 0.4636   (detectability lemma: >= 0)
+  sample rows (N,T,m,n,beta,h,alpha_formula,alpha_actual,gap,||Q_hb||^2,bound):
+    (2, 3, 3, 36, 5.53, 0.0, 0.5, np.float64(0.2484), np.float64(0.854), np.float64(0.0213), np.float64(0.9133))
+    (2, 3, 3, 24, 2.49, 0.5, 0.5, np.float64(0.3374), np.float64(0.801), np.float64(0.0396), np.float64(0.9183))
+    (1, 7, 2, 48, 35.07, 0.0, 0.3, np.float64(0.1767), np.float64(0.9406), np.float64(0.0035), np.float64(0.8096))
+    (1, 7, 2, 24, 58.7, 0.0, 2.0, np.float64(0.964), np.float64(0.3209), np.float64(0.4622), np.float64(0.9257))
+    (1, 7, 2, 24, 26.41, 0.5, 0.9, np.float64(0.0655), np.float64(0.9919), np.float64(0.0001), np.float64(0.8013))
+    (2, 4, 2, 24, 9.78, 0.5, 0.5, np.float64(0.3499), np.float64(0.8039), np.float64(0.0386), np.float64(0.918))
+
+== (S4): maximal slice-slice correlation in fixed-label/fixed-exterior laws (transfer matrices) ==
+  N=1 n=96 m=4 beta=26.022 eta=0.196 alpha_toy=0.5  (toy proof: K=2,g=2, s*=9)
+     s      :         1         2         3         4         8        12        13
+     sup rho:  1.51e-01  2.27e-02  3.43e-03  5.17e-04  2.68e-07  1.39e-10  2.09e-11
+     bound  :  1.00e+00  1.00e+00  1.00e+00  8.00e-01  4.71e-01  2.46e-01  2.46e-01
+  N=1 n=48 m=6 beta=2.420 eta=0.643 alpha_toy=0.5  (toy proof: K=2,g=2, s*=9)
+     s      :         1         2         3         4         8        12        13
+     sup rho:  1.27e-01  1.62e-02  2.06e-03  2.63e-04  6.91e-08  1.82e-11  2.31e-12
+     bound  :  1.00e+00  1.00e+00  1.00e+00  8.00e-01  4.71e-01  2.46e-01  2.46e-01
+  N=2 n=24 m=3 beta=2.488 eta=0.518 alpha_toy=0.5  (toy proof: K=2,g=3, s*=13)
+     s      :         1         2         3         4         8        12        13
+     sup rho:  1.34e-01  1.80e-02  2.41e-03  3.24e-04  1.05e-07  3.39e-11  4.55e-12
+     bound  :  1.00e+00  1.00e+00  1.00e+00  9.00e-01  6.81e-01  4.64e-01  4.64e-01
+  N=2 n=36 m=3 beta=5.527 eta=0.347 alpha_toy=0.5  (toy proof: K=2,g=3, s*=13)
+     s      :         1         2         3         4         8        12        13
+     sup rho:  1.34e-01  1.80e-02  2.42e-03  3.25e-04  1.06e-07  3.44e-11  4.62e-12
+     bound  :  1.00e+00  1.00e+00  1.00e+00  9.00e-01  6.81e-01  4.64e-01  4.64e-01
+  N=1 n=96 m=4 beta=13.011 eta=0.196 alpha_toy=0.25  (toy proof: K=2,g=2, s*=9)
+     s      :         1         2         3         4         8        12        13
+     sup rho:  7.25e-02  5.26e-03  3.81e-04  2.76e-05  7.64e-10  2.12e-14  1.63e-15
+     bound  :  1.00e+00  1.00e+00  1.00e+00  7.27e-01  3.60e-01  1.59e-01  1.59e-01
+  N=1 n=96 m=12 beta=16.119 eta=0.705 alpha_toy=4.0  (toy proof: K=2,g=2, s*=9)
+     s      :         1         2         3         4         8        12        13
+     sup rho:  9.01e-01  8.09e-01  7.32e-01  6.60e-01  4.15e-01  2.89e-01  2.41e-01
+  N=2 n=24 m=3 beta=14.928 eta=0.518 alpha_toy=3.0  (toy proof: K=2,g=3, s*=13)
+     s      :         1         2         3         4         8        12        13
+     sup rho:  9.41e-01  8.71e-01  8.11e-01  7.85e-01  5.98e-01  3.74e-01  3.23e-01
+
+== (S5): relative bound on the central marginal under a change of exterior ==
+  N=1 n=96 m=4 beta=26.022 eta=0.196 alpha_toy=0.5
+     R=2: sup oscillation of log density ratio of X_[-1,2] over exteriors = 1.679e+00   packet xi = 2.040e+01   ok
+     R=3: sup oscillation of log density ratio of X_[-1,2] over exteriors = 2.087e-01   packet xi = 1.020e+01   ok
+     R=4: sup oscillation of log density ratio of X_[-1,2] over exteriors = 2.663e-02   packet xi = 5.101e+00   ok
+     R=6: sup oscillation of log density ratio of X_[-1,2] over exteriors = 4.700e-04   packet xi = 1.275e+00   ok
+     R=8: sup oscillation of log density ratio of X_[-1,2] over exteriors = 7.046e-06   packet xi = 3.188e-01   ok
+  N=2 n=24 m=3 beta=2.488 eta=0.518 alpha_toy=0.5
+     R=2: sup oscillation of log density ratio of X_[-1,2] over exteriors = 8.533e-01   packet xi = 1.030e+01   ok
+     R=3: sup oscillation of log density ratio of X_[-1,2] over exteriors = 1.185e-01   packet xi = 5.152e+00   ok
+     R=4: sup oscillation of log density ratio of X_[-1,2] over exteriors = 9.053e-03   packet xi = 2.576e+00   ok
+     R=6: sup oscillation of log density ratio of X_[-1,2] over exteriors = 1.902e-04   packet xi = 6.440e-01   ok
+     R=8: sup oscillation of log density ratio of X_[-1,2] over exteriors = 2.180e-06   packet xi = 1.610e-01   ok
+  N=1 n=96 m=4 beta=13.011 eta=0.196 alpha_toy=0.25
+     R=2: sup oscillation of log density ratio of X_[-1,2] over exteriors = 5.840e-01   packet xi = 3.401e+00   ok
+     R=3: sup oscillation of log density ratio of X_[-1,2] over exteriors = 3.693e-02   packet xi = 8.502e-01   ok
+     R=4: sup oscillation of log density ratio of X_[-1,2] over exteriors = 2.440e-03   packet xi = 2.125e-01   ok
+     R=6: sup oscillation of log density ratio of X_[-1,2] over exteriors = 1.089e-05   packet xi = 1.328e-02   ok
+     R=8: sup oscillation of log density ratio of X_[-1,2] over exteriors = 5.625e-08   packet xi = 8.303e-04   ok
+  N=1 n=96 m=8 beta=8.727 eta=0.454 alpha_toy=0.9
+     R=2: sup oscillation of log density ratio of X_[-1,2] over exteriors = 2.217e+00   packet xi = 1.427e+02   ok
+     R=3: sup oscillation of log density ratio of X_[-1,2] over exteriors = 3.997e-01   packet xi = 1.284e+02   ok
+     R=4: sup oscillation of log density ratio of X_[-1,2] over exteriors = 6.120e-02   packet xi = 1.156e+02   ok
+     R=6: sup oscillation of log density ratio of X_[-1,2] over exteriors = 1.678e-03   packet xi = 9.361e+01   ok
+     R=8: sup oscillation of log density ratio of X_[-1,2] over exteriors = 4.816e-05   packet xi = 7.583e+01   ok

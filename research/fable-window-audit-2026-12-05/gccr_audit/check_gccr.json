@@ -1,0 +1,255 @@
+{
+ "script": "check_gccr.py",
+ "numpy": "2.5.5",
+ "checks": [
+  {
+   "name": "T1a channel lemma: maximal correlation <= tanh(Delta/4) (4000 random positive kernels)",
+   "pass": true,
+   "detail": "max excess -2.560e-04"
+  },
+  {
+   "name": "T1b channel lemma is attained by the symmetric two-point kernel",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "T1c free link kernel: exact spectral ratio I_2/I_1 <= tanh(beta), and 1 - I_2/I_1 = 3/(2 beta) - 3/(8 beta^2) up to beta^-3 for beta >= 2",
+   "pass": true,
+   "detail": "b=1: 0.240194 vs 0.761594; b=2.29919: 0.479161 vs 0.980064; b=4: 0.658047 vs 0.999329; b=8: 0.819249 vs 1.000000; b=16: 0.907815 vs 1.000000"
+  },
+  {
+   "name": "T1d with unary factors supported on an antipodal pair the link kernel attains tanh(beta) exactly",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "T2a (66.2) ||P O|| <= theta with theta the within-cell maximal correlation (400 exact models)",
+   "pass": true,
+   "detail": "max excess 4.108e-15"
+  },
+  {
+   "name": "T2b (66.1) O <= (1-theta^2)^-1 (I-P^2)",
+   "pass": true,
+   "detail": "max excess 1.062e-14"
+  },
+  {
+   "name": "T2c within-cell maximal correlation <= tanh(cell cross-ratio diameter / 4)",
+   "pass": true,
+   "detail": "max excess -1.078e-02"
+  },
+  {
+   "name": "T3a (67.2) P <= zeta  iff  S(zeta) >= 0 (600 random instances, 4 values of zeta)",
+   "pass": true,
+   "detail": "0 disagreements"
+  },
+  {
+   "name": "T3b (67.3) 0 <= S_N - S(zeta) <= (theta/zeta)^N/(zeta-theta) B_2",
+   "pass": true,
+   "detail": "max excess 7.702e-15"
+  },
+  {
+   "name": "T3c first-return expansion K_n = sum_j B_j K_(n-j), B_2 = K_2 - K_1^2",
+   "pass": true,
+   "detail": "max deviation 5.551e-16"
+  },
+  {
+   "name": "T5a (69.1) holds with the sharp constant rho: ||h_i Q_j f|| <= ||h_i f|| + rho ||h_j f||  (any rho < 1)",
+   "pass": true,
+   "detail": "max excess 2.442e-15"
+  },
+  {
+   "name": "T5b (69.1) as stated (constant 2 rho) holds a fortiori",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "T5c the constant rho in (69.1) is attained",
+   "pass": true,
+   "detail": "best ratio/rho = 1.000000000000"
+  },
+  {
+   "name": "T6a (69.2) with W_ij = rho_ij: centered spectrum of Qcal*Qcal <= ||W||^2/(gamma+||W||^2) (250 exact models)",
+   "pass": true,
+   "detail": "max excess -2.856e-08"
+  },
+  {
+   "name": "T6b (69.2) as stated (W_ij = 2 rho_ij)",
+   "pass": true,
+   "detail": "max excess -2.814e-05"
+  },
+  {
+   "name": "T7a (72.1) core: reversal-symmetric labels give I - Q*Q <= (1-rho_max)^-1 (I - P^(n-2)) (120 exact path models)",
+   "pass": true,
+   "detail": "max excess 2.585e-16"
+  },
+  {
+   "name": "T7b without reversal symmetry the same holds with the extra factor 2",
+   "pass": true,
+   "detail": "max excess 2.986e-16; excess without the factor 2: 4.267e-16"
+  },
+  {
+   "name": "T7c carrier kernels through arbitrary nonnegative internal weights: cross-ratio <= 4 beta, correlation <= tanh(beta)",
+   "pass": true,
+   "detail": "max excess -1.949e-01"
+  },
+  {
+   "name": "T7d COL-72 constants: 2 e^(1/2) < 10/3, k(2.299188)=35, k(8)=3079692, mesh 3.1674e-7, 24768 of 28608 reads",
+   "pass": true,
+   "detail": "2e^0.5=3.297443 k=35,3079692 mesh=3.16736e-07 reads=24768"
+  },
+  {
+   "name": "T8a ||P O_tau||^2 <= 1 - (1-tau)/C for the spectral cutoff of Q*Q (random instances)",
+   "pass": true,
+   "detail": "max excess -1.640e-02"
+  },
+  {
+   "name": "T8b (73.1) ||P O_R|| <= sqrt(kappa^2 + 1 - (1-tau)/C) with the cross term kept",
+   "pass": true,
+   "detail": "max excess -5.410e-02"
+  },
+  {
+   "name": "T10a SU(2) one-loop slope c = 11/(3 pi^2) = 0.3715 < 1/2; SU(3) slope 33/(4 pi^2) = 0.836 > 1/2",
+   "pass": true,
+   "detail": "c=0.37151, SU(3) 0.8359"
+  },
+  {
+   "name": "T10b COL-70 forecasts: R_min(2.299188) = 112, s = 409 R = 45808, R_min(8) = 15398458",
+   "pass": true,
+   "detail": "R=112, 15398458"
+  },
+  {
+   "name": "T10c Chebyshev T_6(1+1/32) >= 2.125 and 4 e^(1/4) <= 16/3, sqrt(1-3/16) = sqrt(13)/4",
+   "pass": true,
+   "detail": "T_6=2.34417, 4e^0.25=5.13610"
+  },
+  {
+   "name": "T10d COL-70 mesh: 7 beta eta sqrt(T) + (7/2) beta eta^2 <= 3/16 for eta = 1/(56 beta sqrt(T+1))",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "T10e COL-66 constants at beta*delta = 1: C_delta = 2.543080..., theta = 0.46211715...",
+   "pass": true,
+   "detail": "2.5430806348 0.4621171573"
+  },
+  {
+   "name": "T10f (74.1) is informative only for L >> e^(2 beta): epsilon(2.3, 2000) and epsilon(4, 1e5) below 1e-10",
+   "pass": true,
+   "detail": "2.37e-14 1.12e-25"
+  },
+  {
+   "name": "T11a quaternion identities: 1-Re[U,V] = 2|u x v|^2; f1^2+f2^2+f12^2-2 f1 f2 f12 = 1-|u x v|^2; sum of squares >= half",
+   "pass": true,
+   "detail": "7.8e-16 6.7e-16"
+  },
+  {
+   "name": "T11b winding commutator: |H1 H2 - H2 H1| <= sum of |U_p - 1| over the L^2 plaquettes of the plane (300 random planes)",
+   "pass": true,
+   "detail": "max excess -3.796e-01"
+  },
+  {
+   "name": "T11c a_beta in [e^(-1/2) beta^(-3/2)/48, sqrt(2/pi) beta^(-3/2)], cap(r) >= r^3/48, A_0 = 10+log 48 < 14, (1+2 A_0 N)/N <= 29 for N >= 192, 4(A_0+6) <= 80",
+   "pass": true,
+   "detail": "A_0=13.8712"
+  },
+  {
+   "name": "T12a S^3 moments: E (q^0)^(2j) = (2j-1)!!/D_j with D_j = 4*6*...*(2j+2) = 2^j (j+1)!  (j <= 8)",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "T12b (75.1): vertex integrals of q^(i1)...q^(id) exp(h q^0) equal the partial-matching sums with coefficients a_(d,k)(h)  (d <= 7, two colour patterns, three fields)",
+   "pass": true,
+   "detail": "max relative deviation 1.7e-15"
+  },
+  {
+   "name": "T12c (76.1) pair-splitting ratio a_(d,k-1)/a_(d,k) >= h^2/(4+2d+h)  (d <= 80, all k, six fields)",
+   "pass": true,
+   "detail": "min ratio/bound = 1.0127"
+  },
+  {
+   "name": "T12d (76.2): p(h,d) >= 1/4897 for beta >= 1, h >= 2 beta, d <= 48 beta; and p >= eps0^2/(20000 beta) for h = eps0 sqrt(beta)",
+   "pass": true,
+   "detail": "min p*4897 = 1.0213"
+  },
+  {
+   "name": "T12e split-map lemma of (76.2), strongest form: for every vertex, stub and every matching of the other vertices, P(stub unmatched) >= p(h,d) in the untwisted law with the 4^cycles factor (6 multigraphs, 4 fields)",
+   "pass": true,
+   "detail": "min probability/p = 1.063"
+  },
+  {
+   "name": "T12f arithmetic: Chernoff 24-4(e-1) >= 17, log 32 - 17/2 <= -5, C0 = 16 e^(1/2) 7^(3/2)/pi < e^6, C0 e^-126 <= e^-120, log 32 - 5 <= -1, log 32 - 17/4 <= -3/4",
+   "pass": true,
+   "detail": "C0 = 155.51"
+  },
+  {
+   "name": "T12g COL-78: tilted one-link density <= 24 e^(1/2) (1+r)^(3/2); chord ball of radius eps has Haar mass <= 2 eps^3/(3 pi)",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "T12h (80.2): 1-x^(2l) + C x^(2l)(1-x^s) + 48 x^(2l)(1-x) <= (10/3 + 20 l/(7 s) + 24/l)(1-x^s) on [0,1], 2l <= s",
+   "pass": true,
+   "detail": "max excess 0.00e+00"
+  },
+  {
+   "name": "T12i (80.4): even part of a minimal rotation has norm delta^2/2; one-edge case Z(alpha)/Z(0) >= exp(-beta delta^2/2) by exact character expansion (5 couplings, 5 fields, angles with bound >= 1e-7)",
+   "pass": true,
+   "detail": "min ratio/bound = 1.000052"
+  },
+  {
+   "name": "T12k x^4 = (x)_4 + 6 (x)_3 + 7 (x)_2 + (x)_1; (76.4) is below 1 only for L of order 1e5 (recorded), (79.3) needs m of order 20000 beta e^84",
+   "pass": true,
+   "detail": "{'beta=2.29919 T=1': 142899, 'beta=2.29919 T=32': 181250, 'beta=8 T=32': 192349}"
+  }
+ ],
+ "tables": {
+  "free_link_kernel": [
+   {
+    "beta": 1.0,
+    "I2/I1": 0.2401937238700899,
+    "tanh(beta)": 0.7615941559557649,
+    "1-I2/I1": 0.7598062761299101,
+    "1-tanh": 0.23840584404423515
+   },
+   {
+    "beta": 2.299188,
+    "I2/I1": 0.47916120193629147,
+    "tanh(beta)": 0.980064369008844,
+    "1-I2/I1": 0.5208387980637086,
+    "1-tanh": 0.019935630991156028
+   },
+   {
+    "beta": 4.0,
+    "I2/I1": 0.6580472673593596,
+    "tanh(beta)": 0.999329299739067,
+    "1-I2/I1": 0.3419527326406404,
+    "1-tanh": 0.000670700260932966
+   },
+   {
+    "beta": 8.0,
+    "I2/I1": 0.8192494103556204,
+    "tanh(beta)": 0.9999997749296758,
+    "1-I2/I1": 0.18075058964437962,
+    "1-tanh": 2.2507032415575168e-07
+   },
+   {
+    "beta": 16.0,
+    "I2/I1": 0.9078148458807506,
+    "tanh(beta)": 0.9999999999999747,
+    "1-I2/I1": 0.09218515411924944,
+    "1-tanh": 2.531308496145357e-14
+   }
+  ],
+  "col76_first_L_with_epsilon_below_1 (2% grid)": {
+   "beta=2.29919 T=1": 142899,
+   "beta=2.29919 T=32": 181250,
+   "beta=8 T=32": 192349
+  },
+  "col79_one_over_p_min at beta=2.299188": 1.3910442956554001e+41
+ },
+ "summary": {
+  "total": 40,
+  "failed": 0
+ }
+}

@@ -1,0 +1,10 @@
+n=750 N=1 beta=2000 m=2 (cells/link=375) eta=0.0084 beta*eta^2=0.140 alpha_toy(g=2)=0.070 alpha_packet(g=14)=0.491 rho=0.999750 1/(1-rho)=3999.500 P>=0:True
+xi(R=421,g=14) = 3.016e-128;  C_packet*(1-rho) = 0.4737  (<1 => inequality not implied by contraction)
+  C_up(R=0) = 1.035052   pruned mass <= 3.56e-12   pairs=1.90e+01   [1s]
+  C_up(R=1) = 1.002021   pruned mass <= 1.14e-10   pairs=5.34e+03   [1s]
+  C_up(R=2) = 1.001986   pruned mass <= 3.40e-09   pairs=8.87e+05   [11s]
+  sandwich s=1: rho^s[1-C_packet(1-rho)] = 0.526184 <= r_s = 0.999734 <= rho^s = 0.999750
+  sandwich s=100: rho^s[1-C_packet(1-rho)] = 0.513318 <= r_s = 0.975288 <= rho^s = 0.975304
+  sandwich s=2000: rho^s[1-C_packet(1-rho)] = 0.319187 <= r_s = 0.606445 <= rho^s = 0.606455
+  C_low(k=1) = 0.999811   [14s]
+  C_low(k=2) = 1.001983   [16s]

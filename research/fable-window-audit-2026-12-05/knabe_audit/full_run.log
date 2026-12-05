@@ -1,0 +1,365 @@
+====================================================================================================
+PART 1  closed tent formulas vs brute force (exact rationals), and the b = 34 numbers
+====================================================================================================
+  b=3  c_Sigma=41           c_0=21             d_1=7          d_2=23/2        formula==brute: True   (box-restricted d_1 would be 29/8)
+  b=4  c_Sigma=544/5        c_0=1216/25        d_1=288/25     d_2=496/25      formula==brute: True   (box-restricted d_1 would be 32/5)
+  b=5  c_Sigma=707/3        c_0=97             d_1=17         d_2=271/9       formula==brute: True   (box-restricted d_1 would be 181/18)
+  b=6  c_Sigma=448          c_0=8576/49        d_1=1152/49    d_2=2080/49     formula==brute: True   (box-restricted d_1 would be 720/49)
+  b=7  c_Sigma=777          c_0=293            d_1=31         d_2=227/4       formula==brute: True   (box-restricted d_1 would be 649/32)
+  b=8  c_Sigma=3776/3       c_0=37504/81       d_1=3200/81    d_2=5920/81     formula==brute: True   (box-restricted d_1 would be 2176/81)
+  b=9  c_Sigma=9669/5       c_0=3493/5         d_1=49         d_2=457/5       formula==brute: True   (box-restricted d_1 would be 1721/50)
+  raw Wilson link: neighbour shifts by #unit components = {1: 10, 0: 2, 2: 2}, degree g = 14
+  b=34: c_Sigma = 1496544/5, c_0 = 123049536/1225, d_1 = 749088/1225, d_2 = 1469616/1225
+        c_Sigma/c_0 = 224665/75398 = 2.979720948
+        B_34 = (10 d_1 + 2 d_2)/c_0 = 6391/75398   [claimed 6391/75398: True]
+        (c_Sigma/c_0)*(1/35) - B_34 = 14/37699   [claimed 14/37699: True]  -> EQUALITY at lambda = 1/35
+        with the packet's lambda_b = 2(1-14 tanh(1/28))/35 = 0.0285835701 > 1/35 = 0.0285714286 the margin is 4.075410e-04 > 14/37699 = 3.713626e-04 (strict)
+        first side with positive margin at lambda=1/(b+1): b = 34  (b=33: -2.174e-03, b=35: 2.644e-03)
+        cap from lambda_b <= 2/(b+1): gamma <= (c_Sigma/c_0)*2/(b+1) - B_b is <= 0 for b <= 16 and maximal (0.08551) at b = 34
+
+====================================================================================================
+PART 2  exact operator tests of (A), (B), (C)
+====================================================================================================
+
+--- Model 1: 1D nearest-neighbour Ising ring (g=2, K=2), tent windows of b consecutive sites,
+    exterior = the two boundary spins (all 4 exteriors) ---
+  [model] Ising ring N=10 J=0                                        dim=1024   g=2 K=2 gap(H)=1.000000 r_true=0.000000 (DL bound w/ true gap 0.800000, g_eff^2=0.000)  0.1s
+    tent b=3               |W|=3  ext=4   lam=0.500000 cS/c0=4/3          B=2/3        gamma=-0.000000 gap=1.000000 g/gap= n/a  r=0.00000 (no bound)  [inapplicable (gamma<=0)]
+    tent b=4               |W|=4  ext=4   lam=0.400000 cS/c0=3/2          B=2/5        gamma=+0.200000 gap=1.000000 g/gap=0.200 r=0.00000 <= 0.95238  C:2 nontrivial, max rho/bound=1.85e-17  [applicable]
+    tent b=5               |W|=5  ext=4   lam=0.333333 cS/c0=27/19        B=6/19       gamma=+0.157895 gap=1.000000 g/gap=0.158 r=0.00000 <= 0.96203  C:2 nontrivial, max rho/bound=1.81e-17  [applicable]
+    tent b=6               |W|=6  ext=4   lam=0.285714 cS/c0=3/2          B=3/14       gamma=+0.214286 gap=1.000000 g/gap=0.214 r=0.00000 <= 0.94915  C:2 nontrivial, max rho/bound=1.86e-17  [applicable]
+    tent b=8               |W|=8  ext=4   lam=0.222222 cS/c0=3/2          B=2/15       gamma=+0.200000 gap=1.000000 g/gap=0.200 r=0.00000 <= 0.95238  C:2 nontrivial, max rho/bound=1.85e-17  [applicable]
+  [model] Ising ring N=10 J=0.1                                      dim=1024   g=2 K=2 gap(H)=0.802625 r_true=0.038957 (DL bound w/ true gap 0.832878, g_eff^2=0.039)  0.1s
+    tent b=3               |W|=3  ext=4   lam=0.481226 cS/c0=4/3          B=2/3        gamma=-0.025031 gap=0.802625 g/gap= n/a  r=0.03896 (no bound)  [inapplicable (gamma<=0)]
+    tent b=4               |W|=4  ext=4   lam=0.390570 cS/c0=3/2          B=2/5        gamma=+0.185854 gap=0.802625 g/gap=0.232 r=0.03896 <= 0.95560  C:2 nontrivial, max rho/bound=2.15e-05  [applicable]
+    tent b=5               |W|=5  ext=4   lam=0.326587 cS/c0=27/19        B=6/19       gamma=+0.148307 gap=0.802625 g/gap=0.185 r=0.03896 <= 0.96425  C:2 nontrivial, max rho/bound=2.11e-05  [applicable]
+    tent b=6               |W|=6  ext=4   lam=0.280069 cS/c0=3/2          B=3/14       gamma=+0.205818 gap=0.802625 g/gap=0.256 r=0.03896 <= 0.95106  C:2 nontrivial, max rho/bound=2.17e-05  [applicable]
+    tent b=8               |W|=8  ext=4   lam=0.217850 cS/c0=3/2          B=2/15       gamma=+0.193442 gap=0.802625 g/gap=0.241 r=0.03896 <= 0.95387  C:2 nontrivial, max rho/bound=2.16e-05  [applicable]
+  [model] Ising ring N=10 J=0.2                                      dim=1024   g=2 K=2 gap(H)=0.620051 r_true=0.144361 (DL bound w/ true gap 0.865791, g_eff^2=0.144)  0.1s
+    tent b=3               |W|=3  ext=4   lam=0.436009 cS/c0=4/3          B=2/3        gamma=-0.085321 gap=0.620051 g/gap= n/a  r=0.14436 (no bound)  [inapplicable (gamma<=0)]
+    tent b=4               |W|=4  ext=4   lam=0.359914 cS/c0=3/2          B=2/5        gamma=+0.139872 gap=0.620051 g/gap=0.226 r=0.14436 <= 0.96621  C:2 nontrivial, max rho/bound=6.41e-04  [applicable]
+    tent b=5               |W|=5  ext=4   lam=0.305823 cS/c0=27/19        B=6/19       gamma=+0.118800 gap=0.620051 g/gap=0.192 r=0.14436 <= 0.97116  C:2 nontrivial, max rho/bound=6.35e-04  [applicable]
+    tent b=6               |W|=6  ext=4   lam=0.263626 cS/c0=3/2          B=3/14       gamma=+0.181153 gap=0.620051 g/gap=0.292 r=0.14436 <= 0.95667  C:2 nontrivial, max rho/bound=6.53e-04  [applicable]
+    tent b=8               |W|=8  ext=4   lam=0.205522 cS/c0=3/2          B=2/15       gamma=+0.174949 gap=0.620051 g/gap=0.282 r=0.14436 <= 0.95810  C:2 nontrivial, max rho/bound=6.51e-04  [applicable]
+  [model] Ising ring N=10 J=0.3                                      dim=1024   g=2 K=2 gap(H)=0.462950 r_true=0.288422 (DL bound w/ true gap 0.896268, g_eff^2=0.288)  0.3s
+    tent b=3               |W|=3  ext=4   lam=0.383114 cS/c0=4/3          B=2/3        gamma=-0.155848 gap=0.462950 g/gap= n/a  r=0.28842 (no bound)  [inapplicable (gamma<=0)]
+    tent b=4               |W|=4  ext=4   lam=0.314695 cS/c0=3/2          B=2/5        gamma=+0.072042 gap=0.462950 g/gap=0.156 r=0.28842 <= 0.98231  C:2 nontrivial, max rho/bound=4.35e-03  [applicable]
+    tent b=5               |W|=5  ext=4   lam=0.272248 cS/c0=27/19        B=6/19       gamma=+0.071089 gap=0.462950 g/gap=0.154 r=0.28842 <= 0.98254  C:2 nontrivial, max rho/bound=4.35e-03  [applicable]
+    tent b=6               |W|=6  ext=4   lam=0.237354 cS/c0=3/2          B=3/14       gamma=+0.141746 gap=0.462950 g/gap=0.306 r=0.28842 <= 0.96578  C:2 nontrivial, max rho/bound=4.49e-03  [applicable]
+    tent b=8               |W|=8  ext=4   lam=0.187016 cS/c0=3/2          B=2/15       gamma=+0.147190 gap=0.462950 g/gap=0.318 r=0.28842 <= 0.96451  C:2 nontrivial, max rho/bound=4.50e-03  [applicable]
+  [model] Ising ring N=10 J=0.6                                      dim=1024   g=2 K=2 gap(H)=0.166345 r_true=0.694980 (DL bound w/ true gap 0.960074, g_eff^2=0.695)  0.1s
+    tent b=3               |W|=3  ext=4   lam=0.263950 cS/c0=4/3          B=2/3        gamma=-0.314734 gap=0.166345 g/gap= n/a  r=0.69498 (no bound)  [inapplicable (gamma<=0)]
+    tent b=4               |W|=4  ext=4   lam=0.195140 cS/c0=3/2          B=2/5        gamma=-0.107289 gap=0.166345 g/gap= n/a  r=0.69498 (no bound)  [inapplicable (gamma<=0)]
+    tent b=5               |W|=5  ext=4   lam=0.163082 cS/c0=27/19        B=6/19       gamma=-0.084041 gap=0.166345 g/gap= n/a  r=0.69498 (no bound)  [inapplicable (gamma<=0)]
+    tent b=6               |W|=6  ext=4   lam=0.140093 cS/c0=3/2          B=3/14       gamma=-0.004146 gap=0.166345 g/gap= n/a  r=0.69498 (no bound)  [inapplicable (gamma<=0)]
+    tent b=8               |W|=8  ext=4   lam=0.113753 cS/c0=3/2          B=2/15       gamma=+0.037297 gap=0.166345 g/gap=0.224 r=0.69498 <= 0.99076  C:2 nontrivial, max rho/bound=9.08e-02  [applicable]
+  [model] Ising ring N=10 J=1                                        dim=1024   g=2 K=2 gap(H)=0.035972 r_true=0.929349 (DL bound w/ true gap 0.991087, g_eff^2=0.929)  0.3s
+    tent b=3               |W|=3  ext=4   lam=0.207011 cS/c0=4/3          B=2/3        gamma=-0.390652 gap=0.035972 g/gap= n/a  r=0.92935 (no bound)  [inapplicable (gamma<=0)]
+    tent b=4               |W|=4  ext=4   lam=0.134431 cS/c0=3/2          B=2/5        gamma=-0.198353 gap=0.035972 g/gap= n/a  r=0.92935 (no bound)  [inapplicable (gamma<=0)]
+    tent b=5               |W|=5  ext=4   lam=0.100510 cS/c0=27/19        B=6/19       gamma=-0.172960 gap=0.035972 g/gap= n/a  r=0.92935 (no bound)  [inapplicable (gamma<=0)]
+    tent b=6               |W|=6  ext=4   lam=0.077955 cS/c0=3/2          B=3/14       gamma=-0.097354 gap=0.035972 g/gap= n/a  r=0.92935 (no bound)  [inapplicable (gamma<=0)]
+    tent b=8               |W|=8  ext=4   lam=0.054773 cS/c0=3/2          B=2/15       gamma=-0.051174 gap=0.035972 g/gap= n/a  r=0.92935 (no bound)  [inapplicable (gamma<=0)]
+  [model] Ising ring N=10 J=-0.3                                     dim=1024   g=2 K=2 gap(H)=0.462950 r_true=0.288422 (DL bound w/ true gap 0.896268, g_eff^2=0.288)  0.1s
+    tent b=3               |W|=3  ext=4   lam=0.383114 cS/c0=4/3          B=2/3        gamma=-0.155848 gap=0.462950 g/gap= n/a  r=0.28842 (no bound)  [inapplicable (gamma<=0)]
+    tent b=4               |W|=4  ext=4   lam=0.314695 cS/c0=3/2          B=2/5        gamma=+0.072042 gap=0.462950 g/gap=0.156 r=0.28842 <= 0.98231  C:2 nontrivial, max rho/bound=4.35e-03  [applicable]
+    tent b=5               |W|=5  ext=4   lam=0.272248 cS/c0=27/19        B=6/19       gamma=+0.071089 gap=0.462950 g/gap=0.154 r=0.28842 <= 0.98254  C:2 nontrivial, max rho/bound=4.35e-03  [applicable]
+    tent b=6               |W|=6  ext=4   lam=0.237354 cS/c0=3/2          B=3/14       gamma=+0.141746 gap=0.462950 g/gap=0.306 r=0.28842 <= 0.96578  C:2 nontrivial, max rho/bound=4.49e-03  [applicable]
+    tent b=8               |W|=8  ext=4   lam=0.187016 cS/c0=3/2          B=2/15       gamma=+0.147190 gap=0.462950 g/gap=0.318 r=0.28842 <= 0.96451  C:2 nontrivial, max rho/bound=4.50e-03  [applicable]
+  [model] Ising ring N=10 J=0.1 (other weights)                      dim=1024   g=2 K=2 gap(H)=0.802625 r_true=0.038957 (DL bound w/ true gap 0.832878, g_eff^2=0.039)  0.1s
+    flat b=3               |W|=3  ext=4   lam=0.860435 cS/c0=1            B=2/3        gamma=+0.193768 gap=0.802625 g/gap=0.241 r=0.03896 <= 0.95380  C:2 nontrivial, max rho/bound=2.16e-05  [applicable]
+    flat b=4               |W|=4  ext=4   lam=0.840320 cS/c0=1            B=1/2        gamma=+0.340320 gap=0.802625 g/gap=0.424 r=0.03896 <= 0.92159  C:2 nontrivial, max rho/bound=2.30e-05  [applicable]
+    random b=5             |W|=5  ext=4   lam=0.551597 cS/c0=370/283      B=140/283    gamma=+0.226470 gap=0.802625 g/gap=0.282 r=0.03896 <= 0.94642  C:2 nontrivial, max rho/bound=2.19e-05  [applicable]
+  [model] Ising ring N=10 J=0.3 (other weights)                      dim=1024   g=2 K=2 gap(H)=0.462950 r_true=0.288422 (DL bound w/ true gap 0.896268, g_eff^2=0.288)  0.3s
+    flat b=3               |W|=3  ext=4   lam=0.620249 cS/c0=1            B=2/3        gamma=-0.046418 gap=0.462950 g/gap= n/a  r=0.28842 (no bound)  [inapplicable (gamma<=0)]
+    flat b=4               |W|=4  ext=4   lam=0.565518 cS/c0=1            B=1/2        gamma=+0.065518 gap=0.462950 g/gap=0.142 r=0.28842 <= 0.98388  C:2 nontrivial, max rho/bound=4.33e-03  [applicable]
+    random b=5             |W|=5  ext=4   lam=0.373457 cS/c0=370/283      B=140/283    gamma=-0.006435 gap=0.462950 g/gap= n/a  r=0.28842 (no bound)  [inapplicable (gamma<=0)]
+  [model] Ising ring N=10 J=0.1 (N=b+1)                              dim=1024   g=2 K=2 gap(H)=0.802625 r_true=0.038957 (DL bound w/ true gap 0.832878, g_eff^2=0.039)  0.1s
+    tent b=9               |W|=9  ext=2   lam=0.196066 cS/c0=25/17        B=2/17       gamma=+0.170685 gap=0.802625 g/gap=0.213 r=0.03896 <= 0.95908  C:2 nontrivial, max rho/bound=2.13e-05  [applicable]
+  [model] Ising ring N=12 J=0.1                                      dim=4096   g=2 K=2 gap(H)=0.802625 r_true=0.038957 (DL bound w/ true gap 0.832878, g_eff^2=0.039)  0.0s
+    tent b=3               |W|=3  ext=4   lam=0.481226 cS/c0=4/3          B=2/3        gamma=-0.025031 gap=0.802625 g/gap= n/a  r=0.03896 (no bound)  [inapplicable (gamma<=0)]
+    tent b=5               |W|=5  ext=4   lam=0.326587 cS/c0=27/19        B=6/19       gamma=+0.148307 gap=0.802625 g/gap=0.185 r=0.03896 <= 0.96425  C:6 nontrivial, max rho/bound=1.50e-05  [applicable]
+    tent b=6               |W|=6  ext=4   lam=0.280069 cS/c0=3/2          B=3/14       gamma=+0.205818 gap=0.802625 g/gap=0.256 r=0.03896 <= 0.95106  C:6 nontrivial, max rho/bound=1.54e-05  [applicable]
+    tent b=10              |W|=10 ext=4   lam=0.178241 cS/c0=3/2          B=1/11       gamma=+0.176453 gap=0.802625 g/gap=0.220 r=0.03896 <= 0.95775  C:6 nontrivial, max rho/bound=1.52e-05  [applicable]
+  [model] Ising ring N=12 J=0.3                                      dim=4096   g=2 K=2 gap(H)=0.462950 r_true=0.288422 (DL bound w/ true gap 0.896268, g_eff^2=0.288)  0.1s
+    tent b=3               |W|=3  ext=4   lam=0.383114 cS/c0=4/3          B=2/3        gamma=-0.155848 gap=0.462950 g/gap= n/a  r=0.28842 (no bound)  [inapplicable (gamma<=0)]
+    tent b=5               |W|=5  ext=4   lam=0.272248 cS/c0=27/19        B=6/19       gamma=+0.071089 gap=0.462950 g/gap=0.154 r=0.28842 <= 0.98254  C:6 nontrivial, max rho/bound=3.20e-03  [applicable]
+    tent b=6               |W|=6  ext=4   lam=0.237354 cS/c0=3/2          B=3/14       gamma=+0.141746 gap=0.462950 g/gap=0.306 r=0.28842 <= 0.96578  C:6 nontrivial, max rho/bound=3.31e-03  [applicable]
+    tent b=10              |W|=10 ext=4   lam=0.153325 cS/c0=3/2          B=1/11       gamma=+0.139079 gap=0.462950 g/gap=0.300 r=0.28842 <= 0.96640  C:6 nontrivial, max rho/bound=3.31e-03  [applicable]
+  [model] Ising ring N=12 J=0.6                                      dim=4096   g=2 K=2 gap(H)=0.166345 r_true=0.694980 (DL bound w/ true gap 0.960074, g_eff^2=0.695)  0.1s
+    tent b=3               |W|=3  ext=4   lam=0.263950 cS/c0=4/3          B=2/3        gamma=-0.314734 gap=0.166345 g/gap= n/a  r=0.69498 (no bound)  [inapplicable (gamma<=0)]
+    tent b=5               |W|=5  ext=4   lam=0.163082 cS/c0=27/19        B=6/19       gamma=-0.084041 gap=0.166345 g/gap= n/a  r=0.69498 (no bound)  [inapplicable (gamma<=0)]
+    tent b=6               |W|=6  ext=4   lam=0.140093 cS/c0=3/2          B=3/14       gamma=-0.004146 gap=0.166345 g/gap= n/a  r=0.69498 (no bound)  [inapplicable (gamma<=0)]
+    tent b=10              |W|=10 ext=4   lam=0.096570 cS/c0=3/2          B=1/11       gamma=+0.053945 gap=0.166345 g/gap=0.324 r=0.69498 <= 0.98669  C:6 nontrivial, max rho/bound=7.36e-02  [applicable]
+  [model] Ising ring N=12 J=1                                        dim=4096   g=2 K=2 gap(H)=0.035972 r_true=0.929349 (DL bound w/ true gap 0.991087, g_eff^2=0.929)  0.0s
+    tent b=3               |W|=3  ext=4   lam=0.207011 cS/c0=4/3          B=2/3        gamma=-0.390652 gap=0.035972 g/gap= n/a  r=0.92935 (no bound)  [inapplicable (gamma<=0)]
+    tent b=5               |W|=5  ext=4   lam=0.100510 cS/c0=27/19        B=6/19       gamma=-0.172960 gap=0.035972 g/gap= n/a  r=0.92935 (no bound)  [inapplicable (gamma<=0)]
+    tent b=6               |W|=6  ext=4   lam=0.077955 cS/c0=3/2          B=3/14       gamma=-0.097354 gap=0.035972 g/gap= n/a  r=0.92935 (no bound)  [inapplicable (gamma<=0)]
+    tent b=10              |W|=10 ext=4   lam=0.042920 cS/c0=3/2          B=1/11       gamma=-0.026529 gap=0.035972 g/gap= n/a  r=0.92935 (no bound)  [inapplicable (gamma<=0)]
+
+--- Model 2: 3-state Potts ring (q=3; N=7 is an odd cycle so K=3), 9 exteriors ---
+  [model] Potts(q=3) ring N=7 beta=0.2                               dim=2187   g=2 K=3 gap(H)=0.863161 r_true=0.016791 (DL bound w/ true gap 0.822510, g_eff^2=0.017)  0.4s
+    tent b=3               |W|=3  ext=9   lam=0.490236 cS/c0=4/3          B=2/3        gamma=-0.013019 gap=0.863161 g/gap= n/a  r=0.01679 (no bound)  [inapplicable (gamma<=0)]
+    tent b=4               |W|=4  ext=9   lam=0.395461 cS/c0=3/2          B=2/5        gamma=+0.193192 gap=0.863161 g/gap=0.224 r=0.01679 <= 0.95393  [applicable]
+    tent b=5               |W|=5  ext=9   lam=0.329968 cS/c0=27/19        B=6/19       gamma=+0.153113 gap=0.863161 g/gap=0.177 r=0.01679 <= 0.96313  [applicable]
+  [model] Potts(q=3) ring N=7 beta=0.5                               dim=2187   g=2 K=3 gap(H)=0.654642 r_true=0.109821 (DL bound w/ true gap 0.859357, g_eff^2=0.106)  0.4s
+    tent b=3               |W|=3  ext=9   lam=0.439542 cS/c0=4/3          B=2/3        gamma=-0.080610 gap=0.654642 g/gap= n/a  r=0.10982 (no bound)  [inapplicable (gamma<=0)]
+    tent b=4               |W|=4  ext=9   lam=0.363901 cS/c0=3/2          B=2/5        gamma=+0.145851 gap=0.654642 g/gap=0.223 r=0.10982 <= 0.96482  [applicable]
+    tent b=5               |W|=5  ext=9   lam=0.308680 cS/c0=27/19        B=6/19       gamma=+0.122861 gap=0.654642 g/gap=0.188 r=0.10982 <= 0.97020  [applicable]
+  [model] Potts(q=3) ring N=7 beta=1                                 dim=2187   g=2 K=3 gap(H)=0.352319 r_true=0.400996 (DL bound w/ true gap 0.919050, g_eff^2=0.378)  0.4s
+    tent b=3               |W|=3  ext=9   lam=0.319463 cS/c0=4/3          B=2/3        gamma=-0.240716 gap=0.352319 g/gap= n/a  r=0.40100 (no bound)  [inapplicable (gamma<=0)]
+    tent b=4               |W|=4  ext=9   lam=0.259014 cS/c0=3/2          B=2/5        gamma=-0.011479 gap=0.352319 g/gap= n/a  r=0.40100 (no bound)  [inapplicable (gamma<=0)]
+    tent b=5               |W|=5  ext=9   lam=0.227616 cS/c0=27/19        B=6/19       gamma=+0.007665 gap=0.352319 g/gap=0.022 r=0.40100 <= 0.99809  [applicable]
+
+--- Model 3: Ising ladder 2x6 (g=3, K=2; two variables per position, same-position neighbour has d_0=0),
+    16 exteriors ---
+  [model] Ising ladder 2x6 Jleg=0.1 Jrung=0.1                        dim=4096   g=3 K=2 gap(H)=0.706855 r_true=0.085939 (DL bound w/ true gap 0.927180, g_eff^2=0.086)  0.1s
+    tent b=3               |W|=6  ext=16  lam=0.430834 cS/c0=4/3          B=2/3        gamma=-0.092221 gap=0.706855 g/gap= n/a  r=0.08594 (no bound)  [inapplicable (gamma<=0)]
+    tent b=4               |W|=8  ext=16  lam=0.350466 cS/c0=3/2          B=2/5        gamma=+0.125699 gap=0.706855 g/gap=0.178 r=0.08594 <= 0.98623  [applicable]
+  [model] Ising ladder 2x6 Jleg=0.2 Jrung=0.3                        dim=4096   g=3 K=2 gap(H)=0.380680 r_true=0.383832 (DL bound w/ true gap 0.959419, g_eff^2=0.385)  0.1s
+    tent b=3               |W|=6  ext=16  lam=0.292763 cS/c0=4/3          B=2/3        gamma=-0.276316 gap=0.380680 g/gap= n/a  r=0.38383 (no bound)  [inapplicable (gamma<=0)]
+    tent b=4               |W|=8  ext=16  lam=0.242095 cS/c0=3/2          B=2/5        gamma=-0.036857 gap=0.380680 g/gap= n/a  r=0.38383 (no bound)  [inapplicable (gamma<=0)]
+
+--- Model 4: open Ising chain, 10 active spins, frozen/free ends; ALL clipped windows and their exteriors ---
+  [model] Ising open chain N=10 J=0.1 bc=(+,+)                       dim=1024   g=2 K=2 gap(H)=0.810620 r_true=0.035865 (DL bound w/ true gap 0.831494, g_eff^2=0.036)  0.1s
+    tent b=4               |W|=4  ext=4   lam=0.390570 cS/c0=3/2          B=2/5        gamma=+0.185854 gap=0.810620 g/gap=0.229 r=0.03586 <= 0.95560  C:71 nontrivial, max rho/bound=1.07e-05  [applicable]
+    tent b=5               |W|=5  ext=4   lam=0.326587 cS/c0=27/19        B=6/19       gamma=+0.148307 gap=0.810620 g/gap=0.183 r=0.03586 <= 0.96425  C:71 nontrivial, max rho/bound=1.06e-05  [applicable]
+    tent b=6               |W|=6  ext=4   lam=0.280069 cS/c0=3/2          B=3/14       gamma=+0.205818 gap=0.810620 g/gap=0.254 r=0.03586 <= 0.95106  C:71 nontrivial, max rho/bound=1.08e-05  [applicable]
+  [model] Ising open chain N=10 J=0.1 bc=(+,-)                       dim=1024   g=2 K=2 gap(H)=0.810620 r_true=0.035865 (DL bound w/ true gap 0.831494, g_eff^2=0.036)  0.1s
+    tent b=4               |W|=4  ext=4   lam=0.390570 cS/c0=3/2          B=2/5        gamma=+0.185854 gap=0.810620 g/gap=0.229 r=0.03586 <= 0.95560  C:71 nontrivial, max rho/bound=1.07e-05  [applicable]
+    tent b=5               |W|=5  ext=4   lam=0.326587 cS/c0=27/19        B=6/19       gamma=+0.148307 gap=0.810620 g/gap=0.183 r=0.03586 <= 0.96425  C:71 nontrivial, max rho/bound=1.06e-05  [applicable]
+    tent b=6               |W|=6  ext=4   lam=0.280069 cS/c0=3/2          B=3/14       gamma=+0.205818 gap=0.810620 g/gap=0.254 r=0.03586 <= 0.95106  C:71 nontrivial, max rho/bound=1.08e-05  [applicable]
+  [model] Ising open chain N=10 J=0.1 bc=(free,free)                 dim=1024   g=2 K=2 gap(H)=0.810565 r_true=0.035886 (DL bound w/ true gap 0.831503, g_eff^2=0.036)  0.1s
+    tent b=4               |W|=4  ext=4   lam=0.390524 cS/c0=3/2          B=2/5        gamma=+0.185785 gap=0.810565 g/gap=0.229 r=0.03589 <= 0.95562  C:71 nontrivial, max rho/bound=1.07e-05  [applicable]
+    tent b=5               |W|=5  ext=4   lam=0.326551 cS/c0=27/19        B=6/19       gamma=+0.148257 gap=0.810565 g/gap=0.183 r=0.03589 <= 0.96426  C:71 nontrivial, max rho/bound=1.06e-05  [applicable]
+    tent b=6               |W|=6  ext=4   lam=0.280029 cS/c0=3/2          B=3/14       gamma=+0.205758 gap=0.810565 g/gap=0.254 r=0.03589 <= 0.95108  C:71 nontrivial, max rho/bound=1.08e-05  [applicable]
+  [model] Ising open chain N=10 J=0.3 bc=(+,+)                       dim=1024   g=2 K=2 gap(H)=0.484705 r_true=0.265529 (DL bound w/ true gap 0.891920, g_eff^2=0.266)  0.1s
+    tent b=4               |W|=4  ext=4   lam=0.314695 cS/c0=3/2          B=2/5        gamma=+0.072042 gap=0.484705 g/gap=0.149 r=0.26553 <= 0.98231  C:71 nontrivial, max rho/bound=2.17e-03  [applicable]
+    tent b=5               |W|=5  ext=4   lam=0.272248 cS/c0=27/19        B=6/19       gamma=+0.071089 gap=0.484705 g/gap=0.147 r=0.26553 <= 0.98254  C:71 nontrivial, max rho/bound=2.17e-03  [applicable]
+    tent b=6               |W|=6  ext=4   lam=0.237354 cS/c0=3/2          B=3/14       gamma=+0.141746 gap=0.484705 g/gap=0.292 r=0.26553 <= 0.96578  C:71 nontrivial, max rho/bound=2.25e-03  [applicable]
+  [model] Ising open chain N=10 J=0.3 bc=(+,-)                       dim=1024   g=2 K=2 gap(H)=0.484705 r_true=0.265529 (DL bound w/ true gap 0.891920, g_eff^2=0.266)  0.3s
+    tent b=4               |W|=4  ext=4   lam=0.314695 cS/c0=3/2          B=2/5        gamma=+0.072042 gap=0.484705 g/gap=0.149 r=0.26553 <= 0.98231  C:71 nontrivial, max rho/bound=2.17e-03  [applicable]
+    tent b=5               |W|=5  ext=4   lam=0.272248 cS/c0=27/19        B=6/19       gamma=+0.071089 gap=0.484705 g/gap=0.147 r=0.26553 <= 0.98254  C:71 nontrivial, max rho/bound=2.17e-03  [applicable]
+    tent b=6               |W|=6  ext=4   lam=0.237354 cS/c0=3/2          B=3/14       gamma=+0.141746 gap=0.484705 g/gap=0.292 r=0.26553 <= 0.96578  C:71 nontrivial, max rho/bound=2.25e-03  [applicable]
+  [model] Ising open chain N=10 J=0.3 bc=(free,free)                 dim=1024   g=2 K=2 gap(H)=0.483402 r_true=0.266873 (DL bound w/ true gap 0.892180, g_eff^2=0.267)  0.1s
+    tent b=4               |W|=4  ext=4   lam=0.311894 cS/c0=3/2          B=2/5        gamma=+0.067841 gap=0.483402 g/gap=0.140 r=0.26687 <= 0.98332  C:71 nontrivial, max rho/bound=2.17e-03  [applicable]
+    tent b=5               |W|=5  ext=4   lam=0.270067 cS/c0=27/19        B=6/19       gamma=+0.067990 gap=0.483402 g/gap=0.141 r=0.26687 <= 0.98329  C:71 nontrivial, max rho/bound=2.17e-03  [applicable]
+    tent b=6               |W|=6  ext=4   lam=0.235398 cS/c0=3/2          B=3/14       gamma=+0.138811 gap=0.483402 g/gap=0.287 r=0.26687 <= 0.96646  C:71 nontrivial, max rho/bound=2.24e-03  [applicable]
+
+--- Model 5: Ising ring with random couplings and fields (lambda = min over all 10 positions x 4 exteriors) ---
+  [model] Ising ring N=10 random J_i in[-0.25,0.25], h_i in[-0.3,0.3], seed 1 dim=1024   g=2 K=2 gap(H)=0.683187 r_true=0.100457 (DL bound w/ true gap 0.854119, g_eff^2=0.101)  0.4s
+    tent b=4               |W|=4  ext=4   lam=0.352985 cS/c0=3/2          B=2/5        gamma=+0.129477 gap=0.683187 g/gap=0.190 r=0.10046 <= 0.96865  C:20 nontrivial, max rho/bound=3.03e-05  [applicable]
+    tent b=5               |W|=5  ext=4   lam=0.301704 cS/c0=27/19        B=6/19       gamma=+0.112947 gap=0.683187 g/gap=0.165 r=0.10046 <= 0.97254  C:20 nontrivial, max rho/bound=3.01e-05  [applicable]
+    tent b=6               |W|=6  ext=4   lam=0.258603 cS/c0=3/2          B=3/14       gamma=+0.173619 gap=0.683187 g/gap=0.254 r=0.10046 <= 0.95840  C:20 nontrivial, max rho/bound=3.09e-05  [applicable]
+  [model] Ising ring N=10 random J_i in[-0.25,0.25], h_i in[-0.3,0.3], seed 2 dim=1024   g=2 K=2 gap(H)=0.717682 r_true=0.079739 (DL bound w/ true gap 0.847874, g_eff^2=0.080)  0.1s
+    tent b=4               |W|=4  ext=4   lam=0.362551 cS/c0=3/2          B=2/5        gamma=+0.143827 gap=0.717682 g/gap=0.200 r=0.07974 <= 0.96529  C:20 nontrivial, max rho/bound=5.37e-05  [applicable]
+    tent b=5               |W|=5  ext=4   lam=0.303156 cS/c0=27/19        B=6/19       gamma=+0.115011 gap=0.717682 g/gap=0.160 r=0.07974 <= 0.97205  C:20 nontrivial, max rho/bound=5.29e-05  [applicable]
+    tent b=6               |W|=6  ext=4   lam=0.259858 cS/c0=3/2          B=3/14       gamma=+0.175502 gap=0.717682 g/gap=0.245 r=0.07974 <= 0.95797  C:20 nontrivial, max rho/bound=5.45e-05  [applicable]
+
+--- Model 6: geometry variants where the criterion is expected to be inapplicable (gamma <= 0);
+    the proof's operator inequalities are still tested ---
+  [model] Ising ring N=10 NN J1=0.2 + NNN J2=0.1                     dim=1024   g=4 K=4 gap(H)=0.449468 r_true=0.245400 (DL bound w/ true gap 0.972676, g_eff^2=0.189)  0.3s
+    tent b=5               |W|=5  ext=16  lam=0.278120 cS/c0=27/19        B=24/19      gamma=-0.867934 gap=0.449468 g/gap= n/a  r=0.24540 (no bound)  [inapplicable (gamma<=0)]
+    tent b=6               |W|=6  ext=16  lam=0.243623 cS/c0=3/2          B=13/14      gamma=-0.563136 gap=0.449468 g/gap= n/a  r=0.24540 (no bound)  [inapplicable (gamma<=0)]
+  [model] Ising box 3x3 J=0.2 Jdiag=0 bc=plus                        dim=512    g=4 K=2 gap(H)=0.529654 r_true=0.222616 (DL bound w/ true gap 0.967957, g_eff^2=0.225)  0.1s
+    tent2D b=3             |W|=9  ext=16  lam=0.291223 cS/c0=5/3          B=4/3        gamma=-0.847962 gap=0.529654 g/gap= n/a  r=0.22262 (no bound)  [inapplicable (gamma<=0)]
+  [model] Ising box 3x3 J=0.2 Jdiag=0.1 bc=random                    dim=512    g=8 K=4 gap(H)=0.370520 r_true=0.317345 (DL bound w/ true gap 0.994244, g_eff^2=0.218)  0.1s
+    tent2D b=3             |W|=9  ext=32  lam=0.206697 cS/c0=5/3          B=10/3       gamma=-2.988839 gap=0.370520 g/gap= n/a  r=0.31735 (no bound)  [inapplicable (gamma<=0)]
+  [model] Ising cylinder 5x2 (x periodic, y frozen-random) J=0.2     dim=1024   g=3 K=4 gap(H)=0.476024 r_true=0.241196 (DL bound w/ true gap 0.949765, g_eff^2=0.221)  0.3s
+    tent2D b=3             |W|=6  ext=32  lam=0.302500 cS/c0=5/3          B=1          gamma=-0.495834 gap=0.476024 g/gap= n/a  r=0.24120 (no bound)  [inapplicable (gamma<=0)]
+    (Z2 lattice gauge theory: 4-body plaquette terms, links as variables, positions = base points --
+     the same neighbour-shift pattern {0, axial, two-component} as the packet's raw Wilson links)
+  [model] Z2 gauge box 3x1 plaquettes beta=0.3 kappa=0               dim=1024   g=6 K=4 gap(H)=0.786683 r_true=0.156449 (DL bound w/ true gap 0.978615, g_eff^2=0.463)  0.3s
+    tent2D b=3             |W|=9  ext=128 lam=0.327092 cS/c0=5/3          B=11/6       gamma=-1.288179 gap=0.786683 g/gap= n/a  r=0.15645 (no bound)  [inapplicable (gamma<=0)]
+  [model] Z2 gauge box 3x1 plaquettes beta=0.3 kappa=0.2             dim=1024   g=6 K=4 gap(H)=0.770678 r_true=0.156678 (DL bound w/ true gap 0.979041, g_eff^2=0.441)  0.4s
+    tent2D b=3             |W|=9  ext=128 lam=0.325691 cS/c0=5/3          B=11/6       gamma=-1.290515 gap=0.770678 g/gap= n/a  r=0.15668 (no bound)  [inapplicable (gamma<=0)]
+  [model] Z2 gauge box 2x2 plaquettes beta=0.3 kappa=0.2             dim=4096   g=6 K=4 gap(H)=0.760015 r_true=0.157315 (DL bound w/ true gap 0.979325, g_eff^2=0.435)  0.1s
+    tent2D b=3             |W|=12 ext=64  lam=0.307448 cS/c0=5/3          B=11/6       gamma=-1.320919 gap=0.760015 g/gap= n/a  r=0.15732 (no bound)  [inapplicable (gamma<=0)]
+
+--- Larger models (59049-65536 states): gap(H) and the Knabe operator inequality by Lanczos,
+    R=Q*Q and the detectability inequality by an exact reduction, window gaps dense ---
+  [model] Ising ladder 2x8 Jleg=0.1 Jrung=0.1                        dim=65536  g=3 K=2 gap(H)=0.706854 r_true=0.085939 (DL bound w/ true gap 0.927180, g_eff^2=0.086)  2.0s
+    tent b=4               |W|=8  ext=16  lam=0.350466 cS/c0=3/2          B=2/5        gamma=+0.125699 gap=0.706854 g/gap=0.178 r=0.08594 <= 0.98623  C:2 nontrivial, max rho/bound=1.03e-04  [applicable]
+    tent b=5               |W|=10 ext=16  lam=0.293356 cS/c0=27/19        B=6/19       gamma=+0.101085 gap=0.706854 g/gap=0.143 r=0.08594 <= 0.98889  C:2 nontrivial, max rho/bound=1.03e-04  [applicable]
+  [model] Potts(q=3) ring N=10 beta=0.3                              dim=59049  g=2 K=2 gap(H)=0.793255 r_true=0.042858 (DL bound w/ true gap 0.834506, g_eff^2=0.043)  1.5s
+    tent b=5               |W|=5  ext=9   lam=0.325307 cS/c0=27/19        B=6/19       gamma=+0.146489 gap=0.793255 g/gap=0.185 r=0.04286 <= 0.96467  C:2 nontrivial, max rho/bound=2.67e-05  [applicable]
+    tent b=6               |W|=6  ext=9   lam=0.279014 cS/c0=3/2          B=3/14       gamma=+0.204235 gap=0.793255 g/gap=0.257 r=0.04286 <= 0.95142  C:2 nontrivial, max rho/bound=2.74e-05  [applicable]
+  [model] Ising torus 4x4 J=0.2                                      dim=65536  g=4 K=2 gap(H)=0.299192 r_true=0.491705 (DL bound w/ true gap 0.981644, g_eff^2=0.494)  1.6s
+    tent2D b=3             |W|=9  ext=64  lam=0.268693 cS/c0=5/3          B=4/3        gamma=-0.885512 gap=0.299192 g/gap= n/a  r=0.49171 (no bound)  [inapplicable (gamma<=0)]
+
+--- Rings with 2^20 states, matrix-free: locality identity for k=1,2 and (C) by brute force at m_s = 1, 2 ---
+  [matrix-free] Ising ring N=20 J=0.3                              2^20 states: locality identity holds for 8 (k,s) with 2Kk<s (sharp: k=1 from s=3, k=2 from s=5);
+        tent b=5   gamma=0.07109  s=5: rho=2.97e-03<=0.9657  s=6: rho=8.64e-04<=0.9657  s=7: rho=2.52e-04<=0.9657  s=8: rho=7.36e-05<=0.9657  s=9: rho=2.23e-05<=0.8736  s=10: rho=8.80e-06<=0.8736
+        tent b=6   gamma=0.14175  s=5: rho=2.97e-03<=0.9338  s=6: rho=8.64e-04<=0.9338  s=7: rho=2.52e-04<=0.9338  s=8: rho=7.36e-05<=0.9338  s=9: rho=2.23e-05<=0.7731  s=10: rho=8.80e-06<=0.7731
+        tent b=8   gamma=0.14719  s=5: rho=2.97e-03<=0.9314  s=6: rho=8.64e-04<=0.9314  s=7: rho=2.52e-04<=0.9314  s=8: rho=7.36e-05<=0.9314  s=9: rho=2.23e-05<=0.7662  s=10: rho=8.80e-06<=0.7662
+  [matrix-free] Ising ring N=20 random J_i in[-0.25,0.25], h_i in[-0.3,0.3], seed 5 2^20 states: locality identity holds for 8 (k,s) with 2Kk<s (sharp: k=1 from s=3, k=2 from s=5);
+        tent b=5   gamma=0.10702  s=5: rho=3.56e-06<=0.9492  s=6: rho=2.25e-07<=0.9492  s=7: rho=2.56e-08<=0.9492  s=8: rho=2.00e-09<=0.9492  s=9: rho=4.01e-10<=0.8198  s=10: rho=8.32e-11<=0.8198
+        tent b=6   gamma=0.16826  s=5: rho=3.56e-06<=0.9224  s=6: rho=2.25e-07<=0.9224  s=7: rho=2.56e-08<=0.9224  s=8: rho=2.00e-09<=0.9224  s=9: rho=4.01e-10<=0.7404  s=10: rho=8.32e-11<=0.7404
+
+--- Strong coupling by brute force: Ising ring N=18 (2^18 states), tent b=16 (window 2^16 states x 4
+    exteriors), everything by ARPACK.  At J = 1.0 the criterion is applicable only for b >= 16.
+    End-to-end claims (A), (B), (C) only ---
+  [big window] Ising ring N=18 J=0.8    2^18 states, window 2^16 x 4 exteriors: lam=0.044092 cS/c0=3/2 B=2/51 gamma=+0.026922 gap=0.078331 g/gap=0.344 r=0.84947 <= 0.99331  C:5 nontrivial, max rho/bound=1.87e-01  [applicable]  7.7s
+  [big window] Ising ring N=18 J=1      2^18 states, window 2^16 x 4 exteriors: lam=0.028131 cS/c0=3/2 B=2/51 gamma=+0.002981 gap=0.035972 g/gap=0.083 r=0.92935 <= 0.99926  C:5 nontrivial, max rho/bound=3.70e-01  [applicable]  6.7s
+
+--- (C) on larger rings (transfer-matrix exact correlations; gamma from the same window certificate,
+    which does not depend on N >= b+2) ---
+    Ising ring J=0.1 | tent b=4 | large rings            gamma=0.18585  202 cases, m_s up to 12; largest rho/bound: N=12 s=5 m_s=1 rho=1.398e-05 <= 0.914974
+    Ising ring J=0.1 | tent b=6 | large rings            gamma=0.20582  202 cases, m_s up to 12; largest rho/bound: N=12 s=5 m_s=1 rho=1.398e-05 <= 0.906693
+    Ising ring J=0.1 | tent b=8 | large rings            gamma=0.19344  202 cases, m_s up to 12; largest rho/bound: N=12 s=5 m_s=1 rho=1.398e-05 <= 0.911809
+    Ising ring J=0.3 | tent b=4 | large rings            gamma=0.07204  202 cases, m_s up to 12; largest rho/bound: N=12 s=5 m_s=1 rho=3.090e-03 <= 0.965231
+    Ising ring J=0.3 | tent b=6 | large rings            gamma=0.14175  202 cases, m_s up to 12; largest rho/bound: N=12 s=5 m_s=1 rho=3.090e-03 <= 0.933818
+    Ising ring J=0.3 | tent b=8 | large rings            gamma=0.14719  202 cases, m_s up to 12; largest rho/bound: N=12 s=5 m_s=1 rho=3.090e-03 <= 0.931450
+    Ising ring J=-0.3 | tent b=4 | large rings           gamma=0.07204  202 cases, m_s up to 12; largest rho/bound: N=12 s=5 m_s=1 rho=3.090e-03 <= 0.965231
+    Ising ring J=-0.3 | tent b=6 | large rings           gamma=0.14175  202 cases, m_s up to 12; largest rho/bound: N=12 s=5 m_s=1 rho=3.090e-03 <= 0.933818
+    Ising ring J=-0.3 | tent b=8 | large rings           gamma=0.14719  202 cases, m_s up to 12; largest rho/bound: N=12 s=5 m_s=1 rho=3.090e-03 <= 0.931450
+    Ising ring J=0.6 | tent b=8 | large rings            gamma=0.03730  202 cases, m_s up to 12; largest rho/bound: N=12 s=5 m_s=1 rho=7.162e-02 <= 0.981693
+    Potts(q=3) ring beta=0.2 | tent b=4 | large rings    gamma=0.19319  202 cases, m_s up to 12; largest rho/bound: N=12 s=5 m_s=1 rho=2.174e-06 <= 0.911913
+    Potts(q=3) ring beta=0.2 | tent b=6 | large rings    gamma=0.21001  202 cases, m_s up to 12; largest rho/bound: N=12 s=5 m_s=1 rho=2.174e-06 <= 0.904972
+    Potts(q=3) ring beta=0.5 | tent b=4 | large rings    gamma=0.14585  202 cases, m_s up to 12; largest rho/bound: N=12 s=5 m_s=1 rho=2.552e-04 <= 0.932031
+    Potts(q=3) ring beta=0.5 | tent b=6 | large rings    gamma=0.18442  202 cases, m_s up to 12; largest rho/bound: N=12 s=5 m_s=1 rho=2.552e-04 <= 0.915575
+    Ising ladder Jleg=0.1 Jrung=0.1 | tent b=4 | large rings gamma=0.12570  202 cases, m_s up to 12; largest rho/bound: N=12 s=5 m_s=1 rho=2.249e-05 <= 0.972826
+
+    Ising ring: the criterion gives gamma>0 only for |J| < J*(b):  b=4: 0.4024, b=5: 0.4257, b=6: 0.5898, b=8: 0.7189
+
+--- Ising ring, windows beyond brute force (SEMI-ANALYTIC, not an operator test): lambda_b from the exact
+    one-particle formula (equal to the brute-force lambda in every Ising-ring instance above, b <= 16),
+    gap(H) = 1 - tanh 2|J| (Glauber; equal to the computed gap in every Ising-ring model above) ---
+    J=0.1  gap=0.802625  gamma>0 first at b=4    max_b gamma=0.205818 at b=6   gamma/gap=0.2564
+    J=0.3  gap=0.462950  gamma>0 first at b=4    max_b gamma=0.147190 at b=8   gamma/gap=0.3179
+    J=0.6  gap=0.166345  gamma>0 first at b=7    max_b gamma=0.059685 at b=14  gamma/gap=0.3588
+    J=0.8  gap=0.078331  gamma>0 first at b=10   max_b gamma=0.028824 at b=20  gamma/gap=0.3680  | (C): 759 cases, m_s up to 49, largest rho/bound: N=40 s=5 rho=0.1811 <= 0.98579
+    J=1    gap=0.035972  gamma>0 first at b=16   max_b gamma=0.013308 at b=30  gamma/gap=0.3699  | (C): 759 cases, m_s up to 49, largest rho/bound: N=40 s=5 rho=0.3511 <= 0.99339
+    J=1.5  gap=0.004945  gamma>0 first at b=44   max_b gamma=0.001822 at b=86  gamma/gap=0.3685  | (C): 673 cases, m_s up to 49, largest rho/bound: N=100 s=5 rho=0.7344 <= 0.99909
+    J=2    gap=0.000671  gamma>0 first at b=121  max_b gamma=0.000246 at b=234 gamma/gap=0.3669  | (C): 391 cases, m_s up to 49, largest rho/bound: N=400 s=5 rho=0.9049 <= 0.99988
+
+====================================================================================================
+TABLE (one line per instance; r_bound = 1/(1+gamma/g^2); C = largest max-correlation/bound among supports with m_s>=1)
+====================================================================================================
+model                                              weight         lambda cS/c0    B             gamma    gap(H)   g/gap   r_true  r_bound   C ratio  status
+-----------------------------------------------------------------------------------------------------------------------------------------------------------
+Ising ring N=10 J=0                                tent b=3     0.500000 4/3      2/3       -0.000000  1.000000     n/a  0.00000      n/a       n/a  inapplicable (gamma<=0)
+Ising ring N=10 J=0                                tent b=4     0.400000 3/2      2/5       +0.200000  1.000000  0.2000  0.00000  0.95238   1.8e-17  applicable
+Ising ring N=10 J=0                                tent b=5     0.333333 27/19    6/19      +0.157895  1.000000  0.1579  0.00000  0.96203   1.8e-17  applicable
+Ising ring N=10 J=0                                tent b=6     0.285714 3/2      3/14      +0.214286  1.000000  0.2143  0.00000  0.94915   1.9e-17  applicable
+Ising ring N=10 J=0                                tent b=8     0.222222 3/2      2/15      +0.200000  1.000000  0.2000  0.00000  0.95238   1.8e-17  applicable
+Ising ring N=10 J=0.1                              tent b=3     0.481226 4/3      2/3       -0.025031  0.802625     n/a  0.03896      n/a       n/a  inapplicable (gamma<=0)
+Ising ring N=10 J=0.1                              tent b=4     0.390570 3/2      2/5       +0.185854  0.802625  0.2316  0.03896  0.95560   2.1e-05  applicable
+Ising ring N=10 J=0.1                              tent b=5     0.326587 27/19    6/19      +0.148307  0.802625  0.1848  0.03896  0.96425   2.1e-05  applicable
+Ising ring N=10 J=0.1                              tent b=6     0.280069 3/2      3/14      +0.205818  0.802625  0.2564  0.03896  0.95106   2.2e-05  applicable
+Ising ring N=10 J=0.1                              tent b=8     0.217850 3/2      2/15      +0.193442  0.802625  0.2410  0.03896  0.95387   2.2e-05  applicable
+Ising ring N=10 J=0.2                              tent b=3     0.436009 4/3      2/3       -0.085321  0.620051     n/a  0.14436      n/a       n/a  inapplicable (gamma<=0)
+Ising ring N=10 J=0.2                              tent b=4     0.359914 3/2      2/5       +0.139872  0.620051  0.2256  0.14436  0.96621   6.4e-04  applicable
+Ising ring N=10 J=0.2                              tent b=5     0.305823 27/19    6/19      +0.118800  0.620051  0.1916  0.14436  0.97116   6.3e-04  applicable
+Ising ring N=10 J=0.2                              tent b=6     0.263626 3/2      3/14      +0.181153  0.620051  0.2922  0.14436  0.95667   6.5e-04  applicable
+Ising ring N=10 J=0.2                              tent b=8     0.205522 3/2      2/15      +0.174949  0.620051  0.2822  0.14436  0.95810   6.5e-04  applicable
+Ising ring N=10 J=0.3                              tent b=3     0.383114 4/3      2/3       -0.155848  0.462950     n/a  0.28842      n/a       n/a  inapplicable (gamma<=0)
+Ising ring N=10 J=0.3                              tent b=4     0.314695 3/2      2/5       +0.072042  0.462950  0.1556  0.28842  0.98231   4.3e-03  applicable
+Ising ring N=10 J=0.3                              tent b=5     0.272248 27/19    6/19      +0.071089  0.462950  0.1536  0.28842  0.98254   4.3e-03  applicable
+Ising ring N=10 J=0.3                              tent b=6     0.237354 3/2      3/14      +0.141746  0.462950  0.3062  0.28842  0.96578   4.5e-03  applicable
+Ising ring N=10 J=0.3                              tent b=8     0.187016 3/2      2/15      +0.147190  0.462950  0.3179  0.28842  0.96451   4.5e-03  applicable
+Ising ring N=10 J=0.6                              tent b=3     0.263950 4/3      2/3       -0.314734  0.166345     n/a  0.69498      n/a       n/a  inapplicable (gamma<=0)
+Ising ring N=10 J=0.6                              tent b=4     0.195140 3/2      2/5       -0.107289  0.166345     n/a  0.69498      n/a       n/a  inapplicable (gamma<=0)
+Ising ring N=10 J=0.6                              tent b=5     0.163082 27/19    6/19      -0.084041  0.166345     n/a  0.69498      n/a       n/a  inapplicable (gamma<=0)
+Ising ring N=10 J=0.6                              tent b=6     0.140093 3/2      3/14      -0.004146  0.166345     n/a  0.69498      n/a       n/a  inapplicable (gamma<=0)
+Ising ring N=10 J=0.6                              tent b=8     0.113753 3/2      2/15      +0.037297  0.166345  0.2242  0.69498  0.99076   9.1e-02  applicable
+Ising ring N=10 J=1                                tent b=3     0.207011 4/3      2/3       -0.390652  0.035972     n/a  0.92935      n/a       n/a  inapplicable (gamma<=0)
+Ising ring N=10 J=1                                tent b=4     0.134431 3/2      2/5       -0.198353  0.035972     n/a  0.92935      n/a       n/a  inapplicable (gamma<=0)
+Ising ring N=10 J=1                                tent b=5     0.100510 27/19    6/19      -0.172960  0.035972     n/a  0.92935      n/a       n/a  inapplicable (gamma<=0)
+Ising ring N=10 J=1                                tent b=6     0.077955 3/2      3/14      -0.097354  0.035972     n/a  0.92935      n/a       n/a  inapplicable (gamma<=0)
+Ising ring N=10 J=1                                tent b=8     0.054773 3/2      2/15      -0.051174  0.035972     n/a  0.92935      n/a       n/a  inapplicable (gamma<=0)
+Ising ring N=10 J=-0.3                             tent b=3     0.383114 4/3      2/3       -0.155848  0.462950     n/a  0.28842      n/a       n/a  inapplicable (gamma<=0)
+Ising ring N=10 J=-0.3                             tent b=4     0.314695 3/2      2/5       +0.072042  0.462950  0.1556  0.28842  0.98231   4.3e-03  applicable
+Ising ring N=10 J=-0.3                             tent b=5     0.272248 27/19    6/19      +0.071089  0.462950  0.1536  0.28842  0.98254   4.3e-03  applicable
+Ising ring N=10 J=-0.3                             tent b=6     0.237354 3/2      3/14      +0.141746  0.462950  0.3062  0.28842  0.96578   4.5e-03  applicable
+Ising ring N=10 J=-0.3                             tent b=8     0.187016 3/2      2/15      +0.147190  0.462950  0.3179  0.28842  0.96451   4.5e-03  applicable
+Ising ring N=10 J=0.1 (other weights)              flat b=3     0.860435 1        2/3       +0.193768  0.802625  0.2414  0.03896  0.95380   2.2e-05  applicable
+Ising ring N=10 J=0.1 (other weights)              flat b=4     0.840320 1        1/2       +0.340320  0.802625  0.4240  0.03896  0.92159   2.3e-05  applicable
+Ising ring N=10 J=0.1 (other weights)              random b=5   0.551597 370/283  140/283   +0.226470  0.802625  0.2822  0.03896  0.94642   2.2e-05  applicable
+Ising ring N=10 J=0.3 (other weights)              flat b=3     0.620249 1        2/3       -0.046418  0.462950     n/a  0.28842      n/a       n/a  inapplicable (gamma<=0)
+Ising ring N=10 J=0.3 (other weights)              flat b=4     0.565518 1        1/2       +0.065518  0.462950  0.1415  0.28842  0.98388   4.3e-03  applicable
+Ising ring N=10 J=0.3 (other weights)              random b=5   0.373457 370/283  140/283   -0.006435  0.462950     n/a  0.28842      n/a       n/a  inapplicable (gamma<=0)
+Ising ring N=10 J=0.1 (N=b+1)                      tent b=9     0.196066 25/17    2/17      +0.170685  0.802625  0.2127  0.03896  0.95908   2.1e-05  applicable
+Ising ring N=12 J=0.1                              tent b=3     0.481226 4/3      2/3       -0.025031  0.802625     n/a  0.03896      n/a       n/a  inapplicable (gamma<=0)
+Ising ring N=12 J=0.1                              tent b=5     0.326587 27/19    6/19      +0.148307  0.802625  0.1848  0.03896  0.96425   1.5e-05  applicable
+Ising ring N=12 J=0.1                              tent b=6     0.280069 3/2      3/14      +0.205818  0.802625  0.2564  0.03896  0.95106   1.5e-05  applicable
+Ising ring N=12 J=0.1                              tent b=10    0.178241 3/2      1/11      +0.176453  0.802625  0.2198  0.03896  0.95775   1.5e-05  applicable
+Ising ring N=12 J=0.3                              tent b=3     0.383114 4/3      2/3       -0.155848  0.462950     n/a  0.28842      n/a       n/a  inapplicable (gamma<=0)
+Ising ring N=12 J=0.3                              tent b=5     0.272248 27/19    6/19      +0.071089  0.462950  0.1536  0.28842  0.98254   3.2e-03  applicable
+Ising ring N=12 J=0.3                              tent b=6     0.237354 3/2      3/14      +0.141746  0.462950  0.3062  0.28842  0.96578   3.3e-03  applicable
+Ising ring N=12 J=0.3                              tent b=10    0.153325 3/2      1/11      +0.139079  0.462950  0.3004  0.28842  0.96640   3.3e-03  applicable
+Ising ring N=12 J=0.6                              tent b=3     0.263950 4/3      2/3       -0.314734  0.166345     n/a  0.69498      n/a       n/a  inapplicable (gamma<=0)
+Ising ring N=12 J=0.6                              tent b=5     0.163082 27/19    6/19      -0.084041  0.166345     n/a  0.69498      n/a       n/a  inapplicable (gamma<=0)
+Ising ring N=12 J=0.6                              tent b=6     0.140093 3/2      3/14      -0.004146  0.166345     n/a  0.69498      n/a       n/a  inapplicable (gamma<=0)
+Ising ring N=12 J=0.6                              tent b=10    0.096570 3/2      1/11      +0.053945  0.166345  0.3243  0.69498  0.98669   7.4e-02  applicable
+Ising ring N=12 J=1                                tent b=3     0.207011 4/3      2/3       -0.390652  0.035972     n/a  0.92935      n/a       n/a  inapplicable (gamma<=0)
+Ising ring N=12 J=1                                tent b=5     0.100510 27/19    6/19      -0.172960  0.035972     n/a  0.92935      n/a       n/a  inapplicable (gamma<=0)
+Ising ring N=12 J=1                                tent b=6     0.077955 3/2      3/14      -0.097354  0.035972     n/a  0.92935      n/a       n/a  inapplicable (gamma<=0)
+Ising ring N=12 J=1                                tent b=10    0.042920 3/2      1/11      -0.026529  0.035972     n/a  0.92935      n/a       n/a  inapplicable (gamma<=0)
+Potts(q=3) ring N=7 beta=0.2                       tent b=3     0.490236 4/3      2/3       -0.013019  0.863161     n/a  0.01679      n/a       n/a  inapplicable (gamma<=0)
+Potts(q=3) ring N=7 beta=0.2                       tent b=4     0.395461 3/2      2/5       +0.193192  0.863161  0.2238  0.01679  0.95393       n/a  applicable
+Potts(q=3) ring N=7 beta=0.2                       tent b=5     0.329968 27/19    6/19      +0.153113  0.863161  0.1774  0.01679  0.96313       n/a  applicable
+Potts(q=3) ring N=7 beta=0.5                       tent b=3     0.439542 4/3      2/3       -0.080610  0.654642     n/a  0.10982      n/a       n/a  inapplicable (gamma<=0)
+Potts(q=3) ring N=7 beta=0.5                       tent b=4     0.363901 3/2      2/5       +0.145851  0.654642  0.2228  0.10982  0.96482       n/a  applicable
+Potts(q=3) ring N=7 beta=0.5                       tent b=5     0.308680 27/19    6/19      +0.122861  0.654642  0.1877  0.10982  0.97020       n/a  applicable
+Potts(q=3) ring N=7 beta=1                         tent b=3     0.319463 4/3      2/3       -0.240716  0.352319     n/a  0.40100      n/a       n/a  inapplicable (gamma<=0)
+Potts(q=3) ring N=7 beta=1                         tent b=4     0.259014 3/2      2/5       -0.011479  0.352319     n/a  0.40100      n/a       n/a  inapplicable (gamma<=0)
+Potts(q=3) ring N=7 beta=1                         tent b=5     0.227616 27/19    6/19      +0.007665  0.352319  0.0218  0.40100  0.99809       n/a  applicable
+Ising ladder 2x6 Jleg=0.1 Jrung=0.1                tent b=3     0.430834 4/3      2/3       -0.092221  0.706855     n/a  0.08594      n/a       n/a  inapplicable (gamma<=0)
+Ising ladder 2x6 Jleg=0.1 Jrung=0.1                tent b=4     0.350466 3/2      2/5       +0.125699  0.706855  0.1778  0.08594  0.98623       n/a  applicable
+Ising ladder 2x6 Jleg=0.2 Jrung=0.3                tent b=3     0.292763 4/3      2/3       -0.276316  0.380680     n/a  0.38383      n/a       n/a  inapplicable (gamma<=0)
+Ising ladder 2x6 Jleg=0.2 Jrung=0.3                tent b=4     0.242095 3/2      2/5       -0.036857  0.380680     n/a  0.38383      n/a       n/a  inapplicable (gamma<=0)
+Ising open chain N=10 J=0.1 bc=(+,+)               tent b=4     0.390570 3/2      2/5       +0.185854  0.810620  0.2293  0.03586  0.95560   1.1e-05  applicable
+Ising open chain N=10 J=0.1 bc=(+,+)               tent b=5     0.326587 27/19    6/19      +0.148307  0.810620  0.1830  0.03586  0.96425   1.1e-05  applicable
+Ising open chain N=10 J=0.1 bc=(+,+)               tent b=6     0.280069 3/2      3/14      +0.205818  0.810620  0.2539  0.03586  0.95106   1.1e-05  applicable
+Ising open chain N=10 J=0.1 bc=(+,-)               tent b=4     0.390570 3/2      2/5       +0.185854  0.810620  0.2293  0.03586  0.95560   1.1e-05  applicable
+Ising open chain N=10 J=0.1 bc=(+,-)               tent b=5     0.326587 27/19    6/19      +0.148307  0.810620  0.1830  0.03586  0.96425   1.1e-05  applicable
+Ising open chain N=10 J=0.1 bc=(+,-)               tent b=6     0.280069 3/2      3/14      +0.205818  0.810620  0.2539  0.03586  0.95106   1.1e-05  applicable
+Ising open chain N=10 J=0.1 bc=(free,free)         tent b=4     0.390524 3/2      2/5       +0.185785  0.810565  0.2292  0.03589  0.95562   1.1e-05  applicable
+Ising open chain N=10 J=0.1 bc=(free,free)         tent b=5     0.326551 27/19    6/19      +0.148257  0.810565  0.1829  0.03589  0.96426   1.1e-05  applicable
+Ising open chain N=10 J=0.1 bc=(free,free)         tent b=6     0.280029 3/2      3/14      +0.205758  0.810565  0.2538  0.03589  0.95108   1.1e-05  applicable
+Ising open chain N=10 J=0.3 bc=(+,+)               tent b=4     0.314695 3/2      2/5       +0.072042  0.484705  0.1486  0.26553  0.98231   2.2e-03  applicable
+Ising open chain N=10 J=0.3 bc=(+,+)               tent b=5     0.272248 27/19    6/19      +0.071089  0.484705  0.1467  0.26553  0.98254   2.2e-03  applicable
+Ising open chain N=10 J=0.3 bc=(+,+)               tent b=6     0.237354 3/2      3/14      +0.141746  0.484705  0.2924  0.26553  0.96578   2.2e-03  applicable
+Ising open chain N=10 J=0.3 bc=(+,-)               tent b=4     0.314695 3/2      2/5       +0.072042  0.484705  0.1486  0.26553  0.98231   2.2e-03  applicable
+Ising open chain N=10 J=0.3 bc=(+,-)               tent b=5     0.272248 27/19    6/19      +0.071089  0.484705  0.1467  0.26553  0.98254   2.2e-03  applicable
+Ising open chain N=10 J=0.3 bc=(+,-)               tent b=6     0.237354 3/2      3/14      +0.141746  0.484705  0.2924  0.26553  0.96578   2.2e-03  applicable
+Ising open chain N=10 J=0.3 bc=(free,free)         tent b=4     0.311894 3/2      2/5       +0.067841  0.483402  0.1403  0.26687  0.98332   2.2e-03  applicable
+Ising open chain N=10 J=0.3 bc=(free,free)         tent b=5     0.270067 27/19    6/19      +0.067990  0.483402  0.1406  0.26687  0.98329   2.2e-03  applicable
+Ising open chain N=10 J=0.3 bc=(free,free)         tent b=6     0.235398 3/2      3/14      +0.138811  0.483402  0.2872  0.26687  0.96646   2.2e-03  applicable
+Ising ring N=10 random J_i in[-0.25,0.25], h_i in[ tent b=4     0.352985 3/2      2/5       +0.129477  0.683187  0.1895  0.10046  0.96865   3.0e-05  applicable
+Ising ring N=10 random J_i in[-0.25,0.25], h_i in[ tent b=5     0.301704 27/19    6/19      +0.112947  0.683187  0.1653  0.10046  0.97254   3.0e-05  applicable
+Ising ring N=10 random J_i in[-0.25,0.25], h_i in[ tent b=6     0.258603 3/2      3/14      +0.173619  0.683187  0.2541  0.10046  0.95840   3.1e-05  applicable
+Ising ring N=10 random J_i in[-0.25,0.25], h_i in[ tent b=4     0.362551 3/2      2/5       +0.143827  0.717682  0.2004  0.07974  0.96529   5.4e-05  applicable
+Ising ring N=10 random J_i in[-0.25,0.25], h_i in[ tent b=5     0.303156 27/19    6/19      +0.115011  0.717682  0.1603  0.07974  0.97205   5.3e-05  applicable
+Ising ring N=10 random J_i in[-0.25,0.25], h_i in[ tent b=6     0.259858 3/2      3/14      +0.175502  0.717682  0.2445  0.07974  0.95797   5.4e-05  applicable
+Ising ring N=10 NN J1=0.2 + NNN J2=0.1             tent b=5     0.278120 27/19    24/19     -0.867934  0.449468     n/a  0.24540      n/a       n/a  inapplicable (gamma<=0)
+Ising ring N=10 NN J1=0.2 + NNN J2=0.1             tent b=6     0.243623 3/2      13/14     -0.563136  0.449468     n/a  0.24540      n/a       n/a  inapplicable (gamma<=0)
+Ising box 3x3 J=0.2 Jdiag=0 bc=plus                tent2D b=3   0.291223 5/3      4/3       -0.847962  0.529654     n/a  0.22262      n/a       n/a  inapplicable (gamma<=0)
+Ising box 3x3 J=0.2 Jdiag=0.1 bc=random            tent2D b=3   0.206697 5/3      10/3      -2.988839  0.370520     n/a  0.31735      n/a       n/a  inapplicable (gamma<=0)
+Ising cylinder 5x2 (x periodic, y frozen-random) J tent2D b=3   0.302500 5/3      1         -0.495834  0.476024     n/a  0.24120      n/a       n/a  inapplicable (gamma<=0)
+Z2 gauge box 3x1 plaquettes beta=0.3 kappa=0       tent2D b=3   0.327092 5/3      11/6      -1.288179  0.786683     n/a  0.15645      n/a       n/a  inapplicable (gamma<=0)
+Z2 gauge box 3x1 plaquettes beta=0.3 kappa=0.2     tent2D b=3   0.325691 5/3      11/6      -1.290515  0.770678     n/a  0.15668      n/a       n/a  inapplicable (gamma<=0)
+Z2 gauge box 2x2 plaquettes beta=0.3 kappa=0.2     tent2D b=3   0.307448 5/3      11/6      -1.320919  0.760015     n/a  0.15732      n/a       n/a  inapplicable (gamma<=0)
+Ising ladder 2x8 Jleg=0.1 Jrung=0.1                tent b=4     0.350466 3/2      2/5       +0.125699  0.706854  0.1778  0.08594  0.98623   1.0e-04  applicable
+Ising ladder 2x8 Jleg=0.1 Jrung=0.1                tent b=5     0.293356 27/19    6/19      +0.101085  0.706854  0.1430  0.08594  0.98889   1.0e-04  applicable
+Potts(q=3) ring N=10 beta=0.3                      tent b=5     0.325307 27/19    6/19      +0.146489  0.793255  0.1847  0.04286  0.96467   2.7e-05  applicable
+Potts(q=3) ring N=10 beta=0.3                      tent b=6     0.279014 3/2      3/14      +0.204235  0.793255  0.2575  0.04286  0.95142   2.7e-05  applicable
+Ising torus 4x4 J=0.2                              tent2D b=3   0.268693 5/3      4/3       -0.885512  0.299192     n/a  0.49171      n/a       n/a  inapplicable (gamma<=0)
+Ising ring N=18 J=0.8                              tent b=16    0.044092 3/2      2/51      +0.026922  0.078331  0.3437  0.84947  0.99331   1.9e-01  applicable
+Ising ring N=18 J=1                                tent b=16    0.028131 3/2      2/51      +0.002981  0.035972  0.0829  0.92935  0.99926   3.7e-01  applicable
+
+checks run: formula=34, setup=942, A=131, A-step=1138, B=69, B-step=196, C=93, C-step=93, stress=331, control=376, info=20
+instances: 110 (criterion applicable, gamma>0, in 69; inapplicable in 41)
+gamma/gap over applicable instances: min 0.0218, max 0.4240
+fraction kappa* of the penalty B actually needed in the Knabe step (instances with controls): min 0.090, max 0.482
+controls (deliberately wrong variants; 'fired' = the wrong statement was detected as false):
+   fired  50 / 108 : WRONG: lambda = best exterior only; B_z^2 >= lambda_max B_z (fails iff exteriors differ)
+   fired   0 / 108 : WRONG lambda (best exterior only): would gamma exceed the true gap(H)?
+   fired   0 / 108 : WRONG lambda (exterior dropped, free window): would gamma exceed the true gap(H)?
+   fired  26 /  26 : WRONG: sum_z B_z^2 <= c_0 H^2 without the penalty term (expected to fail for J != 0)
+   fired   0 /  26 : WRONG: penalty with d_delta summed over the box only
+stress tests (sharpened, not claimed in the packet): all 331 passed
+total run time: 111.4 s
+JSON summary written to check_knabe_chain.json
+
+ALL CHECKS PASSED

@@ -1,0 +1,8 @@
+instances: 40000, max ||[P,Q*Q]||_F = 0.525
+min (r_s - lower) = 0.000e+00   (>= -roundoff means lower bound never violated)
+min (upper - r_s) = 2.742e-108
+min relative slack (r_s-lower)/lower over instances with positive lower = 1.397e-08
+violations of 1-rho >= (1-r_s)/(s+C): 0 / 20000
+1-dim sharp example r_s = 0.595812579020987  lower = 0.595812579020987
+non-positive P control, s=2: r_s=0.2500  claimed lower rho^s[1-C(1-rho)]=0.7290  -> VIOLATED
+non-positive P control, s=3: r_s=0.1250  claimed lower rho^s[1-C(1-rho)]=0.6561  -> VIOLATED

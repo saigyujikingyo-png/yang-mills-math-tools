@@ -1,0 +1,22 @@
+PASS S1 quadrature reproduces the exact free-link ratio I_2/I_1 to 1e-8 (h = 0, seven couplings)
+PASS S2 every pinned chain obeys the Birkhoff bound tanh(beta) used in COL-70/72/74
+PASS S3 the ratio tends to exp(-arccosh(1+h/2)): 2-sqrt(3) = 0.2679 for the ribbon (h=2), 3-2 sqrt(2) = 0.1716 for a column between coherent staples (h=4)   [h=0 b=2.29919: 0.4792; h=0 b=8: 0.8192; h=0 b=64: 0.9767; h=2 b=2.29919: 0.2399; h=2 b=8: 0.2608; h=2 b=64: 0.2671; h=4 b=2.29919: 0.1584; h=4 b=8: 0.1679; h=4 b=64: 0.1711]
+PASS S4 on the tested couplings the pinned ratios stay below 0.27 (h=2) and 0.18 (h=4), i.e. a memory of less than one lattice step, uniformly in beta   [{2.0: 0.2670850378235977, 4.0: 0.17112670893501503}]
+PASS S5 exact one-slice ribbon twist dependence lies in [0, epsilon_(beta,L)] of (74.1); it decays like r^L with r < 0.27   [b=1 L=8: 6.64e-06 (bound 2.9e+02); b=2.29919 L=8: 4.39e-05 (bound 5.8e+03); b=4 L=8: 6.70e-05 (bound 1.5e+04)]
+PASS S6 exact adjoint-charged ratio of (77.3) for one row: increasing in beta to 2-sqrt(3) (h=2) and 3-2 sqrt(2) (h=4), against the proved uniform bound sqrt(1-1/5000) = 0.99990   [h=2 b=1: 0.1895; h=2 b=2.29919: 0.2399; h=2 b=64: 0.2671; h=4 b=1: 0.1386; h=4 b=2.29919: 0.1584; h=4 b=64: 0.1711]
+PASS S7 exact twist dependence of the open one-row ribbon (h = 4 beta) lies in [0, epsilon] of (76.4); the bound is still capped at 1 for L <= 32 while the exact value is below 1e-5 from L = 8   [b=1 L=8: 5.44e-07; b=1 L=32: 1.37e-27; b=2.29919 L=8: 1.58e-06; b=2.29919 L=32: 9.78e-26; b=8 L=8: 2.53e-06; b=8 L=32: 6.42e-25]
+PASS S8 Abelian shadow: the U(1) link kernel has ratio I_1/I_0 = 1 - 1/(2 beta) - 1/(8 beta^2) + O(beta^-3) <= tanh(beta); memory 2 beta steps against 2 beta/3 for SU(2), the same power law
+PASS B1 Gaussian block pivots: theta_A <= theta_lin <= theta_can < 1 for B = 2,3,4, lags 1..4B, masses 1e-3 and 0.1
+PASS B2 the pivots do not depend on the volume (sides 6B and 12B agree to 5e-3) nor on the mass (massless limit)
+PASS B3 at lag s = 2B the block pivot is below 1/2 for every block size: the time separation contract is s ~ B lattice steps, not exp(2 beta)   [B=2: s=B 0.072, s=2B 0.015, s=4B 0.002; B=3: s=B 0.056, s=2B 0.015, s=4B 0.002; B=4: s=B 0.052, s=2B 0.015, s=4B 0.002]
+PASS B4 pivot law at short lag: theta_can(s=1) = exp(-eps(pi/B)), cosh eps(k) = 2 - cos k (massless limit), i.e. about exp(-pi s/B)   [B=2: 0.2679 vs 0.2679; B=3: 0.3820 vs 0.3820; B=4: 0.4734 vs 0.4734]
+PASS LC1 Lemma LC on 400 random convex non-Gaussian potentials: maximal correlation <= sup of the local canonical correlation |V_xy|/sqrt(V_xx V_yy)   [max excess -2.41e-08; best ratio true/bound 1.0000]
+PASS LC2 the bound is an equality for Gaussians   [0.635085 vs 0.635085]
+PASS LC3 without convexity the statement fails: double wells with |V_xy|/V_xx = 1/(8 lambda) at the minima have maximal correlation near tanh(1) = 0.76   [lam=2: 0.6831; lam=4: 0.7186; lam=8: 0.7432]
+PASS O4a with flat (pure gauge) frozen layers the plaquette Re(U_3 U_i U_3^-1 U_i^-1) is the O(4) bond s.s' of gauge-rotated spins (2000 random samples)   [max deviation 5.6e-16]
+PASS O4b infrared bound: (1/V) sum 1/E(p) -> 0.5055 (= 2 x 0.2527), so the unpinned released layer has slice correlations >= 1 - 1.011/beta - o(1) at every time distance (0.55 at beta = 2.3, 0.87 at beta = 8)   [L=32 b=2.29919: 0.568; L=32 b=4: 0.752; L=32 b=8: 0.876]
+PASS O4c with pinned end slices the spin-wave (Gaussian) correlation of slices 1 and n-1 is exactly 1/(n-1), independent of beta and of the volume
+PASS MK1 hierarchical SU(2) (Migdal-Kadanoff, d = 4, scale 2): the effective coupling decreases by a constant per step at weak coupling and reaches beta_eff < 1 after about beta0 steps   [decrement at beta0=16: 1.013, 1.023, 1.026, 1.029, 1.033; steps to beta_eff<1: {2.299188: 1, 4.0: 3, 8.0: 7, 16.0: 14}]
+PASS MK2 hierarchical U(1), same recursion: after the first step the effective coupling stays put at weak coupling (drift over 10 steps below 0.01 at beta0 = 8, 16): the group enters only through the Haar density   [b0=8: beta_eff(1)=8.1019, (2)=8.1081, (12)=8.1085; b0=16: beta_eff(1)=16.0970, (2)=16.1030, (12)=16.1034]
+
+20 checks, 0 failed

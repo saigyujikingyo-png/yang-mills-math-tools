@@ -1,0 +1,42 @@
+PASS T1a channel lemma: maximal correlation <= tanh(Delta/4) (4000 random positive kernels)   [max excess -2.560e-04]
+PASS T1b channel lemma is attained by the symmetric two-point kernel
+PASS T1c free link kernel: exact spectral ratio I_2/I_1 <= tanh(beta), and 1 - I_2/I_1 = 3/(2 beta) - 3/(8 beta^2) up to beta^-3 for beta >= 2   [b=1: 0.240194 vs 0.761594; b=2.29919: 0.479161 vs 0.980064; b=4: 0.658047 vs 0.999329; b=8: 0.819249 vs 1.000000; b=16: 0.907815 vs 1.000000]
+PASS T1d with unary factors supported on an antipodal pair the link kernel attains tanh(beta) exactly
+PASS T2a (66.2) ||P O|| <= theta with theta the within-cell maximal correlation (400 exact models)   [max excess 4.108e-15]
+PASS T2b (66.1) O <= (1-theta^2)^-1 (I-P^2)   [max excess 1.062e-14]
+PASS T2c within-cell maximal correlation <= tanh(cell cross-ratio diameter / 4)   [max excess -1.078e-02]
+PASS T3a (67.2) P <= zeta  iff  S(zeta) >= 0 (600 random instances, 4 values of zeta)   [0 disagreements]
+PASS T3b (67.3) 0 <= S_N - S(zeta) <= (theta/zeta)^N/(zeta-theta) B_2   [max excess 7.702e-15]
+PASS T3c first-return expansion K_n = sum_j B_j K_(n-j), B_2 = K_2 - K_1^2   [max deviation 5.551e-16]
+PASS T5a (69.1) holds with the sharp constant rho: ||h_i Q_j f|| <= ||h_i f|| + rho ||h_j f||  (any rho < 1)   [max excess 2.442e-15]
+PASS T5b (69.1) as stated (constant 2 rho) holds a fortiori
+PASS T5c the constant rho in (69.1) is attained   [best ratio/rho = 1.000000000000]
+PASS T6a (69.2) with W_ij = rho_ij: centered spectrum of Qcal*Qcal <= ||W||^2/(gamma+||W||^2) (250 exact models)   [max excess -2.856e-08]
+PASS T6b (69.2) as stated (W_ij = 2 rho_ij)   [max excess -2.814e-05]
+PASS T7a (72.1) core: reversal-symmetric labels give I - Q*Q <= (1-rho_max)^-1 (I - P^(n-2)) (120 exact path models)   [max excess 2.585e-16]
+PASS T7b without reversal symmetry the same holds with the extra factor 2   [max excess 2.986e-16; excess without the factor 2: 4.267e-16]
+PASS T7c carrier kernels through arbitrary nonnegative internal weights: cross-ratio <= 4 beta, correlation <= tanh(beta)   [max excess -1.949e-01]
+PASS T7d COL-72 constants: 2 e^(1/2) < 10/3, k(2.299188)=35, k(8)=3079692, mesh 3.1674e-7, 24768 of 28608 reads   [2e^0.5=3.297443 k=35,3079692 mesh=3.16736e-07 reads=24768]
+PASS T8a ||P O_tau||^2 <= 1 - (1-tau)/C for the spectral cutoff of Q*Q (random instances)   [max excess -1.640e-02]
+PASS T8b (73.1) ||P O_R|| <= sqrt(kappa^2 + 1 - (1-tau)/C) with the cross term kept   [max excess -5.410e-02]
+PASS T10a SU(2) one-loop slope c = 11/(3 pi^2) = 0.3715 < 1/2; SU(3) slope 33/(4 pi^2) = 0.836 > 1/2   [c=0.37151, SU(3) 0.8359]
+PASS T10b COL-70 forecasts: R_min(2.299188) = 112, s = 409 R = 45808, R_min(8) = 15398458   [R=112, 15398458]
+PASS T10c Chebyshev T_6(1+1/32) >= 2.125 and 4 e^(1/4) <= 16/3, sqrt(1-3/16) = sqrt(13)/4   [T_6=2.34417, 4e^0.25=5.13610]
+PASS T10d COL-70 mesh: 7 beta eta sqrt(T) + (7/2) beta eta^2 <= 3/16 for eta = 1/(56 beta sqrt(T+1))
+PASS T10e COL-66 constants at beta*delta = 1: C_delta = 2.543080..., theta = 0.46211715...   [2.5430806348 0.4621171573]
+PASS T10f (74.1) is informative only for L >> e^(2 beta): epsilon(2.3, 2000) and epsilon(4, 1e5) below 1e-10   [2.37e-14 1.12e-25]
+PASS T11a quaternion identities: 1-Re[U,V] = 2|u x v|^2; f1^2+f2^2+f12^2-2 f1 f2 f12 = 1-|u x v|^2; sum of squares >= half   [7.8e-16 6.7e-16]
+PASS T11b winding commutator: |H1 H2 - H2 H1| <= sum of |U_p - 1| over the L^2 plaquettes of the plane (300 random planes)   [max excess -3.796e-01]
+PASS T11c a_beta in [e^(-1/2) beta^(-3/2)/48, sqrt(2/pi) beta^(-3/2)], cap(r) >= r^3/48, A_0 = 10+log 48 < 14, (1+2 A_0 N)/N <= 29 for N >= 192, 4(A_0+6) <= 80   [A_0=13.8712]
+PASS T12a S^3 moments: E (q^0)^(2j) = (2j-1)!!/D_j with D_j = 4*6*...*(2j+2) = 2^j (j+1)!  (j <= 8)
+PASS T12b (75.1): vertex integrals of q^(i1)...q^(id) exp(h q^0) equal the partial-matching sums with coefficients a_(d,k)(h)  (d <= 7, two colour patterns, three fields)   [max relative deviation 1.7e-15]
+PASS T12c (76.1) pair-splitting ratio a_(d,k-1)/a_(d,k) >= h^2/(4+2d+h)  (d <= 80, all k, six fields)   [min ratio/bound = 1.0127]
+PASS T12d (76.2): p(h,d) >= 1/4897 for beta >= 1, h >= 2 beta, d <= 48 beta; and p >= eps0^2/(20000 beta) for h = eps0 sqrt(beta)   [min p*4897 = 1.0213]
+PASS T12e split-map lemma of (76.2), strongest form: for every vertex, stub and every matching of the other vertices, P(stub unmatched) >= p(h,d) in the untwisted law with the 4^cycles factor (6 multigraphs, 4 fields)   [min probability/p = 1.063]
+PASS T12f arithmetic: Chernoff 24-4(e-1) >= 17, log 32 - 17/2 <= -5, C0 = 16 e^(1/2) 7^(3/2)/pi < e^6, C0 e^-126 <= e^-120, log 32 - 5 <= -1, log 32 - 17/4 <= -3/4   [C0 = 155.51]
+PASS T12g COL-78: tilted one-link density <= 24 e^(1/2) (1+r)^(3/2); chord ball of radius eps has Haar mass <= 2 eps^3/(3 pi)
+PASS T12h (80.2): 1-x^(2l) + C x^(2l)(1-x^s) + 48 x^(2l)(1-x) <= (10/3 + 20 l/(7 s) + 24/l)(1-x^s) on [0,1], 2l <= s   [max excess 0.00e+00]
+PASS T12i (80.4): even part of a minimal rotation has norm delta^2/2; one-edge case Z(alpha)/Z(0) >= exp(-beta delta^2/2) by exact character expansion (5 couplings, 5 fields, angles with bound >= 1e-7)   [min ratio/bound = 1.000052]
+PASS T12k x^4 = (x)_4 + 6 (x)_3 + 7 (x)_2 + (x)_1; (76.4) is below 1 only for L of order 1e5 (recorded), (79.3) needs m of order 20000 beta e^84   [{'beta=2.29919 T=1': 142899, 'beta=2.29919 T=32': 181250, 'beta=8 T=32': 192349}]
+
+40 checks, 0 failed
