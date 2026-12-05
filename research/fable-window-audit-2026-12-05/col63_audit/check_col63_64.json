@@ -1,0 +1,1109 @@
+{
+ "script": "check_col63_64.py",
+ "checks": 55,
+ "failed": 0,
+ "failed_names": [],
+ "results": [
+  {
+   "name": "G1 (4, 4, 4): twelve distinct edges at every vertex",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "G1 (4, 4, 4): private edges are the stated ones and pairwise share no plaquette",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "G1 (4, 4, 4): the 3|V| loops are the spatial plaquettes, each exactly once",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "G1 (4, 4, 4): every edge lies on exactly four of the loops",
+   "pass": true,
+   "detail": "min 4 max 4"
+  },
+  {
+   "name": "G1 (4, 5, 6): twelve distinct edges at every vertex",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "G1 (4, 5, 6): private edges are the stated ones and pairwise share no plaquette",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "G1 (4, 5, 6): the 3|V| loops are the spatial plaquettes, each exactly once",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "G1 (4, 5, 6): every edge lies on exactly four of the loops",
+   "pass": true,
+   "detail": "min 4 max 4"
+  },
+  {
+   "name": "G1 (5, 5, 5): twelve distinct edges at every vertex",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "G1 (5, 5, 5): private edges are the stated ones and pairwise share no plaquette",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "G1 (5, 5, 5): the 3|V| loops are the spatial plaquettes, each exactly once",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "G1 (5, 5, 5): every edge lies on exactly four of the loops",
+   "pass": true,
+   "detail": "min 4 max 4"
+  },
+  {
+   "name": "G1 (6, 6, 6): twelve distinct edges at every vertex",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "G1 (6, 6, 6): private edges are the stated ones and pairwise share no plaquette",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "G1 (6, 6, 6): the 3|V| loops are the spatial plaquettes, each exactly once",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "G1 (6, 6, 6): every edge lies on exactly four of the loops",
+   "pass": true,
+   "detail": "min 4 max 4"
+  },
+  {
+   "name": "G2 4^3 torus: F_q - (1/4) diag L_v is positive semidefinite (five families, unbounded radii)",
+   "pass": true,
+   "detail": "min eigenvalue / ||F|| = -1.09e-16"
+  },
+  {
+   "name": "G2 telescoping of transported residuals equals (I - Ad H) xi_v",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "G2 weighted Cauchy: g_i |(I - Ad H_i) xi_v|^2 <= sum of the loop's edge energies",
+   "pass": true,
+   "detail": "max ratio 0.359662"
+  },
+  {
+   "name": "G3 identity L_v = 4 sum_i g_i (|b_i|^2 I - b_i b_i^T), b_i = Im H_i",
+   "pass": true,
+   "detail": "max relative deviation 9.9e-16"
+  },
+  {
+   "name": "G2 control: flat field has L_v = 0 and exactly three zero modes of F_q",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "G2 control: abelian field has lambda_v = 0 at every vertex and one zero mode of F_q",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "P1 Gaussian ball: Pr(|mu+G| <= r) <= r^4/8 in R^4",
+   "pass": true,
+   "detail": "max ratio 1.000000"
+  },
+  {
+   "name": "P1 closed forms: E r^-2 = (1-exp(-m^2/2))/m^2, E r^-1 integral formula, E r^2 = 4+m^2",
+   "pass": true,
+   "detail": "max deviation 2.9e-14"
+  },
+  {
+   "name": "P1 E r^-2 <= 1/2 <= 1/sqrt 2 (packet uses 1/sqrt 2)",
+   "pass": true,
+   "detail": "sup 0.500000"
+  },
+  {
+   "name": "P2 vMF sup density on S^3: kappa e^kappa/(2 I_1) <= sqrt(pi/2) (1+kappa)^(3/2) <= M0 (1+kappa)^(3/2)",
+   "pass": true,
+   "detail": "sup ratio 1.25330, M0 = 39.57"
+  },
+  {
+   "name": "P2 projected (Hopf) sup density: m2(kappa) = kappa I_0/(2 I_1) <= 1 + kappa/2",
+   "pass": true,
+   "detail": "sup ratio 1.000000"
+  },
+  {
+   "name": "P2 (1+x)^(3/2) <= 2 (1+x^2)",
+   "pass": true,
+   "detail": "max of the quotient 1.4900 at x = 0.6460"
+  },
+  {
+   "name": "P2 exact cap probability Pr(|a - Ad(U)a|^2 <= eps) <= m2(kappa) eps/4, attained as eps -> 0",
+   "pass": true,
+   "detail": "max ratio 0.999999, ratio at eps=1e-4 >= 0.9988"
+  },
+  {
+   "name": "P2 Monte Carlo: law of Ad(U)a has density I_0(kappa sqrt((1+a.y)/2))/Z (off-centre cap, kappa = 6)",
+   "pass": true,
+   "detail": "empirical 0.11320, quadrature 0.11371, 5 sigma = 0.00159"
+  },
+  {
+   "name": "P3 Haar holonomy: Pr(|(I - Ad H) xi|^2 <= u) = u/4",
+   "pass": true,
+   "detail": "max deviation 0.51 sigma"
+  },
+  {
+   "name": "P4 packet constants: B(0) = M0 (sqrt 2 + 6/sqrt 2), A(t) = O((1+t)^6)",
+   "pass": true,
+   "detail": "A(0) = 9.407e+08, A(2.29919) = 1.001e+15, A(1e6)/1e36 = 2.064e+12"
+  },
+  {
+   "name": "P4 tail integral: int_0^inf min(1, A s^(-2/p)) ds = (2/(2-p)) A^(p/2)",
+   "pass": true,
+   "detail": "max relative deviation 3.8e-15"
+  },
+  {
+   "name": "P5 separated sets on S^2 have at most 16/eps^2 points (greedy construction)",
+   "pass": true,
+   "detail": "{'0.5': 31, '0.25': 136, '0.125': 519}"
+  },
+  {
+   "name": "B1 deterministic step of Lemma B: sum_{j != i*} g_j |(I - Ad H_j) n_i*|^2 <= 3 lambda_v",
+   "pass": true,
+   "detail": "max ratio 0.979858 over 1.6e6 frames"
+  },
+  {
+   "name": "B2 exact identity E[m2(r |mu|)/r^2] = 1/2 for every mean (Rice normalisation); cruder forms stay <= 1",
+   "pass": true,
+   "detail": "max |value - 1/2| = 3.3e-16; linear form sup 0.6751, Cauchy-Schwarz form sup 0.7152"
+  },
+  {
+   "name": "B3 exact conditional law: Pr(lambda_v <= u | S) <= (27/8) u^2 (26 scenarios, 1e6 samples each)",
+   "pass": true,
+   "detail": "largest observed Pr/u^2 = 0.405; worst margin -93 sigma"
+  },
+  {
+   "name": "B3 E[1/lambda_v | S] <= 2 sqrt(27/8) and E[lambda_v^-3/2 | S] <= 4 (27/8)^(3/4)",
+   "pass": true,
+   "detail": "largest sample means 0.985 (bound 3.674) and 1.550 (bound 9.960)"
+  },
+  {
+   "name": "B3 the exponent 2 is attained: Pr(lambda_v <= u)/u^2 agrees at u = 0.05 and u = 0.2 wherever it is measurable",
+   "pass": true,
+   "detail": "17 scenarios with at least 100 counts at u = 0.05; table observed_frame_tail"
+  },
+  {
+   "name": "B3 pure-noise frame (S = 0), 6e6 samples: Pr(lambda_v <= u)/u^2 converges to a positive constant",
+   "pass": true,
+   "detail": "0.005:0.380 0.01:0.413 0.02:0.371 0.05:0.366 0.1:0.361"
+  },
+  {
+   "name": "B4 adversarial search over 240 hidden signals: Pr(lambda_v <= 0.2)/0.04 stays below 27/8",
+   "pass": true,
+   "detail": "largest 0.172"
+  },
+  {
+   "name": "B5 one loop, fixed direction: Pr(g |(I - Ad H) xi|^2 <= x) <= x/2 for 13 mean configurations up to |mu| = 30",
+   "pass": true,
+   "detail": "largest Pr/(x/2) = 0.9896, worst excess -1.3 sigma"
+  },
+  {
+   "name": "B5 the single-loop bound is attained at zero means as x -> 0",
+   "pass": true,
+   "detail": "Pr/(x/2) at x = 0.01: 0.9824"
+  },
+  {
+   "name": "W1 test function is gauge invariant",
+   "pass": true,
+   "detail": "max change 3.6e-15"
+  },
+  {
+   "name": "W1 Ward identity T D_z = D_c and D_z^* c = 0 (complex-step gradient, central Hessian)",
+   "pass": true,
+   "detail": "max relative deviation 5.7e-11"
+  },
+  {
+   "name": "W1 ||T V_z||_HS^2 = tr(F_z^-1 D_c^* D_c) and ||T V_z||_HS <= ||T||_HS",
+   "pass": true,
+   "detail": "max relative deviation 1.3e-11"
+  },
+  {
+   "name": "W2 4^3 torus: ||D_b F_z^-1/2||_HS^2 <= (12/t) sum_v lambda_v^-1 sum_{e at v} |b_e|^2",
+   "pass": true,
+   "detail": "max lhs/rhs 0.0181"
+  },
+  {
+   "name": "W3 trace of the vertex block of D_b^* D_b equals 3 sum_{e at v} |b_e|^2",
+   "pass": true,
+   "detail": "max relative deviation 5.6e-16"
+  },
+  {
+   "name": "W4 Hermite energies: E|He_k'|^2 = k k!, E|He_k''|^2 = k(k-1) k!",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "W4 hypercontractive L^2 -> L^6 constant 5^k holds for He_k, k <= 12, and is exponential in k",
+   "pass": true,
+   "detail": "k-th root of the ratio at k = 12: 4.279"
+  },
+  {
+   "name": "W4 polynomials of degree <= m in two Gaussians: ||f||_6^2 <= 5^m ||f||_2^2, also for 4-vectors",
+   "pass": true,
+   "detail": "max ratios 1.0000 (scalar), 1.0000 (vector)"
+  },
+  {
+   "name": "W5 exact finite model: E Var(U|Z_t) = E|U - E_G u_S|^2 + N_t(U) (cross term E[U E_G u_S] = E h^2)",
+   "pass": true,
+   "detail": "N_t = 0.189604, E Var = 1.285455"
+  },
+  {
+   "name": "W6 first chaos of u_S is sqrt(t) G . E[c(Z_t)|S] (so c_low for K = 1 is a function of S alone)",
+   "pass": true,
+   "detail": "max deviation 5.6e-16"
+  },
+  {
+   "name": "W7 seam identity on an exact kernel: E Var(W_+ | Z_beta) = d(w)/2, posterior of (X,Y) is a product",
+   "pass": true,
+   "detail": "V_+(beta) = 0.2976629211, d/2 = 0.2976629211, V_+(beta/2) = 0.319381"
+  },
+  {
+   "name": "C1 arithmetic: 4^(2/3) sqrt(27/8) = 4.629, 24 C_obs = 111.1, K = 1 constant 48 sqrt(27/8) = 88.18",
+   "pass": true,
+   "detail": ""
+  }
+ ],
+ "info": {
+  "frame_inequality_min_relative_eigenvalue": {
+   "gauss": 0.061187715354416285,
+   "shifted": 0.09855916440775445,
+   "wild radii": 2.7605335422660834e-07,
+   "near flat": 0.000845940405525529,
+   "abelian": -1.0926463874559521e-16
+  },
+  "vmf": {
+   "sup m3/(1+kappa)^1.5": 1.253300037728263,
+   "sqrt(pi/2)": 1.2533141373155001,
+   "packet M0": 39.56931049680308,
+   "sup m2/(1+kappa/2)": 1.0
+  },
+  "packet_constants": {
+   "0": {
+    "M": 79.13862099360615,
+    "J": 55.95945555833099,
+    "B": 223.83782223332395,
+    "A": 940741908.9853072,
+    "C_obs": 77287.37790749143
+   },
+   "0.5": {
+    "M": 1028.80207291688,
+    "J": 214.23669754554328,
+    "B": 2396.6554643204513,
+    "A": 1354864487424.1226,
+    "C_obs": 2933062.0945431124
+   },
+   "1": {
+    "M": 2611.574492789003,
+    "J": 372.5139395327556,
+    "B": 5912.5000398075235,
+    "A": 20835543074992.953,
+    "C_obs": 11502062.944632594
+   },
+   "2.29919": {
+    "M": 9683.975843132223,
+    "J": 783.7777264585204,
+    "B": 21326.592689035046,
+    "A": 1000861450184470.8,
+    "C_obs": 79718718.4768357
+   },
+   "8": {
+    "M": 91246.8300056279,
+    "J": 2588.3953273537277,
+    "B": 196152.1521036206,
+    "A": 7.948236215719181e+17,
+    "C_obs": 2246511832.163309
+   },
+   "32": {
+    "M": 1337205.2789289632,
+    "J": 10185.70294273992,
+    "B": 2846826.4646500954,
+    "A": 2.449906771122956e+21,
+    "C_obs": 124723447446.01305
+   }
+  },
+  "lemma_b_psi": {
+   "E[m2(r m)/r^2] (exact projected density)": [
+    0.49999999999999983,
+    0.5000000000000003
+   ],
+   "sup of E r^-2 + (m/2) E r^-1": 0.6750874322323026,
+   "sup of the Cauchy-Schwarz form": 0.7152081832091086
+  },
+  "observed_frame_tail": [
+   {
+    "t": 0.25,
+    "S": "zero",
+    "Pr(lambda<=u)/u^2": {
+     "0.02": 0.405,
+     "0.05": 0.3672,
+     "0.1": 0.3571,
+     "0.2": 0.3493,
+     "0.5": 0.3165,
+     "1": 0.2622
+    },
+    "E 1/lambda (capped)": 0.9851,
+    "E lambda^-1.5 (capped)": 1.5504,
+    "median lambda": 1.5643,
+    "packet A(t)": 142827064677.92023
+   },
+   {
+    "t": 0.25,
+    "S": "flat",
+    "Pr(lambda<=u)/u^2": {
+     "0.02": 0.2175,
+     "0.05": 0.2276,
+     "0.1": 0.2254,
+     "0.2": 0.2225,
+     "0.5": 0.205,
+     "1": 0.1774
+    },
+    "E 1/lambda (capped)": 0.7786,
+    "E lambda^-1.5 (capped)": 1.1314,
+    "median lambda": 1.9839,
+    "packet A(t)": 142827064677.92023
+   },
+   {
+    "t": 0.25,
+    "S": "random directions",
+    "Pr(lambda<=u)/u^2": {
+     "0.02": 0.225,
+     "0.05": 0.2256,
+     "0.1": 0.2293,
+     "0.2": 0.219,
+     "0.5": 0.2037,
+     "1": 0.1769
+    },
+    "E 1/lambda (capped)": 0.776,
+    "E lambda^-1.5 (capped)": 1.0811,
+    "median lambda": 1.988,
+    "packet A(t)": 142827064677.92023
+   },
+   {
+    "t": 0.25,
+    "S": "common axis",
+    "Pr(lambda<=u)/u^2": {
+     "0.02": 0.25,
+     "0.05": 0.2436,
+     "0.1": 0.224,
+     "0.2": 0.2201,
+     "0.5": 0.2059,
+     "1": 0.1773
+    },
+    "E 1/lambda (capped)": 0.7787,
+    "E lambda^-1.5 (capped)": 1.1123,
+    "median lambda": 1.9839,
+    "packet A(t)": 142827064677.92023
+   },
+   {
+    "t": 0.25,
+    "S": "private only",
+    "Pr(lambda<=u)/u^2": {
+     "0.02": 0.325,
+     "0.05": 0.332,
+     "0.1": 0.3285,
+     "0.2": 0.3184,
+     "0.5": 0.2888,
+     "1": 0.2404
+    },
+    "E 1/lambda (capped)": 0.9337,
+    "E lambda^-1.5 (capped)": 1.4239,
+    "median lambda": 1.6522,
+    "packet A(t)": 142827064677.92023
+   },
+   {
+    "t": 0.25,
+    "S": "random radii",
+    "Pr(lambda<=u)/u^2": {
+     "0.02": 0.2975,
+     "0.05": 0.3136,
+     "0.1": 0.2949,
+     "0.2": 0.282,
+     "0.5": 0.2615,
+     "1": 0.2201
+    },
+    "E 1/lambda (capped)": 0.8858,
+    "E lambda^-1.5 (capped)": 1.3468,
+    "median lambda": 1.7453,
+    "packet A(t)": 142827064677.92023
+   },
+   {
+    "t": 1.0,
+    "S": "flat",
+    "Pr(lambda<=u)/u^2": {
+     "0.02": 0.0675,
+     "0.05": 0.0792,
+     "0.1": 0.0785,
+     "0.2": 0.0786,
+     "0.5": 0.0754,
+     "1": 0.0698
+    },
+    "E 1/lambda (capped)": 0.4604,
+    "E lambda^-1.5 (capped)": 0.4868,
+    "median lambda": 3.3409,
+    "packet A(t)": 20835543074992.953
+   },
+   {
+    "t": 1.0,
+    "S": "random directions",
+    "Pr(lambda<=u)/u^2": {
+     "0.02": 0.0725,
+     "0.05": 0.0628,
+     "0.1": 0.0674,
+     "0.2": 0.0668,
+     "0.5": 0.0643,
+     "1": 0.0606
+    },
+    "E 1/lambda (capped)": 0.4307,
+    "E lambda^-1.5 (capped)": 0.4411,
+    "median lambda": 3.5359,
+    "packet A(t)": 20835543074992.953
+   },
+   {
+    "t": 1.0,
+    "S": "common axis",
+    "Pr(lambda<=u)/u^2": {
+     "0.02": 0.0425,
+     "0.05": 0.0636,
+     "0.1": 0.0697,
+     "0.2": 0.0709,
+     "0.5": 0.0676,
+     "1": 0.0631
+    },
+    "E 1/lambda (capped)": 0.4389,
+    "E lambda^-1.5 (capped)": 0.4502,
+    "median lambda": 3.4795,
+    "packet A(t)": 20835543074992.953
+   },
+   {
+    "t": 1.0,
+    "S": "private only",
+    "Pr(lambda<=u)/u^2": {
+     "0.02": 0.3125,
+     "0.05": 0.2708,
+     "0.1": 0.2682,
+     "0.2": 0.257,
+     "0.5": 0.2396,
+     "1": 0.2044
+    },
+    "E 1/lambda (capped)": 0.846,
+    "E lambda^-1.5 (capped)": 1.2721,
+    "median lambda": 1.8292,
+    "packet A(t)": 20835543074992.953
+   },
+   {
+    "t": 1.0,
+    "S": "random radii",
+    "Pr(lambda<=u)/u^2": {
+     "0.02": 0.2375,
+     "0.05": 0.2412,
+     "0.1": 0.2191,
+     "0.2": 0.2116,
+     "0.5": 0.1966,
+     "1": 0.1704
+    },
+    "E 1/lambda (capped)": 0.7595,
+    "E lambda^-1.5 (capped)": 1.0505,
+    "median lambda": 2.0354,
+    "packet A(t)": 20835543074992.953
+   },
+   {
+    "t": 2.299188,
+    "S": "flat",
+    "Pr(lambda<=u)/u^2": {
+     "0.02": 0.035,
+     "0.05": 0.0444,
+     "0.1": 0.0425,
+     "0.2": 0.0416,
+     "0.5": 0.0381,
+     "1": 0.0358
+    },
+    "E 1/lambda (capped)": 0.316,
+    "E lambda^-1.5 (capped)": 0.2825,
+    "median lambda": 4.9877,
+    "packet A(t)": 1000861450184470.8
+   },
+   {
+    "t": 2.299188,
+    "S": "random directions",
+    "Pr(lambda<=u)/u^2": {
+     "0.02": 0.0275,
+     "0.05": 0.0212,
+     "0.1": 0.017,
+     "0.2": 0.0166,
+     "0.5": 0.0161,
+     "1": 0.016
+    },
+    "E 1/lambda (capped)": 0.2206,
+    "E lambda^-1.5 (capped)": 0.1658,
+    "median lambda": 6.7966,
+    "packet A(t)": 1000861450184470.8
+   },
+   {
+    "t": 2.299188,
+    "S": "common axis",
+    "Pr(lambda<=u)/u^2": {
+     "0.02": 0.0275,
+     "0.05": 0.024,
+     "0.1": 0.0231,
+     "0.2": 0.0223,
+     "0.5": 0.0224,
+     "1": 0.0217
+    },
+    "E 1/lambda (capped)": 0.2507,
+    "E lambda^-1.5 (capped)": 0.1943,
+    "median lambda": 6.1044,
+    "packet A(t)": 1000861450184470.8
+   },
+   {
+    "t": 2.299188,
+    "S": "private only",
+    "Pr(lambda<=u)/u^2": {
+     "0.02": 0.22,
+     "0.05": 0.2312,
+     "0.1": 0.2383,
+     "0.2": 0.2303,
+     "0.5": 0.2113,
+     "1": 0.1815
+    },
+    "E 1/lambda (capped)": 0.7862,
+    "E lambda^-1.5 (capped)": 1.1134,
+    "median lambda": 1.9702,
+    "packet A(t)": 1000861450184470.8
+   },
+   {
+    "t": 2.299188,
+    "S": "random radii",
+    "Pr(lambda<=u)/u^2": {
+     "0.02": 0.12,
+     "0.05": 0.1168,
+     "0.1": 0.1182,
+     "0.2": 0.1165,
+     "0.5": 0.1097,
+     "1": 0.0997
+    },
+    "E 1/lambda (capped)": 0.5584,
+    "E lambda^-1.5 (capped)": 0.6629,
+    "median lambda": 2.7666,
+    "packet A(t)": 1000861450184470.8
+   },
+   {
+    "t": 8.0,
+    "S": "flat",
+    "Pr(lambda<=u)/u^2": {
+     "0.02": 0.03,
+     "0.05": 0.0216,
+     "0.1": 0.0244,
+     "0.2": 0.0242,
+     "0.5": 0.0254,
+     "1": 0.0237
+    },
+    "E 1/lambda (capped)": 0.2424,
+    "E lambda^-1.5 (capped)": 0.1952,
+    "median lambda": 6.7268,
+    "packet A(t)": 7.948236215719181e+17
+   },
+   {
+    "t": 8.0,
+    "S": "random directions",
+    "Pr(lambda<=u)/u^2": {
+     "0.02": 0.0,
+     "0.05": 0.0008,
+     "0.1": 0.0007,
+     "0.2": 0.0009,
+     "0.5": 0.0011,
+     "1": 0.0013
+    },
+    "E 1/lambda (capped)": 0.0707,
+    "E lambda^-1.5 (capped)": 0.0262,
+    "median lambda": 20.0154,
+    "packet A(t)": 7.948236215719181e+17
+   },
+   {
+    "t": 8.0,
+    "S": "common axis",
+    "Pr(lambda<=u)/u^2": {
+     "0.02": 0.01,
+     "0.05": 0.0116,
+     "0.1": 0.0123,
+     "0.2": 0.0123,
+     "0.5": 0.0118,
+     "1": 0.011
+    },
+    "E 1/lambda (capped)": 0.1627,
+    "E lambda^-1.5 (capped)": 0.1101,
+    "median lambda": 9.9924,
+    "packet A(t)": 7.948236215719181e+17
+   },
+   {
+    "t": 8.0,
+    "S": "private only",
+    "Pr(lambda<=u)/u^2": {
+     "0.02": 0.21,
+     "0.05": 0.2144,
+     "0.1": 0.2139,
+     "0.2": 0.2077,
+     "0.5": 0.1918,
+     "1": 0.1658
+    },
+    "E 1/lambda (capped)": 0.7448,
+    "E lambda^-1.5 (capped)": 1.0606,
+    "median lambda": 2.0908,
+    "packet A(t)": 7.948236215719181e+17
+   },
+   {
+    "t": 8.0,
+    "S": "random radii",
+    "Pr(lambda<=u)/u^2": {
+     "0.02": 0.035,
+     "0.05": 0.0408,
+     "0.1": 0.0417,
+     "0.2": 0.0391,
+     "0.5": 0.0375,
+     "1": 0.0345
+    },
+    "E 1/lambda (capped)": 0.3115,
+    "E lambda^-1.5 (capped)": 0.2817,
+    "median lambda": 5.0515,
+    "packet A(t)": 7.948236215719181e+17
+   },
+   {
+    "t": 32.0,
+    "S": "flat",
+    "Pr(lambda<=u)/u^2": {
+     "0.02": 0.0225,
+     "0.05": 0.0236,
+     "0.1": 0.0264,
+     "0.2": 0.0232,
+     "0.5": 0.0222,
+     "1": 0.0211
+    },
+    "E 1/lambda (capped)": 0.224,
+    "E lambda^-1.5 (capped)": 0.1798,
+    "median lambda": 7.3996,
+    "packet A(t)": 2.449906771122956e+21
+   },
+   {
+    "t": 32.0,
+    "S": "random directions",
+    "Pr(lambda<=u)/u^2": {
+     "0.02": 0.0025,
+     "0.05": 0.0008,
+     "0.1": 0.0005,
+     "0.2": 0.0007,
+     "0.5": 0.0006,
+     "1": 0.0006
+    },
+    "E 1/lambda (capped)": 0.0459,
+    "E lambda^-1.5 (capped)": 0.0145,
+    "median lambda": 31.0663,
+    "packet A(t)": 2.449906771122956e+21
+   },
+   {
+    "t": 32.0,
+    "S": "common axis",
+    "Pr(lambda<=u)/u^2": {
+     "0.02": 0.01,
+     "0.05": 0.0092,
+     "0.1": 0.0088,
+     "0.2": 0.0094,
+     "0.5": 0.0087,
+     "1": 0.0082
+    },
+    "E 1/lambda (capped)": 0.1358,
+    "E lambda^-1.5 (capped)": 0.0883,
+    "median lambda": 12.2763,
+    "packet A(t)": 2.449906771122956e+21
+   },
+   {
+    "t": 32.0,
+    "S": "private only",
+    "Pr(lambda<=u)/u^2": {
+     "0.02": 0.2375,
+     "0.05": 0.2156,
+     "0.1": 0.2067,
+     "0.2": 0.2006,
+     "0.5": 0.1876,
+     "1": 0.161
+    },
+    "E 1/lambda (capped)": 0.7318,
+    "E lambda^-1.5 (capped)": 1.0155,
+    "median lambda": 2.1326,
+    "packet A(t)": 2.449906771122956e+21
+   },
+   {
+    "t": 32.0,
+    "S": "random radii",
+    "Pr(lambda<=u)/u^2": {
+     "0.02": 0.01,
+     "0.05": 0.0072,
+     "0.1": 0.0099,
+     "0.2": 0.0097,
+     "0.5": 0.0101,
+     "1": 0.0098
+    },
+    "E 1/lambda (capped)": 0.1533,
+    "E lambda^-1.5 (capped)": 0.0971,
+    "median lambda": 10.5656,
+    "packet A(t)": 2.449906771122956e+21
+   }
+  ],
+  "tail_coefficient_at_S=0": {
+   "0.005": 0.38,
+   "0.01": 0.41333333333333333,
+   "0.02": 0.37124999999999997,
+   "0.05": 0.36639999999999995,
+   "0.1": 0.3614166666666666
+  },
+  "adversarial_search": {
+   "largest Pr(lambda<=0.2)/0.04": 0.17225000000000001,
+   "where": {
+    "t": 2.299188,
+    "kind": "random radii",
+    "trial": 109
+   },
+   "candidates": 240
+  },
+  "single_loop_tail": [
+   {
+    "means": "zero",
+    "Pr(X <= x)/(x/2)": {
+     "0.01": 0.9824,
+     "0.05": 0.9896,
+     "0.2": 0.9847,
+     "1": 0.9078
+    }
+   },
+   {
+    "means": "random, |mu| = 1",
+    "Pr(X <= x)/(x/2)": {
+     "0.01": 0.7892,
+     "0.05": 0.7854,
+     "0.2": 0.7827,
+     "1": 0.7372
+    }
+   },
+   {
+    "means": "aligned, |mu| = 1",
+    "Pr(X <= x)/(x/2)": {
+     "0.01": 0.7954,
+     "0.05": 0.7888,
+     "0.2": 0.7805,
+     "1": 0.7358
+    }
+   },
+   {
+    "means": "one edge, |mu| = 1",
+    "Pr(X <= x)/(x/2)": {
+     "0.01": 0.9544,
+     "0.05": 0.9413,
+     "0.2": 0.9384,
+     "1": 0.8678
+    }
+   },
+   {
+    "means": "random, |mu| = 3",
+    "Pr(X <= x)/(x/2)": {
+     "0.01": 0.3134,
+     "0.05": 0.3194,
+     "0.2": 0.3156,
+     "1": 0.305
+    }
+   },
+   {
+    "means": "aligned, |mu| = 3",
+    "Pr(X <= x)/(x/2)": {
+     "0.01": 0.337,
+     "0.05": 0.3372,
+     "0.2": 0.3269,
+     "1": 0.3177
+    }
+   },
+   {
+    "means": "one edge, |mu| = 3",
+    "Pr(X <= x)/(x/2)": {
+     "0.01": 0.8274,
+     "0.05": 0.8002,
+     "0.2": 0.7945,
+     "1": 0.7443
+    }
+   },
+   {
+    "means": "random, |mu| = 10",
+    "Pr(X <= x)/(x/2)": {
+     "0.01": 0.0,
+     "0.05": 0.0,
+     "0.2": 0.0001,
+     "1": 0.0001
+    }
+   },
+   {
+    "means": "aligned, |mu| = 10",
+    "Pr(X <= x)/(x/2)": {
+     "0.01": 0.242,
+     "0.05": 0.2526,
+     "0.2": 0.2522,
+     "1": 0.2416
+    }
+   },
+   {
+    "means": "one edge, |mu| = 10",
+    "Pr(X <= x)/(x/2)": {
+     "0.01": 0.7708,
+     "0.05": 0.7479,
+     "0.2": 0.7463,
+     "1": 0.6961
+    }
+   },
+   {
+    "means": "random, |mu| = 30",
+    "Pr(X <= x)/(x/2)": {
+     "0.01": 0.0,
+     "0.05": 0.0,
+     "0.2": 0.0,
+     "1": 0.0
+    }
+   },
+   {
+    "means": "aligned, |mu| = 30",
+    "Pr(X <= x)/(x/2)": {
+     "0.01": 0.2468,
+     "0.05": 0.248,
+     "0.2": 0.2466,
+     "1": 0.2356
+    }
+   },
+   {
+    "means": "one edge, |mu| = 30",
+    "Pr(X <= x)/(x/2)": {
+     "0.01": 0.761,
+     "0.05": 0.757,
+     "0.2": 0.7448,
+     "1": 0.6927
+    }
+   }
+  ],
+  "frame_bound_tightness": [
+   {
+    "t": 0.5,
+    "signal": "gauss",
+    "lhs/rhs": 0.01716947598288939,
+    "mean tr F_q^-1(v,v)/3": 0.04251416058933406,
+    "mean 4/lambda_v": 2.466696135017856,
+    "median lambda_v": 2.3718124145779687,
+    "t^2 * mean tr F_z^-1(v,v)/3": 0.02125708029466703
+   },
+   {
+    "t": 2.299188,
+    "signal": "weak",
+    "lhs/rhs": 0.014350475393590306,
+    "mean tr F_q^-1(v,v)/3": 0.017800679124258617,
+    "mean 4/lambda_v": 1.2428067142891446,
+    "median lambda_v": 5.5568703997072735,
+    "t^2 * mean tr F_z^-1(v,v)/3": 0.04092710783434592
+   },
+   {
+    "t": 8.0,
+    "signal": "weak",
+    "lhs/rhs": 0.012646133561689287,
+    "mean tr F_q^-1(v,v)/3": 0.006219529131261137,
+    "mean 4/lambda_v": 0.4860299974017382,
+    "median lambda_v": 12.10814563120485,
+    "t^2 * mean tr F_z^-1(v,v)/3": 0.049756233050089096
+   },
+   {
+    "t": 32.0,
+    "signal": "weak",
+    "lhs/rhs": 0.004897595621983626,
+    "mean tr F_q^-1(v,v)/3": 0.002006617657465597,
+    "mean 4/lambda_v": 0.4222012525299056,
+    "median lambda_v": 16.037285935969777,
+    "t^2 * mean tr F_z^-1(v,v)/3": 0.06421176503889911
+   },
+   {
+    "t": 2.299188,
+    "signal": "gauss",
+    "lhs/rhs": 0.018082160261375643,
+    "mean tr F_q^-1(v,v)/3": 0.016667782206648447,
+    "mean 4/lambda_v": 0.9249611724422535,
+    "median lambda_v": 7.245352014938616,
+    "t^2 * mean tr F_z^-1(v,v)/3": 0.03832236483613963
+   }
+  ],
+  "hermite_L6": [
+   {
+    "k": 1,
+    "||He_k||_6^2/||He_k||_2^2": 2.4662120743304694,
+    "5^k": 5.0,
+    "k-th root": 2.4662120743304694
+   },
+   {
+    "k": 2,
+    "||He_k||_6^2/||He_k||_2^2": 9.10574849123457,
+    "5^k": 25.0,
+    "k-th root": 3.0175732785194413
+   },
+   {
+    "k": 3,
+    "||He_k||_6^2/||He_k||_2^2": 37.73804132703971,
+    "5^k": 125.0,
+    "k-th root": 3.3542321599139373
+   },
+   {
+    "k": 4,
+    "||He_k||_6^2/||He_k||_2^2": 164.6632249349392,
+    "5^k": 625.0,
+    "k-th root": 3.582194429558377
+   },
+   {
+    "k": 5,
+    "||He_k||_6^2/||He_k||_2^2": 739.8001438615075,
+    "5^k": 3125.0,
+    "k-th root": 3.748201087076453
+   },
+   {
+    "k": 6,
+    "||He_k||_6^2/||He_k||_2^2": 3387.145798670395,
+    "5^k": 15625.0,
+    "k-th root": 3.87530285704168
+   },
+   {
+    "k": 7,
+    "||He_k||_6^2/||He_k||_2^2": 15714.116605868543,
+    "5^k": 78125.0,
+    "k-th root": 3.976216250669401
+   },
+   {
+    "k": 8,
+    "||He_k||_6^2/||He_k||_2^2": 73618.13016232586,
+    "5^k": 390625.0,
+    "k-th root": 4.058570532450515
+   },
+   {
+    "k": 9,
+    "||He_k||_6^2/||He_k||_2^2": 347487.9937273857,
+    "5^k": 1953125.0,
+    "k-th root": 4.127242416108393
+   },
+   {
+    "k": 10,
+    "||He_k||_6^2/||He_k||_2^2": 1649986.8939831497,
+    "5^k": 9765625.0,
+    "k-th root": 4.185506777010114
+   },
+   {
+    "k": 11,
+    "||He_k||_6^2/||He_k||_2^2": 7872671.623705934,
+    "5^k": 48828125.0,
+    "k-th root": 4.235651247916872
+   },
+   {
+    "k": 12,
+    "||He_k||_6^2/||He_k||_2^2": 37714181.65960446,
+    "5^k": 244140625.0,
+    "k-th root": 4.279326180564917
+   }
+  ],
+  "constants": {
+   "A (Lemma B)": 3.375,
+   "C_obs (Lemma B)": 4.629245532651157,
+   "24 C_obs": 111.10189278362776,
+   "K=1 without Hoelder: 48 sqrt(27/8)": 88.18163074019441,
+   "rows": [
+    {
+     "t": 0.5,
+     "packet C_obs(t)": 2933062.0945431124,
+     "Lemma B C_obs": 4.629245532651157,
+     "packet C_K(t), K=1,2,3": [
+      281573961.0761388,
+      2815739610.761388,
+      21118047080.71041
+     ],
+     "Lemma B C_K(t), K=1,2,3": [
+      444.40757113451104,
+      4444.075711345111,
+      33330.56783508833
+     ]
+    },
+    {
+     "t": 1.0,
+     "packet C_obs(t)": 11502062.944632594,
+     "Lemma B C_obs": 4.629245532651157,
+     "packet C_K(t), K=1,2,3": [
+      276049510.6711823,
+      2760495106.7118225,
+      20703713300.33867
+     ],
+     "Lemma B C_K(t), K=1,2,3": [
+      111.10189278362776,
+      1111.0189278362777,
+      8332.641958772083
+     ]
+    },
+    {
+     "t": 2.299188,
+     "packet C_obs(t)": 79718718.4768357,
+     "Lemma B C_obs": 4.629245532651157,
+     "packet C_K(t), K=1,2,3": [
+      361928332.6118627,
+      3619283326.1186275,
+      27144624945.889706
+     ],
+     "Lemma B C_K(t), K=1,2,3": [
+      21.01708543358225,
+      210.1708543358225,
+      1576.2814075186689
+     ]
+    },
+    {
+     "t": 8.0,
+     "packet C_obs(t)": 2246511832.163309,
+     "Lemma B C_obs": 4.629245532651157,
+     "packet C_K(t), K=1,2,3": [
+      842441937.0612409,
+      8424419370.61241,
+      63183145279.59306
+     ],
+     "Lemma B C_K(t), K=1,2,3": [
+      1.7359670747441838,
+      17.35967074744184,
+      130.1975306058138
+     ]
+    },
+    {
+     "t": 32.0,
+     "packet C_obs(t)": 124723447446.01305,
+     "Lemma B C_obs": 4.629245532651157,
+     "packet C_K(t), K=1,2,3": [
+      2923205799.5159307,
+      29232057995.159306,
+      219240434963.69482
+     ],
+     "Lemma B C_K(t), K=1,2,3": [
+      0.10849794217151149,
+      1.084979421715115,
+      8.137345662863362
+     ]
+    }
+   ]
+  }
+ },
+ "seconds": 98.3,
+ "scope": "Exact incidence on cubic tori, dense linear algebra on the 4^3 torus, quadrature of closed forms, Monte Carlo under the exact conditional law given S (independent unit Gaussians). No Wilson configurations, no mass gap claim."
+}

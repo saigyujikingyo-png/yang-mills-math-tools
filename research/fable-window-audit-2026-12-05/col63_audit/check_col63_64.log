@@ -1,0 +1,61 @@
+PASS G1 (4, 4, 4): twelve distinct edges at every vertex
+PASS G1 (4, 4, 4): private edges are the stated ones and pairwise share no plaquette
+PASS G1 (4, 4, 4): the 3|V| loops are the spatial plaquettes, each exactly once
+PASS G1 (4, 4, 4): every edge lies on exactly four of the loops   [min 4 max 4]
+PASS G1 (4, 5, 6): twelve distinct edges at every vertex
+PASS G1 (4, 5, 6): private edges are the stated ones and pairwise share no plaquette
+PASS G1 (4, 5, 6): the 3|V| loops are the spatial plaquettes, each exactly once
+PASS G1 (4, 5, 6): every edge lies on exactly four of the loops   [min 4 max 4]
+PASS G1 (5, 5, 5): twelve distinct edges at every vertex
+PASS G1 (5, 5, 5): private edges are the stated ones and pairwise share no plaquette
+PASS G1 (5, 5, 5): the 3|V| loops are the spatial plaquettes, each exactly once
+PASS G1 (5, 5, 5): every edge lies on exactly four of the loops   [min 4 max 4]
+PASS G1 (6, 6, 6): twelve distinct edges at every vertex
+PASS G1 (6, 6, 6): private edges are the stated ones and pairwise share no plaquette
+PASS G1 (6, 6, 6): the 3|V| loops are the spatial plaquettes, each exactly once
+PASS G1 (6, 6, 6): every edge lies on exactly four of the loops   [min 4 max 4]
+PASS G2 4^3 torus: F_q - (1/4) diag L_v is positive semidefinite (five families, unbounded radii)   [min eigenvalue / ||F|| = -1.09e-16]
+PASS G2 telescoping of transported residuals equals (I - Ad H) xi_v
+PASS G2 weighted Cauchy: g_i |(I - Ad H_i) xi_v|^2 <= sum of the loop's edge energies   [max ratio 0.359662]
+PASS G3 identity L_v = 4 sum_i g_i (|b_i|^2 I - b_i b_i^T), b_i = Im H_i   [max relative deviation 9.9e-16]
+PASS G2 control: flat field has L_v = 0 and exactly three zero modes of F_q
+PASS G2 control: abelian field has lambda_v = 0 at every vertex and one zero mode of F_q
+PASS P1 Gaussian ball: Pr(|mu+G| <= r) <= r^4/8 in R^4   [max ratio 1.000000]
+PASS P1 closed forms: E r^-2 = (1-exp(-m^2/2))/m^2, E r^-1 integral formula, E r^2 = 4+m^2   [max deviation 2.9e-14]
+PASS P1 E r^-2 <= 1/2 <= 1/sqrt 2 (packet uses 1/sqrt 2)   [sup 0.500000]
+PASS P2 vMF sup density on S^3: kappa e^kappa/(2 I_1) <= sqrt(pi/2) (1+kappa)^(3/2) <= M0 (1+kappa)^(3/2)   [sup ratio 1.25330, M0 = 39.57]
+PASS P2 projected (Hopf) sup density: m2(kappa) = kappa I_0/(2 I_1) <= 1 + kappa/2   [sup ratio 1.000000]
+PASS P2 (1+x)^(3/2) <= 2 (1+x^2)   [max of the quotient 1.4900 at x = 0.6460]
+PASS P2 exact cap probability Pr(|a - Ad(U)a|^2 <= eps) <= m2(kappa) eps/4, attained as eps -> 0   [max ratio 0.999999, ratio at eps=1e-4 >= 0.9988]
+PASS P2 Monte Carlo: law of Ad(U)a has density I_0(kappa sqrt((1+a.y)/2))/Z (off-centre cap, kappa = 6)   [empirical 0.11320, quadrature 0.11371, 5 sigma = 0.00159]
+PASS P3 Haar holonomy: Pr(|(I - Ad H) xi|^2 <= u) = u/4   [max deviation 0.51 sigma]
+PASS P4 packet constants: B(0) = M0 (sqrt 2 + 6/sqrt 2), A(t) = O((1+t)^6)   [A(0) = 9.407e+08, A(2.29919) = 1.001e+15, A(1e6)/1e36 = 2.064e+12]
+PASS P4 tail integral: int_0^inf min(1, A s^(-2/p)) ds = (2/(2-p)) A^(p/2)   [max relative deviation 3.8e-15]
+PASS P5 separated sets on S^2 have at most 16/eps^2 points (greedy construction)   [{'0.5': 31, '0.25': 136, '0.125': 519}]
+PASS B1 deterministic step of Lemma B: sum_{j != i*} g_j |(I - Ad H_j) n_i*|^2 <= 3 lambda_v   [max ratio 0.979858 over 1.6e6 frames]
+PASS B2 exact identity E[m2(r |mu|)/r^2] = 1/2 for every mean (Rice normalisation); cruder forms stay <= 1   [max |value - 1/2| = 3.3e-16; linear form sup 0.6751, Cauchy-Schwarz form sup 0.7152]
+PASS B3 exact conditional law: Pr(lambda_v <= u | S) <= (27/8) u^2 (26 scenarios, 1e6 samples each)   [largest observed Pr/u^2 = 0.405; worst margin -93 sigma]
+PASS B3 E[1/lambda_v | S] <= 2 sqrt(27/8) and E[lambda_v^-3/2 | S] <= 4 (27/8)^(3/4)   [largest sample means 0.985 (bound 3.674) and 1.550 (bound 9.960)]
+PASS B3 the exponent 2 is attained: Pr(lambda_v <= u)/u^2 agrees at u = 0.05 and u = 0.2 wherever it is measurable   [17 scenarios with at least 100 counts at u = 0.05; table observed_frame_tail]
+PASS B3 pure-noise frame (S = 0), 6e6 samples: Pr(lambda_v <= u)/u^2 converges to a positive constant   [0.005:0.380 0.01:0.413 0.02:0.371 0.05:0.366 0.1:0.361]
+PASS B4 adversarial search over 240 hidden signals: Pr(lambda_v <= 0.2)/0.04 stays below 27/8   [largest 0.172]
+PASS B5 one loop, fixed direction: Pr(g |(I - Ad H) xi|^2 <= x) <= x/2 for 13 mean configurations up to |mu| = 30   [largest Pr/(x/2) = 0.9896, worst excess -1.3 sigma]
+PASS B5 the single-loop bound is attained at zero means as x -> 0   [Pr/(x/2) at x = 0.01: 0.9824]
+PASS W1 test function is gauge invariant   [max change 3.6e-15]
+PASS W1 Ward identity T D_z = D_c and D_z^* c = 0 (complex-step gradient, central Hessian)   [max relative deviation 5.7e-11]
+PASS W1 ||T V_z||_HS^2 = tr(F_z^-1 D_c^* D_c) and ||T V_z||_HS <= ||T||_HS   [max relative deviation 1.3e-11]
+PASS W2 4^3 torus: ||D_b F_z^-1/2||_HS^2 <= (12/t) sum_v lambda_v^-1 sum_{e at v} |b_e|^2   [max lhs/rhs 0.0181]
+PASS W3 trace of the vertex block of D_b^* D_b equals 3 sum_{e at v} |b_e|^2   [max relative deviation 5.6e-16]
+PASS W4 Hermite energies: E|He_k'|^2 = k k!, E|He_k''|^2 = k(k-1) k!
+PASS W4 hypercontractive L^2 -> L^6 constant 5^k holds for He_k, k <= 12, and is exponential in k   [k-th root of the ratio at k = 12: 4.279]
+PASS W4 polynomials of degree <= m in two Gaussians: ||f||_6^2 <= 5^m ||f||_2^2, also for 4-vectors   [max ratios 1.0000 (scalar), 1.0000 (vector)]
+PASS W5 exact finite model: E Var(U|Z_t) = E|U - E_G u_S|^2 + N_t(U) (cross term E[U E_G u_S] = E h^2)   [N_t = 0.189604, E Var = 1.285455]
+PASS W6 first chaos of u_S is sqrt(t) G . E[c(Z_t)|S] (so c_low for K = 1 is a function of S alone)   [max deviation 5.6e-16]
+PASS W7 seam identity on an exact kernel: E Var(W_+ | Z_beta) = d(w)/2, posterior of (X,Y) is a product   [V_+(beta) = 0.2976629211, d/2 = 0.2976629211, V_+(beta/2) = 0.319381]
+PASS C1 arithmetic: 4^(2/3) sqrt(27/8) = 4.629, 24 C_obs = 111.1, K = 1 constant 48 sqrt(27/8) = 88.18
+
+55 checks, 0 failed, 98 s
+
+real	1m38.720s
+user	2m12.698s
+sys	0m4.836s

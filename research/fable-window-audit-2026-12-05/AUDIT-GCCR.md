@@ -42,17 +42,17 @@ finite combinatorics; `[N]` not audited.
 | Item | Statement (abridged) | Status | Remark |
 |---|---|---|---|
 | COL-66 channel lemma | maximal correlation `<= tanh(Delta/4)`, `Delta` the log cross-ratio diameter | `[H+]` T1a,b | sharp (two-point kernel) |
-| (66.2) | `||P O|| <= theta` | `[H+]` T2a | |
+| (66.2) | `\|\|P O\|\| <= theta` | `[H+]` T2a | |
 | (66.1) | `O <= (1-theta^2)^-1 (I-P^2) <= C_delta (I-P)` | `[H+]` T2b, T10e | `C_delta = 2.5430806348`, `theta = 0.4621171573` at `beta delta = 1` |
 | COL-66 oscillator inequality | reduced model | `[H]` | correct; reduced model only, as stated there |
 | (67.2) | `P <= zeta` iff `S(zeta) >= 0` | `[H+]` T3a | 600 random instances, no disagreement |
 | (67.3) | `0 <= S_N - S(zeta) <= (theta/zeta)^N/(zeta-theta) B_2` | `[H+]` T3b,c | |
 | COL-68 | return-kernel bookkeeping | `[H]` | hand only |
-| (69.1) | `||h_i Q_j f|| <= ||h_i f|| + 2 rho ||h_j f||` | `[H+]` T5 | true with `rho`, sharp (Lemma A) |
-| (69.2) | centered spectrum of `Qcal*Qcal <= ||W||^2/(gamma+||W||^2)` | `[H+]` T6 | holds with `W_ij = rho_ij` |
-| COL-70 | mesh, Chebyshev and `R_min` arithmetic | `[H+]` T10b–d | rests on the COL-60 interval comparison `[N]`; `||W|| <= 2 + 28 beta eta sqrt(R) + 7 beta eta^2` is about `2.03` at the stated mesh, not `4`, so `64/65` can be read as about `0.943` |
+| (69.1) | `\|\|h_i Q_j f\|\| <= \|\|h_i f\|\| + 2 rho \|\|h_j f\|\|` | `[H+]` T5 | true with `rho`, sharp (Lemma A) |
+| (69.2) | centered spectrum of `Qcal*Qcal <= \|\|W\|\|^2/(gamma+\|\|W\|\|^2)` | `[H+]` T6 | holds with `W_ij = rho_ij` |
+| COL-70 | mesh, Chebyshev and `R_min` arithmetic | `[H+]` T10b–d | rests on the COL-60 interval comparison `[N]`; `\|\|W\|\| <= 2 + 28 beta eta sqrt(R) + 7 beta eta^2` is about `2.03` at the stated mesh, not `4`, so `64/65` can be read as about `0.943` |
 | (71.1)–(71.3) | induced action, toron negative control | `[H]` | |
-| (72.1)–(72.2) | coupled sparse separators, `||P^s O_p|| <= sqrt(7/10)` | `[H+]` T7a–d | uses `P >= 0` and reversal symmetry (factor 2 otherwise) |
+| (72.1)–(72.2) | coupled sparse separators, `\|\|P^s O_p\|\| <= sqrt(7/10)` | `[H+]` T7a–d | uses `P >= 0` and reversal symmetry (factor 2 otherwise) |
 | (73.1) | hybrid bound with the cross term kept | `[H+]` T8 | |
 | (74.1) | thin ribbon: `0 <= 1 - Z(Omega)/Z(I) <= eps_(beta,L)` | `[H+]` T10f | exact value is `4 r^L`, `r < 0.27` (3.3) |
 | (75.1)–(75.3) | partial-matching expansion, exact twisted ratio | `[H+]` T12a,b | vertex integrals checked against the matching sums to `1e-15` |
@@ -66,9 +66,10 @@ finite combinatorics; `[N]` not audited.
 | COL-80 supplement | signed-path counter-configuration | `[R]` | consistent with section 4.3 below |
 | PR #1 `nonabelian/PROOF.md` (1), (4)–(9) | `a_beta`, `A_0 = 13.871`, commutator identity, `gap(I-P) <= 960 L^2/beta` | `[H+]` T11 | |
 | PR #1 `nonabelian/LATEST.md` (1)–(4) | strip trace identity, Gaussian limit | `[H]` | |
-| PR #1 `root/PROOF.md` (2)–(3) | `||P 1_B|| <= kappa` | `[H]` | |
+| PR #1 `root/PROOF.md` (2)–(3) | `\|\|P 1_B\|\| <= kappa` | `[H]` | |
 | PR #1 `physical/PROOF.md`, `audit/PROOF.md` | | `[N]` | |
-| COL-60, COL-63/64 | | `[N]` | the P0 ticket on COL-63/64 is still not done |
+| COL-60 | | `[N]` | |
+| COL-63/64 | | separate audit | done later the same day: `AUDIT-COL63-64.md` |
 
 ## 3. Sharpenings
 
@@ -127,7 +128,7 @@ Perron eigenvalue:
 |---|---|---|
 | (74.1), `beta = 2.299188`, `L = 8 / 16 / 32` | `5.8e3 / 5.0e3 / 3.6e3` | `4.4e-5 / 4.8e-10 / 5.8e-20` (`= 4 r^L`, `r = 0.2399`) |
 | (76.4), open row with both endpoint fields, `beta = 2.299188`, `L = 8 / 32` | capped at 1 | `1.6e-6 / 9.8e-26` |
-| (77.3), `||A(I - Pi_inv)||/lambda_0` | `sqrt(1 - 1/5000) = 0.99990` | `0.190 / 0.240 / 0.267` at `beta = 1 / 2.299188 / 64` |
+| (77.3), `\|\|A(I - Pi_inv)\|\|/lambda_0` | `sqrt(1 - 1/5000) = 0.99990` | `0.190 / 0.240 / 0.267` at `beta = 1 / 2.299188 / 64` |
 
 (76.4) is below 1 only from `L` about `1.4e5` at `beta = 2.299188` (T12k), and (79.3) needs
 `m` of order `20000 beta e^84`, about `1e41` lattice units. These are asymptotic statements, as the packets say.
@@ -247,9 +248,9 @@ not a mechanism, and it is not used elsewhere in this packet.
 
 ## 6. Not done, and what would change the conclusions
 
-* Not audited: COL-60 (interval comparison used by COL-70), COL-63/64, `physical/PROOF.md`,
+* Not audited: COL-60 (interval comparison used by COL-70), `physical/PROOF.md`,
   `audit/PROOF.md` (contact certificate), COL-76 section 2d and (79.3) beyond reading, the twelve-colour
-  geometry of COL-78 beyond the replay.
+  geometry of COL-78 beyond the replay. COL-63/64 were audited afterwards, in `AUDIT-COL63-64.md`.
 * Not done: any Wilson simulation, any Lean formalisation, any estimate of the retained Schur block.
 * A counterexample to Lemma A, to the brute-force split-map test or to any `[H+]` line of section 2 would
   falsify this audit; `check_gccr.py` is the place to add it.

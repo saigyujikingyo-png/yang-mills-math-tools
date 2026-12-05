@@ -38,12 +38,12 @@ with `C_* = (9/2) s_*`, `s_* = 2Kg + 1 = 421` (`g = 14`, `K = 15`), provided
 
 | # | Step | Check | Result |
 |---|------|-------|--------|
-| S1 | Mixed difference of a plaquette half-trace (and of the temporal dot product) under `q_i -> q_i'`, `q_j -> q_j'` is at most `|dq_i||dq_j|` | `[H]` the term is real-multilinear in the four quaternions and unit multiplication is an isometry | holds |
-| S2 | TV influence `a_ij <= beta n_ij eta^2/4`; row/column sums `<= alpha` | `[H]` `d/ds P_s(A) = Cov_s(1_A, Delta)`, `|Cov| <= (osc Delta/2) * 2p(1-p) <= osc Delta/4`; link count `4*3 + 2 = 14`; `[T]` actual/claimed influence `<= 0.9996` | holds, nearly sharp |
+| S1 | Mixed difference of a plaquette half-trace (and of the temporal dot product) under `q_i -> q_i'`, `q_j -> q_j'` is at most `\|dq_i\|\|dq_j\|` | `[H]` the term is real-multilinear in the four quaternions and unit multiplication is an isometry | holds |
+| S2 | TV influence `a_ij <= beta n_ij eta^2/4`; row/column sums `<= alpha` | `[H]` `d/ds P_s(A) = Cov_s(1_A, Delta)`, `\|Cov\| <= (osc Delta/2) * 2p(1-p) <= osc Delta/4`; link count `4*3 + 2 = 14`; `[T]` actual/claimed influence `<= 0.9996` | holds, nearly sharp |
 | S3 | Cell-restricted heat-bath gap `>= 1 - alpha`, eq. (2) | `[H]` Dobrushin–Wu Poincaré inequality with the trivial metric (row and column sums bounded); `[T]` `gap - (1-alpha) >= 0.028` on all sampled slabs satisfying (H1) | holds |
 | S4 | Detectability `r_0 = (1 + (1-alpha)/g^2)^-1`, finite propagation, Chebyshev `T_14(1 + 1/196) >= 2`, hence maximal correlation `<= 1/2` at lag `s_* = 421` in every fixed-label/fixed-exterior law | `[H]` `2/r_0 - 1 = 1 + 2(1-alpha)/g^2 >= 1 + 1/g^2`, `T_m(1+h) >= 1 + m^2 h`, graph distance of two slices = time lag; `[T]` actual correlations are below `3e-7` already at lag 8 (toy `s_* = 9` or `13`) | holds, very slack |
-| S5 | `E Var(w(X_j) | C_I, E) <= 4 s_* d` | `[H]` `E|w(X_j) - w(X_{j+s})|^2 >= (Var_a + Var_b)/2` conditionally; `= 2<w,(I-P^s)w> <= 2 s d` since `1 - x^s <= s(1-x)` on `[-1,1]`; needs `j + s_* <= R+1`, i.e. (H2) | holds |
-| S6 | Exterior removal: central density ratio in `[e^-xi, e^xi]`; `|E[w|C,E] - E[w|C]|^2 <= (e^xi - 1)^2 Var(w|C)`; total variance gives the factor `[1 - (e^xi-1)^2]^-1 <= 9/8` | `[H]` boundary oscillation `2 beta eta` per boundary link, `2N` boundary links, Dobrushin decay `alpha^(R-1)/(1-alpha)` to `J = [-1,2]`; `e^(1/4) < 4/3`; `[T]` log-ratio oscillation always below the packet's `xi` | holds |
+| S5 | `E Var(w(X_j) \| C_I, E) <= 4 s_* d` | `[H]` `E\|w(X_j) - w(X_{j+s})\|^2 >= (Var_a + Var_b)/2` conditionally; `= 2<w,(I-P^s)w> <= 2 s d` since `1 - x^s <= s(1-x)` on `[-1,1]`; needs `j + s_* <= R+1`, i.e. (H2) | holds |
+| S6 | Exterior removal: central density ratio in `[e^-xi, e^xi]`; `\|E[w\|C,E] - E[w\|C]\|^2 <= (e^xi - 1)^2 Var(w\|C)`; total variance gives the factor `[1 - (e^xi-1)^2]^-1 <= 9/8` | `[H]` boundary oscillation `2 beta eta` per boundary link, `2N` boundary links, Dobrushin decay `alpha^(R-1)/(1-alpha)` to `J = [-1,2]`; `e^(1/4) < 4/3`; `[T]` log-ratio oscillation always below the packet's `xi` | holds |
 | S7 | `C_* = 4 * 421 * 9/8 = 3789/2`; example `beta = 8`, period 4, `N = 192`, `eta = 1/16`: `alpha = 7/64`, `N eta^2 = 3/4` | `[H]` arithmetic | holds |
 
 The four points named in the audit request:

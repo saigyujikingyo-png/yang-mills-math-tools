@@ -90,7 +90,8 @@ Added later the same day, after reading the chat branch up to `e69aa29` and PR #
 * **The audit is a single pass by one reader.** "No error found" is not "verified": every `[H]` line of
   `AUDIT-GCCR.md` section 2 was re-derived once, in a few hours. The `[H+]` lines have an additional
   numerical attack, but on small exact models. COL-76 section 2d, (79.3) and the twelve-colour geometry of
-  COL-78 were only read. COL-60, COL-63/64, `physical/PROOF.md` and `audit/PROOF.md` were not audited at all.
+  COL-78 were only read. COL-60, COL-63/64, `physical/PROOF.md` and `audit/PROOF.md` were not audited at all
+  (COL-63/64 were audited afterwards: second addendum below).
 * **The harness failed four times on its own mistakes** (listed in `AUDIT-GCCR.md` section 5), one of which
   looked for a moment like a counterexample to (80.4). The same kind of mistake may remain in a check that
   passes.
@@ -116,3 +117,54 @@ Added later the same day, after reading the chat branch up to `e69aa29` and PR #
   non-trivial block, or a counterexample exterior; in parallel, the GCCR chain on the hierarchical lattice
   (F7 ticket). If the chain does not close there within `beta_0` steps, redesign the labels before returning
   to Wilson.
+
+---
+
+# Second addendum — skeptic pass on the COL-63/64 audit
+
+Added later the same day (`AUDIT-COL63-64.md`, `col63_audit/`).
+
+## What joins the critical path
+
+1. **An independent confirmation** of every displayed statement of COL-63 and COL-64, with a harness that
+   shares no code with the packets.
+2. **Lemma B**: the tail of the observed three-loop frame is `(27/8) u^2` uniformly in `t`, `S`, `beta` and the
+   volume, and the exponent is sharp. The polynomial growth `A(t) = O((1+t)^6)` was an artifact.
+3. **The Hessian split** (64.1'): the low-chaos part of the vertical forcing is paid by `N_t(U)` with the
+   constant `K(K-1)` and without the frame.
+4. **Three statements about the residual**: it is not payable by `N_t(U)` (Proposition D); payment by the
+   label loss is a posterior susceptibility bound (pointwise: fourth order; in time average: second
+   order, Lemma C); the orbital drift pays only the vertical-output block.
+
+## Where this part is weak (in decreasing order of concern)
+
+* **Lemma B and Lemma C have one reader.** Each proof is short, and each has a numerical check, but the
+  Monte Carlo for Lemma B covers 266 hidden fields with `|mu_e| <= 2 sqrt(32)` (and the single-loop step up
+  to `|mu_e| = 30`), while the lemma claims all means; and Lemma C is checked on a one-link law only.
+* **Proposition D lives at `beta = 0`.** That is inside the stated range of (64.1) and outside the physical
+  window `t <= beta`; the continuity argument does not reach `t <= beta`. Its growth is slow at large `t`
+  (several thousand links are needed at `t = 8`). It shows that the truncation cannot be removed in
+  general, not that it bites for a physical source at weak coupling.
+* **"Dominated" is a statement about constants.** `L_z(c_low)` and `T_low V_z` are different pieces of the
+  same vector. The comparison in which COL-64 is meant to be used was not audited, so it is not checked
+  that it accepts the second piece in place of the first, nor whether it needs the forcing pointwise in
+  `t` (quartic bound) or in a time average (Lemma C).
+* **The table of the frame majorant (4.2) uses synthetic hidden fields**, not Wilson configurations; the
+  factor 55 to 200 is an indication.
+* **The conjecture of 5.5 is not proved**, and its only general evidence is a log-concave shadow, which
+  excludes by hypothesis the non-convexity of the Wilson posterior (several local maxima of the alignment
+  functional). It is ultraviolet in character and cannot by itself give a mass gap.
+* **PR statements are quoted, not re-audited**: `gauge_drift` (1), (3), (6), (9)–(10).
+* **The harness failed three times on its own mistakes**, and the first version of Lemma B had the
+  constant 27 (`AUDIT-COL63-64.md` section 6).
+
+## Decision and stop rules
+
+* Do not spend further cycles on the constants of COL-63: use `27/8`. Do not use the observed frame for the
+  low chaos: use the Hessian split.
+* The decisive item on this line is the posterior covariance bound `Cov(S | Z_t = z) <= (C/t) I` at weak
+  coupling (then Lemma C), or a `z` at which it fails. If it fails on a set of non-negligible probability,
+  the payment of the vertical forcing by the label loss has to be redesigned before more is built on it.
+* A mass gap cannot come out of this line alone: every proved statement here holds for a flat or an
+  Abelian hidden field. The infrared input has to come from the label contraction of COL-65 or from
+  elsewhere.

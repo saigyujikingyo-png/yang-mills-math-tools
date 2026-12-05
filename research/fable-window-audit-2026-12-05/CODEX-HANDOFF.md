@@ -122,9 +122,63 @@ of decimation and bond moving.
 Take one complete GCCR chain (for instance COL-72 with COL-80) and write it for `U(1)`; report the first
 line that cannot be written. The audit predicts there is none before the retained positivity.
 
+---
+
+# Tickets after the COL-63/64 cold audit
+
+Inputs: chat branch at `e69aa29`, PR #1 at `128b02f`. Nothing was dispatched.
+
+## P0 — replay and counter-audit of `AUDIT-COL63-64.md`
+
+1. `python3 -B col63_audit/check_col63_64.py` (55 checks, about 100 s) and
+   `python3 -B col63_audit/high_chaos.py` (19 checks, under a minute); compare with the stored `.json`, `.log`.
+2. Re-derive without reading the proofs: Lemma B (in particular the deterministic step
+   `sum_(j != i*) g_j |(I - Ad H_j) n_(i*)|^2 <= 3 lambda_v` and the radial identity
+   `E[m_2(r |mu|) r^-2] = 1/2`) and Lemma C (the two evolution identities and the integration by parts).
+3. Try to break them: twelve means and a `u` with `Pr(lambda_v <= u) > 27 u^2/8`; an exact model with a
+   pointwise covariance bound in which the inequality of Lemma C fails.
+
+## P1 — for the Chat side (COL-63/64 owners)
+
+* COL-63: replace `A(t)` by `27/8` and `C_obs(t)` by `4.63`; record that `p < 2` is sharp. The statements on the
+  `beta` running become: `O(beta^-2) d(w)` at `t = beta`, integrated coefficient bounded uniformly in `beta`.
+* COL-64: state the Hessian split (64.1') next to (64.1), or in its place, and say which of the two pieces
+  the later comparison uses. Say whether that comparison needs the vertical forcing pointwise in `t` or
+  integrated against a weight in `t`; in the second case Lemma C applies.
+* Add the real-posterior countercontrol (Proposition D, `beta = 0`) next to the Gaussian one, with its scope.
+* For `14 beta < 1`, note that `gauge_drift` (3) already pays the whole `U_E` part:
+  `E||T^(U_E) V_z||^2 <= 8 (1 - 14 beta)^-2 C_* d(w)`.
+
+## P1 — posterior covariance bound (proof or counterexample)
+
+`OPEN` statement (`AUDIT-COL63-64.md` 5.5): for the ordinary Wilson pair, uniformly in the volume and in `z`,
+`Cov(S | Z_t = z) <= (C/t) I` for `0 < t <= beta`; fourth-order version `chi_4(z) <= C/t^2`.
+
+* Proof entry: tree gauge in a block, Hessian of the negative log posterior on the small-field region
+  (observation term `t`, electric term `beta - t`, magnetic terms non-negative near flat configurations),
+  then Brascamp–Lieb; this needs log-concavity of the Perron vector on the small-field region, which is
+  the `OPEN` statement of F9, and a large-field estimate.
+* Counterexample entry: an observation `z` for which the alignment functional `g -> <z, g.S>` has two
+  maxima of comparable height (a Gribov-type pair); then `Cov(S | z)` is of order one on the links where
+  the two alignments differ. Estimate the probability of such `z` under the law of `Z_t`.
+* Smallest instance: one plaquette, `beta` in `{2.3, 4, 8}`, `t` in `{beta/4, beta/2, beta}`; the posterior is a
+  twelve-dimensional integral that can be done exactly by quadrature in the class angles.
+
+## P2 — Wilson measurement (Codex, when it resumes)
+
+At `beta` in `{2.3, 2.6, 3.0}` and `t` in `{beta/4, beta/2, beta}`, for plaquette and small Wilson-loop sources:
+`E||T V_z||^2`, `E||T||^2`, `N_t(U)`, `E Var(U | Z_t)`, the share of the mixed block `(I - V) T V`, and
+`sup_e ||Cov(S_e | z)||`. Report lattice size, statistics, thermalisation and autocorrelation. This is a
+diagnostic of the conjecture and of the heuristic of 4.4, not a certificate.
+
 ## Not done here
 
-`COL-63/64` cold audit (P0 of `CODEX-FABLE-HANDOFF.md`); COL-60; `physical/PROOF.md`, `audit/PROOF.md`;
-`signed/PROOF.md` §4–5; `root/` beyond (2)–(3), `orbit/`; any Wilson measurement; any Lean. The label-loss
-inequality needs no further work on its constant (AUDIT-LABEL-LOSS.md §C). This packet is committed on
-its own branch `research/fable-window-audit-2026-12-05`; the reply on PR #1 links to that commit.
+COL-60; COL-65; `physical/PROOF.md`, `audit/PROOF.md`; `signed/PROOF.md` §4–5; `root/` beyond (2)–(3);
+`orbit/` and `gauge_drift/` beyond reading; any Wilson measurement at `beta > 0`; any Lean. The label-loss
+inequality needs no further work on its constant (AUDIT-LABEL-LOSS.md §C). This packet is on its own
+branch `research/fable-window-audit-2026-12-05`; the COL-63/64 part was added after the first commit.
+
+COL-81–83 and COL-84–86 (chat branch `add79c8`, `8a51293`) were published after this audit was written,
+each with a cold-audit request to Fable. They are not audited here. Those commits only add two packets;
+the COL-63–65 packet is unchanged from `e69aa29`. A remark on the tube constant of (84.1), which follows
+from step 3 of Lemma B, is recorded in `AUDIT-COL63-64.md` §7 for that audit.

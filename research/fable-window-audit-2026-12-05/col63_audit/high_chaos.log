@@ -1,0 +1,25 @@
+PASS HC1 one link at beta = 0: normalisation, E|z|^2 = 2t^2 + 4t, E H = 0, E Var(phi|z) + E H^2 = 1   [max deviation 8.3e-14]
+PASS HC1 closed forms H' = Cov(phi, l I_2/I_1(l s)) and H'' = Cov(phi, l^2 v) + kappa_3 against differences of H   [max relative deviation 3.9e-06]
+PASS HC1 0 < mu < rho < 1 for every t   [t=0.25: rho=0.006253 mu=3.91e-05 t=0.5: rho=0.0208 mu=0.0004328 t=1: rho=0.06148 mu=0.003783 t=2.29919: rho=0.1814 mu=0.03313 t=4: rho=0.3151 mu=0.1007 t=8: rho=0.5126 mu=0.2685]
+PASS HC1 first chaos <= N_t <= min(t E|c|^2, first chaos + (t^2/2) E||T||^2)
+PASS HC1 t -> 0: rho ~ t^2/8, E|c|^2 ~ t/4, E||T||^2 -> ||T_0||^2 = 1/4, N_t ~ (t^2/2)||T_0||^2   [ratios at t = 0.01: 0.9901 0.9852 0.9804 0.9901]
+PASS HC1 lower bound for E||T V_z||^2/N_t(U_k) is at least k omega_lb/rho and doubles with k (no chaos-free payment by N_t)   [values at k = 64: t=0.25: 197 t=0.5: 41.7 t=1: 7.79 t=2.29919: 0.813 t=4: 0.148 t=8: 0.0141]
+PASS HC1 the same sources are paid by the label loss: E||T||_HS^2 <= 8 E Var(U_k | Z_t) for k <= 4000   [largest ratio 0.1654]
+PASS HC1 conditional chaos of order <= 4 carries a small share of N_t(U_32) for t >= 1   [largest share 2.98e-05; table product_sources]
+PASS HC2 axial variance of vMF on S^3: kappa^2 v(kappa) increases to 3/2 (orbital drift never overpays)   [sup 1.499750]
+PASS HC2 remainder 3 - 2 kappa^2 v = 3/(2 kappa) + 9/(4 kappa^2) + ...   [{'25': 1.596905547714067, '50': 1.546646305960886, '100': 1.5229024159843618, '200': 1.5113495020585788}]
+PASS HC2 label-loss identity d/dt E Var(U|Z_t) = -E|c|^2 under the exact one-link law   [max relative deviation 3.3e-07]
+PASS HC2 exact evolution d/dt E|c|^2 = E||T||_HS^2 - 2 E[c* Cov(S|z) c] under the exact one-link law   [max relative deviation 2.2e-06]
+PASS HC2 Lemma C: int E||T||^2 w dt <= max(2 sigma^2 w + |w'|) (V(t1) - V(t2)), w = sin^2 window   [[0.25,1]: 0.153 [0.5,4]: 0.138 [2,8]: 0.066]
+PASS HC2 pointwise 2 c* C_orb c <= ||T V_z||_HS^2 on one link (2 s^2 E[l^2 v(l s)|s] <= 3)   [paid share: t=0.25: 0.230 t=0.5: 0.357 t=1: 0.503 t=2.29919: 0.681 t=4: 0.794 t=8: 0.903]
+PASS HC3 the 32 chosen links form a perfect matching of the 4^3 torus; every vertex has six links
+PASS HC3 radial direction z_e lies in the kernel of the edge block of V_z; sum_e tr V_ee = 3|V|   [max |V_ee z_e/|z_e|| = 1.7e-16, rank deviation 2.8e-14]
+PASS HC3 chain omega_exact >= one-vertex bound >= omega_lb (Monte Carlo, 4 standard errors)   [t=0.5: 0.03011 >= 0.01449 >= 0.01354 t=2.29919: 0.005312 >= 0.002456 >= 0.002304 t=8: 0.0002554 >= 0.0001189 >= 0.0001132]
+PASS HC3 exact vertical energy of U_1, U_2, U_3 lies between the proved lower bound and E||T||^2   [t=0.5: 1.48/2.86/4.19 t=2.29919: 0.0358/0.0602/0.0873 t=8: 0.00105/0.00135/0.00167]
+PASS HC3 the mixed block (I-V) T V carries most of the vertical energy of a one-link source   [t=0.5: 0.644 t=2.29919: 0.699 t=8: 0.698]
+
+19 checks, 0 failed, 44 s
+
+real	0m44.368s
+user	1m15.631s
+sys	0m0.313s
