@@ -1,0 +1,134 @@
+{
+  "status": "PASS",
+  "counts": {
+    "filter_coefficients": 516,
+    "filter_order": 492,
+    "pointwise_localizer": 612,
+    "spectral_weight": 576,
+    "full_gram_localizer": 144,
+    "thermal_exterior_trace": 360,
+    "thermal_count_gate": 420,
+    "thermal_power_control": 576,
+    "arm_kernel_mean": 48,
+    "hoeffding_decomposition": 288,
+    "conditional_variance": 144,
+    "old_Wilson_interval_arithmetic": 84,
+    "moment_indistinguishability": 52
+  },
+  "total": 4312,
+  "archived_Wilson_input": {
+    "commit": "7b6558105da05c056bff754ca4f0b37ba556dd24",
+    "file": "research/zero-mode-strip-2026-12-04/math_tools/handoffs/2026-12-04/zero-mode-strip/report.json",
+    "widened_intervals_1e9": [
+      {
+        "L": 4,
+        "lo": 252565,
+        "hi": 266567,
+        "cross": 6802,
+        "A22": 4172
+      },
+      {
+        "L": 6,
+        "lo": 233408,
+        "hi": 247858,
+        "cross": 4967,
+        "A22": 5652
+      }
+    ],
+    "scope": "Retrospective arithmetic of inherited nominal working-event source Gram intervals; not a new chain or independent event."
+  },
+  "archived_Wilson_bounds": [
+    {
+      "L": 4,
+      "threshold": 0.5,
+      "shift": 0.07977990897914622,
+      "plain_upper": 0.585482815432109,
+      "optimized_upper": 0.4485777006075142,
+      "exact_upper": "13970313314304/31143575116159",
+      "rounded_percent_upper": 44.86
+    },
+    {
+      "L": 4,
+      "threshold": 0.6,
+      "shift": 0.03823992007445007,
+      "plain_upper": 0.24289490647798806,
+      "optimized_upper": 0.22503955607466977,
+      "exact_upper": "8731445821440000/38799604717238431",
+      "rounded_percent_upper": 22.51
+    },
+    {
+      "L": 4,
+      "threshold": 0.65,
+      "shift": 0.026354548272814384,
+      "plain_upper": 0.16680618455906246,
+      "optimized_upper": 0.1605294843101391,
+      "exact_upper": "2182861455360000/13597884928993879",
+      "rounded_percent_upper": 16.06
+    },
+    {
+      "L": 6,
+      "threshold": 0.5,
+      "shift": 0.1313963416206228,
+      "plain_upper": 0.8582808751141688,
+      "optimized_upper": 0.537174386502497,
+      "exact_upper": "704625831424/1311726413487",
+      "rounded_percent_upper": 53.72
+    },
+    {
+      "L": 6,
+      "threshold": 0.6,
+      "shift": 0.07301357538966542,
+      "plain_upper": 0.35606861106391546,
+      "optimized_upper": 0.2960324156794019,
+      "exact_upper": "440391144640000/1487645005460943",
+      "rounded_percent_upper": 29.61
+    },
+    {
+      "L": 6,
+      "threshold": 0.65,
+      "shift": 0.055989341245792454,
+      "plain_upper": 0.24452734441427668,
+      "optimized_upper": 0.21780671500742257,
+      "exact_upper": "110097786160000/505483892708487",
+      "rounded_percent_upper": 21.79
+    }
+  ],
+  "wedge_controls": [
+    {
+      "weights": [
+        100,
+        2,
+        1
+      ],
+      "purity": 0.9430672070883213,
+      "actual_ratio": 0.02,
+      "target_ratio": 0.5,
+      "first_power_strictly_passing": 1
+    },
+    {
+      "weights": [
+        100,
+        15,
+        5
+      ],
+      "purity": 0.7118055555555556,
+      "actual_ratio": 0.15,
+      "target_ratio": 0.5,
+      "first_power_strictly_passing": 1
+    },
+    {
+      "weights": [
+        10,
+        9,
+        8,
+        7,
+        6
+      ],
+      "purity": 0.20625,
+      "actual_ratio": 0.9,
+      "target_ratio": 0.5,
+      "first_power_strictly_passing": null
+    }
+  ],
+  "scope": "Exact finite rational polynomial, spectral matrix, exterior-square trace, iid arm U-statistic, moment ambiguity and archived-interval arithmetic controls. No new Wilson production, independent continuous audit or Lean."
+}
