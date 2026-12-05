@@ -1,0 +1,99 @@
+{
+  "status": "PASS",
+  "counts": {
+    "chart_hessian": 120,
+    "chart_pair_bound": 60,
+    "haar_curvature": 60,
+    "strong_field_constants": 4,
+    "block_poincare": 99,
+    "block_constants": 254,
+    "message_invariance": 294,
+    "lc_gaussian_controls": 104,
+    "nonabelian_commutators": 15,
+    "loop_telescope": 208,
+    "layer_incidence": 2,
+    "layer_action": 48,
+    "curvature_gram": 12,
+    "curvature_scale": 3,
+    "source_good_label": 1
+  },
+  "total": 1284,
+  "block_examples": [
+    {
+      "B": 2,
+      "beta_min": 8,
+      "chart_radius": 0.015625,
+      "transport_error": 0.00390625,
+      "conditional_lag": 4,
+      "rho": 0.572986577181208
+    },
+    {
+      "B": 4,
+      "beta_min": 32,
+      "chart_radius": 0.0078125,
+      "transport_error": 0.0009765625,
+      "conditional_lag": 8,
+      "rho": 0.8007232212666145
+    },
+    {
+      "B": 8,
+      "beta_min": 128,
+      "chart_radius": 0.00390625,
+      "transport_error": 0.000244140625,
+      "conditional_lag": 16,
+      "rho": 0.9145177494976557
+    },
+    {
+      "B": 16,
+      "beta_min": 512,
+      "chart_radius": 0.001953125,
+      "transport_error": 0.00006103515625,
+      "conditional_lag": 32,
+      "rho": 0.9624698936732656
+    },
+    {
+      "B": 32,
+      "beta_min": 2048,
+      "chart_radius": 0.0009765625,
+      "transport_error": 0.0000152587890625,
+      "conditional_lag": 64,
+      "rho": 0.9827421386477124
+    },
+    {
+      "B": 64,
+      "beta_min": 8192,
+      "chart_radius": 0.00048828125,
+      "transport_error": 0.000003814697265625,
+      "conditional_lag": 128,
+      "rho": 0.9917717795542508
+    }
+  ],
+  "nonabelian_examples": [
+    {
+      "parameter": 0.1,
+      "plaquette_defect": 0.003075137102345012,
+      "covariant_floor": 0.00023170711202685806
+    },
+    {
+      "parameter": 0.3333333333333333,
+      "plaquette_defect": 0.2592,
+      "covariant_floor": 0.10616832
+    },
+    {
+      "parameter": 0.5,
+      "plaquette_defect": 0.8192,
+      "covariant_floor": 0.10616832
+    },
+    {
+      "parameter": 1,
+      "plaquette_defect": 2,
+      "covariant_floor": 0
+    },
+    {
+      "parameter": 0.6666666666666666,
+      "plaquette_defect": 1.452049998249361,
+      "covariant_floor": 0.03177519165665945
+    }
+  ],
+  "scope": "Exact rational chart differential checks, Haar curvature, block Laplacian and Riccati constants, finite scalar Gaussian marginal covariance, genuine Wilson plaquette/adjoint holonomy algebra, loop incidence and finite good-label energy. Not a uniform original vacuum good-label bound, mass-gap proof, independent continuous audit or new Wilson production."
+}
