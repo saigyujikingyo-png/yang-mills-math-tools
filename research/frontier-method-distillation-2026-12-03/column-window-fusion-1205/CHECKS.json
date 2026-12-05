@@ -1,0 +1,230 @@
+{
+  "status": "PASS",
+  "counts": {
+    "decimated_cross_ratio": 27,
+    "label_factorization": 15,
+    "parity_angle_PSD": 15,
+    "interval_projection": 180,
+    "weighted_column": 60,
+    "conditional_two_column": 12,
+    "actual_block_incidence": 4248,
+    "colour_independence": 134784,
+    "weight_autocorrelation": 240,
+    "geometric_margin": 60,
+    "finite_projection_square": 12,
+    "support_and_time_scale": 16,
+    "collective_obstruction": 4
+  },
+  "total": 139673,
+  "geometry": [
+    {
+      "R": 2,
+      "block_vertices": 1152,
+      "degree": 38,
+      "greedy_colours": 14
+    },
+    {
+      "R": 3,
+      "block_vertices": 1152,
+      "degree": 38,
+      "greedy_colours": 14
+    },
+    {
+      "R": 5,
+      "block_vertices": 1152,
+      "degree": 38,
+      "greedy_colours": 14
+    }
+  ],
+  "finite_column_controls": [
+    {
+      "R": 2,
+      "starts": 2,
+      "internal_variables": 5,
+      "parity_label_counts": [
+        4,
+        4
+      ],
+      "kappa_upper": 0.6
+    },
+    {
+      "R": 2,
+      "starts": 2,
+      "internal_variables": 5,
+      "parity_label_counts": [
+        4,
+        4
+      ],
+      "kappa_upper": 0.6
+    },
+    {
+      "R": 2,
+      "starts": 2,
+      "internal_variables": 5,
+      "parity_label_counts": [
+        4,
+        4
+      ],
+      "kappa_upper": 0.6
+    },
+    {
+      "R": 2,
+      "starts": 3,
+      "internal_variables": 7,
+      "parity_label_counts": [
+        2,
+        16
+      ],
+      "kappa_upper": 0.6
+    },
+    {
+      "R": 2,
+      "starts": 3,
+      "internal_variables": 7,
+      "parity_label_counts": [
+        2,
+        16
+      ],
+      "kappa_upper": 0.6
+    },
+    {
+      "R": 2,
+      "starts": 3,
+      "internal_variables": 7,
+      "parity_label_counts": [
+        2,
+        16
+      ],
+      "kappa_upper": 0.6
+    },
+    {
+      "R": 2,
+      "starts": 4,
+      "internal_variables": 9,
+      "parity_label_counts": [
+        8,
+        8
+      ],
+      "kappa_upper": 0.6
+    },
+    {
+      "R": 2,
+      "starts": 4,
+      "internal_variables": 9,
+      "parity_label_counts": [
+        8,
+        8
+      ],
+      "kappa_upper": 0.6
+    },
+    {
+      "R": 2,
+      "starts": 4,
+      "internal_variables": 9,
+      "parity_label_counts": [
+        8,
+        8
+      ],
+      "kappa_upper": 0.6
+    },
+    {
+      "R": 3,
+      "starts": 2,
+      "internal_variables": 8,
+      "parity_label_counts": [
+        8,
+        8
+      ],
+      "kappa_upper": 0.3
+    },
+    {
+      "R": 3,
+      "starts": 2,
+      "internal_variables": 8,
+      "parity_label_counts": [
+        8,
+        8
+      ],
+      "kappa_upper": 0.3
+    },
+    {
+      "R": 3,
+      "starts": 2,
+      "internal_variables": 8,
+      "parity_label_counts": [
+        8,
+        8
+      ],
+      "kappa_upper": 0.3
+    },
+    {
+      "R": 3,
+      "starts": 3,
+      "internal_variables": 11,
+      "parity_label_counts": [
+        2,
+        64
+      ],
+      "kappa_upper": 0.3
+    },
+    {
+      "R": 3,
+      "starts": 3,
+      "internal_variables": 11,
+      "parity_label_counts": [
+        2,
+        64
+      ],
+      "kappa_upper": 0.3
+    },
+    {
+      "R": 3,
+      "starts": 3,
+      "internal_variables": 11,
+      "parity_label_counts": [
+        2,
+        64
+      ],
+      "kappa_upper": 0.3
+    }
+  ],
+  "conditional_scale_examples": [
+    {
+      "a": 5.960464477539063e-8,
+      "R": 262144,
+      "m": 64,
+      "b_s": 16777216,
+      "lambda_col_assumed": 0.9375,
+      "Gamma": 0.0014625197145052865,
+      "Gamma_over_aR_squared": 5.990480750613654
+    },
+    {
+      "a": 2.3283064365386963e-10,
+      "R": 16777216,
+      "m": 256,
+      "b_s": 4294967296,
+      "lambda_col_assumed": 0.234375,
+      "Gamma": 0.00009154365411312357,
+      "Gamma_over_aR_squared": 5.999404915957666
+    },
+    {
+      "a": 9.094947017729282e-13,
+      "R": 1073741824,
+      "m": 1024,
+      "b_s": 1099511627776,
+      "lambda_col_assumed": 0.05859375,
+      "Gamma": 0.000005722010428176657,
+      "Gamma_over_aR_squared": 5.999962806735766
+    },
+    {
+      "a": 3.552713678800501e-15,
+      "R": 68719476736,
+      "m": 4096,
+      "b_s": 281474976710656,
+      "lambda_col_assumed": 0.0146484375,
+      "Gamma": 3.576277300965182e-7,
+      "Gamma_over_aR_squared": 5.999997675418987
+    }
+  ],
+  "scope": "Exact rational finite positive binary chains, parity label angles, interval and weighted projection comparisons, actual cubic Wilson block incidence, window overlap arithmetic, finite projection square inequality and countercontrols. No Wilson production, actual weak-coupling window lower, independent proof audit or Lean."
+}
