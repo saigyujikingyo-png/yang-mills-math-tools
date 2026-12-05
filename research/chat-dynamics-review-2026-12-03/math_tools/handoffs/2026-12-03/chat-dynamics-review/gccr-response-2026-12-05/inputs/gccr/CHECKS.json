@@ -1,0 +1,103 @@
+{
+  "status": "PASS",
+  "counts": {
+    "positive_joint": 12,
+    "cross_ratio": 12,
+    "conditional_channel": 576,
+    "loss_paid_single_slice": 36,
+    "fast_omitted": 36,
+    "deterministic_label": 24,
+    "renewal_identity": 108,
+    "renewal_positivity": 108,
+    "schur_equivalence": 24,
+    "relative_tail": 96,
+    "nested_schur": 48,
+    "nested_pivot": 24,
+    "powered_kernel": 12,
+    "coarse_cross_ratio": 36,
+    "rg_time_budget": 40,
+    "soft_countercontrol": 40,
+    "quaternion_commutator": 360,
+    "oscillator_scaling": 56
+  },
+  "total": 1648,
+  "schur_decisions": {
+    "positive": 17,
+    "negative": 7
+  },
+  "finite_kernel_examples": [
+    {
+      "fine_ratio": 1.7699709107182815,
+      "coarse_ratio": 1.7699709107182815,
+      "theta_fine": 0.25,
+      "theta_coarse": 0.25
+    },
+    {
+      "fine_ratio": 1.6399482870071105,
+      "coarse_ratio": 1.6399482870071105,
+      "theta_fine": 0.125,
+      "theta_coarse": 0.125
+    },
+    {
+      "fine_ratio": 1.5463444901748966,
+      "coarse_ratio": 1.6128487728580037,
+      "theta_fine": 0.125,
+      "theta_coarse": 0.125
+    },
+    {
+      "fine_ratio": 1.1400792667822641,
+      "coarse_ratio": 1.1400792667822641,
+      "theta_fine": 0.0625,
+      "theta_coarse": 0.0625
+    },
+    {
+      "fine_ratio": 1.5768408089188488,
+      "coarse_ratio": 1.5768408089188488,
+      "theta_fine": 0.125,
+      "theta_coarse": 0.125
+    },
+    {
+      "fine_ratio": 1.1562198649951785,
+      "coarse_ratio": 1.4771538193233344,
+      "theta_fine": 0.0625,
+      "theta_coarse": 0.125
+    },
+    {
+      "fine_ratio": 1.485618126780172,
+      "coarse_ratio": 1.485618126780172,
+      "theta_fine": 0.125,
+      "theta_coarse": 0.125
+    },
+    {
+      "fine_ratio": 1.1837732401669094,
+      "coarse_ratio": 1.1837732401669094,
+      "theta_fine": 0.0625,
+      "theta_coarse": 0.0625
+    },
+    {
+      "fine_ratio": 1.420269924787227,
+      "coarse_ratio": 1.420269924787227,
+      "theta_fine": 0.125,
+      "theta_coarse": 0.125
+    },
+    {
+      "fine_ratio": 1.1966277472527473,
+      "coarse_ratio": 1.7355421686746988,
+      "theta_fine": 0.0625,
+      "theta_coarse": 0.25
+    },
+    {
+      "fine_ratio": 1.6327486421511888,
+      "coarse_ratio": 1.6974691478942214,
+      "theta_fine": 0.125,
+      "theta_coarse": 0.25
+    },
+    {
+      "fine_ratio": 1.4701387138652044,
+      "coarse_ratio": 1.4701387138652044,
+      "theta_fine": 0.125,
+      "theta_coarse": 0.125
+    }
+  ],
+  "scope": "Exact rational positive reversible finite kernel, conditional row-TV/cross-ratio, projection omission, first-return matrix recursion, target-energy Schur and tail, nested elimination, powered coarse kernel, soft countercontrol and SU(2) quaternion commutator tests. Not continuous Wilson production or independent analytic proof/Lean."
+}

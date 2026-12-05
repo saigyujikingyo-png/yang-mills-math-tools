@@ -1,0 +1,161 @@
+{
+  "scope": "Exact rational quaternion strip and finite trace arithmetic, plus deterministic Gaussian determinant diagnostics. No Wilson sampling.",
+  "original_spatial_strip": {
+    "shape": [
+      4,
+      4,
+      4,
+      4
+    ],
+    "strips": 8,
+    "twisted_12_plaquettes": 128,
+    "single_active_13_plaquettes": 256,
+    "untouched_plaquettes": 384,
+    "active_electric_bonds": 128,
+    "open_time_boundary_fields": 64,
+    "opposite_exterior_cancellations": 64,
+    "exact_action_equality": true
+  },
+  "positive_twisted_trace": [
+    {
+      "ring_length": 4,
+      "permutation": [
+        1,
+        0,
+        2
+      ],
+      "exact_trace_decrease": 162
+    },
+    {
+      "ring_length": 6,
+      "permutation": [
+        1,
+        0,
+        2
+      ],
+      "exact_trace_decrease": 1458
+    },
+    {
+      "ring_length": 8,
+      "permutation": [
+        1,
+        0,
+        2
+      ],
+      "exact_trace_decrease": 13122
+    },
+    {
+      "ring_length": 4,
+      "permutation": [
+        1,
+        2,
+        0
+      ],
+      "exact_trace_decrease": 1875
+    },
+    {
+      "ring_length": 6,
+      "permutation": [
+        1,
+        2,
+        0
+      ],
+      "exact_trace_decrease": 46875
+    },
+    {
+      "ring_length": 8,
+      "permutation": [
+        1,
+        2,
+        0
+      ],
+      "exact_trace_decrease": 1171875
+    }
+  ],
+  "fixed_strip_gaussian_determinants": [
+    {
+      "L": 4,
+      "time": 4,
+      "twist_over_pi": 0.0,
+      "log_ratio": 0.0,
+      "identity_error": 0.0
+    },
+    {
+      "L": 4,
+      "time": 4,
+      "twist_over_pi": 0.3333333333333333,
+      "log_ratio": 0.007190557667681175,
+      "identity_error": 2.8857125022874186e-15
+    },
+    {
+      "L": 4,
+      "time": 4,
+      "twist_over_pi": 1.0,
+      "log_ratio": 0.028592827664118775,
+      "identity_error": 1.304512053934559e-15
+    },
+    {
+      "L": 4,
+      "time": 5,
+      "twist_over_pi": 0.0,
+      "log_ratio": 0.0,
+      "identity_error": 0.0
+    },
+    {
+      "L": 4,
+      "time": 5,
+      "twist_over_pi": 0.3333333333333333,
+      "log_ratio": 0.008596299632804689,
+      "identity_error": 1.7034984534092246e-15
+    },
+    {
+      "L": 4,
+      "time": 5,
+      "twist_over_pi": 1.0,
+      "log_ratio": 0.03420115706095081,
+      "identity_error": 2.192690473634684e-15
+    },
+    {
+      "L": 6,
+      "time": 4,
+      "twist_over_pi": 0.0,
+      "log_ratio": 0.0,
+      "identity_error": 0.0
+    },
+    {
+      "L": 6,
+      "time": 4,
+      "twist_over_pi": 0.3333333333333333,
+      "log_ratio": 0.0004255207593305875,
+      "identity_error": 8.802800068735683e-15
+    },
+    {
+      "L": 6,
+      "time": 4,
+      "twist_over_pi": 1.0,
+      "log_ratio": 0.001701253092595653,
+      "identity_error": 4.593330923952088e-15
+    },
+    {
+      "L": 6,
+      "time": 5,
+      "twist_over_pi": 0.0,
+      "log_ratio": 0.0,
+      "identity_error": 0.0
+    },
+    {
+      "L": 6,
+      "time": 5,
+      "twist_over_pi": 0.3333333333333333,
+      "log_ratio": 0.000484111076761253,
+      "identity_error": 2.6442606784748968e-15
+    },
+    {
+      "L": 6,
+      "time": 5,
+      "twist_over_pi": 1.0,
+      "log_ratio": 0.0019355904158433245,
+      "identity_error": 3.086289904197237e-15
+    }
+  ]
+}

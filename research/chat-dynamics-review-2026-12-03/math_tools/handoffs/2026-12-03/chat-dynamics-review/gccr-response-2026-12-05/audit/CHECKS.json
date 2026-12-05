@@ -1,0 +1,33 @@
+{
+  "original_replay": {
+    "commit": "59fbc6175f796068b8698b4bf366f91171bc10e8",
+    "node": "v24.22.3",
+    "byte_identical": true,
+    "structurally_identical": true,
+    "output_sha256": "3345b50f7666fc6da0385ad6508b0ccb16bbeb5a92463dee4d9ec07d68f62692",
+    "total": 1648,
+    "schur_decisions": {
+      "positive": 17,
+      "negative": 7
+    }
+  },
+  "independent_exact_checks": 1861,
+  "checks": {
+    "direct forward conditional row TV": 80,
+    "direct reverse conditional row TV": 400,
+    "fast norm couples omitted block and cross block": 20,
+    "coupled target-derivative bound": 20,
+    "coupled Neumann tail upper": 140,
+    "ordered exact contact Gram": 320,
+    "ordered energy Gram": 320,
+    "variational correction from contacts": 80,
+    "residual Gram from direct contacts": 80,
+    "exact positive residual identity": 80,
+    "coercive residual upper": 80,
+    "measured residual PSD upper": 80,
+    "measured Schur lower enclosure": 80,
+    "Chebyshev polynomial correction upper": 80,
+    "noncommuting retained contacts exercised": 1
+  },
+  "scope": "Rational discrete law and positive matrix controls. No Wilson sampling, collective spectral measurement, or continuous proof automation."
+}

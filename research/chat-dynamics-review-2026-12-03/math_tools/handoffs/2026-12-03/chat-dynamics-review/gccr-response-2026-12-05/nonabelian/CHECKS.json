@@ -1,0 +1,44 @@
+{
+  "scope": "Exact quaternion and lattice arithmetic, plus standalone deterministic radial quadrature. No Wilson sampling.",
+  "fricke_and_commutator": {
+    "quaternion_pairs": 25,
+    "noncommuting_pairs": 10
+  },
+  "original_cubic_spatial_planes": {
+    "cubic_side": 4,
+    "raw_spatial_links": 192,
+    "plaquette_swaps_with_exact_chord_identity": 16,
+    "exact_center_twist_plaquette_checks": 576,
+    "plane_commutator_cross_square_float_preview": 0.22216897163701974,
+    "plane_bound_float_preview": 119.3424690403719
+  },
+  "oscillator_form_and_scaling": {
+    "ordered_pair_form_allocations": 504,
+    "tested_dimension_range": [
+      2,
+      8
+    ]
+  },
+  "electric_radial_diagnostic": [
+    {
+      "bare_beta": 1.0,
+      "scaled_radial_normalizer": 0.41582084776429257,
+      "log_half_to_full_normalizer_ratio": 0.4085897541284545
+    },
+    {
+      "bare_beta": 2.0,
+      "scaled_radial_normalizer": 0.6088735033680814,
+      "log_half_to_full_normalizer_ratio": 0.6583647498346907
+    },
+    {
+      "bare_beta": 16.0,
+      "scaled_radial_normalizer": 0.7787969180517422,
+      "log_half_to_full_normalizer_ratio": 1.013741023795132
+    },
+    {
+      "bare_beta": 256.0,
+      "scaled_radial_normalizer": 0.7967143529584725,
+      "log_half_to_full_normalizer_ratio": 1.0382472748215206
+    }
+  ]
+}
