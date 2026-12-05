@@ -1,0 +1,101 @@
+{
+  "square_and_spectator_controls": [
+    {
+      "squares": 1,
+      "edges": 4,
+      "changed_bridge": false,
+      "patterns_checked": 16,
+      "distinguishing_patterns_by_open_count": {
+        "4": 1
+      },
+      "exact_probability_at_p_one_fifth": "1/625",
+      "required_open_edges": 4
+    },
+    {
+      "squares": 2,
+      "edges": 9,
+      "changed_bridge": false,
+      "patterns_checked": 512,
+      "distinguishing_patterns_by_open_count": {
+        "4": 1,
+        "5": 5,
+        "6": 10,
+        "7": 10,
+        "8": 5,
+        "9": 1
+      },
+      "exact_probability_at_p_one_fifth": "1/625",
+      "required_open_edges": 4
+    },
+    {
+      "squares": 3,
+      "edges": 14,
+      "changed_bridge": false,
+      "patterns_checked": 16384,
+      "distinguishing_patterns_by_open_count": {
+        "4": 1,
+        "5": 10,
+        "6": 45,
+        "7": 120,
+        "8": 210,
+        "9": 252,
+        "10": 210,
+        "11": 120,
+        "12": 45,
+        "13": 10,
+        "14": 1
+      },
+      "exact_probability_at_p_one_fifth": "1/625",
+      "required_open_edges": 4
+    }
+  ],
+  "nonabelian_bridge_control": {
+    "squares": 2,
+    "edges": 9,
+    "changed_bridge": true,
+    "patterns_checked": 512,
+    "distinguishing_patterns_by_open_count": {
+      "9": 1
+    },
+    "exact_probability_at_p_one_fifth": "1/1953125",
+    "required_open_edges": 9
+  },
+  "fixed_mass_redundancy_controls": [
+    {
+      "precision": "1/4",
+      "squares": 4096,
+      "transfer_eigenvalue": "15/16",
+      "risk_bound_with_exact_radii": "47/256",
+      "risk_bound_with_exact_radii_decimal": 0.18359375
+    },
+    {
+      "precision": "1/8",
+      "squares": 262144,
+      "transfer_eigenvalue": "63/64",
+      "risk_bound_with_exact_radii": "269/8192",
+      "risk_bound_with_exact_radii_decimal": 0.0328369140625
+    },
+    {
+      "precision": "1/16",
+      "squares": 16777216,
+      "transfer_eigenvalue": "255/256",
+      "risk_bound_with_exact_radii": "1817/262144",
+      "risk_bound_with_exact_radii_decimal": 0.006931304931640625
+    },
+    {
+      "precision": "1/32",
+      "squares": 1073741824,
+      "transfer_eigenvalue": "1023/1024",
+      "risk_bound_with_exact_radii": "13361/8388608",
+      "risk_bound_with_exact_radii_decimal": 0.0015927553176879883
+    },
+    {
+      "precision": "1/64",
+      "squares": 68719476736,
+      "transfer_eigenvalue": "4095/4096",
+      "risk_bound_with_exact_radii": "102497/268435456",
+      "risk_bound_with_exact_radii_decimal": 0.0003818310797214508
+    }
+  ],
+  "sampling": "None. Reveal weights and moment recurrences use exact rational arithmetic."
+}

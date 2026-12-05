@@ -1,5 +1,18 @@
 # Chat 动力学审阅与文献接入 · 2026-12-03
 
+## 2026-12-05 追加：Sol 全规范几何、循环信息与交换耗散的合流
+
+冻结 Sol 能力索引 `ee18eb92830e295ea9f9a25190a1da08c7e5d9f8` 与 COL-27–29 正文 `5481dd799e8ec0e9a4586f20ca04286618bba294`。三路独立审阅补入两维高斯投影小球界、指定区域的擦除/2-core 比较、实际角轨道负漂移，以及从正时间接入全规范 Riccati 的条件定理。源平方加权局部逆矩从 12288 改为 `8√3`；两项原稀疏交叉能量各可由 `21ℓ` 支付。
+
+- [合流报告与接力点](math_tools/handoffs/2026-12-03/chat-dynamics-review/sol-collaboration-2026-12-05/README.md)
+- [早期方差到后段净增长的拼接定理](math_tools/handoffs/2026-12-03/chat-dynamics-review/sol-collaboration-2026-12-05/integration/PROOF.md)
+- [原文方法核对与 OpenAI 新 381 家族更新](math_tools/handoffs/2026-12-03/chat-dynamics-review/sol-collaboration-2026-12-05/LITERATURE.md)
+- [独立审阅和七套复算范围](math_tools/handoffs/2026-12-03/chat-dynamics-review/sol-collaboration-2026-12-05/AUDIT.md)
+
+六格指定弱源已有原统计工作事件下的条件正创新 `>2.64×10^−144`；完整两列响应仍容许秩一。早期实际晚态创新、后段共同净增长、细化扩盒和完整谱覆盖仍开放。本轮未启动 Wilson 生产链。
+
+---
+
 ## 2026-12-04 09:05 追加：一次整色创新与物理时间回证
 
 本轮冻结 16 个发行并追加 COL-12–14、translated-strip 与 six-strip-response。任意外场双片价格提高到 β⁻²；晚态完整 Gram 的一次创新可回证之前整个物理时段，并在发散物理深度和同源谱匹配条件下控制极限谱尾。新有隙高斯对照说明旧快扫描门不是必要条件。四格新带已有独立工作正号，六格仍未确认。
@@ -97,4 +110,5 @@ verify_hashes.py 仅用 Python 标准库，亦可用 GNU `sha256sum --quiet -c S
 以下八组历史检查本轮未重新运行，入口保留。八组检查覆盖有限代数/模型和已发布端点。检查器会比较提交结果、显示子进程失败原因，并防止 PYTHONOPTIMIZE 静默删除断言；只有显式 --record 会重写结果基线。原始 Wilson 采样、完整 Green 表生成与无限维证明不在统一复算范围内。
 
 此交接由用户明确授权直接写入 GitHub。独立分支与公开 PR 供后续读取和评审；发布不等于主控或其他线程已经接收、吸收。
+
 

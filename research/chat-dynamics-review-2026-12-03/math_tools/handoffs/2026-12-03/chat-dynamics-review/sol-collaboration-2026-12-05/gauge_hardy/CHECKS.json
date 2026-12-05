@@ -1,0 +1,123 @@
+{
+  "scope": "Exact finite algebra and graph counts with a finite mixture toy check. No Wilson samples.",
+  "projection": {
+    "orthogonal_frames": 256,
+    "minimum_edge_linearizations_including_ties": 1024,
+    "rank_two_projection_equalities": 3072
+  },
+  "lattices": [
+    {
+      "shape": [
+        4,
+        4,
+        4
+      ],
+      "edge_count": 192,
+      "loop_set_count_per_edge": 4,
+      "pairwise_edge_disjoint_root_classes": 8,
+      "mask_row_and_column_degree": 21,
+      "mask_pair_multiplicity_counts": {
+        "1": 3456,
+        "2": 576
+      }
+    },
+    {
+      "shape": [
+        4,
+        6,
+        8
+      ],
+      "edge_count": 576,
+      "loop_set_count_per_edge": 4,
+      "pairwise_edge_disjoint_root_classes": 8,
+      "mask_row_and_column_degree": 21,
+      "mask_pair_multiplicity_counts": {
+        "1": 10368,
+        "2": 1728
+      }
+    },
+    {
+      "shape": [
+        6,
+        6,
+        6
+      ],
+      "edge_count": 648,
+      "loop_set_count_per_edge": 4,
+      "pairwise_edge_disjoint_root_classes": 8,
+      "mask_row_and_column_degree": 21,
+      "mask_pair_multiplicity_counts": {
+        "1": 11664,
+        "2": 1944
+      }
+    }
+  ],
+  "shifted_gaussian_square_root_identity": [
+    {
+      "mean": [
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      "variance": "1",
+      "both_sides": "14"
+    },
+    {
+      "mean": [
+        "2",
+        "-3/2",
+        "5/3",
+        "-4"
+      ],
+      "variance": "7/5",
+      "both_sides": "450161/840"
+    },
+    {
+      "mean": [
+        "-11",
+        "7",
+        "1/2",
+        "2/9"
+      ],
+      "variance": "2/11",
+      "both_sides": "965616617/288684"
+    }
+  ],
+  "sparse_cross_terms_toy_model": {
+    "decomposed_tensor_blocks": 18,
+    "degree_two_masks": [
+      {
+        "conditional_latent_weights": [
+          "1/3",
+          "2/3"
+        ],
+        "left_masked_energy": "1774504759/6046617600000",
+        "right_masked_energy": "12699086521/60466176000000",
+        "twice_frozen_source_variance": "33823/9600"
+      },
+      {
+        "conditional_latent_weights": [
+          "3/4",
+          "1/4"
+        ],
+        "left_masked_energy": "1774504759/8493465600000",
+        "right_masked_energy": "12699086521/84934656000000",
+        "twice_frozen_source_variance": "449141/115200"
+      }
+    ]
+  },
+  "constant_accounting": {
+    "single_loop_linear_tail_coefficient": 2,
+    "alpha_quadratic_tail_coefficient": 48,
+    "minimum_eigenvalue_quadratic_tail_coefficient_per_vertex": 768,
+    "original_weighted_hardy_derivative_and_mass_coefficients": [
+      32,
+      384
+    ],
+    "original_FV_tensor_and_gradient_coefficients": [
+      384,
+      4608
+    ]
+  }
+}
