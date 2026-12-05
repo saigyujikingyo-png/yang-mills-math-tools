@@ -1,0 +1,119 @@
+{
+  "status": "PASS",
+  "counts": {
+    "one_arm_messages": 2400,
+    "half_kernel_factorization": 1200,
+    "two_wall_factorization": 600,
+    "interior_block_forgetting": 4800,
+    "compensated_score": 1200,
+    "conditional_likelihood_chain": 192,
+    "mediated_countercontrol": 12,
+    "private_reservoir_incidence": 30576,
+    "nested_path_geometry": 2184,
+    "thin_product_control": 90,
+    "hellinger_pushforward": 160,
+    "seed_defect_arithmetic": 656
+  },
+  "total": 44070,
+  "geometry": [
+    {
+      "b": 4,
+      "coarse_side": 3,
+      "active_edges_two_walls": 324,
+      "incident_plaquettes": 1944
+    },
+    {
+      "b": 4,
+      "coarse_side": 4,
+      "active_edges_two_walls": 768,
+      "incident_plaquettes": 4608
+    },
+    {
+      "b": 8,
+      "coarse_side": 3,
+      "active_edges_two_walls": 972,
+      "incident_plaquettes": 5832
+    },
+    {
+      "b": 8,
+      "coarse_side": 4,
+      "active_edges_two_walls": 2304,
+      "incident_plaquettes": 13824
+    }
+  ],
+  "mediated_controls": [
+    {
+      "collar_correlation": 0.25,
+      "wall_flip": 0.0625,
+      "direct_conditional_log_error": 0,
+      "wall_TV_from_independence": 0.095703125
+    },
+    {
+      "collar_correlation": 0.25,
+      "wall_flip": 0.125,
+      "direct_conditional_log_error": 0,
+      "wall_TV_from_independence": 0.0703125
+    },
+    {
+      "collar_correlation": 0.25,
+      "wall_flip": 0.25,
+      "direct_conditional_log_error": 0,
+      "wall_TV_from_independence": 0.03125
+    },
+    {
+      "collar_correlation": 0.5,
+      "wall_flip": 0.0625,
+      "direct_conditional_log_error": 0,
+      "wall_TV_from_independence": 0.19140625
+    },
+    {
+      "collar_correlation": 0.5,
+      "wall_flip": 0.125,
+      "direct_conditional_log_error": 0,
+      "wall_TV_from_independence": 0.140625
+    },
+    {
+      "collar_correlation": 0.5,
+      "wall_flip": 0.25,
+      "direct_conditional_log_error": 0,
+      "wall_TV_from_independence": 0.0625
+    },
+    {
+      "collar_correlation": 0.75,
+      "wall_flip": 0.0625,
+      "direct_conditional_log_error": 0,
+      "wall_TV_from_independence": 0.287109375
+    },
+    {
+      "collar_correlation": 0.75,
+      "wall_flip": 0.125,
+      "direct_conditional_log_error": 0,
+      "wall_TV_from_independence": 0.2109375
+    },
+    {
+      "collar_correlation": 0.75,
+      "wall_flip": 0.25,
+      "direct_conditional_log_error": 0,
+      "wall_TV_from_independence": 0.09375
+    },
+    {
+      "collar_correlation": 0.9375,
+      "wall_flip": 0.0625,
+      "direct_conditional_log_error": 0,
+      "wall_TV_from_independence": 0.35888671875
+    },
+    {
+      "collar_correlation": 0.9375,
+      "wall_flip": 0.125,
+      "direct_conditional_log_error": 0,
+      "wall_TV_from_independence": 0.263671875
+    },
+    {
+      "collar_correlation": 0.9375,
+      "wall_flip": 0.25,
+      "direct_conditional_log_error": 0,
+      "wall_TV_from_independence": 0.1171875
+    }
+  ],
+  "scope": "Exact rational finite positive binary chains, local score and likelihood controls, actual four-dimensional private-edge incidence and nested geometry, finite-group and Cauchy controls. No new Wilson production, actual refinement estimate, independent continuous proof audit or Lean."
+}

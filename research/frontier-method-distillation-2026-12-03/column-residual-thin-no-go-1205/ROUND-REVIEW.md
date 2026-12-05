@@ -1,0 +1,24 @@
+# Round-end critical-path review — COL-57–59
+
+Fixed input 21757139cb339be2ef8cfff20323962d7ec2a728, frontier upstream ee18eb92830e295ea9f9a25190a1da08c7e5d9f8 unchanged at query. PR #1 has moved to 1657ff6ed7930b481686f04544f68eac311197c8; read its actual body and INTEGRATION.md, recognize scoped strong-coupling result and still-open weak-coupling collective gate. No live Codex or new production assumed.
+
+## What was actually attacked?
+
+User requested concentration on the actual projected two-wall residual in COL-56. Reuse COL-06/11/18 instead of inventing a further abstract spectral target. With true temporal links frozen and one independent spatial colour, prove complete conditional two-wall collar factorization and information bound. For actual Wilson-local deep interior coupling changes, subtract a computable exterior counterterm formed from local free-window integrals. The direct residual projected to the two walls is now <=8B tanh(B)^(R-1) times the coupling variation, and genuinely summable on the stated matched trajectory. Retain the remainder R_rest+C_t and all exterior-mediated collar information. The compensated path is not a proof of the actual coarse endpoint comparison. The other colours cannot be integrated blindly.
+
+## Major redirect: one concrete proposed RG family is impossible
+
+The previous COL-55 suggested nested straight coarse holonomy products as a legal base map, with coverage not proved. This round proves a stronger actual-law negative theorem. At every fixed coarse K, the composed bare straight map from fine n to K pushes both walls to independent orbit Haar in the limit n->infinity (private reservoirs). Yet the actual coarse p_K is separated from that base by root distance tending to sqrt(2) as beta_K->infinity (original Wilson plaquette energy bound). Hellinger contraction and telescoping force the tails of any summable adjacent lift errors to be bounded below by that distance, contradiction. This rejects **all** such normalized lifts with the specified coarse marginals, not just one product-fibre extension or a particular Fisher interpolation. It is not a mass-gap counterexample, nor a rejection of thick maps or scalar unnormalized RG.
+
+The result matters more than the local improvement: do not spend Codex compute minimizing a structurally impossible full two-wall error for nested raw straight maps. A map used just as a one-step coordinate or diagnostic is not subject to a claimed adjacent-error lower, but it cannot form that summable nested proof. Its legal Haar pushforward is insufficient. Use a composed-map preservation test before developing a new reference.
+
+## Does it hit the decisive layer?
+
+Partly, and more sharply than another abstract equivalence. One real part of the direct projected action error has a physical-scale decay rate at all frozen fields. One tempting route to the remaining comparison is rigorously excluded. The actual exterior collective score/info and real alternative reference-corner transport/seed remain open. No uniform low-energy exclusion from either side. Full continuum construction and correct phase/volume/physical spectral matching remain separate.
+
+## Consolidated next direction and stop rules
+
+1. Do not extend normalized full-wall RG with the rejected map. Before using a thick/relative path or gauge-field average, derive its base/reference and test actual composed maps on a coarse plaquette distribution; if they Haarize or otherwise lose the true coarse law, reject. A genuine map is not yet constructed here. Prefer existing scalar RMC-01 integrated reference ratio/defect route when full-law matching adds an unnecessarily strong condition. It has no established summable error either.
+2. Use the direct paid column estimate only where the actual intermediate conditional law is Wilson-local in that colour. For a real reference interpolation, write the induced exterior counterterm explicitly and test the remaining projected score or collar information. Do not assume a local bound after arbitrary integrations, nor conclude full hidden information vanishes from conditioning on a complete exterior.
+3. Dynamics PR #1 has advanced the physical-rate decomposition; coordinate with its actual collective input rather than repeat its strong-coupling result. Original COL-23 and COL-48–53 direct physical-source exclusion remain primary alternatives. If no legitimate reference map or scalar comparison is available, return the next proof attack to actual collective response instead of creating new abstract RG metrics.
+4. Use a genuine ordinary staggered corner seed at matching geometry for all-axis expansion (if using that route). Small-box long-time purities are not that seed. No new production or cold audit this round. 44,070 finite checks are provenance, not mass-gap progress.
