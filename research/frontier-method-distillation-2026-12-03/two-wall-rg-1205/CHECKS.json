@@ -1,0 +1,145 @@
+{
+  "status": "PASS",
+  "counts": {
+    "kernel_normalization": 128,
+    "wall_marginal": 256,
+    "swap_purity": 128,
+    "conditional_affinity": 1088,
+    "isometric_lift": 128,
+    "defect_transport": 64,
+    "ratio_transport": 128,
+    "KL_factorization": 2048,
+    "coarse_blind_countermodel": 67,
+    "marginal_score": 168,
+    "two_arm_fisher": 72,
+    "conditional_controls": 384,
+    "projection_telescope": 192,
+    "reference_seed_arithmetic": 16,
+    "massive_product": 14
+  },
+  "total": 4881,
+  "blind_controls": [
+    {
+      "hidden_parameter": "1/20",
+      "coarse_purity": 1,
+      "fine_purity": 0.9802976386838778,
+      "excited_transfer_ratio": 0.010050188126959002
+    },
+    {
+      "hidden_parameter": "1/5",
+      "coarse_purity": 1,
+      "fine_purity": 0.7479079864150415,
+      "excited_transfer_ratio": 0.1736111111111111
+    },
+    {
+      "hidden_parameter": "2/5",
+      "coarse_purity": 1,
+      "fine_purity": 0.5011883537094874,
+      "excited_transfer_ratio": 0.9070294784580499
+    }
+  ],
+  "independent_massive_products": [
+    {
+      "copies": 1,
+      "purity": 0.7479079864150415,
+      "same_largest_excited_to_vacuum_ratio": 0.1736111111111111
+    },
+    {
+      "copies": 2,
+      "purity": 0.5593663561434019,
+      "same_largest_excited_to_vacuum_ratio": 0.1736111111111111
+    },
+    {
+      "copies": 4,
+      "purity": 0.3128907203851471,
+      "same_largest_excited_to_vacuum_ratio": 0.1736111111111111
+    },
+    {
+      "copies": 8,
+      "purity": 0.09790060290313632,
+      "same_largest_excited_to_vacuum_ratio": 0.1736111111111111
+    },
+    {
+      "copies": 16,
+      "purity": 0.009584528048797582,
+      "same_largest_excited_to_vacuum_ratio": 0.1736111111111111
+    },
+    {
+      "copies": 32,
+      "purity": 0.0000918631779181876,
+      "same_largest_excited_to_vacuum_ratio": 0.1736111111111111
+    },
+    {
+      "copies": 64,
+      "purity": 8.438843457228592e-9,
+      "same_largest_excited_to_vacuum_ratio": 0.1736111111111111
+    }
+  ],
+  "archived_fixed_box": [
+    {
+      "L": 4,
+      "time_steps": 24,
+      "excited_trace_upper": 0.074088,
+      "purity_lower": 0.8668027308483954,
+      "above_63_over_64": false,
+      "scope": "Inherited fixed-box trace bound; not a matched corner seed."
+    },
+    {
+      "L": 4,
+      "time_steps": 32,
+      "excited_trace_upper": 0.03111696,
+      "purity_lower": 0.9405548765047225,
+      "above_63_over_64": false,
+      "scope": "Inherited fixed-box trace bound; not a matched corner seed."
+    },
+    {
+      "L": 4,
+      "time_steps": 48,
+      "excited_trace_upper": 0.005489031744,
+      "purity_lower": 0.9891116679032198,
+      "above_63_over_64": true,
+      "scope": "Inherited fixed-box trace bound; not a matched corner seed."
+    },
+    {
+      "L": 4,
+      "time_steps": 96,
+      "excited_trace_upper": 0.00003012946948663968,
+      "purity_lower": 0.9999397437842722,
+      "above_63_over_64": true,
+      "scope": "Inherited fixed-box trace bound; not a matched corner seed."
+    },
+    {
+      "L": 6,
+      "time_steps": 24,
+      "excited_trace_upper": 0.004294967296,
+      "purity_lower": 0.9914650904202577,
+      "above_63_over_64": true,
+      "scope": "Inherited fixed-box trace bound; not a matched corner seed."
+    },
+    {
+      "L": 6,
+      "time_steps": 32,
+      "excited_trace_upper": 0.0006984196815679652,
+      "purity_lower": 0.9986046226454789,
+      "above_63_over_64": true,
+      "scope": "Inherited fixed-box trace bound; not a matched corner seed."
+    },
+    {
+      "L": 6,
+      "time_steps": 48,
+      "excited_trace_upper": 0.000018446744073709554,
+      "purity_lower": 0.9999631075326746,
+      "above_63_over_64": true,
+      "scope": "Inherited fixed-box trace bound; not a matched corner seed."
+    },
+    {
+      "L": 6,
+      "time_steps": 96,
+      "excited_trace_upper": 3.4028236692093845e-10,
+      "purity_lower": 0.9999999993194353,
+      "above_63_over_64": true,
+      "scope": "Inherited fixed-box trace bound; not a matched corner seed."
+    }
+  ],
+  "scope": "Exact rational finite positive kernels, isometric lifts, conditional affinity, swap, conditional likelihood and score identities, projection controls and inherited trace arithmetic. No actual RG refinement bound, new Wilson production, independent cold proof review or Lean."
+}
