@@ -1,0 +1,9 @@
+Actual local run: OPENBLAS_NUM_THREADS=1 python etd06_checks.py (no -O).
+C1 posterior compatible systems 234 character means 1872
+C2 weighted decoder systems 62 strict-distance controls 2960 actual torus distance 4 majority controls 776
+C3 exact finite invariant-grid partial exchange checks 512 conditional ratio bound passed
+C4 exact residual signed graph controls 128 odd simple circuits 2
+C5 SO4 completion and approximate frame controls 512 exact-form max error 3.839995000936722e-15 bound excess 0.0 twisted Laplacian spectral controls 5
+
+Local executed script SHA256 00cba0b5a7e43fbbb8005e5d0f0e9e4ae54de85f1a4c608aa294edd37b9a4137; stdout SHA256 bccc4975a8e4609486fbe001e7b760dd05f43f0aec9bbb1558e9b4b7010b2f2c.
+Git blob of executed local script eb83f3eaaadc747f238ac3a1146344dd9bc171de. Repository code is copied from the local executed code; check blob for exact reproduction. C1/C2/C4 use exact binary or rational arithmetic; C3 is an invariant finite grid control, NOT Wilson Haar quadrature; C5 floating diagnostics only. Five self-reviewed cycles, not five independent agents. No actual weak-coupling Wilson simulation, Lean replay or physical-scale input.
