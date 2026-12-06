@@ -1,0 +1,10 @@
+# Round-end review — COL-87–89
+
+Parent 8a512931c5d644d083727c4e175f7b2c2f166088; actual Fable second reply 189a7a0fd10281102aae72adf588affe071018b5, PR 128b02f6eb548897ac61da12434bedba21ef8d37. Read the specific audit and handoff. The independently attributable report's scope is COL-63/64 and its own new results, not COL-81–86. No new independent review of the present packet.
+
+Progress:
+- Verified key steps of Fable B/C; found a true Wilson z=0 terminal counterexample to the proposed all-observation covariance and chi_4 bounds. Do not send Codex to prove that false uniform statement.
+- The new randomized precision clock has both exact physical endpoints, an actual rate-weighted production formula including acceleration, and a full vertical label-error all-chaos price. Local Hardy plus independent precision transport is the new support removed. The O(1) integrated relative cost is not yet an O(1) additive log-clock error. Need the signed horizontal/retained estimate and an actual critical J_rand bound.
+- Fable's improved hidden tube, with conditional color Chernoff, removes the e^-196 anchor threshold. Actual random covariant-plane mu is now (5B²/4+4096 beta)^-1. The previous tiny fixed-center guarded layer still has deletion fraction expectation <=3.125e-37 and source-square version. Demote that coarse algorithm; not a disproof of adaptive/intrinsic coordinates or the conditional-energy comparison.
+
+Decision: focus the next joint attack on the full retained collective form or signed rate-weighted horizontal production and its log-clock implication. No more purely observed inverse-moment refinements absent that link. Request independent counter-audit of new filtering clock and Hardy incidence, plus Fable's remaining COL-81–86 audit. Retain F6 shadows: no proof of four-dimensional nonperturbative generation, actual uniform mass gap or continuum existence. Exact finite checks completed 5163, no fresh Wilson production or Lean.

@@ -1,0 +1,40 @@
+{
+  "status": "PASS",
+  "counts": {
+    "haar_seam_moments": 18,
+    "longest_axis": 300,
+    "hopf_projection": 100,
+    "conductance_minimum": 100,
+    "loop_geometry": 2835,
+    "hardy_gaussian_conjugation": 24,
+    "local_clock_linear": 108,
+    "local_clock_quadratic": 144,
+    "logistic_flux": 460,
+    "logistic_rates": 820,
+    "anchor_mgf": 60,
+    "anchor_tail": 189,
+    "guard_budget": 5
+  },
+  "total": 5163,
+  "geometry": [
+    {
+      "L": 4,
+      "links": 192,
+      "row_sum": 24,
+      "column_sum": 24
+    },
+    {
+      "L": 5,
+      "links": 375,
+      "row_sum": 24,
+      "column_sum": 24
+    },
+    {
+      "L": 6,
+      "links": 648,
+      "row_sum": 24,
+      "column_sum": 24
+    }
+  ],
+  "scope": "Exact rational Haar seam moments, longest-axis/Hopf/conductance algebra, cubic local Ward incidence, Gaussian Hardy conjugation on polynomials, anisotropic Gaussian filtering derivatives, logistic flux/rates, conditional Chernoff and guard-budget arithmetic. No continuous Hardy numerical integration, new Wilson production, independent theorem audit or physical mass bound."
+}

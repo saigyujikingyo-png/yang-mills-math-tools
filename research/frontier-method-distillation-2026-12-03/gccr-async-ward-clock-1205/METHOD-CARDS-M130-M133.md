@@ -1,0 +1,13 @@
+# M130–133 — Fable fusion and rate-weighted local filtering
+
+Fixed parent 8a512931c5d644d083727c4e175f7b2c2f166088, Fable 189a7a0fd10281102aae72adf588affe071018b5, parallel PR 128b02f6eb548897ac61da12434bedba21ef8d37.
+
+M130 — Hopf/Rice counter-audit. Independently rederive Fable's Lemma B (longest-axis Cauchy-Binet, circle fiber density, exact radial cancellation and two-loop convolution). Accept its strengthened observed-frame bound. True physical endpoint z=0 provides the exact gauge-invariant Wilson posterior counterexample to the proposed uniform C/t and C/t² bounds. Distinguish proved Lemma C from its false proposed uniform hypothesis.
+
+M131 — local weighted Hardy rather than fixed-order hypercontractivity. Choose a minimum-radius edge in each of the two other loops of Fable's longest-axis reduction. The squared Hopf chord is a codimension-two linear projection; two edge-disjoint loops give four Gaussian coordinates. Conjugating the classical R^4 Hardy inequality by its exact possibly shifted anisotropic density controls the random inverse frame by local Hessian blocks. Keep actual loop incidence, no global derivative sum or independence of source coefficient.
+
+M132 — independent precision transport with exact endpoints. Use a known logistic offset per link and positive monotone schedule tau(u)=beta sigma(u/beta+Y). Bounded local rates and their acceleration, vanishing probability flux, and bounded time score let us integrate exact per-edge posterior derivative identities against independent precisions. This prices all orders of the actual rate-weighted vertical forcing with the same physical seam. Gaussian derivative context: Dytso–Poor–Shamai DOI 10.1109/TIT.2022.3216012; derive the needed Brownian identities. No claim about the original synchronous pointwise production or a bound on the new log clock.
+
+M133 — conditional color Chernoff and coarse-efficiency falsification. Fable's hidden Hopf improvement allows eps=1/16 and a true color conditional mgf estimate independent of balanced classes. Quantify the limit of the earlier guarded construction by upper bounding cap density, including the five necessary local caps; preserve source-square via adjacent slice projection. Do not treat improved omitted constants as improved compression without actual deletion/rank and retained coercivity.
+
+Public proof methods and actual pinned project inputs; no private model weights/reasoning, no external agent invocation.
