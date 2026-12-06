@@ -1,0 +1,56 @@
+{
+  "status": "PASS",
+  "counts": {
+    "pair_tail_identity": 30,
+    "weighted_time_shift": 30,
+    "scalar_absorption": 744,
+    "actual_plaquette": 1440,
+    "tree_transport": 1300,
+    "reference_mismatch": 3892,
+    "mask_geometry": 992,
+    "retained_count": 8,
+    "flat_gauge_control": 2,
+    "dirichlet": 235,
+    "riccati": 188,
+    "finite_label_support": 444,
+    "empty_labels": 374,
+    "label_count": 65
+  },
+  "total": 9744,
+  "actual_geometry": [
+    {
+      "L": 4,
+      "B": 2,
+      "T": 3,
+      "flat": true,
+      "vertical_variables": 192,
+      "retained": 96
+    },
+    {
+      "L": 5,
+      "B": 3,
+      "T": 3,
+      "flat": true,
+      "vertical_variables": 240,
+      "retained": 96
+    },
+    {
+      "L": 4,
+      "B": 3,
+      "T": 2,
+      "flat": false,
+      "vertical_variables": 128,
+      "retained": 128
+    },
+    {
+      "L": 5,
+      "B": 4,
+      "T": 2,
+      "flat": false,
+      "vertical_variables": 160,
+      "retained": 160
+    }
+  ],
+  "mask_labels": 444,
+  "scope": "Exact finite reversible pair and time shift algebra, positive scalar propagation, actual rational quaternion Wilson plaquettes and rounded transported anchors on periodic lattices, mask guard/count, flat gauge controls, Dirichlet and Riccati constants, finite conditional support and label count. No Wilson equilibrium sampling, continuous proof audit, physical mass gap or continuum construction."
+}
