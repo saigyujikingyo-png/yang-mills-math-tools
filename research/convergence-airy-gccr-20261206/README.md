@@ -1,0 +1,74 @@
+# Unified AIRY–GCCR attack: source-weighted clock and physical boundary stability
+2026-12-06. Research coordination and proof draft, not a verified toolkit release.
+
+## Fixed inputs and integration
+- Main verified baseline: 930c434a1ea313c1067c5296d7ee076a83f9df9b.
+- AIRY-WILSON: 87a4d00e652a2d0baea8c9520cdbb6d98ed49673; inherited three files, see [methods](../../methods/airy-wilson-draft.md) and [local response](../../methods/airy-wilson-local-response.md).
+- [Fable COL87–98 audit, section 3 / J4](https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/48393aafdebbae4129d10977f346071c5cd41b6d/research/fable-window-audit-2026-12-05/AUDIT-COL87-98.md#35-proposition-j4-the-whole-clock-of-the-wilson-circle) and [handoff](https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/48393aafdebbae4129d10977f346071c5cd41b6d/research/fable-window-audit-2026-12-05/CODEX-HANDOFF.md).
+- [Chat COL96–98 / shared physical target](https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/2cf0bc228cd628e93e958390f31fe7f0933288a5/research/frontier-method-distillation-2026-12-03/nonperturbative-stability-distillation-1206/CODEX-FABLE-HANDOFF.md).
+- [PR #1 nonlinear center, source weights, mid-clock peak counterexample](https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/0bed1c553d39fa5b66d764e31580aa66e088c587/research/chat-dynamics-review-2026-12-03/math_tools/handoffs/2026-12-03/chat-dynamics-review/nonperturbative-methods-2026-12-06/README.md).
+- [GCCR omitted space and Schur target](https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/2cf0bc228cd628e93e958390f31fe7f0933288a5/research/frontier-method-distillation-2026-12-03/coercivity-renormalization-1205/MATH.md).
+
+Use a single additive convergence branch, with pinned references instead of wholesale merging duplicate research snapshots. Existing branches, PR #1's code and main remain unchanged. Role requests are GitHub handoffs, not an assertion of model execution.
+
+## P1: one common physical target, with clock diagnostics
+Same ordinary isotropic SU(2) Wilson law, same gauge-invariant physical sector and Perron-normalized positive reversible transfer P, same physical extraction (a -> 0 at fixed spatial physical size, then volume -> infinity). No artificial magnetic multiplier in the target. For positive f of L2 norm 1, Ef <= 1/sqrt(2), c=<f,P^(2m) f> >= 1/2, the genuine boundary-tilted path law on [-m,m] has window density
+    (P^bL f)(X_t1)(P^bR f)(X_t2)/c.
+Aim for the COL97 TV <= 1/8 criterion with both buffers bounded below in physical units, total physical half length bounded above, and required volumes above confinement length (also cover all necessary physical sources, not just balanced events). The Fable Theorem W converse at D=0 gives m d_1(w) >= 17/196 and m gamma >= -(1/2)log(81/98) for the centered space, subject to its hypotheses; then pay the original thermal/field matching requirements. The existing PR #1 pays part of the exceptional geometry probability; it does not pay the good-region density comparison.
+
+Use original conditional covariance, source-relative clock and signed/current low-mode elimination to attack the remaining density comparison or retained Schur margin. AIRY swap purity is a separate thermal trace interface: do not substitute its K^2/Z joint density for the stationary Perron pair law. Local rigidity is a local price, not a long-distance bound. Gaussian marks are exact auxiliary integrations only, not physical fields. Full dyadic clock increments for the SAME source matter; end and half-clock diagnostics alone miss intermediate peaks. A bound t G <= constant on the whole clock for all soft sources, with a bounded early-clock cost, can be too strong: it gives J=O(log beta), while a genuinely finite nonzero physical energy at one-step lag has d~a and J~log(1/a). Distinguish calibration of a finite model from an all-source weak-coupling bound.
+
+## New proof E1: one-link endpoint of Fable J4
+X,Y in S^3, joint density proportional to exp(beta X.Y) against Haar; beta>0. S=X+Y. Mark Z_t=t S+sqrt(t) G (G standard Gaussian in R^4). Write
+    k=E X.Y,
+    mu(t)=E|E[X|Z_t]|^2,
+    C_S(z)=Cov(S|Z_t=z).
+Exchange symmetry gives E[X|Z_t]=E[S|Z_t]/2. Total variance and the Gaussian innovation identity give
+    (1+k)/2-mu(t)=E tr C_S/4,
+    mu'(t)=E tr C_S^2/4.
+Fable's open one-link inequality is equivalent to t E tr C_S^2 <= E tr C_S. We prove it at t=beta, not all t.
+
+At t=beta the posterior density is proportional to exp(z.(x+y)): X,Y are conditionally iid. The mark density is proportional to exp(-|z|^2/(2 beta)) Z(z)^2, where Z(z)=integral exp(z.x) dHaar(x).
+Let W=log Z, m=grad W, C=Hess W, r=|z|, A(r)=E[x_0|z=r e0]=I_2(r)/I_1(r). Then C_S=2C, mu(beta)=k, tr C=1-A^2. Covariance eigenvalues are A' and A/r (multiplicity three).
+
+E2 below proves the identity
+    2 beta E tr C^2 = E[2 r A A'].
+It remains to prove 2r A A' < 1-A^2 for r>=0.
+
+Proof:
+(a) A'=1-A^2-3A/r by integration by parts against the S^3 polar density exp(r u) sqrt(1-u^2). A/r=E(1-u^2)/3 is nonincreasing: the law of |u| has factor cosh(r |u|) and increasing score |u| tanh(r |u|); thus E u^2 is nondecreasing. Hence r A'<=A.
+(b) q=1-A^2-2r A A'. q(0)=1. If q first vanishes at r>0, write a=A(r), b=1-a^2>0. Then A'=b/(2ra) and r=b/(2a b)+3a/b=1/(2a)+3a/b. Also b<=2a^2 by (a), so a^2>=1/3. Differentiate using A''=-(3/r+2A)A'+3A/r^2. At the root,
+    r q' = b(5a^2-1)/(2a^2)>0,
+contradicting first crossing from positive values. Thus q>0 everywhere.
+(c) At the terminal mark E tr C=1-k, so beta mu'(beta)=beta E tr C^2 < (1-k)/2. Equivalently beta mu'(beta)+mu(beta)<(1+k)/2. This addresses the endpoint of Fable's open inequality only. The derivative at beta is understood by the smooth left derivative of the observation precision. No uniform four-dimensional estimate follows.
+
+## New identity E2: terminal dilation identity with arbitrary same half-space weights
+For finite N links, consider the *exact* raw temporal-gauge lift of a pair with density proportional to F(x) F(y) exp(beta sum_e x_e.y_e), where F is the same nonnegative one-slice weight for both arms (in the stationary physical pair it includes the magnetic factor AND Perron amplitude; gauge averaging is preserved on invariant sources). Assume finite nonzero partition function, bounded source w and finite positive beta. Z_t=t(X+Y)+sqrt(t)G in R^(4N), U=(w(X)+w(Y))/2. At t=beta, X,Y are iid given z, with law proportional to F(x) exp(sum z_e.x_e).
+Set h(z)=Var(w(X)|z), g(z)=E[w(X)|z], m_e=E[X_e|z], c_e=grad_e g=Cov(w(X),X_e|z). The mark density p(z) is proportional to exp(-sum|z_e|^2/(2 beta)) Z_F(z)^2.
+Since |X_e|^2=1 for each e, Delta_e E[w|z]=-2m_e.grad_e E[w|z], and the same for w^2. Thus
+    Delta_e h+2m_e.grad_e h=-2|c_e|^2.
+Gaussian integration by parts under p gives the exact per-link identity
+    -E[z_e.grad_e h]=2 beta E|c_e|^2.
+For the symmetric source U, V_U(beta)=E h/2 and R_U(beta)=sum_e E|c_e|^2. Therefore the endpoint rate of Fable's clock satisfies
+    beta G_U(beta)=-sum_e E[z_e.grad_e h]/E h
+    = E[h(4N+2 sum_e z_e.m_e - sum_e|z_e|^2/beta)]/E h,
+whenever E h>0. Integration is justified by bounded sources/unit spheres and Gaussian tails. For vector w, sum the component formulas. At N=1,F=1,w=X we get E1. In general this is a signed, source-weighted radial-response identity, not a universal positive ceiling. The 4N term must cancel with the other terms on the SAME source weight. A pointwise covariance cap, an unweighted posterior average, or ignoring low-weight rare soft sources does not prove the requisite upper bound. It preserves the genuine magnetic and Perron factors, but does not solve them.
+
+## New numerical controls (actually run)
+[clock check script](../../scalar/airy_gccr_clock.py) uses the no-magnetic two-sphere pair. For angle theta, R=|S|=2 cos(theta/2), prior polar factor sin(theta)^2 exp(beta cos(theta)). At precision t, posterior radial quadrature weights proportional to sin(theta)^2 exp((beta-t) cos(theta)) Z_4(z R), Z_4(s)=2 I_1(s)/s, z=|Z_t|. Mark density includes z^3 exp(-z^2/(2t)). Angular conditional moments give C_S eigenvalues by one-dimensional integrals. For nine beta and a grid of 51 precision fractions (unique combination of 28 log and 24 linear nodes), max t E tr C_S^2/E tr C_S was at t=beta in each case. beta=0.25,1,2.299188,2.510363,4,8,16,32,64 gave respectively 0.117615656,0.395708011,0.680588254,0.709739366,0.835992382,0.929394020,0.966901545,0.983931228,0.992078674. Check at each maximizing node with 240 instead of 160 Legendre points agreed within 4e-15; total variance identity residual <4e-16. Not interval arithmetic or a proof for intermediate t, large beta or magnetic interactions. E1 first-crossing algebra and previous AIRY rational/Riccati and seven-coupling integration checks were run successfully in Python/SymPy/SciPy in this session. No Lean.
+
+## Joint assignment — independent Fable attack
+Please independently rederive E1 and E2, without using the numerical grid as a proof. Attack:
+1. Prove or refute t E tr C_S^2 <= E tr C_S for every beta>0 and 0<t<=beta, for the no-magnetic pair. Try radial moment comparison, comparison from endpoint or a sharp remainder estimate. If false, give explicit beta,t with certified sign. The endpoint margin tends to zero; a grid is insufficient.
+2. For actual symmetric half-space weights, use E2 to identify the source-weighted term that could distinguish diffusive and jump-like responses. Look for a true center-preserving counterexample or an additional sufficient hypothesis; explicitly distinguish arbitrary F, one-plaquette magnetic F, and actual Wilson Perron F. Try to exploit the full clock's mixed covariance identity rather than a constant barrier.
+3. Attack the COL97 remaining common-good-region density comparison at fixed physical buffer, including rare sources and center sectors. Reject arguments that merely restate the desired gap. Consult the PR #1 mid-clock peak counterexample. Deliver an independent derivation or obstruction, with quantifiers and a test not sharing our proof's assumptions.
+
+GPT side: drive the same source-weighted dilation/covariance calculation, starting with exact one plaquette and then the physical invariant subspace; keep AIRY parity and GCCR Schur only where they remove an actual error term.
+Codex side: independently replay finite quadrature; for a one-spatial-plaquette pair compare the full dyadic precision cost and endpoint slope at matched source/weight; report physical source renormalization and uncertainty. Do not run a large production chain merely to fit a rate.
+No invocation of an independent model has occurred in this session. A GitHub handoff is a request, not acceptance or execution.
+
+## Acceptance gates
+- Same original law/sector and fixed physical scales, no missing source norm or uncharged exceptional events.
+- A positive result must pass a massive Gaussian control, weak-coupling compact U(1) shadow (no group-blind mass proof), jump/rare slow source countermodels, and original center-sector checks.
+- No universal Poincare bound from local conditional variance, no conversion of heat-bath algorithm time to physical time, no finite-state/one-link result promoted to four-dimensional gap.
+- Need uniform retained dynamics or actual boundary-law stability and full field/phase matching. Existence/uniqueness status remains the independent YM group's scoped assessment; mass gap unresolved. This is a proof draft and an attack contract, not a novelty claim or verified release.
