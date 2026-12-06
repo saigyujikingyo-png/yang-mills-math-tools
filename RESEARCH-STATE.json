@@ -9,8 +9,8 @@
   "live_branch_url": "https://github.com/saigyujikingyo-png/yang-mills-math-tools/tree/research/convergence-airy-gccr-20261206",
   "research_readme": "https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/research/convergence-airy-gccr-20261206/research/convergence-airy-gccr-20261206/README.md",
   "review_discussion": "https://github.com/saigyujikingyo-png/yang-mills-math-tools/pull/1",
-  "checkpoint": "2257fb452331281749b518d6081630ddb67a1d49",
-  "checkpoint_note": "Resolve live research HEAD first; pin contains ETD07 five genuine trigger proof packet, stand-alone finite certificate and local check record. Physical gates OPEN.",
+  "checkpoint": "2f69cf2efbfcfba0c0d83dc5ce3e2058deb772a5",
+  "checkpoint_note": "Resolve live research HEAD first; pin contains ETD08 ten genuine trigger/reattack proof packet and byte-matched executed finite controls. All physical gates OPEN.",
   "read_first": [
     "AGENTS.md",
     "RESEARCH-WORKFLOW.md",
@@ -19,6 +19,26 @@
     "METHODS.md"
   ],
   "gates": [
+    {
+      "id": "P1-MARKED-ENTROPY-LEDGER",
+      "status": "OPEN",
+      "target": "ETD09: actual fixed-physical-scale even excitation trace H_m<=H_* and thermal-weighted marked bridge reference KL budget E_thermal D_x<=K_*; prove cheap longitudinal-layer entropy or summable relative RG residual, preserving labels and endpoint law. Alternative actual LF2 amplitude screening. Do not optimize microscopic absolute frame defects (THM2 obstruction).",
+      "dependencies": [
+        "https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/2f69cf2efbfcfba0c0d83dc5ce3e2058deb772a5/research/convergence-airy-gccr-20261206/ETD08-TEN-TRIGGERS.md",
+        "https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/2f69cf2efbfcfba0c0d83dc5ce3e2058deb772a5/scalar/etd08_checks.py",
+        "https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/2f69cf2efbfcfba0c0d83dc5ce3e2058deb772a5/research/convergence-airy-gccr-20261206/ETD08-CHECK-RECORD.md",
+        "https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/2257fb452331281749b518d6081630ddb67a1d49/research/convergence-airy-gccr-20261206/ETD07-FIVE-TRIGGERS.md",
+        "https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/2257fb452331281749b518d6081630ddb67a1d49/scalar/etd07_cycle_certificate.py",
+        "https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/2257fb452331281749b518d6081630ddb67a1d49/research/convergence-airy-gccr-20261206/ETD07-CHECK-RECORD.md",
+        "https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/df7e4ba27d682cbb3f5923d2a1e30f8aacac63cc/research/convergence-airy-gccr-20261206/ETD06-FIVE-CYCLES.md",
+        "https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/df7e4ba27d682cbb3f5923d2a1e30f8aacac63cc/scalar/etd06_checks.py",
+        "https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/df7e4ba27d682cbb3f5923d2a1e30f8aacac63cc/research/convergence-airy-gccr-20261206/ETD06-CHECKS.txt",
+        "https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/00f765173da9114264c4da361854c5b0127c2ac1/research/convergence-airy-gccr-20261206/CB-Z2-ETD05.md",
+        "https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/4ba7def207b6bb685fe65178bced6861e4db1a3b/research/convergence-airy-gccr-20261206/SLAB-FRAME-ETD04.md",
+        "https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/4ba7def207b6bb685fe65178bced6861e4db1a3b/research/convergence-airy-gccr-20261206/ETD04-SLAB-CHECKS.txt",
+        "https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/4ba7def207b6bb685fe65178bced6861e4db1a3b/scalar/slab_frame_checks.py"
+      ]
+    },
     {
       "id": "P1-PHYSICAL-BRIDGE-RATE",
       "status": "OPEN",
@@ -129,12 +149,13 @@
   },
   "live_state_url": "https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/research/convergence-airy-gccr-20261206/RESEARCH-STATE.json",
   "latest_result": {
-    "id": "ETD-07-FIVE-TRIGGERS",
+    "id": "ETD-08-TEN-TRIGGERS",
     "status": "PROVED-DRAFT",
-    "completed_genuine_etd_cycles": 5,
-    "scope": "RW1/RW2 sewn positive marked wire law; GR1 graph-rank Ising envelope; MT1 exact multi-slab product and rational beta=.164 finite certificate; GF1-3 one-sided frame, conditional finite-energy and relative odd/even bridge/kernel norm estimate. No actual weak-coupling physical rate, independent new audit, or Lean.",
-    "proof": "https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/2257fb452331281749b518d6081630ddb67a1d49/research/convergence-airy-gccr-20261206/ETD07-FIVE-TRIGGERS.md",
-    "code": "https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/2257fb452331281749b518d6081630ddb67a1d49/scalar/etd07_cycle_certificate.py",
-    "checks": "https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/2257fb452331281749b518d6081630ddb67a1d49/research/convergence-airy-gccr-20261206/ETD07-CHECK-RECORD.md"
+    "completed_genuine_etd_cycles": 10,
+    "requested_cycles_this_turn": 10,
+    "scope": "THM1-4 actual UV conditional Haar randomization and microscopic frame/raw-observation obstructions; LF1-2 exact longitudinal factorization and signed wired-path bound; SK1-2 source-weighted soft killing and local thermal trace; EE1/EB1-3 entropy-priced marked reference and conditional fixed-physical-step odd contraction. No actual uniform physical entropy/heat-trace estimate, independent new audit or Lean.",
+    "proof": "https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/2f69cf2efbfcfba0c0d83dc5ce3e2058deb772a5/research/convergence-airy-gccr-20261206/ETD08-TEN-TRIGGERS.md",
+    "code": "https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/2f69cf2efbfcfba0c0d83dc5ce3e2058deb772a5/scalar/etd08_checks.py",
+    "checks": "https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/2f69cf2efbfcfba0c0d83dc5ce3e2058deb772a5/research/convergence-airy-gccr-20261206/ETD08-CHECK-RECORD.md"
   }
 }
