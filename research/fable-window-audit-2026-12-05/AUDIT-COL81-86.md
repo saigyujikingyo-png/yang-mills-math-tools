@@ -95,6 +95,9 @@ natural standard deviation of a link, `(6 beta)^(-1/2)`.
    holds when the buffer between the observation and the tilted slices exceeds `2.6` correlation times
    and fails in two-well models when it is below `0.69` of one, so it is equivalent to the gap at the
    scale of the buffer, and its quantifier `m >= s+2` has to become a buffer of fixed physical length.
+   (Note added 2026-12-06: both pointers are confirmed by the audit of those packets,
+   `AUDIT-COL87-98.md`; the sharp figures are `2.268` for `2.6` and `log 4 = 1.386` for `0.69`, see the
+   note at the end of section 9.)
 
 ## 2. Item table
 
@@ -600,6 +603,23 @@ Read after the tests above were run; not audited.
   in total variation, not a weaker boundary-mixing property. Tests G3, G4. (97.1)–(97.2) themselves,
   COL-96 and COL-98 were not checked.
 
+**Note added 2026-12-06, after the audit of COL-87–98.** The four packets are audited in
+`AUDIT-COL87-98.md`. The text of this section is left as it was written; section 7 of that file lists
+what changes:
+
+* The two pointers are confirmed and superseded: (91.5) by Corollary S′ (section 4.5 there), (97.2) by
+  Lemma W and Theorem W (sections 2.2 and 2.3 there). (97.1)–(97.2), COL-96 and COL-98 are checked
+  there.
+* `2.6` correlation times is true and is not the sharp form of the argument: with `E f ||g|| <= 1/2` in
+  place of a separate bound for each factor it is `2.268`.
+* `0.69` of a correlation time came from `x^(m-T) >= 1/2`, a crude sufficient condition for failure. For
+  the symmetric two-well chain and a long slab the criterion fails exactly when the buffer is below
+  `log 4 = 1.386` correlation times, and "`1.5` lattice steps" becomes `0.72`.
+* The averaged statement listed as `OPEN` in the item on 87b is a theorem in two of its readings
+  (Lemma E there): `||E Cov(S | Z_t)||_op <= 1/t`, and `E ||Cov(S_e | Z)||_op <= 4/tau_e` for one link.
+  With the operator norm of the full matrix inside the expectation, and in the source-weighted form
+  that the clock needs (section 5.6 there), it remains `OPEN`.
+
 ## 10. Answers to the tickets
 
 COL-81–83, item 1:
@@ -660,6 +680,7 @@ COL-84–86, P0:
   each with a request to Fable; the two pointers of section 9 are first readings of single inequalities
   and do not replace those audits. Also not audited: COL-60 and COL-65; the files of PR #1 listed in
   `AUDIT-COL63-64.md` section 7; the centre symmetrisation of 86b. No Lean.
+  (Note added 2026-12-06: the four packets COL-87–98 are now audited in `AUDIT-COL87-98.md`.)
 * The Wilson data are short runs on one lattice size and are used only for orientation. No simulation
   of the conditional layer was made; the prediction at the end of section 7.3 is untested.
 * Lemmas S, S′, R, Λ, M, T, K each have one reader and a numerical check. Counterexamples would be: a

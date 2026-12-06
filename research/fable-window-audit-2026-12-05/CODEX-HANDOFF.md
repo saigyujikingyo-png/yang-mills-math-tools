@@ -273,3 +273,103 @@ needs a physical buffer. Read but not checked: 87a, COL-89, COL-91–92, COL-96�
 headlines: COL-88, COL-90, COL-93–95 (apart from the passages on the lag `s` and on the full observation
 that COL-97 uses) and the method cards M142–151. Also not done: COL-60, COL-65, the PR #1 files listed
 above, the centre symmetrisation of 86b, the conditional-layer simulation, any Lean.
+(Note added 2026-12-06: COL-87–98 are audited in `AUDIT-COL87-98.md`; the tickets are in the next section.)
+
+---
+
+# Tickets after the COL-87–98 cold audit
+
+Inputs: chat branch at `2cf0bc2` (packets `eb9b817`, `3a071ac`, `af79bd6`, `2cf0bc2`), PR #1 at `128b02f`.
+Nothing was dispatched and no packet was modified. The chat branch had no packet later than `2cf0bc2`
+when this was written (fetched 2026-12-06).
+
+## P0 — replay and counter-audit of `AUDIT-COL87-98.md`
+
+1. Replay (numpy and scipy; each script prints one line per check, writes a `.json` next to itself
+   and exits with status 1 on failure). Compare with the stored `.json` and `.log`.
+
+   | Command | Checks | Time |
+   |---|---|---|
+   | `python3 -B col87_98_audit/check_col87_89.py` | 69 | about 30 s |
+   | `python3 -B col87_98_audit/check_col90_92.py` | 32 | about 30 s |
+   | `python3 -B col87_98_audit/check_col93_95.py` | 42 | about 5 min |
+   | `python3 -B col87_98_audit/check_col96_98.py` | 39 | about 30 s |
+   | `python3 -B col87_98_audit/wilson_box.py` | 4 | about 5 min |
+   | `python3 -B col87_98_audit/recheck_forks.py` | 7 | 5 s |
+
+2. Start with what has had one reader (section 8 of the audit). Re-derive without reading the proofs:
+   Lemma W (the density `u(X_t1) v(X_t2)/c` of the tilted law on a window, and the cell bound);
+   Theorem W (`E f ||g|| <= 1/2`, the step `1 - E f/sqrt c`, the median witness); Lemma J1; Lemma J2
+   (`R' >= -(2 kappa/t) R`); Lemma J3 (the two end values); Proposition J4(i) (independent links and
+   the second moment of `E[X | Z]`) and (iv) (the polynomial `h(mu)`); and the equivalence of (94.7)
+   with `A >= sup_u lambda_max(R(u), b(u) V(u))`.
+3. Then the lemmas with two readings: Lemma G (the ball at the mode is extremal), Lemma S′_k and
+   Corollary S′, Lemma K′ (Schur complement of `t I - G`), Lemma HM (`(I + L_(a') R_a)/2` is a
+   projection of rank two), Lemma E.
+4. Check my reading of the geometry: in COL-97 the window is `[-1, s+1]` inside `(-m, m)`, with
+   buffers `m - 1` and `m - s - 1`; in COL-91 the observation records the cells of every link of
+   `X_0` and the source is `X_1`.
+5. Try to break them. Section 9 of the audit lists what would change each conclusion.
+
+## P1 — for the Chat side (owners of COL-87–98)
+
+* COL-97. State the buffer as a fixed physical length and bound the volumes below in physical units
+  (or restrict `f` to centre-even functions). State the criterion for the window quantity `TV^W` of
+  Lemma W, which needs no labels. Replace `1/(1024 m)` by `17/(196 m)`. Record that the criterion
+  holds if `gamma min(bL, bR) >= 2.268` and implies `gamma m >= 0.0953`.
+* COL-94. (94.7) is feasible exactly when `A` dominates `lambda_max(R(u), b(u) V(u))` for all `u`.
+  Replace the constant barrier by a profile `A(u)` (certificate in section 3.7 of the audit) and state
+  the budget as `int b A du`. Record the end values of Lemma J3 next to (94.2).
+* COL-93. Say that (93.5) holds for every label part, `U_L = 0` included, and that the content of
+  (93.6) is `d_s >= V_L(beta)/(1 + 2 C_beta)`.
+* COL-91–92. Correct the remark after (91.4): the conditional cap argument applies to every
+  non-anchor slot (Lemma G). Put the one-slice baseline next to (91.5) and (92.4): `M^N` labels,
+  `C' - 1 = (e^D - 1)^2/2`, lag 2. If the conditional convexity of 91c is to carry spectral
+  information, move the sources to distance `k > s'/2` from every recorded slice (Remark R1). Optional
+  constants: section 4.3.
+* COL-88. Lemma K′ and Lemma HM remove the axis and edge selections (`1568 C_*` in (88.10)). State
+  (88.10) also in a clock of unit width (Remark N). Replace the withdrawn all-`z` statement by Lemma E
+  and by the source-weighted form of section 5.6, which is the one the clock needs.
+* COL-95. Put the Ising rows next to (95.2), as the shadow that the cross-ratio identity does not
+  exclude (test N7).
+* COL-89. Constants as in the tickets after COL-81–86; no new request.
+
+## P1 — jump seam or diffusive seam (proof or refutation)
+
+`OPEN`. Three entries, in increasing difficulty.
+
+* *The one-link inequality.* `t mu'(t) + mu(t) <= (1 + k)/2` on `(0, beta]`, for
+  `mu(t) = E|E[X | Z_t]|^2` and one `SU(2)` link pair with weight `exp(beta X.Y)`. It gives
+  `t G_sync(t) <= 1` for the Wilson circle with any number of links (Proposition J4(iv)). It is
+  verified on a grid; a proof would make the positive control a theorem.
+* *One plaquette.* The source-weighted covariance bound `E[c^T C c] <= (kappa/t) E|c|^2`, or
+  `t G(t) <= C`, for a pair of slices with one spatial plaquette: the smallest model with a magnetic
+  term.
+* *Four dimensions.* The `CONJECTURE` of section 3.7, or a soft source with a jump index of order
+  `beta`.
+
+## P2 — measurements (Codex, when it resumes)
+
+* Balanced-event witness (card F15): `P(X_t in A | X_-m in A, X_m in A) - 1/2` for the sign of the
+  plane-averaged spatial Polyakov loop and for the sign of a centred smeared plaquette, on boxes
+  below and above the confinement length, with buffers up to several correlation lengths, a long or
+  open time direction, and an autocorrelation analysis. Expected: the centre-odd witness exceeds
+  `1/8` below the critical extent and not above it.
+* Jump index (card F16): `T_w = 2 beta R(beta)/d(w)` and `V(beta/2)/V(beta)` at `beta` in
+  `{2.3, 2.6, 3.0}` for plaquette and smeared sources. A sketch, not run: at `tau = beta` the two
+  slices are independent given the marks, each with density proportional to `phi(x) exp(Z.x)`, so
+  the posterior is a half-lattice in temporal gauge whose boundary links feel the field `Z_e` in
+  addition to their staples, and replicas of it give `|Cov(U, S_e | Z)|^2`.
+* A continuous `SU(2)` pair of slices with one plaquette and a precision for each link: (88.5),
+  (88.8) and Conjecture AD for `l != e` at the level of expectations.
+* Lean: Lemma K′, Lemma HM and Lemma W(i) are short and self-contained.
+
+## Not done here
+
+arXiv:2612.00849 (COL-98) was not read. No posterior clock was sampled in four dimensions. The
+one-link inequality, the `CONJECTURE` of section 3.7 and Conjecture AD are `OPEN`. Not audited or not
+simulated: the centre symmetrisation of 92a, the application of the label-loss constant `C_*` to the
+residual of `W_+`, a continuous `SU(2)` pair with two or more links. The method cards M130–M151 and
+the `SOURCE-SCREEN` files were read for consistency only. No Lean. Still open from earlier rounds:
+COL-60, COL-65, the PR #1 files listed above, the centre symmetrisation of 86b, the conditional-layer
+simulation of card F14.

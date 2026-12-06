@@ -1,0 +1,728 @@
+{
+ "script": "check_col96_98.py",
+ "checks": 39,
+ "failed": 0,
+ "failed_names": [],
+ "results": [
+  {
+   "name": "P1 median witness: f >= 0, ||f|| = 1, E f <= 1/sqrt 2, part norms sum to 1 + m^2",
+   "ok": true,
+   "detail": "max E f = 0.690308 over 599 sources"
+  },
+  {
+   "name": "P1 d_k(f) = (1/2) E|f(X_0) - f(X_k)|^2 <= 2 d_k(w) and d_k(w) <= k d_1(w)",
+   "ok": true,
+   "detail": "max d_k(f)/(2 d_k(w)) = 0.4754, max d_k(w)/(k d) = 1.0000"
+  },
+  {
+   "name": "P2 n_ell >= 1 - 4 ell d and (96.1)",
+   "ok": true,
+   "detail": "max LHS/RHS of (96.1) = 0.2086"
+  },
+  {
+   "name": "P2 scalar inequality x^(2 ell) (1 - x) <= 1/(2 ell + 1) on [0, 1]",
+   "ok": true,
+   "detail": "sup of ratio = 0.4444"
+  },
+  {
+   "name": "P3 Perron model: P g = K(phi g)/(K phi) is reversible for pi = phi K phi with spectrum in [0, 1]",
+   "ok": true,
+   "detail": "spectrum in [1.36e-09, 1.000000]"
+  },
+  {
+   "name": "P3 inverse fixed point lambda phi_h = M_h^2 K phi_h, and lambda is the top eigenvalue of M_h K M_h",
+   "ok": true,
+   "detail": "errors 7.1e-15, 1.4e-14"
+  },
+  {
+   "name": "P3 (96.2): identity and inequality",
+   "ok": true,
+   "detail": "max ||h - sqrt(h Ph)||^2/||h - Ph||^2 = 0.3557"
+  },
+  {
+   "name": "P3 modified vacuum is h Ph pi/<h, Ph>; its TV distance to h^2 pi is at most ||h - Ph||",
+   "ok": true,
+   "detail": "max TV/||h - Ph|| = 0.4853"
+  },
+  {
+   "name": "P3 tail bound for log(M_h^2/M^2), affinity E h <= 1/sqrt(2 n_ell), TV >= 1 - 1/sqrt(2 n_ell)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "P4 soft two-well chain: the witness has residual below (96.1) and TV(h^2 pi, pi) >= 1 - 1/sqrt(2 n_ell)",
+   "ok": true,
+   "detail": "d_1 = 1.00e-04, residual 8.69e-09, TV = 0.500"
+  },
+  {
+   "name": "W0 brute force over all paths: c, the window density u(X_t1) v(X_t2)/c and TV(nu_src, nu_bd)",
+   "ok": true,
+   "detail": "max error 8.9e-16"
+  },
+  {
+   "name": "W1 (97.1): TV(nu_src, nu_bd) <= sqrt(2 d_m) + d_2m/2 <= sqrt(2 d_m) + d_m",
+   "ok": true,
+   "detail": "max ratio 0.6018"
+  },
+  {
+   "name": "W2 (97.2) with the exact loss of 3600 coarse three-time observations",
+   "ok": true,
+   "detail": "max violation 5.6e-16"
+  },
+  {
+   "name": "W3 Lemma W: TV^W - (e^(2D) - 1)/2 <= TV of the cell labels of the two end slices <= TV^W",
+   "ok": true,
+   "detail": "1500 cases, D in [0.000, 0.24]; largest 2 (TV^W - TV^G)/(e^(2D) - 1) for D < 0.2: 0.079"
+  },
+  {
+   "name": "W3 Lemma W, L2 form: TV^W - TV^G <= theta (sqrt d_2(u') ||v|| + ||u|| sqrt d_2(v'))/c <= 2 theta/c",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "W4 one slice inside the window: TV >= 1 - E f/sqrt(c); with its cells TV >= 1 - e^D E f/sqrt(c)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "W5 TV^W <= [E f ||g|| (x^bL + x^bR) + 2 ||g||^2 x^(bL + bR)]/(2c) for every f >= 0",
+   "ok": true,
+   "detail": "4000 cases, max ratio 0.9248 (general), 0.4502 (class form)"
+  },
+  {
+   "name": "W5 threshold arithmetic: eps + 2 eps^2 = 1/8 at eps = (sqrt 2 - 1)/4",
+   "ok": true,
+   "detail": "eps0 = 0.103553, -log eps0 = 2.2677"
+  },
+  {
+   "name": "W6a Theorem W(a): no member of the class found above (x^bL + x^bR)/2 + 2 x^(bL + bR)",
+   "ok": true,
+   "detail": "24 chains, largest sup/bound found = 0.783"
+  },
+  {
+   "name": "W6b Theorem W(b): d_1(w) < 17/(196 m) or x^(2m) > 81/98 forces TV > 1/8 on every slice of the window",
+   "ok": true,
+   "detail": "423 soft sources, smallest TV - 1/8 = 0.3750"
+  },
+  {
+   "name": "W6b with cells: x^(2m) > 1/2 + (16/49) e^(2D) forces TV > 1/8 for the cell labels of any interior slice",
+   "ok": true,
+   "detail": "132 slow split chains, D up to 0.050"
+  },
+  {
+   "name": "W6b symmetric two-state chain: TV of the centre slice is x^m/(1 + x^(2m)), of the slice at distance b from the boundary (x^b + x^(2m-b))/(2(1 + x^(2m)))",
+   "ok": true,
+   "detail": "TV = 1/8 at x^m = 0.127, where the general bound 1 - E f/sqrt(c) gives 0.0080"
+  },
+  {
+   "name": "W7 two-state chain, x^b = 0.9 (gamma b = 0.105), x^(2m) = 2e-4: the criterion holds for p <= 0.01",
+   "ok": true,
+   "detail": "sup TV = 0.0645 (p = 0.005), 0.0903 (0.01), 0.1964 (0.05), 0.4500 (0.5)"
+  },
+  {
+   "name": "W7 in that regime sup TV = x^b sqrt(p(1-p)) to 1e-3",
+   "ok": true,
+   "detail": "largest difference 9.8e-04"
+  },
+  {
+   "name": "W7 block chain with a well of mass 0.01 and internal states: the search stays below 1/8",
+   "ok": true,
+   "detail": "sup found 0.0904, x^b sqrt(p(1-p)) = 0.0895"
+  },
+  {
+   "name": "W8 balanced set A: c = 1 - (flip probability at lag 2m), TV >= 1 - 1/sqrt(2(1 - flip)), TV^W >= P(X_t2 in A | X_-m, X_m in A) - 1/2",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "W9 Gaussian chain, long slab: TV^W = arcsin(rho_b)/pi for f = sqrt 2 1(x > 0); 1/8 at rho_b = sin(pi/8)",
+   "ok": true,
+   "detail": "max error 4.5e-05; threshold gamma b = 0.9605"
+  },
+  {
+   "name": "W9 Gaussian chain: Theorem W(a) bound holds; the witness fails exactly below the tabulated gamma b",
+   "ok": true,
+   "detail": "gamma b at TV = 1/8: 1.027 (b=1,s=1), 0.961 (b=1,s=5), 0.961 (b=1,s=50), 1.056 (b=3,s=3), 1.067 (b=5,s=5), 1.363 (b=20,s=5), 0.961 (b=5,s=50)"
+  },
+  {
+   "name": "Z1 one link: the gauge-averaged kernel e^(beta cc') sinh(beta ss')/(beta ss') has eigenvalues 2 I_(2j+1)(beta)/beta on chi_j",
+   "ok": true,
+   "detail": "max relative error 4.8e-14"
+  },
+  {
+   "name": "Z1b two links: Monte Carlo of the two-plaquette kernel agrees with sum_j a_j^2 chi_j(H) chi_j(H')",
+   "ok": true,
+   "detail": "MC 1.46189 +- 0.00139, character sum 1.46085"
+  },
+  {
+   "name": "Z2 quadrature and character coefficients of f: sum f_j^2 = 1, Haar weights sum to 1",
+   "ok": true,
+   "detail": "sum f_j^2 = 0.99960 (tail of a 1/k^2 series), sum of weights - 1 = 0.0e+00"
+  },
+  {
+   "name": "Z2 kernel quadrature is normalised",
+   "ok": true,
+   "detail": "max |total mass - 1| = 2.2e-16"
+  },
+  {
+   "name": "Z2 one lattice step of buffer: the criterion fails at weak coupling although gamma > 0 (TV > 1/8 for N = 4, beta = 40 and 160; N = 1, beta >= 10)",
+   "ok": true,
+   "detail": "TV = 0.380, 0.486, 0.376"
+  },
+  {
+   "name": "Z2 buffer needed by this witness: b* <= ceil(2.268/gamma) (Theorem W(a)); at b = ceil(2/gamma) TV < 1/8",
+   "ok": true,
+   "detail": "b* gamma between 1.22 and 5.43"
+  },
+  {
+   "name": "Z2 gamma = -N log(I_2/I_1) -> 3N/(2 beta): the buffer in lattice steps grows like beta/N",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "T1 Ad(i) = diag(1,-1,-1), Ad(j) = diag(-1,1,-1): they commute and have no common fixed vector",
+   "ok": true,
+   "detail": "smallest singular value of [Ad(i) - 1; Ad(j) - 1] = 2.000"
+  },
+  {
+   "name": "T2 twisted adjoint Laplacian: spectrum from (anti)periodic momenta, bottom 4 sin^2(pi/(2N)) for N = 2..8",
+   "ok": true,
+   "detail": "max errors 6.5e-15, 1.5e-14"
+  },
+  {
+   "name": "T3 2 cosh(omega_0) = 2 + lambda, lambda >= 4/N^2, N omega_0 increases to pi",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "T4 periodic torus with commuting holonomies: the common axis gives a zero mode",
+   "ok": true,
+   "detail": "two lowest eigenvalues -4.7e-16, 0.2231"
+  }
+ ],
+ "info": {
+  "P_cases": 599,
+  "P_worst": {
+   "Ef": 0.6903080680195228,
+   "dk_ratio": 0.4753719624875069,
+   "lin_ratio": 1.0,
+   "sum_err": 1.3322676295501878e-14,
+   "id_err": 1.2212453270876722e-15,
+   "n_ratio": -0.027833866380368222,
+   "r961": 0.2086447117475594
+  },
+  "P3_worst": {
+   "perron": 5.773159728050814e-15,
+   "rev": 4.440892098500626e-16,
+   "spec_lo": 1.3569999308027966e-09,
+   "spec_hi": 1.0000000000000007,
+   "fix": 7.105427357601002e-15,
+   "top": 1.432187701766452e-14,
+   "id962": 1.734723475976807e-17,
+   "r962": 0.35569740647935866,
+   "vac": 3.3306690738754696e-16,
+   "tv_ratio": 0.48534932828535027,
+   "tail": 0.0,
+   "aff": 2.220446049250313e-16,
+   "tvlow": -0.03247668379531083
+  },
+  "P4_soft_chain": {
+   "d1": 0.00010004496309967692,
+   "ell": 20,
+   "n_ell": 0.99798843924482,
+   "residual_(96.1)": 8.68848031281429e-09,
+   "bound_(96.1)": 4.890078793013028e-06,
+   "TV(h^2 pi, pi)": 0.4999960464732366
+  },
+  "W0_worst": {
+   "c": 2.220446049250313e-16,
+   "dens": 8.881784197001252e-16,
+   "tv": 2.220446049250313e-16,
+   "norm": 6.661338147750939e-16
+  },
+  "W12_cases": 3600,
+  "W12_worst": {
+   "r971": 0.6017611215218187,
+   "r971b": 0.0,
+   "aff": 5.551115123125783e-16,
+   "chain": -0.04870390055193402,
+   "r972": -0.39065278139069803
+  },
+  "W34_cases": 1500,
+  "W34_worst": {
+   "upper": 1.1102230246251565e-16,
+   "mult": -1.8668331470200115e-05,
+   "l2": -2.6133269433540823e-10,
+   "l2crude": -5.3035309398608834e-05,
+   "slice": 2.220446049250313e-16,
+   "slice_cells": -1.866815722006976e-05,
+   "mult_use": 0.0788220514499446,
+   "dmax": 0.23911000024510543,
+   "dmin": 1.86679829723424e-05
+  },
+  "W5_worst": {
+   "gen": 0.9248007265438254,
+   "cls": 0.45016392844249736
+  },
+  "W6a_search": [
+   {
+    "n": 5,
+    "x": 0.5901691945991512,
+    "bL": 3,
+    "bR": 2,
+    "sup_found": 0.1932146813598881,
+    "bound": 0.4201177060483666
+   },
+   {
+    "n": 7,
+    "x": 0.7502352789511142,
+    "bL": 5,
+    "bR": 3,
+    "sup_found": 0.23971744326588101,
+    "bound": 0.5307035261073696
+   },
+   {
+    "n": 3,
+    "x": 0.5506292159773953,
+    "bL": 2,
+    "bR": 2,
+    "sup_found": 0.2143775646780698,
+    "bound": 0.4870439582134808
+   },
+   {
+    "n": 4,
+    "x": 0.49099838420058983,
+    "bL": 3,
+    "bR": 2,
+    "sup_found": 0.12282663036009758,
+    "bound": 0.23679745642759248
+   },
+   {
+    "n": 4,
+    "x": 0.6562321357930199,
+    "bL": 5,
+    "bR": 3,
+    "sup_found": 0.14612430414923483,
+    "bound": 0.27093406929956626
+   },
+   {
+    "n": 7,
+    "x": 0.7644514250861495,
+    "bL": 2,
+    "bR": 2,
+    "sup_found": 0.5117260265608591,
+    "bound": 1.267399931634146
+   },
+   {
+    "n": 7,
+    "x": 0.520146123647902,
+    "bL": 3,
+    "bR": 2,
+    "sup_found": 0.11393995391279783,
+    "bound": 0.281786985843425
+   },
+   {
+    "n": 5,
+    "x": 0.2845606710710636,
+    "bL": 5,
+    "bR": 3,
+    "sup_found": 0.009821171173853907,
+    "bound": 0.01254002444295843
+   },
+   {
+    "n": 6,
+    "x": 0.5198223532249444,
+    "bL": 2,
+    "bR": 2,
+    "sup_found": 0.17744223060633865,
+    "bound": 0.4162478728276435
+   },
+   {
+    "n": 7,
+    "x": 0.5386327793160632,
+    "bL": 3,
+    "bR": 2,
+    "sup_found": 0.1352327960137653,
+    "bound": 0.3138744474336841
+   },
+   {
+    "n": 7,
+    "x": 0.49692366700771146,
+    "bL": 5,
+    "bR": 3,
+    "sup_found": 0.05391301715685554,
+    "bound": 0.08393979812314636
+   },
+   {
+    "n": 5,
+    "x": 0.7037821897868856,
+    "bL": 2,
+    "bR": 2,
+    "sup_found": 0.3736198160987951,
+    "bound": 0.985972115990859
+   },
+   {
+    "n": 6,
+    "x": 0.4166977350561029,
+    "bL": 3,
+    "bR": 2,
+    "sup_found": 0.07156745722723355,
+    "bound": 0.1481222879259279
+   },
+   {
+    "n": 4,
+    "x": 0.7403607969768468,
+    "bL": 5,
+    "bR": 3,
+    "sup_found": 0.22728110959676892,
+    "bound": 0.4946711843469687
+   },
+   {
+    "n": 4,
+    "x": 0.5984628118099463,
+    "bL": 2,
+    "bR": 2,
+    "sup_found": 0.2557492712249471,
+    "bound": 0.6147116664365421
+   },
+   {
+    "n": 6,
+    "x": 0.670364394456779,
+    "bL": 3,
+    "bR": 2,
+    "sup_found": 0.26394153066717896,
+    "bound": 0.6460813253963493
+   },
+   {
+    "n": 6,
+    "x": 0.7748495995379148,
+    "bL": 5,
+    "bR": 3,
+    "sup_found": 0.2715413155434536,
+    "bound": 0.6321397690938926
+   },
+   {
+    "n": 3,
+    "x": 0.5173722876329209,
+    "bL": 2,
+    "bR": 2,
+    "sup_found": 0.17943779021285328,
+    "bound": 0.41097291451226553
+   },
+   {
+    "n": 4,
+    "x": 0.6627127859196875,
+    "bL": 3,
+    "bR": 2,
+    "sup_found": 0.244762966873205,
+    "bound": 0.6207783922308328
+   },
+   {
+    "n": 5,
+    "x": 0.594322747978564,
+    "bL": 5,
+    "bR": 3,
+    "sup_found": 0.10574655682944989,
+    "bound": 0.17317038181036437
+   },
+   {
+    "n": 5,
+    "x": 0.5654820664418152,
+    "bL": 2,
+    "bR": 2,
+    "sup_found": 0.22251015735031204,
+    "bound": 0.5242756316553887
+   },
+   {
+    "n": 3,
+    "x": 0.47679556475278556,
+    "bL": 3,
+    "bR": 2,
+    "sup_found": 0.11806906996338237,
+    "bound": 0.21714523627961638
+   },
+   {
+    "n": 3,
+    "x": 0.7412225311390862,
+    "bL": 5,
+    "bR": 3,
+    "sup_found": 0.21368416645517657,
+    "bound": 0.4977172874952407
+   },
+   {
+    "n": 3,
+    "x": 0.7143959322312051,
+    "bL": 2,
+    "bR": 2,
+    "sup_found": 0.4141092751912653,
+    "bound": 1.0312993673189137
+   }
+  ],
+  "W6b": {
+   "cases": 423,
+   "min TV - 1/8": 0.3749964371272273
+  },
+  "W6b_two_state_exact": [
+   {
+    "x^m": 0.05,
+    "TV_centre_slice": 0.04987531172069831,
+    "bound_1-Ef/sqrt(c)": 0.0012476611221556855
+   },
+   {
+    "x^m": 0.127,
+    "TV_centre_slice": 0.1249841309518773,
+    "bound_1-Ef/sqrt(c)": 0.007968238729671118
+   },
+   {
+    "x^m": 0.3,
+    "TV_centre_slice": 0.27522935779816504,
+    "bound_1-Ef/sqrt(c)": 0.042173714778849014
+   },
+   {
+    "x^m": 0.6,
+    "TV_centre_slice": 0.4411764705882354,
+    "bound_1-Ef/sqrt(c)": 0.14250707428745635
+   },
+   {
+    "x^m": 0.909,
+    "TV_centre_slice": 0.4977328242477471,
+    "bound_1-Ef/sqrt(c)": 0.2600264445544028
+   }
+  ],
+  "W7_two_state": [
+   {
+    "p": 0.005,
+    "x^b": 0.9,
+    "x^(2m)": 0.00021847450052839255,
+    "sup_TV": 0.06446142990533876,
+    "x^b sqrt(p(1-p))": 0.06348031190849648
+   },
+   {
+    "p": 0.01,
+    "x^b": 0.9,
+    "x^(2m)": 0.00021847450052839255,
+    "sup_TV": 0.09034751582203901,
+    "x^b sqrt(p(1-p))": 0.0895488693395958
+   },
+   {
+    "p": 0.0159,
+    "x^b": 0.9,
+    "x^(2m)": 0.00021847450052839255,
+    "sup_TV": 0.11281535987846587,
+    "x^b sqrt(p(1-p))": 0.11257985565810609
+   },
+   {
+    "p": 0.05,
+    "x^b": 0.9,
+    "x^(2m)": 0.00021847450052839255,
+    "sup_TV": 0.19638200767401112,
+    "x^b sqrt(p(1-p))": 0.1961504524593303
+   },
+   {
+    "p": 0.5,
+    "x^b": 0.9,
+    "x^(2m)": 0.00021847450052839255,
+    "sup_TV": 0.45002305616009497,
+    "x^b sqrt(p(1-p))": 0.45
+   }
+  ],
+  "W7_block_sup": 0.09035198418962682,
+  "W8_worst": {
+   "c_id": 1.2212453270876722e-15,
+   "flip": -0.013400598123118938,
+   "pers": 4.440892098500626e-16
+  },
+  "W9_gaussian_thresholds": [
+   {
+    "b": 1,
+    "s": 1,
+    "m": 3,
+    "gamma_b_at_TV=1/8": 1.0270715545883569,
+    "gamma_m": 3.0812146637650706
+   },
+   {
+    "b": 1,
+    "s": 5,
+    "m": 7,
+    "gamma_b_at_TV=1/8": 0.9606160825868102,
+    "gamma_m": 6.724312578107671
+   },
+   {
+    "b": 1,
+    "s": 50,
+    "m": 52,
+    "gamma_b_at_TV=1/8": 0.9606150719808906,
+    "gamma_m": 49.95198374300631
+   },
+   {
+    "b": 3,
+    "s": 3,
+    "m": 7,
+    "gamma_b_at_TV=1/8": 1.0557634475383895,
+    "gamma_m": 2.463448044256242
+   },
+   {
+    "b": 5,
+    "s": 5,
+    "m": 11,
+    "gamma_b_at_TV=1/8": 1.066891200519497,
+    "gamma_m": 2.347160641142893
+   },
+   {
+    "b": 20,
+    "s": 5,
+    "m": 26,
+    "gamma_b_at_TV=1/8": 1.362527410663394,
+    "gamma_m": 1.7712856338624121
+   },
+   {
+    "b": 5,
+    "s": 50,
+    "m": 56,
+    "gamma_b_at_TV=1/8": 0.9606149122419552,
+    "gamma_m": 10.758887017109899
+   }
+  ],
+  "Z1b": {
+   "mc": 1.4618881977029146,
+   "se": 0.00138758652571604,
+   "exact": 1.4608488607635137
+  },
+  "Z2_table": [
+   {
+    "N": 1,
+    "beta": 2.5,
+    "x": 0.507195100047021,
+    "gamma": 0.6788595366963605,
+    "3N/(2 beta)": 0.6,
+    "TV_b=1": 0.18605589003084155,
+    "b_star": 2,
+    "b_star*gamma": 1.357719073392721,
+    "TV at b = ceil(2/gamma)": 0.04704657495257359
+   },
+   {
+    "N": 1,
+    "beta": 10.0,
+    "x": 0.8541853083236817,
+    "gamma": 0.15760712006278702,
+    "3N/(2 beta)": 0.15,
+    "TV_b=1": 0.375918970736955,
+    "b_star": 8,
+    "b_star*gamma": 1.2608569605022961,
+    "TV at b = ceil(2/gamma)": 0.05640260865343145
+   },
+   {
+    "N": 1,
+    "beta": 40.0,
+    "x": 0.9627404353619465,
+    "gamma": 0.037971441042314535,
+    "3N/(2 beta)": 0.0375,
+    "TV_b=1": 0.48546930858635595,
+    "b_star": 42,
+    "b_star*gamma": 1.5948005237772105,
+    "TV at b = ceil(2/gamma)": 0.08203573525630087
+   },
+   {
+    "N": 1,
+    "beta": 160.0,
+    "x": 0.990639740749412,
+    "gamma": 0.009404341775429132,
+    "3N/(2 beta)": 0.009375,
+    "TV_b=1": 0.503290625809943,
+    "b_star": 181,
+    "b_star*gamma": 1.702185861352673,
+    "TV at b = ceil(2/gamma)": 0.09247045128286334
+   },
+   {
+    "N": 4,
+    "beta": 2.5,
+    "x": 0.06617595187357352,
+    "gamma": 2.715438146785442,
+    "3N/(2 beta)": 2.4,
+    "TV_b=1": 0.023840612375024703,
+    "b_star": 1,
+    "b_star*gamma": 2.715438146785442,
+    "TV at b = ceil(2/gamma)": 0.023840612375024703
+   },
+   {
+    "N": 4,
+    "beta": 10.0,
+    "x": 0.5323636448219428,
+    "gamma": 0.6304284802511481,
+    "3N/(2 beta)": 0.6,
+    "TV_b=1": 0.19456947123500712,
+    "b_star": 2,
+    "b_star*gamma": 1.2608569605022961,
+    "TV at b = ceil(2/gamma)": 0.02897116761823644
+   },
+   {
+    "N": 4,
+    "beta": 40.0,
+    "x": 0.8590864135860082,
+    "gamma": 0.1518857641692582,
+    "3N/(2 beta)": 0.15,
+    "TV_b=1": 0.3804666554517498,
+    "b_star": 9,
+    "b_star*gamma": 1.3669718775233237,
+    "TV at b = ceil(2/gamma)": 0.052787385934311065
+   },
+   {
+    "N": 4,
+    "beta": 160.0,
+    "x": 0.9630813770173839,
+    "gamma": 0.03761736710171655,
+    "3N/(2 beta)": 0.0375,
+    "TV_b=1": 0.4856992533678194,
+    "b_star": 43,
+    "b_star*gamma": 1.6175467853738117,
+    "TV at b = ceil(2/gamma)": 0.08063084684359016
+   },
+   {
+    "N": 8,
+    "beta": 2.5,
+    "x": 0.004379256606373518,
+    "gamma": 5.430876293570884,
+    "3N/(2 beta)": 4.8,
+    "TV_b=1": 0.001577640761437956,
+    "b_star": 1,
+    "b_star*gamma": 5.430876293570884,
+    "TV at b = ceil(2/gamma)": 0.001577640761437956
+   },
+   {
+    "N": 8,
+    "beta": 10.0,
+    "x": 0.2834110503281036,
+    "gamma": 1.2608569605022963,
+    "3N/(2 beta)": 1.2,
+    "TV_b=1": 0.10221381486745752,
+    "b_star": 1,
+    "b_star*gamma": 1.2608569605022963,
+    "TV at b = ceil(2/gamma)": 0.02893645508649461
+   },
+   {
+    "N": 8,
+    "beta": 40.0,
+    "x": 0.7380294660080701,
+    "gamma": 0.3037715283385163,
+    "3N/(2 beta)": 0.3,
+    "TV_b=1": 0.28717838815147945,
+    "b_star": 4,
+    "b_star*gamma": 1.2150861133540651,
+    "TV at b = ceil(2/gamma)": 0.044833343372119805
+   },
+   {
+    "N": 8,
+    "beta": 160.0,
+    "x": 0.9275257387577005,
+    "gamma": 0.07523473420343303,
+    "3N/(2 beta)": 0.075,
+    "TV_b=1": 0.45271440100450727,
+    "b_star": 20,
+    "b_star*gamma": 1.5046946840686606,
+    "TV at b = ceil(2/gamma)": 0.07076970570390162
+   }
+  ]
+ },
+ "seconds": 32.0,
+ "scope": "Exact finite chains, brute-force path sums, a Gaussian chain by quadrature and the exactly solvable d = 2 Wilson circle. Tests the algebra of COL-96-98 and the audit's Lemma W and Theorem W. No Wilson simulation in d = 4; nothing here proves or refutes a mass gap."
+}

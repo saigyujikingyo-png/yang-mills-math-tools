@@ -1,0 +1,41 @@
+PASS P1 median witness: f >= 0, ||f|| = 1, E f <= 1/sqrt 2, part norms sum to 1 + m^2   [max E f = 0.690308 over 599 sources]
+PASS P1 d_k(f) = (1/2) E|f(X_0) - f(X_k)|^2 <= 2 d_k(w) and d_k(w) <= k d_1(w)   [max d_k(f)/(2 d_k(w)) = 0.4754, max d_k(w)/(k d) = 1.0000]
+PASS P2 n_ell >= 1 - 4 ell d and (96.1)   [max LHS/RHS of (96.1) = 0.2086]
+PASS P2 scalar inequality x^(2 ell) (1 - x) <= 1/(2 ell + 1) on [0, 1]   [sup of ratio = 0.4444]
+PASS P3 Perron model: P g = K(phi g)/(K phi) is reversible for pi = phi K phi with spectrum in [0, 1]   [spectrum in [1.36e-09, 1.000000]]
+PASS P3 inverse fixed point lambda phi_h = M_h^2 K phi_h, and lambda is the top eigenvalue of M_h K M_h   [errors 7.1e-15, 1.4e-14]
+PASS P3 (96.2): identity and inequality   [max ||h - sqrt(h Ph)||^2/||h - Ph||^2 = 0.3557]
+PASS P3 modified vacuum is h Ph pi/<h, Ph>; its TV distance to h^2 pi is at most ||h - Ph||   [max TV/||h - Ph|| = 0.4853]
+PASS P3 tail bound for log(M_h^2/M^2), affinity E h <= 1/sqrt(2 n_ell), TV >= 1 - 1/sqrt(2 n_ell)
+PASS P4 soft two-well chain: the witness has residual below (96.1) and TV(h^2 pi, pi) >= 1 - 1/sqrt(2 n_ell)   [d_1 = 1.00e-04, residual 8.69e-09, TV = 0.500]
+PASS W0 brute force over all paths: c, the window density u(X_t1) v(X_t2)/c and TV(nu_src, nu_bd)   [max error 8.9e-16]
+PASS W1 (97.1): TV(nu_src, nu_bd) <= sqrt(2 d_m) + d_2m/2 <= sqrt(2 d_m) + d_m   [max ratio 0.6018]
+PASS W2 (97.2) with the exact loss of 3600 coarse three-time observations   [max violation 5.6e-16]
+PASS W3 Lemma W: TV^W - (e^(2D) - 1)/2 <= TV of the cell labels of the two end slices <= TV^W   [1500 cases, D in [0.000, 0.24]; largest 2 (TV^W - TV^G)/(e^(2D) - 1) for D < 0.2: 0.079]
+PASS W3 Lemma W, L2 form: TV^W - TV^G <= theta (sqrt d_2(u') ||v|| + ||u|| sqrt d_2(v'))/c <= 2 theta/c
+PASS W4 one slice inside the window: TV >= 1 - E f/sqrt(c); with its cells TV >= 1 - e^D E f/sqrt(c)
+PASS W5 TV^W <= [E f ||g|| (x^bL + x^bR) + 2 ||g||^2 x^(bL + bR)]/(2c) for every f >= 0   [4000 cases, max ratio 0.9248 (general), 0.4502 (class form)]
+PASS W5 threshold arithmetic: eps + 2 eps^2 = 1/8 at eps = (sqrt 2 - 1)/4   [eps0 = 0.103553, -log eps0 = 2.2677]
+PASS W6a Theorem W(a): no member of the class found above (x^bL + x^bR)/2 + 2 x^(bL + bR)   [24 chains, largest sup/bound found = 0.783]
+PASS W6b Theorem W(b): d_1(w) < 17/(196 m) or x^(2m) > 81/98 forces TV > 1/8 on every slice of the window   [423 soft sources, smallest TV - 1/8 = 0.3750]
+PASS W6b with cells: x^(2m) > 1/2 + (16/49) e^(2D) forces TV > 1/8 for the cell labels of any interior slice   [132 slow split chains, D up to 0.050]
+PASS W6b symmetric two-state chain: TV of the centre slice is x^m/(1 + x^(2m)), of the slice at distance b from the boundary (x^b + x^(2m-b))/(2(1 + x^(2m)))   [TV = 1/8 at x^m = 0.127, where the general bound 1 - E f/sqrt(c) gives 0.0080]
+PASS W7 two-state chain, x^b = 0.9 (gamma b = 0.105), x^(2m) = 2e-4: the criterion holds for p <= 0.01   [sup TV = 0.0645 (p = 0.005), 0.0903 (0.01), 0.1964 (0.05), 0.4500 (0.5)]
+PASS W7 in that regime sup TV = x^b sqrt(p(1-p)) to 1e-3   [largest difference 9.8e-04]
+PASS W7 block chain with a well of mass 0.01 and internal states: the search stays below 1/8   [sup found 0.0904, x^b sqrt(p(1-p)) = 0.0895]
+PASS W8 balanced set A: c = 1 - (flip probability at lag 2m), TV >= 1 - 1/sqrt(2(1 - flip)), TV^W >= P(X_t2 in A | X_-m, X_m in A) - 1/2
+PASS W9 Gaussian chain, long slab: TV^W = arcsin(rho_b)/pi for f = sqrt 2 1(x > 0); 1/8 at rho_b = sin(pi/8)   [max error 4.5e-05; threshold gamma b = 0.9605]
+PASS W9 Gaussian chain: Theorem W(a) bound holds; the witness fails exactly below the tabulated gamma b   [gamma b at TV = 1/8: 1.027 (b=1,s=1), 0.961 (b=1,s=5), 0.961 (b=1,s=50), 1.056 (b=3,s=3), 1.067 (b=5,s=5), 1.363 (b=20,s=5), 0.961 (b=5,s=50)]
+PASS Z1 one link: the gauge-averaged kernel e^(beta cc') sinh(beta ss')/(beta ss') has eigenvalues 2 I_(2j+1)(beta)/beta on chi_j   [max relative error 4.8e-14]
+PASS Z1b two links: Monte Carlo of the two-plaquette kernel agrees with sum_j a_j^2 chi_j(H) chi_j(H')   [MC 1.46189 +- 0.00139, character sum 1.46085]
+PASS Z2 quadrature and character coefficients of f: sum f_j^2 = 1, Haar weights sum to 1   [sum f_j^2 = 0.99960 (tail of a 1/k^2 series), sum of weights - 1 = 0.0e+00]
+PASS Z2 kernel quadrature is normalised   [max |total mass - 1| = 2.2e-16]
+PASS Z2 one lattice step of buffer: the criterion fails at weak coupling although gamma > 0 (TV > 1/8 for N = 4, beta = 40 and 160; N = 1, beta >= 10)   [TV = 0.380, 0.486, 0.376]
+PASS Z2 buffer needed by this witness: b* <= ceil(2.268/gamma) (Theorem W(a)); at b = ceil(2/gamma) TV < 1/8   [b* gamma between 1.22 and 5.43]
+PASS Z2 gamma = -N log(I_2/I_1) -> 3N/(2 beta): the buffer in lattice steps grows like beta/N
+PASS T1 Ad(i) = diag(1,-1,-1), Ad(j) = diag(-1,1,-1): they commute and have no common fixed vector   [smallest singular value of [Ad(i) - 1; Ad(j) - 1] = 2.000]
+PASS T2 twisted adjoint Laplacian: spectrum from (anti)periodic momenta, bottom 4 sin^2(pi/(2N)) for N = 2..8   [max errors 6.5e-15, 1.5e-14]
+PASS T3 2 cosh(omega_0) = 2 + lambda, lambda >= 4/N^2, N omega_0 increases to pi
+PASS T4 periodic torus with commuting holonomies: the common axis gives a zero mode   [two lowest eigenvalues -4.7e-16, 0.2231]
+
+39 checks, 0 failed, 32 s

@@ -1,0 +1,69 @@
+{
+ "script": "recheck_forks.py",
+ "checks": 7,
+ "failed": 0,
+ "failed_names": [],
+ "results": [
+  {
+   "name": "X1 Lemma K': tr M^-1 + (k - 3)/tr W <= sum_i 1/N_i for k = 2, 3, 4, 6; equality for k = 2 and for orthogonal axes",
+   "ok": true,
+   "detail": "largest lhs/rhs 1.000000000; equality defects 7.7e-12 (k = 2), 9.8e-15 (orthogonal)"
+  },
+  {
+   "name": "X2 Lemma HM: Pi_E is a symmetric projection of rank two that does not depend on the edge itself; X_j = 4 g_j |Pi_E z_e|^2/r_e^2 for every edge; 1/X_j = (1/4) sum_e |Pi_E z_e|^-2; (X_j + X_k)^-1 <= (1/4) sum_(16) (...)^-1, the constant 1/4 approached",
+   "ok": true,
+   "detail": "deviations 5.6e-16, 4.9e-15, 3.3e-15; largest two-loop ratio to the bound 0.9407; best constant found 0.25000"
+  },
+  {
+   "name": "X3 incidence of the packet's three loops: twelve distinct edges containing the six incident links, row and column sums 24, M_ll = 2, each loop edge in 8 of the 48 terms; constants 8 (48 + 50/beta) <= 784 and 6912 (2 + 3/beta) <= 34560 for beta >= 1",
+   "ok": true,
+   "detail": "tori 4x4x4, 4x5x6, 5x5x5; ratio of the constants at beta = 1: 44.1"
+  },
+  {
+   "name": "X4 Lemma E: E Var(S | Z) <= min(Var S, 1/tau) for a four-point signal, Z = tau S + sqrt(tau) G",
+   "ok": true,
+   "detail": "largest ratio 0.9351 over tau in (0.05, 0.3, 1.0, 4.0, 30.0)"
+  },
+  {
+   "name": "X5 Lemma G (ii): cap(kappa, r) <= F_3(r sqrt(kappa))/(1 - 3/(4 kappa)), non-decreasing in kappa, largest for the ball centred at the mode; the values quoted in the audit for beta = 2.5, 4, 10",
+   "ok": true,
+   "detail": "largest ratio to the closed form 1.0000; off-centre balls at most 0.9888 of the centred one; p = 6.04e-05, 1.21e-04, 4.72e-04"
+  },
+  {
+   "name": "X6 Lemma S'_k: I - P^(2k) <= I - Q_k*Q_k <= (I - P^(2k)) + ((e^D - 1)^2/2)(P^(2k-2) - P^(2k)), k = 1, 2, 3, on 60 reversible chains with a four-cell partition",
+   "ok": true,
+   "detail": "largest violations 4.1e-14 and 1.2e-16; D up to 3.53"
+  },
+  {
+   "name": "X7 the right side of (91.3) is below one only if D_slab/(VT) < 1.96e-9 (B = 3), about beta > 2.3e9; A_beta < 1 needs beta > 5.9e11",
+   "ok": true,
+   "detail": "1.962e-09, 2.29e+09, 5.87e+11"
+  }
+ ],
+ "info": {
+  "X5 cap probabilities": {
+   "2.5": {
+    "p (B=2)": 6.041710982593498e-05,
+    "ceiling (B=2)": 1.1026808759917947e-13,
+    "ceiling (B=3)": 3.8317543588722926e-15
+   },
+   "4.0": {
+    "p (B=2)": 0.00012098846176766828,
+    "ceiling (B=2)": 8.8552712727312e-13,
+    "ceiling (B=3)": 3.0805383070304484e-14
+   },
+   "10.0": {
+    "p (B=2)": 0.000472404662656063,
+    "ceiling (B=2)": 5.271236851720521e-11,
+    "ceiling (B=3)": 1.841806977104634e-12
+   }
+  },
+  "X7 thresholds": {
+   "largest admissible D_slab/(VT)": 1.9622928321116257e-09,
+   "beta for (91.3)": 2293235712.0,
+   "beta for A_beta < 1": 587068342271.9999
+  }
+ },
+ "seconds": 5.0,
+ "scope": "Second reading, by the main session, of the lemmas added by the forked sub-sessions: Lemma K', Lemma HM, the incidence bookkeeping, Lemma E, Lemma G (ii), Lemma S'_k and the thresholds of COL-91. Finite and numerical controls of statements whose proofs were re-derived by hand. No mass gap is claimed."
+}

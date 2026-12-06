@@ -1,0 +1,1231 @@
+{
+ "script": "check_col90_92.py",
+ "checks": 32,
+ "failed": 0,
+ "failed_names": [],
+ "results": [
+  {
+   "name": "K1 a_beta = 2 I_1(beta) e^-beta/beta (quadrature); packet bounds a_beta >= e^-1/2 beta^-3/2/48 and a_(beta/2) <= (beta/2)^-3/2 for beta >= 2; sharp two-sided bound sqrt(2/pi) beta^-3/2 (1 - 3/(4 beta)) <= a_beta <= sqrt(2/pi) beta^-3/2",
+   "ok": true,
+   "detail": "quadrature rel. err 1.1e-12; packet lower bound loose by 48.2 to 63.1, upper by 1.25 to 2.40"
+  },
+  {
+   "name": "K2 a_(beta/2)/a_beta < 256 for beta >= 2; the ratio increases to its supremum 2^(3/2) and is below the elementary bound 2^(3/2)/(1 - 3/(4 beta)) <= 4.53",
+   "ok": true,
+   "detail": "max ratio 2.828427 (2^1.5 = 2.828427), at beta = 2: 1.9316"
+  },
+  {
+   "name": "K3 Perron lower bound re-derived: the indicator of the product of chord caps of radius c beta^-1/2 gives -log(lambda_beta)/N <= 10 c^2 + log(a_beta/vol); at c = 1 this is below A0 = 10 + log 48 for beta >= 1, and c^2 = 3/20 gives the sharper A0* = 5.70; in a cap 1 - Re U_p <= 8 rho^2 and 1 - x.y <= 2 rho^2",
+   "ok": true,
+   "detail": "c = 1: at most 11.324 (A0 = 13.871); optimised radius: at most 5.670; plaquette bound attained to 0.9999"
+  },
+  {
+   "name": "K4 one link, exact zonal spectrum: the unrestricted kernel has eigenvalues I_d/I_1 > 0; the kernel restricted to {1 - x.y >= u} has negative eigenvalues (not positive semidefinite, as the packet says) and norm = its eigenvalue on constants <= e^(-beta u/2) a_(beta/2)/a_beta",
+   "ok": true,
+   "detail": "negative eigenvalue in 6 of 6 cases; norm/bound between 2.25e-07 and 0.25"
+  },
+  {
+   "name": "K5 finite reversible chains (P >= 0): exact pair-reversal identity for complex sources and a symmetric pair event; magnetic mass 1_B <= 2 ||1_B P||^2 + 2(I - P); electric mass diag P(x, E_x) <= ||P_E|| + (I - P) as operator inequalities; the restricted kernel is not positive semidefinite; kernel domination",
+   "ok": true,
+   "detail": "180 instances; identity error 3.9e-16; least slack 1.26e-14 (magnetic), 3.99e-12 (electric); restricted kernel indefinite in 179"
+  },
+  {
+   "name": "K6 (90.1) and (90.2) as operator inequalities on the same chains: density f in [0, 2] with bad set {f >= u}, pair density g in [0, 2] with bad event {g >= u}, time shifts |t - 1| = 0..6, with the exact norms in place of e^-N",
+   "ok": true,
+   "detail": "least slack 1.25e-01 in (90.1), 5.25e-01 in (90.2), 360 and 2520 inequalities"
+  },
+  {
+   "name": "K7 with u = 64/beta both bad-event norms are <= e^-N (A0 + log 256 < 20 < 31); the same holds with u = 17/beta for beta >= 2 (A0* = 5.70, ratio <= 4.53), so u_beta = 17/beta + 4 e^-N is admissible",
+   "ok": true,
+   "detail": "beta u needed: 40.83 (packet constants), 16.42 (sharpened)"
+  },
+  {
+   "name": "K8 partition used by the harness: cells of chord diameter <= eta, representative inside its cell; b_uv^2 = 2(1 - Re U_p) and b_t^2 = 2(1 - q_t.q_(t+1)); rounding changes a transport by <= 2 eta; transported frames have delta = 0 on bonds inside an interval; endpoint frames within eta",
+   "ok": true,
+   "detail": "cell diameter/eta <= 0.777; identity error 1.8e-15; rounding/(2 eta) = 0.298"
+  },
+  {
+   "name": "K9 (91.1) E0 <= 4 B^2 D_slab + 8 B^2 V (T+2) eta^2 on 408 configurations (noise of ten amplitudes, patchy, static, Haar, pure gauge with five meshes, twists, sawtooth, kinks; B = 2..5; interval lengths not dividing L1), and the sharper E0 <= 4 C_B D_13 + ((8B^2-2)T/3 + 2) V eta^2 with C_B = 1/(4 sin^2(pi/(4B-2)))",
+   "ok": true,
+   "detail": "largest lhs/rhs 0.1201 (packet), 0.3627 (sharper)"
+  },
+  {
+   "name": "K10 (91.2), the failure count, the retained count K_keep <= 2VT/B + [76 E0 + 16 D_slab + 64 VT eta^2]/r^2 and (91.3) with C0 = 2^21 (T >= 9) on the same configurations; also with C0 = 2^18 and with the sharper count anchors + 7 E0_int/(4 sin^2(r/2)) + 2 sum delta^2/r^2",
+   "ok": true,
+   "detail": "largest lhs/rhs: (91.2) 0.1319, count 0.6651, (91.3) 4.52e-01, (91.3) with 2^18 6.11e-01, sharper count 1.0000"
+  },
+  {
+   "name": "K11 the constant of (91.3): with the packet's own steps the coefficient of D_slab/(VT) is 1024(304 B^2 + 16)/B^2 <= 315392 and that of eta^2 is <= 777330 for T >= 9, B >= 2 (exact arithmetic), so C0 = 2^21 is valid and 2^20 suffices; with the sharp row constant C_B <= (2B-1)^2/4 and the failure threshold 2 sin(r/2) both coefficients are below 2^18 for every B >= 2",
+   "ok": true,
+   "detail": "packet steps: 315392 and 777330; sharper: at most 91302 (limit 91303) and 160313; from C_B < B^2 alone: 229377 and 169700"
+  },
+  {
+   "name": "K12 product support of 91c on the quaternion lattice: after moving every free link anywhere in its cap, every retained link inside (cell and cap status), every horizontal and endpoint link inside its cell, the whole label (cells, cap bits, mask, retained cells) is unchanged; a control rule that reads actual plaquette defects fails this test",
+   "ok": true,
+   "detail": "17 configurations with free and retained non-anchor links (free fraction 0.07 to 0.58); 68 of 68 resamplings keep the label (mean move of a free link 0.83 r); control: label changed in 56 of 56"
+  },
+  {
+   "name": "K13 exhaustive discrete analogue (Z_8, 8^7 configurations, three endpoint labels): every fibre of the observation is a product of its coordinate projections; the exact conditional law of every fibre has log-density within 2 D0 of the reference law (representatives substituted in the action only) for three exteriors in the endpoint cells; with a mask reading actual defects the fibres are not products",
+   "ok": true,
+   "detail": "24640 fibres per endpoint label, 832 with free variables; max |log RN| / (2 D0) = 0.207; control: 5184 non-product fibres"
+  },
+  {
+   "name": "K14 time sum behind (91.4): the 2T+1 action terms give exactly (12 + 6/T) u_beta ||w||^2 + 24 (T + 1 + 2/T) d(w), below the packet's 18 u_beta and 72 (T+2); for T >= 9 the exact coefficients are at most 12.67 and 24 (T+2)",
+   "ok": true,
+   "detail": "T >= 9: u coefficient <= 12.667, d coefficient <= 23.94 (T+2)"
+  },
+  {
+   "name": "K15 reference action of 91c: substituting the cell representatives for all horizontal, retained and endpoint links changes beta (sum V_sp + sum D) by at most D0 = 6 beta N (T+2) eta, and by at most 6 beta times the total chord displacement",
+   "ok": true,
+   "detail": "largest |change|/D0 = 0.0013; against 6 beta sum|dx|: 0.0055"
+  },
+  {
+   "name": "K16 constants of 91c in exact arithmetic (B = 2..299, 10^3, 10^6): 80 r^2 = 5/(64 B^2), 1/(2B^2) - 80 r^2 = 27/(64 B^2) >= m = 1/(4B^2), c = 1 - 8 r^2, c - l* >= 1/2, m + c >= 1, (c - l*)(m + c + l*) - 1 >= 3/(64 B^2) > 0 with l* = 1/(4B), and (1 + 1/(4B))^(4B) >= 2",
+   "ok": true,
+   "detail": "least (gap) B^2 = 0.14015; the best l of (81.3) gives a rate 1.94 to 2.05 times log(1 + 1/(4B))"
+  },
+  {
+   "name": "K17 row Dirichlet estimate: for a field vanishing at the anchor of an interval of n <= B sites, sum |xi|^2 <= C_n sum |xi_u - O xi_v|^2 with the exact constant C_n = 1/(4 sin^2(pi/(4n-2))) <= n^2 (arbitrary rotations O and extra zeros); the same C_n is the sharp constant of the frame drift in (91.1)",
+   "ok": true,
+   "detail": "C_n/n^2 = 0.250 (n = 2), 0.291 (n = 3), 0.395 (n = 39); limit 4/pi^2 = 0.405"
+  },
+  {
+   "name": "K18 conditional convexity of 91c by numerical Hessians: the spatial bond sum of one layer in exponential charts, at chart radius up to r = 1/(32B) with mismatch delta = r on every bond outside the intervals (adversarial frames) and on actual scheme outputs, is >= m = 1/(4B^2); temporal bond: diagonal blocks >= 1 - 2(r+delta)^2, mixed norm <= 1",
+   "ok": true,
+   "detail": "lambda_min/m between 32.0 and 70.1; temporal diagonal slack 4.4e-06, mixed norm 1.000000"
+  },
+  {
+   "name": "K19 LC with variable masks, Gaussian case: for chains with the constants m, c, kappa = 1 of 91c, random free sets changing from slice to slice (including empty slices) and random extra slice curvature, the canonical correlation of slices t1 < t2 is <= rho_B^(t2 - t1), rho_B = (1 + 1/(4B))^-1",
+   "ok": true,
+   "detail": "117 chains, largest correlation/rho_B^lag = 0.8516; homogeneous chain B = 2: 0.7855 against rho_B = 0.8889"
+  },
+  {
+   "name": "K20 transfer step of (91.5) on finite joint laws: if the reference law of (X_1, X_T) has maximal correlation rho' and the actual law has density in [e^-2D0, e^2D0] with respect to it, then E_act |f(X_1) - g(X_T)|^2 >= e^-4D0 (1 - rho') [Var_act f + Var_act g] for all f, g",
+   "ok": true,
+   "detail": "300 laws, least slack -3.6e-16; constant used / best constant up to 0.991"
+  },
+  {
+   "name": "K21 scalar steps of (92.2) on [0, 1]: 1 - x^(2l) + C x^(2l)(1 - x^s) <= C(1 - x^S) for C >= 1 (the difference is (C-1)(1 - x^(2l))), and x^(2l)(1 - x) <= (1 - x^S)/(2l), S = s + 2l",
+   "ok": true,
+   "detail": "largest violation 2.2e-16, 0.0e+00; sup of 2l x^(2l)(1-x)/(1-x^S) = 0.998"
+  },
+  {
+   "name": "K22 (92.1), (92.2), (92.3) on finite stationary reversible chains with a path observation (cells of every slice), a label function f in [0, 1], thresholds 0.15 and 0.5, and the best constants of the two hypotheses: all three hold as operator inequalities; Lemma R: lambda_(rank+1)(P)^S <= delta_tilde; the path observation loses no more than the cells of X_0 alone (Q*Q >= Q_0*Q_0)",
+   "ok": true,
+   "detail": "40 chains; least slack 2.1e-02 (92.1), 2.1e-02 (92.2), 1.4e-01 (92.3, 402 cases with epsilon < 1), -1.9e-15 (monotonicity)"
+  },
+  {
+   "name": "K23 (92.5), (92.6) on 106 positive contractions with a subspace E (from chains with observations, centred, and abstract non-commuting ones), with the best and a slack constant C: A <= delta, F*(zeta - A)^-1 F <= (delta/zeta)(I - K), S(zeta) >= (1 - delta/zeta)(I - K) - (1 - zeta)",
+   "ok": true,
+   "detail": "least slack 2.8e-04, 4.1e-05, 4.1e-05; largest return/(bound) with the best C: 0.999"
+  },
+  {
+   "name": "K24 label counts: log of (92.4) over log of the full count M^(2N+3VT) is [(6 + (2 + vartheta) T) log M + T log 4]/[(6 + 3T) log M] >= (6 + 2T)/(6 + 3T) > 2/3, while the cells of the endpoint slice X_0 alone have log-count ratio 1/(T+2) (both endpoint slices: 2/(T+2))",
+   "ok": true,
+   "detail": "beta=3e+01, log N=14: 0.912 vs 0.0233; beta=1e+03, log N=14: 0.840 vs 0.0081; beta=1e+03, log N=8075: 0.836 vs 0.0081; beta=1e+06, log N=21: 0.753 vs 0.0008"
+  },
+  {
+   "name": "K25 Lemma S' on an exact SU(2)-valued finite model (two links on finite point sets, T = M K M, cells of chord diameter eta): the transition density varies by at most e^D, D <= 2 beta N eta, inside a cell of X_0; the one-slice observation c(X_0) has I - P^2 <= I - Q*Q <= [1 + (e^D-1)^2/2](I - P^2); its omitted space has ||P O||^2 <= delta' = 1 - 1/C' already at lag one; for a source at distance k = 2, 3, 5, I - P^(2k) <= I - Q_k*Q_k <= (I - P^(2k)) + ((e^D-1)^2/2)(P^(2k-2) - P^(2k))",
+   "ok": true,
+   "detail": "D=0.286<=0.559, loss ratio 1.00011<=1.05479; D=0.171<=0.443, loss ratio 1.00003<=1.01749; D=0.501<=1.473, loss ratio 1.00098<=1.21156; D=0.026<=0.151, loss ratio 1.00000<=1.00034; D=0.027<=0.212, loss ratio 1.00000<=1.00037"
+  },
+  {
+   "name": "K26 baseline against (91.5) with the packet's mesh eta = 1/(48 beta^2 N (T+2)): D = 2 beta N eta = 1/(24 beta (T+2)) = D0/(3(T+2)), and C' - 1 = (e^D-1)^2/2 is below C_beta - 1 >= 1/(2^k - 1) at lag 2 instead of s = 4Bk; for every mesh 1 + (e^D-1)^2/2 <= e^(2D) <= e^(4 D0)",
+   "ok": true,
+   "detail": "beta=2: C'-1=1.8e-06, C_beta-1>=1.0e+00, s=8; beta=8: C'-1=1.9e-08, C_beta-1>=1.4e-01, s=24; beta=32: C'-1=4.6e-10, C_beta-1>=3.2e-02, s=40; beta=1000: C'-1=5.7e-14, C_beta-1>=9.8e-04, s=120"
+  },
+  {
+   "name": "K27 ceiling lemma for sampled anchors: the mass of a geodesic ball of radius r under exp(kappa q.m) is largest for the ball centred at the mode and increases with kappa (quadrature; Monte Carlo cross-check); so P(cap bit = 1 | all other links) <= cap(6 beta, 1/(32B)) for every interior non-anchor link; closed form cap(kappa, r) <= F_3(r sqrt(kappa))/(1 - 3/(4 kappa)) with F_3 the chi-3 distribution function; at beta <= 10 the ceiling cap^3 stays below 10^-3 even for a five times larger radius",
+   "ok": true,
+   "detail": "cap(6 beta, r), B = 2: 6.0e-05 (beta = 2.5), 1.2e-04 (4), 4.7e-04 (10); with a fivefold radius cap^3 is still 4.0e-07, 3.0e-06, 1.5e-04; cap^5 = 1/2 needs r sqrt(6 beta) = 2.38; largest cap (1 - 3/(4 kappa))/F_3 on the grid: 1.0000"
+  },
+  {
+   "name": "K28 where the bounds say something: at beta = 2.5, 4, 10 the right side of (91.3) is above 10^6; (91.3) < 1 needs D_slab/(VT) < 2.0e-9 (B = 3), i.e. beta > 2.2e9 at equilibrium; A_beta < 1 needs beta > 5.8e11; with B = floor(beta^(1/5)) it needs beta > 8e46, and epsilon = A_beta/vartheta < 1 in (92.3) needs beta > 6e93",
+   "ok": true,
+   "detail": "thresholds: 2.29e+09, 5.87e+11, 8.23e+46, 6.77e+93; with the sharpened constants of K7, K11, K14: (91.3) < 1 needs beta > 7.4e+07 and A_beta < 1 needs beta > 3.3e+09"
+  },
+  {
+   "name": "K29 heat bath on a periodic 6^3 x 12 lattice, slab of T = 10 interior slices in temporal gauge (orientation data): links stay unit quaternions, plaquette 0.652 at beta = 2.5 and 1 - 3/(4 beta) within 20 per cent for beta >= 10, electric seam density equal to the plaquette defect; the deterministic inequalities (91.1), (91.2), the counts and (91.3) hold on every equilibrium configuration",
+   "ok": true,
+   "detail": "plaquette 0.6535, 0.8002, 0.9233 at beta = 2.5, 4, 10"
+  },
+  {
+   "name": "K30 conditional law of a released link at equilibrium: the local field (four spatial staples and two temporal neighbours) has norm <= 6 and reproduces the plaquette sum; for every interior non-anchor slot the conditional probability of its cap, computed from the actual field and the actual transported centre, is <= cap(6 beta, r); the sum of these probabilities agrees with the observed number of cap-positive slots (Rao-Blackwell consistency of the claimed conditional law)",
+   "ok": true,
+   "detail": "observed / predicted counts at beta = 1e3: 312 / 336.0 (B = 2), 102 / 105.1 (B = 3); at 1e4: 3581 / 3546.0, 2049 / 2072.4; mean conditional cap probability at beta = 2.5, 4, 10 (B = 2): 8.7e-06, 2.0e-05, 8.5e-05; largest single-slot probability / ceiling at beta <= 10: 0.963; quadrature cross-check 2.2e-13"
+  },
+  {
+   "name": "K31 structure and product form of the ceiling lemma: replacing one non-anchor released link by a Haar value changes no frame and no other cap bit (replacing an anchor does move frames: control); the frequency of three (v, v +- e2) and of five (with t +- 1) simultaneous cap bits on non-anchor slots is below cap(6 beta, r)^3 and cap(6 beta, r)^5 at every beta",
+   "ok": true,
+   "detail": "non-anchor replacements leaving all frames and other bits unchanged: 12 of 12; anchor replacements moving frames: 12 of 12; three-bit frequency / cap^3 at beta = 1e3, 1e4: 0.023, 0.580 (B = 2), 0.000, 0.069 (B = 3)"
+  },
+  {
+   "name": "K32 retained fraction at Wilson equilibrium: at beta = 2.5, 4, 10 (B = 2, 3) no free slot occurs in any sampled configuration (f_keep = 1) while the right side of (91.3) exceeds 10^6; the measured free fraction is below the ceiling (1 - 1/B) cap(6 beta, r)^3 at every beta; deletion sets in between beta = 10^3 and 10^5 and only anchors are read at beta = 10^6",
+   "ok": true,
+   "detail": "free fraction at beta = 1e3, 1e4, 1e5, 1e6: 0.0000, 0.0243, 0.5000, 0.5000 (B = 2), 0.0000, 0.0001, 0.5707, 0.6667 (B = 3); rhs of (91.3) at beta = 10, B = 2: 1.6e+07, at beta = 1e6, B = 3: 8.1e+02"
+  }
+ ],
+ "info": {
+  "K3_perron": {
+   "A0_packet": 13.87120101090789,
+   "F_at_c=1_max_over_beta>=1": 11.324403638312837,
+   "optimised_radius_max_over_beta>=1": 5.670095315002741,
+   "closed_form_bound_c^2=3/20_at_beta=1": 5.692840605764275
+  },
+  "K4_one_link_electric_kernel": [
+   {
+    "beta": 4.0,
+    "u": 0.5,
+    "norm": 0.22497435201741436,
+    "bound": 0.8860729946859224,
+    "most_negative/norm": -0.17873373279898772
+   },
+   {
+    "beta": 4.0,
+    "u": 1.2,
+    "norm": 0.012373466713933263,
+    "bound": 0.2185029103201957,
+    "most_negative/norm": -0.38946745567897906
+   },
+   {
+    "beta": 16.0,
+    "u": 0.3,
+    "norm": 0.020627804378237368,
+    "bound": 0.25000884638516335,
+    "most_negative/norm": -0.22887222790270997
+   },
+   {
+    "beta": 16.0,
+    "u": 1.0,
+    "norm": 3.665076449375667e-07,
+    "bound": 0.0009244986418474502,
+    "most_negative/norm": -0.32312867028669495
+   },
+   {
+    "beta": 64.0,
+    "u": 0.1,
+    "norm": 0.004968277289762911,
+    "bound": 0.11460308969745062,
+    "most_negative/norm": -0.21479949141604504
+   },
+   {
+    "beta": 64.0,
+    "u": 0.5,
+    "norm": 7.112485771735983e-14,
+    "bound": 3.163930667074408e-07,
+    "most_negative/norm": -0.25644160098152824
+   }
+  ],
+  "K7_u_constants": {
+   "beta*u needed with packet constants": 40.832756910774904,
+   "beta*u needed with A0* = 5.70 and ratio <= 4.53": 16.419448800171306,
+   "weak-coupling mean of V_sp/N is about 0.75/beta": 0.75
+  },
+  "K9_K10_worst_ratio_lhs_over_rhs": {
+   "91.1": 0.1200573128987608,
+   "91.2": 0.13189472469383032,
+   "count": 0.6651099871255587,
+   "fail": 0.24726021285433503,
+   "91.1_sharp": 0.3626693714238244,
+   "count_sharp": 0.9999514834765791,
+   "91.3": 0.45211931404529787,
+   "91.3_C0=2^18": 0.6106546525616837
+  },
+  "K9_K10_by_family": {
+   "flat 91.1": 0.002869,
+   "flat 91.1_sharp": 0.010977,
+   "flat 91.3": 0.452119,
+   "flat count": 0.66511,
+   "flat count_sharp": 0.999951,
+   "flat+noise 91.1": 0.012938,
+   "flat+noise 91.1_sharp": 0.231584,
+   "flat+noise 91.3": 0.011865,
+   "flat+noise count": 0.404704,
+   "flat+noise count_sharp": 0.977607,
+   "gauge(t) 91.1": 0.0,
+   "gauge(t) 91.1_sharp": 0.009773,
+   "gauge(t) 91.3": 0.0,
+   "gauge(t) count": 5e-06,
+   "gauge(t) count_sharp": 5.5e-05,
+   "haar 91.1": 0.009805,
+   "haar 91.1_sharp": 0.248018,
+   "haar 91.3": 0.0,
+   "haar count": 1e-06,
+   "haar count_sharp": 1.4e-05,
+   "kink 91.1": 0.062499,
+   "kink 91.1_sharp": 0.249997,
+   "kink 91.3": 0.002997,
+   "kink count": 0.175092,
+   "kink count_sharp": 0.770706,
+   "noise 91.1": 0.01443,
+   "noise 91.1_sharp": 0.254883,
+   "noise 91.3": 0.014771,
+   "noise count": 0.464417,
+   "noise count_sharp": 0.999581,
+   "patchy 91.1": 0.014084,
+   "patchy 91.1_sharp": 0.245354,
+   "patchy 91.3": 0.003853,
+   "patchy count": 0.256357,
+   "patchy count_sharp": 0.999644,
+   "saw 91.1": 0.062499,
+   "saw 91.1_sharp": 0.249997,
+   "saw 91.3": 0.002997,
+   "saw count": 0.231414,
+   "saw count_sharp": 0.808872,
+   "static 91.1": 0.023774,
+   "static 91.1_sharp": 0.264979,
+   "static 91.3": 0.000974,
+   "static count": 0.099963,
+   "static count_sharp": 0.999863,
+   "twist 91.1": 0.119999,
+   "twist 91.1_sharp": 0.362669,
+   "twist 91.3": 0.001522,
+   "twist count": 0.103643,
+   "twist count_sharp": 0.474344,
+   "twist+gauge 91.1": 0.120057,
+   "twist+gauge 91.1_sharp": 0.362224,
+   "twist+gauge 91.3": 0.001522,
+   "twist+gauge count": 0.102768,
+   "twist+gauge count_sharp": 0.471095
+  },
+  "K11_C0": {
+   "packet_steps_D_coefficient": 315392.0,
+   "packet_steps_eta2_coefficient": 777329.7777777778,
+   "sharper_D_coefficient": 91302.45370129638,
+   "sharper_eta2_coefficient": 160313.2615786235,
+   "C0_packet": 2097152,
+   "sharper_D_coefficient_limit_B_to_infinity": 91302.54500378342,
+   "sharper_coefficients_from_C_B<B^2_(all B)": [
+    229376.58334045418,
+    169699.9525511424
+   ]
+  },
+  "K13_discrete_analogue": [
+   {
+    "fibres": 24640,
+    "non_product": 0,
+    "free_fibres": 832,
+    "max_abs_log_RN": 9.487625155593856,
+    "2*D0": 45.922011883810775
+   },
+   {
+    "fibres": 25088,
+    "non_product": 0,
+    "free_fibres": 512,
+    "max_abs_log_RN": 8.88736506631616,
+    "2*D0": 45.922011883810775
+   },
+   {
+    "fibres": 25088,
+    "non_product": 0,
+    "free_fibres": 512,
+    "max_abs_log_RN": 8.88736506631616,
+    "2*D0": 45.922011883810775
+   }
+  ],
+  "K18_slice_hessian": [
+   {
+    "B": 2,
+    "lambda_min": 1.9995157790889784,
+    "m": 0.0625,
+    "Dirichlet_only": 0.4804687499999999
+   },
+   {
+    "B": 2,
+    "lambda_min": 1.9994364404397902,
+    "m": 0.0625,
+    "Dirichlet_only": 0.4804687499999999
+   },
+   {
+    "B": 2,
+    "lambda_min": 1.9993861932369885,
+    "m": 0.0625,
+    "Dirichlet_only": 0.4804687499999999
+   },
+   {
+    "B": 3,
+    "lambda_min": 1.1921231732616129,
+    "m": 0.027777777777777776,
+    "Dirichlet_only": 0.182302450069497
+   },
+   {
+    "B": 3,
+    "lambda_min": 1.0816719400869022,
+    "m": 0.027777777777777776,
+    "Dirichlet_only": 0.182302450069497
+   },
+   {
+    "B": 3,
+    "lambda_min": 1.3042988102901383,
+    "m": 0.027777777777777776,
+    "Dirichlet_only": 0.182302450069497
+   },
+   {
+    "B": 4,
+    "lambda_min": 0.9451443900165313,
+    "m": 0.015625,
+    "Dirichlet_only": 0.09414831959758087
+   },
+   {
+    "B": 4,
+    "lambda_min": 1.0949431032366603,
+    "m": 0.015625,
+    "Dirichlet_only": 0.09414831959758087
+   },
+   {
+    "B": 4,
+    "lambda_min": 1.049521201227497,
+    "m": 0.015625,
+    "Dirichlet_only": 0.09414831959758087
+   },
+   {
+    "B": 2,
+    "lambda_min": 1.9999680497368562,
+    "m": 0.0625,
+    "free_sites": 12,
+    "from": "scheme output"
+   },
+   {
+    "B": 3,
+    "lambda_min": 0.9999888297425286,
+    "m": 0.027777777777777776,
+    "free_sites": 16,
+    "from": "scheme output"
+   }
+  ],
+  "K19_homogeneous_chain": [
+   {
+    "B": 2,
+    "adjacent_correlation_mid_chain": 0.7854689499683608,
+    "exp(-theta)": 0.7854689502564104,
+    "rho_B": 0.8888888888888888,
+    "kappa/(m+c+l_best)": 0.7854689502564103
+   },
+   {
+    "B": 3,
+    "adjacent_correlation_mid_chain": 0.8511220722187427,
+    "exp(-theta)": 0.8511220724753176,
+    "rho_B": 0.9230769230769231,
+    "kappa/(m+c+l_best)": 0.8511220724753175
+   },
+   {
+    "B": 5,
+    "adjacent_correlation_mid_chain": 0.9077495162043524,
+    "exp(-theta)": 0.9077495164422122,
+    "rho_B": 0.9523809523809523,
+    "kappa/(m+c+l_best)": 0.907749516442213
+   },
+   {
+    "B": 8,
+    "adjacent_correlation_mid_chain": 0.9412879943255282,
+    "exp(-theta)": 0.9412879945049438,
+    "rho_B": 0.9696969696969697,
+    "kappa/(m+c+l_best)": 0.9412879945049439
+   }
+  ],
+  "K24_label_counts": [
+   {
+    "beta": 32.0,
+    "log N": 13.815510557964274,
+    "B": 2,
+    "k": 5,
+    "T": 41,
+    "vartheta": 0.7071067811865475,
+    "log M": 90.94495198685739,
+    "log-count ratio (92.4)/full": 0.9117546531128771,
+    "one endpoint slice / full": 0.023255813953488372,
+    "both endpoint slices / full": 0.046511627906976744,
+    "(92.4) / one endpoint slice": 39.20545008385371
+   },
+   {
+    "beta": 1000.0,
+    "log N": 13.815510557964274,
+    "B": 3,
+    "k": 10,
+    "T": 121,
+    "vartheta": 0.5011872336272722,
+    "log M": 114.75002096298843,
+    "log-count ratio (92.4)/full": 0.8403941885956407,
+    "one endpoint slice / full": 0.008130081300813009,
+    "both endpoint slices / full": 0.016260162601626018,
+    "(92.4) / one endpoint slice": 103.36848519726381
+   },
+   {
+    "beta": 1000.0,
+    "log N": 8075.3701211305515,
+    "B": 3,
+    "k": 10,
+    "T": 121,
+    "vartheta": 0.5011872336272722,
+    "log M": 24299.413852680747,
+    "log-count ratio (92.4)/full": 0.8364513777307376,
+    "one endpoint slice / full": 0.008130081300813009,
+    "both endpoint slices / full": 0.016260162601626018,
+    "(92.4) / one endpoint slice": 102.88351946088073
+   },
+   {
+    "beta": 1000000.0,
+    "log N": 20.72326583694641,
+    "B": 15,
+    "k": 20,
+    "T": 1201,
+    "vartheta": 0.251188643150958,
+    "log M": 183.76098655563445,
+    "log-count ratio (92.4)/full": 0.7533216719555467,
+    "one endpoint slice / full": 0.0008312551953449709,
+    "both endpoint slices / full": 0.0016625103906899418,
+    "(92.4) / one endpoint slice": 906.2459713625226
+   },
+   {
+    "beta": 1000000000000.0,
+    "log N": 27.631021115928547,
+    "B": 251,
+    "k": 40,
+    "T": 40161,
+    "vartheta": 0.06309573444801932,
+    "log M": 297.90169895075496,
+    "log-count ratio (92.4)/full": 0.6892652291221756,
+    "one endpoint slice / full": 2.4898538455792647e-05,
+    "both endpoint slices / full": 4.979707691158529e-05,
+    "(92.4) / one endpoint slice": 27682.95939723394
+   },
+   {
+    "beta": 1e+47,
+    "log N": 69.07755278982137,
+    "B": 2511886431,
+    "k": 157,
+    "T": 1577464678669,
+    "vartheta": 1.9952623149688783e-05,
+    "log M": 958.2425792641043,
+    "log-count ratio (92.4)/full": 0.6671555525520765,
+    "one endpoint slice / full": 6.339286156584445e-13,
+    "both endpoint slices / full": 1.267857231316889e-12,
+    "(92.4) / one endpoint slice": 1052414319330.1348
+   },
+   {
+    "beta": 1e+94,
+    "log N": 8.075370121130553e+94,
+    "B": 6309573444801947648,
+    "k": 313,
+    "T": 7899585952892038455297,
+    "vartheta": 3.981071705534968e-10,
+    "log M": 2.4226110363391657e+95,
+    "log-count ratio (92.4)/full": 0.6666666667993691,
+    "one endpoint slice / full": 1.2658891313587138e-22,
+    "both endpoint slices / full": 2.5317782627174276e-22,
+    "(92.4) / one endpoint slice": 5.266390636309654e+21
+   }
+  ],
+  "K25_lemma_S_prime": [
+   {
+    "beta": 3.0,
+    "eta": 0.05,
+    "states": 225,
+    "labels": 25,
+    "D_exact": 0.2859511929627212,
+    "smallest Perron weight": 1.4977062689977134e-05,
+    "2 beta N eta": 0.5586146646663356,
+    "1+(e^D-1)^2/2": 1.0547895996203498,
+    "actual sup (I-Q*Q)/(I-P^2)": 1.0001061148218569,
+    "||P O||^2": 9.726303930094961e-07,
+    "delta'": 0.05194362898541116,
+    "rank": 24,
+    "least slack, k = 2, 3, 5": [
+     -2.552948290948102e-16,
+     -3.4952833233290465e-16,
+     -3.115794948230593e-16
+    ]
+   },
+   {
+    "beta": 6.0,
+    "eta": 0.02,
+    "states": 225,
+    "labels": 25,
+    "D_exact": 0.1714316146092365,
+    "smallest Perron weight": 4.221587109173768e-06,
+    "2 beta N eta": 0.44345859562163625,
+    "1+(e^D-1)^2/2": 1.0174850547015628,
+    "actual sup (I-Q*Q)/(I-P^2)": 1.000029326076442,
+    "||P O||^2": 8.465971167374401e-08,
+    "delta'": 0.017184581356520567,
+    "rank": 23,
+    "least slack, k = 2, 3, 5": [
+     -2.326934130787395e-16,
+     -2.8706847218398205e-16,
+     -2.2276107318462516e-16
+    ]
+   },
+   {
+    "beta": 1.5,
+    "eta": 0.3,
+    "states": 225,
+    "labels": 25,
+    "D_exact": 0.5010655011443288,
+    "smallest Perron weight": 0.004087621813220292,
+    "2 beta N eta": 1.4726334200558602,
+    "1+(e^D-1)^2/2": 1.2115614135433044,
+    "actual sup (I-Q*Q)/(I-P^2)": 1.0009796791343106,
+    "||P O||^2": 4.372793733989274e-05,
+    "delta'": 0.17461881104695864,
+    "rank": 24,
+    "least slack, k = 2, 3, 5": [
+     -2.334798087095922e-16,
+     -2.8088410196626213e-16,
+     -3.369056004597276e-16
+    ]
+   },
+   {
+    "beta": 10.0,
+    "eta": 0.004,
+    "states": 225,
+    "labels": 25,
+    "D_exact": 0.02569707742618399,
+    "smallest Perron weight": 0.014067545929780023,
+    "2 beta N eta": 0.1509501278012029,
+    "1+(e^D-1)^2/2": 1.0003387828894463,
+    "actual sup (I-Q*Q)/(I-P^2)": 1.0000029725839046,
+    "||P O||^2": 6.077515532670699e-11,
+    "delta'": 0.00033866815447036736,
+    "rank": 22,
+    "least slack, k = 2, 3, 5": [
+     -1.2754732150080135e-16,
+     -1.4556053808470648e-16,
+     -1.481057385103038e-16
+    ]
+   },
+   {
+    "beta": 30.0,
+    "eta": 0.002,
+    "states": 225,
+    "labels": 25,
+    "D_exact": 0.02667815850757249,
+    "smallest Perron weight": 9.469163428974184e-05,
+    "2 beta N eta": 0.21217580135944816,
+    "1+(e^D-1)^2/2": 1.000365505264397,
+    "actual sup (I-Q*Q)/(I-P^2)": 1.000004470701506,
+    "||P O||^2": 2.6003134412154712e-11,
+    "delta'": 0.000365371719110108,
+    "rank": 24,
+    "least slack, k = 2, 3, 5": [
+     -1.2410845665780373e-16,
+     -1.4619405136477988e-16,
+     -1.3619935422515315e-16
+    ]
+   }
+  ],
+  "K26_baseline_constants": [
+   {
+    "beta": 2.0,
+    "B": 2,
+    "k": 1,
+    "s": 8,
+    "T": 9,
+    "D": 0.001893939393939394,
+    "C'-1 (lag 2)": 1.7969037561586346e-06,
+    "C_beta-1 at least (lag s)": 1.0,
+    "C_beta-1 at most": 1.5680508333754828
+   },
+   {
+    "beta": 8.0,
+    "B": 2,
+    "k": 3,
+    "s": 24,
+    "T": 25,
+    "D": 0.00019290123456790122,
+    "C'-1 (lag 2)": 1.8609032565752987e-08,
+    "C_beta-1 at least (lag s)": 0.14285714285714285,
+    "C_beta-1 at most": 0.21656509590612494
+   },
+   {
+    "beta": 32.0,
+    "B": 2,
+    "k": 5,
+    "s": 40,
+    "T": 41,
+    "D": 3.0281007751937984e-05,
+    "C'-1 (lag 2)": 4.584835984066953e-10,
+    "C_beta-1 at least (lag s)": 0.03225806451612903,
+    "C_beta-1 at most": 0.04851376370238536
+   },
+   {
+    "beta": 1000.0,
+    "B": 3,
+    "k": 10,
+    "s": 120,
+    "T": 121,
+    "D": 3.3875338753387533e-07,
+    "C'-1 (lag 2)": 5.73769482194708e-14,
+    "C_beta-1 at least (lag s)": 0.0009775171065493646,
+    "C_beta-1 at most": 0.00147813100814842
+   },
+   {
+    "beta": 1000000.0,
+    "B": 15,
+    "k": 20,
+    "s": 1200,
+    "T": 1201,
+    "D": 3.463563313937379e-11,
+    "C'-1 (lag 2)": 5.998135415034189e-22,
+    "C_beta-1 at least (lag s)": 9.536752259018191e-07,
+    "C_beta-1 at most": 1.45367582771172e-06
+   },
+   {
+    "beta": 1000000000000.0,
+    "B": 251,
+    "k": 40,
+    "s": 40160,
+    "T": 40161,
+    "D": 1.0374391023246936e-18,
+    "C'-1 (lag 2)": 5.3813994551613304e-37,
+    "C_beta-1 at least (lag s)": 9.094947017737554e-13,
+    "C_beta-1 at most": 1.4095391520640987e-12
+   }
+  ],
+  "K27_ceiling": [
+   {
+    "beta": 2.5,
+    "B": 2,
+    "x = r sqrt(6 beta)": 0.06051536478449089,
+    "cap(6 beta, r)": 6.041710982593498e-05,
+    "cap^3": 2.2053617519835894e-13,
+    "cap^5": 8.050071364096172e-22,
+    "cap(6 beta, 5r)^3": 3.9668375723699754e-07
+   },
+   {
+    "beta": 2.5,
+    "B": 3,
+    "x = r sqrt(6 beta)": 0.040343576522993925,
+    "cap(6 beta, r)": 1.791277921679658e-05,
+    "cap^3": 5.74763153830844e-15,
+    "cap^5": 1.8442290780417314e-24,
+    "cap(6 beta, 5r)^3": 1.0821684464815882e-08
+   },
+   {
+    "beta": 2.5,
+    "B": 5,
+    "x = r sqrt(6 beta)": 0.024206145913796356,
+    "cap(6 beta, r)": 3.870423273994961e-06,
+    "cap^3": 5.797962307701898e-17,
+    "cap^5": 8.685449766540361e-28,
+    "cap(6 beta, 5r)^3": 1.1175514668208185e-10
+   },
+   {
+    "beta": 4.0,
+    "B": 2,
+    "x = r sqrt(6 beta)": 0.07654655446197431,
+    "cap(6 beta, r)": 0.00012098846176766824,
+    "cap^3": 1.7710542545462384e-12,
+    "cap^5": 2.5925060346411766e-20,
+    "cap(6 beta, 5r)^3": 3.039087684267872e-06
+   },
+   {
+    "beta": 4.0,
+    "B": 3,
+    "x = r sqrt(6 beta)": 0.05103103630798287,
+    "cap(6 beta, r)": 3.5884422186322595e-05,
+    "cap^3": 4.6208074605456676e-14,
+    "cap^5": 5.9501756713733e-23,
+    "cap(6 beta, 5r)^3": 8.519110748335137e-08
+   },
+   {
+    "beta": 4.0,
+    "B": 5,
+    "x = r sqrt(6 beta)": 0.030618621784789725,
+    "cap(6 beta, r)": 7.755018938579054e-06,
+    "cap^3": 4.663893107831978e-16,
+    "cap^5": 2.8048801806366967e-26,
+    "cap(6 beta, 5r)^3": 8.921684682258054e-10
+   },
+   {
+    "beta": 10.0,
+    "B": 2,
+    "x = r sqrt(6 beta)": 0.12103072956898178,
+    "cap(6 beta, r)": 0.00047240466265606316,
+    "cap^3": 1.0542473703441053e-10,
+    "cap^5": 2.3527234291644774e-17,
+    "cap(6 beta, 5r)^3": 0.00015007869629723067
+   },
+   {
+    "beta": 10.0,
+    "B": 3,
+    "x = r sqrt(6 beta)": 0.08068715304598785,
+    "cap(6 beta, r)": 0.00014031748467885466,
+    "cap^3": 2.7627104656569545e-12,
+    "cap^5": 5.439499670706873e-20,
+    "cap(6 beta, 5r)^3": 4.684108190747601e-06
+   },
+   {
+    "beta": 10.0,
+    "B": 5,
+    "x = r sqrt(6 beta)": 0.04841229182759271,
+    "cap(6 beta, r)": 3.0346897438542727e-05,
+    "cap^3": 2.794749523390942e-14,
+    "cap^5": 2.5737803722148698e-23,
+    "cap(6 beta, 5r)^3": 5.186602514852354e-08
+   },
+   {
+    "beta": 100.0,
+    "B": 2,
+    "x = r sqrt(6 beta)": 0.38273277230987157,
+    "cap(6 beta, r)": 0.014280766162275626,
+    "cap^3": 2.912423480903886e-06,
+    "cap^5": 5.93960466527846e-10,
+    "cap(6 beta, 5r)^3": 0.3424438082784934
+   },
+   {
+    "beta": 100.0,
+    "B": 3,
+    "x = r sqrt(6 beta)": 0.2551551815399144,
+    "cap(6 beta, r)": 0.004335386168595308,
+    "cap^3": 8.148606821583649e-08,
+    "cap^5": 1.5315773624445901e-12,
+    "cap(6 beta, 5r)^3": 0.04175414199705522
+   },
+   {
+    "beta": 100.0,
+    "B": 5,
+    "x = r sqrt(6 beta)": 0.15309310892394862,
+    "cap(6 beta, r)": 0.0009482054040348893,
+    "cap^3": 8.525253042826649e-10,
+    "cap^5": 7.664999496411936e-16,
+    "cap(6 beta, 5r)^3": 0.001012073474267648
+   },
+   {
+    "beta": 1000.0,
+    "B": 2,
+    "x = r sqrt(6 beta)": 1.2103072956898178,
+    "cap(6 beta, r)": 0.3095994362034933,
+    "cap^3": 0.029675666612956328,
+    "cap^5": 0.0028444663844429644,
+    "cap(6 beta, 5r)^3": 0.9999998325901127
+   },
+   {
+    "beta": 1000.0,
+    "B": 3,
+    "x = r sqrt(6 beta)": 0.8068715304598785,
+    "cap(6 beta, r)": 0.11535051291872418,
+    "cap^3": 0.0015348240295747924,
+    "cap^5": 2.0421970758118913e-05,
+    "cap(6 beta, 5r)^3": 0.997012609861577
+   },
+   {
+    "beta": 1000.0,
+    "B": 5,
+    "x = r sqrt(6 beta)": 0.4841229182759271,
+    "cap(6 beta, r)": 0.02814352229545447,
+    "cap^3": 2.2291297681814915e-05,
+    "cap^5": 1.7655997253035484e-08,
+    "cap(6 beta, 5r)^3": 0.6845711418650975
+   },
+   {
+    "beta": 10000.0,
+    "B": 2,
+    "x = r sqrt(6 beta)": 3.827327723098716,
+    "cap(6 beta, r)": 0.9978566438707043,
+    "cap^3": 0.9935837036920783,
+    "cap^5": 0.9893290607487137,
+    "cap(6 beta, 5r)^3": 0.9999999999998022
+   },
+   {
+    "beta": 10000.0,
+    "B": 3,
+    "x = r sqrt(6 beta)": 2.551551815399144,
+    "cap(6 beta, r)": 0.9107461532981591,
+    "cap^3": 0.7554261889671857,
+    "cap^5": 0.6265947156744798,
+    "cap(6 beta, 5r)^3": 0.9999999999998022
+   },
+   {
+    "beta": 10000.0,
+    "B": 5,
+    "x = r sqrt(6 beta)": 1.5309310892394863,
+    "cap(6 beta, r)": 0.4958089867231546,
+    "cap^3": 0.12188301331735651,
+    "cap^5": 0.029962080827739757,
+    "cap(6 beta, 5r)^3": 0.9999999999940614
+   },
+   {
+    "beta": 100000.0,
+    "B": 2,
+    "x = r sqrt(6 beta)": 12.103072956898178,
+    "cap(6 beta, r)": 1.0000000000023115,
+    "cap^3": 1.0000000000069345,
+    "cap^5": 1.0000000000115574,
+    "cap(6 beta, 5r)^3": 1.0000000000069345
+   },
+   {
+    "beta": 100000.0,
+    "B": 3,
+    "x = r sqrt(6 beta)": 8.068715304598784,
+    "cap(6 beta, r)": 1.000000000002264,
+    "cap^3": 1.000000000006792,
+    "cap^5": 1.0000000000113198,
+    "cap(6 beta, 5r)^3": 1.0000000000069345
+   },
+   {
+    "beta": 100000.0,
+    "B": 5,
+    "x = r sqrt(6 beta)": 4.841229182759271,
+    "cap(6 beta, r)": 0.9999672667746814,
+    "cap^3": 0.9999018035384012,
+    "cap^5": 0.9998363445876967,
+    "cap(6 beta, 5r)^3": 1.0000000000069345
+   }
+  ],
+  "K27_cap_formula": [
+   {
+    "kappa": 15.0,
+    "r": 0.015625,
+    "cap": 6.041710982593498e-05,
+    "chi3_cdf(r sqrt kappa)": 5.887605375621413e-05,
+    "sqrt(2/pi) x^3/3": 5.8940765689573616e-05
+   },
+   {
+    "kappa": 60.0,
+    "r": 0.015625,
+    "cap": 0.00047240466265606316,
+    "chi3_cdf(r sqrt kappa)": 0.000469459399224173,
+    "sqrt(2/pi) x^3/3": 0.00047152612551658893
+   },
+   {
+    "kappa": 60.0,
+    "r": 0.010416666666666666,
+    "cap": 0.00014031748467885466,
+    "chi3_cdf(r sqrt kappa)": 0.00013943888765094448,
+    "sqrt(2/pi) x^3/3": 0.0001397114445975078
+   },
+   {
+    "kappa": 600.0,
+    "r": 0.05,
+    "cap": 0.317801964200461,
+    "chi3_cdf(r sqrt kappa)": 0.3177296696637875,
+    "sqrt(2/pi) x^3/3": 0.4886025119029201
+   },
+   {
+    "kappa": 60000.0,
+    "r": 0.010416666666666666,
+    "cap": 0.9107461532981591,
+    "chi3_cdf(r sqrt kappa)": 0.9107473996043075,
+    "sqrt(2/pi) x^3/3": 4.41806380120551
+   },
+   {
+    "kappa": 6000000.0,
+    "r": 0.010416666666666666,
+    "cap": 0.9999999999776964,
+    "chi3_cdf(r sqrt kappa)": 1.0,
+    "sqrt(2/pi) x^3/3": 4418.063801205511
+   }
+  ],
+  "K27_x_needed_for_cap^5=1/2": 2.3787997612851535,
+  "K28_thresholds": {
+   "rows": [
+    {
+     "beta": 2.5,
+     "B": 2,
+     "D_slab/(VT) at equilibrium": 2.1494117647058824,
+     "rhs of (91.3)": 72122291.89882353,
+     "A_beta of (91.4)": 15461882266.6
+    },
+    {
+     "beta": 2.5,
+     "B": 3,
+     "D_slab/(VT) at equilibrium": 2.12976,
+     "rhs of (91.3)": 361780866.5917867,
+     "A_beta of (91.4)": 78275778970.26668
+    },
+    {
+     "beta": 4.0,
+     "B": 2,
+     "D_slab/(VT) at equilibrium": 1.2352941176470589,
+     "rhs of (91.3)": 41449593.47058824,
+     "A_beta of (91.4)": 9663676417.0
+    },
+    {
+     "beta": 4.0,
+     "B": 3,
+     "D_slab/(VT) at equilibrium": 1.2240000000000002,
+     "rhs of (91.3)": 207920038.5546667,
+     "A_beta of (91.4)": 48922361856.666664
+    },
+    {
+     "beta": 10.0,
+     "B": 2,
+     "D_slab/(VT) at equilibrium": 0.469,
+     "rhs of (91.3)": 15737029.608,
+     "A_beta of (91.4)": 3865470567.4
+    },
+    {
+     "beta": 10.0,
+     "B": 3,
+     "D_slab/(VT) at equilibrium": 0.46671428571428575,
+     "rhs of (91.3)": 79280435.28152382,
+     "A_beta of (91.4)": 19568944743.06667
+    }
+   ],
+   "best_B": 3,
+   "(91.3)<1 at equilibrium needs beta >": 2293235711.9999995,
+   "A_beta<1 needs beta > (any fixed B)": 587068342271.9999,
+   "A_beta<1 with sharpened constants (K7, K11, K14) needs beta >": 3338813969.5693736,
+   "(91.3)<1 at equilibrium with the sharpened constant needs beta >": 73650308.1522656,
+   "A_beta<1 with B = floor(beta^(1/5)) needs beta >": 8.23022940198855e+46,
+   "epsilon = A_beta/vartheta < 1 with vartheta = beta^(-1/10) needs beta >": 6.773667645796625e+93,
+   "action density needed for (91.3) < 1": 1.9622928321116257e-09
+  },
+  "K29_K32_wilson_rows": [
+   {
+    "beta": 2.5,
+    "B": 2,
+    "plaquette": 0.6534850471458302,
+    "f_keep": 1.0,
+    "free fraction": 0.0,
+    "cap-positive fraction of non-anchors": 0.0,
+    "cap-positive non-anchor slots (count)": 0,
+    "sum of conditional cap probabilities": 0.0374377980663306,
+    "mean conditional cap probability": 8.66615695979875e-06,
+    "largest conditional cap probability": 5.3702966331225855e-05,
+    "frequency of three cap bits (v, v +- e2)": 0.0,
+    "frequency of five cap bits (with t +- 1)": 0.0,
+    "ceiling cap(6 beta, r)": 6.041710982593498e-05,
+    "ceiling on free fraction (1-1/B) cap^3": 1.1026808759917947e-13,
+    "D_slab/(VT)": 2.178909328862148,
+    "rhs of (91.3)": 73112067.90947059
+   },
+   {
+    "beta": 2.5,
+    "B": 3,
+    "plaquette": 0.6534850471458302,
+    "f_keep": 1.0,
+    "free fraction": 0.0,
+    "cap-positive fraction of non-anchors": 0.0,
+    "cap-positive non-anchor slots (count)": 0,
+    "sum of conditional cap probabilities": 0.01025577046547509,
+    "mean conditional cap probability": 1.7805157058116473e-06,
+    "largest conditional cap probability": 1.5225923160494435e-05,
+    "frequency of three cap bits (v, v +- e2)": 0.0,
+    "frequency of five cap bits (with t +- 1)": 0.0,
+    "ceiling cap(6 beta, r)": 1.791277921679658e-05,
+    "ceiling on free fraction (1-1/B) cap^3": 3.831754358872293e-15,
+    "D_slab/(VT)": 2.178909328862148,
+    "rhs of (91.3)": 370129833.7708615
+   },
+   {
+    "beta": 4.0,
+    "B": 2,
+    "plaquette": 0.8001898766624188,
+    "f_keep": 1.0,
+    "free fraction": 0.0,
+    "cap-positive fraction of non-anchors": 0.0002314814814814815,
+    "cap-positive non-anchor slots (count)": 1,
+    "sum of conditional cap probabilities": 0.08533918437928334,
+    "mean conditional cap probability": 1.975444082853781e-05,
+    "largest conditional cap probability": 0.00010913030285819617,
+    "frequency of three cap bits (v, v +- e2)": 0.0,
+    "frequency of five cap bits (with t +- 1)": 0.0,
+    "ceiling cap(6 beta, r)": 0.00012098846176766824,
+    "ceiling on free fraction (1-1/B) cap^3": 8.855271272731192e-13,
+    "D_slab/(VT)": 1.2581309496165065,
+    "rhs of (91.3)": 42215872.396002494
+   },
+   {
+    "beta": 4.0,
+    "B": 3,
+    "plaquette": 0.8001898766624188,
+    "f_keep": 1.0,
+    "free fraction": 0.0,
+    "cap-positive fraction of non-anchors": 0.00017361111111111112,
+    "cap-positive non-anchor slots (count)": 1,
+    "sum of conditional cap probabilities": 0.025055547224401908,
+    "mean conditional cap probability": 4.349921393125331e-06,
+    "largest conditional cap probability": 3.2365708847700466e-05,
+    "frequency of three cap bits (v, v +- e2)": 0.0,
+    "frequency of five cap bits (with t +- 1)": 0.0,
+    "ceiling cap(6 beta, r)": 3.5884422186322595e-05,
+    "ceiling on free fraction (1-1/B) cap^3": 3.080538307030445e-14,
+    "D_slab/(VT)": 1.2581309496165065,
+    "rhs of (91.3)": 213717843.98392928
+   },
+   {
+    "beta": 10.0,
+    "B": 2,
+    "plaquette": 0.9233260520650428,
+    "f_keep": 1.0,
+    "free fraction": 0.0,
+    "cap-positive fraction of non-anchors": 0.0,
+    "cap-positive non-anchor slots (count)": 0,
+    "sum of conditional cap probabilities": 0.3687031160562774,
+    "mean conditional cap probability": 8.53479435315457e-05,
+    "largest conditional cap probability": 0.0004550236304157515,
+    "frequency of three cap bits (v, v +- e2)": 0.0,
+    "frequency of five cap bits (with t +- 1)": 0.0,
+    "ceiling cap(6 beta, r)": 0.00047240466265606316,
+    "ceiling on free fraction (1-1/B) cap^3": 5.2712368517205265e-11,
+    "D_slab/(VT)": 0.48405538242788543,
+    "rhs of (91.3)": 16242206.413910476
+   },
+   {
+    "beta": 10.0,
+    "B": 3,
+    "plaquette": 0.9233260520650428,
+    "f_keep": 1.0,
+    "free fraction": 0.0,
+    "cap-positive fraction of non-anchors": 0.0,
+    "cap-positive non-anchor slots (count)": 0,
+    "sum of conditional cap probabilities": 0.10320640401402671,
+    "mean conditional cap probability": 1.7917778474657412e-05,
+    "largest conditional cap probability": 0.00013334950666452628,
+    "frequency of three cap bits (v, v +- e2)": 0.0,
+    "frequency of five cap bits (with t +- 1)": 0.0,
+    "ceiling cap(6 beta, r)": 0.00014031748467885466,
+    "ceiling on free fraction (1-1/B) cap^3": 1.8418069771046367e-12,
+    "D_slab/(VT)": 0.48405538242788543,
+    "rhs of (91.3)": 82226159.94958846
+   },
+   {
+    "beta": 1000.0,
+    "B": 2,
+    "plaquette": 0.9992540312485392,
+    "f_keep": 1.0,
+    "free fraction": 0.0,
+    "cap-positive fraction of non-anchors": 0.07222222222222222,
+    "cap-positive non-anchor slots (count)": 312,
+    "sum of conditional cap probabilities": 336.0190172896223,
+    "mean conditional cap probability": 0.07778217992815331,
+    "largest conditional cap probability": 0.30771534137601875,
+    "frequency of three cap bits (v, v +- e2)": 0.0006944444444444445,
+    "frequency of five cap bits (with t +- 1)": 0.0,
+    "ceiling cap(6 beta, r)": 0.3095994362034933,
+    "ceiling on free fraction (1-1/B) cap^3": 0.014837833306478164,
+    "D_slab/(VT)": 0.004696896740278901,
+    "rhs of (91.3)": 157604.70228271006
+   },
+   {
+    "beta": 1000.0,
+    "B": 3,
+    "plaquette": 0.9992540312485392,
+    "f_keep": 1.0,
+    "free fraction": 0.0,
+    "cap-positive fraction of non-anchors": 0.017708333333333333,
+    "cap-positive non-anchor slots (count)": 102,
+    "sum of conditional cap probabilities": 105.12662923230505,
+    "mean conditional cap probability": 0.01825115090838629,
+    "largest conditional cap probability": 0.1137745818119485,
+    "frequency of three cap bits (v, v +- e2)": 0.0,
+    "frequency of five cap bits (with t +- 1)": 0.0,
+    "ceiling cap(6 beta, r)": 0.11535051291872418,
+    "ceiling on free fraction (1-1/B) cap^3": 0.0010232160197165285,
+    "D_slab/(VT)": 0.004696896740278901,
+    "rhs of (91.3)": 797863.7844728862
+   },
+   {
+    "beta": 10000.0,
+    "B": 2,
+    "plaquette": 0.9999250904638215,
+    "f_keep": 0.9756944444444444,
+    "free fraction": 0.02430555555555558,
+    "cap-positive fraction of non-anchors": 0.8289351851851852,
+    "cap-positive non-anchor slots (count)": 3581,
+    "sum of conditional cap probabilities": 3545.973348908535,
+    "mean conditional cap probability": 0.820827164099198,
+    "largest conditional cap probability": 0.9978144228849224,
+    "frequency of three cap bits (v, v +- e2)": 0.5761574074074074,
+    "frequency of five cap bits (with t +- 1)": 0.37991898148148145,
+    "ceiling cap(6 beta, r)": 0.9978566438707043,
+    "ceiling on free fraction (1-1/B) cap^3": 0.49679185184603913,
+    "D_slab/(VT)": 0.00047091597849317415,
+    "rhs of (91.3)": 15804.318178062675
+   },
+   {
+    "beta": 10000.0,
+    "B": 3,
+    "plaquette": 0.9999250904638215,
+    "f_keep": 0.9998842592592593,
+    "free fraction": 0.00011574074074072183,
+    "cap-positive fraction of non-anchors": 0.35572916666666665,
+    "cap-positive non-anchor slots (count)": 2049,
+    "sum of conditional cap probabilities": 2072.401204458042,
+    "mean conditional cap probability": 0.35979187577396554,
+    "largest conditional cap probability": 0.9096518784416375,
+    "frequency of three cap bits (v, v +- e2)": 0.051909722222222225,
+    "frequency of five cap bits (with t +- 1)": 0.009982638888888888,
+    "ceiling cap(6 beta, r)": 0.9107461532981591,
+    "ceiling on free fraction (1-1/B) cap^3": 0.5036174593114572,
+    "D_slab/(VT)": 0.00047091597849317415,
+    "rhs of (91.3)": 79999.33994310896
+   },
+   {
+    "beta": 100000.0,
+    "B": 2,
+    "plaquette": 0.9999924928929469,
+    "f_keep": 0.5,
+    "free fraction": 0.5,
+    "cap-positive fraction of non-anchors": 1.0,
+    "cap-positive non-anchor slots (count)": 4320,
+    "sum of conditional cap probabilities": 4319.999999993416,
+    "mean conditional cap probability": 0.999999999998476,
+    "largest conditional cap probability": 1.000000000008901,
+    "frequency of three cap bits (v, v +- e2)": 1.0,
+    "frequency of five cap bits (with t +- 1)": 1.0,
+    "ceiling cap(6 beta, r)": 1.0000000000023115,
+    "ceiling on free fraction (1-1/B) cap^3": 0.5000000000034672,
+    "D_slab/(VT)": 4.720106429246049e-05,
+    "rhs of (91.3)": 1586.8049021289937
+   },
+   {
+    "beta": 100000.0,
+    "B": 3,
+    "plaquette": 0.9999924928929469,
+    "f_keep": 0.4292824074074074,
+    "free fraction": 0.5707175925925926,
+    "cap-positive fraction of non-anchors": 0.9961805555555555,
+    "cap-positive non-anchor slots (count)": 5738,
+    "sum of conditional cap probabilities": 5739.715812986927,
+    "mean conditional cap probability": 0.9964784397546746,
+    "largest conditional cap probability": 1.000000000004247,
+    "frequency of three cap bits (v, v +- e2)": 0.9894097222222222,
+    "frequency of five cap bits (with t +- 1)": 0.9793836805555556,
+    "ceiling cap(6 beta, r)": 1.000000000002264,
+    "ceiling on free fraction (1-1/B) cap^3": 0.6666666666711947,
+    "D_slab/(VT)": 4.720106429246049e-05,
+    "rhs of (91.3)": 8023.178983694699
+   },
+   {
+    "beta": 1000000.0,
+    "B": 2,
+    "plaquette": 0.9999992450138832,
+    "f_keep": 0.5,
+    "free fraction": 0.5,
+    "cap-positive fraction of non-anchors": 1.0,
+    "cap-positive non-anchor slots (count)": 4320,
+    "sum of conditional cap probabilities": 4319.999999999379,
+    "mean conditional cap probability": 0.9999999999998562,
+    "largest conditional cap probability": 1.0000000001243359,
+    "frequency of three cap bits (v, v +- e2)": 1.0,
+    "frequency of five cap bits (with t +- 1)": 1.0,
+    "ceiling cap(6 beta, r)": 0.9999999999776964,
+    "ceiling on free fraction (1-1/B) cap^3": 0.4999999999665446,
+    "D_slab/(VT)": 4.759337196719454e-06,
+    "rhs of (91.3)": 162.69685633239354
+   },
+   {
+    "beta": 1000000.0,
+    "B": 3,
+    "plaquette": 0.9999992450138832,
+    "f_keep": 0.3333333333333333,
+    "free fraction": 0.6666666666666667,
+    "cap-positive fraction of non-anchors": 1.0,
+    "cap-positive non-anchor slots (count)": 5760,
+    "sum of conditional cap probabilities": 5759.999999994554,
+    "mean conditional cap probability": 0.9999999999990543,
+    "largest conditional cap probability": 1.000000000141496,
+    "frequency of three cap bits (v, v +- e2)": 1.0,
+    "frequency of five cap bits (with t +- 1)": 1.0,
+    "ceiling cap(6 beta, r)": 0.9999999999776964,
+    "ceiling on free fraction (1-1/B) cap^3": 0.6666666666220595,
+    "D_slab/(VT)": 4.759337196719454e-06,
+    "rhs of (91.3)": 813.6320018494089
+   }
+  ]
+ },
+ "seconds": 26.6,
+ "scope": "Finite checks of the displayed statements of COL-90-92 and of the baseline, ceiling and sharpened-constant remarks of the audit: quadrature, exact finite reversible chains, quaternion lattice geometry, numerical Hessians, exhaustive enumeration of a discrete analogue, and a short heat-bath run (orientation only). Not a proof of any mass gap."
+}

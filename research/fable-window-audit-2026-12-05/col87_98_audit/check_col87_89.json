@@ -1,0 +1,614 @@
+{
+ "script": "check_col87_89.py",
+ "checks": 69,
+ "failed": 0,
+ "failed_names": [],
+ "results": [
+  {
+   "name": "H1a (87a) (I - Ad H)^T (I - Ad H) = 4 (|b|^2 I - b b^T) with b = Im H",
+   "ok": true,
+   "detail": "max dev 8.9e-16, 300 samples"
+  },
+  {
+   "name": "H1b (87a) L_v = 4[(tr W) I - W], lambda_v = 4(omega_2 + omega_3), X_j(n) = 4 |w_j x n|^2 on the three-loop frame",
+   "ok": true,
+   "detail": "dev 1.1e-14 / 1.5e-14 / 1.9e-15"
+  },
+  {
+   "name": "H1c (87a) Cauchy-Binet e_2(W) = sum_(j<k) |w_j x w_k|^2",
+   "ok": true,
+   "detail": "max rel dev 6.1e-15"
+  },
+  {
+   "name": "H2a (87.1) X_j + X_k <= 3 lambda_v for the longest axis; the constant 3 is attained in the limit",
+   "ok": true,
+   "detail": "sup over 3e5 frames 2.8691; explicit family 2.9959"
+  },
+  {
+   "name": "H2b (Lemma K) min_i (X_j + X_k) <= 2 lambda_v, sharp: equal axes at a small equilateral triangle give 2 for every i",
+   "ok": true,
+   "detail": "sup over 3e5 frames 1.9963; triangle family 1.9999"
+  },
+  {
+   "name": "H2c (chain of 87.1 kept in reciprocal form) N_i |w_i|^2 <= e_2(W) <= lambda tr W, hence 1/lambda <= sum_i 1/N_i, for k = 2, 3, 4, 6 axes",
+   "ok": true,
+   "detail": "largest ratio 1.0000000 (bound 1, approached)"
+  },
+  {
+   "name": "H2d for two axes sum_i 1/N_i = 1/omega_1 + 1/omega_2 exactly",
+   "ok": true,
+   "detail": "max rel dev 5.1e-08"
+  },
+  {
+   "name": "H2e (Lemma K', new) trace form tr M^-1 + (k - 3)/tr W <= sum_i 1/N_i with M = (tr W) I - W, i.e. tr(L_v^-1) <= sum_i (X_j + X_k)^-1; equality for orthogonal axes of any lengths and for k = 2",
+   "ok": true,
+   "detail": "largest ratio 1.0000000 over k = 2, 3, 4, 6; orthogonal frames: dev 2.8e-13"
+  },
+  {
+   "name": "H3a (87a) Hopf map q -> Ad(q)a: circle fibres, fibre average of exp(kappa m.q) equals I_0(kappa rho), rho^2 = (1 + <y, y_m>)/2 <= 1",
+   "ok": true,
+   "detail": "dev 1.3e-15 / 5.6e-16 / 3.3e-16"
+  },
+  {
+   "name": "H3b (87a) int_(S^2) I_0(kappa rho) = Z_4 = 2 I_1/kappa; m_2 = kappa I_0/(2 I_1) = 1 + (kappa/2) E[Re U] <= 1 + kappa/2",
+   "ok": true,
+   "detail": "kappa in [1e-3, 500]: dev 8.9e-15 / 5.7e-14; sup m_2/(1 + kappa/2) = 0.9995"
+  },
+  {
+   "name": "H4 (87a) Rice identity E[m_2(r|mu|) r^-2] = 1/2 for q ~ N(mu, I_4), |mu| from 1e-3 to 30",
+   "ok": true,
+   "detail": "max dev 2.2e-16"
+  },
+  {
+   "name": "H5a (87a) P(X_j <= x | S) <= x/2 for a fixed axis, three mean scenarios (Monte Carlo)",
+   "ok": true,
+   "detail": "largest ratio 0.995 at threshold 0.02 (3980 events, relative standard error 2%); criterion p - 4 se <= bound"
+  },
+  {
+   "name": "H5b (87a) P(X_j + X_k <= s | S, loop i) <= s^2/8 (Monte Carlo; the smallest threshold has few events, see H5e)",
+   "ok": true,
+   "detail": "largest ratio 1.050 at threshold 0.02 (21 events, relative standard error 22%); criterion p - 4 se <= bound"
+  },
+  {
+   "name": "H5c (87.2) P(lambda_v <= u | S) <= (3/2) u^2 <= (27/8) u^2 (Lemma K constant, a fortiori the packet's)",
+   "ok": true,
+   "detail": "ratio to (3/2)u^2: largest ratio 0.250 at threshold 0.02 (60 events, relative standard error 13%); criterion p - 4 se <= bound"
+  },
+  {
+   "name": "H5d (87a) exponent two is sharp: P(lambda_v <= u) scales like u^2 at zero means",
+   "ok": true,
+   "detail": "log2 P(0.2)/P(0.1) = 1.951"
+  },
+  {
+   "name": "H5e (87a) zero means: X_j = 4 g_j V_j with V_j uniform on [0, 1] and independent of the radii, so P(X_j <= x) = E min(1, x/(4 g_j)) and P(X_j + X_k <= s) is the mean of an area; both bounds hold and are approached as x, s -> 0 (2e6 radii, no rare events)",
+   "ok": true,
+   "detail": "ratios at 0.02, 0.1, 0.5: one loop 0.9996, 0.9942, 0.9627; two loops 0.9968, 0.9899, 0.9515; the direct frames agree within 1.9 standard errors"
+  },
+  {
+   "name": "H6a (87b) at z = 0 and all precisions beta the posterior of the pair is exactly phi(X) phi(Y) (Q8 triangle, beta = 1, 4, 12)",
+   "ok": true,
+   "detail": "max |posterior - product| = 4.4e-20"
+  },
+  {
+   "name": "H6b (87.3) E S_e = 0, Cov(S_e) = I_4/2 and vanishing off-diagonal link blocks at that posterior",
+   "ok": true,
+   "detail": "dev 8.8e-13, off-diagonal 2.2e-16"
+  },
+  {
+   "name": "H6c (87.4) Var(|S_e|^2/2) = 1/4; the source |S_e|^2 - 2 has variance 1 and T_ee = I_4/4",
+   "ok": true,
+   "detail": "dev 2.2e-16 / 3.6e-14"
+  },
+  {
+   "name": "H6d (87b) the violation persists near z = 0: t ||Cov(S_e | z)|| grows like beta/2 at |z| ~ 0.1",
+   "ok": true,
+   "detail": "beta ||Cov|| = 2.002 (beta = 4), 6.011 (beta = 12)"
+  },
+  {
+   "name": "H6e control: on a degenerate two-link ring the off-diagonal block of Cov(S) is non-zero while Cov(S_e) = I_4/2 still holds",
+   "ok": true,
+   "detail": "max |off-diagonal| = 0.089"
+  },
+  {
+   "name": "H8a harness self-check: the test function is gauge invariant and its analytic gradient matches finite differences",
+   "ok": true,
+   "detail": "invariance 0.0e+00, gradient 6.1e-09"
+  },
+  {
+   "name": "H8b (88a) Ward relation T D_z = D_c for a gauge-invariant function with a non-local Hessian (4^3 torus, 768 x 192)",
+   "ok": true,
+   "detail": "max rel dev 5.7e-11; far Hessian block 7.2e-03"
+  },
+  {
+   "name": "H8c (88a) rate-weighted Ward relation T' D_(z') = D_(c') with z' = A^-1/2 z, c' = A^1/2 c, T' = A^1/2 T A^1/2, independent v_e",
+   "ok": true,
+   "detail": "max rel dev 6.0e-11"
+  },
+  {
+   "name": "H8d control: the relation fails for a non-invariant function (h + linear term)",
+   "ok": true,
+   "detail": "rel dev 0.96"
+  },
+  {
+   "name": "H9a (87a/88a) loop telescope F_z = D_z* D_z >= (1/4) diag_v L_v",
+   "ok": true,
+   "detail": "min eigenvalue of the difference 8.57e+00"
+  },
+  {
+   "name": "H9b (88.1) ||T' Pi_(z')||_HS^2 = tr(D_(c') F^-1 D_(c')*) <= 12 sum_v lambda_v^-1 sum_(l at v) |c'_l|^2",
+   "ok": true,
+   "detail": "direct 15.9895, trace form 15.9895, majorant 899.984; with tr(L_v^-1) in place of 3/lambda_v: 440.591"
+  },
+  {
+   "name": "H9c (88.1) for arbitrary fields b and anisotropic z: tr(D_b F^-1 D_b*) <= 4 sum_v tr(L_v^-1) sum |b_l|^2 <= 12 sum_v lambda_v^-1 sum |b_l|^2; (D_b* D_b)_vv = (sum_(l at v) |b_l|^2) I_3",
+   "ok": true,
+   "detail": "largest ratio 0.0176 to the packet's majorant over 12 random pairs"
+  },
+  {
+   "name": "H10a (88a) X_j = g_j |(I - Ad H_j) n|^2 = 4 g_j |Pi_E z_e|^2 / r_e^2 for every edge e of loop j (both orientations)",
+   "ok": true,
+   "detail": "max rel dev 1.8e-13"
+  },
+  {
+   "name": "H10b (Lemma HM, new) harmonic form 1/X_j = (1/4) sum_(e in j) |Pi_(E_e) z_e|^-2",
+   "ok": true,
+   "detail": "max rel dev 6.5e-14"
+  },
+  {
+   "name": "H10c (88a) Pi_E is an orthogonal projection of rank two built from the other three directions of the loop and the axis only",
+   "ok": true,
+   "detail": "max dev 6.1e-16 (300 planes)"
+  },
+  {
+   "name": "H11a (88.2) lambda_v^-1 <= 3 sum_(48 choices) (|Pi_E z_e|^2 + |Pi_F z_f|^2)^-1 pointwise",
+   "ok": true,
+   "detail": "sup of lambda_v^-1 / sum_48 over 4000 frames: 0.1118"
+  },
+  {
+   "name": "H11b (sharpened 88.2, new) lambda_v^-1 <= tr(L_v^-1) <= sum_i (X_j + X_k)^-1 <= (1/4) sum_(48 choices) (...)^-1; the constant 1/4 is approached",
+   "ok": true,
+   "detail": "sup of tr(L_v^-1)/sum_48: generic 0.1500, corner family 0.2500; sup of lambda_v^-1/sum_48 in the corner 0.2500 (bound 0.25)"
+  },
+  {
+   "name": "H12 (88a) twelve distinct loop edges containing the six incident links; every link in loops at four bases; row and column sums of M equal 24; M_ll = 2; each loop edge chosen in 8 of the 48 terms",
+   "ok": true,
+   "detail": "tori 4x4x4, 4x5x6, 5x5x5, 6x6x6"
+  },
+  {
+   "name": "H13a (88.3) conjugation identity int |grad(b sqrt(gamma))|^2 dx = int (|grad b|^2 + (1/t_e + 1/t_f) b^2 - |Sigma^-1 (x - m)|^2 b^2 / 4) dgamma",
+   "ok": true,
+   "detail": "max rel dev 3.7e-15, 14 polynomials, shifted anisotropic Gaussians"
+  },
+  {
+   "name": "H13b (88.3) int b^2/|x|^2 dgamma <= int |grad b|^2 dgamma + (1/t_e + 1/t_f) int b^2 dgamma (arbitrary mean, exact quadrature)",
+   "ok": true,
+   "detail": "largest ratio 0.2500; self-check E|x|^-2 = 1/(2t): 0.0e+00"
+  },
+  {
+   "name": "H13c (88.3) the Hardy constant one is sharp: b = (|x|^2 + eps^2)^-1/2 violates the inequality with 0.9 |grad b|^2 at eps = 1e-12, never with 1",
+   "ok": true,
+   "detail": "ratio to the true right side 0.9568; to the 0.9-version 1.0550"
+  },
+  {
+   "name": "H14a (88a) E[lambda_v^-1 |c'_l|^2] <= 24 sum_e [v_l v_e H_le + (v_e/tau_e) v_l R_l] on a 10-state Gaussian-mixture posterior (3e5 samples)",
+   "ok": true,
+   "detail": "empirical constant 0.046, 0.048"
+  },
+  {
+   "name": "H14b (sharpened, new) E[tr(L_v^-1) |c'_l|^2] <= 2 sum_e [...] (constants 1/4 x 8, for the trace, in place of 3 x 8 for lambda_v^-1)",
+   "ok": true,
+   "detail": "empirical constant 0.065, 0.066 against 2"
+  },
+  {
+   "name": "H15a (88.5) d/dtau_e V_U = -R_e by finite differences, exact Z_2 triangle pair with a non-product weight (two sources, three edges)",
+   "ok": true,
+   "detail": "max rel dev 4.4e-08"
+  },
+  {
+   "name": "H15b (88.5) d/dtau_e R_l = H_le - 2 E[c_l C_le c_e] for all nine pairs (l, e), including l = e",
+   "ok": true,
+   "detail": "max rel dev 8.1e-08"
+  },
+  {
+   "name": "H15c control: the identity fails with the factor 1 in place of 2 (the drift term is not small in this model)",
+   "ok": true,
+   "detail": "rel dev of the wrong version 0.717; largest drift share 0.717"
+  },
+  {
+   "name": "H15d (section 0) Var(W_+) = 1 - d/2 and V_(W_+)(beta, beta, beta) = d/2 on the same model",
+   "ok": true,
+   "detail": "d(w) = 0.819562, V at the terminal precision 0.40978077"
+  },
+  {
+   "name": "H16a (88.5) continuous SU(2) one-link pair: dV/dtau = -R (three sources) and dR/dtau = H_ee - 2 E[c^T C_ee c] (l = e)",
+   "ok": true,
+   "detail": "rel dev 3.8e-08 / 1.2e-07; radial law normalised to 6.7e-15"
+  },
+  {
+   "name": "H16b (section 0) one-link W_+ = S_0: V(0) = (1 + A)/2 = 1 - d/2 and V(beta) = (1 - A)/2 = d/2 with d = 1 - I_2(beta)/I_1(beta)",
+   "ok": true,
+   "detail": "dev 4.5e-10 / 2.1e-15"
+  },
+  {
+   "name": "H7 (87b, extension) continuous one-link pair: Cov(S | z = 0, t) = (1 + I_2/I_1(beta - t))/2 I_4 >= I_4/2 for every t <= beta",
+   "ok": true,
+   "detail": "max dev 1.1e-16; at t = beta the value is exactly 1/2"
+  },
+  {
+   "name": "H7b (87b, averaged form) continuous one-link pair: t E||Cov(S | Z_t)|| stays bounded for t <= beta, beta = 4, 16, 64, while the pointwise value at z = 0 is t (1 + A(beta - t))/2",
+   "ok": true,
+   "detail": "largest value 0.992"
+  },
+  {
+   "name": "H7c (Lemma E, averaged form of the withdrawn conjecture) tau_e E Var(a.S_e | Z) <= 1, i.e. E tr Cov(S_e | Z) <= 4/tau_e: continuous one-link pair (beta = 4, 16, 64) and the Z_2 triangle pair with a non-product weight (three precision vectors)",
+   "ok": true,
+   "detail": "largest tau E Var: 0.7470 (continuous, per coordinate), 0.4997 (Z_2 triangle)"
+  },
+  {
+   "name": "H17a (88b) pointwise: d_(tau_e) h + c_e.s_e + (1/2) tr T_ee = 0, i.e. dh = c_e.dW_e (Q8 two-link pair, 4096 hidden states)",
+   "ok": true,
+   "detail": "max relative residual 3.9e-12; gradient self-check 2.1e-12"
+  },
+  {
+   "name": "H17b (88b) pointwise: d_(tau_e) c_l + T_le s_e + (1/2) Lap_e c_l + C_le c_e = 0, i.e. dc_l = T_le dW_e - C_le c_e dtau_e, for l = e and l != e",
+   "ok": true,
+   "detail": "max relative residual 3.8e-08"
+  },
+  {
+   "name": "H18 (88b) logistic clock: density p_u of tau_e, vanishing flux v p_u at both ends, continuity equation, |score| <= 1/beta, v <= 1/4, v/tau <= 1/beta, |dot v| <= v/beta",
+   "ok": true,
+   "detail": "max dev 1.9e-08 (beta = 0.5, 1, 7)"
+  },
+  {
+   "name": "H19a (88.6) bar V' = -bar R for the randomised clock (derivative through the score of the offsets, 65 clock times, two sources)",
+   "ok": true,
+   "detail": "max rel dev 1.2e-08"
+  },
+  {
+   "name": "H19b (88.6) bar R' = E||T'||^2 - 2 E c'^T C' c' + A_U with the acceleration term A_U = E sum_l (dot v_l) |c_l|^2",
+   "ok": true,
+   "detail": "max dev 6.9e-09 of bar R; dropping A_U leaves a gap up to 0.923 bar R; sup |A_U| beta / bar R = 0.923"
+  },
+  {
+   "name": "H19c (88c) integration by parts: E_Y[v_l v_e d_(tau_e) R_l] = E_Y[v_l R_l d_u log p_u(tau_e)] (l != e) and = E_Y[v_l R_l (d_u log p_u(tau_l) - d_tau v_l)] (l = e); bounds bar R_l/beta and 2 bar R_l/beta",
+   "ok": true,
+   "detail": "max dev 6.2e-09 of bar R; sup of the signed ratios to the stated upper bounds: 0.250 (l != e), -0.061 (l = e); of their absolute values: 0.250, 0.267"
+  },
+  {
+   "name": "H19d (88.8) E_Y[v_l v_e H_le] <= (1 + 2/beta) bar R_l + bar R_e for all (l, e) and clock times; refined off-diagonal constant 1 + 1/beta",
+   "ok": true,
+   "detail": "sup ratio 0.1130 (packet), 0.1130 (refined)"
+  },
+  {
+   "name": "H19e (88.8) adversarial scan of the diagonal case: fifteen Z_2 one-link pairs (beta from 1/4 to 4, three external fields, two sources), all clock times",
+   "ok": true,
+   "detail": "largest ratio to the bound 0.3191"
+  },
+  {
+   "name": "H19g (88.8, beta dependence) Z_2 one-link pairs at beta = 8, 16, 32, 64, source S: the true coefficient decays like 1/beta while the bound 2 + 2/beta tends to 2 (an observation on these models, not a statement of the packet)",
+   "ok": true,
+   "detail": "beta x coefficient between 2.60 and 5.16; beta x drift part at most 7.12"
+  },
+  {
+   "name": "H19f (88.7) J_rand = log(Var U / V_U(beta, beta)); for U = W_+ this is log((2 - d)/d); the synchronous clock gives the same number (path independence)",
+   "ok": true,
+   "detail": "J_rand = 1.41973, J_sync = 1.41973, log((2 - d)/d) = 1.41973, d = 0.38941"
+  },
+  {
+   "name": "H20 (88.6)-(88.8), l = e, continuous SU(2) one-link pair at beta = 1, 4, 16: both derivative identities, E_Y[v^2 H_ee] <= (2 + 2/beta) bar R, and J_rand = log((2 - d)/d) for W_+ = S_0",
+   "ok": true,
+   "detail": "sup E[v^2 H_ee]/bar R = 0.675, 0.172, 0.032; identities to 1.6e-08"
+  },
+  {
+   "name": "H21a harness self-check: the tube probability formula integrates to one and agrees with a direct sample of the tilted Haar law",
+   "ok": true,
+   "detail": "normalisation 2.3e-15; sample 0.19140 against 0.19172"
+  },
+  {
+   "name": "H21b (89.1) P(|Pi_E U| <= r0) <= m_2(|H|) r0^2 <= (1 + |H|/2) r0^2 for r0 <= 1; equality as r0 -> 0 with the field orthogonal to E",
+   "ok": true,
+   "detail": "largest ratio 0.99999; at r0 = 0.02, field orthogonal to E: 0.99999"
+  },
+  {
+   "name": "H22a (89.2) two-axis inequality lambda_min L_v >= 2 |h_short x n_long|^2, and 4 m_2(6 beta)/beta <= 16 for beta >= 1",
+   "ok": true,
+   "detail": "min ratio 1.0063; coefficient 13.153 at beta = 1, 12.000 at beta = 1e4"
+  },
+  {
+   "name": "H22b (89.2) P(lambda_min L_v <= 4 eps^2/beta | exterior) <= 16 eps^2 by direct sampling of two private links (|H| = 6 beta, three tilt geometries)",
+   "ok": true,
+   "detail": "largest ratio to 16 eps^2: 0.419"
+  },
+  {
+   "name": "H23 (89.3) E 16^X = (31/16)^(n_c) for independent Bernoulli(1/16); P(Bin(n_c, 1/16) >= n_c/4 + n/(4q)) <= 2^(-n/q) for q in {98, 49, 8, 4}, B = 2..16; counts below every threshold sum to less than n/2 (also with empty classes)",
+   "ok": true,
+   "detail": "largest log2(tail) + n/q per q: {98: -1.046, 49: -1.061, 8: -1.046, 4: -1.506}"
+  },
+  {
+   "name": "H24a (89.4)/(89.5) arithmetic: 16 beta/eps^2 = 4096 beta at eps = 1/16; lag 407 at B = 8, beta = 2.5; r <= 1/(2048 sqrt beta); C0 = 155.5 < e^6 < 404; 404/2048^3 < 1/20,000,000; (5e-8)^5 = 3.125e-37; chord-ball Haar mass <= 2 r^3/(3 pi)",
+   "ok": true,
+   "detail": "C0 = 155.51, 404/2048^3 = 4.7032e-08"
+  },
+  {
+   "name": "H24b (89.5) sharp value of the cap bound: 4.9e-10 at beta = 1 (limit 4.55e-10) against the packet's 4.7e-8; five sites 2.8e-47 against 3.1e-37",
+   "ok": true,
+   "detail": "beta = 1: 4.874e-10, fifth power 2.75e-47; sharp constant 3.91 to 4.19 against C0 = 155.5 and 404"
+  },
+  {
+   "name": "H25 (89.5) P(all five in their caps) <= p_cap^5 by repeated conditioning when no centre reads a later active site (exact 6^5-state Gibbs law); control: two centres reading each other give p, not p^2",
+   "ok": true,
+   "detail": "p* = 0.3479; sup over fixed centres 4.746e-04 <= p*^5 = 5.097e-03; non-anticipating centres 7.472e-05; mutual control 0.206 > p*^2 = 0.121"
+  },
+  {
+   "name": "H26 (89.6) E[|Jw|^2 1_G] <= (sqrt(p)||w|| + sqrt(2 d(w)))^2 <= 2 p ||w||^2 + 4 d(w) when G sits in the source slice; <= p ||w||^2 when it sits in another slice (300 reversible chains, adversarial caps); control: p ||w||^2 alone fails in the source slice",
+   "ok": true,
+   "detail": "largest ratios 0.197 (source slice), 0.811 (other slice); without the d(w) term up to 2.16"
+  },
+  {
+   "name": "H27 bookkeeping: packet 12 x 24 = 288, 288 x 24 (2 + 3/beta) = 6912 (2 + 3/beta), 34560, 69120; sharpened 4 x 2 = 8, 192 (2 + 3/beta) <= 960, and 8 (48 + 50/beta) <= 784 with M_ll = 2 and the off-diagonal constant 1 + 1/beta",
+   "ok": true,
+   "detail": "(88.10): 69120 C_* = 130947840 against 1568 C_* = 2970576"
+  }
+ ],
+ "info": {
+  "H5 max ratio empirical/bound (X_j<=x vs x/2, X_j+X_k<=s vs s^2/8, lambda_v<=u vs 1.5u^2)": {
+   "zero means": [
+    0.995,
+    1.05,
+    0.25
+   ],
+   "random means |mu| ~ 2": [
+    0.339,
+    0.187,
+    0.054
+   ],
+   "aligned means 3 e0 (holonomies near 1)": [
+    0.334,
+    0.25,
+    0.033
+   ]
+  },
+  "H5e zero means, conditional estimator: ratio to x/2, its standard error, ratio to s^2/8, its standard error": {
+   "threshold 0.02": [
+    0.9996,
+    0.0008,
+    0.9968,
+    0.0014
+   ],
+   "threshold 0.1": [
+    0.9942,
+    0.0006,
+    0.9899,
+    0.0011
+   ],
+   "threshold 0.5": [
+    0.9627,
+    0.0004,
+    0.9515,
+    0.0008
+   ]
+  },
+  "H11 sup of lambda_v^-1 / sum_48 and of tr(L_v^-1) / sum_48": {
+   "generic frames": [
+    0.11180552444101159,
+    0.15001661987353085
+   ],
+   "corner family": [
+    0.2499514965227774,
+    0.2499514965518265
+   ],
+   "packet constant for lambda_v^-1": 3,
+   "sharpened constant for tr(L_v^-1)": 0.25
+  },
+  "H14 mixture posterior on the twelve loop edges": {
+   "link 0": {
+    "E[lambda^-1 |c'_l|^2]": 0.0004533910755555582,
+    "standard error": 1.4083939866706281e-05,
+    "E[tr(L^-1) |c'_l|^2]": 0.0006333305853442293,
+    "standard error (trace)": 1.535950736865143e-05,
+    "sum_e [v_l v_e H_le + (v_e/tau_e) v_l R_l]": 0.009771580797861938,
+    "ratio": 0.04639894863835768,
+    "ratio (trace)": 0.06481352387556419
+   },
+   "link 5": {
+    "E[lambda^-1 |c'_l|^2]": 0.00043540387487483957,
+    "standard error": 1.5274900791830396e-05,
+    "E[tr(L^-1) |c'_l|^2]": 0.0006070529889223061,
+    "standard error (trace)": 1.65405856820862e-05,
+    "sum_e [v_l v_e H_le + (v_e/tau_e) v_l R_l]": 0.009142575961475823,
+    "ratio": 0.047623763445828166,
+    "ratio (trace)": 0.06639846269588048
+   }
+  },
+  "H7b t E||Cov(S | Z_t)|| at t/beta = 0.02, 0.1, 0.3, 0.6, 1 (continuous one-link pair)": {
+   "beta = 4": [
+    0.0634,
+    0.2678,
+    0.5613,
+    0.7469,
+    0.8438
+   ],
+   "beta = 16": [
+    0.2515,
+    0.6876,
+    0.8906,
+    0.9453,
+    0.9672
+   ],
+   "beta = 64": [
+    0.6362,
+    0.9209,
+    0.9736,
+    0.9868,
+    0.9921
+   ]
+  },
+  "H19e sup E_Y[v^2 H_ee] / ((2 + 2/beta) bar R), Z_2 one-link pairs": {
+   "beta 0.25, field 0": 0.2775,
+   "beta 0.25, field 0.6": 0.0349,
+   "beta 0.25, field 1.5": 0.0673,
+   "beta 0.5, field 0": 0.2522,
+   "beta 0.5, field 0.6": 0.0816,
+   "beta 0.5, field 1.5": 0.1196,
+   "beta 1, field 0": 0.2353,
+   "beta 1, field 0.6": 0.1566,
+   "beta 1, field 1.5": 0.2083,
+   "beta 2, field 0": 0.2688,
+   "beta 2, field 0.6": 0.2428,
+   "beta 2, field 1.5": 0.2948,
+   "beta 4, field 0": 0.2846,
+   "beta 4, field 0.6": 0.2786,
+   "beta 4, field 1.5": 0.3191
+  },
+  "H19g Z_2 one-link pair, source S: sup E_Y[v^2 H_ee]/bar R, beta times it, beta times the drift part 2 E_Y[v^2 D_ee]/bar R": {
+   "beta 8, field 0": [
+    0.3251,
+    2.601,
+    4.386
+   ],
+   "beta 8, field 1.5": [
+    0.5488,
+    4.391,
+    6.059
+   ],
+   "beta 16, field 0": [
+    0.1728,
+    2.765,
+    4.662
+   ],
+   "beta 16, field 1.5": [
+    0.3028,
+    4.846,
+    6.686
+   ],
+   "beta 32, field 0": [
+    0.0888,
+    2.842,
+    4.791
+   ],
+   "beta 32, field 1.5": [
+    0.1581,
+    5.058,
+    6.98
+   ],
+   "beta 64, field 0": [
+    0.045,
+    2.879,
+    4.854
+   ],
+   "beta 64, field 1.5": [
+    0.0807,
+    5.162,
+    7.123
+   ]
+  },
+  "H19 Z_2 two-link clock, beta = 1": {
+   "sup E[v_l v_e H_le] / ((1 + 2/beta) bar R_l + bar R_e)": 0.11295372292968775,
+   "refined": 0.11295372292968775,
+   "sup |A_U| beta / bar R": 0.9232304579996082
+  },
+  "H20 continuous SU(2) one-link pair under the clock": {
+   "beta = 1": {
+    "max dev of the three identities": 9.7423861025881e-09,
+    "sup E[v^2 H_ee]/bar R": 0.6749862507079968,
+    "bound 2 + 2/beta": 4.0,
+    "sup vertical energy / bar R (upper value, tr Pi_ee <= 3)": 0.5652825005329087,
+    "packet 6912 (2 + 3/beta)": 34560.0,
+    "sharpened 8 (48 + 50/beta)": 784.0,
+    "J_rand (U = S_0)": 0.48995936844500654,
+    "log((2 - d)/d)": 0.48995937436527837
+   },
+   "beta = 4": {
+    "max dev of the three identities": 1.1713950910681166e-08,
+    "sup E[v^2 H_ee]/bar R": 0.17167577701146078,
+    "bound 2 + 2/beta": 2.5,
+    "sup vertical energy / bar R (upper value, tr Pi_ee <= 3)": 0.15267988361039608,
+    "packet 6912 (2 + 3/beta)": 19008.0,
+    "sharpened 8 (48 + 50/beta)": 484.0,
+    "J_rand (U = S_0)": 1.5787233017130453,
+    "log((2 - d)/d)": 1.5787233250917163
+   },
+   "beta = 16": {
+    "max dev of the three identities": 1.6102579232480154e-08,
+    "sup E[v^2 H_ee]/bar R": 0.0324226845362734,
+    "bound 2 + 2/beta": 2.125,
+    "sup vertical energy / bar R (upper value, tr Pi_ee <= 3)": 0.029606778943092476,
+    "packet 6912 (2 + 3/beta)": 15120.0,
+    "sharpened 8 (48 + 50/beta)": 409.0,
+    "J_rand (U = S_0)": 3.029914622791082,
+    "log((2 - d)/d)": 3.029914706988129
+   }
+  },
+  "H22 P(lambda_min L_v <= 4 eps^2/beta) / (16 eps^2), two private links with fields of length 6 beta": {
+   "beta 1, random tilts, eps = 1/16": 0.113,
+   "beta 1, random tilts, eps = 1/64": 0.0941,
+   "beta 1, both holonomies tilted to 1, eps = 1/16": 0.407,
+   "beta 1, both holonomies tilted to 1, eps = 1/64": 0.4186,
+   "beta 1, both tilted to a common rotation, eps = 1/16": 0.2146,
+   "beta 1, both tilted to a common rotation, eps = 1/64": 0.2042,
+   "beta 2.5, random tilts, eps = 1/16": 0.0026,
+   "beta 2.5, random tilts, eps = 1/64": 0.0038,
+   "beta 2.5, both holonomies tilted to 1, eps = 1/16": 0.3823,
+   "beta 2.5, both holonomies tilted to 1, eps = 1/64": 0.3827,
+   "beta 2.5, both tilted to a common rotation, eps = 1/16": 0.1906,
+   "beta 2.5, both tilted to a common rotation, eps = 1/64": 0.2022
+  },
+  "H23 block factors at B = 8": {
+   "2^(-B^2/98) (packet, 98 colours)": 0.6359295154878736,
+   "2^(-B^2/49) (one time parity)": 0.40440634866864167,
+   "2^(-B^2/8)": 0.00390625,
+   "2^(-B^2/4)": 1.52587890625e-05
+  },
+  "H24 cap ceiling at r = 1/(2048 sqrt beta), field 6 beta": {
+   "beta = 1": {
+    "sharp cap mass": 4.874156610389528e-10,
+    "sharp constant in C beta^(3/2) r^3": 4.186868647441047,
+    "five sites": 2.751043112649875e-47
+   },
+   "beta = 2.5": {
+    "sharp cap mass": 4.669797876154781e-10,
+    "sharp constant in C beta^(3/2) r^3": 4.011325831403008,
+    "five sites": 2.2207026793960083e-47
+   },
+   "beta = 10": {
+    "sharp cap mass": 4.579235041655648e-10,
+    "sharp constant in C beta^(3/2) r^3": 3.9335329489216404,
+    "five sites": 2.0135604728125343e-47
+   },
+   "beta = 100": {
+    "sharp cap mass": 4.55331084347038e-10,
+    "sharp constant in C beta^(3/2) r^3": 3.9112642322454905,
+    "five sites": 1.9572058165211718e-47
+   },
+   "beta = 10000": {
+    "sharp cap mass": 4.550491981355583e-10,
+    "sharp constant in C beta^(3/2) r^3": 3.9088428481264934,
+    "five sites": 1.9511549815313816e-47
+   }
+  },
+  "H27 constants [packet, sharpened]": {
+   "(88.1) prefactor": [
+    "12 / lambda_v",
+    "4 tr(L_v^-1)"
+   ],
+   "(88.2)": [
+    "lambda_v^-1 <= 3 sum_48",
+    "tr(L_v^-1) <= (1/4) sum_48"
+   ],
+   "(88.4)": [
+    288,
+    8
+   ],
+   "(88.9) coefficient for beta >= 1": [
+    34560,
+    784
+   ],
+   "(88.10) multiple of C_*": [
+    69120,
+    1568
+   ]
+  }
+ },
+ "seconds": 25.8,
+ "scope": "Finite and low-dimensional checks of the displayed statements of COL-87-89: algebra and tails of the observed three-loop frame, the endpoint posterior, the Ward relation and the Hardy chain on finite models, the precision derivative identities and the logistic clock on exact non-product posteriors, the anchor and cap estimates. Not a proof of the continuous statements and not a proof of any mass gap."
+}

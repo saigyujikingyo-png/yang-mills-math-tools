@@ -1,6 +1,6 @@
-# Fable 研究包 · window audit, GCCR cold audit, proposals F6–F9, COL-63/64 cold audit, COL-81–86 cold audit
+# Fable 研究包 · window audit, GCCR cold audit, proposals F6–F9, COL-63/64, COL-81–86 and COL-87–98 cold audits
 
-2026-12-05 至 12-06 UTC。独立的 Claude Fable 5.2 会话。本包含五部分：
+2026-12-05 至 12-06 UTC。独立的 Claude Fable 5.2 会话。本包含六部分：
 
 1. **FWA-1–7 / F1–F5**：有限窗口判据的标定、证伪与修复（父提交 Chat 分支 `5cd22b4`；被审对象 PR #1 `53b26a3`）。
 2. **GCCR 冷审**：对 Chat 分支 COL-66–80（至 `e69aa29`）与 PR #1 回应（`128b02f`）的独立冷审，
@@ -11,6 +11,11 @@
 5. **COL-81–86 冷审**（2026-12-06）：Chat 分支 `gccr-convex-block-holonomy-1205` 与
    `gccr-random-holonomy-guarded-blocks-1205`（`8a51293`）两份 `CODEX-FABLE-HANDOFF.md` 的回件，含七条新引理
    （S、S′、R、Λ、M、T、K）、Wilson 平衡态定向数据、对本包上一轮猜想的勘误，以及方法卡 F10–F14。
+6. **COL-87–98 冷审**（2026-12-06）：Chat 分支四个包 `gccr-async-ward-clock-1205`（`eb9b817`）、
+   `gccr-transported-anchor-compression-1206`（`3a071ac`）、`gccr-mesoscopic-clock-locality-1206`（`af79bd6`）、
+   `nonperturbative-stability-distillation-1206`（`2cf0bc2`）各自 `CODEX-FABLE-HANDOFF.md` 的回件，含新证明的
+   引理 W、定理 W、引理 J1–J3、命题 J4、引理 G、S′_k、推论 S′、引理 K′、HM、命题 V、引理 E，二维 Wilson 圆环上的
+   精确对照，四维盒子的中心扇区定向数据，对本包上一轮三个数字的更正，以及方法卡 F15–F20。
 
 所有被审分支均未被修改。本包单独提交在分支 `research/fable-window-audit-2026-12-05` 上（父提交 `5cd22b4`），
 不要求合并 `main`。
@@ -18,6 +23,51 @@
 **结论先行（中文）**
 
 - **不声称质量间隙。** 被审各包也没有声称。全体积一致的保留 Schur 正性仍是 `OPEN`。
+- **COL-87–98 冷审（[AUDIT-COL87-98.md](AUDIT-COL87-98.md)，2026-12-06）**
+  - 四个包的全部显式命题逐条手推复核并数值攻击，**未发现错误**（六个独立脚本共 193 项全过；四个包的六个
+    校验脚本重放逐字节一致）。有一句文字说明是错的（(91.4) 之后，见下）。COL-93–95 与 COL-96–98 由主会话审；
+    COL-87–89 与 COL-90–92 由两个分叉子会话并行审，其新引理和结论再由主会话手推并用另写的代码复测。
+  - **COL-97：边界 TV 判据就是缓冲尺度上的间隙（引理 W、定理 W）。** 只要观测记录了时间窗两端片的胞，
+    边界倾斜律与平稳律的全变差就等于一个只依赖 `P`、`f` 和两个缓冲的窗口量 `TV^W`（相差至多 `(e^(2D)-1)/2`），
+    COL-91 的标签结构不进入。`gamma min(bL,bR) >= 2.268` 时判据成立；判据成立则 `gamma m >= 0.0953`，且
+    `d_1(w) >= 17/(196 m)`（包内常数是 `1/(1024 m)`）。所以交接 P1 要证的是全变差形式的质量间隙，不是更弱的
+    边界混合性质。可测形式：任何平衡的规范不变事件，都不能凭它在板两端同时发生而以高于 `5/8` 的概率被预测。
+  - **COL-97 缺两个量词。** (i) 原文允许 `m >= s+2`，即缓冲只有一步；在精确可解的二维 Wilson 模型（`N` 条链路的
+    圆环）里，弱耦合时判据因此失效，尽管该模型有间隙：`N = 4`、`beta = 40, 160` 时 `TV = 0.38, 0.49`，需要
+    1.2–1.7 个关联时间的缓冲。(ii) "所有体积"必须排除物理上过小的盒子：`4^3`、`6^3`、`beta = 2.5–2.8` 的四维盒子里，
+    中心奇的见证（空间 Polyakov 圈的符号）在八步缓冲处仍给出 `TV >= 0.25–0.33`，而 `8^3`、`beta = 2.3` 没有信号。
+    因此体积一致的证明必须用到禁闭尺度。
+  - **COL-93–95：恒等式都对；(94.7)–(94.9) 的常数势垒形状不对。** 同步时钟的速率就是源相对的后验协方差
+    `G(t) = E|Cov(U,S|Z_t)|^2 / E Var(U|Z_t)`（引理 J1），这正是 COL-87–89 交接要求的"平均/源相对"表述。
+    任何时钟的积分都是同一个数 `log((2-d)/d)`，时钟只能重新分配速率。二维 Wilson 圆环上整条时钟可精确算出
+    （命题 J4）：处处 `t G(t) < 1`，即 `V_s(t) <= (beta/t) d_s/2`。证书 (94.7) 可行当且仅当 `A` 压过
+    `sup_u lambda_max(R(u), b(u)V(u))`，即它与自己的结论等价，远场矩阵 `F` 只决定乘子大小、不决定是否可行；
+    常数势垒在可解模型里要付出真值 `J_s` 的 1.9–17 倍，且按 `(beta/N)/log(beta/N)` 增长。跳跃型接缝正相反
+    （单条 Ising 链路：`G ≈ 2`，`beta = 5` 时 `V(beta/2)/V(beta) = 54`）。`CONJECTURE`（四维 `OPEN`）：弱耦合下
+    `t >= theta_0 = O(1)` 时 `G(t) <= C/t`。两个可测的数决定是哪一种：跳跃指数 `T_w = 2 beta R(beta)/d(w)` 与
+    `V(beta/2)/V(beta)`。建议改用依赖 `u` 的势垒 `A(u)`（3.7 节给出证书，预算是 `int b A du`）。
+  - **COL-93**：(93.5) 对任何标签部分都成立（包括 `U_L = 0`）；(93.6) 的内容只有一行 `d_s >= V_L(beta)/(1 + 2 C_beta)`；
+    标签部分可以取为"源在端片胞上的取整"，所以 `J_L` 是同一个问题放在 `eta` 网上。
+  - **COL-95**：反模型与 (95.2) 都对；但 (95.2) 对任何局域作用量都成立——临界温度以下的 Ising 行精确满足它，
+    间隙却指数小——所以它能排除 95a 的混合，排除不了更软的模式。
+  - **COL-90–92：正确；但 (91.5) 及其上的一切都可由单片的胞得到（推论 S′）。** COL-91 的观测记录了与源相邻的
+    端片的胞，于是 `I - Q*Q <= C'(I - P^2)`，`C' - 1 = (e^D-1)^2/2`：`beta = 2` 时是 `1.8e-6`，而包内 `C_beta - 1 >= 1`，
+    并且滞后是 2 而不是 `s`。输运标架、行 Dirichlet 估计与 LC 都没有进入 (91.5)、(92.1)–(92.6)；(92.4) 的计数
+    相对这一基线（`M^N` 个标签）不是压缩。**(91.4) 之后那句话是错的**："条件帽概率论证不能用于依赖实际锚点
+    标签的中心"——它对每个非锚点位置都适用（引理 G），给出 `E[1 - f_keep] <= (1 - a_B) cap(6 beta, 1/(32B))^3`，
+    `beta <= 10` 时不超过 `5.3e-11`：在可达耦合下新观测同样读出每一个胞。(91.3)–(91.4) 本身正确，但要到
+    `beta > 2.3e9`、`beta > 5.9e11` 才有内容。
+  - **COL-87–89：正确。** 两条新引理（轴引理的迹形式 K′、回路的精确调和恒等式 HM）去掉了轴与边的选择，
+    (88.10) 的 `69120 C_*` 改进为 `1568 C_*`，结论不变。被撤回的全 `z` 协方差界，其不加权的平均形式是定理
+    （引理 E：`E tr Cov(S_e|Z) <= 4/tau_e`）；时钟真正需要的源加权形式仍 `OPEN`（5.6 节的三层比较与猜想 AD）。
+    如包内所说，(88.9)–(88.10) 支付的是局域标签误差的积分项，不是 `J_rand` 的界。
+  - **怀疑派小结**：四个包之后关键路径不变，缺的仍是物理尺度上保留集体能量的下界。COL-93 以 `O(1)` 的代价把
+    未知量从 `J_s` 换成 `J_L`；COL-94 把局域产生精确化为 `O(D0/beta)`，困难全在远场得分 `F`；COL-97 是间隙的改写。
+  - **对本包上一轮数字的更正**：`2.6` 个关联时间（成立，同一论证的最优值是 `2.268`）；`0.69`（只是失效的粗充分
+    条件，对称双阱链的精确值是 `log 4 = 1.386`）；`0.47`（当时注明未检验的估计，错了一倍，算得 `0.9605`）。
+  - 方法卡 F15–F20：[METHOD-CARDS-F15-F20.md](METHOD-CARDS-F15-F20.md)。其中 F17 是新的评审闸门"正对照"：
+    凡是"因为模型有间隙所以应当成立"的假设或证书，先要在有间隙且可精确求解的二维 Wilson 圆环上以同样的量词
+    成立，且预算与真值同量级；它与 F6 的影子闸门互补。
 - **COL-81–86 冷审（[AUDIT-COL81-86.md](AUDIT-COL81-86.md)，2026-12-06）**
   - COL-81–86 的全部显式命题逐条手推复核并数值攻击，**未发现错误**（独立脚本 47 + 48 项全过；两个包的
     `check.mjs` 重放逐字节一致，1,284 与 4,108 条断言）。唯一的笔误在 (81.1)。
@@ -44,7 +94,7 @@
   - **勘误**：上一轮 `AUDIT-COL63-64.md` §5.5 的 `CONJECTURE`（后验协方差对 `z` 一致有界）**是错的**。反例由
     Chat 侧 COL-87b 给出，我复推确认并撤回；只有对观测取平均的形式仍 `OPEN`。副产品：引理 B 的常数由 `27/8` 改进为 `3/2`。
   - **两条越界指针（初读，不是冷审）**：(91.5) 可由引理 S′ 对单片观测直接得到；COL-97 的边界 TV 判据等价于
-    缓冲尺度上的间隙，量词 `m >= s+2` 需改为固定物理长度的缓冲。
+    缓冲尺度上的间隙，量词 `m >= s+2` 需改为固定物理长度的缓冲。（两条现已由 COL-87–98 冷审确认并取代，见上。）
   - 方法卡 F10–F14：[METHOD-CARDS-F10-F14.md](METHOD-CARDS-F10-F14.md)。
 - **GCCR 冷审（[AUDIT-GCCR.md](AUDIT-GCCR.md)）**
   - COL-66–80 与 PR #1 回应中已审部分的全部显式不等式，逐条手推复核并在精确有限模型上尝试证伪，
@@ -86,16 +136,43 @@
   - C61/C62 按原表述不可行；规范方向需要 `b >= 49/μ²`，缺"轨道层引理"（`OPEN`）。
   - 标签损失不等式 `I - Q*Q <= (3789/2)(I - P)` 正确但纯紫外。
 - **未完成**：COL-60、COL-65、PR #1 的 `physical/PROOF.md` 与 `audit/PROOF.md`、
-  `signed/PROOF.md` §4–5、任何 Lean 形式化。Wilson 数值只有 `col81_86_audit/wilson_plane.py` 的定向短程
-  （单一格点尺寸，未做自相关分析）；条件层的模拟没有做。引理 B、C、S、S′、R、Λ、M、T、K 目前各只有一位读者，
-  使用前需要独立复推。Chat 侧在 COL-81–86 之后发布的 COL-87–89（`eb9b817`）、COL-90–92（`3a071ac`）、
-  COL-93–95（`af79bd6`）、COL-96–98（`2cf0bc2`）各附给 Fable 的请求，**尚未审**；本包对它们只有
-  `AUDIT-COL81-86.md` §9 的重叠说明和两条初读指针。
+  `signed/PROOF.md` §4–5、任何 Lean 形式化。Wilson 数值只有定向短程（`col81_86_audit/wilson_plane.py`、
+  `col87_98_audit/wilson_box.py`，未做自相关分析）；条件层的模拟和四维后验时钟的测量都没有做。
+  引理 B、C、S、S′、R、Λ、M、T、K 以及本轮的引理 W、定理 W、引理 J1–J3、命题 J4 目前各只有一位读者
+  （本轮引理 G、S′_k、K′、HM、E 有子会话与主会话两遍阅读），使用前需要独立复推。COL-98 引用的
+  arXiv:2612.00849 未读。单链路不等式 `t mu' + mu <= (1+k)/2` 只有数值验证；3.7 节的 `CONJECTURE` 与猜想 AD
+  是 `OPEN`。截至 2026-12-06 取回时，Chat 分支在 `2cf0bc2` 之后没有新包。
 
 **Summary (English)**
 
 - No mass gap is claimed here or in the audited packets; the retained Schur positivity uniform in the
   volume is `OPEN`.
+- COL-87–98 cold audit (2026-12-06): no error found in any displayed statement of the four packets
+  (hand re-derivation, 193 independent checks in six scripts, byte-identical replay of the six packet
+  checkers); one prose remark is false. COL-97: for every observation that records the cells of the two
+  end slices of a time window, the total variation between the boundary-tilted law and the stationary
+  law is a window quantity `TV^W` of `P`, `f` and the two buffers (Lemma W); the criterion holds if
+  `gamma min(bL, bR) >= 2.268` and implies `gamma m >= 0.0953` and `d_1(w) >= 17/(196 m)` (Theorem W), so
+  it is the mass gap in total-variation form. Two quantifiers are missing: a buffer of fixed physical
+  length (with buffer one the criterion fails in the solvable two-dimensional Wilson model at weak
+  coupling, `TV = 0.38`, `0.49`) and volumes above the confinement length (centre-odd witness on `4^3`
+  and `6^3` boxes: `TV >= 0.25` to `0.33` at a buffer of eight steps). COL-93–95: identities correct;
+  the rate of the clock is the source-relative posterior covariance (Lemma J1), every clock has the
+  same integral, and in the Wilson circle the whole clock is computed (`t G(t) < 1`, Proposition J4).
+  The certificate (94.7) is feasible exactly when `A` dominates `sup_u lambda_max(R(u), b(u) V(u))`, so
+  it restates its conclusion, and a constant barrier costs `1.9` to `17` times the true `J_s` in the
+  solvable model; a barrier profile `A(u)` is proposed, with the `CONJECTURE` `t G(t) <= C` (`OPEN` in
+  four dimensions) and two measurable numbers that decide between a diffusive and a jump-like seam.
+  (95.2) holds for every local action, Ising rows included. COL-90–92: correct, and (91.5) with
+  everything built on it follows from the cells of one slice (Corollary S′: `C' - 1 = (e^D - 1)^2/2`,
+  lag 2), so (92.4) is not a reduction against that baseline; the remark after (91.4) is false (the cap
+  argument applies to every non-anchor slot, Lemma G: expected deleted fraction at most `5.3e-11` for
+  `beta <= 10`); (91.3)–(91.4) bind only for `beta > 2.3e9` and `5.9e11`. COL-87–89: correct; a trace
+  form of the axis lemma (Lemma K′) and a harmonic identity for loops (Lemma HM) improve `69120 C_*` to
+  `1568 C_*` in (88.10); the averaged covariance bound is a theorem in its unweighted form (Lemma E)
+  and `OPEN` in the source-weighted form that the clock needs. Corrections to the previous round:
+  `2.6` becomes `2.268`, `0.69` becomes `log 4 = 1.386`, and the untested estimate `0.47` was wrong
+  (`0.9605`). Cards F15–F20, among them a new review gate, the positive control (F17).
 - COL-81–86 cold audit (2026-12-06): no error found (hand re-derivation, 47 + 48 independent checks,
   byte-identical replay of both checkers; one misprint in (81.1)). The loss comparisons (83.3) and (86.2)
   are true and follow from the Markov property alone when a recorded slice is within `s` steps of the
@@ -134,14 +211,29 @@
   trapezoid weight certifies `1 - 34/(mu b)`; C61/C62 fail as posed; a raw-link criterion needs an
   orbit-layer lemma (`OPEN`); the label-loss inequality is correct and ultraviolet.
 - Not done: COL-60, COL-65, `physical/PROOF.md`, `audit/PROOF.md`, any Lean. Wilson numerics are limited to
-  the short orientation runs of `col81_86_audit/wilson_plane.py`; the conditional layer was not simulated.
-  Lemmas B, C, S, S′, R, Λ, M, T, K have had one reader each. COL-87–89 (`eb9b817`), COL-90–92 (`3a071ac`),
-  COL-93–95 (`af79bd6`) and COL-96–98 (`2cf0bc2`) on the chat branch, published after COL-81–86 and each
-  carrying a request to Fable, are **not audited**; this packet has only the overlap notes and the two
-  pointers of `AUDIT-COL81-86.md` section 9.
+  the short orientation runs of `col81_86_audit/wilson_plane.py` and `col87_98_audit/wilson_box.py`; neither
+  the conditional layer nor a four-dimensional posterior clock was simulated. Lemmas B, C, S, S′, R, Λ, M,
+  T, K, and Lemma W, Theorem W, Lemmas J1–J3 and Proposition J4 of this round, have had one reader each
+  (Lemmas G, S′_k, K′, HM and E have had two readings, a forked sub-session and the main session).
+  arXiv:2612.00849, cited by COL-98, was not read. The one-link inequality of Proposition J4(iv) is
+  verified numerically only; the `CONJECTURE` of section 3.7 and Conjecture AD are `OPEN`. The chat branch
+  had no packet later than `2cf0bc2` when it was fetched on 2026-12-06.
 
 **Files**
 
+- [AUDIT-COL87-98.md](AUDIT-COL87-98.md): verdicts for COL-87–98, item tables, Lemma W and Theorem W,
+  Lemmas J1–J3 and Proposition J4, Lemma G, Lemma S′_k and Corollary S′, Lemmas K′, HM, E and
+  Proposition V with proofs, exact tables for the Wilson circle, four-dimensional orientation data,
+  answers to the four tickets, corrections to earlier statements, replay record, what was not audited.
+- [col87_98_audit/](col87_98_audit/): `check_col87_89.py` (69 checks, about 30 s), `check_col90_92.py` (32,
+  about 30 s), `check_col93_95.py` (42, about 5 minutes), `check_col96_98.py` (39, about 30 s),
+  `wilson_box.py` (heat bath on `L^3 x 40`, 4 checks, about 5 minutes), `recheck_forks.py` (7 checks, 5 s;
+  the main session's second reading of the sub-sessions' lemmas), the shared helpers `qlib.py`, and the
+  `.json` and `.log` outputs. 193 checks, 0 failed.
+- [METHOD-CARDS-F15-F20.md](METHOD-CARDS-F15-F20.md): six cards from the COL-87–98 audit (window form of
+  boundary criteria and the balanced-event witness, rate profile and jump index, positive-control gate,
+  trace and harmonic identities for loop frames, cap ceiling with sampled anchors, averaged covariance
+  by estimator comparison).
 - [AUDIT-COL81-86.md](AUDIT-COL81-86.md): verdicts for COL-81–86, Lemmas S, S′, R, Λ, M, T, K with proofs,
   budget and ceiling tables, Wilson equilibrium data, overlap with COL-87–98, erratum, answers to the two
   tickets, replay record, what was not audited.
@@ -177,6 +269,12 @@
 **Reproduce**
 
 ~~~bash
+python3 -B col87_98_audit/check_col96_98.py    # COL-96-98, Lemma W, Theorem W, Wilson circle; exit status 1 on failure
+python3 -B col87_98_audit/check_col93_95.py    # COL-93-95, Lemmas J1-J3, Proposition J4, barrier profile (5 minutes)
+python3 -B col87_98_audit/check_col90_92.py    # COL-90-92, Lemma G, Lemma S'_k, Corollary S'
+python3 -B col87_98_audit/check_col87_89.py    # COL-87-89, Lemmas K', HM, E
+python3 -B col87_98_audit/recheck_forks.py     # second reading of the lemmas of the two harnesses above
+python3 -B col87_98_audit/wilson_box.py        # centre-sector orientation data on L^3 x 40 boxes (5 minutes)
 python3 -B col81_86_audit/check_col81_83.py    # COL-81-83 harness, Lemmas S, Lambda, M; exit status 1 on failure
 python3 -B col81_86_audit/check_col84_86.py    # COL-84-86 harness, Lemmas T, K, R, S', colourings, ceilings
 python3 -B col81_86_audit/wilson_plane.py      # Wilson equilibrium orientation data (12^4 heat bath)
@@ -212,3 +310,8 @@ Chat-side `check.mjs` files needs `node` (v24 used).
   through a renormalised potential of R. Bauerschmidt and T. Bodineau (sine-Gordon) and R. Bauerschmidt
   and B. Dagallier (`phi^4`), and R. Eldan's stochastic localisation. No web search was made for this
   audit.
+- Used in `AUDIT-COL87-98.md`: the heat bath of Kennedy and Pendleton again (`wilson_box.py`). Quoted from
+  memory for orientation in its section 2.5, to be checked before use: the string tension of `SU(2)` at
+  `beta = 2.5` (lattice spacing about `0.19/sqrt(sigma)`), the critical extent `L sqrt(sigma)` of about
+  `1.4`, and a glueball correlation length under two lattice steps at `beta = 2.5`. arXiv:2612.00849,
+  cited by COL-98, was not read. No web search was made for that audit either.

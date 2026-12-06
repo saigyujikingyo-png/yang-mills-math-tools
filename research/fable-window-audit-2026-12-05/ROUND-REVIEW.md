@@ -210,6 +210,9 @@ Added 2026-12-06 (`AUDIT-COL81-86.md`, `col81_86_audit/`, `METHOD-CARDS-F10-F14.
   contains and nothing else in COL-90–92. For COL-97 I did not check (97.1)–(97.2); the equivalence with
   the gap uses their implication as stated, and the failure for small buffers is shown in two-well
   models, where the constant is `0.69`; for a Gaussian-like slow mode I estimate `0.47`, not tested.
+  (Note added 2026-12-06: the estimate `0.47` was wrong by a factor two. The computed value is `0.9605`,
+  and the sharp value for the symmetric two-well chain is `log 4 = 1.386`, of which `0.69` was a crude
+  sufficient condition: `AUDIT-COL87-98.md`, section 7 and test W9.)
 * **The Wilson data are thin**: one lattice size (`12^4`), 24 configurations 8 sweeps apart per coupling,
   no autocorrelation analysis, three couplings. "Independent of `beta`" and "slowly growing in `B`" rest
   on that. The floor at `B = 12` is still below the torus value, so the growth in `B` is not resolved.
@@ -241,3 +244,88 @@ Added 2026-12-06 (`AUDIT-COL81-86.md`, `col81_86_audit/`, `METHOD-CARDS-F10-F14.
   non-empty deletion; if the admissible radius is below a tenth of a standard deviation, link-chart
   convexity is closed and the conditional layer has to be handled by a method without pointwise
   convexity.
+
+---
+
+# Fourth addendum — skeptic pass on the COL-87–98 audit
+
+Added 2026-12-06 (`AUDIT-COL87-98.md`, `col87_98_audit/`, `METHOD-CARDS-F15-F20.md`).
+
+## What joins the critical path
+
+1. **An independent confirmation** of every displayed statement of COL-87–98, with six scripts that
+   share no code with the packets, and one false prose remark (after (91.4)).
+2. **The boundary criterion of COL-97 as a window quantity** (Lemma W, Theorem W). It holds if
+   `gamma min(bL, bR) >= 2.268` and implies `gamma m >= 0.0953`; the label structure does not enter. In
+   measurable form: no balanced gauge-invariant event may be predictable with probability above `5/8`
+   from its occurrence at both ends of the slab. Two quantifiers follow: a buffer of fixed physical
+   length, and volumes above the confinement length.
+3. **The rate profile of the clock** (Lemmas J1–J3, Proposition J4). The rate is the source-relative
+   posterior covariance; every clock has the same integral; in the solvable Wilson circle
+   `t G(t) < 1`; and the certificate (94.7) is equivalent to `G_U(u) <= A` for all sources and all clock
+   times, so a constant barrier pays `beta sup G`, between `1.9` and `17` times the true `J_s` there.
+4. **The one-slice baseline applied to COL-91–92** (Corollary S′): (91.5) and (92.1)–(92.6) hold for the
+   cells of one slice with `C' - 1 = (e^D - 1)^2/2`, at lag 2. And the cap ceiling for sampled anchors
+   (Lemma G): the scheme of COL-91 deletes nothing at `beta <= 10`.
+5. **Two identities for loop frames** (Lemmas K′, HM): `69120 C_*` becomes `1568 C_*` in (88.10).
+6. **The averaged covariance bound in its unweighted form** (Lemma E), and the place of what is still
+   missing, the source-weighted form (section 5.6 of the audit).
+7. **Corrections** of three figures of the previous round (`2.6`, `0.69`, `0.47`).
+
+## Where this part is weak (in decreasing order of concern)
+
+* **The statements of sections 2 and 3 have one reader.** Lemma W, Theorem W, Lemmas J1–J3 and
+  Proposition J4 were written and tested by the same session. The proofs are short and each has a
+  numerical test, but a test written by the author of a proof shares its blind spots. One error of
+  this kind was found only when the method cards were written: a sentence on the barrier profile
+  ignored the slack of the local price (section 8 of the audit; now test L8). After that the product
+  formula of Proposition J4(i) was given a test that does not use its proof (C3).
+* **Two packets were audited by forked sub-sessions of the same model.** A fork shares the context and
+  the habits of its parent: it is a second pass, not a second mind. The new lemmas and the findings
+  were re-derived and re-tested by the main session (`recheck_forks.py`). The displays of COL-90–92
+  other than (91.5), and several remarks on COL-87–89, have had the sub-session's reading only.
+* **The conjecture `t G(t) <= C` is extrapolated from a model with independent links.** The Wilson
+  circle has no magnetic term and its gap is the rotor gap. The heuristic offered for four dimensions
+  (pinning of order `t`) reasons about typical observations, which is the pattern of the conjecture
+  that 87b refuted. The one-link inequality behind `t G <= 1` in the circle is itself verified
+  numerically only.
+* **My reading of the geometry of COL-97 and COL-91.** The window `[-1, s+1]`, the buffers `m - 1` and
+  `m - s - 1`, and the fact that the observation records the cells of the slice next to the source are
+  taken from the text and were not confirmed by the authors. If the intended observation keeps a
+  buffer between the source and every recorded slice, Corollary S′ does not apply as written, and
+  Remark R1 says what remains.
+* **"The criterion is the gap" is a statement about a class.** The converse direction of Theorem W uses
+  the median witness of COL-96. If the criterion is required only for a smaller class of `f`
+  (centre-even functions, or a physical image), the converse holds for the sources whose witness lies
+  in that class and for no others.
+* **The four-dimensional data are thin**: `L^3 x 40` boxes, a periodic time direction a few sector
+  lifetimes long, ten jackknife blocks, no autocorrelation analysis, physical scales quoted from memory.
+  They show the sign and the size of the centre-sector effect and nothing more. The heat bath behind
+  the deletion onset of COL-91 is four configurations per coupling.
+* **Conjecture AD has one-link evidence only**, and section 5.6 shows that it would not tell a jump
+  seam from a diffusive one.
+* **Literature.** arXiv:2612.00849 (COL-98) was not read. No search was made for earlier statements of
+  Lemma K′ or of the window form of Lemma W; both are elementary and may be known.
+* **The harnesses failed on their own mistakes more than thirty times** (section 8 of the audit), among
+  them a false violation of Lemma K′ from an ill-conditioned inverse and a false violation of the
+  barrier comparison from an amplified rounding error.
+
+## Decision and stop rules
+
+* Treat the criterion of COL-97 as the gap in total-variation form. Work on it only with a buffer of
+  fixed physical length and volumes above the confinement length, and in the window form `TV^W`. Its
+  measurable form (card F15) is the one test on this line that can be run now.
+* Do not use a `u`-independent barrier. A certificate of the type (94.7) is judged by the profile
+  `lambda_max(R(u), b(u) V(u))` that it must dominate. Measure the jump index `T_w` and
+  `V(beta/2)/V(beta)` before investing in a proof of either shape (card F16).
+* Apply the one-slice baseline (card F10) to every statement built on (91.5): none of (92.1)–(92.6),
+  (93.4)–(93.6) or the loss input of (97.2) counts as compression unless it comes with a buffer or with
+  a label count below `M^N`.
+* Do not spend further cycles on the constants of (88.9)–(88.10) or on the anchors of COL-91. The
+  first pay a term of order `beta C_*` in invariant units whatever the constant; the second delete
+  nothing below `beta` of order `10^3 B^2`.
+* A new hypothesis or certificate passes two gates before anything is built on it: a shadow (card F6)
+  and the positive control (card F17).
+* Next decisive items on this side: a proof or a refutation of the one-link inequality of Proposition
+  J4(iv); the source-weighted covariance bound in the smallest model with a magnetic term (one
+  plaquette); and the natural-scale layer test of card F14, which is still open.

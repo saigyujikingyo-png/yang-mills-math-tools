@@ -1,0 +1,12 @@
+L=4 T=40 beta=2.3  plaq 0.6062  <|P|> 0.207  q_1 0.2416 q_4 0.3965 q_16 0.5178  TV_lower(m): 3: 0.302(6), 4: 0.232(7), 6: 0.140(11), 10: 0.045(19)
+L=4 T=40 beta=2.5  plaq 0.6536  <|P|> 0.276  q_1 0.1424 q_4 0.2583 q_16 0.3898  TV_lower(m): 3: 0.412(5), 4: 0.380(8), 6: 0.324(15), 10: 0.245(21)
+L=4 T=40 beta=2.8  plaq 0.6997  <|P|> 0.344  q_1 0.0900 q_4 0.1807 q_16 0.3556  TV_lower(m): 3: 0.455(3), 4: 0.440(4), 6: 0.411(6), 10: 0.332(20)
+L=6 T=40 beta=2.5  plaq 0.6525  <|P|> 0.144  q_1 0.2073 q_4 0.3274 q_16 0.4709  TV_lower(m): 3: 0.352(4), 4: 0.313(6), 6: 0.235(8), 10: 0.115(16)
+L=6 T=40 beta=2.8  plaq 0.6997  <|P|> 0.208  q_1 0.1139 q_4 0.1982 q_16 0.3546  TV_lower(m): 3: 0.437(6), 4: 0.422(8), 6: 0.391(13), 10: 0.321(20)
+L=8 T=40 beta=2.3  plaq 0.6021  <|P|> 0.055  q_1 0.4643 q_4 0.4975 q_16 0.4876  TV_lower(m): 3: 0.040(5), 4: 0.012(7), 6: -0.007(5), 10: -0.011(7)
+PASS B0 the links stay on the group and the plaquette at beta = 2.5 is in the known range   [0.6536 (L=4), 0.6525 (L=6)]
+PASS B1 boxes 4^3 (beta = 2.5, 2.8) and 6^3 (beta = 2.8): c = 1 - q_2m >= 1/2 and the witness gives a lower bound on TV that exceeds 1/8 by more than three jackknife standard errors at every tested buffer (1, 2, 4, 8 lattice steps)   [L 4 beta 2.5: 0.412, 0.380, 0.324, 0.245; L 4 beta 2.8: 0.455, 0.440, 0.411, 0.332; L 6 beta 2.8: 0.437, 0.422, 0.391, 0.321]
+PASS B1b boxes 4^3 at beta = 2.3 and 6^3 at beta = 2.5: the same holds at the buffers 1 and 2, and no longer at the buffer 8   [L 4 beta 2.3: 0.302, 0.232, 0.140, 0.045; L 6 beta 2.5: 0.352, 0.313, 0.235, 0.115]
+PASS B2 box 8^3 at beta = 2.3 (confined): the same witness gives nothing (lower bound below 1/8 by three standard errors)   [0.040, 0.012, -0.007, -0.011]
+
+4 checks, 0 failed, 276 s
