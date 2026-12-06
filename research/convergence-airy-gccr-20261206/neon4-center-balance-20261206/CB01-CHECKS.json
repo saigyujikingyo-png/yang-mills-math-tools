@@ -1,0 +1,128 @@
+{
+  "scope": "Exact algebra/topology and finite Z2 container controls; no SU2 interacting probability estimate",
+  "twist_movement": {
+    "lifted_coboundary_face_checks": 6144,
+    "all_temporal_and_other_faces_unchanged": true,
+    "representatives": 16
+  },
+  "rough_q_with_active_detection": {
+    "cube_plaquette_angles_in_pi_units": [
+      "1",
+      "1/5",
+      "1/5",
+      "-1/5",
+      "-1/5",
+      "1/5"
+    ],
+    "cube_sign_bits": [
+      1,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "cube_monopole_bit": 1,
+    "active_detecting_plane_faces": 16,
+    "active_D_rank": 15,
+    "augmented_rank": 16,
+    "reference_support_compatible_m": 0,
+    "global_sign_cochain_closed": false,
+    "nonzero_cube_link_angles_in_pi_units": [
+      {
+        "vertex": [
+          0,
+          0,
+          0
+        ],
+        "direction": 0,
+        "angle": "2/5"
+      },
+      {
+        "vertex": [
+          0,
+          0,
+          0
+        ],
+        "direction": 1,
+        "angle": "-1/5"
+      },
+      {
+        "vertex": [
+          0,
+          0,
+          1
+        ],
+        "direction": 0,
+        "angle": "1/5"
+      },
+      {
+        "vertex": [
+          0,
+          1,
+          0
+        ],
+        "direction": 0,
+        "angle": "-1/5"
+      },
+      {
+        "vertex": [
+          1,
+          0,
+          0
+        ],
+        "direction": 1,
+        "angle": "1/5"
+      }
+    ]
+  },
+  "container_control": {
+    "group": "Z2 exact finite control, not SU2 Monte Carlo",
+    "geometry": [
+      4,
+      2
+    ],
+    "total_links": 16,
+    "boundary_links": 4,
+    "interior_links": [
+      6,
+      6
+    ],
+    "direct_global_configurations_per_twist": 65536,
+    "twist_assignments": 4,
+    "boundary_assignments": 16,
+    "parity_equivalent_partition_functions": {
+      "(0, 0)": "411361/20736",
+      "(0, 1)": "369889/20736",
+      "(1, 0)": "369889/20736",
+      "(1, 1)": "411361/20736"
+    },
+    "two_container_identity_b": "20736/390625",
+    "single_plaquette_container_identity_b": "20736/390625",
+    "individual_signed_means": [
+      "0",
+      "0"
+    ],
+    "probability_both_local_biases_negative": "1/2",
+    "local_ratio_values": [
+      [
+        "-144/625",
+        "-144/625"
+      ],
+      [
+        "144/625",
+        "144/625"
+      ]
+    ]
+  },
+  "correlated_mean_countercontrol": {
+    "containers": 16,
+    "common_latent_probability": "1/2",
+    "b_each_when_latent_zero": "0",
+    "b_each_when_latent_one": "99/100",
+    "each_absolute_mean": "99/200",
+    "actual_product_mean": "85145777109487563964501441198401/200000000000000000000000000000000",
+    "invalid_product_of_half_bounds": "1/65536",
+    "all_local_partition_factors_strictly_positive": true
+  }
+}

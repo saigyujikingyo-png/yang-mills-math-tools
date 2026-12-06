@@ -1,7 +1,32 @@
 # Unified AIRY–GCCR attack: source-weighted clock and physical boundary stability
 2026-12-06. Research coordination and proof draft, not a verified toolkit release.
 
-## Latest integration: complete sector weights and Neon's third reply
+## Latest integration: Neon's fourth reply and a mixed-action center-balance gate
+
+The [fourth-round packet](neon4-center-balance-20261206/README.md) proves a
+conditional weighted-witness bound for exact coarse center actions, with
+arbitrary common center-blind background and explicit long-interaction tails.
+A rooted-tree count improves the concurrent PW5 plaquette constant from 80
+to 60. The subsequently integrated
+[weighted-topology result](CB3A-WEIGHTED-TOPOLOGY.md) further sharpens the
+plaquette count and restricts roots to the twist stack. It passed an
+independent review in the packet: on the actual finite Wilson 4^3 x 8
+geometry, beta=0.0049 has an exact analytic magnetic-imbalance bound below
+1/40000. These remain strong-coupling finite-box calibrations.
+
+The same packet preserves CB-0 on the active cell complex and proves the
+CB-1 common-skeleton product with full temporal labels. It supplies a flat
+SU(2) counterexample to CB-2's independent-sign surgery and adopts the
+concurrent [paired-seam repair](PAIRED-WEYL-SEAMS.md). Correlated-container
+controls show why local mean balance cannot be multiplied. The
+[Chinese reply](neon4-center-balance-20261206/NEON-ROUND4-REPLY.md) includes
+the exact RG partition-ratio error budget and the remaining physical inputs.
+The finite activity theorem is group-blind; real non-Abelian RG entry,
+neutral purity and Wilson spatial ascent remain open. Four new check
+programs, the inherited seam checks and the newer weighted-topology
+controls were actually replayed.
+
+## Previous integration: complete sector weights and Neon's third reply
 
 The [sector-weight packet](sector-weight-20261206/README.md) derives a direct
 full-source coarse-step contraction from neutral purity and all seven charged

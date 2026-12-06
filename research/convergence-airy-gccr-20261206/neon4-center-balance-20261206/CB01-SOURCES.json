@@ -1,0 +1,64 @@
+{
+  "date": "2026-12-06",
+  "task": "Neon IV CB-0/CB-1 independent audit",
+  "repository_read_only_head": "b6d33daa2c06226b2fc0adddb1343af4bbd93a17",
+  "repository_modified": false,
+  "execution": "python -I -B cb01_checks.py > CB01-CHECKS.json",
+  "python_version": "3.12.16",
+  "sympy_version": "1.14.0",
+  "verification": "All displayed finite checks use exact arithmetic and completed successfully. General propositions are proved in the audit; no SU(2) interacting ensemble estimate is claimed.",
+  "sha256": {
+    "CB01-AUDIT.md": "c2f8f7109beb74584be158ffee594a36d088a44da55877b0cea9cdd80b4aab60",
+    "cb01_checks.py": "1187b990cd320b917a5c9d034a2216ad991037f9a61d482103aa7d11fd5708a9",
+    "CB01-CHECKS.json": "d9b53175d43ed07e67cdcc89eecbf843d65fb271e6337ba524f0354e606279b4"
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "title": "Comparison of SO(3) and SU(2) Lattice Gauge Theory",
+      "authors": "Philippe de Forcrand; Oliver Jahn",
+      "url": "https://arxiv.org/pdf/hep-lat/0211004",
+      "sections": "Section 4, equations (15)-(16)",
+      "verified_ref_ids": [
+        "turn697222444view0",
+        "turn628346620view0"
+      ],
+      "scope": "Primary source for sign-plaquette monopoles and ambiguous plane flux on rough SO(3) links; not a proof of this active-set theorem."
+    },
+    {
+      "id": "S2",
+      "title": "Vortices and monopole distributions in Z(2) x SO(3) lattice gauge theory",
+      "authors": "Andrei Alexandru; Richard W. Haymaker",
+      "url": "https://arxiv.org/pdf/hep-lat/0009013",
+      "sections": "Page 1, sign definition and patch/monopole discussion",
+      "verified_ref_ids": [
+        "turn697222444view3"
+      ],
+      "scope": "Primary source for the standard SO(3) x Z2 formulation and sign patches with monopole boundaries."
+    },
+    {
+      "id": "S3",
+      "title": "Vortex waistlines and vortex gas",
+      "authors": "Tamas G. Kovacs; E. T. Tomboulis",
+      "url": "https://arxiv.org/pdf/hep-lat/0110123",
+      "sections": "Equations (8)-(10), with dynamical premise in equation (4)",
+      "verified_ref_ids": [
+        "turn697222444view1",
+        "turn628346620view1"
+      ],
+      "scope": "Classical precedent for fixed-boundary vortex-container products and supremum-over-boundary bounds. Does not prove its assumed large-scale vortex free-energy behavior."
+    },
+    {
+      "id": "S4",
+      "title": "Note on lattice description of generalized symmetries in SU(N)/Z_N gauge theories",
+      "authors": "Motokazu Abe; Okuto Morikawa; Soma Onoda",
+      "url": "https://arxiv.org/pdf/2304.11813",
+      "sections": "Section 3.2, equations (3.13), (3.17)",
+      "verified_ref_ids": [
+        "turn697222444view2",
+        "turn628346620view2"
+      ],
+      "scope": "Example of a specified lattice bundle reconstruction requiring admissibility; not a blanket claim that every topology construction has identical hypotheses."
+    }
+  ]
+}

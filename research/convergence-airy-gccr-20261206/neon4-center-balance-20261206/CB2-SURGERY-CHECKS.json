@@ -1,0 +1,141 @@
+{
+  "arithmetic": "integer Q8 quaternions and exact SymPy Pauli matrices",
+  "matrix_sign_identity": {
+    "exact_matrix_identities": 4096,
+    "paired_sign_counts": {
+      "+,+": 1024,
+      "+,-": 1024,
+      "-,+": 1024,
+      "-,-": 1024
+    },
+    "counterexample_original_half_trace": 1,
+    "counterexample_transformed_half_trace": 1,
+    "counterexample_epsilon2": 1,
+    "counterexample_epsilon3": -1
+  },
+  "lattice_counterexamples": [
+    {
+      "periods": [
+        2,
+        2,
+        2,
+        2
+      ],
+      "links": 64,
+      "plaquettes_per_configuration": 96,
+      "all_original_and_transformed_plaquettes_identity": true,
+      "director_transport_positive": 44,
+      "director_transport_negative": 4,
+      "corner_faces_without_claimed_trace_flip": 4,
+      "twisted_target_cost_over_beta": 8,
+      "directors_adj_parallel_energy": 0,
+      "Psi_squared_is_SU2_identity": false,
+      "Psi_squared_descends_to_SO3_identity": true,
+      "Psi_fourth_is_SU2_identity": true,
+      "flat_holonomy_commutators": [
+        {
+          "P2": [
+            0,
+            1,
+            0,
+            0
+          ],
+          "P3": [
+            1,
+            0,
+            0,
+            0
+          ],
+          "commutator": [
+            1,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "P2": [
+            -1,
+            0,
+            0,
+            0
+          ],
+          "P3": [
+            0,
+            0,
+            1,
+            0
+          ],
+          "commutator": [
+            1,
+            0,
+            0,
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "periods": [
+        4,
+        4,
+        4,
+        4
+      ],
+      "links": 1024,
+      "plaquettes_per_configuration": 1536,
+      "all_original_and_transformed_plaquettes_identity": true,
+      "director_transport_positive": 368,
+      "director_transport_negative": 16,
+      "corner_faces_without_claimed_trace_flip": 16,
+      "twisted_target_cost_over_beta": 32,
+      "directors_adj_parallel_energy": 0,
+      "Psi_squared_is_SU2_identity": false,
+      "Psi_squared_descends_to_SO3_identity": true,
+      "Psi_fourth_is_SU2_identity": true,
+      "flat_holonomy_commutators": [
+        {
+          "P2": [
+            0,
+            1,
+            0,
+            0
+          ],
+          "P3": [
+            1,
+            0,
+            0,
+            0
+          ],
+          "commutator": [
+            1,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "P2": [
+            -1,
+            0,
+            0,
+            0
+          ],
+          "P3": [
+            0,
+            0,
+            1,
+            0
+          ],
+          "commutator": [
+            1,
+            0,
+            0,
+            0
+          ]
+        }
+      ]
+    }
+  ],
+  "scope": "CB-2 independent-sign director hypothesis does not imply target magnetic-label flip. No Monte Carlo, spectral cutoff or continuum extrapolation."
+}

@@ -1,0 +1,210 @@
+{
+  "evidence": "Exact Fraction and GF(2) controls; no Monte Carlo or RG-flow measurement",
+  "mixed_active": {
+    "cases": 16,
+    "mixed_background_states_per_case": 3,
+    "joint_inclusion_checks": 512,
+    "exact_bias_and_monotone_detection_checks": 16,
+    "pure_twist_counterexample_bias": "3/5",
+    "records": [
+      {
+        "case": 0,
+        "bias": "1771875/33968231",
+        "detection": "1771875/33968231",
+        "independent_envelope": "81/320"
+      },
+      {
+        "case": 1,
+        "bias": "0",
+        "detection": "0",
+        "independent_envelope": "0"
+      },
+      {
+        "case": 2,
+        "bias": "89305/5912569",
+        "detection": "633625/5912569",
+        "independent_envelope": "5/12"
+      },
+      {
+        "case": 3,
+        "bias": "-140157753/603528575",
+        "detection": "225750777/603528575",
+        "independent_envelope": "377/588"
+      },
+      {
+        "case": 4,
+        "bias": "-920919807/10223648033",
+        "detection": "1487053998/10223648033",
+        "independent_envelope": "1485/3136"
+      },
+      {
+        "case": 5,
+        "bias": "2029885/5865701",
+        "detection": "2029885/5865701",
+        "independent_envelope": "5/9"
+      },
+      {
+        "case": 6,
+        "bias": "-688905/12290779",
+        "detection": "688905/12290779",
+        "independent_envelope": "5/16"
+      },
+      {
+        "case": 7,
+        "bias": "0",
+        "detection": "0",
+        "independent_envelope": "0"
+      },
+      {
+        "case": 8,
+        "bias": "-21218805/2266538507",
+        "detection": "101324565/2266538507",
+        "independent_envelope": "1145/3136"
+      },
+      {
+        "case": 9,
+        "bias": "0",
+        "detection": "0",
+        "independent_envelope": "0"
+      },
+      {
+        "case": 10,
+        "bias": "200475/15872699",
+        "detection": "200475/15872699",
+        "independent_envelope": "9801/60025"
+      },
+      {
+        "case": 11,
+        "bias": "710325/123383041",
+        "detection": "710325/123383041",
+        "independent_envelope": "145/343"
+      },
+      {
+        "case": 12,
+        "bias": "11979/67415",
+        "detection": "377586/2089865",
+        "independent_envelope": "6075/9604"
+      },
+      {
+        "case": 13,
+        "bias": "69080/181261",
+        "detection": "69080/181261",
+        "independent_envelope": "33/49"
+      },
+      {
+        "case": 14,
+        "bias": "50141/263477",
+        "detection": "50141/263477",
+        "independent_envelope": "25/49"
+      },
+      {
+        "case": 15,
+        "bias": "-11705/34403",
+        "detection": "17645/34403",
+        "independent_envelope": "67/81"
+      }
+    ]
+  },
+  "weighted_animals": {
+    "graphs": 96,
+    "rooted_sum_checks": 432,
+    "connected_sets_enumerated": 3818,
+    "criterion": "sum_neighbor v <= 1/3; rooted connected sum <= 2v"
+  },
+  "vanishing_marginal_counterexample": [
+    {
+      "L": 2,
+      "random_cut_positions": 4,
+      "inactive_23_face_marginal": "1/4",
+      "deleted_faces_per_sample": 4,
+      "detection_probability": 0,
+      "scope": "correlated deletion law, not a Wilson sample"
+    },
+    {
+      "L": 3,
+      "random_cut_positions": 9,
+      "inactive_23_face_marginal": "1/9",
+      "deleted_faces_per_sample": 9,
+      "detection_probability": 0,
+      "scope": "correlated deletion law, not a Wilson sample"
+    },
+    {
+      "L": 4,
+      "random_cut_positions": 16,
+      "inactive_23_face_marginal": "1/16",
+      "deleted_faces_per_sample": 16,
+      "detection_probability": 0,
+      "scope": "correlated deletion law, not a Wilson sample"
+    }
+  ],
+  "finite_wilson_gates": {
+    "geometry": [
+      8,
+      4,
+      4,
+      4
+    ],
+    "Np": 3072,
+    "minimal_area": 16,
+    "maximum_face_degree": 20,
+    "target_exact": "1/40000",
+    "scope": "actual finite Wilson analytic sufficient bound; arbitrary common center-blind background also allowed",
+    "cases": [
+      {
+        "beta": "1/1000",
+        "activity_upper": "1/500",
+        "Q": "25/3",
+        "new_bias_upper_exact": "22039921152/116415321826934814453125",
+        "new_bias_upper_decimal": "1.89321481108517289984E-13",
+        "new_odd_probability_upper_exact": "22039921152/116415321826956854374277",
+        "new_odd_probability_upper_decimal": "1.893214811084814473607908842E-13",
+        "prior_80_animal_bias_upper_exact": "274877906944/32596290111541748046875",
+        "passes_stricter_bias_target_1_over_40000": true
+      },
+      {
+        "beta": "1/500",
+        "activity_upper": "1/250",
+        "Q": "25/6",
+        "new_bias_upper_exact": "1444408272617472/116415321826934814453125",
+        "new_bias_upper_decimal": "1.2407372585927789116391424E-8",
+        "new_odd_probability_upper_exact": "1444408272617472/116415323271343087070597",
+        "new_odd_probability_upper_decimal": "1.240737243198489654038581643E-8",
+        "prior_80_animal_bias_upper_exact": "54043195528445952/79162418842315673828125",
+        "passes_stricter_bias_target_1_over_40000": true
+      },
+      {
+        "beta": "1/400",
+        "activity_upper": "1/200",
+        "Q": "10/3",
+        "new_bias_upper_exact": "43046721/97656250000000",
+        "new_bias_upper_decimal": "4.4079842304E-7",
+        "new_odd_probability_upper_exact": "43046721/97656293046721",
+        "new_odd_probability_upper_decimal": "4.407982287368358939775267755E-7",
+        "prior_80_animal_bias_upper_exact": "4194304/152587890625",
+        "passes_stricter_bias_target_1_over_40000": true
+      },
+      {
+        "beta": "1/320",
+        "activity_upper": "1/160",
+        "Q": "8/3",
+        "new_bias_upper_exact": "43046721/2748779069440",
+        "new_bias_upper_decimal": "0.00001566030587127897888422012330",
+        "new_odd_probability_upper_exact": "43046721/2748822116161",
+        "new_odd_probability_upper_decimal": "0.00001566006062993955125708095557",
+        "prior_80_animal_bias_upper_exact": "3/2560",
+        "passes_stricter_bias_target_1_over_40000": true
+      },
+      {
+        "beta": "1/300",
+        "activity_upper": "1/150",
+        "Q": "5/2",
+        "new_bias_upper_exact": "33554432/762939453125",
+        "new_bias_upper_decimal": "0.00004398046511104",
+        "new_odd_probability_upper_exact": "33554432/762973007557",
+        "new_odd_probability_upper_decimal": "0.00004397853091479546704390673792",
+        "prior_80_animal_bias_upper_exact": "18014398509481984/5108762054443359375",
+        "passes_stricter_bias_target_1_over_40000": false
+      }
+    ]
+  }
+}

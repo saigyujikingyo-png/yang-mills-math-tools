@@ -1,0 +1,24 @@
+{
+  "arithmetic": "fractions.Fraction",
+  "generated_twist_only_term": {
+    "actual_bias": "1/6",
+    "bias_if_twist_only_factor_dropped": "0",
+    "partitions": [
+      "7/6",
+      "5/6"
+    ]
+  },
+  "kind": "exact finite binary controls, not gauge RG",
+  "relative_error": {
+    "illustrative_target": "1/40000",
+    "passed": true,
+    "random_exact_cases": 512,
+    "rational_example_bound": "100000/6666666667",
+    "sharp_case": "25/29"
+  },
+  "star_marginalization": {
+    "exp_16_four_spin_log_coefficient": "136161/390625",
+    "nonzero_four_spin_log_coefficient": true,
+    "states": 16
+  }
+}

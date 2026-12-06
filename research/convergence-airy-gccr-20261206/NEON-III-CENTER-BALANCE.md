@@ -136,3 +136,65 @@ Common magnetic normalization exp[-3 beta] retained for aggregation; each sector
 - Keep H1 6j signs as possible dynamical/Schur tool; numerical Metzler shadow differences and sparse winding loop obstruction make sign count alone insufficient.
 - P2 requires actual Wilson excitation-only gluing with all boundary charges and vacuum normalization. No epsilon_n(2) from reflection positivity alone. Local continuum field matching still required.
 - The complete physical SU(2) mass gap is open in this project. No new external collaborator session or Lean proof, no claim to solve Clay.
+
+## 7. Fourth-round integration: active topology, containers and a certified finite gate
+
+See [the fourth-round packet](neon4-center-balance-20261206/README.md) for
+complete proofs, counterexamples and exact checks. This section records the
+new integration without changing the scope of sections 1--6.
+
+**CB-0.** The witness/forced-label identities in section 4 are retained.
+On the active cell complex `K_B`, compatibility gives
+`[z_B]=m[t_B]+sum_i k_i[t_0i,B]`. A sign-monopole cube cannot have its entire
+boundary active. This does not remove monopoles from arbitrary rough `q`
+or automatically define a global `w_2` representative. An explicit rough
+SU(2) configuration with a compatible detecting plane is supplied in
+[CB01-AUDIT.md](neon4-center-balance-20261206/CB01-AUDIT.md).
+
+**CB-1.** With a true interaction-separating skeleton and full shared
+`k=(k1,k2,k3)`, positive local tube partitions give exactly
+`b=E_Q product_r b_r`, where
+`b_r=(Z_r(0)-Z_r(1))/(Z_r(0)+Z_r(1))` and
+`Q proportional to exp(-S_Gamma) product_r[Z_r(0)+Z_r(1)]`, averaged over
+the same `k`. Magnetic stack relocation preserves temporal twist cochains,
+but can change fixed boundary links. Separate local means cannot be
+multiplied: the packet includes an exact finite Z2 gauge model with
+`E b1=E b2=0` and `E b1*b2=20736/390625>0`.
+
+**CB-2 and PW.** Triangular Haar preservation is valid, but independent
+RP2 transport signs give crossing formula
+`P'=-epsilon2*epsilon3 (RT) P (RT)^-1`. The target flip requires paired
+signs. A flat full-lattice SU(2) counterexample leaves all plaquettes equal
+to I. The concurrent [PAIRED-WEYL-SEAMS.md](PAIRED-WEYL-SEAMS.md) correctly
+retains a common sign in its defect and explicitly toggles the joint
+magnetic bit. Its actual overlap/action estimate remains a dynamical target.
+
+**CB-3A.** For an exact mixed center action with arbitrary common
+binary-blind background, activities `p_alpha`, specified filling areas
+`a_alpha` and shared-edge adjacency, the condition
+`sup_alpha sum_(gamma~alpha) p_gamma Q^a_gamma <=1/3`, `Q>1`, gives
+`|b|<=P(E_det)<=2 Q^(-N2*N3) sum_alpha p_alpha Q^a_alpha`.
+All temporal and magnetic bit dependence, including twist-only terms,
+must be retained. Long terms can be included in an explicit tail budget.
+The plaquette specialization improves PW5's 80 count to
+`b<=2 Np p (60p)^(N2*N3-1)`, for `p<1/60`. The proof and independent
+review are in the packet. These are group-blind strong-coupling sufficient
+conditions, not a proof of a non-Abelian RG trajectory entering the gate.
+
+The later concurrent [weighted-topology contribution](CB3A-WEIGHTED-TOPOLOGY.md)
+was also integrated and independently reviewed. Its sharper plaquette
+bound is `|b|<=N0*N1*v_* (p/z_*)^(N2*N3)`,
+`z_*=18^18/19^19`, `v_*=19/18^2`, `p<z_*`, obtained by nonbacktracking
+tree counting with roots on the twist stack. It passes the illustrative
+`b<=1/40000` finite 4^3 x 8 gate at beta=0.0049. The earlier 60-count
+formula remains a valid looser certificate. The same contribution's
+extra-spatial-twist seam counterexample requires global residual
+cohomology control in addition to the corner's paired sign.
+
+The packet also answers Neon's antipodal question: section 3c's full-S3
+projection bound is uniform in the tilt direction and already includes
+both scalar poles. It adds a relative RG error budget
+`|b|<=tanh(artanh|bar b|+omega/2)` when the compared free-energy error is
+bounded by `omega`. Unweighted smoothing and independently fitted coarse
+actions do not supply that budget. Neutral purity and physical spatial
+ascent remain separate open inputs.

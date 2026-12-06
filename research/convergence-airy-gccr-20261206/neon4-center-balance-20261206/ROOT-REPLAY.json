@@ -1,0 +1,65 @@
+{
+  "date": "2026-12-06",
+  "baseline_reviewed": "b6d33daa2c06226b2fc0adddb1343af4bbd93a17",
+  "final_integration_baseline": "a90178f4f0c8e61969ac3c2705c93301f82f6607",
+  "purpose": "root replay of submitted exact finite controls",
+  "python": "3.12.16",
+  "packages": {
+    "numpy": "2.3.5",
+    "sympy": "1.14.0"
+  },
+  "new_checks": [
+    {
+      "script": "cb01_checks.py",
+      "recorded_output": "CB01-CHECKS.json",
+      "exit_code": 0,
+      "semantic_match": true,
+      "script_sha256": "1187b990cd320b917a5c9d034a2216ad991037f9a61d482103aa7d11fd5708a9",
+      "elapsed_seconds": 0.584776,
+      "stderr": ""
+    },
+    {
+      "script": "cb2_surgery_checks.py",
+      "recorded_output": "CB2-SURGERY-CHECKS.json",
+      "exit_code": 0,
+      "semantic_match": true,
+      "script_sha256": "701b55ee3e294297033fd1c112d90219a8cab9ce974fffbe714071d990689b10",
+      "elapsed_seconds": 1.917355,
+      "stderr": ""
+    },
+    {
+      "script": "mixed_center_peierls_checks.py",
+      "recorded_output": "MIXED-CENTER-PEIERLS-CHECKS.json",
+      "exit_code": 0,
+      "semantic_match": true,
+      "script_sha256": "2290328a251b2d1c77ea7ba9ced7c3fad64d99ef05ae3108f5d8969181cee55c",
+      "elapsed_seconds": 0.228671,
+      "stderr": ""
+    },
+    {
+      "script": "rg_interface_checks.py",
+      "recorded_output": "RG-INTERFACE-CHECKS.json",
+      "exit_code": 0,
+      "semantic_match": true,
+      "script_sha256": "08987a18f74bbcbbd109aeb6aa520d27081fe4470598d67fc3665dee1ac514b9",
+      "elapsed_seconds": 0.055486,
+      "stderr": ""
+    }
+  ],
+  "upstream_paired_seam": {
+    "path": "../../../scalar/paired_seam_check.py",
+    "exit_code": 0,
+    "script_sha256": "94bc152068ab2eb7891fffa0fababc54f1da3686061f5184d0f5d29eab39d40f",
+    "log": "PAIRED-SEAM-REPLAY.txt",
+    "stderr": ""
+  },
+  "upstream_cb3a": {
+    "path": "../../../scalar/cb3a_checks.py",
+    "exit_code": 0,
+    "script_sha256": "78fa0ad7cddd10fe240ef74e2906c1640e0f99522dcd9d24ece6c2b7fbf873d9",
+    "log": "CONCURRENT-CB3A-REPLAY.txt",
+    "stderr": "",
+    "exact_gates": "CONCURRENT-PLAQUETTE-GATES.json"
+  },
+  "scope": "No Wilson production Monte Carlo, no RG trajectory, no spatial ascent proof"
+}
