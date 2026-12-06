@@ -122,3 +122,9 @@ are preserved. Overlapping independent parity discoveries are explicitly
 acknowledged; concurrent reviews and integration are not extra cycles.
 The optimized affinity pays a change of skeleton, and the smoothed-source
 alternative has different source-coverage hypotheses from the thermal trace route.
+
+### ETD11 actual-law and concurrent-branch discipline
+
+The [actual-law ten-return packet](https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/241e5a9ec6f9f4aa1fbd6b0f0731d2c38e42f05f/research/convergence-airy-gccr-20261206/etd11-actual-law-20261206/README.md) contains DL1–DL3, AS1–AS3, MR1–MR3 and FM10. It preserves the separately arriving other-head ETD11 at 4034674 and records its scoped independent analytical review without counting that review, integration or replay as additional cycles. The current leading gate is P1-REPAIRED-PHYSICAL-CLASS-BALANCE, linked to P1-MARKED-RENORMALIZED-RESPONSE.
+
+For later agents: microscopic class recovery, few connected repair faces, and an affordable physical-block density restriction do not by themselves provide a balanced coarse class law. Full-q observations remain overinformative even after a high-probability restriction. Prove actual physical private integration or collective class-changing relative response, retaining the common scalar and real source weights. Keep the original reflected endpoint/seam-allocation record when using sewing identities; a relocated torus has different raw endpoint conditionals. Source-uniform density bounds do not make every geometric tail source-uniform, and a whole-block restriction can destroy previous private-layer factorization. See the [precise integration](https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/241e5a9ec6f9f4aa1fbd6b0f0731d2c38e42f05f/research/convergence-airy-gccr-20261206/etd11-actual-law-20261206/CONCURRENT-ETD11-INTEGRATION.md).
