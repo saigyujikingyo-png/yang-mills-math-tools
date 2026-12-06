@@ -1,0 +1,13 @@
+{
+  "reviewed_commit": "4284254e276c0136220b2dd3b7e004c4b99aa3d9",
+  "source_path": "scalar/etd09_checks.py",
+  "sha256": "3ed2f90338311720b2f7bf454a826129aca724ab999674c9539cd051bedd21ae",
+  "git_blob": "45c0e6e6ea61e9370dfd409cc2b9f9f307cb6d21",
+  "executed_functions": [
+    "r123",
+    "r8",
+    "r9"
+  ],
+  "stdout": "R1 optimal fair parity identities 256 R2 rational odds stability 256 R3 reserve and inverse-moment checks 256\nR8 exact normalized affinity controls 128 KL logs floating\nR9 finite entropy-smoothed operator diagnostics 64\n",
+  "scope": "Selected repository finite controls replayed; skipped routines change RNG consumption relative to full original execution; not claimed as byte-for-byte full-run reproduction. R9 diagnostics are floating finite-dimensional controls, not the proof or uniform Wilson hypotheses."
+}

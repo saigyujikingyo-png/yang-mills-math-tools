@@ -1,0 +1,55 @@
+{
+  "status": "EXACT-FINITE-CONTROLS-PASS",
+  "date": "2026-12-06",
+  "baseline": "c189657eb3f7e2cd2400d4bf42d21093aaf1bb56",
+  "method": "Python standard library Fraction; no sampling, finite differences, spectral floating point or external formal kernel",
+  "G1": {
+    "rational_residual_cases": 12,
+    "SO4_determinants": "exactly 1",
+    "joint_anticommutator_constraint_rank": 16,
+    "unknown_matrix_entries": 16
+  },
+  "G2": {
+    "vertices": 8,
+    "retained_positive_direction_edges_per_sector": 24,
+    "sectors": 2,
+    "full_dimension": 32,
+    "E_bottom": "2-sqrt(2)",
+    "F_bottom_even": 4,
+    "F_bottom_odd": 6,
+    "unit_helix": "exact Q(sqrt(2)) eigenvector, equal per-vertex norm; normalized by sqrt(2)",
+    "SU2_lifts": "exact rational matrix identities after scalar sqrt(2) cancellation",
+    "scope": "frozen-boundary isotropic conditional slab; no actual-law typicality or vanishing beta-weighted PF1 cost"
+  },
+  "G3": {
+    "quotient_control": [
+      {
+        "r": "1",
+        "Hess_minus_log_v": "-1",
+        "Ric_quotient": "9/2",
+        "weighted_Ricci": "7/2"
+      },
+      {
+        "r": "1/2",
+        "Hess_minus_log_v": "-4",
+        "Ric_quotient": "18",
+        "weighted_Ricci": "14"
+      },
+      {
+        "r": "2",
+        "Hess_minus_log_v": "-1/4",
+        "Ric_quotient": "9/8",
+        "weighted_Ricci": "7/8"
+      },
+      {
+        "r": "1/10",
+        "Hess_minus_log_v": "-100",
+        "Ric_quotient": "450",
+        "weighted_Ricci": "350"
+      }
+    ],
+    "center_constant_KL": "log(5/3)>0, zero within-sector residual gradient",
+    "physical_assumptions_paid": false
+  },
+  "source_sha256": "04d71a383d75fc28bf211c8ad994f000a0f3a4f02b3dfce875dc01a29fb57715"
+}

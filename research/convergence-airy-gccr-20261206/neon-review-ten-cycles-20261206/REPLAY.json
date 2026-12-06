@@ -1,0 +1,115 @@
+{
+  "project_date": "2026-12-06",
+  "reviewer": "root integration replay",
+  "scripts": [
+    {
+      "script": "parity_exact_checks.py",
+      "command": "OPENBLAS_NUM_THREADS=1 python parity_exact_checks.py",
+      "exit_code": 0,
+      "seconds_observed": 1.827,
+      "script_sha256": "3966493f9bec33adb74be3466c2fe1e5caea542253f81e626ce9c9839ba8056a",
+      "output": "PE-CHECKS.json",
+      "output_sha256": "416cc242ff5478456df50d9f561a643f41d19dabfb9a71d2199e2d46a9bd9d24",
+      "stdout": "parity_exact_checks-STDOUT.txt",
+      "scope": "exact finite controls; not a continuum theorem",
+      "status": "PASS"
+    },
+    {
+      "script": "geometry_exact_checks.py",
+      "command": "OPENBLAS_NUM_THREADS=1 python geometry_exact_checks.py",
+      "exit_code": 0,
+      "seconds_observed": 0.283,
+      "script_sha256": "04d71a383d75fc28bf211c8ad994f000a0f3a4f02b3dfce875dc01a29fb57715",
+      "output": "GEOMETRY-CHECKS.json",
+      "output_sha256": "d355b2fb6f1c2f603fb3cd0a6582b4b8528f4b5384c89bf1ee4788ae0fed0beb",
+      "stdout": "geometry_exact_checks-STDOUT.txt",
+      "scope": "exact finite controls; not a continuum theorem",
+      "status": "EXACT-FINITE-CONTROLS-PASS"
+    },
+    {
+      "script": "nt_topology_checks.py",
+      "command": "OPENBLAS_NUM_THREADS=1 python nt_topology_checks.py",
+      "exit_code": 0,
+      "seconds_observed": 0.151,
+      "script_sha256": "9320ad13f913a8ad8dc96a4d6b674da6afa10dc9c2c7dae31a370df71eac98b6",
+      "output": "NT-CHECKS.json",
+      "output_sha256": "b147a66f8d346d03d57b47db7c1853520dad36b298675c95b4a5adf9b0e136cc",
+      "stdout": "nt_topology_checks-STDOUT.txt",
+      "scope": "exact finite controls; not a continuum theorem",
+      "status": true
+    },
+    {
+      "script": "nr10_defect_checks.py",
+      "command": "OPENBLAS_NUM_THREADS=1 python nr10_defect_checks.py",
+      "exit_code": 0,
+      "seconds_observed": 0.209,
+      "script_sha256": "d2fd934571e7fc607dc66858769b720f515a8cb80f0c4abf5f2a286abc1fa087",
+      "output": "NR10-CHECKS.json",
+      "output_sha256": "f28b2aaceb402e9821e42cf013d945f1b26c856bb7c430a1b979b8411e73d413",
+      "stdout": "nr10_defect_checks-STDOUT.txt",
+      "scope": "exact finite controls; not a continuum theorem",
+      "status": "EXACT-FINITE-CONTROLS-PASS"
+    },
+    {
+      "script": "parity_independent_checks.py",
+      "command": "OPENBLAS_NUM_THREADS=1 python parity_independent_checks.py",
+      "exit_code": 0,
+      "seconds_observed": 0.533,
+      "script_sha256": "cade417c6ecae9967066c06970117851d783cc9a4f2dfd4e918d4954b0704ffb",
+      "output": "PE-INDEPENDENT-CHECKS.json",
+      "output_sha256": "477024867adedb52af51bfb029ce5c5d6322925fe34e8302bd13aa639d0c3b4c",
+      "stdout": "parity_independent_checks-STDOUT.txt",
+      "scope": "exact finite controls; not a continuum theorem",
+      "status": "INDEPENDENT-EXACT-FINITE-CONTROLS-PASS"
+    }
+  ],
+  "topology_optimized_guard": {
+    "command": "python -O nt_topology_checks.py",
+    "exit_code": 1,
+    "status": "REJECTED as required; assertions cannot silently disappear",
+    "log": "TOPOLOGY-OPTIMIZED-GUARD.txt"
+  },
+  "harness_correction": "All five normal runs passed in the first replay. The wrapper initially searched the guard stderr for different wording (Do not run) and reported a harness error despite the correct exit 1. It was corrected to the actual Exact controls require assertions message; only that guard check was repeated. No mathematical checker was changed or rerun for this correction.",
+  "evidence_boundary": [
+    "No original Neon Monte Carlo replay",
+    "No external Fable or Neon session",
+    "No Lean kernel replay",
+    "No full physical Wilson continuum or thermal entropy estimate"
+  ],
+  "all_required_checks_passed": true,
+  "cycle_base": "c189657eb3f7e2cd2400d4bf42d21093aaf1bb56",
+  "integration_parent": "4284254e276c0136220b2dd3b7e004c4b99aa3d9",
+  "additional_validation": [
+    {
+      "script": "certified_affinity_checks.py",
+      "command": "OPENBLAS_NUM_THREADS=1 python certified_affinity_checks.py",
+      "exit_code": 0,
+      "script_sha256": "55f5546c5df67accf77932a745263a8a609ada9274e285d69aa4c2a59c33be20",
+      "output": "CERTIFIED-AFFINITY-CHECKS.json",
+      "output_sha256": "bd130b9cf6f2eacb4d70b5866f827c4acb350b2c341f81aac389061c365e9530",
+      "status": "EXACT-AFFINITY-INTEGRATION-PASS",
+      "scope": "finite certified-affinity algebra; not an extra ETD cycle"
+    },
+    {
+      "record": "CONCURRENT-ETD09-ENTROPY-REPLAY.json",
+      "scope": "selected author functions r123, r8 and r9 replayed by the parity reviewer; not the complete original checker output"
+    },
+    {
+      "record": "CONCURRENT-ETD09-SIGNED-CHECKS.json",
+      "scope": "independent rational signed-path matrix controls"
+    },
+    {
+      "script": "ca2_boundary_review_checks.py",
+      "script_sha256": "9260ec7e70148c270e0c284cc39cd7b5bab3ccb4b3c71fe3eab7db535bf759bb",
+      "output": "CA2-BOUNDARY-REVIEW-CHECKS.json",
+      "output_sha256": "b4d8d6bcececfed0133466d4654c02532e72c3fe60e2e6cd84833b12d21af104",
+      "status": "EXACT-BOUNDARY-REVIEW-PASS",
+      "reviewer": "neon_parity_entropy",
+      "scope": "separate agent executed exact boundary checks; root copied and read artifacts; not an extra cycle"
+    },
+    {
+      "record": "CA2-AUTHOR-REPLAY-RECORD.json",
+      "scope": "separate parity agent copied and replayed unchanged certified_affinity_checks.py, including its optimized-mode refusal"
+    }
+  ]
+}

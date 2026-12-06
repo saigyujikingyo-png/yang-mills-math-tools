@@ -1,0 +1,205 @@
+{
+  "schema_version": 1,
+  "baseline": "c189657eb3f7e2cd2400d4bf42d21093aaf1bb56",
+  "project_date": "2026-12-06",
+  "method": "Python standard library, exact F2 and rational arithmetic",
+  "NT1": {
+    "box_2": {
+      "relative_cell_counts": [
+        1,
+        8,
+        24,
+        32,
+        16
+      ],
+      "coboundary_ranks": [
+        1,
+        7,
+        17,
+        15
+      ],
+      "cohomology_dimensions": [
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      "delta_squared_zero": true
+    },
+    "repair_cochain_not_unique_in_ball": true,
+    "contractible_cubes_with_annular_union": {
+      "relative_cell_counts": [
+        0,
+        8,
+        40,
+        64,
+        32
+      ],
+      "coboundary_ranks": [
+        0,
+        8,
+        32,
+        31
+      ],
+      "cohomology_dimensions": [
+        0,
+        0,
+        0,
+        1,
+        1
+      ],
+      "delta_squared_zero": true
+    },
+    "supported_closed_syndrome": {
+      "syndrome_weight": 8,
+      "annulus_fill_exists": false,
+      "larger_contractible_box_fill_exists": true,
+      "larger_fill_weight": 4
+    },
+    "contractible_cubes_with_spherical_shell_union": {
+      "relative_cell_counts": [
+        0,
+        24,
+        96,
+        122,
+        52
+      ],
+      "coboundary_ranks": [
+        0,
+        24,
+        71,
+        51
+      ],
+      "cohomology_dimensions": [
+        0,
+        0,
+        1,
+        0,
+        1
+      ],
+      "delta_squared_zero": true
+    },
+    "wrapping_T2_times_D2": {
+      "relative_cell_counts": [
+        4,
+        24,
+        52,
+        48,
+        16
+      ],
+      "coboundary_ranks": [
+        4,
+        20,
+        31,
+        15
+      ],
+      "cohomology_dimensions": [
+        0,
+        0,
+        1,
+        2,
+        1
+      ],
+      "delta_squared_zero": true
+    },
+    "wrapping_repair_class_ambiguity": {
+      "zero_syndrome": true,
+      "zero_and_gamma_are_two_supported_repairs": true,
+      "gamma_global_nonexact": true,
+      "gamma_weight": 4
+    }
+  },
+  "NT2": {
+    "fragmented_families": [
+      {
+        "L": 16,
+        "patch_side": 3,
+        "gap": 1,
+        "patch_count": 16,
+        "patch_faces": 9,
+        "patch_graph_diameter": 4,
+        "syndrome_faces_3d": 192,
+        "delta_syndrome_zero": true,
+        "logical_sheet_fraction": "9/16",
+        "ambient_face_fraction": "3/8192",
+        "zero_coset_minimum_by_disjoint_witnesses": 144,
+        "twisted_coset_minimum_by_disjoint_witnesses": 112,
+        "ratio_lower_bound_log2_at_q_2pow_minus_64L2": 327683,
+        "scope": "Exact finite/low-temperature countercontrol; no physical scaling claim"
+      },
+      {
+        "L": 44,
+        "patch_side": 8,
+        "gap": 3,
+        "patch_count": 16,
+        "patch_faces": 64,
+        "patch_graph_diameter": 14,
+        "syndrome_faces_3d": 512,
+        "delta_syndrome_zero": true,
+        "logical_sheet_fraction": "64/121",
+        "ambient_face_fraction": "2/43923",
+        "zero_coset_minimum_by_disjoint_witnesses": 1024,
+        "twisted_coset_minimum_by_disjoint_witnesses": 912,
+        "ratio_lower_bound_log2_at_q_2pow_minus_64L2": 2632963,
+        "scope": "Exact finite/low-temperature countercontrol; no physical scaling claim"
+      },
+      {
+        "L": 88,
+        "patch_side": 8,
+        "gap": 3,
+        "patch_count": 64,
+        "patch_faces": 64,
+        "patch_graph_diameter": 14,
+        "syndrome_faces_3d": 2048,
+        "delta_syndrome_zero": true,
+        "logical_sheet_fraction": "64/121",
+        "ambient_face_fraction": "1/87846",
+        "zero_coset_minimum_by_disjoint_witnesses": 4096,
+        "twisted_coset_minimum_by_disjoint_witnesses": 3648,
+        "ratio_lower_bound_log2_at_q_2pow_minus_64L2": 42127363,
+        "scope": "Exact finite/low-temperature countercontrol; no physical scaling claim"
+      }
+    ],
+    "all_16_plane_parities_annihilate_full_4torus_delta1": true,
+    "disjoint_witness_rows": 16
+  },
+  "NT3": {
+    "test_space": "Explicit closed 256-state subcode of 2^4 torus, all six twists plus two exact generators; not full Wilson center enumeration",
+    "face_count": 96,
+    "state_count": 256,
+    "disorder_patterns": 4,
+    "exact_signed_removal_relations": 32,
+    "exact_positive_source_residual_bounds": 32,
+    "recovered_class_radon_nikodym_factors_exact": true,
+    "changed_marginal_chain_rule_factors_retained": true,
+    "restricted_H_deletion_blocked": true,
+    "frozen_internal_constraint_deletion_blocked": true,
+    "area_certificates_conditioned_on_surface_cost_hypothesis": [
+      {
+        "L": 4,
+        "A_min": 16,
+        "r": "759/1600",
+        "exact_bound": "109171913836969503515071015390373762482354258569/23672045541366169600000000000000000000000000000000",
+        "decimal_bound": 0.004611849603203701,
+        "below_1_over_40000": false
+      },
+      {
+        "L": 8,
+        "A_min": 64,
+        "r": "759/1600",
+        "exact_bound": "194857069473582624579981328129423646961260517825679778978752625866529804073758568172956298854309170268028095066297777950342772541208952545949472710165955453924591445500187762498222000649/9286989884241382632372207488279965448818212232952472148626692595544332697600000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+        "decimal_bound": 2.098172517709162e-17,
+        "below_1_over_40000": true
+      }
+    ]
+  },
+  "all_assertions_passed": true,
+  "not_claimed": [
+    "Wilson Monte Carlo reproduction",
+    "independent external Fable review",
+    "Lean kernel replay",
+    "physical continuum or class-balance estimate"
+  ],
+  "script_sha256": "9320ad13f913a8ad8dc96a4d6b674da6afa10dc9c2c7dae31a370df71eac98b6"
+}

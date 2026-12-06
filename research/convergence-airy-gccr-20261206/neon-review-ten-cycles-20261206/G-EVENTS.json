@@ -1,0 +1,65 @@
+{
+  "date": "2026-12-06",
+  "base_commit": "c189657eb3f7e2cd2400d4bf42d21093aaf1bb56",
+  "workstream": "neon_geometry_audit",
+  "actual_genuine_etd_cycles": 3,
+  "not_counted": [
+    "source scope audit of N4",
+    "exact replay",
+    "integration rereads",
+    "writing and formatting"
+  ],
+  "common_gate": "P1-MARKED-ENTROPY-LEDGER",
+  "no_external_review_claim": true,
+  "physical_mass_gap": "OPEN",
+  "events": [
+    {
+      "id": "G1",
+      "trigger_file": "G1-TRIGGER.md",
+      "inherited_gate": "P1-MARKED-ENTROPY-LEDGER",
+      "attempt": "Price Neon one-cycle equatorial replacement of the two-section condition on the actual conditional graph.",
+      "obstacle": "A single trace-zero wall has no quantitative price and does not imply simultaneous exchange of all based holonomies.",
+      "fresh_retrieval_after_trigger": [
+        "https://arxiv.org/pdf/math/0501249"
+      ],
+      "read_scope": "Mebius §§4.1–4.2, explicit left/right quaternion matrices",
+      "reattack_file": "G1-ONE-CYCLE-EXCHANGE.md",
+      "new_result": "Exact SO(4) near-wall defect 2|Re b|, one-cycle entropy cost, and rank-16 simultaneous anticommutator obstruction for L_i,L_j,L_k.",
+      "next_obstacle": "Full transverse energetic ordering cannot be inferred from one cycle.",
+      "status": "PROVED-DRAFT; exact rational finite controls PASS"
+    },
+    {
+      "id": "G2",
+      "trigger_file": "G2-TRIGGER.md",
+      "inherited_from": "G1",
+      "inherited_gate": "P1-MARKED-ENTROPY-LEDGER",
+      "attempt": "Extend isolated-circle rank-two energy-condensation no-go to every actual full SF1 slab.",
+      "obstacle": "Unremoved transverse holonomies act differently on the rank-two plane and its complement.",
+      "fresh_retrieval_after_trigger": [
+        "https://arxiv.org/pdf/1001.4028"
+      ],
+      "read_scope": "Kenyon §§3.2–3.3, connection differential and unitary d* d",
+      "reattack_file": "G2-TRANSVERSE-COUNTEREXAMPLE.md",
+      "new_result": "Actual isotropic 2^3 frozen-boundary slab: E bottom 2-sqrt(2) in both sectors, F bottoms 4 and 6; exact unit ground helices and exponential concentration force complement occupation to zero in both sectors.",
+      "next_obstacle": "Small occupation alone does not pay beta-weighted PF1 cost or actual thermal entropy; need source-relative dynamic estimate.",
+      "status": "Universal extension REFUTED by PROVED-DRAFT finite counterexample; exact controls PASS"
+    },
+    {
+      "id": "G3",
+      "trigger_file": "G3-TRIGGER.md",
+      "inherited_from": "G2",
+      "inherited_gate": "P1-MARKED-ENTROPY-LEDGER",
+      "attempt": "Assess a weighted quotient route to the remaining actual conditional entropy cost.",
+      "obstacle": "Comparing negative orbit Hessian only with ONeill excess double-counts orbital geometry; within-sector estimates also miss center normalization constants.",
+      "fresh_retrieval_after_trigger": [
+        "https://arxiv.org/pdf/math/0211065",
+        "https://arxiv.org/pdf/2307.07619"
+      ],
+      "read_scope": "Lott (3.9)–(3.11), group action example; Bauerschmidt–Bodineau–Dagallier §2.4",
+      "reattack_file": "G3-WEIGHTED-QUOTIENT-ENTROPY.md",
+      "new_result": "Exact weighted quotient identity and GL+(3)/SO(3) negative-Hessian positive-curvature control; compact-upstairs basic Poincare and complete same-condition entropy price retaining the mean anchor.",
+      "next_obstacle": "Actual tilted curvature, aligned sector transport, complete residual mean, gradient cost and separate thermal heat trace remain OPEN.",
+      "status": "PROVED-DRAFT geometric/entropy identities; CONDITIONAL physical application; exact controls PASS"
+    }
+  ]
+}

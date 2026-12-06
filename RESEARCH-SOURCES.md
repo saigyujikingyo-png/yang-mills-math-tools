@@ -80,3 +80,30 @@ Curated 2026-12-06. Entry points, not an assertion that every listed result is c
 ### Retrieval rule
 
 Search by failed inequality rather than brand. First use the community map to locate a candidate mechanism, check withdrawals and errata, then read the actual paper/source proof and Lean scope. For each new source, record date, fixed ref, exact theorem/section, verified scope, adaptation cost and minimal counterexample in the ETD ticket. New derivations belong in the research branch, not in the source catalogue. No claim of exhaustive coverage; links are selected, public and intended to be extended.
+
+### Inspected method increment: Neon intake and ten new common-measure returns
+
+[New source guide](research/convergence-airy-gccr-20261206/neon-review-ten-cycles-20261206/PUBLIC-SOURCE-GUIDE.md)
+and [ten new events](research/convergence-airy-gccr-20261206/neon-review-ten-cycles-20261206/EVENT-LEDGER.json).
+The OpenAI 215 scope, Anthropic formal-math README and DeepMind Aletheia
+index were freshly read with their pinned provenance; existing cards are
+reused rather than presented as new private-model outputs. The OpenAI
+scope allows nonnegative bounded nonuniform edges in its stated finite
+2D theorem. Newly targeted primary mechanisms are parity I-projection/
+sum-product, lower-tail conditional concentration, supported relative
+cohomology, signed Peierls deletion, full connection energy, complete Lott
+weighted curvature and actual conditional Gibbs avoidance. All return to
+the actual common-measure gate; actual physical hypotheses remain explicit.
+
+The [intake audit](research/convergence-airy-gccr-20261206/neon-review-ten-cycles-20261206/NEON-INTAKE-AUDIT.md)
+corrects the 7.3% decoder threshold scope, hep-lat/0009013 attribution,
+single-Hessian inference and unsupported probability promotions. No
+Neon MC or upstream Lean replay is claimed.
+
+
+Concurrent ETD09 arrived before this packet's publication. Its
+[P1 mixed-response/reserve gate and the exact interval-affinity integration](research/convergence-airy-gccr-20261206/neon-review-ten-cycles-20261206/CONCURRENT-ETD09-INTEGRATION.md)
+are preserved. Overlapping independent parity discoveries are explicitly
+acknowledged; concurrent reviews and integration are not extra cycles.
+The optimized affinity pays a change of skeleton, and the smoothed-source
+alternative has different source-coverage hypotheses from the thermal trace route.

@@ -1,0 +1,245 @@
+{
+  "schema_version": 1,
+  "project_date": "2026-12-06",
+  "integration_parent": "4284254e276c0136220b2dd3b7e004c4b99aa3d9",
+  "incoming_report_baseline": "df7e4ba27d682cbb3f5923d2a1e30f8aacac63cc",
+  "user_requested_new_cycles": 10,
+  "completed_new_genuine_etd_cycles": 10,
+  "ordering": "Three linked chains PE1→PE2→PE3, NT1→NT2→NT3, G1→G2→G3 in parallel, plus root NR10. List order is organizational, not a claim of ten serial external model calls. Each workstream recorded its obstruction before its fresh primary retrieval.",
+  "not_counted": [
+    "Neon user-supplied five construction/review beats",
+    "prior ten-cycle packet",
+    "provider index/scope refresh",
+    "integration source reopens",
+    "internal independent reviews",
+    "finite replays",
+    "formatting or publication"
+  ],
+  "public_model_access": "Public released research and reusable cards only; no unpublished internal model access or external Fable/Neon execution",
+  "physical_mass_gap": "OPEN",
+  "events": [
+    {
+      "id": "PE1",
+      "gate": "P1-MARKED-ENTROPY-LEDGER",
+      "status": "REATTACKED",
+      "base_commit": "c189657eb3f7e2cd2400d4bf42d21093aaf1bb56",
+      "attack": "Use the prior cheapest-single-layer balanced reference to price actual LF1 parity",
+      "obstacle": "With M layers of equal nonzero bias r, the prior bound C(2 atanh r) is independent of M, though actual conditional total parity bias is r^M. It discards collective product suppression. Generic binary optimal-KL identity is already in ETD08 EB1; need an explicit same-skeleton LF1 realization, quantitative multi-layer gain and exact retained conditioning.",
+      "failed_candidate": "Replacing the entire actual sign law by independent fair bits costs the sum of layer entropies and destroys the hoped-for multi-layer gain.",
+      "intended_retrieval": "Primary KL chain-rule/information-projection proof, then actual conditional parity projection retaining interiors and skeleton; no new assertion of EB1 generic identity.",
+      "public_cards_reused": "Prior actual-law/relative-normalization OpenAI card; Anthropic first-unsupported-step and adverse-control discipline; Aletheia generator-verifier-reviser scopes from repo source atlas. Reuse only, not a fresh upstream audit.",
+      "source_reads": [
+        {
+          "url": "https://www.renyi.hu/~csiszar/Publications/Information_Theory_and_Statistics:_A_Tutorial.pdf",
+          "scope": "Section 3, Theorem 3.2 and proof, PDF pp.29-30; strict positivity and Pythagorean identity. Natural logarithms used in our derivation rather than source base 2.",
+          "retrieval_ref": "turn394097030view0"
+        }
+      ],
+      "result": "At fixed actual LF1 skeleton, p(s)=product(1+s_j b_j)/2 and B=product b_j. The reference p*(s)=p(s)/(1+tau(s)B) retains p(s|tau), balances parity, and uniquely minimizes KL subject to conditional parity balance. Its cost is -1/2 log(1-B^2), <= cheapest-layer cost; exact reference retains all actual interiors and skeleton. For M equal r=1/2 biases, price is <=4^-M/[2(1-4^-M)] instead of constant cheapest-layer cost. Generic binary minimum is inherited EB1, construction and multi-layer use are the new reattack.",
+      "next_obstacle": "Conditional product cost is logarithmically singular when all layers become almost deterministic; a positive mean cumulative loss does not control actual thermal entropy average.",
+      "evidence_status": "PROVED-DRAFT; finite exact controls; physical inputs OPEN",
+      "check_artifact": "PE-CHECKS.json",
+      "parent_workstream_ledger": "PE-EVENTS.json",
+      "counted_in_this_round": true
+    },
+    {
+      "id": "PE2",
+      "gate": "P1-MARKED-ENTROPY-LEDGER",
+      "status": "REATTACKED",
+      "attack": "Average the exact conditional collective parity cost under the genuine thermal-row/skeleton law.",
+      "obstacle": "If total loss A=-log(B^2) is almost zero on rare skeletons, C(A)=-1/2 log(1-exp(-A)) can have unbounded expectation while E[A] stays O(1). Typical layer suppression and marginal good-event frequencies are insufficient, and conditional sign independence does not imply independent skeleton-dependent b_j.",
+      "failed_candidate": "Bound E[C(A)] by C(E[A]); Jensen has the wrong direction because C is convex. Replace actual skeleton by independent layer biases; invalid.",
+      "intended_retrieval": "Primary tail integration / lower-tail small-ball and adapted exponential-moment mechanism; return with exact entropy-tail identity and usable actual-law sufficient conditions, retaining Wilson finite-energy cap.",
+      "source_reads": [
+        {
+          "url": "https://proceedings.mlr.press/v35/mendelson14.pdf",
+          "scope": "Assumption 2.1 discussion and Theorem 5.3 proof, PDF pp.9-11: count coordinates with actual small-ball success rather than substituting a mean; independent empirical-process theorem NOT imported to Wilson.",
+          "retrieval_ref": "turn411598629view0"
+        },
+        {
+          "url": "https://web.math.princeton.edu/~rvan/APC550.pdf",
+          "scope": "Lemma 3.1 Chernoff proof and Lemma 3.7 proof, PDF pp.51 and 56: iterate actual conditional exponential moments; no independence required once the conditional bound is paid.",
+          "retrieval_ref": "turn411598629view1"
+        }
+      ],
+      "result": "Exact entropy-tail identity E C(A)=1/2 integral_0^infty Pr(A<=t)/(exp(t)-1) dt. Polynomial lower-tail control gives finite entropy. An adapted good-layer condition gives a non-independent Chernoff certificate, combined with an actual Wilson microscopic action cap only on the bad event. A rare near-deterministic skeleton counterexample keeps E A near 1 but makes entropy diverge; marginal success probabilities alone are rejected.",
+      "next_obstacle": "Actual F_j cannot be computed exactly after RG; summing local sign-residual errors would recreate a transverse-volume penalty and a single bad layer could spoil a uniform max bound.",
+      "evidence_status": "PROVED-DRAFT; finite exact controls; physical inputs OPEN",
+      "check_artifact": "PE-CHECKS.json",
+      "parent_workstream_ledger": "PE-EVENTS.json",
+      "counted_in_this_round": true
+    },
+    {
+      "id": "PE3",
+      "gate": "P1-MARKED-ENTROPY-LEDGER",
+      "status": "REATTACKED",
+      "attack": "Transfer collective parity entropy from computable same-condition coarse layer weights to actual LF1 weights.",
+      "obstacle": "Coordinatewise telescoping using the one-layer 1/2 Lipschitz bound costs (1/2)sum kappa_j, which grows with layer count. A max bound would still be useless if one uncertified layer has huge residual. Need the exact collective error norm and a selectable-subset certificate.",
+      "failed_candidate": "Use independent approximate coarse layer laws or replace actual skeleton expectation; unpaid change of law. Sum residual oscillations at every layer; loses physical scaling.",
+      "intended_retrieval": "Primary sum-product/check-node likelihood-ratio mechanism for parity constraints and exact nonlinear error propagation; then derive the collective gradient budget and optimize an actual-reference subset.",
+      "source_reads": [
+        {
+          "url": "https://haloeliger.github.io/papers/2001FG.pdf",
+          "scope": "Section V-E, equations (21)-(23), PDF page 14 read by screenshot: exact binary parity likelihood-difference multiplication and LLR hyperbolic-tangent composition; no loopy approximation imported.",
+          "retrieval_ref": "turn881431863view0; screenshot turn147133324view0"
+        }
+      ],
+      "result": "Collective cost has sum_j |partial_j C| <= 1/2, hence global 1/2-Lipschitz in l-infinity. Same-condition residuals charge max kappa/2. A measurable subset parity reference retains actual skeleton and interiors; its optimal additive certificate is found among <=M residual-threshold prefixes. A sharper box certificate composes tanh((|Fhat|+kappa)/2) directly and preserves product gain without an additive floor.",
+      "next_obstacle": "Need actual thermal-row expectations of certified same-condition layer bounds or the PE2 cumulative-loss lower tail, plus EB3 thermal trace control. No physical Wilson uniformity supplied.",
+      "evidence_status": "PROVED-DRAFT; finite exact controls; physical inputs OPEN",
+      "check_artifact": "PE-CHECKS.json",
+      "parent_workstream_ledger": "PE-EVENTS.json",
+      "counted_in_this_round": true
+    },
+    {
+      "id": "NT1",
+      "gate": "P1-MARKED-ENTROPY-LEDGER / local excision adapter",
+      "baseline": "c189657eb3f7e2cd2400d4bf42d21093aaf1bb56",
+      "attempt": "Use Neon local contractible boxes to define a lift-invariant repaired cohomology class, then feed its centered label into the actual common-law adapter.",
+      "concrete_obstacle": "A source that vanishes outside a box is not yet a relative cochain with a zero collar; solvability is H^3(U,partial U), and decoder-independent class requires a separate H^2(U,partial U) condition. Contractibility of individual overlapping boxes does not certify their union or a common support for different repairs.",
+      "needed_retrieval": "Primary relative cohomology/excision and Poincare-Lefschetz proof, distinguishing solvability and ambiguity. Construct exact cellular counterchecks before promoting Neon N2.",
+      "status": "REATTACKED",
+      "source": "Hatcher primary book §3.1 and Theorem 3.43 with proof",
+      "result": "NT1.1 supported existence/class-ambiguity theorem and NT1.2 exact signed partition shift; explicit union/collar obligations",
+      "next_obstacle": "Sparse repaired defects can align on topological supports despite tiny ambient density.",
+      "cycle_status": "NEW-CYCLE-COMPLETED",
+      "verification": "nt_topology_checks.py / NT-CHECKS.json",
+      "claims_external_review": false,
+      "parent_workstream_ledger": "NT-EVENTS.json",
+      "counted_in_this_round": true
+    },
+    {
+      "id": "NT2",
+      "gate": "P1-MARKED-ENTROPY-LEDGER / repaired class posterior",
+      "baseline": "c189657eb3f7e2cd2400d4bf42d21093aaf1bb56",
+      "attempt": "After NT1 has made repair precise, use small ambient density and bounded component diameter of eta to import a low-noise RPGM twist ratio bound.",
+      "concrete_obstacle": "The energy difference between two twist classes is charged on a nontrivial closed surface. Four-volume density does not bound the defect fraction ON that surface. The independent-noise toric-code threshold does not supply a deterministic correlated-defect bound.",
+      "needed_retrieval": "Read primary homological decoding proof: same-syndrome errors differ by closed surfaces; logical distance and failure criterion. Then build a four-dimensional fragmented logical-sheet counterexample with small defect components and vanishing ambient density.",
+      "status": "REATTACKED",
+      "result": "NT2-FRAGMENTED-SHEET.md",
+      "new_control": "Exact minima in both twist cosets; low-temperature ratio reversal for bounded separated defects with vanishing ambient density; quantifier limitation explicit.",
+      "sources_read": [
+        "https://www.preskill.caltech.edu/pubs/preskill-2002-memory.pdf §§IV C–D, V A–C",
+        "https://arxiv.org/pdf/1708.09286 §§III A, V B"
+      ],
+      "cycle_status": "NEW-CYCLE-COMPLETED",
+      "verification": "nt_topology_checks.py / NT-CHECKS.json",
+      "claims_external_review": false,
+      "parent_workstream_ledger": "NT-EVENTS.json",
+      "counted_in_this_round": true
+    },
+    {
+      "id": "NT3",
+      "gate": "P1-MARKED-ENTROPY-LEDGER / actual full-twist repaired-class posterior",
+      "baseline": "c189657eb3f7e2cd2400d4bf42d21093aaf1bb56",
+      "attempt": "Use the exact NT1 cochain shift to control conditional twist ratios, without charging the full repair support; NT2 has eliminated ambient density and bounded component geometry as sufficient inputs.",
+      "concrete_obstacle": "A blanket exp(4 sum_eta J) partition comparison is extensive and destroys the useful topological area cost. The correct signed weight difference must be charged on a removable logical-surface witness while retaining all actual q-dependent amplitudes and the exact sector normalization.",
+      "needed_retrieval": "Read a primary contour-removal Peierls injection proof, then adapt it to closed dual surfaces with signed repair disorder and the complete six-twist conditional law; certify precisely where fixed endpoints or a restricted sector set break the injection.",
+      "status": "REATTACKED",
+      "result": "NT3-SIGNED-SURFACE-POSTERIOR.md",
+      "new_control": "Exact signed surface-deletion posterior in actual full-twist law; witness-overlap Peierls bound; exact common-marginal class-conditioning reverse KL; explicit endpoint/source residual obligation.",
+      "sources_read": [
+        "https://www.unige.ch/~velenik/smbook/Ising_Model.pdf Lemma 3.37 proof, Eqs. 3.35–3.38"
+      ],
+      "cycle_status": "NEW-CYCLE-COMPLETED",
+      "verification": "nt_topology_checks.py / NT-CHECKS.json",
+      "claims_external_review": false,
+      "parent_workstream_ledger": "NT-EVENTS.json",
+      "counted_in_this_round": true
+    },
+    {
+      "id": "G1",
+      "trigger_file": "G1-TRIGGER.md",
+      "inherited_gate": "P1-MARKED-ENTROPY-LEDGER",
+      "attempt": "Price Neon one-cycle equatorial replacement of the two-section condition on the actual conditional graph.",
+      "obstacle": "A single trace-zero wall has no quantitative price and does not imply simultaneous exchange of all based holonomies.",
+      "fresh_retrieval_after_trigger": [
+        "https://arxiv.org/pdf/math/0501249"
+      ],
+      "read_scope": "Mebius §§4.1–4.2, explicit left/right quaternion matrices",
+      "reattack_file": "G1-ONE-CYCLE-EXCHANGE.md",
+      "new_result": "Exact SO(4) near-wall defect 2|Re b|, one-cycle entropy cost, and rank-16 simultaneous anticommutator obstruction for L_i,L_j,L_k.",
+      "next_obstacle": "Full transverse energetic ordering cannot be inferred from one cycle.",
+      "status": "PROVED-DRAFT; exact rational finite controls PASS",
+      "parent_workstream_ledger": "G-EVENTS.json",
+      "counted_in_this_round": true
+    },
+    {
+      "id": "G2",
+      "trigger_file": "G2-TRIGGER.md",
+      "inherited_from": "G1",
+      "inherited_gate": "P1-MARKED-ENTROPY-LEDGER",
+      "attempt": "Extend isolated-circle rank-two energy-condensation no-go to every actual full SF1 slab.",
+      "obstacle": "Unremoved transverse holonomies act differently on the rank-two plane and its complement.",
+      "fresh_retrieval_after_trigger": [
+        "https://arxiv.org/pdf/1001.4028"
+      ],
+      "read_scope": "Kenyon §§3.2–3.3, connection differential and unitary d* d",
+      "reattack_file": "G2-TRANSVERSE-COUNTEREXAMPLE.md",
+      "new_result": "Actual isotropic 2^3 frozen-boundary slab: E bottom 2-sqrt(2) in both sectors, F bottoms 4 and 6; exact unit ground helices and exponential concentration force complement occupation to zero in both sectors.",
+      "next_obstacle": "Small occupation alone does not pay beta-weighted PF1 cost or actual thermal entropy; need source-relative dynamic estimate.",
+      "status": "Universal extension REFUTED by PROVED-DRAFT finite counterexample; exact controls PASS",
+      "parent_workstream_ledger": "G-EVENTS.json",
+      "counted_in_this_round": true
+    },
+    {
+      "id": "G3",
+      "trigger_file": "G3-TRIGGER.md",
+      "inherited_from": "G2",
+      "inherited_gate": "P1-MARKED-ENTROPY-LEDGER",
+      "attempt": "Assess a weighted quotient route to the remaining actual conditional entropy cost.",
+      "obstacle": "Comparing negative orbit Hessian only with ONeill excess double-counts orbital geometry; within-sector estimates also miss center normalization constants.",
+      "fresh_retrieval_after_trigger": [
+        "https://arxiv.org/pdf/math/0211065",
+        "https://arxiv.org/pdf/2307.07619"
+      ],
+      "read_scope": "Lott (3.9)–(3.11), group action example; Bauerschmidt–Bodineau–Dagallier §2.4",
+      "reattack_file": "G3-WEIGHTED-QUOTIENT-ENTROPY.md",
+      "new_result": "Exact weighted quotient identity and GL+(3)/SO(3) negative-Hessian positive-curvature control; compact-upstairs basic Poincare and complete same-condition entropy price retaining the mean anchor.",
+      "next_obstacle": "Actual tilted curvature, aligned sector transport, complete residual mean, gradient cost and separate thermal heat trace remain OPEN.",
+      "status": "PROVED-DRAFT geometric/entropy identities; CONDITIONAL physical application; exact controls PASS",
+      "parent_workstream_ledger": "G-EVENTS.json",
+      "counted_in_this_round": true
+    },
+    {
+      "id": "NR10",
+      "gate": "P1-MARKED-ENTROPY-LEDGER / Neon N1 noise audit",
+      "baseline": "c189657eb3f7e2cd2400d4bf42d21093aaf1bb56",
+      "stage": "COMPLETED-AFTER-PRIMARY-RETRIEVAL",
+      "initial_attack": "Use Neon single defect classical action <=2.522409 and beta(a) one-loop scaling to derive actual joint probability that all local defects vanish, then justify switching to local repairs.",
+      "concrete_obstacle": "A classical infimum at one boundary context is not a uniform conditional activity bound; a diverging expected defect count is not a void-probability theorem. Sparse Poisson and independently sampled defects are unpaid for the actual common Wilson law. Finite Monte Carlo zero observations cannot mean exact zero probability.",
+      "new_retrieval_target": "Primary stochastic domination/finite-energy comparison and actual SO(3) monopole conventions, to extract a precise conditional law/avoidance hypothesis and a valid original-Wilson finite-energy certificate.",
+      "intended_return": "Prove exact conditional positive defect event and avoidance inequality on separated cubes; show the obtained explicit beta exponent cannot close the claimed continuum conclusion, and record correct status of classical trial versus probability claim.",
+      "public_cards_reused": "Three-lab public proof-scope / counterexample / verified-evaluator cards from RESEARCH-SOURCES; no private models.",
+      "trigger_file": "NR10-TRIGGER.json",
+      "status": "REATTACKED",
+      "fresh_sources": [
+        {
+          "url": "https://arxiv.org/pdf/math/0504530",
+          "scope": "Theorem 1.2, Section 4 proof, Section 2 sequential coupling, exchangeable-mixture discussion"
+        },
+        {
+          "url": "https://arxiv.org/pdf/hep-lat/0009013",
+          "scope": "pages 1 and 3; conventions, density statistic and actual authors"
+        }
+      ],
+      "return": "Exact four-link rational monopole trial; actual free/internal twelve-link Wilson conditional probability p_beta=98304^-12 exp(-108 beta); disjoint-cube tower avoidance; explicit proof that its exponent does not close the assumed continuous refinement; full-support positively associated counterexample to first-moment-to-void inference.",
+      "proof": "NR10-ACTUAL-DEFECT-PROBABILITY.md",
+      "checks": "NR10-CHECKS.json",
+      "review": "NR10-INDEPENDENT-REVIEW.md",
+      "next_obstacle": "Actual refinement-uniform conditional activity or source-weighted noise tail, and the collective parity/thermal heat-trace inputs remain OPEN.",
+      "counted_in_this_round": true,
+      "evidence_status": "REVIEWED finite/conditional statement; physical limit OPEN"
+    }
+  ],
+  "reviews": [
+    "PE-INDEPENDENT-REVIEW.md",
+    "NT-INDEPENDENT-REVIEW.md",
+    "G-INDEPENDENT-REVIEW.md",
+    "NR10-INDEPENDENT-REVIEW.md"
+  ],
+  "integration": "ACTUAL-MEASURE-INTEGRATION.md",
+  "cycle_base": "c189657eb3f7e2cd2400d4bf42d21093aaf1bb56",
+  "concurrent_reconciliation": "CONCURRENT-ETD09-INTEGRATION.md",
+  "concurrent_overlap": "ETD09 R1 and R2 independently overlap PE1/PE3 from the same c189657e base. Both work records retained; no unique-discovery or extra-cycle claim."
+}

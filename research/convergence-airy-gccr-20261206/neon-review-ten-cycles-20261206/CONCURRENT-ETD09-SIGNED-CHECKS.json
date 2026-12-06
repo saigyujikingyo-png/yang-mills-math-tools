@@ -1,0 +1,31 @@
+{
+  "script": "one-off exact Fraction audit, not a new ETD cycle",
+  "R10_S_eigenvalues": [
+    "1/30",
+    "13/30",
+    "13/30"
+  ],
+  "R10_S2_diagonal": "113/900",
+  "R10_S2_offdiagonal": "-14/225",
+  "R10_absolute_kernel_norm": "17/30",
+  "R10_absolute_two_step_kernel_norm": "1/4",
+  "R10_two_step_S_bound": "1/2",
+  "R10_full_lift_eigenvalues": [
+    "1",
+    "0",
+    "0",
+    "1/30",
+    "13/30",
+    "13/30"
+  ],
+  "R10_lift_strictly_positive_entries_symmetric_markov": true,
+  "R7_bare_KP_nonlocal_source_countercontrol": {
+    "t": "1/40",
+    "enhanced_KP_lhs": "1/10",
+    "mark_distance": 20,
+    "mixed_log_lower_bound": "1/41",
+    "invalid_if_locality_dropped_claim_rhs": "1/2560",
+    "passes_expected_refusal": true
+  },
+  "all_exact_assertions_passed": true
+}

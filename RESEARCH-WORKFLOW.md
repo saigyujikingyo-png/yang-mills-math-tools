@@ -95,3 +95,30 @@ The first implementation under the clarified definition is [ETD07-FIVE-TRIGGERS.
 The user subsequently requested at least **ten** genuine cycles on the common measure. The [ten-cycle packet](research/convergence-airy-gccr-20261206/ten-cycle-common-measure-20261206/README.md) records BC1–BC3, RR1–RR3, WS1–WS3 and CM01. Each chain returns to P1-PHYSICAL-BRIDGE-RATE; its later obstacle is exposed by the preceding return. Parallel linked chains may contribute to the requested total when their actual trigger/retrieval/return records are separate. Do not claim they were ten sequential external model calls. Cross-review, source reopens during integration, exact reruns, formatting and publication are excluded from the count. Apply the current explicit user quota above the general minimum; this record does not retrospectively reclassify old construction-only loops.
 
 This round also fixes a practical attack priority: whole-slice microscopic tree/axis alignment is an explicitly rare sufficient certificate under the actual fine Wilson even law. The concurrent ETD08 LF1 representation supplies an actual longitudinal joint law; the [reconciliation](research/convergence-airy-gccr-20261206/ten-cycle-common-measure-20261206/CONCURRENT-INTEGRATION.md) identifies its cheapest-layer entropy target, with half the complete relative sign-oscillation budget and the correct thermal-row outer law. Keep the separate heat trace, invariant bad set and static-background normalization explicit. Actual surviving-path occupation or signed relative screening remain complementary routes. Read the [handoff](research/convergence-airy-gccr-20261206/ten-cycle-common-measure-20261206/HANDOFF-ZH.md) before reusing an average-good-event or independent-Haar argument.
+
+### Incoming-report audit and collective-reference return
+
+The [Neon intake / new ten-cycle packet](research/convergence-airy-gccr-20261206/neon-review-ten-cycles-20261206/README.md)
+reconciles a report on df7e4ba2 with the later c189657e live base. Receive
+new collaborator work without automatically promoting its status or
+rolling back a current gate. Missing executable MC/optimizer artifacts,
+missing formula glyphs, and a reported zero frequency remain explicit.
+
+The main returned construction now balances actual LF1 total parity while
+retaining the actual skeleton and private interior laws. Its collective
+log-product price and certified interval propagation improve the older
+cheapest-layer bound. Keep the actual thermal-row outer average and the
+separate heat trace. Local class recovery, within-sector curvature and
+a classical cheap defect are each insufficient substitutes: retain the
+source-relative deletion price, scalar center anchor and actual conditional
+probability, respectively. Scoped counterexamples must not be promoted to
+blanket physical no-gos. The ten new cycles PE1–PE3, NT1–NT3, G1–G3 and
+NR10 exclude all review/replay/publication work from their count.
+
+
+Concurrent ETD09 arrived before this packet's publication. Its
+[P1 mixed-response/reserve gate and the exact interval-affinity integration](research/convergence-airy-gccr-20261206/neon-review-ten-cycles-20261206/CONCURRENT-ETD09-INTEGRATION.md)
+are preserved. Overlapping independent parity discoveries are explicitly
+acknowledged; concurrent reviews and integration are not extra cycles.
+The optimized affinity pays a change of skeleton, and the smoothed-source
+alternative has different source-coverage hypotheses from the thermal trace route.

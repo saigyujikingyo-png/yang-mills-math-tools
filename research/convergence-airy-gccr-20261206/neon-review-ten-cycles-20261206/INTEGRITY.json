@@ -1,0 +1,72 @@
+{
+  "status": "PASS",
+  "project_date": "2026-12-06",
+  "released_entries_verified": 41,
+  "release_manifest_sha256": "721988f2e6088b44310cc4c02177b9860bbbc1a82c6ffdadec2b58bb58b37308",
+  "historical_manifests": [
+    {
+      "path": "research/convergence-airy-gccr-20261206/attack-update-20261206/SHA256SUMS",
+      "entries_verified": 23,
+      "manifest_sha256": "3f0417f053f4537fa6efd30d41985902a3f2d9cd5c1406159d347d7329e25b6f"
+    },
+    {
+      "path": "research/convergence-airy-gccr-20261206/collective-neutral-20261206/SHA256SUMS",
+      "entries_verified": 23,
+      "manifest_sha256": "d3ee37d763d383da7b93cd41d42a0343294af62e0d89a51fb14ff1d5e81a342d"
+    },
+    {
+      "path": "research/convergence-airy-gccr-20261206/event-rg-20261206/SHA256SUMS",
+      "entries_verified": 43,
+      "manifest_sha256": "5e158c8f31e6d22c81e77013ff4fbb576c2f209a7669fa6174b12bf647241a77"
+    },
+    {
+      "path": "research/convergence-airy-gccr-20261206/five-cycle-class-frame-20261206/SHA256SUMS",
+      "entries_verified": 25,
+      "manifest_sha256": "eda7e752822180ec5342f5329c59f002908fef63949c29706940f0b8c0163a1e"
+    },
+    {
+      "path": "research/convergence-airy-gccr-20261206/neon-audit-20261206/SHA256SUMS",
+      "entries_verified": 52,
+      "manifest_sha256": "68403ff626ef500938e9cd5958516268d32d9d0aef722503f6338bea9a4de33b"
+    },
+    {
+      "path": "research/convergence-airy-gccr-20261206/neon4-center-balance-20261206/SHA256SUMS",
+      "entries_verified": 36,
+      "manifest_sha256": "6693e1ef38c83491aec4222440879b53a37fe93e8ab5a3d9ed4b3bc0ce66c0cc"
+    },
+    {
+      "path": "research/convergence-airy-gccr-20261206/sector-weight-20261206/SHA256SUMS",
+      "entries_verified": 46,
+      "manifest_sha256": "524c3bab42049ae35886215162ddd2ffea226db0d35926499a79a423614577ca"
+    },
+    {
+      "path": "research/convergence-airy-gccr-20261206/ten-cycle-common-measure-20261206/SHA256SUMS",
+      "entries_verified": 41,
+      "manifest_sha256": "55bbc2858eeb929fbf43545ce654895fdc63bd740f13a1e9dabf7243815cf579"
+    },
+    {
+      "path": "research/convergence-airy-gccr-20261206/two-plaquette-spectrum-20261206/SHA256SUMS",
+      "entries_verified": 35,
+      "manifest_sha256": "092d4f82cd9b912a24cd6f8effd204ad015cd27eb3b034af479d9e4c514ce6f2"
+    }
+  ],
+  "historical_entries_verified": 324,
+  "existing_gate_statuses_unchanged": true,
+  "mass_gap_status": "OPEN",
+  "new_packet_local_links_and_json": "PASS",
+  "code_or_prose_control_bytes": "none",
+  "note": "Old released and historical manifest entries reverified after reconciling concurrent ETD09; concurrent proof/code are byte-identical to the publication parent. Counts are per manifest entry.",
+  "integration_parent": "4284254e276c0136220b2dd3b7e004c4b99aa3d9",
+  "concurrent_files_preserved": [
+    {
+      "path": "research/convergence-airy-gccr-20261206/ETD09-PARITY-ENTROPY-RESPONSE.md",
+      "sha256": "9ff8a933e1fc806d52dafefb6f23ad169dd7bb2e0e417f8dfe2dc983c22d48a7",
+      "unchanged_from": "4284254e276c0136220b2dd3b7e004c4b99aa3d9"
+    },
+    {
+      "path": "scalar/etd09_checks.py",
+      "sha256": "3ed2f90338311720b2f7bf454a826129aca724ab999674c9539cd051bedd21ae",
+      "unchanged_from": "4284254e276c0136220b2dd3b7e004c4b99aa3d9"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "original_script_sha256": "d2fd934571e7fc607dc66858769b720f515a8cb80f0c4abf5f2a286abc1fa087",
+  "replay_copy_sha256": "d2fd934571e7fc607dc66858769b720f515a8cb80f0c4abf5f2a286abc1fa087",
+  "stdout": "{\"status\": \"EXACT-FINITE-CONTROLS-PASS\", \"geometries\": 3, \"void_controls\": 4, \"conditional_exponent\": 108}",
+  "optimized_guard": "rejects as intended",
+  "independent_anisotropic_incidence": [
+    {
+      "periods": [
+        3,
+        4,
+        5,
+        6
+      ],
+      "touch_multiplicity_histogram": {
+        "1": 48,
+        "4": 6
+      }
+    },
+    {
+      "periods": [
+        5,
+        3,
+        4,
+        3
+      ],
+      "touch_multiplicity_histogram": {
+        "1": 48,
+        "4": 6
+      }
+    }
+  ],
+  "review_scope": "proof audit and finite replay; no independent source attribution reread or continuum hypothesis proof"
+}

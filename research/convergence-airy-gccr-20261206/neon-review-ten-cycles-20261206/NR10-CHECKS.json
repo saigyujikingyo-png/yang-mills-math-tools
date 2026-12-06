@@ -1,0 +1,114 @@
+{
+  "status": "EXACT-FINITE-CONTROLS-PASS",
+  "acceptance": "Fraction arithmetic and actual periodic face/cube incidence; floats are display only",
+  "geometry_cases": [
+    {
+      "periods": [
+        3,
+        3,
+        3,
+        3
+      ],
+      "cube_edges": 12,
+      "affected_plaquettes": 54,
+      "trial_nontrivial_plaquettes": 21,
+      "trial_negative_plaquettes": 1,
+      "trial_monopoles": 4,
+      "trial_action_exact": "1150758224682591010985894419368537368007815526218973474075928491643707299564840/456213906984410687077718680276720465975390942969141879761943212291092682489121",
+      "trial_action_display_only": 2.5224093502303377,
+      "robust_cube_traces": [
+        "-527/625",
+        "1",
+        "4/5",
+        "4/5",
+        "4/5",
+        "4/5"
+      ],
+      "disjoint_cubes": 3
+    },
+    {
+      "periods": [
+        4,
+        4,
+        4,
+        4
+      ],
+      "cube_edges": 12,
+      "affected_plaquettes": 54,
+      "trial_nontrivial_plaquettes": 21,
+      "trial_negative_plaquettes": 1,
+      "trial_monopoles": 4,
+      "trial_action_exact": "1150758224682591010985894419368537368007815526218973474075928491643707299564840/456213906984410687077718680276720465975390942969141879761943212291092682489121",
+      "trial_action_display_only": 2.5224093502303377,
+      "robust_cube_traces": [
+        "-527/625",
+        "1",
+        "4/5",
+        "4/5",
+        "4/5",
+        "4/5"
+      ],
+      "disjoint_cubes": 32
+    },
+    {
+      "periods": [
+        6,
+        6,
+        6,
+        6
+      ],
+      "cube_edges": 12,
+      "affected_plaquettes": 54,
+      "trial_nontrivial_plaquettes": 21,
+      "trial_negative_plaquettes": 1,
+      "trial_monopoles": 4,
+      "trial_action_exact": "1150758224682591010985894419368537368007815526218973474075928491643707299564840/456213906984410687077718680276720465975390942969141879761943212291092682489121",
+      "trial_action_display_only": 2.5224093502303377,
+      "robust_cube_traces": [
+        "-527/625",
+        "1",
+        "4/5",
+        "4/5",
+        "4/5",
+        "4/5"
+      ],
+      "disjoint_cubes": 162
+    }
+  ],
+  "local_event_haar_lower_bound": "1/814430962733308840774818302455787462851526337832375724015616",
+  "conditional_defect_lower_bound": "98304^(-12) exp(-108 beta)",
+  "first_moment_void_countercontrols": [
+    {
+      "n": 2,
+      "mean": "3/4",
+      "void": "13/32",
+      "void_lower_bound": "1/4"
+    },
+    {
+      "n": 4,
+      "mean": "9/8",
+      "void": "54721/131072",
+      "void_lower_bound": "3/8"
+    },
+    {
+      "n": 16,
+      "mean": "129/32",
+      "void": "319631771611937022444404165414542110721/680564733841876926926749214863536422912",
+      "void_lower_bound": "15/32"
+    },
+    {
+      "n": 64,
+      "mean": "2049/128",
+      "void": "1528445614500468580989025494325291148665562398970392217470177378557011745516545379384863444381251682027283748474214864753731036936457475384123128394939913289300988599766617361326332287520542266894770285945415625243596951945985392641/3105036184601417870297958976925005110513772034233393222278104076052101905372753772661756817657292955900975461394262146412343160088229628782888574550082362278408909952041699811100530571263196889650525998387432937501785693707632115712",
+      "void_lower_bound": "63/128"
+    }
+  ],
+  "published_density_comparison": {
+    "published": "0.2156(4)",
+    "reported_neon": "0.20532",
+    "difference_in_published_standard_errors_only": "257/10",
+    "interpretation": "Not a significance test: Neon errors, autocorrelation, geometry and matching conventions are missing."
+  },
+  "iid_zero_of_30_95percent_upper_display_only": 0.09503385285530408,
+  "scope": "No user MC or optimization reproduced; no continuum monopole-density/Poisson conclusion."
+}

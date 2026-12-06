@@ -1,0 +1,21 @@
+{
+  "arithmetic": "all acceptance tests exact Fraction/integer",
+  "checks": {
+    "PE1_M8_rhalf_cost_upper": "1/131070",
+    "PE1_joint_skeleton_and_interior_cases": 3,
+    "PE1_projection_cases": 780,
+    "PE2_adapted_histories": 4096,
+    "PE2_exact_cylinder_incidence_cases": 60,
+    "PE2_marginal_only_countercontrol": "REJECTED as intended",
+    "PE2_mgf_actual": "3399662238991/71328803586048",
+    "PE2_mgf_bound": "244140625/2176782336",
+    "PE2_rare_log_entropy_countercontrols": 5,
+    "PE3_box_corners": 16,
+    "PE3_exact_global_Lipschitz_pairs": 16275,
+    "PE3_exact_gradient_cases": 3905,
+    "PE3_subset_reference_and_threshold_cases": 31
+  },
+  "scope": "finite controls; arbitrary-size claims rely on proofs; no Wilson continuum input",
+  "seed": "none: deterministic enumeration",
+  "status": "PASS"
+}

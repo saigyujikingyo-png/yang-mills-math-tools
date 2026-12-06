@@ -1,0 +1,78 @@
+{
+  "cycles": [
+    {
+      "id": "PE1",
+      "gate": "P1-MARKED-ENTROPY-LEDGER",
+      "status": "REATTACKED",
+      "base_commit": "c189657eb3f7e2cd2400d4bf42d21093aaf1bb56",
+      "attack": "Use the prior cheapest-single-layer balanced reference to price actual LF1 parity",
+      "obstacle": "With M layers of equal nonzero bias r, the prior bound C(2 atanh r) is independent of M, though actual conditional total parity bias is r^M. It discards collective product suppression. Generic binary optimal-KL identity is already in ETD08 EB1; need an explicit same-skeleton LF1 realization, quantitative multi-layer gain and exact retained conditioning.",
+      "failed_candidate": "Replacing the entire actual sign law by independent fair bits costs the sum of layer entropies and destroys the hoped-for multi-layer gain.",
+      "intended_retrieval": "Primary KL chain-rule/information-projection proof, then actual conditional parity projection retaining interiors and skeleton; no new assertion of EB1 generic identity.",
+      "public_cards_reused": "Prior actual-law/relative-normalization OpenAI card; Anthropic first-unsupported-step and adverse-control discipline; Aletheia generator-verifier-reviser scopes from repo source atlas. Reuse only, not a fresh upstream audit.",
+      "source_reads": [
+        {
+          "url": "https://www.renyi.hu/~csiszar/Publications/Information_Theory_and_Statistics:_A_Tutorial.pdf",
+          "scope": "Section 3, Theorem 3.2 and proof, PDF pp.29-30; strict positivity and Pythagorean identity. Natural logarithms used in our derivation rather than source base 2.",
+          "retrieval_ref": "turn394097030view0"
+        }
+      ],
+      "result": "At fixed actual LF1 skeleton, p(s)=product(1+s_j b_j)/2 and B=product b_j. The reference p*(s)=p(s)/(1+tau(s)B) retains p(s|tau), balances parity, and uniquely minimizes KL subject to conditional parity balance. Its cost is -1/2 log(1-B^2), <= cheapest-layer cost; exact reference retains all actual interiors and skeleton. For M equal r=1/2 biases, price is <=4^-M/[2(1-4^-M)] instead of constant cheapest-layer cost. Generic binary minimum is inherited EB1, construction and multi-layer use are the new reattack.",
+      "next_obstacle": "Conditional product cost is logarithmically singular when all layers become almost deterministic; a positive mean cumulative loss does not control actual thermal entropy average.",
+      "evidence_status": "PROVED-DRAFT; finite exact controls; physical inputs OPEN",
+      "check_artifact": "PE-CHECKS.json"
+    },
+    {
+      "id": "PE2",
+      "gate": "P1-MARKED-ENTROPY-LEDGER",
+      "status": "REATTACKED",
+      "attack": "Average the exact conditional collective parity cost under the genuine thermal-row/skeleton law.",
+      "obstacle": "If total loss A=-log(B^2) is almost zero on rare skeletons, C(A)=-1/2 log(1-exp(-A)) can have unbounded expectation while E[A] stays O(1). Typical layer suppression and marginal good-event frequencies are insufficient, and conditional sign independence does not imply independent skeleton-dependent b_j.",
+      "failed_candidate": "Bound E[C(A)] by C(E[A]); Jensen has the wrong direction because C is convex. Replace actual skeleton by independent layer biases; invalid.",
+      "intended_retrieval": "Primary tail integration / lower-tail small-ball and adapted exponential-moment mechanism; return with exact entropy-tail identity and usable actual-law sufficient conditions, retaining Wilson finite-energy cap.",
+      "source_reads": [
+        {
+          "url": "https://proceedings.mlr.press/v35/mendelson14.pdf",
+          "scope": "Assumption 2.1 discussion and Theorem 5.3 proof, PDF pp.9-11: count coordinates with actual small-ball success rather than substituting a mean; independent empirical-process theorem NOT imported to Wilson.",
+          "retrieval_ref": "turn411598629view0"
+        },
+        {
+          "url": "https://web.math.princeton.edu/~rvan/APC550.pdf",
+          "scope": "Lemma 3.1 Chernoff proof and Lemma 3.7 proof, PDF pp.51 and 56: iterate actual conditional exponential moments; no independence required once the conditional bound is paid.",
+          "retrieval_ref": "turn411598629view1"
+        }
+      ],
+      "result": "Exact entropy-tail identity E C(A)=1/2 integral_0^infty Pr(A<=t)/(exp(t)-1) dt. Polynomial lower-tail control gives finite entropy. An adapted good-layer condition gives a non-independent Chernoff certificate, combined with an actual Wilson microscopic action cap only on the bad event. A rare near-deterministic skeleton counterexample keeps E A near 1 but makes entropy diverge; marginal success probabilities alone are rejected.",
+      "next_obstacle": "Actual F_j cannot be computed exactly after RG; summing local sign-residual errors would recreate a transverse-volume penalty and a single bad layer could spoil a uniform max bound.",
+      "evidence_status": "PROVED-DRAFT; finite exact controls; physical inputs OPEN",
+      "check_artifact": "PE-CHECKS.json"
+    },
+    {
+      "id": "PE3",
+      "gate": "P1-MARKED-ENTROPY-LEDGER",
+      "status": "REATTACKED",
+      "attack": "Transfer collective parity entropy from computable same-condition coarse layer weights to actual LF1 weights.",
+      "obstacle": "Coordinatewise telescoping using the one-layer 1/2 Lipschitz bound costs (1/2)sum kappa_j, which grows with layer count. A max bound would still be useless if one uncertified layer has huge residual. Need the exact collective error norm and a selectable-subset certificate.",
+      "failed_candidate": "Use independent approximate coarse layer laws or replace actual skeleton expectation; unpaid change of law. Sum residual oscillations at every layer; loses physical scaling.",
+      "intended_retrieval": "Primary sum-product/check-node likelihood-ratio mechanism for parity constraints and exact nonlinear error propagation; then derive the collective gradient budget and optimize an actual-reference subset.",
+      "source_reads": [
+        {
+          "url": "https://haloeliger.github.io/papers/2001FG.pdf",
+          "scope": "Section V-E, equations (21)-(23), PDF page 14 read by screenshot: exact binary parity likelihood-difference multiplication and LLR hyperbolic-tangent composition; no loopy approximation imported.",
+          "retrieval_ref": "turn881431863view0; screenshot turn147133324view0"
+        }
+      ],
+      "result": "Collective cost has sum_j |partial_j C| <= 1/2, hence global 1/2-Lipschitz in l-infinity. Same-condition residuals charge max kappa/2. A measurable subset parity reference retains actual skeleton and interiors; its optimal additive certificate is found among <=M residual-threshold prefixes. A sharper box certificate composes tanh((|Fhat|+kappa)/2) directly and preserves product gain without an additive floor.",
+      "next_obstacle": "Need actual thermal-row expectations of certified same-condition layer bounds or the PE2 cumulative-loss lower tail, plus EB3 thermal trace control. No physical Wilson uniformity supplied.",
+      "evidence_status": "PROVED-DRAFT; finite exact controls; physical inputs OPEN",
+      "check_artifact": "PE-CHECKS.json"
+    }
+  ],
+  "verification": {
+    "command": "OPENBLAS_NUM_THREADS=1 python parity_exact_checks.py",
+    "optimized_command": "python -O parity_exact_checks.py",
+    "result": "both PASS with identical stdout",
+    "arithmetic": "integer/Fraction only in acceptance predicates",
+    "external_review": "not yet independently reviewed"
+  }
+}
