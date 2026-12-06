@@ -9,8 +9,8 @@
   "live_branch_url": "https://github.com/saigyujikingyo-png/yang-mills-math-tools/tree/research/convergence-airy-gccr-20261206",
   "research_readme": "https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/research/convergence-airy-gccr-20261206/research/convergence-airy-gccr-20261206/README.md",
   "review_discussion": "https://github.com/saigyujikingyo-png/yang-mills-math-tools/pull/1",
-  "checkpoint": "df7e4ba27d682cbb3f5923d2a1e30f8aacac63cc",
-  "checkpoint_note": "Resolve live research HEAD first; pin contains five ETD06 proofs and byte-matched executed checks. Later root governance updates do not assert physical progress.",
+  "checkpoint": "2257fb452331281749b518d6081630ddb67a1d49",
+  "checkpoint_note": "Resolve live research HEAD first; pin contains ETD07 five genuine trigger proof packet, stand-alone finite certificate and local check record. Physical gates OPEN.",
   "read_first": [
     "AGENTS.md",
     "RESEARCH-WORKFLOW.md",
@@ -19,6 +19,23 @@
     "METHODS.md"
   ],
   "gates": [
+    {
+      "id": "P1-PHYSICAL-BRIDGE-RATE",
+      "status": "OPEN",
+      "target": "ETD08: actual non-Abelian good-frame or signed-loop screening rate in marked positive even bridges at fixed physical coarse scale; microscopic finite-energy eta~exp[-O(V_s log(beta V_s))] fails. Pay twist-relative RG matching and shared boundary weights.",
+      "dependencies": [
+        "https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/2257fb452331281749b518d6081630ddb67a1d49/research/convergence-airy-gccr-20261206/ETD07-FIVE-TRIGGERS.md",
+        "https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/2257fb452331281749b518d6081630ddb67a1d49/scalar/etd07_cycle_certificate.py",
+        "https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/2257fb452331281749b518d6081630ddb67a1d49/research/convergence-airy-gccr-20261206/ETD07-CHECK-RECORD.md",
+        "https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/df7e4ba27d682cbb3f5923d2a1e30f8aacac63cc/research/convergence-airy-gccr-20261206/ETD06-FIVE-CYCLES.md",
+        "https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/df7e4ba27d682cbb3f5923d2a1e30f8aacac63cc/scalar/etd06_checks.py",
+        "https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/df7e4ba27d682cbb3f5923d2a1e30f8aacac63cc/research/convergence-airy-gccr-20261206/ETD06-CHECKS.txt",
+        "https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/00f765173da9114264c4da361854c5b0127c2ac1/research/convergence-airy-gccr-20261206/CB-Z2-ETD05.md",
+        "https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/4ba7def207b6bb685fe65178bced6861e4db1a3b/research/convergence-airy-gccr-20261206/SLAB-FRAME-ETD04.md",
+        "https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/4ba7def207b6bb685fe65178bced6861e4db1a3b/research/convergence-airy-gccr-20261206/ETD04-SLAB-CHECKS.txt",
+        "https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/4ba7def207b6bb685fe65178bced6861e4db1a3b/scalar/slab_frame_checks.py"
+      ]
+    },
     {
       "id": "P1-TWO-SECTION-OCCUPATION",
       "status": "OPEN",
@@ -71,13 +88,16 @@
     {
       "id": "P1-CERTIFICATES",
       "status": "EXACT-FINITE-CERTIFICATE",
-      "target": "Finite strong-coupling single neutral twist, including ETD05 rational beta=.049 on 4^3x8; not continuum or full spectrum. Proof draft awaits independent audit.",
+      "target": "Finite original Wilson single neutral twist, ETD07 beta=.164 on 4^3x8 exact rational gate (draft proof pending audit); not physical RG/full spectrum.",
       "dependencies": [
         "https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/research/convergence-airy-gccr-20261206/research/convergence-airy-gccr-20261206/ETD03-CHECK-RECORD.md",
         "https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/research/convergence-airy-gccr-20261206/research/convergence-airy-gccr-20261206/event-rg-20261206/LATE-CB4-WITNESS-REVIEW.md",
         "https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/research/convergence-airy-gccr-20261206/research/convergence-airy-gccr-20261206/sector-weight-20261206/README.md",
         "https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/00f765173da9114264c4da361854c5b0127c2ac1/research/convergence-airy-gccr-20261206/CB-Z2-ETD05.md",
-        "https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/00f765173da9114264c4da361854c5b0127c2ac1/scalar/cb_z2_etd05_checks.py"
+        "https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/00f765173da9114264c4da361854c5b0127c2ac1/scalar/cb_z2_etd05_checks.py",
+        "https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/2257fb452331281749b518d6081630ddb67a1d49/research/convergence-airy-gccr-20261206/ETD07-FIVE-TRIGGERS.md",
+        "https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/2257fb452331281749b518d6081630ddb67a1d49/scalar/etd07_cycle_certificate.py",
+        "https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/2257fb452331281749b518d6081630ddb67a1d49/research/convergence-airy-gccr-20261206/ETD07-CHECK-RECORD.md"
       ]
     },
     {
@@ -104,16 +124,17 @@
     "public_sources": "RESEARCH-SOURCES.md",
     "event_protocol": "https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/research/convergence-airy-gccr-20261206/research/convergence-airy-gccr-20261206/EVENT-TRIGGERED-DISTILLATION.md",
     "external_model_dispatch": "No assumption that external model sessions run; explicit handoff evidence required.",
-    "minimum_completed_cycles_per_active_research_turn": 5
+    "minimum_genuine_etd_cycles_per_active_research_turn": 5,
+    "cycle_definition": "Attack → concrete obstacle → actual public retrieval and distillation → reattack same gate; inner proof checks alone do not count. See §8."
   },
   "live_state_url": "https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/research/convergence-airy-gccr-20261206/RESEARCH-STATE.json",
   "latest_result": {
-    "id": "ETD-06-FIVE-CYCLES",
+    "id": "ETD-07-FIVE-TRIGGERS",
     "status": "PROVED-DRAFT",
-    "completed_cycles": 5,
-    "scope": "C1 partial posterior; C2 weighted topology decoding; C3 partial slab exchange; C4 residual graph rank law; C5 SO4 two-section completion and rank-two adverse holonomy. Actual finite tests; no external independent audit, Lean or weak-coupling physical input.",
-    "proof": "https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/df7e4ba27d682cbb3f5923d2a1e30f8aacac63cc/research/convergence-airy-gccr-20261206/ETD06-FIVE-CYCLES.md",
-    "code": "https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/df7e4ba27d682cbb3f5923d2a1e30f8aacac63cc/scalar/etd06_checks.py",
-    "checks": "https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/df7e4ba27d682cbb3f5923d2a1e30f8aacac63cc/research/convergence-airy-gccr-20261206/ETD06-CHECKS.txt"
+    "completed_genuine_etd_cycles": 5,
+    "scope": "RW1/RW2 sewn positive marked wire law; GR1 graph-rank Ising envelope; MT1 exact multi-slab product and rational beta=.164 finite certificate; GF1-3 one-sided frame, conditional finite-energy and relative odd/even bridge/kernel norm estimate. No actual weak-coupling physical rate, independent new audit, or Lean.",
+    "proof": "https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/2257fb452331281749b518d6081630ddb67a1d49/research/convergence-airy-gccr-20261206/ETD07-FIVE-TRIGGERS.md",
+    "code": "https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/2257fb452331281749b518d6081630ddb67a1d49/scalar/etd07_cycle_certificate.py",
+    "checks": "https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/2257fb452331281749b518d6081630ddb67a1d49/research/convergence-airy-gccr-20261206/ETD07-CHECK-RECORD.md"
   }
 }
