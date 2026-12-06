@@ -1,6 +1,6 @@
 # AGENTS.md — Yang–Mills mathematical research / 跨模型研究入口
 
-Read this file whenever entering the repository from a fresh chat or agent. 这是金鱼发起的四维纯 SU(2) Wilson 杨–米尔斯研究项目的公共协作入口。
+Read this file whenever entering the repository from a fresh chat or agent. 这是四维纯 SU(2) Wilson 杨–米尔斯研究项目的公共协作入口。
 
 ## Start here
 1. [RESEARCH-WORKFLOW.md](RESEARCH-WORKFLOW.md): the mandatory event-triggered distillation (ETD) loop, failure tickets, proof promotion and review rules.
