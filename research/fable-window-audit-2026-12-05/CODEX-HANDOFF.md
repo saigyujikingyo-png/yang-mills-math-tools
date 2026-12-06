@@ -151,7 +151,13 @@ Inputs: chat branch at `e69aa29`, PR #1 at `128b02f`. Nothing was dispatched.
 
 ## P1 — posterior covariance bound (proof or counterexample)
 
-`OPEN` statement (`AUDIT-COL63-64.md` 5.5): for the ordinary Wilson pair, uniformly in the volume and in `z`,
+**Closed 2026-12-06 by a counterexample.** COL-87b: at `t = beta`, `z = 0` the posterior is `phi(X) phi(Y)`
+times Haar, so `Cov(S_e | z = 0) = I_4/2` for every `beta`. The pointwise statement below is false and is
+withdrawn (erratum in `AUDIT-COL63-64.md` 5.5). The open question is the averaged form
+`E ||Cov(S | Z_t)|| <= C/t`; the entries below apply to it with "for typical `z`" in place of "uniformly in
+`z`", and the counterexample entry is answered.
+
+Original statement (`AUDIT-COL63-64.md` 5.5): for the ordinary Wilson pair, uniformly in the volume and in `z`,
 `Cov(S | Z_t = z) <= (C/t) I` for `0 < t <= beta`; fourth-order version `chi_4(z) <= C/t^2`.
 
 * Proof entry: tree gauge in a block, Hessian of the negative log posterior on the small-field region
@@ -179,6 +185,91 @@ inequality needs no further work on its constant (AUDIT-LABEL-LOSS.md §C). This
 branch `research/fable-window-audit-2026-12-05`; the COL-63/64 part was added after the first commit.
 
 COL-81–83 and COL-84–86 (chat branch `add79c8`, `8a51293`) were published after this audit was written,
-each with a cold-audit request to Fable. They are not audited here. Those commits only add two packets;
-the COL-63–65 packet is unchanged from `e69aa29`. A remark on the tube constant of (84.1), which follows
-from step 3 of Lemma B, is recorded in `AUDIT-COL63-64.md` §7 for that audit.
+each with a cold-audit request to Fable. They are not audited in this section; see the next one. Those
+commits only add two packets; the COL-63–65 packet is unchanged from `e69aa29`. A remark on the tube
+constant of (84.1), which follows from step 3 of Lemma B, is recorded in `AUDIT-COL63-64.md` §7; it is
+Lemma T of `AUDIT-COL81-86.md`.
+
+---
+
+# Tickets after the COL-81–86 cold audit
+
+Inputs: chat branch at `8a51293` for the audited packets (head `2cf0bc2` when this was written), PR #1 at
+`128b02f`. Nothing was dispatched.
+
+## P0 — replay and counter-audit of `AUDIT-COL81-86.md`
+
+1. `python3 -B col81_86_audit/check_col81_83.py` (47 checks, about 30 s),
+   `python3 -B col81_86_audit/check_col84_86.py` (48 checks, about 80 s) and
+   `python3 -B col81_86_audit/wilson_plane.py` (3 checks, about 90 s); compare with the stored `.json`, `.log`.
+2. Check my reading of the geometry, on which section 3 of the audit rests: in 86b and in COL-91 the slab
+   endpoint slice next to the source slice is recorded (in full in 86b, in cells of every link in COL-91;
+   `T = s+1`, sources `t = 1` and `t = T`, endpoints `t = 0` and `t = T+1`). If the intended statement keeps
+   every recorded slice more than `s` steps from the source, section 3 does not apply as written.
+3. Re-derive without reading the proofs: Lemma S and Lemma S′ (monotonicity of conditional variance; the
+   ratio bound `p(x,y) <= e^D p(x',y)` and `D <= 2 beta N eta` for the Wilson pair), Lemma R
+   (Courant–Fischer), Lemma Λ (the symbol `K(k)` and the minimum `7/16` at `kappa^2 = 15/16`), Lemma M (each
+   edge counted `4l` times), Lemma T (`I_0(x) I_0(y) <= I_0(x+y)`, uniform law of `rho^2`), Lemma K
+   (`tr(MG) = 2 e_2(g)`), and the conflict enumeration of section 5.3.
+4. Try to break them; the counterexamples that would do it are listed in section 12 of the audit.
+
+## P1 — for the Chat side (owners of COL-81–86 and of the packets built on them)
+
+* (83.3), (86.2), (91.5) and the loss input of (97.2): state the buffer `k` between the source slice and
+  every recorded slice, take `k >= 2s`, and write the bound as `min{1 - x^(2k), 2(1 - x^s)}` in the
+  spectral variable; or report, next to the loss bound, a rank or label count that beats the one-slice
+  baseline (`M^N` labels, loss `[1 + (e^D-1)^2/2](I - P^2)`). Without one of the two the inequality is
+  Lemma S or S′.
+* COL-97: state the buffer `m - T` as a fixed physical length, and record that the criterion is then
+  equivalent to the gap at that scale (`AUDIT-COL81-86.md` section 9; first reading, tests G3–G4).
+* 83a: replace the "scale limitation" by the exact floor `(7/4) theta^2` (Lemma Λ) and, where a
+  constructive frame is wanted, loops of side about `0.62/theta` (Lemma M). The worked example closes at
+  lag one.
+* (84.1)–(84.3), (89.3)–(89.4): tail of Lemma K for `k` private loops; colourings `y mod 4` (two loops) and
+  `(x mod 2, y mod 4)` (four loops) with time parity; `2q delta_B I + 4q (I - P)` and block factor
+  `2^(-B^2/q_sp)`.
+* (86.1): the exponent is `3 beta R^2`; the range `c < 8` can be `c < 128/3`. Optional.
+* (89.5): with the sharp cap mass the five-site bound is `2.8e-47`. More useful than this number is the
+  budget of section 7.3 of the audit: what `beta mu` a cap of `x` standard deviations needs.
+* (81.1): the misprint.
+
+## P1 — natural-scale convexity (proof or obstruction)
+
+`OPEN`. The deletion of 86b is empty in practice because the caps are `1e-3` standard deviations or less,
+and the caps are small because the chart error has to stay below a floor `mu` that the anchor argument
+puts far below the true covariant floor, which is itself too small by a factor 2 to 80 (section 7.3).
+Three entries:
+
+* *Frames at the conditional minimiser.* On Wilson configurations at `beta` in `{2.5, 4, 10}`: relax the
+  released layer to the minimiser of its action given the frozen complement and the endpoints; measure
+  the Hessian floor there, the frustration `delta`, and the largest cap radius, in units of
+  `(6 beta)^(-1/2)`, on which the chart Hessian stays above `m beta` with `c(m + c) > 1`. A radius of one
+  unit or more would reopen the route; a radius below `0.1` closes it for link charts.
+* *Relative caps.* Decide whether the product of plaquette caps (angle below `pi/2`) is, in some chart of
+  the released layer, a convex set or a union of few convex sets with controlled overlaps.
+* *Without pointwise convexity.* A covariance or log-Sobolev bound for the conditional layer through a
+  renormalised potential (integrate out the modes above the scale `Lambda^(-1/2)` first). The prediction
+  to test is an adjacent-slice correlation `e^(-theta)`, `2 cosh theta = 2 + Lambda`.
+
+## P2 — measurements (Codex, when it resumes)
+
+* Conditional layer: freeze an equilibrium configuration outside the released layer, run the heat bath
+  on the layer over a slab of 16 to 32 slices, and measure the leading canonical correlation between
+  adjacent slices for low-order polynomials of the layer links. Compare with `e^(-theta)`,
+  `2 cosh theta = 2 + Lambda`, with `Lambda` the measured floor of that configuration.
+* The floor `beta Lambda_B` for `B` up to 24 on `16^4` or larger, with an autocorrelation analysis: does
+  the growth in `B` saturate at the torus value, and how heavy is the lower tail (a Wegner-type question:
+  `Pr(beta Lambda_B < 0.1)`)?
+* The best constant in (85.1). The search gives `0.67` at `delta = 0`; a proof of a constant near 1 would
+  divide the budget of section 7.3 by about 3.
+
+## Not done here
+
+COL-87–89, COL-90–92, COL-93–95 and COL-96–98 (`eb9b817`, `3a071ac`, `af79bd6`, `2cf0bc2`) each carry a P0
+request to Fable and are not audited. What this audit already says about them is in section 9 of
+`AUDIT-COL81-86.md`: (89.1)–(89.2) agree with Lemma T; (89.3)–(89.6) are sharpened by sections 5 and 7; 87b
+refutes my conjecture; (91.5) and the loss input of (97.2) follow from Lemma S′; the criterion of COL-97
+needs a physical buffer. Read but not checked: 87a, COL-89, COL-91–92, COL-96–98. Not read beyond their
+headlines: COL-88, COL-90, COL-93–95 (apart from the passages on the lag `s` and on the full observation
+that COL-97 uses) and the method cards M142–151. Also not done: COL-60, COL-65, the PR #1 files listed
+above, the centre symmetrisation of 86b, the conditional-layer simulation, any Lean.

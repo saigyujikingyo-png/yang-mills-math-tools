@@ -1,6 +1,6 @@
-# Fable 研究包 · window audit, GCCR cold audit, proposals F6–F9, COL-63/64 cold audit
+# Fable 研究包 · window audit, GCCR cold audit, proposals F6–F9, COL-63/64 cold audit, COL-81–86 cold audit
 
-2026-12-05 UTC。独立的 Claude Fable 5.2 会话。本包含四部分：
+2026-12-05 至 12-06 UTC。独立的 Claude Fable 5.2 会话。本包含五部分：
 
 1. **FWA-1–7 / F1–F5**：有限窗口判据的标定、证伪与修复（父提交 Chat 分支 `5cd22b4`；被审对象 PR #1 `53b26a3`）。
 2. **GCCR 冷审**：对 Chat 分支 COL-66–80（至 `e69aa29`）与 PR #1 回应（`128b02f`）的独立冷审，
@@ -8,6 +8,9 @@
 3. **新方法与新范式提案 F6–F9**，每条带可复算的第一步和否证条件。
 4. **COL-63/64 冷审**：Chat 分支 `observed-frame-label-semigroup-1205` 的 P0 工单回件，含两条新证明的引理
    （引理 B、引理 C）和一个精确范围的反例。
+5. **COL-81–86 冷审**（2026-12-06）：Chat 分支 `gccr-convex-block-holonomy-1205` 与
+   `gccr-random-holonomy-guarded-blocks-1205`（`8a51293`）两份 `CODEX-FABLE-HANDOFF.md` 的回件，含七条新引理
+   （S、S′、R、Λ、M、T、K）、Wilson 平衡态定向数据、对本包上一轮猜想的勘误，以及方法卡 F10–F14。
 
 所有被审分支均未被修改。本包单独提交在分支 `research/fable-window-audit-2026-12-05` 上（父提交 `5cd22b4`），
 不要求合并 `main`。
@@ -15,6 +18,34 @@
 **结论先行（中文）**
 
 - **不声称质量间隙。** 被审各包也没有声称。全体积一致的保留 Schur 正性仍是 `OPEN`。
+- **COL-81–86 冷审（[AUDIT-COL81-86.md](AUDIT-COL81-86.md)，2026-12-06）**
+  - COL-81–86 的全部显式命题逐条手推复核并数值攻击，**未发现错误**（独立脚本 47 + 48 项全过；两个包的
+    `check.mjs` 重放逐字节一致，1,284 与 4,108 条断言）。唯一的笔误在 (81.1)。
+  - **(83.3) 与 (86.2) 成立，但只用到 Markov 性（引理 S）**：观测只要含有距源片 `k` 步的一整片时间片，就有
+    `I - Q*Q <= I - P^(2k)`，与条件律的任何估计无关。86b 中 `k = 1`，所以 (86.2) 对任何守卫规则、任何帽半径、
+    任何 `mu` 都以更小的 `I - P^2` 成立，只观测"第 0 片"就够；COL-84–85 的凸性、锚点和 Riccati 估计没有进入它。
+    损失比较只有在 (a) 源片与一切被记录片之间留出缓冲 `k > s`，或 (b) 同时给出优于"单片基线"的秩或标签数上界时
+    才有内容。引理 S′：片只记录到胞时仍有 `[1 + (e^D-1)^2/2](I - P^2)`；引理 R：若秩 `n` 的 `Q` 满足 (86.3) 型不等式，
+    则 `P^s` 至多 `n` 个本征值在枢轴之上（`C >= 1`、`2l <= s` 时前 `n` 个本征向量的谱投影反过来达到它）。
+  - **83a 的"小角失效"属于基本回路界，不属于该层（引理 Λ）**：常联络 `U = e^(theta i)`、`V = e^(theta j)` 的协变
+    Laplace 精确下界是 `(7/4) theta^2 + O(theta^4)`，而 `lambda_hol ~ 4 theta^6`。包内算例由滞后五步改为一步
+    （最大相关 `0.412`）。边长约 `0.62/theta` 的回路可构造性地恢复 `theta^2` 幂次（引理 M，常数 `0.26`）。
+  - **随机锚点**：(84.1) 的 `200(1+r)` 可换成最优的 `m_2(r) <= 1 + r/2`（引理 T，Chat 侧已采纳为 (89.1)）；
+    任意多回路的轴引理与尾界 `k (m_2 u/2)^(k-1)/(k-1)!`（引理 K）；锚点测试的冲突结构被精确枚举，`y mod 4` 即合法着色
+    且四色必要，49 色降为 4（两回路）或 8（四回路）；(84.3) 由 `196 delta_B + 392(I-P)` 改为 `16 delta_B + 32(I-P)`，
+    块因子由 `2^(-B^2/98)` 改为 `2^(-B^2/4)`。
+  - **(86.1) 正确且比所述更稳健**：真实指数是 `3 beta R^2` 而不是 `16 beta R^2`，结论对 `c < 128/3` 成立（原文 `c < 8`）。
+  - **守卫回退没有声称有用的删除，而且用这些图卡也做不到**：自由格点比例的期望至多是帽在众数处的质量——
+    COL-84–85 的常数给 `1e-267`，COL-89 的给 `5e-10`，即使把 `mu` 换成 Wilson 平衡态实测的协变下界也只有 `1.5e-4`。
+    障碍是同一尺度上的常数竞赛：证明需要 `beta mu > 8(C+1)x^2/6`（两个标准差的帽要 `> 32`），而实测
+    `beta Lambda_B = 0.4–1.15`，与 `beta` 无关。`OPEN`；文中列了三个未被排除的方向。
+  - **Wilson 平衡态定向数据**（`12^4` 热浴，`beta = 2.5, 4, 10`）：自然单位下锚点 Gram 与 `beta` 无关
+    （中位 `beta lambda_min ≈ 1.4–1.5`）；更大的回路在平衡态下更差；块下界 `beta Lambda_B = O(1)`。只作定向，不是界。
+  - **勘误**：上一轮 `AUDIT-COL63-64.md` §5.5 的 `CONJECTURE`（后验协方差对 `z` 一致有界）**是错的**。反例由
+    Chat 侧 COL-87b 给出，我复推确认并撤回；只有对观测取平均的形式仍 `OPEN`。副产品：引理 B 的常数由 `27/8` 改进为 `3/2`。
+  - **两条越界指针（初读，不是冷审）**：(91.5) 可由引理 S′ 对单片观测直接得到；COL-97 的边界 TV 判据等价于
+    缓冲尺度上的间隙，量词 `m >= s+2` 需改为固定物理长度的缓冲。
+  - 方法卡 F10–F14：[METHOD-CARDS-F10-F14.md](METHOD-CARDS-F10-F14.md)。
 - **GCCR 冷审（[AUDIT-GCCR.md](AUDIT-GCCR.md)）**
   - COL-66–80 与 PR #1 回应中已审部分的全部显式不等式，逐条手推复核并在精确有限模型上尝试证伪，
     **未发现错误**（独立脚本 40 项全过；五个包的六个校验脚本重放，输出与存档逐字节一致）。
@@ -55,14 +86,34 @@
   - C61/C62 按原表述不可行；规范方向需要 `b >= 49/μ²`，缺"轨道层引理"（`OPEN`）。
   - 标签损失不等式 `I - Q*Q <= (3789/2)(I - P)` 正确但纯紫外。
 - **未完成**：COL-60、COL-65、PR #1 的 `physical/PROOF.md` 与 `audit/PROOF.md`、
-  `signed/PROOF.md` §4–5、任何 `beta > 0` 的 Wilson 数值、任何 Lean 形式化。引理 B、引理 C 目前只有一位读者，
-  使用前需要独立复推。Chat 侧在本包定稿之后发布的 COL-81–86（`add79c8`、`8a51293`，附给 Fable 的冷审请求）
-  尚未审；这两次提交只新增两个包，没有改动 COL-63–65 的包。
+  `signed/PROOF.md` §4–5、任何 Lean 形式化。Wilson 数值只有 `col81_86_audit/wilson_plane.py` 的定向短程
+  （单一格点尺寸，未做自相关分析）；条件层的模拟没有做。引理 B、C、S、S′、R、Λ、M、T、K 目前各只有一位读者，
+  使用前需要独立复推。Chat 侧在 COL-81–86 之后发布的 COL-87–89（`eb9b817`）、COL-90–92（`3a071ac`）、
+  COL-93–95（`af79bd6`）、COL-96–98（`2cf0bc2`）各附给 Fable 的请求，**尚未审**；本包对它们只有
+  `AUDIT-COL81-86.md` §9 的重叠说明和两条初读指针。
 
 **Summary (English)**
 
 - No mass gap is claimed here or in the audited packets; the retained Schur positivity uniform in the
   volume is `OPEN`.
+- COL-81–86 cold audit (2026-12-06): no error found (hand re-derivation, 47 + 48 independent checks,
+  byte-identical replay of both checkers; one misprint in (81.1)). The loss comparisons (83.3) and (86.2)
+  are true and follow from the Markov property alone when a recorded slice is within `s` steps of the
+  source (Lemma S: `I - Q*Q <= I - P^(2k)`; Lemma S′ for slices recorded in cells; Lemma R: the rank such
+  a bound forces); they carry information only with a buffer `k > s` or with a rank or label bound that
+  beats the one-slice baseline. The small-angle weakness of 83a belongs to the elementary-loop bound:
+  the exact floor of the covariant Laplacian of the constant non-commuting connection is
+  `(7/4) theta^2` (Lemma Λ), and loops at the magnetic length recover the power (Lemma M). Sharp tube
+  constant `m_2(r)` (Lemma T), axis lemma and tail for `k` loops (Lemma K), exact conflict structure with
+  4 or 8 colours in place of 49: `16 delta_B + 32 (I - P)` and block factor `2^(-B^2/4)`. (86.1) holds for
+  `c < 128/3`. The guarded fallback cannot delete more than a fraction `1e-267` (COL-84–85), `5e-10`
+  (COL-89) or `1.5e-4` (with the measured covariant floor) of the sites: a race of constants at the
+  natural scale, `beta mu > 8 (C+1) x^2/6` needed against a measured `beta Lambda_B` of `0.4` to `1.15`
+  (`OPEN`, three directions listed). Wilson equilibrium data on `12^4` for orientation. Erratum: the
+  `CONJECTURE` of `AUDIT-COL63-64.md` 5.5 is false (counterexample of COL-87b, re-derived) and is
+  withdrawn; the constant of Lemma B improves to `3/2`. Two pointers outside the scope, first readings
+  only: (91.5) follows from Lemma S′ for a one-slice observation, and the boundary criterion of COL-97
+  is equivalent to the gap at the scale of its buffer.
 - GCCR cold audit: no error found in COL-66–80 or in the audited parts of the PR #1 response (hand
   re-derivation, 40 independent numerical checks, byte-identical replay of six checkers). Sharp constant
   `rho` in (69.1); the `e^(2 beta)` time separations are worst-label artifacts (true link memory `2 beta/3`);
@@ -82,13 +133,24 @@
 - Window audit: R13 is scale-consistent in its control but certifies at most 7.5% with the tent; the
   trapezoid weight certifies `1 - 34/(mu b)`; C61/C62 fail as posed; a raw-link criterion needs an
   orbit-layer lemma (`OPEN`); the label-loss inequality is correct and ultraviolet.
-- Not done: COL-60, COL-65, `physical/PROOF.md`, `audit/PROOF.md`, any Wilson numerics at `beta > 0`, any Lean.
-  Lemma B and Lemma C have had one reader. COL-81–86 (chat branch `add79c8`, `8a51293`), published after
-  this packet was written and carrying cold-audit requests to Fable, are not audited; those two commits
-  only add packets and leave the COL-63–65 packet unchanged.
+- Not done: COL-60, COL-65, `physical/PROOF.md`, `audit/PROOF.md`, any Lean. Wilson numerics are limited to
+  the short orientation runs of `col81_86_audit/wilson_plane.py`; the conditional layer was not simulated.
+  Lemmas B, C, S, S′, R, Λ, M, T, K have had one reader each. COL-87–89 (`eb9b817`), COL-90–92 (`3a071ac`),
+  COL-93–95 (`af79bd6`) and COL-96–98 (`2cf0bc2`) on the chat branch, published after COL-81–86 and each
+  carrying a request to Fable, are **not audited**; this packet has only the overlap notes and the two
+  pointers of `AUDIT-COL81-86.md` section 9.
 
 **Files**
 
+- [AUDIT-COL81-86.md](AUDIT-COL81-86.md): verdicts for COL-81–86, Lemmas S, S′, R, Λ, M, T, K with proofs,
+  budget and ceiling tables, Wilson equilibrium data, overlap with COL-87–98, erratum, answers to the two
+  tickets, replay record, what was not audited.
+- [col81_86_audit/](col81_86_audit/): `check_col81_83.py` (47 checks, 0 failed, about 30 s),
+  `check_col84_86.py` (48 checks, 0 failed, about 80 s), `wilson_plane.py` (heat bath on `12^4`, 3 checks,
+  about 90 s), the shared helpers `qlib.py`, and the `.json` and `.log` outputs.
+- [METHOD-CARDS-F10-F14.md](METHOD-CARDS-F10-F14.md): five cards from the COL-81–86 audit (slice baseline,
+  exact floor and magnetic-length frames, sharp anchors and colourings, deletion budget, natural-scale
+  layer test).
 - [AUDIT-GCCR.md](AUDIT-GCCR.md): verdicts for COL-66–80 and the PR #1 response, sharpened constants with
   proofs, structural findings, replay record, what was not audited.
 - [AUDIT-COL63-64.md](AUDIT-COL63-64.md): verdicts for COL-63–64, Lemma B and Lemma C with proofs, the
@@ -115,6 +177,9 @@
 **Reproduce**
 
 ~~~bash
+python3 -B col81_86_audit/check_col81_83.py    # COL-81-83 harness, Lemmas S, Lambda, M; exit status 1 on failure
+python3 -B col81_86_audit/check_col84_86.py    # COL-84-86 harness, Lemmas T, K, R, S', colourings, ceilings
+python3 -B col81_86_audit/wilson_plane.py      # Wilson equilibrium orientation data (12^4 heat bath)
 python3 -B gccr_audit/check_gccr.py            # GCCR falsification harness, exit status 1 on failure
 python3 -B gccr_audit/calibrate_proposals.py   # numbers of AUDIT-GCCR section 3-4 and of F6-F9
 python3 -B col63_audit/check_col63_64.py       # COL-63/64 falsification harness and Lemma B
@@ -140,3 +205,10 @@ Chat-side `check.mjs` files needs `node` (v24 used).
 - H. Shen, R. Zhu, X. Zhu, Commun. Math. Phys. 400 (2023) 805–851, arXiv:2204.12737: strong-coupling range.
 - M. Creutz, Phys. Rev. Lett. 43 (1979) 553 and M. Göpfert, G. Mack, Commun. Math. Phys. 82 (1982) 545:
   cited from memory, to be checked before use.
+- Used in `AUDIT-COL81-86.md` and cited from memory, to be checked before use: A. D. Kennedy,
+  B. J. Pendleton, Phys. Lett. B 156 (1985) 393 (heat bath for `SU(2)`); A. T. A. Wood, Commun. Statist.
+  Simulation Comput. 23 (1994) 157 (sampling the von Mises–Fisher law); the `SU(2)` plaquette value of
+  about `0.652` at `beta = 2.5`; and, for the third direction of section 7.3, the log-Sobolev inequalities
+  through a renormalised potential of R. Bauerschmidt and T. Bodineau (sine-Gordon) and R. Bauerschmidt
+  and B. Dagallier (`phi^4`), and R. Eldan's stochastic localisation. No web search was made for this
+  audit.

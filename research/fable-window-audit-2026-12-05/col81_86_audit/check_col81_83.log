@@ -1,0 +1,50 @@
+PASS A1 graph-chart edge Hessian blocks A, D, B equal finite differences (200 random R' in SO(4))   [max abs diff 6.7e-08]
+PASS A1 L(x) >= I and ||J(x)|| = 1/z(x)   [min eig L 1.000019, norm error 6.7e-16]
+PASS A2 Hessian of the Haar potential log z equals -I/(1-|x|^2) - 2xx^T/(1-|x|^2)^2 and is >= -H_r   [FD diff 3.8e-07, min slack -2.2e-15]
+PASS A2 H_r is attained at |x| = r in the radial direction (the Haar price is sharp)
+PASS A2 Haar measure in the graph chart has density proportional to 1/z (cap area and E[z | cap])   [E z MC 0.88057 exact 0.88073 (+-0.00016)]
+PASS A3 (81.1): Hess(edge)/beta - [[I,-O],[-O^T,I]] >= -(a_r+b_r) I for 5 (r, delta), random + Nelder-Mead   [fraction of the error budget used: 0.87, 0.17, 0.83, 0.45, 0.18]
+PASS A3 diagonal edge blocks >= c = 31/32, ||B|| <= kappa = 256/255, edge block >= c - kappa (r=1/16, delta=1/8)   [min diag 0.98335 (c 0.96875), max ||B|| 1.003837 (kappa 1.003922), min edge eig -0.01482]
+PASS A4 81c constants: c = 31/32, kappa = 256/255, H_r = 65792/65025 <= 17/16
+PASS A4 Hess V_t/beta >= 1 - H_r/beta - 4(kappa - c) >= 1/2 at beta = 4   [lower bound 0.60636]
+PASS A4 (81.3) with m = 1/2, ell = 1/4: (c - ell)(m + c + ell) = 1265/1024 >= kappa^2; rho = 8192/14025 <= 3/5
+PASS A4 slow rotation U_1(j) = exp(2 pi i j/L): neighbour axis mismatch 2 sin(pi/L) <= 1/8 exactly for L >= 51
+PASS A5 81c slice Hessian on a 4x4 layer and an 8-ring, field projection exactly beta = 4, arbitrary tangent transports: lambda_min/beta >= 1/2   [min over 120 configurations 0.7256]
+PASS A6 exact S^3 single-site chain on a 3D grid (6 cases): adjacent maximal correlation <= kappa/(m+c+ell_best) and lag 2 <= its square   [b=4 d=0: 0.0031 <= 0.4381; b=64 d=0: 0.0473 <= 0.3895; b=1024 d=0: 0.3521 <= 0.3869; b=4096 d=0: 0.3818 <= 0.3867; b=1024 d=0.125: 0.3538 <= 0.3953; b=4096 d=0.125: 0.2691 <= 0.2741]
+PASS A6 same chains: 81c numbers, adjacent <= 3/5 and lag 2 <= 9/25
+PASS A6 message Hessians (finite differences of -log a_t) obey the Riccati recursion (81.2) at every slice   [min slack/beta 7.83e-03]
+PASS A6 beta = h = 4096: measured adjacent correlation reproduces the Gaussian value (3 - sqrt 5)/2 = 0.38197 and sits below the bound   [measured 0.38180, bound 0.38674]
+PASS B1 free-end path and BxB block: first nonzero Laplacian eigenvalue = 4 sin^2(pi/2B) >= 4/B^2 (B = 2..40)
+PASS B2 82a arithmetic for B = 2..256: a_r <= 1/(64B^2), a_r+b_r <= 1/(32B^2), H_r <= 2, (82.1) >= 2 beta/B^2   [min of B^2 x lower bound = 3.4233]
+PASS B2 82b: temporal c, kappa safe; (81.3) with ell = 1/(2B); rho_B <= (1+1/(2B))^-1 (B = 2..256)
+PASS B2 Bernoulli (1 + 1/(2B))^(2B) >= 2
+PASS B3 (82.1) on 2Bx2B layers with four blocks, beta = 2B^2, zero field, exact Hessian on the block-mean-zero tangent space (B = 2, 3, 4)   [B=2: 1.872 >= 0.500, B=3: 0.944 >= 0.222, B=4: 0.554 >= 0.125]
+PASS B4 exact two-site block chain with fixed means (B = 2, lens domains, 4 cases): adjacent maximal correlation <= 4/5 and lag 2B = 4 <= 1/2   [b=8: 0.0008, lag4 2.7e-08; b=8192: 0.2640, lag4 4.7e-03; b=65536: 0.2689, lag4 5.1e-03; b=65536: 0.2694, lag4 5.1e-03]
+PASS B4 large beta r^2: adjacent correlation approaches the Gaussian value 2 - sqrt 3 = 0.26795   [measured 0.26890]
+PASS C1 (3+4i)/5, (3+4j)/5: H_+ = (113, 384, -384, 288)/625, H_- = (113, -384, 384, 288)/625 (exact rationals)
+PASS C1 lambda_hol = min(4 c^2 s^6, 2 c^4 s^4) = 41472/390625 > 1/10 for that example
+PASS C1 (83.2): smallest eigenvalue of L_hol/16 equals min(4 c^2 s^6, 2 c^4 s^4); Re H = 1 - 2 s^4 (60 angles)   [max deviation 5.6e-17]
+PASS C1 (I - Ad H)^T (I - Ad H) = 4(|h|^2 I - h h^T)
+PASS C2 vertical Wilson plaquette Re(U^- q' (U^+)^-1 q^-1) = q . L_{U^-} R_{(U^+)^-1} q'; equal layers give q . Ad(U) q' = q . diag(1, O) q'
+PASS C2 the two opposite elementary loops at every vertex cover each plane edge exactly four times
+PASS C3 exact floor of the covariant Laplacian for the constant connection is >= lambda_hol at every angle (so (83.1)-(83.2) are valid lower bounds)   [ratio floor/lambda_hol: 7e+08, 2.74e+06, 7.03e+04, 4.44e+03, 291, 62.1, 10.3, 8.25, 20.2, 805]
+PASS C3 small-angle law: floor = (7/4) theta^2 + O(theta^4), i.e. Theta(defect^(1/2)), not O(theta^6)   [floor/theta^2 = 1.74998, 1.74967, 1.74796]
+PASS C3 the minimiser sits at |k| = sqrt(15/16) * 2 theta (continuum 2x2 block: kappa^2 + 3/2 - sqrt(1/4 + 4 kappa^2))   [|k|/(2 theta) = 0.9683]
+PASS C3 packet example theta = asin(4/5): exact floor 0.8763 against lambda_hol 0.10617   [floor 0.876299]
+PASS C3 multi-scale loop frame for the constant connection: sup_x g(x)/x^2 = (8/81)/arctan(1/sqrt 2)^2 = 0.2607, attained at the kink x = arctan(1/sqrt 2)   [sup = 0.26072]
+PASS C3 the multi-scale frame bound never exceeds the exact floor and is Theta(theta^2) at small angles   [frame/theta^2: 0.2602, 0.2602, 0.2550, 0.2453, 0.2453]
+PASS C3 torus floors by direct diagonalisation agree with the Fourier symbol (L = 4, 5, 6, 8)   [L=4: 0.972447, L=5: 1.120486, L=6: 0.901620, L=8: 0.972447]
+PASS C3 loop frames as matrix inequalities on random SU(2) planes: 16 l^2 E_cov >= sum_v L_v^(l) for l = 1, 2, 3 (l = 1 is (83.1)/(84c)) and 32 E_cov >= sum_v L_v^(4 loops)
+PASS C4 83a layer Hessian (5x5 torus, r = 1/64, beta = 64): lambda_min/beta >= 1/16, and >= exact floor - 4(a_r+b_r) - H_r/beta   [measured 1.1050, packet bound 0.0625, exact-floor bound 1.1019]
+PASS C5 83a constants: Hess V_t/beta >= 1/10 - 4[2r^2 + r^2/(1-r^2)] - 2/beta >= 1/16; c = 1 - 1/2048, kappa = 4096/4095; (81.3) with ell = 1/8; rho <= 6/7; (6/7)^5 < 1/2   [rho = 0.84266]
+PASS C5 with the exact floor in place of lambda_hol the same hypotheses give rho < 1/2 at lag ONE (packet: lag five)   [m = 0.8421, rho = 0.4117]
+PASS C6 finite reversible chains (8 models, 576 to 4608 labels each): path law normalised, P reversible and >= 0
+PASS C6 (83.3) as a matrix inequality: I - Q_g*Q_g <= 2(I - P^s) + J*1_(G^c)J with G = labels whose conditional maximal correlation is <= 1/2   [good-label mass: 1.00, 1.00, 0.99, 1.00, 1.00, 0.80, 0.90, 1.00]
+PASS C6 time reflection: E[1_G Var(w(X_ta)|F)] and E[1_G Var(w(X_tb)|F)] are the same quadratic form
+PASS C6 slice bound: I - Q*Q <= I - P^(2k) whenever the slice at distance k from the source is recorded (no contraction estimate used)
+PASS C6 packet geometry (k = 1, slab = s + 1): the slice bound alone already implies 2(I - P^s)   [max ratio (I-P^2)/(2(I-P^s)) = 0.500]
+PASS C7 (83.4) scalar absorption: (1-x^2l) + 2x^2l(1-x^s) + A x^2l(1-x) <= [2 + 4l/s + A/(2l)](1-x^s) on [0,1], s <= 64, 1 <= 2l <= s
+PASS C7 1 - x^(2k) <= 2(1 - x^s) on [0,1] for every k <= s, and it fails for k > s near x = 1
+
+47 checks, 0 failed, 27 s
+exit 0

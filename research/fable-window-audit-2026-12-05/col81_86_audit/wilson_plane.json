@@ -1,0 +1,284 @@
+{
+ "script": "wilson_plane.py",
+ "checks": 3,
+ "failed": 0,
+ "failed_names": [],
+ "results": [
+  {
+   "name": "W1 heat bath sanity: links stay unit quaternions, plaquette 0.652 at beta = 2.5 (literature value 0.6520) and within 0.004 of 1 - 3/(4 beta) at beta = 10",
+   "ok": true,
+   "detail": "b=2.5: 0.6524, b=4: 0.7996, b=10: 0.9234"
+  },
+  {
+   "name": "W2 equilibrium tails of the anchor Gram: Pr(lambda_min L_v <= u) <= m_2(6 beta) u (two loops) and <= (m_2 u)^3/12 (four loops) at beta u = 0.03, 0.1, 0.3, 1",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "W3 at Wilson equilibrium the anchor bound [5B^2/4 + 64/tau]^-1 (tau = block median of lambda_min L_v) is a valid but loose lower bound for the open-block covariant floor (B = 4, 6)",
+   "ok": true,
+   "detail": "floor/bound, median: b=2.5 B=4: 21, b=2.5 B=6: 33, b=4 B=4: 21, b=4 B=6: 33, b=10 B=4: 19, b=10 B=6: 31"
+  }
+ ],
+ "info": {
+  "wilson_rows": [
+   {
+    "beta": 2.5,
+    "plaquette": 0.6523570566665632,
+    "plaquette_err": 0.00018391972830272948,
+    "one_loop_1-3/(4beta)": 0.7,
+    "vertices": 10368,
+    "beta_lam_min_two_quantiles_1_10_50_pct": [
+     0.024183472580820903,
+     0.2389853137881315,
+     1.4957949815492877
+    ],
+    "cdf_two": {
+     "beta*u=0.03": {
+      "empirical": 0.012924382716049383,
+      "bound": 0.09316099311587145
+     },
+     "beta*u=0.1": {
+      "empirical": 0.04378858024691358,
+      "bound": 0.31053664371957146
+     },
+     "beta*u=0.3": {
+      "empirical": 0.12336033950617284,
+      "bound": 0.9316099311587144
+     },
+     "beta*u=1": {
+      "empirical": 0.36853780864197533,
+      "bound": 1.0
+     }
+    },
+    "beta_lam_min_four_quantiles_1_10_50_pct": [
+     1.2033057667912648,
+     2.9068913979823474,
+     6.490743934379601
+    ],
+    "cdf_four": {
+     "beta*u=0.03": {
+      "empirical": 0.0,
+      "bound": 6.737846032423492e-05
+     },
+     "beta*u=0.1": {
+      "empirical": 0.0,
+      "bound": 0.0024954985305272186
+     },
+     "beta*u=0.3": {
+      "empirical": 0.00028935185185185184,
+      "bound": 0.0673784603242349
+     },
+     "beta*u=1": {
+      "empirical": 0.006462191358024691,
+      "bound": 1.0
+     }
+    },
+    "beta_lam_min_over_l^2_two_loops_side_2_quantiles_10_50_pct": [
+     0.11836659786230563,
+     0.6846385623001163
+    ],
+    "beta_lam_min_over_l^2_two_loops_side_3_quantiles_10_50_pct": [
+     0.05638879457322386,
+     0.32561019790740997
+    ],
+    "beta_open_block_floor_B=4_min_median": [
+     0.13327961239164912,
+     0.3802321368451578
+    ],
+    "block_floor_over_anchor_bound_B=4_min_median": [
+     8.522109925915409,
+     21.005775221264816
+    ],
+    "beta_open_block_floor_B=6_min_median": [
+     0.3447010232939156,
+     0.5245114160867346
+    ],
+    "block_floor_over_anchor_bound_B=6_min_median": [
+     19.901542708343033,
+     33.05414869727158
+    ],
+    "beta_open_block_floor_B=12_min_median": [
+     0.47932157611049053,
+     0.5922540990456606
+    ],
+    "beta_torus_floor_min_median": [
+     0.8375931318879188,
+     0.9744754018050561
+    ]
+   },
+   {
+    "beta": 4.0,
+    "plaquette": 0.7996160568771362,
+    "plaquette_err": 0.0001348316132868509,
+    "one_loop_1-3/(4beta)": 0.8125,
+    "vertices": 10368,
+    "beta_lam_min_two_quantiles_1_10_50_pct": [
+     0.020800997632147183,
+     0.2226875183221207,
+     1.4179708632312162
+    ],
+    "cdf_two": {
+     "beta*u=0.03": {
+      "empirical": 0.015625,
+      "bound": 0.09193617919632535
+     },
+     "beta*u=0.1": {
+      "empirical": 0.046489197530864196,
+      "bound": 0.30645393065441784
+     },
+     "beta*u=0.3": {
+      "empirical": 0.13155864197530864,
+      "bound": 0.9193617919632535
+     },
+     "beta*u=1": {
+      "empirical": 0.3784722222222222,
+      "bound": 1.0
+     }
+    },
+    "beta_lam_min_four_quantiles_1_10_50_pct": [
+     1.1504334579217153,
+     2.801505940787552,
+     6.373619816161849
+    ],
+    "cdf_four": {
+     "beta*u=0.03": {
+      "empirical": 0.0,
+      "bound": 6.475571550561335e-05
+     },
+     "beta*u=0.1": {
+      "empirical": 0.0,
+      "bound": 0.002398359833541235
+     },
+     "beta*u=0.3": {
+      "empirical": 9.645061728395061e-05,
+      "bound": 0.06475571550561333
+     },
+     "beta*u=1": {
+      "empirical": 0.006944444444444444,
+      "bound": 1.0
+     }
+    },
+    "beta_lam_min_over_l^2_two_loops_side_2_quantiles_10_50_pct": [
+     0.14437638183366733,
+     0.8361028868160968
+    ],
+    "beta_lam_min_over_l^2_two_loops_side_3_quantiles_10_50_pct": [
+     0.08434077970451215,
+     0.47239338435085454
+    ],
+    "beta_open_block_floor_B=4_min_median": [
+     0.11123387258964805,
+     0.3884752807423657
+    ],
+    "block_floor_over_anchor_bound_B=4_min_median": [
+     6.3315334808356845,
+     21.031212215062723
+    ],
+    "beta_open_block_floor_B=6_min_median": [
+     0.22440066693333294,
+     0.5786865060022636
+    ],
+    "block_floor_over_anchor_bound_B=6_min_median": [
+     14.163043274679183,
+     33.33440743080995
+    ],
+    "beta_open_block_floor_B=12_min_median": [
+     0.5299075742467106,
+     0.7019592017373197
+    ],
+    "beta_torus_floor_min_median": [
+     0.8835166428569599,
+     1.0759681103815377
+    ]
+   },
+   {
+    "beta": 10.0,
+    "plaquette": 0.9233814161962591,
+    "plaquette_err": 4.7813495157327065e-05,
+    "one_loop_1-3/(4beta)": 0.925,
+    "vertices": 10368,
+    "beta_lam_min_two_quantiles_1_10_50_pct": [
+     0.018764916566233535,
+     0.21421381770008865,
+     1.3965971479954762
+    ],
+    "cdf_two": {
+     "beta*u=0.03": {
+      "empirical": 0.015239197530864198,
+      "bound": 0.09075953476937458
+     },
+     "beta*u=0.1": {
+      "empirical": 0.0466820987654321,
+      "bound": 0.30253178256458196
+     },
+     "beta*u=0.3": {
+      "empirical": 0.13435570987654322,
+      "bound": 0.9075953476937458
+     },
+     "beta*u=1": {
+      "empirical": 0.39110725308641975,
+      "bound": 1.0
+     }
+    },
+    "beta_lam_min_four_quantiles_1_10_50_pct": [
+     1.1083618578967804,
+     2.68804840989117,
+     6.36443399711929
+    ],
+    "cdf_four": {
+     "beta*u=0.03": {
+      "empirical": 0.0,
+      "bound": 6.230107451616117e-05
+     },
+     "beta*u=0.1": {
+      "empirical": 0.0,
+      "bound": 0.0023074472043022663
+     },
+     "beta*u=0.3": {
+      "empirical": 0.0,
+      "bound": 0.06230107451616118
+     },
+     "beta*u=1": {
+      "empirical": 0.007908950617283951,
+      "bound": 1.0
+     }
+    },
+    "beta_lam_min_over_l^2_two_loops_side_2_quantiles_10_50_pct": [
+     0.14072333674449006,
+     0.8903129438550271
+    ],
+    "beta_lam_min_over_l^2_two_loops_side_3_quantiles_10_50_pct": [
+     0.09621500959260627,
+     0.596966319445577
+    ],
+    "beta_open_block_floor_B=4_min_median": [
+     0.1030748539520328,
+     0.3732198475694351
+    ],
+    "block_floor_over_anchor_bound_B=4_min_median": [
+     6.8499215284079,
+     18.642326691925884
+    ],
+    "beta_open_block_floor_B=6_min_median": [
+     0.3586621936159856,
+     0.5871426995573981
+    ],
+    "block_floor_over_anchor_bound_B=6_min_median": [
+     17.415767672376646,
+     31.2565498303576
+    ],
+    "beta_open_block_floor_B=12_min_median": [
+     0.6624434206211628,
+     0.8149464064425758
+    ],
+    "beta_torus_floor_min_median": [
+     0.9860425522165771,
+     1.1529280999765026
+    ]
+   }
+  ]
+ },
+ "seconds": 91.1,
+ "scope": "Short heat-bath runs on a 12^4 periodic lattice (200 thermalisation sweeps, 24 configurations 8 sweeps apart, 3 planes each). Orientation data only; errors ignore autocorrelation."
+}

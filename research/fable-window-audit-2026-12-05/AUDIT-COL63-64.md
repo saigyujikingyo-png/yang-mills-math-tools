@@ -398,6 +398,16 @@ Evidence: log-concave shadow (proved), `14 beta < 1` (PR), product posteriors an
 loss with the power `t^-2` of (64.1), and the chaos decomposition is not needed. It would not by itself
 give a mass gap.
 
+**Erratum (2026-12-06): the conjecture is false as stated and is withdrawn.** COL-87b
+(`gccr-async-ward-clock-1205`) gives the counterexample. For unit quaternions `|x + y|^2 = 2 + 2 x.y`, so at
+`t = beta` the factor `exp(beta X.Y - beta |X+Y|^2/2)` is constant and the posterior at `z = 0` is
+`phi(X) phi(Y)` times Haar: `X` and `Y` are independent, every link marginal is Haar, and
+`Cov(S_e | Z_beta = 0) = I_4/2` for every `beta`, which is not `O(1/beta)`. I re-derived this (test G1 of
+`col81_86_audit/check_col84_86.py`). The evidence listed above only looked at typical observations.
+Lemma C is unaffected, since it assumes the covariance bound. What remains `OPEN` is an averaged form,
+for instance `E ||Cov(S | Z_t)|| <= C/t`; the tickets of `CODEX-HANDOFF.md` that refer to the pointwise
+statement are superseded (see `AUDIT-COL81-86.md` section 9).
+
 ## 6. Replay and falsification record
 
 * **Replay.** `node check.mjs` for `observed-frame-label-semigroup-1205` and `family381-holonomy-frame-1205`,
@@ -429,7 +439,9 @@ give a mass gap.
   forcing of COL-64 is meant to be used; `gauge_drift`, `orbit` and `signed` §§4–5 of the PR, which are
   quoted.
 * Published after this audit was written and not audited here: COL-81–83 (`add79c8`) and COL-84–86
-  (`8a51293`) on the chat branch, each with a cold-audit request. Those two commits only add packets; the
+  (`8a51293`) on the chat branch, each with a cold-audit request. They are audited in
+  `AUDIT-COL81-86.md` (added 2026-12-06), where the remark below is Lemma T, with a direct proof and
+  tests. Those two commits only add packets; the
   files of COL-63–65 are unchanged from `e69aa29`. One remark for that audit, not covered by the scripts of
   this packet: (84.1) is the hidden-link counterpart of step 3 of Lemma B. The tube `{|Pi_E U| <= t}` around
   a great circle of `S^3` is the preimage of a cap of normalised area `t^2` under a Hopf map, and the
@@ -443,5 +455,10 @@ give a mass gap.
   before they are used. A counterexample to Lemma B is a set of means and a `u` with
   `Pr(lambda_v <= u) > 27 u^2/8` (tests B3–B5); to Lemma C, any exact model with a pointwise covariance
   bound in which the inequality fails (test HC2).
-* The table of 4.2 uses synthetic hidden fields. The heuristic of 4.4 about Wilson sources and the
-  conjecture of 5.5 are not proved.
+* The table of 4.2 uses synthetic hidden fields. The heuristic of 4.4 about Wilson sources is not proved.
+  The conjecture of 5.5 is false as stated (erratum there).
+* Added 2026-12-06: the constant of Lemma B improves from `27/8` to `3/2` (`AUDIT-COL81-86.md` section 5.2:
+  the deterministic step holds with `2 lambda_v` in place of `3 lambda_v`, so the union is over
+  `{X_j + X_k <= 2u}`). The moment bounds become `E[lambda_v^-p | S] <= (2/(2-p)) (3/2)^(p/2)`: `2.449` (`p = 1`),
+  `5.422` (`p = 3/2`), `C_obs = 4^(2/3) (3/2)^(1/2) = 3.086`. The statements of this document with `27/8` remain
+  true as written.

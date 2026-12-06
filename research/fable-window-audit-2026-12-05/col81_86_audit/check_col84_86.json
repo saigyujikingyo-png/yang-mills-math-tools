@@ -1,0 +1,1976 @@
+{
+ "script": "check_col84_86.py",
+ "checks": 48,
+ "failed": 0,
+ "failed_names": [],
+ "results": [
+  {
+   "name": "D1 tube law: Pr(|Pi_E U| <= 1) = 1 from the disintegration I_0(|a| rho) I_0(|b| sqrt(1-rho^2)) d(rho^2)/Z",
+   "ok": true,
+   "detail": "max normalisation error 4.4e-14"
+  },
+  {
+   "name": "D1 sharp tube bound Pr(|Pi_E U| <= t) <= m_2(r) t^2 for all 0 <= t <= 1, m_2 = r I_0/(2 I_1)",
+   "ok": true,
+   "detail": "max ratio 1.000000 over 448 cases"
+  },
+  {
+   "name": "D1 the constant m_2 is attained as t -> 0 when the field is orthogonal to E",
+   "ok": true,
+   "detail": "ratio 0.999985"
+  },
+  {
+   "name": "D1 (84.1) Pr <= 200(1+r) t^2 for t <= 1/4",
+   "ok": true,
+   "detail": "max ratio 5.00e-03; packet/sharp constant between 200 and 426"
+  },
+  {
+   "name": "D1 packet auxiliaries I_0(x) <= 2 e^x/sqrt(1+x), Z_4(r) >= e^(r-1/2)/(24 (1+r)^(3/2)); m_2 = 1 + (r/2) I_2/I_1 <= 1 + r/2",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "D1 pointwise projected density f(z) <= 96 e^(1/2)(1+r)/pi on |z| <= 1/4",
+   "ok": true,
+   "detail": "max of pi f/(1+r) = 1.000 (packet constant 158.3)"
+  },
+  {
+   "name": "D1 Monte Carlo (von Mises-Fisher sampler) reproduces the tube probabilities",
+   "ok": true,
+   "detail": "max deviation 1.69 sigma"
+  },
+  {
+   "name": "D1 |n - Ad(U) n|^2 = 4 |Pi_E U|^2 with E the imaginary plane orthogonal to n",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "D2 axis lemma: min_i sum_(j != i) |n_i x h_j|^2 <= 2 lambda_min(sum_j (|h_j|^2 I - h_j h_j^T)) for k = 2, 3, 4, 6 (k = 2 is the packet's two-axis inequality)",
+   "ok": true,
+   "detail": "max ratio 1.999999"
+  },
+  {
+   "name": "D2 the constant 2 is sharp (two nearly parallel axes of equal length)",
+   "ok": true,
+   "detail": "ratio 2.00000"
+  },
+  {
+   "name": "D3 single tests are legal: private links (v+e2,1), (v-e1-e2,1) [two loops] and (v+e2,1), (v-e1+e2,1), (v-e1-e2,1), (v-e2,1) [four loops] share no plaquette of the 4D lattice and each loop reads only its own",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "D3 conflicting displacements of two two-loop tests are exactly (0,+-1), +-(1,1), +-(1,2), +-(1,3)",
+   "ok": true,
+   "detail": "8 displacements"
+  },
+  {
+   "name": "D3 four-loop conflicts all have |dx| <= 1 and |dy| <= 3 and include (+-1, 0)",
+   "ok": true,
+   "detail": "20 displacements"
+  },
+  {
+   "name": "D3 the two-loop conflict graph contains a 4-clique, so four spatial colours are necessary",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "D3 colouring y mod 4 (4 spatial colours x time parity) makes every class of two-loop tests conflict-free on 4D tori (L2 divisible by 4)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "D3 colouring (x mod 2, y mod 4) (8 spatial colours x time parity) does the same for four-loop tests",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "D3 the packet's rule (same colour only at L-infinity distance >= 4) is conflict-free as claimed",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "D3 negative controls fail as they should: y mod 3, y mod 2, four loops with y mod 4 only, no time parity",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "D4/D5 Monte Carlo, k independent tilted-Haar holonomies: Pr(lambda_min L <= u) <= k (m_2 u/2)^(k-1)/(k-1)! for k = 2, 3, 4 (108 cases, 10^6 samples each)",
+   "ok": true,
+   "detail": "largest empirical/bound: k=2 0.506, k=3 0.236, k=4 0.127"
+  },
+  {
+   "name": "D4 two loops, fields at the identity: Pr = 1 - exp(-kappa u/4) to leading order (Wishart), i.e. half the bound",
+   "ok": true,
+   "detail": "ratio to bound 0.506"
+  },
+  {
+   "name": "D4 (84.2): Pr(lambda_min L_v <= 4 eps^2/beta | exterior) <= m_2(6 beta) 4 eps^2/beta <= 16 eps^2 <= 5600 eps^2 for beta >= 1",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "D6 packet arithmetic: 6000 eps^2 <= e^-392 for eps = e^-196/100 and 2^n p0^(n/2q) <= e^-n for p0 = e^-4q",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "D6 sharpened budget: p0 <= e^(-2 q_sp)/4 suffices (pigeonhole per colour, 2^(n_c) subsets); two loops with 4 colours give eps = e^-4/8, four loops with 8 colours give eps = (3 e^-16/4096)^(1/6)",
+   "ok": true,
+   "detail": "eps = 2.289e-03 and 0.0209 against the packet's 7.6e-88"
+  },
+  {
+   "name": "D6 resulting mu = [5B^2/4 + c beta/eps^2]^-1 at B = 8: the four-loop variant is about 170 orders of magnitude larger",
+   "ok": true,
+   "detail": "log10 mu: packet -175.4, two loops -6.48, four loops -4.87 (beta = 1)"
+  },
+  {
+   "name": "D6 with the colourings of D3 the block exponent of (89.3) improves from B^2/98 to B^2/4 at the same eps = 1/16 (mu = [5B^2/4 + 4096 beta]^-1, source bound 16 delta_B + 32(I - P)); four loops at the same exponent give [5B^2/4 + 890 beta]^-1",
+   "ok": true,
+   "detail": "beta mu at B = 8, beta = 2.5: 2.42e-04 (two loops), 1.08e-03 (four loops); lag 407 and 193"
+  },
+  {
+   "name": "D7 (84.3) pattern on 12 finite reversible chains: J*1_A J <= 2 q delta I + 4 q (I - P) when A is covered by q events of conditional probability <= delta given a sigma-field containing the adjacent slice",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "D8 (84.4) on random SU(2) planes (Haar to kappa = 400), anchors at threshold tau, vectors supported on good blocks: E_cov >= [5B^2/4 + 64/tau]^-1 |xi|^2, and [5B^2/4 + 128/tau]^-1 with four-loop anchors",
+   "ok": true,
+   "detail": "true floor / mu between 26 and 773"
+  },
+  {
+   "name": "E1 exponential chart: Haar density (sin|x|/|x|)^2; potential -2 log(sin|x|/|x|) has radial Hessian 2(csc^2 - rho^-2), tangential 2(1/rho - cot rho)/rho, both >= 0 with limit 2/3 at 0",
+   "ok": true,
+   "detail": "Jacobian diff 1.2e-10, Hessian rel diff 2.2e-06, min eig 0.6668"
+  },
+  {
+   "name": "E2 exact Taylor arithmetic of exp: |D^k Q(x)[v^k]| <= 1 for k = 1..4 and |x| up to 3.1",
+   "ok": true,
+   "detail": "max norms 1.000000 1.000000 1.000000 1.000000"
+  },
+  {
+   "name": "E2 ||J_x - J_0|| <= |x|, |Q(x) - e0| <= |x|, |D^2Q(x)[v,v] + e0| <= |x|, real part within |x|^2/2, ||J_x|| <= 1",
+   "ok": true,
+   "detail": "max violation 8.9e-16"
+  },
+  {
+   "name": "E3 (85.1): Hess(edge)/beta - (1/2)[[I,-O],[-O^T,I]] >= -5 (r+delta)^2 I for 7 (r, delta), random + Nelder-Mead",
+   "ok": true,
+   "detail": "largest constant actually needed: 0.40, 0.67, 0.28, 0.56, 0.38, 0.65, 0.40"
+  },
+  {
+   "name": "E4 temporal edge in the exponential chart: diagonal blocks >= 1 - 2(r+delta)^2, mixed block norm <= 1",
+   "ok": true,
+   "detail": "worst (diag - 1)/(r+delta)^2 = -1.937, max ||B|| = 0.999999"
+  },
+  {
+   "name": "E5 85b arithmetic (exact, sqrt(mu) from 1 to 1e-40): mu/2 - 20(r+delta)^2 >= mu/4, c = 1 - mu/128, (c-ell)(m+c+ell) >= 1 + 3mu/64, Bernoulli at s = ceil(4/sqrt(mu))",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "E6 Gaussian chains with random time-varying free masks (including empty slices) and the homogeneous chain: adjacent canonical correlation <= 1/(m + c + ell_best), lag s <= its s-th power",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "E6 the Riccati/LC bound with the optimal ell is attained by the homogeneous Gaussian chain",
+   "ok": true,
+   "detail": "max gap 2.2e-14"
+  },
+  {
+   "name": "F1 cap formula normalised; every chord cap of radius R <= 1/8 has complement probability >= p_R = R^3 exp(-16 beta R^2)/1536 for |H| <= 6 beta (324 cases)",
+   "ok": true,
+   "detail": "min of complement/p_R = 835974.2"
+  },
+  {
+   "name": "F1 the smallest complement probability (cap at the mode, |H| = 6 beta) decays like exp(-3 beta R^2) up to a power of beta, not exp(-16 beta R^2)",
+   "ok": true,
+   "detail": "-log(p)/(beta R^2) at R = 1/8, beta = 1024, 16384, 262144: 2.8710 2.9866 2.9988"
+  },
+  {
+   "name": "F2 (86.1) arithmetic: log(M p_(1/8)) = (2 - c/4) log(1/a) - log(5 x 786432) for beta = c log(1/a); it tends to +infinity exactly when c < 8",
+   "ok": true,
+   "detail": "M p > 1 once log(1/a) exceeds 8.0 (c=0.37), 8.1 (c=0.5), 15.2 (c=4), 607.4 (c=7.9)"
+  },
+  {
+   "name": "F3 COL-89 (89.5): with mu <= 1/(4096 beta) and r = sqrt(mu)/32 the single-site cap probability is at most 404/2048^3 (packet) and in fact below 5e-10; five sites give E f_free <= 3.2e-37 (packet) and below 3e-47",
+   "ok": true,
+   "detail": "single site 4.87e-10 (packet 4.70e-08), five sites 2.8e-47 (packet 2.3e-37)"
+  },
+  {
+   "name": "F3 budget: with r = sqrt(mu)/32 and beta mu <= 1.15 the ceiling stays below 2e-4; a cap of x natural standard deviations needs beta mu > 8 (C + 1) x^2/6 (large beta), i.e. 32 for x = 2 with C = 5",
+   "ok": true,
+   "detail": "ceiling 2.8e-05 to 1.5e-04; beta mu needed for x = 1, 1.5, 2: 8.0, 18.0, 32.0 (C = 5), 2.2, 5.0, 8.9 (C = 0.67)"
+  },
+  {
+   "name": "F3 deleted-fraction ceiling: Pr(active link in its cap) <= cap mass at the mode with |H| = 6 beta; with r = sqrt(mu)/32 this is below 1e-10 (four-loop constants) and below 1e-260 (packet constants)",
+   "ok": true,
+   "detail": "log10 ceiling at beta = 2.5: packet -267, four loops -11.2"
+  },
+  {
+   "name": "F4 guard rule (retain cap failures, their neighbours and flagged sites; record cap bits and retained values): every label fibre is exactly the product of the free sites' caps (4096 configurations), and a reflection-symmetric flag set gives a reflection-symmetric mask",
+   "ok": true,
+   "detail": "3314 labels"
+  },
+  {
+   "name": "F5 rank floor: for every observation of rank n on the centred space, some unit w with Q P^l w = 0 has <w, P^s w> >= lambda_(n+1)(P)^s (min-max; 10 chains x 9 cases)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "F6 rounded slice: I - P^2 <= I - Q*Q <= [1 + (e^D - 1)^2/2] (I - P^2) when the observation is the cell of the adjacent slice and D bounds the oscillation of the log transition density inside a cell (12 finite reversible chains)",
+   "ok": true,
+   "detail": "D between 0.14 and 5.95; largest (measured excess)/(allowed excess) = 0.018"
+  },
+  {
+   "name": "G1 erratum to AUDIT-COL63-64 section 5.5 (COL-87b): beta x.y - beta |x+y|^2/2 is constant on unit quaternions, so at t = beta, z = 0 the posterior is a product and Cov(S_e | z = 0) = I/2 for every beta; the pointwise conjecture Cov(S | z) <= C/t is false",
+   "ok": true,
+   "detail": "max deviation of the Haar-pair covariance from I/2: 0.0022"
+  },
+  {
+   "name": "G2 by-product for the observed frame of COL-63: Pr(lambda_v <= u | S) <= (3/2) u^2 (axis lemma with the constant 2 in place of 3), 8 sets of means, 5 x 10^5 samples each",
+   "ok": true,
+   "detail": "largest (empirical - 3 sigma)/bound = 0.229"
+  },
+  {
+   "name": "G3 pointer to (97.2): on the segment X_-1..X_T the boundary-tilted law f(X_-m) f(X_m) mu / c has density (P^(m-1) f)(X_-1) (P^(m-T) f)(X_T) / c (all 2187 paths of a 3-state chain), and its total variation from mu on the segment is at most (2 E f eps ||g|| + 2 eps^2 ||g||^2)/(2c), eps = x^(m-T), x the second eigenvalue (200 cases)",
+   "ok": true,
+   "detail": "density deviation 8.9e-16; largest TV/bound = 0.368"
+  },
+  {
+   "name": "G4 pointer to (97.2), two-well chain with P w = x w and f = sqrt 2 1_(w>0): the total variation on the slice X_T is (x^(m+T) + x^(m-T))/(2(1 + x^(2m))), at least 1/8 whenever x^(m-T) >= 1/2; on the slice X_-1 it is (x^(m-1) + x^(m+1))/(2(1 + x^(2m))), which is 1/8 at x^m = 4 - sqrt 15 = 0.127 as x -> 1",
+   "ok": true,
+   "detail": "smallest TV with x^(m-T) >= 1/2: 0.3088; formula error 1.6e-15"
+  }
+ ],
+ "info": {
+  "D3_conflict_displacements": {
+   "two": [
+    [
+     -1,
+     -3
+    ],
+    [
+     -1,
+     -2
+    ],
+    [
+     -1,
+     -1
+    ],
+    [
+     0,
+     -1
+    ],
+    [
+     0,
+     1
+    ],
+    [
+     1,
+     1
+    ],
+    [
+     1,
+     2
+    ],
+    [
+     1,
+     3
+    ]
+   ],
+   "four": [
+    [
+     -1,
+     -3
+    ],
+    [
+     -1,
+     -2
+    ],
+    [
+     -1,
+     -1
+    ],
+    [
+     -1,
+     0
+    ],
+    [
+     -1,
+     1
+    ],
+    [
+     -1,
+     2
+    ],
+    [
+     -1,
+     3
+    ],
+    [
+     0,
+     -3
+    ],
+    [
+     0,
+     -2
+    ],
+    [
+     0,
+     -1
+    ],
+    [
+     0,
+     1
+    ],
+    [
+     0,
+     2
+    ],
+    [
+     0,
+     3
+    ],
+    [
+     1,
+     -3
+    ],
+    [
+     1,
+     -2
+    ],
+    [
+     1,
+     -1
+    ],
+    [
+     1,
+     0
+    ],
+    [
+     1,
+     1
+    ],
+    [
+     1,
+     2
+    ],
+    [
+     1,
+     3
+    ]
+   ]
+  },
+  "D4_tail_ratios": {
+   "2 loops": {
+    "identity": 0.5058445924885125,
+    "aligned": 0.25737655975795737,
+    "tilted": 0.42068887523712917,
+    "random": 0.048971798020447085
+   },
+   "3 loops": {
+    "identity": 0.23588556829155263,
+    "aligned": 0.08403017461616076,
+    "tilted": 0.18066842699594668,
+    "random": 0.008204129474358892
+   },
+   "4 loops": {
+    "identity": 0.12701323136847747,
+    "aligned": 0.04106806602684316,
+    "tilted": 0.06860544294452468,
+    "random": 0.01598592482404531
+   }
+  },
+  "D4_tail_rows": [
+   {
+    "k": 2,
+    "kappa": 6.0,
+    "scenario": "identity",
+    "u": 0.0033333333333333335,
+    "prob": 0.00537,
+    "bound": 0.010960594090825252,
+    "ratio": 0.48993694643751545
+   },
+   {
+    "k": 2,
+    "kappa": 6.0,
+    "scenario": "identity",
+    "u": 0.016666666666666666,
+    "prob": 0.02689,
+    "bound": 0.054802970454126264,
+    "ratio": 0.4906668338809978
+   },
+   {
+    "k": 2,
+    "kappa": 6.0,
+    "scenario": "identity",
+    "u": 0.08333333333333333,
+    "prob": 0.128454,
+    "bound": 0.27401485227063127,
+    "ratio": 0.4687848083253976
+   },
+   {
+    "k": 2,
+    "kappa": 6.0,
+    "scenario": "aligned",
+    "u": 0.0033333333333333335,
+    "prob": 0.002821,
+    "bound": 0.010960594090825252,
+    "ratio": 0.25737655975795737
+   },
+   {
+    "k": 2,
+    "kappa": 6.0,
+    "scenario": "aligned",
+    "u": 0.016666666666666666,
+    "prob": 0.013922,
+    "bound": 0.054802970454126264,
+    "ratio": 0.2540373247040257
+   },
+   {
+    "k": 2,
+    "kappa": 6.0,
+    "scenario": "aligned",
+    "u": 0.08333333333333333,
+    "prob": 0.067451,
+    "bound": 0.27401485227063127,
+    "ratio": 0.24615818975163395
+   },
+   {
+    "k": 2,
+    "kappa": 6.0,
+    "scenario": "tilted",
+    "u": 0.0033333333333333335,
+    "prob": 0.004611,
+    "bound": 0.010960594090825252,
+    "ratio": 0.42068887523712917
+   },
+   {
+    "k": 2,
+    "kappa": 6.0,
+    "scenario": "tilted",
+    "u": 0.016666666666666666,
+    "prob": 0.023013,
+    "bound": 0.054802970454126264,
+    "ratio": 0.4199224934214727
+   },
+   {
+    "k": 2,
+    "kappa": 6.0,
+    "scenario": "tilted",
+    "u": 0.08333333333333333,
+    "prob": 0.11067,
+    "bound": 0.27401485227063127,
+    "ratio": 0.4038832168509486
+   },
+   {
+    "k": 2,
+    "kappa": 6.0,
+    "scenario": "random",
+    "u": 0.0033333333333333335,
+    "prob": 0.000527,
+    "bound": 0.010960594090825252,
+    "ratio": 0.04808133533939863
+   },
+   {
+    "k": 2,
+    "kappa": 6.0,
+    "scenario": "random",
+    "u": 0.016666666666666666,
+    "prob": 0.002654,
+    "bound": 0.054802970454126264,
+    "ratio": 0.048428031875052735
+   },
+   {
+    "k": 2,
+    "kappa": 6.0,
+    "scenario": "random",
+    "u": 0.08333333333333333,
+    "prob": 0.013419,
+    "bound": 0.27401485227063127,
+    "ratio": 0.048971798020447085
+   },
+   {
+    "k": 2,
+    "kappa": 24.0,
+    "scenario": "identity",
+    "u": 0.0008333333333333334,
+    "prob": 0.004954,
+    "bound": 0.010215131021813928,
+    "ratio": 0.4849668584202168
+   },
+   {
+    "k": 2,
+    "kappa": 24.0,
+    "scenario": "identity",
+    "u": 0.004166666666666667,
+    "prob": 0.025148,
+    "bound": 0.05107565510906964,
+    "ratio": 0.4923676445519424
+   },
+   {
+    "k": 2,
+    "kappa": 24.0,
+    "scenario": "identity",
+    "u": 0.020833333333333332,
+    "prob": 0.120119,
+    "bound": 0.2553782755453482,
+    "ratio": 0.47035715838981046
+   },
+   {
+    "k": 2,
+    "kappa": 24.0,
+    "scenario": "aligned",
+    "u": 0.0008333333333333334,
+    "prob": 0.002489,
+    "bound": 0.010215131021813928,
+    "ratio": 0.24365815716752515
+   },
+   {
+    "k": 2,
+    "kappa": 24.0,
+    "scenario": "aligned",
+    "u": 0.004166666666666667,
+    "prob": 0.012412,
+    "bound": 0.05107565510906964,
+    "ratio": 0.24301205679094595
+   },
+   {
+    "k": 2,
+    "kappa": 24.0,
+    "scenario": "aligned",
+    "u": 0.020833333333333332,
+    "prob": 0.061541,
+    "bound": 0.2553782755453482,
+    "ratio": 0.24097977742461496
+   },
+   {
+    "k": 2,
+    "kappa": 24.0,
+    "scenario": "tilted",
+    "u": 0.0008333333333333334,
+    "prob": 0.002492,
+    "bound": 0.010215131021813928,
+    "ratio": 0.24395183915687935
+   },
+   {
+    "k": 2,
+    "kappa": 24.0,
+    "scenario": "tilted",
+    "u": 0.004166666666666667,
+    "prob": 0.012432,
+    "bound": 0.05107565510906964,
+    "ratio": 0.24340363277675153
+   },
+   {
+    "k": 2,
+    "kappa": 24.0,
+    "scenario": "tilted",
+    "u": 0.020833333333333332,
+    "prob": 0.060248,
+    "bound": 0.2553782755453482,
+    "ratio": 0.23591669992814876
+   },
+   {
+    "k": 2,
+    "kappa": 24.0,
+    "scenario": "random",
+    "u": 0.0008333333333333334,
+    "prob": 0.0,
+    "bound": 0.010215131021813928,
+    "ratio": 0.0
+   },
+   {
+    "k": 2,
+    "kappa": 24.0,
+    "scenario": "random",
+    "u": 0.004166666666666667,
+    "prob": 7e-06,
+    "bound": 0.05107565510906964,
+    "ratio": 0.00013705159503195468
+   },
+   {
+    "k": 2,
+    "kappa": 24.0,
+    "scenario": "random",
+    "u": 0.020833333333333332,
+    "prob": 6.1e-05,
+    "bound": 0.2553782755453482,
+    "ratio": 0.00023886135134140675
+   },
+   {
+    "k": 2,
+    "kappa": 96.0,
+    "scenario": "identity",
+    "u": 0.00020833333333333335,
+    "prob": 0.005085,
+    "bound": 0.010052494531935671,
+    "ratio": 0.5058445924885125
+   },
+   {
+    "k": 2,
+    "kappa": 96.0,
+    "scenario": "identity",
+    "u": 0.0010416666666666667,
+    "prob": 0.024933,
+    "bound": 0.05026247265967835,
+    "ratio": 0.49605597736543106
+   },
+   {
+    "k": 2,
+    "kappa": 96.0,
+    "scenario": "identity",
+    "u": 0.005208333333333333,
+    "prob": 0.1181,
+    "bound": 0.25131236329839174,
+    "ratio": 0.46993310814468703
+   },
+   {
+    "k": 2,
+    "kappa": 96.0,
+    "scenario": "aligned",
+    "u": 0.00020833333333333335,
+    "prob": 0.002556,
+    "bound": 0.010052494531935671,
+    "ratio": 0.254265246489801
+   },
+   {
+    "k": 2,
+    "kappa": 96.0,
+    "scenario": "aligned",
+    "u": 0.0010416666666666667,
+    "prob": 0.012569,
+    "bound": 0.05026247265967835,
+    "ratio": 0.25006728350002416
+   },
+   {
+    "k": 2,
+    "kappa": 96.0,
+    "scenario": "aligned",
+    "u": 0.005208333333333333,
+    "prob": 0.06098,
+    "bound": 0.25131236329839174,
+    "ratio": 0.24264623992094
+   },
+   {
+    "k": 2,
+    "kappa": 96.0,
+    "scenario": "tilted",
+    "u": 0.00020833333333333335,
+    "prob": 0.000511,
+    "bound": 0.010052494531935671,
+    "ratio": 0.050833153738766935
+   },
+   {
+    "k": 2,
+    "kappa": 96.0,
+    "scenario": "tilted",
+    "u": 0.0010416666666666667,
+    "prob": 0.002452,
+    "bound": 0.05026247265967835,
+    "ratio": 0.04878391114186167
+   },
+   {
+    "k": 2,
+    "kappa": 96.0,
+    "scenario": "tilted",
+    "u": 0.005208333333333333,
+    "prob": 0.012531,
+    "bound": 0.25131236329839174,
+    "ratio": 0.0498622504501361
+   },
+   {
+    "k": 2,
+    "kappa": 96.0,
+    "scenario": "random",
+    "u": 0.00020833333333333335,
+    "prob": 0.0,
+    "bound": 0.010052494531935671,
+    "ratio": 0.0
+   },
+   {
+    "k": 2,
+    "kappa": 96.0,
+    "scenario": "random",
+    "u": 0.0010416666666666667,
+    "prob": 0.0,
+    "bound": 0.05026247265967835,
+    "ratio": 0.0
+   },
+   {
+    "k": 2,
+    "kappa": 96.0,
+    "scenario": "random",
+    "u": 0.005208333333333333,
+    "prob": 0.0,
+    "bound": 0.25131236329839174,
+    "ratio": 0.0
+   },
+   {
+    "k": 3,
+    "kappa": 6.0,
+    "scenario": "identity",
+    "u": 0.08333333333333333,
+    "prob": 0.006502,
+    "bound": 0.028156552224335954,
+    "ratio": 0.23092315949039616
+   },
+   {
+    "k": 3,
+    "kappa": 6.0,
+    "scenario": "identity",
+    "u": 0.16666666666666666,
+    "prob": 0.024573,
+    "bound": 0.11262620889734382,
+    "ratio": 0.21818189780673272
+   },
+   {
+    "k": 3,
+    "kappa": 6.0,
+    "scenario": "identity",
+    "u": 0.3333333333333333,
+    "prob": 0.086073,
+    "bound": 0.45050483558937526,
+    "ratio": 0.1910589924909342
+   },
+   {
+    "k": 3,
+    "kappa": 6.0,
+    "scenario": "aligned",
+    "u": 0.08333333333333333,
+    "prob": 0.002366,
+    "bound": 0.028156552224335954,
+    "ratio": 0.08403017461616076
+   },
+   {
+    "k": 3,
+    "kappa": 6.0,
+    "scenario": "aligned",
+    "u": 0.16666666666666666,
+    "prob": 0.008799,
+    "bound": 0.11262620889734382,
+    "ratio": 0.07812568749446307
+   },
+   {
+    "k": 3,
+    "kappa": 6.0,
+    "scenario": "aligned",
+    "u": 0.3333333333333333,
+    "prob": 0.032331,
+    "bound": 0.45050483558937526,
+    "ratio": 0.07176615531263456
+   },
+   {
+    "k": 3,
+    "kappa": 6.0,
+    "scenario": "tilted",
+    "u": 0.08333333333333333,
+    "prob": 0.005087,
+    "bound": 0.028156552224335954,
+    "ratio": 0.18066842699594668
+   },
+   {
+    "k": 3,
+    "kappa": 6.0,
+    "scenario": "tilted",
+    "u": 0.16666666666666666,
+    "prob": 0.018729,
+    "bound": 0.11262620889734382,
+    "ratio": 0.1662934425598135
+   },
+   {
+    "k": 3,
+    "kappa": 6.0,
+    "scenario": "tilted",
+    "u": 0.3333333333333333,
+    "prob": 0.066492,
+    "bound": 0.45050483558937526,
+    "ratio": 0.14759442018643706
+   },
+   {
+    "k": 3,
+    "kappa": 6.0,
+    "scenario": "random",
+    "u": 0.08333333333333333,
+    "prob": 0.000231,
+    "bound": 0.028156552224335954,
+    "ratio": 0.008204129474358892
+   },
+   {
+    "k": 3,
+    "kappa": 6.0,
+    "scenario": "random",
+    "u": 0.16666666666666666,
+    "prob": 0.000921,
+    "bound": 0.11262620889734382,
+    "ratio": 0.008177492690351233
+   },
+   {
+    "k": 3,
+    "kappa": 6.0,
+    "scenario": "random",
+    "u": 0.3333333333333333,
+    "prob": 0.003642,
+    "bound": 0.45050483558937526,
+    "ratio": 0.008084263946324426
+   },
+   {
+    "k": 3,
+    "kappa": 24.0,
+    "scenario": "identity",
+    "u": 0.020833333333333332,
+    "prob": 0.005769,
+    "bound": 0.024456773857693417,
+    "ratio": 0.23588556829155263
+   },
+   {
+    "k": 3,
+    "kappa": 24.0,
+    "scenario": "identity",
+    "u": 0.041666666666666664,
+    "prob": 0.021108,
+    "bound": 0.09782709543077367,
+    "ratio": 0.21576844234261106
+   },
+   {
+    "k": 3,
+    "kappa": 24.0,
+    "scenario": "identity",
+    "u": 0.08333333333333333,
+    "prob": 0.074136,
+    "bound": 0.3913083817230947,
+    "ratio": 0.18945671358622101
+   },
+   {
+    "k": 3,
+    "kappa": 24.0,
+    "scenario": "aligned",
+    "u": 0.020833333333333332,
+    "prob": 0.001869,
+    "bound": 0.024456773857693417,
+    "ratio": 0.07642054552555241
+   },
+   {
+    "k": 3,
+    "kappa": 24.0,
+    "scenario": "aligned",
+    "u": 0.041666666666666664,
+    "prob": 0.007468,
+    "bound": 0.09782709543077367,
+    "ratio": 0.07633876859080062
+   },
+   {
+    "k": 3,
+    "kappa": 24.0,
+    "scenario": "aligned",
+    "u": 0.08333333333333333,
+    "prob": 0.027326,
+    "bound": 0.3913083817230947,
+    "ratio": 0.06983239121961093
+   },
+   {
+    "k": 3,
+    "kappa": 24.0,
+    "scenario": "tilted",
+    "u": 0.020833333333333332,
+    "prob": 0.001882,
+    "bound": 0.024456773857693417,
+    "ratio": 0.07695209560143908
+   },
+   {
+    "k": 3,
+    "kappa": 24.0,
+    "scenario": "tilted",
+    "u": 0.041666666666666664,
+    "prob": 0.007278,
+    "bound": 0.09782709543077367,
+    "ratio": 0.07439656639044549
+   },
+   {
+    "k": 3,
+    "kappa": 24.0,
+    "scenario": "tilted",
+    "u": 0.08333333333333333,
+    "prob": 0.026904,
+    "bound": 0.3913083817230947,
+    "ratio": 0.06875395789257163
+   },
+   {
+    "k": 3,
+    "kappa": 24.0,
+    "scenario": "random",
+    "u": 0.020833333333333332,
+    "prob": 0.0,
+    "bound": 0.024456773857693417,
+    "ratio": 0.0
+   },
+   {
+    "k": 3,
+    "kappa": 24.0,
+    "scenario": "random",
+    "u": 0.041666666666666664,
+    "prob": 0.0,
+    "bound": 0.09782709543077367,
+    "ratio": 0.0
+   },
+   {
+    "k": 3,
+    "kappa": 24.0,
+    "scenario": "random",
+    "u": 0.08333333333333333,
+    "prob": 0.0,
+    "bound": 0.3913083817230947,
+    "ratio": 0.0
+   },
+   {
+    "k": 3,
+    "kappa": 96.0,
+    "scenario": "identity",
+    "u": 0.005208333333333333,
+    "prob": 0.005555,
+    "bound": 0.023684213979983562,
+    "ratio": 0.2345444102428201
+   },
+   {
+    "k": 3,
+    "kappa": 96.0,
+    "scenario": "identity",
+    "u": 0.010416666666666666,
+    "prob": 0.020439,
+    "bound": 0.09473685591993425,
+    "ratio": 0.21574496853973898
+   },
+   {
+    "k": 3,
+    "kappa": 96.0,
+    "scenario": "identity",
+    "u": 0.020833333333333332,
+    "prob": 0.071609,
+    "bound": 0.378947423679737,
+    "ratio": 0.1889681668888176
+   },
+   {
+    "k": 3,
+    "kappa": 96.0,
+    "scenario": "aligned",
+    "u": 0.005208333333333333,
+    "prob": 0.001884,
+    "bound": 0.023684213979983562,
+    "ratio": 0.07954665506705187
+   },
+   {
+    "k": 3,
+    "kappa": 96.0,
+    "scenario": "aligned",
+    "u": 0.010416666666666666,
+    "prob": 0.007298,
+    "bound": 0.09473685591993425,
+    "ratio": 0.07703443321116567
+   },
+   {
+    "k": 3,
+    "kappa": 96.0,
+    "scenario": "aligned",
+    "u": 0.020833333333333332,
+    "prob": 0.026807,
+    "bound": 0.378947423679737,
+    "ratio": 0.07074068412892978
+   },
+   {
+    "k": 3,
+    "kappa": 96.0,
+    "scenario": "tilted",
+    "u": 0.005208333333333333,
+    "prob": 1.9e-05,
+    "bound": 0.023684213979983562,
+    "ratio": 0.0008022221052409689
+   },
+   {
+    "k": 3,
+    "kappa": 96.0,
+    "scenario": "tilted",
+    "u": 0.010416666666666666,
+    "prob": 7.4e-05,
+    "bound": 0.09473685591993425,
+    "ratio": 0.0007811109972083118
+   },
+   {
+    "k": 3,
+    "kappa": 96.0,
+    "scenario": "tilted",
+    "u": 0.020833333333333332,
+    "prob": 0.000336,
+    "bound": 0.378947423679737,
+    "ratio": 0.0008866665373715971
+   },
+   {
+    "k": 3,
+    "kappa": 96.0,
+    "scenario": "random",
+    "u": 0.005208333333333333,
+    "prob": 0.0,
+    "bound": 0.023684213979983562,
+    "ratio": 0.0
+   },
+   {
+    "k": 3,
+    "kappa": 96.0,
+    "scenario": "random",
+    "u": 0.010416666666666666,
+    "prob": 0.0,
+    "bound": 0.09473685591993425,
+    "ratio": 0.0
+   },
+   {
+    "k": 3,
+    "kappa": 96.0,
+    "scenario": "random",
+    "u": 0.020833333333333332,
+    "prob": 0.0,
+    "bound": 0.378947423679737,
+    "ratio": 0.0
+   },
+   {
+    "k": 4,
+    "kappa": 6.0,
+    "scenario": "identity",
+    "u": 0.08333333333333333,
+    "prob": 0.000193,
+    "bound": 0.0017145141107114958,
+    "ratio": 0.11256833571343901
+   },
+   {
+    "k": 4,
+    "kappa": 6.0,
+    "scenario": "identity",
+    "u": 0.16666666666666666,
+    "prob": 0.001463,
+    "bound": 0.013716112885691967,
+    "ratio": 0.10666287250567441
+   },
+   {
+    "k": 4,
+    "kappa": 6.0,
+    "scenario": "identity",
+    "u": 0.3333333333333333,
+    "prob": 0.010628,
+    "bound": 0.10972890308553573,
+    "ratio": 0.09685688730265786
+   },
+   {
+    "k": 4,
+    "kappa": 6.0,
+    "scenario": "aligned",
+    "u": 0.08333333333333333,
+    "prob": 5.8e-05,
+    "bound": 0.0017145141107114958,
+    "ratio": 0.033828826276577524
+   },
+   {
+    "k": 4,
+    "kappa": 6.0,
+    "scenario": "aligned",
+    "u": 0.16666666666666666,
+    "prob": 0.000404,
+    "bound": 0.013716112885691967,
+    "ratio": 0.029454409085640777
+   },
+   {
+    "k": 4,
+    "kappa": 6.0,
+    "scenario": "aligned",
+    "u": 0.3333333333333333,
+    "prob": 0.002967,
+    "bound": 0.10972890308553573,
+    "ratio": 0.02703936626147778
+   },
+   {
+    "k": 4,
+    "kappa": 6.0,
+    "scenario": "tilted",
+    "u": 0.08333333333333333,
+    "prob": 0.0001,
+    "bound": 0.0017145141107114958,
+    "ratio": 0.05832556254582332
+   },
+   {
+    "k": 4,
+    "kappa": 6.0,
+    "scenario": "tilted",
+    "u": 0.16666666666666666,
+    "prob": 0.000941,
+    "bound": 0.013716112885691967,
+    "ratio": 0.06860544294452468
+   },
+   {
+    "k": 4,
+    "kappa": 6.0,
+    "scenario": "tilted",
+    "u": 0.3333333333333333,
+    "prob": 0.006714,
+    "bound": 0.10972890308553573,
+    "ratio": 0.06118716045822778
+   },
+   {
+    "k": 4,
+    "kappa": 6.0,
+    "scenario": "random",
+    "u": 0.08333333333333333,
+    "prob": 2.5e-05,
+    "bound": 0.0017145141107114958,
+    "ratio": 0.01458139063645583
+   },
+   {
+    "k": 4,
+    "kappa": 6.0,
+    "scenario": "random",
+    "u": 0.16666666666666666,
+    "prob": 0.000189,
+    "bound": 0.013716112885691967,
+    "ratio": 0.01377941415145076
+   },
+   {
+    "k": 4,
+    "kappa": 6.0,
+    "scenario": "random",
+    "u": 0.3333333333333333,
+    "prob": 0.001501,
+    "bound": 0.10972890308553573,
+    "ratio": 0.013679167090825126
+   },
+   {
+    "k": 4,
+    "kappa": 24.0,
+    "scenario": "identity",
+    "u": 0.020833333333333332,
+    "prob": 0.000145,
+    "bound": 0.001387939718484511,
+    "ratio": 0.10447139603319751
+   },
+   {
+    "k": 4,
+    "kappa": 24.0,
+    "scenario": "identity",
+    "u": 0.041666666666666664,
+    "prob": 0.001161,
+    "bound": 0.011103517747876088,
+    "ratio": 0.10456145758150198
+   },
+   {
+    "k": 4,
+    "kappa": 24.0,
+    "scenario": "identity",
+    "u": 0.08333333333333333,
+    "prob": 0.008311,
+    "bound": 0.0888281419830087,
+    "ratio": 0.0935626909948173
+   },
+   {
+    "k": 4,
+    "kappa": 24.0,
+    "scenario": "aligned",
+    "u": 0.020833333333333332,
+    "prob": 5.7e-05,
+    "bound": 0.001387939718484511,
+    "ratio": 0.04106806602684316
+   },
+   {
+    "k": 4,
+    "kappa": 24.0,
+    "scenario": "aligned",
+    "u": 0.041666666666666664,
+    "prob": 0.000332,
+    "bound": 0.011103517747876088,
+    "ratio": 0.029900434037087562
+   },
+   {
+    "k": 4,
+    "kappa": 24.0,
+    "scenario": "aligned",
+    "u": 0.08333333333333333,
+    "prob": 0.002393,
+    "bound": 0.0888281419830087,
+    "ratio": 0.026939660636577763
+   },
+   {
+    "k": 4,
+    "kappa": 24.0,
+    "scenario": "tilted",
+    "u": 0.020833333333333332,
+    "prob": 2.1e-05,
+    "bound": 0.001387939718484511,
+    "ratio": 0.01513034011515274
+   },
+   {
+    "k": 4,
+    "kappa": 24.0,
+    "scenario": "tilted",
+    "u": 0.041666666666666664,
+    "prob": 0.000173,
+    "bound": 0.011103517747876088,
+    "ratio": 0.015580647856675145
+   },
+   {
+    "k": 4,
+    "kappa": 24.0,
+    "scenario": "tilted",
+    "u": 0.08333333333333333,
+    "prob": 0.001285,
+    "bound": 0.0888281419830087,
+    "ratio": 0.014466136196407197
+   },
+   {
+    "k": 4,
+    "kappa": 24.0,
+    "scenario": "random",
+    "u": 0.020833333333333332,
+    "prob": 1.8e-05,
+    "bound": 0.001387939718484511,
+    "ratio": 0.012968862955845208
+   },
+   {
+    "k": 4,
+    "kappa": 24.0,
+    "scenario": "random",
+    "u": 0.041666666666666664,
+    "prob": 0.00017,
+    "bound": 0.011103517747876088,
+    "ratio": 0.015310463211761705
+   },
+   {
+    "k": 4,
+    "kappa": 24.0,
+    "scenario": "random",
+    "u": 0.08333333333333333,
+    "prob": 0.00142,
+    "bound": 0.0888281419830087,
+    "ratio": 0.01598592482404531
+   },
+   {
+    "k": 4,
+    "kappa": 96.0,
+    "scenario": "identity",
+    "u": 0.005208333333333333,
+    "prob": 0.000168,
+    "bound": 0.0013226968418165507,
+    "ratio": 0.12701323136847747
+   },
+   {
+    "k": 4,
+    "kappa": 96.0,
+    "scenario": "identity",
+    "u": 0.010416666666666666,
+    "prob": 0.001179,
+    "bound": 0.010581574734532405,
+    "ratio": 0.11142008912457957
+   },
+   {
+    "k": 4,
+    "kappa": 96.0,
+    "scenario": "identity",
+    "u": 0.020833333333333332,
+    "prob": 0.007981,
+    "bound": 0.08465259787625924,
+    "ratio": 0.09427944564284028
+   },
+   {
+    "k": 4,
+    "kappa": 96.0,
+    "scenario": "aligned",
+    "u": 0.005208333333333333,
+    "prob": 3.8e-05,
+    "bound": 0.0013226968418165507,
+    "ratio": 0.028729183285727048
+   },
+   {
+    "k": 4,
+    "kappa": 96.0,
+    "scenario": "aligned",
+    "u": 0.010416666666666666,
+    "prob": 0.000298,
+    "bound": 0.010581574734532405,
+    "ratio": 0.028162159931403485
+   },
+   {
+    "k": 4,
+    "kappa": 96.0,
+    "scenario": "aligned",
+    "u": 0.020833333333333332,
+    "prob": 0.00215,
+    "bound": 0.08465259787625924,
+    "ratio": 0.02539792107907613
+   },
+   {
+    "k": 4,
+    "kappa": 96.0,
+    "scenario": "tilted",
+    "u": 0.005208333333333333,
+    "prob": 0.0,
+    "bound": 0.0013226968418165507,
+    "ratio": 0.0
+   },
+   {
+    "k": 4,
+    "kappa": 96.0,
+    "scenario": "tilted",
+    "u": 0.010416666666666666,
+    "prob": 0.0,
+    "bound": 0.010581574734532405,
+    "ratio": 0.0
+   },
+   {
+    "k": 4,
+    "kappa": 96.0,
+    "scenario": "tilted",
+    "u": 0.020833333333333332,
+    "prob": 4e-06,
+    "bound": 0.08465259787625924,
+    "ratio": 4.725194619363001e-05
+   },
+   {
+    "k": 4,
+    "kappa": 96.0,
+    "scenario": "random",
+    "u": 0.005208333333333333,
+    "prob": 0.0,
+    "bound": 0.0013226968418165507,
+    "ratio": 0.0
+   },
+   {
+    "k": 4,
+    "kappa": 96.0,
+    "scenario": "random",
+    "u": 0.010416666666666666,
+    "prob": 0.0,
+    "bound": 0.010581574734532405,
+    "ratio": 0.0
+   },
+   {
+    "k": 4,
+    "kappa": 96.0,
+    "scenario": "random",
+    "u": 0.020833333333333332,
+    "prob": 0.0,
+    "bound": 0.08465259787625924,
+    "ratio": 0.0
+   }
+  ],
+  "D6_mu_and_lag": [
+   {
+    "beta": 1.0,
+    "variant": "packet",
+    "log10_mu": -175.44755688873065,
+    "log10_lag_s": 88.32583843569329
+   },
+   {
+    "beta": 1.0,
+    "variant": "two loops",
+    "log10_mu": -6.484667193714194,
+    "log10_lag_s": 3.8443935881850595
+   },
+   {
+    "beta": 1.0,
+    "variant": "four loops",
+    "log10_mu": -4.866939028907451,
+    "log10_lag_s": 3.035529505781688
+   },
+   {
+    "beta": 2.5,
+    "variant": "packet",
+    "log10_mu": -175.84549689740268,
+    "log10_lag_s": 88.5248084400293
+   },
+   {
+    "beta": 2.5,
+    "variant": "two loops",
+    "log10_mu": -6.882600373313006,
+    "log10_lag_s": 4.043360177984465
+   },
+   {
+    "beta": 2.5,
+    "variant": "four loops",
+    "log10_mu": -5.264595749594006,
+    "log10_lag_s": 3.2343578661249657
+   },
+   {
+    "beta": 10.0,
+    "variant": "packet",
+    "log10_mu": -176.44755688873065,
+    "log10_lag_s": 88.82583843569329
+   },
+   {
+    "beta": 10.0,
+    "variant": "two loops",
+    "log10_mu": -7.484656950064086,
+    "log10_lag_s": 4.344388466360005
+   },
+   {
+    "beta": 10.0,
+    "variant": "four loops",
+    "log10_mu": -5.866514027603862,
+    "log10_lag_s": 3.5353170051298934
+   }
+  ],
+  "D6_natural_scale_variants": [
+   {
+    "beta": 1.0,
+    "variant": "COL-89: two loops, 98 colours, eps = 1/16",
+    "mu": 0.00023946360153256704,
+    "beta_mu": 0.00023946360153256704,
+    "lag_s": 259,
+    "log2_delta_B_per_B^2": -0.01020408163265306
+   },
+   {
+    "beta": 1.0,
+    "variant": "two loops, 4 colours, eps = 1/16",
+    "mu": 0.00023946360153256704,
+    "beta_mu": 0.00023946360153256704,
+    "lag_s": 259,
+    "log2_delta_B_per_B^2": -0.25
+   },
+   {
+    "beta": 1.0,
+    "variant": "four loops, 8 colours, same block exponent",
+    "mu": 0.001031154417926149,
+    "beta_mu": 0.001031154417926149,
+    "lag_s": 125,
+    "log2_delta_B_per_B^2": -0.25
+   },
+   {
+    "beta": 2.5,
+    "variant": "COL-89: two loops, 98 colours, eps = 1/16",
+    "mu": 9.689922480620155e-05,
+    "beta_mu": 0.00024224806201550387,
+    "lag_s": 407,
+    "log2_delta_B_per_B^2": -0.01020408163265306
+   },
+   {
+    "beta": 2.5,
+    "variant": "two loops, 4 colours, eps = 1/16",
+    "mu": 9.689922480620155e-05,
+    "beta_mu": 0.00024224806201550387,
+    "lag_s": 407,
+    "log2_delta_B_per_B^2": -0.25
+   },
+   {
+    "beta": 2.5,
+    "variant": "four loops, 8 colours, same block exponent",
+    "mu": 0.000433939796192434,
+    "beta_mu": 0.0010848494904810851,
+    "lag_s": 193,
+    "log2_delta_B_per_B^2": -0.25
+   },
+   {
+    "beta": 10.0,
+    "variant": "COL-89: two loops, 98 colours, eps = 1/16",
+    "mu": 2.4366471734892787e-05,
+    "beta_mu": 0.00024366471734892786,
+    "lag_s": 811,
+    "log2_delta_B_per_B^2": -0.01020408163265306
+   },
+   {
+    "beta": 10.0,
+    "variant": "two loops, 4 colours, eps = 1/16",
+    "mu": 2.4366471734892787e-05,
+    "beta_mu": 0.00024366471734892786,
+    "lag_s": 811,
+    "log2_delta_B_per_B^2": -0.25
+   },
+   {
+    "beta": 10.0,
+    "variant": "four loops, 8 colours, same block exponent",
+    "mu": 0.00011138501242350537,
+    "beta_mu": 0.0011138501242350537,
+    "lag_s": 380,
+    "log2_delta_B_per_B^2": -0.25
+   }
+  ],
+  "D8_block_floor": [
+   {
+    "L": 8,
+    "kappa": 0.0,
+    "loops": "two",
+    "good_blocks": 3,
+    "floor": 0.6515411078272023,
+    "mu": 0.009358995655092107,
+    "floor_over_mu": 69.61656269951438
+   },
+   {
+    "L": 8,
+    "kappa": 0.0,
+    "loops": "four",
+    "good_blocks": 3,
+    "floor": 0.679977999001801,
+    "mu": 0.01654585261429456,
+    "floor_over_mu": 41.09658262121491
+   },
+   {
+    "L": 12,
+    "kappa": 4.0,
+    "loops": "two",
+    "good_blocks": 8,
+    "floor": 0.5576333723471779,
+    "mu": 0.009405362349563825,
+    "floor_over_mu": 59.28887709180479
+   },
+   {
+    "L": 12,
+    "kappa": 4.0,
+    "loops": "four",
+    "good_blocks": 8,
+    "floor": 0.5508175704631948,
+    "mu": 0.01879187355430127,
+    "floor_over_mu": 29.311477052649614
+   },
+   {
+    "L": 8,
+    "kappa": 20.0,
+    "loops": "two",
+    "good_blocks": 3,
+    "floor": 0.4807135023205683,
+    "mu": 0.005420944138968379,
+    "floor_over_mu": 88.67708096546619
+   },
+   {
+    "L": 8,
+    "kappa": 20.0,
+    "loops": "four",
+    "good_blocks": 4,
+    "floor": 0.28584826805093233,
+    "mu": 0.010851351212796784,
+    "floor_over_mu": 26.34218195000795
+   },
+   {
+    "L": 12,
+    "kappa": 100.0,
+    "loops": "two",
+    "good_blocks": 7,
+    "floor": 0.19490636350746923,
+    "mu": 0.0009040651753209619,
+    "floor_over_mu": 215.58884118976647
+   },
+   {
+    "L": 12,
+    "kappa": 100.0,
+    "loops": "four",
+    "good_blocks": 7,
+    "floor": 0.15720626816264957,
+    "mu": 0.0027341793758916,
+    "floor_over_mu": 57.49669152975214
+   },
+   {
+    "L": 8,
+    "kappa": 400.0,
+    "loops": "two",
+    "good_blocks": 3,
+    "floor": 0.2398988959720514,
+    "mu": 0.000310358586080511,
+    "floor_over_mu": 772.9732855201839
+   },
+   {
+    "L": 8,
+    "kappa": 400.0,
+    "loops": "four",
+    "good_blocks": 3,
+    "floor": 0.23812776040376749,
+    "mu": 0.0006821025372280202,
+    "floor_over_mu": 349.10845130629343
+   },
+   {
+    "L": 12,
+    "kappa": 0.0,
+    "loops": "two",
+    "good_blocks": 7,
+    "floor": 0.5753881570846872,
+    "mu": 0.010468820110640976,
+    "floor_over_mu": 54.96208273746503
+   },
+   {
+    "L": 12,
+    "kappa": 0.0,
+    "loops": "four",
+    "good_blocks": 8,
+    "floor": 0.5673560986372868,
+    "mu": 0.01834377736168891,
+    "floor_over_mu": 30.929076789942588
+   },
+   {
+    "L": 8,
+    "kappa": 4.0,
+    "loops": "two",
+    "good_blocks": 4,
+    "floor": 0.6001567183589398,
+    "mu": 0.008465197654368593,
+    "floor_over_mu": 70.89695277808663
+   },
+   {
+    "L": 8,
+    "kappa": 4.0,
+    "loops": "four",
+    "good_blocks": 3,
+    "floor": 0.7548866408158125,
+    "mu": 0.019149691589558916,
+    "floor_over_mu": 39.420302791059214
+   },
+   {
+    "L": 12,
+    "kappa": 20.0,
+    "loops": "two",
+    "good_blocks": 7,
+    "floor": 0.35522055393459395,
+    "mu": 0.0040796720256687305,
+    "floor_over_mu": 87.07086052496267
+   },
+   {
+    "L": 12,
+    "kappa": 20.0,
+    "loops": "four",
+    "good_blocks": 8,
+    "floor": 0.34572938619568394,
+    "mu": 0.009612494872296139,
+    "floor_over_mu": 35.96666534430093
+   },
+   {
+    "L": 8,
+    "kappa": 100.0,
+    "loops": "two",
+    "good_blocks": 3,
+    "floor": 0.27712981090308714,
+    "mu": 0.0010881370024251988,
+    "floor_over_mu": 254.6828297222047
+   },
+   {
+    "L": 8,
+    "kappa": 100.0,
+    "loops": "four",
+    "good_blocks": 3,
+    "floor": 0.27699407140351107,
+    "mu": 0.0024093586763255853,
+    "floor_over_mu": 114.96589284329531
+   },
+   {
+    "L": 12,
+    "kappa": 400.0,
+    "loops": "two",
+    "good_blocks": 8,
+    "floor": 0.07541225135052253,
+    "mu": 0.0003104678583516092,
+    "floor_over_mu": 242.89873918322678
+   },
+   {
+    "L": 12,
+    "kappa": 400.0,
+    "loops": "four",
+    "good_blocks": 8,
+    "floor": 0.07541225135052253,
+    "mu": 0.0006787727134222091,
+    "floor_over_mu": 111.10088820499583
+   }
+  ],
+  "E3_edge_bound": [
+   {
+    "r": 0.01,
+    "delta": 0.01,
+    "worst_min_eig": -0.00015833320605884948,
+    "constant_used": 0.3958330151471237
+   },
+   {
+    "r": 0.05,
+    "delta": 0.0,
+    "worst_min_eig": -0.0016655608530796097,
+    "constant_used": 0.6662243412318437
+   },
+   {
+    "r": 0.02,
+    "delta": 0.1,
+    "worst_min_eig": -0.004099432564245637,
+    "constant_used": 0.28468281696150255
+   },
+   {
+    "r": 0.1,
+    "delta": 0.02,
+    "worst_min_eig": -0.008076584014100024,
+    "constant_used": 0.5608738898680571
+   },
+   {
+    "r": 0.3,
+    "delta": 0.3,
+    "worst_min_eig": -0.13828654018044975,
+    "constant_used": 0.3841292782790271
+   },
+   {
+    "r": 0.5,
+    "delta": 0.0,
+    "worst_min_eig": -0.16272093327047926,
+    "constant_used": 0.650883733081917
+   },
+   {
+    "r": 0.004,
+    "delta": 0.004,
+    "worst_min_eig": -2.5338795928228467e-05,
+    "constant_used": 0.3959186863785698
+   }
+  ],
+  "F1_cap_complement": [
+   {
+    "beta": 0.25,
+    "R": 0.125,
+    "p_R": 1.194525480668991e-06,
+    "true_min_complement": 0.9985924382478516
+   },
+   {
+    "beta": 0.25,
+    "R": 0.0625,
+    "p_R": 1.5648149442758695e-07,
+    "true_min_complement": 0.9998229697616533
+   },
+   {
+    "beta": 0.25,
+    "R": 0.03125,
+    "p_R": 1.979075609584883e-08,
+    "true_min_complement": 0.9999778371642536
+   },
+   {
+    "beta": 1.0,
+    "R": 0.125,
+    "p_R": 9.902964058830323e-07,
+    "true_min_complement": 0.9920579805813549
+   },
+   {
+    "beta": 1.0,
+    "R": 0.0625,
+    "p_R": 1.4931568508362386e-07,
+    "true_min_complement": 0.9989852690896642
+   },
+   {
+    "beta": 1.0,
+    "R": 0.03125,
+    "p_R": 1.9560186803448368e-08,
+    "true_min_complement": 0.9998724605574755
+   },
+   {
+    "beta": 4.0,
+    "R": 0.125,
+    "p_R": 4.677828994387847e-07,
+    "true_min_complement": 0.9445415195904946
+   },
+   {
+    "beta": 4.0,
+    "R": 0.0625,
+    "p_R": 1.2378705073537904e-07,
+    "true_min_complement": 0.9924595018914486
+   },
+   {
+    "beta": 4.0,
+    "R": 0.03125,
+    "p_R": 1.8664460635452983e-08,
+    "true_min_complement": 0.9990372022778108
+   },
+   {
+    "beta": 16.0,
+    "R": 0.125,
+    "p_R": 2.3289539195676394e-08,
+    "true_min_complement": 0.6813613552612389
+   },
+   {
+    "beta": 16.0,
+    "R": 0.0625,
+    "p_R": 5.847286242984809e-08,
+    "true_min_complement": 0.9451578187131525
+   },
+   {
+    "beta": 16.0,
+    "R": 0.03125,
+    "p_R": 1.547338134192238e-08,
+    "true_min_complement": 0.9925480884512036
+   },
+   {
+    "beta": 64.0,
+    "R": 0.125,
+    "p_R": 1.4309587442939647e-13,
+    "true_min_complement": 0.11141964988494624
+   },
+   {
+    "beta": 64.0,
+    "R": 0.0625,
+    "p_R": 2.9111923994595492e-09,
+    "true_min_complement": 0.6820444804563306
+   },
+   {
+    "beta": 64.0,
+    "R": 0.03125,
+    "p_R": 7.309107803731011e-09,
+    "true_min_complement": 0.9453075459196564
+   },
+   {
+    "beta": 256.0,
+    "R": 0.125,
+    "p_R": 2.0393510062518286e-34,
+    "true_min_complement": 2.493300331887373e-05
+   },
+   {
+    "beta": 256.0,
+    "R": 0.0625,
+    "p_R": 1.788698430367456e-14,
+    "true_min_complement": 0.11156268031302122
+   },
+   {
+    "beta": 256.0,
+    "R": 0.03125,
+    "p_R": 3.6389904993244365e-10,
+    "true_min_complement": 0.6822139541273302
+   }
+  ],
+  "F1_true_exponent_over_beta_R2": [
+   2.87095599033743,
+   2.9865571413220002,
+   2.998821519706511
+  ],
+  "F2_log_inverse_spacing_where_M_p_exceeds_1": {
+   "0.37": 7.960523958679542,
+   "0.5": 8.098506373963321,
+   "4.0": 15.184699451181226,
+   "7.9": 607.3879780472512
+  },
+  "F3_deleted_fraction_ceiling": [
+   {
+    "beta": 1.0,
+    "variant": "packet",
+    "log10_cap_radius": -89.22892842268523,
+    "log10_max_free_fraction": -267.06489573771194,
+    "small_radius_formula_log10": -267.06489573771194
+   },
+   {
+    "beta": 1.0,
+    "variant": "four loops",
+    "log10_cap_radius": -3.9384424233414905,
+    "log10_max_free_fraction": -11.193437751213374,
+    "small_radius_formula_log10": -11.193437739680714
+   },
+   {
+    "beta": 2.5,
+    "variant": "packet",
+    "log10_cap_radius": -89.42789842702125,
+    "log10_max_free_fraction": -267.08349713834565,
+    "small_radius_formula_log10": -267.08349713834565
+   },
+   {
+    "beta": 2.5,
+    "variant": "four loops",
+    "log10_cap_radius": -4.1373769964578555,
+    "log10_max_free_fraction": -11.211932857497956,
+    "small_radius_formula_log10": -11.211932846655486
+   },
+   {
+    "beta": 10.0,
+    "variant": "packet",
+    "log10_cap_radius": -89.72892842268523,
+    "log10_max_free_fraction": -267.09200228854706,
+    "small_radius_formula_log10": -267.09200228854706
+   },
+   {
+    "beta": 10.0,
+    "variant": "four loops",
+    "log10_cap_radius": -4.438389274343824,
+    "log10_max_free_fraction": -11.220384854020114,
+    "small_radius_formula_log10": -11.220384843522828
+   }
+  ],
+  "F3_ceiling_with_measured_floor": [
+   {
+    "beta_mu": 0.38,
+    "cap_radius_in_sd": 0.04718646522044219,
+    "ceiling_beta_2.5_and_10": [
+     2.8655673753490878e-05,
+     2.8100570725343442e-05
+    ]
+   },
+   {
+    "beta_mu": 0.59,
+    "cap_radius_in_sd": 0.05879652413195868,
+    "ceiling_beta_2.5_and_10": [
+     5.541736062183027e-05,
+     5.4344512042195794e-05
+    ]
+   },
+   {
+    "beta_mu": 0.82,
+    "cap_radius_in_sd": 0.06931585316505885,
+    "ceiling_beta_2.5_and_10": [
+     9.076225177597043e-05,
+     8.900634425292556e-05
+    ]
+   },
+   {
+    "beta_mu": 1.15,
+    "cap_radius_in_sd": 0.08208703460352311,
+    "ceiling_beta_2.5_and_10": [
+     0.00015064968383462338,
+     0.00014773803200704224
+    ]
+   }
+  ],
+  "F3_ceiling_with_col89_mu": {
+   "cap_radius_in_sd": 0.0011960399134683486,
+   "single_site_ceiling": 4.874156465128386e-10,
+   "five_sites": 2.751042702712657e-47,
+   "packet_single_site_bound": 4.7031790018081665e-08,
+   "packet_five_sites": 2.301216826867311e-37
+  },
+  "F3_budget_needed_for_natural_caps": [
+   {
+    "C": 5.0,
+    "cap_radius_in_sd": 1.0,
+    "beta_mu_needed_large_beta": 8.0,
+    "cap_mass_beta_10": 0.1994317642400335,
+    "beta_mu_needed_beta_10": 8.022988505747126,
+    "beta_mu_needed_beta_1000": 8.00022229632089
+   },
+   {
+    "C": 5.0,
+    "cap_radius_in_sd": 1.5,
+    "beta_mu_needed_large_beta": 18.0,
+    "cap_mass_beta_10": 0.47831191938422,
+    "beta_mu_needed_beta_10": 18.12162162162162,
+    "beta_mu_needed_beta_1000": 18.001125844383356
+   },
+   {
+    "C": 5.0,
+    "cap_radius_in_sd": 2.0,
+    "beta_mu_needed_large_beta": 32.0,
+    "cap_mass_beta_10": 0.737964986566237,
+    "beta_mu_needed_beta_10": 32.4102564102564,
+    "beta_mu_needed_beta_1000": 32.0035603026256
+   },
+   {
+    "C": 0.67,
+    "cap_radius_in_sd": 1.0,
+    "beta_mu_needed_large_beta": 2.2266666666666666,
+    "cap_mass_beta_10": 0.1994317642400335,
+    "beta_mu_needed_beta_10": 2.2496551724137936,
+    "beta_mu_needed_beta_1000": 2.2268889629875583
+   },
+   {
+    "C": 0.67,
+    "cap_radius_in_sd": 1.5,
+    "beta_mu_needed_large_beta": 5.01,
+    "cap_mass_beta_10": 0.47831191938422,
+    "beta_mu_needed_beta_10": 5.131621621621621,
+    "beta_mu_needed_beta_1000": 5.011125844383355
+   },
+   {
+    "C": 0.67,
+    "cap_radius_in_sd": 2.0,
+    "beta_mu_needed_large_beta": 8.906666666666666,
+    "cap_mass_beta_10": 0.737964986566237,
+    "beta_mu_needed_beta_10": 9.316923076923073,
+    "beta_mu_needed_beta_1000": 8.910226969292266
+   }
+  ]
+ },
+ "seconds": 76.2,
+ "scope": "Finite checks of COL-84-86 statements and of the sharpened tube, k-loop, colouring and ceiling lemmas; quadrature, Monte Carlo, optimisation and enumeration. Not a proof of any mass gap."
+}
