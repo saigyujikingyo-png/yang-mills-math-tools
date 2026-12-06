@@ -75,3 +75,7 @@ next_gate: ...
 ```
 
 See the original [ETD protocol](https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/research/convergence-airy-gccr-20261206/research/convergence-airy-gccr-20261206/EVENT-TRIGGERED-DISTILLATION.md) and the [active research branch](https://github.com/saigyujikingyo-png/yang-mills-math-tools/tree/research/convergence-airy-gccr-20261206) for the actual tickets and proof records.
+
+## 7. Offline collaborator / 无 GitHub 工具的协作者
+
+If a collaborator cannot retrieve the live repository, send a dated Markdown snapshot or ZIP containing the protocol, source atlas, state/checkpoint, the precise current theorem and its unresolved hypotheses, and relevant proofs/checks (not only links). The recipient must label its exact supplied baseline, distinguish its own new derivations from inherited results, and never claim to know a later live HEAD. Its output is an additive handoff until a GitHub-capable agent reconciles current branch history and proof IDs. For each round use three explicit beats: construct -> adversarial verify (counterexamples and scale/normalization audit) -> repair, record the true remaining gate, and re-enter or trigger ETD. This is the existing generator/verifier/reviser protocol in an offline-safe form; an internal red-team pass is not evidence of an independently run Fable session. Retain full primary-source links and distinguish readable community derivatives from independent verification.
