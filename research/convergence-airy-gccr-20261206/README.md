@@ -1,6 +1,23 @@
 # Unified AIRY–GCCR attack: source-weighted clock and physical boundary stability
 2026-12-06. Research coordination and proof draft, not a verified toolkit release.
 
+## Follow-up: full-clock interval and exact magnetic finite-model certificates
+
+The [2026-12-06 attack update](attack-update-20261206/README.md) proves the
+complete no-magnetic clock for `0<beta<=2`, derives an exact dilation/interaction
+decomposition for the remaining clock, and supplies an interacting one-square
+magnetic transfer with rigorous infinite-character tail control. Exact rational
+certificates at beta=lambda=1,2,4,8,16 give `ell_1/ell_0<1/16`, hence an all-source
+finite-model boundary TV bound `9/128<1/8` with one-step buffers. A center-even
+arbitrary-F compact-group counterexample rejects a universal source-clock
+ceiling. The four-dimensional fixed-physical-buffer estimate and the beta>2
+middle-clock sign arguments remain open. See the update's proof/status table
+and audit for the exact scope.
+
+The sections below preserve the earlier baseline at commit
+`4b24ff1b1b0a60cd77f7351bb813c4e09370d898` (11:02 UTC); statements about model
+invocation and computations below refer to that earlier session.
+
 ## Fixed inputs and integration
 - Main verified baseline: 930c434a1ea313c1067c5296d7ee076a83f9df9b.
 - AIRY-WILSON: 87a4d00e652a2d0baea8c9520cdbb6d98ed49673; inherited three files, see [methods](../../methods/airy-wilson-draft.md) and [local response](../../methods/airy-wilson-local-response.md).

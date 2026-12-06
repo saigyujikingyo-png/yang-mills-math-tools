@@ -1,0 +1,79 @@
+{
+  "scope": "finite exact arithmetic and floating-point diagnostics; no interval arithmetic",
+  "cap_counterexample": {
+    "epsilon": "1/1000000000",
+    "lower_margin_8R_minus_2H": "3647051/205062500000",
+    "lower_denominator_H": "124963909/410125000000",
+    "conclusion": "beta G_U(beta)>2 at beta=4 for the explicit cap F"
+  },
+  "magnetic_character_formula": {
+    "direct_quadratures": 320,
+    "maximum_absolute_difference": 4.660089652644196e-16
+  },
+  "ising_endpoint": [
+    {
+      "beta": 1.0,
+      "terminal_beta_G": 1.2114110192043175,
+      "terminal_G": 1.2114110192043175,
+      "ratio_to_sqrt_asymptotic": 0.759139278234275,
+      "quad_error_estimate": 1.3200864968838393e-13,
+      "full_clock_cost_J": 2.0
+    },
+    {
+      "beta": 3.0,
+      "terminal_beta_G": 2.4633654931312186,
+      "terminal_G": 0.8211218310437395,
+      "ratio_to_sqrt_asymptotic": 0.8912471806326476,
+      "quad_error_estimate": 2.0356579036654484e-14,
+      "full_clock_cost_J": 6.0
+    },
+    {
+      "beta": 4.0,
+      "terminal_beta_G": 2.917910125944481,
+      "terminal_G": 0.7294775314861203,
+      "ratio_to_sqrt_asymptotic": 0.9142645030655674,
+      "quad_error_estimate": 2.0802949907281615e-14,
+      "full_clock_cost_J": 8.0
+    },
+    {
+      "beta": 5.0,
+      "terminal_beta_G": 3.31555114979889,
+      "terminal_G": 0.663110229959778,
+      "ratio_to_sqrt_asymptotic": 0.9291817536070415,
+      "quad_error_estimate": 2.2240218606792377e-14,
+      "full_clock_cost_J": 10.0
+    },
+    {
+      "beta": 16.0,
+      "terminal_beta_G": 6.227223057160779,
+      "terminal_G": 0.38920144107254867,
+      "ratio_to_sqrt_asymptotic": 0.9755833367195816,
+      "quad_error_estimate": 2.5594402119148085e-14,
+      "full_clock_cost_J": 32.0
+    },
+    {
+      "beta": 64.0,
+      "terminal_beta_G": 12.685208726812846,
+      "terminal_G": 0.19820638635645071,
+      "ratio_to_sqrt_asymptotic": 0.993659464507031,
+      "quad_error_estimate": 2.29499200517276e-14,
+      "full_clock_cost_J": 128.0
+    },
+    {
+      "beta": 256.0,
+      "terminal_beta_G": 25.491428996897177,
+      "terminal_G": 0.0995758945191296,
+      "ratio_to_sqrt_asymptotic": 0.9983990106932973,
+      "quad_error_estimate": 2.3932509774310752e-14,
+      "full_clock_cost_J": 512.0
+    },
+    {
+      "beta": 1024.0,
+      "terminal_beta_G": 51.04412185966894,
+      "terminal_G": 0.04984777525358295,
+      "ratio_to_sqrt_asymptotic": 0.99959874302466,
+      "quad_error_estimate": 2.285612328593026e-14,
+      "full_clock_cost_J": 2048.0
+    }
+  ]
+}
