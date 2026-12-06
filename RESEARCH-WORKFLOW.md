@@ -1,0 +1,77 @@
+# Research workflow — ETD / 事件触发数学能力蒸馏
+
+Established 2026-12-06. Applies during active research sessions, regardless of model or chat. It is a shared repository protocol, not a service that runs in the background or grants access to unreleased models.
+
+## 1. Enter and synchronize / 进入项目
+Read AGENTS.md, RESEARCH-STATE.json, RESEARCH-SOURCES.md and METHODS.md. Resolve the current research-branch HEAD and compare it with the recorded checkpoint before deriving or changing anything. Read newly arrived audits and relevant exact source files, not just chat summaries. Preserve others' branches and proof provenance. If using a stale checkout, make an additive branch based on a pinned commit; do not overwrite concurrent work.
+
+The fixed project goal is a positive Hamiltonian gap for the prescribed continuum pure SU(2) vacuum. A sufficient stronger finite-volume route is fixed physical time tau, b(a)a -> tau, ||P_(a,L)^b(a) restricted to the required centered physical space|| <= q < 1, with actual Wilson Perron normalization, uniform cutoff/volume inputs and explicit continuum field/phase matching. The local-vacuum neutral route must prove dense field coverage; the full finite-box route must include all electric sectors. Neither finite strong-coupling results nor a single vortex free energy imply the target. Broader Clay group scope is separate.
+
+## 2. Attack the gate, not the slogan
+Assign a stable gate/theorem ID and freeze:
+- law, geometry, physical scale, boundary/twist/charge sectors, normalization, limit order;
+- exact statement, quantifiers, constants and target acceptance budget;
+- dependencies with pinned paths and statuses;
+- minimal model/diagnostic and a counterexample suite.
+
+First use existing cards (AIRY, GCCR, COL97, FLUX, E3/E4, THETA, H3, PW, CB3A/3B/4, HARMONIC-RG, sector-weight, event-RG). Try a derivation or reproducible test. Do not call a reformulation, a finite cutoff or a numerical trend a solved gate.
+
+## 3. ETD trigger / 事件触发蒸馏
+Trigger when (i) a required constant loses physical scaling; (ii) an actual counterexample defeats a claim; (iii) integration creates uncontrolled activities; (iv) a relative comparison loses original law/normalization/topology; (v) two substantially different derivations fail to close the same estimate; (vi) a proof/certificate is blocked by a genuine mathematical mechanism rather than routine computation.
+
+Record a ticket before searching. Search the failure mechanism (rank/inertia, cancellation, Ward identities, quantitative holonomy, relative log-det, noncommutative coupling, etc.), not just "Yang–Mills mass gap". Consult all of:
+1. OpenAI public math catalogue, natural-language proof/source files, Lean scopes, released reasoning summaries and revisions.
+2. Anthropic public mathematics/science papers, released proof artifacts, expert notes and proof-dependency methods.
+3. Google DeepMind public mathematical research (Aletheia/Gemini Deep Think, AlphaEvolve, Formal Conjectures), released prompts/outputs and source proofs.
+4. Community indexes, expert simplifications and independent errata, then primary mathematical literature.
+
+Use RESEARCH-SOURCES.md as the initial directory; refresh live links/status during the active round. Discovery sites, abstracts, model announcements and theorem statements are NOT substitutes for the proof. Save only public source links and authorized user-provided research; do not try to obtain confidential weights, private traces, credentials or unshared model sessions.
+
+### Capability-card schema
+For each useful transplant create a stable card ID with:
+- original title, author/source, version/date, pinned URL/commit, precise theorem and source proof location;
+- operation/mechanism (how the proof makes progress);
+- hypotheses, conclusion, constants and scope;
+- candidate adaptation to the named gate; missing assumptions and concrete cost;
+- minimum reproducible exact or numerical test, adversarial cases;
+- statement/proof dependencies and status.
+Reuse a card if already paid; no reward for adding cards without reducing a real obstacle.
+
+## 4. Generate → verify → revise → attack again
+Use a generator/verifier/reviser pattern, inspired by public Aletheia research. Generator proposes a specific lemma. Verifier attempts an independent derivation, checks all quantifiers, signs, measures, scales and counterexamples. Reviser either repairs the exact issue, downgrades scope, or records REFUTED/OPEN. If a genuinely separate model/session is unavailable, explicitly report that an external independent audit was not performed; do not simulate or invent it.
+
+Adversarial gates: gapless compact U(1) weak-coupling shadow, massive Gaussian/free controls, rare slow/charged center modes, fixed-block high-beta barriers, finite magnetic return paths and representation tails, all background weights, thermodynamic/continuum matching. A source theorem may inspire a construction but cannot pay a missing original-Wilson hypothesis by analogy. Preserve both successes and failures in the DAG.
+
+## 5. Evidence status and publishing
+- PROVED-DRAFT: mathematical derivation under displayed hypotheses, pending independent review.
+- REVIEWED: specify reviewer/actual separate review artifact and scope.
+- EXACT-FINITE-CERTIFICATE: exact rational/algebraic/interval acceptance on stated finite geometry, with every tail/error paid.
+- LEAN-VERIFIED: actual kernel replay, version, scope, axioms; comparator statement alone is not proof.
+- CONDITIONAL: all unpaid physical hypotheses explicit.
+- NUMERICAL-DIAGNOSTIC: floating, sampled or truncated checks, no continuum inference.
+- OPEN / REFUTED: missing or disproved statement; keep precise counterexample.
+
+Separate statements from proof revisions and keep dependencies acyclic; only promote the claim actually reviewed. Use additive research commits; run actual reproducible checks and save outputs/hashes. No auto-merge into the released certificate package; root docs are governance/navigation outside that package. Existing release manifests must not be silently rewritten. For a later automated publication, reconcile the governance commits with the release tool's pinned baseline and path allowlist.
+
+## 6. End-of-round handoff / 交接
+Record current branch head, new theorem IDs, proof/code/check URLs, passed and failed gates, limits, new missing input, and the next precise task. Update RESEARCH-STATE.json on the active branch (main's live branch locator remains authoritative for discovery). Post pinned links in the research discussion only when useful. Fable/Codex/Neon are optional collaborators: state what was actually requested and what reply was independently checked; posting a GitHub comment is not dispatch.
+
+### Failure-ticket template (copy into a new research file)
+```yaml
+gate_id: ETD-YYYYMMDD-NN
+base_commit: ...
+claim: ...
+law_scale_sector: ...
+dependencies: [ ... ]
+failed_estimate: ...
+failure_type: ...
+minimal_control: ...
+public_sources: [ ... ]
+transplanted_cards: [ ... ]
+new_proof_or_no_go: ...
+verification: ...
+status: OPEN
+next_gate: ...
+```
+
+See the original [ETD protocol](https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/research/convergence-airy-gccr-20261206/research/convergence-airy-gccr-20261206/EVENT-TRIGGERED-DISTILLATION.md) and the [active research branch](https://github.com/saigyujikingyo-png/yang-mills-math-tools/tree/research/convergence-airy-gccr-20261206) for the actual tickets and proof records.
