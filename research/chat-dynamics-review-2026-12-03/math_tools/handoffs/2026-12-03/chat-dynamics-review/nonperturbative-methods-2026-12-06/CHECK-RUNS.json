@@ -1,0 +1,53 @@
+{
+  "date_utc": "2026-12-06",
+  "runs": [
+    {
+      "script": "root/check.py",
+      "stdout_sha256": "d68a9c63815a520f54505b3bc93e591f428448da61c75dacf25e3c92e50c0dbe",
+      "stdout": "{\n  \"edge_controls\": 8748,\n  \"scope\": \"Exact finite algebra only; continuous and physical claims use the written proof.\",\n  \"spectral_smoothing_controls\": 606,\n  \"two_law_budget_controls\": 1089,\n  \"unit_quaternions\": 54\n}\n",
+      "exit_code": 0
+    },
+    {
+      "script": "root/check_geometry.py",
+      "stdout_sha256": "045cd38831be6b070582085bcb37a6a3fe16c57d400195afa271d7fcc0a91d4e",
+      "stdout": "{\n  \"status\": \"PASS\",\n  \"geometries\": [\n    {\n      \"periods\": [\n        4,\n        4,\n        4\n      ],\n      \"sites\": 64,\n      \"actual_colors\": 32,\n      \"color_plaquette_incidence_checks\": 6144,\n      \"loop_ownership_checks\": 64\n    },\n    {\n      \"periods\": [\n        4,\n        5,\n        5\n      ],\n      \"sites\": 100,\n      \"actual_colors\": 60,\n      \"color_plaquette_incidence_checks\": 18000,\n      \"loop_ownership_checks\": 100\n    },\n    {\n      \"periods\": [\n        5,\n        6,\n        6\n      ],\n      \"sites\": 180,\n      \"actual_colors\": 60,\n      \"color_plaquette_incidence_checks\": 32400,\n      \"loop_ownership_checks\": 180\n    },\n    {\n      \"periods\": [\n        8,\n        8,\n        5\n      ],\n      \"sites\": 320,\n      \"actual_colors\": 48,\n      \"color_plaquette_incidence_checks\": 46080,\n      \"loop_ownership_checks\": 320\n    },\n    {\n      \"periods\": [\n        8,\n        10,\n        8\n      ],\n      \"sites\": 640,\n      \"actual_colors\": 40,\n      \"color_plaquette_incidence_checks\": 76800,\n      \"loop_ownership_checks\": 640\n    }\n  ],\n  \"scope\": \"Integer periodic incidence, color bounds and no private-edge cross-read.\"\n}\n",
+      "exit_code": 0
+    },
+    {
+      "script": "audit/check_second_reading.py",
+      "stdout_sha256": "27eba25db264168e40a6df3838c0b879bd2469080b25d36bd9e04696abc4f23e",
+      "stdout": "Bridge checks over 81 exact event cases\nRow likelihood checks over 303 exact distributions and three equality cases\nGaussian channel at beta=512\n  (beta/4)G(beta/4) = 64.490713\n  beta G(beta) = 3.6456346e-55\n  V(beta/2)/V(beta) = 1.0779591\n  log[V(beta/8)/V(beta/4)] = 32.337448\n",
+      "exit_code": 0
+    },
+    {
+      "script": "source_review/check.py",
+      "stdout_sha256": "2ef6a778e38d1704e577ac9336c8161c2fbc1e7ecfa7eb562d4e0544de70907d",
+      "stdout": "{\n  \"assertions\": 9374,\n  \"counts\": {\n    \"edge_chord_bound\": 32,\n    \"gauge_covariance\": 2272,\n    \"guard_fraction\": 32,\n    \"holonomy_floor\": 1136,\n    \"identical_fibers\": 16,\n    \"mismatch_bound\": 32,\n    \"mixed_action_identity\": 2272,\n    \"normalization_bound_sharp\": 9,\n    \"path_telescoping\": 32,\n    \"rare_event_concentrates\": 15,\n    \"slice_operator_norm\": 315,\n    \"tilted_rare_event_identity\": 27,\n    \"twisted_cartan_angle\": 2869,\n    \"two_buffer_bound_squared\": 315\n  },\n  \"scope\": \"Exact finite quaternion identities, Cartan plaquette angles, two-state bridge, and TV normalization\",\n  \"status\": \"PASS\"\n}\n",
+      "exit_code": 0
+    },
+    {
+      "script": "source_review/check-f381-sweep-leakage.py",
+      "stdout_sha256": "d06ca8bdf9cf5394f9678197f10ea8457591779d19e5cd8a0989add18627de58",
+      "stdout": "625 contraction matrices, 25785 exact check groups\n",
+      "exit_code": 0
+    },
+    {
+      "script": "inputs/latest/check.mjs",
+      "stdout_sha256": "37807a6fc36a3de079dd28a2d2254518041ef4c261be68b36dd6197a6da57792",
+      "stdout": "{\n  \"status\": \"PASS\",\n  \"counts\": {\n    \"median_norm\": 32,\n    \"median_affinity\": 32,\n    \"median_dirichlet\": 32,\n    \"smoothed_norm\": 128,\n    \"smoothed_residual\": 128,\n    \"mean_preserved\": 128,\n    \"normalization\": 96,\n    \"probability\": 96,\n    \"boundary_tv_upper\": 96,\n    \"label_contraction\": 96,\n    \"source_visible\": 96,\n    \"boundary_triangle\": 96,\n    \"bridge_density\": 1212,\n    \"soft_witness\": 24,\n    \"relative_amplitude\": 144,\n    \"twisted_poincare\": 110\n  },\n  \"assertions\": 2546,\n  \"soft_witness_cases\": 24,\n  \"scope\": \"exact rational finite symmetric positive Markov toy models, square-root residual and antiperiodic path inequality; not Wilson production or independent theorem validation\"\n}\n",
+      "exit_code": 0
+    },
+    {
+      "script": "inputs/clock/check.mjs",
+      "stdout_sha256": "4d65c0851d0a9ae3a68f5c0907b5da36f51c54f6d4445b7980e32bcf655df38c",
+      "stdout": "{\n  \"status\": \"PASS\",\n  \"counts\": {\n    \"stationary\": 5,\n    \"arm_mean\": 100,\n    \"terminal_seam\": 200,\n    \"coarsened_clock\": 600,\n    \"variance_regularization\": 300,\n    \"unregularized_test\": 0,\n    \"precision_flux\": 380,\n    \"precision_score\": 380,\n    \"relative_rate\": 380,\n    \"signed_mask\": 300,\n    \"barrier_algebra\": 100,\n    \"mixture_overlap\": 12,\n    \"mixture_soft\": 144,\n    \"magnetic_locality\": 12,\n    \"plaquette_geometry\": 19304,\n    \"source_quasi_fixed\": 60\n  },\n  \"total\": 22277,\n  \"scope\": \"Exact rational finite reversible latent-seam/arm controls, variance regularization, beta(2,2) precision flux/rate algebra, signed mask and barrier algebra, finite mixture surrogate, real cubic plaquette geometry and multiplicative Perron-source identity. Not continuous Wilson sampling, proof of collective far bound, or independent analytical verification.\"\n}\n",
+      "exit_code": 0
+    },
+    {
+      "script": "inputs/clock/check-soft.mjs",
+      "stdout_sha256": "6d178df3e01ea9ec00a9f69fc5e58b69c2337e6e19ac1ffebf5c598c974bbb8c",
+      "stdout": "{\n  \"status\": \"PASS\",\n  \"counts\": {\n    \"soft_arm_case\": 12,\n    \"unregularized_bound\": 22,\n    \"regularized_clock_ratio\": 12,\n    \"matrix_barrier\": 239,\n    \"matrix_damping\": 125\n  },\n  \"total\": 410,\n  \"scope\": \"Targeted exact soft-chain unregularized and regularized arm-clock bounds, noncommuting finite quadratic-form barrier and damping algebra. Synthetic finite controls only.\"\n}\n",
+      "exit_code": 0
+    }
+  ]
+}

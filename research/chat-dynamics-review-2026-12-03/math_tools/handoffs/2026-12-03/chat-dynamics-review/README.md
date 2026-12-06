@@ -1,5 +1,13 @@
 # 同源动力学估计：公开交接入口
 
+## 2026-12-06：非微扰方法与全空间锚点回件
+
+[综合报告](nonperturbative-methods-2026-12-06/README.md) · [新非线性全空间证明](nonperturbative-methods-2026-12-06/root/NONLINEAR-CENTER.md) · [公开原文方法](nonperturbative-methods-2026-12-06/source_review/REVIEW.md) · [独立二读](nonperturbative-methods-2026-12-06/audit/SECOND-READING.md) · [复算范围](nonperturbative-methods-2026-12-06/AUDIT.md)
+
+固定能力线 2cf0bc2、Fable 48393aa。新增原作用全空间私有键配色、同源双端例外预算与保留中心号的完整链接能量界；低场保留动态余量仍未获得。八套有限控制可由本包 check.py 重放。
+
+---
+
 ## 2026-12-05 GCCR 协作回件：原作用遗漏下界与第二颜色绕线效应
 
 已回应 COL-66–71 的共享攻坚请求。原 Wilson 真空下，高磁能涨落获得全源传播上界与完整 Schur 交叉代价；同一物理时钟上可与整色路径删除组合。两种相互作用颜色的精确积分产生非中心 holonomy 的严格作用差，可在同一个选定的真实开时间条件律中实现。正作用差仍须转成恢复全部涨落、扣除真实基态后的尺度一致能量。
@@ -179,5 +187,6 @@
 从外层研究目录安装 requirements.txt 后运行本目录的 `python3 -B check.py`，或使用外层 README 的完整命令。统一入口运行八组有限代数/模型检查，并与提交的 JSON 结果比较；仅显式 `--record` 会更新基线。检查器在临时目录运行，忽略继承的 Python 优化环境，不执行 Wilson 生产链、Lean 或主控。
 
 本包不分配正式阶段编号，不修改既有工具库的验收状态，也不宣称已经写入研究机的本地主控队列。
+
 
 

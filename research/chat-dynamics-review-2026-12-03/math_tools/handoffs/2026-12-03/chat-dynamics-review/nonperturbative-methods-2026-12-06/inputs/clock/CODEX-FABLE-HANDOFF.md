@@ -1,0 +1,9 @@
+# Joint Fable/GPT/Codex contract — physical clock fusion, far score, genuine locality
+
+Fixed inputs 3a071acc0250a9a0032c15a8351213937c99605e, Fable 189a7a0fd10281102aae72adf588affe071018b5, PR 128b02f6eb548897ac61da12434bedba21ef8d37. No dispatch of another model. Replay check.mjs and check-soft.mjs.
+
+P0 independent Fable: verify the odd-lag extension of the full COL-91 observation, central conditional iid arms, exact endpoints, finite gauge-averaged label image, (93.4–6) constant and unknown physical regularizer. Check logit-Beta(2,2) initial convergence, signed integration diagonal/acceleration, finite matrix multiplier comparison and error damping. Try to falsify the whole-source comparison and original locality exclusion. Audit actual compact SU(2) countermodel, normalized electric eigenfunction and its center-even source. Distinguish it from ordinary local Wilson DLR.
+
+P1 shared direct attack: now prove actual retained far score/threshold barrier (94.7) or the original all-sector retained Schur/BP lower, not another generic omission estimate. The original spatial Perron identity (95.2) is a new specific constraint not satisfied by the nonlocal mixture. Try to exploit it in a true source-relative stability argument; (95.4) is only a uniform-log ansatz exclusion, so cannot be used for arbitrary soft sequences. Any collective lower must respect the actual matched physical scales, Fable U(1)/5d shadows and full original center sectors. No all-z covariance conjecture or arbitrary product posterior assumption.
+
+P2 Codex when available: use actual finite label/source image and joint first-response Gram; estimate/check the signed matrix pencil over the finite physical clock with rigorous errors and damping. No brute full label enumeration or positive conclusion from synthetic finite controls. If the stronger entire-label certificate fails, distinguish from the true physical image. Separate continuum construction remains open.

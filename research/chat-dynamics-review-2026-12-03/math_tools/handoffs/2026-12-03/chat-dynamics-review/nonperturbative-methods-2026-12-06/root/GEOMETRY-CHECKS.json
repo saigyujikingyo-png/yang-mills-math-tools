@@ -1,0 +1,61 @@
+{
+  "status": "PASS",
+  "geometries": [
+    {
+      "periods": [
+        4,
+        4,
+        4
+      ],
+      "sites": 64,
+      "actual_colors": 32,
+      "color_plaquette_incidence_checks": 6144,
+      "loop_ownership_checks": 64
+    },
+    {
+      "periods": [
+        4,
+        5,
+        5
+      ],
+      "sites": 100,
+      "actual_colors": 60,
+      "color_plaquette_incidence_checks": 18000,
+      "loop_ownership_checks": 100
+    },
+    {
+      "periods": [
+        5,
+        6,
+        6
+      ],
+      "sites": 180,
+      "actual_colors": 60,
+      "color_plaquette_incidence_checks": 32400,
+      "loop_ownership_checks": 180
+    },
+    {
+      "periods": [
+        8,
+        8,
+        5
+      ],
+      "sites": 320,
+      "actual_colors": 48,
+      "color_plaquette_incidence_checks": 46080,
+      "loop_ownership_checks": 320
+    },
+    {
+      "periods": [
+        8,
+        10,
+        8
+      ],
+      "sites": 640,
+      "actual_colors": 40,
+      "color_plaquette_incidence_checks": 76800,
+      "loop_ownership_checks": 640
+    }
+  ],
+  "scope": "Integer periodic incidence, color bounds and no private-edge cross-read."
+}

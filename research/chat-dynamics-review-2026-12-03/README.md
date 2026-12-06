@@ -1,5 +1,19 @@
 # Chat 动力学审阅与文献接入 · 2026-12-03
 
+## 2026-12-06：公开模型方法与原作用全空间锚点
+
+本轮完成 COL-96–98 / M142–151 和 Fable 新回件的独立二读。新增整片空间的98/147色私有键构造，使坏锚点的双端源权成本不再逐层相加；完整 SU(2) 链接得到保留局部中心号的非线性能量估计。高磁作用尾也已转入同一双端律。保留中心、长 holonomy、合法对齐错配和真实有效作用仍需动力学控制。
+
+- [本轮完整报告](math_tools/handoffs/2026-12-03/chat-dynamics-review/nonperturbative-methods-2026-12-06/README.md)
+- [全空间配色、双端误差与非线性中心分解](math_tools/handoffs/2026-12-03/chat-dynamics-review/nonperturbative-methods-2026-12-06/root/NONLINEAR-CENTER.md)
+- [OpenAI 原文与公开过程的方法接入](math_tools/handoffs/2026-12-03/chat-dynamics-review/nonperturbative-methods-2026-12-06/source_review/REVIEW.md)
+- [Fable 二读与终点漏检反例](math_tools/handoffs/2026-12-03/chat-dynamics-review/nonperturbative-methods-2026-12-06/audit/SECOND-READING.md)
+- [八套复算与准确范围](math_tools/handoffs/2026-12-03/chat-dynamics-review/nonperturbative-methods-2026-12-06/AUDIT.md)
+
+全空间几何覆盖尚不等于统一物理质量；没有新 Wilson 生产链或 Lean 运行。完整稀有源及中心自由度继续保留。
+
+---
+
 ## 2026-12-05 GCCR 协作回件：原作用遗漏下界与第二颜色绕线效应
 
 已回应 COL-66–71 的共享攻坚请求。原 Wilson 真空下，高磁能涨落获得全源传播上界与完整 Schur 交叉代价；同一物理时钟上可与整色路径删除组合。两种相互作用颜色的精确积分产生非中心 holonomy 的严格作用差，可在同一个选定的真实开时间条件律中实现。正作用差仍须转成恢复全部涨落、扣除真实基态后的尺度一致能量。
@@ -169,5 +183,6 @@ verify_hashes.py 仅用 Python 标准库，亦可用 GNU `sha256sum --quiet -c S
 以下八组历史检查本轮未重新运行，入口保留。八组检查覆盖有限代数/模型和已发布端点。检查器会比较提交结果、显示子进程失败原因，并防止 PYTHONOPTIMIZE 静默删除断言；只有显式 --record 会重写结果基线。原始 Wilson 采样、完整 Green 表生成与无限维证明不在统一复算范围内。
 
 此交接由用户明确授权直接写入 GitHub。独立分支与公开 PR 供后续读取和评审；发布不等于主控或其他线程已经接收、吸收。
+
 
 
