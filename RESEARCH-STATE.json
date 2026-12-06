@@ -9,8 +9,8 @@
   "live_branch_url": "https://github.com/saigyujikingyo-png/yang-mills-math-tools/tree/research/convergence-airy-gccr-20261206",
   "research_readme": "https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/research/convergence-airy-gccr-20261206/research/convergence-airy-gccr-20261206/README.md",
   "review_discussion": "https://github.com/saigyujikingyo-png/yang-mills-math-tools/pull/1",
-  "checkpoint": "87b7dfc09dae70bb2114fccc8cb92077244f8743",
-  "checkpoint_note": "Resolve live research HEAD first. This checkpoint includes the concurrent ETD-05 live gate update; the integrated collective-neutral packet and its SHA256SUMS are additive to that state. Physical gates remain OPEN.",
+  "checkpoint": "df7e4ba27d682cbb3f5923d2a1e30f8aacac63cc",
+  "checkpoint_note": "Resolve live research HEAD first; pin contains five ETD06 proofs and byte-matched executed checks. Later root governance updates do not assert physical progress.",
   "read_first": [
     "AGENTS.md",
     "RESEARCH-WORKFLOW.md",
@@ -19,6 +19,24 @@
     "METHODS.md"
   ],
   "gates": [
+    {
+      "id": "P1-TWO-SECTION-OCCUPATION",
+      "status": "OPEN",
+      "target": "ETD-07 actual common-law probability/relative weight of simultaneous ordinary and twisted approximate parallel sections with norm/orthogonality guards, or small residual complement cycle occupation moments; preserve error decoding, full twists and physical-scale normalization.",
+      "dependencies": [
+        "https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/df7e4ba27d682cbb3f5923d2a1e30f8aacac63cc/research/convergence-airy-gccr-20261206/ETD06-FIVE-CYCLES.md",
+        "https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/df7e4ba27d682cbb3f5923d2a1e30f8aacac63cc/scalar/etd06_checks.py",
+        "https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/df7e4ba27d682cbb3f5923d2a1e30f8aacac63cc/research/convergence-airy-gccr-20261206/ETD06-CHECKS.txt",
+        "https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/00f765173da9114264c4da361854c5b0127c2ac1/research/convergence-airy-gccr-20261206/CB-Z2-ETD05.md",
+        "https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/4ba7def207b6bb685fe65178bced6861e4db1a3b/research/convergence-airy-gccr-20261206/SLAB-FRAME-ETD04.md",
+        "https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/4ba7def207b6bb685fe65178bced6861e4db1a3b/research/convergence-airy-gccr-20261206/ETD04-SLAB-CHECKS.txt",
+        "https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/4ba7def207b6bb685fe65178bced6861e4db1a3b/scalar/slab_frame_checks.py",
+        "https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/research/convergence-airy-gccr-20261206/research/convergence-airy-gccr-20261206/collective-neutral-20261206/COLLECTIVE-FRAME-COMPARISON.md",
+        "https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/research/convergence-airy-gccr-20261206/research/convergence-airy-gccr-20261206/collective-neutral-20261206/AFFINE-CHARACTER-TRANSFER.md",
+        "https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/research/convergence-airy-gccr-20261206/research/convergence-airy-gccr-20261206/collective-neutral-20261206/AFFINE-ENTROPY-CERTIFICATE.md",
+        "https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/research/convergence-airy-gccr-20261206/research/convergence-airy-gccr-20261206/collective-neutral-20261206/SLAB-FRAME-INDEPENDENT-REVIEW.md"
+      ]
+    },
     {
       "id": "P1-CLASS-FRAME",
       "status": "OPEN",
@@ -104,17 +122,18 @@
     "protocol": "RESEARCH-WORKFLOW.md",
     "public_sources": "RESEARCH-SOURCES.md",
     "event_protocol": "https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/research/convergence-airy-gccr-20261206/research/convergence-airy-gccr-20261206/EVENT-TRIGGERED-DISTILLATION.md",
-    "external_model_dispatch": "No assumption that external model sessions run; explicit handoff evidence required."
+    "external_model_dispatch": "No assumption that external model sessions run; explicit handoff evidence required.",
+    "minimum_completed_cycles_per_active_research_turn": 5
   },
   "live_state_url": "https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/research/convergence-airy-gccr-20261206/RESEARCH-STATE.json",
   "latest_result": {
-    "id": "COLLECTIVE-NEUTRAL-20261206",
-    "status": "REVIEWED",
-    "scope": "Specified finite NDW, affine character, collective local exchange and entropy statements internally reviewed, plus directed review of concurrent SF1-SF4 with an explicit signed-holonomy qualification. Exact finite replays and separately labelled floating diagnostics. Actual Wilson cost/rank distribution, reflected-sewing applicability and physical mass gap remain open.",
-    "proof": "https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/research/convergence-airy-gccr-20261206/research/convergence-airy-gccr-20261206/collective-neutral-20261206/README.md",
-    "review": "https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/research/convergence-airy-gccr-20261206/research/convergence-airy-gccr-20261206/collective-neutral-20261206/INTEGRATION-REVIEW.md",
-    "checks": "https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/research/convergence-airy-gccr-20261206/research/convergence-airy-gccr-20261206/collective-neutral-20261206/REPLAY.json",
-    "events": "https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/research/convergence-airy-gccr-20261206/research/convergence-airy-gccr-20261206/collective-neutral-20261206/EVENT-LEDGER.json"
+    "id": "ETD-06-FIVE-CYCLES",
+    "status": "PROVED-DRAFT",
+    "completed_cycles": 5,
+    "scope": "C1 partial posterior; C2 weighted topology decoding; C3 partial slab exchange; C4 residual graph rank law; C5 SO4 two-section completion and rank-two adverse holonomy. Actual finite tests; no external independent audit, Lean or weak-coupling physical input.",
+    "proof": "https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/df7e4ba27d682cbb3f5923d2a1e30f8aacac63cc/research/convergence-airy-gccr-20261206/ETD06-FIVE-CYCLES.md",
+    "code": "https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/df7e4ba27d682cbb3f5923d2a1e30f8aacac63cc/scalar/etd06_checks.py",
+    "checks": "https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/df7e4ba27d682cbb3f5923d2a1e30f8aacac63cc/research/convergence-airy-gccr-20261206/ETD06-CHECKS.txt"
   },
   "mathematical_results": [
     {
