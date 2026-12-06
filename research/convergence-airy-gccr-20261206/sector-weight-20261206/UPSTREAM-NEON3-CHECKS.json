@@ -1,0 +1,14 @@
+{
+  "source_commit": "d1b574040a362e00d2283540bffbc59d3ca68319",
+  "source_path": "/workspace/scratch/1b8bce5f82c8/yang-mills-math-tools/scalar/neon_iii_center_checks.py",
+  "source_sha256": "4a815273aae5171c2e3222b64ce8ae4688cd4d27411a7998b492a3b999c5b9d2",
+  "execution": "python stdin importlib loader; free_check(); center_check() only",
+  "runtime_seconds": 0.09740446899922972,
+  "status": "passed",
+  "stdout": "free psi 0.5 7.281734656326704 refinement 2.7045032879868813e-12\nfree psi 1 0.10471401426302092 refinement 0.0\nfree psi 1.5 0.003438938854728142 refinement 0.0\nfree psi 2 0.00014138505512101585 refinement 0.0\nfree psi 2.5 6.04722492636394e-06 refinement 0.0\nfree psi 3 2.6070443037177925e-07 refinement 0.0\nsingle step illustrative p budget 2.56733358029085e-05\nexact active subsets 8192 compatible free 4753 forced 1994\n2^4 torus incidence passed: 48,49 and 45,45\n",
+  "not_run": [
+    "cg_check",
+    "spectrum_check"
+  ],
+  "scope": "Exact GF(2) active-constraint and torus incidence tests; floating free neutral oscillator diagnostics. No interacting probability bound."
+}

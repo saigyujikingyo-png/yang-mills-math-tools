@@ -1,0 +1,79 @@
+{
+  "scope": "rigorous finite Wilson strong-coupling calibration only; no continuum or infinite-volume claim",
+  "arithmetic": "exact Fraction; display lower bounds rounded down, upper bounds rounded up",
+  "geometry": {
+    "vertices": 8,
+    "edges": 24,
+    "cycle_rank": 17,
+    "unicycle_edges": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      9
+    ],
+    "cycles_enumerated": 131072,
+    "per_homology_cycle_counts": [
+      16384,
+      16384,
+      16384,
+      16384,
+      16384,
+      16384,
+      16384,
+      16384
+    ]
+  },
+  "cases": [
+    {
+      "beta": "1/10",
+      "electric_trace_tail_upper": "0.1405421231348192003512657",
+      "charged_electric_trace_upper": "0.07362546201519963010522275",
+      "electric_operator_tail_upper": "1/1600",
+      "true_Perron_lower": "0.09071795328941250337517222",
+      "all_excited_relative_radius_upper": "0.006889485237901001032648713",
+      "proof_scope": "all center sectors; exact Wilson magnetic multiplier; fixed spatial 2^3; arbitrary static center plaquette signs",
+      "accepted_full_purity_gate": {
+        "heat_time": 4,
+        "aspect_ratio": "2",
+        "full_excited_heat_weight_upper": "5.066098019648607563408192E-7",
+        "charged_to_neutral_trace_ratio_upper": "2.653964512497874051272747E-7",
+        "full_purity_lower": "0.9999989867811660302327355",
+        "exact_gate_u_ge_4097_over_4098": true,
+        "implies_psi_le_1_over_4097": true
+      }
+    },
+    {
+      "beta": "1/5",
+      "electric_trace_tail_upper": "0.7437042275778281855711327",
+      "charged_electric_trace_upper": "0.4240275754019212314239545",
+      "electric_operator_tail_upper": "1/400",
+      "true_Perron_lower": "0.008229747049020028841362026",
+      "all_excited_relative_radius_upper": "0.3037760437968372018926203",
+      "proof_scope": "all center sectors; exact Wilson magnetic multiplier; fixed spatial 2^3; arbitrary static center plaquette signs",
+      "accepted_full_purity_gate": {
+        "heat_time": 14,
+        "aspect_ratio": "7",
+        "full_excited_heat_weight_upper": "0.00001695155514850127818372088",
+        "charged_to_neutral_trace_ratio_upper": "0.000009665034246640395376240341",
+        "full_purity_lower": "0.9999660977517491792429612",
+        "exact_gate_u_ge_4097_over_4098": true,
+        "implies_psi_le_1_over_4097": true
+      }
+    },
+    {
+      "beta": "1/4",
+      "electric_trace_tail_upper": "1.459571523162473242136296",
+      "charged_electric_trace_upper": "0.8818797250810782176282612",
+      "electric_operator_tail_upper": "1/256",
+      "true_Perron_lower": "0.002478752176666358423045167",
+      "all_excited_relative_radius_upper": "1.575893724580996572689013",
+      "proof_scope": "all center sectors; exact Wilson magnetic multiplier; fixed spatial 2^3; arbitrary static center plaquette signs",
+      "accepted_full_purity_gate": null
+    }
+  ],
+  "elapsed_seconds": 0.9859185089990206
+}

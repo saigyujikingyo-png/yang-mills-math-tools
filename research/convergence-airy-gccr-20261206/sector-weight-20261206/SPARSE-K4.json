@@ -1,0 +1,442 @@
+{
+  "scope": "All four K4 faces and all six labels, finite generator compression; floating expm_multiply/eigsh, no infinite-spin certificate",
+  "normalization": "W=sum Tr(U_face)/2; T=Khalf exp(beta W) Khalf",
+  "audit": {
+    "exact_canonical_vertex_identities": 62,
+    "full_dense_cutoff_N": 2,
+    "dimension": 47,
+    "maximum_matrix_difference": 1.1102230246251565e-16,
+    "phase_checks": [
+      1,
+      -1,
+      1,
+      1
+    ]
+  },
+  "cases": [
+    {
+      "doubled_spin_cutoff": 4,
+      "spin_cutoff": 2.0,
+      "dimension": 570,
+      "nonzero_entries": 7896,
+      "csr_bytes": 97036,
+      "max_abs_row_sum": 5.058270084381773,
+      "build": {
+        "build_seconds": 0.03737531200022204,
+        "cache_used": false,
+        "reverse_entry_checks": 202,
+        "max_reverse_entry_error": 3.3306690738754696e-16,
+        "canonical_overlap_cache_size": 100
+      },
+      "cases": [
+        {
+          "beta": 4.0,
+          "true": {
+            "magnetic_top": 3.1473890761532792,
+            "magnetic_eigen_residual": 2.950330556437741e-13,
+            "transfer_top_scaled": [
+              0.024820859099094778,
+              0.0006455778382340096,
+              0.0006068185266622601
+            ],
+            "rho": 0.026009488054245227,
+            "rho_third": 0.024447926006090213,
+            "log_top_unscaled": 8.893485417987097,
+            "residual_norms": [
+              1.1591018838657691e-17,
+              7.135851305454058e-18,
+              9.63336186264333e-19
+            ],
+            "residuals_over_lambda0": [
+              4.669870125116023e-16,
+              2.8749413052001505e-16,
+              3.881155694161554e-17
+            ],
+            "residuals_over_own_lambda": [
+              4.669870125116023e-16,
+              1.105343288266263e-14,
+              1.5875194047931594e-15
+            ],
+            "matvec_equivalents": 36,
+            "spectral_seconds": 0.06571868900027766
+          },
+          "absolute_shadow": {
+            "magnetic_top": 3.331966568256147,
+            "magnetic_eigen_residual": 2.2347790209212887e-15,
+            "transfer_top_scaled": [
+              0.015140500768632496,
+              0.0004993117405976374,
+              0.00031899156470897275
+            ],
+            "rho": 0.032978548611291125,
+            "rho_third": 0.02106875918991049,
+            "log_top_unscaled": 9.137484317372163,
+            "residual_norms": [
+              8.016583027476816e-18,
+              1.7513007785884518e-18,
+              8.4775912593743595e-19
+            ],
+            "residuals_over_lambda0": [
+              5.294793844656224e-16,
+              1.156699375635401e-16,
+              5.599280624150758e-17
+            ],
+            "residuals_over_own_lambda": [
+              5.294793844656224e-16,
+              3.5074295999775225e-15,
+              2.65762239421872e-15
+            ],
+            "matvec_equivalents": 36,
+            "spectral_seconds": 0.06404274199849169
+          },
+          "absolute_top_ratio": 0.7834884965815284
+        },
+        {
+          "beta": 8.0,
+          "true": {
+            "magnetic_top": 3.1473890761532792,
+            "magnetic_eigen_residual": 2.950330556437741e-13,
+            "transfer_top_scaled": [
+              0.09347574518600597,
+              0.000365359812425639,
+              0.00036535981242563886
+            ],
+            "rho": 0.003908605507221313,
+            "rho_third": 0.003908605507221311,
+            "log_top_unscaled": 22.809059323110866,
+            "residual_norms": [
+              4.079212419785618e-17,
+              5.397901901793725e-18,
+              1.888808695335909e-17
+            ],
+            "residuals_over_lambda0": [
+              4.363926076939483e-16,
+              5.774655116204231e-17,
+              2.0206404255749951e-16
+            ],
+            "residuals_over_own_lambda": [
+              4.363926076939483e-16,
+              1.4774208104489732e-14,
+              5.169722096133207e-14
+            ],
+            "matvec_equivalents": 36,
+            "spectral_seconds": 0.08829464500013273
+          },
+          "absolute_shadow": {
+            "magnetic_top": 3.331966568256147,
+            "magnetic_eigen_residual": 2.2347790209212887e-15,
+            "transfer_top_scaled": [
+              0.06581856567259946,
+              0.00015498408665213639,
+              0.00011558185106984467
+            ],
+            "rho": 0.0023547168654976768,
+            "rho_third": 0.001756067606285773,
+            "log_top_unscaled": 23.934879218679637,
+            "residual_norms": [
+              4.389982590306892e-17,
+              3.023319304664363e-19,
+              4.301124708702855e-18
+            ],
+            "residuals_over_lambda0": [
+              6.669824152874939e-16,
+              4.5934141435157156e-18,
+              6.534819871490197e-17
+            ],
+            "residuals_over_own_lambda": [
+              6.669824152874939e-16,
+              1.9507288586667863e-15,
+              3.721280347122784e-14
+            ],
+            "matvec_equivalents": 36,
+            "spectral_seconds": 0.08378109899967967
+          },
+          "absolute_top_ratio": 0.32438639532951585
+        }
+      ]
+    },
+    {
+      "doubled_spin_cutoff": 5,
+      "spin_cutoff": 2.5,
+      "dimension": 1479,
+      "nonzero_entries": 23856,
+      "csr_bytes": 292192,
+      "max_abs_row_sum": 5.1465757726751225,
+      "build": {
+        "build_seconds": 0.09037896700101555,
+        "cache_used": false,
+        "reverse_entry_checks": 210,
+        "max_reverse_entry_error": 3.3306690738754696e-16,
+        "canonical_overlap_cache_size": 180
+      },
+      "cases": [
+        {
+          "beta": 4.0,
+          "true": {
+            "magnetic_top": 3.3596190214857025,
+            "magnetic_eigen_residual": 1.1658201522540555e-13,
+            "transfer_top_scaled": [
+              0.011727739495949435,
+              0.00042528986791855774,
+              0.00035926341601118223
+            ],
+            "rho": 0.03626358413447414,
+            "rho_third": 0.030633645651428888,
+            "log_top_unscaled": 8.992677739712082,
+            "residual_norms": [
+              7.358373723937656e-18,
+              2.031254338260566e-19,
+              3.1027208468216963e-18
+            ],
+            "residuals_over_lambda0": [
+              6.27433251435975e-16,
+              1.7320084053385797e-17,
+              2.645625653514323e-16
+            ],
+            "residuals_over_own_lambda": [
+              6.27433251435975e-16,
+              4.776164426869317e-16,
+              8.636339545146236e-15
+            ],
+            "matvec_equivalents": 36,
+            "spectral_seconds": 0.09065980600098555
+          },
+          "absolute_shadow": {
+            "magnetic_top": 3.639088964252927,
+            "magnetic_eigen_residual": 1.5980962088232045e-12,
+            "transfer_top_scaled": [
+              0.005070771360404194,
+              0.00024117113771077232,
+              0.00013536924023445007
+            ],
+            "rho": 0.04756103570237653,
+            "rho_third": 0.026695985800404873,
+            "log_top_unscaled": 9.272093526151785,
+            "residual_norms": [
+              3.102561050715351e-18,
+              1.1435702969256014e-18,
+              8.641659815599059e-20
+            ],
+            "residuals_over_lambda0": [
+              6.118518919906585e-16,
+              2.2552196020024194e-16,
+              1.7042101095463763e-17
+            ],
+            "residuals_over_own_lambda": [
+              6.118518919906585e-16,
+              4.741737787450517e-15,
+              6.38376916397869e-16
+            ],
+            "matvec_equivalents": 36,
+            "spectral_seconds": 0.09001256900046428
+          },
+          "absolute_top_ratio": 0.7562254095678241
+        },
+        {
+          "beta": 8.0,
+          "true": {
+            "magnetic_top": 3.3596190214857025,
+            "magnetic_eigen_residual": 1.1658201522540555e-13,
+            "transfer_top_scaled": [
+              0.045435835954623,
+              0.0004368573737261733,
+              0.0004368573737261733
+            ],
+            "rho": 0.009614819768309423,
+            "rho_third": 0.009614819768309423,
+            "log_top_unscaled": 23.785498024794773,
+            "residual_norms": [
+              2.924760510351155e-17,
+              1.3353235574839458e-18,
+              1.0239607398495678e-18
+            ],
+            "residuals_over_lambda0": [
+              6.437122700399147e-16,
+              2.9389215130047136e-17,
+              2.2536412466851113e-17
+            ],
+            "residuals_over_own_lambda": [
+              6.437122700399147e-16,
+              3.056657934131473e-15,
+              2.3439245882831247e-15
+            ],
+            "matvec_equivalents": 36,
+            "spectral_seconds": 0.14757258699864906
+          },
+          "absolute_shadow": {
+            "magnetic_top": 3.639088964252927,
+            "magnetic_eigen_residual": 1.5980962088232045e-12,
+            "transfer_top_scaled": [
+              0.023430405829291016,
+              0.00017523998298627652,
+              9.906838130033833e-05
+            ],
+            "rho": 0.0074791697703846015,
+            "rho_third": 0.004228197412461808,
+            "log_top_unscaled": 25.35899100833676,
+            "residual_norms": [
+              1.4987224981198953e-17,
+              1.4157148797485898e-18,
+              3.732989912406013e-18
+            ],
+            "residuals_over_lambda0": [
+              6.396485443057499e-16,
+              6.042212371664362e-17,
+              1.5932246072064603e-16
+            ],
+            "residuals_over_own_lambda": [
+              6.396485443057499e-16,
+              8.07872070987052e-15,
+              3.768094182430398e-14
+            ],
+            "matvec_equivalents": 36,
+            "spectral_seconds": 0.1501287280007091
+          },
+          "absolute_top_ratio": 0.20731975165538638
+        }
+      ]
+    },
+    {
+      "doubled_spin_cutoff": 6,
+      "spin_cutoff": 3.0,
+      "dimension": 3418,
+      "nonzero_entries": 60912,
+      "csr_bytes": 744620,
+      "max_abs_row_sum": 5.1465757726751225,
+      "build": {
+        "build_seconds": 0.20511077199989813,
+        "cache_used": false,
+        "reverse_entry_checks": 230,
+        "max_reverse_entry_error": 3.3306690738754696e-16,
+        "canonical_overlap_cache_size": 294
+      },
+      "cases": [
+        {
+          "beta": 4.0,
+          "true": {
+            "magnetic_top": 3.5026900212891285,
+            "magnetic_eigen_residual": 5.3642187967195986e-14,
+            "transfer_top_scaled": [
+              0.006730614687330217,
+              0.0002721332731850554,
+              0.00022076584146202768
+            ],
+            "rho": 0.04043215751115898,
+            "rho_third": 0.03280024956377309,
+            "log_top_unscaled": 9.009671281073297,
+            "residual_norms": [
+              2.5859019836355694e-18,
+              1.4967033535099194e-18,
+              1.2603108569503614e-18
+            ],
+            "residuals_over_lambda0": [
+              3.8419997336993595e-16,
+              2.223724612147729e-16,
+              1.8725048387077993e-16
+            ],
+            "residuals_over_own_lambda": [
+              3.8419997336993595e-16,
+              5.499891049677468e-15,
+              5.708812779204967e-15
+            ],
+            "matvec_equivalents": 36,
+            "spectral_seconds": 0.17684136600109923
+          },
+          "absolute_shadow": {
+            "magnetic_top": 3.8710482267270203,
+            "magnetic_eigen_residual": 9.18403711304047e-15,
+            "transfer_top_scaled": [
+              0.0020566833147226495,
+              0.00011109917004775333,
+              5.945617079617143e-05
+            ],
+            "rho": 0.054018608140814044,
+            "rho_third": 0.02890876313847535,
+            "log_top_unscaled": 9.29753227182113,
+            "residual_norms": [
+              8.987722345332673e-19,
+              2.566231018568128e-19,
+              9.504279238971396e-19
+            ],
+            "residuals_over_lambda0": [
+              4.3700079059301825e-16,
+              1.2477521455043226e-16,
+              4.621168057782915e-16
+            ],
+            "residuals_over_own_lambda": [
+              4.3700079059301825e-16,
+              2.309856155959666e-15,
+              1.598535376849968e-14
+            ],
+            "matvec_equivalents": 36,
+            "spectral_seconds": 0.17930904699824168
+          },
+          "absolute_top_ratio": 0.7498658232816542
+        },
+        {
+          "beta": 8.0,
+          "true": {
+            "magnetic_top": 3.5026900212891285,
+            "magnetic_eigen_residual": 5.3642187967195986e-14,
+            "transfer_top_scaled": [
+              0.022750482447493205,
+              0.00037876039881820016,
+              0.00037876039881819994
+            ],
+            "rho": 0.01664845568406548,
+            "rho_third": 0.01664845568406547,
+            "log_top_unscaled": 24.238351242986212,
+            "residual_norms": [
+              1.0534493194039225e-17,
+              1.738308713838942e-18,
+              2.2603608306919224e-18
+            ],
+            "residuals_over_lambda0": [
+              4.630448263394952e-16,
+              7.64075538991693e-17,
+              9.935441307272073e-17
+            ],
+            "residuals_over_own_lambda": [
+              4.630448263394952e-16,
+              4.589467957217214e-15,
+              5.967785538679998e-15
+            ],
+            "matvec_equivalents": 36,
+            "spectral_seconds": 0.2888862029994925
+          },
+          "absolute_shadow": {
+            "magnetic_top": 3.8710482267270203,
+            "magnetic_eigen_residual": 9.18403711304047e-15,
+            "transfer_top_scaled": [
+              0.007913210999857083,
+              0.00013314763338398078,
+              6.47406173238162e-05
+            ],
+            "rho": 0.016825993062283502,
+            "rho_third": 0.008181333383500763,
+            "log_top_unscaled": 26.129164176069192,
+            "residual_norms": [
+              4.181244390237516e-18,
+              1.9954992879294722e-18,
+              1.495480102769201e-18
+            ],
+            "residuals_over_lambda0": [
+              5.283878302136808e-16,
+              2.521731428576228e-16,
+              1.8898524288006604e-16
+            ],
+            "residuals_over_own_lambda": [
+              5.283878302136808e-16,
+              1.4987117962320118e-14,
+              2.3099565073486827e-14
+            ],
+            "matvec_equivalents": 36,
+            "spectral_seconds": 0.3013170630001696
+          },
+          "absolute_top_ratio": 0.1509490474702107
+        }
+      ]
+    }
+  ],
+  "elapsed_seconds": 2.5252889319999667
+}

@@ -1,7 +1,32 @@
 # Unified AIRY–GCCR attack: source-weighted clock and physical boundary stability
 2026-12-06. Research coordination and proof draft, not a verified toolkit release.
 
-## Latest integration: independent audit of Neon's H1-H4
+## Latest integration: complete sector weights and Neon's third reply
+
+The [sector-weight packet](sector-weight-20261206/README.md) derives a direct
+full-source coarse-step contraction from neutral purity and all seven charged
+heat-trace ratios. It combines the existing positive electric truncation with
+complete heat-trace enclosures, a return-path magnetic collar, and a
+Gauss/unicycle/homology tail bound. An actual isotropic Wilson 2^3 x 4 box at
+beta=1/10 passes the full infinite-spin purity gate with a certified lower
+bound 0.99999898678116; this is a strong-coupling finite-box calibration.
+
+The complete K4 diagnostic now reaches jmax=6 and exposes cutoff-dependent
+reversals of the true-versus-shadow spectral ordering. Neon's new three-loop
+matrix specification passes an independent full Haar matrix check, while its
+small-cutoff transfer can violate positive-seam bounds. The packet therefore
+requires paid magnetic and electric truncation errors before using those
+spectra in an actual Wilson sector-weight inequality. The
+[Chinese third-round reply](sector-weight-20261206/NEON-ROUND3-REPLY.md)
+corrects the U(1) zero-action path, quotient fixed-locus interpretation, and
+four-background topological projection. Uniform weak-coupling physical inputs
+and spatial ascent remain open. The packet also independently reviews the
+concurrent [NEON III center-balance derivation](NEON-III-CENTER-BALANCE.md):
+an untruncated single-vertex odd-gap obstruction and an exact positive
+common-law homological imbalance. A conditional label-exchange budget is
+added, while the required uniform physical exchange estimate remains open.
+
+## Earlier integration: independent audit of Neon's H1-H4
 
 The [Neon audit packet](neon-audit-20261206/README.md) preserves the valid
 twisted-purity trace bridge, reconstructs the tetrahedral sign data, and

@@ -1,0 +1,4012 @@
+{
+  "scope": "Finite compressed one-site three-loop toy model; four backgrounds; C0-even, both C3 parities, all C1/inversion blocks; no physical mass-gap or spin-tail certificate",
+  "cases": [
+    {
+      "doubled_spin_cutoff": 2,
+      "spin_cutoff": 1.0,
+      "dimension": 99,
+      "blocks": 46,
+      "build": {
+        "seconds": 0.023051992000546306,
+        "reduced_cache": 11
+      },
+      "checks": {
+        "exact_reduced_elements": {
+          "X_half_scalar": "1",
+          "X_half_vector": "-1/3",
+          "Y_vacuum_to_22": "sqrt(5)"
+        },
+        "faces": [
+          {
+            "vacuum_mean": 0.25,
+            "vacuum_second": 0.3333333333333334,
+            "symmetry_max_error": 0.0,
+            "spectral_min": -0.40734365976403253,
+            "spectral_max": 0.8408906091021912
+          },
+          {
+            "vacuum_mean": 0.25,
+            "vacuum_second": 0.3333333333333334,
+            "symmetry_max_error": 0.0,
+            "spectral_min": -0.40734365976403253,
+            "spectral_max": 0.8408906091021899
+          },
+          {
+            "vacuum_mean": 0.25,
+            "vacuum_second": 0.3333333333333334,
+            "symmetry_max_error": 0.0,
+            "spectral_min": -0.40734365976403186,
+            "spectral_max": 0.8408906091021905
+          }
+        ],
+        "inner_dimension": 1,
+        "full_commutator_max": 0.09027777777777783,
+        "inner_double_compression_commutator_max": 0.0,
+        "inner_single_compression_commutator_max": 1.3877787807814457e-17
+      },
+      "spectra": [
+        {
+          "beta": 1.0,
+          "backgrounds": [
+            {
+              "k1": 0,
+              "k3": 0,
+              "signs": [
+                1,
+                1,
+                1
+              ],
+              "evaluated": {
+                "true": {
+                  "rho_odd_even": 0.29908797917484936,
+                  "top_blocks": {
+                    "0": {
+                      "key": [
+                        0,
+                        0,
+                        0,
+                        0,
+                        0,
+                        0
+                      ],
+                      "log_top": 1.2674862427921325,
+                      "dimension": 15
+                    },
+                    "1": {
+                      "key": [
+                        0,
+                        1,
+                        0,
+                        0,
+                        0,
+                        0
+                      ],
+                      "log_top": 0.06046873865112845,
+                      "dimension": 5
+                    }
+                  },
+                  "times": {
+                    "2": {
+                      "Zplus_scaled": 1.0967845013629234,
+                      "Zminus_scaled": 0.10072578460173442,
+                      "p_odd": 0.08411266757562294,
+                      "log_total": 2.715217125382382
+                    },
+                    "4": {
+                      "Zplus_scaled": 1.0080173916008839,
+                      "Zminus_scaled": 0.008078184990566575,
+                      "p_odd": 0.007950221590045003,
+                      "log_total": 5.085912387348657
+                    }
+                  },
+                  "negative_scaled_eigenvalues_clipped": 0,
+                  "largest_negative_scaled_eigenvalue_magnitude": 0.0,
+                  "seam_positivity_diagnostic": {
+                    "violated_by_rho_gt_one": false,
+                    "times_with_p_above_half": []
+                  }
+                },
+                "metzler": {
+                  "rho_odd_even": 0.2437087890546766,
+                  "top_blocks": {
+                    "0": {
+                      "key": [
+                        0,
+                        0,
+                        0,
+                        0,
+                        0,
+                        0
+                      ],
+                      "log_top": 1.5447621948216654,
+                      "dimension": 15
+                    },
+                    "1": {
+                      "key": [
+                        0,
+                        1,
+                        0,
+                        0,
+                        0,
+                        0
+                      ],
+                      "log_top": 0.13298094087853274,
+                      "dimension": 5
+                    }
+                  },
+                  "times": {
+                    "2": {
+                      "Zplus_scaled": 1.062944517516505,
+                      "Zminus_scaled": 0.06597295898435723,
+                      "p_odd": 0.05843913338009773,
+                      "log_total": 3.210783577808832
+                    },
+                    "4": {
+                      "Zplus_scaled": 1.0035310940212594,
+                      "Zminus_scaled": 0.0035531135939323613,
+                      "p_odd": 0.003528119661757233,
+                      "log_total": 6.186108011786317
+                    }
+                  },
+                  "negative_scaled_eigenvalues_clipped": 0,
+                  "largest_negative_scaled_eigenvalue_magnitude": 0.0,
+                  "seam_positivity_diagnostic": {
+                    "violated_by_rho_gt_one": false,
+                    "times_with_p_above_half": []
+                  }
+                }
+              }
+            },
+            {
+              "k1": 0,
+              "k3": 1,
+              "signs": [
+                1,
+                1,
+                -1
+              ],
+              "evaluated": {
+                "true": {
+                  "rho_odd_even": 0.20581995539150263,
+                  "top_blocks": {
+                    "0": {
+                      "key": [
+                        0,
+                        0,
+                        0,
+                        0,
+                        0,
+                        0
+                      ],
+                      "log_top": 0.5674842061469483,
+                      "dimension": 15
+                    },
+                    "1": {
+                      "key": [
+                        0,
+                        1,
+                        0,
+                        0,
+                        0,
+                        0
+                      ],
+                      "log_top": -1.0132692891627508,
+                      "dimension": 5
+                    }
+                  },
+                  "times": {
+                    "2": {
+                      "Zplus_scaled": 1.1025193577079342,
+                      "Zminus_scaled": 0.0493896056078382,
+                      "p_odd": 0.042876309830657204,
+                      "log_total": 1.276388946545461
+                    },
+                    "4": {
+                      "Zplus_scaled": 1.009513481548682,
+                      "Zminus_scaled": 0.0018178082179757381,
+                      "p_odd": 0.0017974408943632674,
+                      "log_total": 2.281204396178186
+                    }
+                  },
+                  "negative_scaled_eigenvalues_clipped": 0,
+                  "largest_negative_scaled_eigenvalue_magnitude": 0.0,
+                  "seam_positivity_diagnostic": {
+                    "violated_by_rho_gt_one": false,
+                    "times_with_p_above_half": []
+                  }
+                },
+                "metzler": {
+                  "rho_odd_even": 0.19400525767016846,
+                  "top_blocks": {
+                    "0": {
+                      "key": [
+                        0,
+                        0,
+                        0,
+                        0,
+                        0,
+                        0
+                      ],
+                      "log_top": 0.65804925972122,
+                      "dimension": 15
+                    },
+                    "1": {
+                      "key": [
+                        0,
+                        1,
+                        0,
+                        0,
+                        0,
+                        0
+                      ],
+                      "log_top": -0.9818207591722041,
+                      "dimension": 5
+                    }
+                  },
+                  "times": {
+                    "2": {
+                      "Zplus_scaled": 1.0854799844415968,
+                      "Zminus_scaled": 0.04349668852896314,
+                      "p_odd": 0.03852753521869924,
+                      "log_total": 1.4374101427229578
+                    },
+                    "4": {
+                      "Zplus_scaled": 1.006622020773545,
+                      "Zminus_scaled": 0.0014328273976292835,
+                      "p_odd": 0.0014213784103402083,
+                      "log_total": 2.6402196199219587
+                    }
+                  },
+                  "negative_scaled_eigenvalues_clipped": 0,
+                  "largest_negative_scaled_eigenvalue_magnitude": 0.0,
+                  "seam_positivity_diagnostic": {
+                    "violated_by_rho_gt_one": false,
+                    "times_with_p_above_half": []
+                  }
+                }
+              }
+            },
+            {
+              "k1": 1,
+              "k3": 0,
+              "signs": [
+                1,
+                -1,
+                1
+              ],
+              "evaluated": {
+                "true": {
+                  "rho_odd_even": 0.31224061983715073,
+                  "top_blocks": {
+                    "0": {
+                      "key": [
+                        0,
+                        0,
+                        0,
+                        0,
+                        0,
+                        0
+                      ],
+                      "log_top": 0.5674842061469465,
+                      "dimension": 15
+                    },
+                    "1": {
+                      "key": [
+                        0,
+                        1,
+                        0,
+                        0,
+                        0,
+                        0
+                      ],
+                      "log_top": -0.5964969648342904,
+                      "dimension": 5
+                    }
+                  },
+                  "times": {
+                    "2": {
+                      "Zplus_scaled": 1.0473850521336896,
+                      "Zminus_scaled": 0.10452391118208298,
+                      "p_odd": 0.0907397324882434,
+                      "log_total": 1.2763889465454576
+                    },
+                    "4": {
+                      "Zplus_scaled": 1.0018028901036111,
+                      "Zminus_scaled": 0.009528399663046706,
+                      "p_odd": 0.009421640326430692,
+                      "log_total": 2.281204396178179
+                    }
+                  },
+                  "negative_scaled_eigenvalues_clipped": 0,
+                  "largest_negative_scaled_eigenvalue_magnitude": 0.0,
+                  "seam_positivity_diagnostic": {
+                    "violated_by_rho_gt_one": false,
+                    "times_with_p_above_half": []
+                  }
+                },
+                "metzler": {
+                  "rho_odd_even": 0.28520523799892655,
+                  "top_blocks": {
+                    "0": {
+                      "key": [
+                        0,
+                        0,
+                        0,
+                        0,
+                        0,
+                        0
+                      ],
+                      "log_top": 0.658049259721218,
+                      "dimension": 15
+                    },
+                    "1": {
+                      "key": [
+                        0,
+                        1,
+                        0,
+                        0,
+                        0,
+                        0
+                      ],
+                      "log_top": -0.5964969648342899,
+                      "dimension": 5
+                    }
+                  },
+                  "times": {
+                    "2": {
+                      "Zplus_scaled": 1.0417695512732865,
+                      "Zminus_scaled": 0.0872071216972739,
+                      "p_odd": 0.07724439643895809,
+                      "log_total": 1.4374101427229542
+                    },
+                    "4": {
+                      "Zplus_scaled": 1.0014221176457385,
+                      "Zminus_scaled": 0.006632730525435735,
+                      "p_odd": 0.0065797317849013055,
+                      "log_total": 2.6402196199219508
+                    }
+                  },
+                  "negative_scaled_eigenvalues_clipped": 0,
+                  "largest_negative_scaled_eigenvalue_magnitude": 0.0,
+                  "seam_positivity_diagnostic": {
+                    "violated_by_rho_gt_one": false,
+                    "times_with_p_above_half": []
+                  }
+                }
+              }
+            },
+            {
+              "k1": 1,
+              "k3": 1,
+              "signs": [
+                1,
+                -1,
+                -1
+              ],
+              "evaluated": {
+                "true": {
+                  "rho_odd_even": 0.1975474318382005,
+                  "top_blocks": {
+                    "0": {
+                      "key": [
+                        0,
+                        0,
+                        0,
+                        0,
+                        0,
+                        0
+                      ],
+                      "log_top": 0.1083707379582286,
+                      "dimension": 15
+                    },
+                    "1": {
+                      "key": [
+                        0,
+                        1,
+                        0,
+                        0,
+                        0,
+                        0
+                      ],
+                      "log_top": -1.5134058243107393,
+                      "dimension": 5
+                    }
+                  },
+                  "times": {
+                    "2": {
+                      "Zplus_scaled": 1.0417736425902202,
+                      "Zminus_scaled": 0.046262535197695756,
+                      "p_odd": 0.04251929866132946,
+                      "log_total": 0.3011158754406895
+                    },
+                    "4": {
+                      "Zplus_scaled": 1.0015256737033587,
+                      "Zminus_scaled": 0.0015557004155259898,
+                      "p_odd": 0.0015509214463208735,
+                      "log_total": 0.436559588248498
+                    }
+                  },
+                  "negative_scaled_eigenvalues_clipped": 0,
+                  "largest_negative_scaled_eigenvalue_magnitude": 0.0,
+                  "seam_positivity_diagnostic": {
+                    "violated_by_rho_gt_one": false,
+                    "times_with_p_above_half": []
+                  }
+                },
+                "metzler": {
+                  "rho_odd_even": 0.19585828936591007,
+                  "top_blocks": {
+                    "0": {
+                      "key": [
+                        0,
+                        0,
+                        0,
+                        0,
+                        0,
+                        0
+                      ],
+                      "log_top": 0.11695807038038408,
+                      "dimension": 15
+                    },
+                    "1": {
+                      "key": [
+                        0,
+                        1,
+                        0,
+                        0,
+                        0,
+                        0
+                      ],
+                      "log_top": -1.5134058243107398,
+                      "dimension": 5
+                    }
+                  },
+                  "times": {
+                    "2": {
+                      "Zplus_scaled": 1.0411112691742421,
+                      "Zminus_scaled": 0.045474779363478,
+                      "p_odd": 0.041851061335341055,
+                      "log_total": 0.3169568562569539
+                    },
+                    "4": {
+                      "Zplus_scaled": 1.0014744066558865,
+                      "Zminus_scaled": 0.0015031704976965683,
+                      "p_odd": 0.0014987079790582318,
+                      "log_total": 0.47080543447236106
+                    }
+                  },
+                  "negative_scaled_eigenvalues_clipped": 0,
+                  "largest_negative_scaled_eigenvalue_magnitude": 0.0,
+                  "seam_positivity_diagnostic": {
+                    "violated_by_rho_gt_one": false,
+                    "times_with_p_above_half": []
+                  }
+                }
+              }
+            }
+          ],
+          "aggregates": {
+            "true": {
+              "2": {
+                "background_weights": [
+                  0.6394439147377229,
+                  0.15167965084668555,
+                  0.15167965084668505,
+                  0.05719678356890659
+                ],
+                "weighted_p_odd": 0.07648413520306958
+              },
+              "4": {
+                "background_weights": [
+                  0.8844730672861463,
+                  0.05353223909497107,
+                  0.053532239094970686,
+                  0.008462454523912031
+                ],
+                "weighted_p_odd": 0.007645464015898735
+              }
+            },
+            "metzler": {
+              "2": {
+                "background_weights": [
+                  0.7169061888907327,
+                  0.12170152839036524,
+                  0.12170152839036481,
+                  0.03969075432853734
+                ],
+                "weighted_p_odd": 0.0576460976148944
+              },
+              "4": {
+                "background_weights": [
+                  0.9425238336189702,
+                  0.027185202915022914,
+                  0.027185202915022695,
+                  0.0031057605509843054
+                ],
+                "weighted_p_odd": 0.003547503301387794
+              }
+            }
+          }
+        },
+        {
+          "beta": 4.0,
+          "backgrounds": [
+            {
+              "k1": 0,
+              "k3": 0,
+              "signs": [
+                1,
+                1,
+                1
+              ],
+              "evaluated": {
+                "true": {
+                  "rho_odd_even": 0.6395465469477832,
+                  "top_blocks": {
+                    "0": {
+                      "key": [
+                        0,
+                        0,
+                        0,
+                        0,
+                        0,
+                        0
+                      ],
+                      "log_top": 8.315706600530559,
+                      "dimension": 15
+                    },
+                    "1": {
+                      "key": [
+                        0,
+                        1,
+                        0,
+                        0,
+                        0,
+                        0
+                      ],
+                      "log_top": 7.868710726388854,
+                      "dimension": 5
+                    }
+                  },
+                  "times": {
+                    "2": {
+                      "Zplus_scaled": 1.5217567795057123,
+                      "Zminus_scaled": 0.5772392662524624,
+                      "p_odd": 0.2750073147679317,
+                      "log_total": 17.37287235802846
+                    },
+                    "4": {
+                      "Zplus_scaled": 1.169425705265731,
+                      "Zminus_scaled": 0.18901153883053384,
+                      "p_odd": 0.13913895518690567,
+                      "log_total": 33.56916135594225
+                    }
+                  },
+                  "negative_scaled_eigenvalues_clipped": 0,
+                  "largest_negative_scaled_eigenvalue_magnitude": 0.0,
+                  "seam_positivity_diagnostic": {
+                    "violated_by_rho_gt_one": false,
+                    "times_with_p_above_half": []
+                  }
+                },
+                "metzler": {
+                  "rho_odd_even": 0.058625799480017074,
+                  "top_blocks": {
+                    "0": {
+                      "key": [
+                        0,
+                        0,
+                        0,
+                        0,
+                        0,
+                        0
+                      ],
+                      "log_top": 11.845263996650086,
+                      "dimension": 15
+                    },
+                    "1": {
+                      "key": [
+                        0,
+                        1,
+                        0,
+                        0,
+                        0,
+                        0
+                      ],
+                      "log_top": 9.0086835815272,
+                      "dimension": 5
+                    }
+                  },
+                  "times": {
+                    "2": {
+                      "Zplus_scaled": 1.003546743370367,
+                      "Zminus_scaled": 0.0036002873175261753,
+                      "p_odd": 0.0035747385513981373,
+                      "log_total": 23.697649605005875
+                    },
+                    "4": {
+                      "Zplus_scaled": 1.0000118143013896,
+                      "Zminus_scaled": 1.1829225106941284e-05,
+                      "p_odd": 1.1828945428956608e-05,
+                      "log_total": 47.381079629847335
+                    }
+                  },
+                  "negative_scaled_eigenvalues_clipped": 0,
+                  "largest_negative_scaled_eigenvalue_magnitude": 0.0,
+                  "seam_positivity_diagnostic": {
+                    "violated_by_rho_gt_one": false,
+                    "times_with_p_above_half": []
+                  }
+                }
+              }
+            },
+            {
+              "k1": 0,
+              "k3": 1,
+              "signs": [
+                1,
+                1,
+                -1
+              ],
+              "evaluated": {
+                "true": {
+                  "rho_odd_even": 0.09765410407333072,
+                  "top_blocks": {
+                    "0": {
+                      "key": [
+                        0,
+                        0,
+                        0,
+                        0,
+                        0,
+                        0
+                      ],
+                      "log_top": 5.063135060030758,
+                      "dimension": 15
+                    },
+                    "1": {
+                      "key": [
+                        0,
+                        1,
+                        0,
+                        0,
+                        0,
+                        0
+                      ],
+                      "log_top": 2.7368114658888647,
+                      "dimension": 5
+                    }
+                  },
+                  "times": {
+                    "2": {
+                      "Zplus_scaled": 1.0868768936039241,
+                      "Zminus_scaled": 0.014192988709377156,
+                      "p_odd": 0.012890179758216876,
+                      "log_total": 10.222552447462023
+                    },
+                    "4": {
+                      "Zplus_scaled": 1.0064943581970065,
+                      "Zminus_scaled": 9.581937860929535e-05,
+                      "p_odd": 9.5192046121568e-05,
+                      "log_total": 20.259108797414104
+                    }
+                  },
+                  "negative_scaled_eigenvalues_clipped": 0,
+                  "largest_negative_scaled_eigenvalue_magnitude": 0.0,
+                  "seam_positivity_diagnostic": {
+                    "violated_by_rho_gt_one": false,
+                    "times_with_p_above_half": []
+                  }
+                },
+                "metzler": {
+                  "rho_odd_even": 0.06132116322666581,
+                  "top_blocks": {
+                    "0": {
+                      "key": [
+                        0,
+                        0,
+                        0,
+                        0,
+                        0,
+                        0
+                      ],
+                      "log_top": 6.321715180182294,
+                      "dimension": 15
+                    },
+                    "1": {
+                      "key": [
+                        0,
+                        1,
+                        0,
+                        0,
+                        0,
+                        0
+                      ],
+                      "log_top": 3.530084924799871,
+                      "dimension": 5
+                    }
+                  },
+                  "times": {
+                    "2": {
+                      "Zplus_scaled": 1.0080378027001053,
+                      "Zminus_scaled": 0.004233984890604894,
+                      "p_odd": 0.004182656221884959,
+                      "log_total": 12.655627459985743
+                    },
+                    "4": {
+                      "Zplus_scaled": 1.0000432900111318,
+                      "Zminus_scaled": 1.4190268458217964e-05,
+                      "p_odd": 1.4189452844501232e-05,
+                      "log_total": 25.28691819935684
+                    }
+                  },
+                  "negative_scaled_eigenvalues_clipped": 0,
+                  "largest_negative_scaled_eigenvalue_magnitude": 0.0,
+                  "seam_positivity_diagnostic": {
+                    "violated_by_rho_gt_one": false,
+                    "times_with_p_above_half": []
+                  }
+                }
+              }
+            },
+            {
+              "k1": 1,
+              "k3": 0,
+              "signs": [
+                1,
+                -1,
+                1
+              ],
+              "evaluated": {
+                "true": {
+                  "rho_odd_even": 0.2837803140925157,
+                  "top_blocks": {
+                    "0": {
+                      "key": [
+                        0,
+                        0,
+                        0,
+                        0,
+                        0,
+                        0
+                      ],
+                      "log_top": 5.063135060030757,
+                      "dimension": 15
+                    },
+                    "1": {
+                      "key": [
+                        0,
+                        1,
+                        0,
+                        0,
+                        0,
+                        0
+                      ],
+                      "log_top": 3.8035801779441307,
+                      "dimension": 5
+                    }
+                  },
+                  "times": {
+                    "2": {
+                      "Zplus_scaled": 1.017439154538976,
+                      "Zminus_scaled": 0.08363072777432531,
+                      "p_odd": 0.07595405988094114,
+                      "log_total": 10.222552447462022
+                    },
+                    "4": {
+                      "Zplus_scaled": 1.0001019414244332,
+                      "Zminus_scaled": 0.006488236151182346,
+                      "p_odd": 0.00644575746487944,
+                      "log_total": 20.2591087974141
+                    }
+                  },
+                  "negative_scaled_eigenvalues_clipped": 0,
+                  "largest_negative_scaled_eigenvalue_magnitude": 0.0,
+                  "seam_positivity_diagnostic": {
+                    "violated_by_rho_gt_one": false,
+                    "times_with_p_above_half": []
+                  }
+                },
+                "metzler": {
+                  "rho_odd_even": 0.08060980375103936,
+                  "top_blocks": {
+                    "0": {
+                      "key": [
+                        0,
+                        0,
+                        0,
+                        0,
+                        0,
+                        0
+                      ],
+                      "log_top": 6.321715180182297,
+                      "dimension": 15
+                    },
+                    "1": {
+                      "key": [
+                        0,
+                        1,
+                        0,
+                        0,
+                        0,
+                        0
+                      ],
+                      "log_top": 3.8035801779441307,
+                      "dimension": 5
+                    }
+                  },
+                  "times": {
+                    "2": {
+                      "Zplus_scaled": 1.005523534470506,
+                      "Zminus_scaled": 0.006748253120203994,
+                      "p_odd": 0.006666443936233165,
+                      "log_total": 12.655627459985748
+                    },
+                    "4": {
+                      "Zplus_scaled": 1.000015237832581,
+                      "Zminus_scaled": 4.224244700863834e-05,
+                      "p_odd": 4.2240019040534024e-05,
+                      "log_total": 25.286918199356847
+                    }
+                  },
+                  "negative_scaled_eigenvalues_clipped": 0,
+                  "largest_negative_scaled_eigenvalue_magnitude": 0.0,
+                  "seam_positivity_diagnostic": {
+                    "violated_by_rho_gt_one": false,
+                    "times_with_p_above_half": []
+                  }
+                }
+              }
+            },
+            {
+              "k1": 1,
+              "k3": 1,
+              "signs": [
+                1,
+                -1,
+                -1
+              ],
+              "evaluated": {
+                "true": {
+                  "rho_odd_even": 0.20805402974747703,
+                  "top_blocks": {
+                    "0": {
+                      "key": [
+                        0,
+                        0,
+                        0,
+                        0,
+                        0,
+                        0
+                      ],
+                      "log_top": 3.373316892782441,
+                      "dimension": 15
+                    },
+                    "1": {
+                      "key": [
+                        1,
+                        1,
+                        0,
+                        1,
+                        1,
+                        0
+                      ],
+                      "log_top": 1.8033594181715813,
+                      "dimension": 3
+                    }
+                  },
+                  "times": {
+                    "2": {
+                      "Zplus_scaled": 1.0106924991692103,
+                      "Zminus_scaled": 0.05077369126664589,
+                      "p_odd": 0.047833545452632215,
+                      "log_total": 6.806284936475387
+                    },
+                    "4": {
+                      "Zplus_scaled": 1.0000316551512813,
+                      "Zminus_scaled": 0.001901247088092105,
+                      "p_odd": 0.0018975792529047767,
+                      "log_total": 13.495198607717299
+                    }
+                  },
+                  "negative_scaled_eigenvalues_clipped": 0,
+                  "largest_negative_scaled_eigenvalue_magnitude": 0.0,
+                  "seam_positivity_diagnostic": {
+                    "violated_by_rho_gt_one": false,
+                    "times_with_p_above_half": []
+                  }
+                },
+                "metzler": {
+                  "rho_odd_even": 0.16272404698278475,
+                  "top_blocks": {
+                    "0": {
+                      "key": [
+                        0,
+                        0,
+                        0,
+                        0,
+                        0,
+                        0
+                      ],
+                      "log_top": 3.6190588943245885,
+                      "dimension": 15
+                    },
+                    "1": {
+                      "key": [
+                        1,
+                        1,
+                        0,
+                        1,
+                        1,
+                        0
+                      ],
+                      "log_top": 1.803359418171583,
+                      "dimension": 3
+                    }
+                  },
+                  "times": {
+                    "2": {
+                      "Zplus_scaled": 1.0058741216386116,
+                      "Zminus_scaled": 0.031059183678442463,
+                      "p_odd": 0.029952923220019217,
+                      "log_total": 7.274385400801318
+                    },
+                    "4": {
+                      "Zplus_scaled": 1.0000109571698874,
+                      "Zminus_scaled": 0.0007114444256974927,
+                      "p_odd": 0.0007109308481184613,
+                      "log_total": 14.476957718087503
+                    }
+                  },
+                  "negative_scaled_eigenvalues_clipped": 0,
+                  "largest_negative_scaled_eigenvalue_magnitude": 0.0,
+                  "seam_positivity_diagnostic": {
+                    "violated_by_rho_gt_one": false,
+                    "times_with_p_above_half": []
+                  }
+                }
+              }
+            }
+          ],
+          "aggregates": {
+            "true": {
+              "2": {
+                "background_weights": [
+                  0.9984075512851297,
+                  0.0007833635791368988,
+                  0.0007833635791368975,
+                  2.5721556596623822e-05
+                ],
+                "weighted_p_odd": 0.2746402074177456
+              },
+              "4": {
+                "background_weights": [
+                  0.9999966826076133,
+                  1.6577390933196667e-06,
+                  1.6577390933196608e-06,
+                  1.9141999818991382e-09
+                ],
+                "weighted_p_odd": 0.13913850445521508
+              }
+            },
+            "metzler": {
+              "2": {
+                "background_weights": [
+                  0.9999678985275664,
+                  1.6013887442889896e-05,
+                  1.601388744288998e-05,
+                  7.369754815667319e-08
+                ],
+                "weighted_p_odd": 0.0035747997407528627
+              },
+              "4": {
+                "background_weights": [
+                  0.9999999994922357,
+                  2.538794847490369e-10,
+                  2.538794847490387e-10,
+                  5.1276859864054924e-15
+                ],
+                "weighted_p_odd": 1.1828945437280223e-05
+              }
+            }
+          }
+        },
+        {
+          "beta": 8.0,
+          "backgrounds": [
+            {
+              "k1": 0,
+              "k3": 0,
+              "signs": [
+                1,
+                1,
+                1
+              ],
+              "evaluated": {
+                "true": {
+                  "rho_odd_even": 0.3711196749508184,
+                  "top_blocks": {
+                    "0": {
+                      "key": [
+                        0,
+                        0,
+                        0,
+                        0,
+                        0,
+                        0
+                      ],
+                      "log_top": 19.13167736843785,
+                      "dimension": 15
+                    },
+                    "1": {
+                      "key": [
+                        0,
+                        1,
+                        0,
+                        0,
+                        0,
+                        0
+                      ],
+                      "log_top": 18.140446674038767,
+                      "dimension": 5
+                    }
+                  },
+                  "times": {
+                    "2": {
+                      "Zplus_scaled": 1.1415920334357132,
+                      "Zminus_scaled": 0.14935880080112504,
+                      "p_odd": 0.11569673828006034,
+                      "log_total": 38.51873376454238
+                    },
+                    "4": {
+                      "Zplus_scaled": 1.0189719002921336,
+                      "Zminus_scaled": 0.01910123224325283,
+                      "p_odd": 0.018400661422187128,
+                      "log_total": 76.56407571124964
+                    }
+                  },
+                  "negative_scaled_eigenvalues_clipped": 0,
+                  "largest_negative_scaled_eigenvalue_magnitude": 0.0,
+                  "seam_positivity_diagnostic": {
+                    "violated_by_rho_gt_one": false,
+                    "times_with_p_above_half": []
+                  }
+                },
+                "metzler": {
+                  "rho_odd_even": 0.003606184341936373,
+                  "top_blocks": {
+                    "0": {
+                      "key": [
+                        0,
+                        0,
+                        0,
+                        0,
+                        0,
+                        0
+                      ],
+                      "log_top": 25.776313139657468,
+                      "dimension": 15
+                    },
+                    "1": {
+                      "key": [
+                        0,
+                        1,
+                        0,
+                        0,
+                        0,
+                        0
+                      ],
+                      "log_top": 20.15120810504178,
+                      "dimension": 5
+                    }
+                  },
+                  "times": {
+                    "2": {
+                      "Zplus_scaled": 1.0000130461529662,
+                      "Zminus_scaled": 1.3026635966785594e-05,
+                      "p_odd": 1.3026296334910675e-05,
+                      "log_total": 51.55265235176398
+                    },
+                    "4": {
+                      "Zplus_scaled": 1.0000000001691192,
+                      "Zminus_scaled": 1.6911910462742537e-10,
+                      "p_odd": 1.691191045702228e-10,
+                      "log_total": 103.1052525589681
+                    }
+                  },
+                  "negative_scaled_eigenvalues_clipped": 0,
+                  "largest_negative_scaled_eigenvalue_magnitude": 0.0,
+                  "seam_positivity_diagnostic": {
+                    "violated_by_rho_gt_one": false,
+                    "times_with_p_above_half": []
+                  }
+                }
+              }
+            },
+            {
+              "k1": 0,
+              "k3": 1,
+              "signs": [
+                1,
+                1,
+                -1
+              ],
+              "evaluated": {
+                "true": {
+                  "rho_odd_even": 0.007702531954958291,
+                  "top_blocks": {
+                    "0": {
+                      "key": [
+                        0,
+                        0,
+                        0,
+                        0,
+                        0,
+                        0
+                      ],
+                      "log_top": 11.913345696189324,
+                      "dimension": 15
+                    },
+                    "1": {
+                      "key": [
+                        0,
+                        1,
+                        0,
+                        0,
+                        0,
+                        0
+                      ],
+                      "log_top": 7.047139517334887,
+                      "dimension": 5
+                    }
+                  },
+                  "times": {
+                    "2": {
+                      "Zplus_scaled": 1.0036458215305182,
+                      "Zminus_scaled": 7.310976357050021e-05,
+                      "p_odd": 7.283888077735092e-05,
+                      "log_total": 23.830403425544905
+                    },
+                    "4": {
+                      "Zplus_scaled": 1.000013144972688,
+                      "Zminus_scaled": 3.5849511086927133e-09,
+                      "p_odd": 3.5849039723762025e-09,
+                      "log_total": 47.653395933228495
+                    }
+                  },
+                  "negative_scaled_eigenvalues_clipped": 0,
+                  "largest_negative_scaled_eigenvalue_magnitude": 0.0,
+                  "seam_positivity_diagnostic": {
+                    "violated_by_rho_gt_one": false,
+                    "times_with_p_above_half": []
+                  }
+                },
+                "metzler": {
+                  "rho_odd_even": 0.0036171871194488592,
+                  "top_blocks": {
+                    "0": {
+                      "key": [
+                        0,
+                        0,
+                        0,
+                        0,
+                        0,
+                        0
+                      ],
+                      "log_top": 14.48142464267303,
+                      "dimension": 15
+                    },
+                    "1": {
+                      "key": [
+                        0,
+                        1,
+                        0,
+                        0,
+                        0,
+                        0
+                      ],
+                      "log_top": 8.859366048651141,
+                      "dimension": 5
+                    }
+                  },
+                  "times": {
+                    "2": {
+                      "Zplus_scaled": 1.0000248144075652,
+                      "Zminus_scaled": 1.3451540658011197e-05,
+                      "p_odd": 1.3451025941748961e-05,
+                      "log_total": 28.96288755056216
+                    },
+                    "4": {
+                      "Zplus_scaled": 1.0000000004616343,
+                      "Zminus_scaled": 1.7128613078442327e-10,
+                      "p_odd": 1.712861306760128e-10,
+                      "log_total": 57.92569857132504
+                    }
+                  },
+                  "negative_scaled_eigenvalues_clipped": 0,
+                  "largest_negative_scaled_eigenvalue_magnitude": 0.0,
+                  "seam_positivity_diagnostic": {
+                    "violated_by_rho_gt_one": false,
+                    "times_with_p_above_half": []
+                  }
+                }
+              }
+            },
+            {
+              "k1": 1,
+              "k3": 0,
+              "signs": [
+                1,
+                -1,
+                1
+              ],
+              "evaluated": {
+                "true": {
+                  "rho_odd_even": 0.060212809087770755,
+                  "top_blocks": {
+                    "0": {
+                      "key": [
+                        0,
+                        0,
+                        0,
+                        0,
+                        0,
+                        0
+                      ],
+                      "log_top": 11.913345696189323,
+                      "dimension": 15
+                    },
+                    "1": {
+                      "key": [
+                        0,
+                        1,
+                        0,
+                        0,
+                        0,
+                        0
+                      ],
+                      "log_top": 9.10347552243282,
+                      "dimension": 5
+                    }
+                  },
+                  "times": {
+                    "2": {
+                      "Zplus_scaled": 1.0000912805612898,
+                      "Zminus_scaled": 0.0036276507327988395,
+                      "p_odd": 0.0036142097351115334,
+                      "log_total": 23.8304034255449
+                    },
+                    "4": {
+                      "Zplus_scaled": 1.0000000037088217,
+                      "Zminus_scaled": 1.3144848817395339e-05,
+                      "p_odd": 1.3144675983865517e-05,
+                      "log_total": 47.65339593322849
+                    }
+                  },
+                  "negative_scaled_eigenvalues_clipped": 0,
+                  "largest_negative_scaled_eigenvalue_magnitude": 0.0,
+                  "seam_positivity_diagnostic": {
+                    "violated_by_rho_gt_one": false,
+                    "times_with_p_above_half": []
+                  }
+                },
+                "metzler": {
+                  "rho_odd_even": 0.00461728171585161,
+                  "top_blocks": {
+                    "0": {
+                      "key": [
+                        0,
+                        0,
+                        0,
+                        0,
+                        0,
+                        0
+                      ],
+                      "log_top": 14.481424642673034,
+                      "dimension": 15
+                    },
+                    "1": {
+                      "key": [
+                        0,
+                        1,
+                        0,
+                        0,
+                        0,
+                        0
+                      ],
+                      "log_top": 9.10347552243282,
+                      "dimension": 5
+                    }
+                  },
+                  "times": {
+                    "2": {
+                      "Zplus_scaled": 1.00001693447192,
+                      "Zminus_scaled": 2.1331476303077447e-05,
+                      "p_odd": 2.1330660065143826e-05,
+                      "log_total": 28.96288755056217
+                    },
+                    "4": {
+                      "Zplus_scaled": 1.0000000001784082,
+                      "Zminus_scaled": 4.545121877578006e-10,
+                      "p_odd": 4.5451218747013055e-10,
+                      "log_total": 57.92569857132506
+                    }
+                  },
+                  "negative_scaled_eigenvalues_clipped": 0,
+                  "largest_negative_scaled_eigenvalue_magnitude": 0.0,
+                  "seam_positivity_diagnostic": {
+                    "violated_by_rho_gt_one": false,
+                    "times_with_p_above_half": []
+                  }
+                }
+              }
+            },
+            {
+              "k1": 1,
+              "k3": 1,
+              "signs": [
+                1,
+                -1,
+                -1
+              ],
+              "evaluated": {
+                "true": {
+                  "rho_odd_even": 0.03651449133697943,
+                  "top_blocks": {
+                    "0": {
+                      "key": [
+                        0,
+                        0,
+                        0,
+                        0,
+                        0,
+                        0
+                      ],
+                      "log_top": 8.644927291056552,
+                      "dimension": 15
+                    },
+                    "1": {
+                      "key": [
+                        1,
+                        1,
+                        0,
+                        1,
+                        1,
+                        0
+                      ],
+                      "log_top": 5.334881216801055,
+                      "dimension": 3
+                    }
+                  },
+                  "times": {
+                    "2": {
+                      "Zplus_scaled": 1.000091468994493,
+                      "Zminus_scaled": 0.0014136934698997412,
+                      "p_odd": 0.0014115688294816984,
+                      "log_total": 17.29135861295585
+                    },
+                    "4": {
+                      "Zplus_scaled": 1.0000000055823632,
+                      "Zminus_scaled": 1.7832549610591656e-06,
+                      "p_odd": 1.7832517711118388e-06,
+                      "log_total": 34.579710953061934
+                    }
+                  },
+                  "negative_scaled_eigenvalues_clipped": 0,
+                  "largest_negative_scaled_eigenvalue_magnitude": 0.0,
+                  "seam_positivity_diagnostic": {
+                    "violated_by_rho_gt_one": false,
+                    "times_with_p_above_half": []
+                  }
+                },
+                "metzler": {
+                  "rho_odd_even": 0.022518217498402937,
+                  "top_blocks": {
+                    "0": {
+                      "key": [
+                        0,
+                        0,
+                        0,
+                        0,
+                        0,
+                        0
+                      ],
+                      "log_top": 9.12831184758031,
+                      "dimension": 15
+                    },
+                    "1": {
+                      "key": [
+                        1,
+                        1,
+                        0,
+                        1,
+                        1,
+                        0
+                      ],
+                      "log_top": 5.334881216801056,
+                      "dimension": 3
+                    }
+                  },
+                  "times": {
+                    "2": {
+                      "Zplus_scaled": 1.0000330625905944,
+                      "Zminus_scaled": 0.000537641471276333,
+                      "p_odd": 0.0005373348121164736,
+                      "log_total": 18.257194236432863
+                    },
+                    "4": {
+                      "Zplus_scaled": 1.0000000008038448,
+                      "Zminus_scaled": 2.579220421601812e-07,
+                      "p_odd": 2.5792197542908936e-07,
+                      "log_total": 36.513247649047095
+                    }
+                  },
+                  "negative_scaled_eigenvalues_clipped": 0,
+                  "largest_negative_scaled_eigenvalue_magnitude": 0.0,
+                  "seam_positivity_diagnostic": {
+                    "violated_by_rho_gt_one": false,
+                    "times_with_p_above_half": []
+                  }
+                }
+              }
+            }
+          ],
+          "aggregates": {
+            "true": {
+              "2": {
+                "background_weights": [
+                  0.9999991638529327,
+                  4.177715123085683e-07,
+                  4.1777151230856684e-07,
+                  6.040428433963384e-10
+                ],
+                "weighted_p_odd": 0.11569664308176845
+              },
+              "4": {
+                "background_weights": [
+                  0.9999999999994436,
+                  2.7813222132247916e-13,
+                  2.781322213224772e-13,
+                  5.8401238785672875e-19
+                ],
+                "weighted_p_odd": 0.018400661422176893
+              }
+            },
+            "metzler": {
+              "2": {
+                "background_weights": [
+                  0.9999999996906679,
+                  1.5466419988590228e-10,
+                  1.546641998859034e-10,
+                  3.467099201190201e-15
+                ],
+                "weighted_p_odd": 1.3026296336262568e-05
+              },
+              "4": {
+                "background_weights": [
+                  1.0,
+                  2.3920431428585903e-20,
+                  2.3920431428586243e-20,
+                  1.2007697228932163e-29
+                ],
+                "weighted_p_odd": 1.691191045702228e-10
+              }
+            }
+          }
+        },
+        {
+          "beta": 16.0,
+          "backgrounds": [
+            {
+              "k1": 0,
+              "k3": 0,
+              "signs": [
+                1,
+                1,
+                1
+              ],
+              "evaluated": {
+                "true": {
+                  "rho_odd_even": 0.11124797555988056,
+                  "top_blocks": {
+                    "0": {
+                      "key": [
+                        0,
+                        0,
+                        0,
+                        0,
+                        0,
+                        0
+                      ],
+                      "log_top": 39.823890935499534,
+                      "dimension": 15
+                    },
+                    "1": {
+                      "key": [
+                        0,
+                        1,
+                        0,
+                        0,
+                        0,
+                        0
+                      ],
+                      "log_top": 37.62789738018362,
+                      "dimension": 5
+                    }
+                  },
+                  "times": {
+                    "2": {
+                      "Zplus_scaled": 1.0123811784249417,
+                      "Zminus_scaled": 0.012431511982368788,
+                      "p_odd": 0.012130521117403318,
+                      "log_total": 79.67229172582422
+                    },
+                    "4": {
+                      "Zplus_scaled": 1.0001531681571818,
+                      "Zminus_scaled": 0.00015317121817655762,
+                      "p_odd": 0.00015312431017102765,
+                      "log_total": 159.29587003446116
+                    }
+                  },
+                  "negative_scaled_eigenvalues_clipped": 1,
+                  "largest_negative_scaled_eigenvalue_magnitude": 6.949510509840916e-25,
+                  "seam_positivity_diagnostic": {
+                    "violated_by_rho_gt_one": false,
+                    "times_with_p_above_half": []
+                  }
+                },
+                "metzler": {
+                  "rho_odd_even": 1.231253690536139e-05,
+                  "top_blocks": {
+                    "0": {
+                      "key": [
+                        0,
+                        0,
+                        0,
+                        0,
+                        0,
+                        0
+                      ],
+                      "log_top": 52.788883143110525,
+                      "dimension": 15
+                    },
+                    "1": {
+                      "key": [
+                        0,
+                        1,
+                        0,
+                        0,
+                        0,
+                        0
+                      ],
+                      "log_top": 41.48399058902972,
+                      "dimension": 5
+                    }
+                  },
+                  "times": {
+                    "2": {
+                      "Zplus_scaled": 1.0000000001516007,
+                      "Zminus_scaled": 1.5159887520573616e-10,
+                      "p_odd": 1.5159887515977144e-10,
+                      "log_total": 105.57776628652425
+                    },
+                    "4": {
+                      "Zplus_scaled": 1.0,
+                      "Zminus_scaled": 2.2982124924063957e-20,
+                      "p_odd": 2.2982124924063957e-20,
+                      "log_total": 211.1555325724421
+                    }
+                  },
+                  "negative_scaled_eigenvalues_clipped": 3,
+                  "largest_negative_scaled_eigenvalue_magnitude": 5.207838355188315e-19,
+                  "seam_positivity_diagnostic": {
+                    "violated_by_rho_gt_one": false,
+                    "times_with_p_above_half": []
+                  }
+                }
+              }
+            },
+            {
+              "k1": 0,
+              "k3": 1,
+              "signs": [
+                1,
+                1,
+                -1
+              ],
+              "evaluated": {
+                "true": {
+                  "rho_odd_even": 4.8999065439649166e-05,
+                  "top_blocks": {
+                    "0": {
+                      "key": [
+                        0,
+                        0,
+                        0,
+                        0,
+                        0,
+                        0
+                      ],
+                      "log_top": 24.946799308255915,
+                      "dimension": 15
+                    },
+                    "1": {
+                      "key": [
+                        0,
+                        1,
+                        0,
+                        0,
+                        0,
+                        0
+                      ],
+                      "log_top": 15.023089975560161,
+                      "dimension": 5
+                    }
+                  },
+                  "times": {
+                    "2": {
+                      "Zplus_scaled": 1.0000085718888823,
+                      "Zminus_scaled": 2.503237410035069e-09,
+                      "p_odd": 2.5032159464799837e-09,
+                      "log_total": 49.89360719086719
+                    },
+                    "4": {
+                      "Zplus_scaled": 1.0000000000734746,
+                      "Zminus_scaled": 5.769453167777292e-18,
+                      "p_odd": 5.769453167353384e-18,
+                      "log_total": 99.78719723309713
+                    }
+                  },
+                  "negative_scaled_eigenvalues_clipped": 1,
+                  "largest_negative_scaled_eigenvalue_magnitude": 3.569925509983871e-29,
+                  "seam_positivity_diagnostic": {
+                    "violated_by_rho_gt_one": false,
+                    "times_with_p_above_half": []
+                  }
+                },
+                "metzler": {
+                  "rho_odd_even": 1.1619934189118088e-05,
+                  "top_blocks": {
+                    "0": {
+                      "key": [
+                        0,
+                        0,
+                        0,
+                        0,
+                        0,
+                        0
+                      ],
+                      "log_top": 30.102499850521987,
+                      "dimension": 15
+                    },
+                    "1": {
+                      "key": [
+                        0,
+                        1,
+                        0,
+                        0,
+                        0,
+                        0
+                      ],
+                      "log_top": 18.739711380378356,
+                      "dimension": 5
+                    }
+                  },
+                  "times": {
+                    "2": {
+                      "Zplus_scaled": 1.0000000002954614,
+                      "Zminus_scaled": 1.3526647664782585e-10,
+                      "p_odd": 1.3526647658956282e-10,
+                      "log_total": 60.204999701474705
+                    },
+                    "4": {
+                      "Zplus_scaled": 1.0,
+                      "Zminus_scaled": 1.8231233739363002e-20,
+                      "p_odd": 1.8231233739363002e-20,
+                      "log_total": 120.40999940208795
+                    }
+                  },
+                  "negative_scaled_eigenvalues_clipped": 1,
+                  "largest_negative_scaled_eigenvalue_magnitude": 6.421548009529402e-22,
+                  "seam_positivity_diagnostic": {
+                    "violated_by_rho_gt_one": false,
+                    "times_with_p_above_half": []
+                  }
+                }
+              }
+            },
+            {
+              "k1": 1,
+              "k3": 0,
+              "signs": [
+                1,
+                -1,
+                1
+              ],
+              "evaluated": {
+                "true": {
+                  "rho_odd_even": 0.002927752206643082,
+                  "top_blocks": {
+                    "0": {
+                      "key": [
+                        0,
+                        0,
+                        0,
+                        0,
+                        0,
+                        0
+                      ],
+                      "log_top": 24.946799308255915,
+                      "dimension": 15
+                    },
+                    "1": {
+                      "key": [
+                        0,
+                        1,
+                        0,
+                        0,
+                        0,
+                        0
+                      ],
+                      "log_top": 19.11327899291289,
+                      "dimension": 5
+                    }
+                  },
+                  "times": {
+                    "2": {
+                      "Zplus_scaled": 1.0000000026582339,
+                      "Zminus_scaled": 8.571733885946007e-06,
+                      "p_odd": 8.571660389168712e-06,
+                      "log_total": 49.89360719086719
+                    },
+                    "4": {
+                      "Zplus_scaled": 1.0,
+                      "Zminus_scaled": 7.347460634048101e-11,
+                      "p_odd": 7.347460633508249e-11,
+                      "log_total": 99.78719723309713
+                    }
+                  },
+                  "negative_scaled_eigenvalues_clipped": 0,
+                  "largest_negative_scaled_eigenvalue_magnitude": 0.0,
+                  "seam_positivity_diagnostic": {
+                    "violated_by_rho_gt_one": false,
+                    "times_with_p_above_half": []
+                  }
+                },
+                "metzler": {
+                  "rho_odd_even": 1.6882704581488922e-05,
+                  "top_blocks": {
+                    "0": {
+                      "key": [
+                        0,
+                        0,
+                        0,
+                        0,
+                        0,
+                        0
+                      ],
+                      "log_top": 30.102499850521994,
+                      "dimension": 15
+                    },
+                    "1": {
+                      "key": [
+                        0,
+                        1,
+                        0,
+                        0,
+                        0,
+                        0
+                      ],
+                      "log_top": 19.11327899291289,
+                      "dimension": 5
+                    }
+                  },
+                  "times": {
+                    "2": {
+                      "Zplus_scaled": 1.000000000145702,
+                      "Zminus_scaled": 2.8502574400472126e-10,
+                      "p_odd": 2.8502574388195277e-10,
+                      "log_total": 60.20499970147472
+                    },
+                    "4": {
+                      "Zplus_scaled": 1.0,
+                      "Zminus_scaled": 8.123965763313082e-20,
+                      "p_odd": 8.123965763313082e-20,
+                      "log_total": 120.40999940208798
+                    }
+                  },
+                  "negative_scaled_eigenvalues_clipped": 1,
+                  "largest_negative_scaled_eigenvalue_magnitude": 6.271059753128353e-22,
+                  "seam_positivity_diagnostic": {
+                    "violated_by_rho_gt_one": false,
+                    "times_with_p_above_half": []
+                  }
+                }
+              }
+            },
+            {
+              "k1": 1,
+              "k3": 1,
+              "signs": [
+                1,
+                -1,
+                -1
+              ],
+              "evaluated": {
+                "true": {
+                  "rho_odd_even": 0.0009446709889535056,
+                  "top_blocks": {
+                    "0": {
+                      "key": [
+                        0,
+                        0,
+                        0,
+                        0,
+                        0,
+                        0
+                      ],
+                      "log_top": 18.513539455508493,
+                      "dimension": 15
+                    },
+                    "1": {
+                      "key": [
+                        1,
+                        1,
+                        0,
+                        1,
+                        1,
+                        0
+                      ],
+                      "log_top": 11.548865604578694,
+                      "dimension": 3
+                    }
+                  },
+                  "times": {
+                    "2": {
+                      "Zplus_scaled": 1.0000000075996374,
+                      "Zminus_scaled": 8.999501019524217e-07,
+                      "p_odd": 8.999492852036825e-07,
+                      "log_total": 37.027079818566314
+                    },
+                    "4": {
+                      "Zplus_scaled": 1.0,
+                      "Zminus_scaled": 7.964402620533923e-13,
+                      "p_odd": 7.96440262052758e-13,
+                      "log_total": 74.05415782203477
+                    }
+                  },
+                  "negative_scaled_eigenvalues_clipped": 0,
+                  "largest_negative_scaled_eigenvalue_magnitude": 0.0,
+                  "seam_positivity_diagnostic": {
+                    "violated_by_rho_gt_one": false,
+                    "times_with_p_above_half": []
+                  }
+                },
+                "metzler": {
+                  "rho_odd_even": 0.00036847305847353344,
+                  "top_blocks": {
+                    "0": {
+                      "key": [
+                        0,
+                        0,
+                        0,
+                        0,
+                        0,
+                        0
+                      ],
+                      "log_top": 19.455008564920035,
+                      "dimension": 15
+                    },
+                    "1": {
+                      "key": [
+                        1,
+                        1,
+                        0,
+                        1,
+                        1,
+                        0
+                      ],
+                      "log_top": 11.548865604578694,
+                      "dimension": 3
+                    }
+                  },
+                  "times": {
+                    "2": {
+                      "Zplus_scaled": 1.0000000011539087,
+                      "Zminus_scaled": 1.3692058698101891e-07,
+                      "p_odd": 1.369205680757805e-07,
+                      "log_total": 38.910017267914554
+                    },
+                    "4": {
+                      "Zplus_scaled": 1.0,
+                      "Zminus_scaled": 1.8435454550843887e-14,
+                      "p_odd": 1.8435454550843546e-14,
+                      "log_total": 77.82003425968016
+                    }
+                  },
+                  "negative_scaled_eigenvalues_clipped": 1,
+                  "largest_negative_scaled_eigenvalue_magnitude": 2.557273684314171e-25,
+                  "seam_positivity_diagnostic": {
+                    "violated_by_rho_gt_one": false,
+                    "times_with_p_above_half": []
+                  }
+                }
+              }
+            }
+          ],
+          "aggregates": {
+            "true": {
+              "2": {
+                "background_weights": [
+                  0.9999999999997664,
+                  1.1675665066688598e-13,
+                  1.1675665066688598e-13,
+                  3.0159198040670044e-19
+                ],
+                "weighted_p_odd": 0.012130521117400487
+              },
+              "4": {
+                "background_weights": [
+                  1.0,
+                  1.4312377316076502e-26,
+                  1.4312377316076502e-26,
+                  9.54981059534068e-38
+                ],
+                "weighted_p_odd": 0.00015312431017102765
+              }
+            },
+            "metzler": {
+              "2": {
+                "background_weights": [
+                  1.0,
+                  1.9717772133652247e-20,
+                  1.9717772133652526e-20,
+                  1.11317765557072e-29
+                ],
+                "weighted_p_odd": 1.5159887515977144e-10
+              },
+              "4": {
+                "background_weights": [
+                  1.0,
+                  3.887905378154695e-40,
+                  3.887905378154805e-40,
+                  1.2391641514194135e-58
+                ],
+                "weighted_p_odd": 2.2982124924063957e-20
+              }
+            }
+          }
+        }
+      ]
+    },
+    {
+      "doubled_spin_cutoff": 3,
+      "spin_cutoff": 1.5,
+      "dimension": 421,
+      "blocks": 64,
+      "build": {
+        "seconds": 0.09332649700081674,
+        "reduced_cache": 27
+      },
+      "checks": {
+        "exact_reduced_elements": {
+          "X_half_scalar": "1",
+          "X_half_vector": "-1/3",
+          "Y_vacuum_to_22": "sqrt(5)"
+        },
+        "faces": [
+          {
+            "vacuum_mean": 0.25,
+            "vacuum_second": 0.3333333333333334,
+            "symmetry_max_error": 0.0,
+            "spectral_min": -0.5553375728690393,
+            "spectral_max": 0.9167262187847829
+          },
+          {
+            "vacuum_mean": 0.25,
+            "vacuum_second": 0.3333333333333334,
+            "symmetry_max_error": 0.0,
+            "spectral_min": -0.5553375728690397,
+            "spectral_max": 0.9167262187847829
+          },
+          {
+            "vacuum_mean": 0.25,
+            "vacuum_second": 0.3333333333333334,
+            "symmetry_max_error": 0.0,
+            "spectral_min": -0.5553375728690392,
+            "spectral_max": 0.9167262187847832
+          }
+        ],
+        "inner_dimension": 15,
+        "full_commutator_max": 0.10696105210153209,
+        "inner_double_compression_commutator_max": 0.0,
+        "inner_single_compression_commutator_max": 5.551115123125783e-17
+      },
+      "spectra": [
+        {
+          "beta": 1.0,
+          "backgrounds": [
+            {
+              "k1": 0,
+              "k3": 0,
+              "signs": [
+                1,
+                1,
+                1
+              ],
+              "evaluated": {
+                "true": {
+                  "rho_odd_even": 0.34392000963125435,
+                  "top_blocks": {
+                    "0": {
+                      "key": [
+                        0,
+                        0,
+                        0,
+                        0,
+                        0,
+                        0
+                      ],
+                      "log_top": 1.2674862427921325,
+                      "dimension": 15
+                    },
+                    "1": {
+                      "key": [
+                        0,
+                        1,
+                        0,
+                        0,
+                        0,
+                        0
+                      ],
+                      "log_top": 0.20014006400236628,
+                      "dimension": 15
+                    }
+                  },
+                  "times": {
+                    "2": {
+                      "Zplus_scaled": 1.125795345672072,
+                      "Zminus_scaled": 0.1350907917065772,
+                      "p_odd": 0.107139564550553,
+                      "log_total": 2.766787242993454
+                    },
+                    "4": {
+                      "Zplus_scaled": 1.0140058933156397,
+                      "Zminus_scaled": 0.014160690292361687,
+                      "p_odd": 0.013772758732023322,
+                      "log_total": 5.097722171384704
+                    }
+                  },
+                  "negative_scaled_eigenvalues_clipped": 0,
+                  "largest_negative_scaled_eigenvalue_magnitude": 0.0,
+                  "seam_positivity_diagnostic": {
+                    "violated_by_rho_gt_one": false,
+                    "times_with_p_above_half": []
+                  }
+                },
+                "metzler": {
+                  "rho_odd_even": 0.3179746159618296,
+                  "top_blocks": {
+                    "0": {
+                      "key": [
+                        0,
+                        0,
+                        0,
+                        0,
+                        0,
+                        0
+                      ],
+                      "log_top": 1.5447621948216659,
+                      "dimension": 15
+                    },
+                    "1": {
+                      "key": [
+                        0,
+                        1,
+                        0,
+                        0,
+                        0,
+                        0
+                      ],
+                      "log_top": 0.3989784714141953,
+                      "dimension": 15
+                    }
+                  },
+                  "times": {
+                    "2": {
+                      "Zplus_scaled": 1.104772607896719,
+                      "Zminus_scaled": 0.11413368491546867,
+                      "p_odd": 0.09363614380244627,
+                      "log_total": 3.2874783650073267
+                    },
+                    "4": {
+                      "Zplus_scaled": 1.010226268060351,
+                      "Zminus_scaled": 0.010323226904939557,
+                      "p_odd": 0.010115361338051179,
+                      "log_total": 6.199389982079227
+                    }
+                  },
+                  "negative_scaled_eigenvalues_clipped": 0,
+                  "largest_negative_scaled_eigenvalue_magnitude": 0.0,
+                  "seam_positivity_diagnostic": {
+                    "violated_by_rho_gt_one": false,
+                    "times_with_p_above_half": []
+                  }
+                }
+              }
+            },
+            {
+              "k1": 0,
+              "k3": 1,
+              "signs": [
+                1,
+                1,
+                -1
+              ],
+              "evaluated": {
+                "true": {
+                  "rho_odd_even": 0.21847140130050277,
+                  "top_blocks": {
+                    "0": {
+                      "key": [
+                        0,
+                        0,
+                        0,
+                        0,
+                        0,
+                        0
+                      ],
+                      "log_top": 0.5674842061469483,
+                      "dimension": 15
+                    },
+                    "1": {
+                      "key": [
+                        0,
+                        1,
+                        0,
+                        0,
+                        0,
+                        0
+                      ],
+                      "log_top": -0.9536159533624837,
+                      "dimension": 15
+                    }
+                  },
+                  "times": {
+                    "2": {
+                      "Zplus_scaled": 1.144069237992811,
+                      "Zminus_scaled": 0.057780027939068675,
+                      "p_odd": 0.048075935624312824,
+                      "log_total": 1.318829837824432
+                    },
+                    "4": {
+                      "Zplus_scaled": 1.0193085412756733,
+                      "Zminus_scaled": 0.0023261397663075774,
+                      "p_odd": 0.0022768801896340405,
+                      "log_total": 2.2913407975179187
+                    }
+                  },
+                  "negative_scaled_eigenvalues_clipped": 0,
+                  "largest_negative_scaled_eigenvalue_magnitude": 0.0,
+                  "seam_positivity_diagnostic": {
+                    "violated_by_rho_gt_one": false,
+                    "times_with_p_above_half": []
+                  }
+                },
+                "metzler": {
+                  "rho_odd_even": 0.21323443635981776,
+                  "top_blocks": {
+                    "0": {
+                      "key": [
+                        0,
+                        0,
+                        0,
+                        0,
+                        0,
+                        0
+                      ],
+                      "log_top": 0.65804925972122,
+                      "dimension": 15
+                    },
+                    "1": {
+                      "key": [
+                        0,
+                        1,
+                        0,
+                        0,
+                        0,
+                        0
+                      ],
+                      "log_top": -0.8873138186248894,
+                      "dimension": 15
+                    }
+                  },
+                  "times": {
+                    "2": {
+                      "Zplus_scaled": 1.134024644837469,
+                      "Zminus_scaled": 0.054553882185390604,
+                      "p_odd": 0.04589842483696611,
+                      "log_total": 1.4888565974572197
+                    },
+                    "4": {
+                      "Zplus_scaled": 1.0168472381835583,
+                      "Zminus_scaled": 0.002106698800782414,
+                      "p_odd": 0.0020675113214806587,
+                      "log_total": 2.6509735879666745
+                    }
+                  },
+                  "negative_scaled_eigenvalues_clipped": 0,
+                  "largest_negative_scaled_eigenvalue_magnitude": 0.0,
+                  "seam_positivity_diagnostic": {
+                    "violated_by_rho_gt_one": false,
+                    "times_with_p_above_half": []
+                  }
+                }
+              }
+            },
+            {
+              "k1": 1,
+              "k3": 0,
+              "signs": [
+                1,
+                -1,
+                1
+              ],
+              "evaluated": {
+                "true": {
+                  "rho_odd_even": 0.37272645973896207,
+                  "top_blocks": {
+                    "0": {
+                      "key": [
+                        0,
+                        0,
+                        0,
+                        0,
+                        0,
+                        0
+                      ],
+                      "log_top": 0.5674842061469465,
+                      "dimension": 15
+                    },
+                    "1": {
+                      "key": [
+                        0,
+                        1,
+                        0,
+                        0,
+                        0,
+                        0
+                      ],
+                      "log_top": -0.4194262741316912,
+                      "dimension": 15
+                    }
+                  },
+                  "times": {
+                    "2": {
+                      "Zplus_scaled": 1.0528095055294178,
+                      "Zminus_scaled": 0.14903976040246322,
+                      "p_odd": 0.1240086961212244,
+                      "log_total": 1.3188298378244294
+                    },
+                    "4": {
+                      "Zplus_scaled": 1.0022865019202079,
+                      "Zminus_scaled": 0.01934817912177306,
+                      "p_odd": 0.01893845175854793,
+                      "log_total": 2.2913407975179116
+                    }
+                  },
+                  "negative_scaled_eigenvalues_clipped": 0,
+                  "largest_negative_scaled_eigenvalue_magnitude": 0.0,
+                  "seam_positivity_diagnostic": {
+                    "violated_by_rho_gt_one": false,
+                    "times_with_p_above_half": []
+                  }
+                },
+                "metzler": {
+                  "rho_odd_even": 0.3602439093772406,
+                  "top_blocks": {
+                    "0": {
+                      "key": [
+                        0,
+                        0,
+                        0,
+                        0,
+                        0,
+                        0
+                      ],
+                      "log_top": 0.6580492597212175,
+                      "dimension": 15
+                    },
+                    "1": {
+                      "key": [
+                        0,
+                        1,
+                        0,
+                        0,
+                        0,
+                        0
+                      ],
+                      "log_top": -0.3629246911800279,
+                      "dimension": 15
+                    }
+                  },
+                  "times": {
+                    "2": {
+                      "Zplus_scaled": 1.0496520609686306,
+                      "Zminus_scaled": 0.138926466054229,
+                      "p_odd": 0.11688454981784899,
+                      "log_total": 1.488856597457215
+                    },
+                    "4": {
+                      "Zplus_scaled": 1.0020729250979727,
+                      "Zminus_scaled": 0.016881011886367793,
+                      "p_odd": 0.016567001974915792,
+                      "log_total": 2.6509735879666647
+                    }
+                  },
+                  "negative_scaled_eigenvalues_clipped": 0,
+                  "largest_negative_scaled_eigenvalue_magnitude": 0.0,
+                  "seam_positivity_diagnostic": {
+                    "violated_by_rho_gt_one": false,
+                    "times_with_p_above_half": []
+                  }
+                }
+              }
+            },
+            {
+              "k1": 1,
+              "k3": 1,
+              "signs": [
+                1,
+                -1,
+                -1
+              ],
+              "evaluated": {
+                "true": {
+                  "rho_odd_even": 0.21648896274792823,
+                  "top_blocks": {
+                    "0": {
+                      "key": [
+                        0,
+                        0,
+                        0,
+                        0,
+                        0,
+                        0
+                      ],
+                      "log_top": 0.1083707379582286,
+                      "dimension": 15
+                    },
+                    "1": {
+                      "key": [
+                        0,
+                        1,
+                        0,
+                        0,
+                        0,
+                        0
+                      ],
+                      "log_top": -1.421844975259992,
+                      "dimension": 15
+                    }
+                  },
+                  "times": {
+                    "2": {
+                      "Zplus_scaled": 1.0496590815489513,
+                      "Zminus_scaled": 0.05741986916454141,
+                      "p_odd": 0.051866101444287535,
+                      "log_total": 0.31846644662422424
+                    },
+                    "4": {
+                      "Zplus_scaled": 1.0021992887505962,
+                      "Zminus_scaled": 0.0022701069337256762,
+                      "p_odd": 0.0022600060723394215,
+                      "log_total": 0.4379423894284128
+                    }
+                  },
+                  "negative_scaled_eigenvalues_clipped": 0,
+                  "largest_negative_scaled_eigenvalue_magnitude": 0.0,
+                  "seam_positivity_diagnostic": {
+                    "violated_by_rho_gt_one": false,
+                    "times_with_p_above_half": []
+                  }
+                },
+                "metzler": {
+                  "rho_odd_even": 0.21607549821901756,
+                  "top_blocks": {
+                    "0": {
+                      "key": [
+                        0,
+                        0,
+                        0,
+                        0,
+                        0,
+                        0
+                      ],
+                      "log_top": 0.11695807038038408,
+                      "dimension": 15
+                    },
+                    "1": {
+                      "key": [
+                        0,
+                        1,
+                        0,
+                        0,
+                        0,
+                        0
+                      ],
+                      "log_top": -1.4151693331967978,
+                      "dimension": 15
+                    }
+                  },
+                  "times": {
+                    "2": {
+                      "Zplus_scaled": 1.0494829327039332,
+                      "Zminus_scaled": 0.05718338331955061,
+                      "p_odd": 0.051671748287256236,
+                      "log_total": 0.33526831817475583
+                    },
+                    "4": {
+                      "Zplus_scaled": 1.0021827132395573,
+                      "Zminus_scaled": 0.0022526096268306256,
+                      "p_odd": 0.0022426626937036465,
+                      "log_total": 0.47225779733107603
+                    }
+                  },
+                  "negative_scaled_eigenvalues_clipped": 0,
+                  "largest_negative_scaled_eigenvalue_magnitude": 0.0,
+                  "seam_positivity_diagnostic": {
+                    "violated_by_rho_gt_one": false,
+                    "times_with_p_above_half": []
+                  }
+                }
+              }
+            }
+          ],
+          "aggregates": {
+            "true": {
+              "2": {
+                "background_weights": [
+                  0.6424512104551127,
+                  0.15100809908214513,
+                  0.15100809908214474,
+                  0.05553259138059751
+                ],
+                "weighted_p_odd": 0.09769837507229119
+              },
+              "4": {
+                "background_weights": [
+                  0.8847090983513106,
+                  0.05345699584454033,
+                  0.053456995844539945,
+                  0.008376909959609007
+                ],
+                "weighted_p_odd": 0.013337924738789149
+              }
+            },
+            "metzler": {
+              "2": {
+                "background_weights": [
+                  0.7229205397176058,
+                  0.11966277100291069,
+                  0.11966277100291015,
+                  0.03775391827657327
+                ],
+                "weighted_p_odd": 0.08912136439607624
+              },
+              "4": {
+                "background_weights": [
+                  0.9426876712207821,
+                  0.02712127909002254,
+                  0.027121279090022276,
+                  0.0030697705991730787
+                ],
+                "weighted_p_odd": 0.010047902719143494
+              }
+            }
+          }
+        },
+        {
+          "beta": 4.0,
+          "backgrounds": [
+            {
+              "k1": 0,
+              "k3": 0,
+              "signs": [
+                1,
+                1,
+                1
+              ],
+              "evaluated": {
+                "true": {
+                  "rho_odd_even": 1.116693714742845,
+                  "top_blocks": {
+                    "0": {
+                      "key": [
+                        1,
+                        0,
+                        0,
+                        0,
+                        0,
+                        0
+                      ],
+                      "log_top": 8.465079392364494,
+                      "dimension": 15
+                    },
+                    "1": {
+                      "key": [
+                        1,
+                        1,
+                        0,
+                        0,
+                        0,
+                        0
+                      ],
+                      "log_top": 8.57545167139778,
+                      "dimension": 15
+                    }
+                  },
+                  "times": {
+                    "2": {
+                      "Zplus_scaled": 1.5498154110027966,
+                      "Zminus_scaled": 2.044419252775507,
+                      "p_odd": 0.5688051682820254,
+                      "log_total": 18.43023442223029
+                    },
+                    "4": {
+                      "Zplus_scaled": 0.9998957978493266,
+                      "Zminus_scaled": 1.6501834668839013,
+                      "p_odd": 0.6226921167393904,
+                      "log_total": 35.276396236362004
+                    }
+                  },
+                  "negative_scaled_eigenvalues_clipped": 0,
+                  "largest_negative_scaled_eigenvalue_magnitude": 0.0,
+                  "seam_positivity_diagnostic": {
+                    "violated_by_rho_gt_one": true,
+                    "times_with_p_above_half": [
+                      "2",
+                      "4"
+                    ]
+                  }
+                },
+                "metzler": {
+                  "rho_odd_even": 0.8681575738370824,
+                  "top_blocks": {
+                    "0": {
+                      "key": [
+                        0,
+                        0,
+                        0,
+                        0,
+                        0,
+                        0
+                      ],
+                      "log_top": 11.845263996650086,
+                      "dimension": 15
+                    },
+                    "1": {
+                      "key": [
+                        0,
+                        1,
+                        0,
+                        0,
+                        0,
+                        0
+                      ],
+                      "log_top": 11.703881952531177,
+                      "dimension": 15
+                    }
+                  },
+                  "times": {
+                    "2": {
+                      "Zplus_scaled": 1.7545187927344128,
+                      "Zminus_scaled": 1.28023101953128,
+                      "p_odd": 0.4218571871581998,
+                      "log_total": 24.800656980234407
+                    },
+                    "4": {
+                      "Zplus_scaled": 1.5680602565642763,
+                      "Zminus_scaled": 0.8046264754643893,
+                      "p_odd": 0.33912040076880584,
+                      "log_total": 48.24507894186647
+                    }
+                  },
+                  "negative_scaled_eigenvalues_clipped": 0,
+                  "largest_negative_scaled_eigenvalue_magnitude": 0.0,
+                  "seam_positivity_diagnostic": {
+                    "violated_by_rho_gt_one": false,
+                    "times_with_p_above_half": []
+                  }
+                }
+              }
+            },
+            {
+              "k1": 0,
+              "k3": 1,
+              "signs": [
+                1,
+                1,
+                -1
+              ],
+              "evaluated": {
+                "true": {
+                  "rho_odd_even": 0.2348629482756789,
+                  "top_blocks": {
+                    "0": {
+                      "key": [
+                        1,
+                        0,
+                        0,
+                        0,
+                        0,
+                        0
+                      ],
+                      "log_top": 5.708032868998113,
+                      "dimension": 15
+                    },
+                    "1": {
+                      "key": [
+                        1,
+                        1,
+                        0,
+                        0,
+                        0,
+                        0
+                      ],
+                      "log_top": 4.259279735206652,
+                      "dimension": 15
+                    }
+                  },
+                  "times": {
+                    "2": {
+                      "Zplus_scaled": 1.2796335038588458,
+                      "Zminus_scaled": 0.09196737809906219,
+                      "p_odd": 0.06705112202011876,
+                      "log_total": 11.732044322616579
+                    },
+                    "4": {
+                      "Zplus_scaled": 1.075807785465458,
+                      "Zminus_scaled": 0.0036038919178123237,
+                      "p_odd": 0.00333875572529375,
+                      "log_total": 22.90854762553848
+                    }
+                  },
+                  "negative_scaled_eigenvalues_clipped": 0,
+                  "largest_negative_scaled_eigenvalue_magnitude": 0.0,
+                  "seam_positivity_diagnostic": {
+                    "violated_by_rho_gt_one": false,
+                    "times_with_p_above_half": []
+                  }
+                },
+                "metzler": {
+                  "rho_odd_even": 0.20640584685665997,
+                  "top_blocks": {
+                    "0": {
+                      "key": [
+                        1,
+                        0,
+                        0,
+                        0,
+                        0,
+                        0
+                      ],
+                      "log_top": 6.724987242012329,
+                      "dimension": 15
+                    },
+                    "1": {
+                      "key": [
+                        1,
+                        1,
+                        0,
+                        0,
+                        0,
+                        0
+                      ],
+                      "log_top": 5.14707632403027,
+                      "dimension": 15
+                    }
+                  },
+                  "times": {
+                    "2": {
+                      "Zplus_scaled": 1.447975066119431,
+                      "Zminus_scaled": 0.09657850959571457,
+                      "p_odd": 0.06252842964738056,
+                      "log_total": 13.884709404863733
+                    },
+                    "4": {
+                      "Zplus_scaled": 1.1992717252891794,
+                      "Zminus_scaled": 0.0033125128968928977,
+                      "p_odd": 0.002754495520321598,
+                      "log_total": 27.08442174113912
+                    }
+                  },
+                  "negative_scaled_eigenvalues_clipped": 0,
+                  "largest_negative_scaled_eigenvalue_magnitude": 0.0,
+                  "seam_positivity_diagnostic": {
+                    "violated_by_rho_gt_one": false,
+                    "times_with_p_above_half": []
+                  }
+                }
+              }
+            },
+            {
+              "k1": 1,
+              "k3": 0,
+              "signs": [
+                1,
+                -1,
+                1
+              ],
+              "evaluated": {
+                "true": {
+                  "rho_odd_even": 1.9057922644409686,
+                  "top_blocks": {
+                    "0": {
+                      "key": [
+                        0,
+                        0,
+                        0,
+                        0,
+                        0,
+                        0
+                      ],
+                      "log_top": 5.063135060030757,
+                      "dimension": 15
+                    },
+                    "1": {
+                      "key": [
+                        0,
+                        1,
+                        0,
+                        0,
+                        0,
+                        0
+                      ],
+                      "log_top": 5.70803286899811,
+                      "dimension": 15
+                    }
+                  },
+                  "times": {
+                    "2": {
+                      "Zplus_scaled": 0.29760972984066814,
+                      "Zminus_scaled": 1.0739911521172412,
+                      "p_odd": 0.7830201673420906,
+                      "log_total": 11.732044322616574
+                    },
+                    "4": {
+                      "Zplus_scaled": 0.07614697790900408,
+                      "Zminus_scaled": 1.0032646994742669,
+                      "p_odd": 0.9294551101266563,
+                      "log_total": 22.908547625538468
+                    }
+                  },
+                  "negative_scaled_eigenvalues_clipped": 0,
+                  "largest_negative_scaled_eigenvalue_magnitude": 0.0,
+                  "seam_positivity_diagnostic": {
+                    "violated_by_rho_gt_one": true,
+                    "times_with_p_above_half": [
+                      "2",
+                      "4"
+                    ]
+                  }
+                },
+                "metzler": {
+                  "rho_odd_even": 1.4967140350363937,
+                  "top_blocks": {
+                    "0": {
+                      "key": [
+                        0,
+                        0,
+                        0,
+                        0,
+                        0,
+                        0
+                      ],
+                      "log_top": 6.321715180182296,
+                      "dimension": 15
+                    },
+                    "1": {
+                      "key": [
+                        0,
+                        1,
+                        0,
+                        0,
+                        0,
+                        0
+                      ],
+                      "log_top": 6.724987242012329,
+                      "dimension": 15
+                    }
+                  },
+                  "times": {
+                    "2": {
+                      "Zplus_scaled": 0.48119890030154755,
+                      "Zminus_scaled": 1.0633546754135994,
+                      "p_odd": 0.6884543806913614,
+                      "log_total": 13.884709404863735
+                    },
+                    "4": {
+                      "Zplus_scaled": 0.20039628084236402,
+                      "Zminus_scaled": 1.0021879573437098,
+                      "p_odd": 0.8333619596206973,
+                      "log_total": 27.08442174113912
+                    }
+                  },
+                  "negative_scaled_eigenvalues_clipped": 0,
+                  "largest_negative_scaled_eigenvalue_magnitude": 0.0,
+                  "seam_positivity_diagnostic": {
+                    "violated_by_rho_gt_one": true,
+                    "times_with_p_above_half": [
+                      "2",
+                      "4"
+                    ]
+                  }
+                }
+              }
+            },
+            {
+              "k1": 1,
+              "k3": 1,
+              "signs": [
+                1,
+                -1,
+                -1
+              ],
+              "evaluated": {
+                "true": {
+                  "rho_odd_even": 1.794058466150381,
+                  "top_blocks": {
+                    "0": {
+                      "key": [
+                        0,
+                        0,
+                        0,
+                        0,
+                        0,
+                        0
+                      ],
+                      "log_top": 3.373316892782441,
+                      "dimension": 15
+                    },
+                    "1": {
+                      "key": [
+                        1,
+                        1,
+                        0,
+                        1,
+                        1,
+                        0
+                      ],
+                      "log_top": 3.9577972457154225,
+                      "dimension": 19
+                    }
+                  },
+                  "times": {
+                    "2": {
+                      "Zplus_scaled": 0.34042543903242334,
+                      "Zminus_scaled": 1.0313874949580277,
+                      "p_odd": 0.7518426670302899,
+                      "log_total": 8.231727665950638
+                    },
+                    "4": {
+                      "Zplus_scaled": 0.0971133464903452,
+                      "Zminus_scaled": 1.0005879365857757,
+                      "p_odd": 0.9115302605657873,
+                      "log_total": 15.924407233448994
+                    }
+                  },
+                  "negative_scaled_eigenvalues_clipped": 0,
+                  "largest_negative_scaled_eigenvalue_magnitude": 0.0,
+                  "seam_positivity_diagnostic": {
+                    "violated_by_rho_gt_one": true,
+                    "times_with_p_above_half": [
+                      "2",
+                      "4"
+                    ]
+                  }
+                },
+                "metzler": {
+                  "rho_odd_even": 1.8057017642723783,
+                  "top_blocks": {
+                    "0": {
+                      "key": [
+                        0,
+                        0,
+                        0,
+                        0,
+                        0,
+                        0
+                      ],
+                      "log_top": 3.6190588943245885,
+                      "dimension": 15
+                    },
+                    "1": {
+                      "key": [
+                        1,
+                        1,
+                        0,
+                        1,
+                        1,
+                        0
+                      ],
+                      "log_top": 4.210008199621115,
+                      "dimension": 19
+                    }
+                  },
+                  "times": {
+                    "2": {
+                      "Zplus_scaled": 0.3361471790968772,
+                      "Zminus_scaled": 1.0314824771356068,
+                      "p_odd": 0.7542118382962768,
+                      "log_total": 8.73309546266325
+                    },
+                    "4": {
+                      "Zplus_scaled": 0.09474969399691331,
+                      "Zminus_scaled": 1.0006909198600746,
+                      "p_odd": 0.913505403398086,
+                      "log_total": 16.93118946790096
+                    }
+                  },
+                  "negative_scaled_eigenvalues_clipped": 0,
+                  "largest_negative_scaled_eigenvalue_magnitude": 0.0,
+                  "seam_positivity_diagnostic": {
+                    "violated_by_rho_gt_one": true,
+                    "times_with_p_above_half": [
+                      "2",
+                      "4"
+                    ]
+                  }
+                }
+              }
+            }
+          ],
+          "aggregates": {
+            "true": {
+              "2": {
+                "background_weights": [
+                  0.9975027425471343,
+                  0.0012300622754714188,
+                  0.001230062275471412,
+                  3.713290192293899e-05
+                ],
+                "weighted_p_odd": 0.5684582740608267
+              },
+              "4": {
+                "background_weights": [
+                  0.9999914898145028,
+                  4.253122575980352e-06,
+                  4.253122575980307e-06,
+                  3.940345161095217e-09
+                ],
+                "weighted_p_odd": 0.6226907883923628
+              }
+            },
+            "metzler": {
+              "2": {
+                "background_weights": [
+                  0.9999635637349997,
+                  1.8165542778156787e-05,
+                  1.816554277815682e-05,
+                  1.0517944404999072e-07
+                ],
+                "weighted_p_odd": 0.42185553759588496
+              },
+              "4": {
+                "background_weights": [
+                  0.9999999987085377,
+                  6.457186702187811e-10,
+                  6.457186702187811e-10,
+                  2.5150729941757942e-14
+                ],
+                "weighted_p_odd": 0.3391204008707636
+              }
+            }
+          }
+        },
+        {
+          "beta": 8.0,
+          "backgrounds": [
+            {
+              "k1": 0,
+              "k3": 0,
+              "signs": [
+                1,
+                1,
+                1
+              ],
+              "evaluated": {
+                "true": {
+                  "rho_odd_even": 1.574722521615243,
+                  "top_blocks": {
+                    "0": {
+                      "key": [
+                        1,
+                        0,
+                        0,
+                        0,
+                        0,
+                        0
+                      ],
+                      "log_top": 19.67822881414162,
+                      "dimension": 15
+                    },
+                    "1": {
+                      "key": [
+                        1,
+                        1,
+                        0,
+                        0,
+                        0,
+                        0
+                      ],
+                      "log_top": 20.13230789414604,
+                      "dimension": 15
+                    }
+                  },
+                  "times": {
+                    "2": {
+                      "Zplus_scaled": 0.5427917000325874,
+                      "Zminus_scaled": 1.4286889817485091,
+                      "p_odd": 0.7246781543189088,
+                      "log_total": 40.943400663838105
+                    },
+                    "4": {
+                      "Zplus_scaled": 0.18089598490845663,
+                      "Zminus_scaled": 1.1627155892467314,
+                      "p_odd": 0.8653658628817654,
+                      "log_total": 80.82459276958944
+                    }
+                  },
+                  "negative_scaled_eigenvalues_clipped": 0,
+                  "largest_negative_scaled_eigenvalue_magnitude": 0.0,
+                  "seam_positivity_diagnostic": {
+                    "violated_by_rho_gt_one": true,
+                    "times_with_p_above_half": [
+                      "2",
+                      "4"
+                    ]
+                  }
+                },
+                "metzler": {
+                  "rho_odd_even": 1.2481202742090254,
+                  "top_blocks": {
+                    "0": {
+                      "key": [
+                        1,
+                        0,
+                        0,
+                        0,
+                        0,
+                        0
+                      ],
+                      "log_top": 26.1384730464275,
+                      "dimension": 15
+                    },
+                    "1": {
+                      "key": [
+                        1,
+                        1,
+                        0,
+                        0,
+                        0,
+                        0
+                      ],
+                      "log_top": 26.360111685296026,
+                      "dimension": 15
+                    }
+                  },
+                  "times": {
+                    "2": {
+                      "Zplus_scaled": 0.9530455431320487,
+                      "Zminus_scaled": 1.651987571844071,
+                      "p_odd": 0.634152234897488,
+                      "log_total": 53.677668757799545
+                    },
+                    "4": {
+                      "Zplus_scaled": 0.5088647700831684,
+                      "Zminus_scaled": 1.4121739847474866,
+                      "p_odd": 0.7351095761063777,
+                      "log_total": 106.0933127990672
+                    }
+                  },
+                  "negative_scaled_eigenvalues_clipped": 0,
+                  "largest_negative_scaled_eigenvalue_magnitude": 0.0,
+                  "seam_positivity_diagnostic": {
+                    "violated_by_rho_gt_one": true,
+                    "times_with_p_above_half": [
+                      "2",
+                      "4"
+                    ]
+                  }
+                }
+              }
+            },
+            {
+              "k1": 0,
+              "k3": 1,
+              "signs": [
+                1,
+                1,
+                -1
+              ],
+              "evaluated": {
+                "true": {
+                  "rho_odd_even": 0.13515183159649574,
+                  "top_blocks": {
+                    "0": {
+                      "key": [
+                        1,
+                        0,
+                        0,
+                        0,
+                        0,
+                        0
+                      ],
+                      "log_top": 13.575864573085678,
+                      "dimension": 15
+                    },
+                    "1": {
+                      "key": [
+                        1,
+                        1,
+                        0,
+                        0,
+                        0,
+                        0
+                      ],
+                      "log_top": 11.574508119057478,
+                      "dimension": 15
+                    }
+                  },
+                  "times": {
+                    "2": {
+                      "Zplus_scaled": 1.0359787478726528,
+                      "Zminus_scaled": 0.021226730193989372,
+                      "p_odd": 0.020078150023217455,
+                      "log_total": 27.20735823158077
+                    },
+                    "4": {
+                      "Zplus_scaled": 1.0012939244123846,
+                      "Zminus_scaled": 0.0003385843499796448,
+                      "p_odd": 0.0003380325089468251,
+                      "log_total": 54.30508947001113
+                    }
+                  },
+                  "negative_scaled_eigenvalues_clipped": 0,
+                  "largest_negative_scaled_eigenvalue_magnitude": 0.0,
+                  "seam_positivity_diagnostic": {
+                    "violated_by_rho_gt_one": false,
+                    "times_with_p_above_half": []
+                  }
+                },
+                "metzler": {
+                  "rho_odd_even": 0.10699722258058222,
+                  "top_blocks": {
+                    "0": {
+                      "key": [
+                        1,
+                        0,
+                        0,
+                        0,
+                        0,
+                        0
+                      ],
+                      "log_top": 15.833663815543915,
+                      "dimension": 15
+                    },
+                    "1": {
+                      "key": [
+                        1,
+                        1,
+                        0,
+                        0,
+                        0,
+                        0
+                      ],
+                      "log_top": 13.59871141349597,
+                      "dimension": 15
+                    }
+                  },
+                  "times": {
+                    "2": {
+                      "Zplus_scaled": 1.0669065994163387,
+                      "Zminus_scaled": 0.015951315179200395,
+                      "p_odd": 0.01473075549820256,
+                      "log_total": 31.746931394373714
+                    },
+                    "4": {
+                      "Zplus_scaled": 1.004476307946587,
+                      "Zminus_scaled": 0.00014119276419677322,
+                      "p_odd": 0.00014054380308612676,
+                      "log_total": 63.33926213493386
+                    }
+                  },
+                  "negative_scaled_eigenvalues_clipped": 0,
+                  "largest_negative_scaled_eigenvalue_magnitude": 0.0,
+                  "seam_positivity_diagnostic": {
+                    "violated_by_rho_gt_one": false,
+                    "times_with_p_above_half": []
+                  }
+                }
+              }
+            },
+            {
+              "k1": 1,
+              "k3": 0,
+              "signs": [
+                1,
+                -1,
+                1
+              ],
+              "evaluated": {
+                "true": {
+                  "rho_odd_even": 5.27257509952334,
+                  "top_blocks": {
+                    "0": {
+                      "key": [
+                        0,
+                        0,
+                        0,
+                        0,
+                        0,
+                        0
+                      ],
+                      "log_top": 11.913345696189323,
+                      "dimension": 15
+                    },
+                    "1": {
+                      "key": [
+                        0,
+                        1,
+                        0,
+                        0,
+                        0,
+                        0
+                      ],
+                      "log_top": 13.575864573085672,
+                      "dimension": 15
+                    }
+                  },
+                  "times": {
+                    "2": {
+                      "Zplus_scaled": 0.036904221390005904,
+                      "Zminus_scaled": 1.020301256676637,
+                      "p_odd": 0.9650926691587957,
+                      "log_total": 27.20735823158076
+                    },
+                    "4": {
+                      "Zplus_scaled": 0.0012947579683343555,
+                      "Zminus_scaled": 1.0003377507940296,
+                      "p_odd": 0.9987073522903782,
+                      "log_total": 54.30508947001111
+                    }
+                  },
+                  "negative_scaled_eigenvalues_clipped": 0,
+                  "largest_negative_scaled_eigenvalue_magnitude": 0.0,
+                  "seam_positivity_diagnostic": {
+                    "violated_by_rho_gt_one": true,
+                    "times_with_p_above_half": [
+                      "2",
+                      "4"
+                    ]
+                  }
+                },
+                "metzler": {
+                  "rho_odd_even": 3.8660726508822343,
+                  "top_blocks": {
+                    "0": {
+                      "key": [
+                        0,
+                        0,
+                        0,
+                        0,
+                        0,
+                        0
+                      ],
+                      "log_top": 14.481424642673034,
+                      "dimension": 15
+                    },
+                    "1": {
+                      "key": [
+                        0,
+                        1,
+                        0,
+                        0,
+                        0,
+                        0
+                      ],
+                      "log_top": 15.833663815543913,
+                      "dimension": 15
+                    }
+                  },
+                  "times": {
+                    "2": {
+                      "Zplus_scaled": 0.06909748658381624,
+                      "Zminus_scaled": 1.013760428011724,
+                      "p_odd": 0.936189701665869,
+                      "log_total": 31.746931394373714
+                    },
+                    "4": {
+                      "Zplus_scaled": 0.0044811094527015495,
+                      "Zminus_scaled": 1.0001363912580825,
+                      "p_odd": 0.9955394869693878,
+                      "log_total": 63.339262134933854
+                    }
+                  },
+                  "negative_scaled_eigenvalues_clipped": 0,
+                  "largest_negative_scaled_eigenvalue_magnitude": 0.0,
+                  "seam_positivity_diagnostic": {
+                    "violated_by_rho_gt_one": true,
+                    "times_with_p_above_half": [
+                      "2",
+                      "4"
+                    ]
+                  }
+                }
+              }
+            },
+            {
+              "k1": 1,
+              "k3": 1,
+              "signs": [
+                1,
+                -1,
+                -1
+              ],
+              "evaluated": {
+                "true": {
+                  "rho_odd_even": 6.720118064452726,
+                  "top_blocks": {
+                    "0": {
+                      "key": [
+                        0,
+                        0,
+                        0,
+                        0,
+                        0,
+                        0
+                      ],
+                      "log_top": 8.644927291056552,
+                      "dimension": 15
+                    },
+                    "1": {
+                      "key": [
+                        1,
+                        1,
+                        0,
+                        1,
+                        1,
+                        0
+                      ],
+                      "log_top": 10.550033014552264,
+                      "dimension": 19
+                    }
+                  },
+                  "times": {
+                    "2": {
+                      "Zplus_scaled": 0.022923106320754807,
+                      "Zminus_scaled": 1.000809826803286,
+                      "p_odd": 0.9776083140640964,
+                      "log_total": 21.123521714209602
+                    },
+                    "4": {
+                      "Zplus_scaled": 0.0004908644504195895,
+                      "Zminus_scaled": 1.000000530433897,
+                      "p_odd": 0.99950937663939,
+                      "log_total": 42.20062333239844
+                    }
+                  },
+                  "negative_scaled_eigenvalues_clipped": 0,
+                  "largest_negative_scaled_eigenvalue_magnitude": 0.0,
+                  "seam_positivity_diagnostic": {
+                    "violated_by_rho_gt_one": true,
+                    "times_with_p_above_half": [
+                      "2",
+                      "4"
+                    ]
+                  }
+                },
+                "metzler": {
+                  "rho_odd_even": 8.275010840969568,
+                  "top_blocks": {
+                    "0": {
+                      "key": [
+                        0,
+                        0,
+                        0,
+                        0,
+                        0,
+                        0
+                      ],
+                      "log_top": 9.12831184758031,
+                      "dimension": 15
+                    },
+                    "1": {
+                      "key": [
+                        1,
+                        1,
+                        0,
+                        1,
+                        1,
+                        0
+                      ],
+                      "log_top": 11.241552078929535,
+                      "dimension": 19
+                    }
+                  },
+                  "times": {
+                    "2": {
+                      "Zplus_scaled": 0.01524750511433545,
+                      "Zminus_scaled": 1.000665066017948,
+                      "p_odd": 0.9849913215491158,
+                      "log_total": 22.49889145127752
+                    },
+                    "4": {
+                      "Zplus_scaled": 0.0002136656116694549,
+                      "Zminus_scaled": 1.000000397971596,
+                      "p_odd": 0.9997863801165684,
+                      "log_total": 44.96642235639307
+                    }
+                  },
+                  "negative_scaled_eigenvalues_clipped": 0,
+                  "largest_negative_scaled_eigenvalue_magnitude": 0.0,
+                  "seam_positivity_diagnostic": {
+                    "violated_by_rho_gt_one": true,
+                    "times_with_p_above_half": [
+                      "2",
+                      "4"
+                    ]
+                  }
+                }
+              }
+            }
+          ],
+          "aggregates": {
+            "true": {
+              "2": {
+                "background_weights": [
+                  0.9999978321146553,
+                  1.0827087011367627e-06,
+                  1.082708701136751e-06,
+                  2.467942282514205e-09
+                ],
+                "weighted_p_odd": 0.7246776523654574
+              },
+              "4": {
+                "background_weights": [
+                  0.9999999999939222,
+                  3.0389674901963698e-12,
+                  3.038967490196305e-12,
+                  1.681989205212524e-17
+                ],
+                "weighted_p_odd": 0.8653658628795419
+              }
+            },
+            "metzler": {
+              "2": {
+                "background_weights": [
+                  0.9999999994020667,
+                  2.9895221719417653e-10,
+                  2.9895221719417653e-10,
+                  2.8789164617487754e-14
+                ],
+                "weighted_p_odd": 0.6341522348026154
+              },
+              "4": {
+                "background_weights": [
+                  1.0,
+                  2.704903136915308e-19,
+                  2.704903136915289e-19,
+                  2.837453707579739e-27
+                ],
+                "weighted_p_odd": 0.7351095761063777
+              }
+            }
+          }
+        },
+        {
+          "beta": 16.0,
+          "backgrounds": [
+            {
+              "k1": 0,
+              "k3": 0,
+              "signs": [
+                1,
+                1,
+                1
+              ],
+              "evaluated": {
+                "true": {
+                  "rho_odd_even": 3.072609878666932,
+                  "top_blocks": {
+                    "0": {
+                      "key": [
+                        1,
+                        0,
+                        0,
+                        0,
+                        0,
+                        0
+                      ],
+                      "log_top": 41.140686465843,
+                      "dimension": 15
+                    },
+                    "1": {
+                      "key": [
+                        1,
+                        1,
+                        0,
+                        0,
+                        0,
+                        0
+                      ],
+                      "log_top": 42.2632137896362,
+                      "dimension": 15
+                    }
+                  },
+                  "times": {
+                    "2": {
+                      "Zplus_scaled": 0.11353314126083638,
+                      "Zminus_scaled": 1.1061497403302911,
+                      "p_odd": 0.9069158524937829,
+                      "log_total": 84.72501847110706
+                    },
+                    "4": {
+                      "Zplus_scaled": 0.011277288678127474,
+                      "Zminus_scaled": 1.01121943174209,
+                      "p_odd": 0.9889708314433588,
+                      "log_total": 169.07510256006148
+                    }
+                  },
+                  "negative_scaled_eigenvalues_clipped": 3,
+                  "largest_negative_scaled_eigenvalue_magnitude": 3.393740238682978e-21,
+                  "seam_positivity_diagnostic": {
+                    "violated_by_rho_gt_one": true,
+                    "times_with_p_above_half": [
+                      "2",
+                      "4"
+                    ]
+                  }
+                },
+                "metzler": {
+                  "rho_odd_even": 2.3053940906679413,
+                  "top_blocks": {
+                    "0": {
+                      "key": [
+                        1,
+                        0,
+                        0,
+                        0,
+                        0,
+                        0
+                      ],
+                      "log_top": 53.894953164175625,
+                      "dimension": 15
+                    },
+                    "1": {
+                      "key": [
+                        1,
+                        1,
+                        0,
+                        0,
+                        0,
+                        0
+                      ],
+                      "log_top": 54.73020479810039,
+                      "dimension": 15
+                    }
+                  },
+                  "times": {
+                    "2": {
+                      "Zplus_scaled": 0.2087486615135784,
+                      "Zminus_scaled": 1.188275163251297,
+                      "p_odd": 0.8505761621146928,
+                      "log_total": 109.79475373056417
+                    },
+                    "4": {
+                      "Zplus_scaled": 0.03582551511911145,
+                      "Zminus_scaled": 1.0354013221862701,
+                      "p_odd": 0.9665565556505019,
+                      "log_total": 218.989623760979
+                    }
+                  },
+                  "negative_scaled_eigenvalues_clipped": 14,
+                  "largest_negative_scaled_eigenvalue_magnitude": 3.9853475426728603e-20,
+                  "seam_positivity_diagnostic": {
+                    "violated_by_rho_gt_one": true,
+                    "times_with_p_above_half": [
+                      "2",
+                      "4"
+                    ]
+                  }
+                }
+              }
+            },
+            {
+              "k1": 0,
+              "k3": 1,
+              "signs": [
+                1,
+                1,
+                -1
+              ],
+              "evaluated": {
+                "true": {
+                  "rho_odd_even": 0.032077862549358675,
+                  "top_blocks": {
+                    "0": {
+                      "key": [
+                        1,
+                        0,
+                        0,
+                        0,
+                        0,
+                        0
+                      ],
+                      "log_top": 28.503140646737673,
+                      "dimension": 15
+                    },
+                    "1": {
+                      "key": [
+                        1,
+                        1,
+                        0,
+                        0,
+                        0,
+                        0
+                      ],
+                      "log_top": 25.063551519773416,
+                      "dimension": 15
+                    }
+                  },
+                  "times": {
+                    "2": {
+                      "Zplus_scaled": 1.0008147064809394,
+                      "Zminus_scaled": 0.0010456057372434098,
+                      "p_odd": 0.0010436641959879335,
+                      "log_total": 57.0081398774558
+                    },
+                    "4": {
+                      "Zplus_scaled": 1.0000006637466219,
+                      "Zminus_scaled": 1.0590465646038956e-06,
+                      "p_odd": 1.059044740088833e-06,
+                      "log_total": 114.0125643097424
+                    }
+                  },
+                  "negative_scaled_eigenvalues_clipped": 2,
+                  "largest_negative_scaled_eigenvalue_magnitude": 6.270452885497972e-26,
+                  "seam_positivity_diagnostic": {
+                    "violated_by_rho_gt_one": false,
+                    "times_with_p_above_half": []
+                  }
+                },
+                "metzler": {
+                  "rho_odd_even": 0.02000929265723031,
+                  "top_blocks": {
+                    "0": {
+                      "key": [
+                        1,
+                        0,
+                        0,
+                        0,
+                        0,
+                        0
+                      ],
+                      "log_top": 33.14847983822884,
+                      "dimension": 15
+                    },
+                    "1": {
+                      "key": [
+                        1,
+                        1,
+                        0,
+                        0,
+                        0,
+                        0
+                      ],
+                      "log_top": 29.236921357753783,
+                      "dimension": 15
+                    }
+                  },
+                  "times": {
+                    "2": {
+                      "Zplus_scaled": 1.0022609731181922,
+                      "Zminus_scaled": 0.00042191062925490193,
+                      "p_odd": 0.0004207817208149048,
+                      "log_total": 66.29963896769661
+                    },
+                    "4": {
+                      "Zplus_scaled": 1.000005111999438,
+                      "Zminus_scaled": 1.6055735206590166e-07,
+                      "p_odd": 1.6055650552260827e-07,
+                      "log_total": 132.59392462545824
+                    }
+                  },
+                  "negative_scaled_eigenvalues_clipped": 1,
+                  "largest_negative_scaled_eigenvalue_magnitude": 9.35126766099545e-22,
+                  "seam_positivity_diagnostic": {
+                    "violated_by_rho_gt_one": false,
+                    "times_with_p_above_half": []
+                  }
+                }
+              }
+            },
+            {
+              "k1": 1,
+              "k3": 0,
+              "signs": [
+                1,
+                -1,
+                1
+              ],
+              "evaluated": {
+                "true": {
+                  "rho_odd_even": 35.03478196593515,
+                  "top_blocks": {
+                    "0": {
+                      "key": [
+                        0,
+                        0,
+                        0,
+                        0,
+                        0,
+                        0
+                      ],
+                      "log_top": 24.946799308255915,
+                      "dimension": 15
+                    },
+                    "1": {
+                      "key": [
+                        0,
+                        1,
+                        0,
+                        0,
+                        0,
+                        0
+                      ],
+                      "log_top": 28.50314064673766,
+                      "dimension": 15
+                    }
+                  },
+                  "times": {
+                    "2": {
+                      "Zplus_scaled": 0.000816321250543654,
+                      "Zminus_scaled": 1.001043990967639,
+                      "p_odd": 0.9991851945420053,
+                      "log_total": 57.00813987745577
+                    },
+                    "4": {
+                      "Zplus_scaled": 6.637492270167419e-07,
+                      "Zminus_scaled": 1.0000010590439594,
+                      "p_odd": 0.9999993362519166,
+                      "log_total": 114.01256430974234
+                    }
+                  },
+                  "negative_scaled_eigenvalues_clipped": 1,
+                  "largest_negative_scaled_eigenvalue_magnitude": 2.4165208800842896e-26,
+                  "seam_positivity_diagnostic": {
+                    "violated_by_rho_gt_one": true,
+                    "times_with_p_above_half": [
+                      "2",
+                      "4"
+                    ]
+                  }
+                },
+                "metzler": {
+                  "rho_odd_even": 21.03063086723888,
+                  "top_blocks": {
+                    "0": {
+                      "key": [
+                        0,
+                        0,
+                        0,
+                        0,
+                        0,
+                        0
+                      ],
+                      "log_top": 30.102499850521994,
+                      "dimension": 15
+                    },
+                    "1": {
+                      "key": [
+                        0,
+                        1,
+                        0,
+                        0,
+                        0,
+                        0
+                      ],
+                      "log_top": 33.14847983822883,
+                      "dimension": 15
+                    }
+                  },
+                  "times": {
+                    "2": {
+                      "Zplus_scaled": 0.002268012904452809,
+                      "Zminus_scaled": 1.0004148708429945,
+                      "p_odd": 0.9977380556293369,
+                      "log_total": 66.2996389676966
+                    },
+                    "4": {
+                      "Zplus_scaled": 5.112048996585284e-06,
+                      "Zminus_scaled": 1.0000001605077935,
+                      "p_odd": 0.9999948879779569,
+                      "log_total": 132.59392462545821
+                    }
+                  },
+                  "negative_scaled_eigenvalues_clipped": 1,
+                  "largest_negative_scaled_eigenvalue_magnitude": 6.790380910490064e-23,
+                  "seam_positivity_diagnostic": {
+                    "violated_by_rho_gt_one": true,
+                    "times_with_p_above_half": [
+                      "2",
+                      "4"
+                    ]
+                  }
+                }
+              }
+            },
+            {
+              "k1": 1,
+              "k3": 1,
+              "signs": [
+                1,
+                -1,
+                -1
+              ],
+              "evaluated": {
+                "true": {
+                  "rho_odd_even": 67.37266615937621,
+                  "top_blocks": {
+                    "0": {
+                      "key": [
+                        0,
+                        0,
+                        0,
+                        0,
+                        0,
+                        0
+                      ],
+                      "log_top": 18.513539455508493,
+                      "dimension": 15
+                    },
+                    "1": {
+                      "key": [
+                        1,
+                        1,
+                        0,
+                        1,
+                        1,
+                        0
+                      ],
+                      "log_top": 22.7237788445737,
+                      "dimension": 19
+                    }
+                  },
+                  "times": {
+                    "2": {
+                      "Zplus_scaled": 0.00022104796942048105,
+                      "Zminus_scaled": 1.0000007405365177,
+                      "p_odd": 0.9997790010456075,
+                      "log_total": 45.447779453061905
+                    },
+                    "4": {
+                      "Zplus_scaled": 4.8536662360569364e-08,
+                      "Zminus_scaled": 1.0000000000005416,
+                      "p_odd": 0.9999999514633399,
+                      "log_total": 90.895115426832
+                    }
+                  },
+                  "negative_scaled_eigenvalues_clipped": 1,
+                  "largest_negative_scaled_eigenvalue_magnitude": 5.810588078073199e-28,
+                  "seam_positivity_diagnostic": {
+                    "violated_by_rho_gt_one": true,
+                    "times_with_p_above_half": [
+                      "2",
+                      "4"
+                    ]
+                  }
+                },
+                "metzler": {
+                  "rho_odd_even": 119.08211692664032,
+                  "top_blocks": {
+                    "0": {
+                      "key": [
+                        0,
+                        0,
+                        0,
+                        0,
+                        0,
+                        0
+                      ],
+                      "log_top": 19.455008564920035,
+                      "dimension": 15
+                    },
+                    "1": {
+                      "key": [
+                        1,
+                        1,
+                        0,
+                        1,
+                        1,
+                        0
+                      ],
+                      "log_top": 24.234821878257936,
+                      "dimension": 19
+                    }
+                  },
+                  "times": {
+                    "2": {
+                      "Zplus_scaled": 7.092171405920209e-05,
+                      "Zminus_scaled": 1.0000004037208428,
+                      "p_odd": 0.9999290833441022,
+                      "log_total": 48.46971507940724
+                    },
+                    "4": {
+                      "Zplus_scaled": 4.973108771446376e-09,
+                      "Zminus_scaled": 1.0000000000001619,
+                      "p_odd": 0.9999999950268912,
+                      "log_total": 96.93928751800502
+                    }
+                  },
+                  "negative_scaled_eigenvalues_clipped": 2,
+                  "largest_negative_scaled_eigenvalue_magnitude": 3.702154712829073e-27,
+                  "seam_positivity_diagnostic": {
+                    "violated_by_rho_gt_one": true,
+                    "times_with_p_above_half": [
+                      "2",
+                      "4"
+                    ]
+                  }
+                }
+              }
+            }
+          ],
+          "aggregates": {
+            "true": {
+              "2": {
+                "background_weights": [
+                  0.9999999999981646,
+                  9.177250181577257e-13,
+                  9.177250181576996e-13,
+                  8.752091110248849e-18
+                ],
+                "weighted_p_odd": 0.9069158524930363
+              },
+              "4": {
+                "background_weights": [
+                  1.0,
+                  1.2207970700712611e-24,
+                  1.2207970700711917e-24,
+                  1.1139430616433229e-34
+                ],
+                "weighted_p_odd": 0.9889708314433588
+              }
+            },
+            "metzler": {
+              "2": {
+                "background_weights": [
+                  1.0,
+                  1.289174387795582e-19,
+                  1.2891743877955637e-19,
+                  2.327416512939385e-27
+                ],
+                "weighted_p_odd": 0.8505761621146928
+              },
+              "4": {
+                "background_weights": [
+                  1.0,
+                  3.01178943336644e-38,
+                  3.011789433366354e-38,
+                  9.867620879091888e-54
+                ],
+                "weighted_p_odd": 0.9665565556505019
+              }
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

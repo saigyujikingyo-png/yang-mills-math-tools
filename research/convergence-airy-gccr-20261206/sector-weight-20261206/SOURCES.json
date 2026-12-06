@@ -1,0 +1,45 @@
+{
+  "date": "2026-12-06",
+  "repository_base": "d363d825e7c77876e06b05859c178fe823218c2e",
+  "incoming_third_neon_reply": {
+    "source": "user attachment in active conversation",
+    "sha256": "e6f34ef284233fc477a50a3298a2b2ab2d95293f8b8db24c8c81aa7366e303dd",
+    "bytes": 19778,
+    "title": "Neon 第三轮联合回件：中性投影合龙、P1 奇通量破壁解剖与单顶点三环 3-环面精确规格书"
+  },
+  "external_messages_sent": false,
+  "primary_sources": [
+    {
+      "url": "https://arxiv.org/abs/hep-lat/9906036",
+      "scope": "physical Peter-Weyl/intertwiner basis"
+    },
+    {
+      "url": "https://arxiv.org/pdf/2110.06942",
+      "scope": "real-time Hamiltonian truncation from low local quantum numbers; not automatically a full Euclidean heat-trace estimate"
+    },
+    {
+      "url": "https://arxiv.org/pdf/1910.12565",
+      "scope": "Eq 2.6 twist-dependent fractional topological charge"
+    },
+    {
+      "url": "https://arxiv.org/pdf/2304.11813",
+      "scope": "geometric lattice charge and admissibility in section 3.2"
+    }
+  ],
+  "discovery": {
+    "SciSpace": "searched representation-truncation literature; broad search returned unverified 2026 claims which were not adopted",
+    "primary_verification": "original arXiv/author papers opened via web"
+  },
+  "concurrent_upstream": {
+    "publication_parent": "d1b574040a362e00d2283540bffbc59d3ca68319",
+    "commits": [
+      "16b3e5158ece8a1b18f752cc6ba4e8adbb87f722",
+      "d1b574040a362e00d2283540bffbc59d3ca68319"
+    ],
+    "files": [
+      "research/convergence-airy-gccr-20261206/NEON-III-CENTER-BALANCE.md",
+      "scalar/neon_iii_center_checks.py"
+    ],
+    "integration": "fast-forwarded locally and preserved; separately reviewed in UPSTREAM-NEON3-INTEGRATION.md"
+  }
+}

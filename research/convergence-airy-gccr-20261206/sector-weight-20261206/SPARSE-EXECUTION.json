@@ -1,0 +1,67 @@
+{
+  "date": "2026-12-06",
+  "environment": {
+    "python": "3.12.16",
+    "numpy": "2.3.5",
+    "scipy": "1.17.0",
+    "sympy": "1.14.0"
+  },
+  "files": [
+    {
+      "path": "sparse_tetrahedral.py",
+      "bytes": 8733,
+      "sha256": "ee66a86042ae1523557705a99301a6f6a7d0f073150604f6517a357d75458a7a"
+    },
+    {
+      "path": "three_loop_model.py",
+      "bytes": 9640,
+      "sha256": "b3301c306549ec9165077a576c2d9b11a6f8b25cba06867089219a87c19cd99b"
+    },
+    {
+      "path": "three_loop_haar_check.py",
+      "bytes": 5939,
+      "sha256": "f2cef89086988fa2a4e6f3a9dd9f9982e87a3954f8a53ff62233e9f8caaa075e"
+    },
+    {
+      "path": "collar_check.py",
+      "bytes": 2001,
+      "sha256": "12766ef4ed54f5d2c95b64231f5919b313d6cade0b6a470843a3b87c19c3e557"
+    },
+    {
+      "path": "SPARSE-K4.json",
+      "bytes": 14846,
+      "sha256": "017e44d62babc8726b6388ace99e0df05b0600d862f38d0e575f9b04321d9d0a"
+    },
+    {
+      "path": "SPARSE-K4-LARGE.json",
+      "bytes": 27562,
+      "sha256": "9d75b798f62f807410a3d06808ef4cfc585f3a23743403a9f73a4313a2316fbc"
+    },
+    {
+      "path": "THREE-LOOP-SPECTRA.json",
+      "bytes": 136225,
+      "sha256": "705298617fbbc9ea725f81dbd30acdc19a6ee24fca1cad90a54eab369a2d0e2e"
+    },
+    {
+      "path": "THREE-LOOP-HAAR-CHECKS.json",
+      "bytes": 1214,
+      "sha256": "cf7234a1924facd7a01970b926f28ca5a1aae4c7ba551d0b4b7b3e319690a3d7"
+    },
+    {
+      "path": "COLLAR-CHECKS.json",
+      "bytes": 896,
+      "sha256": "37ff835018b8fa6e4980f4b2c33fc8070971d2a9963f44cf9fa540e302022b6b"
+    },
+    {
+      "path": "COLLAR-LEMMA.md",
+      "bytes": 5215,
+      "sha256": "22cb1de8c3e61a746cc81c158c73f1067eb7f822a32fbbf94016b231c034ef9b"
+    },
+    {
+      "path": "SPARSE-AND-THREE-LOOP-REPORT.md",
+      "bytes": 9030,
+      "sha256": "361de577ef1971c0e8c15506b15f5fd76af1694eac6c23a93b85d1a74ca9f319"
+    }
+  ],
+  "scope": "Exact reduced-element/cubature/moment checks separated from floating compressed spectra. No infinite-spin or 4D result."
+}

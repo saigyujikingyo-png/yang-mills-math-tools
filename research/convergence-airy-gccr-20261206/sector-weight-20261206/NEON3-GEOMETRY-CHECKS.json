@@ -1,0 +1,154 @@
+{
+  "exact_geometry": {
+    "SU2_link_checks": [
+      {
+        "L3": 2,
+        "periodic_local_gauge_cut_identity": [
+          true,
+          true
+        ],
+        "holonomy": "i sigma_3",
+        "global_constant_conjugation_alone_is_cut_flip": false
+      },
+      {
+        "L3": 3,
+        "periodic_local_gauge_cut_identity": [
+          true,
+          true,
+          true
+        ],
+        "holonomy": "i sigma_3",
+        "global_constant_conjugation_alone_is_cut_flip": false
+      },
+      {
+        "L3": 4,
+        "periodic_local_gauge_cut_identity": [
+          true,
+          true,
+          true,
+          true
+        ],
+        "holonomy": "i sigma_3",
+        "global_constant_conjugation_alone_is_cut_flip": false
+      }
+    ],
+    "flat_quotient_fixed_classes": [
+      [
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        1,
+        2
+      ],
+      [
+        2,
+        1,
+        0
+      ],
+      [
+        2,
+        1,
+        2
+      ]
+    ],
+    "flat_quotient_fixed_class_count": 4,
+    "U1_flat_path": "U3(x;s)=exp(i*pi*s/L3), U1=U0=1; all plaquettes 1 for 0<=s<=1",
+    "U1_path_magnetic_action": "exactly zero"
+  },
+  "free_single_twist_neutral": [
+    {
+      "rho": "2.0",
+      "diagnostic_only": true,
+      "values": [
+        {
+          "mode_cutoff": 3,
+          "psi_neutral_free": "0.000141385055121876583480204391969567812416263926"
+        },
+        {
+          "mode_cutoff": 4,
+          "psi_neutral_free": "0.000141385055121876603493174010302786836590740854"
+        }
+      ],
+      "lowest_two_boson_leading_term": "0.000139493694248359819671010650608325111528134203"
+    },
+    {
+      "rho": "2.5",
+      "diagnostic_only": true,
+      "values": [
+        {
+          "mode_cutoff": 3,
+          "psi_neutral_free": "0.00000604722492583239413796182463587075742438121506"
+        },
+        {
+          "mode_cutoff": 4,
+          "psi_neutral_free": "0.000006047224925832394138015035753514855142249239"
+        }
+      ],
+      "lowest_two_boson_leading_term": "0.00000602806910156025844299246647791143311095623598"
+    }
+  ],
+  "rotor_node_countercontrol": [
+    {
+      "beta": 8,
+      "odd_character_eigenvalue": 0.8192494103556204,
+      "beta_times_eigenvalue_defect": 1.446004717155037
+    },
+    {
+      "beta": 16,
+      "odd_character_eigenvalue": 0.9078148458807506,
+      "beta_times_eigenvalue_defect": 1.474962465907991
+    },
+    {
+      "beta": 32,
+      "odd_character_eigenvalue": 0.9535031514532271,
+      "beta_times_eigenvalue_defect": 1.487899153496734
+    },
+    {
+      "beta": 64,
+      "odd_character_eigenvalue": 0.9766555133965145,
+      "beta_times_eigenvalue_defect": 1.4940471426230744
+    }
+  ],
+  "three_loop_dimensions": [
+    {
+      "j_max": 1.0,
+      "dimension": 99,
+      "nonempty_blocks": 46,
+      "largest_block": 15
+    },
+    {
+      "j_max": 1.5,
+      "dimension": 421,
+      "nonempty_blocks": 64,
+      "largest_block": 19
+    },
+    {
+      "j_max": 4.0,
+      "dimension": 34497,
+      "nonempty_blocks": 64,
+      "largest_block": 1359
+    },
+    {
+      "j_max": 6.0,
+      "dimension": 280735,
+      "nonempty_blocks": 64,
+      "largest_block": 8470
+    },
+    {
+      "j_max": 7.0,
+      "dimension": 641292,
+      "nonempty_blocks": 64,
+      "largest_block": 17802
+    },
+    {
+      "j_max": 8.0,
+      "dimension": 1325745,
+      "nonempty_blocks": 64,
+      "largest_block": 34497
+    }
+  ],
+  "scope": "free projected oscillators, exact graph geometry and an isolated SU2 rotor; no Wilson odd-sector lower gap or spatial ascent claim"
+}

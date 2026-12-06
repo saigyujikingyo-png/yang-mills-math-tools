@@ -1,0 +1,106 @@
+{
+  "checks": {
+    "certified_interval_adapter": 720,
+    "coordinate_order": 256,
+    "direct_coarse_contraction": 240,
+    "four_term_projector": 36,
+    "fourier_dominance": 1680,
+    "one_sided_q_adapter": 720,
+    "power_moment": 5040,
+    "purity_monotonicity": 5760,
+    "seam_dictionary": 240
+  },
+  "coordinate_curvature_countermodels": [
+    {
+      "c": "1/2",
+      "q0": "9/10",
+      "qm": "1/10",
+      "thermal_curvature_sign": "positive"
+    },
+    {
+      "c": "1/10",
+      "q0": "1/5",
+      "qm": "4/5",
+      "thermal_curvature_sign": "negative"
+    }
+  ],
+  "evidence": "exact finite Fraction checks; no interacting Wilson input measured",
+  "illustrative_thermal_budgets": [
+    {
+      "R_final_rational_upper": "25512333/1000000000000",
+      "R_initial_upper": "3/7",
+      "assertion": "exact rational sufficient budget",
+      "neutral_purity_lower": "9999/10000",
+      "p_neutral_lower": "7/10",
+      "psi_final_rational_upper": "755097817667/4999500000000000",
+      "q_each": "1/10",
+      "rmax_upper": "1/7",
+      "seam_each": "4/5",
+      "seam_input_scope": "q upper bounds, equivalently seam lower bounds; adapter A.11",
+      "target_psi": "1/4097",
+      "time_multiplier": 6
+    },
+    {
+      "R_final_rational_upper": "45845087/1000000000000",
+      "R_initial_upper": "3/2",
+      "assertion": "exact rational sufficient budget",
+      "neutral_purity_lower": "9999/10000",
+      "p_neutral_lower": "2/5",
+      "psi_final_rational_upper": "958405024913/4999500000000000",
+      "q_each": "1/5",
+      "rmax_upper": "1/2",
+      "seam_each": "3/5",
+      "seam_input_scope": "q upper bounds, equivalently seam lower bounds; adapter A.11",
+      "target_psi": "1/4097",
+      "time_multiplier": 16
+    },
+    {
+      "R_final_rational_upper": "67784119/1000000000000",
+      "R_initial_upper": "17/8",
+      "assertion": "exact rational sufficient budget",
+      "neutral_purity_lower": "9999/10000",
+      "p_neutral_lower": "8/25",
+      "psi_final_rational_upper": "1177773405881/4999500000000000",
+      "q_each": "6/25",
+      "rmax_upper": "3/4",
+      "seam_each": "13/25",
+      "seam_input_scope": "q upper bounds, equivalently seam lower bounds; adapter A.11",
+      "target_psi": "1/4097",
+      "time_multiplier": 37
+    },
+    {
+      "R_final_rational_upper": "8771699/125000000000",
+      "R_initial_upper": "4",
+      "assertion": "exact rational sufficient budget",
+      "neutral_purity_lower": "9999/10000",
+      "p_neutral_lower": "1/5",
+      "psi_final_rational_upper": "150208218301/624937500000000",
+      "q_each": "2/5",
+      "rmax_upper": "11/12",
+      "seam_each": "1/5",
+      "seam_input_scope": "q upper bounds, equivalently seam lower bounds; adapter A.11",
+      "target_psi": "1/4097",
+      "time_multiplier": 127
+    }
+  ],
+  "rare_background_counterexample": {
+    "p": [
+      "1/100000000",
+      "1/100000000",
+      "1/100000000",
+      "49/100"
+    ],
+    "weighted_p": "49999999/100000000000000",
+    "weights": [
+      "333333/1000000",
+      "333333/1000000",
+      "333333/1000000",
+      "1/1000000"
+    ]
+  },
+  "single_C123_countermodel": {
+    "full_purity_at_t2": "3988018028003/15955255326409",
+    "minimum_kernel_entry": "1/8000",
+    "r_C123_at_t2": "400/3994003"
+  }
+}
