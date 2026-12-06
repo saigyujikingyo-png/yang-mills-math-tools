@@ -11,6 +11,7 @@ Read this file whenever entering the repository from a fresh chat or agent. 这�
 Active integrated research branch: [research/convergence-airy-gccr-20261206](https://github.com/saigyujikingyo-png/yang-mills-math-tools/tree/research/convergence-airy-gccr-20261206). Integration/review discussion: [PR #1](https://github.com/saigyujikingyo-png/yang-mills-math-tools/pull/1). Preserve parallel work; never force-push or merge unrelated branches automatically.
 
 ## Research contract
+- Each active research turn must aim to complete at least five distinct construct–adversarial-check–repair cycles in the current response. Follow the exact acceptance and shortfall rules in RESEARCH-WORKFLOW.md §8; record actual results, never count future tasks or invent external reviews.
 - Target: real isotropic four-dimensional pure SU(2) Wilson law; correct Perron normalization; fixed positive physical time and volume/refinement order; dense local-vacuum matching (or all required electric sectors). The physical continuum mass gap is **OPEN**.
 - Start with a named quantitative open gate. Retrieve/reuse existing cards and counterexamples; prove or compute something that advances the same gate. Do not confuse equivalent criteria with proof.
 - If blocked by scale failure, counterexample, uncontrolled integration, missing source law, or proof/certification failure, activate ETD: public-source retrieval across **all three labs + community + original mathematics**, distill a mechanism with exact assumptions, adapt to the gate, adversarially check, record and re-enter.
