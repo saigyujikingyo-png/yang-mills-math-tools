@@ -1,0 +1,103 @@
+{
+  "arithmetic": "fractions.Fraction; no floating acceptance",
+  "barrier_algebra": {
+    "Cstar": "11-5*sqrt(2)",
+    "Cstar_lt_4": true,
+    "MON_constant_reduction": "3/20 + 75/400 = 27/80",
+    "exact_stationary_path_evaluations": 1701,
+    "surface_exponent_upper": "187/108 < 2"
+  },
+  "boundary_complement": [
+    {
+      "cube_product_ratio": "-63/625",
+      "fixed_traces": [
+        "-3/5",
+        "-3/5",
+        "-7/25"
+      ],
+      "pairs": 80,
+      "period": 3,
+      "strict_complement_pairs": 77
+    },
+    {
+      "cube_product_ratio": "-63/625",
+      "fixed_traces": [
+        "-3/5",
+        "-3/5",
+        "-7/25"
+      ],
+      "pairs": 80,
+      "period": 4,
+      "strict_complement_pairs": 75
+    },
+    {
+      "cube_product_ratio": "-63/625",
+      "fixed_traces": [
+        "-3/5",
+        "-3/5",
+        "-7/25"
+      ],
+      "pairs": 80,
+      "period": 5,
+      "strict_complement_pairs": 75
+    }
+  ],
+  "checker_sha256": "3675250dcf98f63d285087cc13167bbc19d3e9560a0aea8ddcd02784ec7c4492",
+  "conditional_tower": {
+    "adaptive_paths": 256,
+    "independence_assumed": false,
+    "mgf": "21762613/92236816",
+    "mgf_upper": "815730721/1475789056",
+    "void_tower_bound": true
+  },
+  "incidence": [
+    {
+      "DL2_modified_edges_touch_selected_action": false,
+      "each_link_plaquettes": 6,
+      "period": 3,
+      "shared": 1,
+      "union": 11,
+      "varying_cube_faces": 3
+    },
+    {
+      "DL2_modified_edges_touch_selected_action": false,
+      "each_link_plaquettes": 6,
+      "period": 4,
+      "shared": 1,
+      "union": 11,
+      "varying_cube_faces": 3
+    },
+    {
+      "DL2_modified_edges_touch_selected_action": false,
+      "each_link_plaquettes": 6,
+      "period": 5,
+      "shared": 1,
+      "union": 11,
+      "varying_cube_faces": 3
+    }
+  ],
+  "limits": [
+    "Finite checks do not prove continuum mass gap",
+    "Compact-cover constants c_epsilon/delta_epsilon are analytic existence claims",
+    "No production Monte Carlo or numerical probability claim"
+  ],
+  "pair_factorization": {
+    "Haar_coordinate_matrix_exactly_orthogonal": true,
+    "all_score_and_trace_identities": true,
+    "field_norm_squared_le_25": true,
+    "pair_evaluations": 180,
+    "rational_exteriors": 18
+  },
+  "seed": 2026120611,
+  "status": "PASS",
+  "weighted_repair": {
+    "full_torus_syndrome_equalities": 3888,
+    "repair_includes_exact_and_nontrivial_closed_shift": true,
+    "small_ball_coefficients": {
+      "energy": 48,
+      "log_24": 4,
+      "log_beta": 6
+    },
+    "weighted_two_cube_patterns": 4096
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "id": "FM10",
+  "counts_as_genuine_etd_cycle": true,
+  "base_commit": "77edb4232bcd94bec19a7022147ae99233cd4fc2",
+  "gate": "P1-MARKED-RENORMALIZED-RESPONSE",
+  "trigger_record": "FM10-TRIGGER.json",
+  "failed_transfer": "ETD10 constant-curvature UV/log-log price cannot be assumed intrinsic to a magnetic center sector admitting a flat adjoint representative.",
+  "retrieval": {
+    "scispace_query": "How do heat kernels on discrete tori with flat gauge holonomies or twisted boundary conditions yield ultraviolet-finite relative determinants through nonzero winding contributions, with uniform lattice-spacing estimates? limit:10",
+    "scispace_ids": ["the-bundle-laplacian-on-discrete-tori-1fa0r3oi4c", "zeta-functions-heat-kernels-and-spectral-asymptotics-on-2v14itb4ny"],
+    "extraction_limitation": "Only abstracts/context returned; no proof verification inferred. Primary PDFs subsequently read.",
+    "primary_reads": [
+      {"url": "https://www.numdam.org/item/10.4171/aihpd/66.pdf", "scope": "Propositions 3.1, 3.3, 4.2 and determinant hypothesis; image/spectral formula and convergence context."},
+      {"url": "https://arxiv.org/pdf/1207.2096", "scope": "v2 section 4 equations 13-16: exact twisted-cycle heat normalization."},
+      {"url": "https://arxiv.org/pdf/1409.1445", "scope": "Sections 2.1 and 3.2: flat SU(N) twists, adjoint color momenta, periodic zero-mode limitation."}
+    ]
+  },
+  "distilled_mechanism": "Subtract matched flat heat traces before any cutoff limit, so zero-winding local terms cancel exactly; retain the full zero-mode convention.",
+  "returned_result": "Exact finite-lattice color/winding identity; elementary cutoff-uniform ultraviolet heat bound and dominated continuum limit; explicit spurious logarithm caused by deleting only periodic zero modes.",
+  "proof": "FM10-FLAT-TWIST-UV.md",
+  "code": "fm10_flat_twist_checks.py",
+  "checks": "FM10-CHECKS.json",
+  "status": "PROVED-DRAFT",
+  "inherited_not_counted": "Twist-eater existence and continuum winding/Casimir mechanism already in NEON-DC01-DC02.md. New finite-cutoff uniform bound and reference-scope return only.",
+  "next_obstacle": "Actual source-weighted Wilson interaction/exception remainder and center collective-coordinate comparison between matched flat sectors.",
+  "excluded_claims": ["interacting determinant estimate", "all-orders cancellation", "positive Gaussian representation of periodic torons", "physical mass gap", "Lean replay"]
+}

@@ -1,0 +1,113 @@
+{
+  "date": "2026-12-06",
+  "base_commit": "77edb4232bcd94bec19a7022147ae99233cd4fc2",
+  "runs": [
+    {
+      "directory": "defect",
+      "command": "OPENBLAS_NUM_THREADS=1 python dl_exact_checks.py > ROOT-REPLAY.stdout.json",
+      "exit_code": 0,
+      "script_sha256": "3675250dcf98f63d285087cc13167bbc19d3e9560a0aea8ddcd02784ec7c4492",
+      "output_sha256": "4effe40b4a6561e4f96fbde00dfb91acfc4b416367d3febc0e30268640fecad6",
+      "original_output_sha256": "4effe40b4a6561e4f96fbde00dfb91acfc4b416367d3febc0e30268640fecad6",
+      "original_byte_match": true,
+      "json_match": true
+    },
+    {
+      "directory": "affinity",
+      "command": "OPENBLAS_NUM_THREADS=1 python checks.py > ROOT-REPLAY.stdout.json",
+      "exit_code": 0,
+      "script_sha256": "7ad83455f2e64207febb3b3a1b651fbaa86731a36bc8fe873591d4f3a35b6c81",
+      "output_sha256": "8e7aca2d5d34b9dd43c221f4f37536d0237aeb5a94875e07d621b21cb34e9ffa",
+      "original_output_sha256": "8e7aca2d5d34b9dd43c221f4f37536d0237aeb5a94875e07d621b21cb34e9ffa",
+      "original_byte_match": true,
+      "json_match": true
+    },
+    {
+      "directory": "response",
+      "command": "OPENBLAS_NUM_THREADS=1 python mr_response_checks.py > ROOT-REPLAY.stdout.json",
+      "exit_code": 0,
+      "script_sha256": "900d7d85d810a68209928db056f51e45f9311225093b9bb74ef1cf6bc660ab88",
+      "output_sha256": "470761550ce5e1a7dce03a254c6d7e853d5929641e9fa7f36149bf4b5857722b",
+      "original_output_sha256": "470761550ce5e1a7dce03a254c6d7e853d5929641e9fa7f36149bf4b5857722b",
+      "original_byte_match": true,
+      "json_match": true
+    },
+    {
+      "directory": "flat-uv",
+      "command": "OPENBLAS_NUM_THREADS=1 python fm10_flat_twist_checks.py > ROOT-REPLAY.stdout.json",
+      "exit_code": 0,
+      "script_sha256": "aa8c946938f3c787257da0705a1ec08cda6760fbc300e83c236a370fd9b24ed2",
+      "output_sha256": "2267e877c41d4f2b98a6b5538aef30c8bc230c138886bd76816a114204155218",
+      "original_output_sha256": "2267e877c41d4f2b98a6b5538aef30c8bc230c138886bd76816a114204155218",
+      "original_byte_match": true,
+      "json_match": true
+    }
+  ],
+  "finite_scope": "Standard-library exact integer/rational controls; no production MC, physical continuum certificate, external model invocation or Lean replay. Decimal renderings are explicitly diagnostic or rational outward roundings.",
+  "released_certificate_entries_verified": 41,
+  "historical_packet_entries_verified": 392,
+  "historical_manifests": [
+    {
+      "manifest": "research/convergence-airy-gccr-20261206/attack-update-20261206/SHA256SUMS",
+      "entries": 23,
+      "all_match": true
+    },
+    {
+      "manifest": "research/convergence-airy-gccr-20261206/collective-neutral-20261206/SHA256SUMS",
+      "entries": 23,
+      "all_match": true
+    },
+    {
+      "manifest": "research/convergence-airy-gccr-20261206/event-rg-20261206/SHA256SUMS",
+      "entries": 43,
+      "all_match": true
+    },
+    {
+      "manifest": "research/convergence-airy-gccr-20261206/five-cycle-class-frame-20261206/SHA256SUMS",
+      "entries": 25,
+      "all_match": true
+    },
+    {
+      "manifest": "research/convergence-airy-gccr-20261206/neon-audit-20261206/SHA256SUMS",
+      "entries": 52,
+      "all_match": true
+    },
+    {
+      "manifest": "research/convergence-airy-gccr-20261206/neon-review-ten-cycles-20261206/SHA256SUMS",
+      "entries": 68,
+      "all_match": true
+    },
+    {
+      "manifest": "research/convergence-airy-gccr-20261206/neon4-center-balance-20261206/SHA256SUMS",
+      "entries": 36,
+      "all_match": true
+    },
+    {
+      "manifest": "research/convergence-airy-gccr-20261206/sector-weight-20261206/SHA256SUMS",
+      "entries": 46,
+      "all_match": true
+    },
+    {
+      "manifest": "research/convergence-airy-gccr-20261206/ten-cycle-common-measure-20261206/SHA256SUMS",
+      "entries": 41,
+      "all_match": true
+    },
+    {
+      "manifest": "research/convergence-airy-gccr-20261206/two-plaquette-spectrum-20261206/SHA256SUMS",
+      "entries": 35,
+      "all_match": true
+    }
+  ],
+  "status": "PASS",
+  "concurrent_integration_baseline": "403467411b6585fae37b682c702cdd14626f7e10",
+  "additional_review_control": {
+    "command": "OPENBLAS_NUM_THREADS=1 python as_review_checks.py > ROOT-REVIEW-REPLAY.stdout.json",
+    "directory": "concurrent-review",
+    "exit_code": 0,
+    "assertions": 146,
+    "script_sha256": "154c71949c2ff3434d76de0f11428ced66eb37e408a64085071281b15ab55279",
+    "output_sha256": "a7de44c0c64d106be8604d1ce8896f16373313a16199203b03bbf4a8f6d2f777",
+    "original_byte_match": true,
+    "scope": "New 146-assertion rational interface review, not the other head ZIP or another ETD cycle."
+  }
+}

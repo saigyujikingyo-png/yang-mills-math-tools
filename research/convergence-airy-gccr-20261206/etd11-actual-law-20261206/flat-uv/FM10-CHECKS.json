@@ -1,0 +1,33 @@
+{
+  "adjoint_holonomies_commute": true,
+  "exact_color_winding_coefficients": {
+    "00": 0,
+    "01": -4,
+    "10": -4,
+    "11": -4
+  },
+  "exact_zero_action_faces": {
+    "(3, 3, 3, 3)": 486,
+    "(3, 4, 3, 4)": 864,
+    "(4, 4, 4, 4)": 1536
+  },
+  "four_dimensional_direct_walk_equalities": 36,
+  "local_moment_cancellation": {
+    "(3, 3, 3, 3)": {
+      "coefficient": "-216",
+      "first_nonzero_degree": 3
+    },
+    "(3, 4, 5, 6)": {
+      "coefficient": "-24",
+      "first_nonzero_degree": 5
+    },
+    "(5, 5, 5, 5)": {
+      "coefficient": "-250/3",
+      "first_nonzero_degree": 5
+    }
+  },
+  "rational_winding_and_integral_constants": true,
+  "scope": "Finite integer/rational controls only; analytic theorem in FM10-FLAT-TWIST-UV.md; no Wilson-law or continuum certificate.",
+  "script_sha256": "aa8c946938f3c787257da0705a1ec08cda6760fbc300e83c236a370fd9b24ed2",
+  "signed_cycle_integer_trace_equalities": 238
+}

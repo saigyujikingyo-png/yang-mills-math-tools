@@ -1,0 +1,81 @@
+{
+  "baseline": "77edb4232bcd94bec19a7022147ae99233cd4fc2",
+  "evidence": "EXACT-FINITE-CHECK; analytic proofs separately PROVED-DRAFT",
+  "random_rational_algebra_cases": 240,
+  "original_twisted_Wilson_flat_faces": 204,
+  "twisted_laplacian_exact_PSD": [
+    {
+      "shape": [
+        2,
+        2
+      ],
+      "exact_common_lambda_lower": 2
+    },
+    {
+      "shape": [
+        2,
+        3
+      ],
+      "exact_common_lambda_lower": 1
+    },
+    {
+      "shape": [
+        3,
+        2
+      ],
+      "exact_common_lambda_lower": 1
+    },
+    {
+      "shape": [
+        3,
+        3
+      ],
+      "exact_common_lambda_lower": 1
+    }
+  ],
+  "inverse_heat_exact_witnesses": [
+    {
+      "beta": 2,
+      "n": 1,
+      "d": 100,
+      "t": 1,
+      "inverse_heat_coefficient_strictly_greater_than_one": true
+    },
+    {
+      "beta": 2,
+      "n": 2,
+      "d": 200,
+      "t": 1,
+      "inverse_heat_coefficient_strictly_greater_than_one": true
+    },
+    {
+      "beta": 2,
+      "n": 8,
+      "d": 1024,
+      "t": 1,
+      "inverse_heat_coefficient_strictly_greater_than_one": true
+    }
+  ],
+  "electric_minorant_certificates": [
+    {
+      "beta": 2,
+      "n": 8,
+      "epsilon_upper_decimal": "0.006131224979",
+      "exact_rational_accept": true
+    },
+    {
+      "beta": 2,
+      "n": 12,
+      "epsilon_upper_decimal": "0.000215779407",
+      "exact_rational_accept": true
+    },
+    {
+      "beta": 2,
+      "n": 16,
+      "epsilon_upper_decimal": "0.000007594038",
+      "exact_rational_accept": true
+    }
+  ],
+  "all_passed": true,
+  "checker_sha256": "900d7d85d810a68209928db056f51e45f9311225093b9bb74ef1cf6bc660ab88"
+}

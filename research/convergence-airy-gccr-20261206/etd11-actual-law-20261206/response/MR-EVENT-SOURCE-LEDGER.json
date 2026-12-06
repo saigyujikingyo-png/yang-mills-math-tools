@@ -1,0 +1,101 @@
+{
+  "client_date": "2026-12-06",
+  "baseline": "77edb4232bcd94bec19a7022147ae99233cd4fc2",
+  "gate": "P1-MARKED-RENORMALIZED-RESPONSE",
+  "gate_status": "OPEN",
+  "new_cycles_completed": 3,
+  "excluded_from_cycle_count": ["ETD10 R1-R4 independent review", "FM10 independent review/replay", "AS3 independent review", "repository reads", "integration", "later SciSpace source-scope extraction"],
+  "cycles": [
+    {
+      "id": "MR1",
+      "trigger_file": "MR1-TRIGGER.json",
+      "order": "trigger -> SciSpace question -> primary PDF section II -> exact crossing-face derivation -> flat-twisted Wilson adversarial configuration -> adaptive-axis repair",
+      "source_operation": "Covariant adjoint energy/eigenvector choice; separate degeneracy from a globally oriented eigenvector.",
+      "return": "Root-loop matrix M and exact signed relative-action error; E*=tr M-lambda_max M; common-axis price 2 beta min(N0,N1) on a zero-deficit original static-twist background.",
+      "check": "240 exact rational quaternion identities/inequalities and 204 exact original-Wilson flat faces across three periodic geometries.",
+      "evidence": "PROVED-DRAFT + EXACT-FINITE-CHECK",
+      "not_proved": "Actual reflected-law probability or mean price of the adversarial configuration."
+    },
+    {
+      "id": "MR2",
+      "trigger_file": "MR2-TRIGGER.json",
+      "order": "MR1 obstruction -> trigger -> fresh twisted-adjoint source search -> primary boundary-condition proof segment -> distributed unit section -> exact spectral lower bound and constructive upper bound",
+      "source_operation": "Adjoint color components acquire independent periodic/antiperiodic shifts under twist-eater holonomies.",
+      "return": "Exact full-weight crossing-face Dirichlet energy plus nonflat error; smooth unit section reduces O(beta N) to Theta(beta), with explicit rectangular lower/upper capacitance bounds.",
+      "check": "Exact rational PSD tests for 12 color-laplacian matrices on four transverse geometries; 120 exact rational section numerator/derivative identities; local-axis original-Wilson action equality.",
+      "evidence": "PROVED-DRAFT + EXACT-FINITE-CHECK",
+      "not_proved": "Cutoff-uniform quantum relative response or a lower bound for every possible nonlinear surgery path."
+    },
+    {
+      "id": "MR3",
+      "trigger_file": "MR3-TRIGGER.json",
+      "order": "MR2 residual bare-coupling price -> trigger -> fresh Bessel large-order/monotonicity search -> primary NIST defining series -> exact finite-measure heat-divisibility no-go -> whole-tail electric minorant",
+      "source_operation": "Compare factorial representation tails with inverse-heat Gaussian growth; retain positivity via the direct character sum instead.",
+      "return": "No positive-time finite-measure heat factorization for any finite Wilson convolution power, its reflected electric insertion, or non-Haar original-Wilson one-link conditional. Direct whole-tail minorant remains certifiable without inverse heat.",
+      "check": "Exact integer inverse-heat witnesses and rational Bessel-series tail certificates at beta=2, n=8,12,16.",
+      "evidence": "PROVED-DRAFT + EXACT-FINITE-CHECK",
+      "not_proved": "A full magnetic dressed marked-function no-go or a replacement minorant uniform in the four-dimensional physical scaling."
+    }
+  ],
+  "sources": [
+    {
+      "id": "MR-S1",
+      "scispace_id": "center-vortices-and-monopoles-without-lattice-gribov-copies-4fkjuskqa3",
+      "scispace_url": "https://scispace.com/papers/center-vortices-and-monopoles-without-lattice-gribov-copies-4fkjuskqa3?utm_source=chatgpt&utm_medium=tool",
+      "primary": "https://arxiv.org/pdf/hep-lat/0008016",
+      "primary_segment": "Section II equations (2.1)-(2.5); eigenvalue degeneracies and sign ambiguity later in section II.",
+      "web_refs": ["turn513635370view0", "turn386442429view0"],
+      "actual_access": "SciSpace natural-language discovery returned abstract/snippet. A later explicit extract_data full-text question reported insufficient equation context. Primary PDF equations were separately read directly before mathematical use and again after extraction.",
+      "imported": "Covariant adjoint-Laplacian operation only.",
+      "not_imported": "Numerical center dominance or a uniform Dirichlet bound."
+    },
+    {
+      "id": "MR-S2",
+      "primary": "https://researchers-admin.westernsydney.edu.au/ws/portalfiles/portal/221547690/LAT2005_334.pdf",
+      "canonical_arxiv": "https://arxiv.org/abs/hep-lat/0509134",
+      "primary_segment": "Section 2 equations (2.1)-(2.7), exact twisted transition/color boundary conditions.",
+      "web_refs": ["turn260131546view0"],
+      "actual_access": "Primary PDF opened and read. Direct arXiv/Adelaide and unrelated PoS 334/246 attempts returned errors; no inaccessible text was used.",
+      "not_imported": "Propagator simulations or continuum mass claims."
+    },
+    {
+      "id": "MR-S3",
+      "primary": "https://arxiv.org/pdf/hep-lat/9312085",
+      "primary_segment": "Section 2 equations (1)-(7), two-direction SU(2) transition matrices and adjoint covariance.",
+      "web_refs": ["turn260131546view1"],
+      "actual_access": "Primary PDF opened and read.",
+      "not_imported": "Perturbative coupling matching or an interacting uniform response theorem."
+    },
+    {
+      "id": "MR-S4",
+      "primary": "https://dlmf.nist.gov/10.25#E2",
+      "primary_segment": "Equation 10.25.2 positive modified-Bessel series.",
+      "web_refs": ["turn991187620view0"],
+      "imported": "Positive first term and computable positive-series remainder."
+    },
+    {
+      "id": "MR-S5",
+      "primary": "https://dlmf.nist.gov/10.37",
+      "primary_segment": "Fixed positive argument, monotonicity in nonnegative order.",
+      "web_refs": ["turn991187620view1"],
+      "imported": "I_d(beta)<=I_2(beta) for d>=2 in the direct whole-tail minorant."
+    },
+    {
+      "id": "MR-S6",
+      "primary": "https://dlmf.nist.gov/10.41#i",
+      "primary_segment": "Equation 10.41.1, fixed-argument large-order asymptotic.",
+      "web_refs": ["turn991187620view2"],
+      "imported": "Diagnostic only; no-go proof uses the explicit lower series term instead."
+    }
+  ],
+  "public_lab_cards": {
+    "refresh_owner": "root",
+    "OpenAI": "Reused Schur/proof-boundary discipline; parent refreshed Running.lean and reported auxiliary-ledger-only scope, not a physical coupling/remainder theorem.",
+    "Anthropic": "Reused counterexample and statement/proof-scope discipline; no number-theoretic theorem imported into gauge dynamics.",
+    "Google_DeepMind": "Reused generator-verifier-reviser, failure admission and provenance separation; no unreported external Aletheia invocation."
+  },
+  "artifact_manifest": ["MR1-MR2-DRESSED-RESPONSE.md", "MR3-WILSON-HEAT-DIVISIBILITY.md", "mr_response_checks.py", "MR-CHECKS.json", "ETD10-R1-R4-INDEPENDENT-REVIEW.md", "FM10-INDEPENDENT-REVIEW.md", "AS3-INDEPENDENT-REVIEW.md", "SCISPACE-EXTRACTION.json"],
+  "checker_sha256": "900d7d85d810a68209928db056f51e45f9311225093b9bb74ef1cf6bc660ab88",
+  "repository_modified": false,
+  "external_independent_models_or_lean_replay": false
+}

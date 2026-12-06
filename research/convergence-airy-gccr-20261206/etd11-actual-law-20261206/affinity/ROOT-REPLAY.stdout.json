@@ -1,0 +1,172 @@
+{
+  "AS1_countercontrol": [
+    {
+      "N": 2,
+      "actual": "49/85",
+      "surrogate": "25/34"
+    },
+    {
+      "N": 3,
+      "actual": "61/205",
+      "surrogate": "25/41"
+    },
+    {
+      "N": 4,
+      "actual": "769/4369",
+      "surrogate": "289/514"
+    },
+    {
+      "N": 10,
+      "actual": "30001/1010101",
+      "surrogate": "10201/20002"
+    },
+    {
+      "N": 100,
+      "actual": "300000001/1000100010001",
+      "surrogate": "100020001/200000002"
+    },
+    {
+      "N": 1000,
+      "actual": "3000000000001/1000001000001000001",
+      "surrogate": "1000002000001/2000000000002"
+    }
+  ],
+  "AS2_source_tilts": [
+    {
+      "source_weights": [
+        1,
+        1
+      ],
+      "void_mass": "9/1168",
+      "conditional_floor": "26/43"
+    },
+    {
+      "source_weights": [
+        1,
+        10000
+      ],
+      "void_mass": "12501/1660126",
+      "conditional_floor": "26/43"
+    },
+    {
+      "source_weights": [
+        100000,
+        1
+      ],
+      "void_mass": "400005/50400664",
+      "conditional_floor": "26/43"
+    },
+    {
+      "source_weights": [
+        0,
+        7
+      ],
+      "void_mass": "5/664",
+      "conditional_floor": "26/43"
+    }
+  ],
+  "AS3_geometry": [
+    {
+      "sides": [
+        2,
+        2,
+        2,
+        2
+      ],
+      "E": 32,
+      "P": 24,
+      "P_boundary": 96
+    },
+    {
+      "sides": [
+        2,
+        3,
+        3,
+        4
+      ],
+      "E": 186,
+      "P": 179,
+      "P_boundary": 400
+    },
+    {
+      "sides": [
+        3,
+        3,
+        3,
+        3
+      ],
+      "E": 216,
+      "P": 216,
+      "P_boundary": 432
+    },
+    {
+      "sides": [
+        3,
+        4,
+        5,
+        6
+      ],
+      "E": 1098,
+      "P": 1253,
+      "P_boundary": 1576
+    },
+    {
+      "sides": [
+        4,
+        4,
+        4,
+        4
+      ],
+      "E": 768,
+      "P": 864,
+      "P_boundary": 1152
+    }
+  ],
+  "AS3_scale": [
+    {
+      "beta": 16,
+      "side": "2^64",
+      "epsilon": "1/2",
+      "density_threshold_upper_decimal_diagnostic": 1.75
+    },
+    {
+      "beta": 256,
+      "side": "2^1024",
+      "epsilon": "1/2",
+      "density_threshold_upper_decimal_diagnostic": 0.140625
+    },
+    {
+      "beta": 4096,
+      "side": "2^16384",
+      "epsilon": "1/2",
+      "density_threshold_upper_decimal_diagnostic": 0.0107421875
+    }
+  ],
+  "assertions_by_family": {
+    "AS1_common_factor_bound": 6,
+    "AS1_exact_affinity_root": 6,
+    "AS1_gauge_affinity_unchanged": 80,
+    "AS1_orbit_Cauchy_equality": 240,
+    "AS1_physical_coarsening": 80,
+    "AS1_surrogate_limit_floor": 6,
+    "AS2_binary_entropy_chain_rule": 4,
+    "AS2_conditional_floor": 448,
+    "AS2_conditioned_normalization": 4,
+    "AS2_exact_KL_conditioning_identity": 4,
+    "AS2_refinement_exponent_positive": 1,
+    "AS2_sequential_void_bound": 4,
+    "AS2_source_conditional_cancellation": 448,
+    "AS3_actual_scalar_retention": 405,
+    "AS3_all_incident_faces_counted": 5,
+    "AS3_boundary_face_one_private_edge": 3656,
+    "AS3_density_threshold_finite_example": 1,
+    "AS3_density_threshold_small_example": 1,
+    "AS3_exact_rectangular_counts": 5,
+    "AS3_log_cap_constant_certificate": 1,
+    "AS3_no_factor_two_log_interval": 405,
+    "AS3_normalized_affinity_error": 196,
+    "AS3_normalized_affinity_lower_transfer": 196
+  },
+  "assertion_total": 6202,
+  "scope": "Exact finite algebra/geometry interfaces only; analytic original-Wilson proofs in AS1--AS3; no MC, no Lean, no external-model audit."
+}
