@@ -1,0 +1,32 @@
+{
+  "status": "PASS",
+  "scope": "CB4 section 6 rational gate only",
+  "source_commit": "227cb1515d6c1362445c2c26eab530789e223a08",
+  "source_sha256": "ded5956450e4883a95fdcf3e2bbb909914f2eb487df672821ee440eb6ef67d5c",
+  "arithmetic": "fractions.Fraction; Taylor degree 80; positive geometric remainder",
+  "beta": "77/2500",
+  "alpha": "21/50",
+  "kappa": "129/200",
+  "geometry": {
+    "N0": 8,
+    "N1": 4,
+    "N2": 4,
+    "N3": 4
+  },
+  "L_upper_display_only": "0.13955875989107042100689781289564757959807731264483",
+  "b_upper_display_only": "0.000024537865203714522273112175818372740686586518836535",
+  "p_upper_display_only": "0.000024537263111659820287683350944910942214483820997739",
+  "exact_acceptance": {
+    "L_below_advertised_and_alpha_over_3": true,
+    "b_below_advertised_and_one_over_40000": true,
+    "p_below_advertised": true
+  },
+  "not_checked": [
+    "other CB4 sections",
+    "production Monte Carlo",
+    "Lean replay",
+    "weak-coupling RG",
+    "neutral purity",
+    "continuum mass gap"
+  ]
+}

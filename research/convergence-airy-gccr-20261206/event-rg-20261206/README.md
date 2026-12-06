@@ -79,3 +79,18 @@ unprojected trace does not supply neutral purity or all charged-sector
 ratios. Actual Wilson spatial extension and the required continuum and
 volume limits remain separate open nodes. None of the finite results is
 a four-dimensional physical mass-gap claim.
+
+## Late concurrent CB4 review
+
+After the main packet was published, the concurrent
+[CB4 affine-block and pair card](../CB4-AFFINE-BLOCK-PAIR.md) arrived. The
+[limited independent review](LATE-CB4-WITNESS-REVIEW.md) verifies **section 6
+only**: the original-law Haar witness inclusion bound, algebraic-boundary
+adjacency, one-candidate-per-star probability scope, and root factor. A fresh
+exact-rational replay in [cb4_witness_gate_checks.py](cb4_witness_gate_checks.py)
+confirms the `4^3 x 8` strong-coupling gate at `beta=77/2500=0.0308`:
+`|b| < 2.453786520371453e-5 < 1/40000`.
+The [saved output](CB4-WITNESS-GATE-CHECKS.json) records source hash and scope.
+The unsigned witness argument gives the magnitude bound; nonnegativity uses
+the earlier Wilson comparison. No broader CB4 replay or physical weak-coupling
+conclusion is claimed by this addendum.
