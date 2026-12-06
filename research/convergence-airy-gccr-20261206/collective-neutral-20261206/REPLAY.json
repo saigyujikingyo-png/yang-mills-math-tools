@@ -1,0 +1,106 @@
+{
+  "date": "2026-12-06",
+  "python": "3.12.16",
+  "integration_baseline": "87b7dfc09dae70bb2114fccc8cb92077244f8743",
+  "runs": [
+    {
+      "script": "neutral_winding_checks.py",
+      "command": [
+        "python",
+        "-I",
+        "-B",
+        "/workspace/scratch/1b8bce5f82c8/yang-mills-math-tools/research/convergence-airy-gccr-20261206/collective-neutral-20261206/neutral_winding_checks.py"
+      ],
+      "exit_code": 0,
+      "matches_author_record": true,
+      "script_sha256": "bcd01b13294fd138b8a2a514043a388717be9aacdc9fd4c0476d60be48a0b5ec",
+      "result_sha256": "135f28716105e3f2a186a5a178e8e047e6b5d984e334c94b9a72c6096447372a",
+      "seconds": 0.195794,
+      "output": "NEUTRAL-WINDING-CHECKS.json",
+      "portable_command": [
+        "python",
+        "-I",
+        "-B",
+        "research/convergence-airy-gccr-20261206/collective-neutral-20261206/neutral_winding_checks.py"
+      ]
+    },
+    {
+      "script": "affine_channel_checks.py",
+      "command": [
+        "python",
+        "-I",
+        "-B",
+        "/workspace/scratch/1b8bce5f82c8/yang-mills-math-tools/research/convergence-airy-gccr-20261206/collective-neutral-20261206/affine_channel_checks.py"
+      ],
+      "exit_code": 0,
+      "matches_author_record": true,
+      "script_sha256": "6f96598134f5de68bae22835ccc2eb80870b4598038940e41ddc4418c5b79261",
+      "result_sha256": "ee1c490a9c66771ec2ca8f36d4bd20d7dd7e188dab2e3afbd722ea9d47b94504",
+      "seconds": 0.117656,
+      "output": "AFFINE-CHANNEL-CHECKS.json",
+      "portable_command": [
+        "python",
+        "-I",
+        "-B",
+        "research/convergence-airy-gccr-20261206/collective-neutral-20261206/affine_channel_checks.py"
+      ]
+    },
+    {
+      "script": "collective_frame_checks.py",
+      "command": [
+        "python",
+        "-I",
+        "-B",
+        "/workspace/scratch/1b8bce5f82c8/yang-mills-math-tools/research/convergence-airy-gccr-20261206/collective-neutral-20261206/collective_frame_checks.py"
+      ],
+      "exit_code": 0,
+      "matches_author_record": true,
+      "script_sha256": "a405522b1b5e62cd231506d5538f5c9218e3cbea918ad393334b3f1714f45f86",
+      "result_sha256": "d208f44cfd4f6bfee9f95cde04d03225e8890eeb2fd263bbf1e4394fa772d4c4",
+      "seconds": 0.346356,
+      "output": "COLLECTIVE-FRAME-CHECKS.json",
+      "portable_command": [
+        "python",
+        "-I",
+        "-B",
+        "research/convergence-airy-gccr-20261206/collective-neutral-20261206/collective_frame_checks.py"
+      ]
+    },
+    {
+      "script": "affine_entropy_certificate.py",
+      "command": [
+        "python",
+        "-I",
+        "-B",
+        "/workspace/scratch/1b8bce5f82c8/yang-mills-math-tools/research/convergence-airy-gccr-20261206/collective-neutral-20261206/affine_entropy_certificate.py"
+      ],
+      "exit_code": 0,
+      "matches_author_record": true,
+      "script_sha256": "4033b0470427f96ff4a54d70daf89447189fbf34e3576ffa95c4d87ce939f77e",
+      "result_sha256": "cf80c0e21cce5f69140e69aee27c70692c34ac1a675a02bb618760745c4ea14f",
+      "seconds": 0.035014,
+      "output": "AFFINE-ENTROPY-CHECKS.json",
+      "portable_command": [
+        "python",
+        "-I",
+        "-B",
+        "research/convergence-airy-gccr-20261206/collective-neutral-20261206/affine_entropy_certificate.py"
+      ]
+    }
+  ],
+  "dependent_helper": {
+    "path": "research/convergence-airy-gccr-20261206/event-rg-20261206/wilson_double_winding_checks.py",
+    "sha256": "31b1a7fc20641e4ca83046923e41a8184dfbc9d3d85a25c615690a1d78b83e1e"
+  },
+  "scope": "Four integrated replay runs. Exact enumeration/rational controls and separately labelled floating diagnostics. No production Wilson sampling, upstream full certificate, or Lean replay.",
+  "integration_integrity": {
+    "legacy_manifest_entries_checked": 276,
+    "legacy_hash_failures": 0,
+    "relative_artifact_links_checked": 26,
+    "missing_relative_links": 0,
+    "baseline": "87b7dfc09dae70bb2114fccc8cb92077244f8743",
+    "note": "Markdown link inspection excludes inline/fenced code. Source-cache keys are intentionally not packaged.",
+    "input_note": "Four programs were executed before the later concurrent documentation/slab/CB-Z2 additions; their script, output and dependency hashes were checked unchanged after integration."
+  },
+  "execution_input_checkpoint": "e4dfe630c25b7db3dbd23bbcaa23f0fe70e74f49"
+}

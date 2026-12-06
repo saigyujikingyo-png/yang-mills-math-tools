@@ -1,0 +1,59 @@
+{
+  "scope": "Exact finite affine-kernel algebra and counterexamples; no Wilson RG or mass-gap claim",
+  "random_balanced_affine_controls": {
+    "balanced_affine_relations": 144,
+    "strictly_positive_mixtures": 36,
+    "exact_signed_collision_gram_entries": 1008
+  },
+  "phase_cancellation_and_actual_skeleton": {
+    "dimension_bits": 3,
+    "each_translation_relation_rank": 3,
+    "unsigned_relation_count_budget": 7,
+    "odd_operator_norm": "99/1000",
+    "reflected_six_step_bias": "941480149401/956110112050750000",
+    "reflected_six_step_trace_bound": "941480149401/250000000000000000",
+    "actual_skeleton_probabilities": [
+      "237464/25499339",
+      "25261875/25499339"
+    ],
+    "actual_common_skeleton_bias": "126575622/15937086875",
+    "actual_common_skeleton_bound": "9869477923179/637483475000000",
+    "incorrect_prior_average": "596933939/111088627500"
+  },
+  "shared_skeleton_phase_counterexample": {
+    "each_skeleton_averaged_odd_operator": 0,
+    "true_reflected_cycle_bias": "9801/10000",
+    "false_bias_if_skeleton_averages_multiplied": "0",
+    "all_unaveraged_kernels_strictly_positive": true
+  },
+  "closed_trace_denominator_counterexample": {
+    "epsilon": "1/100",
+    "odd_operator_norm": "99/10000",
+    "unreflected_even_trace": "101/5000",
+    "unreflected_twist_bias": "99/101",
+    "reflected_even_trace": "49000201/25000000",
+    "reflected_twist_bias": "9801/98000402",
+    "reflected_HS_bound": "9801/50000000",
+    "strictly_positive_bistochastic_center_equivariant": true
+  },
+  "rare_collective_odd_mode_counterexample": {
+    "dimension_bits": 4,
+    "number_of_odd_characters": 8,
+    "each_odd_column_norm_squared": "361/3200",
+    "true_odd_operator_norm_squared": "361/400",
+    "slow_mode": "(-1)^x0 times the indicator of x_rest=0, normalized",
+    "strictly_positive_kernel": true
+  },
+  "local_target_projection_counterexample": {
+    "t": "3/4",
+    "both_local_target_biases": 0,
+    "glued_bias": "9/16",
+    "all_kernel_values_strictly_positive": true
+  },
+  "common_projection_compression": {
+    "restriction_fraction": "1/2",
+    "exact_gluing_scalar_retained": true,
+    "preserved_target_twist_bias": "0",
+    "twist_leaving_restricted_support_bias": "1"
+  }
+}

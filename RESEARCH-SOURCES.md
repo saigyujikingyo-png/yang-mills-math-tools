@@ -64,4 +64,11 @@ Curated 2026-12-06. Entry points, not an assertion that every listed result is c
 | [DeepMind Aletheia released outputs](https://github.com/google-deepmind/superhuman/tree/cec5818b73529a492d37c2cdc09e45d21dd368a0/aletheia) · [Google DeepMind public research](https://deepmind.google/blog/accelerating-mathematical-and-scientific-discovery-with-gemini-deep-think/) | Rechecked public source for generate/verify/revise workflow. The repository explicitly flags illustrative non-Aletheia outputs. Retain the original provenance of each output and paper. |
 
 ## How to use this atlas
+
+### Inspected method increment: collective / neutral packet
+
+[Selected DeepMind and author/community mechanisms](research/convergence-airy-gccr-20261206/collective-neutral-20261206/PUBLIC-MATH-NAVIGATION-INCREMENT.md): exact same-marginal entropy residual certificates from the AlphaEvolve verifier; the released Aletheia sketch → Lee–Seo corrected positive-polynomial proof → author formalization chain; and the Tao/Carter verifier-exploit correction trail. The [source manifest](research/convergence-airy-gccr-20261206/collective-neutral-20261206/SOURCE-MANIFEST.json) pins revisions and read/replay scope. A [finite affine entropy adapter](research/convergence-airy-gccr-20261206/collective-neutral-20261206/AFFINE-ENTROPY-CERTIFICATE.md) was independently derived, internally reviewed and replayed with exact rational controls. Previously inspected OpenAI relative-comparison and Anthropic failure-ledger cards are reused. No upstream full proof or Lean run is inferred from a link.
+
+### Retrieval rule
+
 Search by failed inequality rather than brand. First use the community map to locate a candidate mechanism, check withdrawals and errata, then read the actual paper/source proof and Lean scope. For each new source, record date, fixed ref, exact theorem/section, verified scope, adaptation cost and minimal counterexample in the ETD ticket. New derivations belong in the research branch, not in the source catalogue. No claim of exhaustive coverage; links are selected, public and intended to be extended.

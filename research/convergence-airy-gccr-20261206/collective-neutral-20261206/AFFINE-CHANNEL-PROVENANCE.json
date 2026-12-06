@@ -1,0 +1,64 @@
+{
+  "date": "2026-12-06",
+  "agent": "/root/neon4_cb01",
+  "requested_baseline": "d4aadd54d167b807e640f33cc89cb8f9bacc9f52",
+  "repository_head_at_packaging": "e4dfe630c25b7db3dbd23bbcaa23f0fe70e74f49",
+  "python": "3.12.16",
+  "executed_command": "python -I -B affine_channel_checks.py > AFFINE-CHANNEL-CHECKS.json",
+  "execution_status": "PASS: exact Fraction assertions completed in prior run; editorial-only review amendments afterward",
+  "inputs": [
+    {
+      "path": "/workspace/scratch/1b8bce5f82c8/yang-mills-math-tools/research/convergence-airy-gccr-20261206/CB4-AFFINE-BLOCK-PAIR.md",
+      "bytes": 20422,
+      "sha256": "ded5956450e4883a95fdcf3e2bbb909914f2eb487df672821ee440eb6ef67d5c"
+    },
+    {
+      "path": "/workspace/scratch/1b8bce5f82c8/yang-mills-math-tools/research/convergence-airy-gccr-20261206/RG-STAR-PIVOT.md",
+      "bytes": 17762,
+      "sha256": "b3625965aec7ec5191820f821918283bc40f2aa8ca5a04b5e2e3e18aa5358faf"
+    },
+    {
+      "path": "/workspace/scratch/1b8bce5f82c8/yang-mills-math-tools/research/convergence-airy-gccr-20261206/EVENT-TRIGGERED-DISTILLATION.md",
+      "bytes": 4844,
+      "sha256": "d2266ecfafb3503f3c0349f7637aa61e77abfc07db8109ad1a9f4457715387a9"
+    },
+    {
+      "path": "/workspace/scratch/1b8bce5f82c8/neutral-next-work/NEUTRAL-DOUBLE-WINDING.md",
+      "bytes": 14989,
+      "sha256": "76a7bf947b2fff8d29d83eb23c6fe23ef658828a0b39c8e508a332bbedfa802b"
+    },
+    {
+      "path": "/workspace/scratch/1b8bce5f82c8/neutral-next-work/neutral_winding_checks.py",
+      "bytes": 9016,
+      "sha256": "bcd01b13294fd138b8a2a514043a388717be9aacdc9fd4c0476d60be48a0b5ec"
+    }
+  ],
+  "outputs": [
+    {
+      "path": "/workspace/scratch/1b8bce5f82c8/affine-next-work/AFFINE-CHARACTER-TRANSFER.md",
+      "bytes": 20296,
+      "sha256": "211093816ea364c130a1407d00a203d8a564fc426af8839b91714e69be37de13"
+    },
+    {
+      "path": "/workspace/scratch/1b8bce5f82c8/affine-next-work/affine_channel_checks.py",
+      "bytes": 11707,
+      "sha256": "6f96598134f5de68bae22835ccc2eb80870b4598038940e41ddc4418c5b79261"
+    },
+    {
+      "path": "/workspace/scratch/1b8bce5f82c8/affine-next-work/AFFINE-CHANNEL-CHECKS.json",
+      "bytes": 2233,
+      "sha256": "ee1c490a9c66771ec2ca8f36d4bd20d7dd7e188dab2e3afbd722ea9d47b94504"
+    },
+    {
+      "path": "/workspace/scratch/1b8bce5f82c8/affine-next-work/NEUTRAL-DOUBLE-WINDING-REVIEW.md",
+      "bytes": 8454,
+      "sha256": "8001f3519337fa58a247aac0f36ceca278362ca1b608b3d99e3ce204d9ab62d1"
+    }
+  ],
+  "scope": [
+    "Direct finite affine/Fourier/trace proofs with actual conditional and common-skeleton weights.",
+    "Exact rational finite controls; no Monte Carlo, continuum-limit estimate, or actual Wilson smallness certificate.",
+    "NDW review is a direct independent proof check plus read-only script inspection; large enumerations not rerun."
+  ],
+  "external_sources_used_for_new_affine_theorems": []
+}

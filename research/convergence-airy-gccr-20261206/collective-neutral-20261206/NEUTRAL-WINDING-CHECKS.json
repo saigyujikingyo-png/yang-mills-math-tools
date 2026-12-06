@@ -1,0 +1,240 @@
+{
+  "scope": "neutral finite-cellular controls; Z2 enumeration and SU2 character witness, no Monte Carlo",
+  "reference_script_sha256": "31b1a7fc20641e4ca83046923e41a8184dfbc9d3d85a25c615690a1d78b83e1e",
+  "Z2_base": {
+    "dims": [
+      2,
+      2,
+      2
+    ],
+    "enumerated_closed_surfaces": 1024,
+    "neutral_surfaces": 256,
+    "boundary_rank": 14
+  },
+  "Z2_cover": {
+    "dims": [
+      4,
+      2,
+      2
+    ],
+    "enumerated_closed_surfaces": 262144,
+    "neutral_surfaces": 65536,
+    "boundary_rank": 30
+  },
+  "Z2_neutral_mixed_tanh_series": {
+    "12": "-80",
+    "14": "-192",
+    "16": "-800"
+  },
+  "twist_removal": {
+    "candidate_supports": 4096,
+    "exact_twist_removal_rank_checks": 8192,
+    "time_bad_nonremovable_control": "PASS"
+  },
+  "SU2_three_torus_witness": {
+    "areas": [
+      4,
+      4,
+      4
+    ],
+    "base_closed_subsets": 8,
+    "base_neutral_subsets": 4,
+    "cover_assignments": 4096,
+    "closed_cover_assignments": 8,
+    "neutral_cover_assignments": 4,
+    "neutral_SU2_cumulant": "3/16777216",
+    "neutral_SU2_mixed_coefficient": "1/4194304",
+    "one_temporal_torus_neutral_coefficient": "0",
+    "cover_geometry_records": [
+      {
+        "lift_assignment": [
+          0,
+          1,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "electric_charge": 0,
+        "connected": true,
+        "orientable": true,
+        "euler": 0
+      },
+      {
+        "lift_assignment": [
+          0,
+          1,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          1,
+          1,
+          1,
+          1
+        ],
+        "electric_charge": 1,
+        "connected": true,
+        "orientable": true,
+        "euler": 0
+      },
+      {
+        "lift_assignment": [
+          0,
+          1,
+          0,
+          1,
+          1,
+          1,
+          1,
+          1,
+          0,
+          0,
+          0,
+          0
+        ],
+        "electric_charge": 1,
+        "connected": true,
+        "orientable": true,
+        "euler": 0
+      },
+      {
+        "lift_assignment": [
+          0,
+          1,
+          0,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "electric_charge": 0,
+        "connected": true,
+        "orientable": true,
+        "euler": 0
+      },
+      {
+        "lift_assignment": [
+          1,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "electric_charge": 0,
+        "connected": true,
+        "orientable": true,
+        "euler": 0
+      },
+      {
+        "lift_assignment": [
+          1,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          1,
+          1,
+          1
+        ],
+        "electric_charge": 1,
+        "connected": true,
+        "orientable": true,
+        "euler": 0
+      },
+      {
+        "lift_assignment": [
+          1,
+          0,
+          1,
+          0,
+          1,
+          1,
+          1,
+          1,
+          0,
+          0,
+          0,
+          0
+        ],
+        "electric_charge": 1,
+        "connected": true,
+        "orientable": true,
+        "euler": 0
+      },
+      {
+        "lift_assignment": [
+          1,
+          0,
+          1,
+          0,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "electric_charge": 0,
+        "connected": true,
+        "orientable": true,
+        "euler": 0
+      }
+    ]
+  },
+  "decoupled_plane_neutral_polynomials": {
+    "2": {
+      "0": "1",
+      "2": "1"
+    },
+    "4": {
+      "0": "1",
+      "2": "6",
+      "4": "1"
+    },
+    "8": {
+      "0": "1",
+      "2": "28",
+      "4": "70",
+      "6": "28",
+      "8": "1"
+    },
+    "16": {
+      "0": "1",
+      "2": "120",
+      "4": "1820",
+      "6": "8008",
+      "8": "12870",
+      "10": "8008",
+      "12": "1820",
+      "14": "120",
+      "16": "1"
+    }
+  }
+}

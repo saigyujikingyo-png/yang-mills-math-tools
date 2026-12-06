@@ -1,0 +1,164 @@
+{
+  "status": "all exact and floating diagnostic assertions passed",
+  "actual_Wilson_path_geometry": {
+    "periods": [
+      4,
+      4,
+      4,
+      4
+    ],
+    "private_edges_leaf_center_leaf": [
+      [
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        1
+      ],
+      [
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        0
+      ],
+      [
+        [
+          1,
+          0,
+          0,
+          0
+        ],
+        2
+      ]
+    ],
+    "affected_faces": 16,
+    "single_private_faces": [
+      5,
+      4,
+      5
+    ],
+    "two_private_faces": 2,
+    "three_or_four_private_faces": 0,
+    "retained_read_links_M": 38,
+    "faces_touching_retained_read_links_P": 140,
+    "retained_incidence_rank": 16,
+    "center_witness_negative_retained_links": [
+      [
+        [
+          1,
+          0,
+          1,
+          0
+        ],
+        3
+      ],
+      [
+        [
+          1,
+          0,
+          1,
+          3
+        ],
+        3
+      ],
+      [
+        [
+          1,
+          1,
+          0,
+          0
+        ],
+        2
+      ],
+      [
+        [
+          1,
+          3,
+          1,
+          0
+        ],
+        1
+      ],
+      [
+        [
+          2,
+          0,
+          0,
+          0
+        ],
+        2
+      ]
+    ],
+    "transported_leaf_fields_over_beta": [
+      [
+        5.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        -5.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    ],
+    "center_field_over_beta": [
+      4.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "random_boundary_algebra_cases": 24,
+    "random_private_spin_action_checks": 96,
+    "max_action_reduction_error": 1.7763568394002505e-15,
+    "max_pair_matrix_orthogonality_error": 9.503774849771735e-16
+  },
+  "field_preserving_exchange": {
+    "frame_cases": 262,
+    "pointwise_action_comparisons": 2096,
+    "maximum_map_identity_error": 2.4758207746091326e-14,
+    "maximum_optimal_delta_error": 1.3322676295501878e-15,
+    "maximum_pointwise_bound_excess": -1.2931678793015449,
+    "maximum_closing_transpose_identity_error": 4.440892098500626e-16,
+    "arithmetic": "floating diagnostics, not interval certificates"
+  },
+  "one_cycle_exact_holonomy_control": {
+    "leaf_axes": [
+      [
+        "3/5",
+        "4/5",
+        "0",
+        "0"
+      ],
+      [
+        "-3/5",
+        "-4/5",
+        "0",
+        "0"
+      ]
+    ],
+    "center_axis": [
+      1,
+      0,
+      0,
+      0
+    ],
+    "holonomy_rotation_cosine": "3/5",
+    "holonomy_rotation_sine": "4/5",
+    "exact_frame_closing_residual_norm": "8/5",
+    "g_b_dot_Hc_plus_Ht_a": "32/25",
+    "mixed_J_K_log_ratio_derivative": "(64/25) m(s) m(r)^2/r > 0 for r,s>0",
+    "scope": "pair-cycle analytic control; any actual Wilson higher-private faces must be retained separately"
+  },
+  "warnings": [
+    "No boundary directions sampled from the actual Wilson skeleton law.",
+    "The paired sign flip is not automatically the magnetic tube sector exchange.",
+    "The positive good-ball probability has an explicit beta-dependent finite-energy cost."
+  ]
+}

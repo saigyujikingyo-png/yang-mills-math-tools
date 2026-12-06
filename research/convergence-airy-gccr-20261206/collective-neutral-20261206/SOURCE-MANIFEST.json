@@ -1,0 +1,182 @@
+{
+  "review_date": "2026-12-06",
+  "repository_entry_checkpoint": "e4dfe630c25b7db3dbd23bbcaa23f0fe70e74f49",
+  "navigation_status": "Supplement to existing root RESEARCH-SOURCES.md, not a new protocol",
+  "sources": [
+    {
+      "id": "G1",
+      "owner": "Google DeepMind / AlphaEvolve authors",
+      "url": "https://github.com/google-deepmind/alphaevolve/blob/c42694909d50f92cb01c2d50916f022b1c7e74d1/omega/verification.ipynb",
+      "pin": {
+        "repository": "google-deepmind/alphaevolve",
+        "sha": "c42694909d50f92cb01c2d50916f022b1c7e74d1",
+        "date": "2026-11-11T12:02:29Z",
+        "author": "Francisco Ruiz",
+        "message": "Edited README.\n\nPiperOrigin-RevId: 1019057532\nChange-Id: I82bb3deb354c3b40c6c70c81c64e92b669ec4327"
+      },
+      "blob_sha": "9a92e03e46fab92dbd289c77598cc086990e4784",
+      "extraction": "Notebook code cell 3 only, unchanged; imports/constants and parameter data not included.",
+      "read_scope": [
+        "Introductory cells",
+        "require_distribution",
+        "require_same_marginals",
+        "compute_max_derivative",
+        "fractional_logarithm",
+        "entropy penalty call sites"
+      ],
+      "replay": "Not replayed. Our separate adapter was replayed; no validation of reported omega result.",
+      "license": "Official repository: Apache-2.0 for software, CC-BY-4.0 for other material.",
+      "inspection_cache_key": "sources/alphaevolve-omega-verifier.py",
+      "packaged": false
+    },
+    {
+      "id": "G1-PAPER",
+      "owner": "Alexander Novikov et al.",
+      "url": "https://arxiv.org/abs/2506.13131v1",
+      "version": "2025-06-16 v1",
+      "read_scope": "Abstract and selected task-specification/evaluation organization; not a full proof audit.",
+      "replay": "Not applicable."
+    },
+    {
+      "id": "G2-OUTPUT",
+      "owner": "Google DeepMind released Gemini/Aletheia outputs",
+      "url": "https://github.com/google-deepmind/superhuman/blob/cec5818b73529a492d37c2cdc09e45d21dd368a0/aletheia/LeeSeo26/LeeSeo26.tex",
+      "pin": {
+        "repository": "google-deepmind/superhuman",
+        "sha": "cec5818b73529a492d37c2cdc09e45d21dd368a0",
+        "date": "2026-12-03T04:18:32Z",
+        "author": "Carlo Pagano",
+        "message": "Add Cohen-Lenstra heuristics papers and README.\n\nPiperOrigin-RevId: 1034971059"
+      },
+      "blob_sha": "79fb8eed67dbbb73673f5fc2b9b2ed376b0e8fde",
+      "read_scope": "Full raw response text inspected; incomplete arguments are not promoted to final proofs.",
+      "replay": "None.",
+      "license": "CC-BY-4.0 under repository license.",
+      "inspection_cache_key": "sources/aletheia-LeeSeo26.tex",
+      "packaged": false
+    },
+    {
+      "id": "G2-PAPER",
+      "owner": "Joonkyung Lee and Jaehyeon Seo",
+      "url": "https://arxiv.org/html/2602.02450v2",
+      "version": "2026-08-05 v2",
+      "read_scope": "Theorem scope; Section 3.1 / Lemma 3.4; selected Section 3.2 and explicit author correction remark after Lemma 3.3.",
+      "replay": "No full independent theorem audit. Mechanism identified; not applied to Wilson.",
+      "caution": "Nonnegative fugacities and positive monomial coefficients; signed character weights do not inherit it."
+    },
+    {
+      "id": "G2-FORMAL",
+      "owner": "Jaehyeon Seo; Harmonic Aristotle assistance disclosed by authors",
+      "url": "https://github.com/thegreatseo/multivar-indep-formalize/blob/dd53359a6350cdf748976afd2978178cc8de3245/MultivarIndepFormalize/MainTheorem.lean",
+      "pin": {
+        "repository": "thegreatseo/multivar-indep-formalize",
+        "sha": "dd53359a6350cdf748976afd2978178cc8de3245",
+        "date": "2026-04-19T07:54:51Z",
+        "author": "Jaehyeon Seo",
+        "message": "Update lean_action_ci.yml"
+      },
+      "blob_sha": "dcd946fa06ab57586a4e5f5e79e476399ceb8cd8",
+      "read_scope": "README, main theorem statement/proof file, lean-toolchain; dependencies not fully audited.",
+      "lean_toolchain": "leanprover/lean4:v4.28.0",
+      "replay": "No Lean kernel run. Do not label our inspection LEAN-VERIFIED.",
+      "inspection_cache_key": "sources/seo-MainTheorem.lean",
+      "packaged": false
+    },
+    {
+      "id": "G3",
+      "owner": "Tony Feng et al. / Google DeepMind",
+      "url": "https://math.berkeley.edu/~fengt/Aletheia.pdf",
+      "version": "Document dated 2026-03-16",
+      "stable_repo_url": "https://github.com/google-deepmind/superhuman/blob/cec5818b73529a492d37c2cdc09e45d21dd368a0/aletheia/Aletheia.pdf",
+      "read_scope": "Selected sections 2, 5, 6; raw-output README and intended-interpretation/verification distinctions.",
+      "replay": "Public process description; not an internal-process replay."
+    },
+    {
+      "id": "C1-ACCOUNT",
+      "owner": "Terence Tao, plus identified Daniel Carter exchange",
+      "url": "https://terrytao.wordpress.com/2025/11/05/mathematical-exploration-and-discovery-at-scale/",
+      "version": "Post 2025-11-05; comments inspected 2026-12-06",
+      "read_scope": "Discussion of domain-validating verifier, LP failure exploit and correction; author account not independent reproduction.",
+      "replay": "No Sidon result replay."
+    },
+    {
+      "id": "C1-CODE",
+      "owner": "Daniel Carter; associated paper with Zach Hunter and Kevin O'Bryant",
+      "url": "https://github.com/dcartermath/sidon/blob/a68392c2acacb5883c530596e176e3eb4ba46c69/verify.py",
+      "pin": {
+        "repository": "dcartermath/sidon",
+        "sha": "a68392c2acacb5883c530596e176e3eb4ba46c69",
+        "date": "2023-10-30T15:37:33Z",
+        "author": "dcartermath",
+        "message": "code"
+      },
+      "blob_sha": "049a0e4ce076ef0d32c7b0e154f3b9a1086f555e",
+      "read_scope": "Interface and LP solver-status branches; source retrieved.",
+      "replay": "Not run; 2023 snapshot predates reported 2025 changes.",
+      "caution": "No claim this is the post-exploit revised verifier.",
+      "inspection_cache_key": "sources/sidon-verify.py",
+      "packaged": false
+    },
+    {
+      "id": "A2",
+      "owner": "Anthropic contributor; author/provenance as stated on paper page",
+      "url": "https://hexagonmath.org/2611.00174v1",
+      "version": "2026-11-07 v1",
+      "read_scope": "Abstract and provenance only; original link verified via Anthropic official research report.",
+      "replay": "No proof or Lean replay; optional navigation only."
+    },
+    {
+      "id": "A2-REPORT",
+      "owner": "Anthropic",
+      "url": "https://www.anthropic.com/research/claude-black-hole-physics",
+      "version": "2026-11-17",
+      "read_scope": "Method-reuse and public artifact links; not used as mathematical proof.",
+      "replay": "Not applicable."
+    },
+    {
+      "id": "O1-EXISTING",
+      "owner": "OpenAI / previously audited source cards",
+      "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/preprints/Exact-mass-asymptotics-for-the-two-dimensional-O4-lattice-model-October-5-2026/build/sections/05-rg.tex",
+      "read_scope": "Reused prior selected-source inspection documented in research/convergence-airy-gccr-20261206/event-rg-20261206/PUBLIC-METHOD-SOURCES.md; no redundant download this increment.",
+      "replay": "No whole-paper or Lean replay."
+    },
+    {
+      "id": "YM-TEMPORAL-FOURIER",
+      "owner": "Philippe de Forcrand and Lorenz von Smekal",
+      "url": "https://arxiv.org/pdf/hep-lat/0107018",
+      "version": "v2, 2002-06-22",
+      "read_scope": "Temporal twist Fourier projection, especially Eq. (5); source of projection convention, not of the new neutral winding theorem.",
+      "replay": "No independent reproduction of reported simulations."
+    }
+  ],
+  "own_deliverables": [
+    {
+      "path": "AFFINE-ENTROPY-CERTIFICATE.md",
+      "status": "REVIEWED",
+      "statements": [
+        "FE1 exact affine residual/KL identity",
+        "FE2 linear and quadratic entropy bounds",
+        "FE3 rational certificate",
+        "FE4 weighted free-energy extension"
+      ],
+      "scope": "Finite known support and exactly feasible positive candidate; Wilson applicability conditional.",
+      "author_submission_status": "PROVED-DRAFT",
+      "review": "INTEGRATION-REVIEW.md (root independently rederived FE1/FE2/FE4 and inspected FE3 rational implementation)"
+    },
+    {
+      "path": "affine_entropy_certificate.py",
+      "status": "EXACT-FINITE-CERTIFICATE",
+      "run": "python affine_entropy_certificate.py",
+      "output": "AFFINE-ENTROPY-CHECKS.json",
+      "scope": "Four-state finite examples, exact rational logarithm intervals, rejected invalid candidates, same-marginal correlation countercontrol."
+    }
+  ],
+  "excluded_claims": [
+    "No physical mass-gap closure",
+    "No replay of upstream Lean or AlphaEvolve omega certificate",
+    "No identification of raw model output with corrected proof",
+    "No inferred correlation from matching marginals"
+  ],
+  "integration_baseline": "87b7dfc09dae70bb2114fccc8cb92077244f8743",
+  "inspection_cache_note": "Upstream source extracts are inspection-only cache keys; none are vendored in this packet. Use pinned remote URLs to retrieve originals."
+}

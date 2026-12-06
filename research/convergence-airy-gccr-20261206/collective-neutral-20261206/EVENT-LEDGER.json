@@ -1,0 +1,101 @@
+{
+  "date": "2026-12-06",
+  "workflow": "../../../RESEARCH-WORKFLOW.md",
+  "mass_gap_status": "OPEN",
+  "events": [
+    {
+      "id": "CN-NEUTRAL-WINDING",
+      "gate": "P1-RG-CENTER-ACTIVITY / P2-PHYSICAL-SPECTRUM",
+      "failure": "Temporal neutral projection shares global k bits; ordinary connected cumulants and unprojected zero-free bounds cannot be inherited. The old two-torus witness is projected out.",
+      "source_operations": [
+        "Reuse existing relative-winding/common-normalization cards",
+        "Original temporal twist Fourier projection, hep-lat/0107018 Eq. (5)"
+      ],
+      "new_result": "NDW-1 local joint-law twist removal; NDW-2 degree cancellation below N2*N3+2*N0; exact twelve-face SU(2) coefficient 1/4194304.",
+      "status": "REVIEWED",
+      "artifact": "NEUTRAL-DOUBLE-WINDING.md",
+      "review": "NEUTRAL-DOUBLE-WINDING-REVIEW.md",
+      "replay": "NEUTRAL-WINDING-CHECKS.json",
+      "retained_failure": "First-draft mod-two winding argument repaired by excluding every nonzero integer winding; anisotropic SU(2) neutral-average zero-free-disk countercontrol retained.",
+      "unpaid_input": "Uniform relative sum of neutral charged-component collections on the actual isotropic physical trajectory; no inherited global zero-free disk."
+    },
+    {
+      "id": "CN-AFFINE-CHARACTERS",
+      "gate": "P1-COLLECTIVE-FRAME",
+      "failure": "Absolute rank budget discards signed cancellation; diagonal character tests miss rare odd combinations; open-channel contraction can lose its closed even denominator.",
+      "source_operations": [
+        "Reuse CB4 exact affine relation mixture and actual conditional normalization",
+        "Direct finite Fourier/operator derivation"
+      ],
+      "new_result": "Signed partial character maps, exact Gram/loss identities, input-phase TV pairing, reflected trace interface with common skeleton and even denominator.",
+      "status": "REVIEWED",
+      "artifact": "AFFINE-CHARACTER-TRANSFER.md",
+      "review": "AFFINE-TRANSFER-REVIEW.md; INTEGRATION-REVIEW.md",
+      "replay": "AFFINE-CHANNEL-CHECKS.json",
+      "retained_failure": "Four explicit finite controls: local target coefficient, shared skeleton averaging, unreflected denominator, rare collective odd mode.",
+      "unpaid_input": "Actual Wilson kernel/support hypotheses, conditional phase mixture, complete odd Gram and matched reflected sewing."
+    },
+    {
+      "id": "CN-COLLECTIVE-EXCHANGE",
+      "gate": "P1-COLLECTIVE-FRAME",
+      "failure": "Separate local field oscillations pay large common fields; path cancellation does not by itself preserve winding holonomy or the magnetic marking.",
+      "source_operations": [
+        "Reuse collective/joint-integration operation from existing OpenAI O(4) cards",
+        "Direct original Wilson three-link conditional integration"
+      ],
+      "new_result": "Actual sixteen-face leaf exchange bound; optimized frame comparison; loop and multilinear prices; retained-center construction and explicit finite-energy good-ball probability.",
+      "status": "REVIEWED",
+      "artifact": "COLLECTIVE-FRAME-COMPARISON.md",
+      "review": "INTEGRATION-REVIEW.md",
+      "replay": "COLLECTIVE-FRAME-CHECKS.json",
+      "retained_failure": "Closing holonomy destroys exact path balance; local paired flip differs from single marked magnetic change; good-ball price is not beta-uniform.",
+      "unpaid_input": "Full wrapped magnetic tube comparison and joint common-law good events at fixed physical coarse scale."
+    },
+    {
+      "id": "CN-AFFINE-ENTROPY",
+      "gate": "P1-COLLECTIVE-FRAME / finite certificate support",
+      "failure": "Approximate optimization and matching marginals do not certify free-energy upper bounds or parity balance.",
+      "source_operations": [
+        "Inspected AlphaEvolve omega verification.ipynb at c42694909d50f92cb01c2d50916f022b1c7e74d1",
+        "Exact affine row-space cancellation and rational logarithm enclosures",
+        "Author/community correction trails for Aletheia and evaluator exploits"
+      ],
+      "new_result": "Finite KL residual identity and min(osc r,(osc r)^2/8) certificate; positive weighted free-energy extension.",
+      "status": "REVIEWED",
+      "artifact": "AFFINE-ENTROPY-CERTIFICATE.md",
+      "review": "INTEGRATION-REVIEW.md",
+      "replay": "AFFINE-ENTROPY-CHECKS.json",
+      "retained_failure": "Reject zero/incorrect support, normalization and marginal errors; identical marginals can have parity expectation 0,+1,-1.",
+      "unpaid_input": "Actual positive Wilson joint weights, proved constraints/support and uniform marked residual bounds."
+    },
+    {
+      "id": "CN-SLAB-INTEGRATION",
+      "gate": "P1-COLLECTIVE-FRAME / ETD-05",
+      "failure": "Local paired exchange does not implement the complete magnetic twist.",
+      "source_operations": [
+        "Concurrent 6.2 SLAB-FRAME-ETD04.md from commit 4ba7def207b6bb685fe65178bced6861e4db1a3b"
+      ],
+      "new_result": "SF1 actual complete magnetic slab, SF2 symmetric/cooperative comparison, SF3 rank-safe rounding and SF4 winding controls passed a directed analytic review. SF2b one-sided compatibility sentence must mean the explicit simultaneous signed-holonomy eigenvector condition in the review.",
+      "status": "REVIEWED",
+      "artifact": "../SLAB-FRAME-ETD04.md",
+      "review": "SLAB-FRAME-INDEPENDENT-REVIEW.md",
+      "unpaid_input": "Actual Z0+Z1 weighted cost distribution, two-sided phase/axis joint estimates, and positive polar rank margins at fixed physical scale; SF1 already supplies the complete magnetic-sector representation.",
+      "retained_failure": "Commuting P1=P3=i sigma3 cannot realize opposite required eigensigns for a single-sided frame. All contractible loops also enter the compatibility condition on a nonflat connection."
+    }
+  ],
+  "integration_baseline": "87b7dfc09dae70bb2114fccc8cb92077244f8743",
+  "concurrent_additions": {
+    "CB-Z2-ETD05": {
+      "source": "https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/00f765173da9114264c4da361854c5b0127c2ac1/research/convergence-airy-gccr-20261206/CB-Z2-ETD05.md",
+      "scope": "Read and preserved; finite statements not separately promoted by this packet, external characteristic-two theorem remains explicitly conditional."
+    },
+    "offline_handoff": "Root RESEARCH-WORKFLOW.md section 7, preserved from concurrent 6.2 commit."
+  },
+  "concurrent_state_merge": {
+    "sha": "87b7dfc09dae70bb2114fccc8cb92077244f8743",
+    "changed_paths": [
+      "RESEARCH-STATE.json"
+    ],
+    "preserved": "P1-CLASS-FRAME gate, finite beta=.049 certificate entry, ETD-05 latest-result provenance preserved in recent_results."
+  }
+}
