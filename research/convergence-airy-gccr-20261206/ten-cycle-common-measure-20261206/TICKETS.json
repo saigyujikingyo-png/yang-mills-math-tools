@@ -1,0 +1,42 @@
+{
+  "baseline": "15292b34e8eb039e0c0a5b41ccbfdfa1ac7eefe9",
+  "gate": "P1-PHYSICAL-BRIDGE-RATE",
+  "cycles": [
+    {
+      "id": "WS1",
+      "status": "REATTACK-COMPLETED",
+      "attempt": "Use SU(2) Haar orthogonality to attach a uniform non-Abelian factor to each coherent wire in the actual sewn positive law.",
+      "obstacle": "The sewn coefficient is <f,W f>, not an unweighted Haar norm; W is positive semidefinite, has a nonnegative kernel and center symmetry, but can reweight holonomies. Need determine whether those hypotheses alone preserve any Haar attenuation.",
+      "result": "Exact strictly positive center-symmetric PSD kernels W_m violate Haar factor 1/4; normalized sewn odd ratio tends to one.",
+      "sources": [
+        "https://arxiv.org/pdf/1807.06564v4",
+        "https://bpb-us-w2.wpmucdn.com/faculty.umaine.edu/dist/1/19/files/2022/08/liegroups.pdf"
+      ],
+      "proof": "WS1-SEWN-HAAR-OBSTRUCTION.md"
+    },
+    {
+      "id": "WS2",
+      "status": "REATTACK-COMPLETED",
+      "attempt": "Exploit true Wilson locality, absent from the PSD counterfamily, to attenuate coherent boundary wires under the actual exterior conditional law.",
+      "obstacle": "Unweighted orthogonality is unavailable; adjacent selected links have interacting conditional laws, and independent integrations would change the measure. Need exact heatbath conditional integration with a paid nonconflicting-link selection.",
+      "result": "Actual Wilson conditional multihit bound q_omega <= R4(6 beta)^ceil(M1/19), with original exterior and twists retained; no relative denominator or uniquely non-Abelian confinement gain.",
+      "sources": [
+        "https://arxiv.org/pdf/hep-lat/0108014"
+      ],
+      "proof": "WS2-ACTUAL-WILSON-MULTIHIT.md"
+    },
+    {
+      "id": "WS3",
+      "status": "REATTACK-COMPLETED",
+      "attempt": "Extend actual Wilson multihit contraction from single-use fundamental wires to repeated-link coherent source packets.",
+      "obstacle": "Repeated-link sources are not separately homogeneous linear. Need determine whether center oddness and |F|<=1 retain the fundamental I2/I1 attenuation, and otherwise identify the weighted representation budget required under the same conditional law.",
+      "result": "Exact bounded center-odd polynomial beats the fundamental conditional multiplier; representation-weighted conditional filter repaired with coherent trace-norm budget. Explicit distinction between exterior q normalization and sewn wire probability, with positive-sum normalization no-go and paid odd-to-even transport interface.",
+      "sources": [
+        "https://dlmf.nist.gov/10.32.E3",
+        "https://dlmf.nist.gov/10.29.E1",
+        "https://dlmf.nist.gov/10.25.E2"
+      ],
+      "proof": "WS3-COHERENT-BUDGET-AND-NORMALIZATION.md"
+    }
+  ]
+}

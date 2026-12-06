@@ -1,0 +1,139 @@
+{
+  "status": "EXACT-FINITE-CERTIFICATE",
+  "cycle": "CM01",
+  "baseline": "15292b34e8eb039e0c0a5b41ccbfdfa1ac7eefe9",
+  "actual_cell_staples": {
+    "geometry": [
+      2,
+      2,
+      2,
+      2
+    ],
+    "positive_links": 64,
+    "plaquettes": 96,
+    "exact_conditional_linear_action_checks": 128,
+    "six_distinct_incident_plaquettes_per_link": true,
+    "exact_staple_norm_ceiling": "6 beta",
+    "scope": "fixed rational quaternion configurations and arbitrary plaquette signs; no ensemble sampling"
+  },
+  "density_series_controls": [
+    {
+      "kappa": "0",
+      "terms": 128,
+      "positive_series_and_polynomial_ceiling": "PASS"
+    },
+    {
+      "kappa": "1/4",
+      "terms": 128,
+      "positive_series_and_polynomial_ceiling": "PASS"
+    },
+    {
+      "kappa": "1",
+      "terms": 128,
+      "positive_series_and_polynomial_ceiling": "PASS"
+    },
+    {
+      "kappa": "6",
+      "terms": 128,
+      "positive_series_and_polynomial_ceiling": "PASS"
+    },
+    {
+      "kappa": "69/5",
+      "terms": 128,
+      "positive_series_and_polynomial_ceiling": "PASS"
+    },
+    {
+      "kappa": "32",
+      "terms": 160,
+      "positive_series_and_polynomial_ceiling": "PASS"
+    },
+    {
+      "kappa": "96",
+      "terms": 416,
+      "positive_series_and_polynomial_ceiling": "PASS"
+    }
+  ],
+  "simplex_controls": [
+    {
+      "chords": 1,
+      "simplex_coefficient": "1"
+    },
+    {
+      "chords": 2,
+      "simplex_coefficient": "1/6"
+    },
+    {
+      "chords": 3,
+      "simplex_coefficient": "1/90"
+    },
+    {
+      "chords": 4,
+      "simplex_coefficient": "1/2520"
+    },
+    {
+      "chords": 5,
+      "simplex_coefficient": "1/113400"
+    },
+    {
+      "chords": 6,
+      "simplex_coefficient": "1/7484400"
+    },
+    {
+      "chords": 7,
+      "simplex_coefficient": "1/681080400"
+    },
+    {
+      "chords": 8,
+      "simplex_coefficient": "1/81729648000"
+    },
+    {
+      "chords": 9,
+      "simplex_coefficient": "1/12504636144000"
+    },
+    {
+      "chords": 10,
+      "simplex_coefficient": "1/2375880867360000"
+    },
+    {
+      "chords": 11,
+      "simplex_coefficient": "1/548828480360160000"
+    },
+    {
+      "chords": 12,
+      "simplex_coefficient": "1/151476660579404160000"
+    },
+    {
+      "chords": 13,
+      "simplex_coefficient": "1/49229914688306352000000"
+    },
+    {
+      "chords": 14,
+      "simplex_coefficient": "1/18608907752179801056000000"
+    },
+    {
+      "chords": 15,
+      "simplex_coefficient": "1/8094874872198213459360000000"
+    },
+    {
+      "chords": 16,
+      "simplex_coefficient": "1/4015057936610313875842560000000"
+    }
+  ],
+  "optimized_tree_axis_probability": {
+    "beta": "23/10",
+    "V": 128,
+    "K": 257,
+    "L_upper": "11/46",
+    "density_upper": "45584/25",
+    "axis_net_upper": 18480620,
+    "tree_count_upper": "6^127",
+    "target_local_ratio": "1/2",
+    "probability_strictly_less_than": "10^-300",
+    "rational_comparison_passed": true,
+    "bound_numerator_digits": 1558,
+    "bound_denominator_digits": 1873,
+    "diagnostic_log10": -315.11374192169546,
+    "diagnostic_not_used_for_acceptance": true
+  },
+  "scope": "CM01 explicit actual-law probability bound under its fine Wilson/even-mixture hypotheses; geometric proof still separately reviewed. No Monte Carlo, no weak-coupling mass gap, no assertion that the kernel contracts only on this certificate event."
+}

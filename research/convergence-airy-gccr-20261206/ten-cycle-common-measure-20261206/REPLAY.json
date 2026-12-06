@@ -1,0 +1,71 @@
+{
+  "date": "2026-12-06",
+  "baseline": "15292b34e8eb039e0c0a5b41ccbfdfa1ac7eefe9",
+  "python": "3.12.16",
+  "dependencies": "Python standard library only",
+  "runs": [
+    {
+      "group": "BC",
+      "command": "python bridge_capacity_checks.py",
+      "actual_exit_code": 0,
+      "status": "PASS",
+      "script": "bridge_capacity_checks.py",
+      "script_sha256": "cd6ef2ee43d5e9c6df77e07030720f4f737c3568ce7bdcfb84a9ec924b5a0e6c",
+      "output": "bridge_capacity_checks.json",
+      "output_sha256": "2c1c7ce11d1f93576df2f0876e47439831f2dc79fbbf0dbad96ee7232389c360"
+    },
+    {
+      "group": "RR",
+      "command": "python rr_relative_checks.py --output RR-CHECKS.json",
+      "actual_exit_code": 0,
+      "status": "PASS",
+      "script": "rr_relative_checks.py",
+      "script_sha256": "99ba3cbf8ec7685581efb2491914d5730553cb2173d6cce4addcd9603a1db7e5",
+      "output": "RR-CHECKS.json",
+      "output_sha256": "ab1432151dbf27d47ac8aeb321a09a3e451e056f59a63eb4a0833dcb5fa875d1"
+    },
+    {
+      "group": "WS",
+      "command": "python verify_wire_screening.py",
+      "actual_exit_code": 0,
+      "status": "ALL_EXACT_CHECKS_PASS",
+      "script": "verify_wire_screening.py",
+      "script_sha256": "57d38021fb9d43b3f7d9d6c8c79b6030d809740ae5ea2b7a4a1225896e7de166",
+      "output": "wire_screening_checks.json",
+      "output_sha256": "9337653445f178582d0ee67a1847e3ddbc4e2b3e7f4e800fe06d332de5118edb"
+    },
+    {
+      "group": "CM01",
+      "command": "python cm01_checks.py > CM01-CHECKS.json",
+      "actual_exit_code": 0,
+      "status": "EXACT-FINITE-CERTIFICATE",
+      "script": "cm01_checks.py",
+      "script_sha256": "0c1ecff00d4c6b678ecf02acb5cb817d7071b84741ca1fd86df165f6806afcc5",
+      "output": "CM01-CHECKS.json",
+      "output_sha256": "f2909b1e50b77875cca010ca20f4366a702696d5a13891e2144208a3f3305bc4"
+    },
+    {
+      "group": "CONCURRENT-LAW",
+      "command": "python concurrent_law_checks.py --output CONCURRENT-ETD08-LAW-CHECKS.json",
+      "actual_exit_code": 0,
+      "status": "PASS",
+      "script": "concurrent_law_checks.py",
+      "script_sha256": "2d6a57f2f7fc1e6b41f2c3dba7cdcdea8faca2653df8efe9e6fbbac6bb83cc92",
+      "output": "CONCURRENT-ETD08-LAW-CHECKS.json",
+      "output_sha256": "b7bff317451dfd3d63a223945d67bb695e2007389ad0b80e641e40fce19850a1"
+    }
+  ],
+  "execution": "All four final copied mathematical check scripts and the separate concurrent law-normalization check were executed in this packet directory after review. The later concurrent author script scalar/etd08_checks.py was read but not rerun here.",
+  "rr_total_checks": 118256,
+  "rr_group_count": 21,
+  "optimization_guard_checks": "ASSERTION-GUARD-CHECKS.json",
+  "prior_integrity": "BASELINE-INTEGRITY.json",
+  "acceptance": "Integers, Fraction inequalities, rational series-tail intervals, exact algebra/LDL. Floating decimal displays are not used for acceptance.",
+  "limitations": [
+    "Finite exact checks support the displayed proofs and do not establish actual Wilson coarse-scale inputs.",
+    "No Monte Carlo ensemble estimate was performed.",
+    "No Lean kernel or external Fable session was run.",
+    "Mass gap and physical-scale all-sector coverage remain OPEN."
+  ],
+  "integration_parent": "223ea1ecbe6bd082ab6cf98304583791c2eadf23"
+}

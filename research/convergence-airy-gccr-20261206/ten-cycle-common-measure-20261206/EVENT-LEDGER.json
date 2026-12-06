@@ -1,0 +1,207 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-06",
+  "baseline": "15292b34e8eb039e0c0a5b41ccbfdfa1ac7eefe9",
+  "user_required_minimum": 10,
+  "completed_genuine_etd_cycles": 10,
+  "cycle_definition": "Attack named gate, encounter concrete obstacle, actual public retrieval/distillation, substantive return to the same gate.",
+  "organization": "Three linked three-cycle workstreams, plus one cross-cutting cycle. This is not a claim that all ten ran sequentially or that ten external model sessions ran.",
+  "not_counted": [
+    "independent reviews",
+    "replays",
+    "source reopens during integration",
+    "format fixes",
+    "assertion guard",
+    "publishing"
+  ],
+  "public_model_cards": "Previously audited OpenAI/Anthropic/DeepMind/community cards reused, with scope in PUBLIC-SOURCE-GUIDE.md; targeted new primary sources recorded per event.",
+  "mass_gap_status": "OPEN",
+  "events": [
+    {
+      "id": "BC1",
+      "status": "REATTACKED",
+      "target": "P1-PHYSICAL-BRIDGE-RATE",
+      "baseline": "15292b34e8eb039e0c0a5b41ccbfdfa1ac7eefe9",
+      "attempt": "Replace the exponentially small all-other-slices finite-energy minorization in ETD07 GF3 by a stationary mean of useful local loss.",
+      "obstacle": "A mean under a positive equilibrium law need not control the law conditioned on long survival; rare slowly exiting bad regions can dominate the Perron root. Need the actual Doob law and a rigorous survival criterion without assuming the desired even-sector mass gap.",
+      "retrieval_pending": false,
+      "source": "Diaconis-Houston-Edwards-Saloff-Coste 2020, section 7.1 Lemma 7.1 and proof, https://alea.math.cnrs.fr/articles/v17/17-35.pdf",
+      "distillation": "Doob normalization separates equilibrium from surviving quasi-stationary law; keep the actual Perron factor and diagonal killing.",
+      "result": "Actual signed transfer norm is bounded by the killed Doob Perron root; its Dirichlet form includes surviving conductances plus killing. A strictly positive four-state center-symmetric PSD transfer has mean killing at least 3/8 but odd/even ratio at least (1-epsilon)^3, so mean killing alone does not give a uniform rate.",
+      "chain": "BC",
+      "proof": "BRIDGE-CAPACITY.md",
+      "review": "INTEGRATION-REVIEW.md",
+      "checks": "bridge_capacity_checks.json",
+      "source_ledger": "BRIDGE-SOURCE-LEDGER.md",
+      "counted_as_genuine_etd_cycle": true
+    },
+    {
+      "id": "BC2",
+      "status": "REATTACKED",
+      "target": "P1-PHYSICAL-BRIDGE-RATE",
+      "attempt": "Use BC1 soft-obstacle energy to pay every possible surviving slow state without assuming an even-sector spectral gap.",
+      "obstacle": "A stationary mean of killing leaves bottleneck states unprotected, while assuming a global Poincare gap for the even chain risks replacing the physical problem by a comparably hard premise. Need a direct path-to-killing or capacity certificate, with bottleneck conductance visible.",
+      "retrieval_pending": false,
+      "source": "Aldous-Fill author book, Ch8 section1 Theorem8.1 and full telescoping/Cauchy-Schwarz proof, https://www.stat.berkeley.edu/~aldous/RWG/Book_Ralph/Ch8.S1.html; Diaconis-Stroock1991 primary paper located but scanned proof not relied on.",
+      "distillation": "Route each state to an absorbing ground edge and pay weighted path resistance and congestion; anchor all metastable basins, without requiring mixing between them.",
+      "result": "Grounded path certificate gives killed gap at least 1/A. A positive center-symmetric PSD 8-state family has even gap tending to zero but canonical-path killed gap at least 9/112; its exact odd/even ratio is 7(1-epsilon)/8. Thus the capacity premise does not covertly assume a positive even-sector spectral gap.",
+      "chain": "BC",
+      "proof": "BRIDGE-CAPACITY.md",
+      "review": "INTEGRATION-REVIEW.md",
+      "checks": "bridge_capacity_checks.json",
+      "source_ledger": "BRIDGE-SOURCE-LEDGER.md",
+      "counted_as_genuine_etd_cycle": true
+    },
+    {
+      "id": "BC3",
+      "status": "REATTACKED",
+      "target": "P1-PHYSICAL-BRIDGE-RATE",
+      "attempt": "Turn BC2 grounded congestion into a usable common-law certificate for the actual Wilson transfer.",
+      "obstacle": "BC1-BC2 conductances contain the unknown exact Perron eigenfunction and eigenvalue. Replacing them with a convenient positive trial density without a residual price repeats the wrong-law failure. Need an approximate ground-state identity that pays the local residual and keeps the original T_+ and absolute T_- kernels.",
+      "retrieval_pending": false,
+      "source": "Keller-Pinchover-Pogorzelski, arXiv:1708.09664v1, Proposition 4.8 and proof, https://arxiv.org/pdf/1708.09664",
+      "distillation": "Ground-state transformation retains the residual multiplication potential; a trial positive weight is not automatically the actual invariant law.",
+      "result": "Actual-kernel trial-h grounded form yields ||T_-||/lambda_+ <= 1-d_h+epsilon_h. Near-Perron rational trial certifies positive margin >1/100. A bad rational trial yields an exact counterexample to dropping epsilon_h: unpaid bound <0.591, while the true absolute odd block has rational Rayleigh quotient >0.925.",
+      "chain": "BC",
+      "proof": "BRIDGE-CAPACITY.md",
+      "review": "INTEGRATION-REVIEW.md",
+      "checks": "bridge_capacity_checks.json",
+      "source_ledger": "BRIDGE-SOURCE-LEDGER.md",
+      "counted_as_genuine_etd_cycle": true
+    },
+    {
+      "id": "RR1",
+      "state": "REATTACK_PROVED_AND_EXACTLY_CHECKED",
+      "attempt": "Transfer a coarse even-bridge good-event lower bound using a global action oscillation or declare common center-blind bulk terms cancel.",
+      "obstacle": "Global action oscillation grows with volume; a common but configuration-dependent positive factor changes the annealed common law and can concentrate it on the bad event. Only terms constant under the actual conditional integration cancel.",
+      "retrieval_target": "Conditional bounded-perturbation Gibbs probability comparisons; local rather than whole-volume oscillation.",
+      "retrieved": [
+        "https://arxiv.org/pdf/1202.1510"
+      ],
+      "read_scope": "Theorem 3.2 bounded-oscillation statement and surrounding discussion of exponentially bad naive perturbation; direct finite event proof derived independently.",
+      "mechanism": "Condition first; discard only exterior-constant terms; control the event odds by local conditional log-density oscillation, not global action range.",
+      "result": "For density tilt e^R and conditional reference event mass p, actual mass is in [p/(p+(1-p)e^kappa), p*e^kappa/(1-p+p*e^kappa)] when osc_block R<=kappa. Products under the actual joint bridge retain conditional lower bounds and correlations.",
+      "next_obstacle": "After integrating fast variables, R_eff=log E_ref[e^R|coarse] can depend strongly on the coarse variable even when R itself does not.",
+      "chain": "RR",
+      "proof": "RR-RELATIVE-COARSE-TRANSFER.md",
+      "review": "BC-REVIEW-OF-RR.md",
+      "checks": "RR-CHECKS.json",
+      "source_ledger": "RR-SOURCES.md",
+      "counted_as_genuine_etd_cycle": true
+    },
+    {
+      "id": "RR2",
+      "state": "REATTACK_PROVED_AND_EXACTLY_CHECKED",
+      "attempt": "Use coarse-coordinate oscillation of a microscopic residual to control its integrated effective counterpart.",
+      "obstacle": "A hidden spin coupled to coarse z makes log cosh(J z+h)-log cosh(J z) depend on z, although R=h*y has zero direct coarse-coordinate oscillation. Repeating hidden spins amplifies this effect with volume.",
+      "retrieval_target": "Dobrushin comparison under interpolation; local conditional influence/resolvent controls for a log partition ratio after hidden-variable integration.",
+      "retrieved": [
+        "https://arxiv.org/pdf/1308.4117"
+      ],
+      "read_scope": "Corollary 2.6 (classical single-site comparison), Corollary 2.8 (matrix norm conditions), and accompanying total-variation discussion; not the entire paper.",
+      "mechanism": "Interpolate the hidden residual and compare the two tilted conditional hidden laws using a uniform Dobrushin resolvent. Only sites whose conditional rules change with the coarse boundary enter the source vector.",
+      "result": "|F(z)-F(z_prime)| <= integral_0^1 osc(R)^T (I-C(t))^{-1} b(t) dt. A uniform column-sum bound ||C(t)||_1<=q<1, site residual oscillation<=epsilon and boundary-discrepancy support B give epsilon*|B|/(1-q), not epsilon*total_volume.",
+      "next_obstacle": "Uniform Dobrushin contraction can fail for the actual tilted fast conditional specifications; its failure cannot be relabeled an RG theorem. Need a separate connected-cluster certificate that bounds only source-anchored effective residuals.",
+      "chain": "RR",
+      "proof": "RR-RELATIVE-COARSE-TRANSFER.md",
+      "review": "BC-REVIEW-OF-RR.md",
+      "checks": "RR-CHECKS.json",
+      "source_ledger": "RR-SOURCES.md",
+      "counted_as_genuine_etd_cycle": true
+    },
+    {
+      "id": "RR3",
+      "state": "REATTACK_PROVED_AND_EXACTLY_CHECKED",
+      "attempt": "Pay the integrated effective residual through a uniform all-site Dobrushin bound for fast conditional laws.",
+      "obstacle": "The needed influence matrix may not contract, especially with strong center-even interactions or exceptional backgrounds. A small microscopic residual does not by itself restore this property; total-volume polymer free-energy estimates would recreate RR1 failure.",
+      "retrieval_target": "Primary rigorous polymer cluster-expansion theorem with a rooted connected-cluster bound sufficient to estimate relative log normalizations along a source-localized activity interpolation.",
+      "retrieved": [
+        "https://arxiv.org/pdf/math-ph/0304003v3"
+      ],
+      "read_scope": "Section 2 definitions; Theorem 1 Eqs. (3)-(4); root-removal and connected-log proof Eqs. (7)-(13).",
+      "mechanism": "For relative polymer free energies, connected clusters avoiding all coarse-coordinate-dependent activities cancel exactly. A stronger size-weighted KP margin absorbs residual size and leaves only a source-rooted norm. Exceptional backgrounds are paid with likelihood-weighted mass, not reference probability.",
+      "result": "If |r_gamma|<=epsilon*s_gamma and the envelope w_gamma*exp(sigma*s_gamma), sigma>epsilon, satisfies KP, then osc_coarse[log Xi(z*exp(r))-log Xi(z)] <= 2*epsilon/(sigma-epsilon)*sum_source w_gamma*exp(sigma*s_gamma+a_gamma). Good-event probability with certified region C is at least p/[p+exp(kappa)*(nu(C)-p)+B] where B bounds the actual unnormalized bad likelihood.",
+      "physical_input_status": "OPEN: actual Wilson marked fast integration, uniform source norm/margin, reference conditional good mass, and exceptional likelihood budget have not been verified.",
+      "chain": "RR",
+      "proof": "RR-RELATIVE-COARSE-TRANSFER.md",
+      "review": "BC-REVIEW-OF-RR.md",
+      "checks": "RR-CHECKS.json",
+      "source_ledger": "RR-SOURCES.md",
+      "counted_as_genuine_etd_cycle": true
+    },
+    {
+      "id": "WS1",
+      "status": "REATTACK-COMPLETED",
+      "attempt": "Use SU(2) Haar orthogonality to attach a uniform non-Abelian factor to each coherent wire in the actual sewn positive law.",
+      "obstacle": "The sewn coefficient is <f,W f>, not an unweighted Haar norm; W is positive semidefinite, has a nonnegative kernel and center symmetry, but can reweight holonomies. Need determine whether those hypotheses alone preserve any Haar attenuation.",
+      "result": "Exact strictly positive center-symmetric PSD kernels W_m violate Haar factor 1/4; normalized sewn odd ratio tends to one.",
+      "sources": [
+        "https://arxiv.org/pdf/1807.06564v4",
+        "https://bpb-us-w2.wpmucdn.com/faculty.umaine.edu/dist/1/19/files/2022/08/liegroups.pdf"
+      ],
+      "proof": "WS1-SEWN-HAAR-OBSTRUCTION.md",
+      "chain": "WS",
+      "review": "RR-REVIEW-OF-WIRE.md",
+      "checks": "wire_screening_checks.json",
+      "source_ledger": "SOURCE-LEDGER.md",
+      "counted_as_genuine_etd_cycle": true
+    },
+    {
+      "id": "WS2",
+      "status": "REATTACK-COMPLETED",
+      "attempt": "Exploit true Wilson locality, absent from the PSD counterfamily, to attenuate coherent boundary wires under the actual exterior conditional law.",
+      "obstacle": "Unweighted orthogonality is unavailable; adjacent selected links have interacting conditional laws, and independent integrations would change the measure. Need exact heatbath conditional integration with a paid nonconflicting-link selection.",
+      "result": "Actual Wilson conditional multihit bound q_omega <= R4(6 beta)^ceil(M1/19), with original exterior and twists retained; no relative denominator or uniquely non-Abelian confinement gain.",
+      "sources": [
+        "https://arxiv.org/pdf/hep-lat/0108014"
+      ],
+      "proof": "WS2-ACTUAL-WILSON-MULTIHIT.md",
+      "chain": "WS",
+      "review": "RR-REVIEW-OF-WIRE.md",
+      "checks": "wire_screening_checks.json",
+      "source_ledger": "SOURCE-LEDGER.md",
+      "counted_as_genuine_etd_cycle": true
+    },
+    {
+      "id": "WS3",
+      "status": "REATTACK-COMPLETED",
+      "attempt": "Extend actual Wilson multihit contraction from single-use fundamental wires to repeated-link coherent source packets.",
+      "obstacle": "Repeated-link sources are not separately homogeneous linear. Need determine whether center oddness and |F|<=1 retain the fundamental I2/I1 attenuation, and otherwise identify the weighted representation budget required under the same conditional law.",
+      "result": "Exact bounded center-odd polynomial beats the fundamental conditional multiplier; representation-weighted conditional filter repaired with coherent trace-norm budget. Explicit distinction between exterior q normalization and sewn wire probability, with positive-sum normalization no-go and paid odd-to-even transport interface.",
+      "sources": [
+        "https://dlmf.nist.gov/10.32.E3",
+        "https://dlmf.nist.gov/10.29.E1",
+        "https://dlmf.nist.gov/10.25.E2"
+      ],
+      "proof": "WS3-COHERENT-BUDGET-AND-NORMALIZATION.md",
+      "chain": "WS",
+      "review": "RR-REVIEW-OF-WIRE.md",
+      "checks": "wire_screening_checks.json",
+      "source_ledger": "SOURCE-LEDGER.md",
+      "counted_as_genuine_etd_cycle": true
+    },
+    {
+      "id": "CM01",
+      "chain": "CM",
+      "target": "P1-PHYSICAL-BRIDGE-RATE",
+      "status": "REATTACKED_AND_REVIEWED",
+      "attempt": "Improve ETD07 full-slice tree-frame finite-energy probability under the actual positive even Wilson path/bridge.",
+      "obstacle": "A tiny known lower bound alone does not prove that the event itself is rare. Adaptive axes and trees might otherwise be blamed for the weakness; an actual-law upper bound with all selection entropy paid is needed.",
+      "prior_trigger": "CM01-TRIGGER.md",
+      "sources": [
+        "https://dlmf.nist.gov/10.32.E2",
+        "https://dlmf.nist.gov/10.25.E2",
+        "https://github.com/lehner/gpt/blob/74d9c547d3d10f03248ae528859496f828cf3d5c/lib/gpt/algorithms/markov/su2_heat_bath.py"
+      ],
+      "distillation": "Normalize the exact single-link exponential family, obtain a polynomial maximum-density bound, and tensorize conditional domination rather than replacing the interacting ensemble by independent Haar.",
+      "result": "Actual positive Wilson even-law upper bound for the specified full-slice tree/axis certificate, uniform in exterior conditions. At beta=23/10, Vs=128, all admitted trees/axes included, the r=1/2 certificate event has probability <10^-300 by exact rational comparison. Its refinement rate is explicitly unfavorable.",
+      "proof": "CM01-ACTUAL-ALIGNMENT-RARITY.md",
+      "checks": "CM01-CHECKS.json",
+      "review": "CM01-INDEPENDENT-REVIEW.md",
+      "source_ledger": "CM01-SOURCES.md",
+      "scope": "Free/internal original fine Wilson slice; only this sufficient geometric certificate. Does not upper-bound the probability of true kernel contraction and does not treat arbitrary coarse actions.",
+      "next_obstacle": "Obtain local/coarse surviving-path loss or relative signed-loop suppression without imposing all microscopic alignment constraints simultaneously.",
+      "counted_as_genuine_etd_cycle": true
+    }
+  ]
+}

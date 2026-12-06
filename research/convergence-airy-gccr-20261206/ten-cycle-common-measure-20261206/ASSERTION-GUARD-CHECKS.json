@@ -1,0 +1,26 @@
+[
+  {
+    "script": "bridge_capacity_checks.py",
+    "optimized_execution": "REJECTED_AS_REQUIRED",
+    "returncode": 1,
+    "reason": "Exact certificate requires assertions; run Python without -O."
+  },
+  {
+    "script": "verify_wire_screening.py",
+    "optimized_execution": "REJECTED_AS_REQUIRED",
+    "returncode": 1,
+    "reason": "Exact certificate requires assertions; run Python without -O."
+  },
+  {
+    "script": "cm01_checks.py",
+    "optimized_execution": "REJECTED_AS_REQUIRED",
+    "returncode": 1,
+    "reason": "Traceback (most recent call last):\n  File \"/workspace/scratch/1b8bce5f82c8/yang-mills-math-tools/research/convergence-airy-gccr-20261206/ten-cycle-common-measure-20261206/cm01_checks.py\", line 9, in <module>\n    raise RuntimeError(\"Assertions must remain enabled.\")\nRuntimeError: Assertions must remain enabled."
+  },
+  {
+    "script": "concurrent_law_checks.py",
+    "optimized_execution": "REJECTED_AS_REQUIRED",
+    "returncode": 1,
+    "reason": "Exact law checks require assertions; run Python without -O."
+  }
+]

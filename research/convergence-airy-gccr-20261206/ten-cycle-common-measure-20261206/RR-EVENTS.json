@@ -1,0 +1,51 @@
+{
+  "baseline": "15292b34e8eb039e0c0a5b41ccbfdfa1ac7eefe9",
+  "target": "P1-PHYSICAL-BRIDGE-RATE",
+  "events": [
+    {
+      "id": "RR1",
+      "state": "REATTACK_PROVED_AND_EXACTLY_CHECKED",
+      "attempt": "Transfer a coarse even-bridge good-event lower bound using a global action oscillation or declare common center-blind bulk terms cancel.",
+      "obstacle": "Global action oscillation grows with volume; a common but configuration-dependent positive factor changes the annealed common law and can concentrate it on the bad event. Only terms constant under the actual conditional integration cancel.",
+      "retrieval_target": "Conditional bounded-perturbation Gibbs probability comparisons; local rather than whole-volume oscillation.",
+      "retrieved": [
+        "https://arxiv.org/pdf/1202.1510"
+      ],
+      "read_scope": "Theorem 3.2 bounded-oscillation statement and surrounding discussion of exponentially bad naive perturbation; direct finite event proof derived independently.",
+      "mechanism": "Condition first; discard only exterior-constant terms; control the event odds by local conditional log-density oscillation, not global action range.",
+      "result": "For density tilt e^R and conditional reference event mass p, actual mass is in [p/(p+(1-p)e^kappa), p*e^kappa/(1-p+p*e^kappa)] when osc_block R<=kappa. Products under the actual joint bridge retain conditional lower bounds and correlations.",
+      "next_obstacle": "After integrating fast variables, R_eff=log E_ref[e^R|coarse] can depend strongly on the coarse variable even when R itself does not."
+    },
+    {
+      "id": "RR2",
+      "state": "REATTACK_PROVED_AND_EXACTLY_CHECKED",
+      "attempt": "Use coarse-coordinate oscillation of a microscopic residual to control its integrated effective counterpart.",
+      "obstacle": "A hidden spin coupled to coarse z makes log cosh(J z+h)-log cosh(J z) depend on z, although R=h*y has zero direct coarse-coordinate oscillation. Repeating hidden spins amplifies this effect with volume.",
+      "retrieval_target": "Dobrushin comparison under interpolation; local conditional influence/resolvent controls for a log partition ratio after hidden-variable integration.",
+      "retrieved": [
+        "https://arxiv.org/pdf/1308.4117"
+      ],
+      "read_scope": "Corollary 2.6 (classical single-site comparison), Corollary 2.8 (matrix norm conditions), and accompanying total-variation discussion; not the entire paper.",
+      "mechanism": "Interpolate the hidden residual and compare the two tilted conditional hidden laws using a uniform Dobrushin resolvent. Only sites whose conditional rules change with the coarse boundary enter the source vector.",
+      "result": "|F(z)-F(z_prime)| <= integral_0^1 osc(R)^T (I-C(t))^{-1} b(t) dt. A uniform column-sum bound ||C(t)||_1<=q<1, site residual oscillation<=epsilon and boundary-discrepancy support B give epsilon*|B|/(1-q), not epsilon*total_volume.",
+      "next_obstacle": "Uniform Dobrushin contraction can fail for the actual tilted fast conditional specifications; its failure cannot be relabeled an RG theorem. Need a separate connected-cluster certificate that bounds only source-anchored effective residuals."
+    },
+    {
+      "id": "RR3",
+      "state": "REATTACK_PROVED_AND_EXACTLY_CHECKED",
+      "attempt": "Pay the integrated effective residual through a uniform all-site Dobrushin bound for fast conditional laws.",
+      "obstacle": "The needed influence matrix may not contract, especially with strong center-even interactions or exceptional backgrounds. A small microscopic residual does not by itself restore this property; total-volume polymer free-energy estimates would recreate RR1 failure.",
+      "retrieval_target": "Primary rigorous polymer cluster-expansion theorem with a rooted connected-cluster bound sufficient to estimate relative log normalizations along a source-localized activity interpolation.",
+      "retrieved": [
+        "https://arxiv.org/pdf/math-ph/0304003v3"
+      ],
+      "read_scope": "Section 2 definitions; Theorem 1 Eqs. (3)-(4); root-removal and connected-log proof Eqs. (7)-(13).",
+      "mechanism": "For relative polymer free energies, connected clusters avoiding all coarse-coordinate-dependent activities cancel exactly. A stronger size-weighted KP margin absorbs residual size and leaves only a source-rooted norm. Exceptional backgrounds are paid with likelihood-weighted mass, not reference probability.",
+      "result": "If |r_gamma|<=epsilon*s_gamma and the envelope w_gamma*exp(sigma*s_gamma), sigma>epsilon, satisfies KP, then osc_coarse[log Xi(z*exp(r))-log Xi(z)] <= 2*epsilon/(sigma-epsilon)*sum_source w_gamma*exp(sigma*s_gamma+a_gamma). Good-event probability with certified region C is at least p/[p+exp(kappa)*(nu(C)-p)+B] where B bounds the actual unnormalized bad likelihood.",
+      "physical_input_status": "OPEN: actual Wilson marked fast integration, uniform source norm/margin, reference conditional good mass, and exceptional likelihood budget have not been verified."
+    }
+  ],
+  "verification": "rr_relative_checks.py; RR-CHECKS.json",
+  "source_ledger": "RR-SOURCES.md",
+  "proof_artifact": "RR-RELATIVE-COARSE-TRANSFER.md"
+}

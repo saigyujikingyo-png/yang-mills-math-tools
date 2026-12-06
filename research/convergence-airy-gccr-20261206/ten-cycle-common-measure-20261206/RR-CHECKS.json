@@ -1,0 +1,150 @@
+{
+  "status": "PASS",
+  "acceptance_arithmetic": "Python fractions.Fraction only",
+  "scope": "Finite exact controls and countermodels, not actual Wilson RG verification",
+  "checks_by_group": {
+    "rr1_common_center_blind_counter": 3,
+    "rr1_conditional_odds": 6561,
+    "rr1_exterior_exact_cancel": 2,
+    "rr1_sharp_endpoints": 18,
+    "rr2_exact_boundary_discrepancy": 7590,
+    "rr2_exact_conditional_influences": 99024,
+    "rr2_exact_mean_comparison": 18,
+    "rr2_hidden_reference_uniform": 8,
+    "rr2_hidden_replica_counter": 8,
+    "rr2_integrated_local_bound": 6,
+    "rr2_resolvent_boundary_budget": 6,
+    "rr3_bad_mass_near_one": 3,
+    "rr3_detached_bulk_exact_cancel": 4,
+    "rr3_likelihood_weighted_bad_budget": 4096,
+    "rr3_log_margin_rational_certificate": 1,
+    "rr3_rooted_derivative_bound": 642,
+    "rr3_signed_partition_recurrence": 126,
+    "rr3_signed_positive_partition": 126,
+    "rr3_source_anchored_relative_bound": 9,
+    "rr3_unweighted_bad_mass_counter": 4,
+    "rr3_weighted_kp_rational_certificate": 1
+  },
+  "total_checks": 118256,
+  "diagnostics": {
+    "common_factor": [
+      {
+        "M": 2,
+        "bias": "2/3"
+      },
+      {
+        "M": 16,
+        "bias": "16/17"
+      },
+      {
+        "M": 256,
+        "bias": "256/257"
+      }
+    ],
+    "hidden_replica": {
+      "one_hidden_coarse_odds": "37/13",
+      "eight_hidden_coarse_odds_display": 4305.930086358731
+    },
+    "conditional_fast_chain": [
+      {
+        "fast_sites": 1,
+        "coarse_ratio": "23/17",
+        "response_sum": "1/4"
+      },
+      {
+        "fast_sites": 2,
+        "coarse_ratio": "511/361",
+        "response_sum": "1/3"
+      },
+      {
+        "fast_sites": 3,
+        "coarse_ratio": "11303/7937",
+        "response_sum": "5/14"
+      },
+      {
+        "fast_sites": 4,
+        "coarse_ratio": "249871/175321",
+        "response_sum": "4/11"
+      },
+      {
+        "fast_sites": 6,
+        "coarse_ratio": "122092831/85655881",
+        "response_sum": "15/41"
+      },
+      {
+        "fast_sites": 8,
+        "coarse_ratio": "59656665391/41852858041",
+        "response_sum": "56/153"
+      }
+    ],
+    "relative_polymer": [
+      {
+        "fast_polymers": 1,
+        "relative_odds_display": 1.0028947749312491,
+        "certified_log_majorant_display": 0.0028947749312490953
+      },
+      {
+        "fast_polymers": 2,
+        "relative_odds_display": 1.0026198585276396,
+        "certified_log_majorant_display": 0.0026198585276395073
+      },
+      {
+        "fast_polymers": 3,
+        "relative_odds_display": 1.0026394912325012,
+        "certified_log_majorant_display": 0.002639491232501084
+      },
+      {
+        "fast_polymers": 4,
+        "relative_odds_display": 1.002638235827498,
+        "certified_log_majorant_display": 0.002638235827497959
+      },
+      {
+        "fast_polymers": 8,
+        "relative_odds_display": 1.0026383071808915,
+        "certified_log_majorant_display": 0.002638307180891602
+      },
+      {
+        "fast_polymers": 16,
+        "relative_odds_display": 1.0026383071815934,
+        "certified_log_majorant_display": 0.002638307181593485
+      },
+      {
+        "fast_polymers": 32,
+        "relative_odds_display": 1.0026383071815934,
+        "certified_log_majorant_display": 0.002638307181593485
+      },
+      {
+        "fast_polymers": 64,
+        "relative_odds_display": 1.0026383071815934,
+        "certified_log_majorant_display": 0.002638307181593485
+      },
+      {
+        "fast_polymers": 128,
+        "relative_odds_display": 1.0026383071815934,
+        "certified_log_majorant_display": 0.002638307181593485
+      }
+    ],
+    "bad_background": [
+      {
+        "N": 4,
+        "reference_bad": "1/16",
+        "actual_bad": "64/79"
+      },
+      {
+        "N": 16,
+        "reference_bad": "1/256",
+        "actual_bad": "4096/4351"
+      },
+      {
+        "N": 64,
+        "reference_bad": "1/4096",
+        "actual_bad": "262144/266239"
+      },
+      {
+        "N": 256,
+        "reference_bad": "1/65536",
+        "actual_bad": "16777216/16842751"
+      }
+    ]
+  }
+}

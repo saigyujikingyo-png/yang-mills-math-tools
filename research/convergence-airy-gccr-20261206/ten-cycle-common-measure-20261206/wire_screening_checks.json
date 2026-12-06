@@ -1,0 +1,150 @@
+{
+  "status": "ALL_EXACT_CHECKS_PASS",
+  "acceptance_arithmetic": "integer and fractions.Fraction only",
+  "WS1": [
+    {
+      "m": 1,
+      "mean": "1/4",
+      "sewn_ratio": "1/32"
+    },
+    {
+      "m": 2,
+      "mean": "2/5",
+      "sewn_ratio": "8/75"
+    },
+    {
+      "m": 3,
+      "mean": "1/2",
+      "sewn_ratio": "3/16"
+    },
+    {
+      "m": 8,
+      "mean": "8/11",
+      "sewn_ratio": "512/1089"
+    },
+    {
+      "m": 16,
+      "mean": "16/19",
+      "sewn_ratio": "4096/6137"
+    },
+    {
+      "m": 32,
+      "mean": "32/35",
+      "sewn_ratio": "32768/40425"
+    },
+    {
+      "m": 64,
+      "mean": "64/67",
+      "sewn_ratio": "262144/291785"
+    }
+  ],
+  "WS2_WS3_heatbath": [
+    {
+      "h": "1/4",
+      "I2_over_I1_display": 0.06233787272827854,
+      "bounded_odd_F_mean_display": 0.07790209081353869,
+      "R4_bound_display": 0.08276253029821969,
+      "certified_interval_width_less_than": "1e-60",
+      "h3_extra_control": null,
+      "accepted_by": "Fraction interval comparisons"
+    },
+    {
+      "h": "1",
+      "I2_over_I1_display": 0.24019372387008975,
+      "bounded_odd_F_mean_display": 0.2990313806495513,
+      "R4_bound_display": 0.3027756377319947,
+      "certified_interval_width_less_than": "1e-60",
+      "h3_extra_control": null,
+      "accepted_by": "Fraction interval comparisons"
+    },
+    {
+      "h": "3",
+      "I2_over_I1_display": 0.5679236493072665,
+      "bounded_odd_F_mean_display": 0.6893078831024222,
+      "R4_bound_display": 0.6180339887498949,
+      "certified_interval_width_less_than": "1e-60",
+      "h3_extra_control": "R4(3)<5/8<2/3<E3[F]",
+      "accepted_by": "Fraction interval comparisons"
+    },
+    {
+      "h": "6",
+      "I2_over_I1_display": 0.7627260757491918,
+      "bounded_odd_F_mean_display": 0.8856050631243265,
+      "R4_bound_display": 0.7807764064044151,
+      "certified_interval_width_less_than": "1e-60",
+      "h3_extra_control": null,
+      "accepted_by": "Fraction interval comparisons"
+    },
+    {
+      "h": "12",
+      "I2_over_I1_display": 0.8778491285687372,
+      "bounded_odd_F_mean_display": 0.9662720815450399,
+      "R4_bound_display": 0.8827822185373188,
+      "certified_interval_width_less_than": "1e-60",
+      "h3_extra_control": null,
+      "accepted_by": "Fraction interval comparisons"
+    },
+    {
+      "h": "24",
+      "I2_over_I1_display": 0.9381797688480595,
+      "bounded_odd_F_mean_display": 0.9909070629225589,
+      "R4_bound_display": 0.9394512213675873,
+      "certified_interval_width_less_than": "1e-60",
+      "h3_extra_control": null,
+      "accepted_by": "Fraction interval comparisons"
+    }
+  ],
+  "WS2_link_conflicts": [
+    {
+      "dimensions": [
+        2,
+        2,
+        2,
+        2
+      ],
+      "links": 64,
+      "plaquettes": 96,
+      "max_incident_plaquettes": 6,
+      "max_conflict_degree": 15,
+      "greedy_colors_used": 8
+    },
+    {
+      "dimensions": [
+        2,
+        3,
+        2,
+        3
+      ],
+      "links": 144,
+      "plaquettes": 216,
+      "max_incident_plaquettes": 6,
+      "max_conflict_degree": 17,
+      "greedy_colors_used": 9
+    },
+    {
+      "dimensions": [
+        3,
+        3,
+        3,
+        3
+      ],
+      "links": 324,
+      "plaquettes": 486,
+      "max_incident_plaquettes": 6,
+      "max_conflict_degree": 18,
+      "greedy_colors_used": 11
+    }
+  ],
+  "WS3_normalization": {
+    "epsilon": "1/1000000",
+    "nonempty_coefficients": 1000000000000,
+    "odd_even_ratio": "1000000/1000001",
+    "odd_probability": "1000000/2000001",
+    "scope": "positive-sum no-go; not a claimed Wilson realization"
+  },
+  "limitations": [
+    "No Monte Carlo physical claim",
+    "No independent approximation of the sewn measure",
+    "No infinite-volume or continuum claim"
+  ]
+}

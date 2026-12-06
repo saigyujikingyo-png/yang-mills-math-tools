@@ -1,0 +1,36 @@
+[
+  {
+    "id": "BC1",
+    "status": "REATTACKED",
+    "target": "P1-PHYSICAL-BRIDGE-RATE",
+    "baseline": "15292b34e8eb039e0c0a5b41ccbfdfa1ac7eefe9",
+    "attempt": "Replace the exponentially small all-other-slices finite-energy minorization in ETD07 GF3 by a stationary mean of useful local loss.",
+    "obstacle": "A mean under a positive equilibrium law need not control the law conditioned on long survival; rare slowly exiting bad regions can dominate the Perron root. Need the actual Doob law and a rigorous survival criterion without assuming the desired even-sector mass gap.",
+    "retrieval_pending": false,
+    "source": "Diaconis-Houston-Edwards-Saloff-Coste 2020, section 7.1 Lemma 7.1 and proof, https://alea.math.cnrs.fr/articles/v17/17-35.pdf",
+    "distillation": "Doob normalization separates equilibrium from surviving quasi-stationary law; keep the actual Perron factor and diagonal killing.",
+    "result": "Actual signed transfer norm is bounded by the killed Doob Perron root; its Dirichlet form includes surviving conductances plus killing. A strictly positive four-state center-symmetric PSD transfer has mean killing at least 3/8 but odd/even ratio at least (1-epsilon)^3, so mean killing alone does not give a uniform rate."
+  },
+  {
+    "id": "BC2",
+    "status": "REATTACKED",
+    "target": "P1-PHYSICAL-BRIDGE-RATE",
+    "attempt": "Use BC1 soft-obstacle energy to pay every possible surviving slow state without assuming an even-sector spectral gap.",
+    "obstacle": "A stationary mean of killing leaves bottleneck states unprotected, while assuming a global Poincare gap for the even chain risks replacing the physical problem by a comparably hard premise. Need a direct path-to-killing or capacity certificate, with bottleneck conductance visible.",
+    "retrieval_pending": false,
+    "source": "Aldous-Fill author book, Ch8 section1 Theorem8.1 and full telescoping/Cauchy-Schwarz proof, https://www.stat.berkeley.edu/~aldous/RWG/Book_Ralph/Ch8.S1.html; Diaconis-Stroock1991 primary paper located but scanned proof not relied on.",
+    "distillation": "Route each state to an absorbing ground edge and pay weighted path resistance and congestion; anchor all metastable basins, without requiring mixing between them.",
+    "result": "Grounded path certificate gives killed gap at least 1/A. A positive center-symmetric PSD 8-state family has even gap tending to zero but canonical-path killed gap at least 9/112; its exact odd/even ratio is 7(1-epsilon)/8. Thus the capacity premise does not covertly assume a positive even-sector spectral gap."
+  },
+  {
+    "id": "BC3",
+    "status": "REATTACKED",
+    "target": "P1-PHYSICAL-BRIDGE-RATE",
+    "attempt": "Turn BC2 grounded congestion into a usable common-law certificate for the actual Wilson transfer.",
+    "obstacle": "BC1-BC2 conductances contain the unknown exact Perron eigenfunction and eigenvalue. Replacing them with a convenient positive trial density without a residual price repeats the wrong-law failure. Need an approximate ground-state identity that pays the local residual and keeps the original T_+ and absolute T_- kernels.",
+    "retrieval_pending": false,
+    "source": "Keller-Pinchover-Pogorzelski, arXiv:1708.09664v1, Proposition 4.8 and proof, https://arxiv.org/pdf/1708.09664",
+    "distillation": "Ground-state transformation retains the residual multiplication potential; a trial positive weight is not automatically the actual invariant law.",
+    "result": "Actual-kernel trial-h grounded form yields ||T_-||/lambda_+ <= 1-d_h+epsilon_h. Near-Perron rational trial certifies positive margin >1/100. A bad rational trial yields an exact counterexample to dropping epsilon_h: unpaid bound <0.591, while the true absolute odd block has rational Rayleigh quotient >0.925."
+  }
+]
