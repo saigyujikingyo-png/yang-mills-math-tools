@@ -1,0 +1,243 @@
+{
+  "status": "EXACT-FINITE-CERTIFICATE",
+  "arithmetic": "Python integers and fractions.Fraction; no floating acceptance",
+  "quaternion_basis_orthogonality": "PASS: ten symmetric matrices, Gram=4I",
+  "one_vertex_loop_spectrum": [
+    0,
+    8,
+    8,
+    12,
+    8,
+    8,
+    12,
+    12,
+    12,
+    16
+  ],
+  "actual_slab": {
+    "periods": [
+      2,
+      2,
+      2
+    ],
+    "vertices": 8,
+    "positive_edges": 24,
+    "magnetic_wrap_edges": 4,
+    "scalar_eigenvalues": [
+      0,
+      4,
+      4,
+      4,
+      8,
+      8,
+      8,
+      12
+    ],
+    "ordinary_symmetric_gap_lower": "3/5",
+    "traceless_shifted_LDL_pivots": [
+      [
+        "27/5",
+        "27/5",
+        "629/135",
+        "629/135",
+        "14283/3145",
+        "14283/3145",
+        "8883/2645",
+        "8883/2645"
+      ],
+      [
+        "27/5",
+        "27/5",
+        "27/5",
+        "629/135",
+        "629/135",
+        "11583/3145",
+        "43721963/12142845",
+        "656169201/218609815"
+      ],
+      [
+        "27/5",
+        "27/5",
+        "27/5",
+        "629/135",
+        "629/135",
+        "14283/3145",
+        "322741/84915",
+        "8883/2645"
+      ],
+      [
+        "27/5",
+        "629/135",
+        "14283/3145",
+        "8883/2645",
+        "27/5",
+        "186941/44415",
+        "86311789/25237035",
+        "1820067481/11652091515"
+      ],
+      [
+        "27/5",
+        "629/135",
+        "27/5",
+        "322741/84915",
+        "27/5",
+        "157149989/43570035",
+        "4429107/1249205",
+        "2893589/22145535"
+      ],
+      [
+        "27/5",
+        "629/135",
+        "27/5",
+        "322741/84915",
+        "27/5",
+        "7015707/1613705",
+        "132165889/35078535",
+        "23678476381/17842395015"
+      ],
+      [
+        "27/5",
+        "27/5",
+        "629/135",
+        "629/135",
+        "27/5",
+        "14283/3145",
+        "322741/84915",
+        "8883/2645"
+      ],
+      [
+        "27/5",
+        "27/5",
+        "27/5",
+        "629/135",
+        "27/5",
+        "322741/84915",
+        "164439989/43570035",
+        "2527248303/822199945"
+      ],
+      [
+        "27/5",
+        "27/5",
+        "27/5",
+        "629/135",
+        "27/5",
+        "14283/3145",
+        "529/135",
+        "8883/2645"
+      ]
+    ],
+    "signed_full_rank_null_matrix": [
+      [
+        -1,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        -1,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        1
+      ]
+    ],
+    "signed_energy": "0",
+    "SF1_transport_reconstruction": "PASS"
+  },
+  "rational_perturbations": [
+    {
+      "epsilon": "0",
+      "energy": "0",
+      "c": "1",
+      "criterion_pass": true,
+      "certified_sigma_min_squared_lower": "1"
+    },
+    {
+      "epsilon": "1/10000",
+      "energy": "101/28125000",
+      "c": "9600080171/9600000000",
+      "criterion_pass": true,
+      "certified_sigma_min_squared_lower": "1443607458360865356958141960557637/1450710983537555009647411200000000"
+    },
+    {
+      "epsilon": "1/1000",
+      "energy": "101/281250",
+      "c": "96008171/96000000",
+      "criterion_pass": true,
+      "certified_sigma_min_squared_lower": "881978501244263882905190455922143/928455029464035206174343168000000"
+    },
+    {
+      "epsilon": "1/500",
+      "energy": "202/140625",
+      "c": "24004171/24000000",
+      "criterion_pass": true,
+      "certified_sigma_min_squared_lower": "208299240476146464093762265758893/232113757366008801543585792000000"
+    },
+    {
+      "epsilon": "1/200",
+      "energy": "101/11250",
+      "c": "3841771/3840000",
+      "criterion_pass": true,
+      "certified_sigma_min_squared_lower": "13444202966315238639178975120159/18569100589280704123486863360000"
+    },
+    {
+      "epsilon": "1/100",
+      "energy": "202/5625",
+      "c": "960971/960000",
+      "criterion_pass": true,
+      "certified_sigma_min_squared_lower": "28027823398842054659379582938219/74276402357122816493947453440000"
+    }
+  ],
+  "rank_two_countercontrol": "PASS: signed zero energy but non-scalar ordinary symmetric kernel",
+  "embedded_U1_countercontrol": "PASS: two-plane symmetric invariant",
+  "volume_countercontrol": [
+    {
+      "vertices": 2,
+      "gamma": "1",
+      "energy": "2",
+      "c": "1/2",
+      "signed_rayleigh": "1/2",
+      "singular_vertices": 1,
+      "correct_criterion_pass": false
+    },
+    {
+      "vertices": 4,
+      "gamma": "1",
+      "energy": "3",
+      "c": "3/4",
+      "signed_rayleigh": "1/4",
+      "singular_vertices": 1,
+      "correct_criterion_pass": false
+    },
+    {
+      "vertices": 16,
+      "gamma": "1",
+      "energy": "15/4",
+      "c": "15/16",
+      "signed_rayleigh": "1/16",
+      "singular_vertices": 1,
+      "correct_criterion_pass": false
+    },
+    {
+      "vertices": 128,
+      "gamma": "1",
+      "energy": "127/32",
+      "c": "127/128",
+      "signed_rayleigh": "1/128",
+      "singular_vertices": 1,
+      "correct_criterion_pass": false
+    }
+  ],
+  "scope": "Deterministic finite geometry/rank checks. No actual boundary probabilities, Wilson sampling, continuum claim, or Lean replay."
+}

@@ -1,0 +1,126 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-06",
+  "round_id": "FIVE-CYCLE-CLASS-FRAME-20261206",
+  "derivation_baseline": "52a56fa0f82c8cab32da432da231fa4862b282c2",
+  "concurrent_reconciliation": "209e2134f441936d9f46885055b46dd7aef90e7d",
+  "required_cycles": 5,
+  "completed_cycles": 5,
+  "counting_rule": "Each record is a distinct completed construct/adversarial-check/repair loop. Retrieval, repeated sweeps, publication and concurrent-interface reconciliation do not count as extra cycles.",
+  "source_ledger": "PUBLIC-SOURCE-LEDGER.md",
+  "events": [
+    {
+      "id": "FC1-MF",
+      "cycle": 1,
+      "gate_id": "P1-CLASS-FRAME",
+      "claim": "Arbitrary convex mixtures of complete slab frame maps may remove the winding comparison cost.",
+      "law_scale_sector": "Actual finite frozen SF1 slab; complete joint frame law; odd spatial wrap; isotropic J=beta.",
+      "construct": "Extend two-map symmetric Jensen to an arbitrary probability mixture of complete vertex fields.",
+      "attack": "Orthogonal-target trace deficit, odd-cycle antiperiodic bound, inconsistent edge marginals, and d=1 countercontrol.",
+      "corrected_conclusion": "On central d=4 backgrounds the optimum is exactly beta*V_s*(1-cos(pi/N3)); it is a floor for this comparison family, not for actual free energy.",
+      "statuses": [
+        "REVIEWED",
+        "EXACT-FINITE-CERTIFICATE",
+        "NUMERICAL-DIAGNOSTIC"
+      ],
+      "public_operation": "Finite spectral/convex argument; reused OpenAI relative-normalization and Anthropic rank/failure-ledger cards.",
+      "proof": "MIXED-FRAME-OBSTRUCTION.md",
+      "review": "MIXED-FRAME-REVIEW.md",
+      "code": "mixed_frame_checks.py",
+      "checks": "MIXED-FRAME-CHECKS.json",
+      "next_gate": "Actual common-law background weights or transformations/signed comparisons beyond this absolute convex-frame family."
+    },
+    {
+      "id": "FC2-EC",
+      "cycle": 2,
+      "gate_id": "P1-CLASS-FRAME",
+      "claim": "A small affine entropy residual can certify actual H-conditioned center balance.",
+      "law_scale_sector": "Finite positive specified Gibbs weights and exactly feasible affine reference; actual extremizer identification required; H retained.",
+      "construct": "Convert the previous FE variational residual into a bound on the actual distribution.",
+      "attack": "False affine constraints fabricate zero residual; rare H hides fixed bias; the six-bit global oscillation budget fails the chosen target.",
+      "corrected_conclusion": "F(p*)-F(q)=D(q||p*); |b_H|<=sqrt(1-exp(-2 Delta/q(H))). Full log-moment budget passes the same calibration target after the coarse budget fails.",
+      "statuses": [
+        "REVIEWED",
+        "EXACT-FINITE-CERTIFICATE",
+        "CONDITIONAL"
+      ],
+      "public_operation": "Reused pinned AlphaEvolve exact-feasibility/residual card; directly read classical Csiszar-Shields Theorem 3.2 and proof.",
+      "proof": "ENTROPY-CONDITIONED-CLASS.md",
+      "review": "ENTROPY-TRANSFER-REVIEW.md",
+      "code": "entropy_transfer_checks.py",
+      "checks": "ENTROPY-CONDITIONED-CHECKS.json",
+      "next_gate": "Actual Wilson positive weights, valid variational identification, balanced reference and certified conditioning mass/residual."
+    },
+    {
+      "id": "FC3-EP",
+      "cycle": 3,
+      "gate_id": "P1-CLASS-FRAME",
+      "claim": "Symmetric reverse entropy can control the complete odd affine transfer space after reflected sewing.",
+      "law_scale_sector": "Actual full-projection affine relation weights, partner involution and actual Q proportional to exterior times sewing scalar times even trace.",
+      "construct": "Use the optimal symmetric square-root-product reference and its affinity identity.",
+      "attack": "Wrong bare prior, shared bad skeleton, and collective rare odd Gram defeat averaged/diagonal shortcuts; PSD alone does not justify a pointwise cap.",
+      "corrected_conclusion": "D(s||pi)<=delta implies ||TP_-||^2<=1-exp(-2delta); matched sewing retains dimension/even trace/correlation. A true joint Q*pi entropy certificate controls the Q mean.",
+      "statuses": [
+        "REVIEWED",
+        "EXACT-FINITE-CERTIFICATE",
+        "CONDITIONAL"
+      ],
+      "public_operation": "Reused exact entropy and actual-law cards; classical Fuchs-van de Graaf affinity/TV proof read, then derived directly.",
+      "proof": "ENTROPY-PHASE-TRANSFER.md",
+      "review": "ENTROPY-TRANSFER-REVIEW.md",
+      "code": "entropy_transfer_checks.py",
+      "checks": "ENTROPY-PHASE-CHECKS.json",
+      "next_gate": "Close symmetric reference under actual joint physical law and genuinely matched reflected-sewing/spectral coverage."
+    },
+    {
+      "id": "FC4-TW",
+      "cycle": 4,
+      "gate_id": "P1-CLASS-FRAME",
+      "claim": "Uniform closed-sign class marginals might imply balance of the original projected twist comparison.",
+      "law_scale_sector": "Original finite Wilson conditional center kernel on the full six-twist space; original H recovered by actual conditioning.",
+      "construct": "Retain exact current Fourier coefficients a_s=A_s/A_0 at all finite couplings.",
+      "attack": "Amplitude-class correlation gives uniform labels with b_H=65/2592 in an explicitly constructed positive joint control; bad-set conditioning must retain its denominator.",
+      "corrected_conclusion": "Exactly four weighted numerator and three nonconstant denominator characters suffice; |b|<=(|N_g|+4 delta)/(D_g+4 delta). Uniform labels alone are insufficient.",
+      "statuses": [
+        "REVIEWED",
+        "EXACT-FINITE-CERTIFICATE",
+        "CONDITIONAL"
+      ],
+      "public_operation": "Reused joint-integration/relative-normalization card; direct finite character algebra, no asymptotic characteristic-two theorem.",
+      "proof": "TWIST-WALSH-FILTER.md",
+      "review": "TWIST-WALSH-REVIEW.md",
+      "code": "twist_walsh_checks.py",
+      "checks": "TWIST-WALSH-CHECKS.json",
+      "next_gate": "Actual common-law signed amplitude-weighted moments, closed-sign bad mass and physical-scale matching."
+    },
+    {
+      "id": "FC5-CR",
+      "cycle": 5,
+      "gate_id": "P1-CLASS-FRAME",
+      "claim": "A low signed matrix relaxation energy can be rounded after an ordinary holonomy rigidity input.",
+      "law_scale_sector": "Actual frozen SF1 transports; ordinary symmetric-conjugation Poincare gap, all wrap signs and conductances retained.",
+      "construct": "Apply ordinary conjugation rigidity to the sign-blind Gram field X^T X, then polar-round.",
+      "attack": "Rank-two signed zero mode and a gamma=1 graph family with lambda=1/n but a singular vertex reject rank-free and volume-free claims.",
+      "corrected_conclusion": "E_tau<gamma*c/8 guarantees explicit pointwise full rank; bad vertices can instead be charged. A realizable 2^3 slab has rational gamma>=3/5 and full-rank signed zero energy.",
+      "statuses": [
+        "REVIEWED",
+        "EXACT-FINITE-CERTIFICATE",
+        "CONDITIONAL"
+      ],
+      "public_operation": "Bandeira-Singer-Spielman polar/Gram/bad-vertex source read; directly derived ordinary symmetric-conjugation variant.",
+      "proof": "CONJUGATION-RANK-RIGIDITY.md",
+      "review": "CONJUGATION-RANK-REVIEW.md",
+      "code": "conjugation_rank_checks.py",
+      "checks": "CONJUGATION-RANK-CHECKS.json",
+      "next_gate": "Actual joint common-law distribution of ordinary conjugation gap, signed total energy/size and bad-edge inventory."
+    }
+  ],
+  "additional_reconciliation": {
+    "counted_as_cycle": false,
+    "proof": "CONCURRENT-TWO-SECTION-REVIEW.md",
+    "scope": "Directed compatibility review only: an ordinary or twisted vector parallel section forces gamma_Sym=0; approximate unit sections pay TS1-TS2. Preserve parallel ETD06 and its OPEN P1-TWO-SECTION-OCCUPATION gate."
+  },
+  "physical_mass_gap": "OPEN",
+  "external_model_dispatch": "None. Internal task authors and reviewers identified; other 6.2 contributions read from actual Git branch.",
+  "verification": "All four exact/finite programs replayed after copying; see REPLAY.json and individual mixed/exact evidence scopes."
+}

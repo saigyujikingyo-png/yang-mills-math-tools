@@ -1,0 +1,96 @@
+{
+  "date": "2026-12-06",
+  "derivation_baseline": "52a56fa0f82c8cab32da432da231fa4862b282c2",
+  "integration_parent": "209e2134f441936d9f46885055b46dd7aef90e7d",
+  "executions": [
+    {
+      "script": "mixed_frame_checks.py",
+      "script_sha256": "755339fb9827ce43c514e11f634efacc99f18e95c66ca50573e3fa310e47d59e",
+      "command": [
+        "python",
+        "-I",
+        "-B",
+        "mixed_frame_checks.py"
+      ],
+      "exit_code": 0,
+      "stderr": "",
+      "stdout_sha256": "32384f7aeb5e47e7807ad8f691a6f82b0486c52dbb87c0589fc8f767d4977373",
+      "outputs": {
+        "MIXED-FRAME-CHECKS.json": "32384f7aeb5e47e7807ad8f691a6f82b0486c52dbb87c0589fc8f767d4977373"
+      },
+      "matches_author_saved_outputs": true,
+      "assertions_enabled": true
+    },
+    {
+      "script": "entropy_transfer_checks.py",
+      "script_sha256": "c3b939925e2cdf27123a88422314816054a93c26d85c9cc41dfcd3d3effa830f",
+      "command": [
+        "python",
+        "-I",
+        "-B",
+        "entropy_transfer_checks.py"
+      ],
+      "exit_code": 0,
+      "stderr": "",
+      "stdout_sha256": "99172e223e813a2bb42dc87739d80958da5a55dc80cd90dff2cf039193ba8c00",
+      "outputs": {
+        "ENTROPY-CONDITIONED-CHECKS.json": "967b86aeae4791dda76266fdde3132367b17b2637a92df8d424977e9cd972e0b",
+        "ENTROPY-PHASE-CHECKS.json": "244fe287148a5d75d8534f8c8451307cb431479d5659bb28b48384c1ee967e16"
+      },
+      "matches_author_saved_outputs": true,
+      "assertions_enabled": true
+    },
+    {
+      "script": "twist_walsh_checks.py",
+      "script_sha256": "4f2069d0097aa755a37efb56a1360c3c6aae9b1fcb72fb3905f2616573592079",
+      "command": [
+        "python",
+        "-I",
+        "-B",
+        "twist_walsh_checks.py"
+      ],
+      "exit_code": 0,
+      "stderr": "",
+      "stdout_sha256": "a8e0cd3f8e6449ed93622d0012c520f35124451e031892df2254e43deff192d4",
+      "outputs": {
+        "TWIST-WALSH-CHECKS.json": "a8e0cd3f8e6449ed93622d0012c520f35124451e031892df2254e43deff192d4"
+      },
+      "matches_author_saved_outputs": true,
+      "assertions_enabled": true
+    },
+    {
+      "script": "conjugation_rank_checks.py",
+      "script_sha256": "50d0214cf52fd5f533bc3cd98c1486f91302d5e93ad43728e9fda461d7ae3046",
+      "command": [
+        "python",
+        "-I",
+        "-B",
+        "conjugation_rank_checks.py"
+      ],
+      "exit_code": 0,
+      "stderr": "",
+      "stdout_sha256": "d66b0ef8736a7aafca31dd771be9e8eb0b4cac3a1b4d83ca7879e9be824cc207",
+      "outputs": {
+        "CONJUGATION-RANK-CHECKS.json": "d66b0ef8736a7aafca31dd771be9e8eb0b4cac3a1b4d83ca7879e9be824cc207"
+      },
+      "matches_author_saved_outputs": true,
+      "assertions_enabled": true
+    }
+  ],
+  "all_exit_codes_zero": true,
+  "all_author_outputs_byte_matched": true,
+  "completed_research_cycles": 5,
+  "prior_artifact_preservation": {
+    "release_manifest_entries": 41,
+    "earlier_research_manifest_entries": 258,
+    "initial_verification": "PASS",
+    "final_verification": "PASS",
+    "unchanged_other_tracked_paths_at_integration_parent": true
+  },
+  "external_model_execution": false,
+  "Lean_replay": false,
+  "physical_Wilson_sampling": false,
+  "scope": "Finite direct certificates; mixed-frame seven floating diagnostics separately labelled. No physical gap claim.",
+  "local_markdown_links": "PASS",
+  "completed_cycle_artifact_links": "PASS"
+}

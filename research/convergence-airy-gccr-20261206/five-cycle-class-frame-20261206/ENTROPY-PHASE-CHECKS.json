@@ -1,0 +1,207 @@
+{
+  "status": "PASS",
+  "cycle": 3,
+  "baseline": "52a56fa0f82c8cab32da432da231fa4862b282c2",
+  "arithmetic": "Fraction; exact affinities and Walsh matrices; exact prime-log identities",
+  "sharp_phase_cases": [
+    {
+      "t": "3/5",
+      "affinity": "4/5",
+      "reverse_KL": {
+        "lower": "223143551314209755766295090309834503/1000000000000000000000000000000000000",
+        "upper": "27892943914276219470786886288729313/125000000000000000000000000000000000",
+        "display_midpoint": 0.22314355131420976
+      },
+      "rho_squared": "9/25",
+      "EP4_is_exact": true,
+      "reflected_biases_n_1_to_4": [
+        "9/25",
+        "81/625",
+        "729/15625",
+        "6561/390625"
+      ]
+    },
+    {
+      "t": "4/5",
+      "affinity": "3/5",
+      "reverse_KL": {
+        "lower": "255412811882995341602757048151830967/500000000000000000000000000000000000",
+        "upper": "102165124753198136641102819260732387/200000000000000000000000000000000000",
+        "display_midpoint": 0.5108256237659907
+      },
+      "rho_squared": "16/25",
+      "EP4_is_exact": true,
+      "reflected_biases_n_1_to_4": [
+        "16/25",
+        "256/625",
+        "4096/15625",
+        "65536/390625"
+      ]
+    },
+    {
+      "t": "5/13",
+      "affinity": "12/13",
+      "reverse_KL": {
+        "lower": "20010676918384106455944490431609941/250000000000000000000000000000000000",
+        "upper": "16008541534707285164755592345287953/200000000000000000000000000000000000",
+        "display_midpoint": 0.08004270767353643
+      },
+      "rho_squared": "25/169",
+      "EP4_is_exact": true,
+      "reflected_biases_n_1_to_4": [
+        "25/169",
+        "625/28561",
+        "15625/4826809",
+        "390625/815730721"
+      ]
+    },
+    {
+      "t": "8/17",
+      "affinity": "15/17",
+      "reverse_KL": {
+        "lower": "125163142954006014253530047724413191/1000000000000000000000000000000000000",
+        "upper": "15645392869250751781691255965551649/125000000000000000000000000000000000",
+        "display_midpoint": 0.12516314295400602
+      },
+      "rho_squared": "64/289",
+      "EP4_is_exact": true,
+      "reflected_biases_n_1_to_4": [
+        "64/289",
+        "4096/83521",
+        "262144/24137569",
+        "16777216/6975757441"
+      ]
+    }
+  ],
+  "paired_translation_cases": [
+    {
+      "translation_state_count": 2,
+      "affinity": "4/5",
+      "TV": "3/5",
+      "all_odd_eigenvalues": [
+        "-3/5"
+      ],
+      "rho": "3/5",
+      "symmetric_identity_exact": true
+    },
+    {
+      "translation_state_count": 4,
+      "affinity": "14/15",
+      "TV": "1/3",
+      "all_odd_eigenvalues": [
+        "-1/3",
+        "2/15"
+      ],
+      "rho": "1/3",
+      "symmetric_identity_exact": true
+    },
+    {
+      "translation_state_count": 8,
+      "affinity": "50/51",
+      "TV": "3/17",
+      "all_odd_eigenvalues": [
+        "-3/17",
+        "2/51",
+        "4/51",
+        "0"
+      ],
+      "rho": "3/17",
+      "symmetric_identity_exact": true
+    }
+  ],
+  "rare_collective_odd_mode": {
+    "boundary_states": 8,
+    "odd_dimension": 4,
+    "odd_Gram_entry": "9/100",
+    "full_odd_norm_squared": "9/25",
+    "rare_mode_support_probability": "1/4",
+    "entropy_certificate_does_not_use_diagonals": true
+  },
+  "wrong_prior_counterexamples": [
+    {
+      "bare_bad_mass": "1/10",
+      "actual_Q_bad_mass": "100/109",
+      "actual_reflected_bias": "36/109",
+      "bare_average_reverse_KL": {
+        "lower": "446287102628419511532590180619669/20000000000000000000000000000000000",
+        "upper": "22314355131420975576629509030983451/1000000000000000000000000000000000000",
+        "display_midpoint": 0.022314355131420976
+      },
+      "actual_Q_average_reverse_KL": {
+        "lower": "40943770883341239590145888130244863/200000000000000000000000000000000000",
+        "upper": "51179713604176549487682360162806079/250000000000000000000000000000000000",
+        "display_midpoint": 0.2047188544167062
+      },
+      "prior_based_bound_refuted": true
+    },
+    {
+      "bare_bad_mass": "1/100",
+      "actual_Q_bad_mass": "10000/10099",
+      "actual_reflected_bias": "3600/10099",
+      "bare_average_reverse_KL": {
+        "lower": "446287102628419511532590180619669/200000000000000000000000000000000000",
+        "upper": "1115717756571048778831475451549173/500000000000000000000000000000000000",
+        "display_midpoint": 0.0022314355131420978
+      },
+      "actual_Q_average_reverse_KL": {
+        "lower": "44191217212438806964312326034228043/200000000000000000000000000000000000",
+        "upper": "27619510757774254352695203771392527/125000000000000000000000000000000000",
+        "display_midpoint": 0.22095608606219402
+      },
+      "prior_based_bound_refuted": true
+    },
+    {
+      "bare_bad_mass": "1/1000",
+      "actual_Q_bad_mass": "1000000/1000999",
+      "actual_reflected_bias": "360000/1000999",
+      "bare_average_reverse_KL": {
+        "lower": "111571775657104877883147545154917/500000000000000000000000000000000000",
+        "upper": "44628710262841951153259018061967/200000000000000000000000000000000000",
+        "display_midpoint": 0.00022314355131420975
+      },
+      "actual_Q_average_reverse_KL": {
+        "lower": "111460426690840727995879661373205419/500000000000000000000000000000000000",
+        "upper": "222920853381681455991759322746410839/1000000000000000000000000000000000000",
+        "display_midpoint": 0.22292085338168147
+      },
+      "prior_based_bound_refuted": true
+    },
+    {
+      "bare_bad_mass": "1/10000",
+      "actual_Q_bad_mass": "100000000/100009999",
+      "actual_reflected_bias": "36000000/100009999",
+      "bare_average_reverse_KL": {
+        "lower": "22314355131420975576629509030983/1000000000000000000000000000000000000",
+        "upper": "2789294391427621947078688628873/125000000000000000000000000000000000",
+        "display_midpoint": 2.2314355131420975e-05
+      },
+      "actual_Q_average_reverse_KL": {
+        "lower": "223121241421280041974898020256789027/1000000000000000000000000000000000000",
+        "upper": "55780310355320010493724505064197257/250000000000000000000000000000000000",
+        "display_midpoint": 0.22312124142128004
+      },
+      "prior_based_bound_refuted": true
+    }
+  ],
+  "shared_skeleton_counterexample": {
+    "bad_mass": "1/100",
+    "blocks": 4,
+    "conditional_bad_odd_norm": "3/5",
+    "actual_bias": "6561/39062500",
+    "incorrect_product_of_means": "6561/39062500000000",
+    "underestimate_factor": "1000000"
+  },
+  "actual_joint_entropy_certificate": {
+    "Q_bad": "1/10",
+    "joint_affinity": "49/50",
+    "joint_optimal_reference_bad_mass": "4/49",
+    "mean_conditional_odd_norm_squared": "9/250",
+    "joint_certificate_bound": "99/2500",
+    "reverse_KL": {
+      "lower": "20202707317519448408045301024192387/1000000000000000000000000000000000000",
+      "upper": "5050676829379862102011325256048097/250000000000000000000000000000000000",
+      "display_midpoint": 0.02020270731751945
+    }
+  },
+  "physical_mass_gap": "OPEN"
+}

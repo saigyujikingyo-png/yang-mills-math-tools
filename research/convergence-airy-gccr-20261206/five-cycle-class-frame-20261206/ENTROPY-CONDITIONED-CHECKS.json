@@ -1,0 +1,120 @@
+{
+  "status": "PASS",
+  "cycle": 2,
+  "baseline": "52a56fa0f82c8cab32da432da231fa4862b282c2",
+  "arithmetic": "Fraction, exact prime-log identities, rational log intervals",
+  "affine_extremizer": {
+    "weights": [
+      "1/3",
+      "1/6",
+      "1/2",
+      "1"
+    ],
+    "q": [
+      "1/4",
+      "1/4",
+      "1/4",
+      "1/4"
+    ],
+    "constrained_optimizer": [
+      "1/3",
+      "1/6",
+      "1/6",
+      "1/3"
+    ],
+    "kkt_factor_for_first_bit": "3",
+    "exact_free_energy_gap_equals_reverse_KL": true,
+    "reverse_KL_prime_log_signature": {
+      "2": "-3/2",
+      "3": "1"
+    },
+    "reverse_KL": {
+      "lower": "14722879457047931817349263683815213/250000000000000000000000000000000000",
+      "upper": "58891517828191727269397054735260853/1000000000000000000000000000000000000",
+      "display_midpoint": 0.05889151782819173
+    },
+    "quadratic_residual_budget": {
+      "lower": "60056626739775178083387815790833121/1000000000000000000000000000000000000",
+      "upper": "30028313369887589041693907895416561/500000000000000000000000000000000000",
+      "display_midpoint": 0.06005662673977518
+    },
+    "conditioned_bias": "1/3",
+    "certified_target": "7/20"
+  },
+  "invalid_inputs_rejected": [
+    "false_physical_marginal",
+    "zero_reference_support",
+    "incorrect_normalization"
+  ],
+  "sharp_rare_conditioning": [
+    {
+      "alpha": "1/2",
+      "conditional_bias": "3/5",
+      "reverse_KL": {
+        "lower": "111571775657104877883147545154917251/1000000000000000000000000000000000000",
+        "upper": "27892943914276219470786886288729313/250000000000000000000000000000000000",
+        "display_midpoint": 0.11157177565710488
+      },
+      "conditioning_bound_is_exact": true
+    },
+    {
+      "alpha": "1/10",
+      "conditional_bias": "3/5",
+      "reverse_KL": {
+        "lower": "446287102628419511532590180619669/20000000000000000000000000000000000",
+        "upper": "22314355131420975576629509030983451/1000000000000000000000000000000000000",
+        "display_midpoint": 0.022314355131420976
+      },
+      "conditioning_bound_is_exact": true
+    },
+    {
+      "alpha": "1/1000",
+      "conditional_bias": "3/5",
+      "reverse_KL": {
+        "lower": "111571775657104877883147545154917/500000000000000000000000000000000000",
+        "upper": "44628710262841951153259018061967/200000000000000000000000000000000000",
+        "display_midpoint": 0.00022314355131420975
+      },
+      "conditioning_bound_is_exact": true
+    }
+  ],
+  "nonbalanced_binary_certificate": {
+    "reference_plus": "2/3",
+    "actual_plus": "3/4",
+    "certified_plus_interval": [
+      "1/2",
+      "4/5"
+    ],
+    "reverse_KL": {
+      "lower": "17372000379671339453876929017594673/1000000000000000000000000000000000000",
+      "upper": "8686000189835669726938464508797337/500000000000000000000000000000000000",
+      "display_midpoint": 0.017372000379671338
+    }
+  },
+  "six_bit_localized_certificate": {
+    "support_size": 64,
+    "H_cardinality": 16,
+    "alpha": "1/4",
+    "eta_actual_bias": "1/50000",
+    "accepted_target": "1/40000",
+    "exact_log_moment_budget": {
+      "lower": "25000000005000000001333333/500000000000000000000000000000000000",
+      "upper": "50000000010000000002666667/1000000000000000000000000000000000000",
+      "display_midpoint": 5.000000001e-11
+    },
+    "target_reverse_KL_budget": {
+      "lower": "39062500012207031255086263/500000000000000000000000000000000000",
+      "upper": "78125000024414062510172527/1000000000000000000000000000000000000",
+      "display_midpoint": 7.812500002441406e-11
+    },
+    "coarser_oscillation_budget": {
+      "lower": "25000000006666666668711111/125000000000000000000000000000000000",
+      "upper": "200000000053333333349688889/1000000000000000000000000000000000000",
+      "display_midpoint": 2.0000000005333333e-10
+    },
+    "full_log_moment_passes": true,
+    "oscillation_budget_fails_target": true,
+    "scope": "invented positive Gibbs calibration, not SU(2) Wilson data"
+  },
+  "physical_mass_gap": "OPEN"
+}
