@@ -160,7 +160,6 @@ def frame_checks():
         e=np.linalg.eigvalsh(A)[0];assert abs(e-4*sin(pi/(4*L))**2)<1e-12
     print('C5 SO4 completion and approximate frame controls',num,'exact-form max error',err,'bound excess',bounderr,'twisted Laplacian spectral controls',5)
 
-
 if __name__=='__main__':
     if not __debug__:raise RuntimeError('run without -O')
     posterior_checks();code_checks();partial_tests();graph_checks();frame_checks()
