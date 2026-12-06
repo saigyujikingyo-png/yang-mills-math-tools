@@ -1,0 +1,81 @@
+{
+  "date": "2026-12-06",
+  "repository": "saigyujikingyo-png/yang-mills-math-tools",
+  "branch": "research/convergence-airy-gccr-20261206",
+  "construction_baseline": "a50bf5fb4fc5092e1db46f5b4a0db68f5d34d63e",
+  "integrated_parent": "f4574d4ff197a237cf419e829a4b35969ed0edb8",
+  "parallel_commits": [
+    "f2f9c4bb512344af00d459d02747dc3d2f6ce204",
+    "c6717158d5e2138732f363fb38c69b4edc81477b",
+    "f4574d4ff197a237cf419e829a4b35969ed0edb8"
+  ],
+  "runtime": {
+    "python": "3.12.16",
+    "numpy": "2.3.5",
+    "scipy": "1.17.0",
+    "sympy": "1.14.0"
+  },
+  "theorem_status": {
+    "isolated_two_square_full_spectrum_beta_lambda_1_2_4_8_16": "analytic_trace_Rayleigh_proof_with_root_executed_exact_rational_certificates_and_infinite_tail",
+    "all_retained_recoupling_coefficients": "27600_exact_comparisons_against_independent_factorial_Racah_formula",
+    "complete_magnetic_numerics": "diagnostic_only_root_replayed_N20_Q120_3311_dimensions",
+    "strong_coupling_controls": "exact_uniform_in_finite_nonnegative_magnetic_strength_at_listed_electric_couplings",
+    "external_representation_boundary": "open_explicit_fundamental_external_leg_test_and_intertwiner_multiplicity",
+    "fixed_physical_buffer_and_volume_uniformity": "open",
+    "four_dimensional_mass_gap": "open",
+    "parallel_poisson_trace_square_beta_1_2_299188_4_8": "analytic_review_and_independent_agent_and_root_exact_rational_replay_passed",
+    "paired_two_terminal_multiplicity_CP": "analytic_independent_review_passed_with_coefficient_cone_and_trace_domain_qualifications"
+  },
+  "primary_sources": [
+    {
+      "url": "https://arxiv.org/html/2407.01066v1",
+      "locator": "Proposition 2.2; Eq. (2.16); Lemma 4.4; Appendix A.3",
+      "use": "complete normalized two-loop invariant basis and squared 9j product"
+    },
+    {
+      "url": "https://arxiv.org/pdf/2007.04855",
+      "locator": "Proposition 2.2; Corollary 3.10; Section 4",
+      "use": "quasicharacter normalization and recoupling"
+    },
+    {
+      "url": "https://arxiv.org/pdf/hep-lat/9906036",
+      "locator": "Sections 3-4",
+      "use": "complete physical lattice Hilbert basis and plaquette recoupling"
+    },
+    {
+      "url": "https://arxiv.org/pdf/0807.2128",
+      "locator": "Eqs. (44)-(45)",
+      "use": "four-dimensional separated harmonic normalization"
+    },
+    {
+      "url": "https://dlmf.nist.gov/34.4.E2",
+      "use": "independent exact factorial Racah formula"
+    },
+    {
+      "url": "https://dlmf.nist.gov/34.7.E1",
+      "use": "9j-to-6j reduction"
+    },
+    {
+      "url": "https://dlmf.nist.gov/18.3",
+      "use": "Gegenbauer norm"
+    }
+  ],
+  "discovery": "SciSpace searches followed by direct primary full-text checks; abstract-only extraction not used as formula evidence",
+  "external_messages_sent": false,
+  "new_fable_invocation": false,
+  "lean_formalization": false,
+  "certified_union_isotropic_beta": [
+    "1",
+    "2",
+    "2.299188",
+    "4",
+    "8",
+    "16"
+  ],
+  "replay_records": {
+    "trace_Rayleigh": "CERTIFICATES.json",
+    "Poisson_root": "UPSTREAM-POISSON-REPLAY.json",
+    "Poisson_agent": "UPSTREAM-POISSON-AGENT-REPLAY.json",
+    "fusion_root": "FUSION-CHECKS.json"
+  }
+}

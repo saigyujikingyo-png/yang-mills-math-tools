@@ -1,0 +1,222 @@
+{
+  "scope": "full relative-holonomy theta basis; finite-rank diagnostics",
+  "results": [
+    {
+      "beta": 1,
+      "lambda": 1,
+      "cutoff_N": 20,
+      "dimension": 3311,
+      "quadrature_nodes": 120,
+      "scale": "T multiplied by exp(-2 lambda)",
+      "leading_scaled_eigenvalues": [
+        0.17317388719312227,
+        0.0005137335280854548,
+        0.0005105198846711721,
+        2.9327847769443136e-05,
+        1.063401568338088e-06
+      ],
+      "ratios_to_perron": [
+        1.0,
+        0.002966576176190714,
+        0.002948018855185967,
+        0.00016935490820701467,
+        6.140657726024191e-06
+      ],
+      "lattice_gamma_estimate": 5.820346793784985,
+      "exchange_parities": [
+        1.0000000000000004,
+        1.0000000000000009,
+        -1.0000000000000002,
+        0.9999999999999998,
+        1.0000000000000009
+      ],
+      "eigen_residual_norms": [
+        5.1509092604170926e-17,
+        3.5607842856404127e-19,
+        1.226718029701573e-17,
+        4.444999568161132e-19,
+        2.3263319801958936e-17
+      ],
+      "analytic_operator_tail_bound": 5.4621911797838145e-83,
+      "ratio_interval_truncation_only": [
+        0.002966576176190714,
+        0.002966576176190714
+      ],
+      "casimir_label_error": 3.410605131648481e-13,
+      "radial_orthonormality_error": 8.22675261247241e-14,
+      "shared_channel_regression": {
+        "magnetic_block_error": 1.2212453270876722e-15,
+        "electric_block_error": 1.6263032587282567e-19
+      },
+      "seconds": 0.04959122499985824,
+      "status": "floating-point diagnostic; analytic tail bound alone is not numerical certification",
+      "scaled_trace_cutoff": 0.1742293213121572,
+      "trial_M_rayleigh_scaled": 0.17317309585848062,
+      "trace_over_trial_M_minus_one": 0.006099246816836601,
+      "trace_over_actual_perron_minus_one": 0.0060946493500948495
+    },
+    {
+      "beta": 2,
+      "lambda": 2,
+      "cutoff_N": 20,
+      "dimension": 3311,
+      "quadrature_nodes": 120,
+      "scale": "T multiplied by exp(-2 lambda)",
+      "leading_scaled_eigenvalues": [
+        0.04891464898816259,
+        0.0011320212222192339,
+        0.0010712692433116188,
+        0.00019453733919643797,
+        1.904316724972533e-05
+      ],
+      "ratios_to_perron": [
+        1.0,
+        0.02314278535440752,
+        0.02190078566383799,
+        0.003977077280949441,
+        0.00038931419612831734
+      ],
+      "lattice_gamma_estimate": 3.7660721947799227,
+      "exchange_parities": [
+        1.0,
+        0.9999999999999997,
+        -0.9999999999999999,
+        0.9999999999999996,
+        1.0
+      ],
+      "eigen_residual_norms": [
+        1.9376184672550263e-17,
+        2.8528301154398626e-18,
+        2.6085234724929816e-18,
+        1.2835183133469643e-18,
+        8.791754052234407e-19
+      ],
+      "analytic_operator_tail_bound": 1.993347494906934e-64,
+      "ratio_interval_truncation_only": [
+        0.02314278535440752,
+        0.02314278535440752
+      ],
+      "casimir_label_error": 3.410605131648481e-13,
+      "radial_orthonormality_error": 8.22675261247241e-14,
+      "shared_channel_regression": {
+        "magnetic_block_error": 1.0824674490095276e-15,
+        "electric_block_error": 2.6020852139652106e-18
+      },
+      "seconds": 0.039858426000137115,
+      "status": "floating-point diagnostic; analytic tail bound alone is not numerical certification",
+      "scaled_trace_cutoff": 0.05135623903924699,
+      "trial_M_rayleigh_scaled": 0.04885400053637423,
+      "trace_over_trial_M_minus_one": 0.05121870216155022,
+      "trace_over_actual_perron_minus_one": 0.04991531374732494
+    },
+    {
+      "beta": 4,
+      "lambda": 4,
+      "cutoff_N": 20,
+      "dimension": 3311,
+      "quadrature_nodes": 120,
+      "scale": "T multiplied by exp(-2 lambda)",
+      "leading_scaled_eigenvalues": [
+        0.014915212740745011,
+        0.0006845591535922624,
+        0.0005815191739831959,
+        0.0002528369094995828,
+        3.451386286184078e-05
+      ],
+      "ratios_to_perron": [
+        1.0,
+        0.04589670730758004,
+        0.03898832581815049,
+        0.016951612685274623,
+        0.002314004061608633
+      ],
+      "lattice_gamma_estimate": 3.081361900707103,
+      "exchange_parities": [
+        1.0,
+        0.9999999999999996,
+        -1.0,
+        1.0000000000000004,
+        0.9999999999999997
+      ],
+      "eigen_residual_norms": [
+        5.661875983301449e-18,
+        2.0966529537507607e-18,
+        1.4478216937271444e-18,
+        1.5170124977502505e-18,
+        2.5439368624496104e-18
+      ],
+      "analytic_operator_tail_bound": 9.401060681684926e-47,
+      "ratio_interval_truncation_only": [
+        0.04589670730758004,
+        0.04589670730758004
+      ],
+      "casimir_label_error": 3.410605131648481e-13,
+      "radial_orthonormality_error": 8.22675261247241e-14,
+      "shared_channel_regression": {
+        "magnetic_block_error": 5.967448757360216e-16,
+        "electric_block_error": 2.7755575615628914e-17
+      },
+      "seconds": 0.03980094000007739,
+      "status": "floating-point diagnostic; analytic tail bound alone is not numerical certification",
+      "scaled_trace_cutoff": 0.016550690167742393,
+      "trial_M_rayleigh_scaled": 0.014504505931704782,
+      "trace_over_trial_M_minus_one": 0.14107231543578092,
+      "trace_over_actual_perron_minus_one": 0.10965163255966348
+    },
+    {
+      "beta": 8,
+      "lambda": 8,
+      "cutoff_N": 20,
+      "dimension": 3311,
+      "quadrature_nodes": 120,
+      "scale": "T multiplied by exp(-2 lambda)",
+      "leading_scaled_eigenvalues": [
+        0.008560918802935214,
+        0.0003759431510262151,
+        0.0002906582405558268,
+        0.0001797701024761741,
+        1.806998275139675e-05
+      ],
+      "ratios_to_perron": [
+        1.0,
+        0.04391387883474826,
+        0.03395175766135886,
+        0.020998926238447416,
+        0.0021107527319615786
+      ],
+      "lattice_gamma_estimate": 3.125524862287401,
+      "exchange_parities": [
+        1.0000000000000002,
+        1.0000000000000004,
+        -1.0000000000000004,
+        1.0000000000000004,
+        1.0
+      ],
+      "eigen_residual_norms": [
+        6.1392078018517465e-18,
+        4.319157892697959e-19,
+        1.163673033777376e-18,
+        2.80995054635228e-19,
+        3.7743944836483123e-19
+      ],
+      "analytic_operator_tail_bound": 4.694346724188613e-31,
+      "ratio_interval_truncation_only": [
+        0.04391387883474826,
+        0.04391387883474826
+      ],
+      "casimir_label_error": 3.410605131648481e-13,
+      "radial_orthonormality_error": 8.22675261247241e-14,
+      "shared_channel_regression": {
+        "magnetic_block_error": 2.7929047963226594e-16,
+        "electric_block_error": 1.6653345369377348e-16
+      },
+      "seconds": 0.04002777000005153,
+      "status": "floating-point diagnostic; analytic tail bound alone is not numerical certification",
+      "scaled_trace_cutoff": 0.009473155857926168,
+      "trial_M_rayleigh_scaled": 0.008045955512937448,
+      "trace_over_trial_M_minus_one": 0.17738108826153232,
+      "trace_over_actual_perron_minus_one": 0.10655831178753661
+    }
+  ],
+  "provenance": "magnetic worker run; root independently replayed N20/Q120 five-coupling table"
+}

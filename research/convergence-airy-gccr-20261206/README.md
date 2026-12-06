@@ -1,7 +1,26 @@
 # Unified AIRY–GCCR attack: source-weighted clock and physical boundary stability
 2026-12-06. Research coordination and proof draft, not a verified toolkit release.
 
-## Current status: full no-magnetic clock closed; shared magnetic channels exposed
+## Current status: full clock and isolated two-square spectral gates closed
+
+The latest [two-square certificate packet](two-plaquette-spectrum-20261206/README.md)
+certifies the complete infinite-spin, actual magnetic transfer at
+beta=lambda=1,2,4,8,16, using exact rational magnetic-weighted trace / Rayleigh
+bounds. It includes an independently implemented full basis, all retained
+Racah coefficients, magnetic series remainders and an explicit infinite trace
+tail. The parallel [THETA Poisson-walk certificate](THETA-CERTIFICATE.md) is
+preserved as a separate construction. The new packet records their comparison
+and the precise execution provenance. Its four exact rho<1/10 gates were
+independently reviewed and fully replayed. The combined certified set is
+beta=lambda=1,2,2.299188,4,8,16; one-step buffers suffice at the first five points,
+and two steps at 16, under the stated COL97 source and pairing hypotheses.
+
+The active gap is now the [external-representation boundary and physical-scale
+interface](two-plaquette-spectrum-20261206/CORE-GAP-HANDOFF.md), including
+intertwiner multiplicities, actual global Perron source weights, and a bound
+stable under the required continuum and volume limits. An isolated graph's
+complete source space does not include every charged local slice of a larger
+gauge-invariant graph.
 
 The full no-magnetic inequality is now proved for **all beta>0 and 0<t<=beta**
 by [E3's radial root-flow argument](FULL-CLOCK-MAGNETIC.md).
@@ -22,10 +41,10 @@ weight. Its upstream five-dimensional numerical table is not a certified
 source-uniform bound.
 
 The [two-square calculation](attack-update-20261206/TWO-PLAQUETTE-CHANNELS.md)
-identifies an exact omitted outer-holonomy channel and a nonzero magnetic
-coupling between shared-edge spin 0 and spin 1. This is a concrete first
-recoupling interface; the complement and source-relative Schur margin remain
-to be controlled. The four-dimensional fixed-physical-buffer estimate,
+identifies the outer-holonomy channel and a nonzero magnetic coupling between
+shared-edge spin 0 and spin 1. The follow-up packet now controls the complete
+isolated-graph spectrum and its complement at the specified couplings. The
+source-relative boundary Schur margin, four-dimensional fixed-physical-buffer estimate,
 continuum/volume uniformity and full physical-source matching remain open.
 See the update's status table and audit for precise quantifiers.
 

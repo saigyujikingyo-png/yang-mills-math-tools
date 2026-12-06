@@ -1,0 +1,60 @@
+{
+  "scope": "full relative-holonomy theta basis; finite-rank diagnostics",
+  "results": [
+    {
+      "beta": 16.0,
+      "lambda": 16.0,
+      "cutoff_N": 20,
+      "dimension": 3311,
+      "quadrature_nodes": 120,
+      "scale": "T multiplied by exp(-2 lambda)",
+      "leading_scaled_eigenvalues": [
+        0.006692211566093706,
+        0.00029180881293052293,
+        0.00021418021268178905,
+        0.0001431312662383669,
+        1.3238823806405954e-05
+      ],
+      "ratios_to_perron": [
+        1.0,
+        0.043604242042941554,
+        0.03200439952719661,
+        0.021387737794116644,
+        0.001978243466402177
+      ],
+      "lattice_gamma_estimate": 3.1326008387970776,
+      "exchange_parities": [
+        1.0,
+        1.0,
+        -1.0,
+        1.0,
+        0.9999999999999998
+      ],
+      "eigen_residual_norms": [
+        4.002194154854942e-18,
+        1.921572973159105e-18,
+        1.048760645805985e-18,
+        6.400289664655527e-19,
+        1.955171702377493e-19
+      ],
+      "analytic_operator_tail_bound": 1.2072929220185959e-18,
+      "ratio_interval_truncation_only": [
+        0.043604242042941554,
+        0.043604242042941735
+      ],
+      "casimir_label_error": 3.410605131648481e-13,
+      "radial_orthonormality_error": 8.22675261247241e-14,
+      "shared_channel_regression": {
+        "magnetic_block_error": 9.194034422677078e-17,
+        "electric_block_error": 2.7755575615628914e-16
+      },
+      "seconds": 0.044502684000235604,
+      "status": "floating-point diagnostic; analytic tail bound alone is not numerical certification",
+      "scaled_trace_cutoff": 0.007388407411259425,
+      "trial_M_rayleigh_scaled": 0.006183994380992027,
+      "trace_over_trial_M_minus_one": 0.19476295676617172,
+      "trace_over_actual_perron_minus_one": 0.10403075848543364
+    }
+  ],
+  "provenance": "magnetic worker run; root independently replayed N20/Q120 five-coupling table"
+}

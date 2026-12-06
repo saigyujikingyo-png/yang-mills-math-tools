@@ -1,0 +1,37 @@
+{
+  "casimir_differential": {
+    "exact_polynomial_identities": 55,
+    "max_outer_label": 4
+  },
+  "casimir_racah": {
+    "max_nA_nB": 5,
+    "exact_6j_float_comparison_error": 1.7763568394002505e-15
+  },
+  "exact_certificate_crosscheck": {
+    "exact_6j_square_equalities": 532,
+    "independent_exact_beta_integral_moments": 280,
+    "audited_certificate_file": "scalar/two_plaquette_certificate.py"
+  },
+  "free_spectrum": [
+    {
+      "beta": 1,
+      "expected_fundamental_ratio": 0.0033284851321022583,
+      "maximum_difference": 3.3306690738754696e-16
+    },
+    {
+      "beta": 2,
+      "expected_fundamental_ratio": 0.03519352279111483,
+      "maximum_difference": 3.3306690738754696e-16
+    },
+    {
+      "beta": 4,
+      "expected_fundamental_ratio": 0.1875116951512769,
+      "maximum_difference": 4.163336342344337e-16
+    },
+    {
+      "beta": 8,
+      "expected_fundamental_ratio": 0.45046862708882657,
+      "maximum_difference": 8.881784197001252e-16
+    }
+  ]
+}

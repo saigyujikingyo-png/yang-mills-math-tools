@@ -1,0 +1,61 @@
+{
+  "upstream_commit": "f4574d4ff197a237cf419e829a4b35969ed0edb8",
+  "snapshot_sha256": "26b437a76628115022f3122d2e986f8f7e243ebfd2f744c0fd3c96522321611b",
+  "exact_moves": {
+    "all_three_doubled_spin_cutoff": 6,
+    "starting_labels": 106,
+    "exact_normalized_entry_equalities": 1436,
+    "nonzero_move_equalities": 680,
+    "exact_zero_selection_rules": 756,
+    "seconds": 2.3505918569999267,
+    "comparison": "Gegenbauer x/y multiplication transformed with exact 6j, versus upstream probabilities times sqrt(D_old/D_new)"
+  },
+  "spectral_sectors": {
+    "beta": 4.0,
+    "all_three_spin_cutoff": 12,
+    "basis_dimension": 616,
+    "operator_scope": "upstream killed magnetic walk exp(beta Pi_N W Pi_N), not full magnetic compression",
+    "upstream_ones": {
+      "eigenvalues": [
+        0.014915212740732825,
+        0.0006845591535727001,
+        0.0005815191739812032
+      ],
+      "rho_from_returned_top_two": 0.04589670730630597,
+      "exchange_parities": [
+        1.0000000000000002,
+        0.9999999999999994,
+        -1.0000000000000004
+      ]
+    },
+    "generic_random": {
+      "eigenvalues": [
+        0.014915212740732821,
+        0.0006845591535727006,
+        0.0005815191739812027
+      ],
+      "rho_from_returned_top_two": 0.04589670730630602,
+      "exchange_parities": [
+        1.0000000000000007,
+        1.0000000000000004,
+        -1.0000000000000002
+      ]
+    },
+    "explicit_even_sector": {
+      "dimension": 343,
+      "eigenvalues_descending": [
+        0.014915212740732818,
+        0.0006845591535727004,
+        0.00025283690946669465
+      ]
+    },
+    "explicit_odd_sector": {
+      "dimension": 273,
+      "eigenvalues_descending": [
+        0.0005815191739812025,
+        3.289811738854706e-05,
+        8.861822923027436e-06
+      ]
+    }
+  }
+}

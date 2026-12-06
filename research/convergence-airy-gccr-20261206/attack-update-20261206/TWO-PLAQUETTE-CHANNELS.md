@@ -1,5 +1,7 @@
 # E4 independent audit and the first shared-edge recoupling
 
+Subsequent status (2026-12-06): the full isolated two-square spectral gate is now certified at the specified couplings. See [the complete five-case packet](../two-plaquette-spectrum-20261206/README.md) and [the parallel THETA/Poisson proof](../THETA-CERTIFICATE.md). The early interface derivation below remains valid; its open finite-certificate task is historical. External-representation boundary and physical-scale uniformity remain open.
+
 2026-12-06. Read-only audit of
 `1c30b19f3ad780dea0f8858028061ccce63177d8`,
 `research/convergence-airy-gccr-20261206/FULL-CLOCK-MAGNETIC.md`.
