@@ -1,18 +1,33 @@
 # Unified AIRY–GCCR attack: source-weighted clock and physical boundary stability
 2026-12-06. Research coordination and proof draft, not a verified toolkit release.
 
-## Follow-up: full-clock interval and exact magnetic finite-model certificates
+## Current status: full no-magnetic clock closed; shared magnetic channels exposed
 
-The [2026-12-06 attack update](attack-update-20261206/README.md) proves the
-complete no-magnetic clock for `0<beta<=2`, derives an exact dilation/interaction
-decomposition for the remaining clock, and supplies an interacting one-square
-magnetic transfer with rigorous infinite-character tail control. Exact rational
-certificates at beta=lambda=1,2,4,8,16 give `ell_1/ell_0<1/16`, hence an all-source
-finite-model boundary TV bound `9/128<1/8` with one-step buffers. A center-even
-arbitrary-F compact-group counterexample rejects a universal source-clock
-ceiling. The four-dimensional fixed-physical-buffer estimate and the beta>2
-middle-clock sign arguments remain open. See the update's proof/status table
-and audit for the exact scope.
+The full no-magnetic inequality is now proved for **all beta>0 and 0<t<=beta**
+by [E3's radial root-flow argument](FULL-CLOCK-MAGNETIC.md).
+The [independent review](attack-update-20261206/FULL-CLOCK-INDEPENDENT-REVIEW.md)
+checks the negative-root continuation, entire-function limit, factorization
+and positive radial defect, and supplies an applicable primary-source semigroup
+theorem. The earlier beta<=2 pointwise proof remains valid; DIL/INT are optional
+stronger conjectures, no longer prerequisites for closing this finite model.
+The proof also works for rotational sphere spins in every integer d>=4, so it
+does not by itself identify a non-Abelian confinement mechanism.
+
+The [attack update](attack-update-20261206/README.md) supplies exact rational
+infinite-character certificates at beta=lambda=1,2,4,8,16 for the actual
+one-square magnetic transfer: `ell_1/ell_0<1/16`, hence all-source finite-model
+window `TV<9/128<1/8` with one-step buffers. E4 gives the exact all-clock
+one-square character reduction, reviewed independently, with actual Perron
+weight. Its upstream five-dimensional numerical table is not a certified
+source-uniform bound.
+
+The [two-square calculation](attack-update-20261206/TWO-PLAQUETTE-CHANNELS.md)
+identifies an exact omitted outer-holonomy channel and a nonzero magnetic
+coupling between shared-edge spin 0 and spin 1. This is a concrete first
+recoupling interface; the complement and source-relative Schur margin remain
+to be controlled. The four-dimensional fixed-physical-buffer estimate,
+continuum/volume uniformity and full physical-source matching remain open.
+See the update's status table and audit for precise quantifiers.
 
 The sections below preserve the earlier baseline at commit
 `4b24ff1b1b0a60cd77f7351bb813c4e09370d898` (11:02 UTC); statements about model

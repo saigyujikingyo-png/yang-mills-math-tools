@@ -4,7 +4,7 @@ Date: 2026-12-06. Read-only literature work supporting the current research bran
 
 ## Pinned target
 
-Read `research/convergence-airy-gccr-20261206/README.md` at commit `4b24ff1b1b0a60cd77f7351bb813c4e09370d898` in `saigyujikingyo-png/yang-mills-math-tools`, together with the AIRY draft and local-response documents. The no-magnetic calibration is the pair of unit four-vectors with density proportional to `exp(beta X·Y)`. Put `S=X+Y`, observe `Z_t=tS+sqrt(t)G`, and write `C_t=Cov(S|Z_t)`. The unclosed inequality is
+Read `research/convergence-airy-gccr-20261206/README.md` at commit `4b24ff1b1b0a60cd77f7351bb813c4e09370d898` in `saigyujikingyo-png/yang-mills-math-tools`, together with the AIRY draft and local-response documents. The no-magnetic calibration is the pair of unit four-vectors with density proportional to `exp(beta X·Y)`. Put `S=X+Y`, observe `Z_t=tS+sqrt(t)G`, and write `C_t=Cov(S|Z_t)`. The initially unclosed inequality, subsequently proved by E3 and independently reviewed in this package, is
 
 \[
  t\mathbb E\operatorname{tr}C_t^2\leq\mathbb E\operatorname{tr}C_t,
@@ -125,6 +125,41 @@ Primary source: https://github.com/openai/math/blob/main/preprints/Polynomial-mo
 
 ## Recommended immediate use
 
-Use the established MMSE formulas to certify the clock identities; use vMF/Bessel bounds for one-link endpoint control; then attack the averaged radial inequality or produce a certified obstruction. For the magnetic model, retain the same source weights and Perron factor throughout. The missing all-source bound or actual boundary density comparison must remain explicit: neither generic localization theorems nor the strong-coupling benchmark pays it.
+Use the established MMSE formulas to certify the clock identities and the directly applicable Laguerre semigroup theorem below to support E3. The full no-magnetic averaged inequality is now proved; the former DIL/INT guesses are optional stronger questions. For the magnetic model, retain the same source weights and Perron factor throughout. The missing all-source bound or actual boundary density comparison must remain explicit: neither generic localization theorems nor the strong-coupling benchmark pays it.
 
 SciSpace search and extraction were performed. Its automatic extraction did not expose readable theorem formulas for three key records; the equations and theorem numbers above were therefore checked in the primary full texts rather than inferred from search summaries.
+
+
+## 7. Directly applicable Laguerre semigroup theorem for E3
+
+A second targeted SciSpace search located **Yuri Kozitsky and Lech Wolowski,
+“Laguerre Entire Functions and Related Locally Convex Spaces,” arXiv:math/9812111**.
+Theorems 1.3 and 1.4(i) show preservation of the Laguerre entire-function class
+by the radial semigroup `exp(a Delta_theta)`, with `Delta_theta=s D^2+theta D`,
+under `theta>=0`, `a>=0` and the specified exponential-growth condition.
+The original full PDF and exact theorem statements were checked independently
+by the literature reviewer and the root.
+
+For E3, `L=2 Delta_2`, `a=2(beta-t)`, and the input Bessel product has order
+1/2, hence exponential type zero. The theorem's input growth index is zero,
+so its product condition is `a*0<1` for every finite beta-t>=0. This is a
+valid application to the one-variable posterior partition function. It is
+not an application of a general Lee--Yang claim to an overlapping O(4) or
+SU(2) gauge network.
+
+Primary PDF: https://arxiv.org/pdf/math/9812111 . SciSpace record:
+https://scispace.com/papers/laguerre-entire-functions-and-related-locally-convex-spaces-3yr2bqn80m .
+
+A later primary cross-check is **Kozitsky, Oleszczuk and Wolowski,
+“Infinite Order Differential Operators in Spaces of Entire Functions,”**
+Theorem 3.4, with omega=0 and theta=2:
+https://arxiv.org/pdf/math/0311213 . SciSpace record:
+https://scispace.com/papers/infinite-order-differential-operators-in-spaces-of-entire-16i84qsn9l .
+
+The initial product and its normalization were checked against
+https://dlmf.nist.gov/10.21.E15 and https://dlmf.nist.gov/10.27.E6 .
+They give zeros at `s=-j_(1,k)^2`, of multiplicity two, in the initial
+squared partition function. There is no missing factor of four.
+
+This literature support and the self-contained root-flow proof are recorded
+in `FULL-CLOCK-INDEPENDENT-REVIEW.md`. No novelty determination is made.

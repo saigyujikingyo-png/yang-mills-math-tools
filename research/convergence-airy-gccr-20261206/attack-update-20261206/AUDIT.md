@@ -1,6 +1,6 @@
 # Provenance and verification
 
-Date: 2026-12-06. This update was prepared against a fixed convergence head.
+Date: 2026-12-06. The first update was prepared against a fixed convergence head; the subsequent additive review below integrates two newer upstream commits.
 
 ## Repository inputs actually read
 
@@ -28,8 +28,7 @@ and rational checker. A nondefault-threshold output-label issue found in that
 review was corrected before publication; all accepted gates used 1/16.
 
 The existing repository Fable review is an input. No new Fable invocation or
-external-person message occurred. This update does not represent acceptance
-by another research thread or a request to resume a production controller.
+external-person message occurred. The initial packet did not presume acceptance by another research thread or request resumption of a production controller. Subsequent upstream commits were observed and reviewed explicitly as recorded below.
 
 ## Computation actually performed
 
@@ -76,10 +75,85 @@ center-odd source. It rules out a universal arbitrary-F statement, not a
 center-even-source theorem or the ordinary Wilson magnetic/Perron class.
 
 DIL and INT are sufficient conjectures, not proven or necessary conditions.
-The beta<=2 proof also applies to compact-spin/Abelian controls, so it cannot
-alone distinguish four-dimensional non-Abelian confinement.
+The beta<=2 argument has a corresponding compact-spin dimension-dependent version, and the later full E3 proof extends to integer sphere dimensions d>=4. Neither proof alone distinguishes four-dimensional non-Abelian confinement. The full E3 proof makes DIL/INT unnecessary for the no-magnetic clock.
 
 Literature claims were checked in primary sources as recorded in LITERATURE.md.
 SciSpace search summaries and unverified 'proof' titles were not used to close
 any missing estimate. The four-manifold source's stated claim and acceptance
 status have no logical role in this update's proofs.
+
+
+## Additive integration after publication of the first packet
+
+The first packet was published as `3805e0ebd74d4671b34e7d04f3fa1b27e135b661`.
+Verification then observed the descendant commit
+`1c30b19f3ad780dea0f8858028061ccce63177d8`, whose parent is exactly that packet,
+adding `FULL-CLOCK-MAGNETIC.md`. The next descendant
+`591c53139993b0832a4325d3f6b356c181bc1e96` added `scalar/clock_proof_checks.py`.
+No first-packet work was lost; the local checkout was fast-forwarded after
+verifying the local index tree matched the published packet tree.
+
+The root and two independent mathematical reviewers checked E3. The negative
+root flow, multiple-root limit, coefficient-monotone semigroup convergence,
+Hadamard factorization, covariance signs and radial boundary terms were
+rederived. The full theorem for all beta>0 and 0<t<=beta is accepted within
+this research packet as an analytic theorem with independent mathematical
+review. It is not Lean formalized and is not a novelty determination.
+The simpler beta<=2 theorem remains valid; DIL/INT remain open stronger
+conjectures but are no longer a gap in the full no-magnetic proof.
+
+The literature reviewer used SciSpace to find the exact Laguerre semigroup
+paper, and the root opened its primary PDF, Theorems 1.3 and 1.4(i), and the
+DLMF initial product. The parameter mapping uses input exponential type zero,
+not a restriction to small residual coupling. Details are in the independent
+review and LITERATURE.md.
+
+The root replayed the new upstream clock-check script: symbolic identities
+passed, all 459 numerical cases passed, and the maximum printed integrated
+identity residual was 1.6e-14. This is finite non-interval validation, not the
+proof of the universal inequality. The d>=4 extension was checked analytically
+and by the independent clock reviewer; no claim was made for d=2,3.
+
+The magnetic reviewer and root separately checked E4's hidden measure,
+representation channels, endpoint formulas, orientation and Perron factor.
+No displayed algebraic error was found. The upstream five-dimensional
+numerical table was NOT independently replayed here; no certification is
+asserted for it. The beta=16 negative numerical denominator remains a stated
+failure of that approximation, not a physical probability claim.
+
+## New shared-edge analysis and executable checks
+
+`TWO-PLAQUETTE-CHANNELS.md` derives the exact missing outer-holonomy channel
+for the seven-edge, two-square graph, the normalized shared spin-0/spin-1
+basis, and its nonzero magnetic mixing. A second reviewer independently
+checked the graph count, all electric multipliers, the Haar normalization,
+the three magnetic matrix entries and the positive Gram determinant.
+The root rederived these identities and distinguished the M^2 Gram block
+from the K^(1/2)M^2K^(1/2) spectral compression.
+
+The root ran `python -I -B scalar/two_plaquette_channels.py`. Its output is
+stored in `TWO-PLAQUETTE-CHECKS.json`. It includes a symbolic shared-edge
+projection identity for arbitrary quaternion components, 36 rational
+quaternion examples, exact Haar moments for the basis and small-lambda
+mixing coefficient, and seven direct magnetic Haar integrations. The maximum
+direct-formula discrepancy is 1.67e-15 and the maximum refinement change is
+2.23e-16. The symbolic polynomial check uses a quadratic-exact spherical
+cubature; the separate finite examples are not the universal proof.
+
+No two-square full-space spectral gap is claimed. These sources are centered
+and normalized in reference Haar measure; the stationary physical source
+space requires the actual Perron transformation. Magnetic multiplication
+couples the displayed block to constants and higher spin networks. The
+complement, all-source norm control and fixed-physical-scale bounds remain
+unpaid. No messages were sent to external people or model controllers, and
+no main-branch merge was performed.
+
+
+The root also derived the complete two-square electric-cutoff bridge S6--S10,
+which the clock reviewer independently checked. It gives a positive operator
+remainder and an explicit factorial tail, then a min-max ratio bound in
+terms of rigorous finite magnetic matrix eigenvalue enclosures. The latter
+have not been supplied; the lemma defines an actionable acceptance gate
+without claiming a two-square certificate. The earlier statement that the
+complement is unpaid refers to the full magnetic/source-relative estimate,
+not to this now explicit absolute electric-tail bound.

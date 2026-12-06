@@ -1,8 +1,15 @@
-# Single-link clock: a rigorous high-temperature closure and remaining weak-coupling obstruction
+# Single-link clock: pointwise high-temperature proof and optional static decomposition
 
 2026-12-06. Independent mathematical derivation against input SHA `4b24ff1b1b0a60cd77f7351bb813c4e09370d898` of `saigyujikingyo-png/yang-mills-math-tools`.
 
 This note concerns exactly the no-magnetic pair on S^3, and not a four-dimensional Wilson lattice or the mass gap. No Lean or interval arithmetic proof is claimed.
+
+**Subsequent status update:** the full averaged inequality for every beta>0 and
+0<t<=beta is now proved by [E3](../FULL-CLOCK-MAGNETIC.md) and independently
+checked in [the detailed review](FULL-CLOCK-INDEPENDENT-REVIEW.md). This earlier
+note retains its stronger pointwise bound for beta<=2, its obstruction to a
+pointwise extension, and its exact FC decomposition. DIL/INT remain optional
+stronger conjectures, not required open inputs to the full no-magnetic clock.
 
 ## Definitions
 
@@ -103,9 +110,9 @@ The already established r A'<=A implies b<=2a^2 and hence a^2>=1/3. Differentiat
 
 Since q(0)=1, this contradicts a first crossing from positive values. This checks the analytic terminal argument independently; no numerical grid is used.
 
-## What remains
+## What this earlier method did not close
 
-The unresolved region is beta>2, 1/4<t<beta, with the terminal t=beta already known. For large beta the positive averaged terminal margin shrinks, and continuity alone does not give a uniform width of a proved near-terminal interval. A successful proof must retain the distribution of the marks, not merely bound every posterior covariance separately. Neither the latent conditional law's uniform curvature nor a generic I--MMSE identity yields that averaged control.
+This method left beta>2, 1/4<t<beta untreated. For large beta the positive averaged terminal margin shrinks, and continuity alone does not give a uniform width of a proved near-terminal interval. The subsequent E3 proof supplies the required averaged control by a different positive-defect identity. Neither the latent conditional law's uniform curvature nor a generic I--MMSE identity alone gives that conclusion. The pointwise counterexample above remains valid and is compatible with E3.
 
 No assertion is made that this no-magnetic one-link statement, even if fully proved, supplies the missing fixed-physical-buffer estimate, controls magnetic/Perron weights, or establishes a four-dimensional mass gap.
 

@@ -6,7 +6,9 @@
     "main": "930c434a1ea313c1067c5296d7ee076a83f9df9b",
     "existing_fable": "48393aafdebbae4129d10977f346071c5cd41b6d",
     "col96_98": "2cf0bc228cd628e93e958390f31fe7f0933288a5",
-    "pr1": "0bed1c553d39fa5b66d764e31580aa66e088c587"
+    "pr1": "0bed1c553d39fa5b66d764e31580aa66e088c587",
+    "full_clock_magnetic": "1c30b19f3ad780dea0f8858028061ccce63177d8",
+    "root_flow_check_script": "591c53139993b0832a4325d3f6b356c181bc1e96"
   },
   "runtime": {
     "python": "3.12.16",
@@ -17,8 +19,19 @@
   "theorem_status": {
     "full_clock_beta_le_2": "analytic_proof_with_independent_review",
     "FC_decomposition": "exact_analytic_identity",
-    "DIL_INT": "open_sufficient_conjectures",
+    "DIL_INT": "open_optional_stronger_conjectures_not_required_for_full_clock",
     "five_magnetic_square_cases": "exact_rational_spectral_certificates_with_infinite_tail",
-    "four_dimensional_mass_gap": "open"
-  }
+    "four_dimensional_mass_gap": "open",
+    "full_clock_all_beta": "analytic_proof_E3_with_two_independent_reviews_and_root_review",
+    "sphere_extension_d_ge_4": "analytic_extension_with_independent_review",
+    "E4_all_clock_reduction": "analytic_formula_review_passed_upstream_5D_numerics_not_replayed",
+    "two_square_shared_channels": "exact_analytic_identities_with_symbolic_rational_and_quadrature_checks",
+    "two_square_all_source_gap": "open",
+    "two_square_electric_cutoff": "analytic_operator_tail_and_minmax_bridge_with_independent_review"
+  },
+  "first_packet_commit": "3805e0ebd74d4671b34e7d04f3fa1b27e135b661",
+  "primary_semigroup_sources": [
+    "https://arxiv.org/pdf/math/9812111",
+    "https://arxiv.org/pdf/math/0311213"
+  ]
 }
