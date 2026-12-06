@@ -1,0 +1,12 @@
+# Sources and scope of use
+
+| Source | Input used |
+|---|---|
+| [Previous full gauge orbit packet](../../collective-certificates-2026-12-05/orbit/PROOF.md) | Actual orbit likelihood, source-aligned covariance split, and the all-real support-shape singular comparison. Here first-order Haar integration gives the exact matrix relation \(TV_F=\operatorname{Cov}(u,A_L\mid z)V_F\), and the global conjugation block is paid under the true observation law. |
+| [Previous Wilson source compression and radial packet](../../collective-certificates-2026-12-05/signed/PROOF.md) | True-posterior conditional small-radius control and its distinction from approximate stabilizers. The present estimates keep the actual source-gradient weight by differentiating it in the observation. |
+| [COL-25, Ward–Hardy](https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/5481dd799e8ec0e9a4586f20ca04286618bba294/research/frontier-method-distillation-2026-12-03/gauge-orbit-fibre-1204/WARD-HARDY.md) | The earlier even-star argument uses convexity and an even likelihood ray in a radial Hardy estimate. Here the ray is transverse to a leading axis of the transported imaginary covariance and depends on the observation. |
+| [COL-27, Full gauge cap](https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/5481dd799e8ec0e9a4586f20ca04286618bba294/research/frontier-method-distillation-2026-12-03/full-gauge-cycles-1204/FULL-GAUGE-CAP.md) | Gauge connection Gram, source-weighted Gaussian Hardy technique, and the need to keep shape and gradient weights together. The transported conjugation split and its forest residual follow directly here. |
+| [Diez–Miaskiwskyi, *Expectation values of polynomials and moments on general compact Lie groups*, arXiv:2203.11607](https://arxiv.org/abs/2203.11607) | Compact-group Haar integration by parts, rederived for the particular first-order orbit identity. |
+| [Magnus, *On differentiating eigenvalues and eigenvectors*, Econometric Theory 1 (1985), 179–191](https://www.janmagnus.nl/papers/JRM011.pdf) | Second differential of a simple symmetric eigenvalue. The present proof evaluates that formula on the \(3\)-by-\(3\) empirical imaginary Gram and keeps its cutoff away from repeated top eigenvalues. |
+
+Equations (3), (11) and (14) are derived in this packet. No external source supplies an estimate on the remaining signed Wilson tensor or its continuum scaling.

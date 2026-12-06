@@ -1,0 +1,41 @@
+{
+  "python": "3.12.16",
+  "scope": "Three new finite algebra controls only. No production, no upstream replay.",
+  "results": [
+    {
+      "suite": "sol_fibre_operators",
+      "exit": 0,
+      "baseline_sha256": "658893a0ed10b0832a9c56ed30191f2fff35b52b0e0e75264f3c15a14cd763d2",
+      "check_sha256": "4817acfeb1984ae8021721c4df7c63add9d98056426c7ea06f16803ff49de5a7",
+      "counts": null,
+      "total": null,
+      "stdout": "JSON matches frozen results.json"
+    },
+    {
+      "suite": "sol_response_mechanism",
+      "exit": 0,
+      "baseline_sha256": "e0f55d40b1bed790ca82e570a2841471ccfdb351a04fe51247f51d77d9b290d1",
+      "check_sha256": "355d77d0d3b862762a74ca8f3d979e20b2da5c80e51a23da02a6ed7a96b047aa",
+      "counts": 387,
+      "total": null,
+      "stdout": "387 exact finite checks passed.\n"
+    },
+    {
+      "suite": "sol_crossdomain_bounds",
+      "exit": 0,
+      "baseline_sha256": "6062bf780fd15e1bf78f951c3820880e084af1a0b3be699d278a6887d5f6aadc",
+      "check_sha256": "719df5fab1df8c9e2e657d84933273471f5bebbc27843b188792398f0bb26283",
+      "counts": {
+        "bridge identity and binary law": 219,
+        "conditional replication Hellinger": 380,
+        "finite bin likelihood penalties": 14,
+        "noncommuting matrix comparison": 38,
+        "rare ambiguity bin": 160,
+        "two jump common intermediate": 2,
+        "vanishing slow scale": 64
+      },
+      "total": 877,
+      "stdout": "{\n  \"counts\": {\n    \"bridge identity and binary law\": 219,\n    \"conditional replication Hellinger\": 380,\n    \"finite bin likelihood penalties\": 14,\n    \"noncommuting matrix comparison\": 38,\n    \"rare ambiguity bin\": 160,\n    \"two jump common intermediate\": 2,\n    \"vanishing slow scale\": 64\n  },\n  \"scope\": \"finite rational controls; no Wilson samples\",\n  \"selected_values\": {\n    \"matrix_overlap_0_1\": \"483841/1106560\",\n    \"positive_scale\": [\n      [\n        2,\n        \"3/4\",\n        \"9/8\"\n      ],\n      [\n        16,\n        \"31/32\",\n        \"961/4096\"\n      ],\n      [\n        32,\n        \"63/64\",\n        \"3969/32768\"\n      ]\n    ],\n    \"vanishing_scale\": [\n      [\n        2,\n        \"14/25\"\n      ],\n      [\n        16,\n        \"8176/130561\"\n      ],\n      [\n        32,\n        \"65504/2095105\"\n      ]\n    ]\n  },\n  \"total\": 877\n}\n"
+    }
+  ]
+}

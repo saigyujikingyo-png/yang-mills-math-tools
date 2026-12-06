@@ -1,0 +1,172 @@
+{
+  "gaussian": [
+    {
+      "d": 1,
+      "R": 4,
+      "q": "4/5",
+      "T_R_truncated": "0.199243359",
+      "V_truncated": "0.712662853",
+      "T_1_over_1_minus_q_truncated": "0.319431191"
+    },
+    {
+      "d": 1,
+      "R": 8,
+      "q": "8/9",
+      "T_R_truncated": "0.168984035",
+      "V_truncated": "0.736260844",
+      "T_1_over_1_minus_q_truncated": "0.305304696"
+    },
+    {
+      "d": 1,
+      "R": 16,
+      "q": "16/17",
+      "T_R_truncated": "0.130414919",
+      "V_truncated": "0.748701627",
+      "T_1_over_1_minus_q_truncated": "0.297331910"
+    },
+    {
+      "d": 1,
+      "R": 24,
+      "q": "24/25",
+      "T_R_truncated": "0.109391001",
+      "V_truncated": "0.752948077",
+      "T_1_over_1_minus_q_truncated": "0.294525585"
+    },
+    {
+      "d": 3,
+      "R": 4,
+      "q": "4/5",
+      "T_R_truncated": "0.099327425",
+      "V_truncated": "0.712662853",
+      "T_1_over_1_minus_q_truncated": "0.144275221"
+    },
+    {
+      "d": 3,
+      "R": 8,
+      "q": "8/9",
+      "T_R_truncated": "0.089309931",
+      "V_truncated": "0.736260844",
+      "T_1_over_1_minus_q_truncated": "0.136914629"
+    },
+    {
+      "d": 3,
+      "R": 16,
+      "q": "16/17",
+      "T_R_truncated": "0.072416014",
+      "V_truncated": "0.748701627",
+      "T_1_over_1_minus_q_truncated": "0.133068573"
+    },
+    {
+      "d": 3,
+      "R": 24,
+      "q": "24/25",
+      "T_R_truncated": "0.061723621",
+      "V_truncated": "0.752948077",
+      "T_1_over_1_minus_q_truncated": "0.131759736"
+    }
+  ],
+  "physical_buffer_matrix_cases": 3,
+  "two_moment_simultaneous_equality": {
+    "A": [
+      [
+        "44/147",
+        "-8/49"
+      ],
+      [
+        "-8/49",
+        "22/147"
+      ]
+    ],
+    "B": [
+      [
+        "52/441",
+        "-4/49"
+      ],
+      [
+        "-4/49",
+        "40/441"
+      ]
+    ]
+  },
+  "boundaries": {
+    "unbuffered_jensen": [
+      {
+        "a": "1/4",
+        "loss_truncated": "0.551483832",
+        "invalid_bound_truncated": "0.480000000"
+      },
+      {
+        "a": "1/8",
+        "loss_truncated": "0.319891068",
+        "invalid_bound_truncated": "0.452830188"
+      },
+      {
+        "a": "1/16",
+        "loss_truncated": "0.172861644",
+        "invalid_bound_truncated": "0.440366972"
+      },
+      {
+        "a": "1/32",
+        "loss_truncated": "0.089971385",
+        "invalid_bound_truncated": "0.434389140"
+      },
+      {
+        "a": "1/64",
+        "loss_truncated": "0.045914674",
+        "invalid_bound_truncated": "0.431460674"
+      }
+    ],
+    "diagonal_cutoff": [
+      {
+        "a": "1/4",
+        "N": 12,
+        "relative_innovation_over_a_truncated": "0.941160125",
+        "visible_endpoint_squared": "225/256"
+      },
+      {
+        "a": "1/8",
+        "N": 24,
+        "relative_innovation_over_a_truncated": "0.984614555",
+        "visible_endpoint_squared": "3969/4096"
+      },
+      {
+        "a": "1/16",
+        "N": 48,
+        "relative_innovation_over_a_truncated": "0.996108904",
+        "visible_endpoint_squared": "65025/65536"
+      },
+      {
+        "a": "1/32",
+        "N": 96,
+        "relative_innovation_over_a_truncated": "0.999024387",
+        "visible_endpoint_squared": "1046529/1048576"
+      },
+      {
+        "a": "1/64",
+        "N": 192,
+        "relative_innovation_over_a_truncated": "0.999755918",
+        "visible_endpoint_squared": "16769025/16777216"
+      }
+    ]
+  },
+  "checks": {
+    "cancellation": 3,
+    "gaussian_bridge": 8,
+    "gaussian_one_step": 16,
+    "gaussian_physical_buffer": 16,
+    "gaussian_scan_bound": 208,
+    "jensen_direction": 20,
+    "matrix_buffer": 249,
+    "matrix_guard": 36,
+    "matrix_sharpness": 83,
+    "no_future_extrapolation": 2,
+    "noncommuting_price": 1,
+    "physical_sandwich": 15,
+    "symmetric_electric": 2592,
+    "two_moment_sharp": 10,
+    "vanishing_slow_overlap": 20,
+    "weighted_shift": 1296
+  },
+  "total_checks": 4575,
+  "failures": 0
+}

@@ -1,0 +1,195 @@
+{
+  "date_utc": "2026-12-06",
+  "verification_scope": "Official repository metadata, identified proof and public process windows, finite independent proofs and exact check runs. No independent full proof audit or formal replay.",
+  "source_pins": {
+    "project_col_96_98": {
+      "url": "https://github.com/saigyujikingyo-png/yang-mills-math-tools/commit/2cf0bc228cd628e93e958390f31fe7f0933288a5",
+      "ref": "2cf0bc228cd628e93e958390f31fe7f0933288a5",
+      "read": "recursive tree and pinned MATH.md, METHOD-CARDS-M142-M151.md, SOURCE-SCREEN.md, process-sources.tsv"
+    },
+    "openai_math_main": {
+      "url": "https://github.com/openai/math/commit/231fff3d84657fd4e36282e32c099d048bbe6b68",
+      "ref": "231fff3d84657fd4e36282e32c099d048bbe6b68",
+      "read": "main branch API record, commit message and changed paths, reasoning_traces directory",
+      "date_utc": "2026-12-05T01:03:54Z"
+    },
+    "anthropic_formal_math_main": {
+      "url": "https://github.com/anthropics/formal-math/commit/6bb031d7ecd6f25331359cd20e5d4333f389da9b",
+      "ref": "6bb031d7ecd6f25331359cd20e5d4333f389da9b",
+      "read": "Main branch API metadata; no manuscript extraction",
+      "date_utc": "2026-12-02T18:16:55Z"
+    },
+    "family381": {
+      "url": "https://github.com/openai/math/tree/231fff3d84657fd4e36282e32c099d048bbe6b68",
+      "ref": "231fff3d84657fd4e36282e32c099d048bbe6b68",
+      "read": "Six official preprint README files and selected TeX windows itemized in EXOTIC_NOTES.md",
+      "project_prior_distillation": "M90–95"
+    }
+  },
+  "openai_manuscript_windows": [
+    {
+      "title": "Sharp O(4) mandatory covering",
+      "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/preprints/Sharp-mass-bounds-for-the-two-dimensional-O4-model-September-23-2026/build/sections/comparison.tex",
+      "blob": "5a413483d8a228b4f368360d461cc21dd9f2c7bc",
+      "read": "LaTeX lines 31–177",
+      "used": "C1–C4, mandatory exact inventories, both-law bad probabilities, relative log density"
+    },
+    {
+      "title": "Sharp O(4) terminal matching",
+      "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/preprints/Sharp-mass-bounds-for-the-two-dimensional-O4-model-September-23-2026/build/sections/assembly.tex",
+      "blob": "9413d4edbee0241aebdfa7fe92b21b78862bc2e6",
+      "read": "LaTeX lines 12–120",
+      "used": "finite-volume scalar cancellation, matched terminal cutoff comparison, explicit depth selection"
+    },
+    {
+      "title": "Sharp O(4) spectral transfer",
+      "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/preprints/Sharp-mass-bounds-for-the-two-dimensional-O4-model-September-23-2026/build/sections/physical.tex",
+      "blob": "7d1819d9f743f68d05a4e86bcc7621dd4228a264",
+      "read": "LaTeX lines 35–92",
+      "used": "dense centered sources, positive-time regularized transfer matrix element criterion"
+    },
+    {
+      "title": "Exact O(4) response",
+      "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/preprints/Exact-mass-asymptotics-for-the-two-dimensional-O4-lattice-model-October-5-2026/build/sections/07-matching.tex",
+      "blob": "c48130ff3cc42e31f14d44aac9bc0778dff17dcf",
+      "read": "LaTeX lines 20–85",
+      "used": "helicity, order of limits, Gaussian and winding remainders"
+    },
+    {
+      "title": "SK stable field",
+      "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/preprints/A-spectral-gap-throughout-the-high-temperature-Sherrington-Kirkpatrick-phase-September-24-2026/build/sections/stability.tex",
+      "blob": "bf1a400dba38a3a0d8cacaabcde3f1ef9238e255",
+      "read": "LaTeX lines 10–84",
+      "used": "uniform approximate-root Hessian with diagonal perturbations, observation-only stopping rule"
+    },
+    {
+      "title": "SK residuals",
+      "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/preprints/A-spectral-gap-throughout-the-high-temperature-Sherrington-Kirkpatrick-phase-September-24-2026/build/sections/residuals.tex",
+      "blob": "c90f0abdb2e6af1bb20b66cbd8f1671eb78a4d92",
+      "read": "LaTeX lines 30–70",
+      "used": "finite-step squared increment telescope and weighted residual identities"
+    },
+    {
+      "title": "SK entropy",
+      "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/preprints/A-spectral-gap-throughout-the-high-temperature-Sherrington-Kirkpatrick-phase-September-24-2026/build/sections/entropy.tex",
+      "blob": "559d6f5a678b2c819355bd8ba23f71877a7aad78",
+      "read": "LaTeX lines 16–56",
+      "used": "scalar relative entropy with strict equality and Gaussian variance assumptions"
+    },
+    {
+      "title": "SK posterior estimates",
+      "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/preprints/A-spectral-gap-throughout-the-high-temperature-Sherrington-Kirkpatrick-phase-September-24-2026/build/sections/consequences.tex",
+      "blob": "04626a1ac579b1a13bec38a333faea6ee2ae2767",
+      "read": "LaTeX lines 14–84",
+      "used": "finite-depth first hit, derivative bound and f²-law exception"
+    },
+    {
+      "title": "Laughlin stability",
+      "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/preprints/Uniform-Stability-of-the-Spherical-Laughlin-Gap-October-5-2026/build/sections/08-stability.tex",
+      "blob": "3a275d3dc0472589c204713c6864a00207866178",
+      "read": "LaTeX lines 13–54, 115–151",
+      "used": "known coercive G, energy-declining flow, form bound K <= C+C sqrt(K)"
+    },
+    {
+      "title": "XY response",
+      "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/preprints/Essential-Singularity-of-the-Correlation-Length-in-the-Planar-XY-Model-October-5-2026/build/sections/trajectory.tex",
+      "blob": "463ec52f15aae961f87493157177523bb3d7ee7f",
+      "read": "LaTeX lines 58–78",
+      "used": "nonzero response in relevant direction and independent torus remainder"
+    },
+    {
+      "title": "Mézard–Parisi decorrelation",
+      "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/preprints/The-Mezard-Parisi-formula-for-diluted-spin-glasses-September-23-2026/build/sections/decorrelation.tex",
+      "blob": "453c0d45f4d34ecbd3012c2ab4d4de217cc8b8ea",
+      "read": "LaTeX lines 45–84",
+      "used": "fixed finite depth identity error before growing depth and averaged covariance"
+    }
+  ],
+  "openai_public_process": [
+    {
+      "title": "The Mézard–Parisi formula for diluted spin glasses",
+      "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/reasoning_traces/mezard-parisi-formula.tex",
+      "blob": "f065c2af8fa0658ea874d232e8e7ab93ef976c4c",
+      "read": "LaTeX lines 75–87 and 153–212, process sections at 156–201",
+      "used": "fixed-background inserted perturbations, fresh branching factors and shifting depths before averaged martingale-error accounting"
+    },
+    {
+      "title": "How the Ideas Came Together",
+      "url": "https://cdn.openai.com/pdf/reasoning-walkthroughs.pdf",
+      "read": "PDF abstract and contents, and windows in Chapter 3, §§3.8–3.10 at PDF text lines 1224–1387 selected excerpts",
+      "used": "relative component matching in one ambient expander, and repair of additive Cheeger error for small sets",
+      "status": "published process reconstruction"
+    }
+  ],
+  "misumi": {
+    "title": "Glueball bound state and mass gap at weak coupling in SU(2) lattice gauge theory on R² × T² with ’t Hooft flux",
+    "url": "https://arxiv.org/abs/2612.00849v1",
+    "pdf": "https://arxiv.org/pdf/2612.00849v1",
+    "published_utc": "2026-12-01",
+    "read": [
+      "Abstract and PDF introduction/theorem windows, including physical-unit scope and Theorems 1–3",
+      "§III/C PDF text lines 952–987, joint N and coupling limit scope",
+      "§IV compact coordinate definitions and equations (29)–(38), PDF text lines 1105–1369 selected windows",
+      "§V/A equations (42)–(43), (51)–(53), PDF text lines 1423–1454 and 1566–1634",
+      "§V/B–D covariance/splitting/complex cut windows at Lemmas 5, 7 and equations (56), (76), (80)–(82), (84)",
+      "§IX threshold decomposition equations (144)–(148), PDF text lines 4236–4315 selected windows",
+      "Appendix A equations (A4)–(A14), PDF text lines 4724–4931 selected overlapping windows",
+      "Appendix D.3 inverse margin, Gaussian derivatives, and compensated tail estimates, PDF text lines 5309–5512 selected overlapping windows"
+    ],
+    "used": "Global site/edge quadratic coercivity, N^-4 sharp Cartan exception, conditional center independence on open base, inverse covariance reserve, charged/neutral distinction",
+    "limit": "Fixed N and sufficiently weak g0 for that N; no uniform N limit or ordinary periodic Wilson gap claimed by the preprint"
+  },
+  "review_group": {
+    "ref": "319ecd5274241200b27bb5b143a59133fd670ea6",
+    "url": "https://github.com/yang-mills-group/YM/tree/319ecd5274241200b27bb5b143a59133fd670ea6",
+    "read": [
+      {
+        "url": "https://github.com/yang-mills-group/YM/blob/319ecd5274241200b27bb5b143a59133fd670ea6/submissions/openai-20261028/checks/AcceptanceSpec.lean",
+        "blob": "c8ba61da441bd8052877d789d2f67de78a4cccd6",
+        "lines": "32–82, 110–129, 158–178"
+      },
+      {
+        "url": "https://github.com/yang-mills-group/YM/blob/319ecd5274241200b27bb5b143a59133fd670ea6/submissions/openai-20261028/checks/CombinedAcceptance.lean",
+        "blob": "2b22d1c94ca5b21fdfaae89e97e6c05ad7096af9",
+        "lines": "declaration index and excerpts around lines 13–44, 58–65 and 92–111"
+      },
+      {
+        "url": "https://github.com/yang-mills-group/YM/blob/319ecd5274241200b27bb5b143a59133fd670ea6/submissions/openai-20261028/docs/examples/LatticeAndScale-20261028.lean",
+        "blob": "d4da1d085ab190747334f42e7ef1171168ee4ea0",
+        "lines": "55–109 plus excerpts around lines 115–165"
+      },
+      {
+        "url": "https://github.com/yang-mills-group/YM/blob/319ecd5274241200b27bb5b143a59133fd670ea6/submissions/openai-20261028/docs/examples/OctoberChain.lean",
+        "blob": "bf79a7a65f288970f2276f8b373e076fcff7fc2b",
+        "lines": "143–189 plus phase/reconstruction declaration index lines 191–245"
+      },
+      {
+        "url": "https://github.com/yang-mills-group/YM/blob/319ecd5274241200b27bb5b143a59133fd670ea6/submissions/openai-20261028/docs/examples/OperatorContent-20261028.lean",
+        "blob": "3b48212b7fa04f5dad41e164f3dd4d7adf88262a",
+        "lines": "field dictionary, phase retention and dense-word declaration index lines 65–127"
+      }
+    ],
+    "accompanying_docs": [
+      "README.md §§ Results and assessments and repository organization",
+      "submission docs/checks.md §§ combined witness and OS correspondence",
+      "submission README, reproduction guide, and worked-example index excerpts"
+    ],
+    "used": "exact lattice law and scale conditions, UV then extracted IR, mixed table vs selected phase, registered dense word domain and scalar OS"
+  },
+  "prior_wilson_operator_bound": {
+    "url": "https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/128b02f6eb548897ac61da12434bedba21ef8d37/research/chat-dynamics-review-2026-12-03/math_tools/handoffs/2026-12-03/chat-dynamics-review/gccr-response-2026-12-05/root/PROOF.md",
+    "blob": "c6e6d6179081bd285db3344e43a593ac98af4db5",
+    "read": "PROOF.md lines 1–74, 157–183. Earlier real transfer factorization and high magnetic action norm on all gauge-invariant sources."
+  },
+  "reproducible_finite_checks": {
+    "holonomy_and_boundary": {
+      "cmd": "python check.py",
+      "assertions": 9374,
+      "output": "CHECKS.json"
+    },
+    "family381": {
+      "cmd": "python check-f381-sweep-leakage.py",
+      "assertions": 25785
+    }
+  }
+}

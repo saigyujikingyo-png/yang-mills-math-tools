@@ -1,0 +1,120 @@
+{
+  "review_date_utc": "2026-12-04",
+  "previous_branch_head": "26bf8c5d833ce8783c861a80f3457c8ab7ff13fb",
+  "upstream_inputs": [
+    {
+      "name": "capability_cards",
+      "commit": "745cf7b47daebee888496fa81f659959cc27f6f4",
+      "commit_time_utc": "2026-12-04T00:26:17Z",
+      "url": "https://github.com/saigyujikingyo-png/yang-mills-math-tools/tree/745cf7b47daebee888496fa81f659959cc27f6f4/research/frontier-method-distillation-2026-12-03"
+    },
+    {
+      "name": "capability_fusion",
+      "commit": "0f4b09d3bb4370e4fbc6e118e623c6d9ac6c7924",
+      "commit_time_utc": "2026-12-04T00:43:27Z",
+      "url": "https://github.com/saigyujikingyo-png/yang-mills-math-tools/tree/0f4b09d3bb4370e4fbc6e118e623c6d9ac6c7924/research/frontier-method-distillation-2026-12-03/fusion-1204"
+    },
+    {
+      "name": "joint_rectangle",
+      "commit": "63c337299c60d4208e90728462d6fb1f8de30426",
+      "published_at": "2026-12-04T00:45:36Z",
+      "url": "https://github.com/saigyujikingyo-png/yang-mills-math-tools/releases/tag/joint-rectangle-2026-12-04"
+    }
+  ],
+  "proof_reports": [
+    "conditional_response/REVIEW.md",
+    "ward_geometry/REVIEW.md",
+    "cold_audit/REVIEW.md",
+    "cold_audit/FLOW_ADDENDUM.md"
+  ],
+  "input_audits": [
+    "capability_updates/REVIEW.md",
+    "capability_updates/LATEST.md",
+    "ward_geometry/LATEST.md"
+  ],
+  "original_source_manifests": [
+    "conditional_response/SOURCES.json",
+    "ward_geometry/SOURCES.json",
+    "capability_updates/SOURCES.json",
+    "capability_updates/LATEST_SOURCES.json",
+    "ward_geometry/LATEST_SOURCES.json"
+  ],
+  "new_verification": {
+    "command": "python3 -B check.py",
+    "groups": 12,
+    "explicit_checks": 625,
+    "scope": "Finite exact controls and frozen-output comparison; not Wilson response, sampling, Lean, or continuum certification.",
+    "suites": [
+      {
+        "name": "conditional_response",
+        "groups": 9,
+        "checks": 509,
+        "results_sha256": "1a8d6669385a00a5fe5fab2d85c044bdc9dd452f37c280cec991bfa68dc1ec5f"
+      },
+      {
+        "name": "ward_geometry",
+        "groups": 3,
+        "checks": 116,
+        "results_sha256": "398971c3c68e742f4b83fb0608673427c3241b98b7e911fe184205c84d8a5760"
+      }
+    ]
+  },
+  "upstream_replays": {
+    "capability_fusion": "Two original entry points; determinant residues and 5126 scalar checks; fixed upstream sources linked, outputs preserved.",
+    "joint_rectangle": "AST extraction of two pure functions only; 60 geometry cases and specified tails. No full suite or raw chain replay."
+  },
+  "primary_literature": [
+    {
+      "title": "Kernel Conditional Moment Test via Maximum Moment Restriction",
+      "authors": [
+        "Muandet",
+        "Jitkrittum",
+        "Kuebler"
+      ],
+      "year": 2020,
+      "url": "https://proceedings.mlr.press/v124/muandet20a/muandet20a.pdf",
+      "read_scope": "Opening setup, sections 2-3 conditional moments and RKHS tests. No Wilson inference claimed."
+    },
+    {
+      "title": "Minimax Estimation of Conditional Moment Models",
+      "authors": [
+        "Dikkala",
+        "Lewis",
+        "Mackey",
+        "Syrgkanis"
+      ],
+      "year": 2020,
+      "url": "https://papers.nips.cc/paper/2020/file/8fcd9e5482a62a5fa130468f4cf641ef-Paper.pdf",
+      "read_scope": "Abstract, introductory setup, projected-error and strong-norm distinction, first minimax/second-moment regularization framework. Not full paper audit."
+    },
+    {
+      "title": "Symmetry groups, semidefinite programs, and sums of squares",
+      "authors": [
+        "Gatermann",
+        "Parrilo"
+      ],
+      "url": "https://arxiv.org/pdf/math/0211450",
+      "doi": "10.1016/j.jpaa.2003.12.011",
+      "read_scope": "Introduction, Reynolds averaging and representation reduction; targeted theorem reading documented in ward source manifest."
+    },
+    {
+      "title": "Monte Carlo sampling methods using Markov chains and their applications",
+      "author": "W. K. Hastings",
+      "year": 1970,
+      "url": "https://probability.ca/hastings/hastings.pdf",
+      "doi": "10.1093/biomet/57.1.97",
+      "read_scope": "Opening setup and section 2.2 reversible construction. Flow/Haar-Jacobian interface proved in this packet."
+    }
+  ],
+  "limits": [
+    "No full-text/global exhaustive literature search claimed.",
+    "No access to private internal model reasoning.",
+    "No global novelty priority established.",
+    "No new Wilson production or uniform isotropic late-state lower bound.",
+    "No controller activation, main-branch merge, or claim another thread has accepted this handoff."
+  ],
+  "editorial_changes_to_agent_copies": [
+    "Correct one TeX implication typo.",
+    "Replace informal one-dependence wording by covariance support at 0,+/-1; no probabilistic independence claimed."
+  ]
+}

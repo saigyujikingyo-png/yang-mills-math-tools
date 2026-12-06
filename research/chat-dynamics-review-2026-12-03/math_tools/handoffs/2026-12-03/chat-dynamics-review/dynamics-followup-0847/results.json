@@ -1,0 +1,69 @@
+{
+  "status": "passed",
+  "suites": {
+    "sol_lowband": {
+      "matched": true,
+      "exact_checks": 4575
+    },
+    "sol_bad_variance": {
+      "matched": true,
+      "exact_checks": 449
+    },
+    "sol_latest": {
+      "matched": true,
+      "bridge": {
+        "endpoint_domain": "individual_gauge_orbits_of_both_true_endpoints",
+        "trace_scope": "physical_gauge_invariant_transfer",
+        "half_width_minimum": 96,
+        "unconditioned_reader_cost_upper": "0.705501299375",
+        "residual_contact_h_lower": "0.0000892929538848363852633155178203895256391352",
+        "residual_contact_g_lower": "0.0000339200808272545778949732767305842884587028",
+        "joint_residual_contact_lower": "0.000110493004401870496447673815777004705925825",
+        "absolute_bridge_lower": "1.73050057208504101693094253768290604223223E-8",
+        "relative_bridge_lower": "0.00313723816549137240197777834967894496416285",
+        "old_only_relative_bridge_lower": "0.00200154058654924759589097283333161045609997",
+        "joint_over_old_factor": "1.56741171604225230792808270015610810481578",
+        "relative_energy_lower_b1": "0.0000323426614999110556904925603059685047851840",
+        "relative_energy_lower_b96": "0.00259897319308202973869647081480704769516808",
+        "relative_energy_lower_b192": "0.00313723816549137240197777834967894496416285",
+        "nominal_componentwise_union": "0.035",
+        "published_superset_nominal_union": "0.055"
+      },
+      "scope": "published decimal inputs and independent exact finite examples, no Wilson trajectory replay"
+    },
+    "strong-field-collective-0423": {
+      "matched": true,
+      "exact_checks": 5036
+    },
+    "chord-signed-0849": {
+      "matched": true,
+      "exact_checks": 1364
+    },
+    "root_source_readback": {
+      "checks": 18,
+      "passed": [
+        "old contact outward lower",
+        "new contact outward lower",
+        "same registered source upper",
+        "old unconditioned cost upper",
+        "negative cross upper preserved",
+        "new layout cost upper",
+        "frozen positive rational combination",
+        "componentwise nominal union",
+        "old endpoint cost conservative display",
+        "new endpoint cost conservative display",
+        "positive original-contact bridge",
+        "absolute bridge outward claim",
+        "relative bridge outward claim",
+        "physical orbit domain explicitly recorded",
+        "physical trace scope explicitly recorded",
+        "rational lower for 2(sqrt(2)-1)",
+        "post-cutoff b96 consequence",
+        "post-cutoff b1 consequence"
+      ],
+      "scope": "Exact decimal readback and source contract only; not a statistical certification",
+      "relative_bridge_exact": "173496119114016848136110316855074147855600038458051631750807781116685497321/55302182990892845282360212877392768859863281250000000000000000000000000000000"
+    }
+  },
+  "scope": "Finite exact controls and published numerical inputs; no new Wilson chains, no Lean, no full analysis formalization"
+}

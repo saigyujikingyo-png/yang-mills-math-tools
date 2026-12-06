@@ -1,0 +1,41 @@
+{
+  "status": "passed",
+  "checks": [
+    {
+      "package": "net-step",
+      "script": "step.py",
+      "json_equal": true,
+      "byte_equal": true,
+      "seconds": 0.094,
+      "sha256": "4e63e69bb19a50220f9cc6cb82cb9e5f30fe2fdc8fa5b84c202b470227d1d7c6",
+      "scope": "upstream finite algebra/model replay; no field or continuum validation"
+    },
+    {
+      "package": "net-time",
+      "script": "alternate.py",
+      "json_equal": true,
+      "byte_equal": true,
+      "seconds": 0.081,
+      "sha256": "5058d88bc491410fc50cc79fac7fdcf4a15386b571d97b4c8273d22ba43fb16d",
+      "scope": "upstream finite algebra/model replay; no field or continuum validation"
+    },
+    {
+      "package": "ritz-frame",
+      "script": "sandwich.py",
+      "json_equal": true,
+      "byte_equal": true,
+      "seconds": 1.245,
+      "sha256": "5b5d4a4a4e7450b8c3c818b907c83cbc7bbca5abe3051c3dc7b17f6ec34c6e53",
+      "scope": "upstream finite algebra/model replay; no field or continuum validation"
+    },
+    {
+      "package": "ritz-tube",
+      "script": "tube.py",
+      "json_equal": true,
+      "byte_equal": true,
+      "seconds": 0.589,
+      "sha256": "fe7161262ca676445d73a229e6fe067504b4ed02fcee0ffd66405e4348c988e8",
+      "scope": "upstream finite algebra/model replay; no field or continuum validation"
+    }
+  ]
+}

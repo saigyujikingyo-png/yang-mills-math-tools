@@ -1,0 +1,39 @@
+{
+  "suites": {
+    "root": {
+      "status": "pass",
+      "kind": "exact rational scalar controls",
+      "comparison": "exact parsed frozen report",
+      "frozen_report_sha256": "cde6f04baada0b973cf76f9fd53221e68f1857f6e6b1a53f2fa45912662ef543",
+      "script_sha256": "a95ec335cbec495cf453700fb6cccd45f44dfd6df6fdf6ac743d9cf772055881",
+      "finite_check_count": 1194
+    },
+    "signed": {
+      "status": "pass",
+      "kind": "exact rational finite-label, quaternion and signed response controls",
+      "comparison": "exact parsed frozen report",
+      "frozen_report_sha256": "fe5b4befc638a54f272596fd6c69008539b5fcfa882783015dba0aa7db146a33",
+      "script_sha256": "8f86e6f5470e7dcf9bc4d5016c5ea37ba9a236e94e10f2e37a6ee2307d5735f5",
+      "finite_check_count": 7929
+    },
+    "blocks": {
+      "status": "pass",
+      "kind": "exact raw geometry, invariant blocks and finite exact controls",
+      "comparison": "exact parsed frozen report",
+      "frozen_report_sha256": "9377e25f058e6fe83f4118a64b3875694cc100d021ba73dbac0142f0f28ce9a5",
+      "script_sha256": "a9cacfa039d7c6bf6fb0660c3f1d7c9ad40faa615df2f159f88ba2579055fd8f"
+    },
+    "orbit": {
+      "status": "pass",
+      "kind": "deterministic floating-point Ward, divergence and finite matrices",
+      "comparison": "float tolerances 1e-10 relative / 1e-8 absolute",
+      "frozen_report_sha256": "422ebf88f2f898c54f94592124d023aead089f8666fcbf77a77f2b0c7aad11c3",
+      "script_sha256": "a5083e162c3b84c68ddea4a811577bda733da06c16be8894f2e912c0ebbc8c77"
+    }
+  },
+  "root_plus_signed_exact_rational_checks": 9123,
+  "new_wilson_production_chains": 0,
+  "lean_executed": false,
+  "analytic_theorems_formalized_by_this_runner": false,
+  "weak_coupling_or_continuum_mass_gap_certified": false
+}

@@ -1,0 +1,58 @@
+{
+  "status": "pass",
+  "verified_pinned_input_files": 14,
+  "suites": {
+    "root/check.py": {
+      "status": "pass",
+      "comparison": "exact parsed frozen report",
+      "script_sha256": "57cd184304c0345e46d7c6be50f5448ec7a98e9ed8c1854a0122c4580eba637c",
+      "frozen_report_sha256": "e8e6ec401dfee67a33b6862566d7679b3fc96d6615331786fd694ec706526f82"
+    },
+    "audit/check.py": {
+      "status": "pass",
+      "comparison": "exact parsed frozen report",
+      "script_sha256": "47be0d4f61d5f1c988c733ab4c377a2c439b96e698618777471b743a6eb4f2c4",
+      "frozen_report_sha256": "92350d9114c18e148d30c623b138741edddde5c7162857f0fa116889c9a55aa8"
+    },
+    "physical/check.py": {
+      "status": "pass",
+      "comparison": "exact parsed frozen report",
+      "script_sha256": "bc4f387ce559205ae929fdf99dff81a83117a5743ebf79910543fb98f9154f79",
+      "frozen_report_sha256": "0e55752238b72677bd9d937590ecf9a05bf331db49577bdc4ac14968750c0884"
+    },
+    "nonabelian/check.py": {
+      "status": "pass",
+      "comparison": "floats: 1e-10 relative / 1e-11 absolute; exact other fields",
+      "script_sha256": "73c433dcf4961a3653cba7fa31d2fd6e586bf9b121e73f6d8a4fff9fc5033162",
+      "frozen_report_sha256": "784e5ddac36f7f29386ba6157b58d9796d3996c937daba8eaea85cffe0e28582"
+    },
+    "audit/latest_check.py": {
+      "status": "pass",
+      "comparison": "exact parsed frozen report",
+      "script_sha256": "2a21d5ecdf168f3d7952ce3c1df36f08af86dc5e8b458127dd76cb5fbc773817",
+      "frozen_report_sha256": "d57c59a7e4fc39d3a9903b4e0f3ec47b106543a30edd4c87a1de3316deb7f642"
+    },
+    "nonabelian/latest_check.py": {
+      "status": "pass",
+      "comparison": "floats: 1e-10 relative / 1e-11 absolute; exact other fields",
+      "script_sha256": "da424f830c5b64b9703f96ed2eb20fed06e64aadc5be152db2854dfb5ab97821",
+      "frozen_report_sha256": "92bb6540bfcbd93565026d5202bbeb1fd17117de37ea42cdc0f7d9d2249ff1b0"
+    }
+  },
+  "pinned_upstream_assertions": {
+    "COL_66_68": 1648,
+    "COL_69_71": 15046
+  },
+  "independent_counted_rational_checks": {
+    "high_field": 142,
+    "contact_audit": 1861,
+    "latest_interface": 30
+  },
+  "additional_geometry_controls": "physical/check.py and both nonabelian scripts; see frozen detail",
+  "decimal_scale_diagnostics_separate": true,
+  "floating_quadrature_and_determinants_separate": true,
+  "new_wilson_production_chains": 0,
+  "lean_executed": false,
+  "analytic_proofs_formalized_by_runner": false,
+  "uniform_physical_mass_gap_certified": false
+}

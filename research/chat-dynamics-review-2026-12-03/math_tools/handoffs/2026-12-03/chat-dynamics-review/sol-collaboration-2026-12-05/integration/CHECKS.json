@@ -1,0 +1,36 @@
+{
+  "passed": 800,
+  "checks": {
+    "supersolution differential inequality": 400,
+    "initial bound t*h(t) >= B": 400
+  },
+  "parameters": {
+    "p": [
+      "0",
+      "1",
+      "7",
+      "4608"
+    ],
+    "A": [
+      "0",
+      "1/1000",
+      "1/2",
+      "1",
+      "60"
+    ],
+    "L": [
+      "0",
+      "1/5",
+      "6",
+      "5000"
+    ],
+    "t": [
+      "1/500",
+      "1/8",
+      "1",
+      "7",
+      "10000"
+    ]
+  },
+  "scope": "Exact Fraction arithmetic for a scalar comparison. No Wilson chain."
+}

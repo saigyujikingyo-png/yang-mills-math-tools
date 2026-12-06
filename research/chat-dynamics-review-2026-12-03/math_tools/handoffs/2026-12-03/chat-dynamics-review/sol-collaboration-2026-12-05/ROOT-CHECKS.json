@@ -1,0 +1,25 @@
+{
+  "counts": {
+    "physical_endpoint": 8,
+    "swap_drift": 545,
+    "sum_loss": 144,
+    "geometry_constants": 4
+  },
+  "total": 701,
+  "failures": 0,
+  "negative_R_prime_cases": 79,
+  "negative_net_production_cases": 43,
+  "example": {
+    "lambda": "1/2",
+    "beta": "2/3",
+    "V": "3/4",
+    "V_plus": "3/8",
+    "R": "1/4",
+    "production": "1/8",
+    "damping": "1/4",
+    "net_production": "-1/24",
+    "full_sum_loss": "7/16"
+  },
+  "scope": "Exact positive reversible Gaussian-pair quadratic-source model, with beta fixed by endpoint conditional independence. Does not test Wilson equilibrium, Ward-Hardy analytic domains, or a uniform mass gap."
+}
+

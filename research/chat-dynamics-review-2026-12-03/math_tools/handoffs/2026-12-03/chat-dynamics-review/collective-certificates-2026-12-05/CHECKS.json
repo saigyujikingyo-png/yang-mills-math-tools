@@ -1,0 +1,39 @@
+{
+  "suites": {
+    "root": {
+      "status": "pass",
+      "kind": "exact rational scalar controls",
+      "comparison": "exact parsed frozen report",
+      "frozen_report_sha256": "9d4128e82c4bd203ab3d87e7e4777e4c4f727c27faaf175ce4a0df73ee9b59d6",
+      "script_sha256": "f57726905c827bad0bbc5a23b8316195d6ae7ef91c7ee0f8b0d0949cb5b2ae35",
+      "finite_check_count": 250
+    },
+    "signed": {
+      "status": "pass",
+      "kind": "exact rational finite-source and radius controls",
+      "comparison": "exact parsed frozen report",
+      "frozen_report_sha256": "dfae523c35dcefbf6d515d8fae930d4d775f45b1fc4573676ee61615ab0c3d50",
+      "script_sha256": "74686861683d219d087cb86356f4ae112fadda0e91e39e77c0b9bd359ee7df2c",
+      "finite_check_count": 5680
+    },
+    "blocks": {
+      "status": "pass",
+      "kind": "exact finite identities and bounds, with rounded illustrations",
+      "comparison": "exact parsed frozen report",
+      "frozen_report_sha256": "99c701b4bfa1f1e3be128056685238c4598f63a0cf4688ae814c30995cd17c34",
+      "script_sha256": "b689c8046f9e3a0f102919c6970be96c2a835eeed574e36b1cdf3928ba70d0e5"
+    },
+    "orbit": {
+      "status": "pass",
+      "kind": "deterministic floating-point quadrature and finite matrices",
+      "comparison": "float tolerances 1e-10 relative / 1e-11 absolute",
+      "frozen_report_sha256": "986572b98348d6cde6c3b9fcc735dee93ce2e280b6d552c5705c9233008565db",
+      "script_sha256": "be2a8828d183d2bce7f8919d7172a4253b047d73c9a26347ff9bf8bae814b498"
+    }
+  },
+  "root_plus_signed_exact_rational_checks": 5930,
+  "new_wilson_production_chains": 0,
+  "lean_executed": false,
+  "analytic_theorems_formalized_by_this_runner": false,
+  "weak_coupling_or_continuum_mass_gap_certified": false
+}

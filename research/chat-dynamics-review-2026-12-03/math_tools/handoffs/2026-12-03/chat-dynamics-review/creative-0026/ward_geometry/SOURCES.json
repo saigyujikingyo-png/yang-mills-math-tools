@@ -1,0 +1,70 @@
+{
+  "date_utc": "2026-12-04",
+  "scope": "Creative conditional mathematics; no Wilson production sampling or full field-theory proof.",
+  "local_inputs": [
+    {
+      "path": "review6/trace_star/upstream/trace-star/seed31-explore.md",
+      "sha256": "34936fcc0fccf01d1d4a98fbca36efa66ac49ef8c92dd0cffad3e05865afbf92"
+    },
+    {
+      "path": "review6/trace_star/upstream/trace-star/STAR.md",
+      "sha256": "6987546dd41a4b9cfda54ed7017a96573ca1f9b98dd6d916f806f9545540fa60"
+    },
+    {
+      "path": "publish6/research/chat-dynamics-review-2026-12-03/math_tools/handoffs/2026-12-03/chat-dynamics-review/followup-2352/STAR_TO_STEP.md",
+      "sha256": "fba213f7f498bda4e394b78e7d07e9387920e3fc532fb5683e8e5dcf33bd8cac"
+    },
+    {
+      "path": "publish6/research/chat-dynamics-review-2026-12-03/math_tools/handoffs/2026-12-03/chat-dynamics-review/followup-2352/BINNING.md",
+      "sha256": "95bc110491b0ae0be2d21bef70189e0ae245c7ae4dff7faddcbe7861bd4c1c21"
+    }
+  ],
+  "primary_literature": [
+    {
+      "title": "Symmetry groups, semidefinite programs, and sums of squares",
+      "authors": [
+        "Karin Gatermann",
+        "Pablo A. Parrilo"
+      ],
+      "url": "https://arxiv.org/pdf/math/0211450",
+      "doi": "10.1016/j.jpaa.2003.12.011",
+      "read_scope": "Abstract, introductory representation passages, Theorem 3.3 Reynolds averaging proof and adjacent block-diagonalization setup; not full paper proof audit.",
+      "web_ref": "turn890502033view0"
+    },
+    {
+      "title": "Monte Carlo sampling methods using Markov chains and their applications",
+      "authors": [
+        "W. K. Hastings"
+      ],
+      "url": "https://probability.ca/hastings/hastings.pdf",
+      "doi": "10.1093/biomet/57.1.97",
+      "read_scope": "Opening setup and section 2.2 reversible transition construction with symmetric proposal; not full paper audit.",
+      "web_ref": "turn770901298view1"
+    }
+  ],
+  "replay": {
+    "command": "python3 -B check.py",
+    "status": "passed",
+    "explicit_checks": 116,
+    "groups": [
+      "48-element cubic representation",
+      "matrix symmetry projection",
+      "8-state fibre-preserving reversible jump"
+    ],
+    "results_sha256": "398971c3c68e742f4b83fb0608673427c3241b98b7e911fe184205c84d8a5760"
+  },
+  "new_theorem_scope": [
+    "Finite cubic representation no-go for the raw zero-momentum four-body-diagonal loop family.",
+    "Symmetry projection preserves target responses and reduces intrinsic physical inverse costs.",
+    "Metropolis-corrected finite STAR flow produces bounded admissible path scores, conditional on the original STAR/time-vacuum inputs.",
+    "Smooth fibre tangent fields, their multipliers and Lie brackets cannot escape a common pointwise kernel.",
+    "Lazified repeated central fibre updates and convex depth mixtures keep support and single-atom bounded score costs; strong limit is the invariant-sigma conditional residual, not automatically the full old-information residual."
+  ],
+  "open_inputs": [
+    "Same Ward-source response after all face information is removed.",
+    "Normalized coefficients and acceptance budget on continuum and late-state families.",
+    "Correct physical channel matching and full spectral coverage.",
+    "Exact structure-preserving implementation of finite flows.",
+    "A local Wilson jump between relevant disconnected old-face fibre components, if needed."
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "scope": "exact finite controls and analytic sanity checks",
+  "new_wilson_chains": false,
+  "same_source": {
+    "checked_matrix_upper_factor": 16,
+    "tail_upper_factor_vs_earlier": "1/16",
+    "delayed_defect_upper_factor": "9/16",
+    "diagonal_early_ratios": [
+      1.7785490476727808,
+      1.7777781125303993
+    ],
+    "same_coefficients_early_ratio": "4096"
+  },
+  "geometry_blind": {
+    "states_enumerated": 256,
+    "j_fibres_zero": 32,
+    "same_mother": "81/256",
+    "full_wall_relative": "2",
+    "j_wall_relative": "0",
+    "earlier_relative": "16/9"
+  },
+  "nonuniform_wall_smoothing": {
+    "polynomial_degree": 64,
+    "fundamental_multiplier": "64/67",
+    "change_in_pi_mean": "-3/1072",
+    "weighted_l2_squared_error": "9/17956",
+    "proof_upper_bound_squared": "7500/67",
+    "termwise_mgf_checks": 24
+  },
+  "buffered_toy": [
+    {
+      "n": 8,
+      "raw_norm_squared": 1.0625,
+      "one_step_norm_squared": 0.1103515625,
+      "buffered_norm_squared": 0.007379193171658693,
+      "buffered_low_band_deficit": 3.1552317202929925e-08
+    },
+    {
+      "n": 16,
+      "raw_norm_squared": 1.00390625,
+      "one_step_norm_squared": 0.0073394775390625,
+      "buffered_norm_squared": 0.0004952686967851577,
+      "buffered_low_band_deficit": 5.9336192578520895e-36
+    },
+    {
+      "n": 32,
+      "raw_norm_squared": 1.0000152587890625,
+      "one_step_norm_squared": 2.9578804969787598e-05,
+      "buffered_norm_squared": 2.00018360105095e-06,
+      "buffered_low_band_deficit": 3.7288280572250443e-149
+    },
+    {
+      "n": 64,
+      "raw_norm_squared": 1.0000000002328306,
+      "one_step_norm_squared": 4.5844217311241664e-10,
+      "buffered_norm_squared": 3.101657211772362e-11,
+      "buffered_low_band_deficit": 0.0
+    }
+  ],
+  "double_ring_algebra": {
+    "haar_single_second_moment": "1/4",
+    "haar_disjoint_double_second_moment": "1/16",
+    "common_trunk_variance_constant": "1/131072"
+  }
+}

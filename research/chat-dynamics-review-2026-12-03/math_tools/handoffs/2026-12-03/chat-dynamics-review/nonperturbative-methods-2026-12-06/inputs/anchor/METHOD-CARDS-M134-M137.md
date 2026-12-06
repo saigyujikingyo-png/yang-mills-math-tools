@@ -1,0 +1,11 @@
+# M134–137 — transported anchor compression
+
+2026-12-06; actual parent eb9b81725c39757643b3af0014ae2e69334e0010, Fable 189a7a0fd10281102aae72adf588affe071018b5, partner 128b02f6eb548897ac61da12434bedba21ef8d37. Public method reuse and actual original-law derivations, no private reasoning or weights.
+
+M134 — symmetric bad-event transfer and action density. Start from the partner's actual Perron lower in root/PROOF.md. A positive-entry electric restricted kernel compares to normalized K_(beta/2), but need not be PSD. Retain the original source difference in the reversal identity. This produces both magnetic and electric density prices (90.1), not a typical-small-plaquette assumption or a local exterior-uniform field bound.
+
+M135 — true sampled anchor and local covariant reference. Use actual row path transport of a rounded sampled vertical anchor, not the previous preselected exterior center. The exact plaquette chord identity and path telescopes give deterministic guard counts. This is in the spirit of blockwise gauge transport and two-scale coarse-graining; public source: Grunewald–Otto–Villani–Westdickenberg, A two-scale approach to logarithmic Sobolev inequalities and the hydrodynamic limit, DOI 10.1214/07-AIHP200 (abstract, https://numdam.org/articles/10.1214/07-AIHP200/). Do not import an LSI or gauge theory theorem. Reuse Fable F8/F9, COL-85 exponential charts and COL-72 same-support reference density. All cells and mask determined before free coordinates vary.
+
+M136 — genuine finite label pruning with source budget and extended original lag. Count actual read cells, flags and masks, use weighted Markov and propagated observation, choose S=s+2ell to pay propagation without extra coefficient. The log-cardinality reduction is real for the specified finite scheme, not a rank or polynomial-time claim. Preserve actual projected physical Q* and all center sectors. No transfer to a second induced bare Wilson layer.
+
+M137 — near-one loss price and relative exact Schur correction. For the full observation with pure O<=C(I-P^s), positive block Cauchy-Schwarz gives F*(zeta-A)^-1F <= (1-1/C)/zeta (I-K). This is a direct whole-return relative comparison. It does not apply free of additive error to pruned outputs. The retained positivity remains unpaid; the U(1) shadow of these pinned-row tools persists.

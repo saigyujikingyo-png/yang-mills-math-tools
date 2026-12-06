@@ -1,0 +1,30 @@
+{
+  "scope": "finite-dimensional exact counterexample only",
+  "checks": [
+    {
+      "N": 2,
+      "single_word_prediction": "1/2",
+      "collective_prediction": "1",
+      "projection_exact": true
+    },
+    {
+      "N": 4,
+      "single_word_prediction": "1/4",
+      "collective_prediction": "1",
+      "projection_exact": true
+    },
+    {
+      "N": 9,
+      "single_word_prediction": "1/9",
+      "collective_prediction": "1",
+      "projection_exact": true
+    },
+    {
+      "N": 25,
+      "single_word_prediction": "1/25",
+      "collective_prediction": "1",
+      "projection_exact": true
+    }
+  ],
+  "passed": true
+}

@@ -1,0 +1,103 @@
+{
+  "status": "passed",
+  "scope": "Four small finite geometry/algebra/model controls; no raw Wilson fields, no Lean, no continuum certification.",
+  "checks": [
+    {
+      "script": "trace-star/star.py",
+      "sha256": "9b058c2d88c8ad06cdeca894ed312f18edd6ad77c7960cdf0b390f29f4273cd7",
+      "matches_published_json": true,
+      "result": {
+        "component_colour_counts": {
+          "-3": 768,
+          "-2": 1072,
+          "1": 1072,
+          "3": 768
+        },
+        "geometry": {
+          "histogram": {
+            "1": 80,
+            "2": 22,
+            "4": 2,
+            "5": 4
+          },
+          "local_edges": 108,
+          "max_degree": 5,
+          "private": [
+            3,
+            2
+          ],
+          "rings": 132,
+          "total_single_link_degree": 152
+        },
+        "haar_z": "9/16384"
+      }
+    },
+    {
+      "script": "trace-star/fibre.py",
+      "sha256": "d822c2732ec409682e553005710ff32d49bb75cb47fbb3616d2c5bc51a61071a",
+      "matches_published_json": true,
+      "result": {
+        "mixed": [
+          "5/16",
+          "0",
+          "75/32",
+          "0",
+          "45/16",
+          "0",
+          "5/16"
+        ],
+        "subtracted": [
+          "0",
+          "0",
+          "45/32",
+          "0",
+          "15/8",
+          "0",
+          "0"
+        ],
+        "old": "1/373248",
+        "new": "5/192",
+        "improvement": 9720,
+        "coefficient_tests": 1536,
+        "paired_tests": 360,
+        "general_squared_lower": "1/8",
+        "shear_cost": 4
+      }
+    },
+    {
+      "script": "trace-star/control.py",
+      "sha256": "977a79428fb84245dddb61a77b8f2cb6428ce2994f1aaa85b56bb36d26da7161",
+      "matches_published_json": true,
+      "result": {
+        "conditional_spin_pairs": 820,
+        "positive_two_time_tables": 3,
+        "conditional_multiplier": "(1-x^2)/(1+x^2)",
+        "excited_spectral_top": "1"
+      }
+    },
+    {
+      "script": "two-faces/geometry.py",
+      "sha256": "9a6230c86347dd3de2d4e0d7c5dd5006ebc921cfc8a2cd3a26215aaceee14ed4",
+      "matches_published_json": true,
+      "result": {
+        "adjoint": "2/3",
+        "det_at_22": "1/8",
+        "four_cycles": 12,
+        "fraction_at_10": "1/3",
+        "free_cross_checks": 3125,
+        "fundamental": "1",
+        "gram_at_zero": [
+          "1/2",
+          "3/8"
+        ],
+        "independent_edge_mistake": "0",
+        "pairs": {
+          "bent": 96,
+          "flat": 48
+        },
+        "shared_net": "-1/3",
+        "six_cycles": 132
+      }
+    }
+  ]
+}

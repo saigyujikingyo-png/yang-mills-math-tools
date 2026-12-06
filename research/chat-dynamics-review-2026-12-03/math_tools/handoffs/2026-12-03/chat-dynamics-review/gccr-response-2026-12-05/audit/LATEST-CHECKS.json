@@ -1,0 +1,46 @@
+{
+  "pinned_replay": {
+    "commit": "51ed5183cc2acc7f291f85063a5f40b7b5586a50",
+    "node": "v24.22.3",
+    "assertions": 15046,
+    "byte_identical": true,
+    "structurally_identical": true,
+    "output_sha256": "b36eb322ba52fc802091e45149d74e7356bdb17dd53c718e8c16d8394e513c0e"
+  },
+  "independent_exact_checks": 30,
+  "checks": {
+    "independent zero-lag label Gram": 1,
+    "same-window diagonal differs": 1,
+    "randomized endpoint contact": 7,
+    "contact whitening on support": 7,
+    "same positive transfer for both omitted blocks": 1,
+    "physical loss observation input": 1,
+    "bad omitted projection does not commute with source Gram": 1,
+    "flattened exact near-null spectrum": 1,
+    "moderate spectral cutoff controls fast omitted norm": 1,
+    "unthresholded hybrid keeps bad mean and conditional image": 1,
+    "orthogonal omitted input pieces": 1,
+    "good residual has bounded source Gram after compression": 1,
+    "good thresholded fast bound": 1,
+    "exact high-field fast price": 1,
+    "nonorthogonal omitted transfer images": 1,
+    "maximum of individual prices loses cross term": 1,
+    "hybrid cross term paid by square-root combined price": 1,
+    "positive pivot at chosen exact target": 1
+  },
+  "decimal_window_diagnostics": [
+    {
+      "beta": "2.299188",
+      "R": 112,
+      "s": 45808,
+      "T": 47151
+    },
+    {
+      "beta": "8",
+      "R": 15398458,
+      "s": 6297969322,
+      "T": 6482750817
+    }
+  ],
+  "scope": "Exact rational finite interface controls and separate 60-digit decimal scale diagnostics. No simulation, joint Wilson matrix enclosure, or continuous proof automation."
+}

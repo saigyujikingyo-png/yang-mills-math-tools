@@ -1,0 +1,73 @@
+{
+  "passed": 5444,
+  "checks": {
+    "two-sided swap": 81,
+    "positive residual of full fibre": 81,
+    "antisymmetric reserve": 81,
+    "conditional symmetric mean": 162,
+    "conditional antisymmetric terms": 162,
+    "conditional variance floors": 162,
+    "source projection of response": 324,
+    "antisymmetric mixed tensor": 648,
+    "terminal loss": 81,
+    "logistic quotient bound": 78,
+    "exact antisymmetric logistic reserve": 78,
+    "conditional total covariance": 288,
+    "nonnegative directional drift surplus": 72,
+    "posterior rate heterogeneity": 24,
+    "exact drift surplus": 24,
+    "Bessel regular differential equation": 240,
+    "Bessel initial slope": 20,
+    "zero-Hardy cosh limit": 52,
+    "Bessel singular differential equation": 160,
+    "tunable Hardy Young bound": 147,
+    "binary control centered": 6,
+    "binary control full loss bounded": 6,
+    "binary control exterior predictor": 18,
+    "binary local ratio tends small": 1,
+    "torus legal conflict colors": 2376,
+    "torus complement cycle rank": 18,
+    "torus nontrivial center restriction": 18,
+    "torus witness cycle": 18,
+    "torus witness exterior sign": 18
+  },
+  "binary_control": [
+    {
+      "epsilon": "1/2",
+      "D1": "302/815",
+      "full_sum": "151/815",
+      "max_local_over_full": "2158/2265"
+    },
+    {
+      "epsilon": "1/10",
+      "D1": "1262/8015",
+      "full_sum": "631/8015",
+      "max_local_over_full": "462334/701041"
+    },
+    {
+      "epsilon": "1/100",
+      "D1": "29702/662315",
+      "full_sum": "14851/662315",
+      "max_local_over_full": "3334713034/15001009951"
+    },
+    {
+      "epsilon": "1/1000",
+      "D1": "2096102/65120315",
+      "full_sum": "1048051/65120315",
+      "max_local_over_full": "32134070130034/1049100100099051"
+    },
+    {
+      "epsilon": "1/10000",
+      "D1": "200960102/6501200315",
+      "full_sum": "100480051/6501200315",
+      "max_local_over_full": "320134007001300034/100490100010000990051"
+    },
+    {
+      "epsilon": "1/1000000",
+      "D1": "2000096000102/65000120000315",
+      "full_sum": "1000048000051/65000120000315",
+      "max_local_over_full": "32000134000070000130000034/1000049000100000100000099000051"
+    }
+  ],
+  "scope": "Exact rational and finite graph checks. No Wilson chain."
+}
