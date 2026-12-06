@@ -1,0 +1,11 @@
+# M138–141 — exact physical-clock fusion and original locality test
+
+Fixed parent 3a071acc0250a9a0032c15a8351213937c99605e; Fable 189a7a0fd10281102aae72adf588affe071018b5; PR 128b02f6eb548897ac61da12434bedba21ef8d37. Actual previous mathematical packets and audit read. No private model weights/reasoning or automatic model invocation.
+
+M138 — symmetric-arm true seam: central Gaussian cancellation, reversible path arms and total variance turn the original one-step clock into an exact odd-lag d_s clock. The whole omitted source norm from full COL-91 is paid at the variance level by a physical-loss regularizer. Log clocks differ by a fixed constant; no derivative-error summation or arbitrary target-floor substitution.
+
+M139 — signed block precision integration: retain H_le−2D_le as one exact derivative instead of paying H separately; diagonal score derivative cancels actual acceleration. Far production is a response-weighted precision score, using only first-response matrices. Local finite-degree part O(D/beta); remote actual influence not bounded. Faster-tail logit-Beta(2,2) offsets permit the exact finite parametrization and initial gauge cancellation.
+
+M140 — threshold multiplier and explicit damping: derive the sufficient Loewner matrix pencil at the actual retained clock barrier and the real Green/damping budget for forcing. A feasible multiplier is not demonstrated. No inference from an O(1) unweighted vertical integral to a critical clock constant.
+
+M141 — original Perron locality adversarial control: build a continuous SU(2) strictly positive reversible seam with a centered, center-even soft collective mixture and nonlocal magnetic multiplier. It upgrades the older logical common-flux control, not an original Wilson counterexample. Actual local Perron fixed point forces equality of far cross ratios before/after electric smoothing and excludes this uniform-log ansatz at o(1/beta). Source perturbations give an exact L² quasi-fixed residual; the stability needed to close is open. No theorem of mass generation from these identities.
