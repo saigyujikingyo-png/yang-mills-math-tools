@@ -2,6 +2,19 @@
 
 2026-12-06. Additive research draft on fbeed8abdbeffeca1d283eb0dbfeedc198a72821. Input: user's pasted Gemini Neon H1–H4 report (several math fields were replaced by object placeholders; formulas below are independently specified). Pinned prior results: two-plaquette-spectrum-20261206/README.md, CORE-GAP-HANDOFF.md, UPSTREAM-CP-REVIEW.md, THETA-CERTIFICATE.md, main methods/thermal-limit.md and limit-counterexample.md. No independent model session was launched in this round; no new Lean proof or 4D production. Gemini's tetrahedral, cubic, and interacting-torus numerical tables were not independently reproduced (no raw code/data supplied).
 
+## Follow-up audit and corrected ultraviolet scope
+
+The subsequent [independent audit packet](neon-audit-20261206/README.md)
+reconstructs the tetrahedral cycle and spectral data described as unreproduced
+in this earlier snapshot. It also identifies a discrete two-vacuum omission:
+the free oscillator values in V2/V4 are single-well values, whereas the full
+two-well perturbative trace has an additional log(2) purity defect. Finite
+interacting Wilson tunnelling may lift this pair, but its required splitting
+is not paid by eliminating continuous zero modes. Treat V2's benchmark as
+conditional only. The follow-up preserves and independently reviews the
+two-direction parity bridge, charged Schur gate and midpoint formulation;
+see [integration review](neon-audit-20261206/UPSTREAM-FUSION-REVIEW.md).
+
 ## 0. Decision and core gap
 
 Keep H3 as a priority infrared research route, H1 as a possible microscopic *relative* charged-sector mechanism; H2 and H4 supply geometric and source-relative estimates. Retain the original all-source Wilson COL97/retained-Schur line as a separate route, not dependent on the one-box preprint. The six isolated theta coupling certificates (1,2,2.299188,4,8,16) and paired two-terminal CP structure have already been independently reviewed. They do not prove an embedded block gap, weak-coupling uniformity, or the physical continuum gap.

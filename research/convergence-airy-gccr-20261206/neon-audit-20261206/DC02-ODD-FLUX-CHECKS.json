@@ -1,0 +1,236 @@
+{
+  "scope": "Exact kinematic center-sector counterexample and combinatorial dimensions; no claim of magnetic invariance or low energy",
+  "periodic_center_checks": [
+    {
+      "L": 2,
+      "vertices": 8,
+      "independent_positive_links": 24,
+      "fundamental_loop_links": 2,
+      "nonzero_spin_vertices": 2,
+      "active_vertex_fraction_exact": "1/4",
+      "center_characters_xyz": [
+        -1,
+        1,
+        1
+      ],
+      "center_plaquette_invariance_checks": 72,
+      "local_invariant_multiplicity": 1,
+      "local_spin_patterns_doubled": [
+        {
+          "pattern": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "count": 6
+        },
+        {
+          "pattern": [
+            1,
+            1,
+            0,
+            0,
+            0,
+            0
+          ],
+          "count": 2
+        }
+      ],
+      "L2_loop_links_explicit": [
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "L": 3,
+      "vertices": 27,
+      "independent_positive_links": 81,
+      "fundamental_loop_links": 3,
+      "nonzero_spin_vertices": 3,
+      "active_vertex_fraction_exact": "1/9",
+      "center_characters_xyz": [
+        -1,
+        1,
+        1
+      ],
+      "center_plaquette_invariance_checks": 243,
+      "local_invariant_multiplicity": 1,
+      "local_spin_patterns_doubled": [
+        {
+          "pattern": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "count": 24
+        },
+        {
+          "pattern": [
+            1,
+            1,
+            0,
+            0,
+            0,
+            0
+          ],
+          "count": 3
+        }
+      ],
+      "L2_loop_links_explicit": null
+    },
+    {
+      "L": 4,
+      "vertices": 64,
+      "independent_positive_links": 192,
+      "fundamental_loop_links": 4,
+      "nonzero_spin_vertices": 4,
+      "active_vertex_fraction_exact": "1/16",
+      "center_characters_xyz": [
+        -1,
+        1,
+        1
+      ],
+      "center_plaquette_invariance_checks": 576,
+      "local_invariant_multiplicity": 1,
+      "local_spin_patterns_doubled": [
+        {
+          "pattern": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "count": 60
+        },
+        {
+          "pattern": [
+            1,
+            1,
+            0,
+            0,
+            0,
+            0
+          ],
+          "count": 4
+        }
+      ],
+      "L2_loop_links_explicit": null
+    },
+    {
+      "L": 5,
+      "vertices": 125,
+      "independent_positive_links": 375,
+      "fundamental_loop_links": 5,
+      "nonzero_spin_vertices": 5,
+      "active_vertex_fraction_exact": "1/25",
+      "center_characters_xyz": [
+        -1,
+        1,
+        1
+      ],
+      "center_plaquette_invariance_checks": 1125,
+      "local_invariant_multiplicity": 1,
+      "local_spin_patterns_doubled": [
+        {
+          "pattern": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "count": 120
+        },
+        {
+          "pattern": [
+            1,
+            1,
+            0,
+            0,
+            0,
+            0
+          ],
+          "count": 5
+        }
+      ],
+      "L2_loop_links_explicit": null
+    }
+  ],
+  "full_tetrahedron_counts": [
+    {
+      "j_max": "1",
+      "doubled_spin_cutoff": 2,
+      "dimension_exact": 47,
+      "one_dense_float64_matrix_bytes": 17672,
+      "csr_nonzero_upper_bound": 1504,
+      "csr_float64_values_int64_indices_bytes_upper_bound": 24448,
+      "large_matrix_constructed": false
+    },
+    {
+      "j_max": "2",
+      "doubled_spin_cutoff": 4,
+      "dimension_exact": 570,
+      "one_dense_float64_matrix_bytes": 2599200,
+      "csr_nonzero_upper_bound": 18240,
+      "csr_float64_values_int64_indices_bytes_upper_bound": 296408,
+      "large_matrix_constructed": false
+    },
+    {
+      "j_max": "3",
+      "doubled_spin_cutoff": 6,
+      "dimension_exact": 3418,
+      "one_dense_float64_matrix_bytes": 93461792,
+      "csr_nonzero_upper_bound": 109376,
+      "csr_float64_values_int64_indices_bytes_upper_bound": 1777368,
+      "large_matrix_constructed": false
+    },
+    {
+      "j_max": "4",
+      "doubled_spin_cutoff": 8,
+      "dimension_exact": 13691,
+      "one_dense_float64_matrix_bytes": 1499547848,
+      "csr_nonzero_upper_bound": 438112,
+      "csr_float64_values_int64_indices_bytes_upper_bound": 7119328,
+      "large_matrix_constructed": false
+    },
+    {
+      "j_max": "5",
+      "doubled_spin_cutoff": 10,
+      "dimension_exact": 42393,
+      "one_dense_float64_matrix_bytes": 14377331592,
+      "csr_nonzero_upper_bound": 1356576,
+      "csr_float64_values_int64_indices_bytes_upper_bound": 22044368,
+      "large_matrix_constructed": false
+    },
+    {
+      "j_max": "6",
+      "doubled_spin_cutoff": 12,
+      "dimension_exact": 109900,
+      "one_dense_float64_matrix_bytes": 96624080000,
+      "csr_nonzero_upper_bound": 3516800,
+      "csr_float64_values_int64_indices_bytes_upper_bound": 57148008,
+      "large_matrix_constructed": false
+    }
+  ],
+  "elapsed_seconds": 0.019606838000072457,
+  "all_checks_passed": true
+}

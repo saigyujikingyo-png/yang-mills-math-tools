@@ -1,0 +1,58 @@
+{
+  "scope": "floating diagnostics of exact finite 3j/CG matrix; no infinite representation or magnetic-return tail bound",
+  "matrix_entry_reconstruction": [
+    {
+      "spokes_doubled": [
+        2,
+        2,
+        2
+      ],
+      "spin_cutoff": 2,
+      "dimension": 19,
+      "beta": 4,
+      "minimum_exponential_entry": -3.0082831597528674
+    },
+    {
+      "spokes_doubled": [
+        2,
+        2,
+        4
+      ],
+      "spin_cutoff": 2,
+      "dimension": 17,
+      "beta": 4,
+      "minimum_exponential_entry": -3.5016746271489922
+    }
+  ],
+  "weighted_spectrum_reconstruction": {
+    "spokes_doubled": [
+      2,
+      2,
+      2
+    ],
+    "spin_cutoff": 2.5,
+    "dimension": 26,
+    "magnetic_top_relative_suppression": 0.09247424814866612,
+    "cases": [
+      {
+        "beta": 1.0,
+        "absolute_top_eigenvalue_ratio": 0.998462298472088,
+        "rho_true": 0.10575841971575102,
+        "rho_abs": 0.10559579483216452
+      },
+      {
+        "beta": 2.3,
+        "absolute_top_eigenvalue_ratio": 0.9547682925421948,
+        "rho_true": 0.19206761568940578,
+        "rho_abs": 0.1833800694844243
+      },
+      {
+        "beta": 4.0,
+        "absolute_top_eigenvalue_ratio": 0.8002773524008188,
+        "rho_true": 0.22011615752386368,
+        "rho_abs": 0.17615397576383943
+      }
+    ]
+  },
+  "elapsed_seconds": 0.3608800339998197
+}

@@ -1,6 +1,19 @@
 # Unified AIRY–GCCR attack: source-weighted clock and physical boundary stability
 2026-12-06. Research coordination and proof draft, not a verified toolkit release.
 
+## Latest integration: independent audit of Neon's H1-H4
+
+The [Neon audit packet](neon-audit-20261206/README.md) preserves the valid
+twisted-purity trace bridge, reconstructs the tetrahedral sign data, and
+supplies explicit weighted-frustration, holonomy and coarse-clock lemmas.
+Its key correction is that the small free twisted purity is a single-well
+oscillator calculation: the full perturbative SU(2) trace also includes a
+discrete electric-flux doublet. Its nonperturbative splitting is an additional
+input, so zero-mode removal does not leave only the vortex free-energy bound.
+The packet also integrates the concurrent [NEON-FUSION](NEON-FUSION.md)
+parity-trace, charged Schur and actual-midpoint-clock interfaces. None of
+these new hypotheses closes the four-dimensional physical gap.
+
 ## Current status: full clock and isolated two-square spectral gates closed
 
 The latest [two-square certificate packet](two-plaquette-spectrum-20261206/README.md)

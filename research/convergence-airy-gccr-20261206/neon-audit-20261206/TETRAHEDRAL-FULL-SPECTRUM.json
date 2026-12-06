@@ -1,0 +1,105 @@
+{
+  "scope": "finite entire K4 spin-network basis; all four triangular Wilson faces; all six spins cut off; exp of compressed magnetic generator, not compression of full exponential",
+  "strict_certificate": false,
+  "cases": [
+    {
+      "doubled_spin_cutoff": 2,
+      "spin_cutoff": 1.0,
+      "dimension": 47,
+      "undirected_nonzero_entries": 180,
+      "loop_basis_identity_phases": [
+        "1",
+        "-1",
+        "1",
+        "1"
+      ],
+      "exact_hermitian_checks": true,
+      "magnetic_max_true": 2.272146243893321,
+      "magnetic_max_abs": 2.297005344661755,
+      "cases": [
+        {
+          "beta": 1.0,
+          "rho_true": 0.015057157217913437,
+          "rho_abs": 0.015072490517307427,
+          "gap_true": 0.9849428427820865,
+          "gap_abs": 0.9849275094826926,
+          "absolute_top_eigenvalue_ratio": 0.9999796083010408
+        },
+        {
+          "beta": 4.0,
+          "rho_true": 0.006585664220271804,
+          "rho_abs": 0.006260834581619739,
+          "gap_true": 0.9934143357797282,
+          "gap_abs": 0.9937391654183803,
+          "absolute_top_eigenvalue_ratio": 0.9506762525711284
+        },
+        {
+          "beta": 8.0,
+          "rho_true": 0.00012612076919477585,
+          "rho_abs": 0.00010656912729540913,
+          "gap_true": 0.9998738792308052,
+          "gap_abs": 0.9998934308727045,
+          "absolute_top_eigenvalue_ratio": 0.8449768263848066
+        },
+        {
+          "beta": 16.0,
+          "rho_true": 3.001434529859037e-08,
+          "rho_abs": 2.049658222136212e-08,
+          "gap_true": 0.9999999699856547,
+          "gap_abs": 0.9999999795034178,
+          "absolute_top_eigenvalue_ratio": 0.6828928636140847
+        }
+      ]
+    },
+    {
+      "doubled_spin_cutoff": 4,
+      "spin_cutoff": 2.0,
+      "dimension": 570,
+      "undirected_nonzero_entries": 3948,
+      "loop_basis_identity_phases": [
+        "1",
+        "-1",
+        "1",
+        "1"
+      ],
+      "exact_hermitian_checks": true,
+      "magnetic_max_true": 3.147389076153282,
+      "magnetic_max_abs": 3.3319665682561466,
+      "cases": [
+        {
+          "beta": 1.0,
+          "rho_true": 0.01564737358943061,
+          "rho_abs": 0.01566709393398352,
+          "gap_true": 0.9843526264105694,
+          "gap_abs": 0.9843329060660165,
+          "absolute_top_eigenvalue_ratio": 0.999976271076378
+        },
+        {
+          "beta": 4.0,
+          "rho_true": 0.026009488054245255,
+          "rho_abs": 0.032978548611291125,
+          "gap_true": 0.9739905119457547,
+          "gap_abs": 0.9670214513887089,
+          "absolute_top_eigenvalue_ratio": 0.7834884965815279
+        },
+        {
+          "beta": 8.0,
+          "rho_true": 0.003908605507221302,
+          "rho_abs": 0.002354716865497691,
+          "gap_true": 0.9960913944927787,
+          "gap_abs": 0.9976452831345023,
+          "absolute_top_eigenvalue_ratio": 0.3243863953295163
+        },
+        {
+          "beta": 16.0,
+          "rho_true": 4.4581002766794036e-05,
+          "rho_abs": 6.839183316462373e-06,
+          "gap_true": 0.9999554189972332,
+          "gap_abs": 0.9999931608166835,
+          "absolute_top_eigenvalue_ratio": 0.06344415206350916
+        }
+      ]
+    }
+  ],
+  "elapsed_seconds": 10.067050098999971
+}

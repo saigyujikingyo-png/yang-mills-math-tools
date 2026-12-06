@@ -1,0 +1,65 @@
+{
+  "exact_checks": {
+    "signed_four_cycle_spectrum": [
+      "sqrt(2)",
+      "sqrt(2)",
+      "-sqrt(2)",
+      "-sqrt(2)"
+    ],
+    "unsigned_spectrum": [
+      "2",
+      "0",
+      "0",
+      "-2"
+    ],
+    "W_squared": "2 I",
+    "negative_cycle_product": "-1",
+    "pure_exponential_absolute_top_ratio": "exp[-beta(2-sqrt(2))]",
+    "pure_exponential_true_rho": "1",
+    "pure_exponential_shadow_rho": "exp(-2 beta)",
+    "antibalanced_triangle_rho": "2 = rho(abs(A)) despite a negative odd cycle",
+    "perron_energy_identity": true,
+    "weighted_closed_walk_lower_bound": "delta >= 1/4 on this example"
+  },
+  "positive_electric_perturbation_diagnostics": [
+    {
+      "epsilon": 0.0,
+      "absolute_top_ratio": 0.5566679050356916,
+      "rho_true": 1.0,
+      "rho_shadow": 0.1353352832366127,
+      "top_is_unique_numerically": false
+    },
+    {
+      "epsilon": 0.1,
+      "absolute_top_ratio": 0.570817571613786,
+      "rho_true": 0.9501652817858021,
+      "rho_shadow": 0.13877530396841187,
+      "top_is_unique_numerically": true
+    },
+    {
+      "epsilon": 0.01,
+      "absolute_top_ratio": 0.5580619005152955,
+      "rho_true": 0.9950015783564414,
+      "rho_shadow": 0.13567418686542995,
+      "top_is_unique_numerically": true
+    },
+    {
+      "epsilon": 0.001,
+      "absolute_top_ratio": 0.5568070952640988,
+      "rho_true": 0.999500015712529,
+      "rho_shadow": 0.13536912271040813,
+      "top_is_unique_numerically": true
+    }
+  ],
+  "noncommuting_K_diagnostic": {
+    "K_diagonal": [
+      1.0,
+      1e-06,
+      1e-06,
+      1e-06
+    ],
+    "actual_absolute_top_ratio": 0.9147805581201385,
+    "unjustified_exp_minus_delta": 0.556667905035692
+  },
+  "scope": "algebraic counterexamples to generic matrix implications; not claimed to be a Wilson lattice counterexample"
+}

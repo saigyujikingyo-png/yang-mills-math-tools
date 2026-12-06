@@ -1,0 +1,388 @@
+{
+  "artifact": "DC01-PROJECTION-CHECKS",
+  "arithmetic": "fractions.Fraction for every matrix, trace, ordering and purity identity",
+  "countermodel_scope": "Abstract commuting positive transfers; not a Wilson gauge-theory counterexample.",
+  "construction": {
+    "same_hilbert_dimension": 4,
+    "center_C_exact": [
+      [
+        "0",
+        "0",
+        "1",
+        "0"
+      ],
+      [
+        "0",
+        "0",
+        "0",
+        "1"
+      ],
+      [
+        "1",
+        "0",
+        "0",
+        "0"
+      ],
+      [
+        "0",
+        "1",
+        "0",
+        "0"
+      ]
+    ],
+    "Pi_plus_exact": [
+      [
+        "1/2",
+        "0",
+        "1/2",
+        "0"
+      ],
+      [
+        "0",
+        "1/2",
+        "0",
+        "1/2"
+      ],
+      [
+        "1/2",
+        "0",
+        "1/2",
+        "0"
+      ],
+      [
+        "0",
+        "1/2",
+        "0",
+        "1/2"
+      ]
+    ],
+    "Pi_minus_exact": [
+      [
+        "1/2",
+        "0",
+        "-1/2",
+        "0"
+      ],
+      [
+        "0",
+        "1/2",
+        "0",
+        "-1/2"
+      ],
+      [
+        "-1/2",
+        "0",
+        "1/2",
+        "0"
+      ],
+      [
+        "0",
+        "-1/2",
+        "0",
+        "1/2"
+      ]
+    ],
+    "center_and_projection_checks_passed": true,
+    "models": {
+      "0": {
+        "transfer_exact": [
+          [
+            "21/40",
+            "3/8",
+            "1/40",
+            "3/40"
+          ],
+          [
+            "3/8",
+            "21/40",
+            "3/40",
+            "1/40"
+          ],
+          [
+            "1/40",
+            "3/40",
+            "21/40",
+            "3/8"
+          ],
+          [
+            "3/40",
+            "1/40",
+            "3/8",
+            "21/40"
+          ]
+        ],
+        "minimum_matrix_entry_exact": "1/40",
+        "symmetric": true,
+        "strictly_positive_entries": true,
+        "commutes_with_C": true,
+        "strictly_positive_definite": true,
+        "PSD_certificate": "Complete orthogonal eigenbasis displayed below; all eigenvalues positive.",
+        "eigenvectors_exact": [
+          [
+            "1",
+            "1",
+            "1",
+            "1"
+          ],
+          [
+            "1",
+            "-1",
+            "1",
+            "-1"
+          ],
+          [
+            "1",
+            "1",
+            "-1",
+            "-1"
+          ],
+          [
+            "1",
+            "-1",
+            "-1",
+            "1"
+          ]
+        ],
+        "sectors": {
+          "plus": {
+            "block_A_plus_or_minus_B_exact": [
+              [
+                "11/20",
+                "9/20"
+              ],
+              [
+                "9/20",
+                "11/20"
+              ]
+            ],
+            "eigenvalues_exact": [
+              "1",
+              "1/10"
+            ]
+          },
+          "minus": {
+            "block_A_plus_or_minus_B_exact": [
+              [
+                "1/2",
+                "3/10"
+              ],
+              [
+                "3/10",
+                "1/2"
+              ]
+            ],
+            "eigenvalues_exact": [
+              "4/5",
+              "1/5"
+            ]
+          }
+        }
+      },
+      "m": {
+        "transfer_exact": [
+          [
+            "99/200",
+            "1/20",
+            "79/200",
+            "1/20"
+          ],
+          [
+            "1/20",
+            "99/200",
+            "1/20",
+            "79/200"
+          ],
+          [
+            "79/200",
+            "1/20",
+            "99/200",
+            "1/20"
+          ],
+          [
+            "1/20",
+            "79/200",
+            "1/20",
+            "99/200"
+          ]
+        ],
+        "minimum_matrix_entry_exact": "1/20",
+        "symmetric": true,
+        "strictly_positive_entries": true,
+        "commutes_with_C": true,
+        "strictly_positive_definite": true,
+        "PSD_certificate": "Complete orthogonal eigenbasis displayed below; all eigenvalues positive.",
+        "eigenvectors_exact": [
+          [
+            "1",
+            "1",
+            "1",
+            "1"
+          ],
+          [
+            "1",
+            "-1",
+            "1",
+            "-1"
+          ],
+          [
+            "1",
+            "1",
+            "-1",
+            "-1"
+          ],
+          [
+            "1",
+            "-1",
+            "-1",
+            "1"
+          ]
+        ],
+        "sectors": {
+          "plus": {
+            "block_A_plus_or_minus_B_exact": [
+              [
+                "89/100",
+                "1/10"
+              ],
+              [
+                "1/10",
+                "89/100"
+              ]
+            ],
+            "eigenvalues_exact": [
+              "99/100",
+              "79/100"
+            ]
+          },
+          "minus": {
+            "block_A_plus_or_minus_B_exact": [
+              [
+                "1/10",
+                "0"
+              ],
+              [
+                "0",
+                "1/10"
+              ]
+            ],
+            "eigenvalues_exact": [
+              "1/10",
+              "1/10"
+            ]
+          }
+        }
+      }
+    }
+  },
+  "ordering": {
+    "sorted_full_spectra_exact": {
+      "0": [
+        "1",
+        "4/5",
+        "1/5",
+        "1/10"
+      ],
+      "m": [
+        "99/100",
+        "79/100",
+        "1/10",
+        "1/10"
+      ]
+    },
+    "coordinatewise_sorted_spectrum_order_verified": true,
+    "all_powers_analytic_proof": {
+      "whole_trace": "All eigenvalues are positive. Sorted lambda_m[i] <= lambda_0[i] implies lambda_m[i]^n <= lambda_0[i]^n term by term for every real n>0; summing proves Tr(T_m^n)<=Tr(T_0^n).",
+      "center_trace_0": "For every integer n>=1, (4/5)^n+(1/5)^n<=4/5+1/5=1. Thus Tr(C T_0^n)=1+(1/10)^n-(4/5)^n-(1/5)^n >= (1/10)^n>0.",
+      "center_trace_m": "For every real n>0, (99/100)^n>(1/10)^n and (79/100)^n>(1/10)^n. Adding proves Tr(C T_m^n)>0."
+    },
+    "finite_powers_exact_checks": {
+      "integer_n_min": 1,
+      "integer_n_max": 32,
+      "all_whole_trace_order_checks_passed": true,
+      "all_matrix_trace_equals_spectral_trace_checks_passed": true,
+      "all_center_inserted_trace_positivity_checks_passed": true,
+      "finite_checks_are_not_the_all_power_proof": true
+    },
+    "even_circumference_counterexamples": [
+      {
+        "circumference_n": 2,
+        "Z_0_plus_exact": "101/100",
+        "Z_m_plus_exact": "8021/5000",
+        "Z_m_plus_div_Z_0_plus_exact": "8021/5050",
+        "Z_m_plus_div_Z_0_plus_float": 1.5883168316831684,
+        "F_m_plus_float": -0.46267485909751904,
+        "Z_0_full_exact": "169/100",
+        "Z_m_full_exact": "8121/5000",
+        "Z_m_full_div_Z_0_full_exact": "8121/8450",
+        "whole_ordering_holds": true,
+        "same_parity_ordering_fails": true
+      },
+      {
+        "circumference_n": 4,
+        "Z_0_plus_exact": "10001/10000",
+        "Z_m_plus_exact": "67504841/50000000",
+        "Z_m_plus_div_Z_0_plus_exact": "67504841/50005000",
+        "Z_m_plus_div_Z_0_plus_float": 1.3499618238176183,
+        "F_m_plus_float": -0.30007631339687335,
+        "Z_0_full_exact": "14113/10000",
+        "Z_m_full_exact": "67514841/50000000",
+        "Z_m_full_div_Z_0_full_exact": "67514841/70565000",
+        "whole_ordering_holds": true,
+        "same_parity_ordering_fails": true
+      }
+    ],
+    "exact_purity_correction_checks": {
+      "0": {
+        "t": 2,
+        "R_t_exact": "68/101",
+        "R_2t_exact": "4112/10001",
+        "u_plus_exact": "10001/10201",
+        "u_minus_exact": "257/289",
+        "u_full_exact": "14113/28561",
+        "three_exact_purity_identities_passed": true
+      },
+      "m": {
+        "t": 2,
+        "R_t_exact": "100/8021",
+        "R_2t_exact": "10000/67504841",
+        "u_plus_exact": "67504841/128672882",
+        "u_minus_exact": "1/2",
+        "u_full_exact": "7501649/14655698",
+        "three_exact_purity_identities_passed": true
+      }
+    }
+  },
+  "negative_full_to_projected_correction": {
+    "plus_spectrum": [
+      {
+        "eigenvalue_exact": "1",
+        "multiplicity": 1
+      },
+      {
+        "eigenvalue_exact": "1/10",
+        "multiplicity": 99
+      }
+    ],
+    "minus_spectrum": [
+      {
+        "eigenvalue_exact": "9/10",
+        "multiplicity": 1
+      }
+    ],
+    "t": 1,
+    "u_plus_exact": "199/11881",
+    "u_full_exact": "70/3481",
+    "u_full_greater_than_u_plus": true,
+    "psi_full_minus_psi_plus_is_negative": true,
+    "all_integer_powers_center_trace_proof": "1+99*(1/10)^n-(9/10)^n>0 since 1>(9/10)^n for n>=1."
+  },
+  "threshold_float_diagnostic": {
+    "epsilon_exact": "1/4097",
+    "necessary_R_upper_formula": "(exp(epsilon)-1)/(1+sqrt(1-(exp(epsilon)-1)^2))",
+    "necessary_R_upper_float": 0.00012205541436986315,
+    "necessary_tDelta_in_shifted_two_tower_model_float": 9.011035400209526,
+    "interval_certificate": false,
+    "Wilson_splitting_computed": false
+  },
+  "all_exact_checks_passed": true
+}

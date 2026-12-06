@@ -1,0 +1,185 @@
+{
+  "date": "2026-12-06",
+  "environment": {
+    "mpmath": "1.3.0",
+    "numpy": "2.3.5",
+    "python": "3.12.16",
+    "scipy": "1.17.0",
+    "sympy": "1.14.0"
+  },
+  "leaf_values_compared": 994,
+  "results": [
+    {
+      "elapsed_seconds": 0.720847,
+      "floating_replay_tolerance": null,
+      "ignored_fields": [
+        "elapsed_seconds"
+      ],
+      "leaf_values_compared": 86,
+      "recorded_result": "TETRAHEDRAL-FUSION-CHECKS.json",
+      "recorded_sha256": "2e1113833a8ac419b55342eeb8439f0b03e62598ba36e3841d32b3be5c9b955f",
+      "script": "tetrahedral_fusion_audit.py",
+      "source_sha256": "1e0c678ac3ac2b1b3b6e6f3ecd007ffa03e7820501026aa58c1f0148674ce767",
+      "status": "PASS",
+      "stderr": ""
+    },
+    {
+      "elapsed_seconds": 1.277195,
+      "floating_replay_tolerance": {
+        "absolute": 1e-13,
+        "relative": 1e-11
+      },
+      "ignored_fields": [
+        "elapsed_seconds"
+      ],
+      "leaf_values_compared": 33,
+      "recorded_result": "TETRAHEDRAL-SINGLE-FACE-DIAGNOSTICS.json",
+      "recorded_sha256": "dba3be084077e4a45f3f3688f33987f3292039808043f2e7c9598a409d427da8",
+      "script": "tetrahedral_single_face_diagnostic.py",
+      "source_sha256": "ed48c1998b855012c6685d9d54a92a4fc293f61707a3ed42f7efa6508ec3e202",
+      "status": "PASS",
+      "stderr": ""
+    },
+    {
+      "elapsed_seconds": 11.144675,
+      "floating_replay_tolerance": {
+        "absolute": 1e-13,
+        "relative": 1e-11
+      },
+      "ignored_fields": [
+        "elapsed_seconds"
+      ],
+      "leaf_values_compared": 72,
+      "recorded_result": "TETRAHEDRAL-FULL-SPECTRUM.json",
+      "recorded_sha256": "267216626aa542cbb49c30c4c5dcd7ebbc5b8dcbf7dc58639bdf8c07041d9f8d",
+      "script": "tetrahedral_full_spectrum_diagnostic.py",
+      "source_sha256": "54470d1ae5066c857638fbe2c6ab4a24bd3e62aa7a919a3799a7cf66c82bd76a",
+      "status": "PASS",
+      "stderr": ""
+    },
+    {
+      "elapsed_seconds": 0.695791,
+      "floating_replay_tolerance": {
+        "absolute": 1e-13,
+        "relative": 1e-11
+      },
+      "ignored_fields": [
+        "elapsed_seconds"
+      ],
+      "leaf_values_compared": 43,
+      "recorded_result": "SIGNED-SHADOW-CONTROLS.json",
+      "recorded_sha256": "b32ceb4c905e278ebaaf1e95ed8f6c69688947c1e3f3cd69e1e593328949ab6a",
+      "script": "signed_shadow_controls.py",
+      "source_sha256": "56e365b9cb91a4014ff74f2c1001994fd0a1355545817fcd738aa5b034e66355",
+      "status": "PASS",
+      "stderr": ""
+    },
+    {
+      "elapsed_seconds": 0.021405,
+      "floating_replay_tolerance": null,
+      "ignored_fields": [
+        "elapsed_seconds"
+      ],
+      "leaf_values_compared": 34,
+      "recorded_result": "H2-EXACT-CHECKS.json",
+      "recorded_sha256": "90d2a85a840df51ccb1fda06b3d483813f3d95f6f3ddbf8d076724c273dc7f5e",
+      "script": "h2_exact_checks.py",
+      "source_sha256": "10bfb72b0988dc4cdc29c788138560e0c0a00b658d2245768254abe7b3c70f85",
+      "status": "PASS",
+      "stderr": ""
+    },
+    {
+      "elapsed_seconds": 0.063815,
+      "floating_replay_tolerance": {
+        "absolute": 1e-13,
+        "relative": 1e-11
+      },
+      "ignored_fields": [
+        "elapsed_seconds"
+      ],
+      "leaf_values_compared": 199,
+      "recorded_result": "TWIST-PURITY-DIAGNOSTIC.json",
+      "recorded_sha256": "2fc26705d8dffe1ed361086d16d6c9390b9d411792bb55c69e90277b629503c0",
+      "script": "twist_purity_diagnostic.py",
+      "source_sha256": "54a1a0753f24abc163d6092bdc1dba5700f044820f40ce1047ad0eacd64b1e15",
+      "status": "PASS",
+      "stderr": ""
+    },
+    {
+      "elapsed_seconds": 0.014859,
+      "floating_replay_tolerance": null,
+      "ignored_fields": [
+        "elapsed_seconds"
+      ],
+      "leaf_values_compared": 56,
+      "recorded_result": "COARSE-CLOCK-CHECKS.json",
+      "recorded_sha256": "7b16923eb7c49ef5d66d362692e903a700f843e442ae8325fa6874e66859989e",
+      "script": "coarse_clock_controls.py",
+      "source_sha256": "d6f3d7e5fca354625b3406dc1a495f0ae1860e4cb8f9693caa7407118ad95216",
+      "status": "PASS",
+      "stderr": ""
+    },
+    {
+      "elapsed_seconds": 0.035619,
+      "floating_replay_tolerance": null,
+      "ignored_fields": [
+        "elapsed_seconds"
+      ],
+      "leaf_values_compared": 155,
+      "recorded_result": "DC02-ODD-FLUX-CHECKS.json",
+      "recorded_sha256": "e033baac7fceec6d9edbc195ebc6d4048f13089e9109c04c0b6f3e83751fc14c",
+      "script": "odd_flux_and_cutoff_checks.py",
+      "source_sha256": "307fa70cecc19b3a62eab57b0eb9fb686dfc2f766da5c4d3f03db9e6f6ae5c45",
+      "status": "PASS",
+      "stderr": ""
+    },
+    {
+      "elapsed_seconds": 0.370434,
+      "floating_replay_tolerance": null,
+      "ignored_fields": [
+        "elapsed_seconds"
+      ],
+      "leaf_values_compared": 16,
+      "recorded_result": "DC02-MINIMAL-LOCAL-SECTOR.json",
+      "recorded_sha256": "b8b2eec7d2ed4829f727c984eb3c973d8980e9c399f71aa144715b9cb21632a3",
+      "script": "dc02_minimal_local_sector.py",
+      "source_sha256": "0a499dd2ad1d93fc4c4d3088a2bd01bb5701d65a1f2ad69d2826b705c8c2bd2d",
+      "status": "PASS",
+      "stderr": ""
+    },
+    {
+      "elapsed_seconds": 0.309528,
+      "floating_replay_tolerance": null,
+      "ignored_fields": [
+        "elapsed_seconds"
+      ],
+      "leaf_values_compared": 74,
+      "recorded_result": "H3-CASIMIR-SCALE-CHECKS.json",
+      "recorded_sha256": "5d7048587dc3232e109ef2421dbb5eb6d0c6ef688f7a6f0bd208a28ab6634723",
+      "script": "h3_casimir_scale_check.py",
+      "source_sha256": "69fa316a0803af16fe0f59639b12664a30de7d09f8dbe1f14415911da0692586",
+      "status": "PASS",
+      "stderr": ""
+    },
+    {
+      "elapsed_seconds": 0.074077,
+      "floating_replay_tolerance": {
+        "absolute": 1e-13,
+        "relative": 1e-11
+      },
+      "ignored_fields": [
+        "elapsed_seconds"
+      ],
+      "leaf_values_compared": 226,
+      "recorded_result": "DC01-PROJECTION-CHECKS.json",
+      "recorded_sha256": "a93215c9abe2074ab733732abfed5b0fb79cc89077d942bfc3f80cc6d1396b92",
+      "script": "dc01_projection_checks.py",
+      "source_sha256": "68f786f285be96c7366b00574df0f4a6ba231982da8e3e7798a547a25c52e8be",
+      "status": "PASS",
+      "stderr": ""
+    }
+  ],
+  "scope": "root process replay of independent mathematical controls; no four-dimensional mass-gap certificate",
+  "scripts_passed": 11,
+  "status": "PASS"
+}

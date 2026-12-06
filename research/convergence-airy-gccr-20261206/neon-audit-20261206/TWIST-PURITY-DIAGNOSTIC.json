@@ -1,0 +1,347 @@
+{
+  "algebra": {
+    "sign_assignments": [
+      {
+        "signs": [
+          -1,
+          -1,
+          -1
+        ],
+        "half_trace_P1P2P3": -1
+      },
+      {
+        "signs": [
+          -1,
+          -1,
+          1
+        ],
+        "half_trace_P1P2P3": 1
+      },
+      {
+        "signs": [
+          -1,
+          1,
+          -1
+        ],
+        "half_trace_P1P2P3": 1
+      },
+      {
+        "signs": [
+          -1,
+          1,
+          1
+        ],
+        "half_trace_P1P2P3": -1
+      },
+      {
+        "signs": [
+          1,
+          -1,
+          -1
+        ],
+        "half_trace_P1P2P3": 1
+      },
+      {
+        "signs": [
+          1,
+          -1,
+          1
+        ],
+        "half_trace_P1P2P3": -1
+      },
+      {
+        "signs": [
+          1,
+          1,
+          -1
+        ],
+        "half_trace_P1P2P3": -1
+      },
+      {
+        "signs": [
+          1,
+          1,
+          1
+        ],
+        "half_trace_P1P2P3": 1
+      }
+    ],
+    "simultaneous_conjugation_orbits": [
+      [
+        [
+          -1,
+          -1,
+          -1
+        ],
+        [
+          -1,
+          1,
+          1
+        ],
+        [
+          1,
+          -1,
+          1
+        ],
+        [
+          1,
+          1,
+          -1
+        ]
+      ],
+      [
+        [
+          -1,
+          -1,
+          1
+        ],
+        [
+          -1,
+          1,
+          -1
+        ],
+        [
+          1,
+          -1,
+          -1
+        ],
+        [
+          1,
+          1,
+          1
+        ]
+      ]
+    ],
+    "number_of_orbits": 2,
+    "exact_gaussian_integer_algebra": true
+  },
+  "lattice_action_checks": [
+    {
+      "L": 2,
+      "signs": [
+        -1,
+        -1,
+        -1
+      ],
+      "plaquettes_checked": 96,
+      "exact_action_divided_by_beta": 0
+    },
+    {
+      "L": 2,
+      "signs": [
+        -1,
+        -1,
+        1
+      ],
+      "plaquettes_checked": 96,
+      "exact_action_divided_by_beta": 0
+    },
+    {
+      "L": 2,
+      "signs": [
+        -1,
+        1,
+        -1
+      ],
+      "plaquettes_checked": 96,
+      "exact_action_divided_by_beta": 0
+    },
+    {
+      "L": 2,
+      "signs": [
+        -1,
+        1,
+        1
+      ],
+      "plaquettes_checked": 96,
+      "exact_action_divided_by_beta": 0
+    },
+    {
+      "L": 2,
+      "signs": [
+        1,
+        -1,
+        -1
+      ],
+      "plaquettes_checked": 96,
+      "exact_action_divided_by_beta": 0
+    },
+    {
+      "L": 2,
+      "signs": [
+        1,
+        -1,
+        1
+      ],
+      "plaquettes_checked": 96,
+      "exact_action_divided_by_beta": 0
+    },
+    {
+      "L": 2,
+      "signs": [
+        1,
+        1,
+        -1
+      ],
+      "plaquettes_checked": 96,
+      "exact_action_divided_by_beta": 0
+    },
+    {
+      "L": 2,
+      "signs": [
+        1,
+        1,
+        1
+      ],
+      "plaquettes_checked": 96,
+      "exact_action_divided_by_beta": 0
+    },
+    {
+      "L": 4,
+      "signs": [
+        -1,
+        -1,
+        -1
+      ],
+      "plaquettes_checked": 1536,
+      "exact_action_divided_by_beta": 0
+    },
+    {
+      "L": 4,
+      "signs": [
+        -1,
+        -1,
+        1
+      ],
+      "plaquettes_checked": 1536,
+      "exact_action_divided_by_beta": 0
+    },
+    {
+      "L": 4,
+      "signs": [
+        -1,
+        1,
+        -1
+      ],
+      "plaquettes_checked": 1536,
+      "exact_action_divided_by_beta": 0
+    },
+    {
+      "L": 4,
+      "signs": [
+        -1,
+        1,
+        1
+      ],
+      "plaquettes_checked": 1536,
+      "exact_action_divided_by_beta": 0
+    },
+    {
+      "L": 4,
+      "signs": [
+        1,
+        -1,
+        -1
+      ],
+      "plaquettes_checked": 1536,
+      "exact_action_divided_by_beta": 0
+    },
+    {
+      "L": 4,
+      "signs": [
+        1,
+        -1,
+        1
+      ],
+      "plaquettes_checked": 1536,
+      "exact_action_divided_by_beta": 0
+    },
+    {
+      "L": 4,
+      "signs": [
+        1,
+        1,
+        -1
+      ],
+      "plaquettes_checked": 1536,
+      "exact_action_divided_by_beta": 0
+    },
+    {
+      "L": 4,
+      "signs": [
+        1,
+        1,
+        1
+      ],
+      "plaquettes_checked": 1536,
+      "exact_action_divided_by_beta": 0
+    }
+  ],
+  "adjoint_linearization": {
+    "boundary_signs_direction_by_colour": [
+      [
+        1,
+        -1,
+        -1
+      ],
+      [
+        -1,
+        1,
+        -1
+      ],
+      [
+        -1,
+        -1,
+        1
+      ]
+    ],
+    "minimum_continuum_oscillator_energy_times_L": "pi*sqrt(2)",
+    "minimum_scalar_lattice_Laplacian_eigenvalue": "8*sin(pi/(2*L))^2",
+    "scope": "linearized continuous zero modes only; discrete vacua remain"
+  },
+  "oscillator_diagnostics": [
+    {
+      "rho_T_over_L": 0.5,
+      "integer_momentum_cutoff": 10,
+      "one_well_oscillator_psi_float": 8.919998959719369,
+      "two_identical_wells_psi_float": 9.613146140279314,
+      "two_well_identity": "psi_double=log(2)+psi_oscillator",
+      "interval_certificate": false
+    },
+    {
+      "rho_T_over_L": 0.5,
+      "integer_momentum_cutoff": 14,
+      "one_well_oscillator_psi_float": 8.919998959722623,
+      "two_identical_wells_psi_float": 9.613146140282568,
+      "two_well_identity": "psi_double=log(2)+psi_oscillator",
+      "interval_certificate": false
+    },
+    {
+      "rho_T_over_L": 3.0,
+      "integer_momentum_cutoff": 10,
+      "one_well_oscillator_psi_float": 7.811472943333676e-05,
+      "two_identical_wells_psi_float": 0.6932252952893786,
+      "two_well_identity": "psi_double=log(2)+psi_oscillator",
+      "interval_certificate": false
+    },
+    {
+      "rho_T_over_L": 3.0,
+      "integer_momentum_cutoff": 14,
+      "one_well_oscillator_psi_float": 7.811472943333676e-05,
+      "two_identical_wells_psi_float": 0.6932252952893786,
+      "two_well_identity": "psi_double=log(2)+psi_oscillator",
+      "interval_certificate": false
+    }
+  ],
+  "doublet_obstruction": {
+    "target_psi_exact": "1/4097",
+    "two_level_lower_bound": "g(exp(-T*Delta)); g(r)=2*log(1+r)-log(1+r^2)",
+    "largest_allowed_exp_minus_T_Delta_float": 0.00012205541436986315,
+    "necessary_T_Delta_float": 9.011035400209526,
+    "necessary_L_Delta_at_T_3L_float": 3.0036784667365084,
+    "exact_degenerate_pair_psi_lower": "log(2)",
+    "scope": "an exact spectral implication, not a calculation of Wilson Delta"
+  },
+  "interacting_finite_Wilson_exact_degeneracy_claimed": false,
+  "nonperturbative_tunnelling_rate_computed": false
+}

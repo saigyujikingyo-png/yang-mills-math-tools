@@ -1,0 +1,124 @@
+{
+  "date": "2026-12-06",
+  "status": "Independent exact formula derivation plus high-precision diagnostic arithmetic; no Monte Carlo performed",
+  "finite_arithmetic": "mpmath 60 decimal digits; not an interval certificate",
+  "tail_status": "Analytic formula is a rigorous bound; N=4 bound < 1e-24 established in companion note without reliance on floating-point evaluation",
+  "twist": [
+    1,
+    1,
+    1
+  ],
+  "color_shifts": [
+    [
+      0,
+      "1/2",
+      "1/2"
+    ],
+    [
+      "1/2",
+      0,
+      "1/2"
+    ],
+    [
+      "1/2",
+      "1/2",
+      0
+    ]
+  ],
+  "polarizations_per_color": 2,
+  "quantity": "L times twisted-minus-periodic free transverse oscillator Casimir energy, common infinite-volume subtraction",
+  "ewald": [
+    {
+      "cube_radius_N": 2,
+      "D_N": "5.6808365872134916447116971023105462152380108386743",
+      "rho_3_vacuum_term": "17.042509761640474934135091306931638645714032516023",
+      "a_long_time": "0.45175143033851722458013335912791940019621629761039",
+      "b_unshifted_dual": "0.1861751948219921258730390773662911671667405205658",
+      "c_shifted_dual": "0.95709003794701770574147533418366435212494597950193",
+      "analytic_tail_bound_numerical_evaluation": "0.00000028515142634989347983808715456135030698813482023574"
+    },
+    {
+      "cube_radius_N": 3,
+      "D_N": "5.6808365864137355311747825600816429800192104432848",
+      "rho_3_vacuum_term": "17.042509759241206593524347680244928940057631329854",
+      "a_long_time": "0.4517514303390507151230887398979201523232855540477",
+      "b_unshifted_dual": "0.18617519482236206015928388257807325191367601216814",
+      "c_shifted_dual": "0.95709003874767724410759006239435042421775112293104",
+      "analytic_tail_bound_numerical_evaluation": "0.0000000000000018563831143402793088442011008161406885250398889707"
+    },
+    {
+      "cube_radius_N": 4,
+      "D_N": "5.6808365864137355283646570067165619862669382190122",
+      "rho_3_vacuum_term": "17.042509759241206585093971020149685958800814657037",
+      "a_long_time": "0.45175143033905071512310092106037836323160692992297",
+      "b_unshifted_dual": "0.18617519482236206015934406823967695756463973846139",
+      "c_shifted_dual": "0.95709003874767724691778798258349333452930844937215",
+      "analytic_tail_bound_numerical_evaluation": "2.2576174678577378120920326124526825446682991311434e-26"
+    }
+  ],
+  "one_loop": {
+    "canonical_b0_SU2": "0.046438875836071478578444753971125167831164438391446",
+    "canonical_A": "10.766841164824754856910353818046710329433126626081",
+    "provided_formula_A": "21.533682329649509713820707636093420658866253252162",
+    "ratio_to_formal_Lambda_scale": [
+      {
+        "g_squared": "0.5",
+        "provided_exp_24pi2": "5057301220621091019.5549448879157883535242342072996",
+        "canonical_exp_12pi2": "2248844418.9452259704213768230445799609670936530312"
+      },
+      {
+        "g_squared": "1",
+        "provided_exp_24pi2": "2248844418.9452259704213768230445799609670936530312",
+        "canonical_exp_12pi2": "47421.982444276050851693287120182159499837313013771"
+      }
+    ],
+    "formal_g_squared_needed": [
+      {
+        "scale_ratio": 4,
+        "provided_formula": "15.533268354531824109666191685127467760167576477452",
+        "canonical_formula": "7.7666341772659120548330958425637338800837882387262"
+      },
+      {
+        "scale_ratio": 8,
+        "provided_formula": "10.355512236354549406444127790084978506778384318302",
+        "canonical_formula": "5.1777561181772747032220638950424892533891921591508"
+      }
+    ],
+    "warning": "One-loop extrapolation to the formal Lambda scale, not a controlled RG theorem or prediction at these strong endpoint couplings"
+  },
+  "balanced_binomial_log_ratio_estimator": {
+    "variance_asymptotic": "4/N_eff when p=1/2 and F=-log(p/(1-p))",
+    "target_F_standard_error": "0.0001",
+    "N_eff_one_sigma": 400000000,
+    "N_eff_approx_95_percent_half_width": 1536640000,
+    "scope": "Illustrative benchmark for this estimator, not a universal Monte Carlo lower bound; variance reduction may alter constants or estimator variance"
+  },
+  "primary_sources": [
+    {
+      "author": "Pierre van Baal",
+      "title": "QCD in a Finite Volume",
+      "url": "https://arxiv.org/pdf/hep-ph/0008206",
+      "locators": [
+        "p.9: g^2(L)=12 pi^2/[-11 log(Lambda_MS L)]",
+        "pp.9-10: effective zero-mode Hamiltonian and g^(2/3)/L scale"
+      ]
+    },
+    {
+      "author": "Alberto Ramos",
+      "title": "The gradient flow running coupling with twisted boundary conditions",
+      "url": "https://arxiv.org/pdf/1409.1445",
+      "locators": [
+        "p.3: non-Gaussian periodic zero modes",
+        "Secs.4-5: finite-volume running coupling and SU(2) step scaling"
+      ]
+    },
+    {
+      "author": "Hiroshi Suzuki",
+      "title": "Background field method in the gradient flow",
+      "url": "https://arxiv.org/pdf/1507.02360",
+      "locators": [
+        "Eq.(3.25): b0=11 C2(G)/(3(4 pi)^2)"
+      ]
+    }
+  ]
+}

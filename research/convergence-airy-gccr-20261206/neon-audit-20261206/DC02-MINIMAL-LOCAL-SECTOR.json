@@ -1,0 +1,25 @@
+{
+  "scope": "Exact local calibration only; not a full cubic-lattice magnetic invariance claim",
+  "operator": "h_012=Tr(U01 U12 U02^-1)/2",
+  "physical_spokes": [
+    "1/2",
+    "1/2",
+    "0"
+  ],
+  "physical_triangle_spin_cutoff": "3",
+  "result": {
+    "spokes_doubled": [
+      1,
+      1,
+      0
+    ],
+    "triangle_doubled_cutoff": 6,
+    "states": 12,
+    "undirected_edges": 16,
+    "positive_four_cycles": 5,
+    "negative_four_cycles": 0,
+    "negative_witness": null
+  },
+  "elapsed_seconds": 0.12677212499966117,
+  "all_checks_passed": true
+}

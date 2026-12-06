@@ -1,0 +1,16 @@
+{
+  "status": "PASS",
+  "command": "python -I -B scalar/neon_fusion_checks.py",
+  "upstream_commit": "5859f7263eeb60b63a3e9a436ab2bbbc879a26d1",
+  "script_sha256": "a5c89367b97aa8d5228070cf1df4a8a3f0b9f141b25b0b1d85629f898fb2888f",
+  "stdout_file": "UPSTREAM-FUSION-CHECKS.txt",
+  "stdout_sha256": "21eb410752120ee214c3a821faebfe608732e1221544597d791a553496b758ab",
+  "recorded_controls": {
+    "sharp purity rational controls: 1250": 1250,
+    "dephase checks: 240": 240,
+    "weighted Schur checks: 240": 240,
+    "character quadrature 80 comparisons": 80,
+    "conditional ascent rational controls passed": null
+  },
+  "scope": "Execution of preserved concurrent program; exact rational assertions plus floating diagnostics; no interval or continuum certificate"
+}

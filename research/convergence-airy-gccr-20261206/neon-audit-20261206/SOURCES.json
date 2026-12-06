@@ -1,0 +1,160 @@
+{
+  "date": "2026-12-06",
+  "repository": "saigyujikingyo-png/yang-mills-math-tools",
+  "research_branch": "research/convergence-airy-gccr-20261206",
+  "initial_base_commit": "fbeed8abdbeffeca1d283eb0dbfeedc198a72821",
+  "concurrent_integration_commit": "8cf679728bd31876bb729901c3f55a09fbf61bbe",
+  "incoming_reports": [
+    {
+      "title": "Neon H1-H4 non-Abelian collective coercivity report",
+      "channel": "user-supplied conversation text",
+      "scope": "Many formulas replaced by object placeholders; no original code or raw Monte Carlo data received"
+    },
+    {
+      "title": "Neon DC-01/DC-02 and intermediate-coupling bridges A/B/C",
+      "channel": "subsequent user-supplied conversation text",
+      "scope": "Includes a correction for the twisted classical doublet; subsequent projection, Casimir, scale and winding-flux claims audited separately"
+    }
+  ],
+  "original_sources": [
+    {
+      "id": "lott2003",
+      "title": "Some geometric properties of the Bakry-Emery-Ricci tensor",
+      "url": "https://math.berkeley.edu/~lott/UTUVG9H38FGF7Y09.pdf",
+      "checked": "Equations 3.9-3.11 and regular group-quotient interpretation; no singular-domain theorem inferred"
+    },
+    {
+      "id": "eberle",
+      "title": "Reflection couplings and contraction rates for diffusions",
+      "url": "https://arxiv.org/abs/1305.1233",
+      "checked": "Concave Kantorovich contraction scope; no direct relative-log-density implication assumed"
+    },
+    {
+      "id": "polchinski_review",
+      "title": "Stochastic dynamics and the Polchinski equation",
+      "url": "https://arxiv.org/pdf/2307.07619",
+      "checked": "Theorem 3.20, continuity requirement 3.99 and conditional covariance criteria"
+    },
+    {
+      "id": "piazza_shen_2026",
+      "title": "Log-Sobolev inequality for 2D SU(N) lattice gauge",
+      "url": "https://arxiv.org/abs/2610.35286",
+      "checked": "Full paper's two-dimensional and fixed-coupling scope; not imported as a 4D continuum bound"
+    },
+    {
+      "id": "nair_2026",
+      "title": "Towards a Proof of Mass Gap in 3d Yang-Mills Theory",
+      "url": "https://arxiv.org/html/2608.10133v2",
+      "checked": "2+1D complex/WZW structure and displayed positive-potential comparison; no complete refutation or validation claimed"
+    },
+    {
+      "id": "rtn1993",
+      "title": "Instanton-like Contributions to the Dynamics of Yang-Mills Fields on the Twisted Torus",
+      "url": "https://arxiv.org/abs/hep-lat/9302007",
+      "checked": "Primary abstract only: m=111 and e=111 versus e=000; full-text access not claimed"
+    },
+    {
+      "id": "poppitz_wandler",
+      "title": "Gauge theory geography: charting a path between semiclassical islands",
+      "url": "https://arxiv.org/pdf/2211.10347",
+      "checked": "Sections 3.2.1 and 5.1.1: center-related vacua, perturbative degeneracy and tunnelling; specific unit-twist example distinguished from direct triple-twist algebra"
+    },
+    {
+      "id": "smekal_deforcrand",
+      "title": "Electric and Magnetic Fluxes in SU(2) Yang-Mills Theory",
+      "url": "https://arxiv.org/pdf/hep-lat/0209149",
+      "checked": "Section 2: fixed magnetic flux, temporal twists and electric Fourier projection; numerical infrared claims not used as strict bounds"
+    },
+    {
+      "id": "burgio1999",
+      "title": "The basis of the physical Hilbert space of lattice gauge theories",
+      "url": "https://arxiv.org/html/hep-lat/9906036v1",
+      "checked": "Peter-Weyl/intertwiner basis and plaquette multiplication conventions; local tensors independently constructed"
+    },
+    {
+      "id": "atay_liu",
+      "title": "Cheeger constants, structural balance, and spectral clustering analysis for signed graphs",
+      "url": "https://arxiv.org/html/1411.3530v4",
+      "checked": "Balance versus antibalance and signed spectral scope"
+    },
+    {
+      "id": "lange_liu_peyerimhoff_post",
+      "title": "Frustration index and Cheeger inequalities for discrete and continuous magnetic Laplacians",
+      "url": "https://arxiv.org/html/1502.06299v3",
+      "checked": "Weighted frustration plus boundary escape; our negative-walk congestion bound proved directly"
+    },
+    {
+      "id": "ramos2014",
+      "title": "The gradient flow running coupling with twisted boundary conditions",
+      "url": "https://arxiv.org/pdf/1409.1445",
+      "checked": "Page 3 periodic non-Gaussian zero modes; sections 4-5 finite-volume coupling and SU(2) step scaling; no direct triple-chimney adapter assumed"
+    },
+    {
+      "id": "suzuki2015",
+      "title": "Background field method in the gradient flow",
+      "url": "https://arxiv.org/pdf/1507.02360",
+      "checked": "Equation 3.25, canonical pure-gauge one-loop beta coefficient"
+    },
+    {
+      "id": "vanbaal2000",
+      "title": "QCD in a Finite Volume",
+      "url": "https://arxiv.org/pdf/hep-ph/0008206",
+      "source_type": "Author's finite-volume research review",
+      "checked": "Pages 9-10: effective homogeneous Hamiltonian, g^(2/3)/L scale, coupling convention and small-volume electric flux; not a new Wilson all-trace bound"
+    }
+  ],
+  "conditional_external_projects": [
+    {
+      "id": "onebox_current",
+      "url": "https://www.preprints.org/manuscript/202611.1282",
+      "version": "v3, posted 2026-11-26",
+      "access": "Canonical metadata and conditional abstract read; not peer reviewed"
+    },
+    {
+      "id": "onebox_requested_download",
+      "url": "https://www.preprints.org/frontend/manuscript/5d32494805c6a439438e12fb9593307a/download_pub",
+      "access": "Web read unavailable and direct download HTTP 403; full v3 not audited"
+    },
+    {
+      "id": "onebox_readable_earlier",
+      "url": "https://www.preprints.org/frontend/manuscript/f5ec9c0398989d6c25ecffc9a0840fa0/download_pub",
+      "version": "v1, 2026-11-12",
+      "access": "Theorem 7 spatial shape window and normalization checked; not substituted silently for v3"
+    },
+    {
+      "id": "onebox_formal_arithmetic",
+      "repository": "anaxia-research/4Y-M",
+      "commit": "0047c1b224894f97349b812fa6fb5e0ac02a45a0",
+      "paths": [
+        "README.md",
+        "YangMills/BoundEquiv.lean",
+        "YangMills/OneBox.lean"
+      ],
+      "scope": "Explicit input hypotheses inspected; no Lean build or validation of all analytic claims"
+    },
+    {
+      "id": "continuum_scope",
+      "repository": "yang-mills-group/YM",
+      "commit": "319ecd5274241200b27bb5b143a59133fd670ea6",
+      "path": "submissions/openai-20261028/docs/checks.md",
+      "scope": "Published assessment and selected Wilson/field scope inspected; matching to this research family remains an obligation"
+    }
+  ],
+  "discovery": {
+    "scispace": "Used to locate twist/electric-flux papers; original papers checked before substantive use",
+    "external_messages_sent": false
+  },
+  "verification_records": [
+    "ROOT-REPLAY.json",
+    "UPSTREAM-FUSION-REPLAY.json",
+    "UPSTREAM-DC01-REPLAY.json",
+    "AUDIT.md",
+    "SHA256SUMS"
+  ],
+  "concurrent_integration_history": [
+    "a785bbf1e1114f64a0f66fa4aae70da12fd12a28",
+    "5859f7263eeb60b63a3e9a436ab2bbbc879a26d1",
+    "0ceaf690e7ee59db4f92aeab4e5673ad281f459b",
+    "8cf679728bd31876bb729901c3f55a09fbf61bbe"
+  ]
+}
