@@ -9,8 +9,8 @@
   "live_branch_url": "https://github.com/saigyujikingyo-png/yang-mills-math-tools/tree/research/convergence-airy-gccr-20261206",
   "research_readme": "https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/research/convergence-airy-gccr-20261206/research/convergence-airy-gccr-20261206/README.md",
   "review_discussion": "https://github.com/saigyujikingyo-png/yang-mills-math-tools/pull/1",
-  "checkpoint": "4284254e276c0136220b2dd3b7e004c4b99aa3d9",
-  "checkpoint_note": "Publication/integration parent containing concurrent ETD09. These ten NEW cycles were executed from c189657e; incoming Neon report df7e4ba2 is older. Concurrent overlapping parity results are acknowledged and preserved; resolve latest_result/live HEAD. No physical gate closed.",
+  "checkpoint": "edb0604cf5d0a705ed453b495078b2ac870aa65f",
+  "checkpoint_note": "Resolve live HEAD first. ETD10 is additive after concurrent Neon-intake review; prior cycles not counted. R11 is a new proof draft improving NR10 conditional sign-monopole cost from 108 beta to 6 beta plus polynomial prefactor. No full physical contraction.",
   "read_first": [
     "AGENTS.md",
     "RESEARCH-WORKFLOW.md",
@@ -20,10 +20,20 @@
   ],
   "gates": [
     {
+      "id": "P1-MARKED-RENORMALIZED-RESPONSE",
+      "status": "OPEN",
+      "target": "Actual matched Wilson thick-block relative marked response at fixed physical scale, after noncentral gauge-twirl subtraction or coherent dressing. Prove marginal two-loop matching and summable source-dependent residual/large-field likelihood, or a signed coarse-block/weighted decoder lower-tail reserve under actual thermal-row or smoothed-source measure. R11 global cocycle avoidance is a proved-draft obstruction, not class balance.",
+      "dependencies": [
+        "https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/edb0604cf5d0a705ed453b495078b2ac870aa65f/research/convergence-airy-gccr-20261206/ETD10-MARKED-UV-RESPONSE.md",
+        "https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/research/convergence-airy-gccr-20261206/research/convergence-airy-gccr-20261206/neon-review-ten-cycles-20261206/README.md"
+      ]
+    },
+    {
       "id": "P1-PHYSICAL-MIXED-RESPONSE-RESERVE",
       "status": "OPEN",
-      "target": "ETD10: prove actual uniform fixed-physical thick-block marked quantum mixed response, including overlapping mark support, contact and prefactor terms, same-skeleton relative RG and bad likelihood; or pay negative moments of collective L=sum exp(-|F_j|) / optimized conditional affinity with actual thermal-row or smoothed-source weights. PE9 smoothing and row exponential moment, PE10 signed bridge frustration are parallel sufficient gates. Do not revisit raw whole-slice alignment as sole sufficient mechanism. Concurrent Neon-intake packet independently recovers parity projection/max error and adds exact interval-product and cumulative-loss-tail prices, scoped topology/geometry repairs. For optimized affinity use the actual skeleton expectation of sqrt(1-certified product); skeleton tilt KL must be paid explicitly. Do not replace smoothed-source hypotheses by an unweighted mean.",
+      "target": "ETD10: prove actual uniform fixed-physical thick-block marked quantum mixed response, including overlapping mark support, contact and prefactor terms, same-skeleton relative RG and bad likelihood; or pay negative moments of collective L=sum exp(-|F_j|) / optimized conditional affinity with actual thermal-row or smoothed-source weights. PE9 smoothing and row exponential moment, PE10 signed bridge frustration are parallel sufficient gates. Do not revisit raw whole-slice alignment as sole sufficient mechanism. Concurrent Neon-intake packet independently recovers parity projection/max error and adds exact interval-product and cumulative-loss-tail prices, scoped topology/geometry repairs. For optimized affinity use the actual skeleton expectation of sqrt(1-certified product); skeleton tilt KL must be paid explicitly. Do not replace smoothed-source hypotheses by an unweighted mean. ETD10 excludes a uniform absolute mixed-response estimate for the bare noncentral interpolation under actual reflected even law, and global all-small-field/no-sign-monopole conditioning along logarithmic refinement. Use dressed or paired relative marks, supported local repairs and actual cost-weighted bad-set control. Pay matched actual two-loop marginal and summable marked residual; finite-torus one-loop reference alone leaves log-log divergence.",
       "dependencies": [
+        "https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/edb0604cf5d0a705ed453b495078b2ac870aa65f/research/convergence-airy-gccr-20261206/ETD10-MARKED-UV-RESPONSE.md",
         "https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/f2221f628c9646acb212df5d0f7add502ab6dd08/research/convergence-airy-gccr-20261206/ETD09-PARITY-ENTROPY-RESPONSE.md",
         "https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/f2221f628c9646acb212df5d0f7add502ab6dd08/scalar/etd09_checks.py",
         "https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/research/convergence-airy-gccr-20261206/research/convergence-airy-gccr-20261206/ten-cycle-common-measure-20261206/README.md",
@@ -261,31 +271,26 @@
     "public_sources": "RESEARCH-SOURCES.md",
     "event_protocol": "https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/research/convergence-airy-gccr-20261206/research/convergence-airy-gccr-20261206/EVENT-TRIGGERED-DISTILLATION.md",
     "external_model_dispatch": "No assumption that external model sessions run; explicit handoff evidence required.",
-    "last_completed_cycle_ledger": "https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/research/convergence-airy-gccr-20261206/research/convergence-airy-gccr-20261206/neon-review-ten-cycles-20261206/EVENT-LEDGER.json",
+    "last_completed_cycle_ledger": "https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/edb0604cf5d0a705ed453b495078b2ac870aa65f/research/convergence-airy-gccr-20261206/ETD10-MARKED-UV-RESPONSE.md",
     "minimum_genuine_etd_cycles_per_active_research_turn": 5,
     "cycle_definition": "Attack → concrete obstacle → actual public retrieval and distillation → reattack same gate; inner proof checks alone do not count. See §8.",
-    "previous_completed_cycle_ledger": "https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/f2221f628c9646acb212df5d0f7add502ab6dd08/research/convergence-airy-gccr-20261206/ETD09-PARITY-ENTROPY-RESPONSE.md",
+    "previous_completed_cycle_ledger": "https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/research/convergence-airy-gccr-20261206/research/convergence-airy-gccr-20261206/neon-review-ten-cycles-20261206/EVENT-LEDGER.json",
     "current_user_requested_minimum_genuine_etd_cycles": 10,
-    "last_completed_genuine_etd_cycles": 10,
+    "last_completed_genuine_etd_cycles": 11,
     "higher_quota_note": "Latest user requested reception of Neon ETD06B then at least ten NEW cycles. This packet records ten distinct trigger/retrieval/return events; old reports, reviews, replays and publication are excluded. Concurrent ETD09 is retained separately and is not counted as ours."
   },
   "live_state_url": "https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/research/convergence-airy-gccr-20261206/RESEARCH-STATE.json",
   "latest_result": {
-    "id": "NEON-REVIEW-TEN-GENUINE-ETD-20261206",
-    "status": "REVIEWED",
-    "completed_genuine_etd_cycles": 10,
-    "user_required_minimum": 10,
-    "incoming_report_baseline": "df7e4ba27d682cbb3f5923d2a1e30f8aacac63cc",
-    "scope": "Ten new cycles PE1-3, NT1-3, G1-3, NR10. Actual LF1 collective parity reference with sharp max-residual and interval-product bounds; actual entropy lower-tail criterion; supported local repair and signed surface posterior; exact sparse-disorder and full transverse-slab countercontrols; corrected weighted quotient curvature with scalar anchor; original-Wilson local defect/avoidance bound. Internal independent scoped reviews and five main exact finite replay scripts, plus a rational certified-affinity integration check and selected concurrent ETD09 checks. Neon original MC/optimizer/Hessian data not reproduced; no external Fable/Neon or Lean. Physical thermal entropy and heat trace remain OPEN. During publication ETD09 at 4284254 was detected and retained: parity projection/max-error overlap is explicitly acknowledged; interval certificate combines with its fully priced affinity. Concurrent scoped reviews are additional integration, not extra cycles.",
-    "proof": "https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/research/convergence-airy-gccr-20261206/research/convergence-airy-gccr-20261206/neon-review-ten-cycles-20261206/README.md",
-    "handoff": "https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/research/convergence-airy-gccr-20261206/research/convergence-airy-gccr-20261206/neon-review-ten-cycles-20261206/HANDOFF-ZH.md",
-    "review": "https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/research/convergence-airy-gccr-20261206/research/convergence-airy-gccr-20261206/neon-review-ten-cycles-20261206/INTEGRATION-REVIEW.md",
-    "checks": "https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/research/convergence-airy-gccr-20261206/research/convergence-airy-gccr-20261206/neon-review-ten-cycles-20261206/REPLAY.json",
-    "events": "https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/research/convergence-airy-gccr-20261206/research/convergence-airy-gccr-20261206/neon-review-ten-cycles-20261206/EVENT-LEDGER.json",
-    "sources": "https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/research/convergence-airy-gccr-20261206/research/convergence-airy-gccr-20261206/neon-review-ten-cycles-20261206/PUBLIC-SOURCE-GUIDE.md",
-    "incoming_report_audit": "https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/research/convergence-airy-gccr-20261206/research/convergence-airy-gccr-20261206/neon-review-ten-cycles-20261206/NEON-INTAKE-AUDIT.md",
-    "integration": "https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/research/convergence-airy-gccr-20261206/research/convergence-airy-gccr-20261206/neon-review-ten-cycles-20261206/ACTUAL-MEASURE-INTEGRATION.md",
-    "concurrent_reconciliation": "https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/research/convergence-airy-gccr-20261206/research/convergence-airy-gccr-20261206/neon-review-ten-cycles-20261206/CONCURRENT-ETD09-INTEGRATION.md"
+    "id": "ETD10-MARKED-UV-RESPONSE",
+    "status": "PROVED-DRAFT",
+    "completed_genuine_etd_cycles": 11,
+    "scope": "R1–R11: actual reflected-law bare noncentral response obstruction, dressed collective mark, exact Wilson smooth-reference star screening, finite-torus Gaussian UV remainder and two-loop conditional ledger, actual conditional sign-monopole void collapse along logarithmic tuning. Main physical marked entropy/bridge uniformity remains OPEN; no independent new audit, Lean, or production Monte Carlo.",
+    "proof": "https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/edb0604cf5d0a705ed453b495078b2ac870aa65f/research/convergence-airy-gccr-20261206/ETD10-MARKED-UV-RESPONSE.md",
+    "inherited_results": [
+      "NEON-REVIEW-TEN-GENUINE-ETD-20261206",
+      "ETD09-PARITY-ENTROPY-RESPONSE"
+    ],
+    "checks": "Executed local checks.py, extra_checks.py and monopole_checks.py and logs, SHA256 in proof; downloadable archive in chat. Not a repository-code replay claim."
   },
   "mathematical_results": [
     {
@@ -472,6 +477,23 @@
     }
   ],
   "recent_results": [
+    {
+      "id": "NEON-REVIEW-TEN-GENUINE-ETD-20261206",
+      "status": "REVIEWED",
+      "completed_genuine_etd_cycles": 10,
+      "user_required_minimum": 10,
+      "incoming_report_baseline": "df7e4ba27d682cbb3f5923d2a1e30f8aacac63cc",
+      "scope": "Ten new cycles PE1-3, NT1-3, G1-3, NR10. Actual LF1 collective parity reference with sharp max-residual and interval-product bounds; actual entropy lower-tail criterion; supported local repair and signed surface posterior; exact sparse-disorder and full transverse-slab countercontrols; corrected weighted quotient curvature with scalar anchor; original-Wilson local defect/avoidance bound. Internal independent scoped reviews and five main exact finite replay scripts, plus a rational certified-affinity integration check and selected concurrent ETD09 checks. Neon original MC/optimizer/Hessian data not reproduced; no external Fable/Neon or Lean. Physical thermal entropy and heat trace remain OPEN. During publication ETD09 at 4284254 was detected and retained: parity projection/max-error overlap is explicitly acknowledged; interval certificate combines with its fully priced affinity. Concurrent scoped reviews are additional integration, not extra cycles.",
+      "proof": "https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/research/convergence-airy-gccr-20261206/research/convergence-airy-gccr-20261206/neon-review-ten-cycles-20261206/README.md",
+      "handoff": "https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/research/convergence-airy-gccr-20261206/research/convergence-airy-gccr-20261206/neon-review-ten-cycles-20261206/HANDOFF-ZH.md",
+      "review": "https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/research/convergence-airy-gccr-20261206/research/convergence-airy-gccr-20261206/neon-review-ten-cycles-20261206/INTEGRATION-REVIEW.md",
+      "checks": "https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/research/convergence-airy-gccr-20261206/research/convergence-airy-gccr-20261206/neon-review-ten-cycles-20261206/REPLAY.json",
+      "events": "https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/research/convergence-airy-gccr-20261206/research/convergence-airy-gccr-20261206/neon-review-ten-cycles-20261206/EVENT-LEDGER.json",
+      "sources": "https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/research/convergence-airy-gccr-20261206/research/convergence-airy-gccr-20261206/neon-review-ten-cycles-20261206/PUBLIC-SOURCE-GUIDE.md",
+      "incoming_report_audit": "https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/research/convergence-airy-gccr-20261206/research/convergence-airy-gccr-20261206/neon-review-ten-cycles-20261206/NEON-INTAKE-AUDIT.md",
+      "integration": "https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/research/convergence-airy-gccr-20261206/research/convergence-airy-gccr-20261206/neon-review-ten-cycles-20261206/ACTUAL-MEASURE-INTEGRATION.md",
+      "concurrent_reconciliation": "https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/research/convergence-airy-gccr-20261206/research/convergence-airy-gccr-20261206/neon-review-ten-cycles-20261206/CONCURRENT-ETD09-INTEGRATION.md"
+    },
     {
       "id": "ETD09-PARITY-ENTROPY-RESPONSE",
       "status": "PROVED-DRAFT",
