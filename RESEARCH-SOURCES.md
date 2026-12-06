@@ -107,3 +107,11 @@ are preserved. Overlapping independent parity discoveries are explicitly
 acknowledged; concurrent reviews and integration are not extra cycles.
 The optimized affinity pays a change of skeleton, and the smoothed-source
 alternative has different source-coverage hypotheses from the thermal trace route.
+
+## ETD10 — marked UV response, representation projection, and local rough-field bounds
+
+- [Chatterjee, leading Yang–Mills free energy](https://doi.org/10.1016/j.jfa.2016.04.032), HTML §§7–8: lower partition bound/action smallness. ETD10 derives its own twisted SU(2) thermal bound rather than importing the box theorem.
+- [NIST DLMF §10.40](https://dlmf.nist.gov/10.40): fixed-order Bessel expansions used in the exact smooth-flux STAR stiffness calculation.
+- [Background-field quadratic operators](https://qft.org/gauge-theories-standard-model/yang-mills-theory/background-field-yang-mills/), [chromomagnetic instability](https://doi.org/10.3390/sym15061137), [Landau heat-trace navigation](https://qft.org/courses/proper-time-determinants-and-thermal-traces/): reference Gaussian coefficient and local spectral structure only; ETD10 supplies explicit elementary proper-time and finite-torus remainder proofs. Not a full interacting determinant or nonperturbative Wilson RG theorem.
+- [QCD on the lattice, universal beta coefficients](https://link.springer.com/chapter/10.1007/978-3-030-38207-0_5), §5.69–5.72: perturbative two-loop tuning; actual marked marginal matching still unpaid.
+- [Alexandru–Haymaker sign monopoles](https://arxiv.org/abs/hep-lat/0009013), [Liggett–Steif sequential domination context](https://arxiv.org/abs/math/0504530), [Kennedy–Pendleton heatbath](https://doi.org/10.1016/0370-2693(85)91632-6): source mechanisms for ETD10 two-link conditional defect estimate. No import of FKG/independent monopoles, no continuum physical monopole claim. New R11 proof and all source scopes in [ETD10](https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/edb0604cf5d0a705ed453b495078b2ac870aa65f/research/convergence-airy-gccr-20261206/ETD10-MARKED-UV-RESPONSE.md).
