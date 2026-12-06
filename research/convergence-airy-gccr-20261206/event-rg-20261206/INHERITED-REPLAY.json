@@ -1,0 +1,53 @@
+{
+  "date": "2026-12-06",
+  "records": [
+    {
+      "script": "scalar/harmonic_rg_checks.py",
+      "sha256": "6b5ca9f69a876b45f2694e80e8f8661161066cfa4192cb6ec6f25377cf10866f",
+      "command": "python scalar/harmonic_rg_checks.py",
+      "executed_by": "root during this integration",
+      "exit_code": 0,
+      "summary": {
+        "gaussian_parameter_cases": 20,
+        "exact_walsh_cases": 256,
+        "exact_binary_noise_cases": 32,
+        "integer_winding_cancellation": "checked below the first permitted path length"
+      },
+      "scope": "Free Gaussian floating determinant checks plus exact rational and integer controls; no Wilson RG input"
+    },
+    {
+      "script": "scalar/rg_star_checks.py",
+      "sha256": "128dbb22b37e5c22eae7472f3b022976e9ce8ae841ef63dbe90efc8e35f9777d",
+      "command": "python scalar/rg_star_checks.py",
+      "executed_by": "root during this integration",
+      "exit_code": 0,
+      "summary": {
+        "signed_plaquette_staple_checks": 5088,
+        "radial_integral_comparisons": 96,
+        "max_radial_log_error": 1.7763568394002505e-15,
+        "rational_gram_cases": 256,
+        "certified_beta": "18/625",
+        "certified_b_upper_display": 2.4081921457439467e-05,
+        "target": "1/40000"
+      },
+      "scope": "Exact geometric/rational certificate and separately floating radial diagnostics"
+    },
+    {
+      "script": "scalar/rg_strong_pivot_checks.py",
+      "sha256": "cc5fa9cc021c83beebfc5f5beba28a1d2e85a69d513ac137f3d92abf3943f1a5",
+      "command": "python scalar/rg_strong_pivot_checks.py",
+      "executed_by": "root during this integration",
+      "exit_code": 0,
+      "summary": {
+        "detector_implications": 16384,
+        "conditional_partition_sums": 2048,
+        "two_power_four_coboundary_rank": 45,
+        "strong_pivots": 16,
+        "residual_fillings": 80,
+        "residual_rank": 29
+      },
+      "scope": "Exact finite binary-center algebra, no physical RG estimate"
+    }
+  ],
+  "note": "Summary records of actual root tool executions; source-derived methods and physical inputs are not conflated with diagnostics."
+}

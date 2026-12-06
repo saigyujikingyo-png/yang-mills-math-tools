@@ -110,3 +110,14 @@ We have a genuine actual Wilson step, a quantitative strong-coupling improvement
 ## 7. Actual checks
 
 Local Python scripts /mnt/data/etd_rg/checks.py and /mnt/data/etd_rg/pivot_checks.py executed successfully without optimization. First: complete families in four even geometries, 5,088 signed plaquette/staple checks, 96 radial integral comparisons (max log error 1.78e-15), marked Walsh checks on all actual stars, 256 exact rational Gram/variance/range tests, exact flat coefficients and rational gate at beta=.0288. Second: 16,384 exact detector implications/equivalences on random binary arrays; 2,048 exact conditional pivot partition sums; 2x2 and 2^4 cell-complex checks. Floating checks are diagnostics, not the proof; rational gates exact. These checks are not interacting Monte Carlo, actual physical RG entry, or continuum proof. Proposed independent review via Fable/Codex/Neon handoff; no external sessions invoked.
+
+### Subsequent integration review, 2026-12-06
+
+The [event RG packet](event-rg-20261206/README.md) independently reviewed
+STAR1--STAR3 and the strong-pivot witness adapter and actually replayed both
+published scripts. The finite rational beta=18/625 gate and the raw-star
+rank obstruction passed with their stated scope. Its
+[pivot/local-bad corollary](event-rg-20261206/PIVOT-LOCAL-BAD-COROLLARY.md)
+allows paid local failures after elimination, on the original common law;
+the full projected fillings and actual joint bad prices remain required.
+This review does not supply the open weak-coupling residual RG input.

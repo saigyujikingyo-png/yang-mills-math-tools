@@ -1,6 +1,31 @@
 # Unified AIRY–GCCR attack: source-weighted clock and physical boundary stability
 2026-12-06. Research coordination and proof draft, not a verified toolkit release.
 
+## Latest integration: event-triggered RG distillation and original Wilson cancellation
+
+The [new event packet](event-rg-20261206/README.md) implements the agreed
+[public proof-method distillation procedure](EVENT-TRIGGERED-DISTILLATION.md)
+on specific failed estimates. It proves a conditional local-bad-patch
+center gate that permits many bad patches, supplies a joint-moment input
+certificate, and composes the gate with the concurrent strong-pivot
+elimination while retaining the actual common law and projected fillings.
+
+For the original finite Wilson Haar law it proves that the mixed spatial
+twist/time-double difference has no Taylor terms below degree N2*N3+2N0,
+with an explicit small-beta convergent bound. A specified intersecting-torus
+SU(2) coefficient equals 4^(1-A-B), including 1/16384 in the smallest
+regular example; this is a multivariate coefficient, not an isotropic
+noncancellation or physical-gap claim.
+
+The concurrent [RG-STAR / CB-3B card](RG-STAR-PIVOT.md) and both scripts
+were independently reviewed and replayed: its exact quarter-link step
+certifies b<1/40000 at beta=18/625 on 4^3 x 8. Its high-beta rank obstruction
+shows why raw stars cannot simply be declared rare bad patches. Actual
+joint block RG residuals, neutral purity, all charged weights and Wilson
+spatial extension remain open. The [Chinese reply](event-rg-20261206/RESEARCH-REPLY-ZH.md)
+and [independent review](event-rg-20261206/INDEPENDENT-REVIEW.md) state the
+precise scope, source transfers and executed checks.
+
 ## Latest integration: Neon's fourth reply and a mixed-action center-balance gate
 
 The [fourth-round packet](neon4-center-balance-20261206/README.md) proves a

@@ -1,0 +1,41 @@
+{
+  "date": "2026-12-06",
+  "python": "3.12.16",
+  "integration_base": "1bfbefb",
+  "execution": "Root actually replayed the integrated files; exact JSON matched independent author records where supplied.",
+  "runs": [
+    {
+      "script": "local_bad_checks.py",
+      "sha256": "e7674f199d19309b34ec9db8536e09ffa2ad88a6ab26deeabf910ccf0566faa5",
+      "command": "python -I -B research/convergence-airy-gccr-20261206/event-rg-20261206/local_bad_checks.py",
+      "exit_code": 0,
+      "matched_author_result": true,
+      "result": "LOCAL-BAD-CHECKS.json"
+    },
+    {
+      "script": "wilson_double_winding_checks.py",
+      "sha256": "31b1a7fc20641e4ca83046923e41a8184dfbc9d3d85a25c615690a1d78b83e1e",
+      "command": "python -I -B research/convergence-airy-gccr-20261206/event-rg-20261206/wilson_double_winding_checks.py",
+      "exit_code": 0,
+      "matched_author_result": true,
+      "result": "WILSON-DOUBLE-WINDING-CHECKS.json"
+    },
+    {
+      "script": "joint_moment_checks.py",
+      "sha256": "c948157127d07c7db8b17c7506e1bef430188432d07a01c0ed2e9d76dbc5d6d9",
+      "command": "python -I -B research/convergence-airy-gccr-20261206/event-rg-20261206/joint_moment_checks.py",
+      "exit_code": 0,
+      "matched_author_result": false,
+      "result": "JOINT-MOMENT-CHECKS.json"
+    },
+    {
+      "script": "audit_new_lemmas_checks.py",
+      "sha256": "589197c24ea4dad42cebb73a97e7169fcc75a81519c56a97d52a563c9c3ae4b6",
+      "command": "python -I -B research/convergence-airy-gccr-20261206/event-rg-20261206/audit_new_lemmas_checks.py",
+      "exit_code": 0,
+      "matched_author_result": true,
+      "result": "AUDIT-NEW-LEMMAS-CHECKS.json"
+    }
+  ],
+  "scope": "Exact finite proof controls. No Monte Carlo or actual weak-coupling RG values."
+}

@@ -1,0 +1,125 @@
+{
+  "scope": "Exact finite algebra and dependent-marker probability controls; no interacting SU2 or RG estimate",
+  "coupling_controls": [
+    {
+      "patch_face_masks": [
+        3,
+        6
+      ],
+      "common_q_law": {
+        "0": "1996003/2000000",
+        "1": "1997/2000000",
+        "2": "1997/2000000",
+        "3": "3/2000000"
+      },
+      "bad_joint_bounds": [
+        "1/500",
+        "1/500"
+      ],
+      "coupling_states": 2272,
+      "positive_detection_states": 17,
+      "mixed_joint_subset_tests": 64,
+      "detection_probability": "2839158311/6387209596800400000",
+      "connected_cover_union_bound": "1008509755001/250000000000000000",
+      "direct_partition_bias": "2839158311/6387209596800400000",
+      "weighted_tree_bound": "9/4000",
+      "local_incidence_H": "9/125",
+      "overlaps_paid_once_per_marker": true
+    },
+    {
+      "patch_face_masks": [
+        9,
+        6
+      ],
+      "common_q_law": {
+        "0": "1996003/2000000",
+        "1": "1997/2000000",
+        "2": "1997/2000000",
+        "3": "3/2000000"
+      },
+      "bad_joint_bounds": [
+        "1/500",
+        "1/500"
+      ],
+      "coupling_states": 2704,
+      "positive_detection_states": 25,
+      "mixed_joint_subset_tests": 64,
+      "detection_probability": "10227198324001/34490931822722160000",
+      "connected_cover_union_bound": "1008509755001/250000000000000000",
+      "direct_partition_bias": "10227198324001/34490931822722160000",
+      "weighted_tree_bound": "9/4000",
+      "local_incidence_H": "9/125",
+      "overlaps_paid_once_per_marker": true
+    }
+  ],
+  "grouped_walsh_controls": {
+    "exact_group_any_active_identities": 16,
+    "exact_walsh_oscillation_l1_squared_checks": 128,
+    "maximum_character_rank": 4
+  },
+  "topological_cover_controls": {
+    "general_filling_detection_cases": 256,
+    "detected_cases": 50,
+    "disconnected_footprint_control_passed": true,
+    "underlying_geometry": "a 23 plane in an actual 2^4 cubical torus"
+  },
+  "necessary_condition_countercontrols": {
+    "marginals_not_joint_bad_bound": {
+      "each_bad_marginal": "1/100",
+      "all_bad_probability": "1/100",
+      "actual_center_detection": "64/15625",
+      "false_product_of_bad_marginals": "1/100000000",
+      "model": "one common q bit switches four plaquette couplings between 0 and log 3"
+    },
+    "intersecting_patch_does_not_cover_extended_filling": {
+      "filling_area": 4,
+      "wrong_patch_area": 1,
+      "actual_twist_only_detection": "1/125",
+      "wrong_footprint_tree_bound": "1/800"
+    },
+    "one_patch_cannot_be_charged_once_per_face": {
+      "one_bad_patch_probability": "1/100",
+      "probability_of_its_four_faces_being_covered": "1/100",
+      "false_independent_face_probability": "1/100000000"
+    },
+    "actual_q_law_not_bare_background": {
+      "bare_q_bad_probability": "1/100",
+      "relative_partition_weight": "390625/6561",
+      "actual_common_q_bad_probability": "390625/1040164"
+    },
+    "bad_events_must_precede_auxiliary_uniforms": {
+      "marginal_G_and_C": "1/10",
+      "joint_when_using_same_bit": "1/10",
+      "false_factorized_joint": "1/100"
+    }
+  },
+  "volume_limit_without_global_good": {
+    "local_incidence_H": "6/125",
+    "certified_H_upper": "1/8 <= log(2)/4",
+    "exponents": "alpha=kappa=log 2",
+    "rows": [
+      {
+        "N": 4,
+        "total_plaquettes": 1536,
+        "probability_any_bad_lower_bound": "1/2",
+        "detector_upper_bound": "1/512000",
+        "detector_upper_decimal": 1.953125e-06
+      },
+      {
+        "N": 8,
+        "total_plaquettes": 24576,
+        "probability_any_bad_lower_bound": "16777215/16777216",
+        "detector_upper_bound": "1/36028797018963968000",
+        "detector_upper_decimal": 2.7755575615628914e-20
+      },
+      {
+        "N": 12,
+        "total_plaquettes": 124416,
+        "probability_any_bad_lower_bound": "21267647932558653966460912964485513215/21267647932558653966460912964485513216",
+        "detector_upper_bound": "9/174224571863520493293247799005065324265472000",
+        "detector_upper_decimal": 5.165746658887005e-44
+      }
+    ],
+    "scope": "independent marker model satisfying the theorem, not a Wilson RG trajectory"
+  }
+}

@@ -1,0 +1,149 @@
+{
+  "status": "all exact assertions passed",
+  "scope": "No Monte Carlo; Z2 closed-surface toy enumeration is separate from SU2 exact character identities.",
+  "regular_torus_Z2": [
+    {
+      "dims": [
+        2,
+        2,
+        2
+      ],
+      "vertices": 8,
+      "edges": 24,
+      "faces": 24,
+      "boundary_rank": 14,
+      "closed_surface_dimension": 10,
+      "closed_surfaces_enumerated": 1024,
+      "minimum_magnetic_odd_projected_time_bad_surface_size": 8,
+      "example_face_indices": [
+        1,
+        2,
+        4,
+        5,
+        8,
+        11,
+        13,
+        16
+      ]
+    },
+    {
+      "dims": [
+        4,
+        2,
+        2
+      ],
+      "vertices": 16,
+      "edges": 48,
+      "faces": 48,
+      "boundary_rank": 30,
+      "closed_surface_dimension": 18,
+      "closed_surfaces_enumerated": 262144,
+      "minimum_magnetic_odd_projected_time_bad_surface_size": 12,
+      "example_face_indices": [
+        1,
+        6,
+        7,
+        8,
+        9,
+        12,
+        13,
+        15,
+        17,
+        19,
+        23,
+        26
+      ]
+    }
+  ],
+  "Z2_log_vortex_series_in_tanh_beta_base": {
+    "4": "4",
+    "8": "64",
+    "10": "96",
+    "12": "196/3",
+    "14": "-992",
+    "16": "-6144"
+  },
+  "Z2_log_vortex_series_in_tanh_beta_cover": {
+    "4": "8",
+    "8": "96",
+    "10": "-64",
+    "12": "1112/3",
+    "14": "-256",
+    "16": "1120"
+  },
+  "Z2_mixed_series_in_tanh_beta": {
+    "8": "32",
+    "10": "256",
+    "12": "-240",
+    "14": "-1728",
+    "16": "-13408"
+  },
+  "Z2_mixed_series_in_beta": {
+    "8": "32",
+    "10": "512/3",
+    "12": "-43184/45",
+    "14": "131072/189",
+    "16": "-45486976/4725"
+  },
+  "proved_low_order_vanishing_threshold": 8,
+  "series_checked_through_order": 16,
+  "SU2_multivariate_sharpness_geometry": {
+    "dims_3d_support": [
+      2,
+      2,
+      2
+    ],
+    "embedded_in_4d_by_fixed_x1": true,
+    "A_spatial_sheet": 4,
+    "B_temporal_sheet": 4,
+    "common_cycle_links": 2,
+    "degree": 8,
+    "nonempty_proper_center_closed_blocks": 2,
+    "closed_subsets_total": 4,
+    "Z2_joint_cumulant": 0,
+    "all_squarefree_cover_assignments_checked": 256,
+    "center_closed_cover_assignments": 0,
+    "SU2_integral_chi_squared": 1,
+    "SU2_integral_chi_fourth": 2,
+    "SU2_joint_cumulant_from_exact_cylinder_identities": "1/65536",
+    "SU2_specific_multivariate_mixed_coefficient": "1/16384",
+    "isotropic_nonzero_coefficient_claimed": false
+  },
+  "one_site_spatial_period_scope_counterexample": {
+    "dims_3d_support": [
+      2,
+      1,
+      2
+    ],
+    "embedded_in_4d_by_fixed_x1": true,
+    "A_spatial_sheet": 2,
+    "B_temporal_sheet": 2,
+    "common_cycle_links": 1,
+    "degree": 4,
+    "nonempty_proper_center_closed_blocks": 2,
+    "closed_subsets_total": 4,
+    "Z2_joint_cumulant": 0,
+    "all_squarefree_cover_assignments_checked": 16,
+    "center_closed_cover_assignments": 0,
+    "SU2_integral_chi_squared": 1,
+    "SU2_integral_chi_fourth": 2,
+    "SU2_joint_cumulant_from_exact_cylinder_identities": "1/256",
+    "SU2_specific_multivariate_mixed_coefficient": "1/64",
+    "isotropic_nonzero_coefficient_claimed": false
+  },
+  "strong_coupling_rational_calibration": {
+    "analytic_radius_used": "1/1000",
+    "beta_absolute_upper": "1/2000",
+    "Q_upper": "1/253",
+    "4_cubed_times_12": {
+      "q": 40,
+      "stack_roots": 48,
+      "mixed_absolute_upper": "3/2173253451776"
+    },
+    "6_cubed_times_18": {
+      "q": 72,
+      "stack_roots": 108,
+      "mixed_absolute_upper": "27/37336210005188132470784"
+    }
+  }
+}

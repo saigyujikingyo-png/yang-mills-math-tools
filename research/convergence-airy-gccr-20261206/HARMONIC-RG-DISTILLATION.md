@@ -116,3 +116,17 @@ This round closes a conversion interface, not the full bridge:
 Local Python script /mnt/data/harmonic_rg/checks.py actually executed twice; final version included Chebyshev bound. It verified 20 Gaussian parameter rows, exact integer mixed winding trace counts, 256 exact rational Walsh oscillation bounds, 32 exact common binary-noise parity/bias and conditional-energy controls, and floating heat ratio displays. No Wilson production sample, no actual RG effective coefficients or Lean formalization. Public source scopes and explicit analytic proofs separate from finite diagnostic checks.
 
 Proposed handoff (not execution): Fable audit RG-DW matching and factor 4, RG-WALSH conditional q and twist-only terms, RG-CONTRAST conservation; Codex reproduce controls and inspect actual fast precision locality from pinned YM RG source; Neon explore fourth-order non-Abelian seam rotation to reduce conditional Omega_P and a twist-relative connected activity estimate; GPT focus on actual effective-action admissibility and paid small-field/large-field transitions. No novelty claim; the main new useful object is the project-specific combined relative ledger and explicit obstruction to unmarked coarse smoothing.
+
+### Subsequent event-triggered integration, 2026-12-06
+
+The [event RG packet](event-rg-20261206/README.md) replayed the inherited
+checks and replaces the global-good-event version of RG-WALSH by a
+conditional local-bad-patch theorem. It also proves an original-Wilson
+finite-order double-winding cancellation and an explicit strong-coupling
+bound; its connected RG extension still requires matched actual weights.
+The [source review](event-rg-20261206/PUBLIC-METHOD-SOURCES.md) clarifies that
+CONNECTED_ACTIVITY_BOUNDS lies under AnalyticNext, that the precision
+jets file Twist.lean is not itself a physical 't Hooft twist identification,
+and that the O(4) final comparison pays a polynomial terminal-volume
+condition. These are applicability corrections, not imports of a new
+physical mass-gap theorem.

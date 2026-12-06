@@ -1,0 +1,35 @@
+{
+  "date": "2026-12-06",
+  "task": "Local bad-patch version of the conditional CB-3A detector bound",
+  "repository_read_only_head": "ff786dc6eedcbf161d7161c16c1d5fac227e454f",
+  "repository_modified": false,
+  "scope": "New finite-dimensional conditional proof and exact controls. No measured SU2 RG input, no Monte Carlo estimate, no continuum claim.",
+  "command": "python -I -B local_bad_checks.py > LOCAL-BAD-CHECKS.json",
+  "python_version": "3.12.16",
+  "third_party_dependencies": [],
+  "input_sha256": {
+    "research/convergence-airy-gccr-20261206/CB3A-WEIGHTED-TOPOLOGY.md": "4d96492ac313c8c6f8b434d4d0db665650cca67cdc31f85d9645c1dbfbde3504",
+    "research/convergence-airy-gccr-20261206/HARMONIC-RG-DISTILLATION.md": "9deeb2a5b50f4e2da3f687e741f99eb529ff189d193f447391f48aff1bdb9f0c"
+  },
+  "artifact_sha256": {
+    "local_bad_checks.py": "e7674f199d19309b34ec9db8536e09ffa2ad88a6ab26deeabf910ccf0566faa5",
+    "LOCAL-BAD-CHECKS.json": "b68c98a5c42c7ba4f94a73f854d782baf35a85bba25b7603b4410bd48d469dc8",
+    "LOCAL-BAD-PATCH.md": "2eb2e05d5e6c36a1fec06294acfeac5872c3190cc57e5f9dcd73ab1cea8cefbe"
+  },
+  "checks": {
+    "exact_coupling_states": 4976,
+    "mixed_joint_subset_tests": 128,
+    "general_filling_detection_cases": 256,
+    "detected_filling_cases": 50,
+    "walsh_controls": {
+      "exact_group_any_active_identities": 16,
+      "exact_walsh_oscillation_l1_squared_checks": 128,
+      "maximum_character_rank": 4
+    }
+  },
+  "source_scope": "The derivation is proved directly here, using the explicitly read internal baseline files. No new external theorem or external citation is imported.",
+  "artifact_name_mapping": {
+    "LOCAL-BAD-PATCH-CB3A.md": "LOCAL-BAD-PATCH.md"
+  },
+  "integration_note": "Original author run/read-only provenance. This integration renamed the proof and separately replayed the scripts; see REPLAY.json."
+}
