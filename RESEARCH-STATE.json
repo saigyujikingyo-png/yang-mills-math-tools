@@ -1,0 +1,77 @@
+{
+  "schema_version": 1,
+  "updated": "2026-12-06",
+  "project": "4D pure SU(2) Wilson Yang–Mills mass-gap research",
+  "mass_gap_status": "OPEN",
+  "released_certificate_checkpoint": "930c434a1ea313c1067c5296d7ee076a83f9df9b",
+  "release_note": "Governance docs are outside the existing release manifest; published certificate contents unchanged. Future release-tool publication must reconcile these additive docs with its baseline.",
+  "active_research_branch": "research/convergence-airy-gccr-20261206",
+  "live_branch_url": "https://github.com/saigyujikingyo-png/yang-mills-math-tools/tree/research/convergence-airy-gccr-20261206",
+  "research_readme": "https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/research/convergence-airy-gccr-20261206/research/convergence-airy-gccr-20261206/README.md",
+  "review_discussion": "https://github.com/saigyujikingyo-png/yang-mills-math-tools/pull/1",
+  "checkpoint": "d4aadd54d167b807e640f33cc89cb8f9bacc9f52",
+  "checkpoint_note": "Resolve live HEAD and inspect newer commits first. This checkpoint records the integrated state before the new governance documents.",
+  "read_first": [
+    "AGENTS.md",
+    "RESEARCH-WORKFLOW.md",
+    "RESEARCH-SOURCES.md",
+    "METHODS.md"
+  ],
+  "gates": [
+    {
+      "id": "P1-COLLECTIVE-FRAME",
+      "status": "OPEN",
+      "target": "Actual physical-scale joint block/holonomy frame compatibility and topology-relative costs, preserving complete center sectors and common normalization.",
+      "dependencies": [
+        "https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/research/convergence-airy-gccr-20261206/research/convergence-airy-gccr-20261206/CB4-AFFINE-BLOCK-PAIR.md",
+        "https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/research/convergence-airy-gccr-20261206/research/convergence-airy-gccr-20261206/PAIRED-WEYL-SEAMS.md",
+        "https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/research/convergence-airy-gccr-20261206/research/convergence-airy-gccr-20261206/event-rg-20261206/README.md"
+      ]
+    },
+    {
+      "id": "P1-RG-CENTER-ACTIVITY",
+      "status": "OPEN",
+      "target": "Actual marked coarse Wilson activity envelope or relative center balance uniformly in refinement.",
+      "dependencies": [
+        "https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/research/convergence-airy-gccr-20261206/research/convergence-airy-gccr-20261206/HARMONIC-RG-DISTILLATION.md",
+        "https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/research/convergence-airy-gccr-20261206/research/convergence-airy-gccr-20261206/CB3A-WEIGHTED-TOPOLOGY.md",
+        "https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/research/convergence-airy-gccr-20261206/research/convergence-airy-gccr-20261206/RG-STAR-PIVOT.md",
+        "https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/research/convergence-airy-gccr-20261206/research/convergence-airy-gccr-20261206/event-rg-20261206/README.md"
+      ]
+    },
+    {
+      "id": "P1-CERTIFICATES",
+      "status": "EXACT-FINITE-CERTIFICATE",
+      "target": "Finite strongly coupled single neutral twist; not continuum or full spectrum.",
+      "dependencies": [
+        "https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/research/convergence-airy-gccr-20261206/research/convergence-airy-gccr-20261206/ETD03-CHECK-RECORD.md",
+        "https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/research/convergence-airy-gccr-20261206/research/convergence-airy-gccr-20261206/event-rg-20261206/LATE-CB4-WITNESS-REVIEW.md",
+        "https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/research/convergence-airy-gccr-20261206/research/convergence-airy-gccr-20261206/sector-weight-20261206/README.md"
+      ]
+    },
+    {
+      "id": "P2-PHYSICAL-SPECTRUM",
+      "status": "OPEN",
+      "target": "Matched interacting neutral dynamics/all required electric-sector trace ratios at fixed physical thickness; actual spatial extension.",
+      "dependencies": [
+        "https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/research/convergence-airy-gccr-20261206/research/convergence-airy-gccr-20261206/sector-weight-20261206/SECTOR-TIME-AMPLIFICATION.md",
+        "https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/research/convergence-airy-gccr-20261206/research/convergence-airy-gccr-20261206/NEON-DC01-DC02.md"
+      ]
+    },
+    {
+      "id": "P3-CONTINUUM",
+      "status": "OPEN",
+      "target": "Specified continuum vacuum phase, dense field matching, infinite-volume physical gap; broader Clay scope separate.",
+      "dependencies": [
+        "https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/930c434a1ea313c1067c5296d7ee076a83f9df9b/methods/thermal-limit.md",
+        "https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/930c434a1ea313c1067c5296d7ee076a83f9df9b/methods/flux.md"
+      ]
+    }
+  ],
+  "workflow": {
+    "protocol": "RESEARCH-WORKFLOW.md",
+    "public_sources": "RESEARCH-SOURCES.md",
+    "event_protocol": "https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/research/convergence-airy-gccr-20261206/research/convergence-airy-gccr-20261206/EVENT-TRIGGERED-DISTILLATION.md",
+    "external_model_dispatch": "No assumption that external model sessions run; explicit handoff evidence required."
+  }
+}
