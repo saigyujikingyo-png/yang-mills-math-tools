@@ -9,8 +9,8 @@
   "live_branch_url": "https://github.com/saigyujikingyo-png/yang-mills-math-tools/tree/research/convergence-airy-gccr-20261206",
   "research_readme": "https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/research/convergence-airy-gccr-20261206/research/convergence-airy-gccr-20261206/README.md",
   "review_discussion": "https://github.com/saigyujikingyo-png/yang-mills-math-tools/pull/1",
-  "checkpoint": "edb0604cf5d0a705ed453b495078b2ac870aa65f",
-  "checkpoint_note": "Resolve live HEAD first. ETD10 is additive after concurrent Neon-intake review; prior cycles not counted. R11 is a new proof draft improving NR10 conditional sign-monopole cost from 108 beta to 6 beta plus polynomial prefactor. No full physical contraction.",
+  "checkpoint": "e0ff0c9b0774a49aab374fc32fb5020e9df379cf",
+  "checkpoint_note": "Resolve live HEAD. ETD11 derives actual local defect/topological recovery bounds, pending site RP and chessboard independent audit. Not class balance, physical contraction, or continuum theorem.",
   "read_first": [
     "AGENTS.md",
     "RESEARCH-WORKFLOW.md",
@@ -19,6 +19,15 @@
     "METHODS.md"
   ],
   "gates": [
+    {
+      "id": "P1-REPAIRED-PHYSICAL-CLASS-BALANCE",
+      "status": "OPEN",
+      "target": "Compare actual repaired SO3 class weights after genuine fixed-physical-scale private integration, retaining same endpoints/background/common skeleton and relative likelihood. Fine full-q and sufficiently small straight blocking/heat observation preserve labels and cannot give uniformly bounded conditional fair-reference KL; small-support class flips have diverging entropy. Use collective supports, actual relative quantum response or paid source-normalized local defect residual (R9). R6 reflected class estimator needs uniform even heat trace and actual class balance, and separate per-background / thermal-row guards.",
+      "dependencies": [
+        "https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/e0ff0c9b0774a49aab374fc32fb5020e9df379cf/research/convergence-airy-gccr-20261206/ETD11-LOCAL-REPAIR-TOPOLOGY.md",
+        "https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/edb0604cf5d0a705ed453b495078b2ac870aa65f/research/convergence-airy-gccr-20261206/ETD10-MARKED-UV-RESPONSE.md"
+      ]
+    },
     {
       "id": "P1-MARKED-RENORMALIZED-RESPONSE",
       "status": "OPEN",
@@ -271,26 +280,25 @@
     "public_sources": "RESEARCH-SOURCES.md",
     "event_protocol": "https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/research/convergence-airy-gccr-20261206/research/convergence-airy-gccr-20261206/EVENT-TRIGGERED-DISTILLATION.md",
     "external_model_dispatch": "No assumption that external model sessions run; explicit handoff evidence required.",
-    "last_completed_cycle_ledger": "https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/edb0604cf5d0a705ed453b495078b2ac870aa65f/research/convergence-airy-gccr-20261206/ETD10-MARKED-UV-RESPONSE.md",
+    "last_completed_cycle_ledger": "https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/e0ff0c9b0774a49aab374fc32fb5020e9df379cf/research/convergence-airy-gccr-20261206/ETD11-LOCAL-REPAIR-TOPOLOGY.md",
     "minimum_genuine_etd_cycles_per_active_research_turn": 5,
     "cycle_definition": "Attack → concrete obstacle → actual public retrieval and distillation → reattack same gate; inner proof checks alone do not count. See §8.",
-    "previous_completed_cycle_ledger": "https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/research/convergence-airy-gccr-20261206/research/convergence-airy-gccr-20261206/neon-review-ten-cycles-20261206/EVENT-LEDGER.json",
+    "previous_completed_cycle_ledger": "https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/edb0604cf5d0a705ed453b495078b2ac870aa65f/research/convergence-airy-gccr-20261206/ETD10-MARKED-UV-RESPONSE.md",
     "current_user_requested_minimum_genuine_etd_cycles": 10,
-    "last_completed_genuine_etd_cycles": 11,
+    "last_completed_genuine_etd_cycles": 10,
     "higher_quota_note": "Latest user requested reception of Neon ETD06B then at least ten NEW cycles. This packet records ten distinct trigger/retrieval/return events; old reports, reviews, replays and publication are excluded. Concurrent ETD09 is retained separately and is not counted as ours."
   },
   "live_state_url": "https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/research/convergence-airy-gccr-20261206/RESEARCH-STATE.json",
   "latest_result": {
-    "id": "ETD10-MARKED-UV-RESPONSE",
+    "id": "ETD11-LOCAL-REPAIR-TOPOLOGY",
     "status": "PROVED-DRAFT",
-    "completed_genuine_etd_cycles": 11,
-    "scope": "R1–R11: actual reflected-law bare noncentral response obstruction, dressed collective mark, exact Wilson smooth-reference star screening, finite-torus Gaussian UV remainder and two-loop conditional ledger, actual conditional sign-monopole void collapse along logarithmic tuning. Main physical marked entropy/bridge uniformity remains OPEN; no independent new audit, Lean, or production Monte Carlo.",
-    "proof": "https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/edb0604cf5d0a705ed453b495078b2ac870aa65f/research/convergence-airy-gccr-20261206/ETD10-MARKED-UV-RESPONSE.md",
+    "completed_genuine_etd_cycles": 10,
+    "scope": "R1 corrected-plaquette RP in coordinate-subgroup averaged Wilson law and joint tail; R2 minimum-syndrome global recovery; R3 local stochastic repair and O(a) components; R4 frustrated conditional posterior; R5–6 full-q conditional fair-reference entropy obstruction and true reflected estimator; R7–8 straight blocking and small heat observation preserve topology; R9 weighted local defect likelihood; R10 small-support class flip KL obstruction. Ten linked source/return tickets including grouped SciSpace searches. Main uniform physical class balance, marked RG and bridge margin OPEN; no independent audit or Lean.",
+    "proof": "https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/e0ff0c9b0774a49aab374fc32fb5020e9df379cf/research/convergence-airy-gccr-20261206/ETD11-LOCAL-REPAIR-TOPOLOGY.md",
+    "checks": "Executed exact finite scripts checks.py, extra.py and logs; SHA256 and scopes in proof; archive supplied in chat. No repo-code replay claim.",
     "inherited_results": [
-      "NEON-REVIEW-TEN-GENUINE-ETD-20261206",
-      "ETD09-PARITY-ENTROPY-RESPONSE"
-    ],
-    "checks": "Executed local checks.py, extra_checks.py and monopole_checks.py and logs, SHA256 in proof; downloadable archive in chat. Not a repository-code replay claim."
+      "ETD10-MARKED-UV-RESPONSE"
+    ]
   },
   "mathematical_results": [
     {
@@ -477,6 +485,18 @@
     }
   ],
   "recent_results": [
+    {
+      "id": "ETD10-MARKED-UV-RESPONSE",
+      "status": "PROVED-DRAFT",
+      "completed_genuine_etd_cycles": 11,
+      "scope": "R1–R11: actual reflected-law bare noncentral response obstruction, dressed collective mark, exact Wilson smooth-reference star screening, finite-torus Gaussian UV remainder and two-loop conditional ledger, actual conditional sign-monopole void collapse along logarithmic tuning. Main physical marked entropy/bridge uniformity remains OPEN; no independent new audit, Lean, or production Monte Carlo.",
+      "proof": "https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/edb0604cf5d0a705ed453b495078b2ac870aa65f/research/convergence-airy-gccr-20261206/ETD10-MARKED-UV-RESPONSE.md",
+      "inherited_results": [
+        "NEON-REVIEW-TEN-GENUINE-ETD-20261206",
+        "ETD09-PARITY-ENTROPY-RESPONSE"
+      ],
+      "checks": "Executed local checks.py, extra_checks.py and monopole_checks.py and logs, SHA256 in proof; downloadable archive in chat. Not a repository-code replay claim."
+    },
     {
       "id": "NEON-REVIEW-TEN-GENUINE-ETD-20261206",
       "status": "REVIEWED",
