@@ -7,6 +7,7 @@ Read this file whenever entering the repository from a fresh chat or agent. è¿™æ
 2. [RESEARCH-SOURCES.md](RESEARCH-SOURCES.md): searchable public OpenAI, Anthropic, Google DeepMind and community proof collections; source scope and relevant techniques.
 3. [RESEARCH-STATE.json](RESEARCH-STATE.json): current branch locator and machine-readable gate/entry map. **Resolve the live research branch HEAD before starting**, then read its research README and the latest gate. Pinned hashes in the state are checkpoints, not a guarantee of the current head.
 4. [METHODS.md](METHODS.md): existing released methods and exact Lean/scalar tools.
+5. [CAPABILITY-CHAINS.md](CAPABILITY-CHAINS.md): typed capability-chain atlas and failure router. Check each input law, source weight, geometry and error budget before composing cards.
 
 Active integrated research branch: [research/convergence-airy-gccr-20261206](https://github.com/saigyujikingyo-png/yang-mills-math-tools/tree/research/convergence-airy-gccr-20261206). Integration/review discussion: [PR #1](https://github.com/saigyujikingyo-png/yang-mills-math-tools/pull/1). Preserve parallel work; never force-push or merge unrelated branches automatically.
 
