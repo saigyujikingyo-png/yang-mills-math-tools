@@ -9,8 +9,8 @@
   "live_branch_url": "https://github.com/saigyujikingyo-png/yang-mills-math-tools/tree/research/convergence-airy-gccr-20261206",
   "research_readme": "https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/research/convergence-airy-gccr-20261206/research/convergence-airy-gccr-20261206/README.md",
   "review_discussion": "https://github.com/saigyujikingyo-png/yang-mills-math-tools/pull/1",
-  "checkpoint": "223ea1ecbe6bd082ab6cf98304583791c2eadf23",
-  "checkpoint_note": "Integration parent: contains concurrent ETD08 proof, author code/check record and state. The ten-cycle common-measure packet is additive after this parent; resolve latest_result/live HEAD. All physical gates remain OPEN.",
+  "checkpoint": "f2221f628c9646acb212df5d0f7add502ab6dd08",
+  "checkpoint_note": "Resolve live HEAD. ETD09 follows both independently recorded ETD08 ten-cycle packets; prior cycles are not counted in new ten. Physical gates open. Local executed script hash matches committed blob.",
   "read_first": [
     "AGENTS.md",
     "RESEARCH-WORKFLOW.md",
@@ -19,6 +19,43 @@
     "METHODS.md"
   ],
   "gates": [
+    {
+      "id": "P1-PHYSICAL-MIXED-RESPONSE-RESERVE",
+      "status": "OPEN",
+      "target": "ETD10: prove actual uniform fixed-physical thick-block marked quantum mixed response, including overlapping mark support, contact and prefactor terms, same-skeleton relative RG and bad likelihood; or pay negative moments of collective L=sum exp(-|F_j|) / optimized conditional affinity with actual thermal-row or smoothed-source weights. PE9 smoothing and row exponential moment, PE10 signed bridge frustration are parallel sufficient gates. Do not revisit raw whole-slice alignment as sole sufficient mechanism.",
+      "dependencies": [
+        "https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/f2221f628c9646acb212df5d0f7add502ab6dd08/research/convergence-airy-gccr-20261206/ETD09-PARITY-ENTROPY-RESPONSE.md",
+        "https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/f2221f628c9646acb212df5d0f7add502ab6dd08/scalar/etd09_checks.py",
+        "https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/research/convergence-airy-gccr-20261206/research/convergence-airy-gccr-20261206/ten-cycle-common-measure-20261206/README.md",
+        "https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/2f69cf2efbfcfba0c0d83dc5ce3e2058deb772a5/research/convergence-airy-gccr-20261206/ETD08-TEN-TRIGGERS.md",
+        "https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/2f69cf2efbfcfba0c0d83dc5ce3e2058deb772a5/scalar/etd08_checks.py",
+        "https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/2f69cf2efbfcfba0c0d83dc5ce3e2058deb772a5/research/convergence-airy-gccr-20261206/ETD08-CHECK-RECORD.md",
+        "https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/2257fb452331281749b518d6081630ddb67a1d49/research/convergence-airy-gccr-20261206/ETD07-FIVE-TRIGGERS.md",
+        "https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/2257fb452331281749b518d6081630ddb67a1d49/scalar/etd07_cycle_certificate.py",
+        "https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/2257fb452331281749b518d6081630ddb67a1d49/research/convergence-airy-gccr-20261206/ETD07-CHECK-RECORD.md",
+        "https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/df7e4ba27d682cbb3f5923d2a1e30f8aacac63cc/research/convergence-airy-gccr-20261206/ETD06-FIVE-CYCLES.md",
+        "https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/df7e4ba27d682cbb3f5923d2a1e30f8aacac63cc/scalar/etd06_checks.py",
+        "https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/df7e4ba27d682cbb3f5923d2a1e30f8aacac63cc/research/convergence-airy-gccr-20261206/ETD06-CHECKS.txt",
+        "https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/00f765173da9114264c4da361854c5b0127c2ac1/research/convergence-airy-gccr-20261206/CB-Z2-ETD05.md",
+        "https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/4ba7def207b6bb685fe65178bced6861e4db1a3b/research/convergence-airy-gccr-20261206/SLAB-FRAME-ETD04.md",
+        "https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/4ba7def207b6bb685fe65178bced6861e4db1a3b/research/convergence-airy-gccr-20261206/ETD04-SLAB-CHECKS.txt",
+        "https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/4ba7def207b6bb685fe65178bced6861e4db1a3b/scalar/slab_frame_checks.py",
+        "https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/research/convergence-airy-gccr-20261206/research/convergence-airy-gccr-20261206/collective-neutral-20261206/COLLECTIVE-FRAME-COMPARISON.md",
+        "https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/research/convergence-airy-gccr-20261206/research/convergence-airy-gccr-20261206/collective-neutral-20261206/AFFINE-CHARACTER-TRANSFER.md",
+        "https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/research/convergence-airy-gccr-20261206/research/convergence-airy-gccr-20261206/collective-neutral-20261206/AFFINE-ENTROPY-CERTIFICATE.md",
+        "https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/research/convergence-airy-gccr-20261206/research/convergence-airy-gccr-20261206/collective-neutral-20261206/SLAB-FRAME-INDEPENDENT-REVIEW.md",
+        "https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/research/convergence-airy-gccr-20261206/research/convergence-airy-gccr-20261206/five-cycle-class-frame-20261206/README.md",
+        "https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/research/convergence-airy-gccr-20261206/research/convergence-airy-gccr-20261206/five-cycle-class-frame-20261206/ENTROPY-CONDITIONED-CLASS.md",
+        "https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/research/convergence-airy-gccr-20261206/research/convergence-airy-gccr-20261206/five-cycle-class-frame-20261206/ENTROPY-PHASE-TRANSFER.md",
+        "https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/research/convergence-airy-gccr-20261206/research/convergence-airy-gccr-20261206/five-cycle-class-frame-20261206/TWIST-WALSH-FILTER.md",
+        "https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/research/convergence-airy-gccr-20261206/research/convergence-airy-gccr-20261206/five-cycle-class-frame-20261206/CONJUGATION-RANK-RIGIDITY.md",
+        "https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/research/convergence-airy-gccr-20261206/research/convergence-airy-gccr-20261206/five-cycle-class-frame-20261206/CONCURRENT-TWO-SECTION-REVIEW.md",
+        "https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/research/convergence-airy-gccr-20261206/research/convergence-airy-gccr-20261206/ten-cycle-common-measure-20261206/CONCURRENT-INTEGRATION.md",
+        "https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/research/convergence-airy-gccr-20261206/research/convergence-airy-gccr-20261206/ten-cycle-common-measure-20261206/CONCURRENT-ETD08-LAYER-REVIEW.md",
+        "https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/research/convergence-airy-gccr-20261206/research/convergence-airy-gccr-20261206/ten-cycle-common-measure-20261206/CONCURRENT-ETD08-ENTROPY-REVIEW.md",
+        "https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/research/convergence-airy-gccr-20261206/research/convergence-airy-gccr-20261206/ten-cycle-common-measure-20261206/RR-RELATIVE-COARSE-TRANSFER.md"
+      ]
+    },
     {
       "id": "P1-MARKED-ENTROPY-LEDGER",
       "status": "OPEN",
@@ -212,28 +249,28 @@
     "public_sources": "RESEARCH-SOURCES.md",
     "event_protocol": "https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/research/convergence-airy-gccr-20261206/research/convergence-airy-gccr-20261206/EVENT-TRIGGERED-DISTILLATION.md",
     "external_model_dispatch": "No assumption that external model sessions run; explicit handoff evidence required.",
-    "last_completed_cycle_ledger": "https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/research/convergence-airy-gccr-20261206/research/convergence-airy-gccr-20261206/ten-cycle-common-measure-20261206/EVENT-LEDGER.json",
+    "last_completed_cycle_ledger": "https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/f2221f628c9646acb212df5d0f7add502ab6dd08/research/convergence-airy-gccr-20261206/ETD09-PARITY-ENTROPY-RESPONSE.md",
     "minimum_genuine_etd_cycles_per_active_research_turn": 5,
     "cycle_definition": "Attack → concrete obstacle → actual public retrieval and distillation → reattack same gate; inner proof checks alone do not count. See §8.",
-    "previous_completed_cycle_ledger": "https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/research/convergence-airy-gccr-20261206/research/convergence-airy-gccr-20261206/five-cycle-class-frame-20261206/EVENT-LEDGER.json",
+    "previous_completed_cycle_ledger": "https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/research/convergence-airy-gccr-20261206/research/convergence-airy-gccr-20261206/ten-cycle-common-measure-20261206/EVENT-LEDGER.json",
     "current_user_requested_minimum_genuine_etd_cycles": 10,
     "last_completed_genuine_etd_cycles": 10,
     "higher_quota_note": "Latest common-measure instruction requested at least ten; carry explicit current user instructions above the default five. Parallel dependency chains are recorded honestly, and reviews/replays do not add cycles."
   },
   "live_state_url": "https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/research/convergence-airy-gccr-20261206/RESEARCH-STATE.json",
   "latest_result": {
-    "id": "CM-TEN-GENUINE-ETD-20261206",
-    "status": "REVIEWED",
+    "id": "ETD09-PARITY-ENTROPY-RESPONSE",
+    "status": "PROVED-DRAFT",
     "completed_genuine_etd_cycles": 10,
     "user_required_minimum": 10,
-    "scope": "BC1-3 actual-kernel killed/grounded/trial-residual interfaces; RR1-3 conditional relative fast-integration and source-rooted polymer bounds; WS1-3 same-exterior local wire attenuation and explicit repetition/normalization no-gos; CM01 actual fine-Wilson probability upper bound for all allowed one-sided tree/axis certificates. Exact finite replays and internal independent reviews. No Wilson physical-scale margin, all-sector gap, formal verification or continuum theorem. Concurrent ETD08 received three directed proof reviews, an invariant-bad-set repair and an independently checked cheapest-layer kappa/2 entropy corollary; its author executable was read but not replayed.",
-    "proof": "https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/research/convergence-airy-gccr-20261206/research/convergence-airy-gccr-20261206/ten-cycle-common-measure-20261206/README.md",
-    "handoff": "https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/research/convergence-airy-gccr-20261206/research/convergence-airy-gccr-20261206/ten-cycle-common-measure-20261206/HANDOFF-ZH.md",
-    "review": "https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/research/convergence-airy-gccr-20261206/research/convergence-airy-gccr-20261206/ten-cycle-common-measure-20261206/INTEGRATION-REVIEW.md",
-    "checks": "https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/research/convergence-airy-gccr-20261206/research/convergence-airy-gccr-20261206/ten-cycle-common-measure-20261206/REPLAY.json",
-    "events": "https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/research/convergence-airy-gccr-20261206/research/convergence-airy-gccr-20261206/ten-cycle-common-measure-20261206/EVENT-LEDGER.json",
-    "sources": "https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/research/convergence-airy-gccr-20261206/research/convergence-airy-gccr-20261206/ten-cycle-common-measure-20261206/PUBLIC-SOURCE-GUIDE.md",
-    "concurrent_reconciliation": "https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/research/convergence-airy-gccr-20261206/research/convergence-airy-gccr-20261206/ten-cycle-common-measure-20261206/CONCURRENT-INTEGRATION.md"
+    "scope": "PE1-PE10: optimal joint parity entropy, max-norm marked residual, collective reserve, exact thick-layer conditioning, flat-boundary classical obstruction, noncommuting fourth-order marked response, rooted mixed polymer conditional estimate, optimal conditional affinity, entropy-smoothed source contraction, coherent signed two-step defect. Actual finite exact/floating checks, byte-matched code. No independent new audit, Lean, Wilson physical uniform bound or continuum theorem.",
+    "proof": "https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/f2221f628c9646acb212df5d0f7add502ab6dd08/research/convergence-airy-gccr-20261206/ETD09-PARITY-ENTROPY-RESPONSE.md",
+    "code": "https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/f2221f628c9646acb212df5d0f7add502ab6dd08/scalar/etd09_checks.py",
+    "script_blob": "45c0e6e6ea61e9370dfd409cc2b9f9f307cb6d21",
+    "inherited_results": [
+      "CM-TEN-GENUINE-ETD-20261206",
+      "ETD08-TEN-TRIGGERS"
+    ]
   },
   "mathematical_results": [
     {
@@ -367,6 +404,20 @@
     }
   ],
   "recent_results": [
+    {
+      "id": "CM-TEN-GENUINE-ETD-20261206",
+      "status": "REVIEWED",
+      "completed_genuine_etd_cycles": 10,
+      "user_required_minimum": 10,
+      "scope": "BC1-3 actual-kernel killed/grounded/trial-residual interfaces; RR1-3 conditional relative fast-integration and source-rooted polymer bounds; WS1-3 same-exterior local wire attenuation and explicit repetition/normalization no-gos; CM01 actual fine-Wilson probability upper bound for all allowed one-sided tree/axis certificates. Exact finite replays and internal independent reviews. No Wilson physical-scale margin, all-sector gap, formal verification or continuum theorem. Concurrent ETD08 received three directed proof reviews, an invariant-bad-set repair and an independently checked cheapest-layer kappa/2 entropy corollary; its author executable was read but not replayed.",
+      "proof": "https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/research/convergence-airy-gccr-20261206/research/convergence-airy-gccr-20261206/ten-cycle-common-measure-20261206/README.md",
+      "handoff": "https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/research/convergence-airy-gccr-20261206/research/convergence-airy-gccr-20261206/ten-cycle-common-measure-20261206/HANDOFF-ZH.md",
+      "review": "https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/research/convergence-airy-gccr-20261206/research/convergence-airy-gccr-20261206/ten-cycle-common-measure-20261206/INTEGRATION-REVIEW.md",
+      "checks": "https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/research/convergence-airy-gccr-20261206/research/convergence-airy-gccr-20261206/ten-cycle-common-measure-20261206/REPLAY.json",
+      "events": "https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/research/convergence-airy-gccr-20261206/research/convergence-airy-gccr-20261206/ten-cycle-common-measure-20261206/EVENT-LEDGER.json",
+      "sources": "https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/research/convergence-airy-gccr-20261206/research/convergence-airy-gccr-20261206/ten-cycle-common-measure-20261206/PUBLIC-SOURCE-GUIDE.md",
+      "concurrent_reconciliation": "https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/research/convergence-airy-gccr-20261206/research/convergence-airy-gccr-20261206/ten-cycle-common-measure-20261206/CONCURRENT-INTEGRATION.md"
+    },
     {
       "id": "ETD-08-TEN-TRIGGERS",
       "status": "PROVED-DRAFT",
