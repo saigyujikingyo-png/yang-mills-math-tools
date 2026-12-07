@@ -101,3 +101,18 @@ Route B acceptance: UV/marked relative integration → actual fixed-physical eff
 | SC-ODD-CLUSTER | Two-species repulsive gas, zeta B<=log2/2 | Odd connected-cluster payment gives b_gas<=exp(-8 zeta area/3). Actual YM gas representation, stability, determinants and decompactification OPEN. |
 
 R10 and CFR1 are the same actual conditional cut-compensation structure; do not count them as two physical estimates. CI2's four finite strip values were independently reconstructed with all 1024 direct 2³ spin terms and integer transfer powers, then replayed. This does not authenticate the other head's absent original archive or promote strip geometry to isotropic physical RG. SC1 supplies an exact finite Wilson logarithmic zero-mode countercontrol, not a new universal continuum asymptotic. Keep both P1 coarse gates and P2/P3 OPEN.
+
+## ETD14 — strong mark quotient and the bare/physical observation separation
+
+[Proof and checks](https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/ad60d0d4ce032027749421082a143986b3994551/research/convergence-airy-gccr-20261206/ETD14-MARK-QUOTIENT-BARE-HOLONOMY.md). Six new return tickets, PROVED-DRAFT. Latest Neon finished draft not yet received; the previously available parallel GA packet is not that draft.
+
+| Adapter | Paid result | Scope / remaining gate |
+|---|---|---|
+| CMH-Q | Signed mark rank envelope, strong rows contracted into quotient, minimal XOR deletion upper bound without CMH2 product denominator; 27-mark nine odd-triple example passes | Arbitrary strong pair locking can force even components; quotient target must survive. Actual coarse rows still due. |
+| CMH-D-ALIGN | CMH2 D ≤ sum_i -log tanh(abs actual conditional field_i); in exact original STAR1 mark law, high-probability log odds ≥ beta M/2 per stack gives D→0 | Uses inherited ETD11 periodic joint tail, not arbitrary endpoint source; no obstruction to collective quotient bases or larger blocks. |
+| ELIM-DEC | Any deterministic private link set with ≤1 per face, pivot pair-loop observations decode all twist classes from full retained SO3 links with p'=2 p^(1/5) and area error bound | Coordinate-H periodic joint law; exact local integration does not suffice to forget the full retained collar. |
+| BARE-MIX | All-mode conditional SU2 convolution, sup density error δ_n=6πe^.5(1+6β)^1.5 exp[-(n-2)/(4β+1)]; actual straight-block link graph tends product Haar, uniform exterior and labels | Original Wilson only, eligible private paths and exterior sources. Bare unrenormalized lines, not physical smeared holonomies; U1 analog. |
+| BARE-SCALAR | Same-source joint density factorization and actual endpoint mixture cost: 0≤-log A_Y-log cosh(F/2)≤-K log(1-δ_n) | All nonconstant bare coarse action can vanish while pure total parity scalar log Z_h survives. No free prior cancellation, no field coverage. |
+| BARE-FISHER | Actual original score derivative with private path convolution gives L_Y≤H_*/sqrt(l)→0 under logarithmic physical refinement | Valid for explicit raw straight observation, exterior-only or stated factorized sources; does not establish scalar F or actual physical norm margin. |
+
+**Routing correction:** do not continue optimizing microscopic STAR mark fields; exact STAR elimination preserves topology in full retained SO3 record. Raw straight product blocking at fixed physical scale is too forgetful even in U1: it gives an actual normalized overlap but transfers the obstacle into a mark-dependent scalar. Require a renormalized collective coarse law (and source/local-field coverage) plus actual scalar comparison. Do not infer confinement from BARE-MIX/FISHER. When Neon A arrives, identify its actual observable (bare vs renormalized), prior and collar before joining. P1/P2/P3 remain OPEN.
