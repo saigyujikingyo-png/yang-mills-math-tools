@@ -1,0 +1,52 @@
+{
+  "schema_version": 1,
+  "baseline": "cd345b45b030d20de2c8f64762bc9dc0a29a729c",
+  "primary_gate": "P1-PHYSICAL-COLLECTIVE-TENSOR",
+  "author_role": "tensor_relative_round child agent",
+  "cycle_count": 3,
+  "cross_review_cycle_count": 0,
+  "events": [
+    {
+      "id": "TR1",
+      "inherited_obstacle": "Absolute G-1 and beta times signed-singular-value distance pay a common stiff tensor even when the minimum energy agrees",
+      "first_attempt_obstacle": "A local Gaussian saddle has an uncontrolled spherical-chart boundary and degeneracy",
+      "source_read": "TR-S1-KGM",
+      "distilled_operation": "Replace the exponential by an angular-central-Gaussian envelope with an exactly integrable determinant",
+      "reattack": "Universal lower and upper envelope for the quaternion minimum-gap determinant; relative log error <= log(3*pi)",
+      "adversarial_check": "Proper rotation quotient and determinant sign retained; source and endpoint restrictions retained; allowed three-edge quaternion data explicitly constructed",
+      "return": "Finite pointwise shape bound proved; fixed envelope slack too large for near-balanced classes",
+      "evidence": ["PROVED-DRAFT", "EXACT-FINITE-ALGEBRA"],
+      "physical_gate_status": "OPEN"
+    },
+    {
+      "id": "TR2",
+      "inherited_obstacle": "TR1 fixed slack and singular Gaussian determinant at a repeated quaternion minimum",
+      "source_read": "TR-S2-SEI-KUME",
+      "distilled_operation": "Group multiplicity strata before approximation rather than continuing generic formulas through a zero denominator",
+      "reattack": "Finite positive-gap remainder with explicit anisotropic trace terms; exact double-minimum disk integral and sqrt(beta) wall enhancement",
+      "adversarial_check": "Full-rank allowed matrix can lie on the minimum wall; common classical minimum does not remove the wall entropy power",
+      "return": "Narrow rational relative certificates on the regular stratum; rare wall mass can still dominate the outer integral",
+      "evidence": ["PROVED-DRAFT", "EXACT-RATIONAL-CERTIFICATE", "FLOATING-QUADRATURE-DIAGNOSTIC"],
+      "physical_gate_status": "OPEN"
+    },
+    {
+      "id": "TR3",
+      "inherited_obstacle": "Reference rarity is not preserved under G tilting, even when classical minima agree exactly",
+      "source_read": "TR-S3-SSW",
+      "distilled_operation": "Keep the exact density ratio and a dominated proxy-weighted exceptional contribution",
+      "reattack": "Piecewise minimum-gap proxy, finite class-ratio and actual-law bounds, preserving original reference class scalars",
+      "adversarial_check": "Two-atom reference control made only from allowed fixed tensor values has reference wall mass tending to zero and G-tilted wall mass tending to one",
+      "return": "Explicit remaining physical inputs: reference/proxy class balance, weighted minimum-gap occupancy, endpoint/source compatibility",
+      "evidence": ["PROVED-DRAFT", "EXACT-REFERENCE-COUNTERCONTROL"],
+      "physical_gate_status": "OPEN"
+    }
+  ],
+  "unpaid_inputs": [
+    "Actual Wilson common-law distribution of the proper quaternion minimum gaps",
+    "Balance of Z_m^0 times the proxy normalizer C_m",
+    "Proxy-weighted near-degeneracy contribution or direct relative cancellation of those strata",
+    "Fixed-endpoint or noninvariant-source likelihood for local use of a free whole-ring Haar identity",
+    "Uniform physical-spectrum and continuum estimates"
+  ],
+  "nonclaims": ["No Fable session", "No Lean replay", "No independent Wilson MC", "No continuum or mass-gap proof", "No equality of global magnetic sectors inferred from two fixed tensors"]
+}

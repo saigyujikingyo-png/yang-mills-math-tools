@@ -1,0 +1,48 @@
+{
+  "retrieval_date": "2026-12-07",
+  "source_policy": "Primary proofs actually read; no abstract-only theorem adoption; no external audit claim",
+  "sources": [
+    {
+      "id": "TR-S1-KGM",
+      "title": "A new method to simulate the Bingham and related distributions in directional data analysis with applications",
+      "authors": ["John T. Kent", "Asaad M. Ganeiber", "Kanti V. Mardia"],
+      "url": "https://arxiv.org/pdf/1310.8110",
+      "read_scope": "Sections 2-3, equations (2.4), (3.1)-(3.6); section 5.3 equations (5.1)-(5.2)",
+      "retrieval_refs": ["turn657887041view0", "turn988279135view0", "turn666257838view0"],
+      "operation": "Bingham-to-angular-central-Gaussian determinant envelope; quaternion matrix-Fisher correspondence",
+      "import_limit": "No empirical sampler efficiency remark is treated as a uniform theorem. The TR1 lower bound is independently proved.",
+      "cycle": "TR1"
+    },
+    {
+      "id": "TR-S2-SEI-KUME",
+      "title": "Calculating the normalising constant of the Bingham distribution on the sphere using the holonomic gradient method",
+      "authors": ["Tomonari Sei", "Alfred Kume"],
+      "url": "https://arxiv.org/pdf/1304.7973",
+      "version": "v1, 2013-04-30",
+      "read_scope": "Section 3.2 Theorem 3 and derivation by grouped multiplicities; section 4.1 equations (21)-(22) and large-parameter limitation",
+      "retrieval_refs": ["turn332910768view0", "turn255383021view0", "turn255383021view3"],
+      "operation": "Separate eigenvalue-multiplicity strata before generic approximation; preserve the normalization after grouping",
+      "import_limit": "The paper's numerical ODE is not claimed to be a validated interval solver. TR2 finite remainder and wall formulas are independently proved.",
+      "cycle": "TR2"
+    },
+    {
+      "id": "TR-S3-SSW",
+      "title": "On the Convergence of the Laplace Approximation and Noise-Level-Robustness of Laplace-based Monte Carlo Methods for Bayesian Inverse Problems",
+      "authors": ["Claudia Schillings", "Bjoern Sprungk", "Philipp Wacker"],
+      "url": "https://arxiv.org/pdf/1901.03958",
+      "version": "v4, 2020-06-26",
+      "read_scope": "Section 3.1 equation (32), weight-domination obstruction, Proposition 2 and its proof; distinction from weaker convergence-in-probability claims",
+      "retrieval_refs": ["turn964409595view0", "turn240560256view0", "turn240560256view2"],
+      "operation": "Retain the normalized density ratio and weighted exceptional contribution instead of exchanging reference and actual measures",
+      "import_limit": "Unique-minimizer, convexity and inverse-problem hypotheses are not asserted for Wilson theory. TR3 is an elementary finite change-of-measure derivation.",
+      "cycle": "TR3"
+    }
+  ],
+  "discovery_only": [
+    {"title": "Saddlepoint approximations for the Bingham and Fisher-Bingham normalising constants", "authors": "Kume-Wood", "year": 2005, "status": "Metadata/abstract only; no theorem imported"},
+    {"url": "https://arxiv.org/abs/2608.20475", "status": "Power paper discovered; full PDF/HTML retrieval failed; no theorem imported"},
+    {"url": "https://arxiv.org/abs/2609.07121", "status": "Wu-Zhang-Zhang paper discovered; full PDF/HTML retrieval failed; no theorem imported"}
+  ],
+  "scispace_usage": "TR1 Bingham/ACG and degeneracy search returned Kent-Ganeiber-Mardia and Sei-Kume candidates; the actual mathematical adoption uses the primary PDFs listed above.",
+  "three_lab_refresh": "Root-owned shared workstream; no additional lab refresh claimed here"
+}

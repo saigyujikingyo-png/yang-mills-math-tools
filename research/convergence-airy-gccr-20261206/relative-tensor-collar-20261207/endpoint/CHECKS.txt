@@ -1,0 +1,21 @@
+ES CHECKS — baseline cd345b45b030d20de2c8f64762bc9dc0a29a729c
+seed=2026120701; all assertions exact Fraction; no -O allowed
+ES1: 256 exact original-edge scalar/tensor identities and 256 boundary-carrier identities PASS
+ES1 I3/I1 at H=1 [0.039225104519641, 0.039225104519641] (exact rational endpoints in assertions; printed decimals diagnostic)
+ES1 I3/I1 at H=2 [0.13374514655538, 0.13374514655538] (exact rational endpoints in assertions; printed decimals diagnostic)
+ES1 I3/I1 at H=4 [0.34195273264064, 0.34195273264064] (exact rational endpoints in assertions; printed decimals diagnostic)
+ES1 I3/I1 at H=8 [0.59037529482219, 0.59037529482219] (exact rational endpoints in assertions; printed decimals diagnostic)
+ES1: 30 exact quaternion moment coefficients reproduce 2 I3(H)/H PASS
+ES2 q=1/5 E=697/1728 O=1625/1728 eta=2767633/1492992 eta_decimal=1.85374938379
+ES2 q=1/8 E=36737/250047 O=133120/250047 eta=37442494847/62523502209 eta_decimal=0.598854727009
+ES2 q=1/10 E=89801/970299 O=404000/970299 eta=345547860599/941480149401 eta_decimal=0.367026177683
+ES2 q=1/20 E=1439201/63521199 O=12832000/63521199 eta=349571069762399/4034942722397601 eta_decimal=0.0866359435097
+ES2: all-mode parity-sum algebra and strict unfiltered-bound improvement PASS
+ES2: 128 exact paired-center two-collar controls with large even core weights PASS
+ES3: 72 exact arbitrary-source Walsh-current and closed-ring controls PASS
+ES3: exact nonuniform common-law weighting, rejecting uniform-fiber replacement PASS
+ES3: S>=log10 and C<=1/20 imply rho<1/2; sixteen-collar target <1/40000 PASS
+ES3 all-spin Wilson source imbalance b [0.11992881274572, 0.12026491112437] (exact rational endpoints in assertions; printed decimals diagnostic)
+ES3 I2(1)/I1(1) [0.24019372387009, 0.24019372387009] (exact rational endpoints in assertions; printed decimals diagnostic)
+ES3: full SU2 positive-source counterexample certified b>0.1198 PASS
+ALL EXACT CHECKS PASS. Physical probabilities, 4D mass gap and all-source contraction remain OPEN.

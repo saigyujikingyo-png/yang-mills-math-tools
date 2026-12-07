@@ -1,0 +1,49 @@
+{
+  "baseline": "cd345b45b030d20de2c8f64762bc9dc0a29a729c",
+  "date": "2026-12-07",
+  "cycle_count": 3,
+  "review_replay_cycles": 0,
+  "events": [
+    {
+      "id": "RN1",
+      "obstacle": "Actual shape integration might make the absolute G_beta-1 correction small; a frozen tensor alone cannot decide this",
+      "source": "RN-S1",
+      "operation": "Evaluate a normalized compact-group generating integral in two exact orders, keeping the common mass",
+      "return": "Actual one-pair Wilson shape law has exponential absolute correction and concentrates at rank-one norm1, while the two locally removable signs have exactly equal masses",
+      "scope": "One active anisotropic conditional Wilson pair, not an isotropic marginal or global magnetic twist",
+      "evidence": [
+        "PROVED-DRAFT",
+        "EXACT-FINITE-CERTIFICATE"
+      ],
+      "next_obstacle": "The tensor price changes under endpoint frames; sources and loop transport must be retained"
+    },
+    {
+      "id": "RN2",
+      "obstacle": "RN1 absolute tensor price is reference-frame dependent; a reframe can silently transform sources and fixed endpoints",
+      "source": "RN-S2",
+      "operation": "Preserve boundary holonomy and observables through exact Haar elimination; keep a common-tree scalar before taking ratios",
+      "return": "Exact common-tree normalizer and actual reference-law likelihood with transformed sources and retained chords; concrete source-change counterexample",
+      "scope": "Finite SO4 pair graph with source/endpoint forest conditions; no planar convolution imposed on a 4D volume",
+      "evidence": [
+        "PROVED-DRAFT",
+        "EXACT-FINITE-CERTIFICATE"
+      ],
+      "next_obstacle": "Remaining chords share holonomies; single-loop relative gains need not multiply"
+    },
+    {
+      "id": "RN3",
+      "obstacle": "RN2 retains correlated non-tree holonomies; independent multiplication could still erase mixed center scalar",
+      "source": "RN-S3",
+      "operation": "Separate a singular boundary saddle from an interior Gaussian saddle before dividing the two partition integrals",
+      "return": "Exact actual shared-A d=2,3 Wilson commutator-star ratios r_d,k~c_d beta^(1-d)/sqrt(k), so r_d,2/r_d,1^2 grows polynomially; rational complete-integral certificates",
+      "scope": "Finite anisotropic one-site calibration; PB3 d1 result is credited/reused and not counted twice; no physical-volume asymptotic",
+      "evidence": [
+        "PROVED-DRAFT",
+        "EXACT-FINITE-CERTIFICATE",
+        "NUMERICAL-DIAGNOSTIC"
+      ],
+      "next_obstacle": "Need a joint relative physical class scalar with shared shapes, interfaces and sources intact"
+    }
+  ],
+  "physical_mass_gap": "OPEN"
+}

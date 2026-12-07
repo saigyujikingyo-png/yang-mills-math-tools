@@ -1,0 +1,109 @@
+{
+  "date": "2026-12-07",
+  "seed": 2026120717,
+  "baseline": "cd345b45b030d20de2c8f64762bc9dc0a29a729c",
+  "cycle_count": 3,
+  "exact_assertion_counts_not_cycles": {
+    "PB1_original_corrected_energy_identity": 96,
+    "PB1_deficit_range": 96,
+    "PB1_witness_count": 122811,
+    "PB2_witness_count": 112786,
+    "PB1_p_less_one": 1,
+    "PB1_tail_rational": 1,
+    "PB1_stiffness_half": 1,
+    "PB1_exponential_rational": 1,
+    "PB2_exact_interface_center_flip": 16,
+    "PB2_exact_internal_invariance": 256,
+    "PB2_exact_interface_geometry": 3,
+    "PB3_exact_commutator_identity": 128,
+    "PB3_scalar_numerators_positive": 4,
+    "PB3_scalar_interval": 4,
+    "PB3_scalar_interval_precision": 4,
+    "PB3_nonabelian_gt_U1": 4
+  },
+  "PB1_conditional_rational_certificate": {
+    "beta": 4096,
+    "n": 16,
+    "w": 256,
+    "tail_plus_exponential_upper": "1/4000000000",
+    "p_upper_outward_decimal": "0.000003197014785355",
+    "delta_upper_outward_decimal": "0.000000000220654704",
+    "scope": "conditional on reviewed ETD11 corrected-face joint tail, admitted untilted coordinate-H dyadic law"
+  },
+  "PB3_exact_rational_scalar_certificates": [
+    {
+      "beta": 1,
+      "terms_in_each_positive_series": 125,
+      "ratio_lower_outward_decimal": "0.618493713791855912",
+      "ratio_upper_outward_decimal": "0.618493713791855913",
+      "rational_internal_width_less_than": "1e-25"
+    },
+    {
+      "beta": 4,
+      "terms_in_each_positive_series": 137,
+      "ratio_lower_outward_decimal": "0.260614072249799575",
+      "ratio_upper_outward_decimal": "0.260614072249799576",
+      "rational_internal_width_less_than": "1e-25"
+    },
+    {
+      "beta": 16,
+      "terms_in_each_positive_series": 185,
+      "ratio_lower_outward_decimal": "0.111783279669153141",
+      "ratio_upper_outward_decimal": "0.111783279669153142",
+      "rational_internal_width_less_than": "1e-25"
+    },
+    {
+      "beta": 64,
+      "terms_in_each_positive_series": 377,
+      "ratio_lower_outward_decimal": "0.052593966310623912",
+      "ratio_upper_outward_decimal": "0.052593966310623913",
+      "rational_internal_width_less_than": "1e-25"
+    }
+  ],
+  "PB3_floating_quadrature_diagnostics_not_certificates": [
+    {
+      "beta": 1.0,
+      "continuous_integral_ratio": 0.6184937137918558,
+      "bessel_closed_formula": 0.6184937137918559,
+      "absolute_difference": 1.1102230246251565e-16,
+      "quad_reported_errors": [
+        1.426623058256609e-12,
+        1.4266230612212244e-12
+      ]
+    },
+    {
+      "beta": 4.0,
+      "continuous_integral_ratio": 0.2606140722498009,
+      "bessel_closed_formula": 0.2606140722497996,
+      "absolute_difference": 1.27675647831893e-15,
+      "quad_reported_errors": [
+        1.8130386027128548e-11,
+        1.8130386081338656e-11
+      ]
+    },
+    {
+      "beta": 16.0,
+      "continuous_integral_ratio": 0.11178327966915312,
+      "bessel_closed_formula": 0.11178327966915315,
+      "absolute_difference": 2.7755575615628914e-17,
+      "quad_reported_errors": [
+        8.278421243985228e-16,
+        6.165023520529837e-16
+      ]
+    },
+    {
+      "beta": 64.0,
+      "continuous_integral_ratio": 0.05259396631062384,
+      "bessel_closed_formula": 0.052593966310623914,
+      "absolute_difference": 7.632783294297951e-17,
+      "quad_reported_errors": [
+        1.4531448185730538e-10,
+        4.910822041033078e-16
+      ]
+    }
+  ],
+  "source_uniformity": false,
+  "production_MC": false,
+  "Lean": false,
+  "physical_mass_gap": "OPEN"
+}

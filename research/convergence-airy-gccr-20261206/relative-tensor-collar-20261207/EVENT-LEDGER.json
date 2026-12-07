@@ -1,0 +1,175 @@
+{
+  "schema_version": 1,
+  "baseline": "cd345b45b030d20de2c8f64762bc9dc0a29a729c",
+  "date": "2026-12-07",
+  "user_quota": "10–20",
+  "completed_genuine_etd_cycles": 12,
+  "workstreams": 4,
+  "reviews_replays_refresh_integration_publication_cycles": 0,
+  "external_model_session_claim": false,
+  "events": [
+    {
+      "id": "TR1",
+      "inherited_obstacle": "Absolute G-1 and beta times signed-singular-value distance pay a common stiff tensor even when the minimum energy agrees",
+      "first_attempt_obstacle": "A local Gaussian saddle has an uncontrolled spherical-chart boundary and degeneracy",
+      "source_read": "TR-S1-KGM",
+      "distilled_operation": "Replace the exponential by an angular-central-Gaussian envelope with an exactly integrable determinant",
+      "reattack": "Universal lower and upper envelope for the quaternion minimum-gap determinant; relative log error <= log(3*pi)",
+      "adversarial_check": "Proper rotation quotient and determinant sign retained; source and endpoint restrictions retained; allowed three-edge quaternion data explicitly constructed",
+      "return": "Finite pointwise shape bound proved; fixed envelope slack too large for near-balanced classes",
+      "evidence": [
+        "PROVED-DRAFT",
+        "EXACT-FINITE-ALGEBRA"
+      ],
+      "physical_gate_status": "OPEN",
+      "workstream": "tensor"
+    },
+    {
+      "id": "TR2",
+      "inherited_obstacle": "TR1 fixed slack and singular Gaussian determinant at a repeated quaternion minimum",
+      "source_read": "TR-S2-SEI-KUME",
+      "distilled_operation": "Group multiplicity strata before approximation rather than continuing generic formulas through a zero denominator",
+      "reattack": "Finite positive-gap remainder with explicit anisotropic trace terms; exact double-minimum disk integral and sqrt(beta) wall enhancement",
+      "adversarial_check": "Full-rank allowed matrix can lie on the minimum wall; common classical minimum does not remove the wall entropy power",
+      "return": "Narrow rational relative certificates on the regular stratum; rare wall mass can still dominate the outer integral",
+      "evidence": [
+        "PROVED-DRAFT",
+        "EXACT-RATIONAL-CERTIFICATE",
+        "FLOATING-QUADRATURE-DIAGNOSTIC"
+      ],
+      "physical_gate_status": "OPEN",
+      "workstream": "tensor"
+    },
+    {
+      "id": "TR3",
+      "inherited_obstacle": "Reference rarity is not preserved under G tilting, even when classical minima agree exactly",
+      "source_read": "TR-S3-SSW",
+      "distilled_operation": "Keep the exact density ratio and a dominated proxy-weighted exceptional contribution",
+      "reattack": "Piecewise minimum-gap proxy, finite class-ratio and actual-law bounds, preserving original reference class scalars",
+      "adversarial_check": "Two-atom reference control made only from allowed fixed tensor values has reference wall mass tending to zero and G-tilted wall mass tending to one",
+      "return": "Explicit remaining physical inputs: reference/proxy class balance, weighted minimum-gap occupancy, endpoint/source compatibility",
+      "evidence": [
+        "PROVED-DRAFT",
+        "EXACT-REFERENCE-COUNTERCONTROL"
+      ],
+      "physical_gate_status": "OPEN",
+      "workstream": "tensor"
+    },
+    {
+      "id": "PB1",
+      "obstacle": "Frozen coherent rotor obstruction does not determine actual Wilson shape probability.",
+      "primary_proof": "Biskup Theorem 5.8 proof, printed pages 44–46; inherited reviewed ETD11 R1 corrected-field joint tail.",
+      "return": "Actual corrected-energy stiffness inequality and full R9 absolute-envelope degeneration under coordinate-H common law.",
+      "proof": "PB1-ACTUAL-CERTIFICATE-COLLAPSE.md",
+      "status": "PROVED-DRAFT; probability conditional on reviewed ETD11 law/geometry",
+      "repair_next": "Narrow transverse patches, preserving actual interfaces.",
+      "workstream": "physical"
+    },
+    {
+      "id": "PB2",
+      "obstacle": "Narrowing patches may delete stiff crosspatch interactions and their true outer normalizers.",
+      "primary_proof": "Luscher Computational Strategies in Lattice QCD section 3.3.2 equations 3.29–3.30, actual boundary partition factors.",
+      "return": "Optimal centered absolute interface price >= beta |J-E_I|; actual-law lower price with joint bad-face tail.",
+      "proof": "PB2-INTERFACE-PRICE.md",
+      "status": "PROVED-DRAFT; probability conditional on same ETD11 law",
+      "repair_next": "Keep high interactions in joint reference and integrate closed-loop shapes.",
+      "workstream": "physical"
+    },
+    {
+      "id": "PB3",
+      "obstacle": "Open-edge/free-rotation cancellation does not pay the scalar of a closed class-changing Wilson loop.",
+      "primary_proof": "Ashtekar et al. character averaging and Appendix A with torus scope warning; DLMF 10.35.1/5 and 10.32.1.",
+      "return": "Exact two-holonomy conditional Wilson scalar, actual shape law, source identity and non-Abelian beta^(-1/2) versus U1 exp(-2 beta).",
+      "proof": "PB3-COMMUTATOR-SCALAR.md",
+      "status": "PROVED-DRAFT / exact finite rational certificates",
+      "repair_next": "Joint shared-shape integration, parent RN3; no independent-factor multiplication.",
+      "workstream": "physical"
+    },
+    {
+      "id": "RN1",
+      "obstacle": "Actual shape integration might make the absolute G_beta-1 correction small; a frozen tensor alone cannot decide this",
+      "source": "RN-S1",
+      "operation": "Evaluate a normalized compact-group generating integral in two exact orders, keeping the common mass",
+      "return": "Actual one-pair Wilson shape law has exponential absolute correction and concentrates at rank-one norm1, while the two locally removable signs have exactly equal masses",
+      "scope": "One active anisotropic conditional Wilson pair, not an isotropic marginal or global magnetic twist",
+      "evidence": [
+        "PROVED-DRAFT",
+        "EXACT-FINITE-CERTIFICATE"
+      ],
+      "next_obstacle": "The tensor price changes under endpoint frames; sources and loop transport must be retained",
+      "workstream": "normalizer"
+    },
+    {
+      "id": "RN2",
+      "obstacle": "RN1 absolute tensor price is reference-frame dependent; a reframe can silently transform sources and fixed endpoints",
+      "source": "RN-S2",
+      "operation": "Preserve boundary holonomy and observables through exact Haar elimination; keep a common-tree scalar before taking ratios",
+      "return": "Exact common-tree normalizer and actual reference-law likelihood with transformed sources and retained chords; concrete source-change counterexample",
+      "scope": "Finite SO4 pair graph with source/endpoint forest conditions; no planar convolution imposed on a 4D volume",
+      "evidence": [
+        "PROVED-DRAFT",
+        "EXACT-FINITE-CERTIFICATE"
+      ],
+      "next_obstacle": "Remaining chords share holonomies; single-loop relative gains need not multiply",
+      "workstream": "normalizer"
+    },
+    {
+      "id": "RN3",
+      "obstacle": "RN2 retains correlated non-tree holonomies; independent multiplication could still erase mixed center scalar",
+      "source": "RN-S3",
+      "operation": "Separate a singular boundary saddle from an interior Gaussian saddle before dividing the two partition integrals",
+      "return": "Exact actual shared-A d=2,3 Wilson commutator-star ratios r_d,k~c_d beta^(1-d)/sqrt(k), so r_d,2/r_d,1^2 grows polynomially; rational complete-integral certificates",
+      "scope": "Finite anisotropic one-site calibration; PB3 d1 result is credited/reused and not counted twice; no physical-volume asymptotic",
+      "evidence": [
+        "PROVED-DRAFT",
+        "EXACT-FINITE-CERTIFICATE",
+        "NUMERICAL-DIAGNOSTIC"
+      ],
+      "next_obstacle": "Need a joint relative physical class scalar with shared shapes, interfaces and sources intact",
+      "workstream": "normalizer"
+    },
+    {
+      "id": "ES1",
+      "workstream": "endpoint",
+      "obstacle": "R9 fixed endpoints do not supply R10 free Haar; first response need not vanish",
+      "primary_read": "Kent–Ganeiber–Mardia §§4.1,5.3,6; DLMF10.29/10.32",
+      "return": "Exact original-Wilson Fisher–Bingham carrier and nonzero linear response",
+      "next_obstacle": "Boundary likelihood still blocks Haar cancellation",
+      "evidence": [
+        "PROVED-DRAFT",
+        "EXACT-FINITE-CERTIFICATE"
+      ],
+      "source_scope": "See endpoint/SOURCES.md and TRIGGERS.md; no planar critical theorem imported",
+      "physical_gate_status": "OPEN"
+    },
+    {
+      "id": "ES2",
+      "workstream": "endpoint",
+      "obstacle": "A true boundary carrier cannot be replaced by Haar without its cost",
+      "primary_read": "Hnybida1508.01416v2 §II Eq4, complete character expansion",
+      "return": "All-representation two-sided center-parity filtering with explicit finite positive comparison",
+      "next_obstacle": "Shared roots and globally neutral sources block multiplication",
+      "evidence": [
+        "PROVED-DRAFT",
+        "EXACT-FINITE-CERTIFICATE"
+      ],
+      "source_scope": "See endpoint/SOURCES.md and TRIGGERS.md; no planar critical theorem imported",
+      "physical_gate_status": "OPEN"
+    },
+    {
+      "id": "ES3",
+      "workstream": "endpoint",
+      "obstacle": "Shared roots require a joint law and nonempty source center components survive",
+      "primary_read": "Chelkak–Cimasoni–Kassel1507.08242v3 §1.2 Eq1.2",
+      "return": "Exact actual-Q center-current sewing, even-core retention and full-SU2 positive-source counterexample",
+      "next_obstacle": "Physical collar statistics still unpaid; PB1 obstructs bare full-width absolute variant",
+      "evidence": [
+        "PROVED-DRAFT",
+        "EXACT-FINITE-CERTIFICATE"
+      ],
+      "source_scope": "See endpoint/SOURCES.md and TRIGGERS.md; no planar critical theorem imported",
+      "physical_gate_status": "OPEN"
+    }
+  ],
+  "physical_mass_gap": "OPEN"
+}

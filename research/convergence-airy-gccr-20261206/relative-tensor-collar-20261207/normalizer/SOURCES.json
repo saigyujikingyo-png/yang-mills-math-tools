@@ -1,0 +1,48 @@
+{
+  "date": "2026-12-07",
+  "sources": [
+    {
+      "id": "RN-S1",
+      "urls": [
+        "https://arxiv.org/pdf/0802.3409",
+        "https://dlmf.nist.gov/10.32"
+      ],
+      "read_scope": "Carlsson, Integrals over SU(N), v1 Section2 equations1–6; DLMF10.32.2",
+      "mechanism": "Normalized Haar generating functions and convergent Bessel series",
+      "read_refs": [
+        "turn595447737view0",
+        "turn328866989view0"
+      ],
+      "limits": "No continuum theorem or heat-bath mixing claim; Kennedy–Pendleton located only as abstract"
+    },
+    {
+      "id": "RN-S2",
+      "urls": [
+        "https://link.springer.com/content/pdf/10.1007/s10955-025-03420-1.pdf"
+      ],
+      "read_scope": "Chevyrev–Garban, Sections3–4, Lemmas3.2–3.3 with proofs and retained-observable identity",
+      "mechanism": "Exact conditional Haar integration preserves boundary holonomy and source measurability",
+      "read_refs": [
+        "turn822662375view0",
+        "turn426964281view0"
+      ],
+      "limits": "Planar convolution/carpet-graph limit not imported as 4D Wilson RG; PMC secondary challenge and arXiv version URL failure recorded"
+    },
+    {
+      "id": "RN-S3",
+      "urls": [
+        "https://dlmf.nist.gov/2.3",
+        "https://dlmf.nist.gov/5.9"
+      ],
+      "read_scope": "DLMF2.3(ii)–(iii), equations2.3.7–15 and hypotheses; 5.9.1/3",
+      "mechanism": "Endpoint/interior saddle split and combined integrable gamma moments",
+      "read_refs": [
+        "turn635553380view0",
+        "turn635553380view1"
+      ],
+      "limits": "Denominator has an algebraic rather than exponential tail; elementary split proof supplied, not an unjustified application of2.3.10. General primary reference opened during RN2, then target sections read on RN3 trigger."
+    }
+  ],
+  "discovery": "SciSpace used for exact SU2 integral/matrix-Fisher discovery; theorem adoption uses the listed primary proof reads",
+  "public_lab_refresh": "Shared root intake; zero extra cycles"
+}

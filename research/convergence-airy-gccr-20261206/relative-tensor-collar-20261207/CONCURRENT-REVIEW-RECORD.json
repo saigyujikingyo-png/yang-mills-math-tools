@@ -1,0 +1,51 @@
+{
+  "date": "2026-12-07",
+  "incoming_head": "aa1ab7f2ee49fe6f4ecc0a6d21b187b2bb4f745b",
+  "incoming_proof_pin": "dfc261b06b0ef22f5e3114f19fd6fadbf75814a4",
+  "incoming_proof_sha256": "6e161ead9cdccd6773493ee0aefabfb3ecbe21121a1dd1e7e71385052ecaf8a9",
+  "cycles_added": 0,
+  "original_author_archive_replayed": false,
+  "original_archive_status": "Unavailable in this repository/workspace; incoming execution/hash claims remain author-reported.",
+  "scope": "Internal separate-task analytical reviews; reconstructed exact source-current/heat-prefix controls, not external Fable, Lean, HW-density sampling or Wilson MC.",
+  "reviews": [
+    {
+      "path": "reviews/ETD17-PB-ALIGNMENT-REVIEW.md",
+      "scope": "R1-2",
+      "verdict": "SCOPED PASS; original untilted coordinate-H joint tail only",
+      "sha256": "ece3b70bb88c8e21ddd3a7cd8bec823927415e5add4b228c46dec0b8ddcc270a"
+    },
+    {
+      "path": "reviews/ETD17-TR-BINGHAM-REVIEW.md",
+      "scope": "R3-5,R10",
+      "verdict": "SCOPED PASS; Gaussian/proxy conversion and beta-exponent guards retained",
+      "sha256": "cb47ef993315fc0e1eaa59626120d9ab33614898adb4c664a29281f5171c0241"
+    },
+    {
+      "path": "reviews/ETD17-ES-HEAT-REVIEW.md",
+      "scope": "R6-9",
+      "verdict": "R6-8 PASS; R9 posterior PASS; arbitrary-source unmodified closed-circuit extension REFUTED with exact repair",
+      "sha256": "7db28a9a61b3bc6e39270b0589c42a6e6974f1ed005cf5222a39b233063e1bc1"
+    },
+    {
+      "path": "reviews/ROOT-ETD17-HEAT-REVIEW.md",
+      "scope": "Root primary transform, R6-8 full-tail and MR3 reconciliation",
+      "verdict": "SCOPED PASS; shared-link and source-current obligations retained",
+      "sha256": "752de25e54c32aaa8b7f940a28664f5c2a8f91fc7159447ddd8884e19b7804bb"
+    }
+  ],
+  "new_check_reconstruction": {
+    "script": "reviews/heat_review_checks.py",
+    "author_output": "reviews/ETD17-ES-HEAT-CHECKS.json",
+    "root_replay": "replays/etd17-heat-review-root-replay.json",
+    "comparison": "byte-identical",
+    "exit_code": 0,
+    "exact_counterexample": {
+      "source_bias": "11/86",
+      "closed_cycle_weight": "1/256"
+    },
+    "source_label_Fourier_cases": 128
+  },
+  "main_gate": "P1-POSITIVE-HEAT-NETWORK",
+  "complementary_gate": "P1-RELATIVE-PHYSICAL-CLASS-SCALAR",
+  "physical_mass_gap": "OPEN"
+}

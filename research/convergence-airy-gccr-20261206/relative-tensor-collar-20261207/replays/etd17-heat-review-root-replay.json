@@ -1,0 +1,52 @@
+{
+  "MR3": {
+    "beta": 2,
+    "interpretation": "no fixed finite-measure prefix for original f; truncated fG remains valid",
+    "representation_dimension": 512,
+    "unit_S3_heat_time": "1/32",
+    "untruncated_inverse_heat_coefficient_lower": "10^300"
+  },
+  "R7": {
+    "ceil_scale_cases": 1288,
+    "delta_at_beta1_rational_upper": "17130571762113/288230376151711744",
+    "geometric_terms": 512,
+    "positive_series_order_bounds": 12,
+    "scaling_exponent_rational_lower": "113/33"
+  },
+  "R8": {
+    "affinity_conventions": [
+      "unnormalized B: [cB,B]",
+      "normalized probability: [cA,A/c]",
+      "common mass: [cA,A/c]"
+    ],
+    "exact_nonuniform_source_retention_affinity_TV_cases": 256
+  },
+  "R9_clock_posterior": {
+    "actual_HW_clock_sampling": false,
+    "exact_finite_positive_clock_analogs": 256
+  },
+  "R9_source_counterexample": {
+    "closed_cycle_weight": "1/256",
+    "cycle_length": 4,
+    "edge_biases": [
+      "1/4",
+      "1/4",
+      "1/4",
+      "1/4"
+    ],
+    "global_center_neutral": true,
+    "per_vertex_center_even": false,
+    "positive_source": "1+(1/2)sigma0*sigma3",
+    "source_bias": "11/86"
+  },
+  "R9_source_repair": {
+    "arbitrary_positive_sources": true,
+    "exact_two_label_Walsh_cases": 128,
+    "signed_pair_biases": true
+  },
+  "cycles_added": 0,
+  "original_etd17_checker_replayed": false,
+  "review_baseline": "aa1ab7f2ee49fe6f4ecc0a6d21b187b2bb4f745b",
+  "scope": "new exact algebra/constants checks; no HW sampling, physical MC, or Lean",
+  "status": "PASS: R6--R8 constants/controls; R9 arbitrary-source shortcut REFUTED and exact repair checked"
+}

@@ -1,0 +1,39 @@
+{
+  "date": "2026-12-07",
+  "base_commit": "cd345b45b030d20de2c8f64762bc9dc0a29a729c",
+  "program_count": 4,
+  "cycle_count": 0,
+  "environment": "OPENBLAS_NUM_THREADS=1; Python; standard library, mpmath, scipy",
+  "records": [
+    {
+      "replay": "replays/tr-root-replay.txt",
+      "author_output": "tensor/CHECKS.txt",
+      "comparison": "byte-identical",
+      "stdout_sha256": "30f8eeae761a2d6231a13c7cc50bbdcc4fd1e934185d28b3cd2557bdb2769d32",
+      "exit_code": 0
+    },
+    {
+      "replay": "replays/pb-root-replay.txt",
+      "author_output": "physical/CHECKS.json",
+      "comparison": "identical JSON and bytes after removing the stdout-only final blank line",
+      "stdout_sha256": "53260fb4ace0ea0c3797cf6b10f0790abcb8a0ad913fd2ff1ceaae07ab93e6fb",
+      "exit_code": 0
+    },
+    {
+      "replay": "replays/es-root-replay.txt",
+      "author_output": "endpoint/CHECKS.txt",
+      "comparison": "byte-identical",
+      "stdout_sha256": "a5a72b80b868ed29df344ab4023c737f0a8138740c347b2df3be432e04bb9cea",
+      "exit_code": 0
+    },
+    {
+      "replay": "replays/rn-root-replay.json",
+      "author_output": "normalizer/RN-CHECKS.json",
+      "comparison": "byte-identical",
+      "stdout_sha256": "eb3334bf45846d08eb58da167f85474b38502e135576c3e2990bd24f0f2808b0",
+      "exit_code": 0
+    }
+  ],
+  "separate_agent_replay": "endpoint/RN-COLD-REPLAY.json matches normalizer/RN-CHECKS.json; physical/ES-REVIEW-CHECKS.txt replays endpoint/checks.py",
+  "scope": "Rational/algebraic certificates and separately labelled floating quadrature. No production Wilson MC, no Lean, no physical mass-gap certification."
+}
