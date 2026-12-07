@@ -1,0 +1,9 @@
+{
+  "id": "CV5",
+  "base_commit": "3a0d90b410aa1aaace9a0d27b4ded1c3bf09dc07",
+  "recorded_utc": "2026-12-07T07:39:09.007286+00:00",
+  "gate": "P1-PHYSICAL-HANDLE-CHANNEL / source support and partial-arm coverage",
+  "inherited_return": "CV1-CV2 supply actual independent conditional Wilson bulk links and arm convolution; CV4 retains the true six-staple scalar.",
+  "obstruction": "The inherited NC3 rule discards a whole handle as soon as one active source factor touches any of its links. For long real Wilson arms this yields an almost-certain coverage penalty even when many independent links survive. Taking independent activation probabilities without the source-tilted partition denominator is also invalid.",
+  "retrieval_plan": "Read a primary joint spin-bond/positive-decomposition argument, retain the exact augmented posterior, and condition only on touched LINKS rather than entire handles; derive all-spin surviving-length coverage, with an exact nontrivial binomial certificate."
+}

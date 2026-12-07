@@ -1,0 +1,154 @@
+{
+  "schema_version": 1,
+  "base_commit": "3a0d90b410aa1aaace9a0d27b4ded1c3bf09dc07",
+  "created_utc": "2026-12-07T07:45:37.390184+00:00",
+  "new_genuine_etd_cycles": 5,
+  "ids": [
+    "CV1",
+    "CV2",
+    "CV3",
+    "CV4",
+    "CV5"
+  ],
+  "events": [
+    {
+      "id": "CV1",
+      "prelookup_ticket": "CV1-trigger.json",
+      "prelookup_recorded_utc": "2026-12-07T07:27:48.567971+00:00",
+      "obstacle": "The two lines are not initially conditionally independent: four corner plaquettes each contain a link from each arm. Treating the two complete lines as independent drops these actual Wilson factors.",
+      "actual_primary_reading": [
+        {
+          "url": "https://arxiv.org/pdf/hep-lat/0503041",
+          "version": "v1",
+          "ref": "turn328714325view0",
+          "scope": "Section1 Eq1 and the local staple/normalized heat-bath explanation on PDF page2.",
+          "mechanism": "Exact local conditional staple law; no numerical or continuum conclusion imported."
+        }
+      ],
+      "return": "Exact original4D incidence gives a minimum two-link corner collar and checkerboard packing; conditional Wilson bulk links factor into noncentral vMF laws while their Bessel scalar stays outside.",
+      "proof": "CV1-ACTUAL-WILSON-COLLAR.md",
+      "evidence_status": [
+        "PROVED-DRAFT",
+        "EXACT-FINITE-CERTIFICATE"
+      ],
+      "exact_assertions": 63,
+      "next_obstacle": "Single high-beta link is not L2-close to Haar; require long-arm convolution."
+    },
+    {
+      "id": "CV2",
+      "prelookup_ticket": "CV2-trigger.json",
+      "prelookup_recorded_utc": "2026-12-07T07:32:06.403286+00:00",
+      "obstacle": "At high beta a single conditional link is concentrated and its center-even L2 distance to Haar is large; the NC1 small-density premise is false per link. A trace coefficient alone cannot be promoted to a uniform matrix channel.",
+      "actual_primary_reading": [
+        {
+          "url": "https://arxiv.org/pdf/1010.3346",
+          "version": "v1",
+          "ref": "turn410791632view0",
+          "scope": "Section1 Eqs1-8, including recurrence conversion of Turan and ratio inequalities.",
+          "mechanism": "Order-log-concavity gives decreasing Bessel ratios; recurrence bounds the full arm representation tail."
+        }
+      ],
+      "return": "Convolve actual conditional links before comparing matrices. Complete even-density tail bounded by F(q_beta^(2n)); O(beta) fresh links realize an all-spin bare-commutator contraction.",
+      "proof": "CV2-WILSON-ARM-CONVOLUTION.md",
+      "evidence_status": [
+        "PROVED-DRAFT",
+        "EXACT-FINITE-CERTIFICATE"
+      ],
+      "exact_assertions": 45,
+      "next_obstacle": "Normalized bare-loop smoothing has no proved global cocycle/core eligibility."
+    },
+    {
+      "id": "CV3",
+      "prelookup_ticket": "CV3-trigger.json",
+      "prelookup_recorded_utc": "2026-12-07T07:34:33.903077+00:00",
+      "obstacle": "Its strength increases with bare perimeter N/beta; no identity identifies the contracted commutator word with the global center-cocycle class mark or the twisted-core likelihood. Treating these as identical would erase the retained class scalar.",
+      "actual_primary_reading": [
+        {
+          "url": "https://arxiv.org/pdf/hep-lat/0211004",
+          "version": "v3",
+          "ref": "turn615593277view0",
+          "scope": "Section2 Eqs3-7, transition-function consistency and lattice twist-stack implementation.",
+          "mechanism": "External twist is a global class and is not an arbitrary bare holonomy value."
+        },
+        {
+          "url": "https://arxiv.org/pdf/hep-lat/0002004",
+          "version": "v2",
+          "ref": "turn615593277view1",
+          "scope": "PDF pages2-4, Eqs1-2 and center-change relocation versus winding obstruction.",
+          "mechanism": "A periodic change of link lifts moves a twist stack within its class but cannot remove winding."
+        }
+      ],
+      "return": "Exact center-coboundary obstruction and fixed-class ±I commutator controls reject identification of the contracted bare word with the global twist mark.",
+      "proof": "CV3-GLOBAL-MARK-ELIGIBILITY.md",
+      "evidence_status": [
+        "PROVED-DRAFT",
+        "EXACT-FINITE-CERTIFICATE"
+      ],
+      "exact_assertions": 7,
+      "next_obstacle": "Actual class-dependent retained scalar remains after normalized arm averaging."
+    },
+    {
+      "id": "CV4",
+      "prelookup_ticket": "CV4-trigger.json",
+      "prelookup_recorded_utc": "2026-12-07T07:36:21.364314+00:00",
+      "obstacle": "Using normalized independent arm densities forgets the product of Bessel normalizers in the actual retained Wilson law. A uniform conditional commutator bound does not price this class-dependent scalar.",
+      "actual_primary_reading": [
+        {
+          "url": "https://arxiv.org/pdf/hep-lat/0108014",
+          "version": "v1",
+          "ref": "turn943459412view0",
+          "scope": "Sections3.2-3.3 Eqs3.6-3.9, normalized sublattice integrals and exact outer expectation.",
+          "mechanism": "Conditional matrix averages retain sublattice partition functions and actual boundary law; SU3 dynamics not transplanted."
+        }
+      ],
+      "return": "Expose the actual six-staple Bessel normalizer and alignment-sensitive local price; coherent R=I retains an O(beta) scalar bill despite long-arm normalized contraction.",
+      "proof": "CV4-SIX-STAPLE-SCALAR.md",
+      "evidence_status": [
+        "PROVED-DRAFT",
+        "EXACT-FINITE-CERTIFICATE"
+      ],
+      "exact_assertions": 14,
+      "next_obstacle": "Whole-handle coverage overcharges local source support; source posterior must be kept."
+    },
+    {
+      "id": "CV5",
+      "prelookup_ticket": "CV5-trigger.json",
+      "prelookup_recorded_utc": "2026-12-07T07:39:09.007286+00:00",
+      "obstacle": "The inherited NC3 rule discards a whole handle as soon as one active source factor touches any of its links. For long real Wilson arms this yields an almost-certain coverage penalty even when many independent links survive. Taking independent activation probabilities without the source-tilted partition denominator is also invalid.",
+      "actual_primary_reading": [
+        {
+          "url": "https://www.math.ucla.edu/~lchayes/lchayes_website_folder/old_publications_folder/graph_rep_1.pdf",
+          "version": "PhysicaA239(1997)542-601",
+          "ref": "turn692021433view0",
+          "scope": "Section2.1 Eqs2.5-2.8, multispin and boundary remarks, Lemma2.1 proof.",
+          "mechanism": "Positive graph expansion retains constraints and dependent graph marginal; continuous source proof supplied here."
+        }
+      ],
+      "return": "Salvage partially covered arms under the exact source-tilted augmented law; disjoint private source integration uses actual conditional mass rather than a supremum. Correlated support and full-tail reference targets checked exactly.",
+      "proof": "CV5-PARTIAL-ARM-SOURCE-COVERAGE.md",
+      "evidence_status": [
+        "PROVED-DRAFT",
+        "EXACT-FINITE-CERTIFICATE"
+      ],
+      "exact_assertions": 406,
+      "next_obstacle": "Find original-law mark-changing representation/overlap tying actual normalized channel to global class while paying retained alignment scalar, source law and continuum matching."
+    }
+  ],
+  "not_counted": [
+    "inherited NC1-NC3 and their reviews",
+    "root-coordinated three-lab/community refresh",
+    "source searches without return",
+    "exact replay and publication",
+    "same-team cold review"
+  ],
+  "external_fable": "paused; none claimed",
+  "physical_mass_gap": "OPEN",
+  "exact_assertions_total": 535,
+  "command": "python checks.py > CHECKS.json",
+  "dependencies": [
+    "latest frozen repository state",
+    "inherited NC1 matrix estimate and H_1/16(I)<83 complete-tail certificate",
+    "inherited NC2 full-conditioning warning",
+    "inherited NC3 exact activation posterior (modified here at link level)"
+  ]
+}

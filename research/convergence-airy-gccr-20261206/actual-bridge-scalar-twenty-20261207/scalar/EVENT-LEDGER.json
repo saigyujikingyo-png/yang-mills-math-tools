@@ -1,0 +1,152 @@
+{
+  "schema_version": 1,
+  "chain": "class-scalar",
+  "base_commit": "3a0d90b410aa1aaace9a0d27b4ded1c3bf09dc07",
+  "completed_genuine_etd_cycles": 5,
+  "events": [
+    {
+      "id": "DS1",
+      "previous": "TS3 actual exterior moments (inherited, not recounted)",
+      "gate": "P1-RELATIVE-PHYSICAL-CLASS-SCALAR",
+      "trigger_file": "DS1-TRIGGER.md",
+      "trigger_recorded_before_targeted_retrieval": true,
+      "failed_attack": "Use all continuous Wilson Schwinger–Dyson equations and positive moment matrices to determine the original two-class mass.",
+      "concrete_obstruction": "Label-resolved differential constraints are homogeneous in each class and invariant under separate mass changes.",
+      "retrieved_primary_sources": [
+        {
+          "url": "https://arxiv.org/html/2404.16925v2",
+          "scope": "Kazakov–Zheng, Section 2.3 Eqs.20–29 and Appendix B Eqs.87–89; v2 HTML read, versionless PDF independently identified as v4."
+        }
+      ],
+      "operation": "Separate componentwise invariant equations from the cross-sector common-base normalization.",
+      "new_return": "An arbitrary mixture of the two actual normalized sector laws satisfies all continuous score identities and all Gram positivity; these constraints alone cannot select the true prior. Exact rational SU(2) polynomial controls retain arbitrary priors.",
+      "proof_file": "DS1-CONTINUOUS-MASS-BLINDNESS.md",
+      "check_file": "ds_checks.py",
+      "output_file": "DS-CHECKS.json",
+      "evidence": [
+        "PROVED-DRAFT",
+        "EXACT-FINITE-CERTIFICATE for finite rational assertions only"
+      ],
+      "next_obstacle": "Need an equation that explicitly compares original unnormalised sector weights.",
+      "counted_as_new_genuine_etd": true,
+      "physical_gap": "OPEN"
+    },
+    {
+      "id": "DS2",
+      "previous": "DS1",
+      "gate": "P1-RELATIVE-PHYSICAL-CLASS-SCALAR",
+      "trigger_file": "DS2-TRIGGER.md",
+      "trigger_recorded_before_targeted_retrieval": true,
+      "failed_attack": "Add a cross-class expectation of w1/w0.",
+      "concrete_obstruction": "Raw likelihood ratios range exponentially across a twist sheet and give a poorly conditioned finite certificate.",
+      "retrieved_primary_sources": [
+        {
+          "url": "https://people.eecs.berkeley.edu/~jordan/sail/readings/archive/meng-wong.pdf",
+          "scope": "Meng–Wong (1996), Section 2 printed pp.834–835 Eqs.2.1–2.3 and proof; also Bennett (1976) Section IIa Eqs.2–4, printed pp.246–249."
+        }
+      ],
+      "operation": "Use a bounded bridge with the same unnormalised overlap numerator under both actual measures.",
+      "new_return": "h0=w1/(w0+w1), h1=w0/(w0+w1) yield Z1/Z0=E0h0/E1h1; a single discrete stationarity constraint fixes the prior. Exact monotone interval propagation retains normalizers.",
+      "proof_file": "DS2-BOUNDED-DISCRETE-ANCHOR.md",
+      "check_file": "ds_checks.py",
+      "output_file": "DS-CHECKS.json",
+      "evidence": [
+        "PROVED-DRAFT",
+        "EXACT-FINITE-CERTIFICATE for finite rational assertions only"
+      ],
+      "next_obstacle": "The overlap can remain exponentially rare even when the class masses are equal.",
+      "counted_as_new_genuine_etd": true,
+      "physical_gap": "OPEN"
+    },
+    {
+      "id": "DS3",
+      "previous": "DS2",
+      "gate": "P1-RELATIVE-PHYSICAL-CLASS-SCALAR",
+      "trigger_file": "DS3-TRIGGER.md",
+      "trigger_recorded_before_targeted_retrieval": true,
+      "failed_attack": "Integrate actual private Wilson variables before applying the bounded bridge.",
+      "concrete_obstruction": "Averaging under an arbitrary exterior is not the harmonic bridge of marginal weights and may silently erase unequal priors.",
+      "retrieved_primary_sources": [
+        {
+          "url": "https://people.lids.mit.edu/yp/homepage/data/LN_fdiv.pdf",
+          "scope": "Section 7.2 Theorem 7.1 with conditional Jensen proof and Theorem 7.2, printed pp.76–77."
+        }
+      ],
+      "operation": "Disintegrate under the actual pooled law and retain the conditional-variance remainder.",
+      "new_return": "H_R-H equals the unnormalised pooled conditional variance of the class posterior and is nonnegative; both anchors improve by the same exact factor. The class prior is unchanged.",
+      "proof_file": "DS3-PRIVATE-INTEGRATION-GAIN.md",
+      "check_file": "ds_checks.py",
+      "output_file": "DS-CHECKS.json",
+      "evidence": [
+        "PROVED-DRAFT",
+        "EXACT-FINITE-CERTIFICATE for finite rational assertions only"
+      ],
+      "next_obstacle": "Improved actual expectations still require relative rather than additive error control.",
+      "counted_as_new_genuine_etd": true,
+      "physical_gap": "OPEN"
+    },
+    {
+      "id": "DS4",
+      "previous": "DS3",
+      "gate": "P1-RELATIVE-PHYSICAL-CLASS-SCALAR",
+      "trigger_file": "DS4-TRIGGER.md",
+      "trigger_recorded_before_targeted_retrieval": true,
+      "failed_attack": "Certify bounded-anchor expectations with an original-law Poisson correction.",
+      "concrete_obstruction": "An absolute residual independent of rare overlap leaves the desired class ratio uncontrolled; the source score and boundary flux cannot be omitted.",
+      "retrieved_primary_sources": [
+        {
+          "url": "https://arxiv.org/pdf/cond-mat/9911396",
+          "scope": "Assaraf–Caffarel, Eqs.5–11 and constant-observable equation, printed pp.2–3."
+        }
+      ],
+      "operation": "Add an actual invariant-generator zero-mean control and verify a pointwise relative residual.",
+      "new_return": "|h-c-Lf|<=delta h implies c/(1+delta)<=E h<=c/(1-delta); combine the two source-correct intervals with DS2. No physical mixing rate is assumed.",
+      "proof_file": "DS4-RELATIVE-POISSON-CERTIFICATE.md",
+      "check_file": "ds_checks.py",
+      "output_file": "DS-CHECKS.json",
+      "evidence": [
+        "PROVED-DRAFT",
+        "EXACT-FINITE-CERTIFICATE for finite rational assertions only"
+      ],
+      "next_obstacle": "A sampled or floating Poisson fit is not a uniform certificate, especially at radial endpoints.",
+      "counted_as_new_genuine_etd": true,
+      "physical_gap": "OPEN"
+    },
+    {
+      "id": "DS5",
+      "previous": "DS4",
+      "gate": "P1-RELATIVE-PHYSICAL-CLASS-SCALAR",
+      "trigger_file": "DS5-TRIGGER.md",
+      "trigger_recorded_before_targeted_retrieval": true,
+      "failed_attack": "Materialize DS4 for the true six-staple conditional Wilson factors exp(6x),exp(4x), retaining common exp(5x).",
+      "concrete_obstruction": "The logistic anchor is nonpolynomial and finite sampled residuals cannot certify the entire compact interval.",
+      "retrieved_primary_sources": [
+        {
+          "url": "https://www.cs.utep.edu/vladik/coprod.21/garloff.pdf",
+          "scope": "Adm–Garloff–Titi–Elgayar Section 2 Eq.2 and Section 3 Theorem 1 (q=1); DLMF 4.2.19 exponential series."
+        }
+      ],
+      "operation": "Multiply the relative residual by its logistic denominator, pay an exact Taylor tail, and enclose rational polynomial ranges via Bernstein coefficients on 16 cells.",
+      "new_return": "A degree-24 rational Poisson candidate yields delta0<3.579e-13 and delta1<3.911e-13, and the local six-face factor bias lies in (0.61466230202218,0.61466230202266). Independent rational Bessel series is contained in that interval.",
+      "proof_file": "DS5-SIX-STAPLE-RATIONAL-CERTIFICATE.md",
+      "check_file": "ds_checks.py",
+      "output_file": "DS-CHECKS.json",
+      "evidence": [
+        "PROVED-DRAFT",
+        "EXACT-FINITE-CERTIFICATE for finite rational assertions only"
+      ],
+      "next_obstacle": "Extend certificates to the actual retained/source law or collective coarse blocks; local factor bias is not the full twist ratio.",
+      "counted_as_new_genuine_etd": true,
+      "physical_gap": "OPEN"
+    }
+  ],
+  "excluded_from_cycle_count": [
+    "candidate generation",
+    "171 exact assertions",
+    "independent positive-series validation",
+    "cold reviews",
+    "source-index refresh",
+    "publication"
+  ],
+  "scope": "Five new causal derivation/retrieval/return events; no independent external model or kernel replay."
+}

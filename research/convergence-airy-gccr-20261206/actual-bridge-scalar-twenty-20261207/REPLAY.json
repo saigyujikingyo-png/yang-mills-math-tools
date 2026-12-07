@@ -1,0 +1,107 @@
+{
+  "status": "PASS",
+  "new_etd_cycles": 0,
+  "main_programs": 8,
+  "python": "3.12.16",
+  "sympy": "1.14.0",
+  "runs": [
+    {
+      "directory": "survival",
+      "script": "check_survival.py",
+      "exit_code": 0,
+      "output": "CHECKS.json",
+      "byte_identical": true,
+      "json_equivalent": true,
+      "exact_assertions": 171,
+      "script_sha256": "500b4b30b230066dbc213c6b8cfe848216ed5bc4cae758a6d8c24960f84ef351",
+      "output_sha256": "16639653243a99e612ce7d1d80e141514e2784c6abc192c757a869266613edf9",
+      "elapsed_seconds": 0.074
+    },
+    {
+      "directory": "collars",
+      "script": "checks.py",
+      "exit_code": 0,
+      "output": "CHECKS.json",
+      "byte_identical": true,
+      "json_equivalent": true,
+      "exact_assertions": 535,
+      "script_sha256": "a4ddcb2a25c425ed86dd2858c70a74296eaf0ce8d437e9c2fb94377156bfbcf5",
+      "output_sha256": "0d67e2f9bcd01d5600957e100fc332ed9c86ceb53456e05b9f4f973371df0dc1",
+      "elapsed_seconds": 0.285
+    },
+    {
+      "directory": "transverse",
+      "script": "check_tw1.py",
+      "exit_code": 0,
+      "output": "TW1-CHECKS.json",
+      "byte_identical": true,
+      "json_equivalent": true,
+      "exact_assertions": 307,
+      "script_sha256": "17d68aa60334bcbf68c71995b1dc0478bbf2a13970b40077db2c0630b20e65c9",
+      "output_sha256": "ed899c407774c341712585682b11e1df607ed0a5cf9f31a4c3fd5f5cd62e79ec",
+      "elapsed_seconds": 0.765
+    },
+    {
+      "directory": "transverse",
+      "script": "check_tw2.py",
+      "exit_code": 0,
+      "output": "TW2-CHECKS.json",
+      "byte_identical": true,
+      "json_equivalent": true,
+      "exact_assertions": 10023,
+      "script_sha256": "6694ea968c2c71fe32abc20f08e28f23829eb622e5aaea94c9a81eff2c271894",
+      "output_sha256": "cb8f247cfd5c9b1f6858441a74739b16d94d167c387c26c56c13449d1f7f3bb4",
+      "elapsed_seconds": 0.888
+    },
+    {
+      "directory": "transverse",
+      "script": "check_tw3.py",
+      "exit_code": 0,
+      "output": "TW3-CHECKS.json",
+      "byte_identical": true,
+      "json_equivalent": true,
+      "exact_assertions": 219,
+      "script_sha256": "1e8ee883ca9f13a8f34cfd977fc4c052bbbb4b7219b96d14c2c3be8761fb8f9c",
+      "output_sha256": "905fe2d64c5edcb56932688d848dca648497ff619affed06df62f646a7def071",
+      "elapsed_seconds": 0.575
+    },
+    {
+      "directory": "transverse",
+      "script": "check_tw4.py",
+      "exit_code": 0,
+      "output": "TW4-CHECKS.json",
+      "byte_identical": true,
+      "json_equivalent": true,
+      "exact_assertions": 76,
+      "script_sha256": "05166a43625591ab5ab900e1a4e1c55f5fff7d2f13c179a3eb674f06c2a26d4e",
+      "output_sha256": "ed9c5f7f616e53bc6cd6c4fbd282a81f6e1be522ff62047b20dfeaa7a56f0462",
+      "elapsed_seconds": 0.555
+    },
+    {
+      "directory": "transverse",
+      "script": "check_tw5.py",
+      "exit_code": 0,
+      "output": "TW5-CHECKS.json",
+      "byte_identical": true,
+      "json_equivalent": true,
+      "exact_assertions": 32,
+      "script_sha256": "22ee2f7400a46cd46317d605cfb1830e72b7c90a130709d89037bcfba5724f81",
+      "output_sha256": "d6ce3ee74705397f0cf150d39223d6179f0ab59453cf37b9f64bf0848dc57ffe",
+      "elapsed_seconds": 0.662
+    },
+    {
+      "directory": "scalar",
+      "script": "ds_checks.py",
+      "exit_code": 0,
+      "output": "DS-CHECKS.json",
+      "byte_identical": true,
+      "json_equivalent": true,
+      "exact_assertions": 171,
+      "script_sha256": "0828283554fe6211573dbd1a2410a5446c405418546dd2c1944e6da82e30ce7b",
+      "output_sha256": "3f10abeebfc08c9ba64515f5cb1dad4a9054c7079e86e1e80e096933baa9f372",
+      "elapsed_seconds": 0.434
+    }
+  ],
+  "exact_assertions_total": 11534,
+  "note": "Exact output bytes compared in temporary copies. Assertion totals count code checks, not mathematical cycles. TW5 floating quadrature is not run or certified here."
+}

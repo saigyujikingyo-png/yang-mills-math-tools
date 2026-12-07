@@ -1,0 +1,48 @@
+{
+  "cycle": "TW3",
+  "exact_assertions": 219,
+  "results": {
+    "pair": {
+      "vertices": 2,
+      "incident_plaquettes": 11,
+      "grounded_edge_resistance_exact": "2/7",
+      "det_unmarked": "35",
+      "det_marked": "15",
+      "prefactor_squared_exact": "343/27"
+    },
+    "trimer": {
+      "vertices": 3,
+      "incident_plaquettes": 16,
+      "grounded_edge_resistance_exact": "59/204",
+      "det_unmarked": "204",
+      "det_marked": "86",
+      "prefactor_squared_exact": "1061208/79507"
+    },
+    "square": {
+      "vertices": 4,
+      "incident_plaquettes": 20,
+      "grounded_edge_resistance_exact": "7/24",
+      "det_unmarked": "1152",
+      "det_marked": "480",
+      "prefactor_squared_exact": "1728/125"
+    },
+    "cube2": {
+      "vertices": 8,
+      "incident_plaquettes": 36,
+      "grounded_edge_resistance_exact": "94/315",
+      "det_unmarked": "1157625",
+      "det_marked": "466725",
+      "prefactor_squared_exact": "31255875/2048383"
+    },
+    "cube3": {
+      "vertices": 27,
+      "incident_plaquettes": 108,
+      "grounded_edge_resistance_exact": "1735/5712",
+      "det_unmarked": "170875128460147163136",
+      "det_marked": "67069684525148798976",
+      "prefactor_squared_exact": "23295638016/1408694561"
+    }
+  },
+  "unbounded_graph_claim": "proved by Fourier Cauchy-Schwarz, not extrapolated from examples",
+  "asymptotic_scope": "fixed finite graph beta to infinity; no uniform block-size remainder"
+}

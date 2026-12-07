@@ -1,0 +1,47 @@
+{
+  "review_scope": "SC4 and SC5; SC1/SC2 read dependencies, not new events",
+  "input_sha256": {
+    "SC4-UNEQUAL-CLOCK-LIKELIHOOD.md": "8f6b023508e440ec1a229bb40d5b80bff9e42e033fb774ef21bb1d0d649a162b",
+    "SC5-ALL-SPLIT-UNSIGNED-NOGO.md": "43fa7f4454357ee105ebcdda1ee64e936748835074bb91d593125cc895b7b8d5",
+    "SC1-ACTUAL-MIDDLE-POSTERIOR.md": "b18514edf11a59106d2505476b16c572fe793b5bf40b443e7668a86e98ceac03",
+    "SC2-UNSIGNED-UV-LOCK.md": "fceff343e7a9670f0c8300a890b08cdbf9e2857c75171ee92e922941a22f00dd",
+    "check_survival.py": "500b4b30b230066dbc213c6b8cfe848216ed5bc4cae758a6d8c24960f84ef351"
+  },
+  "replay": {
+    "claims": "Analytical SC proofs pay all SU(2) tails; Q8 tests are nonabelian algebra controls, not Wilson data.",
+    "counts": {
+      "SC1_Q8_middle_disintegration": 64,
+      "SC1_Q8_normalization": 8,
+      "SC1_original_source_mixture": 2,
+      "SC2_exact_guards": 7,
+      "SC2_product_survival": 10,
+      "SC3_common_bit": 8,
+      "SC3_equivariant_trial": 8,
+      "SC3_exact_guards": 1,
+      "SC4_actual_latent_mixture": 15,
+      "SC4_conditional_fractional_moment": 21,
+      "SC4_exact_guards": 2,
+      "SC5_atomic_measure_moment": 16,
+      "SC5_exact_guards": 5,
+      "SC5_loss_bound": 4
+    },
+    "rational_all_split_examples": {
+      "4^3x8_R_upper": "32/23283064365386962890625",
+      "4^4_R_upper": "32/152587890625",
+      "m_beta_upper_beta_ge_1": "1/5 (strict)"
+    },
+    "status": "EXACT-FINITE-CERTIFICATE (finite algebra and displayed rational guards only)",
+    "total_assertions": 171
+  },
+  "additional_exact_measure_checks": {
+    "count": 120,
+    "scope": "Q8 arbitrary positive atomic residuals, noncommutative V=qR^-1 pushforward, mass-only pointwise moment bound and conditional products. No independent SU2 heat estimate claimed."
+  },
+  "inputs_unchanged_during_review": {
+    "SC4-UNEQUAL-CLOCK-LIKELIHOOD.md": true,
+    "SC5-ALL-SPLIT-UNSIGNED-NOGO.md": true,
+    "SC1-ACTUAL-MIDDLE-POSTERIOR.md": true,
+    "SC2-UNSIGNED-UV-LOCK.md": true,
+    "check_survival.py": true
+  }
+}

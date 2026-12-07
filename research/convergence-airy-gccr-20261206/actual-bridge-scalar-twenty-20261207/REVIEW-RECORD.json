@@ -1,0 +1,75 @@
+{
+  "date": "2026-12-07",
+  "new_etd_cycles": 0,
+  "status": "SCOPED-PASS",
+  "reviews": [
+    {
+      "reviewer": "/root/noncentral_handle_round",
+      "scope": "SC1\u2013SC3, same-team separate-task cold review; inherited prefix theorem/source eligibility are inputs.",
+      "artifact": "reviews/review-sc-current.md",
+      "checks": "reviews/review-sc-current-checks.json"
+    },
+    {
+      "reviewer": "/root/noncentral_handle_round",
+      "scope": "SC4\u2013SC5 deterministic-allocation, residual-measure and exact likelihood-product proof.",
+      "artifact": "reviews/review-sc45-current.md",
+      "checks": "reviews/review-sc45-current-checks.json"
+    },
+    {
+      "reviewer": "/root",
+      "scope": "CV1\u2013CV5 and TW1\u2013TW5 conditional-law, topology, normalizer, capacity, quartic and source-power review.",
+      "artifact": "reviews/review-cv-tw-current.md"
+    },
+    {
+      "reviewer": "/root/transverse_source_round",
+      "scope": "DS1, DS3, DS4, DS5 with DS2 interval orientation; exact candidate replay.",
+      "artifact": "transverse/reviews/REVIEW-DS.md",
+      "checks": "transverse/reviews/DS-REPLAY.txt"
+    }
+  ],
+  "minor_repairs": [
+    {
+      "file": "scalar/DS1-CONTINUOUS-MASS-BLINDNESS.md",
+      "change": "checks.py navigation corrected to ds_checks.py after review; mathematical content and executable candidate unchanged."
+    },
+    {
+      "file": "transverse/TW1-THREE-LINK-SEPARATOR.md",
+      "before_sha256": "8e355b663ea9d876ae7748f72737c052b50687699a5a0afc9f993f16d8d54187",
+      "after_sha256": "e32b013c2e2af7b2b9d4ae37a8dbf21f31a0739138ed58d3bbc076998fc07234",
+      "changed_control_bytes": 2,
+      "repair": "Literal CR from a Python TeX rm escape replaced by literal backslash-r. No mathematical change."
+    },
+    {
+      "file": "transverse/TW5-CRITICAL-SOURCE-NORMALIZER.md",
+      "before_sha256": "457a38193424ce3e08fb3654f24a4534e343c7ac02e48d9ccbdcac856a67f59d",
+      "after_sha256": "1deffde6db3fe21e71b09290c3132ffcbbc43e6caa36458f50494f81db519be3",
+      "changed_control_bytes": 1,
+      "repair": "Literal CR from a Python TeX rm escape replaced by literal backslash-r. No mathematical change."
+    }
+  ],
+  "external_fable": "PAUSED; no session claimed",
+  "external_neon": "No session claimed",
+  "new_lean_or_comparator": false,
+  "production_wilson_mc": false,
+  "unreviewed_as_proved": [
+    "typical original exteriors",
+    "global physical class smallness",
+    "physical-time spectral contraction",
+    "spatial ascent",
+    "continuum mass gap"
+  ],
+  "physical_mass_gap": "OPEN",
+  "concurrent_intake": {
+    "checkpoint": "fa428744e56e42daf8bcb8dbf273ee6b48ad1ffc",
+    "new_etd_cycles": 0,
+    "complete_text_read": true,
+    "scope": "Selected R17/R18/R20 analytical reconciliation; no full ETD19 or anonymous resolution audit, no unavailable external-code replay.",
+    "source_review": "reviews/REVIEW-ETD19-R17-R18.md",
+    "integration": "CONCURRENT-ETD19-INTEGRATION.md",
+    "final_integration_parent": "8047981ee6b836a853928f6cfd9ead326ea46835",
+    "heat_review": "reviews/etd19/RECONCILE-ETD19-R20.md",
+    "heat_checks": "reviews/etd19/R20-TRANSFER-CHECKS.json",
+    "additional_exact_rational_guards": 13,
+    "guards_count_toward_twenty": false
+  }
+}

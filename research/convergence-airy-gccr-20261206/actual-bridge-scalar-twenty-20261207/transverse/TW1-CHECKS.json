@@ -1,0 +1,30 @@
+{
+  "cycle": "TW1",
+  "geometry": "three parallel U2 links; 16 incident plaquettes",
+  "center_staple": "exactly zero in specified actual exterior",
+  "assertions_exact": 307,
+  "source": "unweighted conditional control only; general source remains in conditional expectation",
+  "results": {
+    "1/2": {
+      "full_spin_bias_interval": [
+        "0.015749301646626702264026824860293988848061981534083",
+        "0.015749301646626702264026824860293988848061982889724"
+      ],
+      "tail_upper": "1.3346659786603591406389787439244838023117289710155E-45"
+    },
+    "1": {
+      "full_spin_bias_interval": [
+        "0.11913244265406994586249958071284466365786389634190",
+        "0.11913244265406994586249958071284466406398105446368"
+      ],
+      "tail_upper": "3.6379134806413741448214490460411714201197479971685E-37"
+    },
+    "2": {
+      "full_spin_bias_interval": [
+        "0.51497448047143416852009218061166378447180369516011",
+        "0.51497448047143416852009218075607141723512186369220"
+      ],
+      "tail_upper": "1.0197854232769123886729987340037679000064190808154E-28"
+    }
+  }
+}

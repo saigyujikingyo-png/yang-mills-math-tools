@@ -1,0 +1,73 @@
+{
+  "scope": "zero-cycle conditional R20/SC5 reconciliation; not independent prefix proof",
+  "frozen_concurrent_head": "fa428744e56e42daf8bcb8dbf273ee6b48ad1ffc",
+  "exact_guard_count": 13,
+  "guards": [
+    {
+      "name": "delta_decreases_beta_ge_1",
+      "pass": true,
+      "detail": "-44/5"
+    },
+    {
+      "name": "delta_beta1_lt_quarter",
+      "pass": true,
+      "detail": "Taylor through degree40 >16*19^3"
+    },
+    {
+      "name": "all_image_relative_tail_lt_one",
+      "pass": true,
+      "detail": "92/405"
+    },
+    {
+      "name": "heat_bound_increases_to_t1",
+      "pass": true,
+      "detail": "21/80"
+    },
+    {
+      "name": "sqrt5_upper",
+      "pass": true,
+      "detail": "81/16"
+    },
+    {
+      "name": "sqrt2_lower",
+      "pass": true,
+      "detail": "49/25"
+    },
+    {
+      "name": "transfer_constant_lt40",
+      "pass": true,
+      "detail": "5500/147"
+    },
+    {
+      "name": "transfer_exponent",
+      "pass": true,
+      "detail": "13/16"
+    },
+    {
+      "name": "m_prime_decreases_beta_ge16",
+      "pass": true,
+      "detail": "-11/16"
+    },
+    {
+      "name": "m_prime_beta16_lt_one_over40",
+      "pass": true,
+      "detail": "Taylor through degree40 >409600"
+    },
+    {
+      "name": "prefix_vs_four_volume_exponent",
+      "pass": true,
+      "detail": "649/150"
+    },
+    {
+      "name": "odds_normalization",
+      "pass": true,
+      "detail": "L=2 ell_R20; tanh(L/2)=tanh(ell_R20)"
+    },
+    {
+      "name": "finite_4cubed_stack_union",
+      "pass": true,
+      "detail": "1/1342177280000000000000000"
+    }
+  ],
+  "checked_source_sha256": "a7d044438e46761eb26172ead746c99e3a085beb4f854ef4ee11a99a8996c735"
+}

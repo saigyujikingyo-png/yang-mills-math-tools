@@ -1,0 +1,140 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-07",
+  "base_commit": "3a0d90b410aa1aaace9a0d27b4ded1c3bf09dc07",
+  "gate": "P1-HEAT-COLLISION-RELATIVE",
+  "subgate": "actual RC3 survival-weighted occupation",
+  "actual_genuine_cycle_count": 5,
+  "global_labs_community_refresh": "Coordinated by root; zero cycles here. No private model access or external session claimed.",
+  "evidence": "PROVED-DRAFT; exact finite/rational checks separately labelled; no Wilson MC, Lean or Comparator",
+  "events": [
+    {
+      "id": "SC1",
+      "trigger_file": "SC1-TRIGGER.md",
+      "trigger_precedes_lookup": true,
+      "failed_estimate": "Replacing the endpoint-tilted middle increment by its unconditional heat prior loses original source and normalizer.",
+      "sources": [{
+        "title": "A survey of the Schroedinger problem and some of its connections with optimal transport",
+        "authors": "Christian Leonard",
+        "version": "arXiv:1308.0215v1",
+        "url": "https://arxiv.org/pdf/1308.0215",
+        "read_scope": "Section3 Definition3.2, equations3.1-3.4 and full Theorem3.4 proof, printed pp16-17",
+        "retrieval_refs": ["turn922749277view0", "turn472207594view0", "turn472207594view1"],
+        "operation": "Keep positive endpoint tilting and its own conditional denominator. No optimal transport theorem imported."
+      }],
+      "return_file": "SC1-ACTUAL-MIDDLE-POSTERIOR.md",
+      "new_return": "Exact corrected-plaquette middle posterior; source-uniform upper envelope; exact augmentation/full-bridge/quotient pushforward identification.",
+      "verification": "Q8 exact disintegration and correlated original-source mixture checks",
+      "next_obstacle": "Does actual short-time concentration make the desired occupation fail?",
+      "status": "PROVED-DRAFT"
+    },
+    {
+      "id": "SC2",
+      "trigger_file": "SC2-TRIGGER.md",
+      "trigger_precedes_lookup": true,
+      "failed_estimate": "Actual RC3 probability of |r_j|<=1/2 might vanish because the middle increments are UV pinned.",
+      "sources": [
+        {
+          "title": "Sharp estimates of the spherical heat kernel",
+          "authors": "Adam Nowak, Peter Sjogren, Tomasz Z. Szarek",
+          "version": "arXiv:1802.09385v2",
+          "url": "https://arxiv.org/pdf/1802.09385",
+          "read_scope": "Printed pp2-3 recurrence1, circle periodization2 and differentiation explanation; no general global-estimate constant imported",
+          "retrieval_refs": ["turn418313314view1", "turn614563996view1"],
+          "operation": "Differentiate the full circle image series into the normalized S3 heat kernel and pay all images."
+        },
+        {
+          "title": "Pointwise monotonicity of heat kernels",
+          "authors": "Alonso-Oran, Chamizo, Martinez, Mas",
+          "version": "arXiv:1807.11072v2",
+          "url": "https://arxiv.org/pdf/1807.11072",
+          "read_scope": "Theorem1.1; Section2 printed pp4-5 radial regularization and maximum-principle proof",
+          "retrieval_refs": ["turn418313314view0", "turn300545745view0"],
+          "operation": "Use radial monotonicity to reduce an antipodal likelihood ratio to two explicit radii."
+        }
+      ],
+      "return_file": "SC2-UNSIGNED-UV-LOCK.md",
+      "new_return": "Equal-thirds actual-source lower bound Z_K>=1-2000|S|beta^2e^-22beta-16K e^-72beta, with survival-law upper occupation bound.",
+      "verification": "Exact rational prefactor, image-tail, exponent, product/survival guards; analytic full-tail proof",
+      "next_obstacle": "Could the correctly normalized odd conditional operator retain useful contraction?",
+      "status": "PROVED-DRAFT"
+    },
+    {
+      "id": "SC3",
+      "trigger_file": "SC3-TRIGGER.md",
+      "trigger_precedes_lookup": true,
+      "failed_estimate": "A relative odd bridge norm may still contain an almost perfectly shared endpoint center bit.",
+      "sources": [{
+        "title": "Deterministic Randomness Extraction from Generalized and Distributed Santha-Vazirani Sources",
+        "authors": "Salman Beigi, Omid Etesami, Amin Gohari",
+        "version": "ECCC TR14-179, 2014-12-20",
+        "url": "https://eccc.weizmann.ac.il/report/2014/179/download/",
+        "read_scope": "Section3.1 Definition11, Theorem13 and full alternate proof, printed pp13-15",
+        "retrieval_refs": ["turn116698342view0", "turn715313040view0"],
+        "operation": "Test maximal correlation with balanced approximately agreeing decisions; continuous adaptation proved directly, no finite-alphabet extraction theorem transplanted."
+      }],
+      "discovery_only": [
+        "Witsenhausen DOI10.1137/0128010: abstract only; full proof not read",
+        "Gacs-Korner commoninf.pdf: scan had no text; no proof imported"
+      ],
+      "return_file": "SC3-COMMON-BIT-OBSTRUCTION.md",
+      "new_return": "Actual equal-thirds odd norm rho_chi>=1-8000K beta^2e^-11beta, plus prescribed evaluation-factor L2 lower bound; signed scalar remains distinct.",
+      "verification": "Exact balanced-bit identity, equivariant trial and exponent guards; actual-source analytical proof",
+      "next_obstacle": "Unequal allocation remains a possible loophole; generic norms lose prescribed signed cancellation.",
+      "status": "PROVED-DRAFT"
+    },
+    {
+      "id": "SC4",
+      "trigger_file": "SC4-TRIGGER.md",
+      "trigger_precedes_lookup": true,
+      "failed_estimate": "All-face union control is too crude for larger middle time, while an initial signed semigroup reformulation makes no new estimate.",
+      "zero_count_rejected_attempt": "Rao-Blackwell endpoint integration returned the inherited semigroup ratio. A search of Blackwell/Casella-Robert was discovery only; no full proof read or counted.",
+      "sources": [{
+        "title": "Renyi Divergence and Kullback-Leibler Divergence",
+        "authors": "Tim van Erven, Peter Harremoes",
+        "version": "arXiv:1206.2459v2, 2014-04-24",
+        "url": "https://arxiv.org/pdf/1206.2459",
+        "read_scope": "SectionI.B equation5; Theorem28 equation42 and its finite-product proof, printed pp15-16",
+        "retrieval_refs": ["turn501869961view0", "turn486034642view0", "turn486034642view1"],
+        "operation": "Multiply fractional likelihood moments only after freezing the shared latent/original variables."
+      }],
+      "return_file": "SC4-UNEQUAL-CLOCK-LIKELIHOOD.md",
+      "new_return": "Conditional stack moment gives Z_K>=1-2sum_j m_(beta,eta)^Mj with residual fraction eta; extends no-go to unequal/inverse-polynomial residual clocks.",
+      "verification": "Exact conditional likelihood-product checks with correlated, source-weighted latent q; rational constants",
+      "next_obstacle": "Residual diagonal H_r(I) diverges at r=0; residual density may genuinely be singular.",
+      "status": "PROVED-DRAFT"
+    },
+    {
+      "id": "SC5",
+      "trigger_file": "SC5-TRIGGER.md",
+      "trigger_precedes_lookup": true,
+      "failed_estimate": "Residual L-infinity cost prevents a uniform clock bound and cannot be replaced by an unproved bounded density.",
+      "sources": [{
+        "title": "Gaussian heat kernel upper bounds via Phragmen-Lindelof theorem",
+        "authors": "Thierry Coulhon, Adam Sikora",
+        "version": "arXiv:math/0609429v1 as retrieved",
+        "url": "https://arxiv.org/pdf/math/0609429",
+        "read_scope": "Section4-4.1 printed pp13-15: normalized L1 test/pointwise-kernel passage, Claim1, equations4.1-4.3 and Theorem4.1 proof",
+        "retrieval_refs": ["turn360476244view0", "turn570823990view0", "turn892074896view0"],
+        "operation": "Control the kernel pointwise before integrating a positive measure; use mass, not input density maximum. Global-in-time polynomial theorem is not imported onto a compact group."
+      }],
+      "return_file": "SC5-ALL-SPLIT-UNSIGNED-NOGO.md",
+      "new_return": "Mass-only geometric-mean moment <=200 beta^2e^-7beta<1/5 uniformly over all deterministic middle allocations, including zero residual time. Actual unsigned bridge Z_K>=1-2sum_j m_beta^Mj, and all survival communications vanish in physical refinement.",
+      "verification": "Exact atomic-residual measure tests, all-image rational guards, monotonicity guard, finite-torus rational budgets; analytic all-tail proof",
+      "next_obstacle": "Actual prescribed signed endpoint cancellation or a genuinely coarse source-preserving carrier, not optimized bare unsigned survival.",
+      "status": "PROVED-DRAFT"
+    }
+  ],
+  "zero_count_operations": [
+    "Earlier RC1-RC3 and their reviews are not recounted",
+    "Root laboratory/community refresh",
+    "All checker runs, formatting, source reopenings within an event, hashes and publication",
+    "Rejected initial SC4 semigroup/Rao-Blackwell reformulation",
+    "Any subsequent independent-task cold review"
+  ],
+  "verification_command": "OPENBLAS_NUM_THREADS=1 python check_survival.py",
+  "verification_output": "CHECKS.json",
+  "exact_assertions": 171,
+  "physical_status": "OPEN",
+  "external_review": "None claimed; same-team independent-task review pending at packet sealing"
+}

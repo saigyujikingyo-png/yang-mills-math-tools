@@ -1,0 +1,11 @@
+{
+  "id": "TW4",
+  "base_commit": "3a0d90b410aa1aaace9a0d27b4ded1c3bf09dc07",
+  "time_utc": "2026-12-07T07:41:00.749852+00:00",
+  "gate": "P1-RELATIVE-PHYSICAL-CLASS-SCALAR",
+  "inherits": "TW3.2-TW3.6",
+  "attack": "Sum isolated marked-face capacity bounds over the full geometric sheet to justify the coherent reference and its relative determinant.",
+  "failed_estimate": "Diagonal capacities r_e<=1/3 do not bound the largest eigenvalue of the cross-capacity matrix B_M^T Q0^{-1}B_M. Summing rank-one stability estimates loses the needed threshold.",
+  "obstruction": "Need an exact collective negative-edge stability criterion, then a true sheet geometry check retaining every Dirichlet boundary staple and the global cocycle outside.",
+  "next_lookup": "Primary signed-Laplacian/effective-resistance stability theorem and Schur-complement proof; return with a planar 16-face sheet in a genuine64-link240-face block."
+}

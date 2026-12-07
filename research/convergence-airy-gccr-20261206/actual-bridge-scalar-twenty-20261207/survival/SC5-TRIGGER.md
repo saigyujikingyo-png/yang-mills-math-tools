@@ -1,0 +1,5 @@
+# SC5 before-search trigger — singular residual endpoint, no invented density bound
+
+SC4's collective likelihood method closes fixed-fraction and inverse-polynomial residual allocations. It still uses \(\|H_r*\rho_\beta\|_\infty\le H_r(I)\), which diverges as r=t0−s→0. The residual heat-clock mixture may genuinely have an integrable singularity, so a uniformly bounded residual density is not a legal repair.
+
+Failed estimate: a clock-uniform bound on the same conditional fractional likelihood moment with this residual L∞ price. Proposed repair before search: use only residual mass≤1 and a **pointwise** bound on \(\sqrt{H_s(V)H_s(-V)}\). This should retain the actual denominator and remain meaningful for a singular residual measure, including r=0. Retrieve pointwise off-diagonal heat/bridge methods, then prove the required constant directly for S³ and combine with the conditional stack product from SC4. The target is a genuine all-allocation unsigned no-go, not a new signed mass estimate.

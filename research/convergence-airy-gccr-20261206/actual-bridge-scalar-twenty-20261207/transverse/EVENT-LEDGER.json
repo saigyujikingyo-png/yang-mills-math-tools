@@ -1,0 +1,134 @@
+{
+  "base_commit": "3a0d90b410aa1aaace9a0d27b4ded1c3bf09dc07",
+  "new_genuine_cycles": 5,
+  "events": [
+    {
+      "id": "TW1",
+      "base_commit": "3a0d90b410aa1aaace9a0d27b4ded1c3bf09dc07",
+      "genuine_etd_count": 1,
+      "gate": "P1-RELATIVE-PHYSICAL-CLASS-SCALAR",
+      "before_search_trigger": "TW1-TRIGGER.json",
+      "trigger_time_utc": "2026-12-07T07:30:17.662416+00:00",
+      "failed_estimate": "Integrating a leaf gives Z4(|a+beta Ov|), not a center-even constant. Two leaf messages at a shared center are correlated through the same private v. A vanishing direct central staple b=0 need not erase an end-to-end odd channel.",
+      "primary_source": "https://people.eecs.berkeley.edu/~jordan/papers/WaiJor_ChapterRef_2005.pdf",
+      "reading_scope": "§11.2.2.1 printedpp25–27; equations11.3–11.6 and continuous-variable statement",
+      "distilled_operation": "Exact unnormalized separator messages retain the actual Haar normalizer and conditional original-source expectation.",
+      "same_gate_return": "A genuine16face branch with zero central staple retains positive odd current; beta1 bias0.11913244… with all-spin tail certificate.",
+      "proof": "TW1-THREE-LINK-SEPARATOR.md",
+      "verification": {
+        "script": "check_tw1.py",
+        "output": "TW1-CHECKS.json",
+        "kind": "exact rational / symbolic finite checks; full-spin tails where applicable",
+        "exact_assertions": 307
+      },
+      "next_obstacle": "Shared-endpoint closed-loop current after local fields are canceled.",
+      "status": "PROVED-DRAFT; exact finite certificate scoped as in proof",
+      "unpaid": "Original Wilson exterior/source law and global outside C_m; physical mass gap OPEN"
+    },
+    {
+      "id": "TW2",
+      "base_commit": "3a0d90b410aa1aaace9a0d27b4ded1c3bf09dc07",
+      "genuine_etd_count": 1,
+      "gate": "P1-RELATIVE-PHYSICAL-CLASS-SCALAR",
+      "before_search_trigger": "TW2-TRIGGER.json",
+      "trigger_time_utc": "2026-12-07T07:35:42.338418+00:00",
+      "failed_estimate": "The paths share both endpoint spins; multiplying their separately normalized marked masses would drop the loop current.",
+      "primary_source": "https://arxiv.org/pdf/cond-mat/0601487",
+      "reading_scope": "pp2–3; equations2 and5–9, no-loose-ends proof; discrete scope retained",
+      "distilled_operation": "Retain loop correction after eliminating tree branches; independent Haar proof replaces any unsupported continuous-spin transplant.",
+      "same_gate_return": "True20face zero-staple cycle has positive all-spin odd current although both separately integrated open paths are balanced; closed ambient cocycle explicitly checked.",
+      "proof": "TW2-FOUR-LINK-CLOSED-CURRENT.md",
+      "verification": {
+        "script": "check_tw2.py",
+        "output": "TW2-CHECKS.json",
+        "kind": "exact rational / symbolic finite checks; full-spin tails where applicable",
+        "exact_assertions": 10023
+      },
+      "next_obstacle": "Can enlarging a coherent conditional private block relax the marked-face energy?",
+      "status": "PROVED-DRAFT; exact finite certificate scoped as in proof",
+      "unpaid": "Original Wilson exterior/source law and global outside C_m; physical mass gap OPEN"
+    },
+    {
+      "id": "TW3",
+      "base_commit": "3a0d90b410aa1aaace9a0d27b4ded1c3bf09dc07",
+      "genuine_etd_count": 1,
+      "gate": "P1-RELATIVE-PHYSICAL-CLASS-SCALAR",
+      "before_search_trigger": "TW3-TRIGGER.json",
+      "trigger_time_utc": "2026-12-07T07:38:26.559522+00:00",
+      "failed_estimate": "The retained boundary supplies 6-degree grounded staples. Deleting them would replace the actual conditional Wilson law. The pair and three-link coherent saddles retain a 2beta cost.",
+      "primary_source": "https://arxiv.org/pdf/cond-mat/9909120",
+      "reading_scope": "§II equations9,12,17–19 and cubic nearest-neighbor entry TableI",
+      "distilled_operation": "Fourier dipole Dirichlet energy; finite-grounded comparison derived here by Cauchy–Schwarz.",
+      "same_gate_return": "Any finite nonwrapping induced transverse private graph retains single-face classical barrier2beta; fixed-graph relative prefactor at most3^(3/2).",
+      "proof": "TW3-SINGLE-MARK-CAPACITY.md",
+      "verification": {
+        "script": "check_tw3.py",
+        "output": "TW3-CHECKS.json",
+        "kind": "exact rational / symbolic finite checks; full-spin tails where applicable",
+        "exact_assertions": 219
+      },
+      "next_obstacle": "Individual edge capacities do not control collective sheet cross-capacities.",
+      "status": "PROVED-DRAFT; exact finite certificate scoped as in proof",
+      "unpaid": "Original Wilson exterior/source law and global outside C_m; physical mass gap OPEN"
+    },
+    {
+      "id": "TW4",
+      "base_commit": "3a0d90b410aa1aaace9a0d27b4ded1c3bf09dc07",
+      "genuine_etd_count": 1,
+      "gate": "P1-RELATIVE-PHYSICAL-CLASS-SCALAR",
+      "before_search_trigger": "TW4-TRIGGER.json",
+      "trigger_time_utc": "2026-12-07T07:41:00.749852+00:00",
+      "failed_estimate": "Diagonal capacities r_e<=1/3 do not bound the largest eigenvalue of the cross-capacity matrix B_M^T Q0^{-1}B_M. Summing rank-one stability estimates loses the needed threshold.",
+      "primary_source": "https://arxiv.org/pdf/1408.2187",
+      "reading_scope": "TheoremIII.3 Schur proofpp4–5; TheoremIII.4 and path-disjointness hypothesispp5–6; abstract inequality error not inherited",
+      "distilled_operation": "Keep the full effective-resistance matrix and use its Schur complement; no diagonal simplification without disjointness.",
+      "same_gate_return": "Exact planar16face sheet on64private links/240Wilsonfaces has trialRayleigh−1/2 and rational action improvement>0.1898235.",
+      "proof": "TW4-COLLECTIVE-SHEET-CAPACITY.md",
+      "verification": {
+        "script": "check_tw4.py",
+        "output": "TW4-CHECKS.json",
+        "kind": "exact rational / symbolic finite checks; full-spin tails where applicable",
+        "exact_assertions": 76
+      },
+      "next_obstacle": "Gaussian relative determinant diverges at the collective capacity threshold.",
+      "status": "PROVED-DRAFT; exact finite certificate scoped as in proof",
+      "unpaid": "Original Wilson exterior/source law and global outside C_m; physical mass gap OPEN"
+    },
+    {
+      "id": "TW5",
+      "base_commit": "3a0d90b410aa1aaace9a0d27b4ded1c3bf09dc07",
+      "genuine_etd_count": 1,
+      "gate": "P1-RELATIVE-PHYSICAL-CLASS-SCALAR",
+      "before_search_trigger": "TW5-TRIGGER.json",
+      "trigger_time_utc": "2026-12-07T07:42:48.729756+00:00",
+      "failed_estimate": "At capacity1/2 the quadratic matrix is singular and the determinant expression is undefined. The exact compact Haar integral is finite, so the apparent gain may be only a Gaussian artifact.",
+      "primary_source": "https://webhome.auburn.edu/~zalikri/fv/laplace.pdf",
+      "reading_scope": "Lemma1 and Theorem1 with localization/change-of-variable proofpp2–5; multidimensional domination proved here",
+      "distilled_operation": "Unique-minimum localization and nonlinear scaling; quartic soft modes integrated before taking a relative normalizer.",
+      "same_gate_return": "Critical real20face block has ratio C beta^(3/4)e^(−8beta); an actual internal plaquette-energy source changes this to C_W beta^(5/4)e^(−8beta).",
+      "proof": "TW5-CRITICAL-SOURCE-NORMALIZER.md",
+      "verification": {
+        "script": "check_tw5.py",
+        "output": "TW5-CHECKS.json",
+        "kind": "exact rational / symbolic finite checks; full-spin tails where applicable",
+        "exact_assertions": 32
+      },
+      "next_obstacle": "Need actual source-weighted exterior/cross-capacity law, nonlinear sheet integrals beyond instability, and outside class scalar control.",
+      "status": "PROVED-DRAFT; exact finite certificate scoped as in proof",
+      "unpaid": "Original Wilson exterior/source law and global outside C_m; physical mass gap OPEN"
+    }
+  ],
+  "zero_count": [
+    "replays",
+    "source/governance reading",
+    "formatting",
+    "parent public three-labs/community refresh",
+    "later same-team separate-task cold review"
+  ],
+  "no_claims": [
+    "external Fable session",
+    "production Wilson MC",
+    "Lean replay",
+    "physical mass gap closure"
+  ]
+}
