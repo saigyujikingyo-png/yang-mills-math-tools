@@ -9,13 +9,17 @@
   "live_branch_url": "https://github.com/saigyujikingyo-png/yang-mills-math-tools/tree/research/convergence-airy-gccr-20261206",
   "research_readme": "https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/research/convergence-airy-gccr-20261206/research/convergence-airy-gccr-20261206/README.md",
   "review_discussion": "https://github.com/saigyujikingyo-png/yang-mills-math-tools/pull/1",
-  "checkpoint": "dbd5da36e22460f7642a2086407e5a27243346a3",
-  "checkpoint_note": "Resolve live HEAD first. ETD12 capability atlas and ten new research returns; no physical contraction. Released artifacts unchanged.",
+  "checkpoint": "c85a4c718ca125455c39d5cc882dc70f04e14997",
+  "checkpoint_note": "Resolve live HEAD. Ten NEW CR/PM/SW/TC source-to-actual-law ETD returns, scoped same-team review and four exact-output replays. Concurrent ETD12 calibration through e53a4c7 preserved and C7–C9 independently reviewed. Positive full-spin Wilson envelopes, eligible-source repair moments and exact star Taylor remainders are paid; actual positive physical coarse overlap, matched residual identification, P2/P3 remain OPEN.",
   "read_first": [
     "AGENTS.md",
     "RESEARCH-WORKFLOW.md",
     "RESEARCH-SOURCES.md",
     "RESEARCH-STATE.json",
+    "CAPABILITY-CHAINS.md",
+    "CAPABILITY-CHAINS-P1.md",
+    "research/convergence-airy-gccr-20261206/etd12-source-response-20261206/README.md",
+    "research/convergence-airy-gccr-20261206/etd12-source-response-20261206/HANDOFF-ZH.md",
     "METHODS.md",
     "research/convergence-airy-gccr-20261206/etd11-actual-law-20261206/README.md",
     "research/convergence-airy-gccr-20261206/etd11-actual-law-20261206/HANDOFF-ZH.md"
@@ -24,33 +28,41 @@
     {
       "id": "P1-COARSE-FORCED-LABEL-OVERLAP",
       "status": "OPEN",
-      "target": "Prove actual fixed-physical coarse affinity on cut-compatible skeleton after integrating private q/active information, or construct positive-overlap reference with actual finite exponential marked residual moments via C7–C8. Avoid every recoverable thin detector collar (C1–3); actual microscopic nondetection saturates (C9). Raw twist-stack deletion fair reference has diverging KL (C10). For strict weighted P1 pay rank-four background vs rank-two references (C4–6), not only single flat twist. Same actual source and boundary law, independent P2/P3 remain.",
+      "target": "Prove actual fixed-physical coarse affinity on cut-compatible skeleton after integrating private q/active information, or construct positive-overlap reference with actual finite exponential marked residual moments via C7–C8. Avoid every recoverable thin detector collar (C1–3); actual microscopic nondetection saturates (C9). Raw twist-stack deletion fair reference has diverging KL (C10). For strict weighted P1 pay rank-four background vs rank-two references (C4–6), not only single flat twist. Same actual source and boundary law, independent P2/P3 remain. ETD12 source-response adds a positive full-spin return error and a reviewed conditional CR3/C7/SW3 composition: A_actual >= (1-delta_G)^4 exp(-2kappa_t-kappa_2t) kappa_J^2 A_reference,G,J^2, with actual residual |R|<=t|e union r|, 4t<=beta and eligible exterior sources. It supplies no positive reference affinity; retain the detector-collar geometry and rank-four guards.",
       "dependencies": [
         "https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/dbd5da36e22460f7642a2086407e5a27243346a3/research/convergence-airy-gccr-20261206/ETD12-CAPABILITY-CHAIN-CALIBRATION.md",
-        "https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/241e5a9ec6f9f4aa1fbd6b0f0731d2c38e42f05f/research/convergence-airy-gccr-20261206/etd11-actual-law-20261206/README.md"
+        "https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/241e5a9ec6f9f4aa1fbd6b0f0731d2c38e42f05f/research/convergence-airy-gccr-20261206/etd11-actual-law-20261206/README.md",
+        "https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/c85a4c718ca125455c39d5cc882dc70f04e14997/research/convergence-airy-gccr-20261206/etd12-source-response-20261206/CONCURRENT-ETD12-INTEGRATION.md",
+        "https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/c85a4c718ca125455c39d5cc882dc70f04e14997/research/convergence-airy-gccr-20261206/etd12-source-response-20261206/sweep/SW3-RESULT.md"
       ]
     },
     {
       "id": "P1-REPAIRED-PHYSICAL-CLASS-BALANCE",
       "status": "OPEN",
-      "target": "Compare actual repaired SO3 class weights after genuine fixed-physical-scale private integration, retaining same endpoints/background/common skeleton and relative likelihood. Fine full-q and sufficiently small straight blocking/heat observation preserve labels and cannot give uniformly bounded conditional fair-reference KL; small-support class flips have diverging entropy. Use collective supports, actual relative quantum response or paid source-normalized local defect residual (R9). R6 reflected class estimator needs uniform even heat trace and actual class balance, and separate per-background / thermal-row guards. ETD11 actual-law packet pays a common physical-block rough-density restriction, sector scalar and eligible positive-endpoint-source KL price. Full-q affinity remains vanishing even after this restriction; genuine physical private integration must change the observation. Same un-tilted-law R9 weighted residual moments survive the restriction with 1/(1-delta) cost; source-uniform local stochastic control remains unpaid. Scoped concurrent review now supplies explicit R1 boundary gluing, R6 original-endpoint/seam-allocation coupling, and logarithmic-refinement guards for R7–R9.",
+      "target": "Compare actual repaired SO3 class weights after genuine fixed-physical-scale private integration, retaining same endpoints/background/common skeleton and relative likelihood. Fine full-q and sufficiently small straight blocking/heat observation preserve labels and cannot give uniformly bounded conditional fair-reference KL; small-support class flips have diverging entropy. Use collective supports, actual relative quantum response or paid source-normalized local defect residual (R9). R6 reflected class estimator needs uniform even heat trace and actual class balance, and separate per-background / thermal-row guards. ETD11 actual-law packet pays a common physical-block rough-density restriction, sector scalar and eligible positive-endpoint-source KL price. Full-q affinity remains vanishing even after this restriction; genuine physical private integration must change the observation. Same un-tilted-law R9 weighted residual moments survive the restriction with 1/(1-delta) cost; source-uniform local stochastic control remains unpaid. Scoped concurrent review now supplies explicit R1 boundary gluing, R6 original-endpoint/seam-allocation coupling, and logarithmic-refinement guards for R7–R9. CR3 pays a genuine block-relative repair exponential moment uniformly in arbitrary nonnegative exterior sources and input labels. It does not cover arbitrary private-q/decoded-class conditioning or a restriction of a global repair. Along refinement its displayed residual window is t=O(a^4 beta^k), k<1.",
       "dependencies": [
         "https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/e0ff0c9b0774a49aab374fc32fb5020e9df379cf/research/convergence-airy-gccr-20261206/ETD11-LOCAL-REPAIR-TOPOLOGY.md",
         "https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/edb0604cf5d0a705ed453b495078b2ac870aa65f/research/convergence-airy-gccr-20261206/ETD10-MARKED-UV-RESPONSE.md",
         "https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/241e5a9ec6f9f4aa1fbd6b0f0731d2c38e42f05f/research/convergence-airy-gccr-20261206/etd11-actual-law-20261206/CONCURRENT-ETD11-INTEGRATION.md",
-        "https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/241e5a9ec6f9f4aa1fbd6b0f0731d2c38e42f05f/research/convergence-airy-gccr-20261206/etd11-actual-law-20261206/affinity/AS3-ACTUAL-DENSITY-REFERENCE.md"
+        "https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/241e5a9ec6f9f4aa1fbd6b0f0731d2c38e42f05f/research/convergence-airy-gccr-20261206/etd11-actual-law-20261206/affinity/AS3-ACTUAL-DENSITY-REFERENCE.md",
+        "https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/c85a4c718ca125455c39d5cc882dc70f04e14997/research/convergence-airy-gccr-20261206/etd12-source-response-20261206/chiral/CR3-SOURCE-REPAIR-MOMENT.md",
+        "https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/c85a4c718ca125455c39d5cc882dc70f04e14997/research/convergence-airy-gccr-20261206/etd12-source-response-20261206/ACTUAL-LAW-INTEGRATION.md"
       ]
     },
     {
       "id": "P1-MARKED-RENORMALIZED-RESPONSE",
       "status": "OPEN",
-      "target": "Actual matched Wilson thick-block relative marked response at fixed physical scale, after noncentral gauge-twirl subtraction or coherent dressing. Prove marginal two-loop matching and summable source-dependent residual/large-field likelihood, or a signed coarse-block/weighted decoder lower-tail reserve under actual thermal-row or smoothed-source measure. R11 global cocycle avoidance is a proved-draft obstruction, not class balance. AS3 pays the physical density restriction but not a positive class-affinity reserve. DL1–3 require cancellation of common microscopic defects rather than raw additive repair charges. FM10 supplies a matched-flat Gaussian UV reference, not the interacting residual. MR3 rules out obtaining positive-time finite-measure heat divisibility merely from finite Wilson electric steps; use the exact full-representation-tail bound while paying magnetic interleaving.",
+      "target": "Actual matched Wilson thick-block relative marked response at fixed physical scale, after noncentral gauge-twirl subtraction or coherent dressing. Prove marginal two-loop matching and summable source-dependent residual/large-field likelihood, or a signed coarse-block/weighted decoder lower-tail reserve under actual thermal-row or smoothed-source measure. R11 global cocycle avoidance is a proved-draft obstruction, not class balance. AS3 pays the physical density restriction but not a positive class-affinity reserve. DL1–3 require cancellation of common microscopic defects rather than raw additive repair charges. FM10 supplies a matched-flat Gaussian UV reference, not the interacting residual. MR3 rules out obtaining positive-time finite-measure heat divisibility merely from finite Wilson electric steps; use the exact full-representation-tail bound while paying magnetic interleaving. PM3 pays the original one-star second-order Taylor remainder |d|^3/12 for all frozen backgrounds, with retained-measurable sources and independent free links. Actual curvature-sized marks O(beta a^2) would give summable O(beta^3 a^2), but the global topology/repair mark and subsequent RG representation are unregistered. TC1 exhibits a surviving neutral -1/48 fourth contact; moving decoders require CR2 boundary payment.",
       "dependencies": [
         "https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/edb0604cf5d0a705ed453b495078b2ac870aa65f/research/convergence-airy-gccr-20261206/ETD10-MARKED-UV-RESPONSE.md",
         "https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/research/convergence-airy-gccr-20261206/research/convergence-airy-gccr-20261206/neon-review-ten-cycles-20261206/README.md",
         "https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/241e5a9ec6f9f4aa1fbd6b0f0731d2c38e42f05f/research/convergence-airy-gccr-20261206/etd11-actual-law-20261206/ACTUAL-LAW-INTEGRATION.md",
         "https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/241e5a9ec6f9f4aa1fbd6b0f0731d2c38e42f05f/research/convergence-airy-gccr-20261206/etd11-actual-law-20261206/flat-uv/FM10-FLAT-TWIST-UV.md",
-        "https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/241e5a9ec6f9f4aa1fbd6b0f0731d2c38e42f05f/research/convergence-airy-gccr-20261206/etd11-actual-law-20261206/response/MR3-WILSON-HEAT-DIVISIBILITY.md"
+        "https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/241e5a9ec6f9f4aa1fbd6b0f0731d2c38e42f05f/research/convergence-airy-gccr-20261206/etd11-actual-law-20261206/response/MR3-WILSON-HEAT-DIVISIBILITY.md",
+        "https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/c85a4c718ca125455c39d5cc882dc70f04e14997/research/convergence-airy-gccr-20261206/etd12-source-response-20261206/matching/PM3-RETURN.md",
+        "https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/c85a4c718ca125455c39d5cc882dc70f04e14997/research/convergence-airy-gccr-20261206/etd12-source-response-20261206/tags/TC1-TAG-CONTACT.md",
+        "https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/c85a4c718ca125455c39d5cc882dc70f04e14997/research/convergence-airy-gccr-20261206/etd12-source-response-20261206/chiral/CR2-MOVING-FILTER.md",
+        "https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/c85a4c718ca125455c39d5cc882dc70f04e14997/research/convergence-airy-gccr-20261206/etd12-source-response-20261206/matching/SOURCE-AUDIT.md"
       ]
     },
     {
@@ -257,7 +269,7 @@
     {
       "id": "P1-CERTIFICATES",
       "status": "EXACT-FINITE-CERTIFICATE",
-      "target": "Finite original Wilson single neutral twist, ETD07 beta=.164 on 4^3x8 exact rational gate (draft proof pending audit); not physical RG/full spectrum.",
+      "target": "Finite original Wilson single neutral twist, ETD07 beta=.164 on 4^3x8 exact rational gate (draft proof pending audit); not physical RG/full spectrum. SW3 exact rational Poisson-tail certificates: beta/P/J=(4,3072,31),(8,24576,48),(16,393216,78), kappa>=1-10^-6 and eligible normalized-kernel error <=2e-6. These certify truncation errors, not positive class overlap or physical spectrum.",
       "dependencies": [
         "https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/research/convergence-airy-gccr-20261206/research/convergence-airy-gccr-20261206/ETD03-CHECK-RECORD.md",
         "https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/research/convergence-airy-gccr-20261206/research/convergence-airy-gccr-20261206/event-rg-20261206/LATE-CB4-WITNESS-REVIEW.md",
@@ -267,7 +279,9 @@
         "https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/research/convergence-airy-gccr-20261206/research/convergence-airy-gccr-20261206/collective-neutral-20261206/REPLAY.json",
         "https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/2257fb452331281749b518d6081630ddb67a1d49/research/convergence-airy-gccr-20261206/ETD07-FIVE-TRIGGERS.md",
         "https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/2257fb452331281749b518d6081630ddb67a1d49/scalar/etd07_cycle_certificate.py",
-        "https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/2257fb452331281749b518d6081630ddb67a1d49/research/convergence-airy-gccr-20261206/ETD07-CHECK-RECORD.md"
+        "https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/2257fb452331281749b518d6081630ddb67a1d49/research/convergence-airy-gccr-20261206/ETD07-CHECK-RECORD.md",
+        "https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/c85a4c718ca125455c39d5cc882dc70f04e14997/research/convergence-airy-gccr-20261206/etd12-source-response-20261206/sweep/SW3-RESULT.md",
+        "https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/c85a4c718ca125455c39d5cc882dc70f04e14997/research/convergence-airy-gccr-20261206/etd12-source-response-20261206/sweep/SW-CHECKS.json"
       ]
     },
     {
@@ -296,27 +310,36 @@
     "public_sources": "RESEARCH-SOURCES.md",
     "event_protocol": "https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/research/convergence-airy-gccr-20261206/research/convergence-airy-gccr-20261206/EVENT-TRIGGERED-DISTILLATION.md",
     "external_model_dispatch": "No assumption that external model sessions run; explicit handoff evidence required.",
-    "last_completed_cycle_ledger": "https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/dbd5da36e22460f7642a2086407e5a27243346a3/research/convergence-airy-gccr-20261206/ETD12-CAPABILITY-CHAIN-CALIBRATION.md",
+    "last_completed_cycle_ledger": "https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/c85a4c718ca125455c39d5cc882dc70f04e14997/research/convergence-airy-gccr-20261206/etd12-source-response-20261206/EVENT-LEDGER.json",
     "minimum_genuine_etd_cycles_per_active_research_turn": 5,
     "cycle_definition": "Attack → concrete obstacle → actual public retrieval and distillation → reattack same gate; inner proof checks alone do not count. See §8.",
-    "previous_completed_cycle_ledger": "https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/241e5a9ec6f9f4aa1fbd6b0f0731d2c38e42f05f/research/convergence-airy-gccr-20261206/etd11-actual-law-20261206/EVENT-LEDGER.json",
+    "previous_completed_cycle_ledger": "https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/dbd5da36e22460f7642a2086407e5a27243346a3/research/convergence-airy-gccr-20261206/ETD12-CAPABILITY-CHAIN-CALIBRATION.md",
     "current_user_requested_minimum_genuine_etd_cycles": 10,
     "last_completed_genuine_etd_cycles": 10,
-    "higher_quota_note": "This active turn completes ten NEW genuine trigger/retrieval/return cycles: DL1–3, AS1–3, MR1–3, FM10. Concurrent other-head ETD11, all scoped reviews, source refresh, exact replays and publication are excluded. Source use is public, with actual SciSpace discovery and primary reads; no private model access or unattended execution implied.",
-    "capability_chains": "CAPABILITY-CHAINS.md"
+    "higher_quota_note": "This group completes ten NEW genuine trigger/retrieval/return cycles: CR1–3, PM1–3, SW1–3, TC1. Concurrent other-head ETD12, all scoped reviews, source intake/refresh alone, replays, atlas synchronization and publication are excluded. Public SciSpace discovery and primary readings only; no private model access, external model invocation or unattended execution.",
+    "capability_chains": "CAPABILITY-CHAINS.md",
+    "source_type_contract": "https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/c85a4c718ca125455c39d5cc882dc70f04e14997/research/convergence-airy-gccr-20261206/etd12-source-response-20261206/ACTUAL-LAW-INTEGRATION.md"
   },
   "live_state_url": "https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/research/convergence-airy-gccr-20261206/RESEARCH-STATE.json",
   "latest_result": {
-    "id": "ETD12-CAPABILITY-CHAIN-CALIBRATION",
-    "status": "PROVED-DRAFT",
+    "id": "ETD12-SOURCE-RESPONSE-TEN-RETURNS",
+    "status": "REVIEWED",
+    "review_scope": "Scoped same-team analytical reviews of finite implications, four independently copied checker replays; additional separate-agent C7–C9 integration review. No external Fable/Neon/human review, source-package validation, new MC or Lean execution.",
     "completed_genuine_etd_cycles": 10,
-    "scope": "Ten distinct obstacle/source/return entries; grouped retrieval and original derivations. C1–3 localized decoder and necessary erasure; C4–6 weighted rank-four barrier and all-rank-two flat reference; C7–8 finite exponential relative-action moment and actual source transfer; C9 dense detector saturation and forced-label overlap; C10 raw cut deletion KL divergence. Actual finite diagnostics; no physical affinity bound, external independent audit or Lean.",
-    "proof": "https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/dbd5da36e22460f7642a2086407e5a27243346a3/research/convergence-airy-gccr-20261206/ETD12-CAPABILITY-CHAIN-CALIBRATION.md",
-    "capability_atlas": "https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/9fcf7872d752fc6443f6a32654e5a11ab0a754b7/CAPABILITY-CHAINS.md",
-    "checks": "Local executed code and stdout with SHA256 in proof; chat ZIP; not repository replay.",
+    "scope": "CR1–3 actual center-source cone, moving-filter payment and exterior-source physical-block repair moment; PM1–3 connected source/shell contact, Doob variance budget and exact Wilson-star second-order matching; SW1–3 actual neutral rank, weighted electric tail/magnetic price and positive all-spin Wilson envelope; TC1 noncommuting neutral fourth contact and fixed-positive-source finite-difference bound. Concurrent C7/C8/C9 integration is not an extra cycle.",
+    "proof": "https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/c85a4c718ca125455c39d5cc882dc70f04e14997/research/convergence-airy-gccr-20261206/etd12-source-response-20261206/README.md",
+    "handoff": "https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/c85a4c718ca125455c39d5cc882dc70f04e14997/research/convergence-airy-gccr-20261206/etd12-source-response-20261206/HANDOFF-ZH.md",
+    "ledger": "https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/c85a4c718ca125455c39d5cc882dc70f04e14997/research/convergence-airy-gccr-20261206/etd12-source-response-20261206/EVENT-LEDGER.json",
+    "review": "https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/c85a4c718ca125455c39d5cc882dc70f04e14997/research/convergence-airy-gccr-20261206/etd12-source-response-20261206/ROOT-SCOPED-REVIEW.md",
+    "concurrent_review": "https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/c85a4c718ca125455c39d5cc882dc70f04e14997/research/convergence-airy-gccr-20261206/etd12-source-response-20261206/CONCURRENT-ETD12-INTEGRATION.md",
+    "checks": "https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/c85a4c718ca125455c39d5cc882dc70f04e14997/research/convergence-airy-gccr-20261206/etd12-source-response-20261206/REPLAY.json",
+    "manifest": "https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/c85a4c718ca125455c39d5cc882dc70f04e14997/research/convergence-airy-gccr-20261206/etd12-source-response-20261206/SHA256SUMS",
+    "public_sources": "https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/c85a4c718ca125455c39d5cc882dc70f04e14997/research/convergence-airy-gccr-20261206/etd12-source-response-20261206/SOURCE-INTAKE.md",
     "inherited_results": [
-      "ETD11-ACTUAL-LAW-TEN-RETURNS"
-    ]
+      "ETD11-ACTUAL-LAW-TEN-RETURNS",
+      "ETD12-CAPABILITY-CHAIN-CALIBRATION"
+    ],
+    "physical_mass_gap": "OPEN"
   },
   "mathematical_results": [
     {
@@ -537,9 +560,60 @@
         "https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/241e5a9ec6f9f4aa1fbd6b0f0731d2c38e42f05f/research/convergence-airy-gccr-20261206/etd11-actual-law-20261206/concurrent-review/MR-REVIEW.md"
       ],
       "checks": "https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/241e5a9ec6f9f4aa1fbd6b0f0731d2c38e42f05f/research/convergence-airy-gccr-20261206/etd11-actual-law-20261206/concurrent-review/AS-REVIEW-CHECKS.json"
+    },
+    {
+      "id": "ETD12-CR-SOURCE-REPAIR",
+      "status": "REVIEWED",
+      "scope": "Exact finite-center source cone and moving-filter formulas; original-Wilson block-relative repair moment uniform only in eligible exterior sources/input labels. Physical residual and private decoded-class source coverage remain open.",
+      "proof": "https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/c85a4c718ca125455c39d5cc882dc70f04e14997/research/convergence-airy-gccr-20261206/etd12-source-response-20261206/chiral/CR3-SOURCE-REPAIR-MOMENT.md",
+      "review": "https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/c85a4c718ca125455c39d5cc882dc70f04e14997/research/convergence-airy-gccr-20261206/etd12-source-response-20261206/ROOT-SCOPED-REVIEW.md",
+      "checks": "https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/c85a4c718ca125455c39d5cc882dc70f04e14997/research/convergence-airy-gccr-20261206/etd12-source-response-20261206/chiral/CR-CHECKS.json"
+    },
+    {
+      "id": "ETD12-PM-ACTUAL-STAR-MATCH",
+      "status": "REVIEWED",
+      "scope": "Same-law connected/Doob bookkeeping and all-background Haar-star second-order Taylor bound 1/12. Eligible O(beta a^2) marks have summable cubic UV cost; global class mark and internally coupled filters are not covered.",
+      "proof": "https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/c85a4c718ca125455c39d5cc882dc70f04e14997/research/convergence-airy-gccr-20261206/etd12-source-response-20261206/matching/PM3-RETURN.md",
+      "review": "https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/c85a4c718ca125455c39d5cc882dc70f04e14997/research/convergence-airy-gccr-20261206/etd12-source-response-20261206/ROOT-SCOPED-REVIEW.md",
+      "checks": "https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/c85a4c718ca125455c39d5cc882dc70f04e14997/research/convergence-airy-gccr-20261206/etd12-source-response-20261206/matching/PM-CHECKS.json"
+    },
+    {
+      "id": "ETD12-SW-POSITIVE-TAIL",
+      "status": "EXACT-FINITE-CERTIFICATE",
+      "scope": "Three exact rational positive all-spin Wilson tail budgets, with reviewed general positive-integral and same-space normalized-kernel transfer. No computed class-affinity lower bound; general internal filters do not preserve finite polynomial boundary rank.",
+      "proof": "https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/c85a4c718ca125455c39d5cc882dc70f04e14997/research/convergence-airy-gccr-20261206/etd12-source-response-20261206/sweep/SW3-RESULT.md",
+      "review": "https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/c85a4c718ca125455c39d5cc882dc70f04e14997/research/convergence-airy-gccr-20261206/etd12-source-response-20261206/ROOT-SCOPED-REVIEW.md",
+      "checks": "https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/c85a4c718ca125455c39d5cc882dc70f04e14997/research/convergence-airy-gccr-20261206/etd12-source-response-20261206/sweep/SW-CHECKS.json"
+    },
+    {
+      "id": "ETD12-TC-NEUTRAL-CONTACT",
+      "status": "REVIEWED",
+      "scope": "Actual noncommuting six-staple fourth log contact -1/48 and fixed-positive-weight mixed fourth-difference bound 26 (52 for two backgrounds). No automatic topological cancellation or global private-source factorization.",
+      "proof": "https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/c85a4c718ca125455c39d5cc882dc70f04e14997/research/convergence-airy-gccr-20261206/etd12-source-response-20261206/tags/TC1-TAG-CONTACT.md",
+      "review": "https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/c85a4c718ca125455c39d5cc882dc70f04e14997/research/convergence-airy-gccr-20261206/etd12-source-response-20261206/ROOT-SCOPED-REVIEW.md",
+      "checks": "https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/c85a4c718ca125455c39d5cc882dc70f04e14997/research/convergence-airy-gccr-20261206/etd12-source-response-20261206/tags/TC1-CHECKS.json"
+    },
+    {
+      "id": "ETD12-CONCURRENT-MOMENT-JOIN",
+      "status": "REVIEWED",
+      "scope": "Scoped analytical C7/C8/C9 review and conditional CR3/C7/SW3 composition retaining same actual sources, priors, observations and fixed repair/R/G. Unknown positive reference affinity and residual representation remain physical inputs.",
+      "proof": "https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/c85a4c718ca125455c39d5cc882dc70f04e14997/research/convergence-airy-gccr-20261206/etd12-source-response-20261206/CONCURRENT-ETD12-INTEGRATION.md",
+      "review": "https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/c85a4c718ca125455c39d5cc882dc70f04e14997/research/convergence-airy-gccr-20261206/etd12-source-response-20261206/CONCURRENT-ETD12-INTEGRATION.md"
     }
   ],
   "recent_results": [
+    {
+      "id": "ETD12-CAPABILITY-CHAIN-CALIBRATION",
+      "status": "PROVED-DRAFT",
+      "completed_genuine_etd_cycles": 10,
+      "scope": "Ten distinct obstacle/source/return entries; grouped retrieval and original derivations. C1–3 localized decoder and necessary erasure; C4–6 weighted rank-four barrier and all-rank-two flat reference; C7–8 finite exponential relative-action moment and actual source transfer; C9 dense detector saturation and forced-label overlap; C10 raw cut deletion KL divergence. Actual finite diagnostics; no physical affinity bound, external independent audit or Lean.",
+      "proof": "https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/dbd5da36e22460f7642a2086407e5a27243346a3/research/convergence-airy-gccr-20261206/ETD12-CAPABILITY-CHAIN-CALIBRATION.md",
+      "capability_atlas": "https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/9fcf7872d752fc6443f6a32654e5a11ab0a754b7/CAPABILITY-CHAINS.md",
+      "checks": "Local executed code and stdout with SHA256 in proof; chat ZIP; not repository replay.",
+      "inherited_results": [
+        "ETD11-ACTUAL-LAW-TEN-RETURNS"
+      ]
+    },
     {
       "id": "ETD11-ACTUAL-LAW-TEN-RETURNS",
       "status": "REVIEWED",
@@ -683,7 +757,7 @@
       "checks": "https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/2257fb452331281749b518d6081630ddb67a1d49/research/convergence-airy-gccr-20261206/ETD07-CHECK-RECORD.md"
     }
   ],
-  "starting_cycle_checkpoint": "77edb4232bcd94bec19a7022147ae99233cd4fc2",
-  "concurrent_integration_checkpoint": "403467411b6585fae37b682c702cdd14626f7e10",
+  "starting_cycle_checkpoint": "474aa90ee9d2a8e119bbfeb50c74b05243977103",
+  "concurrent_integration_checkpoint": "e53a4c76c13b54675fa8ca0050d3f183ee1f750a",
   "research_readme_note": "The historical integrated research README is covered by an older SHA256SUMS manifest and remains byte-preserved. Current proof navigation is latest_result, read_first and the newly pinned packet README."
 }

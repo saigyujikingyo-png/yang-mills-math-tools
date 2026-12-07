@@ -23,3 +23,11 @@ For actual positive block sector masses Z_0(Y), Z_1(Y) on the same coarse observ
 
 ## References
 Read RESEARCH-STATE.json for pinned proof links. ETD11-LOCAL-REPAIR-TOPOLOGY.md and etd11-actual-law-20261206/README.md under research/convergence-airy-gccr-20261206/ are the current topology/actual-law anchors. See RESEARCH-SOURCES.md for primary and three-lab public method provenance. This index summarizes scoped existing results, does not promote their status.
+
+## ETD12 paid adapters and current handoff
+
+The [source-response packet](https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/c85a4c718ca125455c39d5cc882dc70f04e14997/research/convergence-airy-gccr-20261206/etd12-source-response-20261206/README.md) and [joint adapter](https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/c85a4c718ca125455c39d5cc882dc70f04e14997/research/convergence-airy-gccr-20261206/etd12-source-response-20261206/CONCURRENT-ETD12-INTEGRATION.md) add three explicit payments to this chain: positive full-spin Wilson approximation; original Haar-star second-order matching with cubic error; and exterior-source physical-block repair moments. They preserve the other head's detector-collar, rank-four and forced-label calibration through e53a4c7. The current gate is `P1-COARSE-FORCED-LABEL-OVERLAP`, linked to the repaired-class and marked-response gates.
+
+For a common eligible source, identified residual |R|<=t|e union r| and 4t<=beta, the joint sufficient bound is A_actual >= (1-delta_G)^4 exp(-8t C_beta/beta) kappa_J² A_reference,G,J². The reference affinity is still unknown. If the actual restricted polynomial affinity can be certified directly, use the cheaper A_actual >= (1-delta_G) kappa_J A_actual,G,J instead. Both retain unequal class priors and the same actual observation.
+
+Before attempting a finite certificate, specify the observation's erased information, fixed repair/class maps, true integration kernel, all center backgrounds and positive source. A single integrated non-wrapping block may leave a thin detector collar elsewhere. Do not use positive sources to infer RP, topological tag forgetting to infer zero cumulants, or fixed-triangulation sweep rank to infer cutoff-uniform Wilson compression. Source-correct renormalized residual and positive retained overlap remain the next mathematical inputs.

@@ -58,3 +58,18 @@ For each new outer cycle identify the blocked edge of this DAG; retrieve relevan
 - **CUT-NOGO (C10)**: direct deletion of target sheet makes reference fair but D(reference||actual)=log(Z_full/Z_cut) diverges under stated actual common law. Observation for exact fairness must be a function of (U,k) independent of the removed m label, not an m-dependent corrected field. Need relative cancellation, not raw action deletion.
 
 Current next blocked edge: positive-overlap physical coarse reference (with actual same-source residual), or direct actual signed kernel bound. No physical mass-gap promotion.
+
+## 7. ETD12 source-response adapters — additive to the calibration chain
+
+[Proof/ten-return ledger](https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/c85a4c718ca125455c39d5cc882dc70f04e14997/research/convergence-airy-gccr-20261206/etd12-source-response-20261206/README.md), [typed actual-law contract](https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/c85a4c718ca125455c39d5cc882dc70f04e14997/research/convergence-airy-gccr-20261206/etd12-source-response-20261206/ACTUAL-LAW-INTEGRATION.md), [concurrent C7–C9 join](https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/c85a4c718ca125455c39d5cc882dc70f04e14997/research/convergence-airy-gccr-20261206/etd12-source-response-20261206/CONCURRENT-ETD12-INTEGRATION.md). These ten returns are separate from §6; the final integration/replay adds zero cycles.
+
+| Adapter | Exact input type | Paid output / remaining price |
+| --- | --- | --- |
+| CR-SOURCE | Original center action, represented characters and actual source; fixed or explicitly moving decoder | Fourier positivity cone and selector-boundary likelihood. Positive weights alone do not imply RP. |
+| CR-REPAIR | True physical block, block-relative repair with error cochain competitor, arbitrary nonnegative exterior source/input labels | log E exp(t support)<=2t C_beta/beta. Matched t=O(a^4 beta^k), k<1 is affordable; private decoded-class conditioning and beta^4 coefficient remain unpaid. |
+| PM-STAR | Original independent-free-link Wilson step; retained-measurable source; common weight retained | All-background cubic remainder abs(d)³/12 after retaining first two responses. O(beta a²) marks are summable; actual class-changing mark and later RG eligibility OPEN. |
+| SW-POSITIVE | Original signed Wilson factors, any fixed nonnegative internal source/indicator and positive integration | kappa z<=z_J<=z, A>=kappa A_J, eligible Perron-normalized error<=2(1-kappa); rational delta=10^-6 certificates. A_J and physical boundary compression OPEN. |
+| TC-CONTACT | Fixed positive one-star source and four coefficient marks | Neutral noncommuting fourth contact survives (-1/48); absolute fourth-difference constant26, paired52. Whole-block support/relative subtraction OPEN. |
+| JOIN-C7 | CR-REPAIR actual residual abs(R)<=t support, 4t<=beta; common G; fixed reference and SW-POSITIVE | A_actual >= (1-delta)^4 exp(-2kappa_t-kappa_2t) kappa_J² A_reference,G,J². Positive reference reserve remains OPEN; no Lp penalty for the CR3-eligible exterior-source class. |
+
+Never compose AS3's internal G with PM-STAR's independent product without a new source-factorization argument. SW-POSITIVE can retain G, but that fact alone supplies no finite boundary rank. The current primary target remains the §6 coarse forced-label overlap after legitimate physical integration.
