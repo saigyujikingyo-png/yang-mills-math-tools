@@ -205,3 +205,24 @@ ETD11-conditional O(1/beta) refinement. A review correction can preserve
 the valid conclusion without preserving its faulty intermediate step.
 Original history is retained and the erratum is linked in live state.
 P1/P2/P3 and the continuum physical mass gap remain OPEN.
+
+
+## 2026-12-07 — Relative bridge/coverage group: twelve new returns
+
+[Pinned packet](https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/93cec4182508aac932312d1c277ef004983f99f1/research/convergence-airy-gccr-20261206/relative-bridge-coverage-20261207/README.md) and [12-event ledger](https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/93cec4182508aac932312d1c277ef004983f99f1/research/convergence-airy-gccr-20261206/relative-bridge-coverage-20261207/EVENT-LEDGER.json):
+RC1–3, NC1–3, TS1–3, MM1–3. Previous HJ/HH/HS/CL and ETD18 are not recounted.
+Seven main checker replays, same-team separate-task cold reviews, synthesis review,
+public laboratory/community refresh and publication count zero.
+
+The [actual-law contract](https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/93cec4182508aac932312d1c277ef004983f99f1/research/convergence-airy-gccr-20261206/relative-bridge-coverage-20261207/ACTUAL-LAW-INTEGRATION.md) now requires:
+
+- Survival-weighted communication probabilities, not ordinary marginal good events.
+- Joint fresh-noise smoothing with all latent centers retained, not a product of chronological conditional matrix means.
+- Exact activation of the original local side/source factors, retaining the normalizer and conditioning on all covered variables.
+- Real outside class scalars and all angular harmonics after an actual Wilson block integral.
+- Retained relative-frame memory or a paid physical refresh; a static mixture cannot be redrawn for free.
+
+New reference thresholds and auxiliary all-spin gaps remain distinct from actual
+Wilson coarse input and physical spectra. The [failure ledger](https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/93cec4182508aac932312d1c277ef004983f99f1/research/convergence-airy-gccr-20261206/relative-bridge-coverage-20261207/FAILURE-TICKETS.md)
+specifies the scope of every rejected shortcut. Fable remains paused; no external
+model session, production Wilson MC, Lean or Comparator is claimed.

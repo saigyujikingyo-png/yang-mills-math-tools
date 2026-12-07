@@ -141,3 +141,34 @@ is preserved, and its unavailable author ZIP was not replayed.
 evidence limits. Exact all-tail finite certificates do not close physical
 P1/P2/P3. Fable stays paused; no external sessions, production Wilson MC
 or new Lean are claimed.
+
+
+## 2026-12-07 — Actual relative bridge and side-support returns
+
+[RELATIVE-BRIDGE-COVERAGE-TWELVE-RETURNS](https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/93cec4182508aac932312d1c277ef004983f99f1/research/convergence-airy-gccr-20261206/relative-bridge-coverage-20261207/README.md)
+continues **P1-HEAT-COLLISION-RELATIVE**, with the physical gates still OPEN.
+
+| New chain | Paid mathematical operation | Remaining actual input |
+|---|---|---|
+| RC1–3 | Exact optimized small-clock obstruction; normalized common bridge; survival-weighted center communication | Original-law occupation or signed bound; source/relocation/prefix budget |
+| NC1–3 | Noncentral full matrices; correlated latent smoothing; original positive side-factor coverage | Actual 4D fresh-arm law, physical clock, dependency support and global mark |
+| TS1–3 | Real eleven-face Wilson pair; full-tail angular kernel; outside class odds | Actual source-weighted M_d,N_d after larger transverse integration |
+| MM1–3 | Commuting descent test; static relative-frame memory; paid positive auxiliary refresh | Same-measure physical transport refresh and complete Schur/normalizer price |
+
+The RC conditional benchmark is 38 stages with survival-law probability >= 1/2
+of 1/3<=A/B<=3, plus prefix error<=1/200000. It gives
+(3/4)^38+1/200000<1/40000 without asserting those probabilities for Wilson.
+NC's finite cycle permits 100 original local side factors of log oscillation
+at most log2 and has an all-tail bound<1.482156e-5; it does not supply a
+physical fresh-arm decomposition. U(1) commutators make its contraction vanish.
+
+The actual TS exterior join b=(E_Qd+E_Qp)/(1+E_Qdp) prevents local balancing
+from discarding the remaining global twist. MM's exact 3/64 two-step memory
+control prevents replacing a fixed hidden frame by independent resampling.
+These controls are mandatory for proposed coarse reductions.
+
+[Seven main replays](https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/93cec4182508aac932312d1c277ef004983f99f1/research/convergence-airy-gccr-20261206/relative-bridge-coverage-20261207/REPLAY.json) are byte-identical;
+[scoped task reviews](https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/93cec4182508aac932312d1c277ef004983f99f1/research/convergence-airy-gccr-20261206/relative-bridge-coverage-20261207/REVIEW-RECORD.json) and the
+[original-law contract](https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/93cec4182508aac932312d1c277ef004983f99f1/research/convergence-airy-gccr-20261206/relative-bridge-coverage-20261207/ACTUAL-LAW-INTEGRATION.md) preserve the limits.
+No new Lean, external Fable/Neon or production Wilson MC. Finite scalar
+benchmarks do not close physical spectra, spatial ascent or continuum gates.

@@ -198,3 +198,28 @@ the downstream tail. This is a zero-count cold-review repair, not a new
 ETD return or an author-archive replay. Public laboratory scope refreshes
 are provenance/method updates, not private model access or upstream Lean
 replays.
+
+
+## 2026-12-07 — Relative bridge, support coverage and transporter memory
+
+[Source intake](https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/93cec4182508aac932312d1c277ef004983f99f1/research/convergence-airy-gccr-20261206/relative-bridge-coverage-20261207/SOURCE-INTAKE.md), [prelookup events](https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/93cec4182508aac932312d1c277ef004983f99f1/research/convergence-airy-gccr-20261206/relative-bridge-coverage-20261207/EVENT-LEDGER.json)
+and [public refresh scope](https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/93cec4182508aac932312d1c277ef004983f99f1/research/convergence-airy-gccr-20261206/relative-bridge-coverage-20261207/SOURCE-REFRESH.json) accompany twelve new returns.
+
+The returned operations use positive spectral Laplace log-convexity; maximal
+correlation with actual tilted marginals; normalized/unnormalized Feynman–Kac
+survival; full compact-group matrix orthogonality; unnormalized surface sewing;
+positive activity expansion; exact multihit/character integration with all shared
+faces; and conditional projection/memory with spectral-parameter Schur elimination.
+
+Key primary sources include Chorin–Hald–Kupferman
+[math/0101022](https://arxiv.org/pdf/math/0101022), Aniello et al.
+[1002.3507](https://arxiv.org/pdf/1002.3507), Dusson–Sigal–Stamm
+[2105.02058](https://arxiv.org/pdf/2105.02058), Lévy
+[math/0101239](https://arxiv.org/pdf/math/0101239), and Lüscher–Weisz
+[hep-lat/0108014](https://arxiv.org/pdf/hep-lat/0108014).
+Detailed reading ranges and other primary links are preserved in child ledgers.
+Edwards–Sokal access returned only first-page formulas; the NC3 extension is
+proved locally, not credited to unread pages. SciSpace Markov-projection results
+were discovery abstracts, not a full Kurtz theorem reading. Official OpenAI,
+Anthropic, DeepMind and YM-index refreshes are provenance/method checks, not
+private model access or new validation of their entire proof packages.
