@@ -1,0 +1,41 @@
+{
+  "base_commit": "5cf5d30cb3be4117c765938f6e792a708ee44cdf",
+  "date": "2026-12-07",
+  "cycles_completed": 3,
+  "gate": "P1-COARSE-MARKED-IR-BUDGET",
+  "events": [
+    {
+      "id": "OM1",
+      "trigger": "FR3/CF1-ENDPOINT had no evaluated actual original Wilson moments; a fitted coarse action would change the law.",
+      "retrieval": ["https://dlmf.nist.gov/10.25.E2", "https://dlmf.nist.gov/10.32.E2"],
+      "read_scope": "Positive Bessel series, Haar integral and domains; independently derived rational ratio tail.",
+      "return": "Exact two-link original six-face Wilson conditional, original-score endpoint moments, scalar b and affinities at beta=1/2 and1, plus U1 control.",
+      "artifacts": ["OM1-ACTUAL-ENDPOINTS.md", "OM1-CHECKS.json", "om_checks.py"],
+      "status": ["PROVED-DRAFT", "EXACT-FINITE-CERTIFICATE"],
+      "next_obstacle": "Full-score endpoint bound misses private-link compensation and does not evaluate projected conditional information."
+    },
+    {
+      "id": "OM2",
+      "trigger": "Projected original score has a nonlinear fiber denominator; ordinary regression is a lower estimate, not an upper certificate; discarded V environment changes the law.",
+      "retrieval": ["https://arxiv.org/pdf/1802.07942"],
+      "read_scope": "Johansson §2 direct interval enclosure and bisection, §3.2 endpoint/tail accounting. SciSpace discovery corroborated title; no Arb run claimed.",
+      "return": "Exact rational original-fiber inclusion for six-face and all-eleven-face Wilson conditionals, actual fixed h(V)=exp(5 beta v0) retained, certified response samples and endpoint scalar/moments.",
+      "artifacts": ["OM2-FIBER-CERTIFICATE.md", "OM2-CHECKS.json", "OM2-ENV-CHECKS.json", "om_checks.py"],
+      "status": ["PROVED-DRAFT", "EXACT-FINITE-CERTIFICATE"],
+      "next_obstacle": "Very short normalized local response still leaves substantial scalar imbalance; cannot infer global class balance."
+    },
+    {
+      "id": "OM3",
+      "trigger": "Attempting to amplify paid local normalized overlap can amplify the unpaid scalar faster than observed Fisher length.",
+      "retrieval": ["https://static.renyi.hu/renyi_cikkek/1967_on_some_basic_problems_of_statistics_from_the_point_of_view_of_information_theory.pdf"],
+      "read_scope": "Rényi §§2–3: explicit unequal priors and finite-product affinity proof. Kakutani proof inaccessible and not used.",
+      "return": "Actual finite Wilson conditional-product countercontrol: K=2^(8m), beta=2^(-3m) has normalized observed half-length <=(3/4)2^(-2m) but b>=tanh(2^(2m)/3)->1. Applies also to eleven-face retained environment.",
+      "artifacts": ["OM3-SCALAR-AMPLIFICATION.md", "OM3-CHECKS.json", "om_checks.py"],
+      "status": ["PROVED-DRAFT", "EXACT-FINITE-CERTIFICATE", "REFUTED: normalized-local-overlap-alone amplification"],
+      "next_obstacle": "Actual globally admissible twist allocation and common scalar/parity budget at fixed physical scale."
+    }
+  ],
+  "excluded_from_cycle_count": ["source reopens", "checker reruns", "cross-review", "formatting", "publication"],
+  "physical_mass_gap": "OPEN",
+  "external_audit": "No Fable/Neon/external expert session or Lean kernel run in this subtask."
+}

@@ -1,0 +1,233 @@
+{
+  "base_commit": "5cf5d30cb3be4117c765938f6e792a708ee44cdf",
+  "date": "2026-12-07",
+  "current_user_minimum": 10,
+  "genuine_new_cycles_completed": 10,
+  "structure": "three parallel linked chains AM1-3, OM1-3, SE1-3 plus root R10; not ten sequential external model calls",
+  "cycles": [
+    {
+      "id": "AM1",
+      "stream": "haar",
+      "trigger": "A uniformly small raw log-Walsh star ledger is ruled out by STAR3; the full Haar parity character had not been priced.",
+      "primary_sources": [
+        "https://dlmf.nist.gov/10.32.E2",
+        "https://dlmf.nist.gov/10.25.E2"
+      ],
+      "reading_scope": "Exact spherical Bessel integral and positive series, not a new Yang-Mills theorem.",
+      "return": "AM1.1-2: exact conditional six-mark character and uniform Hölder/Gram denominator bound.",
+      "status": "PROVED-DRAFT; exact finite scalar acceptance",
+      "evidence": "haar/AM1-RETURN.md",
+      "next_obstacle": "Independent local face signs do not have the homology type required by CMH2 global twist allocations."
+    },
+    {
+      "id": "AM2",
+      "stream": "haar",
+      "trigger": "Need a lawful topology identification for AM1 and a correct conditional output under global homologous mark moves.",
+      "primary_sources": [
+        "https://arxiv.org/pdf/hep-lat/0010076"
+      ],
+      "reading_scope": "Section 2 exact coclosed-stack moves and mod-center composition; no numerical confinement claim imported.",
+      "return": "AM2.1 exact star-supported cocycle kernel {0,delta edge}; AM2.2-3 conditional private-coboundary collapse to a full-parity interaction.",
+      "status": "PROVED-DRAFT with exact finite algebra",
+      "evidence": "haar/AM2-RETURN.md",
+      "next_obstacle": "A useful real product must separate through retained links and keep the full outer law/source, rather than privately relocating redundant marks."
+    },
+    {
+      "id": "AM3",
+      "stream": "haar",
+      "trigger": "Need an actual closed-stack/private-integration geometry and actual conditional singleton fields after respecting AM2.",
+      "primary_sources": [
+        "https://arxiv.org/pdf/hep-lat/0108014"
+      ],
+      "reading_scope": "Section 3.2-3.3 and Appendix A exact conditional factorization and boundary-law retention; numerical mass assumptions excluded.",
+      "return": "AM3.1 sharp one-face Haar contrast; AM3.2-3 original-Wilson separated closed-stack product and four exact anisotropic finite certificates; AM3.4 explicit isotropic scaling degeneration.",
+      "status": "PROVED-DRAFT plus EXACT-FINITE-CERTIFICATE on stated finite boxes; physical gate OPEN",
+      "evidence": "haar/AM3-RETURN.md",
+      "next_obstacle": "Replace extensive A H_beta field by a true physical thick-container bound or a controlled actual signed field distribution, and extend eligible source class without erasing labels/normalizers."
+    },
+    {
+      "id": "OM1",
+      "stream": "moments",
+      "trigger": "FR3/CF1-ENDPOINT had no evaluated actual original Wilson moments; a fitted coarse action would change the law.",
+      "primary_sources": [
+        "https://dlmf.nist.gov/10.25.E2",
+        "https://dlmf.nist.gov/10.32.E2"
+      ],
+      "reading_scope": "Positive Bessel series, Haar integral and domains; independently derived rational ratio tail.",
+      "return": "Exact two-link original six-face Wilson conditional, original-score endpoint moments, scalar b and affinities at beta=1/2 and1, plus U1 control.",
+      "status": [
+        "PROVED-DRAFT",
+        "EXACT-FINITE-CERTIFICATE"
+      ],
+      "evidence": [
+        "moments/OM1-ACTUAL-ENDPOINTS.md",
+        "moments/OM1-CHECKS.json",
+        "moments/om_checks.py"
+      ],
+      "next_obstacle": "Full-score endpoint bound misses private-link compensation and does not evaluate projected conditional information."
+    },
+    {
+      "id": "OM2",
+      "stream": "moments",
+      "trigger": "Projected original score has a nonlinear fiber denominator; ordinary regression is a lower estimate, not an upper certificate; discarded V environment changes the law.",
+      "primary_sources": [
+        "https://arxiv.org/pdf/1802.07942"
+      ],
+      "reading_scope": "Johansson §2 direct interval enclosure and bisection, §3.2 endpoint/tail accounting. SciSpace discovery corroborated title; no Arb run claimed.",
+      "return": "Exact rational original-fiber inclusion for six-face and all-eleven-face Wilson conditionals, actual fixed h(V)=exp(5 beta v0) retained, certified response samples and endpoint scalar/moments.",
+      "status": [
+        "PROVED-DRAFT",
+        "EXACT-FINITE-CERTIFICATE"
+      ],
+      "evidence": [
+        "moments/OM2-FIBER-CERTIFICATE.md",
+        "moments/OM2-CHECKS.json",
+        "moments/OM2-ENV-CHECKS.json",
+        "moments/om_checks.py"
+      ],
+      "next_obstacle": "Very short normalized local response still leaves substantial scalar imbalance; cannot infer global class balance."
+    },
+    {
+      "id": "OM3",
+      "stream": "moments",
+      "trigger": "Attempting to amplify paid local normalized overlap can amplify the unpaid scalar faster than observed Fisher length.",
+      "primary_sources": [
+        "https://static.renyi.hu/renyi_cikkek/1967_on_some_basic_problems_of_statistics_from_the_point_of_view_of_information_theory.pdf"
+      ],
+      "reading_scope": "Rényi §§2–3: explicit unequal priors and finite-product affinity proof. Kakutani proof inaccessible and not used.",
+      "return": "Actual finite Wilson conditional-product countercontrol: K=2^(8m), beta=2^(-3m) has normalized observed half-length <=(3/4)2^(-2m) but b>=tanh(2^(2m)/3)->1. Applies also to eleven-face retained environment.",
+      "status": [
+        "PROVED-DRAFT",
+        "EXACT-FINITE-CERTIFICATE",
+        "REFUTED: normalized-local-overlap-alone amplification"
+      ],
+      "evidence": [
+        "moments/OM3-SCALAR-AMPLIFICATION.md",
+        "moments/OM3-CHECKS.json",
+        "moments/om_checks.py"
+      ],
+      "next_obstacle": "Actual globally admissible twist allocation and common scalar/parity budget at fixed physical scale."
+    },
+    {
+      "id": "SE1",
+      "stream": "strip",
+      "trigger": "CI2 cross2x2 transfer has16 states; cross2x4 has256 and floating eigenvalues do not certify small projected trace ratio or shared k normalization.",
+      "primary_sources": [
+        {
+          "url": "https://arxiv.org/pdf/cond-mat/0209544",
+          "scope": "Kastening equations1-8,12-18; 2D boundary-condition transfer/projection method only"
+        },
+        {
+          "url": "https://www.tuhh.de/ti3/paper/rump/Ru11a.pdf",
+          "scope": "Rump section1 equations1.1-1.5; inclusion and matrix product error discipline"
+        }
+      ],
+      "reading_scope": "see stream SOURCE/ledger",
+      "return": "Common-scale nonnegative integer interval powers with exact final rational acceptance; original Wilson2x4x98x98 beta.5 b<1.80888e-5 and2x4x920x920 beta.75 b<2.13893e-5.",
+      "status": [
+        "PROVED-DRAFT",
+        "EXACT-FINITE-CERTIFICATE"
+      ],
+      "evidence": "strip/SE1-INTERVAL-STRIP.md",
+      "next_obstacle": "Cross-area doubling requires dramatically larger longitudinal dimensions; no isotropic scaling."
+    },
+    {
+      "id": "SE2",
+      "stream": "strip",
+      "trigger": "SE1 growth16->98 and46->920 at fixed beta suggests longitudinal multiplication loses physical geometry.",
+      "primary_sources": [
+        {
+          "url": "https://arxiv.org/pdf/cond-mat/9809158",
+          "scope": "Lebowitz-Mazel section2 pages3-5; connected dual contours, compatibility, removal. Infinite-lattice/plus-boundary theorem not imported."
+        }
+      ],
+      "reading_scope": "see stream SOURCE/ledger",
+      "return": "New torus all-homology component deletion gives r_I^N2>=1-2N2S_* with explicit S_*=(3V/48)(48e^-2J)^Amin/(1-48e^-2J). Thus reference envelope tends1 under isotropic refinement. At16^4,beta>=2.1 loss<=3.39730e-28.",
+      "status": [
+        "PROVED-DRAFT",
+        "EXACT-FINITE-CERTIFICATE"
+      ],
+      "evidence": "strip/SE2-ISOTROPIC-OBSTRUCTION.md",
+      "next_obstacle": "A genuinely non-Abelian/private-spin improvement would need more than scalar Ising rank envelope."
+    },
+    {
+      "id": "SE3",
+      "stream": "strip",
+      "trigger": "Try Haar variance1/4 to justify uniform J->J/4 reference after private spin integration; actual frozen transports can alter amplitude law.",
+      "primary_sources": [
+        {
+          "url": "https://arxiv.org/html/2201.10128v1",
+          "scope": "Madrid-Simon-Wells sections2-3 including Theorem3.1 proof and section5 Theorem5.1; distinguishes support upper comparison from variance lower comparison"
+        },
+        {
+          "url": "https://doi.org/10.1016/0375-9601(80)90493-4",
+          "scope": "Aizenman-Simon abstract and source-location only; full original unavailable, no theorem used"
+        },
+        {
+          "url": "https://scispace.com/papers/comparison-of-ising-models-under-change-of-apriori-measure-11tnuil3",
+          "scope": "SciSpace discovery/abstract metadata; primary original read separately"
+        }
+      ],
+      "reading_scope": "see stream SOURCE/ledger",
+      "return": "Explicit SU2 boundary conjugations pin actual S3 spins. Finite anisotropic Wilson slab lambda=1e7,J=log2,n3=4 has true neutral-projected K-/K+>0.93208; proposed quarter-coupling Ising envelope<=81/625. Exact Haar-cap bad probability<2^-800.",
+      "status": [
+        "PROVED-DRAFT",
+        "EXACT-FINITE-CERTIFICATE",
+        "REFUTED:uniform-quarter-coupling-comparison"
+      ],
+      "evidence": "strip/SE3-WILSON-PINNING.md",
+      "next_obstacle": "Need actual source-weighted probability/control of hostile pinning boundaries or a valid isotropic/coarse-law improvement."
+    },
+    {
+      "id": "R10",
+      "stream": "stein",
+      "trigger": "FR3 conditional response uses M1²/M0; finite observed regression gives a lower bound, while full-score upper bounds discard private integration.",
+      "primary_sources": [
+        {
+          "url": "https://arxiv.org/pdf/cond-mat/9911396",
+          "version": "v1",
+          "read": "equations5–12, pages2–4, mean-preserving operator and residual variance",
+          "sha256": "665da26d5c5b6c671a5ce26f946a5f2d8fa8c488827d4132685598669ac1cf8b"
+        },
+        {
+          "url": "https://arxiv.org/pdf/1012.2983",
+          "version": "v2",
+          "read": "sections3–5, equation8, Propositions1–2 and boundary counterexample",
+          "sha256": "7a2880fc550c0a3a169993893d6c4072497995e63a6920aaa74321ad15d7780e"
+        }
+      ],
+      "return": "Observed Fisher upper bound by a positive residual quadratic; multiplicative positive-envelope moment transfer; entire-path rational certificates on the six-face open star and the full eleven-face Dirichlet original Wilson conditional.",
+      "status": [
+        "PROVED-DRAFT",
+        "EXACT-FINITE-CERTIFICATE"
+      ],
+      "evidence": [
+        "stein/R10-PRIVATE-STEIN.md",
+        "stein/stein_certificate.py",
+        "stein/STEIN-CERTIFICATE.json",
+        "stein/stein_environment.py",
+        "stein/STEIN-ENVIRONMENT.json"
+      ],
+      "next_obstacle": "Actual admissible physical-block residual and class prior uniformly in eligible original sources; topology and P2/P3 remain OPEN."
+    }
+  ],
+  "excluded_from_count": [
+    "independent same-team review",
+    "original checker runs and replays",
+    "cross-source reopens",
+    "11-face strengthening within R10",
+    "publication",
+    "incoming ETD14 six cycles",
+    "R10-JOINT immediate integrated consequence"
+  ],
+  "external_expert_model_sessions": [],
+  "lean_replay": false,
+  "physical_mass_gap_status": "OPEN",
+  "review": "ROOT-SCOPED-REVIEW.md",
+  "replay": "REPLAY.json",
+  "source_intake": "SOURCE-INTAKE.md",
+  "concurrent_integration_checkpoint": "d88f6f0726ec6e77e05567b1edd8ff0a05a0d8a2",
+  "concurrent_other_head_cycles_excluded": 6,
+  "concurrent_review": "CONCURRENT-ETD14-INTEGRATION.md",
+  "current_live_primary_gate": "P1-MARKED-SCALAR-RENORMALIZED-COLLECTIVE"
+}

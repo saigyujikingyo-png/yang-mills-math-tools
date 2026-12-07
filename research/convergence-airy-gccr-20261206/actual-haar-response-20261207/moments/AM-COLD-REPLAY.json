@@ -1,0 +1,236 @@
+{
+  "status": "PASS",
+  "scope": "Exact finite conditional/original Wilson parity, not physical spectrum or continuum",
+  "AM1_rational_bounds": [
+    {
+      "beta": "1/2",
+      "rational_upper": "37830684213/31250000000000",
+      "decimal_upper": "0.001210581894816"
+    },
+    {
+      "beta": "3/4",
+      "rational_upper": "6910330202223/500000000000000",
+      "decimal_upper": "0.013820660404446"
+    },
+    {
+      "beta": "1",
+      "rational_upper": "79790259804381/1000000000000000",
+      "decimal_upper": "0.079790259804381"
+    },
+    {
+      "beta": "5/4",
+      "rational_upper": "32710965397937/100000000000000",
+      "decimal_upper": "0.32710965397937"
+    }
+  ],
+  "AM2_star_closed_cochains": [
+    {
+      "shape": [
+        2,
+        2,
+        2,
+        2
+      ],
+      "star_size": 6,
+      "closed_masks": [
+        0,
+        63
+      ],
+      "equations": 12
+    },
+    {
+      "shape": [
+        3,
+        3,
+        3,
+        3
+      ],
+      "star_size": 6,
+      "closed_masks": [
+        0,
+        63
+      ],
+      "equations": 12
+    },
+    {
+      "shape": [
+        4,
+        4,
+        4,
+        4
+      ],
+      "star_size": 6,
+      "closed_masks": [
+        0,
+        63
+      ],
+      "equations": 12
+    }
+  ],
+  "AM2_private_collapse": [
+    {
+      "marks": 2,
+      "total_parity": "113/125",
+      "proper_nonempty_characters_zero": 2
+    },
+    {
+      "marks": 3,
+      "total_parity": "113/125",
+      "proper_nonempty_characters_zero": 6
+    },
+    {
+      "marks": 4,
+      "total_parity": "113/125",
+      "proper_nonempty_characters_zero": 14
+    },
+    {
+      "marks": 5,
+      "total_parity": "113/125",
+      "proper_nonempty_characters_zero": 30
+    },
+    {
+      "marks": 6,
+      "total_parity": "113/125",
+      "proper_nonempty_characters_zero": 62
+    },
+    {
+      "marks": 7,
+      "total_parity": "113/125",
+      "proper_nonempty_characters_zero": 126
+    },
+    {
+      "marks": 8,
+      "total_parity": "113/125",
+      "proper_nonempty_characters_zero": 254
+    }
+  ],
+  "AM3_cocycles": {
+    "shape": [
+      4,
+      4,
+      4,
+      4
+    ],
+    "exact_coboundary_face_checks": 24576,
+    "all_stacks_closed": true,
+    "temporal_planes_unchanged": true
+  },
+  "AM3_geometry": [
+    {
+      "shape": [
+        2,
+        2,
+        8,
+        8
+      ],
+      "all_faces_checked": 1536,
+      "marked_faces": 64,
+      "stacks": 16,
+      "faces_per_stack": 4,
+      "max_marked_faces_in_private_star": 1
+    },
+    {
+      "shape": [
+        2,
+        2,
+        14,
+        14
+      ],
+      "all_faces_checked": 4704,
+      "marked_faces": 196,
+      "stacks": 49,
+      "faces_per_stack": 4,
+      "max_marked_faces_in_private_star": 1
+    },
+    {
+      "shape": [
+        2,
+        2,
+        32,
+        32
+      ],
+      "all_faces_checked": 24576,
+      "marked_faces": 1024,
+      "stacks": 256,
+      "faces_per_stack": 4,
+      "max_marked_faces_in_private_star": 1
+    },
+    {
+      "shape": [
+        2,
+        2,
+        82,
+        82
+      ],
+      "all_faces_checked": 161376,
+      "marked_faces": 6724,
+      "stacks": 1681,
+      "faces_per_stack": 4,
+      "max_marked_faces_in_private_star": 1
+    }
+  ],
+  "AM3_exact_certificates": [
+    {
+      "beta": "3/10",
+      "shape": [
+        2,
+        2,
+        8,
+        8
+      ],
+      "K": 16,
+      "R_upper": "614340695209/500000000000",
+      "r_upper": "79941697103353499048152256564877481483032649761/204941697103353499048152256564877481483032649761",
+      "b_upper_decimal": "2.8726887166582854292893225784036502E-7",
+      "outward_display_upper": "2.873E-7",
+      "accepted_exact_integer_comparison": true
+    },
+    {
+      "beta": "1/2",
+      "shape": [
+        2,
+        2,
+        14,
+        14
+      ],
+      "K": 49,
+      "R_upper": "414233477813/250000000000",
+      "r_upper": "25536663318118323989921291049301787511046694961/33349163318118323989921291049301787511046694961",
+      "b_upper_decimal": "0.0000020887246727920350904532929867809184",
+      "outward_display_upper": "0.000002089",
+      "accepted_exact_integer_comparison": true
+    },
+    {
+      "beta": "3/4",
+      "shape": [
+        2,
+        2,
+        32,
+        32
+      ],
+      "K": 256,
+      "R_upper": "2595122963861/1000000000000",
+      "r_upper": "44355688384551588443898892526991039090162650437041/46355688384551588443898892526991039090162650437041",
+      "b_upper_decimal": "0.000012492517803977732978448840431447323",
+      "outward_display_upper": "0.0000125",
+      "accepted_exact_integer_comparison": true
+    },
+    {
+      "beta": "1",
+      "shape": [
+        2,
+        2,
+        82,
+        82
+      ],
+      "K": 1681,
+      "R_upper": "83805052581/20000000000",
+      "r_upper": "49166558010287336707457171649182291203156721/49486558010287336707457171649182291203156721",
+      "b_upper_decimal": "0.000018360301777357206805530994703352667",
+      "outward_display_upper": "0.00001837",
+      "accepted_exact_integer_comparison": true
+    }
+  ],
+  "script_sha256": "8fbafa021a9371a73b63a4ea860498d09ae45143e5e267548c8f194eb403f308",
+  "method": "Fraction/integers and exact cell incidence; Decimal for display only; no Monte Carlo"
+}

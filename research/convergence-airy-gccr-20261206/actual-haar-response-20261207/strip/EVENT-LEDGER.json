@@ -1,0 +1,87 @@
+{
+  "date": "2026-12-07",
+  "base_commit": "5cf5d30cb3be4117c765938f6e792a708ee44cdf",
+  "count": 3,
+  "cycles": [
+    {
+      "id": "SE1",
+      "gate": "P1-COARSE-MARKED-IR-BUDGET / actual CI2 Wilson envelope",
+      "trigger": "CI2 cross2x2 transfer has16 states; cross2x4 has256 and floating eigenvalues do not certify small projected trace ratio or shared k normalization.",
+      "retrieved_sources": [
+        {
+          "url": "https://arxiv.org/pdf/cond-mat/0209544",
+          "scope": "Kastening equations1-8,12-18; 2D boundary-condition transfer/projection method only"
+        },
+        {
+          "url": "https://www.tuhh.de/ti3/paper/rump/Ru11a.pdf",
+          "scope": "Rump section1 equations1.1-1.5; inclusion and matrix product error discipline"
+        }
+      ],
+      "return": "Common-scale nonnegative integer interval powers with exact final rational acceptance; original Wilson2x4x98x98 beta.5 b<1.80888e-5 and2x4x920x920 beta.75 b<2.13893e-5.",
+      "artifact": "SE1-INTERVAL-STRIP.md",
+      "checker": "strip_interval.py",
+      "output": "SE1-CHECKS.json",
+      "status": [
+        "PROVED-DRAFT",
+        "EXACT-FINITE-CERTIFICATE"
+      ],
+      "next_obstacle": "Cross-area doubling requires dramatically larger longitudinal dimensions; no isotropic scaling."
+    },
+    {
+      "id": "SE2",
+      "gate": "P1 physical-scale use of the actual CI2 envelope",
+      "trigger": "SE1 growth16->98 and46->920 at fixed beta suggests longitudinal multiplication loses physical geometry.",
+      "retrieved_sources": [
+        {
+          "url": "https://arxiv.org/pdf/cond-mat/9809158",
+          "scope": "Lebowitz-Mazel section2 pages3-5; connected dual contours, compatibility, removal. Infinite-lattice/plus-boundary theorem not imported."
+        }
+      ],
+      "return": "New torus all-homology component deletion gives r_I^N2>=1-2N2S_* with explicit S_*=(3V/48)(48e^-2J)^Amin/(1-48e^-2J). Thus reference envelope tends1 under isotropic refinement. At16^4,beta>=2.1 loss<=3.39730e-28.",
+      "artifact": "SE2-ISOTROPIC-OBSTRUCTION.md",
+      "checker": "surface_obstruction.py",
+      "output": "SE2-CHECKS.json",
+      "status": [
+        "PROVED-DRAFT",
+        "EXACT-FINITE-CERTIFICATE"
+      ],
+      "next_obstacle": "A genuinely non-Abelian/private-spin improvement would need more than scalar Ising rank envelope."
+    },
+    {
+      "id": "SE3",
+      "gate": "Uniform non-Abelian replacement for Ising envelope",
+      "trigger": "Try Haar variance1/4 to justify uniform J->J/4 reference after private spin integration; actual frozen transports can alter amplitude law.",
+      "retrieved_sources": [
+        {
+          "url": "https://arxiv.org/html/2201.10128v1",
+          "scope": "Madrid-Simon-Wells sections2-3 including Theorem3.1 proof and section5 Theorem5.1; distinguishes support upper comparison from variance lower comparison"
+        },
+        {
+          "url": "https://doi.org/10.1016/0375-9601(80)90493-4",
+          "scope": "Aizenman-Simon abstract and source-location only; full original unavailable, no theorem used"
+        },
+        {
+          "url": "https://scispace.com/papers/comparison-of-ising-models-under-change-of-apriori-measure-11tnuil3",
+          "scope": "SciSpace discovery/abstract metadata; primary original read separately"
+        }
+      ],
+      "return": "Explicit SU2 boundary conjugations pin actual S3 spins. Finite anisotropic Wilson slab lambda=1e7,J=log2,n3=4 has true neutral-projected K-/K+>0.93208; proposed quarter-coupling Ising envelope<=81/625. Exact Haar-cap bad probability<2^-800.",
+      "artifact": "SE3-WILSON-PINNING.md",
+      "checker": "pinning_counterexample.py",
+      "output": "SE3-CHECKS.json",
+      "status": [
+        "PROVED-DRAFT",
+        "EXACT-FINITE-CERTIFICATE",
+        "REFUTED:uniform-quarter-coupling-comparison"
+      ],
+      "next_obstacle": "Need actual source-weighted probability/control of hostile pinning boundaries or a valid isotropic/coarse-law improvement."
+    }
+  ],
+  "excluded_from_count": [
+    "source crosschecks",
+    "cold review of other agent",
+    "checker replay",
+    "publication"
+  ],
+  "cross_lab_scope": "Existing public OAI/Anthropic/Google capability provenance is reused from repository; targeted new mathematical returns use the primary sources listed, not a new private-model output."
+}

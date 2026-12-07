@@ -1,0 +1,32 @@
+{
+  "id": "R10",
+  "status": "COMPLETED",
+  "base_commit": "5cf5d30cb3be4117c765938f6e792a708ee44cdf",
+  "gate": "P1-COARSE-MARKED-IR-BUDGET",
+  "trigger": "FR3 conditional response uses M1²/M0; finite observed regression gives a lower bound, while full-score upper bounds discard private integration.",
+  "sources": [
+    {
+      "url": "https://arxiv.org/pdf/cond-mat/9911396",
+      "version": "v1",
+      "read": "equations5–12, pages2–4, mean-preserving operator and residual variance",
+      "sha256": "665da26d5c5b6c671a5ce26f946a5f2d8fa8c488827d4132685598669ac1cf8b"
+    },
+    {
+      "url": "https://arxiv.org/pdf/1012.2983",
+      "version": "v2",
+      "read": "sections3–5, equation8, Propositions1–2 and boundary counterexample",
+      "sha256": "7a2880fc550c0a3a169993893d6c4072497995e63a6920aaa74321ad15d7780e"
+    }
+  ],
+  "extracted_mechanism": "Conditionally centered original-law differential controls, with explicit integration-by-parts domain and source conditions.",
+  "return": "Observed Fisher upper bound by a positive residual quadratic; multiplicative positive-envelope moment transfer; entire-path rational certificates on the six-face open star and the full eleven-face Dirichlet original Wilson conditional.",
+  "evidence": [
+    "R10-PRIVATE-STEIN.md",
+    "stein_certificate.py",
+    "STEIN-CERTIFICATE.json",
+    "stein_environment.py",
+    "STEIN-ENVIRONMENT.json"
+  ],
+  "scope": "General finite original-source adapter; h=1 open-star and h(V)=exp(5 beta v0) full eleven-face conditional exact certificates. Local signs are not closed global twists. Physical gates remain OPEN.",
+  "next_gate": "Actual admissible physical-block residual and class prior uniformly in eligible original sources; topology and P2/P3 remain OPEN."
+}

@@ -1,0 +1,76 @@
+{
+  "arithmetic": "exact Fraction + integer sqrt; decimal endpoints outward rounded",
+  "scope": "original six-face open star and 11-face Dirichlet two-link conditional; neither is a global magnetic twist",
+  "OM1": [
+    {
+      "beta": "1/2",
+      "original_endpoint_half_moment_difference": {
+        "lo": "0.0407627732",
+        "hi": "0.0407627733"
+      },
+      "half_Fisher_full_upper": "0.2018979278",
+      "sector_bias_b": {
+        "lo": "0.2120496566",
+        "hi": "0.2120496567"
+      },
+      "normalized_full_affinity": {
+        "lo": "0.9798454564",
+        "hi": "0.9798454565"
+      },
+      "common_full_affinity": {
+        "lo": "0.9575626856",
+        "hi": "0.9575626857"
+      },
+      "accept_half_length_less_than_one_half": true,
+      "reject_bias_less_than_1_over_40000": true
+    },
+    {
+      "beta": "1",
+      "original_endpoint_half_moment_difference": {
+        "lo": "0.0757084660",
+        "hi": "0.0757084661"
+      },
+      "half_Fisher_full_upper": "0.2751517146",
+      "sector_bias_b": {
+        "lo": "0.5738698667",
+        "hi": "0.5738698668"
+      },
+      "normalized_full_affinity": {
+        "lo": "0.9633997020",
+        "hi": "0.9633997021"
+      },
+      "common_full_affinity": {
+        "lo": "0.7889728176",
+        "hi": "0.7889728177"
+      },
+      "accept_half_length_less_than_one_half": true,
+      "reject_bias_less_than_1_over_40000": true
+    }
+  ],
+  "U1_control": [
+    {
+      "beta": "1/2",
+      "group": "U1",
+      "b": {
+        "lo": "0.3328461879",
+        "hi": "0.3328461880"
+      },
+      "endpoint_half_moment_difference": {
+        "lo": "0.0422158771",
+        "hi": "0.0422158772"
+      }
+    },
+    {
+      "beta": "1",
+      "group": "U1",
+      "b": {
+        "lo": "0.6960964117",
+        "hi": "0.6960964118"
+      },
+      "endpoint_half_moment_difference": {
+        "lo": "0.0416989215",
+        "hi": "0.0416989216"
+      }
+    }
+  ]
+}

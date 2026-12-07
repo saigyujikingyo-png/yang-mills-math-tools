@@ -1,0 +1,229 @@
+{
+  "hostile_controls": {
+    "finite_regression_is_lower_bound": true,
+    "unconditional_centering_is_not_enough": true,
+    "unpaid_internal_source_breaks_identity": true
+  },
+  "method": "Fraction positive Haar series + geometric tail + private Stein residual + full-path density ratio",
+  "polynomial_degree": 72,
+  "results": [
+    {
+      "beta": "1/2",
+      "cells": 64,
+      "exact_assertions": {
+        "imbalance_gt_one_hundredth": true,
+        "length_lt_one_quarter": true
+      },
+      "half_fisher_length_upper": 0.054401093569727804,
+      "half_fisher_length_upper_rational": "43901489313634931013315728521249275821481996280316767798372404076658535401916088772328970093/806996448653460297948640592384102171839001121614254204455145288880898441216000000000000000000",
+      "mixture_affinity_conservative_lower": 0.9536217401855089,
+      "normalized_affinity_lower": 0.9985202605092088,
+      "point_certificates": {
+        "-1": {
+          "rational_center": "344144007/2000000000",
+          "rational_control": "-661526181/5000000000",
+          "raw_variance_interval": [
+            0.04831922206528369,
+            0.04831922206528369
+          ],
+          "stein_residual_interval": [
+            0.0027871679390447093,
+            0.0027871679390447093
+          ]
+        },
+        "0": {
+          "rational_center": "1082818567/5000000000",
+          "rational_control": "-1163598057/10000000000",
+          "raw_variance_interval": [
+            0.040677373034360205,
+            0.040677373034360205
+          ],
+          "stein_residual_interval": [
+            0.0028784056185389875,
+            0.0028784056185389875
+          ]
+        },
+        "1": {
+          "rational_center": "5071951/20000000",
+          "rational_control": "-2032521/20000000",
+          "raw_variance_interval": [
+            0.033529752607966826,
+            0.033529752607966826
+          ],
+          "stein_residual_interval": [
+            0.0026032118436313673,
+            0.0026032118436313673
+          ]
+        }
+      },
+      "scalar_imbalance_interval": [
+        0.21204965667053502,
+        0.21204965667053502
+      ]
+    },
+    {
+      "beta": "1",
+      "cells": 64,
+      "exact_assertions": {
+        "imbalance_gt_one_hundredth": true,
+        "length_lt_one_quarter": true
+      },
+      "half_fisher_length_upper": 0.08638545650553825,
+      "half_fisher_length_upper_rational": "16961983570667917410206615746583127323024178819611690867677998727960538183119898712973/196352305779393191815034347644214285901753139945469440165640799256576000000000000000000",
+      "mixture_affinity_conservative_lower": 0.6681709437393631,
+      "normalized_affinity_lower": 0.9962687764521648,
+      "point_certificates": {
+        "-1": {
+          "rational_center": "5679236493/10000000000",
+          "rational_control": "-430663657/2500000000",
+          "raw_variance_interval": [
+            0.10953907925025064,
+            0.10953907925025064
+          ],
+          "stein_residual_interval": [
+            0.011705448976783136,
+            0.011705448976783136
+          ]
+        },
+        "0": {
+          "rational_center": "3290236337/5000000000",
+          "rational_control": "-1351830863/10000000000",
+          "raw_variance_interval": [
+            0.07343834340135984,
+            0.07343834340135984
+          ],
+          "stein_residual_interval": [
+            0.006720697998754038,
+            0.006720697998754038
+          ]
+        },
+        "1": {
+          "rational_center": "3596702907/5000000000",
+          "rational_control": "-54693737/500000000",
+          "raw_variance_interval": [
+            0.05094477918386454,
+            0.05094477918386454
+          ],
+          "stein_residual_interval": [
+            0.003732669715253246,
+            0.003732669715253246
+          ]
+        }
+      },
+      "scalar_imbalance_interval": [
+        0.5738698667529746,
+        0.5738698667529746
+      ]
+    },
+    {
+      "beta": "3/2",
+      "cells": 64,
+      "exact_assertions": {
+        "imbalance_gt_one_hundredth": true,
+        "length_lt_one_quarter": true
+      },
+      "half_fisher_length_upper": 0.09011461677458367,
+      "half_fisher_length_upper_rational": "4639229880496130603505405420399296048801900945866918235411644433214003295262288776918411/51481436048281564949009662277202343003940870518151679034609634587443200000000000000000000",
+      "mixture_affinity_conservative_lower": 0.3366468922250813,
+      "normalized_affinity_lower": 0.995939677921785,
+      "point_certificates": {
+        "-1": {
+          "rational_center": "5186186529/5000000000",
+          "rational_control": "-879088969/5000000000",
+          "raw_variance_interval": [
+            0.13690146562701824,
+            0.13690146562701824
+          ],
+          "stein_residual_interval": [
+            0.015324949148330715,
+            0.015324949148330715
+          ]
+        },
+        "0": {
+          "rational_center": "44690981/39062500",
+          "rational_control": "-666710747/5000000000",
+          "raw_variance_interval": [
+            0.08299326486969501,
+            0.08299326486969501
+          ],
+          "stein_residual_interval": [
+            0.006715614126514213,
+            0.006715614126514213
+          ]
+        },
+        "1": {
+          "rational_center": "2423294589/2000000000",
+          "rational_control": "-532444451/5000000000",
+          "raw_variance_interval": [
+            0.05492245715427268,
+            0.05492245715427268
+          ],
+          "stein_residual_interval": [
+            0.0033116668729273923,
+            0.0033116668729273923
+          ]
+        }
+      },
+      "scalar_imbalance_interval": [
+        0.8136219271294798,
+        0.8136219271294798
+      ]
+    },
+    {
+      "beta": "2",
+      "cells": 64,
+      "exact_assertions": {
+        "imbalance_gt_one_hundredth": true,
+        "length_lt_one_quarter": true
+      },
+      "half_fisher_length_upper": 0.09182594179902857,
+      "half_fisher_length_upper_rational": "114960704639292947511493220993218629936640404413020703219377624917058123957/1251941470863401687469632536797702168087757938325784100864000000000000000000",
+      "mixture_affinity_conservative_lower": 0.14142727820543038,
+      "normalized_affinity_lower": 0.9957839982063607,
+      "point_certificates": {
+        "-1": {
+          "rational_center": "3050904303/2000000000",
+          "rational_control": "-862121359/5000000000",
+          "raw_variance_interval": [
+            0.14754358199056888,
+            0.14754358199056888
+          ],
+          "stein_residual_interval": [
+            0.016031093824106023,
+            0.016031093824106023
+          ]
+        },
+        "0": {
+          "rational_center": "16384988207/10000000000",
+          "rational_control": "-1299011131/10000000000",
+          "raw_variance_interval": [
+            0.08644749899444143,
+            0.08644749899444143
+          ],
+          "stein_residual_interval": [
+            0.00663144128613947,
+            0.00663144128613947
+          ]
+        },
+        "1": {
+          "rational_center": "8541853083/5000000000",
+          "rational_control": "-1037324061/10000000000",
+          "raw_variance_interval": [
+            0.05644746618749001,
+            0.05644746618749001
+          ],
+          "stein_residual_interval": [
+            0.003283447830045128,
+            0.003283447830045128
+          ]
+        }
+      },
+      "scalar_imbalance_interval": [
+        0.9262688268906994,
+        0.9262688268906994
+      ]
+    }
+  ],
+  "scope": "open six-plaquette Wilson star; U private, V retained; source h(V)=1; no global twist/physical gap",
+  "status": "EXACT-FINITE-CERTIFICATE"
+}

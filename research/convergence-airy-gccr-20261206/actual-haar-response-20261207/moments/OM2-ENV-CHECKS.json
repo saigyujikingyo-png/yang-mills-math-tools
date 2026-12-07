@@ -1,0 +1,154 @@
+{
+  "arithmetic": "exact Fraction + integer sqrt; decimal endpoints outward rounded",
+  "scope": "original six-face open star and 11-face Dirichlet two-link conditional; neither is a global magnetic twist",
+  "OM2_environment": [
+    {
+      "beta": "1/2",
+      "cells": 1024,
+      "plaquettes": 11,
+      "boundary_source": "exp(5 beta v0), fixed in t",
+      "half_endpoint_original_moment_difference": {
+        "lo": "0.0344360259",
+        "hi": "0.0397663609"
+      },
+      "full_half_Fisher_upper": "0.1994150467",
+      "sector_bias": {
+        "lo": "0.2253095083",
+        "hi": "0.2354704996"
+      },
+      "path_samples": [
+        {
+          "c": 3,
+          "Z": {
+            "lo": "2.9413047384",
+            "hi": "2.9726108468"
+          },
+          "EX": {
+            "lo": "0.1929438945",
+            "hi": "0.1973722121"
+          },
+          "I_Y_original_t_score": {
+            "lo": "0.0010507109",
+            "hi": "0.0011171977"
+          },
+          "I_Y_X_score": {
+            "lo": "0.0002626777",
+            "hi": "0.0002792995"
+          }
+        },
+        {
+          "c": 4,
+          "Z": {
+            "lo": "3.6505125812",
+            "hi": "3.6899433284"
+          },
+          "EX": {
+            "lo": "0.2331088690",
+            "hi": "0.2385100787"
+          },
+          "I_Y_original_t_score": {
+            "lo": "0.0007129748",
+            "hi": "0.0007824318"
+          },
+          "I_Y_X_score": {
+            "lo": "0.0001782437",
+            "hi": "0.0001956080"
+          }
+        },
+        {
+          "c": 5,
+          "Z": {
+            "lo": "4.7017078101",
+            "hi": "4.7531131668"
+          },
+          "EX": {
+            "lo": "0.2662442640",
+            "hi": "0.2724766163"
+          },
+          "I_Y_original_t_score": {
+            "lo": "0.0004585015",
+            "hi": "0.0005316632"
+          },
+          "I_Y_X_score": {
+            "lo": "0.0001146253",
+            "hi": "0.0001329158"
+          }
+        }
+      ]
+    },
+    {
+      "beta": "1",
+      "cells": 1024,
+      "plaquettes": 11,
+      "boundary_source": "exp(5 beta v0), fixed in t",
+      "half_endpoint_original_moment_difference": {
+        "lo": "0.0424848142",
+        "hi": "0.0745364620"
+      },
+      "full_half_Fisher_upper": "0.2730136662",
+      "sector_bias": {
+        "lo": "0.5961521162",
+        "hi": "0.6100238485"
+      },
+      "path_samples": [
+        {
+          "c": 3,
+          "Z": {
+            "lo": "41.0201668012",
+            "hi": "41.9125200883"
+          },
+          "EX": {
+            "lo": "0.6184045338",
+            "hi": "0.6472789994"
+          },
+          "I_Y_original_t_score": {
+            "lo": "0.0008105624",
+            "hi": "0.0019020041"
+          },
+          "I_Y_X_score": {
+            "lo": "0.0002026406",
+            "hi": "0.0004755011"
+          }
+        },
+        {
+          "c": 4,
+          "Z": {
+            "lo": "80.0872057029",
+            "hi": "81.8562186264"
+          },
+          "EX": {
+            "lo": "0.6853765562",
+            "hi": "0.7179270560"
+          },
+          "I_Y_original_t_score": {
+            "lo": "0.0000000000",
+            "hi": "0.0009592138"
+          },
+          "I_Y_X_score": {
+            "lo": "0.0000000000",
+            "hi": "0.0002398035"
+          }
+        },
+        {
+          "c": 5,
+          "Z": {
+            "lo": "165.6533569278",
+            "hi": "169.3525272319"
+          },
+          "EX": {
+            "lo": "0.7322486278",
+            "hi": "0.7674774578"
+          },
+          "I_Y_original_t_score": {
+            "lo": "0.0000000000",
+            "hi": "0.0005278460"
+          },
+          "I_Y_X_score": {
+            "lo": "0.0000000000",
+            "hi": "0.0001319615"
+          }
+        }
+      ]
+    }
+  ]
+}

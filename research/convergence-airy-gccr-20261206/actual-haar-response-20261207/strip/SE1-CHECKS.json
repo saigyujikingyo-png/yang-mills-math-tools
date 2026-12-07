@@ -1,0 +1,177 @@
+{
+  "scheme": "positive integer interval powers with shared temporal-twist rescaling",
+  "exact_regressions": [
+    {
+      "cross": [
+        2,
+        2
+      ],
+      "n": 6,
+      "exact_r_inside": true
+    },
+    {
+      "cross": [
+        2,
+        2
+      ],
+      "n": 16,
+      "exact_r_inside": true
+    },
+    {
+      "cross": [
+        2,
+        3
+      ],
+      "n": 4,
+      "exact_r_inside": true
+    }
+  ],
+  "certificates": [
+    {
+      "cross": [
+        2,
+        4
+      ],
+      "n3": 8,
+      "n2": 8,
+      "beta": "3/10",
+      "x": "183/100",
+      "matrix_dimension": 256,
+      "p_interval": [
+        393623976,
+        393627018
+      ],
+      "w_interval": [
+        162023400,
+        162026442
+      ],
+      "r_lower": "38599589/92608403",
+      "r_upper": "38600603/92608403",
+      "r_interval_display": [
+        0.4168043908499318,
+        0.4168153401803074
+      ],
+      "b_upper_display": 0.0009110653977390977,
+      "b_less_1_over_40000": false,
+      "int64_dot_max_bound": 4611686018427387904,
+      "scale": 134217728
+    },
+    {
+      "cross": [
+        2,
+        4
+      ],
+      "n3": 10,
+      "n2": 10,
+      "beta": "3/10",
+      "x": "183/100",
+      "matrix_dimension": 256,
+      "p_interval": [
+        396323074,
+        396327028
+      ],
+      "w_interval": [
+        197452146,
+        197456150
+      ],
+      "r_lower": "2161597/6454122",
+      "r_upper": "99437441/296889587",
+      "r_interval_display": [
+        0.33491728231973306,
+        0.33493071281075276
+      ],
+      "b_upper_display": 1.7764367021183883e-05,
+      "b_less_1_over_40000": true,
+      "int64_dot_max_bound": 4611686018427387904,
+      "scale": 134217728
+    },
+    {
+      "cross": [
+        2,
+        4
+      ],
+      "n3": 96,
+      "n2": 96,
+      "beta": "1/2",
+      "x": "68/25",
+      "matrix_dimension": 256,
+      "p_interval": [
+        274519402,
+        274525126
+      ],
+      "w_interval": [
+        14968272,
+        14973986
+      ],
+      "r_lower": "64886354/72373347",
+      "r_upper": "129778427/144746699",
+      "r_interval_display": [
+        0.8965504110235498,
+        0.8965898904540821
+      ],
+      "b_upper_display": 2.8119553095128965e-05,
+      "b_less_1_over_40000": false,
+      "int64_dot_max_bound": 4611686018427387904,
+      "scale": 134217728
+    },
+    {
+      "cross": [
+        2,
+        4
+      ],
+      "n3": 98,
+      "n2": 98,
+      "beta": "1/2",
+      "x": "68/25",
+      "matrix_dimension": 256,
+      "p_interval": [
+        274519308,
+        274525130
+      ],
+      "w_interval": [
+        15279470,
+        15285294
+      ],
+      "r_lower": "43205669/48300767",
+      "r_upper": "12962283/14490230",
+      "r_interval_display": [
+        0.8945131036946059,
+        0.8945532955653568
+      ],
+      "b_upper_display": 1.8088791825203113e-05,
+      "b_less_1_over_40000": true,
+      "int64_dot_max_bound": 4611686018427387904,
+      "scale": 134217728
+    },
+    {
+      "cross": [
+        2,
+        4
+      ],
+      "n3": 920,
+      "n2": 920,
+      "beta": "3/4",
+      "x": "9/2",
+      "matrix_dimension": 256,
+      "p_interval": [
+        268684284,
+        268703110
+      ],
+      "w_interval": [
+        1570234,
+        1589306
+      ],
+      "r_lower": "133547489/135136795",
+      "r_upper": "66783219/67568336",
+      "r_interval_display": [
+        0.9882392800569231,
+        0.9883804005473806
+      ],
+      "b_upper_display": 2.1389214127921996e-05,
+      "b_less_1_over_40000": true,
+      "int64_dot_max_bound": 4611686018427387904,
+      "scale": 134217728
+    }
+  ],
+  "scope": "original Wilson GR1/MT1 finite anisotropic charged-sector bound; no neutral/physical/continuum theorem"
+}

@@ -1,0 +1,171 @@
+{
+  "date": "2026-12-07",
+  "status": "PASS",
+  "jobs": [
+    {
+      "id": "AM",
+      "command": [
+        "python",
+        "haar/am_checks.py"
+      ],
+      "expected": "haar/AM-CHECKS.json",
+      "script_sha256": "8fbafa021a9371a73b63a4ea860498d09ae45143e5e267548c8f194eb403f308",
+      "output_sha256": "6447a97f2d6d39622cce882633c88f62fa690d3c2f72a53f22706d84bfb3949a",
+      "bytes": 5218,
+      "byte_identical": true,
+      "exit_code": 0,
+      "elapsed_seconds": 1.061
+    },
+    {
+      "id": "OM1",
+      "command": [
+        "python",
+        "moments/om_checks.py",
+        "--cycle",
+        "OM1",
+        "--output",
+        "out.json"
+      ],
+      "expected": "moments/OM1-CHECKS.json",
+      "script_sha256": "a7a2fee2d3ecf855dcaac3fdbe154da6bdfeae50b0cbf65788b0473705f28d22",
+      "output_sha256": "c932c813501a0b59b91c5f80518e90800585239e6ed727e9c9e26ba46b20d29e",
+      "bytes": 1935,
+      "byte_identical": true,
+      "exit_code": 0,
+      "elapsed_seconds": 0.058
+    },
+    {
+      "id": "OM2",
+      "command": [
+        "python",
+        "moments/om_checks.py",
+        "--cycle",
+        "OM2",
+        "--cells",
+        "256",
+        "--output",
+        "out.json"
+      ],
+      "expected": "moments/OM2-CHECKS.json",
+      "script_sha256": "a7a2fee2d3ecf855dcaac3fdbe154da6bdfeae50b0cbf65788b0473705f28d22",
+      "output_sha256": "d082444bfa2b47e0792d61d420429d98ef95a7238186e4c12d5e6358ae2d05ad",
+      "bytes": 2333,
+      "byte_identical": true,
+      "exit_code": 0,
+      "elapsed_seconds": 4.86
+    },
+    {
+      "id": "OM2-ENV",
+      "command": [
+        "python",
+        "moments/om_checks.py",
+        "--cycle",
+        "OM2-ENV",
+        "--cells",
+        "1024",
+        "--output",
+        "out.json"
+      ],
+      "expected": "moments/OM2-ENV-CHECKS.json",
+      "script_sha256": "a7a2fee2d3ecf855dcaac3fdbe154da6bdfeae50b0cbf65788b0473705f28d22",
+      "output_sha256": "3008b22fb4af6ba3a6a3d7e75aa042273316a2f9e7e8b45db1d9a01574399759",
+      "bytes": 3825,
+      "byte_identical": true,
+      "exit_code": 0,
+      "elapsed_seconds": 7.453
+    },
+    {
+      "id": "OM3",
+      "command": [
+        "python",
+        "moments/om_checks.py",
+        "--cycle",
+        "OM3",
+        "--output",
+        "out.json"
+      ],
+      "expected": "moments/OM3-CHECKS.json",
+      "script_sha256": "a7a2fee2d3ecf855dcaac3fdbe154da6bdfeae50b0cbf65788b0473705f28d22",
+      "output_sha256": "7c820412d965e8bbd1e60ce029848ace08667a5a37bdb9117e1fd67b28469256",
+      "bytes": 700,
+      "byte_identical": true,
+      "exit_code": 0,
+      "elapsed_seconds": 0.05
+    },
+    {
+      "id": "SE1",
+      "command": [
+        "python",
+        "strip/strip_interval.py"
+      ],
+      "expected": "strip/SE1-CHECKS.json",
+      "script_sha256": "95399b5019fe1fa3a63e2ba245100cfa66f6c012a7eccae7937a81b2761a81d7",
+      "output_sha256": "e5f115a15d245cf3e777ad2e019232db256b983e9c050f3a792e3b84e1009de2",
+      "bytes": 3715,
+      "byte_identical": true,
+      "exit_code": 0,
+      "elapsed_seconds": 4.048
+    },
+    {
+      "id": "SE2",
+      "command": [
+        "python",
+        "strip/surface_obstruction.py"
+      ],
+      "expected": "strip/SE2-CHECKS.json",
+      "script_sha256": "00789f1e19ab62fbb6a7608a47c3236a5b6d36d16d5ba923c6ebe3f517a6e4a3",
+      "output_sha256": "ef422573a43d8084892747a8e753e4936c3c38d6e69cdfcdd560f4fb82ba4c41",
+      "bytes": 3915,
+      "byte_identical": true,
+      "exit_code": 0,
+      "elapsed_seconds": 0.098
+    },
+    {
+      "id": "SE3",
+      "command": [
+        "python",
+        "strip/pinning_counterexample.py"
+      ],
+      "expected": "strip/SE3-CHECKS.json",
+      "script_sha256": "13a85cde8d3d3723d42fefa07a48ec592f0881933e999659de60ec5721f1be33",
+      "output_sha256": "e974123bde7c756e4c41039bc56065e68422aff6795d549d1649b353b0a63e48",
+      "bytes": 1285,
+      "byte_identical": true,
+      "exit_code": 0,
+      "elapsed_seconds": 0.304
+    },
+    {
+      "id": "R10-STAR",
+      "command": [
+        "python",
+        "stein/stein_certificate.py"
+      ],
+      "expected": "stein/STEIN-CERTIFICATE.json",
+      "script_sha256": "c4155530ae27cda5ac7e0c85d2ecb73144c0551c50ccfcaa59d48865109a0fa3",
+      "output_sha256": "ac498b6c6db50b7f988ad74b2f1d96767bb394db11d3cb4098044da38ed8da00",
+      "bytes": 7734,
+      "byte_identical": true,
+      "exit_code": 0,
+      "elapsed_seconds": 1.168
+    },
+    {
+      "id": "R10-ENV",
+      "command": [
+        "python",
+        "stein/stein_environment.py"
+      ],
+      "expected": "stein/STEIN-ENVIRONMENT.json",
+      "script_sha256": "24602da81bb2158f8874e5f221f7a9c56426e6e706e4bc24b83903f289f9e92d",
+      "output_sha256": "5fbd43f86fc8232a148188f7ee43e2f21ba3ca444b3d7d5ef5d2941d277454fa",
+      "bytes": 6781,
+      "byte_identical": true,
+      "exit_code": 0,
+      "elapsed_seconds": 1.904
+    }
+  ],
+  "distinct_checker_programs": 7,
+  "exact_output_logs": 10,
+  "new_etd_cycles_from_replay": 0,
+  "python": "3.12.16",
+  "scope": "finite rational/integer certificates and hostile controls only; no Monte Carlo, Lean, physical RG or continuum proof"
+}
