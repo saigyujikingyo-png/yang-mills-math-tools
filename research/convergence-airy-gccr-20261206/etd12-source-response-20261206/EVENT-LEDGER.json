@@ -1,0 +1,122 @@
+{
+  "date": "2026-12-06",
+  "starting_live_head": "474aa90ee9d2a8e119bbfeb50c74b05243977103",
+  "integration_parent": "e53a4c76c13b54675fa8ca0050d3f183ee1f750a",
+  "preserved_concurrent_commits": [
+    "9fcf787",
+    "878b54e80e34a20d5bf975c711c00e1281f808c2",
+    "8305787995f1e41a5195d61da56176bb56363527",
+    "dbd5da36e22460f7642a2086407e5a27243346a3",
+    "d44f796338fff21f61106ba8e2a6347ae57f106a",
+    "e53a4c76c13b54675fa8ca0050d3f183ee1f750a"
+  ],
+  "gate": "P1-REPAIRED-PHYSICAL-CLASS-BALANCE",
+  "linked_gate": "P1-COARSE-FORCED-LABEL-OVERLAP",
+  "completed_genuine_cycles": 10,
+  "cycles": [
+    {
+      "id": "CR1",
+      "chain": "chiral",
+      "trigger": "chiral/CR1-TRIGGER.json",
+      "return": "chiral/CR1-SOURCE-CONE.md",
+      "source_ledger": "chiral/SOURCE-RETURN-LEDGER.json",
+      "genuine_cycle": true,
+      "count": 1
+    },
+    {
+      "id": "CR2",
+      "chain": "chiral",
+      "trigger": "chiral/CR2-TRIGGER.json",
+      "return": "chiral/CR2-MOVING-FILTER.md",
+      "source_ledger": "chiral/SOURCE-RETURN-LEDGER.json",
+      "genuine_cycle": true,
+      "count": 1
+    },
+    {
+      "id": "CR3",
+      "chain": "chiral",
+      "trigger": "chiral/CR3-TRIGGER.json",
+      "return": "chiral/CR3-SOURCE-REPAIR-MOMENT.md",
+      "source_ledger": "chiral/SOURCE-RETURN-LEDGER.json",
+      "genuine_cycle": true,
+      "count": 1
+    },
+    {
+      "id": "PM1",
+      "chain": "matching",
+      "trigger": "matching/PM1-TRIGGER.json",
+      "return": "matching/PM1-RETURN.md",
+      "source_ledger": "matching/SOURCE-RETURN-LEDGER.json",
+      "genuine_cycle": true,
+      "count": 1
+    },
+    {
+      "id": "PM2",
+      "chain": "matching",
+      "trigger": "matching/PM2-TRIGGER.json",
+      "return": "matching/PM2-RETURN.md",
+      "source_ledger": "matching/SOURCE-RETURN-LEDGER.json",
+      "genuine_cycle": true,
+      "count": 1
+    },
+    {
+      "id": "PM3",
+      "chain": "matching",
+      "trigger": "matching/PM3-TRIGGER.json",
+      "return": "matching/PM3-RETURN.md",
+      "source_ledger": "matching/SOURCE-RETURN-LEDGER.json",
+      "genuine_cycle": true,
+      "count": 1
+    },
+    {
+      "id": "SW1",
+      "chain": "sweep",
+      "trigger": "sweep/SW1-TRIGGER.json",
+      "return": "sweep/SW1-RESULT.md",
+      "source_ledger": "sweep/LEDGER.json",
+      "genuine_cycle": true,
+      "count": 1
+    },
+    {
+      "id": "SW2",
+      "chain": "sweep",
+      "trigger": "sweep/SW2-TRIGGER.json",
+      "return": "sweep/SW2-RESULT.md",
+      "source_ledger": "sweep/LEDGER.json",
+      "genuine_cycle": true,
+      "count": 1
+    },
+    {
+      "id": "SW3",
+      "chain": "sweep",
+      "trigger": "sweep/SW3-TRIGGER.json",
+      "return": "sweep/SW3-RESULT.md",
+      "source_ledger": "sweep/LEDGER.json",
+      "genuine_cycle": true,
+      "count": 1
+    },
+    {
+      "id": "TC1",
+      "chain": "tags",
+      "trigger": "tags/TC1-TRIGGER.json",
+      "return": "tags/TC1-TAG-CONTACT.md",
+      "source_ledger": "tags/TC1-RETURN-LEDGER.json",
+      "genuine_cycle": true,
+      "count": 1
+    }
+  ],
+  "not_counted": [
+    "incoming source intake alone",
+    "root and cross-agent analytical reviews",
+    "replays",
+    "manifest preservation",
+    "capability atlas synchronization",
+    "publication",
+    "concurrent other-head ETD12 C7–C9 analytical review and typed composition"
+  ],
+  "parallelism": "CR1->CR2->CR3, PM1->PM2->PM3, SW1->SW2->SW3 plus root TC1; not ten serial external calls",
+  "external_model_sessions": false,
+  "lean_replay": false,
+  "new_monte_carlo": false,
+  "physical_mass_gap": "OPEN"
+}

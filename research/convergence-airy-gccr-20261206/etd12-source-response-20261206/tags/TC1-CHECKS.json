@@ -1,0 +1,37 @@
+{
+  "exact_finite_algebra": {
+    "partition_count": 15,
+    "coefficient_sum": 26,
+    "kappa4_SU2": "-1/16",
+    "kappa6_SU2": "5/64",
+    "noncommuting_star_mixed_kappa4": "-1/48",
+    "kappa4_U1": "-3/8",
+    "actual_Wilson_face_contractions": 36,
+    "noncommuting_staple_commutator": "-1"
+  },
+  "numerical_diagnostics": {
+    "mpmath_dps": 80,
+    "seed": 20261206,
+    "small_mark_limit": [
+      {
+        "epsilon": "0.1",
+        "delta4_over_epsilon4": "-0.02080732201338760086667"
+      },
+      {
+        "epsilon": "0.01",
+        "delta4_over_epsilon4": "-0.02083307291970482584677"
+      },
+      {
+        "epsilon": "0.001",
+        "delta4_over_epsilon4": "-0.02083333072916697048608"
+      },
+      {
+        "epsilon": "0.0001",
+        "delta4_over_epsilon4": "-0.02083333330729166669705"
+      }
+    ],
+    "bound_cases": 40,
+    "largest_bound_fraction": "0.0011786045296429333857"
+  },
+  "scope": "finite algebra and high-precision diagnostics; no interval certification, MC, physical RG, class balance, or Lean replay"
+}

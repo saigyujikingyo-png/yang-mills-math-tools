@@ -1,0 +1,74 @@
+{
+  "baseline": "474aa90ee9d2a8e119bbfeb50c74b05243977103",
+  "gate": "P1-REPAIRED-PHYSICAL-CLASS-BALANCE",
+  "cycles_completed": 3,
+  "independent_review_counted_as_cycle": false,
+  "mass_gap": "OPEN",
+  "cycles": [
+    {
+      "id": "SW1",
+      "trigger": "SW1-TRIGGER.json",
+      "retrieval": "GitHub full SHA and manuscript build sources; SciSpace query about exact (0,0) dimension bound",
+      "primary_proof_read": [
+        "F-integrate.tex thm:integration",
+        "F-sweep.tex eval:sweeps",
+        "F-pack.tex F:width"
+      ],
+      "new_return": "Actual finite Wilson neutral interface has 2^M independent directions with only local spin 0 or 1/2; T=MKM is injective. Source width is global and constants depend on triangulation.",
+      "result": "SW1-RESULT.md",
+      "status": "PROVED-DRAFT / SOURCE-SCOPE-AUDITED",
+      "next_obstacle": "Algebraic rank does not determine source-weighted discarded mass."
+    },
+    {
+      "id": "SW2",
+      "trigger": "SW2-TRIGGER.json",
+      "retrieval": "Fresh SciSpace low-rank/Wilson query plus full arXiv:0909.4061v2 and NIST DLMF 10.25.2, 10.40.1",
+      "primary_proof_read": [
+        "Halko-Martinsson-Tropp sections 1.3.1, 3, 10.2",
+        "Bessel positive series and fixed-order asymptotic"
+      ],
+      "new_return": "Exact neutral electric binomial spectral mass: relative-HS approximation requires R>=(1-eps^2)(1+r^2)^M. Actual magnetic/source transfer price exp(-4 oscillation(log M)) is explicit.",
+      "result": "SW2-RESULT.md",
+      "status": "PROVED-DRAFT / EXACT-FINITE-CHECKS",
+      "next_obstacle": "Magnetic/source comparison may be vacuous and sharp character truncation need not be pointwise positive."
+    },
+    {
+      "id": "SW3",
+      "trigger": "SW3-TRIGGER.json",
+      "retrieval": "Fresh SciSpace uniformization/Poisson-tail search; primary Stanford-hosted Glynn 1987 and Fox-Glynn 1988 PDFs",
+      "primary_proof_read": [
+        "Glynn 1987 sections 1-2 and exponential-series tail application",
+        "Fox-Glynn 1988 sections 1-3 and truncation/normalization discipline"
+      ],
+      "new_return": "Positive shifted-polynomial Wilson envelope pays the full character tail, arbitrary positive source, both center scalars and actual physical private integration. Explicit kappa affinity transfer and symmetric normalized-kernel error <=2(1-kappa).",
+      "result": "SW3-RESULT.md",
+      "status": "PROVED-DRAFT / EXACT-FINITE-CHECKS",
+      "next_obstacle": "A uniform positive coarse class affinity still requires nonabelian dynamics; arbitrary repaired-class indicators do not inherit finite polynomial boundary rank."
+    }
+  ],
+  "scispace_ids": {
+    "SW1": [
+      "4-dimensional-skein-modules-handle-attachments-and-tangles-14blhv2b5orc",
+      "invariants-of-4-manifolds-from-khovanov-rozansky-link-2avj828l",
+      "skein-lasagna-modules-and-handle-decompositions-2w74r02q",
+      "invariants-of-4-manifolds-from-khovanov-rozansky-link-3m9meftq33",
+      "skein-lasagna-modules-for-2-handlebodies-27kqqqqxyq"
+    ],
+    "SW2": [
+      "explicit-hilbert-schmidt-control-of-the-four-dimensional-rrpjcahih8k3",
+      "a-counterexample-to-the-possibility-of-an-extension-of-the-3cyna67phj",
+      "discrete-eckart-young-theorem-for-integer-matrices-1106ylrwf2"
+    ],
+    "SW3": [
+      "computing-poisson-probabilities-2wmhgtodrm",
+      "computing-discrete-poisson-probabilities-for-uniformization-2vtol4j191",
+      "uniformization-for-l-positive-markov-chains-3ja2cfbmhm"
+    ]
+  },
+  "scope_warning": "SciSpace results not followed to primary full text were discovery only, not imported theorems. No numerical or proof result of the new Kozic paper is used. No independent Fable review or Lean kernel replay is claimed.",
+  "reading_scope_details": "SOURCE-AUDIT.md",
+  "independent_reviews": {
+    "root_of_SW": "core proofs checked; endpoint finite rank versus Peter-Weyl cap wording corrected",
+    "SW_of_PM": "PM-INDEPENDENT-REVIEW.md; pass with stated hypotheses; not counted as cycle"
+  }
+}

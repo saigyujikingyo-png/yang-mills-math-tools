@@ -1,0 +1,36 @@
+{
+  "baseline": "474aa90ee9d2a8e119bbfeb50c74b05243977103",
+  "integration_parent": "878b54e80e34a20d5bf975c711c00e1281f808c2",
+  "checkers": [
+    {
+      "line": "chiral",
+      "script": "chiral_repair_checks.py",
+      "sha256": "5886d034e4aca09db32be46b3934ef73534da9a816f140990d19f28a488f5c3c",
+      "exit_code": 0,
+      "archived_json_equal": true
+    },
+    {
+      "line": "matching",
+      "script": "pm_checks.py",
+      "sha256": "6b1c1ce4d1953793b8f5fe06ed0930e4f4aa7125c2ec82e7c81a9be1aa9ab953",
+      "exit_code": 0,
+      "archived_json_equal": true
+    },
+    {
+      "line": "sweep",
+      "script": "sweep_checks.py",
+      "sha256": "5c5808ac3880373af52ae1e4ea48c7e40f4f4273586af9a6a97100c32418fe13",
+      "exit_code": 0,
+      "archived_json_equal": true
+    },
+    {
+      "line": "tags",
+      "script": "tc1_checks.py",
+      "sha256": "8dc00bb64f8be1186c7305e5fbf32a4e9d28a4ce48c381213316e6fe8aeb13cc",
+      "exit_code": 0,
+      "archived_json_equal": true
+    }
+  ],
+  "scope": "exact finite algebra/tail certificates and labelled high-precision diagnostics; no full external-proof validation, Monte Carlo or Lean replay",
+  "mass_gap": "OPEN"
+}

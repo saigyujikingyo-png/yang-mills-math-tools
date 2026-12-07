@@ -1,0 +1,37 @@
+{
+  "cycle_id": "TC1",
+  "baseline": "474aa90ee9d2a8e119bbfeb50c74b05243977103",
+  "gate": "P1-REPAIRED-PHYSICAL-CLASS-BALANCE",
+  "trigger_file": "TC1-TRIGGER.json",
+  "trigger_preceded_retrieval": true,
+  "attempt": "Apply the incoming tag-forgetting high finite-difference mechanism to the neutral Wilson common weight after private integration.",
+  "obstacle": "No graded cohomology map represents the actual Wilson likelihood; integration and logarithm create connected contacts.",
+  "retrieved_sources": [
+    {
+      "source": "openai/math",
+      "commit": "14ea6cac63e09eabec378c78c21b8c106640cc33",
+      "locations": ["Polynomial.../build/D-cohom.tex Lemma12.1 and finite-diagram product", "D-thm.tex clean endpoint and polynomial theorem", "D-eq.tex group/charge definition", "D-purity.tex adapted frame classification"],
+      "scope": "Full relevant primary TeX sections read; manuscript theorem not independently validated"
+    },
+    {
+      "source": "McCullagh 1984 Tensor notation and cumulants of polynomials",
+      "url": "https://www.stat.uchicago.edu/~pmcc/pubs/paper10.pdf",
+      "scope": "Primary scanned paper retrieved; the required partition identity is independently proved in TC1, not assumed from a snippet"
+    },
+    {
+      "source": "SciSpace",
+      "scope": "Exact Lemma12.1 query returned adjacent topology records rather than this manuscript; no result promoted"
+    }
+  ],
+  "methodology_refresh": [
+    "anthropics/formal-math@6bb031d7ecd6f25331359cd20e5d4333f389da9b/zeta23/README.md",
+    "google-deepmind/superhuman@cec5818b73529a492d37c2cdc09e45d21dd368a0/aletheia/README.md"
+  ],
+  "transplanted_operation": "Replace unproved exact annihilation by a cumulant partition bound, retaining the actual common normalizer.",
+  "returned_results": ["TC1.1 exact noncommuting original-Wilson fourth contact -epsilon^4/48", "TC1.2 fixed-positive-weight fourth difference <=26 product increments", "TC1.3 paired contact <=52 product increments", "TC1.4 conditional-star support and actual-law R9 mapping with explicit unpaid identification"],
+  "checks": {"command": "OPENBLAS_NUM_THREADS=1 python tc1_checks.py", "output": "TC1-CHECKS.json", "exact": "rational moments, partitions, plaquette contractions", "floating": "80-digit finite differences, diagnostic only"},
+  "next_obstacle": "Actual source-/decoder-dependent physical integration and relative contact subtraction are still not supplied by a classical tag projection.",
+  "status": "COMPLETED_GENUINE_ETD_RETURN",
+  "mass_gap_status": "OPEN",
+  "count": 1
+}

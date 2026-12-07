@@ -1,0 +1,62 @@
+{
+  "baseline": "474aa90ee9d2a8e119bbfeb50c74b05243977103",
+  "workdir": "/workspace/scratch/1b8bce5f82c8/etd12-chiral-work",
+  "completed_genuine_cycles": 3,
+  "no_extra_cycle_for": [
+    "source intake alone",
+    "same-team review of TC1",
+    "checker replay"
+  ],
+  "cycles": [
+    {
+      "id": "CR1",
+      "trigger_file": "CR1-TRIGGER.json",
+      "failure": "Unknown source/defect multiplier on a center-neutral boundary projector; arbitrary positive weights need not lie in the reflection cone.",
+      "retrieval": [
+        "GitHub chiral ref/main, README, complete assessment-1.tex and su5-reflection-positivity-trace.txt at d90e1031fbd7cd06372bf359678e60bb92065533",
+        "SciSpace reflection-positive-doubles-ajqlb0fn83",
+        "arXiv:1607.07126v1 IV.10, V.10, IX.1-2 full theorem/proof portions"
+      ],
+      "return": "Exact center-source Fourier-cone criterion and an arbitrarily weak strictly positive reflection-invariant source w=1-epsilon chi with a negative actual charged Wilson boundary form. Not merely the previous fixed-twist no-go.",
+      "proof_file": "CR1-SOURCE-CONE.md",
+      "evidence": "PROVED-DRAFT; finite-center certificate EXACT-FINITE"
+    },
+    {
+      "id": "CR2",
+      "trigger_file": "CR2-TRIGGER.json",
+      "failure": "Fixed versus moving source/repair selectors in a log-Haar mixed-response comparison.",
+      "retrieval": [
+        "SciSpace cumulant search, including algebras-with-two-multiplications-and-their-cumulants-3mmvl6oyx6",
+        "Burchardt DOI 10.1007/s10801-019-00898-3 sections 1.1-1.2, definitions/equations (1)-(3)",
+        "Original chiral Roll.lean at archive 986dd35e0c0c930b90b0cd5886fb066ff7126be0, complete source, rate/paid/both"
+      ],
+      "return": "Three-state minimum-cost decoder changes its class log-odds by 6 log 3 despite zero explicit marks; fixed-input decoder avoids that pathology. Exact overlap-boundary log budget and decoder-gap anti-concentration sufficient criterion retain the original normalized source law.",
+      "proof_file": "CR2-MOVING-FILTER.md",
+      "evidence": "PROVED-DRAFT; surrogate EXACT-FINITE"
+    },
+    {
+      "id": "CR3",
+      "trigger_file": "CR3-TRIGGER.json",
+      "failure": "One-star source-relative coefficients do not pay global repair occupations under endpoint source tilts; R9 is unweighted.",
+      "retrieval": [
+        "SciSpace on-thermodynamic-and-ultraviolet-stability-of-yang-mills-23ytkl053l",
+        "arXiv:1903.09829v2 section III and proof of Lemma 1, complete lower-bound argument",
+        "arXiv:1602.01222v6 Theorem 7.1 proof and Theorem 8.1 proof"
+      ],
+      "return": "Actual SU(2) Wilson physical-block exponential moment log E_H exp[t|e union r|] <= 2t C_beta/beta under arbitrary positive exterior source and input center labels, for relative minimum repair and 2t<=beta. Same-source class log-odds payment <=4t C_beta/beta. k<1 in t=O(a^4 beta^k) succeeds; k=4 remains open. No frozen private-q or local restriction of global repair substitution.",
+      "proof_file": "CR3-SOURCE-REPAIR-MOMENT.md",
+      "evidence": "PROVED-DRAFT finite comparison; residual identification CONDITIONAL; class balance OPEN"
+    }
+  ],
+  "scispace_ids_for_parent": [
+    "reflection-positive-doubles-ajqlb0fn83",
+    "algebras-with-two-multiplications-and-their-cumulants-3mmvl6oyx6",
+    "on-thermodynamic-and-ultraviolet-stability-of-yang-mills-23ytkl053l"
+  ],
+  "failed_retrievals": [
+    "arxiv HTML 1607.07126 unavailable; PDF successfully read",
+    "direct Wainwright Berkeley and McCullagh cumulant URL unavailable; Burchardt full primary article and original chiral source successfully read"
+  ],
+  "final_gate": "P1-REPAIRED-PHYSICAL-CLASS-BALANCE remains OPEN; P1-MARKED-RENORMALIZED-RESPONSE obtains explicit source-uniform k<1 payment window",
+  "external_review": "none in this child chain; TC1 review is separate same-team analytical review only"
+}

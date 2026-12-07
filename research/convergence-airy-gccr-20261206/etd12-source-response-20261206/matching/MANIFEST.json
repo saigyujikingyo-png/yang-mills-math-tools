@@ -1,0 +1,22 @@
+{
+  "baseline": "474aa90ee9d2a8e119bbfeb50c74b05243977103",
+  "files": {
+    "PM-CHECKS.json": "26143652af73effbb7ef3b50987a69486204bd12639890a8dc288e06b1d637bb",
+    "PM1-RETURN.md": "0c8a35ea4758d8d136c199f28ea0772f2e3f8966279f8dc699410e5e8ee5e4e0",
+    "PM1-TRIGGER.json": "32d50b911be51203aed75750e079cc1065ba0b20c95479bb18cece5e830e982f",
+    "PM2-RETURN.md": "3ed3737ccb10b48945841d3f53619962a7fd39f7699c5bf399c507887fdeec1c",
+    "PM2-TRIGGER.json": "d1994b6c3edd406aadd50be6a92f871cee5ae0e4311844c93058bb31403b6c9f",
+    "PM3-RETURN.md": "8a78a1bfba9dd0462890c5c67d095928b894a3adca5b3f6aefba452582537fb0",
+    "PM3-TRIGGER.json": "a47edb1b31022e60971881ddd642f6b829df96abb1c40a38afda387e81d18fe4",
+    "SOURCE-AUDIT.md": "22eba768a88d870b6630e502534d48e1df4fc133c107ad215c1df4738929768f",
+    "SOURCE-RETURN-LEDGER.json": "801dc693386361b0717e0536f066b2815a848eed79a3560d75becf8c1795b595",
+    "SW-INDEPENDENT-REVIEW.md": "181e4b8e56cd4222212065f5879e01c5c54d6d2d96faa34168b306343a28c32f",
+    "pm_checks.py": "6b1c1ce4d1953793b8f5fe06ed0930e4f4aa7125c2ec82e7c81a9be1aa9ab953"
+  },
+  "excluded_retrieval_scratch": [
+    "nov15-manuscript/",
+    "nov15-manuscript.txt"
+  ],
+  "checker": "python pm_checks.py",
+  "evidence": "Analytic finite proofs plus exact finite algebra and 60-digit diagnostics; no interval or Lean certificate"
+}

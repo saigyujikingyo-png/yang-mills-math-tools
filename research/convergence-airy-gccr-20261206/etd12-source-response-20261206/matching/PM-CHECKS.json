@@ -1,0 +1,65 @@
+{
+  "PM1_exact_common_function_ratio": "10/9",
+  "PM1_rectangle_error": "1.4099019e-61",
+  "PM2_dependent_trees": [
+    {
+      "sector": 0,
+      "Q": 0,
+      "leaves": 256,
+      "log_mgf": "0.0335565955497677",
+      "bound": "0.0420058395761322"
+    },
+    {
+      "sector": 0,
+      "Q": 1,
+      "leaves": 256,
+      "log_mgf": "0.0307842849622333",
+      "bound": "0.0420058395761322"
+    },
+    {
+      "sector": 0,
+      "Q": 2,
+      "leaves": 256,
+      "log_mgf": "0.0313761389810523",
+      "bound": "0.0420058395761322"
+    },
+    {
+      "sector": 1,
+      "Q": 0,
+      "leaves": 256,
+      "log_mgf": "0.0307842849622333",
+      "bound": "0.0420058395761322"
+    },
+    {
+      "sector": 1,
+      "Q": 1,
+      "leaves": 256,
+      "log_mgf": "0.0313761389810523",
+      "bound": "0.0420058395761322"
+    },
+    {
+      "sector": 1,
+      "Q": 2,
+      "leaves": 256,
+      "log_mgf": "0.0335565955497677",
+      "bound": "0.0420058395761322"
+    }
+  ],
+  "PM2_correlated_sum_first_doob_increment": 8,
+  "PM3_quadrature_logZ_max_error": "1.2446031e-60",
+  "PM3_star_cases": 35,
+  "PM3_max_fraction_of_cubic_budget": "0.102376809627194",
+  "PM3_exact_geometric_moments": [
+    "4/3",
+    "4/9",
+    "20/27",
+    "44/27"
+  ],
+  "PM3_common_weight_affinity": {
+    "actual": "0.0785667519112413",
+    "model": "0.0785605597543106",
+    "log_ratio_error": "0.000169617067850457",
+    "error_bound": "0.0045"
+  },
+  "status": "PASS; exact finite algebra plus 60-digit diagnostics, not interval/Lean certificate"
+}
