@@ -226,3 +226,41 @@ New reference thresholds and auxiliary all-spin gaps remain distinct from actual
 Wilson coarse input and physical spectra. The [failure ledger](https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/93cec4182508aac932312d1c277ef004983f99f1/research/convergence-airy-gccr-20261206/relative-bridge-coverage-20261207/FAILURE-TICKETS.md)
 specifies the scope of every rejected shortcut. Fable remains paused; no external
 model session, production Wilson MC, Lean or Comparator is claimed.
+
+
+## 2026-12-07 — Twenty genuine returns; unsigned-prefix hypothesis retired
+
+The user's latest explicit minimum is **20 genuine ETD cycles per requested
+group**. This supersedes the earlier10–20 range; do not infer a new upper limit.
+The [twenty-return packet](https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/32986a9493e9a47868ccb89311d043223e661ab4/research/convergence-airy-gccr-20261206/actual-bridge-scalar-twenty-20261207/README.md) completes SC1–5, CV1–5, TW1–5 and
+DS1–5, with20 prelookup/retrieval/return records. Earlier cycles, the rejected
+SC4 semigroup restatement, public index refresh, fitting, all reviews/replays,
+and publication count zero. Four parallel linked chains are not20 outside-model
+invocations. [Exact ledger](https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/32986a9493e9a47868ccb89311d043223e661ab4/research/convergence-airy-gccr-20261206/actual-bridge-scalar-twenty-20261207/EVENT-LEDGER.json).
+
+The current attack is now **prescribed signed endpoint / real retained-class
+scalar**. [SC5](https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/32986a9493e9a47868ccb89311d043223e661ab4/research/convergence-airy-gccr-20261206/actual-bridge-scalar-twenty-20261207/survival/SC5-ALL-SPLIT-UNSIGNED-NOGO.md) proves that the
+old unsigned RC3 quantity approaches1 for every deterministic split of the
+inherited short prefix, including singular residual endpoints. Preserve the
+historical sufficient benchmark, but do not keep requesting its impossible
+bare-prefix good-occupation hypothesis. This is a scoped estimator no-go, not
+a lower bound on the signed physical bias or a mass-gap no-go.
+
+[Actual-law integration](https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/32986a9493e9a47868ccb89311d043223e661ab4/research/convergence-airy-gccr-20261206/actual-bridge-scalar-twenty-20261207/ACTUAL-LAW-INTEGRATION.md) requires the new CV
+Wilson arms, TW collective blocks and DS bounded-anchor certificates to keep
+the same original source, global cocycle, retained C_m and all normalizers.
+Private normalized mixing is paid but does not determine class mass. Critical
+sources can change relative beta powers. Continuous score/Gram constraints
+must be supplemented by a cross-class normalization anchor. Eight main
+checkers replayed byte-identically:11,534 exact assertions, not11,534 cycles.
+Same-team scoped cold reviews are documented; no external Fable/Neon, new
+Lean/Comparator or production Wilson MC is claimed. Fable remains paused.
+All physical gates remain OPEN.
+
+During publication the shared branch advanced through fa428744 to8047981 with
+concurrent ETD19. Its complete file, new RES uniformity gate and governance
+additions are preserved; the new proof is based on8047981.
+[Reconciliation](https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/32986a9493e9a47868ccb89311d043223e661ab4/research/convergence-airy-gccr-20261206/actual-bridge-scalar-twenty-20261207/CONCURRENT-ETD19-INTEGRATION.md) acknowledges
+the independently overlapping actual short-prefix obstruction and connects
+its source/degeneracy guards to TW5. Incoming R11–R20 and intake reviews count
+zero toward this group's20; unavailable external scripts are not reported as replayed.

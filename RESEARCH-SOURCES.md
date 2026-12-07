@@ -227,3 +227,31 @@ private model access or new validation of their entire proof packages.
 ## ETD19 resolution intake and classical real singular integration (2026-12-07)
 
 [Scoped intake, ten continuation return tickets, proofs and check hashes](https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/761fe035f15d690ec3cebc0d0104dcaba8f71f49/research/convergence-airy-gccr-20261206/ETD19-RESOLUTION-CONTINUATION.md). Primary announcement: [Bhatt–Kollar, Resolution](https://www.math.ias.edu/~bhatt/resolutions/index.html), 2026-12-06; [overview](https://www.math.ias.edu/~bhatt/resolutions/overview.pdf) and the linked local-uniformization/varieties/quasi-excellent/F-finite descriptions. Anonymous sender; publishers report compilation, do not vouch for the generated PDF descriptions. Only announcement and indexed overview excerpts retrieved here; full PDF opening/rendering and archive download failed. No statement/axiom source audit or Lean execution. Keep boundary F-finiteness, relative extension and semistable generic-fibre scope. Distilled RES-PRINC/PATCH/DESCENT are methodological; the finite Wilson proofs do not depend on the new positive/mixed characteristic theorem. Classical inputs include Austing–Wheater [Yang–Mills integrals](https://arxiv.org/abs/hep-th/0101071), Morse–Bott normal integration, Watanabe weighted real log canonical thresholds, maximal-tree gauge and discrete Hodge decomposition, Chinta–Jorgenson–Karlsson discrete torus spectral asymptotics, Friedli bundle Laplacian, and S3 radial heat monotonicity/Poisson image formula (ETD17/18). Source scope and derivations recorded individually. No private lab materials. First-term finite-grid relative determinant limit is not a full interacting cutoff-uniform Laplace expansion.
+
+
+## 2026-12-07 — Twenty-return primary-proof distillation
+
+[Reading scopes and public refresh](https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/32986a9493e9a47868ccb89311d043223e661ab4/research/convergence-airy-gccr-20261206/actual-bridge-scalar-twenty-20261207/SOURCE-INTAKE.md),
+[twenty events](https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/32986a9493e9a47868ccb89311d043223e661ab4/research/convergence-airy-gccr-20261206/actual-bridge-scalar-twenty-20261207/EVENT-LEDGER.json). The OpenAI public catalogue,
+Anthropic public rank/inertia research account, DeepMind GVR/failure-admission
+account, YM community index and SciSpace discovery metadata were refreshed;
+this is public provenance work, not private-model access or a new audit of all
+outside proofs. Those refreshes count zero.
+
+The new transfers are: Leonard endpoint-tilted bridge normalization; full S3
+image tails and radial monotonicity; Renyi conditional likelihood products;
+Coulhon–Sikora pointwise-kernel versus input-mass logic; exact Wilson staple
+conditioning and full Bessel convolution; lattice global cocycle consistency;
+Luscher–Weisz sublattice normalization; positive graph/source expansion;
+separator and closed-loop messages; lattice dipole and signed-Laplacian
+collective capacity; nonquadratic Laplace localization; class-prior scope of
+continuous loop constraints; Bennett/Meng–Wong bounded bridge; actual pooled
+conditional Jensen; source-correct Poisson zero-mean controls; and rational
+Bernstein/Taylor whole-domain enclosure.
+
+Each adapted Wilson identity is proved in its own finite or conditional scope.
+No source theorem about discrete graphs, an unweighted integral, classical
+capacity or one-dimensional Laplace asymptotics pays a missing quantum
+normalizer by analogy. The all-spin tails, source powers and outside class
+scalars are recorded explicitly. The new cards and countercontrols are
+reusable; do not repeat the rejected unsigned-clock route as a fresh attack.

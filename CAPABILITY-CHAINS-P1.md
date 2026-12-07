@@ -187,3 +187,41 @@ benchmarks do not close physical spectra, spatial ascent or continuum gates.
 | RC3-SHORT-LOCK | Actual RC3 bridge middle increments conditional on original U and labels: P(angle>π/3)≤exp(-c/s_p), c=1/20 for s_p≤1/(5β) and sufficiently large β. Weighted bad fraction bound implies E_Q(1-|r_j|)≤exp(-cW_j/128)+2exp(-π²W_j/24), W_j=Σ1/s_p. | Actual source-compatible short-prefix bridge, deterministic legal heterogeneous splits, full physical stacks, no inherited chessboard tail needed. Absolute product survival→1 and balanced stack occupation→0, including survival laws. Does not imply signed b→1. |
 
 Routing: stop optimizing the raw small-prefix absolute collision or raw RC3 absolute-occupation gate. Retain exact signed RC3.2 and the true response-specific normalized heat-bridge dissipation; do not assume a whole-odd-space weighted PI. RES-PRINC/PATCH/DESCENT require the actual same-source physical coarse marginal before applying finite-dimensional normal forms. Match minimum, singular exponent, log multiplicity, relative coefficient and moving-geometry remainder separately. Ten continuation tickets (R11–R20), some complete prior interrupted work; not 20 new independent events. Fable paused; no independent audit, Lean or production simulations. P1/P2/P3 OPEN.
+
+
+## 2026-12-07 — Actual bridge / class scalar: twenty returns
+
+[ACTUAL-BRIDGE-SCALAR-TWENTY-RETURNS](https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/32986a9493e9a47868ccb89311d043223e661ab4/research/convergence-airy-gccr-20261206/actual-bridge-scalar-twenty-20261207/README.md),
+[actual-law contract](https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/32986a9493e9a47868ccb89311d043223e661ab4/research/convergence-airy-gccr-20261206/actual-bridge-scalar-twenty-20261207/ACTUAL-LAW-INTEGRATION.md),
+[handoff](https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/32986a9493e9a47868ccb89311d043223e661ab4/research/convergence-airy-gccr-20261206/actual-bridge-scalar-twenty-20261207/HANDOFF-ZH.md). Twenty genuine cycles; review/replay/index
+refresh/publication add zero. The current user minimum is20 per requested group.
+
+| Chain | Paid return | Current remaining cost |
+|---|---|---|
+| SC1–5 | Actual-source posterior; equal-third odd obstruction; all deterministic short-prefix unsigned no-go, including residual measures | Prescribed signed endpoint expectation or a new paid coarse law |
+| CV1–5 | Real Wilson collar; O(beta) fresh-arm all-spin smoothing; partial source support; alignment scalar | Global magnetic mark/core identification and actual retained C_m/source law |
+| TW1–5 | Actual16/20-face separators; single versus collective capacity; quartic critical and source powers | Actual exterior distribution, collective post-instability weights, volume-uniform errors |
+| DS1–5 | Discrete original-weight anchor; private overlap gain; relative residual; rational six-staple certificate | Parameterized original exterior/global scalar certificate and physical matching |
+
+**Route revision:** the prior38-stage unsigned RC3 occupation benchmark remains
+correct only as an abstract conditional implication. SC5 proves its bare-prefix
+physical hypothesis fails under all deterministic allocations: Z_K tends to1,
+not0. Retain signed factors; this does not lower-bound physical b. CV's true
+conditional arms are a positive new input, but a bare commutator does not alter
+a global cocycle. TW's collective instability is witnessed inside an Abelian
+subgroup and is not non-Abelian confinement. DS5 certifies the actual local
+six-staple bias near0.6146623, not a small global twist ratio.
+
+The leading live gate is **P1-RELATIVE-PHYSICAL-CLASS-SCALAR**, joined to the
+signed form of P1-HEAT-COLLISION-RELATIVE. All four P1 entries and P2/P3 remain
+OPEN. [Scoped reviews](https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/32986a9493e9a47868ccb89311d043223e661ab4/research/convergence-airy-gccr-20261206/actual-bridge-scalar-twenty-20261207/REVIEW-RECORD.json),
+[eight byte-identical main replays](https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/32986a9493e9a47868ccb89311d043223e661ab4/research/convergence-airy-gccr-20261206/actual-bridge-scalar-twenty-20261207/REPLAY.json), and
+[history/release preservation](https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/32986a9493e9a47868ccb89311d043223e661ab4/research/convergence-airy-gccr-20261206/actual-bridge-scalar-twenty-20261207/PRESERVATION.json) separate evidence
+levels. No new outside-model session, Lean/Comparator or production MC.
+
+Concurrent ETD19 at fa428744 is retained byte-for-byte.
+[Scope reconciliation](https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/32986a9493e9a47868ccb89311d043223e661ab4/research/convergence-airy-gccr-20261206/actual-bridge-scalar-twenty-20261207/CONCURRENT-ETD19-INTEGRATION.md) separates its
+larger1/(5beta) short-prefix result from SC5's explicit1/(16beta) bound and
+singular-residual treatment. Shared conclusions are acknowledged rather than
+recounted. Fixed-grid singular exponents and matched leading coefficients do
+not pay a moving-cutoff remainder or a source-relative physical class bound.
