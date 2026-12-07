@@ -73,3 +73,15 @@ Current next blocked edge: positive-overlap physical coarse reference (with actu
 | JOIN-C7 | CR-REPAIR actual residual abs(R)<=t support, 4t<=beta; common G; fixed reference and SW-POSITIVE | A_actual >= (1-delta)^4 exp(-2kappa_t-kappa_2t) kappa_J² A_reference,G,J². Positive reference reserve remains OPEN; no Lp penalty for the CR3-eligible exterior-source class. |
 
 Never compose AS3's internal G with PM-STAR's independent product without a new source-factorization argument. SW-POSITIVE can retain G, but that fact alone supplies no finite boundary rank. The current primary target remains the §6 coarse forced-label overlap after legitimate physical integration.
+
+## 8. ETD13 — two-stage UV / IR route B adapters
+
+[Proof and source scope](https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/148b5f81645e9b9839af79ca579f92bf7f9ec820/research/convergence-airy-gccr-20261206/ETD13-ROUTE-B-COARSE-MARKS.md). PROVED-DRAFT, five new source-triggered returns. Neon is writing local Gaussian route A; no independent review claimed here.
+
+- **CF1 (coarse Fisher)**: for same-law endpoints w exp(±X), |X|≤A, half Fisher length ≤min(A,sqrt(A tanh A)); sufficient total A<2.5008217505. Mixture affinity ≥sech A directly. Must pay ALL mark terms and scalars. A is not a per-face bound; fixed-box Fisher threshold is not an isotropic confinement threshold.
+- **CI2 (exact strip)**: GR1/MT1 plus 16×16 integer Ising transfer on actual 2×2×n×n Wilson geometry gives b<1/40000 at β=.5,n=16; β=.75,n=46; β=1,n=130. No automatic transfer to mixed RG actions or isotropic physical boxes. Geometry differs from earlier 4³×8 certificate.
+- **CMH1 (homologous marks)**: exact redundant allocations preserving actual normalization. Independent-set conditional parity and coloring cost for overlapping filling rows; keep ordinary center shifts and source/observation invariance. Strong mark-independent terms allowed; no hidden pure twist scalar.
+- **CMH2 (mixed residual)**: fields |tanh h_i|≤r_i>0 and multi-mark v_r=|tanh c_r| give conditional absolute parity ≤min(1,exp(-D)), D=Σ_i(-log r_i)−Σ_r log[(1+v_r Π_(i in S_r)r_i^(-1))/(1−v_r)]. Actual good D≥κK pays b≤δ+e^(-κK). Allows extensive but priced residual; all actual coefficients and source law still needed.
+- **CFR1 (conditional cut refund)**: with common midpoint µ0, C_y=½(log E_0[e^X|y]+log E_0[e^-X|y]), exact -log A_Y=log[(Z+ +Z-)/(2Z0)]−log E_0^Y exp(C_Y). C_y is the integral of private conditional variance with triangular weight/2. Cancel common divergent pieces before absolute bounds; midpoint is not the original endpoint law. Actual uniform refund remains OPEN.
+
+Route B acceptance: UV/marked relative integration → actual fixed-physical effective fields and multi-mark budget or conditional refund → scale/geometry-consistent IR suppression → source/neutral/continuum gates. A normalized Fisher overlap with missing scalar or surviving detector collar is not sufficient. Do not claim a universal background-independent thermodynamic threshold above the pure Z2 envelope. Neon C remains an independent compactification research program, not an already proven gap.
