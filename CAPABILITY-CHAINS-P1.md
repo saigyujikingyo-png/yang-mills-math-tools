@@ -225,3 +225,20 @@ larger1/(5beta) short-prefix result from SC5's explicit1/(16beta) bound and
 singular-residual treatment. Shared conclusions are acknowledged rather than
 recounted. Fixed-grid singular exponents and matched leading coefficients do
 not pay a moving-cutoff remainder or a source-relative physical class bound.
+
+## ETD20 — protected star normal forms and actual shared-link heat response
+
+[Ten-return proof, scoped source ledger and executed checks](https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/3683c20c5633f4066599cca6a4480e75a5423f30/research/convergence-airy-gccr-20261206/ETD20-STAR-RESOLUTION-HEAT-RESPONSE.md). PROVED-DRAFT. Fable remains paused. New local conditional results, NOT actual physical RG entry or signed scalar contraction. Inherited ETD19 resolution release is methodological only; no new IAS source/axiom audit.
+
+| Adapter | Paid result | Scope / remaining price |
+|---|---|---|
+| RES-STAR | True STAR1 conditional Z4(r) with protected Taylor and high-stiffness cap charts, positive relative envelope eps=20 beta^1.5 exp(-11.21 beta). V-star total relative log error tends to zero on stipulated log tuning | One original partial integration; retained-measurable sources. All retained mixed terms and marked scalar still due. No derivative of patched approximation assumed. |
+| RES-COMPACT | log Z4=r-(3/2)log(1+r)+L(r), relative L price ≤320 times compactified radius difference | Actual coupled reference laws and correction-tilted moments required; strong r may match relatively, no free class weight. |
+| RES-CLUSTER-SCHUR / RES-SOFT | Separated soft block B, hard D, offdiagonal L: log Bingham correction ≤||L||²/gamma, exact sign reversal of L cancels. k=2,3 soft cluster retained with normal product and relative bracket 1-d/[2(R-eta)] to (1-eta/R)^(-d/2) | Free whole-ring root, exact source guards. No simple top required; actual soft-cluster matching unpaid. |
+| HEAT-WARD | Actual heat-deformed sector derivative = paid source Laplacian term minus shared-link cross-gradient insertions; exact relative class derivative | Forward heat deformation, not mere prefix reallocation. Nonnegative link weights cannot realize only the 23 seam rate. No closure or sign of cross terms asserted. |
+| STAR-GRAM-SCORE | Exact six-staple conditional heat score retains B=sum (a_i.n)^2; same radius but different projection spread has different response | Scalar radius alone is not closed, even for actual realizable star side paths. |
+| STAR-JACOBI | Exact first moment and triangular positive upper moments provide all-time conditional bracket on actual heat-deformed star; Bessel positive series tail paid | Auxiliary independent heat on staple arguments, not independent original lattice holonomies. True sector ratios and all retained interactions still due. |
+| STAR-HEAT-NF | Bounded rescaled shape chart, t=c/beta: true conditional ratio to Z4(k beta) converges to (1+c)^[-3(k-1)/2] exp(-sum|v_i-vbar|²/[2(1+c)]) | Actual local heat integral only. No uniform moving-volume error; low-beta diagnostic failure recorded. |
+| STAR-CHART-NOGO / STAR-PATCH | Actual conditional lower tail excludes global bounded rescaled chart with probability ->1. Fixed delta low-stiffness star clusters localized via inherited ETD11 joint tail (delta=.1, components<3000 w.h.p.) | First result original Wilson fixed labels, no arbitrary private sources; second common periodic coordinate-H law. Keep all exceptions in integral; no sector-conditioned tail transfer without price. |
+
+Routing: combine exact private-star integration with actual transverse coarse law and paid shared Gram/corner insertions or soft-cluster reference coupling. Avoid accumulating local O(1/beta) errors, radius-only heat closure, global bounded rescaled chart, or deleting low-stiffness clusters. Keep ETD19 signed bridge and five-part singular matching contract. P1/P2/P3 and continuum/volume OPEN.
