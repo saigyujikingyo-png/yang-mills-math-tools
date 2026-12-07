@@ -1,0 +1,46 @@
+{
+  "review_scope": "CL1 and CL2 only; zero new ETD cycles",
+  "exact_exponent_lower_bounds": {
+    "CL1_component_k50": "17408/136107",
+    "CL2_component_k64": "216292/226845",
+    "ETD17_small_clock_union": "259376/75615"
+  },
+  "endpoint_image_diagnostics": [
+    {
+      "q": "1/2",
+      "t": "1.3862943611198906188",
+      "N": 10,
+      "image_inside_whole_character_interval": true,
+      "1_minus_R_over_CL2_lower": "9.0784163879958893738",
+      "CL2_t_le_1_scope": false,
+      "status": "NUMERICAL-DIAGNOSTIC with exact spectral tail as independent reference"
+    },
+    {
+      "q": "3/4",
+      "t": "0.57536414490356185488",
+      "N": 20,
+      "image_inside_whole_character_interval": true,
+      "1_minus_R_over_CL2_lower": "32.111855300007058547",
+      "CL2_t_le_1_scope": true,
+      "status": "NUMERICAL-DIAGNOSTIC with exact spectral tail as independent reference"
+    },
+    {
+      "q": "7/8",
+      "t": "0.26706278524904524629",
+      "N": 28,
+      "image_inside_whole_character_interval": true,
+      "1_minus_R_over_CL2_lower": "71.91219163360104243",
+      "CL2_t_le_1_scope": true,
+      "status": "NUMERICAL-DIAGNOSTIC with exact spectral tail as independent reference"
+    },
+    {
+      "q": "15/16",
+      "t": "0.12907704227514234335",
+      "N": 42,
+      "image_inside_whole_character_interval": true,
+      "1_minus_R_over_CL2_lower": "150.92579109538537063",
+      "CL2_t_le_1_scope": true,
+      "status": "NUMERICAL-DIAGNOSTIC with exact spectral tail as independent reference"
+    }
+  ]
+}

@@ -1,0 +1,81 @@
+{
+  "artifact": "/workspace/scratch/1b8bce5f82c8/yang-mills-math-tools/research/convergence-airy-gccr-20261206/ETD18-CORRELATED-HEAT-TOPOLOGY.md",
+  "sha256": "845bc82814a4e322f86abfaaf8d76efe04293bcb100962b7420e8a9def8b5aca",
+  "integration_head": "346b0158220f15e48ed8246cf59df50ad5aeee96",
+  "scope": "R9-R10 displayed formulas, independent finite GF2 and central sign sums",
+  "author_ZIP_accessed": false,
+  "author_ZIP_replayed": false,
+  "new_ETD_cycles": 0,
+  "assertions_passed": 93,
+  "tori": [
+    {
+      "periods": [
+        2,
+        2,
+        3,
+        3
+      ],
+      "faces": 216,
+      "K": 9
+    },
+    {
+      "periods": [
+        2,
+        3,
+        2,
+        3
+      ],
+      "faces": 216,
+      "K": 6
+    },
+    {
+      "periods": [
+        3,
+        2,
+        3,
+        2
+      ],
+      "faces": 216,
+      "K": 6
+    }
+  ],
+  "parity_controls": [
+    {
+      "K": 1,
+      "bias": "5/9"
+    },
+    {
+      "K": 2,
+      "bias": "25/81"
+    },
+    {
+      "K": 3,
+      "bias": "125/729"
+    },
+    {
+      "K": 4,
+      "bias": "625/6561"
+    },
+    {
+      "K": 5,
+      "bias": "3125/59049"
+    },
+    {
+      "K": 6,
+      "bias": "15625/531441"
+    },
+    {
+      "K": 7,
+      "bias": "78125/4782969"
+    }
+  ],
+  "source_guard_countercontrol": {
+    "raw_bias": "35/117",
+    "projected_bias": "25/189"
+  },
+  "not_claimed": [
+    "actual HW/Wilson sampling",
+    "interval verification of Poisson asymptotics",
+    "physical mass gap"
+  ]
+}

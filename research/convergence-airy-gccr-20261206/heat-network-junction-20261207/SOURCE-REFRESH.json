@@ -1,0 +1,46 @@
+{
+  "date": "2026-12-07",
+  "base": "7de8affd7c2d737a21c5365babd26f9e0e21b5d0",
+  "entries": [
+    {
+      "provider": "OpenAI",
+      "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/docs/119.md",
+      "title": "119.md",
+      "read_scope": "Family119 scope file only: independent symmetric noise on uniform discrete cube. Reused as a warning against treating actual Wilson clocks as an independent noise channel; no upstream proof replay.",
+      "retrieval_status": "READ",
+      "counted_as_cycle": false
+    },
+    {
+      "provider": "Anthropic",
+      "url": "https://github.com/anthropics/formal-math/blob/6bb031d7ecd6f25331359cd20e5d4333f389da9b/README.md",
+      "title": "README.md",
+      "read_scope": "Repository provenance and CI/comparator conditions only. Reused separation of statements, checks, and trusted scope; no mathematical result or upstream kernel replay imported.",
+      "retrieval_status": "READ",
+      "counted_as_cycle": false
+    },
+    {
+      "provider": "Google DeepMind",
+      "url": "https://github.com/google-deepmind/superhuman/blob/cec5818b73529a492d37c2cdc09e45d21dd368a0/aletheia/README.md",
+      "title": "README.md",
+      "read_scope": "Aletheia output/provenance README only; it expressly distinguishes two non-Aletheia examples. Generator-verifier-reviser methodology reused; no external model call.",
+      "retrieval_status": "READ",
+      "counted_as_cycle": false
+    },
+    {
+      "provider": "Community",
+      "url": "https://github.com/mathcommunity/oai-math-revised/blob/a6ec047dee309f5e1348a0815e3249617edf8870/README.md",
+      "read_scope": "Independent community revision/index README; scope and errata navigation only, not blanket certification.",
+      "retrieval_status": "READ",
+      "counted_as_cycle": false
+    }
+  ],
+  "discovery": [
+    "SciSpace scholarly search for spherical heat kernels; primary proofs subsequently read",
+    "Primary papers and additional retrieval records in each chain SOURCE ledger"
+  ],
+  "retry_note": "A mistyped community repository oai-math-reviews returned 404; corrected using the repository source index to oai-math-revised.",
+  "private_access": false,
+  "external_model_sessions": [],
+  "fable": "PAUSED",
+  "cycle_count": 0
+}

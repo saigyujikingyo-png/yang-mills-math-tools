@@ -1,0 +1,10 @@
+{
+  "id": "HJ1",
+  "gate": "P1-POSITIVE-HEAT-NETWORK",
+  "base": "7de8affd7c2d737a21c5365babd26f9e0e21b5d0",
+  "status": "TRIGGER-RECORDED-BEFORE-RETRIEVAL",
+  "attempt": "Replace six incident positive heat factors by paired heat convolutions after integrating their common SU2 link.",
+  "obstacle": "The one shared Haar variable produces a multi-terminal invariant tensor, not three independent link integrals. Exact pair marginals cannot determine its full positive boundary kernel or its marked scalar. Need a complete invariant/projector representation and an explicit connected multi-terminal control.",
+  "frozen_object": "K_t(v1,...,v6)=int_SU2 product_i H_ti(u^-1 vi) du, normalized Haar, all ti>0. Fixed original source retained separately; auxiliary independent leaf Haar law only a kernel-calibration device, not actual Wilson outer law.",
+  "next_retrieval": "Primary non-Abelian lattice duality/Haar invariant projector and SU2 fusion proof."
+}

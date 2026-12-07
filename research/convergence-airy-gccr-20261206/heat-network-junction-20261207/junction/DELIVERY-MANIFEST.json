@@ -1,0 +1,73 @@
+{
+  "base": "7de8affd7c2d737a21c5365babd26f9e0e21b5d0",
+  "original_deliverable_count": 15,
+  "files": [
+    {
+      "path": "README.md",
+      "sha256": "5dc76a33b5e364747ac7d4f1088407eee110f5f039d40b459c62024e81b00dc2"
+    },
+    {
+      "path": "SOURCE-LEDGER.md",
+      "sha256": "cbefe96c96a7454e94d032214bc21a57a35d3db69f2bd99c49f5bfcfc5d2ef4d"
+    },
+    {
+      "path": "EVENT-LEDGER.json",
+      "sha256": "adb6461fa3d5a06ce2841866b6b69a24a59309f90cba0a9b813f74db06a7544d"
+    },
+    {
+      "path": "HJ1-TRIGGER.json",
+      "sha256": "29f29a87671b899d0b3f740d231afbf0700f5117c6b3a0cd9f91935777947887"
+    },
+    {
+      "path": "HJ2-TRIGGER.json",
+      "sha256": "33a943874ee94af0848e07272ce6222f4796f8f4b7bb20d8c9247364098b3b70"
+    },
+    {
+      "path": "HJ3-TRIGGER.json",
+      "sha256": "93eadd1ca936d75e54a902302a4e854e50900de02d5b0c1959d59e8fb9e595f1"
+    },
+    {
+      "path": "HJ1-SIX-TERMINAL-PROJECTOR.md",
+      "sha256": "0ac91166ec0871e4b7ce8d13ee08eab04442bae659ba5e599011e668e7207491"
+    },
+    {
+      "path": "HJ2-SIX-FACE-SADDLE.md",
+      "sha256": "d89f7daa0ed556a91902d3962200470f39851c5a9a235f1e192254137f4746df"
+    },
+    {
+      "path": "HJ3-SOURCE-PRICED-GRAM-MATCH.md",
+      "sha256": "8823128af53dcaa511bfe1c8e50da72975eb622a8121aa06a6899d5bc49d4e41"
+    },
+    {
+      "path": "heat_junction_checks.py",
+      "sha256": "29c9311a0c853ace7aeea9afba3e14c478acc477b2a55583e5d05f938f50971d"
+    },
+    {
+      "path": "HEAT-JUNCTION-CHECKS.json",
+      "sha256": "b9c5427b07632e5bc25295609e820d45e4cbaa034948e76141b17727eaca64b2"
+    },
+    {
+      "path": "HEAT-JUNCTION-CHECKS.txt",
+      "sha256": "09dc5983f53903bc7d95cbaa3382facb45342c621c547379550735e72995eaf6"
+    },
+    {
+      "path": "CL12-INDEPENDENT-REVIEW.md",
+      "sha256": "18a82c7b17e2a3a374190c984f5da3bcc168dc390fd0de45dbbb8172a9ff3a93"
+    },
+    {
+      "path": "review_cl12.py",
+      "sha256": "2a5d4e91cc1ae906e92b626490f0ab08453e7cf325c959582c833dbc08740391"
+    },
+    {
+      "path": "CL12-INDEPENDENT-CHECKS.json",
+      "sha256": "a37b45b8a8e547e6639e52384dfc3460eab4b369b0c0f76772313e7c01dbf845"
+    }
+  ],
+  "exclude_from_publication": [
+    "procrustes-source.pdf",
+    "procrustes-source.txt",
+    "procrustes-page-*.png",
+    "procrustes-page-*.ocr.txt"
+  ],
+  "note": "This manifest excludes itself. Separate reviewer files may be integrated with their own provenance."
+}

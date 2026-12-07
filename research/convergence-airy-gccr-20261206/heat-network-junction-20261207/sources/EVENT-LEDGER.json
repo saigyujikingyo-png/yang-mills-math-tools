@@ -1,0 +1,87 @@
+{
+  "date": "2026-12-07",
+  "base_commit": "7de8affd7c2d737a21c5365babd26f9e0e21b5d0",
+  "gate": "P1-POSITIVE-HEAT-NETWORK",
+  "workstream": "heat_source_round",
+  "events": [
+    {
+      "id": "HS1",
+      "recorded_before_retrieval": true,
+      "time_utc": "2026-12-07T05:14:04.277042+00:00",
+      "gate": "P1-POSITIVE-HEAT-NETWORK",
+      "base_commit": "7de8affd7c2d737a21c5365babd26f9e0e21b5d0",
+      "failed_estimate": "R9 closed-circuit products for arbitrary positive globally neutral local sources: prior exact 11/86 versus 1/256 control. Generic Fourier ledger is already known; need a source class carrying the correct twist covariance and a new quantitative relative-support repair.",
+      "search_mechanism": "Background one-form symmetry gauge covariance, defect relocation across physical observables, relative current support",
+      "next_deliverable": "Explicit admissible fixed source family, support theorem and corrected-source ring scalar retaining both labels and source normalization",
+      "status": "COMPLETED",
+      "external_reviews": 0,
+      "primary_source": "https://arxiv.org/pdf/1412.5148v2",
+      "actual_read_scope": "GKSW §3.2–3.4; Appendix C.3,C.6,C.7,C.14",
+      "substantive_return": "amplitude-free corrected-source complement bound and double-label support constraint",
+      "proof": "HS1-COVARIANT-SOURCE.md",
+      "checker": "checks.py",
+      "check_output": "CHECKS.json",
+      "next_obstacle": "HS2: preserve transverse shared-link interactions",
+      "evidence": [
+        "PROVED-DRAFT",
+        "EXACT-FINITE-CERTIFICATE (stated finite/all-mode scalar scope only)"
+      ],
+      "cycle_increment": 1
+    },
+    {
+      "id": "HS2",
+      "recorded_before_retrieval": true,
+      "time_utc": "2026-12-07T05:15:15.892563+00:00",
+      "gate": "P1-POSITIVE-HEAT-NETWORK",
+      "base_commit": "7de8affd7c2d737a21c5365babd26f9e0e21b5d0",
+      "failed_estimate": "HS1 protects relative current support but actual shared-link complements carry transverse positive weights. Free heat-time convolution is unavailable; paying arbitrary even site potentials by total oscillation destroys the weak-coupling bound.",
+      "search_mechanism": "Positive-cone contraction, Hilbert metric, Feynman-Kac kernel with multiplicative potentials and an involution",
+      "next_deliverable": "All-representation source-patch sewing inequality retaining even transverse potentials and all common scalars",
+      "status": "COMPLETED",
+      "external_reviews": 0,
+      "primary_source": "https://arxiv.org/pdf/1304.7921v1",
+      "actual_read_scope": "Proposition 2.6 proof; Theorem 2.9; §2.2 cone proof",
+      "substantive_return": "all-representation parity cone with arbitrary even potentials, source-patch common scalar, sharpness",
+      "proof": "HS2-EVEN-POTENTIAL-BUFFER.md",
+      "checker": "checks.py",
+      "check_output": "CHECKS.json",
+      "next_obstacle": "HS3: actual center-odd side staples",
+      "evidence": [
+        "PROVED-DRAFT",
+        "EXACT-FINITE-CERTIFICATE (stated finite/all-mode scalar scope only)"
+      ],
+      "cycle_increment": 1
+    },
+    {
+      "id": "HS3",
+      "recorded_before_retrieval": true,
+      "time_utc": "2026-12-07T05:16:37.777435+00:00",
+      "gate": "P1-POSITIVE-HEAT-NETWORK",
+      "base_commit": "7de8affd7c2d737a21c5365babd26f9e0e21b5d0",
+      "failed_estimate": "HS2 even-potential buffer can have a thin-chain gain, but original frozen transverse Wilson faces generate center-odd linear fields. Positivity and normalized filter stability cannot erase an injected center bias or the class scalar.",
+      "search_mechanism": "Bayes/Feynman-Kac filtering with positive likelihoods, projective contraction versus scalar normalization, exact log-odds recursion",
+      "next_deliverable": "Involution odds-injection budget plus a full-SU2 Wilson long-buffer countercontrol with local side fields and all representation tails",
+      "status": "COMPLETED",
+      "external_reviews": 0,
+      "primary_source": "https://doi.org/10.1214/aoap/1075828050",
+      "actual_read_scope": "§2 equations 2–3; §3 Definition 3.2/Proposition 3.9 proof; §4 Theorem 4.1",
+      "substantive_return": "Möbius odds injection and actual Wilson conditional Perron scalar obstruction; exact all-mode calibration",
+      "proof": "HS3-ODD-FIELD-AND-SCALAR.md",
+      "checker": "checks.py",
+      "check_output": "CHECKS.json",
+      "next_obstacle": "actual source-compatible network with weighted odd-injection and exterior marked scalar",
+      "evidence": [
+        "PROVED-DRAFT",
+        "EXACT-FINITE-CERTIFICATE (stated finite/all-mode scalar scope only)"
+      ],
+      "cycle_increment": 1
+    }
+  ],
+  "genuine_ETD_cycles": 3,
+  "root_owned_lab_community_refresh": "separate group record; no independent completion claimed by this child",
+  "internal_review_cycles": 0,
+  "checker_replay_cycles": 0,
+  "external_reviews": 0,
+  "physical_mass_gap": "OPEN",
+  "repository_modified": false
+}

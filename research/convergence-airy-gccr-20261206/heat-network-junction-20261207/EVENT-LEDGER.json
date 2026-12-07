@@ -1,0 +1,407 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-07",
+  "starting_baseline": "7de8affd7c2d737a21c5365babd26f9e0e21b5d0",
+  "concurrent_integrated_head": "346b0158220f15e48ed8246cf59df50ad5aeee96",
+  "current_group_id": "HEAT-NETWORK-JUNCTION-TWELVE-RETURNS",
+  "completed_genuine_new_cycles": 12,
+  "user_requested_range": [
+    10,
+    20
+  ],
+  "organization": "Four causal chains of three cycles, not twelve external sessions",
+  "events": [
+    {
+      "id": "HJ1",
+      "chain": "junction",
+      "count": 1,
+      "trigger": "junction/HJ1-TRIGGER.json",
+      "proof": "junction/HJ1-SIX-TERMINAL-PROJECTOR.md",
+      "proof_sha256": "0ac91166ec0871e4b7ce8d13ee08eab04442bae659ba5e599011e668e7207491",
+      "original_ledger": "junction/EVENT-LEDGER.json",
+      "original_ledger_sha256": "adb6461fa3d5a06ce2841866b6b69a24a59309f90cba0a9b813f74db06a7544d",
+      "original_record": {
+        "id": "HJ1",
+        "trigger": "HJ1-TRIGGER.json",
+        "predecessor": "ETD17 four-dimensional six-shared-face obstruction",
+        "retrieval": "Oeckl-Pfeiffer hep-th/0008095v2 section 2.4 Proposition 2.5 and proof",
+        "reading_scope": "primary statement and proof; normalized Haar and Peter-Weyl definitions",
+        "return": "HJ1-SIX-TERMINAL-PROJECTOR.md",
+        "new_result": "Complete six-terminal heat projector with internal-source matrix retained; exact fundamental moments 1,2,5 and connected six-terminal response 5 times heat multipliers; rejects independent three-pair and Wick replacements.",
+        "evidence": [
+          "PROVED-DRAFT",
+          "EXACT-FINITE-CERTIFICATE"
+        ],
+        "remaining_obstacle": "No favorable relative marked scalar follows from projector positivity.",
+        "count": 1
+      }
+    },
+    {
+      "id": "HJ2",
+      "chain": "junction",
+      "count": 1,
+      "trigger": "junction/HJ2-TRIGGER.json",
+      "proof": "junction/HJ2-SIX-FACE-SADDLE.md",
+      "proof_sha256": "d89f7daa0ed556a91902d3962200470f39851c5a9a235f1e192254137f4746df",
+      "original_ledger": "junction/EVENT-LEDGER.json",
+      "original_ledger_sha256": "adb6461fa3d5a06ce2841866b6b69a24a59309f90cba0a9b813f74db06a7544d",
+      "original_record": {
+        "id": "HJ2",
+        "trigger": "HJ2-TRIGGER.json",
+        "predecessor": "HJ1",
+        "retrieval": "Nowak-Sjogren-Szarek arXiv:1802.09385v2 Theorem 1, Corollary 2, equations (1)-(2), sections 4.2-4.4",
+        "reading_scope": "primary heat image/recurrence formulas and endpoint-image remainder proof; time and measure conversion explicit",
+        "return": "HJ2-SIX-FACE-SADDLE.md",
+        "new_result": "Complete six-factor marked scalar has exponent pi^2 k(6-k)/(12t), explicit t^-1 prefactor; unequal fixed clock shapes included. This rules out a boundary-uniform scalar benefit from positive prefixes alone.",
+        "evidence": [
+          "PROVED-DRAFT",
+          "EXACT-FINITE-CERTIFICATE",
+          "NUMERICAL-DIAGNOSTIC"
+        ],
+        "remaining_obstacle": "Must use joint boundary geometry and actual source law; the frozen background is not actual Wilson occupation.",
+        "count": 1
+      }
+    },
+    {
+      "id": "HJ3",
+      "chain": "junction",
+      "count": 1,
+      "trigger": "junction/HJ3-TRIGGER.json",
+      "proof": "junction/HJ3-SOURCE-PRICED-GRAM-MATCH.md",
+      "proof_sha256": "8823128af53dcaa511bfe1c8e50da72975eb622a8121aa06a6899d5bc49d4e41",
+      "original_ledger": "junction/EVENT-LEDGER.json",
+      "original_ledger_sha256": "adb6461fa3d5a06ce2841866b6b69a24a59309f90cba0a9b813f74db06a7544d",
+      "original_record": {
+        "id": "HJ3",
+        "trigger": "HJ3-TRIGGER.json",
+        "predecessor": "HJ2",
+        "retrieval": "Schonemann 1966 sections 1-2 primary scanned PDF pp.1-5; Hamilton 1993 Theorem 1.1 proof and Corollary 4.4",
+        "reading_scope": "actual primary OCR and text reads; O(4), rank-deficiency and sphere curvature hypotheses explicit",
+        "return": "HJ3-SOURCE-PRICED-GRAM-MATCH.md",
+        "new_result": "Explicit six-terminal signed Gram defect with optimal common orthogonal map, all-time heat log-Lipschitz price, source-relative scalar sandwich, and composition under correct scalar-tilted common outer law.",
+        "evidence": [
+          "PROVED-DRAFT",
+          "EXACT-FINITE-CERTIFICATE",
+          "NUMERICAL-DIAGNOSTIC"
+        ],
+        "remaining_obstacle": "Actual common-law favorable Gram/source occupation and compatible physical blocking; no U(1) exclusion or physical spectral result yet.",
+        "count": 1
+      }
+    },
+    {
+      "id": "HH1",
+      "chain": "holonomy",
+      "count": 1,
+      "trigger": "holonomy/HH1-trigger.json",
+      "proof": "holonomy/HH1-HANDLE-ENTROPY.md",
+      "proof_sha256": "1d63d1388fe3d9e136195f3c79a6a0a1525be1c26587f86a57ed9570f60678ee",
+      "original_ledger": "holonomy/EVENT-LEDGER.json",
+      "original_ledger_sha256": "e765e9422bd2b9c37dbd12a2cb3c9cc28527e39a82ea99a946fd1eeeaa87ef97",
+      "original_record": {
+        "id": "HH1",
+        "trigger_record": "HH1-trigger.json",
+        "event_order": [
+          "Read inherited ETD17 and RN2/RN3 blockers",
+          "Wrote HH1-trigger.json",
+          "Searched original 2D YM genus and heat-sewing literature",
+          "Read Kumar section 2 and Witten section 4.2-4.3 actual formulas/proof operations",
+          "Derived center-parity handle entropy and all-T bound; retained exact 4D side factors",
+          "Rational threshold check; returned side-law obstacle"
+        ],
+        "primary_sources": [
+          "KUMAR-2014",
+          "WITTEN-1992"
+        ],
+        "return": "b_g(T)<=1/[2^(2g-2) exp(3T/2)-1] for genuine closed Haar surface; exact surface class and actual 4D side scalar adapter",
+        "proof": "HH1-HANDLE-ENTROPY.md",
+        "new_scope": "Positive reference scalar with nonabelian dimension entropy; not an actual 4D probability statement",
+        "next_obstacle": "All 4D shared side weights change the conditional handle law; g=9 only helps after paying their ratio"
+      }
+    },
+    {
+      "id": "HH2",
+      "chain": "holonomy",
+      "count": 1,
+      "trigger": "holonomy/HH2-trigger.json",
+      "proof": "holonomy/HH2-COLLISION-SIDE-LAW.md",
+      "proof_sha256": "0bb2c6e67021498182f71b698059033a59b26b73caaaa30b199b1378e06ef6f4",
+      "original_ledger": "holonomy/EVENT-LEDGER.json",
+      "original_ledger_sha256": "e765e9422bd2b9c37dbd12a2cb3c9cc28527e39a82ea99a946fd1eeeaa87ef97",
+      "original_record": {
+        "id": "HH2",
+        "trigger_record": "HH2-trigger.json",
+        "event_order": [
+          "HH1 exposed unaffordable generic side-density comparison",
+          "Wrote HH2-trigger.json",
+          "Read Levy actual handle-sewing conditional law and Kumar conjugation identity",
+          "Searched and read Chang et al. section 2.1 tensor-product decomposition",
+          "Derived positive conditional collision formula and actual common outer weighting",
+          "Certified non-Haar heat side all-spin budget; exposed remaining Haar arm"
+        ],
+        "primary_sources": [
+          "LEVY-2001",
+          "KUMAR-2014",
+          "CHANG-ETAL-2021"
+        ],
+        "return": "q_mu,d=E_mu |chi_d|^2/d^2; exact class formula with actual conditional private weights and Z0+Z1 exterior law; K(1)^9 2^-16 zeta(16)<1/40000",
+        "proof": "HH2-COLLISION-SIDE-LAW.md",
+        "new_scope": "A typed positive collision criterion; center-even alone is insufficient",
+        "next_obstacle": "A full Haar conjugating arm per handle remains unavailable in actual shared heat networks"
+      }
+    },
+    {
+      "id": "HH3",
+      "chain": "holonomy",
+      "count": 1,
+      "trigger": "holonomy/HH3-trigger.json",
+      "proof": "holonomy/HH3-FINITE-HEAT-TWIRL.md",
+      "proof_sha256": "0f1d7d1fc4d4756298d242f6237ca02561de535c2fc796356242a733dd286476",
+      "original_ledger": "holonomy/EVENT-LEDGER.json",
+      "original_ledger_sha256": "e765e9422bd2b9c37dbd12a2cb3c9cc28527e39a82ea99a946fd1eeeaa87ef97",
+      "original_record": {
+        "id": "HH3",
+        "trigger_record": "HH3-trigger.json",
+        "event_order": [
+          "HH2 exposed missing conditional Haar arm",
+          "Wrote HH3-trigger.json",
+          "Searched Aniello et al. Brownian twirling primary paper",
+          "Read actual HS channel and generator arguments in sections 4-5",
+          "Derived incomplete heat-twirl bound, all-spin closed class estimate, and exact two-arm fundamental coefficient",
+          "Certified s=t=1,T=1/16,g=12 upper bound including every spin tail; recorded bare-clock degeneration"
+        ],
+        "primary_sources": [
+          "ANIELLO-ETAL-2010",
+          "CHANG-ETAL-2021"
+        ],
+        "return": "q_d<=u_d<=exp(-4s)+(1-exp(-4s))q_d; all-tail bias bound and u2=1-3(1-exp(-4s))(1-exp(-4t))/4",
+        "proof": "HH3-FINITE-HEAT-TWIRL.md",
+        "new_scope": "Finite positive conjugation channels replace exact Haar in a conditional loop law; not physical heat-time evolution",
+        "next_obstacle": "Prove conditional coarse holonomy spread/product or paid comparison under the actual Wilson shared law"
+      }
+    },
+    {
+      "id": "HS1",
+      "chain": "sources",
+      "count": 1,
+      "trigger": "sources/HS1-TRIGGER.json",
+      "proof": "sources/HS1-COVARIANT-SOURCE.md",
+      "proof_sha256": "4ee401ab2626cf2eff1825f4762b96ecb19f56d410add74c593430a1dba523a4",
+      "original_ledger": "sources/EVENT-LEDGER.json",
+      "original_ledger_sha256": "5078595c8c10838a194b20eec6a40ef10fd86df5247e42d8f669a7ff6e3b3224",
+      "original_record": {
+        "id": "HS1",
+        "recorded_before_retrieval": true,
+        "time_utc": "2026-12-07T05:14:04.277042+00:00",
+        "gate": "P1-POSITIVE-HEAT-NETWORK",
+        "base_commit": "7de8affd7c2d737a21c5365babd26f9e0e21b5d0",
+        "failed_estimate": "R9 closed-circuit products for arbitrary positive globally neutral local sources: prior exact 11/86 versus 1/256 control. Generic Fourier ledger is already known; need a source class carrying the correct twist covariance and a new quantitative relative-support repair.",
+        "search_mechanism": "Background one-form symmetry gauge covariance, defect relocation across physical observables, relative current support",
+        "next_deliverable": "Explicit admissible fixed source family, support theorem and corrected-source ring scalar retaining both labels and source normalization",
+        "status": "COMPLETED",
+        "external_reviews": 0,
+        "primary_source": "https://arxiv.org/pdf/1412.5148v2",
+        "actual_read_scope": "GKSW §3.2–3.4; Appendix C.3,C.6,C.7,C.14",
+        "substantive_return": "amplitude-free corrected-source complement bound and double-label support constraint",
+        "proof": "HS1-COVARIANT-SOURCE.md",
+        "checker": "checks.py",
+        "check_output": "CHECKS.json",
+        "next_obstacle": "HS2: preserve transverse shared-link interactions",
+        "evidence": [
+          "PROVED-DRAFT",
+          "EXACT-FINITE-CERTIFICATE (stated finite/all-mode scalar scope only)"
+        ],
+        "cycle_increment": 1
+      }
+    },
+    {
+      "id": "HS2",
+      "chain": "sources",
+      "count": 1,
+      "trigger": "sources/HS2-TRIGGER.json",
+      "proof": "sources/HS2-EVEN-POTENTIAL-BUFFER.md",
+      "proof_sha256": "3e90147d0aed154f645352fbc819d93e5395cb1766c6543e2fa8ba196cabbe50",
+      "original_ledger": "sources/EVENT-LEDGER.json",
+      "original_ledger_sha256": "5078595c8c10838a194b20eec6a40ef10fd86df5247e42d8f669a7ff6e3b3224",
+      "original_record": {
+        "id": "HS2",
+        "recorded_before_retrieval": true,
+        "time_utc": "2026-12-07T05:15:15.892563+00:00",
+        "gate": "P1-POSITIVE-HEAT-NETWORK",
+        "base_commit": "7de8affd7c2d737a21c5365babd26f9e0e21b5d0",
+        "failed_estimate": "HS1 protects relative current support but actual shared-link complements carry transverse positive weights. Free heat-time convolution is unavailable; paying arbitrary even site potentials by total oscillation destroys the weak-coupling bound.",
+        "search_mechanism": "Positive-cone contraction, Hilbert metric, Feynman-Kac kernel with multiplicative potentials and an involution",
+        "next_deliverable": "All-representation source-patch sewing inequality retaining even transverse potentials and all common scalars",
+        "status": "COMPLETED",
+        "external_reviews": 0,
+        "primary_source": "https://arxiv.org/pdf/1304.7921v1",
+        "actual_read_scope": "Proposition 2.6 proof; Theorem 2.9; §2.2 cone proof",
+        "substantive_return": "all-representation parity cone with arbitrary even potentials, source-patch common scalar, sharpness",
+        "proof": "HS2-EVEN-POTENTIAL-BUFFER.md",
+        "checker": "checks.py",
+        "check_output": "CHECKS.json",
+        "next_obstacle": "HS3: actual center-odd side staples",
+        "evidence": [
+          "PROVED-DRAFT",
+          "EXACT-FINITE-CERTIFICATE (stated finite/all-mode scalar scope only)"
+        ],
+        "cycle_increment": 1
+      }
+    },
+    {
+      "id": "HS3",
+      "chain": "sources",
+      "count": 1,
+      "trigger": "sources/HS3-TRIGGER.json",
+      "proof": "sources/HS3-ODD-FIELD-AND-SCALAR.md",
+      "proof_sha256": "1a15bd2d58e3b1eba2b863a6a8ba447447b73ae8df6f7098800c8dd9d10ca41c",
+      "original_ledger": "sources/EVENT-LEDGER.json",
+      "original_ledger_sha256": "5078595c8c10838a194b20eec6a40ef10fd86df5247e42d8f669a7ff6e3b3224",
+      "original_record": {
+        "id": "HS3",
+        "recorded_before_retrieval": true,
+        "time_utc": "2026-12-07T05:16:37.777435+00:00",
+        "gate": "P1-POSITIVE-HEAT-NETWORK",
+        "base_commit": "7de8affd7c2d737a21c5365babd26f9e0e21b5d0",
+        "failed_estimate": "HS2 even-potential buffer can have a thin-chain gain, but original frozen transverse Wilson faces generate center-odd linear fields. Positivity and normalized filter stability cannot erase an injected center bias or the class scalar.",
+        "search_mechanism": "Bayes/Feynman-Kac filtering with positive likelihoods, projective contraction versus scalar normalization, exact log-odds recursion",
+        "next_deliverable": "Involution odds-injection budget plus a full-SU2 Wilson long-buffer countercontrol with local side fields and all representation tails",
+        "status": "COMPLETED",
+        "external_reviews": 0,
+        "primary_source": "https://doi.org/10.1214/aoap/1075828050",
+        "actual_read_scope": "§2 equations 2–3; §3 Definition 3.2/Proposition 3.9 proof; §4 Theorem 4.1",
+        "substantive_return": "Möbius odds injection and actual Wilson conditional Perron scalar obstruction; exact all-mode calibration",
+        "proof": "HS3-ODD-FIELD-AND-SCALAR.md",
+        "checker": "checks.py",
+        "check_output": "CHECKS.json",
+        "next_obstacle": "actual source-compatible network with weighted odd-injection and exterior marked scalar",
+        "evidence": [
+          "PROVED-DRAFT",
+          "EXACT-FINITE-CERTIFICATE (stated finite/all-mode scalar scope only)"
+        ],
+        "cycle_increment": 1
+      }
+    },
+    {
+      "id": "CL1",
+      "chain": "clocks",
+      "count": 1,
+      "trigger": "clocks/CL1-TRIGGER.json",
+      "proof": "clocks/CL1-ACTUAL-LONG-CLOCKS.md",
+      "proof_sha256": "91dcf1621b65f91b0db64bd7ef60cf1a7b7a0e55e7c88c59531d4ae90a4d4cae",
+      "original_ledger": "clocks/EVENT-LEDGER.json",
+      "original_ledger_sha256": "85ffa746e295a0adb8df89f1df3d403a7f1884ebcbb069aba6e37f269b6d0f37",
+      "original_record": {
+        "id": "CL1",
+        "gate": "P1-POSITIVE-HEAT-NETWORK",
+        "trigger_record": "CL1-TRIGGER.json",
+        "failed_estimate": "ETD17 R9 only controls the conditional mean antipodal bias and shows aligned signs can remain strong. Prior-clock probabilities or independent-clock percolation do not equal the actual marginal. Need a specified-face joint bound after the real Wilson field is integrated.",
+        "actual_sources": [
+          "https://pmc.ncbi.nlm.nih.gov/articles/PMC9852120/",
+          "https://arxiv.org/pdf/quant-ph/0110143"
+        ],
+        "read_scope": "Theorem 1 and maximum-principle proof; Sec. V Eqs.54-56",
+        "distilled_operation": "Conditional bias Markov bound + actual specified-face tail + connected-support union; no independent clock assumption",
+        "return": "Actual long-clock local-stochastic bound and microscopic components, conditional on ETD11",
+        "proof": "CL1-ACTUAL-LONG-CLOCKS.md",
+        "checks": "checks.py / CHECKS.json",
+        "status": "PROVED-DRAFT; specified diagnostics only",
+        "next_obstacle": "Finite s has an exponentially bad antipodal denominator when scaled to 1/beta",
+        "cycle_count": 1,
+        "not_counted": [
+          "source refresh",
+          "checker replay",
+          "cold review",
+          "publication"
+        ]
+      }
+    },
+    {
+      "id": "CL2",
+      "chain": "clocks",
+      "count": 1,
+      "trigger": "clocks/CL2-TRIGGER.json",
+      "proof": "clocks/CL2-CLOCK-WINDOW.md",
+      "proof_sha256": "b65c21c259df2d10d0d65bdfca0627f428ec79fb53fa4807f93cda93af7e7454",
+      "original_ledger": "clocks/EVENT-LEDGER.json",
+      "original_ledger_sha256": "85ffa746e295a0adb8df89f1df3d403a7f1884ebcbb069aba6e37f269b6d0f37",
+      "original_record": {
+        "id": "CL2",
+        "gate": "P1-POSITIVE-HEAT-NETWORK",
+        "trigger_record": "CL2-TRIGGER.json",
+        "failed_estimate": "CL1 uses 1-R(s), which becomes exponentially tiny as s goes to zero; it cannot be silently treated as a constant at s=c/beta.",
+        "actual_sources": [
+          "https://arxiv.org/pdf/1807.05708",
+          "https://arxiv.org/pdf/1802.09385"
+        ],
+        "read_scope": "Yu-Zhao Eqs.1.6,1.8,1.9 and Theorem3.1 proof; Nowak et al Theorem1 for cut-locus cross-check",
+        "distilled_operation": "Differentiate exact circle image sum, retain antipodal prefactor, combine with actual joint tail",
+        "return": "1/(16beta) to 4pi^2/beta window outside microscopic oversized-clock components",
+        "proof": "CL2-CLOCK-WINDOW.md",
+        "checks": "checks.py / CHECKS.json",
+        "status": "PROVED-DRAFT; specified diagnostics only",
+        "next_obstacle": "Deleting many small exceptional components still costs the true class scalar",
+        "cycle_count": 1,
+        "not_counted": [
+          "source refresh",
+          "checker replay",
+          "cold review",
+          "publication"
+        ]
+      }
+    },
+    {
+      "id": "CL3",
+      "chain": "clocks",
+      "count": 1,
+      "trigger": "clocks/CL3-TRIGGER.json",
+      "proof": "clocks/CL3-CLOCK-AFFINITY-LEDGER.md",
+      "proof_sha256": "202d5fddd725171e33970d2b2ce3eefb195dcc623f937f0be0187b8e5a258439",
+      "original_ledger": "clocks/EVENT-LEDGER.json",
+      "original_ledger_sha256": "85ffa746e295a0adb8df89f1df3d403a7f1884ebcbb069aba6e37f269b6d0f37",
+      "original_record": {
+        "id": "CL3",
+        "gate": "P1-POSITIVE-HEAT-NETWORK",
+        "trigger_record": "CL3-TRIGGER.json",
+        "failed_estimate": "Keeping latent clocks on the skeleton gives a label-dependent experiment; the clocks have a common prior but not a common posterior. Need an exact source-preserving affinity ledger rather than free data augmentation.",
+        "actual_sources": [
+          "https://arxiv.org/pdf/1206.2459"
+        ],
+        "read_scope": "Eq.5, Theorem1 proof / Eq.13 and Theorem9",
+        "distilled_operation": "Disintegrate normalized affinity through the actual sign-resolved heat posteriors",
+        "return": "Exact one-face affinity price and common-source multi-face sewn identity",
+        "proof": "CL3-CLOCK-AFFINITY-LEDGER.md",
+        "checks": "checks.py / CHECKS.json",
+        "status": "PROVED-DRAFT; specified diagnostics only",
+        "next_obstacle": "Need actual bridge-weighted clock price or integrate clocks privately",
+        "cycle_count": 1,
+        "not_counted": [
+          "source refresh",
+          "checker replay",
+          "cold review",
+          "publication"
+        ]
+      }
+    }
+  ],
+  "excluded_from_count": [
+    "previous twelve-return packet",
+    "incoming ETD18 author-reported ten returns",
+    "cold review",
+    "R8 density repair",
+    "numerical replay",
+    "three-laboratory and community refresh",
+    "integration",
+    "publication"
+  ],
+  "incoming_ETD18": {
+    "author_reported_cycles": 10,
+    "proof_commit": "941d4fdaa2409a04aa2c63e6762659d6db912440",
+    "counted_in_this_group": 0,
+    "author_archive_replayed": false,
+    "additional_review": "CONCURRENT-ETD18-INTEGRATION.md"
+  },
+  "external_Fable": "PAUSED",
+  "external_Neon_session_started": false,
+  "Lean_kernel_replay": false,
+  "physical_mass_gap": "OPEN"
+}

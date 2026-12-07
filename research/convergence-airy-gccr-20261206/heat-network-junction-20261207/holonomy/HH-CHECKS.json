@@ -1,0 +1,111 @@
+{
+  "scope": "Exact finite positive surface/loop references and conditional channel criteria. Actual 4D Wilson factorization, physical spectral gap and continuum remain OPEN.",
+  "seed": 20261207,
+  "arithmetic": "fractions.Fraction; only displayed decimals use float",
+  "spin_tail": "Every reported partition bound includes the infinite tail",
+  "HH1": {
+    "status": "PASS_EXACT",
+    "g2_T0": "1/3",
+    "g8_T0": "1/16383",
+    "g9_T0": "1/65535",
+    "minimum_genus_uniform_T_bound": 9,
+    "target": "1/40000",
+    "g1_control": "T=0 sums diverge; the proof records b_1(T)->1, no zeta ratio applied at g=1",
+    "g9_handle_variables": 18,
+    "g9_unreduced_real_dimension": 54,
+    "U1_control": "Every commutator is exactly 1; no genus dependence"
+  },
+  "HH2": {
+    "status": "PASS_EXACT_ALL_TAIL",
+    "cg_polynomial_dimensions_checked": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16
+    ],
+    "q_e_minus4_upper": "23/1250",
+    "e4_taylor_degree": 11,
+    "e4_lower_exceeds_inverse_q": true,
+    "K1_upper": {
+      "decimal_display_only": 1.0552311651054302,
+      "numerator_bits": 20,
+      "denominator_bits": 20,
+      "rational_sha256": "4f60c4aad37de8e2b5e40e0c65dafddc350810adec907509d2bbc7a61f6304d9"
+    },
+    "integer_spin_tail_geometric_ratio_upper": "529/937500",
+    "zeta16_partial_through": 16,
+    "zeta16_tail_upper": "1/17293822569102704640",
+    "g9_bias_upper": {
+      "decimal_display_only": 2.4754558703117523e-05,
+      "numerator_bits": 491,
+      "denominator_bits": 506,
+      "rational_sha256": "f97442c0ff18af37a88d517432edb019420c6965166a004b0ebb66566839f02a"
+    },
+    "passes_1_over_40000": true,
+    "prior": "A_i Haar, B_i H_1 or its center-even symmetrization; independent only in explicitly specified prior"
+  },
+  "HH3": {
+    "status": "PASS_EXACT_ALL_TAIL",
+    "quaternion_fixtures_exact": 200,
+    "fundamental_channel_identity": "u2=1-3(1-exp(-4s))(1-exp(-4t))/4",
+    "weak_two_arm_leading_coefficient": 12,
+    "s": "1",
+    "t": "1",
+    "core_T": "1/16",
+    "handles": 12,
+    "handle_variables": 24,
+    "unreduced_real_dimension": 72,
+    "rho_upper": {
+      "decimal_display_only": 0.27735372791687257,
+      "numerator_bits": 31,
+      "denominator_bits": 33,
+      "rational_sha256": "e7ba3bb5dc55eed58625bf267d4dac88f3748f651d6825c655f08d57bb3b0be5"
+    },
+    "heat_trace_partial_through_dimension": 24,
+    "q_e_minus_1_over32_upper": "4026531840/4154347681",
+    "heat_trace_tail_ratio_upper": {
+      "decimal_display_only": 0.21974036830216967,
+      "numerator_bits": 1628,
+      "denominator_bits": 1630,
+      "rational_sha256": "89afc71fd393a742c2e3389d40f43ca127f8ef7a502e3c6249552747b99b0e96"
+    },
+    "heat_trace_tail_upper": {
+      "decimal_display_only": 2.7220649416807967e-06,
+      "numerator_bits": 19920,
+      "denominator_bits": 19938,
+      "rational_sha256": "47b6fcf68f474ba44bac7793e39bea0225174ad460db9a31bb3f36ed38be7269"
+    },
+    "heat_trace_upper": {
+      "decimal_display_only": 82.75831033458329,
+      "numerator_bits": 20008,
+      "denominator_bits": 20002,
+      "rational_sha256": "f916afcec66af83641d07c18254469803d58c4f49a4ff66b2bf7c0020f6280ce"
+    },
+    "bias_upper": {
+      "decimal_display_only": 1.714824605832913e-05,
+      "numerator_bits": 20372,
+      "denominator_bits": 20388,
+      "rational_sha256": "bb42f0b72e7d774b5e8ed9cff339c307d6e1b241d79500ce1efc8cde908c335d"
+    },
+    "coarse_bias_upper_using_heat_trace_100": {
+      "decimal_display_only": 2.072087502632732e-05,
+      "numerator_bits": 364,
+      "denominator_bits": 379,
+      "rational_sha256": "abb5e820c45b14988b32fe542d90c3d8adc27889fe79e097b4ce5eef54c224c1"
+    },
+    "passes_1_over_40000": true
+  },
+  "checker_sha256": "1a3cefbd0073084dcc5317653a5d59fe03a9b8a3574493b0b77b075b68344b77"
+}

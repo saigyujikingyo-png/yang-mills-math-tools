@@ -1,0 +1,67 @@
+{
+  "seed": 20261207,
+  "precision_decimal": 100,
+  "scope": "exact algebra plus high-precision diagnostics; no interval certificate, HW sampling, or Wilson MC",
+  "CL1_exact_posterior_cases": 256,
+  "CL1_correlated_subset_cases": 44,
+  "CL1_connected_set_counts": 812,
+  "CL2_spectral_Poisson_cases": 102,
+  "CL2_max_relative_difference": "4.4599875e-62",
+  "CL2_antipodal_rows": [
+    {
+      "t": "0.05",
+      "one_minus_R": "1.0765561325991082e-40",
+      "lower": "2.74083376637779359e-43"
+    },
+    {
+      "t": "0.1",
+      "one_minus_R": "1.44664949506137588e-19",
+      "lower": "7.40382842369782849e-22"
+    },
+    {
+      "t": "0.2",
+      "one_minus_R": "3.7209332282292005e-9",
+      "lower": "3.84807183500979578e-11"
+    },
+    {
+      "t": "0.4",
+      "one_minus_R": "0.000415286904287496924",
+      "lower": "8.77276676426518909e-6"
+    },
+    {
+      "t": "0.8",
+      "one_minus_R": "0.0906698063264006222",
+      "lower": "0.00418873889476658334"
+    },
+    {
+      "t": "1",
+      "one_minus_R": "0.226287330114985947",
+      "lower": "0.0143837667116527312"
+    }
+  ],
+  "CL1_k50_scaling_margin": 0.12790007431746475,
+  "CL2_k64_scaling_margin": 0.9534800891809577,
+  "CL2_small_clock_all_faces_margin": 3.4302201337714364,
+  "CL3_positive_heat_mixture_rows": [
+    {
+      "theta": "0.2",
+      "affinity": "0.581792904786123833",
+      "extra_fair_KL": "0.541640728275350985",
+      "MAP_error_unchanged": "0.0655267528652371214"
+    },
+    {
+      "theta": "0.7",
+      "affinity": "0.728890072169306614",
+      "extra_fair_KL": "0.316232350978527304",
+      "MAP_error_unchanged": "0.126951649494293498"
+    },
+    {
+      "theta": "1.57079632679",
+      "affinity": "1.0",
+      "extra_fair_KL": "0.0",
+      "MAP_error_unchanged": "0.5"
+    }
+  ],
+  "CL3_common_source_sewing_cases": 64,
+  "result": "PASS"
+}

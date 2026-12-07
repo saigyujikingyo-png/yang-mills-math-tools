@@ -1,0 +1,43 @@
+{
+  "base_commit": "7de8affd7c2d737a21c5365babd26f9e0e21b5d0",
+  "seed": 202612070531,
+  "arithmetic": "fractions.Fraction throughout; reported decimal approximations are display only",
+  "assertions_passed": 1738,
+  "HS1": {
+    "rational_ring_cases": 48,
+    "labels_retained": 2,
+    "raw_counter": "11/86",
+    "corrected_source": "1/96"
+  },
+  "HS2": {
+    "rational_involution_kernel_cases": 48,
+    "states": 4,
+    "chain_bonds": 4,
+    "source_patch": "arbitrary positive exact rational",
+    "scope": "finite algebra check, not SU2 quadrature or physical law"
+  },
+  "HS3": {
+    "odds_kernel_cases": 128,
+    "all_representation_SU2": {
+      "r": 1,
+      "h": 1,
+      "complement_bonds": 32,
+      "retained_dimension_terms": 20,
+      "all_higher_dimensions": "rigorously bounded",
+      "bias_infinity_interval": [
+        "277008674837718233/5000000000000000000",
+        "5540173496754364661/100000000000000000000"
+      ],
+      "bias_n32_interval": [
+        "2770086748377182327/50000000000000000000",
+        "5540173496754364667/100000000000000000000"
+      ],
+      "delta_n_upper": "3767/62500000000000000000000",
+      "bias_n32_decimal": 0.055401734967543644,
+      "finite_gate": "b_n32 > 0.0554"
+    }
+  },
+  "evidence": "EXACT-FINITE-CERTIFICATE for displayed finite rational controls and all-mode micromodel interval; manuscript general arguments PROVED-DRAFT; no physical mass gap",
+  "external_independent_reviews": 0,
+  "internal_reviews_count_as_ETD": 0
+}

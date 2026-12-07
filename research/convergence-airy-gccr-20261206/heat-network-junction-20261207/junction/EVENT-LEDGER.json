@@ -1,0 +1,55 @@
+{
+  "schema_version": 1,
+  "base": "7de8affd7c2d737a21c5365babd26f9e0e21b5d0",
+  "date": "2026-12-07",
+  "agent": "/root/heat_junction_round",
+  "primary_gate": "P1-POSITIVE-HEAT-NETWORK",
+  "genuine_new_cycles": 3,
+  "physical_mass_gap": "OPEN",
+  "cycles": [
+    {
+      "id": "HJ1",
+      "trigger": "HJ1-TRIGGER.json",
+      "predecessor": "ETD17 four-dimensional six-shared-face obstruction",
+      "retrieval": "Oeckl-Pfeiffer hep-th/0008095v2 section 2.4 Proposition 2.5 and proof",
+      "reading_scope": "primary statement and proof; normalized Haar and Peter-Weyl definitions",
+      "return": "HJ1-SIX-TERMINAL-PROJECTOR.md",
+      "new_result": "Complete six-terminal heat projector with internal-source matrix retained; exact fundamental moments 1,2,5 and connected six-terminal response 5 times heat multipliers; rejects independent three-pair and Wick replacements.",
+      "evidence": ["PROVED-DRAFT", "EXACT-FINITE-CERTIFICATE"],
+      "remaining_obstacle": "No favorable relative marked scalar follows from projector positivity.",
+      "count": 1
+    },
+    {
+      "id": "HJ2",
+      "trigger": "HJ2-TRIGGER.json",
+      "predecessor": "HJ1",
+      "retrieval": "Nowak-Sjogren-Szarek arXiv:1802.09385v2 Theorem 1, Corollary 2, equations (1)-(2), sections 4.2-4.4",
+      "reading_scope": "primary heat image/recurrence formulas and endpoint-image remainder proof; time and measure conversion explicit",
+      "return": "HJ2-SIX-FACE-SADDLE.md",
+      "new_result": "Complete six-factor marked scalar has exponent pi^2 k(6-k)/(12t), explicit t^-1 prefactor; unequal fixed clock shapes included. This rules out a boundary-uniform scalar benefit from positive prefixes alone.",
+      "evidence": ["PROVED-DRAFT", "EXACT-FINITE-CERTIFICATE", "NUMERICAL-DIAGNOSTIC"],
+      "remaining_obstacle": "Must use joint boundary geometry and actual source law; the frozen background is not actual Wilson occupation.",
+      "count": 1
+    },
+    {
+      "id": "HJ3",
+      "trigger": "HJ3-TRIGGER.json",
+      "predecessor": "HJ2",
+      "retrieval": "Schonemann 1966 sections 1-2 primary scanned PDF pp.1-5; Hamilton 1993 Theorem 1.1 proof and Corollary 4.4",
+      "reading_scope": "actual primary OCR and text reads; O(4), rank-deficiency and sphere curvature hypotheses explicit",
+      "return": "HJ3-SOURCE-PRICED-GRAM-MATCH.md",
+      "new_result": "Explicit six-terminal signed Gram defect with optimal common orthogonal map, all-time heat log-Lipschitz price, source-relative scalar sandwich, and composition under correct scalar-tilted common outer law.",
+      "evidence": ["PROVED-DRAFT", "EXACT-FINITE-CERTIFICATE", "NUMERICAL-DIAGNOSTIC"],
+      "remaining_obstacle": "Actual common-law favorable Gram/source occupation and compatible physical blocking; no U(1) exclusion or physical spectral result yet.",
+      "count": 1
+    }
+  ],
+  "excluded_from_count": [
+    "separate-task cold review of HJ proofs",
+    "independent-task review of parent CL1 and CL2",
+    "exact checker replay and diagnostics",
+    "OCR recovery and publication preparation",
+    "parent laboratory/community source refresh"
+  ],
+  "claimed_external_agents_or_Lean_runs": []
+}

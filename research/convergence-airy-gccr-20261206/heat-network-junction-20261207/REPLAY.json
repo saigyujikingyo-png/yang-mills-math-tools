@@ -1,0 +1,81 @@
+{
+  "date": "2026-12-07",
+  "runner": "/root",
+  "base": "7de8affd7c2d737a21c5365babd26f9e0e21b5d0",
+  "new_etd_cycles": 0,
+  "main_checkers_replayed": 4,
+  "records": [
+    {
+      "workstream": "clocks",
+      "working_directory_relative_to_packet": "clocks",
+      "command": "OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 python checks.py",
+      "exit_code": 0,
+      "elapsed_seconds": 1.652,
+      "checker": "clocks/checks.py",
+      "checker_sha256": "c1315a082f82a4ff3b5e29c5f7a41ba2ff82702683d13d3edbb17a58d7b058f7",
+      "output": "clocks/CHECKS.json",
+      "output_sha256": "ce1992aa20c10f3bf82c8d306f2e11f2abd7b08bf1f0e0e1208c682764dd8952",
+      "identical_to_prepublication_output": true,
+      "stdout_stderr": "replays/clocks.txt",
+      "log_sha256": "ce1992aa20c10f3bf82c8d306f2e11f2abd7b08bf1f0e0e1208c682764dd8952",
+      "evidence_scope": "Exact finite algebra controls plus explicitly labelled high-precision/floating diagnostics; not an interval certificate for the Poisson grid or sampled Wilson/HW measure."
+    },
+    {
+      "workstream": "holonomy",
+      "working_directory_relative_to_packet": "holonomy",
+      "command": "OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 python check_heat_holonomy.py",
+      "exit_code": 0,
+      "elapsed_seconds": 0.09,
+      "checker": "holonomy/check_heat_holonomy.py",
+      "checker_sha256": "1a3cefbd0073084dcc5317653a5d59fe03a9b8a3574493b0b77b075b68344b77",
+      "output": "holonomy/HH-CHECKS.json",
+      "output_sha256": "b8c0218a127a4e66d9377eb2cf35baf31853de32b065b4cbbddb49948a5360e3",
+      "identical_to_prepublication_output": true,
+      "stdout_stderr": "replays/holonomy.txt",
+      "log_sha256": "b8c0218a127a4e66d9377eb2cf35baf31853de32b065b4cbbddb49948a5360e3",
+      "evidence_scope": "Fraction arithmetic; analytic heat/character/geometric infinite-tail bounds; every reported partition threshold retains all spins."
+    },
+    {
+      "workstream": "sources",
+      "working_directory_relative_to_packet": "sources",
+      "command": "OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 python checks.py",
+      "exit_code": 0,
+      "elapsed_seconds": 12.083,
+      "checker": "sources/checks.py",
+      "checker_sha256": "c86a50a80d11fdbee0ac34bb105b36596660a99fa58b7c79bcda865b4eeb4bc8",
+      "output": "sources/CHECKS.json",
+      "output_sha256": "48f28b348c506f0b6ec4347d62dc21b6410db0be12cad7940274e73570e096ac",
+      "identical_to_prepublication_output": true,
+      "stdout_stderr": "replays/sources.txt",
+      "log_sha256": "48f28b348c506f0b6ec4347d62dc21b6410db0be12cad7940274e73570e096ac",
+      "evidence_scope": "1738 rational assertions; full-SU2 finite micromodel interval with every representation tail paid; no production four-dimensional Monte Carlo."
+    },
+    {
+      "workstream": "junction",
+      "working_directory_relative_to_packet": "junction",
+      "command": "OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 python heat_junction_checks.py",
+      "exit_code": 0,
+      "elapsed_seconds": 14.601,
+      "checker": "junction/heat_junction_checks.py",
+      "checker_sha256": "29c9311a0c853ace7aeea9afba3e14c478acc477b2a55583e5d05f938f50971d",
+      "output": "junction/HEAT-JUNCTION-CHECKS.json",
+      "output_sha256": "b9c5427b07632e5bc25295609e820d45e4cbaa034948e76141b17727eaca64b2",
+      "identical_to_prepublication_output": true,
+      "stdout_stderr": "replays/junction.txt",
+      "log_sha256": "09dc5983f53903bc7d95cbaa3382facb45342c621c547379550735e72995eaf6",
+      "evidence_scope": "Exact polynomial Haar integrals and 12 full-tail class-ratio intervals; Procrustes/asymptotic floating diagnostics separately labelled."
+    }
+  ],
+  "reviewer_checks": [
+    "junction/CL12-INDEPENDENT-CHECKS.json",
+    "sources/REVIEW-CL3-CHECKS.json"
+  ],
+  "not_claimed": [
+    "new Lean kernel replay",
+    "external Fable or Neon session",
+    "production Wilson Monte Carlo",
+    "actual Hartman-Watson samples",
+    "physical or continuum mass-gap proof"
+  ],
+  "physical_mass_gap": "OPEN"
+}

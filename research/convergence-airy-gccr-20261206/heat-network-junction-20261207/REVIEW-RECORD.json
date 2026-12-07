@@ -1,0 +1,170 @@
+{
+  "date": "2026-12-07",
+  "reviews": [
+    {
+      "reviewer": "/root",
+      "report": "reviews/ROOT-HH-HS-REVIEW.md",
+      "report_sha256": "ef88d7a5f4084770af9b9d9fb8ea027eae908e3a22052dad471051c92bd520c5",
+      "final_integrated_targets": [
+        {
+          "path": "holonomy/HH1-HANDLE-ENTROPY.md",
+          "sha256": "1d63d1388fe3d9e136195f3c79a6a0a1525be1c26587f86a57ed9570f60678ee"
+        },
+        {
+          "path": "holonomy/HH2-COLLISION-SIDE-LAW.md",
+          "sha256": "0bb2c6e67021498182f71b698059033a59b26b73caaaa30b199b1378e06ef6f4"
+        },
+        {
+          "path": "holonomy/HH3-FINITE-HEAT-TWIRL.md",
+          "sha256": "0f1d7d1fc4d4756298d242f6237ca02561de535c2fc796356242a733dd286476"
+        },
+        {
+          "path": "sources/HS1-COVARIANT-SOURCE.md",
+          "sha256": "4ee401ab2626cf2eff1825f4762b96ecb19f56d410add74c593430a1dba523a4"
+        },
+        {
+          "path": "sources/HS2-EVEN-POTENTIAL-BUFFER.md",
+          "sha256": "3e90147d0aed154f645352fbc819d93e5395cb1766c6543e2fa8ba196cabbe50"
+        },
+        {
+          "path": "sources/HS3-ODD-FIELD-AND-SCALAR.md",
+          "sha256": "1a15bd2d58e3b1eba2b863a6a8ba447447b73ae8df6f7098800c8dd9d10ca41c"
+        }
+      ],
+      "scope": "Scoped analytic review; abstract HH3 scalar extension repaired; HS3 relative Gram line checked by substitution.",
+      "new_cycles": 0,
+      "external_review": false
+    },
+    {
+      "reviewer": "heat_holonomy_round",
+      "report": "holonomy/HJ-SCOPED-INTERNAL-REVIEW.md",
+      "report_sha256": "60f3e5531a507402bcfc71d766de93c2894515cbba2b52fa2eb27e4ccb7a4aa7",
+      "final_integrated_targets": [
+        {
+          "path": "junction/HJ1-SIX-TERMINAL-PROJECTOR.md",
+          "sha256": "0ac91166ec0871e4b7ce8d13ee08eab04442bae659ba5e599011e668e7207491"
+        },
+        {
+          "path": "junction/HJ2-SIX-FACE-SADDLE.md",
+          "sha256": "d89f7daa0ed556a91902d3962200470f39851c5a9a235f1e192254137f4746df"
+        },
+        {
+          "path": "junction/HJ3-SOURCE-PRICED-GRAM-MATCH.md",
+          "sha256": "8823128af53dcaa511bfe1c8e50da72975eb622a8121aa06a6899d5bc49d4e41"
+        }
+      ],
+      "scope": "Scoped separate-task review; auxiliary cumulant scope and continuous-source remainder repaired.",
+      "new_cycles": 0,
+      "external_review": false
+    },
+    {
+      "reviewer": "heat_junction_round",
+      "report": "junction/CL12-INDEPENDENT-REVIEW.md",
+      "report_sha256": "18a82c7b17e2a3a374190c984f5da3bcc168dc390fd0de45dbbb8172a9ff3a93",
+      "final_integrated_targets": [
+        {
+          "path": "clocks/CL1-ACTUAL-LONG-CLOCKS.md",
+          "sha256": "91dcf1621b65f91b0db64bd7ef60cf1a7b7a0e55e7c88c59531d4ae90a4d4cae"
+        },
+        {
+          "path": "clocks/CL2-CLOCK-WINDOW.md",
+          "sha256": "b65c21c259df2d10d0d65bdfca0627f428ec79fb53fa4807f93cda93af7e7454"
+        }
+      ],
+      "scope": "Scoped separate-task review and separate checker; inherited ETD11/ETD17 geometry and law remain assumptions.",
+      "new_cycles": 0,
+      "external_review": false
+    },
+    {
+      "reviewer": "heat_source_round",
+      "report": "sources/REVIEW-CL3.md",
+      "report_sha256": "8e41a13edc6a85551494e50c3c44bc2bb0217a7b9b1edff739f21cb68450191d",
+      "final_integrated_targets": [
+        {
+          "path": "clocks/CL3-CLOCK-AFFINITY-LEDGER.md",
+          "sha256": "202d5fddd725171e33970d2b2ce3eefb195dcc623f937f0be0187b8e5a258439"
+        }
+      ],
+      "scope": "Five independent exact controls. Archived reviewer CHECKS hash identifies pre-wording-fix text; final text clarifies twice subprobability affinities versus normalized posterior affinity. Math unchanged; root reconciled final hash.",
+      "new_cycles": 0,
+      "external_review": false
+    },
+    {
+      "reviewer": "heat_holonomy_round",
+      "report": "reviews/FINAL-INTEGRATION-REVIEW.md",
+      "report_sha256": "449febb0e831cd26347ec8cbbd9f4bfd3283580fdb55f89e6718c0234a755180",
+      "final_integrated_targets": [
+        {
+          "path": "ACTUAL-LAW-INTEGRATION.md",
+          "sha256": "f6c33e840f6946c01971ea02bbaa59fbd1e44870c1ef683969f780a28962e35e"
+        },
+        {
+          "path": "README.md",
+          "sha256": "8a2bda596ecc6c6886ef9964b1144095a61024039999227e570b62e1329d5d4b"
+        }
+      ],
+      "scope": "HH reference, Q/M scalar, noncentrality and 1.57e-5 budget checked. Subsequent introductory concurrent-navigation additions do not alter those formulas.",
+      "new_cycles": 0,
+      "external_review": false
+    },
+    {
+      "reviewer": "/root",
+      "report": "reviews/ROOT-ETD18-R8-REPAIR.md",
+      "report_sha256": "d54ee68bcbfea2a16262795765fdd20698953a391d9d90fdeb25d6dc9fbdb787",
+      "final_integrated_targets": [
+        {
+          "path": "../ETD18-CORRELATED-HEAT-TOPOLOGY.md",
+          "sha256": "845bc82814a4e322f86abfaaf8d76efe04293bcb100962b7420e8a9def8b5aca"
+        }
+      ],
+      "scope": "Actual primary Eq2.9-2.11 re-read; false density display replaced by correct t^-1/2 bound retaining posterior exp(-t/2); same downstream tail recovered. No author ZIP replay.",
+      "new_cycles": 0,
+      "external_review": false
+    },
+    {
+      "reviewer": "heat_holonomy_round",
+      "report": "reviews/ETD18-R8-PREFACTOR-REVIEW.md",
+      "report_sha256": "c56495f224aa66b6d5723057056d2eaf068a82daf14159ed3c6dd2012bb88376",
+      "final_integrated_targets": [
+        {
+          "path": "reviews/ROOT-ETD18-R8-REPAIR.md",
+          "sha256": "d54ee68bcbfea2a16262795765fdd20698953a391d9d90fdeb25d6dc9fbdb787"
+        }
+      ],
+      "scope": "Independent algebra check of supplied primary formula, countercontrol and downstream constants; no additional external retrieval.",
+      "new_cycles": 0,
+      "external_review": false
+    },
+    {
+      "reviewer": "heat_junction_round",
+      "report": "reviews/ETD18-R1-R7-REVIEW.md",
+      "report_sha256": "a2501a7fc7a7388836e7b42cb13c01914876327bbe8c7eee7b2b308f63955d64",
+      "final_integrated_targets": [
+        {
+          "path": "../ETD18-CORRELATED-HEAT-TOPOLOGY.md",
+          "sha256": "845bc82814a4e322f86abfaaf8d76efe04293bcb100962b7420e8a9def8b5aca"
+        }
+      ],
+      "scope": "Displayed star/covariance/overlap/actual-handedness algebra; independent small controls only, not the author's ZIP.",
+      "new_cycles": 0,
+      "external_review": false
+    },
+    {
+      "reviewer": "heat_source_round",
+      "report": "reviews/ETD18-R9-R10-REVIEW.md",
+      "report_sha256": "75f58eb3db77604fbb393ddfc6fac39dee3569510b805bfc72f3ca2405564225",
+      "final_integrated_targets": [
+        {
+          "path": "../ETD18-CORRELATED-HEAT-TOPOLOGY.md",
+          "sha256": "845bc82814a4e322f86abfaaf8d76efe04293bcb100962b7420e8a9def8b5aca"
+        }
+      ],
+      "scope": "Displayed target-law/topology/collision/selective-stack formulas; source restrictions retained, no author ZIP replay.",
+      "new_cycles": 0,
+      "external_review": false
+    }
+  ],
+  "new_etd_cycles": 0,
+  "physical_mass_gap": "OPEN",
+  "scope": "Same-team separate-task analytic reviews and root reconciliation, not external Fable/Neon certification or new Lean."
+}

@@ -1,0 +1,77 @@
+{
+  "base": "7de8affd7c2d737a21c5365babd26f9e0e21b5d0",
+  "actual_new_cycles": 3,
+  "events": [
+    {
+      "id": "CL1",
+      "gate": "P1-POSITIVE-HEAT-NETWORK",
+      "trigger_record": "CL1-TRIGGER.json",
+      "failed_estimate": "ETD17 R9 only controls the conditional mean antipodal bias and shows aligned signs can remain strong. Prior-clock probabilities or independent-clock percolation do not equal the actual marginal. Need a specified-face joint bound after the real Wilson field is integrated.",
+      "actual_sources": [
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC9852120/",
+        "https://arxiv.org/pdf/quant-ph/0110143"
+      ],
+      "read_scope": "Theorem 1 and maximum-principle proof; Sec. V Eqs.54-56",
+      "distilled_operation": "Conditional bias Markov bound + actual specified-face tail + connected-support union; no independent clock assumption",
+      "return": "Actual long-clock local-stochastic bound and microscopic components, conditional on ETD11",
+      "proof": "CL1-ACTUAL-LONG-CLOCKS.md",
+      "checks": "checks.py / CHECKS.json",
+      "status": "PROVED-DRAFT; specified diagnostics only",
+      "next_obstacle": "Finite s has an exponentially bad antipodal denominator when scaled to 1/beta",
+      "cycle_count": 1,
+      "not_counted": [
+        "source refresh",
+        "checker replay",
+        "cold review",
+        "publication"
+      ]
+    },
+    {
+      "id": "CL2",
+      "gate": "P1-POSITIVE-HEAT-NETWORK",
+      "trigger_record": "CL2-TRIGGER.json",
+      "failed_estimate": "CL1 uses 1-R(s), which becomes exponentially tiny as s goes to zero; it cannot be silently treated as a constant at s=c/beta.",
+      "actual_sources": [
+        "https://arxiv.org/pdf/1807.05708",
+        "https://arxiv.org/pdf/1802.09385"
+      ],
+      "read_scope": "Yu-Zhao Eqs.1.6,1.8,1.9 and Theorem3.1 proof; Nowak et al Theorem1 for cut-locus cross-check",
+      "distilled_operation": "Differentiate exact circle image sum, retain antipodal prefactor, combine with actual joint tail",
+      "return": "1/(16beta) to 4pi^2/beta window outside microscopic oversized-clock components",
+      "proof": "CL2-CLOCK-WINDOW.md",
+      "checks": "checks.py / CHECKS.json",
+      "status": "PROVED-DRAFT; specified diagnostics only",
+      "next_obstacle": "Deleting many small exceptional components still costs the true class scalar",
+      "cycle_count": 1,
+      "not_counted": [
+        "source refresh",
+        "checker replay",
+        "cold review",
+        "publication"
+      ]
+    },
+    {
+      "id": "CL3",
+      "gate": "P1-POSITIVE-HEAT-NETWORK",
+      "trigger_record": "CL3-TRIGGER.json",
+      "failed_estimate": "Keeping latent clocks on the skeleton gives a label-dependent experiment; the clocks have a common prior but not a common posterior. Need an exact source-preserving affinity ledger rather than free data augmentation.",
+      "actual_sources": [
+        "https://arxiv.org/pdf/1206.2459"
+      ],
+      "read_scope": "Eq.5, Theorem1 proof / Eq.13 and Theorem9",
+      "distilled_operation": "Disintegrate normalized affinity through the actual sign-resolved heat posteriors",
+      "return": "Exact one-face affinity price and common-source multi-face sewn identity",
+      "proof": "CL3-CLOCK-AFFINITY-LEDGER.md",
+      "checks": "checks.py / CHECKS.json",
+      "status": "PROVED-DRAFT; specified diagnostics only",
+      "next_obstacle": "Need actual bridge-weighted clock price or integrate clocks privately",
+      "cycle_count": 1,
+      "not_counted": [
+        "source refresh",
+        "checker replay",
+        "cold review",
+        "publication"
+      ]
+    }
+  ]
+}
