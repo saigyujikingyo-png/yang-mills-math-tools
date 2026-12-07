@@ -46,3 +46,15 @@ Actual-density G restriction with Pr(G^c|sector,eligible frozen exterior)<=delta
 
 ## 5. ETD operating rule
 For each new outer cycle identify the blocked edge of this DAG; retrieve relevant public proof mechanisms and record reading scope. Return to that edge with derivation or obstruction. Merge overlapping cards by alias, not duplicated claims. Every new result records which dependency was discharged, which remains OPEN, and its regression controls. Update actual state only after verifying current HEAD; publish pinned proof and source references on PR #1. A broadcast does not imply other agents have read or run it. User's active quota: ten genuine outer ETD returns per requested research group, not ten reading actions.
+
+## 6. ETD12 additions — typed composition, not duplicate cards
+[Proof and event ledger](https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/dbd5da36e22460f7642a2086407e5a27243346a3/research/convergence-airy-gccr-20261206/ETD12-CAPABILITY-CHAIN-CALIBRATION.md). All new analytic claims PROVED-DRAFT; inherited reviewed hypotheses retain their exact scope.
+
+- **OBS-COLLAR (C1–C3)**: ACTUAL-DEFECT + unique local/global syndrome repair → detector recoverability from one vanishing-width collar; paid KL source tilt and necessary erasure geometry. Reject skeletons revealing any such collar. No blanket assertion for open bridge endpoints.
+- **FLUX-RANK (C4–C6)**: P0-PROJECTION + Gram rank + FM10 → full rank-two flat reference family; rank-four finite classical obstruction and exact weighted prior budget. No physical quantum rank-four suppression/equality claim; Fourier positivity alone insufficient.
+- **AFF-MOM (C7)**: if rho=e^-R mu/Z, A_mu >= A_rho²/[(E_mu e^R)² E_mu e^-2R]. Use actual local stochastic residual bound; finite exponential moments sufficient, not vanishing sup error.
+- **AFF-SOURCE (C8)**: actual Lp density B and common G of mass >=1-delta, q=p/(p-1), residual moments epsilon_t -> A_source >= (1-delta)^4 B^-3 exp[-(2epsilon_q+epsilon_2q)/q] A_reference,G². Need actual positive-overlap reference, valid R and source Lp. Bounded KL alone cannot supply exponential moments.
+- **ACT-FORCED (C9)**: original affine posterior + ETD11 decoder -> P(nondetection)<=2eps_dec. On observations of (q,B) only, A differs from signed forced-label overlap by <= n+sqrt(2n(1-n)); n=P(nondetection). No independent label comparison.
+- **CUT-NOGO (C10)**: direct deletion of target sheet makes reference fair but D(reference||actual)=log(Z_full/Z_cut) diverges under stated actual common law. Observation for exact fairness must be a function of (U,k) independent of the removed m label, not an m-dependent corrected field. Need relative cancellation, not raw action deletion.
+
+Current next blocked edge: positive-overlap physical coarse reference (with actual same-source residual), or direct actual signed kernel bound. No physical mass-gap promotion.
