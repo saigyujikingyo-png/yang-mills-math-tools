@@ -356,3 +356,18 @@ not pay a moving-cutoff remainder or a source-relative physical class bound.
 | STAR-CHART-NOGO / STAR-PATCH | Actual conditional lower tail excludes global bounded rescaled chart with probability ->1. Fixed delta low-stiffness star clusters localized via inherited ETD11 joint tail (delta=.1, components<3000 w.h.p.) | First result original Wilson fixed labels, no arbitrary private sources; second common periodic coordinate-H law. Keep all exceptions in integral; no sector-conditioned tail transfer without price. |
 
 Routing: combine exact private-star integration with actual transverse coarse law and paid shared Gram/corner insertions or soft-cluster reference coupling. Avoid accumulating local O(1/beta) errors, radius-only heat closure, global bounded rescaled chart, or deleting low-stiffness clusters. Keep ETD19 signed bridge and five-part singular matching contract. P1/P2/P3 and continuum/volume OPEN.
+
+## ETD21 — actual microscopic center elimination into positive SO(3) patches
+
+[Six linked return tickets and check ledger](https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/02694cfc19fc93807aae93f7efab06c650e31cea/research/convergence-airy-gccr-20261206/ETD21-LOCAL-CENTER-PATCH-REDUCTION.md). PROVED-DRAFT; inherits ETD11 joint-tail scope, not a new independent audit. Fable remains paused.
+
+| Adapter | Paid output | Guard |
+|---|---|---|
+| LOCAL-REPAIR | Fixed-radius free-boundary syndrome minimum, common additive unique tie, disagreement must reach boundary; union error density >=1/3, global error <=(P/80)(160 p^(1/3))^(R+1)/(1-160 p^(1/3)), R=160 | Original coordinate-H periodic joint tail; finite radius in lattice units, tie not necessarily translation covariant. |
+| CENTER-GAS | Real sign sum after local closure/size cap m=100 is positive connected closed-component gas; true h=[z+r_loc] | All six classes in repair; m<d, keep frustrated weights, exact center multiplicity and source. |
+| GOOD-CONTOUR | Good-only component has size>=6 on even dual torus periods>=4; deletion price <=(P/80)(80 exp(-2 beta w*))^6/(1-80 exp(-2 beta w*)), w*=19/20 gives vanishing whole-volume error | Delete only trivial components after size guard. No assumption that all bad patch activities small. |
+| PATCH-FACTOR | Remaining contours touching B=supp repair union weak faces factor exactly over components of G^(2m+1)(B); cap K_patch=2000 paid under inherited tail. True Z_h^sharp is integral of common positive finite-range SO3 weight times global decoded-class indicator | Finite-range microscopic action, NOT physical-spacing coarse RG; hard chart boundaries and sources retained. |
+| POOL-PRICE | Actual restriction mass loss epsilon, |b-b_sharp|<=2epsilon ->0, no assumed rare-sector relative error. W-likelihood Hölder transfer only with paid RN; center-sensitive W inside gas | Common pooled scalar, not automatic individual sector log ratio or all physical sources. |
+| PATCH-RESPONSE | Exact finite-chart derivative of correction log G is -2 beta E e_p, supported on patch neighborhoods; Hessian covariance vanishes across distinct patches. Actual defect-local exponential price for O(a^4 beta^k) face corrections | Not a class-changing map. Full bulk response, chart flux, Jacobian, actual source and all marked scalar unpaid. |
+
+Routing: main concrete intermediate reduction is original sign elimination with paid pooled mass, not another auxiliary heat occupation criterion. Attack true two-class integrals of the SAME SO3 patch weight by collective physical-scale source-compatible integration/transport, using RES-RELATIVE/DS2–4 after integrating variables that carry topology. No free class prior from common action. Preserve P1/P2/P3. Six substantive ETD returns; prior higher quota not fulfilled in this turn.
