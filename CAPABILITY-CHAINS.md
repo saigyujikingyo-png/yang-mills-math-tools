@@ -213,3 +213,45 @@ TR's full-rank wall means tensor rank is not the quaternion-minimum gap. Under l
 | HEAT-COLLISION | Actual relative bound |b^G|≤exp(−3Ks/2) B, B=||H_u ξ+||₂||H_v ν+||₂/(H_t0 ν+)(1), u+v+s=t0. Select only disjoint homologous stacks, retain all other face weights, explicit evaluation norm and exact relative cutoff price. | Need actual collision/denominator comparison. Positive even-center carrier counterexample has same odd gap but b→1 and log B∼(3K/2)log(3/2) at equal split; cannot infer class balance from auxiliary spectrum. |
 
 Routing: main target the source-relative collision budget log B−3Ks/2, with K selected homologous stacks and true class masses, or construct a genuine transporter-retaining non-Abelian heat network with a paid covariance/time budget. Do not count same-handed auxiliary mixing as realized by the actual opposite-handed two-link carrier. Keep BING-SCHUR/TR relative tensor, ES source currents, complete mixed EC activities and all physical-time/neutral/continuum gates.
+
+
+## Twelve heat-network returns with concurrent ETD18 (2026-12-07)
+
+[Packet](https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/e4d9a5acefec537356da7746e39882faab09d7b9/research/convergence-airy-gccr-20261206/heat-network-junction-20261207/README.md); [12-event ledger](https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/e4d9a5acefec537356da7746e39882faab09d7b9/research/convergence-airy-gccr-20261206/heat-network-junction-20261207/EVENT-LEDGER.json);
+[actual-law contract](https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/e4d9a5acefec537356da7746e39882faab09d7b9/research/convergence-airy-gccr-20261206/heat-network-junction-20261207/ACTUAL-LAW-INTEGRATION.md);
+[ETD18 join and repair](https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/e4d9a5acefec537356da7746e39882faab09d7b9/research/convergence-airy-gccr-20261206/heat-network-junction-20261207/CONCURRENT-ETD18-INTEGRATION.md).
+Frozen 7de8affd, incoming ETD18 preserved through346b015. Keep
+**P1-HEAT-COLLISION-RELATIVE** as live leading gate. The subordinate
+**P1-PHYSICAL-HANDLE-CHANNEL** seeks a genuine nonabelian input, not a
+rollback to free surface sewing. Twelve new events and the incoming ten
+are separate. Reviews, checks and publication count zero.
+
+| New chain | Paid finite/conditional operation | Remaining actual-law price |
+|---|---|---|
+| HJ1–3 | Full six-face Haar projector; marked saddle and full-tail intervals; optimal signed Gram mismatch | Joint favorable geometry, source quotient and compatible multi-link changes |
+| HH1–3 | Genus entropy, character collision and finite heat conjugation; twelve-handle all-spin b<1.714825e-5 | True coarse arm laws, central/scalar-matrix condition or full tensor replacement, shared side scalar |
+| HS1–3 | Prescribed source covariance, arbitrary even private potentials, odd-injection recurrence and weighted Perron Gram quotient | Original source coverage, actual transverse integration and exterior global-twist factor |
+| CL1–3 | Actual-law clock components/window and exact exposed-clock affinity | Source/geometry transfer, exceptional support integration and bridge-weighted exposure cost |
+
+ETD18 R6–R7 rule out identifying its real opposite-handed two-link roots
+with the abstract same-left mixing generator: even T_g S_g conjugates the
+shared output while rotating both side families. HH3 is not a free channel
+in that retained law. R9/R10 retain the actual collision denominator;
+selective relocation means supp(delta sigma) subset S, not necessarily
+support(sigma) subset S, so sources outside S may still change. Original
+Wilson acceptance must include the prefix slack
+exp(log B−3Ks/2)+.5[-P'log(1−delta_beta)]<=b_target.
+
+**R8 erratum:** the primary HW density has t^(-1/2), not the stated
+t^(-3/2) prefactor after absolute values. Keeping the actual posterior
+exp(-t/2) recovers the printed tail with an extra exp(-T/2); all stated
+downstream constants and source distinctions are preserved by the
+[explicit corrected derivation](https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/e4d9a5acefec537356da7746e39882faab09d7b9/research/convergence-airy-gccr-20261206/heat-network-junction-20261207/reviews/ROOT-ETD18-R8-REPAIR.md).
+Do not reuse the false density display. The original ETD18 manuscript
+is preserved, and its unavailable author ZIP was not replayed.
+
+[Four main replays](https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/e4d9a5acefec537356da7746e39882faab09d7b9/research/convergence-airy-gccr-20261206/heat-network-junction-20261207/REPLAY.json) produce identical outputs;
+[scoped same-team reviews](https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/e4d9a5acefec537356da7746e39882faab09d7b9/research/convergence-airy-gccr-20261206/heat-network-junction-20261207/REVIEW-RECORD.json) retain their
+evidence limits. Exact all-tail finite certificates do not close physical
+P1/P2/P3. Fable stays paused; no external sessions, production Wilson MC
+or new Lean are claimed.

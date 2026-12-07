@@ -175,3 +175,26 @@ The separate [ETD17 review](https://github.com/saigyujikingyo-png/yang-mills-mat
 ## ETD18 — correlated heat networks and topological spectrum (2026-12-07)
 
 [Ten-return source ledger, proofs and check hashes](https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/941d4fdaa2409a04aa2c63e6762659d6db912440/research/convergence-airy-gccr-20261206/ETD18-CORRELATED-HEAT-TOPOLOGY.md). Main inputs: compact-group convolution and the exact 2D heat-sewing identity (DOI 10.1103/PhysRevD.104.065003); compact product sum-of-squares generators, SU(2) total and intermediate Casimir algebra; Haar invariant projections and Schur contraction; oriented lattice holonomy and commuting left/right generators (DOI 10.1103/PhysRevD.107.074504); [Matsumoto–Yor §2, printed p316](https://arxiv.org/pdf/math/0511517) HW density eqs2.9–2.10 (page rendered and inspected); Gaussian theta Poisson summation and self-adjoint heat semigroup Cauchy–Schwarz. Some sources were retrieved as formula or abstract excerpts, not full theorem audits; individual scopes are specified in the manuscript. The exact correlated star, covariance splitting, overlap recoupling bounds, opposite-handed physical carrier, actual posterior upper-clock tails and area heat/collision criterion are derived here. No new lab-private artifact, external agent session, production simulation or continuum theorem.
+
+
+## Heat junction/handle/source/clock twelve-return primary intake (2026-12-07)
+
+[Per-cycle primary ledger](https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/e4d9a5acefec537356da7746e39882faab09d7b9/research/convergence-airy-gccr-20261206/heat-network-junction-20261207/SOURCE-INTAKE.md);
+[public OpenAI/Anthropic/Google/community scope refresh](https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/e4d9a5acefec537356da7746e39882faab09d7b9/research/convergence-airy-gccr-20261206/heat-network-junction-20261207/SOURCE-REFRESH.json).
+Actual reading operations: Oeckl–Pfeiffer Haar projectors; spherical heat
+images/recurrences (Nowak–Sjögren–Szarek and Yu–Zhao); Schönemann orthogonal
+matching and Hamilton heat gradients; Kumar/Witten/Lévy surface sewing;
+Aniello et al. Brownian conjugation; GKSW background/source covariance;
+positive-cone and Le Gland–Oudjane filtering distinctions; radial heat
+monotonicity, DKLP connected-support counting, and Rényi/Hellinger
+disintegration. Exact passages and source access limits are in each chain.
+No abstract is promoted to a four-dimensional dynamical theorem.
+
+Root additionally reopened Matsumoto–Yor
+[math/0511517 printed p316, Eqs2.9–2.11](https://arxiv.org/pdf/math/0511517)
+for the concurrent [R8 repair](https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/e4d9a5acefec537356da7746e39882faab09d7b9/research/convergence-airy-gccr-20261206/heat-network-junction-20261207/reviews/ROOT-ETD18-R8-REPAIR.md):
+the density prefactor is t^(-1/2); the retained posterior tilt restores
+the downstream tail. This is a zero-count cold-review repair, not a new
+ETD return or an author-archive replay. Public laboratory scope refreshes
+are provenance/method updates, not private model access or upstream Lean
+replays.

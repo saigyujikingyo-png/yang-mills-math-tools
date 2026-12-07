@@ -175,3 +175,33 @@ Physical spectral use also requires positive-time algebra preservation, not mere
 Keep the live primary P1-POSITIVE-HEAT-NETWORK and complementary P1-RELATIVE-PHYSICAL-CLASS-SCALAR. PB1 strengthens the actual-law raw full-width absolute certificate obstruction to its product envelope; PB2 prices deleting patch interfaces. Do not mistake this for a lower bound on the physical bias. Relative tensor integration must preserve the classical minimum, fluctuation shape, proxy-weighted exceptional mass and original class scalar. A full-rank tensor may have a repeated minimizing quaternion eigenvalue. Fixed endpoints retain a Fisher–Bingham field; a free root is a separate hypothesis.
 
 Positive Hartman–Watson augmentation and paid prefix restriction keep arbitrary fixed nonnegative link/label sources. A later source-free circuit bound does not inherit that scope. Keep source Fourier components W_(A,r), currents with boundary A and the label shift, or impose the required private-center/mark invariance; global neutrality alone fails. The exact four-cycle control yields11/86 versus1/256. MR3 exact no-positive-heat-divisibility is preserved: only the truncated Wilson factor has the new fixed prefix. Auxiliary heat times do not constitute physical time, and a four-dimensional six-face shared link is not a two-factor series convolution. The next proof must retain the shared interaction and its unnormalized relative class mass. P2/P3 and actual coarse-input gates remain OPEN.
+
+
+### Twelve heat-network cycles, actual scalar handoff, and ETD18 repair (2026-12-07)
+
+[This group](https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/e4d9a5acefec537356da7746e39882faab09d7b9/research/convergence-airy-gccr-20261206/heat-network-junction-20261207/README.md) completes HJ1–3, HH1–3, HS1–3 and CL1–3:
+twelve genuine linked returns, with [recorded triggers and primary reads](https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/e4d9a5acefec537356da7746e39882faab09d7b9/research/convergence-airy-gccr-20261206/heat-network-junction-20261207/EVENT-LEDGER.json).
+Concurrent ETD18 was fast-forwarded through346b015 and its ten events
+remain separately attributed. Nine scoped same-team review records, the
+R8 prefactor correction, all checks, source refresh and publication add
+zero. Four main scripts were replayed with identical outputs. Fable is
+paused; no external Fable/Neon run or new Lean replay is claimed.
+
+The next target is the actual source-relative collision/denominator,
+with physical handle channels as a possible nonabelian input. Preserve
+the full six-face junction, complete source family, hidden transporters,
+relative side factors and ambient cocycle. A central trace bound is not
+a scalar-matrix bound; normalized filtering is not class-mass balance;
+a source outside selected faces may still change under the relocation
+links. A finite positive handle certificate is not an actual Wilson
+factorization. Bare clocks remain microscopic in the stated law, and
+exposing them can reduce class affinity.
+
+The incoming R8 intermediate theta density inequality is false as
+written. Use the [corrected primary-formula derivation](https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/e4d9a5acefec537356da7746e39882faab09d7b9/research/convergence-airy-gccr-20261206/heat-network-junction-20261207/reviews/ROOT-ETD18-R8-REPAIR.md):
+t^(-1/2) with the posterior exp(-t/2) retained recovers the same tail.
+Keep its downstream source-uniform fixed-T bound distinct from its
+ETD11-conditional O(1/beta) refinement. A review correction can preserve
+the valid conclusion without preserving its faulty intermediate step.
+Original history is retained and the erratum is linked in live state.
+P1/P2/P3 and the continuum physical mass gap remain OPEN.
