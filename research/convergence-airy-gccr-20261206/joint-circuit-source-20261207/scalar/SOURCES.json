@@ -1,0 +1,50 @@
+{
+  "date": "2026-12-07",
+  "source_policy": "Primary proof reading, not discovery snippets. The packet-level SOURCE-INTAKE records the three-lab/community scope refresh and reuse of earlier cards. No private model access or new Lean replay.",
+  "sources": [
+    {
+      "id": "SB-CARD-WORK-TRANSPORT",
+      "title": "Jarzynski's theorem for lattice gauge theory",
+      "authors": "M. Caselle et al.",
+      "version": "arXiv:1604.05544v2",
+      "url": "https://arxiv.org/pdf/1604.05544v2",
+      "read_scope": "Section 2, equations (2)–(12), the finite update/invariant-measure work identity derivation",
+      "operation": "Integrate the work factor and the measure-preserving update in the correct order. Separate exact expectation from estimator cost; transport the full weight and source.",
+      "adaptation": "SB1 actual six-face conditional SU(2) Haar law and finite nonreversible state control.",
+      "not_imported": "An equilibration/mixing guarantee, a continuum mass gap, or a small relative variance."
+    },
+    {
+      "id": "SB-CARD-BOUNDED-BRIDGE",
+      "title": "Efficient estimation of free energy differences from Monte Carlo data",
+      "authors": "Charles H. Bennett",
+      "version": "Journal of Computational Physics 22 (1976), 245–268",
+      "url": "https://www2.stat.duke.edu/~scs/Courses/Stat376/Papers/NormConstants/FreeEnergy/BennettJCompPhys1976.pdf",
+      "read_scope": "Section II a–b, equations (6)–(11), the two-sided acceptance-ratio derivation",
+      "operation": "Use bounded reciprocal bridge factors with an arbitrary positive scale c and retain the normalizing ratio.",
+      "adaptation": "SB2 exact fiber scalar bracket, harmonic-overlap inequalities, a one-face Wilson Haar certificate and a source countercontrol.",
+      "not_imported": "Independent equilibrium draws or a theorem bounding the outer-law overlap."
+    },
+    {
+      "id": "SB-CARD-WEIGHT-MOMENTS",
+      "title": "Importance Sampling: Intrinsic Dimension and Computational Cost",
+      "authors": "S. Agapiou, O. Papaspiliopoulos, D. Sanz-Alonso, A. M. Stuart",
+      "version": "arXiv:1511.06196v3",
+      "url": "https://arxiv.org/pdf/1511.06196v3",
+      "read_scope": "Sections 2.1–2.3 and 6.3.2, including the Holder moment/normalizing-denominator proof",
+      "operation": "Keep the actual normalized source moment as an explicit price; distinguish an identity from its sampling variance.",
+      "adaptation": "SB3 source-priced Lp winding estimate and conditional parity estimator variance.",
+      "not_imported": "Availability of independent samples from the actual Wilson path measure."
+    },
+    {
+      "id": "SB-CARD-PARITY-MULTIPLICITY",
+      "title": "Revisiting the combinatorics of the 2D Ising model",
+      "authors": "D. Chelkak, D. Cimasoni, A. Kassel",
+      "version": "DOI 10.4171/AIHPD/42",
+      "url": "https://www.numdam.org/item/10.4171/aihpd/42.pdf",
+      "read_scope": "Section 1.2, equation (1.2), finite even-subgraph expansion",
+      "operation": "Retain edge-occurrence multiplicity across different copies when taking powers of a positive circuit bound.",
+      "adaptation": "SB3 p overlapping circuits have at most 2p local factors; apply actual conditional Haar moments before averaging the real outer marginal.",
+      "not_imported": "Planarity, an exactly solved 2D critical point, independence of coarse directions, or a 4D confinement theorem."
+    }
+  ]
+}

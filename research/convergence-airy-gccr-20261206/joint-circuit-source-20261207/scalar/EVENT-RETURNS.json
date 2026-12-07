@@ -1,0 +1,41 @@
+{
+  "group": "SCALAR-BRIDGE-THREE-RETURNS",
+  "base_commit": "381d76408692ff6cf1a804bfe19ef8db49d34b57",
+  "completed_genuine_etd_cycles": 3,
+  "cycles": [
+    {
+      "id": "SB1",
+      "gate": "P1-ACTUAL-RANDOM-COARSE-CIRCUIT / original marked scalar",
+      "trigger": "An exact work identity does not supply an affordable estimate of the class mass. Test even a zero-free-energy actual Wilson move before using it as a physical probe.",
+      "source_cards": ["SB-CARD-WORK-TRANSPORT"],
+      "return": "Finite-step invariant-kernel identity plus six-face Haar counterexample: true ratio one, untransported second moment Z4(18 beta)/Z4(6 beta), exactly transported work one.",
+      "proof": "SB1-WORK-TRANSPORT.md",
+      "verification": "sb_checks.py: rational finite path sum and all-tail Bessel enclosures.",
+      "status": "PROVED-DRAFT / EXACT-FINITE-CERTIFICATE",
+      "next_obstacle": "A nontrivial class switch is not a contractible center gauge change; need a bounded scalar bridge without claiming zero-cost transport."
+    },
+    {
+      "id": "SB2",
+      "gate": "P1-ACTUAL-RANDOM-COARSE-CIRCUIT / bounded original scalar comparison",
+      "trigger": "SB1's raw work has bad second moment; discarding the normalization or the source under transport would change the target.",
+      "source_cards": ["SB-CARD-BOUNDED-BRIDGE"],
+      "return": "r=c A_c/B_c with bounded acceptances, certified interval directions and the exact conditional Haar one-face instance. Gauge-invariant source countercontrol keeps the changed source.",
+      "proof": "SB2-CONDITIONAL-BRIDGE.md",
+      "verification": "sb_checks.py: 128 finite-fiber controls and rational Haar/Bessel acceptance with all tails.",
+      "status": "PROVED-DRAFT / EXACT-FINITE-CERTIFICATE",
+      "next_obstacle": "Bounded acceptances can still have tiny overlap; actual source and winding higher moments must be paid."
+    },
+    {
+      "id": "SB3",
+      "gate": "P1-ACTUAL-RANDOM-COARSE-CIRCUIT / actual source and fluctuation budget",
+      "trigger": "SB2 leaves the outer-law overlap unpaid; multiplying slab bounds under a source can lose both edge multiplicity and the MT1 source/projector identity.",
+      "source_cards": ["SB-CARD-WEIGHT-MOMENTS", "SB-CARD-PARITY-MULTIPLICITY"],
+      "return": "Actual common-law Lp parity bound R_p, MT1 conditional path propagation and |b_W| <= C_W R_p^N2. Original single-seam identification requires projector-compatible source or a transformation ledger.",
+      "proof": "SB3-SOURCE-MOMENT-CIRCUITS.md",
+      "verification": "sb_checks.py: 256 parity powers, 2382 overlap-multiplicity controls, beta=1/4 all-tail source-reserve certificate, exact 2/5 versus 1/4 source-projector countercontrol.",
+      "status": "PROVED-DRAFT / EXACT-FINITE-CERTIFICATE / CONDITIONAL physical source application",
+      "next_obstacle": "Actual physical coarse source compatibility and its moment cost; full neutral/charged spectral coverage still open."
+    }
+  ],
+  "review_not_counted": "Separate same-team review by physical_source_cycles repaired the source/projector scope and replayed the final checker. No external Fable, Lean or production MC."
+}

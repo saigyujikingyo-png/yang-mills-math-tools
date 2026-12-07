@@ -1,0 +1,149 @@
+{
+  "status": "COLD-REVIEW / 0 ETD cycles",
+  "author_files_sha256": {
+    "EC2-CONNECTED-COLLISIONS.md": "2f5d6dd4a6141c4c3b9ab6de746fad0bbde1957dc8556c9e120f3b0f910c4b2b",
+    "EC3-RELATIVE-POLYMER-ADAPTER.md": "f42f8d3bf477f1b85f827b316b01cc079eec50412edfbb38631ab4b784083d93",
+    "checks.py": "7b4ce372c6c6ebff212ea88394647352f8b9af2c8844a625c5e74c73f7f8a39f",
+    "CHECKS.json": "cebcd2495816be222cbabda518b67a27c339a8fd0ed38a4ef0802e64045def44"
+  },
+  "independently_reenclosed_intervals": [
+    {
+      "J": "1/2",
+      "lengths": [
+        4,
+        4
+      ],
+      "author_interval": [
+        "11709/40000000000",
+        "146363/500000000000"
+      ],
+      "independent_enclosure_inside_author_interval": true,
+      "independent_midpoint_display": 2.927250103588403e-07,
+      "independent_width_display": 4.88722713398334e-53,
+      "cutoff": 18,
+      "direct_bessel_terms": 43
+    },
+    {
+      "J": "1",
+      "lengths": [
+        4,
+        4
+      ],
+      "author_interval": [
+        "59086739/1000000000000",
+        "2954337/50000000000"
+      ],
+      "independent_enclosure_inside_author_interval": true,
+      "independent_midpoint_display": 5.90867399990309e-05,
+      "independent_width_display": 6.96690916084511e-52,
+      "cutoff": 18,
+      "direct_bessel_terms": 43
+    },
+    {
+      "J": "2",
+      "lengths": [
+        4,
+        4
+      ],
+      "author_interval": [
+        "3300929059/500000000000",
+        "6601858119/1000000000000"
+      ],
+      "independent_enclosure_inside_author_interval": true,
+      "independent_midpoint_display": 0.006601858118292391,
+      "independent_width_display": 7.618221167858257e-51,
+      "cutoff": 18,
+      "direct_bessel_terms": 43
+    },
+    {
+      "J": "1/2",
+      "lengths": [
+        2,
+        6
+      ],
+      "author_interval": [
+        "2927/10000000000",
+        "292701/1000000000000"
+      ],
+      "independent_enclosure_inside_author_interval": true,
+      "independent_midpoint_display": 2.9270047298429547e-07,
+      "independent_width_display": 1.596452756143186e-51,
+      "cutoff": 18,
+      "direct_bessel_terms": 43
+    },
+    {
+      "J": "1",
+      "lengths": [
+        2,
+        6
+      ],
+      "author_interval": [
+        "59015407/1000000000000",
+        "3688463/62500000000"
+      ],
+      "independent_enclosure_inside_author_interval": true,
+      "independent_midpoint_display": 5.901540777856584e-05,
+      "independent_width_display": 2.1409831332761174e-49,
+      "cutoff": 18,
+      "direct_bessel_terms": 43
+    },
+    {
+      "J": "2",
+      "lengths": [
+        2,
+        6
+      ],
+      "author_interval": [
+        "1629395263/250000000000",
+        "6517581053/1000000000000"
+      ],
+      "independent_enclosure_inside_author_interval": true,
+      "independent_midpoint_display": 0.006517581052956748,
+      "independent_width_display": 2.4104216179554818e-36,
+      "cutoff": 18,
+      "direct_bessel_terms": 43
+    }
+  ],
+  "neutral_embedding": {
+    "loop_lengths": [
+      2,
+      6
+    ],
+    "grades": [
+      [
+        1,
+        0
+      ],
+      [
+        1,
+        1
+      ]
+    ],
+    "positive_parallel_bonds_distinct": true,
+    "intersection_only_at_root": true,
+    "neutral_rows": [
+      {
+        "m": 0,
+        "coefficients_of_A_B_after_k_sum": [
+          2,
+          2
+        ]
+      },
+      {
+        "m": 1,
+        "coefficients_of_A_B_after_k_sum": [
+          2,
+          -2
+        ]
+      }
+    ],
+    "neutral_ratio": "B/A",
+    "leading_connected_coefficient": "1/12288",
+    "proper_leafless_masks": [
+      3,
+      252
+    ]
+  },
+  "required_EC3_guards_present": true,
+  "physical_gate": "OPEN; finite anisotropic conditional example only"
+}

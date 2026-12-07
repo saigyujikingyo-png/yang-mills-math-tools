@@ -1,0 +1,195 @@
+{
+  "base_commit": "381d76408692ff6cf1a804bfe19ef8db49d34b57",
+  "status": "EXACT-FINITE-CERTIFICATE for displayed rational tests, not physical RG",
+  "spherical_moment_checks": 199,
+  "rational_gauge_checks": 25,
+  "negative_cycle_coefficient": "-3/320",
+  "figure_eight_coefficients": [
+    {
+      "traces": [
+        "4",
+        "4"
+      ],
+      "moment": "1/4096",
+      "connected": "0"
+    },
+    {
+      "traces": [
+        "0",
+        "0"
+      ],
+      "moment": "1/12288",
+      "connected": "1/12288"
+    },
+    {
+      "traces": [
+        "0",
+        "0"
+      ],
+      "moment": "-1/12288",
+      "connected": "-1/12288"
+    }
+  ],
+  "proper_leafless_supports": [
+    15,
+    240
+  ],
+  "coboundary_support_checks": 255,
+  "marked_supports": 130,
+  "figure_eight_all_spin_intervals": [
+    {
+      "beta": "1/2",
+      "loop_lengths": [
+        4,
+        4
+      ],
+      "lmax": 14,
+      "series_terms": 37,
+      "imbalance_interval": [
+        "11709/40000000000",
+        "146363/500000000000"
+      ],
+      "decimal_interval": [
+        2.92725e-07,
+        2.92726e-07
+      ],
+      "tail_uppers": [
+        "1/10000000000000000000000000000000000000000",
+        "1/10000000000000000000000000000000000000000"
+      ],
+      "strictly_positive_all_spin_certified": true
+    },
+    {
+      "beta": "1",
+      "loop_lengths": [
+        4,
+        4
+      ],
+      "lmax": 14,
+      "series_terms": 37,
+      "imbalance_interval": [
+        "59086739/1000000000000",
+        "2954337/50000000000"
+      ],
+      "decimal_interval": [
+        5.9086739e-05,
+        5.908674e-05
+      ],
+      "tail_uppers": [
+        "1/10000000000000000000000000000000000000000",
+        "1/10000000000000000000000000000000000000000"
+      ],
+      "strictly_positive_all_spin_certified": true
+    },
+    {
+      "beta": "2",
+      "loop_lengths": [
+        4,
+        4
+      ],
+      "lmax": 14,
+      "series_terms": 37,
+      "imbalance_interval": [
+        "3300929059/500000000000",
+        "6601858119/1000000000000"
+      ],
+      "decimal_interval": [
+        0.006601858118,
+        0.006601858119
+      ],
+      "tail_uppers": [
+        "1/10000000000000000000000000000000000000000",
+        "1/10000000000000000000000000000000000000000"
+      ],
+      "strictly_positive_all_spin_certified": true
+    },
+    {
+      "beta": "1/2",
+      "loop_lengths": [
+        2,
+        6
+      ],
+      "lmax": 14,
+      "series_terms": 37,
+      "imbalance_interval": [
+        "2927/10000000000",
+        "292701/1000000000000"
+      ],
+      "decimal_interval": [
+        2.927e-07,
+        2.92701e-07
+      ],
+      "tail_uppers": [
+        "1/10000000000000000000000000000000000000000",
+        "1/10000000000000000000000000000000000000000"
+      ],
+      "strictly_positive_all_spin_certified": true
+    },
+    {
+      "beta": "1",
+      "loop_lengths": [
+        2,
+        6
+      ],
+      "lmax": 14,
+      "series_terms": 37,
+      "imbalance_interval": [
+        "59015407/1000000000000",
+        "3688463/62500000000"
+      ],
+      "decimal_interval": [
+        5.9015407e-05,
+        5.9015408e-05
+      ],
+      "tail_uppers": [
+        "3500007/5000000000000000000000000000000000000000",
+        "1/10000000000000000000000000000000000000000"
+      ],
+      "strictly_positive_all_spin_certified": true
+    },
+    {
+      "beta": "2",
+      "loop_lengths": [
+        2,
+        6
+      ],
+      "lmax": 14,
+      "series_terms": 37,
+      "imbalance_interval": [
+        "1629395263/250000000000",
+        "6517581053/1000000000000"
+      ],
+      "decimal_interval": [
+        0.006517581052,
+        0.006517581053
+      ],
+      "tail_uppers": [
+        "15958609377509763/10000000000000000000000000000000000000000",
+        "1/10000000000000000000000000000000000000000"
+      ],
+      "strictly_positive_all_spin_certified": true
+    }
+  ],
+  "neutral_figure_eight_grades": [
+    [
+      1,
+      0
+    ],
+    [
+      1,
+      1
+    ]
+  ],
+  "kp_calibration": {
+    "max_degree": 6,
+    "Jmax": "1/500",
+    "exp_kappa": "2",
+    "norm_upper": "107811/150199"
+  },
+  "fp_compatibility_check": {
+    "rho_sum": "11/20",
+    "patterns": 8,
+    "passed": true
+  },
+  "physical_mass_gap": "OPEN"
+}

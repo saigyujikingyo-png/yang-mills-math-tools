@@ -1,0 +1,56 @@
+{
+  "base_commit": "381d76408692ff6cf1a804bfe19ef8db49d34b57",
+  "date": "2026-12-07",
+  "owner": "/root/exact_coarse_cycles",
+  "completed_cycles": 3,
+  "physical_mass_gap": "OPEN",
+  "cycles": [
+    {
+      "id": "EC1",
+      "gate": "P1-ACTUAL-RANDOM-COARSE-CIRCUIT",
+      "failed_attempt": "Discard generated higher center interactions by using an ordinary positive O(4) random-pairing law.",
+      "obstruction": "Actual SO(4) transport holonomy is not identity; routed weights need not be positive.",
+      "primary_source": "https://doi.org/10.1007/s00220-019-03474-9",
+      "read_scope": "Section 6, Proposition 6.1 and spherical pairing proof, coupling normalization",
+      "return": "Exact all-orders transported wire identity with loop traces; negative actual SU(2) four-cycle coefficient -3/320; absolute convergence for each finite graph without a false relative denominator.",
+      "artifact": "EC1-TRANSPORT-WIRES.md",
+      "evidence": ["PROVED-DRAFT", "EXACT-FINITE-CERTIFICATE"],
+      "next_obstruction": "Multiplying individual trace suppression misses reconnections at shared spins."
+    },
+    {
+      "id": "EC2",
+      "gate": "P1-ACTUAL-RANDOM-COARSE-CIRCUIT",
+      "failed_attempt": "Small or zero individual loop center responses suppress every multi-loop center weight by their product.",
+      "obstruction": "The fourth spherical tensor has cross-routings; the connected two-loop term can survive when both one-loop terms vanish.",
+      "primary_source": "https://arxiv.org/pdf/math-ph/0304003v3",
+      "read_scope": "Section 2, connected cluster identity, Theorem 1 and rooted proof decomposition",
+      "return": "Exact figure-eight cumulant 1/12288, all-orders positive mixed scalar, 2+6 cubical winding-grade 10+11 neutral counterexample with full-spin rational intervals; exact centered-edge support polymer representation and coboundary invariance.",
+      "artifact": "EC2-CONNECTED-COLLISIONS.md",
+      "evidence": ["PROVED-DRAFT", "EXACT-FINITE-CERTIFICATE"],
+      "next_obstruction": "Signed support activities require a paid logarithm/denominator and cannot be bounded by two uncontrolled bulk free energies."
+    },
+    {
+      "id": "EC3",
+      "gate": "P1-ACTUAL-RANDOM-COARSE-CIRCUIT",
+      "failed_attempt": "Apply an absolute full-volume wire norm to the twist ratio after coarse integration.",
+      "obstruction": "The volume norm is extensive and does not preserve the relative class scalar; pure marked scalars can be invisible to ordinary coupling budgets.",
+      "primary_source": "https://doi.org/10.1007/s00220-007-0279-2",
+      "read_scope": "Equations 2.6-2.15, Theorem 1, local support corollary 3.15-3.18, Penrose/tree recursion sections 4.1-4.2",
+      "return": "Weighted FP winding-rooted scalar bound |F-Delta C| <= 2 B |Sigma| exp(-kappa L), correct actual outer reweighting of variable Delta C, complete mixed-activity budget and conservative exact degree-six calibration.",
+      "artifact": "EC3-RELATIVE-POLYMER-ADAPTER.md",
+      "evidence": ["PROVED-DRAFT", "CONDITIONAL", "EXACT-FINITE-CERTIFICATE"],
+      "next_obstruction": "Obtain this complete source/label-preserving winding norm and marked scalar from actual physical Wilson coarse graining; no weak-coupling entry proved."
+    }
+  ],
+  "not_counted": [
+    "Inherited STAR1-STAR3 Walsh and high-beta results",
+    "Inherited ETD15 circuit formulas",
+    "Source retrieval without a returned derivation",
+    "Exact reruns and cold reviews",
+    "File writing, integration, or publication"
+  ],
+  "external_model_invocation": false,
+  "fable_status": "paused by user; not invoked",
+  "lean_replay": false,
+  "production_monte_carlo": false
+}

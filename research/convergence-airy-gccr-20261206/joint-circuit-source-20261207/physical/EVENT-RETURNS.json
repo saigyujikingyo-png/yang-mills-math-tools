@@ -1,0 +1,53 @@
+{
+  "base_commit": "381d76408692ff6cf1a804bfe19ef8db49d34b57",
+  "date": "2026-12-07",
+  "agent": "/root/physical_source_cycles",
+  "new_cycles": 3,
+  "not_counted": [
+    "Prior H4 normalized linear soft-mode Gaussian clock and bounded magnetic covariance counterexample",
+    "Repository/source lookup, integration, quadrature replay, formatting and publication",
+    "Source announcement, metadata or unrelated mass-gap claims returned by SciSpace"
+  ],
+  "external_review": "None in this workstream; Fable paused",
+  "cycles": [
+    {
+      "id": "PS1",
+      "gate": "P1-MARKED-SCALAR-RENORMALIZED-COLLECTIVE",
+      "obstacle": "Using the full field at positive Wilson flow time as a supposedly information-losing physical coarse variable while omitting transformed source/Jacobian/scalar.",
+      "source_ids": ["LUSCHER-1006.4518V3"],
+      "reading_scope": "Eq. 1.4, section 4.1 Eqs. 4.1-4.3, closing discussion; not the complete paper or continuum renormalization proof.",
+      "mechanism": "Finite compact-manifold flow diffeomorphism and exact common change of variables.",
+      "return": "PS1.1 full class Fisher/divergence/scalar invariance with actual source pullback; PS1.2 unitary physical-transfer conjugacy for slice-preserving spatial flow.",
+      "adversarial_check": "Different label-dependent translations change unlabeled affinity; 4D flow is not a one-slice map; no uniformly bounded continuum inverse is inferred.",
+      "verification": "Six actual single-link S3 Haar weighted moment/Jacobian cases, endpoint normalized/common affinity and inverse-flow identities in checks.py; analytical proof separate.",
+      "status": "PROVED-DRAFT",
+      "next_obstacle": "Positive flow in Euclidean time may violate the positive-time observable algebra required by P2."
+    },
+    {
+      "id": "PS2",
+      "gate": "P2-PHYSICAL-SPECTRUM",
+      "obstacle": "A time-diffused gauge-invariant observable is inserted into a positive physical transfer/spectral formula merely because the underlying measure is reflection positive.",
+      "source_ids": ["LUSCHER-WEISZ-1101.0963V2", "ELLER-MOORE-1802.04562V1", "OS-1973-E2-INDEXED"],
+      "reading_scope": "Original flow propagator sections 3.2 and 2, equations 3.6-3.9 and 2.3-2.5; OS E2 indexed p.88 only, full PDF blocked.",
+      "mechanism": "Heat-filtered physical free-mode covariance plus direct two-point reflection/Hankel test.",
+      "return": "PS2.1 negative reflection determinant after any nonzero time diffusion, also for even squared observable; PS2.2 exact rational determinant bound -24373/28125000 at omega=1,tau=1/2,h=1/10; PS2.3 positive-time-algebra-preserving pushforward repair.",
+      "adversarial_check": "Underlying Maxwell RP is not contradicted; massive oscillator also fails the temporal-flow test, so this is an interface obstruction rather than confinement discrimination.",
+      "verification": "Fraction certificate using mu2 in [1/5,1], mu4<=1; separate erfc diagnostic yields negative determinant and negative even-square determinant.",
+      "status": "PROVED-DRAFT + EXACT-FINITE-CERTIFICATE (rational bound)",
+      "next_obstacle": "Spatial-only flow repairs support; does bounded gauge-invariant neutral energy covariance then imply the needed neutral spectral contraction?"
+    },
+    {
+      "id": "PS3",
+      "gate": "P2-PHYSICAL-SPECTRUM",
+      "obstacle": "Legal spatial flow and finite energy susceptibility still do not explicitly test all normalized neutral low-energy states.",
+      "source_ids": ["SAKAI-SASAKI-2211.15176V2", "LUSCHER-WEISZ-1101.0963V2"],
+      "reading_scope": "Sakai-Sasaki section II A-B, equations 2-4; reuse exact free propagator previously read. No numerical glueball mass claim or continuum gap imported.",
+      "mechanism": "Spatial heat filtering preserves physical time; Wick, Parseval and transverse-projector trace give the complete neutral two-photon spectral weight.",
+      "return": "rho_tau(E)=e^4 E^4 exp(-tau E^2)/(256pi^2), finite spatial/spacetime susceptibilities, G_tau(s)~3e^4/(32pi^2)s^-5, and finite-torus unit quadratic source correlation exp(-4pi ell/L)->1.",
+      "adversarial_check": "Un-tilted free Maxwell only; no statement about arbitrary tilted compact U1; massive transverse Gaussian instead has threshold 2m and exponential control.",
+      "verification": "12 momentum/spectral integral matches, exact gamma-integral constants, three asymptotic evaluations, four finite-volume soft-source correlations, one massive control.",
+      "status": "PROVED-DRAFT + NUMERICAL-DIAGNOSTIC",
+      "next_obstacle": "Actual interacting SU2 coarse law with time support and quantitative normalized-source coverage/complement bound remains OPEN."
+    }
+  ]
+}

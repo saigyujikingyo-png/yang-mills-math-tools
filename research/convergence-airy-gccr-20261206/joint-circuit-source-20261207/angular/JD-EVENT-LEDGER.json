@@ -1,0 +1,73 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-07",
+  "base_commit": "381d76408692ff6cf1a804bfe19ef8db49d34b57",
+  "gate": "P1-ACTUAL-RANDOM-COARSE-CIRCUIT",
+  "role": "joint_direction_cycles child contribution; parent integration pending",
+  "cycles": [
+    {
+      "id": "JD1",
+      "trigger": "One-axis Holder discards actual transported Gram geometry; independent Haar replacement would change the law.",
+      "primary_reading": [
+        {
+          "url": "https://arxiv.org/pdf/2202.05192v2",
+          "section": "Section 2 Proposition 2.1; Appendix B equations B.1-B.7"
+        },
+        {
+          "url": "https://dlmf.nist.gov/10.32.E1",
+          "section": "Equation 10.32.1; accompanied by 10.32.2"
+        }
+      ],
+      "operation": "Differentiate the radial partition before discarding orientation; integrate orthogonal S1 fiber exactly.",
+      "return": "Exact positive S3 disk kernel and raw-second-moment Gram bounds under the original Wilson conditional.",
+      "artifact": "JD1-DIRECTIONAL-KERNEL.md",
+      "adversary": "Aligned directions attain old B; quadratic bound remains angle blind at zero field.",
+      "repair_or_next": "Construct strict nonnegative angular loss in JD2.",
+      "evidence": "PROVED-DRAFT; deterministic quadrature separately NUMERICAL-DIAGNOSTIC"
+    },
+    {
+      "id": "JD2",
+      "trigger": "Need a strict angle-sensitive loss without claiming uniform gain at every frozen boundary.",
+      "primary_reading": [
+        {
+          "url": "https://papers.nips.cc/paper_files/paper/2009/file/5751ec3e9a4feab575962e78e006250d-Paper.pdf",
+          "section": "Section 2 equations 1-7; Appendix A equations 14-18"
+        }
+      ],
+      "operation": "Retain exact absolute Gaussian angular moment, remove Gaussian radius, and combine with antipodal tilt comparison.",
+      "return": "M_h(a,b) <= B - q_J(|a.b|)/Z, exact orientation mean qbar=m0-m1^2, explicit qmax and four-direction local bound.",
+      "artifact": "JD2-ANGULAR-DEFECT.md",
+      "adversary": "Actual white marginal contains correlated partition normalizers; Haar mean cannot be independently multiplied.",
+      "repair_or_next": "Pay actual conditional occupation using positive mixtures and a disjoint two-wedge tower in JD3.",
+      "evidence": "PROVED-DRAFT; exact rational tensor identities and separately labelled quadrature"
+    },
+    {
+      "id": "JD3",
+      "trigger": "Strict local loss has no usable global consequence until its frequency is paid under the actual common law.",
+      "primary_reading": [
+        {
+          "url": "https://arxiv.org/pdf/math/9905031",
+          "section": "Section 4.2 Theorem 4.8 and proof, printed pp.21-22; beginning of section 5.2"
+        }
+      ],
+      "operation": "Use a uniform one-coordinate conditional bound, positive conditional mixtures, and successive conditional expectation without independence.",
+      "return": "Actual circuit moment <= B^(L/2) s^floor(L/4); original projected circuit gate improved to J=44/125; paid even-background point J=.3, omega=.37.",
+      "artifact": "JD3-ACTUAL-OCCUPATION.md",
+      "adversary": "Period-two aligned parallel edges invalidate qbar occupation; strong even pinning costs omega; weak-coupling gain collapses.",
+      "repair_or_next": "Require even periods >=4, preserve s^(-1/2) prefactor, pay both colors' oscillations; physical coarse action remains OPEN.",
+      "evidence": "PROVED-DRAFT plus EXACT-FINITE-CERTIFICATE"
+    }
+  ],
+  "review": {
+    "internal_adversarial_revision": true,
+    "parent_cold_check": "Parent identified and confirmed period-two exclusion and s^(-1/2) prefactor.",
+    "fable": "UNAVAILABLE; no review claimed",
+    "external_independent_review": false,
+    "lean_replay": false
+  },
+  "gate_status": {
+    "P1-ACTUAL-RANDOM-COARSE-CIRCUIT": "OPEN: finite bare sufficient window enlarged; physical RG/source entry unpaid",
+    "P2-PHYSICAL-SPECTRUM": "OPEN",
+    "P3-CONTINUUM": "OPEN"
+  }
+}

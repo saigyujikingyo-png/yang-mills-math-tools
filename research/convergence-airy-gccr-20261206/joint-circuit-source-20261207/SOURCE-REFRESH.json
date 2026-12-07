@@ -1,0 +1,39 @@
+{
+  "date": "2026-12-07",
+  "counted_etd_cycles": 0,
+  "sources": [
+    {
+      "id": "OAI-SCOPE",
+      "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/docs/119.md",
+      "title": "119.md",
+      "retrieval": "successful GitHub connector fetch in this research turn",
+      "read_scope": "Scope refresh only: binary information contraction on an independent symmetric-noise cube. Reused as a counterguard against replacing the actual correlated Wilson law by an independent cube. No new proof or Lean replay."
+    },
+    {
+      "id": "ANTH-PROVENANCE",
+      "url": "https://github.com/anthropics/formal-math/blob/6bb031d7ecd6f25331359cd20e5d4333f389da9b/README.md",
+      "title": "README.md",
+      "retrieval": "successful GitHub connector fetch in this research turn",
+      "read_scope": "Public project/CI provenance and comparator scope only. Reuse prior proof-dependency and adversarial-review discipline; do not import number-theoretic or complexity conclusions into gauge dynamics. No new independent build."
+    },
+    {
+      "id": "GDM-WORKFLOW",
+      "url": "https://github.com/google-deepmind/superhuman/blob/cec5818b73529a492d37c2cdc09e45d21dd368a0/aletheia/README.md",
+      "title": "README.md",
+      "retrieval": "successful GitHub connector fetch in this research turn",
+      "read_scope": "Public prompt/output directory and attribution warning. Reuse Generator-Verifier-Reviser and explicit failure recording. Directory states that two included outputs are not Aletheia outputs. No simulated external agent run."
+    },
+    {
+      "id": "COMMUNITY-ERRATA",
+      "url": "https://github.com/mathcommunity/oai-math-revised/blob/a6ec047dee309f5e1348a0815e3249617edf8870/README.md",
+      "title": "README.md",
+      "retrieval": "successful GitHub connector fetch in this research turn",
+      "read_scope": "Independent community exposition/errata directory. A signpost rather than verification of any source theorem. Reuse exact-version and independent-review distinctions."
+    }
+  ],
+  "limitations": [
+    "A scope/README refresh is not a new mathematical proof read.",
+    "Actual primary proof reads for the twelve returns are recorded in workstream source/event files.",
+    "No new internal model access or external Fable audit is claimed."
+  ]
+}

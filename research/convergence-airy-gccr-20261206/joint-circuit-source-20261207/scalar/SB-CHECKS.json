@@ -1,0 +1,155 @@
+{
+  "SB1": {
+    "actual_star": [
+      {
+        "beta": "1/4",
+        "untransported_second_moment_interval": [
+          "5.22554379835845138086944725519",
+          "5.22554379835845138086944725519"
+        ],
+        "ratio_exact": 1,
+        "center_transported_second_moment_exact": 1
+      },
+      {
+        "beta": "1/2",
+        "untransported_second_moment_interval": [
+          "86.9228587108540767838938105329",
+          "86.9228587108540767838938105329"
+        ],
+        "ratio_exact": 1,
+        "center_transported_second_moment_exact": 1
+      },
+      {
+        "beta": "1",
+        "untransported_second_moment_interval": [
+          "32838.5090720861845253872004438",
+          "32838.5090720861845253872004438"
+        ],
+        "ratio_exact": 1,
+        "center_transported_second_moment_exact": 1
+      },
+      {
+        "beta": "2",
+        "untransported_second_moment_interval": [
+          "5211719323.72936368601226919537",
+          "5211719323.72936368601226919537"
+        ],
+        "ratio_exact": 1,
+        "center_transported_second_moment_exact": 1
+      },
+      {
+        "beta": "4",
+        "untransported_second_moment_interval": [
+          "136492274963643293085.861263532",
+          "136492274963643293085.861263532"
+        ],
+        "ratio_exact": 1,
+        "center_transported_second_moment_exact": 1
+      }
+    ],
+    "nonreversible_81_paths_exact_ratio": "9/7"
+  },
+  "SB2": {
+    "actual_star_bounded_bridge": [
+      {
+        "beta": "1/4",
+        "A_c1": [
+          "0.457442290724522181496433109542",
+          "0.457442290724522181496433109542"
+        ],
+        "B_c1": [
+          "0.529710113657964097088462638649",
+          "0.529710113657964097088462638649"
+        ],
+        "Z1_over_Z0_interval": [
+          "0.863570996531688777653517447673",
+          "0.863570996531688777653517447673"
+        ],
+        "full_flip_noninvariant_source_ratio": [
+          "0.706379807698677672257095790927",
+          "0.706379807698677672257095790927"
+        ]
+      },
+      {
+        "beta": "1/2",
+        "A_c1": [
+          "0.364367081948864922733387263015",
+          "0.364367081948864922733387263015"
+        ],
+        "B_c1": [
+          "0.603732174224842239091243650454",
+          "0.603732174224842239091243650454"
+        ],
+        "Z1_over_Z0_interval": [
+          "0.603524373066072757200898162523",
+          "0.603524373066072757200898162523"
+        ],
+        "full_flip_noninvariant_source_ratio": [
+          "0.557678711000249694283349795026",
+          "0.557678711000249694283349795026"
+        ]
+      },
+      {
+        "beta": "1",
+        "A_c1": [
+          "0.185310209683307226198504464995",
+          "0.185310209683307226198504464995"
+        ],
+        "B_c1": [
+          "0.776496593315187876652896349514",
+          "0.776496593315187876652896349514"
+        ],
+        "Z1_over_Z0_interval": [
+          "0.238649095538385606941905160146",
+          "0.238649095538385606941905160146"
+        ],
+        "full_flip_noninvariant_source_ratio": [
+          "0.447845313044756403133014207399",
+          "0.447845313044756403133014207399"
+        ]
+      },
+      {
+        "beta": "2",
+        "A_c1": [
+          "0.0316145903271099453447594955792",
+          "0.0316145903271099453447594955792"
+        ],
+        "B_c1": [
+          "0.956188779150385369904473854244",
+          "0.956188779150385369904473854244"
+        ],
+        "Z1_over_Z0_interval": [
+          "0.0330631262533752604023680310438",
+          "0.0330631262533752604023680310438"
+        ],
+        "full_flip_noninvariant_source_ratio": [
+          "0.389926928514612834042466805855",
+          "0.389926928514612834042466805855"
+        ]
+      }
+    ],
+    "finite_conditional_bridge_checks": 128
+  },
+  "SB3": {
+    "beta": "1/4",
+    "xi4_rational_upper": "161/1000",
+    "xi4_fourth_power_upper_check": "0.000671777176442212041419508900309",
+    "geometry": [
+      64,
+      64,
+      64,
+      64
+    ],
+    "slab_L2_upper": "0.0157163491040254655953503491499",
+    "augmented_parity_second_moment_upper": "1.35835533880407761588341649544E-231",
+    "source_L2_cost_allowed": "2^64",
+    "source_weighted_parity_upper": "6.79870847887997636371226263660E-97",
+    "exact_graph_power_checks": 256,
+    "overlap_multiplicity_cases": 2382,
+    "source_projector_countercontrol": {
+      "single_projector_ratio": "2/5",
+      "redistributed_literal_source_ratio": "1/4"
+    },
+    "sampling_claim": "No MCMC run, independence bound or physical RG claim."
+  }
+}

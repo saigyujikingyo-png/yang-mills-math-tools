@@ -1,0 +1,76 @@
+{
+  "date": "2026-12-07",
+  "counted_etd_cycles": 0,
+  "jobs": [
+    {
+      "id": "JD",
+      "command": "OPENBLAS_NUM_THREADS=1 python angular/jd_checks.py",
+      "exit_code": 0,
+      "json_equal": true,
+      "byte_identical": true,
+      "script_sha256": "87f2d55b455a46c041e4ab54c639655e8f10d0e8bd91e6c36a627c9b59936648",
+      "output_sha256": "85f9304ad8f908941ad380fc50b0a5a17245f81a73992c4ef2631d41a46e5d50",
+      "script": "angular/jd_checks.py",
+      "output": "angular/JD-CHECKS.json"
+    },
+    {
+      "id": "EC",
+      "command": "OPENBLAS_NUM_THREADS=1 python coarse/checks.py",
+      "exit_code": 0,
+      "json_equal": true,
+      "byte_identical": true,
+      "script_sha256": "7b4ce372c6c6ebff212ea88394647352f8b9af2c8844a625c5e74c73f7f8a39f",
+      "output_sha256": "cebcd2495816be222cbabda518b67a27c339a8fd0ed38a4ef0802e64045def44",
+      "script": "coarse/checks.py",
+      "output": "coarse/CHECKS.json"
+    },
+    {
+      "id": "PS",
+      "command": "OPENBLAS_NUM_THREADS=1 python physical/checks.py",
+      "exit_code": 0,
+      "json_equal": true,
+      "byte_identical": true,
+      "script_sha256": "32838abf5196124323c22e2eb2e71edb7a0dd26ae36ec5d61b560391d2784243",
+      "output_sha256": "c4c6fe31db9fae476d6219810c5ed1d19068d7d8cd08847f6ecd70230151e6a3",
+      "script": "physical/checks.py",
+      "output": "physical/CHECKS.json"
+    },
+    {
+      "id": "SB",
+      "command": "OPENBLAS_NUM_THREADS=1 python scalar/sb_checks.py",
+      "exit_code": 0,
+      "json_equal": true,
+      "byte_identical": true,
+      "script_sha256": "0b50d793555af2a17a9dfc8de5890e1840df339c5277ecc43a0ad025b9337be0",
+      "output_sha256": "3633114f6946ab7847438af0c099896cae872f1b074cc332fc07e3512fb0079d",
+      "script": "scalar/sb_checks.py",
+      "output": "scalar/SB-CHECKS.json"
+    },
+    {
+      "id": "REVIEW-EC",
+      "command": "OPENBLAS_NUM_THREADS=1 python reviews/review_ec_checks.py",
+      "exit_code": 0,
+      "byte_identical": true,
+      "json_equal": true,
+      "script_sha256": "8d38504765964cb825b24aedd196f448014fc845ec4878e51b18b6bef831100a",
+      "output_sha256": "d72a88c67b7e9ba8ce2b35f1a2a272be6d868f66925888d0769e022977647a0f",
+      "scope": "Separate implementation with lmax18,43 direct Bessel terms,different tail, six author intervals contained; 0 ETD cycles",
+      "integration_change": "Only author-directory lookup made relative to packet; mathematical code unchanged.",
+      "script": "reviews/review_ec_checks.py",
+      "output": "reviews/REVIEW-EC-CHECKS.json"
+    }
+  ],
+  "limitations": [
+    "No Lean kernel replay",
+    "No production Wilson Monte Carlo",
+    "Physical RG and full-source input not supplied"
+  ],
+  "note": "One intermediate EC replay was superseded after the final neutral 2+6 control was added. Only final frozen script/output hashes are recorded here.",
+  "runtime": {
+    "python": "3.12.16",
+    "numpy": "2.3.5",
+    "scipy": "1.17.0",
+    "mpmath": "1.3.0",
+    "OPENBLAS_NUM_THREADS": "1"
+  }
+}

@@ -1,0 +1,245 @@
+{
+  "schema_version": 1,
+  "group": "JOINT-CIRCUIT-SOURCE-TWELVE-RETURNS",
+  "date": "2026-12-07",
+  "base_commit": "381d76408692ff6cf1a804bfe19ef8db49d34b57",
+  "current_gate": "P1-PHYSICAL-COLLECTIVE-TENSOR",
+  "completed_genuine_etd_cycles": 12,
+  "user_requested_range": [
+    10,
+    20
+  ],
+  "arrangement": "Four linked obstacle/source/return chains of three; not twelve sequential external model sessions.",
+  "cycles": [
+    {
+      "id": "JD1",
+      "trigger": "One-axis Holder discards actual transported Gram geometry; independent Haar replacement would change the law.",
+      "primary_reading": [
+        {
+          "url": "https://arxiv.org/pdf/2202.05192v2",
+          "section": "Section 2 Proposition 2.1; Appendix B equations B.1-B.7"
+        },
+        {
+          "url": "https://dlmf.nist.gov/10.32.E1",
+          "section": "Equation 10.32.1; accompanied by 10.32.2"
+        }
+      ],
+      "operation": "Differentiate the radial partition before discarding orientation; integrate orthogonal S1 fiber exactly.",
+      "return": "Exact positive S3 disk kernel and raw-second-moment Gram bounds under the original Wilson conditional.",
+      "artifact": "angular/JD1-DIRECTIONAL-KERNEL.md",
+      "adversary": "Aligned directions attain old B; quadratic bound remains angle blind at zero field.",
+      "repair_or_next": "Construct strict nonnegative angular loss in JD2.",
+      "evidence": "PROVED-DRAFT; deterministic quadrature separately NUMERICAL-DIAGNOSTIC",
+      "workstream": "angular",
+      "full_source_record": "angular/JD-EVENT-LEDGER.json"
+    },
+    {
+      "id": "JD2",
+      "trigger": "Need a strict angle-sensitive loss without claiming uniform gain at every frozen boundary.",
+      "primary_reading": [
+        {
+          "url": "https://papers.nips.cc/paper_files/paper/2009/file/5751ec3e9a4feab575962e78e006250d-Paper.pdf",
+          "section": "Section 2 equations 1-7; Appendix A equations 14-18"
+        }
+      ],
+      "operation": "Retain exact absolute Gaussian angular moment, remove Gaussian radius, and combine with antipodal tilt comparison.",
+      "return": "M_h(a,b) <= B - q_J(|a.b|)/Z, exact orientation mean qbar=m0-m1^2, explicit qmax and four-direction local bound.",
+      "artifact": "angular/JD2-ANGULAR-DEFECT.md",
+      "adversary": "Actual white marginal contains correlated partition normalizers; Haar mean cannot be independently multiplied.",
+      "repair_or_next": "Pay actual conditional occupation using positive mixtures and a disjoint two-wedge tower in JD3.",
+      "evidence": "PROVED-DRAFT; exact rational tensor identities and separately labelled quadrature",
+      "workstream": "angular",
+      "full_source_record": "angular/JD-EVENT-LEDGER.json"
+    },
+    {
+      "id": "JD3",
+      "trigger": "Strict local loss has no usable global consequence until its frequency is paid under the actual common law.",
+      "primary_reading": [
+        {
+          "url": "https://arxiv.org/pdf/math/9905031",
+          "section": "Section 4.2 Theorem 4.8 and proof, printed pp.21-22; beginning of section 5.2"
+        }
+      ],
+      "operation": "Use a uniform one-coordinate conditional bound, positive conditional mixtures, and successive conditional expectation without independence.",
+      "return": "Actual circuit moment <= B^(L/2) s^floor(L/4); original projected circuit gate improved to J=44/125; paid even-background point J=.3, omega=.37.",
+      "artifact": "angular/JD3-ACTUAL-OCCUPATION.md",
+      "adversary": "Period-two aligned parallel edges invalidate qbar occupation; strong even pinning costs omega; weak-coupling gain collapses.",
+      "repair_or_next": "Require even periods >=4, preserve s^(-1/2) prefactor, pay both colors' oscillations; physical coarse action remains OPEN.",
+      "evidence": "PROVED-DRAFT plus EXACT-FINITE-CERTIFICATE",
+      "workstream": "angular",
+      "full_source_record": "angular/JD-EVENT-LEDGER.json"
+    },
+    {
+      "id": "EC1",
+      "gate": "P1-ACTUAL-RANDOM-COARSE-CIRCUIT",
+      "failed_attempt": "Discard generated higher center interactions by using an ordinary positive O(4) random-pairing law.",
+      "obstruction": "Actual SO(4) transport holonomy is not identity; routed weights need not be positive.",
+      "primary_source": "https://doi.org/10.1007/s00220-019-03474-9",
+      "read_scope": "Section 6, Proposition 6.1 and spherical pairing proof, coupling normalization",
+      "return": "Exact all-orders transported wire identity with loop traces; negative actual SU(2) four-cycle coefficient -3/320; absolute convergence for each finite graph without a false relative denominator.",
+      "artifact": "coarse/EC1-TRANSPORT-WIRES.md",
+      "evidence": [
+        "PROVED-DRAFT",
+        "EXACT-FINITE-CERTIFICATE"
+      ],
+      "next_obstruction": "Multiplying individual trace suppression misses reconnections at shared spins.",
+      "workstream": "coarse",
+      "full_source_record": "coarse/EVENT-LEDGER.json"
+    },
+    {
+      "id": "EC2",
+      "gate": "P1-ACTUAL-RANDOM-COARSE-CIRCUIT",
+      "failed_attempt": "Small or zero individual loop center responses suppress every multi-loop center weight by their product.",
+      "obstruction": "The fourth spherical tensor has cross-routings; the connected two-loop term can survive when both one-loop terms vanish.",
+      "primary_source": "https://arxiv.org/pdf/math-ph/0304003v3",
+      "read_scope": "Section 2, connected cluster identity, Theorem 1 and rooted proof decomposition",
+      "return": "Exact figure-eight cumulant 1/12288, all-orders positive mixed scalar, 2+6 cubical winding-grade 10+11 neutral counterexample with full-spin rational intervals; exact centered-edge support polymer representation and coboundary invariance.",
+      "artifact": "coarse/EC2-CONNECTED-COLLISIONS.md",
+      "evidence": [
+        "PROVED-DRAFT",
+        "EXACT-FINITE-CERTIFICATE"
+      ],
+      "next_obstruction": "Signed support activities require a paid logarithm/denominator and cannot be bounded by two uncontrolled bulk free energies.",
+      "workstream": "coarse",
+      "full_source_record": "coarse/EVENT-LEDGER.json"
+    },
+    {
+      "id": "EC3",
+      "gate": "P1-ACTUAL-RANDOM-COARSE-CIRCUIT",
+      "failed_attempt": "Apply an absolute full-volume wire norm to the twist ratio after coarse integration.",
+      "obstruction": "The volume norm is extensive and does not preserve the relative class scalar; pure marked scalars can be invisible to ordinary coupling budgets.",
+      "primary_source": "https://doi.org/10.1007/s00220-007-0279-2",
+      "read_scope": "Equations 2.6-2.15, Theorem 1, local support corollary 3.15-3.18, Penrose/tree recursion sections 4.1-4.2",
+      "return": "Weighted FP winding-rooted scalar bound |F-Delta C| <= 2 B |Sigma| exp(-kappa L), correct actual outer reweighting of variable Delta C, complete mixed-activity budget and conservative exact degree-six calibration.",
+      "artifact": "coarse/EC3-RELATIVE-POLYMER-ADAPTER.md",
+      "evidence": [
+        "PROVED-DRAFT",
+        "CONDITIONAL",
+        "EXACT-FINITE-CERTIFICATE"
+      ],
+      "next_obstruction": "Obtain this complete source/label-preserving winding norm and marked scalar from actual physical Wilson coarse graining; no weak-coupling entry proved.",
+      "workstream": "coarse",
+      "full_source_record": "coarse/EVENT-LEDGER.json"
+    },
+    {
+      "id": "PS1",
+      "gate": "P1-MARKED-SCALAR-RENORMALIZED-COLLECTIVE",
+      "obstacle": "Using the full field at positive Wilson flow time as a supposedly information-losing physical coarse variable while omitting transformed source/Jacobian/scalar.",
+      "source_ids": [
+        "LUSCHER-1006.4518V3"
+      ],
+      "reading_scope": "Eq. 1.4, section 4.1 Eqs. 4.1-4.3, closing discussion; not the complete paper or continuum renormalization proof.",
+      "mechanism": "Finite compact-manifold flow diffeomorphism and exact common change of variables.",
+      "return": "PS1.1 full class Fisher/divergence/scalar invariance with actual source pullback; PS1.2 unitary physical-transfer conjugacy for slice-preserving spatial flow.",
+      "adversarial_check": "Different label-dependent translations change unlabeled affinity; 4D flow is not a one-slice map; no uniformly bounded continuum inverse is inferred.",
+      "verification": "Six actual single-link S3 Haar weighted moment/Jacobian cases, endpoint normalized/common affinity and inverse-flow identities in checks.py; analytical proof separate.",
+      "status": "PROVED-DRAFT",
+      "next_obstacle": "Positive flow in Euclidean time may violate the positive-time observable algebra required by P2.",
+      "workstream": "physical",
+      "full_source_record": "physical/EVENT-RETURNS.json"
+    },
+    {
+      "id": "PS2",
+      "gate": "P2-PHYSICAL-SPECTRUM",
+      "obstacle": "A time-diffused gauge-invariant observable is inserted into a positive physical transfer/spectral formula merely because the underlying measure is reflection positive.",
+      "source_ids": [
+        "LUSCHER-WEISZ-1101.0963V2",
+        "ELLER-MOORE-1802.04562V1",
+        "OS-1973-E2-INDEXED"
+      ],
+      "reading_scope": "Original flow propagator sections 3.2 and 2, equations 3.6-3.9 and 2.3-2.5; OS E2 indexed p.88 only, full PDF blocked.",
+      "mechanism": "Heat-filtered physical free-mode covariance plus direct two-point reflection/Hankel test.",
+      "return": "PS2.1 negative reflection determinant after any nonzero time diffusion, also for even squared observable; PS2.2 exact rational determinant bound -24373/28125000 at omega=1,tau=1/2,h=1/10; PS2.3 positive-time-algebra-preserving pushforward repair.",
+      "adversarial_check": "Underlying Maxwell RP is not contradicted; massive oscillator also fails the temporal-flow test, so this is an interface obstruction rather than confinement discrimination.",
+      "verification": "Fraction certificate using mu2 in [1/5,1], mu4<=1; separate erfc diagnostic yields negative determinant and negative even-square determinant.",
+      "status": "PROVED-DRAFT + EXACT-FINITE-CERTIFICATE (rational bound)",
+      "next_obstacle": "Spatial-only flow repairs support; does bounded gauge-invariant neutral energy covariance then imply the needed neutral spectral contraction?",
+      "workstream": "physical",
+      "full_source_record": "physical/EVENT-RETURNS.json"
+    },
+    {
+      "id": "PS3",
+      "gate": "P2-PHYSICAL-SPECTRUM",
+      "obstacle": "Legal spatial flow and finite energy susceptibility still do not explicitly test all normalized neutral low-energy states.",
+      "source_ids": [
+        "SAKAI-SASAKI-2211.15176V2",
+        "LUSCHER-WEISZ-1101.0963V2"
+      ],
+      "reading_scope": "Sakai-Sasaki section II A-B, equations 2-4; reuse exact free propagator previously read. No numerical glueball mass claim or continuum gap imported.",
+      "mechanism": "Spatial heat filtering preserves physical time; Wick, Parseval and transverse-projector trace give the complete neutral two-photon spectral weight.",
+      "return": "rho_tau(E)=e^4 E^4 exp(-tau E^2)/(256pi^2), finite spatial/spacetime susceptibilities, G_tau(s)~3e^4/(32pi^2)s^-5, and finite-torus unit quadratic source correlation exp(-4pi ell/L)->1.",
+      "adversarial_check": "Un-tilted free Maxwell only; no statement about arbitrary tilted compact U1; massive transverse Gaussian instead has threshold 2m and exponential control.",
+      "verification": "12 momentum/spectral integral matches, exact gamma-integral constants, three asymptotic evaluations, four finite-volume soft-source correlations, one massive control.",
+      "status": "PROVED-DRAFT + NUMERICAL-DIAGNOSTIC",
+      "next_obstacle": "Actual interacting SU2 coarse law with time support and quantitative normalized-source coverage/complement bound remains OPEN.",
+      "workstream": "physical",
+      "full_source_record": "physical/EVENT-RETURNS.json"
+    },
+    {
+      "id": "SB1",
+      "gate": "P1-ACTUAL-RANDOM-COARSE-CIRCUIT / original marked scalar",
+      "trigger": "An exact work identity does not supply an affordable estimate of the class mass. Test even a zero-free-energy actual Wilson move before using it as a physical probe.",
+      "source_cards": [
+        "SB-CARD-WORK-TRANSPORT"
+      ],
+      "return": "Finite-step invariant-kernel identity plus six-face Haar counterexample: true ratio one, untransported second moment Z4(18 beta)/Z4(6 beta), exactly transported work one.",
+      "proof": "scalar/SB1-WORK-TRANSPORT.md",
+      "verification": "sb_checks.py: rational finite path sum and all-tail Bessel enclosures.",
+      "status": "PROVED-DRAFT / EXACT-FINITE-CERTIFICATE",
+      "next_obstacle": "A nontrivial class switch is not a contractible center gauge change; need a bounded scalar bridge without claiming zero-cost transport.",
+      "workstream": "scalar",
+      "full_source_record": "scalar/EVENT-RETURNS.json"
+    },
+    {
+      "id": "SB2",
+      "gate": "P1-ACTUAL-RANDOM-COARSE-CIRCUIT / bounded original scalar comparison",
+      "trigger": "SB1's raw work has bad second moment; discarding the normalization or the source under transport would change the target.",
+      "source_cards": [
+        "SB-CARD-BOUNDED-BRIDGE"
+      ],
+      "return": "r=c A_c/B_c with bounded acceptances, certified interval directions and the exact conditional Haar one-face instance. Gauge-invariant source countercontrol keeps the changed source.",
+      "proof": "scalar/SB2-CONDITIONAL-BRIDGE.md",
+      "verification": "sb_checks.py: 128 finite-fiber controls and rational Haar/Bessel acceptance with all tails.",
+      "status": "PROVED-DRAFT / EXACT-FINITE-CERTIFICATE",
+      "next_obstacle": "Bounded acceptances can still have tiny overlap; actual source and winding higher moments must be paid.",
+      "workstream": "scalar",
+      "full_source_record": "scalar/EVENT-RETURNS.json"
+    },
+    {
+      "id": "SB3",
+      "gate": "P1-ACTUAL-RANDOM-COARSE-CIRCUIT / actual source and fluctuation budget",
+      "trigger": "SB2 leaves the outer-law overlap unpaid; multiplying slab bounds under a source can lose both edge multiplicity and the MT1 source/projector identity.",
+      "source_cards": [
+        "SB-CARD-WEIGHT-MOMENTS",
+        "SB-CARD-PARITY-MULTIPLICITY"
+      ],
+      "return": "Actual common-law Lp parity bound R_p, MT1 conditional path propagation and |b_W| <= C_W R_p^N2. Original single-seam identification requires projector-compatible source or a transformation ledger.",
+      "proof": "scalar/SB3-SOURCE-MOMENT-CIRCUITS.md",
+      "verification": "sb_checks.py: 256 parity powers, 2382 overlap-multiplicity controls, beta=1/4 all-tail source-reserve certificate, exact 2/5 versus 1/4 source-projector countercontrol.",
+      "status": "PROVED-DRAFT / EXACT-FINITE-CERTIFICATE / CONDITIONAL physical source application",
+      "next_obstacle": "Actual physical coarse source compatibility and its moment cost; full neutral/charged spectral coverage still open.",
+      "workstream": "scalar",
+      "full_source_record": "scalar/EVENT-RETURNS.json"
+    }
+  ],
+  "not_counted": [
+    "Incoming ETD15 five returns",
+    "Source scope refresh",
+    "Sibling/root cold reviews and repairs",
+    "Final checker reruns",
+    "Integration and publication"
+  ],
+  "external_audit": "Fable paused; none claimed",
+  "lean_replay": false,
+  "production_mc": false,
+  "physical_mass_gap": "OPEN",
+  "starting_gate": "P1-ACTUAL-RANDOM-COARSE-CIRCUIT",
+  "concurrent_integration_checkpoint": "1064ef31bcd721be5f645cee3dfb1bc98b969216",
+  "concurrent_result": {
+    "id": "ETD16-CORRIDOR-COLLECTIVE-ROTOR",
+    "author_completed_cycles": 10,
+    "counted_in_this_packet": 0,
+    "proof_commit": "5adb9fb25e9f6d3a3fb3bfc8f443e54ca209e328",
+    "review_scope": "Three separate internal analytical reviews; actual source/decoder/endpoints scopes retained; original author archive not replayed."
+  }
+}

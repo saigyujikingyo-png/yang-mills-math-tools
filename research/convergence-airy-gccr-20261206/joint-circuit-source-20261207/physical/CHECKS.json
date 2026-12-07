@@ -1,0 +1,187 @@
+{
+  "PS1": {
+    "cases": [
+      {
+        "error": "0.0",
+        "flow": "0.25",
+        "theta": "-1.0",
+        "variance": "0.23184195477837897468844"
+      },
+      {
+        "error": "0.0",
+        "flow": "1.0",
+        "theta": "-1.0",
+        "variance": "0.23184195477837897468844"
+      },
+      {
+        "error": "0.0",
+        "flow": "0.25",
+        "theta": "0.0",
+        "variance": "0.24609375"
+      },
+      {
+        "error": "0.0",
+        "flow": "1.0",
+        "theta": "0.0",
+        "variance": "0.24609375"
+      },
+      {
+        "error": "0.0",
+        "flow": "0.25",
+        "theta": "2.0",
+        "variance": "0.147790341201948721112818"
+      },
+      {
+        "error": "0.0",
+        "flow": "1.0",
+        "theta": "2.0",
+        "variance": "0.147790341201948721112818"
+      }
+    ],
+    "common_mass_affinity": "0.871313801705831211627804",
+    "different_label_maps_counterexample": {
+      "after": "1",
+      "before": "0.135335283236612691893999",
+      "mean_shift": 4
+    },
+    "full_normalized_affinity": "0.878053385267011079254024",
+    "log_mass_ratio": "-0.248596314771477397530844",
+    "max_error": "0.0",
+    "status": "NUMERICAL-DIAGNOSTIC; theorem from exact common change of variables"
+  },
+  "PS2": {
+    "covariance_at_2h_3h_4h": [
+      "0.993632951127657329018549",
+      "0.985737413532161503273602",
+      "0.974800576781975210598428"
+    ],
+    "det_erfc_diagnostic": "-0.00308427456825902627992695",
+    "det_normalized_upper_decimal": "-0.000866595555555555555555556",
+    "det_normalized_upper_exact": "-24373/28125000",
+    "even_square_det_diagnostic": "-0.0239373290830299475915178",
+    "mu2_interval": [
+      "1/5",
+      "1"
+    ],
+    "mu4_upper": "1",
+    "omega": "1",
+    "positive_times": [
+      "1/10",
+      "1/5"
+    ],
+    "status": "EXACT-FINITE-CERTIFICATE for rational upper; erfc values diagnostic",
+    "tau": "1/2"
+  },
+  "PS3": {
+    "equal_time_susceptibility": "3 e^4/(2048 pi^(3/2) tau^(5/2))",
+    "long_time_asymptote": "3 e^4/(32 pi^2 s^5)",
+    "long_time_ratios": [
+      {
+        "G_over_asymptote": "0.764938024200434381779184",
+        "tau": "1",
+        "time": "10.0"
+      },
+      {
+        "G_over_asymptote": "0.997008374882858503141646",
+        "tau": "1",
+        "time": "100.0"
+      },
+      {
+        "G_over_asymptote": "0.99997000083997480083157",
+        "tau": "1",
+        "time": "1000.0"
+      }
+    ],
+    "massive_control_ratio": "0.00302284841756909759529728",
+    "massive_control_upper": "0.018315638888734180293718",
+    "momentum_spectral_checks": [
+      {
+        "G": "0.0831891129419450246290188",
+        "tau": "0.1",
+        "time": "0.0"
+      },
+      {
+        "G": "0.0100923962348995883794978",
+        "tau": "0.1",
+        "time": "0.5"
+      },
+      {
+        "G": "0.000164738758281594928664623",
+        "tau": "0.1",
+        "time": "2.0"
+      },
+      {
+        "G": "9.2216424321318087442155e-8",
+        "tau": "0.1",
+        "time": "10.0"
+      },
+      {
+        "G": "0.00148813209220877272935383",
+        "tau": "0.5",
+        "time": "0.0"
+      },
+      {
+        "G": "0.000543577397756114702243197",
+        "tau": "0.5",
+        "time": "0.5"
+      },
+      {
+        "G": "0.0000470497816433904599411483",
+        "tau": "0.5",
+        "time": "2.0"
+      },
+      {
+        "G": "8.24777285793624826120825e-8",
+        "tau": "0.5",
+        "time": "10.0"
+      },
+      {
+        "G": "0.0000465041278815241477923071",
+        "tau": "2.0",
+        "time": "0.0"
+      },
+      {
+        "G": "0.0000277184548326861429838741",
+        "tau": "2.0",
+        "time": "0.5"
+      },
+      {
+        "G": "0.00000688661760563527315395854",
+        "tau": "2.0",
+        "time": "2.0"
+      },
+      {
+        "G": "5.81986864744799264075698e-8",
+        "tau": "2.0",
+        "time": "10.0"
+      }
+    ],
+    "neutral_soft_sources": [
+      {
+        "L": 16,
+        "ell": 1,
+        "neutral_quadratic_correlation": "0.455938127765996236765921"
+      },
+      {
+        "L": 64,
+        "ell": 1,
+        "neutral_quadratic_correlation": "0.821724958033877182680704"
+      },
+      {
+        "L": 256,
+        "ell": 1,
+        "neutral_quadratic_correlation": "0.952097926783704648505737"
+      },
+      {
+        "L": 1024,
+        "ell": 1,
+        "neutral_quadratic_correlation": "0.987803145725751517740676"
+      }
+    ],
+    "spacetime_susceptibility": "e^4/(256 pi^2 tau^2)",
+    "spectral_density": "e^4 E^4 exp(-tau E^2)/(256 pi^2)",
+    "status": "PROVED-DRAFT exact spectral/integral formulas; evaluations NUMERICAL-DIAGNOSTIC"
+  },
+  "base_commit": "381d76408692ff6cf1a804bfe19ef8db49d34b57",
+  "physical_interacting_SU2_gap": "OPEN"
+}

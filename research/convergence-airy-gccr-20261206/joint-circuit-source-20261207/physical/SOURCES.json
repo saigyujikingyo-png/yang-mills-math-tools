@@ -1,0 +1,66 @@
+{
+  "methodological_lab_cards": "Reuse parent group's pinned public OpenAI/Anthropic/DeepMind workflow/proof-scope cards. This child did not claim fresh private-model access or re-audit their underlying mathematics.",
+  "primary_sources": [
+    {
+      "id": "LUSCHER-1006.4518V3",
+      "title": "Properties and uses of the Wilson flow in lattice QCD",
+      "authors": "Martin Luscher",
+      "version": "arXiv:1006.4518v3, 27 January 2014",
+      "url": "https://arxiv.org/pdf/1006.4518v3",
+      "read": ["Eq. 1.4 and finite-lattice positive/negative flow-time smoothness", "Section 4.1, Eqs. 4.1-4.3, common field transformation", "Closing discussion on inverse field transformation"],
+      "adopted": "Finite diffeomorphism/change of variables; separately derived information/source adapter.",
+      "not_adopted": "SU3 Jacobian coefficient as SU2 coefficient, numerical topology claims, any continuum mass-gap statement",
+      "web_refs": ["turn378638892view0", "turn472901126view2"]
+    },
+    {
+      "id": "LUSCHER-WEISZ-1101.0963V2",
+      "title": "Perturbative analysis of the gradient flow in non-abelian gauge theories",
+      "authors": "Martin Luscher, Peter Weisz",
+      "version": "arXiv:1101.0963v2, 10 February 2011",
+      "url": "https://arxiv.org/pdf/1101.0963v2",
+      "read": ["Section 3.2, Eqs. 3.6-3.9, flowed gauge-field propagator"],
+      "adopted": "Linear transverse heat propagator, exact in the specified free Abelian model.",
+      "not_adopted": "A nonperturbative interacting Gaussian comparison or a reconstructed positive spectral law at positive four-dimensional flow time",
+      "web_refs": ["turn933109656view0", "turn472901126view0"]
+    },
+    {
+      "id": "ELLER-MOORE-1802.04562V1",
+      "title": "Gradient-Flowed Thermal Correlators: How Much Flow is Too Much?",
+      "authors": "Alexander M. Eller, Guy D. Moore",
+      "version": "arXiv:1802.04562v1, 13 February 2018",
+      "url": "https://arxiv.org/pdf/1802.04562v1",
+      "read": ["Section 2, Eqs. 2.3-2.5, vacuum heat-filtered propagator", "Introduction and conclusion for finite-flow-time correlator scope"],
+      "adopted": "Separate physical time and diffusion time; calculate the free filtered covariance before claiming spectral interpretation.",
+      "not_adopted": "Its perturbative empirical safe-flow window as a rigorous arbitrary-source RP theorem",
+      "web_refs": ["turn378638892view2", "turn472901126view3"]
+    },
+    {
+      "id": "SAKAI-SASAKI-2211.15176V2",
+      "title": "Glueball spectroscopy in lattice QCD using gradient flow",
+      "authors": "Keita Sakai, Shoichi Sasaki",
+      "version": "arXiv:2211.15176v2, 2 March 2023",
+      "url": "https://arxiv.org/pdf/2211.15176v2",
+      "read": ["Section II A-B, Eqs. 2-4, spatial-only flow definition and time-smearing distinction"],
+      "adopted": "Keep smoothing on a physical slice; derive time-algebra preservation and free neutral energy spectral density separately.",
+      "not_adopted": "Numerically fitted glueball masses as a proof of a continuum uniform gap",
+      "scispace_discovery_url": "https://scispace.com/papers/glueball-spectroscopy-in-lattice-qcd-using-gradient-flow-1pspsdlu",
+      "web_refs": ["turn378638892view1", "turn472901126view1"]
+    },
+    {
+      "id": "OS-1973-E2-INDEXED",
+      "title": "Axioms for Euclidean Green's Functions",
+      "authors": "Konrad Osterwalder, Robert Schrader",
+      "version": "Communications in Mathematical Physics 31 (1973), 83-112",
+      "url": "https://projecteuclid.org/journals/communications-in-mathematical-physics/volume-31/issue-2/Axioms-for-Euclidean-Greens-functions/cmp/1103858969.pdf",
+      "read": ["Indexed p.88 E2 reflection-positivity condition only"],
+      "access_limitation": "Direct PDF access returned a blocked iframe/service notice. No full proof read or full reconstruction theorem imported.",
+      "adopted": "Necessary two-point reflected Gram positivity, proved/tested directly in PS2.",
+      "web_refs": ["turn586512741search25", "turn933109656view1", "turn472901126view4"]
+    }
+  ],
+  "discovery_not_proof": {
+    "scispace_query": "Which original papers establish whether positive gradient flow time preserves the transfer-matrix spectral representation, and how does spatial-only gradient flow avoid time smearing in glueball correlators? limit:8",
+    "result_used": "Sakai-Sasaki; original arXiv text fetched and specified sections read",
+    "results_not_used": "Unrelated claimed constructive gradient-flow mass-gap paper, duplicated records, secondary summaries"
+  }
+}
