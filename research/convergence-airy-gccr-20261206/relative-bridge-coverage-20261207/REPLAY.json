@@ -1,0 +1,89 @@
+{
+  "base_commit": "46e71df7fa4911b84a6ff346eccd738662285e98",
+  "date": "2026-12-07",
+  "python": "3.12.16",
+  "sympy": "1.14.0",
+  "mpmath": "1.3.0",
+  "checkers": [
+    {
+      "script": "collision/checks.py",
+      "script_sha256": "ba55864db8b6d3660496fa607cff8a216966dfa6ba0f11b7b84798f11525879b",
+      "expected": "collision/CHECKS.json",
+      "expected_sha256": "4481f82d5da819e056c10f4b4faba88a36641e727fca9174f6d3ea4efd0302ff",
+      "stdout_sha256": "4481f82d5da819e056c10f4b4faba88a36641e727fca9174f6d3ea4efd0302ff",
+      "json_equal": true,
+      "byte_equal": true,
+      "stderr": "",
+      "exit_code": 0
+    },
+    {
+      "script": "handles/check_noncentral.py",
+      "script_sha256": "e9fdd74cd749f05df55db4967ce1c40acdbee484256d925f52315135891316f6",
+      "expected": "handles/CHECKS.json",
+      "expected_sha256": "124284bbdf1ff808547afbfa04a613bd72655cf42e995c1c96cf9ce756c86cba",
+      "stdout_sha256": "124284bbdf1ff808547afbfa04a613bd72655cf42e995c1c96cf9ce756c86cba",
+      "json_equal": true,
+      "byte_equal": true,
+      "stderr": "",
+      "exit_code": 0
+    },
+    {
+      "script": "transverse/checks.py",
+      "script_sha256": "fd4a4bc9ebbb8829375f57261356f7f03cb1dd6869b8a0aaaa7cd0e415f4a6b8",
+      "expected": "transverse/CHECKS.json",
+      "expected_sha256": "ddf2cf6622a474ad0748b5be829429c3a99a40dc76cd95fd04bc55014b623614",
+      "stdout_sha256": "ddf2cf6622a474ad0748b5be829429c3a99a40dc76cd95fd04bc55014b623614",
+      "json_equal": true,
+      "byte_equal": true,
+      "stderr": "",
+      "exit_code": 0
+    },
+    {
+      "script": "transverse/geometry_checks.py",
+      "script_sha256": "cd93e23051eb698dfa289bd9bda452613009d8e5953bfcefe7059e588ae645ba",
+      "expected": "transverse/GEOMETRY-CHECKS.json",
+      "expected_sha256": "4d299fed280bc8f795aa5bb62c3f5aab9d1bc530ba2ddd542f36affab3f2b765",
+      "stdout_sha256": "4d299fed280bc8f795aa5bb62c3f5aab9d1bc530ba2ddd542f36affab3f2b765",
+      "json_equal": true,
+      "byte_equal": true,
+      "stderr": "",
+      "exit_code": 0
+    },
+    {
+      "script": "memory/check_mm1.py",
+      "script_sha256": "7809b37ad8b56f35a275af952914aaa10c0da41e5bcc24eaa09c5b9988875606",
+      "expected": "memory/MM1-CHECKS.json",
+      "expected_sha256": "583903879b8257d8c71f3586a570bacf899b9dfb01ce89186423c3708100b8da",
+      "stdout_sha256": "583903879b8257d8c71f3586a570bacf899b9dfb01ce89186423c3708100b8da",
+      "json_equal": true,
+      "byte_equal": true,
+      "stderr": "",
+      "exit_code": 0
+    },
+    {
+      "script": "memory/check_mm2.py",
+      "script_sha256": "471817a2ee70f4bab80d48cad4aa6c2db1dde9383955afe664802a539de7e45d",
+      "expected": "memory/MM2-CHECKS.json",
+      "expected_sha256": "c93863784cd860eb6aab07ebed0995be4d543a488de31218bbf09ac8091e310b",
+      "stdout_sha256": "c93863784cd860eb6aab07ebed0995be4d543a488de31218bbf09ac8091e310b",
+      "json_equal": true,
+      "byte_equal": true,
+      "stderr": "",
+      "exit_code": 0
+    },
+    {
+      "script": "memory/check_mm3.py",
+      "script_sha256": "8cfcd0fff9002a045ed5a1cc4f43dd22493877256eaf47416770dec06f3f79e0",
+      "expected": "memory/MM3-CHECKS.json",
+      "expected_sha256": "5cc4a427000f3d88d357b48a9f25b3cb31e46c784749d655d83000a81ae458aa",
+      "stdout_sha256": "5cc4a427000f3d88d357b48a9f25b3cb31e46c784749d655d83000a81ae458aa",
+      "json_equal": true,
+      "byte_equal": true,
+      "stderr": "",
+      "exit_code": 0
+    }
+  ],
+  "all_passed": true,
+  "new_etd_count": 0,
+  "scope": "Exact rational and symbolic finite controls, analytic-tail arithmetic; numerical diagnostics remain separately labeled in author outputs. No physical Wilson occupation estimate, MC, Lean or external review."
+}

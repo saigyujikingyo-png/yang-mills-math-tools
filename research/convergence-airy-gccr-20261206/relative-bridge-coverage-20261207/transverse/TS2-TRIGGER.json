@@ -1,0 +1,10 @@
+{
+  "id": "TS2",
+  "gate": "P1-RELATIVE-PHYSICAL-CLASS-SCALAR",
+  "base_commit": "46e71df7fa4911b84a6ff346eccd738662285e98",
+  "time_utc": "2026-12-07T06:52:30.380868+00:00",
+  "attack": "Use exact eleven-face neighbour integration from TS1 to bound the marked/unmarked two-link mass rather than its surviving-site odds.",
+  "failed_estimate": "TS1 pointwise center defect is >0.99997 at beta=1 in the coherent original exterior, but this discards the relative angle of the two actual staple sums; opposite parity contributions may cancel after both links are integrated. Norm-only field bounds cannot distinguish aligned from orthogonal staples.",
+  "obstruction": "Need an all-representation angular response kernel, exact zero/balance geometries and a coherent-background asymptotic with the original mass kept.",
+  "next_lookup": "Primary nonabelian character orthogonality/Wilson expansion and SU2 zonal characters; derive complete two-link integral and check infinite tails."
+}

@@ -1,0 +1,144 @@
+{
+  "NUMERICAL_DIAGNOSTIC": {
+    "optimized_splits": [
+      {
+        "one_coordinate_bound": "1.0",
+        "s_opt": "0.0",
+        "t": "0.01"
+      },
+      {
+        "one_coordinate_bound": "1.0",
+        "s_opt": "0.0",
+        "t": "0.1"
+      },
+      {
+        "one_coordinate_bound": "1.0",
+        "s_opt": "0.0",
+        "t": "0.5"
+      },
+      {
+        "one_coordinate_bound": "1.0",
+        "s_opt": "0.0",
+        "t": "0.6666666666666667"
+      },
+      {
+        "one_coordinate_bound": "0.8497177039646271743142610592284081",
+        "s_opt": "0.31142808103936763219241690194575068",
+        "t": "1.0"
+      },
+      {
+        "one_coordinate_bound": "0.22021532300588587530259564898213444",
+        "s_opt": "1.3114280810393676321924169019457507",
+        "t": "2.0"
+      }
+    ],
+    "series_dimensions": "odd d<=399; diagnostic only",
+    "tc": "0.68857191896063236780758309805424931797062816089813291958076219716"
+  },
+  "RC1": {
+    "exp_8_over_3_upper": "382480092264559795842151200525379701271264212707524841906005004638490140476659682036063929908064107/26576036834557171189936063618012464730816004512779272946096552839259362320696193564312567138671875",
+    "rational_cutoff": "2/3"
+  },
+  "RC2": {
+    "SU2_odd_test_correlation": "7373/39424",
+    "gaussian_correlation_squared_cases": [
+      "1/4",
+      "8/85",
+      "200/217"
+    ],
+    "haar_rate": "1/8"
+  },
+  "RC3": {
+    "38_stack_survival": "1350851717672992089/75557863725914323419136",
+    "common_latent_control": [
+      {
+        "K": 1,
+        "actual": "3/4",
+        "false_marginal_product": "3/4"
+      },
+      {
+        "K": 2,
+        "actual": "5/8",
+        "false_marginal_product": "9/16"
+      },
+      {
+        "K": 4,
+        "actual": "17/32",
+        "false_marginal_product": "81/256"
+      },
+      {
+        "K": 8,
+        "actual": "257/512",
+        "false_marginal_product": "6561/65536"
+      },
+      {
+        "K": 16,
+        "actual": "65537/131072",
+        "false_marginal_product": "43046721/4294967296"
+      },
+      {
+        "K": 38,
+        "actual": "274877906945/549755813888",
+        "false_marginal_product": "1350851717672992089/75557863725914323419136"
+      }
+    ],
+    "orbit_cases": [
+      {
+        "K": 1,
+        "absolute_survival": "116/287",
+        "alphas": [
+          "171/287"
+        ],
+        "bias": "37/2870"
+      },
+      {
+        "K": 2,
+        "absolute_survival": "8917/40475",
+        "alphas": [
+          "3882/8095",
+          "12148/21065"
+        ],
+        "bias": "15399/323800"
+      },
+      {
+        "K": 3,
+        "absolute_survival": "13066/127475",
+        "alphas": [
+          "16908/25495",
+          "19466/42935",
+          "10403/23469"
+        ],
+        "bias": "17959/637375"
+      },
+      {
+        "K": 4,
+        "absolute_survival": "43288/2216875",
+        "alphas": [
+          "35719/53205",
+          "3309/6245",
+          "7379/14680",
+          "27229/36505"
+        ],
+        "bias": "-152201/17735000"
+      },
+      {
+        "K": 5,
+        "absolute_survival": "7737328/242840625",
+        "alphas": [
+          "180218/388545",
+          "68337/208327",
+          "989509/1749875",
+          "1292412/1900915",
+          "1108183/3042515"
+        ],
+        "bias": "3217628/242840625"
+      }
+    ],
+    "prefix_slack": "1/200000",
+    "target": "1/40000",
+    "total_budget": "5402003238445511581549/236118324143482260684800000"
+  },
+  "base": "46e71df7fa4911b84a6ff346eccd738662285e98",
+  "exact_assertions": 127,
+  "scope": "Exact rational/algebraic controls; no actual Wilson bridge occupation, production MC, Lean or external review."
+}

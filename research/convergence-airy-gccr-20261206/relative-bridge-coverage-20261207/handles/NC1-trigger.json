@@ -1,0 +1,9 @@
+{
+  "id": "NC1",
+  "gate": "P1-PHYSICAL-HANDLE-CHANNEL",
+  "frozen_head": "46e71df7fa4911b84a6ff346eccd738662285e98",
+  "recorded_utc": "2026-12-07T06:49:12.112643+00:00",
+  "attack": "Multiply HH3 handle coefficients with conditional noncentral side laws, replacing scalar u_d by matrices M_d.",
+  "obstruction": "HH3 bounds normalized traces only; a positive Hilbert\u2013Schmidt sandwich does not make M_d scalar, and its residual HS bound grows sqrt(d) in operator norm. Need a dimension-uniform full matrix estimate and a denominator lower bound without nonnegative scalar Fourier coefficients.",
+  "lookup_plan": "Read primary random-unitary/twirling and compact-group Fourier analysis; exploit center-even heat density and L2 Haar character orthogonality, then check all-spin operator coefficient and normalized class ratio."
+}

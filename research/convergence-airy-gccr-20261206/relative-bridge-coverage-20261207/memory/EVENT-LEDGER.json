@@ -1,0 +1,102 @@
+{
+  "schema_version": 1,
+  "events": [
+    {
+      "id": "MM1",
+      "gate": "P1-PHYSICAL-HANDLE-CHANNEL",
+      "trigger": "MM1-TRIGGER.md",
+      "proof": "MM1-PROJECTABLE-HEAT.md",
+      "failed_estimate": "Identify noncommuting same-left overlap heat kernels with a sufficient quotient of commuting physical single-link heat operations.",
+      "obstruction": "Exact intertwining preserves commutativity; a gauge coordinate change alone cannot supply the overlap commutator.",
+      "source_read": [
+        {
+          "title": "Non-Markovian Optimal Prediction",
+          "url": "https://arxiv.org/pdf/math/0101022",
+          "ref": "turn673510400view1",
+          "scope": "Section2 conditional orthogonal projection and Eqs2.6-2.10; exact factor versus projected evolution."
+        },
+        {
+          "title": "SciSpace discovery: Kurtz conditional distributions",
+          "url": "https://scispace.com/papers/martingale-problems-for-conditional-distributions-of-markov-4c6ys40u9x",
+          "scope": "Search record/abstract only. Publisher full-text retrieval failed; no theorem imported."
+        }
+      ],
+      "operation": "Preserve full semigroup intertwining; explicitly price failure of descent.",
+      "returned_result": "All-spin commuting descent theorem and approximate commutator error; exact 8D SU2 overlap witness forces epsilon1+epsilon2 >= sqrt(3)/32 at timeslog2/4.",
+      "next_obstacle": "Isotropic noise might erase a common hidden frame in law; quantify the joint relative frame.",
+      "checks": "MM1-CHECKS.json",
+      "base": "46e71df7fa4911b84a6ff346eccd738662285e98",
+      "status": "PROVED-DRAFT",
+      "exact_finite_status": "EXACT-FINITE-CERTIFICATE",
+      "physical_gap": "OPEN",
+      "counted": true,
+      "retrieval_order": "Trigger file written before the recorded primary lookup; derivation/check returned afterward."
+    },
+    {
+      "id": "MM2",
+      "gate": "P1-PHYSICAL-HANDLE-CHANNEL",
+      "trigger": "MM2-TRIGGER.md",
+      "proof": "MM2-RELATIVE-FRAME-MEMORY.md",
+      "failed_estimate": "Average away hidden prefix separately at every step using central heat noise.",
+      "obstruction": "Two outputs share one noise in distinct frames; static relative frame cannot be independently resampled each step.",
+      "source_read": [
+        {
+          "title": "Brownian motion on Lie groups and open quantum systems",
+          "url": "https://arxiv.org/pdf/1002.3507",
+          "ref": "turn420548659view0",
+          "scope": "Section4, Eqs4.18-4.19 and Proposition4.4; convolution law is required for a fixed representation. Versioned URL failed, versionless PDF read."
+        },
+        {
+          "title": "Non-Markovian Optimal Prediction",
+          "url": "https://arxiv.org/pdf/math/0101022",
+          "ref": "turn638179023view2",
+          "scope": "Reopened Eqs2.9-2.13, retained orthogonal dynamics and memory."
+        }
+      ],
+      "operation": "Keep the relative transporter as a latent parameter; distinguish its static mixture from Markov resampling.",
+      "returned_result": "Exact common-frame reduction, all-spin static-frame plateau1/d^2, positive two-step memory defect. Fundamental exact7/16 vs25/64, difference3/64.",
+      "next_obstacle": "Construct positive finite-rate transporter evolution and pay its Schur reinjection.",
+      "checks": "MM2-CHECKS.json",
+      "base": "46e71df7fa4911b84a6ff346eccd738662285e98",
+      "status": "PROVED-DRAFT",
+      "exact_finite_status": "EXACT-FINITE-CERTIFICATE",
+      "physical_gap": "OPEN",
+      "counted": true,
+      "retrieval_order": "Trigger file written before the recorded primary lookup; derivation/check returned afterward."
+    },
+    {
+      "id": "MM3",
+      "gate": "P1-PHYSICAL-HANDLE-CHANNEL",
+      "trigger": "MM3-TRIGGER.md",
+      "proof": "MM3-PAID-TRANSPORT-REFRESH.md",
+      "failed_estimate": "Use visible rate3 or a hidden complement gap alone after averaging the frame.",
+      "obstruction": "At zero frame refresh a positive complement decay rate1 still reinjects enough to cancel the whole visible gap.",
+      "source_read": [
+        {
+          "title": "The Feshbach-Schur map and perturbation theory",
+          "url": "https://arxiv.org/pdf/2105.02058",
+          "ref": "turn369435546view0",
+          "scope": "Theorem1.2, Eq1.10, complement invertibility and spectral-parameter dependence."
+        }
+      ],
+      "operation": "Retain a real frame diffusion and eliminate the hidden coordinate exactly, rather than substituting a zero-memory generator.",
+      "returned_result": "Positive joint process has exact all-spin auxiliary gap(3/2)min(1,gamma), U1 invariant obstruction; exact invariant block[[3,-sqrt3],[-sqrt3,1+4gamma]] and refresh threshold gamma>=kappa(4-kappa)/(4(3-kappa)).",
+      "next_obstacle": "Derive source/mark-compatible physical conditional transporter refresh with genuine time budget and unnormalized class scalar.",
+      "checks": "MM3-CHECKS.json",
+      "base": "46e71df7fa4911b84a6ff346eccd738662285e98",
+      "status": "PROVED-DRAFT",
+      "exact_finite_status": "EXACT-FINITE-CERTIFICATE",
+      "physical_gap": "OPEN",
+      "counted": true,
+      "retrieval_order": "Trigger file written before the recorded primary lookup; derivation/check returned afterward."
+    }
+  ],
+  "cycle_count": 3,
+  "excluded_from_count": [
+    "public laboratory refresh",
+    "replay",
+    "review",
+    "source retries",
+    "publication"
+  ]
+}

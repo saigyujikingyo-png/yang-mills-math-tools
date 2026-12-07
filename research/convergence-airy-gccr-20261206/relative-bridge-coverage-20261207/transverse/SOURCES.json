@@ -1,0 +1,66 @@
+[
+  {
+    "id": "TS-S1",
+    "url": "https://arxiv.org/pdf/hep-lat/9902002",
+    "version": "v3, 26 March 1999",
+    "title": "Breaking of the adjoint string in 2+1 dimensions",
+    "author": "P. W. Stephenson",
+    "reading_scope": "Section 2, printed p6 (PDF p5), Eq12 and adjacent no-common-plaquette requirement; Eq13 recurrence.",
+    "operation": "Exact SU2 multihit integration, retaining shared faces rather than independently replacing adjacent links.",
+    "limits": "Source simulation in2+1 dimensions; no4D dynamics imported."
+  },
+  {
+    "id": "TS-S2",
+    "url": "https://dlmf.nist.gov/10.32#E2",
+    "title": "DLMF10.32.2",
+    "reading_scope": "Displayed integral for I_nu, nu=1; direct Haar S3 normalization.",
+    "operation": "Z4(r)=2I1(r)/r."
+  },
+  {
+    "id": "TS-S3",
+    "url": "https://dlmf.nist.gov/10.40#E1",
+    "title": "DLMF10.40.1",
+    "reading_scope": "Fixed-order large positive argument expansion.",
+    "operation": "Exact conditional asymptotic of retained odd sidefield."
+  },
+  {
+    "id": "TS-S4",
+    "url": "https://arxiv.org/pdf/hep-th/0008095",
+    "version": "v2,15January2001",
+    "title": "The dual of pure non-Abelian lattice gauge theory as a spin foam model",
+    "authors": [
+      "Robert Oeckl",
+      "Hendryk Pfeiffer"
+    ],
+    "reading_scope": "Sections2.2–2.4 including Haar projector proof2.5;3.1 organization of incident plaquette factors.",
+    "operation": "Full character-channel convolution with original Haar integrations.",
+    "limits": "Our probability-Haar normalizations derived independently; source theorem not a relative physical gap."
+  },
+  {
+    "id": "TS-S5",
+    "url": "https://dlmf.nist.gov/18.5#E2",
+    "title": "DLMF18.5.2",
+    "reading_scope": "U_n(cos theta)=sin((n+1)theta)/sin theta.",
+    "operation": "All-spin half-integer parity and explicit angular counterexample."
+  },
+  {
+    "id": "TS-S6",
+    "url": "https://dlmf.nist.gov/10.25#E2",
+    "title": "DLMF10.25.2",
+    "reading_scope": "Positive modified-Bessel power series.",
+    "operation": "Rational coefficient intervals and complete representation-tail bound."
+  },
+  {
+    "id": "TS-S7",
+    "url": "https://arxiv.org/pdf/hep-lat/0108014",
+    "version": "v1,13August2001",
+    "title": "Locality and exponential error reduction in numerical lattice gauge theory",
+    "authors": [
+      "Martin Luscher",
+      "Peter Weisz"
+    ],
+    "reading_scope": "Sections3.2–3.3 Eq3.6–3.9, and3.4 center-symmetry scope.",
+    "operation": "Conditional sublattice integration retains boundary-dependent normalizer before original outer average.",
+    "limits": "Their conditional confinement expectations are not imported as a theorem; original gauge-group caseSU3."
+  }
+]

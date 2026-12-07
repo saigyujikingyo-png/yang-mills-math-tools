@@ -1,0 +1,10 @@
+{
+  "normalization": "SU2 unit S3, generator Delta/2, C_d=d^2-1",
+  "fundamental_tensor_dimension": 8,
+  "casimir_commutator_norm_squared": "768",
+  "heat_time": "log(2)/4",
+  "heat_commutator_norm_squared": "3/256",
+  "heat_intertwining_error_sum_lower_bound": "sqrt(3)/32",
+  "checks": "exact SymPy rational matrices; symbolic spectral multiplicities",
+  "evidence": "EXACT-FINITE-CERTIFICATE for diagnostic, all-spin descent theorem analytic"
+}

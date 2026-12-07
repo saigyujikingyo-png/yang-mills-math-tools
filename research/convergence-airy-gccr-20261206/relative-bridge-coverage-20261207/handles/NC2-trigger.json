@@ -1,0 +1,9 @@
+{
+  "id": "NC2",
+  "previous": "NC1",
+  "gate": "P1-PHYSICAL-HANDLE-CHANNEL",
+  "recorded_utc": "2026-12-07T06:51:14.740801+00:00",
+  "attack": "Replace independent full-matrix handles by chronological conditional bounds ||E[D(C_i)|past]||<=rho_i and multiply the rho_i.",
+  "obstruction": "The conditional mean is matrix-valued and past-dependent. It stays inside an expectation with the earlier unitary product, so the first tower step yields only rho_g, not its product. Correlated inverse commutators can reset the entire product even if each marginal is spread.",
+  "lookup_plan": "Read primary group holonomy convolution/gluing or Markov kernel material to isolate conditioning sigma-fields; construct exact reset counterexample and replace the false sequential rule with a retained-latent joint smoothing condition."
+}

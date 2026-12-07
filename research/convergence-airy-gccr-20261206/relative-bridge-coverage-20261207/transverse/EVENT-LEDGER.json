@@ -1,0 +1,112 @@
+{
+  "base_commit": "46e71df7fa4911b84a6ff346eccd738662285e98",
+  "new_genuine_events": 3,
+  "events": [
+    {
+      "id": "TS1",
+      "trigger": "TS1-TRIGGER.json",
+      "trigger_time_utc": "2026-12-07T06:50:23.650505+00:00",
+      "gate": "P1-PHYSICAL-HANDLE-CHANNEL / P1-RELATIVE-PHYSICAL-CLASS-SCALAR",
+      "attack": "Integrate one genuine transverse neighbour of a private U2 link, retaining all eleven incident Wilson faces, to eliminate HS3 odd side field.",
+      "failed_estimate": "The union has one shared plaquette and ten singly-private plaquettes. For coherent retained links each site has five external staples. Integrating the neighbour cannot be treated as Haar or a center-even potential: its five-staple field remains inside the integral.",
+      "actual_public_retrieval": [
+        "TS-S1",
+        "TS-S2",
+        "TS-S3"
+      ],
+      "reading_scope": "SeeSOURCES.json; trigger saved before the cycle lookup. Reused cards distinguished from new reading in each proof.",
+      "substantive_return": "Exact original eleven-face neighbour decimation; explicit antipodal Bessel contrast and coherent-boundary oddfield obstruction.",
+      "proof": "TS1-EXACT-NEIGHBOR.md",
+      "checks": [
+        "checks.py",
+        "geometry_checks.py",
+        "CHECKS.json",
+        "GEOMETRY-CHECKS.json"
+      ],
+      "diagnostics": [
+        "diagnostics.py",
+        "DIAGNOSTICS.json"
+      ],
+      "evidence": [
+        "PROVED-DRAFT",
+        "EXACT-FINITE-CERTIFICATE (displayed finite cases/all-tail)",
+        "NUMERICAL-DIAGNOSTIC (independent positive quadrature only)"
+      ],
+      "next_gate": "Integrate both private links to retain angular cancellation.",
+      "physical_mass_gap": "OPEN"
+    },
+    {
+      "id": "TS2",
+      "trigger": "TS2-TRIGGER.json",
+      "trigger_time_utc": "2026-12-07T06:52:30.380868+00:00",
+      "gate": "P1-RELATIVE-PHYSICAL-CLASS-SCALAR",
+      "attack": "Use exact eleven-face neighbour integration from TS1 to bound the marked/unmarked two-link mass rather than its surviving-site odds.",
+      "failed_estimate": "TS1 pointwise center defect is >0.99997 at beta=1 in the coherent original exterior, but this discards the relative angle of the two actual staple sums; opposite parity contributions may cancel after both links are integrated. Norm-only field bounds cannot distinguish aligned from orthogonal staples.",
+      "actual_public_retrieval": [
+        "TS-S4",
+        "TS-S5",
+        "TS-S6"
+      ],
+      "reading_scope": "SeeSOURCES.json; trigger saved before the cycle lookup. Reused cards distinguished from new reading in each proof.",
+      "substantive_return": "Exact all-spin staple-angle pair response, orthogonality balance, coherent original conditional ratio asymptotic and finite full-tail intervals.",
+      "proof": "TS2-ANGULAR-PAIR.md",
+      "checks": [
+        "checks.py",
+        "geometry_checks.py",
+        "CHECKS.json",
+        "GEOMETRY-CHECKS.json"
+      ],
+      "diagnostics": [
+        "diagnostics.py",
+        "DIAGNOSTICS.json"
+      ],
+      "evidence": [
+        "PROVED-DRAFT",
+        "EXACT-FINITE-CERTIFICATE (displayed finite cases/all-tail)",
+        "NUMERICAL-DIAGNOSTIC (independent positive quadrature only)"
+      ],
+      "next_gate": "Pay actual exterior scalar and all angular moments.",
+      "physical_mass_gap": "OPEN"
+    },
+    {
+      "id": "TS3",
+      "trigger": "TS3-TRIGGER.json",
+      "trigger_time_utc": "2026-12-07T06:55:36.083618+00:00",
+      "gate": "P1-RELATIVE-PHYSICAL-CLASS-SCALAR / P1-HEAT-COLLISION-RELATIVE",
+      "attack": "Average TS2 transported staple-angle balance over the genuine retained exterior and join it to the global magnetic class.",
+      "failed_estimate": "Orthogonal local staples give Z0=Z1, but the global sheet has untouched marked faces C_m(R). Also a vanishing fundamental angular moment E c=0 kills only d=2, not every half-integer channel of the exact pair kernel. Averaging normalized local biases under an arbitrary exterior law loses both bills.",
+      "actual_public_retrieval": [
+        "TS-S7",
+        "TS-S5",
+        "TS-S6"
+      ],
+      "reading_scope": "SeeSOURCES.json; trigger saved before the cycle lookup. Reused cards distinguished from new reading in each proof.",
+      "substantive_return": "Exact exterior/local odds join and two-family weighted harmonic target with uniform tail; explicit positive carrier with zero dipole but bias>0.0016.",
+      "proof": "TS3-ACTUAL-EXTERIOR-HARMONICS.md",
+      "checks": [
+        "checks.py",
+        "geometry_checks.py",
+        "CHECKS.json",
+        "GEOMETRY-CHECKS.json"
+      ],
+      "diagnostics": [
+        "diagnostics.py",
+        "DIAGNOSTICS.json"
+      ],
+      "evidence": [
+        "PROVED-DRAFT",
+        "EXACT-FINITE-CERTIFICATE (displayed finite cases/all-tail)",
+        "NUMERICAL-DIAGNOSTIC (independent positive quadrature only)"
+      ],
+      "next_gate": "Obtain actual source/label-correct M_d,N_d after larger transverse integration; no physical estimate supplied.",
+      "physical_mass_gap": "OPEN"
+    }
+  ],
+  "zero_count": [
+    "geometry and arithmetic replay",
+    "later cold review",
+    "parent lab/community refresh",
+    "integration/publication"
+  ],
+  "external_model_session": "none; Fable paused"
+}

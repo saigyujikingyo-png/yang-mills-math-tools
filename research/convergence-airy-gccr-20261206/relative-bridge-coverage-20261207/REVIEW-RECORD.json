@@ -1,0 +1,45 @@
+{
+  "date": "2026-12-07",
+  "scope": "Same-team separate-task analytical cold reviews; not independent external humans, Fable or Neon.",
+  "reviews": [
+    {
+      "target": "RC1-RC3",
+      "reviewer": "/root/noncentral_handle_round",
+      "file": "handles/reviews/REVIEW-RC.md",
+      "sha256": "58d2dd639c7e00d8b98321d814789eb68483783e0267a26f5c2d076217db6c93",
+      "verdict": "PASS within the explicit finite/auxiliary/conditional scope"
+    },
+    {
+      "target": "NC1-NC3",
+      "reviewer": "/root/relative_collision_round",
+      "file": "collision/reviews/REVIEW-NC.md",
+      "sha256": "773ab14efebb288d16c2b0807ff057f0df49e16fac2e2daac9a3cede344dbe35",
+      "verdict": "PASS within the explicit finite/auxiliary/conditional scope"
+    },
+    {
+      "target": "TS1-TS3",
+      "reviewer": "/root",
+      "file": "reviews/ROOT-REVIEW-TS.md",
+      "sha256": "cbb9de079e4b6c6906ab972c6766f84b00b5adfdad295d44660b5701bb4028a3",
+      "verdict": "PASS within the explicit finite/auxiliary/conditional scope"
+    },
+    {
+      "target": "MM1-MM3",
+      "reviewer": "/root/transverse_source_round",
+      "file": "transverse/reviews/REVIEW-MM.md",
+      "sha256": "6fa36ee9232cc8d9068d2b2f81c736674db755a7950fb17b1ca4f5fda50fb425",
+      "verdict": "PASS within the explicit finite/auxiliary/conditional scope"
+    },
+    {
+      "target": "Root RC/NC synthesis scope only",
+      "reviewer": "/root/relative_collision_round",
+      "file": "reviews/ROOT-SYNTHESIS-REVIEW.md",
+      "sha256": "6687deb5d2803c1e18150859c841cc3f03c07d8391fb2137f2c4cfcd4bbef67e",
+      "verdict": "PASS within the explicit finite/auxiliary/conditional scope"
+    }
+  ],
+  "changes_after_review": "NC author clarified complete interspersed transporter word and conditioning on all covered variables. Reviewed final hashes are preserved in collision/reviews/NC-INDEPENDENT.json.",
+  "new_genuine_etd_cycles": 0,
+  "no_new_Lean_Comparator_or_production_Wilson_MC": true,
+  "physical_mass_gap": "OPEN"
+}

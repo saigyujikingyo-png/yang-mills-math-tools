@@ -1,0 +1,59 @@
+{
+  "base_commit": "46e71df7fa4911b84a6ff346eccd738662285e98",
+  "date": "2026-12-07",
+  "agent": "/root/relative_collision_round",
+  "count": 3,
+  "not_counted": ["repository reading", "group public-lab refresh coordinated by root", "127 exact checks", "high-precision diagnostics", "self-review", "publication/integration"],
+  "events": [
+    {
+      "id": "RC1",
+      "gate": "P1-HEAT-COLLISION-RELATIVE",
+      "trigger": "RC1-TRIGGER.md",
+      "failed_attack": "Optimize the previous equal-third endpoint/spectral heat split to overcome its positive even-central carrier obstruction.",
+      "obstruction_before_retrieval": "Positive spectral log-convexity makes increased middle spectral time increase endpoint evaluation cost; optimizer was unknown.",
+      "retrieved_primary": [
+        {"url": "https://arxiv.org/pdf/1101.0373", "ref": "turn332881679view0", "scope": "Section 1 printed p3 positive spectral Laplace formula and Theorem 1.1 proof; no geometric estimate imported"},
+        {"url": "https://www.math.uni-bielefeld.de/~grigor/hkmma.pdf", "ref": "turn332881679view1", "scope": "Definition 2.1 symmetry/semigroup formula; no volume theorem imported"}
+      ],
+      "operation": "Differentiate the positive spectral Laplace series and identify log-convexity with spectral variance.",
+      "new_return": "Exact all-time optimizer; for t<=log(15)/4 the optimal Cauchy-Schwarz/area-gap bound equals one for every K. Same obstruction with independent anisotropic small-clock splits.",
+      "proof": "RC1-OPTIMAL-SPLIT.md",
+      "evidence": ["PROVED-DRAFT", "EXACT-FINITE-CERTIFICATE for exp(8/3)<15", "NUMERICAL-DIAGNOSTIC for t_c"],
+      "next_obstacle": "Need a relative norm that retains common endpoint weights instead of optimizing absolute collisions."
+    },
+    {
+      "id": "RC2",
+      "gate": "P1-HEAT-COLLISION-RELATIVE",
+      "trigger": "RC2-TRIGGER.md",
+      "failed_attack": "Transfer the inherited Haar odd heat gap to a same-denominator endpoint-tilted bridge.",
+      "obstruction_before_retrieval": "The bridge acts between two different tilted marginals; its conditional operator does not inherit Haar spectral contraction.",
+      "retrieved_primary": [
+        {"url": "https://arxiv.org/pdf/1304.6133", "ref": "turn743071394view0", "scope": "Section I.A equations (4)-(6), proofs and singular-value characterization; Section I.B Theorem 2 tensor proof. Paper is finite-alphabet; continuous adaptation proved in our note."}
+      ],
+      "inaccessible": ["https://www.sciencedirect.com/science/article/pii/S0167715207003689; full article not used"],
+      "operation": "Use the conditional expectation operator with its actual two marginals; conjugate by marginal square roots.",
+      "new_return": "Exact normalized heat-bridge kernel; Gaussian dimension-cost cancellation; exact full-character SU(2) even-side example with correlation 36865/197120 > Haar rate 1/8.",
+      "proof": "RC2-RELATIVE-BRIDGE.md",
+      "evidence": ["PROVED-DRAFT", "EXACT-FINITE-CERTIFICATE for the rational SU(2) character control"],
+      "next_obstacle": "Actual tilted center communication remains unknown; ordinary evenness or auxiliary heat gap is insufficient."
+    },
+    {
+      "id": "RC3",
+      "gate": "P1-HEAT-COLLISION-RELATIVE",
+      "trigger": "RC3-TRIGGER.md",
+      "failed_attack": "Multiply K marginal good-communication probabilities to bound the relative bridge's center channel.",
+      "obstruction_before_retrieval": "One common latent event gives (1-p)+p q^K, so marginal-only amplification is false.",
+      "retrieved_primary": [
+        {"url": "https://www.stats.ox.ac.uk/~doucet/delmoral_doucet_singh_backwardfeynmankac.pdf", "ref": "turn424050316view0", "scope": "Printed pp947-949, equation (1.1), normalized and unnormalized Feynman-Kac path laws"},
+        {"url": "https://perso.math.univ-toulouse.fr/miclo/files/2012/04/annealed.pdf", "ref": "turn424050316view1", "scope": "Printed pp193-194 equations (1)-(3), positive-kernel and cemetery-state construction"}
+      ],
+      "operation": "Keep the killed/survival path's mass at every normalization; do not replace it by ordinary marginal occupation.",
+      "new_return": "Exact center-orbit quotient of the source-compatible actual heat bridge; collective per-stack log-likelihood contrast; survival-weighted occupation identity and a 38-stack conditional target including original-Wilson prefix slack.",
+      "proof": "RC3-ORBIT-SURVIVAL.md",
+      "evidence": ["PROVED-DRAFT algebra", "CONDITIONAL physical occupation", "EXACT-FINITE-CERTIFICATE finite deck-bundle algebra and rational acceptance"],
+      "next_obstacle": "Prove actual survival-weighted probability of 1/3<=A_j/B_j<=3, or control signed cancellations directly, retaining real sources and hidden transports."
+    }
+  ],
+  "physical_mass_gap": "OPEN",
+  "review_status": "Self-audit only at handoff; parent separate-task review not yet claimed. No external Fable/Neon, production Wilson MC or Lean."
+}

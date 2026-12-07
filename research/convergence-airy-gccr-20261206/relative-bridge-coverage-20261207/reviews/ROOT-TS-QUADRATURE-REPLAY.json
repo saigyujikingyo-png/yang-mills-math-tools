@@ -1,0 +1,36 @@
+{
+  "diagnostic_only": true,
+  "script": "reviews/root_ts_quadrature.py",
+  "script_sha256": "bb080a742c273c8c691178cec1f6dca84113ed6709db2a723d1c1c2ae0f29349",
+  "same_numeric_values_to_75_decimal_places": true,
+  "all_biases_inside_exact_fulltail_intervals": true,
+  "byte_comparison": false,
+  "reason": "Original diagnostic prints more digits than the new standalone script\u2019s76-significant-digit display. Initial byte/JSON equality assertion failed on formatting precision, not the integral. Numerical differences are recorded below.",
+  "checks": [
+    {
+      "beta": "1.0",
+      "field": "bias",
+      "difference": "4.8693e-77",
+      "less_than": "1e-75"
+    },
+    {
+      "beta": "1.0",
+      "field": "z1_over_z0",
+      "difference": "3.99003e-77",
+      "less_than": "1e-75"
+    },
+    {
+      "beta": "4.0",
+      "field": "bias",
+      "difference": "1.78109e-77",
+      "less_than": "1e-75"
+    },
+    {
+      "beta": "4.0",
+      "field": "z1_over_z0",
+      "difference": "1.2338e-80",
+      "less_than": "1e-75"
+    }
+  ],
+  "new_etd_count": 0
+}
