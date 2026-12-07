@@ -286,3 +286,18 @@ These controls are mandatory for proposed coarse reductions.
 [original-law contract](https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/93cec4182508aac932312d1c277ef004983f99f1/research/convergence-airy-gccr-20261206/relative-bridge-coverage-20261207/ACTUAL-LAW-INTEGRATION.md) preserve the limits.
 No new Lean, external Fable/Neon or production Wilson MC. Finite scalar
 benchmarks do not close physical spectra, spatial ascent or continuum gates.
+
+## ETD19 continuation — resolution-derived finite-grid singular integrals and actual short-prefix obstruction
+
+[Proofs, source intake and executed-check ledger](https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/761fe035f15d690ec3cebc0d0104dcaba8f71f49/research/convergence-airy-gccr-20261206/ETD19-RESOLUTION-CONTINUATION.md). PROVED-DRAFT. IAS Bhatt–Kollar Dec 6 public anonymous Lean intake: publisher-reported compilation; indexed PDF excerpts only, full PDF/archive access failed. No new resolution theorem assumed in any Wilson derivation. Preserve F-finite boundary scope, generic-fibre vs measure distinction, and local vs uniform patching guards.
+
+| Adapter | Paid result | Scope / price |
+|---|---|---|
+| RES-RADIAL / RES-TWIST | Four-holonomy reduced SU2 Z0~β^-3 logβ/(8π²), single twist Z1~2^-9/2 π^-3/2 β^-9/2 | Fixed dimension; g³/log(1/g) order in that model, not continuum small-box asymptotic |
+| RES-TREE / RES-FAST | Original fixed-grid tree marginal action comparison and matched fast quartic 2VΣ|X_i×X_j|²/(N_i²N_j²) after analytic local minimization | Explicit smooth Abelian example forces lower comparison constant ≤4π²/N³; no uniform remainder |
+| RES-DET / RES-DET-LIMIT | Fixed-grid rank2 twist ratio ~CΛ β^-3/2/logβ, CΛ=2^(11/2)√π V^-3/2(det'Δ0)^3/ΠdetΔχ; CΛ has finite strictly positive limit at comparable periods | Includes gauge orbit Jacobian and full Gaussian leading coefficient only; cannot exchange β→∞ with N→∞ |
+| RES-SOURCE | Local weight r^ell Φ^(q/2) gives β^-min(3+ell/4,3+q/2) times logβ iff ell=2q | Retain actual source, outside charts and relative units/Jacobians |
+| RES-PARAM / RES-LOGSCALE | Uniform explicit two-parameter soft-pin crossover at 1+κ~√β; fixed-grid untwisted -log r/logβ converges to uniform [0,1/4] | Calibration of moving degeneracy, not actual running pin or physical holonomy |
+| RC3-SHORT-LOCK | Actual RC3 bridge middle increments conditional on original U and labels: P(angle>π/3)≤exp(-c/s_p), c=1/20 for s_p≤1/(5β) and sufficiently large β. Weighted bad fraction bound implies E_Q(1-|r_j|)≤exp(-cW_j/128)+2exp(-π²W_j/24), W_j=Σ1/s_p. | Actual source-compatible short-prefix bridge, deterministic legal heterogeneous splits, full physical stacks, no inherited chessboard tail needed. Absolute product survival→1 and balanced stack occupation→0, including survival laws. Does not imply signed b→1. |
+
+Routing: stop optimizing the raw small-prefix absolute collision or raw RC3 absolute-occupation gate. Retain exact signed RC3.2 and the true response-specific normalized heat-bridge dissipation; do not assume a whole-odd-space weighted PI. RES-PRINC/PATCH/DESCENT require the actual same-source physical coarse marginal before applying finite-dimensional normal forms. Match minimum, singular exponent, log multiplicity, relative coefficient and moving-geometry remainder separately. Ten continuation tickets (R11–R20), some complete prior interrupted work; not 20 new independent events. Fable paused; no independent audit, Lean or production simulations. P1/P2/P3 OPEN.
