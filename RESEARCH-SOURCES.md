@@ -255,3 +255,7 @@ capacity or one-dimensional Laplace asymptotics pays a missing quantum
 normalizer by analogy. The all-spin tails, source powers and outside class
 scalars are recorded explicitly. The new cards and countercontrols are
 reusable; do not repeat the rejected unsigned-clock route as a fresh attack.
+
+## ETD20 — protected star / degenerate soft clusters / actual heat response
+
+[Proof and source scopes](https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/3683c20c5633f4066599cca6a4480e75a5423f30/research/convergence-airy-gccr-20261206/ETD20-STAR-RESOLUTION-HEAT-RESPONSE.md). Public inputs: Shun–McCullagh high-dimensional Laplace DOI 10.1111/j.2517-6161.1995.tb02060.x; Ogden DOI 10.1002/sta4.380; NIST DLMF [10.25](https://dlmf.nist.gov/10.25), [10.32](https://dlmf.nist.gov/10.32), [10.40](https://dlmf.nist.gov/10.40); Nakatsukasa quadratic off-diagonal perturbation; Kent Bingham DOI 10.2307/2347545; Kume-Wood DOI 10.1093/biomet/92.2.465; finite Haar integration by parts, Makeenko–Migdal context DOI 10.1515/ans-2023-0226; Cuchiero–Keller-Ressel–Teichmann polynomial processes [0812.4740](https://arxiv.org/abs/0812.4740); embedded sphere Brownian tangent SDE; Kennedy–Pendleton DOI 10.1016/0370-2693(85)91632-6; Friedli–Velenik chessboard estimate and inherited ETD11 corrected-face law. Mostly displayed formula/abstract/indexed excerpts; individual derivations self-contained in proof. No new IAS source acquisition, lab-private input, external audit, or physical gap proof.
