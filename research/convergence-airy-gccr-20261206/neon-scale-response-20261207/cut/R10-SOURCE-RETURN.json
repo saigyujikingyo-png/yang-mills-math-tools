@@ -1,0 +1,33 @@
+{
+  "id": "R10-CUT-PROJECTION",
+  "trigger": "R10-TRIGGER.json",
+  "return": "R10-CUT-PROJECTION.md",
+  "checks": "R10-CHECKS.json",
+  "status": "PROVED-DRAFT",
+  "source_reads": [
+    {
+      "title": "Estimating Fisher Information Matrix in Latent Variable Models based on the Score Function",
+      "authors": "Maud Delattre and Estelle Kuhn",
+      "version": "arXiv:1909.06094v2, 2023-02-06",
+      "url": "https://arxiv.org/pdf/1909.06094",
+      "read_scope": "PDF definitions in section2 and section3.1 Proposition3.1 with Fisher-identity explanation; no import of stochastic estimation convergence theorem",
+      "operation": "Marginal score is true conditional mean of original joint score",
+      "returned_result": "R10.1 conditional variance decomposition and actual-law numerical-probe estimand"
+    },
+    {
+      "title": "Finding the Observed Information Matrix When Using the EM Algorithm",
+      "authors": "Thomas A. Louis",
+      "version": "JRSS B44(2), 1982, 226–233",
+      "url": "https://markirwin.net/stat221/Refs/louis1982.pdf#page=3",
+      "read_scope": "Indexed primary PDF section3.1 and eqs3.1–3.3; full direct open unavailable",
+      "operation": "Missing-information subtraction, not free elimination of latent fluctuations",
+      "returned_result": "No inference from divergent full score to divergent observed score"
+    }
+  ],
+  "primary_search": "SciSpace natural-language latent Fisher question, web primary title lookup, System1 verification and arXiv PDF open",
+  "new_genuine_cycles": 1,
+  "new_Wilson_MC": false,
+  "new_Lean": false,
+  "external_models": false,
+  "next_gate": "Actual conditional private-compensation factor and same-source Fisher covariance, with unequal center priors."
+}

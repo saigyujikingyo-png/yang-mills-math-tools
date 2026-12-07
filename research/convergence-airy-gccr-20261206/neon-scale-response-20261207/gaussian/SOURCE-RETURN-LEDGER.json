@@ -1,0 +1,56 @@
+{
+  "schema_version": 1,
+  "agent": "/root/scale_local_gaussian",
+  "date": "2026-12-07",
+  "baseline": "f9e888ab0687965b25f1b01fd4976a2c72aab90d",
+  "gate": "P1-COARSE-FORCED-LABEL-OVERLAP",
+  "cycle_count": 3,
+  "cycles": [
+    {
+      "id": "GA1",
+      "trigger_file": "GA1-TRIGGER.json",
+      "trigger_saved_before_retrieval": true,
+      "sources": [
+        {"title": "The Bayesian Approach to Inverse Problems", "authors": "Dashti and Stuart", "primary_url": "https://arxiv.org/pdf/1302.6989v4", "actually_read": "Theorems 7.33, 7.35 and Remark 7.36; Cameron-Martin and Feldman-Hajek conditions", "web_refs": ["turn970066973view0", "turn231037502view0"], "scope": "Gaussian equivalence prerequisites, not Wilson continuum control"},
+        {"title": "Relative Entropy and Mutual Information in Gaussian Statistical Field Theory", "authors": "Schroefl and Floerchinger", "primary_url": "https://arxiv.org/html/2307.15548v2", "actually_read": "Gaussian measure equivalence and boundary-domain distinctions", "web_refs": ["turn715777106view0"], "scope": "Scalar Gaussian fields"}
+      ],
+      "scispace_ids": ["equivalence-of-measures-and-asymptotically-optimal-linear-1h5i9qvv"],
+      "rejected_locator": {"url": "https://arxiv.org/abs/2106.01712", "reason": "Resolved to a different constrained-GMRF paper; not used as the intended covariance-equivalence source"},
+      "new_return": "Exact Gaussian affinity formula and dimension-independent relative-HS budget; analytic smooth-kernel and soft-mode countercontrols",
+      "return_file": "GA1-RETURN.md",
+      "evidence": "PROVED-DRAFT; independently executable algebraic checks"
+    },
+    {
+      "id": "GA2",
+      "trigger_file": "GA2-TRIGGER.json",
+      "trigger_saved_before_retrieval": true,
+      "sources": [
+        {"title": "The Fisher Geometry and Geodesics of the Multivariate Normals, without Differential Geometry", "authors": "Lawson, Burrage, Mengersen and dos Santos", "primary_url": "https://arxiv.org/pdf/2306.01278", "actually_read": "Gaussian Fisher metric, especially Eq. (23)", "web_refs": ["turn828501476view1", "turn988399157view0"], "scope": "Gaussian statistical manifold"},
+        {"title": "The Fisher-Rao Distance between Multivariate Normal Distributions: Special Cases, Bounds and Applications", "authors": "Pinele, Strapasson and Costa", "primary_url": "https://www.mdpi.com/1099-4300/22/4/404", "actually_read": "Section 2 and Eq. (7)", "web_refs": ["turn828501476view2", "turn988399157view1"], "scope": "Metric formula, not the original Wilson interpolation"},
+        {"title": "Relative Entropy and Mutual Information in Gaussian Statistical Field Theory", "authors": "Schroefl and Floerchinger", "primary_url": "https://arxiv.org/html/2307.15548v2", "actually_read": "Theorem 10 and proof, Lemmas 8-9, interior-buffer domain/range estimates", "web_refs": ["turn828501476view0", "turn988399157view2"], "scope": "Interior equivalence of massive scalar Gaussian boundary laws; no quantitative alpha or massless gauge theorem imported"}
+      ],
+      "scispace_ids": ["the-fisher-rao-distance-between-multivariate-normal-5awkhdq68j", "a-simple-approximation-method-for-the-fisher-rao-distance-yqvzcf90"],
+      "new_return": "Explicit elliptic relative-covariance certificate giving O(alpha^2) length; rational 4D spectral tail certificate; path-versus-endpoint and U1 mean-shift guards",
+      "return_file": "GA2-RETURN.md",
+      "evidence": "PROVED-DRAFT conditional theorem; exact rational spectral sum/tail; numerical free-scalar lattice diagnostics"
+    },
+    {
+      "id": "GA3",
+      "trigger_file": "GA3-TRIGGER.json",
+      "trigger_saved_before_retrieval": true,
+      "sources": [
+        {"title": "Renyi Divergence and Kullback-Leibler Divergence", "authors": "van Erven and Harremoes", "primary_url": "https://arxiv.org/pdf/1206.2459", "actually_read": "Theorem 1 and proof, Example 2 common-kernel data processing, Theorem 9", "web_refs": ["turn833529063view0", "turn842165991view0", "turn842165991view1"], "scope": "Probability data processing; not a dynamical field estimate"},
+        {"title": "Relative Entropy and Mutual Information in Gaussian Statistical Field Theory", "authors": "Schroefl and Floerchinger", "primary_url": "https://arxiv.org/html/2307.15548v2", "actually_read": "Eqs. (50)-(51) explicit Gaussian block covariance and cross-region Markov discussion", "web_refs": ["turn833529063view1", "turn833529063view2"], "scope": "Cross-window covariance must be retained; heuristic general area-law comments are not used as proved inputs"}
+      ],
+      "scispace_ids": ["r-enyi-divergence-and-kullback-leibler-divergence-4usw6blggj"],
+      "search_repair": "Initial broad SciSpace query returned recent derivative papers; exact-title query retrieved intended primary work. Derivative hits unused.",
+      "new_return": "Exact class-prior and conditional-affinity chain; Gaussian joint-vs-marginal counterexample; source-preserving finite Wilson common collar-kernel lemma",
+      "return_file": "GA3-RETURN.md",
+      "evidence": "PROVED-DRAFT elementary identities and finite Wilson factorization under stated hypotheses"
+    }
+  ],
+  "three_lab_scope": "No unverified OpenAI, Anthropic or Google source theorem is used. These three targeted events retrieve the primary mathematical mechanisms needed by their triggers; they do not imply access to private models.",
+  "checks": {"script": "ga_checks.py", "output": "GA-CHECKS.jsonl", "result": "ALL_CHECKS_PASSED", "scope": "Exact formulas plus separately labelled floating-point diagnostics, no MCMC or Wilson gap experiment"},
+  "additional_review": "SC1-SCOPED-REVIEW.md is a separate child-agent analytical review and is not counted as a new ETD cycle.",
+  "open_inputs": ["actual Wilson/source-preserving local Gaussian comparison", "cutoff-uniform elliptic and zero-mode budgets", "non-Gaussian affinity remainder", "class-prior balance", "collar-law/conditional-interface overlap", "physical mass gap"]
+}

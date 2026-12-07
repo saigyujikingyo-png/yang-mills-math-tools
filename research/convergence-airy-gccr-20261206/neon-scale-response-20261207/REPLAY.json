@@ -1,0 +1,69 @@
+{
+  "date": "2026-12-07",
+  "status": "PASS",
+  "baseline": "f9e888ab0687965b25f1b01fd4976a2c72aab90d",
+  "concurrent_integrated_checkpoint": "c04b5db83c1d8f2bdf0c2735df1235d62ce7164c",
+  "checkers_replayed": 6,
+  "records": [
+    {
+      "script": "fisher/coarse_fisher_checks.py",
+      "script_sha256": "9b03b05d48a2e001cdd93349c99d2e877a2778b924800df4da6f2e314ef921a7",
+      "author_log": "fisher/COARSE-FISHER-CHECKS.txt",
+      "output_sha256": "6eaf73132599e471e2dc6e35594a671c4b45cd50a7de90eecbbf415d6bb9b227",
+      "byte_identical": true,
+      "exit_code": 0,
+      "stderr_empty": true
+    },
+    {
+      "script": "gaussian/ga_checks.py",
+      "script_sha256": "9dfb474df1086b6b5ba444dd2cd36c2e4a280a86de45ee77193c4c80af9f03c2",
+      "author_log": "gaussian/GA-CHECKS.jsonl",
+      "output_sha256": "b8516745781c2140e62fb14127512dd3245d10289a9e18439ce411286a8088a9",
+      "byte_identical": true,
+      "exit_code": 0,
+      "stderr_empty": true
+    },
+    {
+      "script": "compact/compact_checks.py",
+      "script_sha256": "fb564e53f5d622db1b800e31bde7411053be77850c5fc7904712e619e3b8f4f3",
+      "author_log": "compact/SC-CHECKS.json",
+      "output_sha256": "d8d9ad170abcf52c7d365e4310f27bbd80405861ad37fbaf454d1ee1bd7d26ca",
+      "byte_identical": true,
+      "exit_code": 0,
+      "stderr_empty": true
+    },
+    {
+      "script": "cut/r10_checks.py",
+      "script_sha256": "e2bc18b542b37f13ce30ef4dadc12d7f5289e147c0ac4d74857c03593f9f7c16",
+      "author_log": "cut/R10-CHECKS.json",
+      "output_sha256": "6b63131e4f4dc863785ed2a927268ca380e2477156985e78b4cd6da859c64f31",
+      "byte_identical": true,
+      "exit_code": 0,
+      "stderr_empty": true
+    },
+    {
+      "script": "fisher/concurrent_etd13_review_checks.py",
+      "script_sha256": "574d8ad87eec07f3b016aed63058027cccb70c10fee8f38c2c96235c022d5046",
+      "author_log": "fisher/CONCURRENT-ETD13-REVIEW-CHECKS.txt",
+      "output_sha256": "632dd3e67fd74a4ca8216c94b4b076bbde68559d18fba795868177388691263e",
+      "byte_identical": true,
+      "exit_code": 0,
+      "stderr_empty": true
+    },
+    {
+      "script": "gaussian/ci2_reconstruct.py",
+      "script_sha256": "9e15e210645f5e5b41ca3d4add2df76acadd6a49b38e6b53454a8e38d1155561",
+      "author_log": "gaussian/CI2-INDEPENDENT-RECONSTRUCTION.jsonl",
+      "output_sha256": "bcb7205c79ac3d34282d1aac5225b81e3473991a8442286f3f1a219d74e9da35",
+      "byte_identical": true,
+      "exit_code": 0,
+      "stderr_empty": true
+    }
+  ],
+  "original_ETD13_archive_replayed": false,
+  "new_independent_CI2_reconstruction_replayed": true,
+  "new_production_Wilson_MC": false,
+  "new_Lean": false,
+  "cycle_credit_for_replays": 0,
+  "note": "Rational/integer controls and labelled floating diagnostics retain their different evidence grades."
+}

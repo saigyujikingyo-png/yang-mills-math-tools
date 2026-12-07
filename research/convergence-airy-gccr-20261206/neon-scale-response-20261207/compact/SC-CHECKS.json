@@ -1,0 +1,343 @@
+{
+  "date": "2026-12-07",
+  "repository_head_read_only": "f9e888ab0687965b25f1b01fd4976a2c72aab90d",
+  "scope": "SC1--SC3 finite algebra and quadratic-reference diagnostics; no Wilson MC, continuum gap proof or external audit.",
+  "records": [
+    {
+      "name": "SC1 Wilson commutator quartic identity",
+      "evidence": "EXACT-FINITE-CHECK",
+      "cases": 729,
+      "passed": true,
+      "details": "All 27x27 rational stereographic quaternion pairs; direct fourfold multiplication."
+    },
+    {
+      "name": "SC1 commuting tube bounds",
+      "evidence": "EXACT-FINITE-CHECK",
+      "cases": 2048,
+      "passed": true,
+      "details": {
+        "sample_max_Q": "9",
+        "analytic_Q_bound": 18,
+        "not_an_integral_estimator": true
+      }
+    },
+    {
+      "name": "SC1 single-twist zero-action representatives",
+      "evidence": "EXACT-FINITE-CHECK",
+      "cases": 96,
+      "passed": true,
+      "details": "All choices of two distinct Pauli axes, axis signs and two remaining central holonomies."
+    },
+    {
+      "name": "SC1 exact Hessian normal ranks",
+      "evidence": "EXACT-FINITE-CHECK",
+      "cases": 3,
+      "passed": true,
+      "details": {
+        "normal_eigenvalues_up_to_common_normalization": [
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          8,
+          8,
+          8
+        ],
+        "gauge_nullity": 3
+      }
+    },
+    {
+      "name": "SC1 quartic Hamiltonian dilation",
+      "evidence": "EXACT-FINITE-CHECK",
+      "cases": 1,
+      "passed": true,
+      "details": "q=g^(2/3)y makes both kinetic and quartic energies scale as g^(2/3); does not identify a thermal state with a vacuum."
+    },
+    {
+      "name": "SC2 compact color phases",
+      "evidence": "EXACT-FINITE-CHECK",
+      "cases": 3,
+      "passed": true,
+      "details": [
+        [
+          "1/2",
+          "1/2"
+        ],
+        [
+          "0",
+          "1/2"
+        ],
+        [
+          "1/2",
+          "0"
+        ]
+      ]
+    },
+    {
+      "name": "SC2 finite compact heat sums",
+      "evidence": "NUMERICAL-DIAGNOSTIC",
+      "precision_digits": 70,
+      "cases": 80,
+      "passed": true,
+      "details": {
+        "maximum_ratio_to_analytic_bound": "0.877096978490754018264721298653",
+        "length": 1
+      }
+    },
+    {
+      "name": "SC2 exact-spectrum formula sampled numerically",
+      "evidence": "NUMERICAL-DIAGNOSTIC",
+      "precision_digits": 70,
+      "cases": 6,
+      "passed": true,
+      "details": [
+        {
+          "N2": 2,
+          "N3": 3,
+          "gap": "4.0",
+          "lower": "1.777777777777777777777778"
+        },
+        {
+          "N2": 3,
+          "N3": 3,
+          "gap": "9.0",
+          "lower": "4.0"
+        },
+        {
+          "N2": 4,
+          "N3": 6,
+          "gap": "4.287187078897963303560859",
+          "lower": "1.777777777777777777777778"
+        },
+        {
+          "N2": 5,
+          "N3": 7,
+          "gap": "4.951556604879043688194884",
+          "lower": "2.040816326530612244897959"
+        },
+        {
+          "N2": 8,
+          "N3": 12,
+          "gap": "4.36149423499925929603287",
+          "lower": "1.777777777777777777777778"
+        },
+        {
+          "N2": 16,
+          "N3": 24,
+          "gap": "4.380230976609069493986546",
+          "lower": "1.777777777777777777777778"
+        }
+      ]
+    },
+    {
+      "name": "SC2 per-area heat density",
+      "evidence": "NUMERICAL-DIAGNOSTIC",
+      "precision_digits": 70,
+      "cases": 18,
+      "passed": true,
+      "details": {
+        "max_ratio_to_large_time_bound": "0.000543978065970057758261760095734",
+        "same_a_in_all_four_directions": true
+      }
+    },
+    {
+      "name": "SC3 four-bit twist classification",
+      "evidence": "EXACT-FINITE-CHECK",
+      "cases": 16,
+      "passed": true,
+      "details": {
+        "all_ranks": {
+          "0": 1,
+          "2": 11,
+          "4": 4
+        },
+        "fixed_m23_one_ranks": {
+          "0": 0,
+          "2": 4,
+          "4": 4
+        },
+        "labels": [
+          {
+            "label": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "rank": 0,
+            "pf": 0
+          },
+          {
+            "label": [
+              0,
+              0,
+              0,
+              1
+            ],
+            "rank": 2,
+            "pf": 0
+          },
+          {
+            "label": [
+              0,
+              0,
+              1,
+              0
+            ],
+            "rank": 2,
+            "pf": 0
+          },
+          {
+            "label": [
+              0,
+              0,
+              1,
+              1
+            ],
+            "rank": 2,
+            "pf": 0
+          },
+          {
+            "label": [
+              0,
+              1,
+              0,
+              0
+            ],
+            "rank": 2,
+            "pf": 0
+          },
+          {
+            "label": [
+              0,
+              1,
+              0,
+              1
+            ],
+            "rank": 2,
+            "pf": 0
+          },
+          {
+            "label": [
+              0,
+              1,
+              1,
+              0
+            ],
+            "rank": 2,
+            "pf": 0
+          },
+          {
+            "label": [
+              0,
+              1,
+              1,
+              1
+            ],
+            "rank": 2,
+            "pf": 0
+          },
+          {
+            "label": [
+              1,
+              0,
+              0,
+              0
+            ],
+            "rank": 2,
+            "pf": 0
+          },
+          {
+            "label": [
+              1,
+              0,
+              0,
+              1
+            ],
+            "rank": 4,
+            "pf": 1
+          },
+          {
+            "label": [
+              1,
+              0,
+              1,
+              0
+            ],
+            "rank": 2,
+            "pf": 0
+          },
+          {
+            "label": [
+              1,
+              0,
+              1,
+              1
+            ],
+            "rank": 4,
+            "pf": 1
+          },
+          {
+            "label": [
+              1,
+              1,
+              0,
+              0
+            ],
+            "rank": 2,
+            "pf": 0
+          },
+          {
+            "label": [
+              1,
+              1,
+              0,
+              1
+            ],
+            "rank": 4,
+            "pf": 1
+          },
+          {
+            "label": [
+              1,
+              1,
+              1,
+              0
+            ],
+            "rank": 2,
+            "pf": 0
+          },
+          {
+            "label": [
+              1,
+              1,
+              1,
+              1
+            ],
+            "rank": 4,
+            "pf": 1
+          }
+        ]
+      }
+    },
+    {
+      "name": "SC3 parity projection, direct finite gas enumeration",
+      "evidence": "EXACT-FINITE-CHECK",
+      "cases": 21,
+      "passed": true,
+      "details": "All three-state cells enumerated for M=1..7 and three rational activities; no closed formula used in the enumeration."
+    },
+    {
+      "name": "SC3 finite-gas exponential comparison",
+      "evidence": "NUMERICAL-DIAGNOSTIC",
+      "precision_digits": 70,
+      "cases": 21,
+      "passed": true,
+      "details": "70-digit guard for b<=exp(-4 M zeta); the logarithmic series proof is analytic."
+    }
+  ],
+  "all_passed": true,
+  "script_sha256": "fb564e53f5d622db1b800e31bde7411053be77850c5fc7904712e619e3b8f4f3"
+}

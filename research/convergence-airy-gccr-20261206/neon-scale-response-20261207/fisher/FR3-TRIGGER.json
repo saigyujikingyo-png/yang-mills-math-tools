@@ -1,0 +1,9 @@
+{
+  "cycle_id": "FR3",
+  "date": "2026-12-07",
+  "baseline": "f9e888ab0687965b25f1b01fd4976a2c72aab90d",
+  "gate": "P1-COARSE-FORCED-LABEL-OVERLAP",
+  "pre_retrieval_obstacle": "FR2 needs the actual coarse law and observed score covariance; fitted beta_F or APE samples do not certify the exact pushforward. A pointwise positive SW3 weight envelope controls masses, but differentiating an arbitrary approximation can introduce unbounded score error. Need a quantitative conditional-response comparison that keeps the original score.",
+  "planned_primary_retrieval": "Bounded likelihood-ratio comparison for total variation and conditional expectations, followed by a positive-envelope Fisher certificate; inspect SW3 and exact effective Walsh eligibility.",
+  "status": "TRIGGER-SAVED-BEFORE-FR3-RETRIEVAL"
+}

@@ -1,0 +1,21 @@
+# Root integration review — scope and corrections
+
+2026-12-07. This is a same-team analytical review, not external independent expert review or Lean verification. Reviews and replays do not add ETD cycles.
+
+## Reviewed implications
+
+- **FR1:** verified the conditional-score covariance, the square-root metric half factor, support-dependent threshold and scalar-prior factor. The stronger concurrent CF1 amplitude bound is retained as an additional finite estimate. No numerical value of the actual SU2 covariance is supplied.
+- **FR2:** verified the exact total-variance decomposition, binary influence bound and shared-background countercontrol. Wu's sampler inequality does not identify the physical Wilson transfer gap. The actual background marginal includes its conditional center partition tilt.
+- **FR3:** root and a separate compactification subagent independently checked the conditional density-ratio domination, standard-deviation quotient argument and `2 beta A delta` constant; see [compact/FR3-SCOPED-REVIEW.md](compact/FR3-SCOPED-REVIEW.md). The original score is essential; derivative approximation is not inferred from weight approximation. A moving source contributes its own score and is outside the Wilson-only oscillation formula unless paid.
+- **GA1–GA2:** checked the Gaussian affinity derivative, covariance/mean Fisher formula, operator rescaling and Schatten bound. For `S=C_hat^(-1/2) A^(-1/2)`, the quadratic form inequality indeed gives `||S||<=c^(-1/2)`. The four-dimensional shell count `64 n^3+16 n` and tail `20/m^4` are valid. This does not prove the operator hypothesis for the massless twisted gauge law or its interacting source.
+- **GA3:** checked prior extraction, conditional-affinity disintegration and common Wilson collar kernel. The conditional good-set law is the Hellinger bridge. Complete collar data cannot be replaced by two holonomies without a new sufficiency result. The common-kernel lemma also holds in U1 and is not non-Abelian dynamics.
+- **SC1:** root checked the exact quaternion commutator identity, four isolated projective-flat gauge orbits and nondegenerate normal Hessian; a separate Gaussian subagent checked the tube volume and finite ratio consequence in [gaussian/SC1-SCOPED-REVIEW.md](gaussian/SC1-SCOPED-REVIEW.md). Accept only the finite micro-model upper bound, not a full fixed-physical-volume asymptotic.
+- **SC2:** checked compact color phases, sine lower bound, folded theta sums and area-normalized long-direction heat estimate. Infrared quadratic determinant control does not include a UV determinant or interacting spectrum.
+- **SC3:** checked the fixed-magnetic four/four split and all-multiplicity parity projection. Root read Ueltschi's original theorem and Eq.(4), including the `n` factor for a cluster coefficient already containing `1/n!`. Integrated rooted bound gives `E_odd <= 2 zeta A/3` at `a=log2`, hence exponent `8 zeta A/3`. A separate Gaussian subagent also checked these constants. The assumptions require a real repulsive gas and an actual area-uniform activity bound; no Yang–Mills representation is inferred.
+- **R10:** a separate Fisher subagent reviewed the entire return, [fisher/R10-INDEPENDENT-REVIEW.md](fisher/R10-INDEPENDENT-REVIEW.md). It requested explicit extra-prior normalization. Root repaired R10.3p: the numerator contains `sqrt(pi_+ pi_-)`, and 80 high-precision controls of that identity were added. The finite Bianchi countercontrol refutes the nonvanishing order-one lower-scale inference, not the literal statement that a bounded plaquette has variance O(1).
+
+## Publication-level qualifications
+
+The packet is reviewed only for the displayed finite implications and conditional estimates. No new external mathematical source package, Monte Carlo claim in the incoming report or prior source Lean archive has been validated. Checks are separately labelled exact rational/integer, high-precision numerical identities, or ordinary free-field floating diagnostics. No new production SU2/U1 Monte Carlo or Lean replay occurred.
+
+The actual physical coarse covariance, prior balance, marked parity distribution, Yang–Mills-to-gas identification and the original P2/P3 requirements remain OPEN. The concurrent ETD13 review and reconstructed finite matrices are documented separately and do not increase this packet's count of ten new ETD cycles.

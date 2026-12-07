@@ -1,0 +1,37 @@
+{
+  "status": "PASS",
+  "pair_exact_cases": 20,
+  "generic_projection_exact_cases": 80,
+  "generic_affinity_diagnostics": 80,
+  "external_prior_affinity_diagnostics": 80,
+  "max_affinity_error_70_digits": "1.81114e-71",
+  "deleted_cube_exact_cases": 4,
+  "length_diagnostics": [
+    {
+      "n_pairs": 1,
+      "beta": "0.2",
+      "length": "0.03896687761704450419299238",
+      "endpoint_normalized_affinity": "1",
+      "midpoint_observed_fisher": "0",
+      "midpoint_full_fisher": "0.32"
+    },
+    {
+      "n_pairs": 4,
+      "beta": "2.0",
+      "length": "2.385292254189015029563177",
+      "endpoint_normalized_affinity": "1",
+      "midpoint_observed_fisher": "0",
+      "midpoint_full_fisher": "128.0"
+    },
+    {
+      "n_pairs": 16,
+      "beta": "4.0",
+      "length": "6.07601384337678949178205",
+      "endpoint_normalized_affinity": "1",
+      "midpoint_observed_fisher": "0",
+      "midpoint_full_fisher": "2048.0"
+    }
+  ],
+  "physical_Wilson_MC": false,
+  "new_Lean": false
+}

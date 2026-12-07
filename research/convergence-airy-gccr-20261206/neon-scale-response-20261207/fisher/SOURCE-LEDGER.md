@@ -1,0 +1,30 @@
+# FR1–FR3 source and provenance ledger
+
+Round 2026-12-07. Local repository baseline `f9e888ab0687965b25f1b01fd4976a2c72aab90d`. Child workstream `/root/scale_fisher_coarse`. These are three linked NEW obstacle-triggered retrieval-and-return events, not three reviews of the same calculation. Pre-retrieval trigger files are retained. Later independent review of root R10 is excluded from the count.
+
+## New primary retrievals
+
+| Cycle | Obstacle-directed SciSpace discovery | Primary source and actual read scope | Returned mechanism |
+| --- | --- | --- | --- |
+| FR1 | Natural-language question about Fisher information under a statistic/conditioning and thermodynamic length; discovery IDs `information-graphs-of-statistical-summaries-pcomagw8pdcg`, `information-geometry-and-sufficient-statistics-1yrwl0mf9vkt` were not promoted into proof | David Pollard, *A note on insufficiency and preservation of Fisher information*, [arXiv:1107.3797v2](https://arxiv.org/pdf/1107.3797), Theorem 7, DQM assumptions and opening of its §5 proof. Gavin Crooks, *Measuring Thermodynamic Length*, PRL99 100602, [author PDF](https://threeplusone.com/pubs/Crooks2007c.pdf), equations (1)–(7) and path-dependence paragraph. | Actual projected-score covariance and an area/coefficient-dependent threshold. Finite bounded proof derived in FR1; no source theorem asserting gauge dynamics. |
+| FR2 | Natural-language question about Dobrushin covariance comparison for Gibbs measures with a shared background. SciSpace IDs `poincare-and-transportation-inequalities-for-gibbs-measures-2u68jyj7rp` and `concentration-inequalities-for-functions-of-gibbs-fields-4f75jm9q99`; Külske abstract discovery only | Liming Wu, *Poincare and transportation inequalities for Gibbs measures under the Dobrushin uniqueness condition*, Ann. Probab.34(5), 1960–1989 (2006), [arXiv:math/0611635](https://arxiv.org/pdf/math/0611635), §2.1 definition, Theorem 2.1 and §2.3 Proposition 2.5/semigroup proof and commutator setup. The complete paper was available, not fully audited. | Conditional-center Poincare bound plus the indispensable actual-background total-variance term; exact shared-background control. |
+| FR3 | Exact question: "How can bounded likelihood ratios between two probability measures control total variation distance and differences of conditional expectations under a shared observation?" SciSpace ID `bounding-distributional-errors-via-density-ratios-ut2lul05sz`, also journal match `bounding-distributional-errors-via-density-ratios-1e77fazg6k` | Dümbgen–Samworth–Wellner, *Bounding distributional errors via density ratios*, [arXiv:1905.03009v6](https://arxiv.org/pdf/1905.03009), Proposition 1/equation (2) and §5.1 proof, PDF pp.2–3 and16–17. Sason–Verdu [arXiv:1508.00335v7](https://arxiv.org/pdf/1508.00335) opened for introduction/discovery only, not used as a theorem dependency. | Conditional likelihood-ratio comparison + standard-deviation triangle gives an ORIGINAL-score Fisher certificate from pointwise positive envelopes. |
+
+Relevant tool source references for root re-opening: FR1 Pollard `turn525570534view0`, Crooks `turn334755566view1`; FR2 Wu `turn370467202view0`; FR3 density ratios `turn841093800view0`, proof `turn795147730view0`. These references are tool-local provenance aids, not substitutes for the primary links.
+
+## Inherited repository inputs actually read
+
+- `CB3A-WEIGHTED-TOPOLOGY.md`: all-center-character/filling eligibility, weighted incidence budget, original .0100441104 tree threshold and relative RG error.
+- `CB-Z2-ETD05.md` §§2–3.3: later .07063912144656 parity-aware count, exact arbitrary-background Z2 envelope, conditional Tomar/aspect-ratio boundary. No new Tomar proof was read or imported in this workstream.
+- `etd12-source-response-20261206/sweep/SW3-RESULT.md`: full positive Poisson polynomial, source-uniform sandwich, scalar and all-spin price; finite-rank exceptions retained.
+- `etd12-source-response-20261206/SOURCE-INTAKE.md` and `RESEARCH-SOURCES.md`: pinned three-lab proof/provenance cards reused below. Their earlier reported source readings are not relabelled as fresh full proof audits.
+
+## Three-lab cards reused with scope
+
+- **OpenAI public-source discipline / actual relative normalization:** Family 381 source/formal-scope distinction and the November matching adapter in the pinned prior source intake; the new return uses neither smooth-four-manifold topology nor a source title as a Wilson RG theorem. Original sources [Family 381](https://github.com/openai/math/tree/14ea6cac63e09eabec378c78c21b8c106640cc33) and [November manuscript](https://github.com/yang-mills-group/OpenAI-informal-20261115/blob/6ca21d98b4022263fd7f2a3de5b5913b8495ee02/continuum-yang-mills-theory.pdf).
+- **Anthropic public proof/provenance discipline:** [zeta23 README, commit6bb031d7](https://github.com/anthropics/formal-math/blob/6bb031d7ecd6f25331359cd20e5d4333f389da9b/zeta23/README.md). Mathematical manuscript attribution and Claude formalization attribution remain distinct. Only explicit-assumption, failed-implication and certificate discipline reused; no number-theory result imported.
+- **Google DeepMind public workflow:** [Aletheia README, commitcec5818b](https://github.com/google-deepmind/superhuman/blob/cec5818b73529a492d37c2cdc09e45d21dd368a0/aletheia/README.md). Generator/verifier/reviser and source/output separation reused; no claim that a separate Aletheia or Gemini session executed this work.
+
+## What was actually checked
+
+`coarse_fisher_checks.py` executes rational finite controls for the shared-background decomposition, conditional interdependence, original-score sandwich, derivative trap, multicharacter decimation and positive all-spin response-tail budgets. Its transcendental threshold table and Walsh floating reconstruction are separately marked numerical diagnostics of explicit formulas. No production Wilson MC, formal Lean run, continuum theorem, or independently run Fable review was performed by this child workstream. The primary new results are finite-measure PROVED-DRAFTs with exact finite countercontrols; physical input remains OPEN.

@@ -1,0 +1,36 @@
+{
+  "baseline": "f9e888ab0687965b25f1b01fd4976a2c72aab90d",
+  "date": "2026-12-07",
+  "scope": "Three linked child ETD events; no review/replay/publication counted",
+  "events": [
+    {
+      "id": "FR1",
+      "trigger": "FR1-TRIGGER.json",
+      "return": "FR1-COARSE-FISHER.md",
+      "primary_sources": ["https://arxiv.org/pdf/1107.3797", "https://threeplusone.com/pubs/Crooks2007c.pdf"],
+      "new_result": "Actual observed covariance/coefficient sufficient budget with correct half-factor, support dependence and exact product-center path threshold; reconciles CB3A versus CB-Z2 constants.",
+      "status": "PROVED-DRAFT finite law; threshold decimals NUMERICAL-DIAGNOSTIC",
+      "exposed_next_obstacle": "No actual covariance estimate follows from absorbing the center-even background."
+    },
+    {
+      "id": "FR2",
+      "trigger": "FR2-TRIGGER.json",
+      "return": "FR2-BACKGROUND-SUSCEPTIBILITY.md",
+      "primary_sources": ["https://arxiv.org/pdf/math/0611635"],
+      "new_result": "Two-level conditional-center/background susceptibility sufficient certificate with explicit Dobrushin multi-character influence budget; exact shared-background area-squared variance control.",
+      "status": "PROVED-DRAFT and EXACT-FINITE-CONTROL; physical covariance input CONDITIONAL",
+      "exposed_next_obstacle": "The actual coarse law and original score must be evaluated with certified error, not fitted beta_F or independent APE law."
+    },
+    {
+      "id": "FR3",
+      "trigger": "FR3-TRIGGER.json",
+      "return": "FR3-CERTIFIED-RESPONSE.md",
+      "primary_sources": ["https://arxiv.org/pdf/1905.03009"],
+      "new_result": "Positive-envelope conditional-response transfer: sqrt(I_actual)<=kappa^-1/2 sqrt(I_probe_original_score)+osc(score)(1-kappa); explicit SW3 all-spin price, derivative counterexample and exact multicharacter coarse-action control.",
+      "status": "PROVED-DRAFT; rational checks EXACT-FINITE-CONTROL",
+      "remaining_gate": "Certify actual SU2 source/twist/coarse observation I_probe and scalar prior, then pay RG and continuum interfaces. No actual beta_F .5 or1 threshold certified."
+    }
+  ],
+  "excluded_from_cycle_count": ["independent R10 review", "exact replay", "source reopens", "integration or publication"],
+  "total_new_cycles": 3
+}

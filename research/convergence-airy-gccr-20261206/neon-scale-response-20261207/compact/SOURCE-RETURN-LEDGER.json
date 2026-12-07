@@ -1,0 +1,170 @@
+{
+  "date": "2026-12-07",
+  "repository_head_read_only": "f9e888ab0687965b25f1b01fd4976a2c72aab90d",
+  "cycles": [
+    {
+      "id": "SC1",
+      "trigger_file": "SC1-TRIGGER.json",
+      "trigger_before_primary_retrieval": true,
+      "source_ids": [
+        "SC-S1-ASANO-NISHIMURA",
+        "SC-S2-AUSTING-WHEATER",
+        "SC-S3-GROUND-STATE-METAMORPHOSIS"
+      ],
+      "new_return": "Explicit logarithmic commuting-tube lower bound; exact one-vertex periodic/twisted Wilson ratio upper bound; thermal-versus-vacuum dilation guard.",
+      "artifact": "SC1-RETURN.md",
+      "evidence": "PROVED-DRAFT finite model; primary-scope correction for full theory",
+      "next_obstacle": "Long-area volume factors in a twisted compactification Gaussian reference."
+    },
+    {
+      "id": "SC2",
+      "trigger_file": "SC2-TRIGGER.json",
+      "trigger_before_primary_retrieval": true,
+      "source_ids": [
+        "SC-S4-TANIZAKI-UNSAL"
+      ],
+      "new_return": "Discrete compact gap and explicit heat-density/IR determinant bound per noncompact physical area, uniform in a and long lengths.",
+      "artifact": "SC2-RETURN.md",
+      "evidence": "PROVED-DRAFT quadratic reference",
+      "next_obstacle": "Topological sector restriction and uniform interacting vortex activity."
+    },
+    {
+      "id": "SC3",
+      "trigger_file": "SC3-TRIGGER.json",
+      "trigger_before_primary_retrieval": true,
+      "source_ids": [
+        "SC-S4-TANIZAKI-UNSAL",
+        "SC-S5-UELTSCHI"
+      ],
+      "new_return": "Fixed m23 label correction; exact parity resummation; explicit repulsive-gas sufficient condition zeta B<=log2/2 gives imbalance<=exp(-8 zeta A/3).",
+      "artifact": "SC3-RETURN.md",
+      "evidence": "PROVED-DRAFT gas theorem; CONDITIONAL YM transfer",
+      "next_obstacle": "Actual Wilson-to-gas normalized comparison, determinants, stability, full sectors and widening compactification."
+    }
+  ],
+  "sources": [
+    {
+      "id": "SC-S1-ASANO-NISHIMURA",
+      "title": "The dynamics of zero modes in lattice gauge theory — difference between SU(2) and SU(3) in 4D",
+      "authors": "Yuhma Asano; Jun Nishimura",
+      "version": "arXiv:2303.01008v2, 2023-03-08",
+      "url": "https://arxiv.org/pdf/2303.01008",
+      "read_scope": "Original PDF sections3.1–4, especially equations3.16–3.18 and reduced-integral tail exponent; section5 numerical interpretation read but not promoted to theorem.",
+      "mechanism": "D4 SU2 is marginal between quadratic and quartic strata; logarithmic zero-mode divergence invalidates a finite saddle coefficient from regular-stratum dimension counting.",
+      "not_imported": "No exact simultaneous continuum fixed-physical-volume ratio or rigorous Polyakov concentration law.",
+      "cycles": [
+        "SC1"
+      ],
+      "local_pdf_sha256": "695ffdbb550dd61f406fd36d2c92ff2591ae28fc977a75a7079c93383d1cd920",
+      "web_refs": [
+        "turn936690738view1"
+      ],
+      "scispace_ids": [
+        "the-dynamics-of-zero-modes-in-lattice-gauge-theory-1b0f0ifd"
+      ]
+    },
+    {
+      "id": "SC-S2-AUSTING-WHEATER",
+      "title": "The Convergence of Yang-Mills Integrals",
+      "authors": "Peter Austing; John F. Wheater",
+      "version": "hep-th/0101071v2, 2001-01-15",
+      "url": "https://arxiv.org/pdf/hep-th/0101071",
+      "read_scope": "Original PDF section3 SU2 convergence analysis. AppendixA not claimed as fully read.",
+      "mechanism": "Reduced bosonic SU2 integral converges for D>=5; warns against a finite D4 Gaussian/quartic normalization.",
+      "not_imported": "No Wilson lattice-to-continuum comparison. Our explicit logarithmic tube lower bound is derived independently.",
+      "cycles": [
+        "SC1"
+      ],
+      "local_pdf_sha256": "68b45e269eeb258d12ee2c371b891e16e570577498d7cb17bb5e73ebf14a300f",
+      "web_refs": [
+        "turn435264987academia25"
+      ]
+    },
+    {
+      "id": "SC-S3-GROUND-STATE-METAMORPHOSIS",
+      "title": "Ground State Metamorphosis for Yang-Mills Fields on a Finite Periodic Lattice",
+      "authors": "A. González-Arroyo; J. Jurkiewicz; C. P. Korthals-Altes",
+      "version": "1981 report / 1982 publication; SciSpace metadata date not used",
+      "url": "https://ntrl.ntis.gov/NTRL/dashboard/searchResults/titleDetail/DE82903177.xhtml",
+      "read_scope": "Original report abstract only. Discovery pointer, not full proof dependency.",
+      "mechanism": "Abstract reports the D4 SU2 critical case and log correction. Prompted original Asano–Nishimura full-text reading.",
+      "not_imported": "No theorem imported from an unread body.",
+      "cycles": [
+        "SC1"
+      ],
+      "web_refs": [
+        "turn157579527search2"
+      ],
+      "scispace_ids": [
+        "ground-state-metamorphosis-for-yang-mills-fields-on-a-finite-2sppu5c892"
+      ]
+    },
+    {
+      "id": "SC-S4-TANIZAKI-UNSAL",
+      "title": "Center vortex and confinement in Yang-Mills theory and QCD with anomaly-preserving compactifications",
+      "authors": "Yuya Tanizaki; Mithat Ünsal",
+      "version": "arXiv:2201.06166v2, 2022-02-28",
+      "url": "https://arxiv.org/pdf/2201.06166",
+      "read_scope": "SC2: original PDF section2.2, equations2.14–2.19. SC3 after its new trigger: sections2.3.1–2.3.2, equations2.24–2.37. Abstract/intro scope statement also read. AppendixA was only identified, not claimed fully read.",
+      "mechanism": "Twisted color momenta remove compact adjoint zero modes; fractional charge is modulo integers; dilute-gas summation includes global sector projection.",
+      "not_imported": "The fluctuation prefactor K, interacting gas convergence, full physical spectrum and adiabatic continuation to R4 remain unpaid.",
+      "cycles": [
+        "SC2",
+        "SC3"
+      ],
+      "local_pdf_sha256": "98d3d37880028aaa13ee278e17b6752241c2f523124737fe2de742d7e7aa9d6a",
+      "web_refs": [
+        "turn437482652view0",
+        "turn610054787view1"
+      ],
+      "scispace_ids": [
+        "center-vortex-and-confinement-in-yang-mills-theory-and-qcd-12ymhrm9"
+      ]
+    },
+    {
+      "id": "SC-S5-UELTSCHI",
+      "title": "Cluster expansions & correlation functions",
+      "authors": "Daniel Ueltschi",
+      "version": "arXiv:math-ph/0304003v3, 2005-02-18; Moscow Mathematical Journal4 (2004)511–522",
+      "url": "https://arxiv.org/pdf/math-ph/0304003",
+      "read_scope": "Original PDF section2 Theorem1, equations1–4; displayed rooted-bound proof and exponential combinatorics.",
+      "mechanism": "Absolute activity domination and rooted-cluster bound with |1+f|<=1. Adapted explicitly to odd-parity connected-activity cancellation.",
+      "not_imported": "This repulsive-interaction hypothesis is not automatically valid for YM vortex–antivortex interactions.",
+      "cycles": [
+        "SC3"
+      ],
+      "local_pdf_sha256": "2cc3e036af5b2a46afe95acf0b5863fe5c7d31554debb10a2a5cade4122bdbfc",
+      "web_refs": [
+        "turn610054787view0"
+      ]
+    }
+  ],
+  "reused_three_lab_cards": [
+    {
+      "family": "OpenAI",
+      "scope": "Reuse the repository-pinned relative-normalization / marked-support / connected-activity discipline: compare sector ratios and cancel common even clusters before bounds. No OpenAI mathematical theorem is a hidden assumption of SC1–SC3.",
+      "public_entry": "https://github.com/yang-mills-group/OpenAI-YM-20261028/tree/3456e5e75cf8d4cd558955a5c7638fba2d68f464",
+      "status": "REUSED from frozen repository atlas; not reread or Lean-replayed in these three child cycles"
+    },
+    {
+      "family": "Anthropic",
+      "scope": "Reuse provenance and failure-ledger discipline. Explicitly distinguish manuscript authors from formalization attribution, and a finite countermodel from a continuum countertheorem.",
+      "public_entry": "https://github.com/anthropics/formal-math/tree/6bb031d7ecd6f25331359cd20e5d4333f389da9b",
+      "status": "REUSED from frozen repository atlas; no number-theory conclusion imported"
+    },
+    {
+      "family": "Google DeepMind",
+      "scope": "Reuse generate/verify/revise: every new obstacle had a saved trigger, targeted primary read, derived return, exact control and explicit surviving gate.",
+      "public_entry": "https://github.com/google-deepmind/superhuman/tree/cec5818b73529a492d37c2cdc09e45d21dd368a0/aletheia",
+      "status": "REUSED from frozen repository atlas; no assertion all listed artifacts were Aletheia-produced"
+    },
+    {
+      "family": "community / original authors",
+      "scope": "SciSpace and report abstracts used for discovery only; original arXiv PDFs are listed separately with read scope and SHA256.",
+      "public_entry": "https://arxiv.org/abs/2303.01008",
+      "status": "Targeted original-author full-text reading in this return"
+    }
+  ],
+  "review_scope": "SC1 reviewed separately by sibling subagent in same root session; no external Fable or Lean replay claimed. FR3-SCOPED-REVIEW is review only, not a fourth ETD cycle.",
+  "source_files_publication": "Raw PDFs/text are working retrieval copies only; publish links, read-scope records and hashes rather than these copies."
+}
