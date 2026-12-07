@@ -41,7 +41,7 @@ No top eigenspace or determinant parity has been discarded; the ordered gaps of 
 
 ## R4 BING-ENTROPY: all-gap scalar bracket and high-gap refinement
 
-Obstacle: even log-gap transport requires comparing distributions; want to remove the finite-dimensional angular integral with a uniformly paid scalar remainder. Retrieved Kent 1987 and Kume-Wood saddlepoint normalization context doi:10.1093/biomet/ast057 (publisher abstract, no asymptotic theorem imported). Derive explicit chart bounds including all degenerate parameters.
+Obstacle: even log-gap transport requires comparing distributions; want to remove the finite-dimensional angular integral with a uniformly paid scalar remainder. Retrieved Kent 1987 and Kume–Preston–Wood saddlepoint normalization context doi:10.1093/biomet/ast021 (publisher abstract, no asymptotic theorem imported). Derive explicit chart bounds including all degenerate parameters.
 
 Let P(r)=prod_i(1+r_i)^(-1/2). Project q to the three coordinates other than q0. The probability Haar density on the unit ball is pi^-2(1-|x|²)^(-1/2). Restrict |x_i|<=1/sqrt(6(1+r_i)); this has |x|²<=1/2, sum r_i x_i²<=1/2. Lower bound B>=8 exp(-1/2)/(6^(3/2) pi²) P> P/50. For upper, cover S3 by the four charts q_j²>=1/4. Each chart density in the other three coordinates <=2/pi², and contribution of r_j q_j²<=exp(-r_j/4), with r_0=0. Use int_-1^1 exp(-r x²)dx <=3/sqrt(1+r), and sqrt(1+r)e^-r/4<=2. Sum j gives B<=378/pi² P<42P. Therefore
  (1/50)e^lambda0 P <=Bcal(A)<=42 e^lambda0 P.
