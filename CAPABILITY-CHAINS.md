@@ -163,3 +163,20 @@ Next routing: actual fixed physical coarse/source law and marked scalar; exploit
 | ROT-FISHER | Integrate common SO3 root before absolute bounds; exact Z_m=Z_m^0 E_m^0 Gβ(M_m). Linear tensor mean vanishes; quadratic cost and proper signed-singular-value matching pay relative scalar, retaining actual reference likelihood. | All orientations integrated on ring, not fixed endpoints. Determinant sign matters. Actual reference moment/coupling and prior remain open. |
 
 Routing: CH3 is a concrete physical-scale mixed-error payoff, CH-DEC rejects its overretained singleton route. Focus on real collective tensor/shape distribution in fixed physical marked blocks (ROT-BLOCK), or matched reference tensor singular values (ROT-FISHER) with true scalar. Do not equate bare path mixing with physical field coverage or move a full-ring root average to fixed-endpoint bridge without paying endpoints. Preserve neutral/source/spatial-extension/continuum gates.
+
+## ETD17 — relative strong-tensor and positive Wilson heat-clock routes
+
+[Ten-return proof and source ledger](https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/dfc261b06b0ef22f5e3114f19fd6fadbf75814a4/research/convergence-airy-gccr-20261206/ETD17-BINGHAM-HEAT-CLOCK.md) — PROVED-DRAFT, not independently audited. Inherits the reviewed twelve-return packet; no recount. Fable remains paused.
+
+| Adapter | Paid result | Guard / remaining input |
+|---|---|---|
+| ALIGN-TRADEOFF / POLAR-ROTOR | Under inherited ETD11 common periodic joint tail, raw full-width one-step ROT-BLOCK goodness has probability tending to zero; optimal cO approximation has error (sigma1−sigma4)/2 and cannot repair the tradeoff | Actual-law no-go for that representation only, not arbitrary endpoints or a physical thick block |
+| BING-GAP | Exact root integral relative correction after subtracting top eigenvalue difference bounded by 2 sum of absolute log ratios of gaps+4 | Free whole-ring root, real exponent includes beta, retain actual G-tilted likelihood and class scalar |
+| BING-ENTROPY | Bingham integral between 1/50 and 42 times e^(lambda0) product(1+gap)^(-1/2); one-root relative log partition approximation error <=log2100. For all gaps>=R, relative Gaussian error<=64/R | Remaining saddle-weighted sector ratio unpaid; no accumulation over diverging number of roots for free |
+| BING-ORIENT | Opposite determinant-sign correction imbalance <=product tanh(beta s_i); log ratio <=2 beta min s_i | Exact rank-two cancellation; actual low-rank probability unpaid |
+| HW-HEAT | Exact original normalized Wilson face density is positive Hartman–Watson mixture of unit S3 heat kernels, with original sources and class masses preserved | Auxiliary time (Delta/2 on unit S3), not physical Euclidean time; holonomies not independent |
+| HW-TAIL / HW-PREFIX | Uniform posterior short-clock bound delta_beta=4(17beta)^3 exp(-20beta) at t0=1/(16beta). Restricting every clock costs at most -P log(1-delta_beta) in true sector log ratio; tends to zero at fixed physical volume under stipulated log tuning. Truncated face weight has actual positive heat prefix | Semigroup times add only in legal series/2D sewing; shared six-face links in 4D and marked mixed terms must be paid |
+| HW-PARITY | Exact conditional signed heat-kernel bias and posterior moment identity (m_k ± m_(k+1))/(1 ± m), m=tanh(beta w) | True q,t marginal; aligned positive signs can increase conditional bias; no independent-prior or average-clock substitution |
+| BING-SCHUR | For common top gap gamma and perturbation E, e=||E||<gamma/2, relative log correction after 2 v^T E v costs <=||P_perp E v||²/(gamma−2e)+24e/(gamma−2e+4) | G-tilted exponential moments of actual sector coupling, free root, and class scalar required |
+
+Routing: stop attempting the raw full-width small-C/large-S good event under its inherited law. Prioritize source- and mark-preserving 4D heat-network integration with explicit shared-face residuals, or actual G-tilted relative tensor transport after genuine transverse integration. Uniform face heat-prefix approximation does not itself prove a coarse action, physical bridge, neutral gap or continuum limit.
