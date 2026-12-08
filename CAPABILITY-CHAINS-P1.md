@@ -439,3 +439,23 @@ Companion gate **P1-ACTUAL-SIGNED-MESSAGE-GRAM (OPEN)**. Preserve all prior shar
 | APO20-SA | Entire canonical target stack and same label-independent finite source protocol | Exact posterior, six-edge source detector, SO3 matrix defect, signed source-current homology selection | Microscopic detector not admitted as physical source; high-beta signed cancellation and noncontractible electric currents unpaid |
 
 New companion **P1-ACTUAL-SIGNED-CYCLE-SOURCE-ADMISSION** feeds **P1-ACTUAL-SIGNED-MESSAGE-GRAM** and preserves **P1-ACTUAL-COLLECTIVE-QUOTIENT-TRANSPORT**. Incoming ETD31B already pays its local Gram/adjoint occupation, ETD33-SOURCE supplies its all-L2 completion, and ETD33-GAUSS suppresses its nonphysical source complement. These facts do not yet contract the retained physical Gauss/electric/neutral dynamics. See [concurrent scope audit](https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/258468b8b26108fbc62546e775164deda46e52c3/research/convergence-airy-gccr-20261206/actual-phase-occupation-twenty-20261208/CONCURRENT-INTEGRATION.md).
+
+
+## ETD34 physical signed power and source norm (2026-12-08)
+
+[Capability card](methods/physical-signed-power-source-norm.md) · [pinned proof/data](https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/f2b712fde158b61ecdd9352bebc9acbffda281ff/research/convergence-airy-gccr-20261206/etd34-physical-signed-20261208/README.md) · [admission targets](https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/f2b712fde158b61ecdd9352bebc9acbffda281ff/research/convergence-airy-gccr-20261206/etd34-physical-signed-20261208/OPEN-INPUTS.md).
+
+| Paid interface | Exact output | Actual missing input |
+|---|---|---|
+| R2 actual Gauss/electric center quotient | Physical charged signed operators and centered neutral channel under one positive law | Uniform physical signed and neutral norm bounds; relative gluing is not magnetic m |
+| R1 single internal kinetic cut | Complete finite physical spectrum and explicit all-state tail with no N multiplier | Compute the actual interacting Gram norm at physical scale |
+| R3 original same-cap normalization | q_physical <= q_cap/kappa without assuming cap-vacuum closeness | Charged and neutral cap norms beating the explicit kappa price |
+| R4 rational symmetric completion | Complete physical matrix pair, rational Haar integration and exact inertia criterion v/ell+d<1 | Uniform useful margin as coupling, geometry, block length and rank grow |
+| CP1 signed powers before modulus | I-T*T >= M_(h_k/k), plus stronger k-th-root source bound | Actual complete-source row reserve; no repeated addition of old killing energy |
+| CP4/5 and PS1-5 source/cap controls | Original-law covariant endpoint locking, physical bare-source escape, filtered/OS Gram and flow prices | Physical dense source coverage and paid smoothing/cap geometry |
+| TD2-6 accepted transport | Canonical M log beta and intrinsic area floors, with exact full 2D Wilson countercontrol | Proposal-specific accepted cost, entropy or capacity; motion alone is not mixing |
+| R5 physical commutator cell | Exact non-Abelian negative source triangle after full Haar integration | Actual full4D occupation; phase invariance is not arbitrary unitary-basis invariance |
+
+New companion **P1-PHYSICAL-SIGNED-POWER-SOURCE-NORM (OPEN)**. All earlier collective-quotient, paired-toron, signed-message, cycle-source and pinned-low-spectrum routes are preserved. Four chains contribute five genuine returns each; inherited results, concurrent open-bridge deductions, reviews and replays count zero. Full physical mass gap remains OPEN.
+
+Late companion **P1-ACTUAL-PHYSICAL-MAGNETIC-SCHUR** from ETD34-PHYSICAL-MESSAGE is preserved at0e055af4. Its Gauss tail/magnetic Schur and smoothed pin-evaluation interfaces complement the single-cut route; keep the separate tail, source and pin prices. [Integration scope](research/convergence-airy-gccr-20261206/ETD34-PHYSICAL-SIGNED20-LATE-INTEGRATION.md).

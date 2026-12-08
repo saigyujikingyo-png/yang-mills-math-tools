@@ -122,3 +122,8 @@
 - [指定纯相的质量壳、移位热动量和真空时间矩判据](methods/phase-test.md)　研究工作稿中的谱判据与双向检验
 - [有限真空隙与钉端收缩仍可丢失到极限](methods/limit-counterexample.md)　工作稿中的正转移反例
 - [Wilson 格的端点探针、条件均方与双臂留存](methods/sampling.md)　有限格统计证据和经 Lean 核验的条件不等式
+
+
+## ETD34 physical signed powers and complete physical finite spectra (2026-12-08)
+
+[Capability card](methods/physical-signed-power-source-norm.md) · [pinned proof packet](https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/f2b712fde158b61ecdd9352bebc9acbffda281ff/research/convergence-airy-gccr-20261206/etd34-physical-signed-20261208/README.md) · [four-program replay](https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/f2b712fde158b61ecdd9352bebc9acbffda281ff/research/convergence-airy-gccr-20261206/etd34-physical-signed-20261208/REPLAY.json). Actual Gauss/electric-center identification, single-cut all-state spectral enclosures, explicit Perron-cap comparison, rational complete Haar/Gram/inertia realization and signed powers are available at their displayed finite scopes. The actual source normalization, boundary-cap, flow and transport countercontrols specify what these interfaces do not pay. **P1-PHYSICAL-SIGNED-POWER-SOURCE-NORM is OPEN**; no physical continuum certificate is added.

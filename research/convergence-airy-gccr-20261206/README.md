@@ -1,5 +1,24 @@
 # Unified AIRY–GCCR attack: source-weighted clock and physical boundary stability
 
+## Current additive packet: ETD34 physical signed twenty-cycle research (2026-12-08)
+
+Full ID **ETD34-PHYSICAL-SIGNED20**, distinct from the concurrent open-bridge ETD34 report.
+[Pinned proof/data f2b712fd](https://github.com/saigyujikingyo-png/yang-mills-math-tools/commit/f2b712fde158b61ecdd9352bebc9acbffda281ff) · [中文主报告](ETD34-PHYSICAL-SIGNED20.md) · [complete packet](etd34-physical-signed-20261208/README.md) · [twenty-event ledger](etd34-physical-signed-20261208/EVENT-LEDGER.json) · [four-program final replay](etd34-physical-signed-20261208/REPLAY.json).
+
+**Actual physical spectrum:** exact Gauss/electric-center signed kernels, one-cut finite-rank all-state spectral enclosure and a separately priced rational Haar/Gram/inertia completion. The finite Perron cap uses its actual marginal and an explicit kappa price; no prior approximation of the unknown vacuum is assumed. The complete interacting matrices have not been certified on the physical refining family.
+
+**Signed dynamics and sources:** retain cancellation inside signed powers before taking modulus. This sharpens the full-source reserve to h_k/k and preserves a fixed conditional rotor contraction at logarithmic cycle depth. Actual sparse covariant endpoint caps can nevertheless lock auxiliary parity. Bare all-L2 coarse graph sources can escape bounded physical energies; time filtering, flow and positive-half repair retain their actual Gram and localization prices.
+
+**Transport and non-Abelian controls:** accepted target-reversing Wilson subcouplings have a canonical M log beta motion floor and a center-lift-invariant area floor. Exact full 2D Wilson shows that mandatory motion can diverge while class coupling approaches one. A continuous Haar-integrated physical SU(2) commutator cell has a strictly negative neutral source triangle, invariant under source phases and gauge changes, with its full exponential remainder paid; this is not typical full4D occupation.
+
+Twenty genuine returns in four linked chains. Four final check programs passed; 79 new proof/data files, 78 hashes verified, and the published Git tree matches the local tree exactly. Same-model scoped review only; no outside independent-model audit, Lean, physical interval spectrum or interacting Wilson Gibbs run. The concurrent [open-bridge result](https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/5f0f9b7cef0a39c33ccd5832fc53e4808fc27c54/research/convergence-airy-gccr-20261206/ETD34-OPEN-BRIDGE-PINNED-SPECTRAL-MATCH.md) is preserved separately.
+
+New companion gate **P1-PHYSICAL-SIGNED-POWER-SOURCE-NORM — OPEN**. Actual four-dimensional physical norm contraction, complete renormalized source matching, spatial extension and continuum mass gap remain **OPEN**. [Exact remaining inputs](etd34-physical-signed-20261208/OPEN-INPUTS.md) · [review](etd34-physical-signed-20261208/REVIEW.md) · [source index](etd34-physical-signed-20261208/SOURCE-INDEX.md).
+
+Late integration: the separately authored [ETD34-PHYSICAL-MESSAGE at 0e055af4](https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/0e055af47500989c9c458104e9e36a9af8d6407e/research/convergence-airy-gccr-20261206/ETD34-PHYSICAL-MESSAGE-SOURCE-CERTIFICATE.md) arrived after this proof packet. Its 98 additions are preserved; its reported twenty events and five-program replay remain separate. [Compatibility and reading scope](ETD34-PHYSICAL-SIGNED20-LATE-INTEGRATION.md). The companion **P1-ACTUAL-PHYSICAL-MAGNETIC-SCHUR** is OPEN.
+
+---
+
 ## ETD34-PHYSICAL-MESSAGE — completed additive round (2026-12-08)
 
 [中文主报告](https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/0e055af47500989c9c458104e9e36a9af8d6407e/research/convergence-airy-gccr-20261206/ETD34-PHYSICAL-MESSAGE-SOURCE-CERTIFICATE.md) · [complete proof/data packet](https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/0e055af47500989c9c458104e9e36a9af8d6407e/research/convergence-airy-gccr-20261206/etd34-physical-message-20261208/README.md) · [20-event ledger](https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/0e055af47500989c9c458104e9e36a9af8d6407e/research/convergence-airy-gccr-20261206/etd34-physical-message-20261208/EVENT-LEDGER.json) · [five-program replay](https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/0e055af47500989c9c458104e9e36a9af8d6407e/research/convergence-airy-gccr-20261206/etd34-physical-message-20261208/REPLAY.json). Proof checkpoint `0e055af4`; all analytic claims **PROVED-DRAFT**, physical mass gap **OPEN**.
