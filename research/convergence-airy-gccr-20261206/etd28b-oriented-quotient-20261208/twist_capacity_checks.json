@@ -1,0 +1,50 @@
+{
+  "status": "PASS",
+  "exact_rotation_cases": 120,
+  "holonomy": {
+    "left_only_skew_kernel": 3,
+    "both_sides_skew_kernel": 0,
+    "common_axis_skew_kernel": 2
+  },
+  "capacity": {
+    "exact_energy_decompositions": 72,
+    "networks": [
+      {
+        "transverse": [
+          4,
+          4
+        ],
+        "width": 2,
+        "beta": "3/2",
+        "capacity": "12"
+      },
+      {
+        "transverse": [
+          4,
+          5
+        ],
+        "width": 5,
+        "beta": "7/3",
+        "capacity": "28/3"
+      },
+      {
+        "transverse": [
+          6,
+          4
+        ],
+        "width": 8,
+        "beta": "11/2",
+        "capacity": "33/2"
+      }
+    ]
+  },
+  "floating": {
+    "operator_budget_cases": 600,
+    "continuous_one_spin_kernels": 240,
+    "max_matrix_error": 4.440892098500626e-16,
+    "max_positive_jensen_violation": 0.0
+  },
+  "wilson_sampling": false,
+  "interval_arithmetic": false,
+  "script_sha256": "b7b96db2917e9b1295bf24f4d8683684a1542a2cbae5f97c5b0e35d9dc044acb"
+}

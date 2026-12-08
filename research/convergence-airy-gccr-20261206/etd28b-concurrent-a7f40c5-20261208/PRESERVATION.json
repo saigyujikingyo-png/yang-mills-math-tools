@@ -1,0 +1,411 @@
+{
+  "date": "2026-12-08",
+  "status": "PASS: ALL INSPECTED PARALLEL PACKETS PRESERVED",
+  "merge_parents": [
+    "67af884240291c7073040cc90d420b1e1f4aba7e",
+    "e4e726a542a3b893dadcfa57fb1220718c5dabca"
+  ],
+  "checks": [
+    {
+      "source_commit": "a7f40c598a07e87b6ae8cca5f1bada058b23df69",
+      "preserved_byte_for_byte": true,
+      "files": [
+        {
+          "path": "CAPABILITY-CHAINS.md",
+          "sha256": "f11d0425b71488f3fadbf0d8a545ccd34f52ecc2f9fa1ee2de4654cc3e8bdedc"
+        },
+        {
+          "path": "research/convergence-airy-gccr-20261206/ETD28-QUOTIENT-DETECTOR-COMMUTATOR-CHANNEL.md",
+          "sha256": "09b443bc33c423a7bb86fcf4f1248e68b07a8142f8543973c1dfb272d2c7fb39"
+        },
+        {
+          "path": "research/convergence-airy-gccr-20261206/README.md",
+          "sha256": "a4791e4b6207a6e22714ae4c7623622eb7eebde10583302cef1ca9319d80f833"
+        },
+        {
+          "path": "research/convergence-airy-gccr-20261206/etd28-signed-quotient-20261208/ALGEBRA-AUDIT.md",
+          "sha256": "31586ecc026d36bcc27ab7a50344f623c1fc262a79b5caf314a7533a0099333a"
+        },
+        {
+          "path": "research/convergence-airy-gccr-20261206/etd28-signed-quotient-20261208/CHECK-RECORD.md",
+          "sha256": "7edb685d1c8207303c99612ee238ae52198e15d22bf0b60935d77f92c7f68763"
+        },
+        {
+          "path": "research/convergence-airy-gccr-20261206/etd28-signed-quotient-20261208/CHECKS.json",
+          "sha256": "7d6b335bf255604fce1a4bf5de0499d73c0611d15f7b20616beb738c485bd950"
+        },
+        {
+          "path": "research/convergence-airy-gccr-20261206/etd28-signed-quotient-20261208/COMMUTATOR-CHANNEL.md",
+          "sha256": "2109c19490e677767cac8e7e5da3a09ecc636c1e559af421928b2bc976c80ef9"
+        },
+        {
+          "path": "research/convergence-airy-gccr-20261206/etd28-signed-quotient-20261208/CONCURRENT-INTEGRATION.md",
+          "sha256": "7e593265a1207cbfd12ec7370f8bcb41e6b0c079e6d1a3bb170e00ad2d2f37ed"
+        },
+        {
+          "path": "research/convergence-airy-gccr-20261206/etd28-signed-quotient-20261208/ERASURE-TOPOLOGY.md",
+          "sha256": "c98244551c1ba285a63ce6f124c95753e970f8df800e9ccfca9a296534363fcd"
+        },
+        {
+          "path": "research/convergence-airy-gccr-20261206/etd28-signed-quotient-20261208/ETD-LEDGER.md",
+          "sha256": "eb728adc6e10df4fb5d9be3c9b08ee1028fd5f59513c777fd174d5914bac75c4"
+        },
+        {
+          "path": "research/convergence-airy-gccr-20261206/etd28-signed-quotient-20261208/LITERATURE.md",
+          "sha256": "81ba400dadc54ff8fee8456afc2aa72e38f4913281195cb169c2c24911cacc0c"
+        },
+        {
+          "path": "research/convergence-airy-gccr-20261206/etd28-signed-quotient-20261208/README.md",
+          "sha256": "309597e414197bcbbd2cca5dcef9555b54378711b345b6015f3457e08d6ec386"
+        },
+        {
+          "path": "research/convergence-airy-gccr-20261206/etd28-signed-quotient-20261208/REPLICA-LAW.md",
+          "sha256": "b94006d39bccc968821e9585832a7f1e78dc56cd72a05b942b74320e7f83d64b"
+        },
+        {
+          "path": "research/convergence-airy-gccr-20261206/etd28-signed-quotient-20261208/SHA256SUMS",
+          "sha256": "29faaf05a08fdf50a6ca74392b9f91529d86740c260de21a5a7d124d8d3c583c"
+        },
+        {
+          "path": "research/convergence-airy-gccr-20261206/etd28-signed-quotient-20261208/TOPOLOGY-AUDIT.md",
+          "sha256": "c73c88b85025c411a418c33060b80c6382f7290f1fb1ff0880fe1c8786f25168"
+        },
+        {
+          "path": "research/convergence-airy-gccr-20261206/etd28-signed-quotient-20261208/TORON-HYBRID.md",
+          "sha256": "d3c0b181ec2cfb7d59b5bdaefdbc9dbe183ed590eb7aba81d1768d2af3a1c3e0"
+        },
+        {
+          "path": "research/convergence-airy-gccr-20261206/etd28-signed-quotient-20261208/checks.log",
+          "sha256": "ea9ffbfafcbfa1a57742ebdeee875d2f974207a53f4c646a48f77035b399d208"
+        },
+        {
+          "path": "research/convergence-airy-gccr-20261206/etd28-signed-quotient-20261208/checks.py",
+          "sha256": "ca926517d988978ad54800da0ed468349aa92dcb74827e929b21bd9c4d56633c"
+        },
+        {
+          "path": "research/convergence-airy-gccr-20261206/etd28-signed-quotient-20261208/erasure_topology_checks.log",
+          "sha256": "1754fa1f59babbd98a83046c579aea843f7af88c804cf59fc82a929aec77652c"
+        },
+        {
+          "path": "research/convergence-airy-gccr-20261206/etd28-signed-quotient-20261208/erasure_topology_checks.py",
+          "sha256": "2b70b607ca18d70f0c726212a48a5ee53bae97e653fb91b7673647b6c751e019"
+        },
+        {
+          "path": "research/convergence-airy-gccr-20261206/etd28-signed-quotient-20261208/geometry_checks.log",
+          "sha256": "9592351dc5e391492d4d0b22ca1674d09b617040d312ca67d4079fc5de63784b"
+        },
+        {
+          "path": "research/convergence-airy-gccr-20261206/etd28-signed-quotient-20261208/geometry_checks.py",
+          "sha256": "3f03c8bf43641011c2dc48ae439f6c0e36df4755ed5ff88080a89b18ffb0f6d8"
+        },
+        {
+          "path": "research/convergence-airy-gccr-20261206/etd28-signed-quotient-20261208/gram_bound_checks.log",
+          "sha256": "d013b2366d5b548e02cb559f7d9f20c7cde5af5c7b23e2cf21e9f0081d0d86e6"
+        },
+        {
+          "path": "research/convergence-airy-gccr-20261206/etd28-signed-quotient-20261208/gram_bound_checks.py",
+          "sha256": "415aa3fa9b1c554882ef192a2a1e9892f2621c121eda99f601b31c425928dc70"
+        },
+        {
+          "path": "research/convergence-airy-gccr-20261206/etd28-signed-quotient-20261208/run_checks.py",
+          "sha256": "65fc42ca249394a6d79dfd85a6836d3725e67ce13621a12bdb279fddea1a6bc0"
+        }
+      ],
+      "except_intentionally_merged": [
+        "RESEARCH-STATE.json"
+      ]
+    },
+    {
+      "source_commit": "34ba90ce7261dc8df2830ec680eb6e3ddeb9eb6d",
+      "preserved_byte_for_byte": true,
+      "files": [
+        {
+          "path": "research/convergence-airy-gccr-20261206/ETD28B-ORIENTED-QUOTIENT-SIGNED-SOURCE.md",
+          "sha256": "0dcfc939e26789faa0a8099c0a7815fd5b06dd34aa2e829cf6b066766d6e4597"
+        },
+        {
+          "path": "research/convergence-airy-gccr-20261206/etd28b-oriented-quotient-20261208/CONCURRENT-ETD28-RECONCILIATION.md",
+          "sha256": "add55ce824db1843be9e9c3dd5b17448258a121fdfb6eae80482ea15ccdc6114"
+        },
+        {
+          "path": "research/convergence-airy-gccr-20261206/etd28b-oriented-quotient-20261208/CONCURRENT-ETD28-REVIEW.md",
+          "sha256": "6249bac890b58a1ab132bd6d144b28a672e2a84f4a15cb53ed60afdb98394bff"
+        },
+        {
+          "path": "research/convergence-airy-gccr-20261206/etd28b-oriented-quotient-20261208/EVENT-LEDGER.json",
+          "sha256": "8b5ede2fb934f8648c6ac16876b268719e8866f775ffc9e6191716429bd7b7e7"
+        },
+        {
+          "path": "research/convergence-airy-gccr-20261206/etd28b-oriented-quotient-20261208/ORBIT-AUDIT.md",
+          "sha256": "4fb0fa3d30f83ec1123720a1ee759d0a14a49ecee8c022a113c7496037342e56"
+        },
+        {
+          "path": "research/convergence-airy-gccr-20261206/etd28b-oriented-quotient-20261208/PUBLIC-SOURCE-GUIDE.md",
+          "sha256": "6b2b23dad968b034fb48e2e7f4fce4ed5e8bd54db4c39047492765c267c609cc"
+        },
+        {
+          "path": "research/convergence-airy-gccr-20261206/etd28b-oriented-quotient-20261208/README.md",
+          "sha256": "17e80fcb25b876bf184e36ce1f1a75d84dbaaded6173986e27b1f14090a8825f"
+        },
+        {
+          "path": "research/convergence-airy-gccr-20261206/etd28b-oriented-quotient-20261208/REPLAY.json",
+          "sha256": "7d00d8f030cd754efa0448ba1ae02afda9ba2f58c2e1ea06362f5b287a2bacff"
+        },
+        {
+          "path": "research/convergence-airy-gccr-20261206/etd28b-oriented-quotient-20261208/REVIEW-SIGNED-SOURCE.md",
+          "sha256": "26ae7ebbaa703494ac07865feda8a31ac0fbd143608067f7f2b12660c5073d68"
+        },
+        {
+          "path": "research/convergence-airy-gccr-20261206/etd28b-oriented-quotient-20261208/REVIEW-STAR-GRAM.md",
+          "sha256": "867d01aa923c2d44941a763a29313991b29beaba0f020c6a71e257ce697820dc"
+        },
+        {
+          "path": "research/convergence-airy-gccr-20261206/etd28b-oriented-quotient-20261208/REVIEW-TOPOLOGY-ORBIT.md",
+          "sha256": "2b54b58c3bab03ae08ad0be1c4b817b26adbe2052e182912c34b831ae5b39a46"
+        },
+        {
+          "path": "research/convergence-airy-gccr-20261206/etd28b-oriented-quotient-20261208/REVIEW-TWIST-CAPACITY-INTERNAL.md",
+          "sha256": "5e9ad9d86957e0fe51f4be963011db6f730ae428197065d9e796eaf80b43e349"
+        },
+        {
+          "path": "research/convergence-airy-gccr-20261206/etd28b-oriented-quotient-20261208/REVIEW-TWIST-CAPACITY.md",
+          "sha256": "fb6e233bcf13167af0a2385390e09a2e545515a8ce0380a1da93001267d801ff"
+        },
+        {
+          "path": "research/convergence-airy-gccr-20261206/etd28b-oriented-quotient-20261208/SHA256SUMS",
+          "sha256": "17c40ed71719ecd58d83327436964c7a325fc06f7a4353117a5c2e48e1527630"
+        },
+        {
+          "path": "research/convergence-airy-gccr-20261206/etd28b-oriented-quotient-20261208/SIGNED-SOURCE-ADAPTER.md",
+          "sha256": "60cff3bceb56486dee2fbc26461bc1da901568b497cc5f6295ab16d072e3e379"
+        },
+        {
+          "path": "research/convergence-airy-gccr-20261206/etd28b-oriented-quotient-20261208/STAR-GRAM-REPAIR.md",
+          "sha256": "5af853b22d45fdce23409b895863ab4c336c6ca712f3c9b5ca1e76bfb198218b"
+        },
+        {
+          "path": "research/convergence-airy-gccr-20261206/etd28b-oriented-quotient-20261208/TOPOLOGY-ERASURE.md",
+          "sha256": "5c35290e5dbcc9354f659bf172e7d15eb9d69e27373fda54d27fc8fb8b501c18"
+        },
+        {
+          "path": "research/convergence-airy-gccr-20261206/etd28b-oriented-quotient-20261208/TWIST-CAPACITY-EVENT.md",
+          "sha256": "29c5719751b0a8c53ece40cefe13d0c3f9e6685c6ed42cdb6a29e1dca52a222b"
+        },
+        {
+          "path": "research/convergence-airy-gccr-20261206/etd28b-oriented-quotient-20261208/TWIST-CAPACITY.md",
+          "sha256": "b68b9329413e369061d08a4ffb6e6c052d9e52aed0ad99a303ad8a8b98070b31"
+        },
+        {
+          "path": "research/convergence-airy-gccr-20261206/etd28b-oriented-quotient-20261208/check_concurrent_etd28.py",
+          "sha256": "cb51d162be802a31ec4bca632f35f2a200029d681fc9db17b6bf6c6d224eef72"
+        },
+        {
+          "path": "research/convergence-airy-gccr-20261206/etd28b-oriented-quotient-20261208/check_orbit.py",
+          "sha256": "e6be2a09e95a200d619e2f3039b0ae16a48f954c532e2cc28f2728fef3364787"
+        },
+        {
+          "path": "research/convergence-airy-gccr-20261206/etd28b-oriented-quotient-20261208/check_signed_source.py",
+          "sha256": "8f0e9dd1e8c947e19515191aff15714e8a6f7af30db9e2e3fef79159bef1ad39"
+        },
+        {
+          "path": "research/convergence-airy-gccr-20261206/etd28b-oriented-quotient-20261208/concurrent_etd28_checks.json",
+          "sha256": "e29ec2a3b29f051530a180dc96cd3c6fe01559ef402b4a0604ba0a4a98acae0b"
+        },
+        {
+          "path": "research/convergence-airy-gccr-20261206/etd28b-oriented-quotient-20261208/orbit_checks.json",
+          "sha256": "b170907ae1e2276320c4c9a2546d3b30007df93a102e2087d642d03c756ed400"
+        },
+        {
+          "path": "research/convergence-airy-gccr-20261206/etd28b-oriented-quotient-20261208/review_orbit_replay.json",
+          "sha256": "b170907ae1e2276320c4c9a2546d3b30007df93a102e2087d642d03c756ed400"
+        },
+        {
+          "path": "research/convergence-airy-gccr-20261206/etd28b-oriented-quotient-20261208/review_topology_check.json",
+          "sha256": "a17f0697763475ebb5191896170338eacf3bca9946094ffec7d7513c2e823bea"
+        },
+        {
+          "path": "research/convergence-airy-gccr-20261206/etd28b-oriented-quotient-20261208/source_checks.json",
+          "sha256": "471bbbc552b7a5495c51ebe2d5c2bf0ed978cc6794a466b8b9256472f4cc2d2d"
+        },
+        {
+          "path": "research/convergence-airy-gccr-20261206/etd28b-oriented-quotient-20261208/star_gram_checks.log",
+          "sha256": "6163f34236b09cd0bfb76e2f8b02ec5c07292008e571effea99fdc3b0f91eafa"
+        },
+        {
+          "path": "research/convergence-airy-gccr-20261206/etd28b-oriented-quotient-20261208/star_gram_checks.py",
+          "sha256": "9424e75da5b1c1152e36a688698ee265e8da58fa98d4dd18386d0776ac4f8a73"
+        },
+        {
+          "path": "research/convergence-airy-gccr-20261206/etd28b-oriented-quotient-20261208/star_gram_cross_review.log",
+          "sha256": "6163f34236b09cd0bfb76e2f8b02ec5c07292008e571effea99fdc3b0f91eafa"
+        },
+        {
+          "path": "research/convergence-airy-gccr-20261206/etd28b-oriented-quotient-20261208/topology_checks.json",
+          "sha256": "7383b6e3e5130c67da7a0ffcf148527916d46372fd3eeb5b67277b814110c521"
+        },
+        {
+          "path": "research/convergence-airy-gccr-20261206/etd28b-oriented-quotient-20261208/topology_checks.log",
+          "sha256": "7383b6e3e5130c67da7a0ffcf148527916d46372fd3eeb5b67277b814110c521"
+        },
+        {
+          "path": "research/convergence-airy-gccr-20261206/etd28b-oriented-quotient-20261208/topology_checks.py",
+          "sha256": "8c169ccf943f8b5426701726ed14c8d576a7d63946fb58f9eadcb5a465635d2b"
+        },
+        {
+          "path": "research/convergence-airy-gccr-20261206/etd28b-oriented-quotient-20261208/twist_capacity_checks.json",
+          "sha256": "c60fdb5e1a2f567e656bc5851f4200797decf2a51014a944634c7aba76d47f83"
+        },
+        {
+          "path": "research/convergence-airy-gccr-20261206/etd28b-oriented-quotient-20261208/twist_capacity_checks.log",
+          "sha256": "c60fdb5e1a2f567e656bc5851f4200797decf2a51014a944634c7aba76d47f83"
+        },
+        {
+          "path": "research/convergence-airy-gccr-20261206/etd28b-oriented-quotient-20261208/twist_capacity_checks.py",
+          "sha256": "b7b96db2917e9b1295bf24f4d8683684a1542a2cbae5f97c5b0e35d9dc044acb"
+        }
+      ],
+      "except_intentionally_merged": []
+    },
+    {
+      "source_commit": "67af884240291c7073040cc90d420b1e1f4aba7e",
+      "preserved_byte_for_byte": true,
+      "files": [
+        {
+          "path": "research/convergence-airy-gccr-20261206/ETD28-SIGNED-GRAM-QUOTIENT-REMAINDER.md",
+          "sha256": "aa1c17ff420f09b2387504b9ff3af43cc8f99888252c7d86151742267eb454c0"
+        },
+        {
+          "path": "research/convergence-airy-gccr-20261206/ETD29-ACTUAL-ROUTE-SCALE-WEAK-SOURCE.md",
+          "sha256": "187a844246cf48c0b9edae7aa95f7175f0638190084cc6e9846eaf27d13efd1f"
+        },
+        {
+          "path": "research/convergence-airy-gccr-20261206/etd28-quotient-gram-20261208/AUDIT.md",
+          "sha256": "0cb5882a4810bdadfca84e3d6e8b1d8155597e63737b5302de445ec421d83047"
+        },
+        {
+          "path": "research/convergence-airy-gccr-20261206/etd28-quotient-gram-20261208/CONCURRENT-INTEGRATION.md",
+          "sha256": "3445db0393ffa5279297da3589438ed1d08500d955a93fea6eee6e621f329714"
+        },
+        {
+          "path": "research/convergence-airy-gccr-20261206/etd28-quotient-gram-20261208/EVENT-LEDGER.json",
+          "sha256": "1fec4c8fc5f3c1602990603e1e01180f472b72248bb3a90a1c366584b9ae32bb"
+        },
+        {
+          "path": "research/convergence-airy-gccr-20261206/etd28-quotient-gram-20261208/HANDOFF-ZH.md",
+          "sha256": "bce6eca5be2b5d3b4b58fb0edeae80962b86e105df2d60724c6649aa5794a27c"
+        },
+        {
+          "path": "research/convergence-airy-gccr-20261206/etd28-quotient-gram-20261208/README.md",
+          "sha256": "b6cf3e821d47e66359cca6941eff9030c96ead3537d0e8bbb1ea5c06cbe45b69"
+        },
+        {
+          "path": "research/convergence-airy-gccr-20261206/etd28-quotient-gram-20261208/REPLAY.json",
+          "sha256": "2ded5531671c5bbc5ee7d2379f93f96d13af2acef00ef6f122be9a40b9704300"
+        },
+        {
+          "path": "research/convergence-airy-gccr-20261206/etd28-quotient-gram-20261208/SHA256SUMS",
+          "sha256": "f491122e6b02ca6f512a98060ad1acf698d5b8a6ec07ea6636813801e9341e09"
+        },
+        {
+          "path": "research/convergence-airy-gccr-20261206/etd28-quotient-gram-20261208/checks/check_gram_control.log",
+          "sha256": "6e12269cb646fceecec24b28342c3ef395d9e13654448826de6f09812cbc9a4b"
+        },
+        {
+          "path": "research/convergence-airy-gccr-20261206/etd28-quotient-gram-20261208/checks/check_gram_control.py",
+          "sha256": "5237a3353e3e74ea0cc11c50fdbdb887fccd261423701ee3d28eb16096125d32"
+        },
+        {
+          "path": "research/convergence-airy-gccr-20261206/etd28-quotient-gram-20261208/checks/fricke_gram_checks.log",
+          "sha256": "e922cf0b664f525b84a8b44e3bc8439dd8cd16ed0998d1d8d0c054f545dbccc1"
+        },
+        {
+          "path": "research/convergence-airy-gccr-20261206/etd28-quotient-gram-20261208/checks/fricke_gram_checks.py",
+          "sha256": "e270d483a05db6399f8ae9589d74d917d74942c365fe62d224e498d4eae495eb"
+        },
+        {
+          "path": "research/convergence-airy-gccr-20261206/etd28-quotient-gram-20261208/checks/fricke_gram_results.json",
+          "sha256": "e922cf0b664f525b84a8b44e3bc8439dd8cd16ed0998d1d8d0c054f545dbccc1"
+        },
+        {
+          "path": "research/convergence-airy-gccr-20261206/etd28-quotient-gram-20261208/checks/gram_control_results.json",
+          "sha256": "6e12269cb646fceecec24b28342c3ef395d9e13654448826de6f09812cbc9a4b"
+        },
+        {
+          "path": "research/convergence-airy-gccr-20261206/etd28-quotient-gram-20261208/checks/orbit_erasure_checks.log",
+          "sha256": "543b85cca27f367b74522fc96eb3362b77c7157f00ea2e0c03775aa7a442ea94"
+        },
+        {
+          "path": "research/convergence-airy-gccr-20261206/etd28-quotient-gram-20261208/checks/orbit_erasure_checks.py",
+          "sha256": "abbb5d5dc84abccf62604b62ce546c79854b5074d7a99f786ad2c590815380cc"
+        },
+        {
+          "path": "research/convergence-airy-gccr-20261206/etd28-quotient-gram-20261208/checks/orbit_erasure_results.json",
+          "sha256": "543b85cca27f367b74522fc96eb3362b77c7157f00ea2e0c03775aa7a442ea94"
+        },
+        {
+          "path": "research/convergence-airy-gccr-20261206/etd28-quotient-gram-20261208/checks/signed_interface_checks.log",
+          "sha256": "01583e953faee9e398568d6bd65ce89db2b8b0361836252cebe13f5844141a59"
+        },
+        {
+          "path": "research/convergence-airy-gccr-20261206/etd28-quotient-gram-20261208/checks/signed_interface_checks.py",
+          "sha256": "8b2e92a96bce764c2c5d1fe27a0072480293da46267070012ecd0916086adf03"
+        },
+        {
+          "path": "research/convergence-airy-gccr-20261206/etd28-quotient-gram-20261208/checks/signed_interface_results.json",
+          "sha256": "01583e953faee9e398568d6bd65ce89db2b8b0361836252cebe13f5844141a59"
+        },
+        {
+          "path": "research/convergence-airy-gccr-20261206/etd28-quotient-gram-20261208/proofs/FRICKE-GRAM.md",
+          "sha256": "0b7e7e98b4184ca19afb7abc0483d48eb343b476a33a4dfea7c11bbc66f5d86b"
+        },
+        {
+          "path": "research/convergence-airy-gccr-20261206/etd28-quotient-gram-20261208/proofs/GAUSSIAN-GRAM.md",
+          "sha256": "b1a17400995d2c26dbb182fe0a604c00d485f3b39b8b43403df8dad7a7dc4c25"
+        },
+        {
+          "path": "research/convergence-airy-gccr-20261206/etd28-quotient-gram-20261208/proofs/ORBIT-ERASURE.md",
+          "sha256": "dadf6d496ef6e8d6f70340d1ad0409731870aa70ec962f5f9d9315a3d176c95b"
+        },
+        {
+          "path": "research/convergence-airy-gccr-20261206/etd28-quotient-gram-20261208/proofs/SIGNED-REMAINDER.md",
+          "sha256": "8715fc842308215850cd2822a71c77d01a263833256a5643d2e9712fecf789a0"
+        },
+        {
+          "path": "research/convergence-airy-gccr-20261206/etd28-quotient-gram-20261208/reviews/SIGNED-COMPARISON.md",
+          "sha256": "3d3ddd6154699a8c595c39a6c4380ed5b37905760741f0efbccfd8a44fa397ac"
+        },
+        {
+          "path": "research/convergence-airy-gccr-20261206/etd28-quotient-gram-20261208/sources/PRIMARY-SOURCE-MAP.md",
+          "sha256": "6d7ff0bc05da2f155d58fc0f8ae25c4ee2656577814ef98b3aef3ee329346fc0"
+        },
+        {
+          "path": "research/convergence-airy-gccr-20261206/etd28-quotient-gram-20261208/sources/SCISPACE.json",
+          "sha256": "7b36d31bdf75bc5f489f60f7baa8e9cb78e7e08b2eba72d0cd561f79ef2cb1aa"
+        },
+        {
+          "path": "research/convergence-airy-gccr-20261206/etd28-quotient-gram-20261208/sources/SOURCE-SCOPE.md",
+          "sha256": "69d384b875d8b901f44a4639f3730eda26066f4b87c0aad19463b495a8efcca9"
+        }
+      ],
+      "except_intentionally_merged": [
+        "RESEARCH-STATE.json"
+      ]
+    }
+  ],
+  "reviews": {
+    "LATE-GRAM-SOURCE-REVIEW.md": "77ffa19188d9113a2bfcbfd64408bf7fb38afb3eeb4748be99a04239699ef276",
+    "SECOND-CONCURRENT-COMMUTATOR-REVIEW.md": "253a5cdec39644d8ebab315246eb051f944bf7e59214a5ca9ce79ba095275bb5",
+    "ETD29-SCOPED-READ.md": "f423edd2d7077ce5f8458e96e0f1baf812aceb305d3ccfe404de0735a1d6afa1",
+    "SECOND-CONCURRENT-TOPOLOGY-REVIEW.md": "d57418c7a9bbc69a89aac625f4c3230a5ff8c6d98b06e3d33c28ff722f114078"
+  },
+  "state_resolution": "Stable gate/result IDs retain both sets; common odd-parity gate includes both formulations. Current quota remains20 and our completed count5. Old inherited entries were not re-pinned.",
+  "main_before_publication": "c405a2a3e3aa0c7f2a4576520ba44f5e3c173ab3",
+  "author_checkers_rerun": false,
+  "additional_genuine_etd_cycles": 0,
+  "physical_mass_gap": "OPEN",
+  "earlier_merge_parents": [
+    "a7f40c598a07e87b6ae8cca5f1bada058b23df69",
+    "e7c00dd670573f7b278ccf721131d4d4ea46a930"
+  ],
+  "whitespace_scope": "The incoming ETD29 line64 has trailing whitespace and is preserved byte for byte. The integration whitespace check is relative to incoming67af884, so it checks our changes without editing the author file."
+}

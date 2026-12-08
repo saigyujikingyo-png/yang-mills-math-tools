@@ -1,0 +1,28 @@
+{
+  "status": "PASS",
+  "review": "additional non-unit lower endpoint geometry; same implementation, independent analytic derivation separately recorded",
+  "source_sha256": "8c169ccf943f8b5426701726ed14c8d576a7d63946fb58f9eadcb5a465635d2b",
+  "result": {
+    "periods": [
+      4,
+      4,
+      7,
+      11
+    ],
+    "lower": 2,
+    "width": 5,
+    "counts": {
+      "cochain_faces": 7392,
+      "cubes": 4928,
+      "planes": 237,
+      "retained_links": 4864,
+      "floating_faces": 22176,
+      "gauge_orbit_links": 4864
+    },
+    "nonzero_faces": 80,
+    "cochain_support": 16,
+    "maximum_deficit": 0.19098300562505255,
+    "total_deficit": 15.278640450004204,
+    "max_quaternion_face_error": 1.2212453270876722e-15
+  }
+}
