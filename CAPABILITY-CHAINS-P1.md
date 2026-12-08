@@ -414,3 +414,17 @@ Twenty genuine events after removing inherited QT3; all numerical cases, same-mo
 | Covariant seam/path | Holonomy centralizer, actual profile energy, tangent point capacity, intersecting-source Ward | Small actual profile/source budget in retained physical block |
 
 Companion gate **P1-ACTUAL-SIGNED-MESSAGE-GRAM (OPEN)**. Preserve all prior shared priorities and original class scalars. Credit concurrent non-Gauss full-L2 complement suppression; this is not the retained physical Gauss/electric/neutral gap. Twenty events counted once; prior positive Taylor envelope, intake, review, replay and lab refresh count zero.
+
+
+## APO20 actual cycles, source prices and joint-law admission (2026-12-08)
+
+[Pinned proof packet](https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/258468b8b26108fbc62546e775164deda46e52c3/research/convergence-airy-gccr-20261206/actual-phase-occupation-twenty-20261208/README.md). Twenty distinct returns; statuses are PROVED-DRAFT at displayed scopes, with exact finite checks and numerical diagnostics separated.
+
+| Card | Paid input and operation | Output | Remaining admission |
+|---|---|---|---|
+| APO20-PG | Full conditional Wilson rotor and one global center quotient; normalized actual two-bridge law | Fixed-cycle false negative; 2k-cycle coercivity and log M cycle repair; positive-weight neighborhood stability | Conditional lift parity is not magnetic m; engineered neighborhood is rare; actual typical phase occupation unpaid |
+| APO20-SP | Finite PW polynomials under the original interacting Wilson law; actual single-link Gram iteration | Polynomial source normalization and exact graph-chord reduction for complete unpinned gauge-invariant sources | Constants deteriorate with degree; transformed pins/caps, nonlinear message spaces and physical source matching unpaid |
+| APO20-BT | All eleven original domino faces, actual common exterior marginal and original energy estimate | Exact joint transport/message; positive-density local admissibility; full-joint obstruction to every within-domino conditional product | Joint boundary action remains; this obstruction does not decide retained observables or physical confinement |
+| APO20-SA | Entire canonical target stack and same label-independent finite source protocol | Exact posterior, six-edge source detector, SO3 matrix defect, signed source-current homology selection | Microscopic detector not admitted as physical source; high-beta signed cancellation and noncontractible electric currents unpaid |
+
+New companion **P1-ACTUAL-SIGNED-CYCLE-SOURCE-ADMISSION** feeds **P1-ACTUAL-SIGNED-MESSAGE-GRAM** and preserves **P1-ACTUAL-COLLECTIVE-QUOTIENT-TRANSPORT**. Incoming ETD31B already pays its local Gram/adjoint occupation, ETD33-SOURCE supplies its all-L2 completion, and ETD33-GAUSS suppresses its nonphysical source complement. These facts do not yet contract the retained physical Gauss/electric/neutral dynamics. See [concurrent scope audit](https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/258468b8b26108fbc62546e775164deda46e52c3/research/convergence-airy-gccr-20261206/actual-phase-occupation-twenty-20261208/CONCURRENT-INTEGRATION.md).

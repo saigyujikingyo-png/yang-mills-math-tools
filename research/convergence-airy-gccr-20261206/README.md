@@ -1,5 +1,19 @@
 # Unified AIRY–GCCR attack: source-weighted clock and physical boundary stability
 
+## Current additive packet: APO20 actual phase occupation (2026-12-08)
+
+Full ID **APO20-ACTUAL-PHASE-OCCUPATION**. [Pinned proof/data 258468b8](https://github.com/saigyujikingyo-png/yang-mills-math-tools/commit/258468b8b26108fbc62546e775164deda46e52c3) · [中文主报告](APO20-GROWING-CYCLES-GAUGE-SOURCE-PRICE.md) · [complete packet](actual-phase-occupation-twenty-20261208/README.md) · [twenty-event ledger](actual-phase-occupation-twenty-20261208/EVENT-LEDGER.json) · [four-program replay](actual-phase-occupation-twenty-20261208/REPLAY.json).
+
+Four linked streams, five genuine returns each. **PG:** a complete conditional four-dimensional Wilson rotor shows that fixed four-cycle occupation may vanish exponentially despite a fixed odd gap; normalized cycles with order growing as log M repair this diagnostic, with actual-marginal stability and an explicitly rare finite-energy neighborhood. **SP:** finite-degree SU(2) conditional source Gram coercivity is polynomial in beta; interaction-preserving iteration gives the actual source density price, and exact tree gauge reduction prices independent source-graph chords rather than loop perimeter. Internal sources retain their full Gram matrix and can reverse the source-free response sign.
+
+**BT:** exact eleven-face two-link integration and joint transport retain the coupling. Actual energy control gives many locally admissible dominoes, but every within-domino conditional product approximation has a fixed affinity loss and becomes separated in the full actual joint law as the number of legal blocks grows. **SA:** the entire target stack admits an exact tanh posterior; a six-edge gauge-invariant microscopic source retains class information. SO(3) scalarization can hide a nonvanishing source-matrix defect. Signed center-current expansion gives the exact source-homology admission rule and a fixed-geometry small-beta selection theorem, not a high-beta physical contraction.
+
+All four final checkers replayed successfully.65 additive proof/data files,64 content hashes verified, published tree identical to local. Same-team scoped review only; no external independent-model audit, Lean, interval certificate or interacting Wilson Gibbs run. Existing ETD31B local occupation, ETD33 all-L2 source completion and non-Gauss complement results are preserved with their scopes. Physical phase occupation, admissible signed message norm, physical Gauss/electric/neutral dynamics and continuum remain **OPEN**.
+
+New companion gate **P1-ACTUAL-SIGNED-CYCLE-SOURCE-ADMISSION** preserves the collective-quotient and signed-message-Gram gates. [Compatibility and exclusions](actual-phase-occupation-twenty-20261208/CONCURRENT-INTEGRATION.md) · [reviews](actual-phase-occupation-twenty-20261208/REVIEW.md) · [primary-source index](actual-phase-occupation-twenty-20261208/SOURCE-INDEX.md).
+
+---
+
 ## Current additive packet: ETD33 actual source regularity (2026-12-08)
 
 Full ID **ETD33-ACTUAL-SOURCE-REGULARITY**; distinct from the concurrent Gauss-charge/pinned-transfer ETD33. [Pinned proof/data ba936e44](https://github.com/saigyujikingyo-png/yang-mills-math-tools/commit/ba936e449315c6300aee8bb13dc217557722dd62) · [中文主报告](ETD33-ACTUAL-SOURCE-REGULARITY.md) · [complete proof packet](etd33-actual-source-regularity-20261208/README.md) · [twenty-event ledger](etd33-actual-source-regularity-20261208/EVENT-LEDGER.json) · [four-program replay](etd33-actual-source-regularity-20261208/REPLAY.json).
