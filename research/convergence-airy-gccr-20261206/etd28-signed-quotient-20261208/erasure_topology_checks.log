@@ -1,0 +1,196 @@
+{
+  "status": "PASS",
+  "arithmetic": "exact F2 integer-bitset elimination",
+  "theorem": "ETD28-ERASURE-23-COCYCLE",
+  "limitation": "Only retained-original-plaquette 2-cycle detectors; no claim about all statistical detectors.",
+  "cases": [
+    {
+      "shape": [
+        4,
+        4,
+        4,
+        4
+      ],
+      "removed_longitudinal_slices": [
+        1
+      ],
+      "cube_cocycle_checks": 1024,
+      "full_cross_section_erasure": {
+        "removed_edges": 16,
+        "retained_faces": 1472,
+        "forbidden_faces": 64,
+        "boundary_rank": 749,
+        "augmented_rank": 754,
+        "ambient_homology_image_dimension": 5,
+        "represented_coordinate_classes": {
+          "01": true,
+          "02": true,
+          "03": true,
+          "12": true,
+          "13": true,
+          "23": false
+        },
+        "omega_23_support_remaining": 0
+      },
+      "one_y_column_erasure_control": {
+        "removed_edges": 1,
+        "retained_faces": 1530,
+        "forbidden_faces": 6,
+        "boundary_rank": 764,
+        "augmented_rank": 770,
+        "ambient_homology_image_dimension": 6,
+        "represented_coordinate_classes": {
+          "01": true,
+          "02": true,
+          "03": true,
+          "12": true,
+          "13": true,
+          "23": true
+        },
+        "omega_23_support_remaining": 15
+      }
+    },
+    {
+      "shape": [
+        4,
+        4,
+        5,
+        4
+      ],
+      "removed_longitudinal_slices": [
+        1,
+        2
+      ],
+      "cube_cocycle_checks": 1280,
+      "full_cross_section_erasure": {
+        "removed_edges": 32,
+        "retained_faces": 1808,
+        "forbidden_faces": 112,
+        "boundary_rank": 925,
+        "augmented_rank": 930,
+        "ambient_homology_image_dimension": 5,
+        "represented_coordinate_classes": {
+          "01": true,
+          "02": true,
+          "03": true,
+          "12": true,
+          "13": true,
+          "23": false
+        },
+        "omega_23_support_remaining": 0
+      },
+      "one_y_column_erasure_control": {
+        "removed_edges": 2,
+        "retained_faces": 1909,
+        "forbidden_faces": 11,
+        "boundary_rank": 955,
+        "augmented_rank": 961,
+        "ambient_homology_image_dimension": 6,
+        "represented_coordinate_classes": {
+          "01": true,
+          "02": true,
+          "03": true,
+          "12": true,
+          "13": true,
+          "23": true
+        },
+        "omega_23_support_remaining": 15
+      }
+    },
+    {
+      "shape": [
+        4,
+        6,
+        4,
+        5
+      ],
+      "removed_longitudinal_slices": [
+        1,
+        2,
+        3
+      ],
+      "cube_cocycle_checks": 1920,
+      "full_cross_section_erasure": {
+        "removed_edges": 72,
+        "retained_faces": 2640,
+        "forbidden_faces": 240,
+        "boundary_rank": 1365,
+        "augmented_rank": 1370,
+        "ambient_homology_image_dimension": 5,
+        "represented_coordinate_classes": {
+          "01": true,
+          "02": true,
+          "03": true,
+          "12": true,
+          "13": true,
+          "23": false
+        },
+        "omega_23_support_remaining": 0
+      },
+      "one_y_column_erasure_control": {
+        "removed_edges": 3,
+        "retained_faces": 2864,
+        "forbidden_faces": 16,
+        "boundary_rank": 1434,
+        "augmented_rank": 1440,
+        "ambient_homology_image_dimension": 6,
+        "represented_coordinate_classes": {
+          "01": true,
+          "02": true,
+          "03": true,
+          "12": true,
+          "13": true,
+          "23": true
+        },
+        "omega_23_support_remaining": 23
+      }
+    },
+    {
+      "shape": [
+        6,
+        4,
+        4,
+        6
+      ],
+      "removed_longitudinal_slices": [
+        2,
+        3
+      ],
+      "cube_cocycle_checks": 2304,
+      "full_cross_section_erasure": {
+        "removed_edges": 48,
+        "retained_faces": 3288,
+        "forbidden_faces": 168,
+        "boundary_rank": 1677,
+        "augmented_rank": 1682,
+        "ambient_homology_image_dimension": 5,
+        "represented_coordinate_classes": {
+          "01": true,
+          "02": true,
+          "03": true,
+          "12": true,
+          "13": true,
+          "23": false
+        },
+        "omega_23_support_remaining": 0
+      },
+      "one_y_column_erasure_control": {
+        "removed_edges": 2,
+        "retained_faces": 3445,
+        "forbidden_faces": 11,
+        "boundary_rank": 1723,
+        "augmented_rank": 1729,
+        "ambient_homology_image_dimension": 6,
+        "represented_coordinate_classes": {
+          "01": true,
+          "02": true,
+          "03": true,
+          "12": true,
+          "13": true,
+          "23": true
+        },
+        "omega_23_support_remaining": 23
+      }
+    }
+  ]
+}

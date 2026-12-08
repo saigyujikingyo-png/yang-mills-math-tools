@@ -1,0 +1,114 @@
+{
+  "continuous": {
+    "analytic_uniform_series_tail": 0.000244140625,
+    "character_moment_checks": 48,
+    "correlated_inverse_pair_cases": 512,
+    "kind": "NUMERICAL-DIAGNOSTIC; no Gibbs sampling or interval proof",
+    "max_character_moment_error": 2.831068712794149e-15,
+    "max_inverse_pair_error": 1.1102230246251565e-15,
+    "max_series_difference": 0.0002441108251023394,
+    "max_single_quadrature_error": 3.7230384519661847e-13,
+    "max_two_quadrature_error": 1.5543122344752192e-15,
+    "p2_series_angle_checks": 257,
+    "series_modes": 4096,
+    "single_commutator": [
+      {
+        "Zminus_over_Zplus": 1.0,
+        "b_one_commutator": 0.0,
+        "error": 3.552713678800501e-15,
+        "t": 0.0
+      },
+      {
+        "Zminus_over_Zplus": 0.999500125000042,
+        "b_one_commutator": 0.00024999998435007496,
+        "error": 3.2307490016592055e-14,
+        "t": 0.001
+      },
+      {
+        "Zminus_over_Zplus": 0.8827830280993126,
+        "b_one_commutator": 0.06225729154730008,
+        "error": 3.219646771412954e-15,
+        "t": 0.25
+      },
+      {
+        "Zminus_over_Zplus": 0.6184937137918559,
+        "b_one_commutator": 0.2357168785749187,
+        "error": 2.4424906541753444e-15,
+        "t": 1.0
+      },
+      {
+        "Zminus_over_Zplus": 0.2606140722497996,
+        "b_one_commutator": 0.5865283785311305,
+        "error": 2.525757381022231e-15,
+        "t": 4.0
+      },
+      {
+        "Zminus_over_Zplus": 0.11178327966915315,
+        "b_one_commutator": 0.7989117452775186,
+        "error": 2.8380076066980564e-15,
+        "t": 16.0
+      },
+      {
+        "Zminus_over_Zplus": 0.052593966310623914,
+        "b_one_commutator": 0.9000678932352852,
+        "error": 2.8987229283572447e-15,
+        "t": 64.0
+      },
+      {
+        "Zminus_over_Zplus": 0.02558432306972423,
+        "b_one_commutator": 0.9501078117240587,
+        "error": 3.7230384519661847e-13,
+        "t": 256.0
+      }
+    ],
+    "two_commutators": [
+      {
+        "b_correlated_inverse_pair": 0.0,
+        "b_two_independent_commutators": 0.0,
+        "error": 1.5543122344752192e-15,
+        "t": 0.0
+      },
+      {
+        "b_correlated_inverse_pair": 0.24491866240370913,
+        "b_two_independent_commutators": 0.01558503859791428,
+        "error": 1.1102230246251565e-15,
+        "t": 0.25
+      },
+      {
+        "b_correlated_inverse_pair": 0.7615941559557649,
+        "b_two_independent_commutators": 0.060089185218418585,
+        "error": 6.106226635438361e-16,
+        "t": 1.0
+      },
+      {
+        "b_correlated_inverse_pair": 0.999329299739067,
+        "b_two_independent_commutators": 0.16731918467412266,
+        "error": 1.6653345369377348e-16,
+        "t": 4.0
+      },
+      {
+        "b_correlated_inverse_pair": 0.9999999999999747,
+        "b_two_independent_commutators": 0.2498554804639269,
+        "error": 1.0408340855860843e-17,
+        "t": 16.0
+      },
+      {
+        "b_correlated_inverse_pair": 1.0,
+        "b_two_independent_commutators": 0.2913837947515795,
+        "error": 1.0625181290357943e-17,
+        "t": 64.0
+      }
+    ]
+  },
+  "exact": {
+    "actual_conditional_replica_q2": "72/125",
+    "enumerated_orbit_states": 9144,
+    "enumerated_replica_states": 2048,
+    "rational_cumulant_cases": 32,
+    "rational_mobius_cases": 3078,
+    "rational_orbit_cases": 84,
+    "sharp_mobius_equalities": 38,
+    "wrong_sewn_replica_q2": "648/1025"
+  },
+  "status": "PASS"
+}

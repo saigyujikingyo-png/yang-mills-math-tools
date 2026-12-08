@@ -1,0 +1,36 @@
+{
+  "status": "PASS",
+  "evidence": "NUMERICAL-DIAGNOSTIC",
+  "deterministic_grid_cases": 39424,
+  "tolerance": 1e-12,
+  "minimum_response": -4.440892098500626e-16,
+  "maximum_response": 7.9999940000007514,
+  "maximum_R_minus_four_fifths_D": 4.440892098500626e-16,
+  "sharpness_sequence": [
+    {
+      "x": 0.1,
+      "beta": 99.99999999999999,
+      "lambda": 0,
+      "R_over_D": 0.7106088429086925
+    },
+    {
+      "x": 0.01,
+      "beta": 10000.0,
+      "lambda": 0,
+      "R_over_D": 0.7908258032941214
+    },
+    {
+      "x": 0.001,
+      "beta": 1000000.0,
+      "lambda": 0,
+      "R_over_D": 0.7990802580010474
+    },
+    {
+      "x": 0.0001,
+      "beta": 99999999.99999999,
+      "lambda": 0,
+      "R_over_D": 0.7999080025800008
+    }
+  ],
+  "scope": "Frozen local six-staple geometry; no Wilson sampling."
+}

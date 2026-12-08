@@ -434,3 +434,27 @@ Routing: use projected module and paired-fiber giant theorem as stronger, explic
 | COHERENT-COLLAR | On exact original gauge-fixed conditional law T=I, other labels zero, fixed lattice, all base variables integrated: Z1^base/Z0^base asymp_Lambda beta^-1/2. Both classes zero classical deficit, but reduced two-holonomy orders beta^-1 vs beta^-3/2. | Fixed geometry beta->infty only, not moving-cutoff limit, typical exterior claim or physical gap obstruction. |
 
 Routing: attack **P1-ACTUAL-AXIAL-PERIOD-COLLAR-SCALAR** on the genuine R1–R5 same-source marginal, with all source/mark/period scalars and C_Gamma retained. Large perforated continuous integration alone does not suffice. Need true joint transverse/period integration or relative estimate, not separate normalization, sign rank deletion or mere locality. P1/P2/P3 OPEN.
+
+
+
+## ETD28 — quotient topology, holonomy hybrids and continuous commutator channel
+
+[Integrated proof](research/convergence-airy-gccr-20261206/ETD28-QUOTIENT-DETECTOR-COMMUTATOR-CHANNEL.md)
+and [five-cycle ledger / fresh finite checks](research/convergence-airy-gccr-20261206/etd28-signed-quotient-20261208/README.md).
+Baseline ETD27 `09a6e00c`; concurrent odd-transfer `81ca4851` is retained unchanged.
+Analytic status PROVED-DRAFT; conditional physical hypotheses stay OPEN.
+
+| Stable adapter | Paid conclusion | Exact input / unpaid price |
+|---|---|---|
+| ETD28-ERASURE-TOPOLOGY | A complete erased X slice excludes target 23 ambient homology from retained plaquette cycles; a nonlinear retained loop detects strictly flat fields. | Five-dimensional image equality requires pure X erasure and a retained slice. Small-curvature same-orbit completions refute automatic deterministic extension; actual statistical error is unknown. |
+| ETD28-TORON-HYBRID | Actual integrated star can have D1=D2=0 but exchanged hybrids D=5 and h=sqrt(26) beta; inactivity upper bound decays exponentially in beta. | Same tree gauge, distinct flat torus holonomies. Conditional uniform obstruction, not typical Wilson probability or graph percolation. |
+| ETD28-SHARP-GRAM-MOBIUS | R<=min(8,4D/5), optimal uniform coefficient; sharp e(eta)=2eta/(1+sqrt(1-eta^2)). | Six unit staples, nonnegative beta/lambda; these local improvements do not pay physical correlations. |
+| ETD28-COMMUTATOR-CHANNEL | Two independent Haar commutators have exact pointwise center ratio (pi-2theta)/(3pi), at most 1/3. 2k commutators give 3^-k; actual residual log-ratio Delta gives tanh(atanh(3^-k)+Delta/2). | Full mutual Haar independence or a proved exact original-law representation. Correct separate pair marginals are insufficient; correlated inverse-pair counterexample retained. U1 has no such commutator channel. |
+| ETD28-CONDITIONAL-REPLICA-LAW | Actual Q2=E[E(s|I)^2] needs exterior normalizer only once; naive sewing changes Z(z) to Z(z)^2. | Preserve biased class prior and original outer law; no numerical Wilson occupation result. |
+| ETD28-CONCURRENT-ODD-TRANSFER | Read-only integration of concurrent actual Doob odd kernels and abstract ||T||^2<=1-gamma delta_fr/8. Sharp e(eta) can replace old reference error under the SAME actual q. | Original source support, true even mixing and route-disagreement occupation required. No replay of the concurrent conversation-only code; no external review promotion. |
+
+Route `P1-SIGNED-QUOTIENT-HOLONOMY-RESPONSE` together with
+`P1-ACTUAL-ODD-PARITY-FRUSTRATION`: pay actual quotient signed response,
+full holonomy and all hybrid factors; a retained detector or auxiliary group
+convolution alone decides no physical gap. Preserve original labels, sources,
+Perron/spectral matching and limit order. Five actual cycles, not twenty.

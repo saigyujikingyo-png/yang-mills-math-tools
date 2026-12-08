@@ -1,0 +1,76 @@
+{
+  "band_configurations": 8,
+  "curved_loop_decoder_counterexamples": 4,
+  "double_seam_controls": [
+    {
+      "actual_deficit": 0.0,
+      "analytic_deficit": 0.0,
+      "group": "SU2",
+      "max_face_deficit": 0.0
+    },
+    {
+      "actual_deficit": 8.684262606829204,
+      "analytic_deficit": 8.684262606829186,
+      "group": "U1",
+      "max_face_deficit": 0.06030737921409168
+    }
+  ],
+  "great_circle_equality_checks": 720,
+  "integer_orbit_slice_checks": 48,
+  "max_fourier_identity_error": 4.547473508864641e-13,
+  "max_geodesic_error": 6.372680161348399e-14,
+  "max_plaquette_action_error": 1.7763568394002505e-14,
+  "original_4d_plaquette_checks": 40704,
+  "random_antiperiodic_path_checks": 720,
+  "retained_loop_checks": 10,
+  "scope": "finite floating geometry diagnostics; integer orbit parity; no Gibbs sampling",
+  "status": "PASS",
+  "toron_hybrid_minorities": [
+    [
+      0.0,
+      -1.0,
+      0.0,
+      0.0
+    ],
+    [
+      0.0,
+      1.0,
+      0.0,
+      0.0
+    ]
+  ],
+  "toron_hybrid_scores": [
+    {
+      "beta": 1,
+      "log_inactivity_upper_bound": -1.3414488856671571,
+      "psi": 0.6707244428335786
+    },
+    {
+      "beta": 4,
+      "log_inactivity_upper_bound": -6.725498703450114,
+      "psi": 3.362749351725057
+    },
+    {
+      "beta": 16,
+      "log_inactivity_upper_bound": -28.34463829630758,
+      "psi": 14.17231914815379
+    },
+    {
+      "beta": 64,
+      "log_inactivity_upper_bound": -114.83771475222227,
+      "psi": 57.418857376111134
+    },
+    {
+      "beta": 256,
+      "log_inactivity_upper_bound": -460.8139617787724,
+      "psi": 230.4069808893862
+    },
+    {
+      "beta": 1024,
+      "log_inactivity_upper_bound": -1844.7199241345825,
+      "psi": 922.3599620672912
+    }
+  ],
+  "toron_hybrid_stars": 2,
+  "toron_root_conjugation_checks": 64
+}

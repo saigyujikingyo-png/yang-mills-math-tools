@@ -1,6 +1,30 @@
 # Unified AIRY–GCCR attack: source-weighted clock and physical boundary stability
 2026-12-06. Research coordination and proof draft, not a verified toolkit release.
 
+## 2026-12-08: ETD28 quotient/holonomy and concurrent signed transfer
+
+Start with [the new integrated report](ETD28-QUOTIENT-DETECTOR-COMMUTATOR-CHANNEL.md)
+and [proofs, executable checks and source ledger](etd28-signed-quotient-20261208/README.md).
+The packet preserves the concurrent [actual odd conditional transfer and parity-frustration draft](ETD28-CONDITIONAL-ODD-PARITY-FRUSTRATION.md)
+at `81ca4851a5bf88ea1d340314e6699fdade6c9683` and audits their interface.
+
+Complete-band erasure removes the target retained-plaquette homology component,
+while a nonlinear flat holonomy detector survives. Small-curvature same-orbit
+completions prevent a deterministic UV-only conclusion about statistical
+classification. Exact star integration and one tree gauge still allow a flat
+toron hybrid-lock counterexample. A sharp local bound `R<=min(8,4D/5)` and
+sharp reference error are proved. Two **independent Haar** SU(2) commutators
+have sharp center odd/even ratio at most `1/3`, even after arbitrary common
+terminal weighting; original Wilson realization and relative residual costs
+remain unpaid. Conditional replica normalization is recorded explicitly.
+
+Five genuine ETD retrieval-and-reattack cycles; analytic claims PROVED-DRAFT,
+finite exact checks separated from floating diagnostics. All four packet
+scripts freshly passed; the concurrent draft's conversation-only code was not
+replayed. No external model, Lean, Wilson Gibbs or physical-limit certificate.
+Current gates: `P1-SIGNED-QUOTIENT-HOLONOMY-RESPONSE` and the concurrent
+`P1-ACTUAL-ODD-PARITY-FRUSTRATION`. P1/P2/P3 and the physical gap remain OPEN.
+
 ## Latest integration: event-triggered RG distillation and original Wilson cancellation
 
 The [new event packet](event-rg-20261206/README.md) implements the agreed
