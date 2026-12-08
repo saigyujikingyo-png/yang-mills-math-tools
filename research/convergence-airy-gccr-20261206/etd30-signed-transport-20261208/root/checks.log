@@ -1,0 +1,223 @@
+periodic_tree PASS
+cochain_reflection PASS
+partition_scalars PASS
+gaussian_friche PASS
+continuous_star_hellinger PASS
+{
+  "scope": "finite geometry, exact pairing, continuous local controls; no Wilson Gibbs sampling",
+  "periodic_tree": {
+    "geometries": [
+      {
+        "shape": [
+          4
+        ],
+        "tree_links": 3,
+        "selected_faces": 0,
+        "free_holonomies": 1,
+        "quaternion_reconstruction_error": 0.0
+      },
+      {
+        "shape": [
+          8
+        ],
+        "tree_links": 7,
+        "selected_faces": 0,
+        "free_holonomies": 1,
+        "quaternion_reconstruction_error": 0.0
+      },
+      {
+        "shape": [
+          4,
+          4
+        ],
+        "tree_links": 15,
+        "selected_faces": 15,
+        "free_holonomies": 2,
+        "quaternion_reconstruction_error": 2.220446049250313e-16
+      },
+      {
+        "shape": [
+          4,
+          6
+        ],
+        "tree_links": 23,
+        "selected_faces": 23,
+        "free_holonomies": 2,
+        "quaternion_reconstruction_error": 8.881784197001252e-16
+      },
+      {
+        "shape": [
+          8,
+          4
+        ],
+        "tree_links": 31,
+        "selected_faces": 31,
+        "free_holonomies": 2,
+        "quaternion_reconstruction_error": 5.551115123125783e-16
+      },
+      {
+        "shape": [
+          4,
+          4,
+          4
+        ],
+        "tree_links": 63,
+        "selected_faces": 126,
+        "free_holonomies": 3,
+        "quaternion_reconstruction_error": 1.2212453270876722e-15
+      },
+      {
+        "shape": [
+          4,
+          6,
+          4
+        ],
+        "tree_links": 95,
+        "selected_faces": 190,
+        "free_holonomies": 3,
+        "quaternion_reconstruction_error": 1.2212453270876722e-15
+      },
+      {
+        "shape": [
+          4,
+          4,
+          4,
+          4
+        ],
+        "tree_links": 255,
+        "selected_faces": 765,
+        "free_holonomies": 4,
+        "quaternion_reconstruction_error": 1.3322676295501878e-15
+      },
+      {
+        "shape": [
+          4,
+          4,
+          4,
+          8
+        ],
+        "tree_links": 511,
+        "selected_faces": 1533,
+        "free_holonomies": 4,
+        "quaternion_reconstruction_error": 2.1094237467877974e-15
+      },
+      {
+        "shape": [
+          4,
+          6,
+          4,
+          4
+        ],
+        "tree_links": 383,
+        "selected_faces": 1149,
+        "free_holonomies": 4,
+        "quaternion_reconstruction_error": 1.5543122344752192e-15
+      }
+    ],
+    "triangular_incidence_pairs": 3832,
+    "max_continuous_reconstruction_error": 2.1094237467877974e-15
+  },
+  "cochain_reflection": {
+    "all_twist_assignments": 64,
+    "cube_closure_cases": 65536,
+    "translated_flux_cases": 6144,
+    "half_flux_cases": 12288,
+    "cell_half_support_cases": 14336,
+    "dyadic_dissemination_cases": 320,
+    "maximum_face_multiplicity": 4
+  },
+  "partition_scalars": {
+    "scalar_parameter_cases": 7,
+    "c": "0.0860040918218653044917921405028365029148355630599415379588846",
+    "C0_d4": "115.603738936389988904019488963081975494141364734504638758388",
+    "C1_d4": "0.0231442999018053805711584497754015887616320133987084729197557"
+  },
+  "gaussian_friche": {
+    "exact_pairing_identities": 5,
+    "covariance_coefficients": {
+      "rho2": 432,
+      "rho4": 324
+    },
+    "quaternion_cases": 1200,
+    "Fricke_max_absolute_error": 7.434933338478292e-16,
+    "domination_max_positive_residual": 0.0,
+    "max_scaled_tangent_errors": {
+      "50": 0.22884665618394792,
+      "500": 0.02518365535402964,
+      "5000": 0.0025427481411760835,
+      "50000": 0.00025452008710884026
+    }
+  },
+  "continuous_star_hellinger": {
+    "gamma_mean_r": "-1/16",
+    "gamma_variance_r": "3/32",
+    "continuous_parameter_cases": 8,
+    "precision_digits": 55,
+    "rows": [
+      {
+        "beta": 4,
+        "affinity": "0.9997430622259576206309878785451954912951272719508682767",
+        "KL": "0.0009818106456500902808084341758242746254252435625927202863",
+        "beta_squared_affinity_loss": "0.004111004384678069904193943276872139277963648786107573536",
+        "beta_squared_KL": "0.01570897033040144449293494681318839400680389700148352458"
+      },
+      {
+        "beta": 8,
+        "affinity": "0.9998498686350205926001153676327398774420509450742228533",
+        "KL": "0.0005698137586049014165544731969541726431983557173364698323",
+        "beta_squared_affinity_loss": "0.009608407358682073592616471504647843708739515249737390812",
+        "beta_squared_KL": "0.03646808055071369065948628460506704916469476590953406927"
+      },
+      {
+        "beta": 16,
+        "affinity": "0.9999570730895445304024647035684903515460035334800213907",
+        "KL": "0.0001667857956165050636016485823821496594953956005517051156",
+        "beta_squared_affinity_loss": "0.01098928907660021696903588646647000422309542911452398856",
+        "beta_squared_KL": "0.04269716367782529628202203708983031283082127374123650958"
+      },
+      {
+        "beta": 32,
+        "affinity": "0.9999888613694393150790076637069864236806164875339600323",
+        "KL": "0.00004390394650175577864121336731037463707345813418058830653",
+        "beta_squared_affinity_loss": "0.01140595769414135909615236404590215104871676522492689436",
+        "beta_squared_KL": "0.04495764121779791732860248812582362836322112940092242589"
+      },
+      {
+        "beta": 64,
+        "affinity": "0.999997174460813285202217938016167711075438193110735936",
+        "KL": "0.00001121914306055207349699844932508964854940022640188840528",
+        "beta_squared_affinity_loss": "0.01157340850878381171532588577705543500516101842560608776",
+        "beta_squared_KL": "0.04595360997602129304370564843556720045834332734213490802"
+      },
+      {
+        "beta": 128,
+        "affinity": "0.9999992890228890063779948996801107821277208082702092294",
+        "KL": "0.000002833438799113077460824794241505511811357510422531306055",
+        "beta_squared_affinity_loss": "0.01164864898651950293156364106494561942227730089198551753",
+        "beta_squared_KL": "0.04642306128466866111815342885282630551728145076275291841"
+      },
+      {
+        "beta": 256,
+        "affinity": "0.9999998217114273659923254383685556285914865492722042229",
+        "KL": "0.0000007118401372337262233997069428868124794193026606562682691",
+        "beta_squared_affinity_loss": "0.01168431989614232696007107833832462833750689682405015631",
+        "beta_squared_KL": "0.04665115523374948177672319420903014265122341916876919728"
+      },
+      {
+        "beta": 512,
+        "affinity": "0.9999999553616050066907899507981587920314703912851648941",
+        "KL": "0.0000001783889810592598835221547060400634845704726896043120337",
+        "beta_squared_affinity_loss": "0.01170168741712604955913796746162170222574694173401351094",
+        "beta_squared_KL": "0.04676360105079862290603172326016640209924199274363277376"
+      }
+    ]
+  },
+  "runtime": {
+    "python": "3.12.16",
+    "numpy": "2.3.5",
+    "mpmath": "1.3.0",
+    "seconds": 23.806307992000256
+  },
+  "all_checks_pass": true
+}
+ALL CHECKS PASS

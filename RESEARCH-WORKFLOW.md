@@ -282,3 +282,44 @@ The [ETD30-WORD-FIBER packet](research/convergence-airy-gccr-20261206/etd30-word
 The actual eight-script replay is [CHECKS.json](research/convergence-airy-gccr-20261206/etd30-word-fiber-signed-capacity-20261208/CHECKS.json); [CHECK-RECORD.md](research/convergence-airy-gccr-20261206/etd30-word-fiber-signed-capacity-20261208/CHECK-RECORD.md) distinguishes exact finite arithmetic from floating integration and Haar reference draws. All eight exited zero with unchanged input hashes and empty stderr. Internal same-model review is not independent external review, Lean or Wilson Gibbs. ETD11's inherited probability tail has not been independently audited.
 
 Publication is additive on the live research head with an expected-head lease. Separately authored ETD29-ORBIT-STABILITY, ETD30 reflection and ETD31 long-holonomy are preserved and scoped in [CONCURRENT-INTEGRATION.md](research/convergence-airy-gccr-20261206/etd30-word-fiber-signed-capacity-20261208/CONCURRENT-INTEGRATION.md); read-only reports from other branches are not implicitly merged. The twenty completed events do not revise older packets' lower counts. The new actual Wilson signed-source admission gate, all complete physical source/spectrum matching and the mass gap remain OPEN.
+
+## 2026-12-08 — ETD30B: twenty actual returns and ETD29–31 integration
+
+[ETD30B packet](research/convergence-airy-gccr-20261206/etd30-signed-transport-20261208/README.md)
+and [event ledger](research/convergence-airy-gccr-20261206/etd30-signed-transport-20261208/EVENT-LEDGER.json)
+record R1–R4, G1–G6, W1–W5 and H1–H5: **twenty genuine linked
+obstacle / primary retrieval / substantive reattack returns**. The
+current inherited minimum20 is met for this group. Earlier groups'
+shortfalls are not erased. Reused three-laboratory scope cards,
+internal reviews, numerical cases, the R2 joint-tail corollary,
+improved-constant assembly and publication add zero.
+
+Initial live head e3581554 was advanced without conflicts through
+6a3f88d1, 2585ba1c and 0329d83a, preserving concurrent ETD29 orbit
+stability, ETD30 reflection/mincut and ETD31 actual long holonomy.
+The public ETD30B ID prevents collision with the incoming author's
+ETD30; the original task directory name remains for execution provenance.
+Incoming conversation-local checker archives were not replayed.
+
+The new original-law R1 energy bound does not need reflection
+positivity. R2 independently proves it for a restricted dyadic,
+uniform-coordinate-prior, source-free law and obtains local scaled
+moments. Its new joint tail has its own weaker constants and does not
+retroactively verify every ETD11 claim. Local accuracy cannot pay full
+relative normalization; fixed-geometry band asymptotics cannot pay
+growing-geometry occupation. Actual source normalization, complete
+source Gram interference and refinement approximation must be preserved.
+
+Next target: **P1-ACTUAL-COLLECTIVE-QUOTIENT-TRANSPORT**, alongside the
+actual relative row-cut and mesoscopic weak-reserve gates. The actual
+ETD31 bare-loop Haarization retains class scalars and does not close
+that target. Its fine-complement decoder is not a theorem after full
+band erasure. Six independent flux bits mean64 classes, not6.
+
+Five main scripts executed successfully with raw logs and an initial
+tooling diagnostic preserved. Same-model separate-task reviews are
+documented, not presented as outside-model/human verification.
+Fable remains paused. No new Lean, interval arithmetic, production
+Wilson Gibbs, or continuum physical mass-gap result is claimed.
+
+ETD30B final publication additionally preserves907ed433 (actual full word fiber) and b8080e9f (ETD32 paid skeleton / boundary entropy). [Late intake](research/convergence-airy-gccr-20261206/etd30-signed-transport-20261208/LATE-INTAKE.md) records the actual new objects, source and pin guards, and unchanged collective class problem. No incoming cycles or checker counts are added to ETD30B.
