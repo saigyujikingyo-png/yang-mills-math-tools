@@ -1,0 +1,63 @@
+{
+  "counts": {
+    "R1_Bessel_mean": 10,
+    "R1_actual_linear_budget": 10,
+    "R1_continuous_Ward": 10,
+    "R1_paid_source_budget": 40,
+    "R1_source_ground_state": 40,
+    "R2_conditional_score_covariance": 3,
+    "R2_continuous_decomposition": 3,
+    "R2_exact_information_split": 80,
+    "R2_sqrt_posterior": 3,
+    "R3_Casimir_tail": 30,
+    "R3_paid_source_bias": 30,
+    "R3_positive_TV": 30,
+    "R3_positivity": 30,
+    "R3_projection_Pythagoras": 30,
+    "R4_deBruijn_identity": 10,
+    "R4_information_erasure_biased_prior": 1,
+    "R4_information_monotonicity": 9,
+    "R4_posterior_variance": 10,
+    "R4_preserved_class_scalar": 10,
+    "R5_exact_conditional_normalization": 146,
+    "R5_exact_cycle_amplitude": 146,
+    "R5_fixed_Q_is_actual_same_law": 8,
+    "R5_fixed_Q_sharp_stability": 28,
+    "R5_four_actual_edge_marginals": 2072,
+    "R5_full_reserve_stability": 59,
+    "R5_inherited_reserve_PSD_exact": 454,
+    "R5_nonzero_negative_cycle_control": 1,
+    "R5_phase_cycle_stability": 59,
+    "R5_positive_bridge_ratio": 209,
+    "R5_positive_two_step_ratio": 209,
+    "R5_projective_conditional_cycle_TV": 59,
+    "R5_row_killing_stability": 59,
+    "R5_signed_bridge_response": 209,
+    "R5_signfree_cycle_exact": 6902
+  },
+  "cycle_summary": {
+    "fixed_Q_cases": 8,
+    "linear_error_coefficient": "165/16",
+    "maximum_actual_reserve_change": 0.003980341545830224,
+    "relative_kernel_cases": 17
+  },
+  "maximum_floating_identity_errors": {
+    "R1_Bessel_mean": 2.220446049250313e-16,
+    "R1_continuous_Ward": 3.979039320256561e-13,
+    "R1_source_ground_state": 2.2737367544323206e-13,
+    "R2_continuous_decomposition": 7.105427357601002e-15,
+    "R2_sqrt_posterior": 8.271806125530277e-25,
+    "R3_projection_Pythagoras": 8.881784197001252e-16,
+    "R4_deBruijn_identity": 1.4293680984916318e-21,
+    "R4_posterior_variance": 2.7755575615628914e-17,
+    "R4_preserved_class_scalar": 5.551115123125783e-17
+  },
+  "quadrature_nodes": 1024,
+  "scope": "Continuous quadrature diagnostics plus exact finite Fraction certificates; no Gibbs, interval, Lean, or continuum certificate",
+  "seed": [
+    3302,
+    3305
+  ],
+  "status": "PASS",
+  "total_assertions": 11009
+}

@@ -1,0 +1,16 @@
+PASS check_flat_toron_action
+PASS check_face_profile
+PASS check_tree_frames
+PASS check_capacity
+PASS check_path_ward_geometry
+PASS check_continuous_source_ward
+PASS check_skeleton_and_source_pullback
+actual_flat_toron {"cases": 36, "common_infinitesimal_stabilizer_dimension": 0, "max_action_error": 5.820766091346741e-11, "original_faces": 406656}
+face_profile {"axis_second_derivatives": 6000, "cases": 2000, "max_exact_jet_error": 3.552713678800501e-15, "max_finite_difference_error": 1.4933009673256947e-07, "minimum_bound_slack": 0.02141058324303492}
+tree_frame_geometry {"edges": 192, "max_gauge_covariance_error": 1.5543122344752192e-15, "max_tree_deficit": 4.440892098500626e-15, "tree_edges": 63, "vertices": 64}
+tangent_capacity {"exact_rational_cases": [{"capacity": "1", "d": 1, "green": "1", "n": 4, "theta": [0.5]}, {"capacity": "8/3", "d": 2, "green": "3/8", "n": 4, "theta": [0.5, 0.5]}, {"capacity": "1344/299", "d": 3, "green": "299/1344", "n": 4, "theta": [0.5, 0.0, 0.5]}], "max_schur_fourier_energy_error": 8.881784197001252e-16, "scaling_diagnostic": [{"cap_d1": 1.0000000000000002, "cap_d2": 2.666666666666667, "cap_d3": 4.494983277591974, "green_d2_log_offset": 0.15436439984734834, "n": 4}, {"cap_d1": 0.5000000000000007, "cap_d2": 2.045112781954889, "cap_d3": 4.203060327113757, "green_d2_log_offset": 0.15801718800631637, "n": 8}, {"cap_d1": 0.2500000000000005, "cap_d2": 1.6664076384323014, "cap_d3": 4.075674802118619, "green_d2_log_offset": 0.15882206435397628, "n": 16}, {"cap_d1": 0.12499999999999989, "cap_d2": 1.407246852336306, "cap_d3": 4.015284705717546, "green_d2_log_offset": 0.15901838050524497, "n": 32}, {"cap_d1": 0.06250000000000011, "cap_d2": 1.2180653886454627, "cap_d3": 3.985808266878119, "green_d2_log_offset": 0.15906718773822892, "n": 64}, {"cap_d1": 0.03125000000000017, "cap_d2": 1.0737632700516968, "cap_d3": 3.9712381696793426, "green_d2_log_offset": 0.15907937296804875, "n": 128}], "scope": "Gaussian tangent only; not nonlinear Wilson integration"}
+transported_path_ward {"exact_flow_cases": 60, "full_action_cases": 20, "max_full_action_second_difference_error": 7.254289967062455e-07, "max_holonomy_flow_error": 6.210310043996969e-16, "max_same_axis_commutation_error": 1.6653345369377348e-16, "original_face_incidence_checks": 30720}
+continuous_su2_source_ward {"cases": 36, "max_ward_error": 2.8421709430404007e-13, "minimum_fisher_slack": 0.0, "minimum_log_sobolev_slack": -1.1102230246251565e-16, "scope": "One-link conditional Haar quadrature; not 4D Gibbs", "two_label": {"I": 19.074592905984822, "entropy_to_haar": 1.9119200128315321, "mutual_information": 0.008875686898346169, "original_bias": -0.983565181905837, "probabilities": [0.008217409047081447, 0.9917825909529184]}}
+growing_skeleton {"distinct_fine_links": 256, "ell": 4, "max_source_energy_pullback_error": 1.4238860090998173e-11, "max_transported_source_derivative_error": 1.1295700899707568e-11, "n": 8, "original_face_incidence_checks": 24576, "paths": 64, "pullback_cases": 40, "uniform_B_over_beta": 288.0}
+metadata {"numpy": "2.3.5", "platform": "Linux-6.18.64-x86_64-with-glibc2.41", "python": "3.12.16", "scipy": "1.17.0", "scope": "Deterministic/continuous finite checks; no Gibbs, interval or Lean certificate", "seed": 33081206, "sympy": "1.14.0"}
+ALL CHECKS PASS

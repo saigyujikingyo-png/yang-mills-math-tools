@@ -1,0 +1,121 @@
+{
+  "packet": "ETD33-HM-WILSON-HIGH-MODES",
+  "date": "2026-12-08",
+  "initial_live_head": "a2ab6fc7dd543155b6affefe624bcf6f0e9583b8",
+  "completed_genuine_returns": 5,
+  "proof_status": "PROVED-DRAFT",
+  "physical_mass_gap": "OPEN",
+  "external_independent_model_review": false,
+  "lean_run": false,
+  "wilson_gibbs_simulation": false,
+  "source_scope": "Five mathematical returns, not five new papers. HM3 and HM5 inspect different parts of the same original Luescher paper. P5 is abstract only, not imported proof.",
+  "zero_count": [
+    "Three public lab artifact refreshes",
+    "ETD12 positive Taylor envelope and Perron theorem",
+    "ASR20 coarea/tail intake",
+    "failed opens and discovery-only metadata"
+  ],
+  "events": [
+    {
+      "id": "ETD33-HM1",
+      "count": 1,
+      "trigger": "A geometric Bessel ratio bound and global density comparison miss usable actual Wilson high-mode scales.",
+      "retrieved_primary": [
+        {
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4047631/",
+          "read": "Successful article retrieval, ratio comparisons and Riccati mechanism; later repeat blocked."
+        }
+      ],
+      "return": "Actual one-link positive-mixture Fourier tail with Casimir exponent and explicit cutoff; no arbitrary link-dependent cap.",
+      "evidence": [
+        "REPORT.md HM1",
+        "CHECKS.json bessel"
+      ],
+      "scope": "Actual conditional Wilson law, not full-source operator closure."
+    },
+    {
+      "id": "ETD33-HM2",
+      "count": 1,
+      "trigger": "A sharp density projection can be negative; an absolute high-mode tail does not certify relative errors for arbitrary caps.",
+      "retrieved_primary": [
+        {
+          "url": "https://people.tamu.edu/~terdelyi/papers-online/JCAM.pdf",
+          "read": "Section 3, Chebyshev formula, interval theorem/equality and alternation discussion."
+        }
+      ],
+      "community_scope": "https://mathoverflow.net/questions/501380/remez-type-inequality",
+      "return": "Negative degree-one SU2 projection and relative-positive approximation degree N >= (h-2 epsilon)/arcosh(3), forcing Omega(beta) in flat frozen Wilson exterior.",
+      "evidence": [
+        "REPORT.md HM2",
+        "CHECKS.json bessel",
+        "CHECKS.json exact_characters"
+      ]
+    },
+    {
+      "id": "ETD33-HM3",
+      "count": 1,
+      "trigger": "Old SW3 Perron comparison is not a comparison of changing actual marginal conditional Hilbert spaces.",
+      "retrieved_primary": [
+        {
+          "url": "https://bib-pubdb1.desy.de/record/396349/files/7611148.pdf",
+          "read": "Actual gauge-field Hilbert space and integral kernel construction; distinguish from nonsymmetric conditional operators."
+        }
+      ],
+      "reused_zero_count": "ETD12 SW3 full proof, its explicit changing-marginal warning.",
+      "return": "Hold original actual marginals: full signed L2 operator error <=1-kappa. Separate canonical normalization error <=kappa^-1-1. Hidden class signs preserved.",
+      "evidence": [
+        "REPORT.md HM3",
+        "CHECKS.json actual_marginal"
+      ]
+    },
+    {
+      "id": "ETD33-HM4",
+      "count": 1,
+      "trigger": "Raw endpoint polynomial rank and full-volume truncation pay unnecessary geometry and fail under untracked sources/exteriors.",
+      "retrieved_primary": [
+        {
+          "url": "https://arxiv.org/pdf/hep-lat/0108014",
+          "read": "Sections 2 and 3.1-3.3, especially equations 3.6 and 3.7 and boundary-conditioned locality."
+        }
+      ],
+      "reused_zero_count": "Old SW3 positive Taylor/Poisson envelope.",
+      "return": "Cut only crossing original plaquettes; retain exact side actions/integrations. Finite actual-message Gram norm plus separator error gives full-source operator bound.",
+      "actual_law_guards": [
+        "all crossing exterior paths included",
+        "other labels retained or their count paid",
+        "cross-cut source rank paid",
+        "true original marginals in Gram",
+        "arbitrary odd phase must satisfy rank hypothesis"
+      ],
+      "evidence": [
+        "REPORT.md HM4",
+        "CHECKS.json actual_gram",
+        "CHECKS.json su2_separator",
+        "CHECKS.json geometry"
+      ]
+    },
+    {
+      "id": "ETD33-HM5",
+      "count": 1,
+      "trigger": "Finite exact-message rank need not stay bounded in refinement; unrestricted matrix-coefficient multiplicities may overcount physical invariant sources.",
+      "retrieved_primary": [
+        {
+          "url": "https://bib-pubdb1.desy.de/record/396349/files/7611148.pdf",
+          "read": "Character multiplicity/positivity proof equations 22-23, then reconstruction and gauge-invariant subspace discussion."
+        }
+      ],
+      "discovery_only": [
+        {
+          "url": "https://digitalcommons.mtu.edu/michigantech-p/2031/",
+          "read": "Full institutional abstract only; publisher full text inaccessible; no imported theorem."
+        }
+      ],
+      "return": "Exact Wilson rotor rank obstruction Omega(h^(3/2)) unrestricted, Omega(sqrt(h)) conjugation invariant; odd and tensor/U1 controls. Elementary nullspace proof supplied.",
+      "scope": "Wilson rotor/reference control only; no interacting 4D rank lower bound.",
+      "evidence": [
+        "REPORT.md HM5",
+        "CHECKS.json rotor"
+      ]
+    }
+  ]
+}

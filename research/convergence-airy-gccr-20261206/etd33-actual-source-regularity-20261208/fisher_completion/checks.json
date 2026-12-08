@@ -1,0 +1,281 @@
+{
+  "packet": "ETD33-FC-ACTUAL-SOURCE-COMPLETION",
+  "run_utc": "2026-12-08T22:25:16.122450+00:00",
+  "python": "3.12.16",
+  "numpy": "2.3.5",
+  "scipy": "1.17.0",
+  "scope": "exact finite certificates plus deterministic continuous diagnostics; physical gap OPEN",
+  "lifted_chain": {
+    "status": "EXACT-FINITE-CERTIFICATE",
+    "entry_row_stationarity_balance_checks": 80,
+    "pi_bad": "1600/160801",
+    "delta": "40/401",
+    "lambda": "99/100",
+    "c": "31920/160801",
+    "analytic_squared_bound": "126726715201/2585696160100",
+    "norm_upper_certificate": "9/40",
+    "reserve_psd": {
+      "diagonal": [
+        "7599/10000",
+        "0"
+      ],
+      "determinant": "0"
+    },
+    "composition_psd": {
+      "diagonal": [
+        "7935581733090536457/166313011296096040000",
+        "20333858799388452301/519728160300300125000"
+      ],
+      "determinant": "9601914668268213/5171392320200000000"
+    },
+    "floating_norm_diagnostic_only": 0.11200318285805111,
+    "small_bad_probability_does_not_control_frame": {
+      "bad_probability": "1600/160801",
+      "frame_supported_on_bad_theta": "1"
+    }
+  },
+  "gaussian_control": {
+    "status": "EXACT-FINITE-CERTIFICATE",
+    "rational_hermite_tail_comparisons": 320,
+    "analytic_scope": "Gaussian control only; no uniform rho->1 gap"
+  },
+  "one_sided_counterexample": {
+    "status": "EXACT-FINITE-CERTIFICATE",
+    "strictly_positive_circle_density_alpha": "4/5",
+    "core_norm": "0",
+    "output_tail": "0",
+    "actual_odd_norm": "2/5",
+    "required_input_tail": "2/5"
+  },
+  "sharp_projection": {
+    "status": "EXACT-FINITE-CERTIFICATE",
+    "sharp_rational_projection_cases": 36,
+    "scope": "FC5 concentration constant is attained in two dimensions"
+  },
+  "continuous_pair": {
+    "status": "NUMERICAL-DIAGNOSTIC",
+    "grid": 128,
+    "law": "nonuniform continuous U(1) pair; deterministic quadrature",
+    "cases": [
+      {
+        "parameters": [
+          0.4,
+          0.2,
+          0.7
+        ],
+        "mean_conditional_fisher": 0.22759667532403965,
+        "conditional_operator_derivative_squared": 0.11083651909050732,
+        "conditional_reverse_budget": 0.23028357805495536,
+        "half_operator_derivative_squared": 0.12823143930957193,
+        "half_reverse_budget": 0.2573887841505466,
+        "adjoint_half_budget": 0.24034732181377724,
+        "bounded_source_energy": 0.026666470080596805,
+        "bounded_source_half_energy": 0.03187879410197818,
+        "mean_half_budget": 0.25398362396273666,
+        "tails": [
+          {
+            "cutoff": 1,
+            "squared_tail": 0.004027061657413363,
+            "Fisher_squared_bound": 0.06434719603763665
+          },
+          {
+            "cutoff": 3,
+            "squared_tail": 6.76689591660321e-07,
+            "Fisher_squared_bound": 0.016086799009409163
+          },
+          {
+            "cutoff": 7,
+            "squared_tail": 2.1196376135835706e-16,
+            "Fisher_squared_bound": 0.004021699752352291
+          }
+        ]
+      },
+      {
+        "parameters": [
+          2.0,
+          -1.0,
+          1.5
+        ],
+        "mean_conditional_fisher": 0.9096760830169048,
+        "conditional_operator_derivative_squared": 0.46798427846021545,
+        "conditional_reverse_budget": 0.9936631864515785,
+        "half_operator_derivative_squared": 0.47400363977785087,
+        "half_reverse_budget": 1.124258202261159,
+        "adjoint_half_budget": 0.8048021633945541,
+        "bounded_source_energy": 0.07503944212267968,
+        "bounded_source_half_energy": 0.06082910869401672,
+        "mean_half_budget": 1.1102536093451936,
+        "tails": [
+          {
+            "cutoff": 1,
+            "squared_tail": 0.06387263905293222,
+            "Fisher_squared_bound": 0.28106455056528973
+          },
+          {
+            "cutoff": 3,
+            "squared_tail": 0.000606218842129694,
+            "Fisher_squared_bound": 0.07026613764132243
+          },
+          {
+            "cutoff": 7,
+            "squared_tail": 2.2295788332097776e-09,
+            "Fisher_squared_bound": 0.017566534410330608
+          }
+        ]
+      },
+      {
+        "parameters": [
+          7.0,
+          3.0,
+          5.0
+        ],
+        "mean_conditional_fisher": 2.916238198238802,
+        "conditional_operator_derivative_squared": 2.1495203461734453,
+        "conditional_reverse_budget": 2.9934369219331405,
+        "half_operator_derivative_squared": 2.462617561167906,
+        "half_reverse_budget": 9.465108105826374,
+        "adjoint_half_budget": 11.271716911236748,
+        "bounded_source_energy": 0.0713057029036892,
+        "bounded_source_half_energy": 1.032067820507759,
+        "mean_half_budget": 4.99303003905362,
+        "tails": [
+          {
+            "cutoff": 1,
+            "squared_tail": 0.32368751816846747,
+            "Fisher_squared_bound": 2.3662770264565935
+          },
+          {
+            "cutoff": 3,
+            "squared_tail": 0.04030678450704584,
+            "Fisher_squared_bound": 0.5915692566141484
+          },
+          {
+            "cutoff": 7,
+            "squared_tail": 7.150816683216579e-05,
+            "Fisher_squared_bound": 0.1478923141535371
+          }
+        ]
+      }
+    ]
+  },
+  "rare_modes": {
+    "status": "NUMERICAL-DIAGNOSTIC",
+    "angular_points": 8192,
+    "cases": [
+      {
+        "n": 3,
+        "rare_mass": 0.012345679012345678,
+        "eta": 9.0,
+        "mean_fisher_quadrature": 0.6216280330895091,
+        "analytic_mean_fisher_upper": 0.6284599491598029,
+        "odd_eigenvalue": 0.6284599491598029,
+        "output_dirichlet_energy": 3.554657169281478,
+        "normalized_source_sup": 12.727922061357855
+      },
+      {
+        "n": 5,
+        "rare_mass": 0.0016,
+        "eta": 25.0,
+        "mean_fisher_quadrature": 0.7832302471560512,
+        "analytic_mean_fisher_upper": 0.7838331627924133,
+        "odd_eigenvalue": 0.7838331627924133,
+        "output_dirichlet_energy": 15.359860677328948,
+        "normalized_source_sup": 35.35533905932738
+      },
+      {
+        "n": 9,
+        "rare_mass": 0.00015241579027587258,
+        "eta": 81.0,
+        "mean_fisher_quadrature": 0.8833558599086488,
+        "analytic_mean_fisher_upper": 0.8833847721359109,
+        "odd_eigenvalue": 0.8833847721359109,
+        "output_dirichlet_energy": 63.20986110697084,
+        "normalized_source_sup": 114.5512985522207
+      },
+      {
+        "n": 17,
+        "rare_mass": 1.1973036721303624e-05,
+        "eta": 289.0,
+        "mean_fisher_quadrature": 0.9395457911680091,
+        "analytic_mean_fisher_upper": 0.9395467241010169,
+        "odd_eigenvalue": 0.9395467241010169,
+        "output_dirichlet_energy": 255.11418551622722,
+        "normalized_source_sup": 408.7077195258245
+      },
+      {
+        "n": 33,
+        "rare_mass": 8.432264881050255e-07,
+        "eta": 1089.0,
+        "mean_fisher_quadrature": 0.9692516200575284,
+        "analytic_mean_fisher_upper": 0.969251643807988,
+        "odd_eigenvalue": 0.969251643807988,
+        "output_dirichlet_energy": 1023.0596876876662,
+        "normalized_source_sup": 1540.0785694243004
+      },
+      {
+        "n": 65,
+        "rare_mass": 5.602044746332411e-08,
+        "eta": 4225.0,
+        "mean_fisher_quadrature": 0.9844988546617387,
+        "analytic_mean_fisher_upper": 0.984498855188204,
+        "odd_eigenvalue": 0.984498855188204,
+        "output_dirichlet_energy": 4095.030532537586,
+        "normalized_source_sup": 5975.052301026327
+      }
+    ]
+  },
+  "su2_rare_budget": {
+    "status": "NUMERICAL-DIAGNOSTIC",
+    "group": "continuous SU(2)",
+    "odd_phase_frequency": 5,
+    "radial_quadrature": 96,
+    "angular_points": 2560,
+    "cases": [
+      {
+        "K": 2.0,
+        "w_squared_norm": 0.1704524139799267,
+        "gradient_energy": 6.563763384751076,
+        "chosen_rare_mass": 0.0505289932079496,
+        "mean_fisher_bound_diagnostic": 1.0,
+        "odd_eigenvalue": 0.15869119741531174,
+        "max_low_phase_moment": 7.301351988545593e-17
+      },
+      {
+        "K": 8.0,
+        "w_squared_norm": 0.45114642067178873,
+        "gradient_energy": 32.579416501853096,
+        "chosen_rare_mass": 0.0038462357493524607,
+        "mean_fisher_bound_diagnostic": 1.0,
+        "odd_eigenvalue": 0.42001731764543526,
+        "max_low_phase_moment": 7.791361360319882e-17
+      },
+      {
+        "K": 32.0,
+        "w_squared_norm": 0.667514066382983,
+        "gradient_energy": 134.95841724252972,
+        "chosen_rare_mass": 0.0006275326400286409,
+        "mean_fisher_bound_diagnostic": 1.0,
+        "odd_eigenvalue": 0.6214555958025572,
+        "max_low_phase_moment": 9.436895709313832e-17
+      },
+      {
+        "K": 128.0,
+        "w_squared_norm": 0.8047182402505317,
+        "gradient_energy": 565.2536061260165,
+        "chosen_rare_mass": 0.00012428237129527935,
+        "mean_fisher_bound_diagnostic": 0.9999999999999999,
+        "odd_eigenvalue": 0.749192681673245,
+        "max_low_phase_moment": 4.884981308350689e-16
+      }
+    ]
+  },
+  "projection_completion": {
+    "status": "NUMERICAL-DIAGNOSTIC",
+    "two_endpoint_completion_cases": 72,
+    "nontrivial_completion_bounds_below_one": 72,
+    "minimum_squared_norm_bound_slack": 0.00025000069320141316,
+    "projection_concentration_cases": 1440,
+    "maximum_concentration_excess": -0.05422465312391356
+  },
+  "passed": true
+}

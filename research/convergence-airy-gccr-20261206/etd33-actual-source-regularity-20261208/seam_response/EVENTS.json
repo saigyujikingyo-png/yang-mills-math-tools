@@ -1,0 +1,58 @@
+{
+  "packet": "ETD33-ACTUAL-SOURCE-REGULARITY",
+  "workstream": "seam_response",
+  "date": "2026-12-08",
+  "baseline_live_head": "a2ab6fc7dd543155b6affefe624bcf6f0e9583b8",
+  "previous_own_packet": "907ed433daecfd4f1077455d5f211dc6efa4c719",
+  "separate_read_only_head": "b3278f2bb9a50f2ff3f895fa0fcc5de61676d37a",
+  "local_completed_events": 5,
+  "global_twenty_cycle_quota_claimed_complete": false,
+  "events": [
+    {
+      "id": "SR1-HOLONOMY-STABILIZER",
+      "obstacle": "Coherent common-left cancellation is not valid for a generic full seam boundary and cannot discard four-private junctions.",
+      "source": "Fleischhack math-ph/0001006, Lemma 6.1 and Propositions 6.2/6.5, original proofs read",
+      "distillation": "A root value extends to a covariantly constant gauge transformation exactly when it centralizes every based holonomy.",
+      "return": "Full actual sheet face formula; exact facewise stabilizer condition g_z=B_f^-1 g_y B_f; corrected-flat i/j toron has no continuous stabilizer.",
+      "status": "PROVED-DRAFT finite graph theorem",
+      "checks": ["actual_flat_toron", "tree_frame_geometry"]
+    },
+    {
+      "id": "SR2-ACTUAL-COVARIANT-PROFILE",
+      "obstacle": "Need actual integrated-kernel regularity while fixing other roots and retained z, after collective symmetry fails.",
+      "source": "Doyle-Snell math/0001057, section 1.3.5 variational principles and proof read",
+      "distillation": "Extend a root displacement with a paid variational energy; retain connection and curvature instead of substituting an independent network.",
+      "return": "Exact original face Hessian and actual conditional Fisher bound by covariant profile plus curvature cost, also with a source derivative term.",
+      "status": "PROVED-DRAFT finite Wilson inequality; small actual-law budget OPEN",
+      "checks": ["face_profile", "tree_frame_geometry"]
+    },
+    {
+      "id": "SR3-TORON-POINT-CAPACITY",
+      "obstacle": "A larger transverse seam does not by itself imply vanishing minimal root response.",
+      "source": "Doyle-Snell math/0001057, sections 2.2.3-2.2.9 recurrence/transience read",
+      "distillation": "Point capacity is dimension sensitive; a three-dimensional extension need not have vanishing energy.",
+      "return": "Exact four-dimensional Wilson toron restriction yields a twisted 3D sheet; its Gaussian Schur complement has positive limiting point capacity.",
+      "status": "PROVED-DRAFT action identity and Gaussian tangent theorem; no nonlinear Wilson lower bound",
+      "checks": ["actual_flat_toron", "tangent_capacity"]
+    },
+    {
+      "id": "SR4-INTERSECTING-SOURCE-WARD",
+      "obstacle": "Prior isolated-link convolution does not cover sources depending on selected path links.",
+      "source": "Pollard arXiv:1107.3797v2 Theorem 7 and complete section 5 proof read",
+      "distillation": "The actual marginal score is the conditional projection of a full score; source derivatives must remain in that full score.",
+      "return": "Exact transported path Ward identity and I <= (sqrt(B+D)+sqrt(D))^2, B=18 beta sum w_e^2, with actual complex-source derivative energy D.",
+      "status": "PROVED-DRAFT actual finite Wilson theorem",
+      "checks": ["transported_path_ward", "continuous_su2_source_ward"]
+    },
+    {
+      "id": "SR5-GROWING-SOURCE-SKELETON",
+      "obstacle": "A single-path estimate leaves growing observation count and uniform physical source complexity unpaid.",
+      "source": "Dolbeault-Esteban-Kowalczyk-Loss arXiv:1210.1853 Corollary 2 and section 3.2 proof read",
+      "distillation": "Use the correctly normalized product-sphere entropy inequality on the actual joint density, keeping label masses.",
+      "return": "Whole-skeleton Fisher/entropy bound with B=72 beta N^4/ell^5, D<=E_W/ell; source-weighted Haar shape at alpha>4/5 under E_W=o(ell), while the class scalar remains.",
+      "status": "PROVED-DRAFT conditional source-budget theorem; physical source coverage OPEN",
+      "checks": ["continuous_su2_source_ward", "growing_skeleton"]
+    }
+  ],
+  "not_claimed": ["physical mass gap", "independent external model audit", "Lean proof", "interacting Wilson Gibbs sampling", "uniform nonlinear toron asymptotics", "GitHub mutation"]
+}

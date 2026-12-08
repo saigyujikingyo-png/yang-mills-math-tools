@@ -1,0 +1,16 @@
+PASS lifted_chain: EXACT-FINITE-CERTIFICATE
+PASS gaussian_control: EXACT-FINITE-CERTIFICATE
+PASS one_sided_counterexample: EXACT-FINITE-CERTIFICATE
+PASS sharp_projection: EXACT-FINITE-CERTIFICATE
+PASS continuous_pair: NUMERICAL-DIAGNOSTIC
+PASS rare_modes: NUMERICAL-DIAGNOSTIC
+PASS su2_rare_budget: NUMERICAL-DIAGNOSTIC
+PASS projection_completion: NUMERICAL-DIAGNOSTIC
+{
+  "passed": true,
+  "output": "/workspace/scratch/fa67c1eac6a3/yang-mills-math-tools/research/convergence-airy-gccr-20261206/etd33-actual-source-regularity-20261208/fisher_completion/checks.json",
+  "exact_chain_norm_upper": "9/40",
+  "continuous_pair_cases": 3,
+  "rare_frequency_max": 65,
+  "projection_cases": 1440
+}

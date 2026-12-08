@@ -1,0 +1,126 @@
+{
+  "packet": "ETD33-FC-ACTUAL-SOURCE-COMPLETION",
+  "date": "2026-12-08",
+  "initial_live_head": "a2ab6fc7dd543155b6affefe624bcf6f0e9583b8",
+  "gate": "P1-ACTUAL-SOURCE-REGULARITY-AND-COMPLETION",
+  "completed_genuine_returns": 5,
+  "proof_status": "PROVED-DRAFT",
+  "physical_mass_gap": "OPEN",
+  "external_independent_model_review": false,
+  "lean_run": false,
+  "wilson_gibbs_simulation": false,
+  "events": [
+    {
+      "id": "ETD33-FC1",
+      "count": 1,
+      "frozen_trigger": "TRIGGERS.md item 1",
+      "failed_estimate": "Promote mean conditional Fisher regularity to regularity of every unit L2 source after ETD30 finite-frame invisibility.",
+      "obstruction": "Conditional Cauchy-Schwarz leaves a conditional source second moment; a mean Fisher bound does not control its weighting by an arbitrary input.",
+      "retrieved_primary": [
+        {
+          "url": "https://arxiv.org/pdf/1107.3797",
+          "version": "v2, 20 April 2012",
+          "read": "Theorem 7 and proof in section 5"
+        }
+      ],
+      "mechanism": "Marginal score is the conditional projection of the joint score; retain the conditional score variance under the actual pair law.",
+      "return": "FC1 proves E_X(Pf) <= ||f||_infinity^2 mean I and the actual weighted spectral output tail for bounded source amplitudes.",
+      "actual_law_guards": ["same actual normalized joint law", "true marginals", "source/cap derivatives retained", "fixed channel before varying test source"],
+      "evidence": ["REPORT.md section 1 full proof", "checks.json continuous_pair"],
+      "next_obstacle": "The reverse conditional derivative budget can be large on rare inputs."
+    },
+    {
+      "id": "ETD33-FC2",
+      "count": 1,
+      "frozen_trigger": "TRIGGERS.md item 2",
+      "failed_estimate": "A uniform finite mean Fisher budget should exclude arbitrarily high-frequency odd eigenvalues approaching one, or a fixed-Y Ward identity should control the reverse budget.",
+      "obstruction": "A unit L2 input can amplify a rare component; the reverse J budget redraws a second conditional Y and is not the one-leg conditional Ward quantity.",
+      "retrieved_primary": [
+        {
+          "url": "https://dlmf.nist.gov/10.29",
+          "read": "10.29.3 and its variable conventions"
+        },
+        {
+          "url": "https://dlmf.nist.gov/10.40",
+          "read": "10.40.1 fixed-order large-argument formula and domain"
+        },
+        {
+          "url": "https://arxiv.org/pdf/1205.5059",
+          "version": "v3",
+          "read": "Introduction, Theorem 1.1, Corollary 1.2 and its proof; derivative limitation retained"
+        }
+      ],
+      "reused_card": "ETD30 DIRECT-CONTINUATION DS5 smooth real SU(2) source annihilator, not recounted",
+      "mechanism": "Use a positive rare-component lift to pay high derivative cost only in the mean, while preserving its normalized odd eigenfunction; derive the Bessel cost explicitly.",
+      "return": "FC2 gives sufficient all-source reverse J/R bounds and a strictly positive smooth U(1) family with mean I<=1, high-frequency eigenvalue->1, and output energy->infinity. The SU(2) rare lift gives the same bounded-mean failure for every prescribed polynomial source cutoff.",
+      "evidence": ["REPORT.md section 2 full construction and bounds", "checks.json rare_modes", "checks.json su2_rare_budget"],
+      "scope": "Countermodels to abstract mean-Fisher inference, not actual Wilson counterexamples.",
+      "next_obstacle": "A true weighted cutoff cannot be silently treated as a Haar/Peter-Weyl cutoff."
+    },
+    {
+      "id": "ETD33-FC3",
+      "count": 1,
+      "frozen_trigger": "TRIGGERS.md item 3",
+      "failed_estimate": "Use Haar finite-source modes in the actual weighted norm without paying the marginal density or its derivative.",
+      "obstruction": "The actual weighted Laplacian has different eigenvectors; density comparison can cost an exponential factor and changes the source norm.",
+      "retrieved_primary": [
+        {
+          "url": "https://www.degruyterbrill.com/document/doi/10.1515/ans-2023-0190/html",
+          "read": "Section 6.1, Lemma 6.1, proof, equations 6.1-6.7"
+        }
+      ],
+      "mechanism": "An exact half-density unitary preserves actual Hilbert norms, with all derivative terms kept.",
+      "return": "FC3 derives the channel score a-m/2, reverse budgets J_H/R_H, and Haar operator output tails. For source-independent q original Wilson links the elementary pointwise score bound gives tail <=6 beta sqrt(q/Lambda), without pmax/pmin comparison.",
+      "attribution": "The sharper O(beta) averaged raw-link Ward identity is the root agent contribution; it is not recounted or promoted to the reverse supremum.",
+      "evidence": ["REPORT.md section 3 full proof", "checks.json continuous_pair true-marginal derivative and tail diagnostics"],
+      "next_obstacle": "One endpoint regularity does not complete a finite core against arbitrary high-frequency input sources."
+    },
+    {
+      "id": "ETD33-FC4",
+      "count": 1,
+      "frozen_trigger": "TRIGGERS.md item 4",
+      "failed_estimate": "A small finite matrix and small output residual imply a small full channel norm.",
+      "obstruction": "A high input mode may map entirely into the retained low output frame.",
+      "retrieved_primary": [
+        {
+          "url": "https://arxiv.org/pdf/0909.4061",
+          "version": "v2, 14 December 2010",
+          "read": "Sections 8.1-8.2, Propositions 8.1-8.5 and their proofs"
+        }
+      ],
+      "mechanism": "Deterministic orthogonal block decomposition with certified residuals at both ends.",
+      "return": "FC4 proves ||T||^2 <= min(1,q^2+epsilon_X^2+epsilon_Y^2), with actual endpoint norms and a continuous positive center-odd counterexample to the one-sided inference.",
+      "evidence": ["REPORT.md section 4 full proof", "checks.json one_sided_counterexample exact rational mode matrix", "checks.json projection_completion: 72 nontrivial diagnostic bounds"],
+      "next_obstacle": "The remaining finite low block needs actual signed reserve or occupation; ordinary rare-row probability is not source uniform."
+    },
+    {
+      "id": "ETD33-FC5",
+      "count": 1,
+      "frozen_trigger": "TRIGGERS.md item 5",
+      "failed_estimate": "Apply an actual row-reserve theorem to the full L2 ball using only the probability of the exceptional rows.",
+      "obstruction": "Arbitrary incoming L2 sources can live on the exceptional rows, leaving the bounded-source floor in place.",
+      "retrieved_primary": [
+        {
+          "url": "https://arxiv.org/pdf/1811.03996",
+          "version": "v4, 26 March 2020",
+          "read": "Sections 1.3.2-1.3.3, Lemmas 1.4 and 1.6 and their proofs"
+        }
+      ],
+      "mechanism": "Quantify simultaneous concentration by actual projection overlap, then combine it with a preceding operator regularizer and an actual quadratic-form reserve.",
+      "return": "FC5 proves full-L2 contraction ||ST||^2 <=1-lambda(1-c(theta,delta)^2) with c=sqrt(theta)sqrt(1-delta^2)+sqrt(1-theta)delta below the sharp threshold. theta is the actual bad-set finite-frame Gram norm.",
+      "evidence": ["REPORT.md section 5 full proof", "checks.json lifted_chain exact positive stationary sign lift and PSD norm bound 9/40", "checks.json sharp_projection 36 exact attained constants", "checks.json projection_completion 1440 concentration diagnostics"],
+      "incoming_scope": "ASR20 reserve is a stated conditional input read in the incoming overview, not independently replayed here. Root R5 robustness and Wilson positive-message approximation are separately credited interfaces.",
+      "next_obstacle": "Prove actual Wilson lambda, theta and delta with uniform nonzero slack; retain all physical source sectors and positive-time spectral matching."
+    }
+  ],
+  "zero_count_work": [
+    "Existing ETD30 DS4/DS5 and W4/W5 card retrieval",
+    "Shared current-round three-laboratory refresh owned by wilson_high_modes",
+    "SciSpace discovery without an accessible primary proof",
+    "Failed Donoho-Stark PDF text/screenshot route",
+    "Same-team conditioning audit and withdrawal of the unsupported O(beta) reverse-budget substitution",
+    "Same-team root R5 normalizer audit",
+    "Exact and continuous checker executions and improvements",
+    "Formatting, source metadata verification, integration and publication"
+  ]
+}
