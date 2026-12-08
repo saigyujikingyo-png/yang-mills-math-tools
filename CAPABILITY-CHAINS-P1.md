@@ -382,3 +382,18 @@ Gaussian noncommutation into an interacting mass scale. All physical
 source/spectrum and continuum gates remain OPEN.
 
 ETD30B final publication additionally preserves907ed433 (actual full word fiber) and b8080e9f (ETD32 paid skeleton / boundary entropy). [Late intake](research/convergence-airy-gccr-20261206/etd30-signed-transport-20261208/LATE-INTAKE.md) records the actual new objects, source and pin guards, and unchanged collective class problem. No incoming cycles or checker counts are added to ETD30B.
+
+## ETD31B — actual local occupation, adjoint coverage and signed transport (2026-12-08)
+
+[Proof packet](https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/4ac1748a467099bcaa68806c4593eb3995ee56a5/research/convergence-airy-gccr-20261206/etd31b-actual-gram-transport-20261208/README.md) · [open quantitative inputs](https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/4ac1748a467099bcaa68806c4593eb3995ee56a5/research/convergence-airy-gccr-20261206/etd31b-actual-gram-transport-20261208/OPEN-INPUTS.md) · [late signed-potential adapter](https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/4ac1748a467099bcaa68806c4593eb3995ee56a5/research/convergence-airy-gccr-20261206/etd31b-actual-gram-transport-20261208/LATE-INTAKE.md) · [replay](https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/4ac1748a467099bcaa68806c4593eb3995ee56a5/research/convergence-airy-gccr-20261206/etd31b-actual-gram-transport-20261208/REPLAY.json).
+
+| Adapter | Established scope | Actual dynamical input still required |
+| --- | --- | --- |
+| Local Gram occupation | P(R_e>=m_beta/2 given exterior)>=1/16; separated-star failure<=exp(-n/128); isotropic m_beta~3/(4beta) | Same-source signed band response; source avoids new private links and, for the integrated-response interpretation, central links and coupling dependence |
+| Global adjoint coverage | Actual conditional seed independence pays every-box coverage; full4D adjoint lambda_min has explicit kappa0, box volume and path diameter bound | Does not imply a transverse-only, center-odd or physical-transfer gap; full source exclusion retained |
+| Row transport | Killed-C D-hitting; grounded current loss (m-r)_+²/(2R); exact fine-marginal capacity lifts | Actual Wilson loss reservoir, conductance and outer flow-energy budgets |
+| Signed-potential ground | ASR20 ell=d+kappa4/8 may ground the flow via actual signed norm loss | It cannot substitute for d in the killed-C hitting identity |
+| Moving complement | Full-seam gauge-covariant Haar involution; b=E[s(1-A_acc)] and invariant-source rejection matrix | Actual signed matrix bound or sufficient acceptance with all original action, sources and priors |
+| Relative-transport controls | Expensive fixed cuts can coexist with zero-cost interior branch permutation; paid special-map KL and nonlinear connection examples | Typical exterior and integrated free energy, with compatible retained observations |
+
+Twenty genuine events after removing inherited QT3; all numerical cases, same-model review, direct integration and publication count zero. New companion gate **P1-ACTUAL-PAIRED-TORON-SIGNED-REJECTION (OPEN)** supports the preserved collective-quotient, phase-cycle and actual-source routes. Physical mass gap remains OPEN.

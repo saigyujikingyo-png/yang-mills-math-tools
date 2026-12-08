@@ -1,6 +1,20 @@
 # Unified AIRY–GCCR attack: source-weighted clock and physical boundary stability
 
-## Latest additive packet: ETD30B — actual Gram moments and signed transport (2026-12-08)
+## Current additive packet: ETD31B — actual Gram occupation and signed transport (2026-12-08)
+
+Pinned proof/data: [4ac1748a](https://github.com/saigyujikingyo-png/yang-mills-math-tools/commit/4ac1748a467099bcaa68806c4593eb3995ee56a5). [中文主报告](ETD31B-ACTUAL-GRAM-TRANSPORT.md) · [complete proof packet](etd31b-actual-gram-transport-20261208/README.md) · [twenty deduplicated events](etd31b-actual-gram-transport-20261208/EVENT-LEDGER.json) · [six-program replay](etd31b-actual-gram-transport-20261208/REPLAY.json) · [scoped review](etd31b-actual-gram-transport-20261208/REVIEW.md) · [late concurrent integration](etd31b-actual-gram-transport-20261208/LATE-INTAKE.md).
+
+Actual isotropic local Gram response reaches m_beta/2 with conditional probability at least1/16, where m_beta~3/(4beta); separated stars obey an exponential fixed-proportion occupation bound. Actual weak noncommuting anchors now cover every coarse box with paid probability, giving a full four-dimensional adjoint connection lower bound of order at least1/[beta² log(V/delta)] in the stated regime. This is a classical covariant test-field result, not a transverse-slice or physical transfer gap.
+
+Actual grounded flows and balanced conditional couplings provide bounded-marker contraction. A gauge-covariant full-two-seam involution gives exact signed rejection and invariant-source matrix identities, keeping all transverse and corner action costs. ASR20's signed potential can serve as the flow ground, with the changed proof recorded; it does not change C's literal killing rate.
+
+Twenty events are LI5+RR5+RC5+QT4+GA1. QT3 is inherited from ETD28B and counts zero. Six final programs passed; initial output-format failure and repaired source scopes are retained. No outside independent-model review, Lean, interacting Wilson Gibbs or physical continuum certificate. All concurrent work through ETD33 at6e48f2bc is preserved.
+
+Shared priority remains **P1-ACTUAL-COLLECTIVE-QUOTIENT-TRANSPORT**, actual phase-cycle row occupation and word-fiber source capacity. New companion **P1-ACTUAL-PAIRED-TORON-SIGNED-REJECTION — OPEN** supplies a concrete same-source target. Local center-even occupation does not close these center-sensitive gates. See [next quantitative inputs](etd31b-actual-gram-transport-20261208/OPEN-INPUTS.md).
+
+---
+
+## Prior additive packet: ETD30B — actual Gram moments and signed transport (2026-12-08)
 
 Proof/data checkpoint: [225e6dd2](https://github.com/saigyujikingyo-png/yang-mills-math-tools/commit/225e6dd21bf81c0ffccbd47c58b6a7dac0b55e47). [Concurrent ASR20 index merge](etd30b-concurrent-asr-index-20261208/README.md) preserves both research lines.
 
