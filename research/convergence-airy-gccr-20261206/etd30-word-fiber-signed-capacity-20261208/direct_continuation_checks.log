@@ -1,0 +1,125 @@
+ETD30 DIRECT CONTINUATION CHECKS
+{
+  "utc_started": "2026-12-08T21:34:25.329773+00:00",
+  "seed": 20261209,
+  "environment": {
+    "python": "3.12.16 (main, Oct 26 2026, 14:08:45) [Clang 23.1.3 ]",
+    "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+    "numpy": "2.3.5",
+    "scipy": "1.17.0"
+  },
+  "scope": "DS4/DS5 finite or continuous reference statements; no full Wilson data"
+}
+PASS exact_uncertain_nonorthogonal_certificate
+{
+  "arithmetic": "exact Fraction with integer-certified upward square roots",
+  "strict_positive_lifted_channels": 2,
+  "true_nonorthogonal_Gram_matrices": 3,
+  "delta_enclosures": [
+    "1000001/1000000000000",
+    "500001/250000000000",
+    "3000009/1000000000000"
+  ],
+  "nonzero_data_uncertainty": "1/100000000 perturbations, norm bounds fully paid",
+  "whole_matrix_certificate_upper": "500573/100000000",
+  "whole_matrix_certificate_upper_decimal": 0.00500573,
+  "scalar_single_step_norm_product": "9801/10000",
+  "actual_two_step_operator": "exactly zero",
+  "per_step_certificates": [
+    {
+      "preconditioned_cross_error_upper": "187/125000000",
+      "full_leakage_upper": "4339/1953125",
+      "whole_defect_upper": "2221569/1000000000"
+    },
+    {
+      "preconditioned_cross_error_upper": "1243/500000000",
+      "full_leakage_upper": "561273/200000000",
+      "whole_defect_upper": "2806367/1000000000"
+    }
+  ],
+  "wrong_Gram_negative_control": {
+    "naive_tiny_cross_norm": "99/10000000000",
+    "true_normalized_operator_norm": "99/100"
+  }
+}
+PASS uncertain_nonorthogonal_sequences
+{
+  "arithmetic": "float64 diagnostics; no interval claim for these random matrices",
+  "consistent_positive_pair_chains": 72,
+  "nonorthogonal_uncertain_blocks": 240,
+  "max_actual_isometry_error": 4.117283090109669e-15,
+  "max_cross_error_bound_violation": 0.0,
+  "max_leakage_bound_violation": 0.0,
+  "max_sequence_bound_violation": 0.0
+}
+PASS exact_invisible_continuous_blocks
+{
+  "arithmetic": "exact Fraction",
+  "law": "continuous SU2 or U1 Haar space split into eight antipodal equal cells",
+  "source_dimension_including_constant": 4,
+  "models": 2,
+  "all_time_source_coordinate_equalities_checked": 1024,
+  "all_source_Gram_cross_and_squared_image_data_match_complete_mixing": true,
+  "records": [
+    {
+      "odd_norm": "999/1000",
+      "positive_density_floor": "1/1000"
+    },
+    {
+      "odd_norm": "999999/1000000",
+      "positive_density_floor": "1/1000000"
+    }
+  ]
+}
+PASS smooth_hidden_modes
+{
+  "arithmetic": "float64 quadrature diagnostics plus a separate exact Fraction lower certificate",
+  "odd_frequency_N": 5,
+  "invisible_source_frequency_cutoff": 3,
+  "low_source_overlap_checks": 140,
+  "max_low_source_overlap": 8.646853205786105e-17,
+  "smooth_integral_records": [
+    {
+      "K": 1.0,
+      "SU2_w_squared_integral": 0.06609696031090767,
+      "SU2_adaptive_error_estimate": 1.0031925593904727e-12,
+      "SU2_hidden_eigenvalue_t0_0999": 0.06603086335059677,
+      "U1_w_squared_integral": 0.3308902873893677,
+      "U1_hidden_eigenvalue_t0_0999": 0.33055939710197835
+    },
+    {
+      "K": 16.0,
+      "SU2_w_squared_integral": 0.5703157533051658,
+      "SU2_adaptive_error_estimate": 3.586615530192065e-13,
+      "SU2_hidden_eigenvalue_t0_0999": 0.5697454375518607,
+      "U1_w_squared_integral": 0.9601466842181229,
+      "U1_hidden_eigenvalue_t0_0999": 0.9591865375339047
+    },
+    {
+      "K": 256.0,
+      "SU2_w_squared_integral": 0.8511614044812766,
+      "SU2_adaptive_error_estimate": 1.2488658671805657e-13,
+      "SU2_hidden_eigenvalue_t0_0999": 0.8503102430767954,
+      "U1_w_squared_integral": 0.9975131884091127,
+      "U1_hidden_eigenvalue_t0_0999": 0.9965156752207036
+    },
+    {
+      "K": 4096.0,
+      "SU2_w_squared_integral": 0.9504582984915995,
+      "SU2_adaptive_error_estimate": 5.802413724537773e-12,
+      "SU2_hidden_eigenvalue_t0_0999": 0.9495078401931079,
+      "U1_w_squared_integral": 0.9998445752470771,
+      "U1_hidden_eigenvalue_t0_0999": 0.9988447306718301
+    }
+  ],
+  "exact_analytic_certificate": {
+    "epsilon": "1/100",
+    "K": "1000000000000000",
+    "positive_kernel_floor": "1/200",
+    "proved_eigenvalue_lower": "9912944534171/10004096000000",
+    "proved_eigenvalue_lower_decimal": 0.9908885854524987,
+    "strictly_above": "99/100",
+    "scope": "smooth SU2 Haar rank-one kernel, invisible to every degree<=3 polynomial source"
+  }
+}
+ALL CHECKS PASS

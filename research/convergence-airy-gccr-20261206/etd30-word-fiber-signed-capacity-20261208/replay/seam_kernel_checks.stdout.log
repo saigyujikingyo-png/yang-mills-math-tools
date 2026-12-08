@@ -1,0 +1,284 @@
+{
+  "all_label_actions": {
+    "action_identities": 1600,
+    "labels_per_triple": 64,
+    "max_error": 9.094947017729282e-13,
+    "triples": 25
+  },
+  "arbitrary_exterior_coordinates": {
+    "exteriors": 32,
+    "max_error": 7.301351988545593e-16,
+    "prescribed_loops": 96
+  },
+  "collective_map": {
+    "raw_bound": 96,
+    "sharp_raw_loss": 96.0,
+    "zero_loss_control": 0.0
+  },
+  "fixed_geometry_paid_bounds": [
+    {
+      "C": 1344,
+      "L": 192,
+      "M": 16,
+      "N": 4,
+      "beta": 16.0,
+      "coherent_map_log_ratio_price": 1536.0,
+      "epsilon": 0.11572751247156893,
+      "generic_map_log_ratio_price": 11776.0,
+      "log_bad_good_root_kernel_ratio_upper_bound": 1799.623527442845,
+      "log_exposed_common_lower_guarantee": -511.30685281944005,
+      "log_exposed_common_upper_bound": 0.0,
+      "log_same_root_common_upper_bound": 0.0,
+      "unclipped_upper_log": 1572.3054811117154
+    },
+    {
+      "C": 1344,
+      "L": 192,
+      "M": 16,
+      "N": 4,
+      "beta": 64.0,
+      "coherent_map_log_ratio_price": 6144.0,
+      "epsilon": 0.057863756235784464,
+      "generic_map_log_ratio_price": 47104.0,
+      "log_bad_good_root_kernel_ratio_upper_bound": 2178.5499089294185,
+      "log_exposed_common_lower_guarantee": -2047.30685281944,
+      "log_exposed_common_upper_bound": 0.0,
+      "log_same_root_common_upper_bound": 0.0,
+      "unclipped_upper_log": 1203.1725121181034
+    },
+    {
+      "C": 1344,
+      "L": 192,
+      "M": 16,
+      "N": 4,
+      "beta": 256.0,
+      "coherent_map_log_ratio_price": 24576.0,
+      "epsilon": 0.028931878117892232,
+      "generic_map_log_ratio_price": 188416.0,
+      "log_bad_good_root_kernel_ratio_upper_bound": 2516.613776896496,
+      "log_exposed_common_lower_guarantee": -8191.30685281944,
+      "log_exposed_common_upper_bound": -1469.6711423720008,
+      "log_same_root_common_upper_bound": 0.0,
+      "unclipped_upper_log": -1469.6711423720008
+    },
+    {
+      "C": 1344,
+      "L": 192,
+      "M": 16,
+      "N": 4,
+      "beta": 1024.0,
+      "coherent_map_log_ratio_price": 98304.0,
+      "epsilon": 0.014465939058946116,
+      "generic_map_log_ratio_price": 753664.0,
+      "log_bad_good_root_kernel_ratio_upper_bound": 2690.1762970506766,
+      "log_exposed_common_lower_guarantee": -32767.30685281944,
+      "log_exposed_common_upper_bound": -13358.442473632433,
+      "log_same_root_common_upper_bound": 0.0,
+      "unclipped_upper_log": -13358.442473632433
+    },
+    {
+      "C": 1344,
+      "L": 192,
+      "M": 16,
+      "N": 4,
+      "beta": 4096.0,
+      "coherent_map_log_ratio_price": 393216.0,
+      "epsilon": 0.007232969529473058,
+      "generic_map_log_ratio_price": 3014656.0,
+      "log_bad_good_root_kernel_ratio_upper_bound": 2205.470622786676,
+      "log_exposed_common_lower_guarantee": -131071.30685281944,
+      "log_exposed_common_upper_bound": -62111.19572442312,
+      "log_same_root_common_upper_bound": 0.0,
+      "unclipped_upper_log": -62111.19572442312
+    },
+    {
+      "C": 1344,
+      "L": 192,
+      "M": 16,
+      "N": 4,
+      "beta": 16384.0,
+      "coherent_map_log_ratio_price": 1572864.0,
+      "epsilon": 0.003616484764736529,
+      "generic_map_log_ratio_price": 12058624.0,
+      "log_bad_good_root_kernel_ratio_upper_bound": -912.3735286734368,
+      "log_exposed_common_lower_guarantee": -524287.30685281946,
+      "log_exposed_common_upper_bound": -258319.94445511748,
+      "log_same_root_common_upper_bound": 0.0,
+      "unclipped_upper_log": -258319.94445511748
+    },
+    {
+      "C": 1344,
+      "L": 192,
+      "M": 16,
+      "N": 4,
+      "beta": 65536.0,
+      "coherent_map_log_ratio_price": 6291456.0,
+      "epsilon": 0.0018082423823682645,
+      "generic_map_log_ratio_price": 48234496.0,
+      "log_bad_good_root_kernel_ratio_upper_bound": -14562.788013719548,
+      "log_exposed_common_lower_guarantee": -2097151.3068528194,
+      "log_exposed_common_upper_bound": -1044352.692055789,
+      "log_same_root_common_upper_bound": -5138.977770074816,
+      "unclipped_upper_log": -1044352.692055789
+    }
+  ],
+  "generic_exterior_map": {
+    "affected_faces": 368,
+    "max_test_loss": 31.166825612079652,
+    "safe_raw_bound": 736,
+    "trials": 50
+  },
+  "geometry": {
+    "V": 256,
+    "all_six_twist_stacks_covered": true,
+    "dims": [
+      4,
+      4,
+      4,
+      4
+    ],
+    "four_private_edge_faces": 48,
+    "incident_faces": 528,
+    "private_links": 192,
+    "quadratic_ball_constant": 1344,
+    "target_faces": 16,
+    "two_private_edge_faces": 480
+  },
+  "integrated_kernel_controls": {
+    "jacobian_error": 1.0666578731388654e-11,
+    "minimum_test_defect": 4.088558689477596,
+    "n03": 7,
+    "proved_minimum_defect": 0.2857142857142857,
+    "stokes_trials": 100,
+    "word_jacobian": [
+      [
+        1.9999999999986664,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        1.9999999999986664,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        3.9999999999893334
+      ]
+    ]
+  },
+  "logarithmic_refinement_diagnostics": [
+    {
+      "C": 1344,
+      "L": 192,
+      "M": 16,
+      "N": 4,
+      "beta": 1.3862943611198906,
+      "coherent_map_log_ratio_price": 133.0842586675095,
+      "epsilon": 0.3931595969408284,
+      "generic_map_log_ratio_price": 1020.3126497842395,
+      "log_bad_good_root_kernel_ratio_upper_bound": 1115.628140461282,
+      "log_exposed_common_lower_guarantee": -43.66827237527655,
+      "log_exposed_common_upper_bound": 0.0,
+      "log_same_root_common_upper_bound": 0.0,
+      "unclipped_upper_log": 1107.1155355386227
+    },
+    {
+      "C": 9984,
+      "L": 1536,
+      "M": 64,
+      "N": 8,
+      "beta": 2.0794415416798357,
+      "coherent_map_log_ratio_price": 798.5055520050569,
+      "epsilon": 0.3331314179221818,
+      "generic_map_log_ratio_price": 12509.920314745892,
+      "log_bad_good_root_kernel_ratio_upper_bound": 9769.448540704223,
+      "log_exposed_common_lower_guarantee": -265.47537015445903,
+      "log_exposed_common_upper_bound": 0.0,
+      "log_same_root_common_upper_bound": 0.0,
+      "unclipped_upper_log": 9651.322633007896
+    },
+    {
+      "C": 76800,
+      "L": 12288,
+      "M": 256,
+      "N": 16,
+      "beta": 2.772588722239781,
+      "coherent_map_log_ratio_price": 4258.696277360304,
+      "epsilon": 0.29421370201494323,
+      "generic_map_log_ratio_price": 134858.71544974294,
+      "log_bad_good_root_kernel_ratio_upper_bound": 82778.8923377107,
+      "log_exposed_common_lower_guarantee": -1418.872278606208,
+      "log_exposed_common_upper_bound": 0.0,
+      "log_same_root_common_upper_bound": 0.0,
+      "unclipped_upper_log": 82085.05460084244
+    },
+    {
+      "C": 602112,
+      "L": 98304,
+      "M": 1024,
+      "N": 32,
+      "beta": 3.4657359027997265,
+      "coherent_map_log_ratio_price": 21293.48138680152,
+      "epsilon": 0.26582440491351184,
+      "generic_map_log_ratio_price": 1355684.9816263635,
+      "log_bad_good_root_kernel_ratio_upper_bound": 691953.9534744767,
+      "log_exposed_common_lower_guarantee": -7097.13398175328,
+      "log_exposed_common_upper_bound": 0.0,
+      "log_same_root_common_upper_bound": 0.0,
+      "unclipped_upper_log": 688421.8096971794
+    },
+    {
+      "C": 4767744,
+      "L": 786432,
+      "M": 4096,
+      "N": 64,
+      "beta": 4.1588830833596715,
+      "coherent_map_log_ratio_price": 102208.71065664728,
+      "epsilon": 0.2439110063234754,
+      "generic_map_log_ratio_price": 13048645.39383197,
+      "log_bad_good_root_kernel_ratio_upper_bound": 5736966.525949911,
+      "log_exposed_common_lower_guarantee": -34068.87707170187,
+      "log_exposed_common_upper_bound": 0.0,
+      "log_same_root_common_upper_bound": 0.0,
+      "unclipped_upper_log": 5719949.226915972
+    }
+  ],
+  "maximizer_witnesses": [
+    {
+      "S_minus": 496.0,
+      "S_plus": 528.0,
+      "S_rest": 512.0,
+      "T": 16.0,
+      "min_score": 496.0,
+      "name": "plus_flat"
+    },
+    {
+      "S_minus": 528.0,
+      "S_plus": 496.0,
+      "S_rest": 512.0,
+      "T": -16.0,
+      "min_score": 496.0,
+      "name": "minus_flat"
+    },
+    {
+      "S_minus": 512.0,
+      "S_plus": 512.0,
+      "S_rest": 512.0,
+      "T": 0.0,
+      "min_score": 512.0,
+      "name": "midpoint"
+    }
+  ],
+  "numpy": "2.3.5",
+  "python": "3.12.16",
+  "scope": "Original finite identities and analytic bounds; no Gibbs draws or partition quadrature",
+  "seam_network": {
+    "faces_evaluated": 30720,
+    "max_quaternion_error": 0.0,
+    "random_configurations": 20
+  },
+  "seed": 2026120835
+}
+PASS: full seam coverage, face network, labels, rate witnesses and paid comparisons checked.

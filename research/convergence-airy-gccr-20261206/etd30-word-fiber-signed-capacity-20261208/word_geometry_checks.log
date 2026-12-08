@@ -1,0 +1,152 @@
+{
+  "actual_isolated_link_fiber": {
+    "action_identities": 4,
+    "conditional_concentration_h": "6 beta",
+    "continuous_moments": [
+      {
+        "beta": 0.5,
+        "coarser_upper_bound": 8.0,
+        "imaginary_norm_squared": 0.5679236493072665,
+        "moment_identity_error": 1.1102230246251565e-16,
+        "one_minus_re_word_upper_bound": 2.5802981715398627
+      },
+      {
+        "beta": 1.0,
+        "coarser_upper_bound": 2.0,
+        "imaginary_norm_squared": 0.38136303787459586,
+        "moment_identity_error": 1.1102230246251565e-16,
+        "one_minus_re_word_upper_bound": 1.1635021332555242
+      },
+      {
+        "beta": 4.0,
+        "coarser_upper_bound": 0.125,
+        "imaginary_norm_squared": 0.11727247110600747,
+        "moment_identity_error": 5.551115123125783e-17,
+        "one_minus_re_word_upper_bound": 0.11002265983447475
+      },
+      {
+        "beta": 16.0,
+        "coarser_upper_bound": 0.0078125,
+        "imaginary_norm_squared": 0.03076300374563228,
+        "moment_identity_error": 2.7755575615628914e-17,
+        "one_minus_re_word_upper_bound": 0.007570899195630298
+      },
+      {
+        "beta": 64.0,
+        "coarser_upper_bound": 0.00048828125,
+        "imaginary_norm_squared": 0.007782002342007689,
+        "moment_identity_error": 1.8214596497756474e-17,
+        "one_minus_re_word_upper_bound": 0.00048447648360810757
+      }
+    ],
+    "deterministic_word_inequalities": 2000,
+    "distinct_incident_faces": 18,
+    "max_action_error": 9.094947017729282e-13,
+    "minimum_random_inequality_slack": 0.014881736239091031,
+    "original_faces_evaluated": 9216,
+    "private_links": 3
+  },
+  "actual_plane_conditional_action": {
+    "geometry": [
+      {
+        "four_private_edge_faces": 16,
+        "one_private_edge_faces": 128,
+        "outside_target_faces": 15,
+        "planes": 1,
+        "private_links": 32
+      },
+      {
+        "four_private_edge_faces": 32,
+        "one_private_edge_faces": 256,
+        "outside_target_faces": 14,
+        "planes": 2,
+        "private_links": 64
+      }
+    ],
+    "max_absolute_error": 9.094947017729282e-13,
+    "original_faces_evaluated": 49152,
+    "random_action_identities": 32
+  },
+  "cochain_geometry": {
+    "exact_cube_closure_tests": 2048,
+    "mixed_03_faces_with_two_private_edges": 16,
+    "mixed_20_plus_23_other_02_charge": 1,
+    "mixed_20_plus_23_target_charge": 1,
+    "mixed_region_incident_faces_by_private_edge_count": {
+      "1": 200,
+      "2": 16,
+      "4": 32
+    },
+    "mixed_region_private_links": 60,
+    "parallel_pair_target_charge": 0,
+    "target_torus_tests": 16,
+    "untouched_target_torus_faces": 16
+  },
+  "continuous_auxiliary_compensation": {
+    "p2_identity": 1.6449340668482262,
+    "p2_minus_identity": 0.8224670334241131,
+    "parameters": [
+      {
+        "asymptotic_ratio": null,
+        "compensator_ratio_at_corrected_identity": 1.0000000000000002,
+        "necessary_uniform_delta_lower_bound": 0.0,
+        "original_class_odds": 1.0,
+        "t": 0.0
+      },
+      {
+        "asymptotic_ratio": 1.9687012432153024,
+        "compensator_ratio_at_corrected_identity": 1.6884930773770703,
+        "necessary_uniform_delta_lower_bound": 0.0,
+        "original_class_odds": 1.6168313075798444,
+        "t": 1.0
+      },
+      {
+        "asymptotic_ratio": 3.9374024864306048,
+        "compensator_ratio_at_corrected_identity": 3.584901904479951,
+        "necessary_uniform_delta_lower_bound": 0.6515674357657276,
+        "original_class_odds": 3.8370913411056966,
+        "t": 4.0
+      },
+      {
+        "asymptotic_ratio": 7.8748049728612095,
+        "compensator_ratio_at_corrected_identity": 7.590730286331399,
+        "necessary_uniform_delta_lower_bound": 1.4980461046178495,
+        "original_class_odds": 8.945881736156938,
+        "t": 16.0
+      },
+      {
+        "asymptotic_ratio": 15.749609945722419,
+        "compensator_ratio_at_corrected_identity": 15.499395697871202,
+        "necessary_uniform_delta_lower_bound": 2.252006694181599,
+        "original_class_odds": 19.01358787230317,
+        "t": 64.0
+      },
+      {
+        "asymptotic_ratio": 31.499219891444838,
+        "compensator_ratio_at_corrected_identity": 31.266492952637456,
+        "necessary_uniform_delta_lower_bound": 2.9726283146068435,
+        "original_class_odds": 39.08643575500233,
+        "t": 256.0
+      },
+      {
+        "asymptotic_ratio": 62.998439782889676,
+        "compensator_ratio_at_corrected_identity": 62.77468206425099,
+        "necessary_uniform_delta_lower_bound": 3.6788582729338684,
+        "original_class_odds": 79.20230908379607,
+        "t": 1024.0
+      }
+    ],
+    "scope": "Continuous reference integration, not full Wilson class probabilities"
+  },
+  "mixed_plane_flat_controls": {
+    "label_pairs": 4,
+    "max_quaternion_error": 0.0,
+    "original_faces_checked": 6144
+  },
+  "numpy": "2.3.5",
+  "python": "3.12.16",
+  "scipy": "1.17.0",
+  "scope": "Finite original-plaquette identities, F2 admission tests, and continuous reference quadrature only",
+  "seed": 2026120830
+}
+PASS: all stated exact-geometry identities and numerical control tolerances passed.

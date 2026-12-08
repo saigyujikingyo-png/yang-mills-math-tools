@@ -337,3 +337,20 @@ Routing: attack **P1-ACTUAL-AXIAL-PERIOD-COLLAR-SCALAR** on the genuine R1–R5 
 Primary current gate: P1-ACTUAL-ODD-PARITY-FRUSTRATION from concurrent ETD28. Its finite norm theorem is reviewed; actual joint occupation of even gap times signed disagreement is unpaid. Companion P1-ORIENTED-QUOTIENT-SIGNED-SOURCE and ETD27 occupation remain OPEN. P2/P3, volume and continuum are unchanged.
 
 Second concurrent a7f40c5 adds a stronger same-tree-gauge toron hybrid obstruction and independent-Haar two-commutator1/3 channel. [Scoped integration](research/convergence-airy-gccr-20261206/etd28b-concurrent-a7f40c5-20261208/README.md) preserves the necessary original-Wilson realization and relative residual, as well as the incoming P1-SIGNED-QUOTIENT-HOLONOMY-RESPONSE gate. Its five cycles are separate from ETD28B; intake adds zero.
+
+## ETD30-WORD-FIBER — actual full-seam kernel and signed source capacity (2026-12-08)
+
+[Full report](research/convergence-airy-gccr-20261206/ETD30-ACTUAL-WORD-FIBER-SIGNED-CAPACITY.md); [proof packet](research/convergence-airy-gccr-20261206/etd30-word-fiber-signed-capacity-20261208/README.md); [twenty-event ledger](research/convergence-airy-gccr-20261206/etd30-word-fiber-signed-capacity-20261208/EVENT-LEDGER.json); [fresh replay](research/convergence-airy-gccr-20261206/etd30-word-fiber-signed-capacity-20261208/CHECKS.json); [concurrent scope](research/convergence-airy-gccr-20261206/etd30-word-fiber-signed-capacity-20261208/CONCURRENT-INTEGRATION.md).
+
+| Adapter | Established interface | Actual-law price still required |
+|---|---|---|
+| Shared word | All-spin center-even Haar law of [P,Q][P,R], non-Haar angle reflection, exact 1/3 large-angle capacity under conditional orbital hypotheses | Actual joint conjugacy-image law; pairwise Haar marginals and angle occupation do not control surviving Gram coupling |
+| Full target geometry | Integrate all wrap links in directions 0,2,3; every original incident face and target twist factor retained in K_hm(P,Q,R;z) | Actual integrated fiber/source dependence; the kernel is not generally a function of W alone |
+| Positive comparison | Actual common subkernel, normalized Hellinger price and explicit collective class-map action | Fixed-lattice cold rates have nonuniform entropy; no physical-refinement conclusion without paying it |
+| Source pencil | -qB<=A<=qB exactly controls all square-amplitude sources in the chosen actual frame | Actual Wilson moments/uncertainty, external coefficient dependence and source tails |
+| Signed propagation | Whole compressed matrix product plus weighted suffix defects; full C-A* A leakage and actual nonorthogonal Gram budgets | Legal actual path factorization, all output modes and physical time |
+| Source completion | Exact concentrating-source and smooth invisible-mode controls | One common dense-source bound or uniform actual tail; finite data alone do not certify full spectrum |
+
+Current companion gate: **P1-ACTUAL-WORD-FIBER-SIGNED-CAPACITY (OPEN)**. Keep the concurrent whole-path reference error Delta(max eta) on its same actual even law. Long bare-holonomy Haarization leaves original class normalization unpaid; isolated-edge detours do not automatically apply to the complete-seam private region. P2/P3, spatial extension and continuum physical matching remain OPEN.
+
+Twenty genuine events are counted once across W/A/WG/DS, with all read-only integration, internal cold review, repairs, replay and publication excluded. Eight scripts replayed successfully; no external independent model, Lean or interacting Wilson Gibbs certificate.

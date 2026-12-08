@@ -1,5 +1,18 @@
 # Unified AIRY–GCCR attack: source-weighted clock and physical boundary stability
 
+## Current additive packet: ETD30-WORD-FIBER (2026-12-08)
+
+[完整中文数学报告](ETD30-ACTUAL-WORD-FIBER-SIGNED-CAPACITY.md) · [proofs and code](etd30-word-fiber-signed-capacity-20261208/README.md) · [twenty genuine events](etd30-word-fiber-signed-capacity-20261208/EVENT-LEDGER.json) · [fresh eight-program replay](etd30-word-fiber-signed-capacity-20261208/CHECKS.json) · [concurrent integration and scope](etd30-word-fiber-signed-capacity-20261208/CONCURRENT-INTEGRATION.md).
+
+The new packet constructs an original-Wilson full three-seam kernel covering the target class; proves exact shared-generator word cancellation, a non-Haar reflection criterion and large-angle capacity; and develops actual signed source matrices with full nonnormal propagation/leakage budgets. Explicit positive Gram-coupling, concentrating-source and invisible-mode controls prevent a reference or finite-source result from becoming an unsupported physical theorem.
+
+Twenty substantive events are completed in four linked chains. Eight checkers were freshly replayed; exact arithmetic, continuous quadrature and Haar reference Monte Carlo are distinguished. Same-model internal review only; no Lean, external independent-model audit, interacting Wilson Gibbs or independent ETD11-tail proof.
+
+Current gate: **P1-ACTUAL-WORD-FIBER-SIGNED-CAPACITY — OPEN**, alongside the existing actual weak-reserve/overlap gates. Actual Wilson moment and occupation bounds, complete physical source/spectrum coverage, volume/continuum and mass gap remain OPEN. This packet preserves the concurrent [ETD30 reflection result](ETD30-RELATIVE-REFLECTION-SIGNED-MINCUT.md), [ETD31 long-holonomy result](ETD31-ACTUAL-LONG-HOLONOMY-TRANSPORT.md), and all earlier records. Its full name distinguishes concurrent ETD numbering.
+
+---
+
+
 ## Latest additive packet: ETD29-ORBIT-STABILITY (2026-12-08)
 
 [Complete proofs and Chinese handoff](etd29-orbit-stability-20261208/README.md) · [late concurrent integration and bounded-source theorem](etd29-orbit-stability-20261208/LATE-INTEGRATION.md) · [internal review](etd29-orbit-stability-20261208/REVIEW.md) · [replay](etd29-orbit-stability-20261208/REPLAY.json) · [source intake](etd29-orbit-stability-20261208/SOURCES.md).

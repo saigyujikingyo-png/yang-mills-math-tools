@@ -1,0 +1,161 @@
+{
+  "status": "PASS",
+  "scope": "Exact rational polynomial identities and floating continuous-group controls; no actual Wilson Gibbs or interval/Lean certificate.",
+  "exact": {
+    "chebyshev_identities": 12,
+    "reflection_odd_moments": 60,
+    "direction_constant": "1/16"
+  },
+  "floating": {
+    "reflection_terminal_cases": 75,
+    "max_zero_bias_residual": 4.186379101739646e-15,
+    "reflection_character_cases": 80,
+    "max_odd_character_residual": 2.865708972205061e-15,
+    "conditional_density_checks": 24,
+    "max_density_error": 1.4234446954475288e-13,
+    "positive_coupling_moment_cases": 7,
+    "max_coupling_error": 1.482147737874584e-14,
+    "correlated_terminal_cases": 7,
+    "max_correlated_terminal_error": 3.3306690738754696e-16,
+    "directional_source_cases": 25,
+    "max_source_error": 4.440892098500626e-16,
+    "frozen_quaternion_checks": 1200,
+    "max_quaternion_error": 9.992007221626409e-16
+  },
+  "nonhaar_reference_examples": [
+    {
+      "K": 0.0,
+      "kappa": -1.0,
+      "t": 4.0,
+      "bias": -0.09613574747105808
+    },
+    {
+      "K": 0.0,
+      "kappa": -0.2,
+      "t": 4.0,
+      "bias": -0.029540949175899143
+    },
+    {
+      "K": 0.0,
+      "kappa": 0.0,
+      "t": 4.0,
+      "bias": 2.0704154178776946e-16
+    },
+    {
+      "K": 0.0,
+      "kappa": 0.2,
+      "t": 4.0,
+      "bias": 0.03606274302223394
+    },
+    {
+      "K": 0.0,
+      "kappa": 1.0,
+      "t": 4.0,
+      "bias": 0.245929270265348
+    },
+    {
+      "K": 64.0,
+      "kappa": -1.0,
+      "t": 4.0,
+      "bias": -0.006391576176871196
+    },
+    {
+      "K": 64.0,
+      "kappa": -0.2,
+      "t": 4.0,
+      "bias": -0.0024279691290510176
+    },
+    {
+      "K": 64.0,
+      "kappa": 0.0,
+      "t": 4.0,
+      "bias": -1.0592062971785267e-15
+    },
+    {
+      "K": 64.0,
+      "kappa": 0.2,
+      "t": 4.0,
+      "bias": 0.0035946697713955217
+    },
+    {
+      "K": 64.0,
+      "kappa": 1.0,
+      "t": 4.0,
+      "bias": 0.044487157341073835
+    }
+  ],
+  "positive_coupling_examples": [
+    {
+      "eta": 0.0,
+      "fundamental_mean": 1.1768732100150964e-16,
+      "bessel_mean": 0.0
+    },
+    {
+      "eta": 0.1,
+      "fundamental_mean": 0.00020820321174694556,
+      "bessel_mean": 0.00020820321174682107
+    },
+    {
+      "eta": 1.0,
+      "fundamental_mean": 0.019612552259821253,
+      "bessel_mean": 0.01961255225982052
+    },
+    {
+      "eta": 4.0,
+      "fundamental_mean": 0.1709763663203257,
+      "bessel_mean": 0.1709763663203202
+    },
+    {
+      "eta": 16.0,
+      "fundamental_mean": 0.3865231442649183,
+      "bessel_mean": 0.3865231442649062
+    },
+    {
+      "eta": 64.0,
+      "fundamental_mean": 0.4694795152063733,
+      "bessel_mean": 0.469479515206359
+    },
+    {
+      "eta": 256.0,
+      "fundamental_mean": 0.4922332314881944,
+      "bessel_mean": 0.4922332314881796
+    }
+  ],
+  "correlated_terminal_examples": [
+    {
+      "t": 0.0,
+      "bias": 0.0,
+      "bessel_bias": 0.0
+    },
+    {
+      "t": 0.1,
+      "bias": 0.049937603987939005,
+      "bessel_bias": 0.049937603987938936
+    },
+    {
+      "t": 1.0,
+      "bias": 0.4463899658965345,
+      "bessel_bias": 0.4463899658965345
+    },
+    {
+      "t": 4.0,
+      "bias": 0.8635226110245505,
+      "bessel_bias": 0.8635226110245507
+    },
+    {
+      "t": 16.0,
+      "bias": 0.96822775542816,
+      "bessel_bias": 0.9682277554281599
+    },
+    {
+      "t": 64.0,
+      "bias": 0.9921564935488112,
+      "bessel_bias": 0.9921564935488115
+    },
+    {
+      "t": 256.0,
+      "bias": 0.9980449601549387,
+      "bessel_bias": 0.9980449601549387
+    }
+  ]
+}

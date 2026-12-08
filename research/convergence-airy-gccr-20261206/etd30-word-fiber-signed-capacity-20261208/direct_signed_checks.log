@@ -1,0 +1,231 @@
+ETD30 DIRECT SIGNED CHECKS
+{
+  "utc_started": "2026-12-08T21:26:13.603527+00:00",
+  "seed": 20261208,
+  "environment": {
+    "python": "3.12.16 (main, Oct 26 2026, 14:08:45) [Clang 23.1.3 ]",
+    "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+    "numpy": "2.3.5",
+    "scipy": "1.17.0"
+  },
+  "scope": "finite proofs/negative controls and deterministic reference integrals, not Wilson sampling",
+  "floating_tolerance": 2e-11
+}
+PASS exact_moments
+{
+  "arithmetic": "fractions.Fraction (exact)",
+  "spectral_ensembles": 261,
+  "moment_envelope_inequalities": 2040,
+  "matched_moment_equalities": 765,
+  "edge_case_equalities": 48,
+  "Hermite_pointwise_inequalities": 1617,
+  "uncertain_moment_inequalities": 2349,
+  "rare_plateau_recovered_exactly": "1/101",
+  "nonnormal_control": {
+    "Gram_B_squared_source_norm": "1/16",
+    "actual_T_squared_source_norm": "1/4"
+  }
+}
+PASS exact_rare_continuous_blocks
+{
+  "arithmetic": "fractions.Fraction (exact)",
+  "interpretation": "exact lumping of the stated continuous Haar partition model",
+  "strictly_positive_true_joint_laws": 6,
+  "bounded_vertex_projection_checks": 48,
+  "source_power_equalities": 48,
+  "records": [
+    {
+      "p": "1/10",
+      "epsilon": "1/10",
+      "odd_norm": "9/10",
+      "capacity": "1/10"
+    },
+    {
+      "p": "1/10",
+      "epsilon": "1/1000",
+      "odd_norm": "999/1000",
+      "capacity": "1/10"
+    },
+    {
+      "p": "1/101",
+      "epsilon": "1/10",
+      "odd_norm": "9/10",
+      "capacity": "1/101"
+    },
+    {
+      "p": "1/101",
+      "epsilon": "1/1000",
+      "odd_norm": "999/1000",
+      "capacity": "1/101"
+    },
+    {
+      "p": "1/10000",
+      "epsilon": "1/10",
+      "odd_norm": "9/10",
+      "capacity": "1/10000"
+    },
+    {
+      "p": "1/10000",
+      "epsilon": "1/1000",
+      "odd_norm": "999/1000",
+      "capacity": "1/10000"
+    }
+  ]
+}
+PASS capped_tensorization
+{
+  "arithmetic": "float64 actual-marginal SVD; stated constant Fraction",
+  "independent_positive_capped_laws": 30,
+  "max_tensor_norm_error": 3.3306690738754696e-16,
+  "max_center_marginal_error": 1.1102230246251565e-16,
+  "uniform_reference_constant": "4001/25790"
+}
+PASS actual_source_frames
+{
+  "arithmetic": "float64; exact formulas independently derived in manuscript",
+  "consistent_actual_chains": 96,
+  "strictly_positive_lifted_kernels": 384,
+  "max_residual_identity_error": 2.2204460492503116e-16,
+  "max_true_marginal_matrix_error": 1.6653345369377348e-16,
+  "max_telescoping_identity_error": 2.7755575615628914e-17,
+  "min_residual_eigenvalue": -2.0469737016526324e-16,
+  "max_composition_bound_violation": 0.0,
+  "wrong_Haar_Gram_negative_control_max_error": 2.8907285210518867,
+  "leakage_counterexample": {
+    "compressed_norm": 0.0,
+    "residual_norm": 0.99,
+    "actual_two_step_norm": 0.9801
+  }
+}
+PASS direct_spectral_capacity
+{
+  "arithmetic": "float64 eigenspaces; bounded capacity maximized over cube vertices",
+  "actual_positive_pair_laws": 40,
+  "bounded_source_checks": 1280,
+  "exact_vertex_enumeration_count": 1840,
+  "max_bound_violation": 0.0
+}
+PASS continuous_capped_models
+{
+  "arithmetic": "float64 deterministic continuous Haar quadratures",
+  "single_link_integrals": 12,
+  "two_column_parameter_pairs": 48,
+  "Gauss_Legendre_orders": [
+    128,
+    256
+  ],
+  "adaptive_QUADPACK_comparisons": 24,
+  "max_two_resolution_difference": 5.551115123125783e-16,
+  "max_adaptive_rule_difference": 1.4760415112391456e-13,
+  "max_adaptive_reported_error_estimate": 3.9007956043010255e-09,
+  "max_zero_cap_exact_control_error": 1.7763568394002505e-15,
+  "max_single_link_Bessel_error": 6.2727600891321345e-15,
+  "coupled_cap_records": [
+    {
+      "group": "SU2",
+      "beta": 0.25,
+      "uncapped_exact_Bessel": 0.06233787272827855,
+      "cap_64": 0.12089285723995165,
+      "cap_512": 0.12335987617782179,
+      "cap_4096": 0.12367309472884863,
+      "proved_K_to_infinity_limit": 0.12371792827832075,
+      "finite_cap_limit_error": 4.483354947211471e-05
+    },
+    {
+      "group": "SU2",
+      "beta": 1.0,
+      "uncapped_exact_Bessel": 0.2401937238700899,
+      "cap_64": 0.42439567834668734,
+      "cap_512": 0.43201875859503763,
+      "cap_4096": 0.4329885715828694,
+      "proved_K_to_infinity_limit": 0.4331274267223117,
+      "finite_cap_limit_error": 0.00013885513944228434
+    },
+    {
+      "group": "SU2",
+      "beta": 4.0,
+      "uncapped_exact_Bessel": 0.6580472673593596,
+      "cap_64": 0.808251393492579,
+      "cap_512": 0.8178063975389924,
+      "cap_4096": 0.8190679056323523,
+      "proved_K_to_infinity_limit": 0.8192494103556204,
+      "finite_cap_limit_error": 0.00018150472326805556
+    },
+    {
+      "group": "SU2",
+      "beta": 16.0,
+      "uncapped_exact_Bessel": 0.9078148458807506,
+      "cap_64": 0.9440878270317972,
+      "cap_512": 0.9520822580253337,
+      "cap_4096": 0.9533208133603863,
+      "proved_K_to_infinity_limit": 0.9535031514532271,
+      "finite_cap_limit_error": 0.0001823380928407392
+    },
+    {
+      "group": "U1",
+      "beta": 0.25,
+      "uncapped_exact_Bessel": 0.12403350191792463,
+      "cap_64": 0.24066175006436608,
+      "cap_512": 0.24226983620058742,
+      "cap_4096": 0.24247088973705738,
+      "proved_K_to_infinity_limit": 0.24249961258080202,
+      "finite_cap_limit_error": 2.8722843744638515e-05
+    },
+    {
+      "group": "U1",
+      "beta": 1.0,
+      "uncapped_exact_Bessel": 0.4463899658965346,
+      "cap_64": 0.6937881880115513,
+      "cap_512": 0.6972739275047048,
+      "cap_4096": 0.6977120279473715,
+      "proved_K_to_infinity_limit": 0.6977746579640082,
+      "finite_cap_limit_error": 6.263001663664447e-05
+    },
+    {
+      "group": "U1",
+      "beta": 4.0,
+      "uncapped_exact_Bessel": 0.8635226110245504,
+      "cap_64": 0.9315139564491404,
+      "cap_512": 0.9347490997825736,
+      "cap_4096": 0.935174345219569,
+      "proved_K_to_infinity_limit": 0.9352354935294382,
+      "finite_cap_limit_error": 6.114830986925224e-05
+    },
+    {
+      "group": "U1",
+      "beta": 16.0,
+      "uncapped_exact_Bessel": 0.9682277554281599,
+      "cap_64": 0.9810985789844864,
+      "cap_512": 0.9837748050946271,
+      "cap_4096": 0.984188100672447,
+      "proved_K_to_infinity_limit": 0.9842489155369869,
+      "finite_cap_limit_error": 6.0814864539904256e-05
+    }
+  ],
+  "parallel_redundancy_controls": [
+    {
+      "group": "SU2",
+      "beta": 256.0,
+      "width": 256,
+      "columns": 1000000,
+      "direct_global_odd_norm": 0.22247678618594788,
+      "log_of_absolute_Gram_loss_upper_bound": -1224.9230677071866,
+      "scope": "independent uncapped column reference; upper bound, not computed loss"
+    },
+    {
+      "group": "U1",
+      "beta": 256.0,
+      "width": 256,
+      "columns": 1000000,
+      "direct_global_odd_norm": 0.6059365035223402,
+      "log_of_absolute_Gram_loss_upper_bound": -67402.88264028548,
+      "scope": "independent uncapped column reference; upper bound, not computed loss"
+    }
+  ],
+  "not_claimed": [
+    "a full odd operator norm for the correlated two-column model",
+    "interval-certified quadrature",
+    "interacting 4D Wilson Gibbs sampling"
+  ]
+}
+ALL CHECKS PASS
