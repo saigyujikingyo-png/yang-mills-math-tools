@@ -9,7 +9,7 @@ def inv(a):return a*np.array([1,-1,-1,-1])
 def unit(shape):
     z=rng.normal(size=(*shape,4));return z/np.linalg.norm(z,axis=-1,keepdims=True)
 def prod(xs):
-    a=np.array([1.,0,0,0])
+    a=np.array([1.,0,0,0]);
     for x in xs:a=mul(a,x)
     return a
 # Each conditional sample has arbitrary base linear field and mixed adjoint terms.
