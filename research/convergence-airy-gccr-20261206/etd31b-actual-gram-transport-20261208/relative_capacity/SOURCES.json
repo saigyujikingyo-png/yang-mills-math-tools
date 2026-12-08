@@ -1,0 +1,79 @@
+{
+  "packet": "ETD31B-relative-capacity",
+  "date": "2026-12-08",
+  "scope": "Primary-source mechanism reads, not independent full-literature review. All packet inequalities are proved directly; no physical Wilson probability theorem is imported from these sources.",
+  "sources": [
+    {
+      "id": "SRC-HOUDAYER",
+      "authors": "J. Houdayer",
+      "title": "A Cluster Monte Carlo Algorithm for 2-Dimensional Spin Glasses",
+      "year": 2001,
+      "url": "https://arxiv.org/pdf/cond-mat/0101116",
+      "retrieved_scope": "Primary PDF section 2.1 and the joint-replica energy-conservation argument; not a full audit of algorithmic performance.",
+      "mechanism": "An internal/replica rearrangement can preserve energy even when an individual fixed cut is expensive.",
+      "used_by": ["RC1"],
+      "not_imported": "No mixing rate or typical Wilson signed-graph claim."
+    },
+    {
+      "id": "SRC-CANONNE",
+      "authors": "C. L. Canonne",
+      "title": "A short note on an inequality between KL and TV",
+      "year": 2022,
+      "url": "https://arxiv.org/pdf/2202.07198",
+      "retrieved_scope": "Theorem 1, Jensen/density proof, and affinity proof of the Bretagnolle-Huber inequality.",
+      "mechanism": "Keep the actual relative density and separate forward KL from an upper envelope; convexity allows a mixture upper bound only.",
+      "used_by": ["RC1", "RC2"],
+      "not_imported": "No claim that a large KL upper bound proves small overlap."
+    },
+    {
+      "id": "SRC-MMR",
+      "authors": "A. Messager, S. Miracle-Sole, J. Ruiz",
+      "title": "Upper bounds on the decay of correlations in SO(N)-symmetric spin systems with long range interactions",
+      "year": 1984,
+      "url": "https://www.numdam.org/article/AIHPA_1984__40_1_85_0.pdf",
+      "retrieved_scope": "Primary paper introduction/model assumptions, section 2 Lemma 1, and its small-rotation variational continuation. Lemma 1 refers to McBryan-Spencer for its proof; that original proof was not fully retrieved.",
+      "mechanism": "Use angle-dependent deformations and keep their edge cost explicitly rather than discarding the environment.",
+      "used_by": ["RC2"],
+      "not_imported": "No imaginary-rotation correlation-decay theorem is used for the quenched Wilson band; our rotations and KL identity are real and directly derived."
+    },
+    {
+      "id": "SRC-FSS",
+      "authors": "J. Froehlich, B. Simon, T. Spencer",
+      "title": "Infrared Bounds, Phase Transitions and Continuous Symmetry Breaking",
+      "year": 1976,
+      "url": "https://math.caltech.edu/SimonPapers/65.pdf",
+      "retrieved_scope": "Primary paper section 2 Gaussian domination and its finite-volume periodic ferromagnetic proof, plus section 3 theorem statement; not a full paper audit.",
+      "mechanism": "Identify the exact structural hypotheses behind finite-volume bounds. Their failure in a general quenched connection requires a direct finite-law replacement.",
+      "used_by": ["RC3"],
+      "not_imported": "No infrared theorem or spontaneous order is transplanted to Wilson. The return uses only an elementary Haar-cap lower bound and log-partition convexity in a specified coherent conditional exterior."
+    },
+    {
+      "id": "SRC-BSS",
+      "authors": "A. S. Bandeira, A. Singer, D. A. Spielman",
+      "title": "A Cheeger Inequality for the Graph Connection Laplacian",
+      "year": 2013,
+      "url": "https://arxiv.org/pdf/1204.3873",
+      "retrieved_scope": "Primary preprint version 2, section 1.3 and the connection-Laplacian quadratic form.",
+      "mechanism": "A transported vector field is controlled by squared connection differences, which can be forced by based holonomies.",
+      "used_by": ["RC4"],
+      "not_imported": "No synchronization theorem is treated as a Wilson typicality estimate. The original-link construction and loop-count coercivity are proved directly."
+    },
+    {
+      "id": "SRC-MODICA",
+      "authors": "L. Modica",
+      "title": "The gradient theory of phase transitions and the minimal interface criterion",
+      "year": 1987,
+      "doi": "10.1007/BF00251230",
+      "url": "https://math.jhu.edu/~js/Math742/modica.phase.pdf",
+      "retrieved_scope": "Primary paper section 2 Proposition 1, especially its gradient-plus-potential total-variation bound around equation (26), and the one-dimensional comparison construction.",
+      "mechanism": "Combine a gradient cost and an induced potential to pay nonlinear motion between disconnected minima.",
+      "used_by": ["RC5"],
+      "not_imported": "No continuum Gamma-limit, free-energy lower bound, or Wilson typicality theorem is used; the finite quaternion edge inequality is proved directly."
+    }
+  ],
+  "retrieval_limits": [
+    "The original McBryan-Spencer Springer PDF request redirected to a publisher page; a complete primary proof audit was not obtained. The actually used primary source is Messager-Miracle-Sole-Ruiz, with the referenced-proof limitation explicit.",
+    "No SciSpace answer was used as a proof in this chain; the parent coordinates the selected research connector.",
+    "ETD11 joint-tail and global syndrome-repair results were not independently re-proved here."
+  ]
+}

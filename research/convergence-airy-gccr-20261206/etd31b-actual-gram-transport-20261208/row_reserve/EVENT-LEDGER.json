@@ -1,0 +1,164 @@
+{
+  "packet": "ETD31B row-reserve chain",
+  "recorded_date": "2026-12-08",
+  "last_clock_observation_utc": "2026-12-08 21:46:06 UTC",
+  "clock_note": "Per-cycle start/end timestamps were not recorded and are not reconstructed. Cycle order below is logical dependency order, not a claim of disjoint wall-clock sessions.",
+  "strict_completed_research_cycles": 5,
+  "counting_policy": "A cycle requires a concrete obstacle, a scoped primary-source method distillation, and a return yielding a proof, counterexample or materially sharper payable input. Searches, reviews, numerical checks and writing are not separately counted.",
+  "cycles": [
+    {
+      "id": "RR1",
+      "title": "Actual killed-path reachability",
+      "obstacle": "The one-step row-loss quantile ignores transport out of low-loss rows.",
+      "sources": [
+        "S1",
+        "S3"
+      ],
+      "return": "Positive spectral moments and actual C-killing give h_k=1-C^k1, norm loss at least integral(h_k|f|^2)/k, and h_k>=alpha P_D(hit A by k-1).",
+      "new_evidence": "Strictly positive finite model has a transported quantile reserve over 100 times the original one; independent row-thinning is explicitly disproved.",
+      "proof_location": "README.md Section 2",
+      "check_functions": [
+        "killed_hitting_exact"
+      ],
+      "status": "PROVED-DRAFT",
+      "open_input": "Actual mesoscopic D-hitting of a row-loss reservoir."
+    },
+    {
+      "id": "RR2",
+      "title": "Distributed grounded flow for bounded markers",
+      "obstacle": "Uniform hitting and normalized rare-set estimates can be too strong and can reintroduce full-gap requirements.",
+      "sources": [
+        "S2",
+        "S3",
+        "S5"
+      ],
+      "return": "Any actual grounded current of energy R_S gives loss at least (m-r)_+^2/(2R_S), with a reciprocal cumulative budget. A positive rare-trap family has bounded R while both even and odd gaps vanish.",
+      "new_evidence": "Constructive current witness, propagation bound, exact rare-mode scope separation; not a global Poincare hypothesis.",
+      "proof_location": "README.md Section 3",
+      "check_functions": [
+        "flow_checks",
+        "rare_trap_exact"
+      ],
+      "status": "PROVED-DRAFT",
+      "open_input": "An actual Wilson current with controlled energy and preserved source/marginal law."
+    },
+    {
+      "id": "RR3",
+      "title": "Failure of coarse averaging and exact balanced lifting",
+      "obstacle": "A well-connected coarse chain can hide a fixed-mass fine trap.",
+      "sources": [
+        "S4"
+      ],
+      "return": "Explicit four-state bounded-source counterexample; a fine coupling with exact conditional marginals and actual conductance domination lifts any coarse current with a proved energy bound.",
+      "new_evidence": "Counterexample has positive colored kernels; 40 fine-lift witnesses execute with exact structural divergence and floating residual checks.",
+      "proof_location": "README.md Section 4",
+      "check_functions": [
+        "lifted_coarse_flows"
+      ],
+      "status": "PROVED-DRAFT",
+      "open_input": "Fine conditional-marginal couplings dominated by actual D conductance."
+    },
+    {
+      "id": "RR4",
+      "title": "Capacity cuts construct the balanced couplings",
+      "obstacle": "Global product minorants can vanish even when balanced transport is abundant, leaving the previous lift impractical.",
+      "sources": [
+        "S7"
+      ],
+      "return": "Finite capacitated Hall inequalities are necessary and sufficient; the optimal capacity is an explicit minimum over excess-mass cuts. A continuous submeasure lift specifies exactly what a Wilson estimate must pay.",
+      "new_evidence": "Sparse matching has positive capacity with zero product minorant; strictly positive perturbation retains order-one capacity while the product minorant tends to zero.",
+      "proof_location": "README.md Section 5",
+      "check_functions": [
+        "capacity_cut_matching"
+      ],
+      "status": "PROVED-DRAFT application of classical max-flow/min-cut",
+      "open_input": "Verified actual continuous conductance submeasures; averaged coarse capacities alone remain insufficient."
+    },
+    {
+      "id": "RR5",
+      "title": "Local non-Abelian occupation does not pay center loss for free",
+      "obstacle": "Incoming actual noncommutation/Gram occupation could be mistaken for a center-sensitive killing reservoir.",
+      "sources": [
+        "S6"
+      ],
+      "return": "Continuous Haar tensor counterexample preserves noncommutation while d tends to zero; within ETD30 short-band hypotheses, a polynomial conversion under the same actual rows contradicts its exponentially small mean-loss upper bound.",
+      "new_evidence": "Exact Haar first/second moments and positive center-channel examples. Actual short-band consequence clearly remains conditional on inherited ETD11.",
+      "proof_location": "README.md Section 6",
+      "check_functions": [
+        "center_blind_counterexample"
+      ],
+      "status": "PROVED-DRAFT logical obstruction; actual short-band part CONDITIONAL",
+      "open_input": "A joint center-posterior/non-Abelian transport relation at a mesoscopic scale, with all source laws retained."
+    }
+  ],
+  "ancillary_events": [
+    {
+      "event": "Read full local ETD30 baseline",
+      "cycle_increment": 0
+    },
+    {
+      "event": "Used SciSpace discovery and scoped primary web reads",
+      "cycle_increment": 0
+    },
+    {
+      "event": "Developed exact and numerical finite checks, initially without the capacity module; initial complete run passed",
+      "cycle_increment": 0
+    },
+    {
+      "event": "Added capacity module; first run failed with a Python unclosed-parenthesis SyntaxError; fixed the syntax, no mathematical threshold changed",
+      "cycle_increment": 0
+    },
+    {
+      "event": "Successful expanded run, followed by addition and successful run of the explicit positive transport-improvement example",
+      "cycle_increment": 0
+    },
+    {
+      "event": "Reviewed root's local noncommutation fourth moments, angular response lower bound and logconcavity moment upgrade by messaging; root retains attribution",
+      "cycle_increment": 0
+    },
+    {
+      "event": "Read concurrent ETD31 source and sent scoped R1/R2 actual-D/source-normalization compatibility review; no full decoder audit",
+      "cycle_increment": 0
+    },
+    {
+      "event": "Parent reviewed this README and requested code-fence cleanup plus explicit zero handling in reciprocal recursion; both corrected",
+      "cycle_increment": 0
+    }
+  ],
+  "verification": {
+    "command": "OPENBLAS_NUM_THREADS=1 python checks.py",
+    "runtime": {
+      "python": "3.12.16",
+      "numpy": "2.3.5",
+      "scipy": "1.17.0"
+    },
+    "evidence_files": [
+      "checks.py",
+      "CHECKS.json",
+      "CHECKS.log"
+    ],
+    "exact_counts": {
+      "positive_kernels": 60,
+      "source_power_cases": 720,
+      "rare_trap_families": 6,
+      "center_channel_cases": 4,
+      "positive_excess_capacity_cuts": 2661
+    },
+    "floating_counts": {
+      "grounded_source_cases": 600,
+      "balanced_lift_cases": 40,
+      "transport_linear_programs": 64
+    },
+    "scope": "Finite algebra and floating diagnostics. No interval enclosures, interacting Wilson Gibbs samples, Lean validation or independent external model review.",
+    "failure_retention": "The transient syntax traceback is in the tool transcript; the saved CHECKS.log contains the final successful stdout only."
+  },
+  "ownership_and_mutation": {
+    "written_directory": "etd31-work/row_reserve/",
+    "other_directory_edits": false,
+    "github_writes": false,
+    "external_messages": false,
+    "scispace_show_table_calls": 0,
+    "root_local_proofs_recounted": false,
+    "concurrent_etd31_review_counted": false
+  }
+}

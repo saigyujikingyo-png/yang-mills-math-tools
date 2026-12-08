@@ -1,0 +1,94 @@
+{
+  "round": "ETD31B",
+  "date": "2026-12-08",
+  "chain": "LI: actual local noncommutation and Gram response",
+  "baseline": "2585ba1ca1a4ca6edbe2f1004f3b335e1f423bc8",
+  "count": 5,
+  "counting_note": "Five linked obstacle/source/return events. No theorem-subpart, geometry enumeration, numerical replay, internal review, Gaussian control, source-index refresh or publication is separately counted. These records summarize actual work; they are not fabricated timestamped prelookup logs.",
+  "events": [
+    {
+      "id": "LI1",
+      "obstacle": "Raw-link replica mismatch is gauge dependent; an actual non-Abelian local observable still lacked a uniform exterior-conditioned input.",
+      "read": [
+        {
+          "url": "https://dlmf.nist.gov/10.32.E2",
+          "scope": "S3 Haar normalization"
+        },
+        {
+          "url": "https://dlmf.nist.gov/10.29.E4",
+          "scope": "radial derivatives of the scalar integral"
+        }
+      ],
+      "mechanism": "Choose two same-base closed plaquettes with two genuinely plaquette-disjoint private links; use the exact vMF second moment.",
+      "return": "Actual conditional mean E N >=12 a(6 beta)^2 for a gauge- and center-invariant commutator deficit, with exact source exclusion.",
+      "artifact": "LOCAL-NONCOMMUTATION.md sections 1-2",
+      "status": "PROVED-DRAFT"
+    },
+    {
+      "id": "LI2",
+      "obstacle": "A lower mean alone could be supported by rare large local values and would not give occupied cells.",
+      "read": [
+        {
+          "url": "https://arxiv.org/pdf/1010.3346",
+          "scope": "equations (1)-(3), positive-order I-function Turan inequality and order log-concavity; not K-function inequalities"
+        }
+      ],
+      "mechanism": "Bound fourth moment coefficients by products of second-moment coefficients and prove a uniform PSD quadratic-form second-moment inequality.",
+      "return": "E N^2 <=9(E N)^2; conditional probability at least 1/36 at threshold6 a_beta^2; exact disjoint-link geometry then gives exponential occupation. Geometry and Chernoff corollaries remain within this one return.",
+      "artifact": "LOCAL-NONCOMMUTATION.md sections 2-3",
+      "status": "PROVED-DRAFT"
+    },
+    {
+      "id": "LI3",
+      "obstacle": "Weak noncommutation need not give a fixed adjoint anchor or a physical spectral gap.",
+      "read": [
+        {
+          "url": "https://arxiv.org/pdf/1204.3873",
+          "scope": "sections1.2-1.3, connection energy and its distinction from scalar transport"
+        },
+        {
+          "url": "https://dlmf.nist.gov/10.40.E1",
+          "scope": "fixed-order Bessel large-argument asymptotics"
+        }
+      ],
+      "mechanism": "Compute the exact two-loop adjoint anchor eigenvalue and retain its scale; check the Gaussian tangent limit and keep the inherited actual energy estimate as a conditional corollary.",
+      "return": "kappa=4N/(L+sqrt(L^2-2N)) >=2N/L; actual weak-anchor occupation with explicit energy cost. Gaussian UV control shows why this does not establish an infrared gap.",
+      "artifact": "LOCAL-NONCOMMUTATION.md sections4-6",
+      "status": "PROVED-DRAFT; improved energy corollary CONDITIONAL on inherited cap bound"
+    },
+    {
+      "id": "LI4",
+      "obstacle": "Radial cancellation alone might be misread as smallness of absolute first-moment sums of the remaining R_e.",
+      "read": [
+        {
+          "url": "https://dlmf.nist.gov/10.29",
+          "scope": "reread first-moment derivative relations"
+        },
+        {
+          "url": "https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/6a3f88d10048c7ea004b506a67a53f89b7df93cb/research/convergence-airy-gccr-20261206/etd29-orbit-stability-20261208/ALGEBRA.md",
+          "scope": "reuse verified exact ETD27 response and h<=L contract"
+        }
+      ],
+      "mechanism": "Return to four opposite parallel private links of an actual star; conditional first moments give a transverse Gram lower bound.",
+      "return": "E R_e>=m_beta=(3/2)A(6beta)(1-A(6beta)^2)~3/(4beta), including a source-compatible but initially shrinking occupation probability.",
+      "artifact": "ACTUAL-GRAM-LOWER.md equations1-5",
+      "status": "PROVED-DRAFT"
+    },
+    {
+      "id": "LI5",
+      "obstacle": "The LI4 occupation probability was only O(1/beta), so it still allowed sparse large responses.",
+      "read": [
+        {
+          "url": "https://econwpa.ub.uni-muenchen.de/econ-wp/game/papers/9611/9611002.pdf",
+          "scope": "An 1995 primary manuscript, Lemma1 and Proposition1, printed pp4-7"
+        }
+      ],
+      "mechanism": "Derive the exact arbitrary-tilt S3 projection density and its log-concavity; use increasing hazard and survival submultiplicativity to prove E Z^2<=2(E Z)^2 for nonnegative affine projections.",
+      "return": "For the same actual four-staple conditional law, E D_T^2<=4(E D_T)^2 and P(R_e>=m_beta/2|exterior)>=1/16. At least n/32 occupied stars with failure<=exp(-n/128). This changes the beta dependence of occupation, not just a numerical constant.",
+      "artifact": "ACTUAL-GRAM-LOWER.md equations6-9",
+      "status": "PROVED-DRAFT"
+    }
+  ],
+  "numerical_scope": "Continuous quadratures and deterministic finite algebra/incidence checks, not full interacting Wilson sampling.",
+  "reviews": "Same-model sibling algebra review of LI2, LI4, LI5; not an external model or formal proof."
+}

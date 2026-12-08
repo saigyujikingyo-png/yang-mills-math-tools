@@ -1,0 +1,85 @@
+{
+  "packet": "ETD31B actual Gram and signed transport",
+  "recorded_date": "2026-12-08",
+  "status": "FAIL",
+  "python": "3.12.16 (main, Oct 26 2026, 14:08:45) [Clang 23.1.3 ]",
+  "command": "python run_checks.py",
+  "environment_overrides": {
+    "OPENBLAS_NUM_THREADS": "1",
+    "OMP_NUM_THREADS": "1"
+  },
+  "programs": [
+    {
+      "script": "local_input/local_checks.py",
+      "script_sha256": "8adc666856114326dc64e0cc54242107854d0e976a6c0b3ef44a3fddb4791a4f",
+      "returncode": 0,
+      "elapsed_seconds": 2.498623,
+      "stdout": "replay_logs/local_input_local_checks.stdout",
+      "stdout_sha256": "1313b0757f9c2defe9f122cc09ed91e301d32faa48827f3ea756c60289bf19bd",
+      "stderr": "replay_logs/local_input_local_checks.stderr",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "result": "local_input/local_results.json",
+      "result_sha256": "1313b0757f9c2defe9f122cc09ed91e301d32faa48827f3ea756c60289bf19bd",
+      "prior_result_sha256": "1313b0757f9c2defe9f122cc09ed91e301d32faa48827f3ea756c60289bf19bd",
+      "reported_status": "PASS"
+    },
+    {
+      "script": "local_input/gram_checks.py",
+      "script_sha256": "a152cad6121db7f7172c1b3c5a6d3af2f711ba5a9c506585bfdc042a58c61674",
+      "returncode": 0,
+      "elapsed_seconds": 1.087651,
+      "stdout": "replay_logs/local_input_gram_checks.stdout",
+      "stdout_sha256": "5de3edaa5ec9caf0f1fbdf9c3b9061addbea446bb53d2cbcf96acbfaf98aa1ea",
+      "stderr": "replay_logs/local_input_gram_checks.stderr",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "result": "local_input/gram_results.json",
+      "result_sha256": "5de3edaa5ec9caf0f1fbdf9c3b9061addbea446bb53d2cbcf96acbfaf98aa1ea",
+      "prior_result_sha256": "5de3edaa5ec9caf0f1fbdf9c3b9061addbea446bb53d2cbcf96acbfaf98aa1ea",
+      "reported_status": "PASS"
+    },
+    {
+      "script": "row_reserve/checks.py",
+      "script_sha256": "30ee7f9dd113aea182ec0bd30536422ad40a6a245a903afaa6a69dc6aa3bc6bc",
+      "returncode": 0,
+      "elapsed_seconds": 0.89936,
+      "stdout": "replay_logs/row_reserve_checks.stdout",
+      "stdout_sha256": "7c565aae373fc3a86a6bd3cdbe1f1bb41ce30435c88603d442ab76b2864eadb0",
+      "stderr": "replay_logs/row_reserve_checks.stderr",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "result": "row_reserve/CHECKS.json",
+      "result_sha256": "7c565aae373fc3a86a6bd3cdbe1f1bb41ce30435c88603d442ab76b2864eadb0",
+      "prior_result_sha256": "7c565aae373fc3a86a6bd3cdbe1f1bb41ce30435c88603d442ab76b2864eadb0",
+      "reported_status": "PASS"
+    },
+    {
+      "script": "relative_capacity/checks.py",
+      "script_sha256": "2312da59fb15ce0964046ec08df3d7b2862047510a41ee90b0d0b318ccc149f1",
+      "returncode": 0,
+      "elapsed_seconds": 1.97962,
+      "stdout": "replay_logs/relative_capacity_checks.stdout",
+      "stdout_sha256": "06e6ed088d41ccb3e516265bfa69f151f1206c02a0184604a93a3cb27c3cbe18",
+      "stderr": "replay_logs/relative_capacity_checks.stderr",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "result": "relative_capacity/checks.json",
+      "result_sha256": "06e6ed088d41ccb3e516265bfa69f151f1206c02a0184604a93a3cb27c3cbe18",
+      "prior_result_sha256": "06e6ed088d41ccb3e516265bfa69f151f1206c02a0184604a93a3cb27c3cbe18",
+      "reported_status": "PASS"
+    },
+    {
+      "script": "quotient_transport/checks.py",
+      "script_sha256": "0aef5e67efb28519c9611df845762a3fe0e49f0b2ee682a677250f7bcaf853fc",
+      "returncode": 0,
+      "elapsed_seconds": 5.449256,
+      "stdout": "replay_logs/quotient_transport_checks.stdout",
+      "stdout_sha256": "6d727e4128d94d48a33994d3d0018596ac0d80b3940bba8d4c7804c971cbe99e",
+      "stderr": "replay_logs/quotient_transport_checks.stderr",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "result": "quotient_transport/results.json",
+      "result_sha256": "3635f6593b59271829e3a67d0581f132b342448bb07af806aa8cc28826f12ca4",
+      "prior_result_sha256": "3635f6593b59271829e3a67d0581f132b342448bb07af806aa8cc28826f12ca4",
+      "reported_status": "FAILED"
+    }
+  ],
+  "scope": "Exact finite arithmetic where identified; ordinary floating diagnostics and continuous Haar quadrature. No interval proof, Lean or full interacting Wilson Gibbs sampling.",
+  "concurrent_etd31_author_archive_replayed": false
+}

@@ -1,0 +1,268 @@
+{
+  "counts": {
+    "Haar_cap_values": 32,
+    "analytic_moving_scale_rows": 4,
+    "connection_spectra": 9,
+    "continuous_Haar_quadratures": 8,
+    "continuous_SO4_edge_checks": 1000,
+    "covariant_energy_fields": 27,
+    "exact_based_loop_paths": 720,
+    "exact_diamond_branch_states": 1360,
+    "exact_diamond_cut_expectations": 680,
+    "explicit_upper_path_checks": 18,
+    "full_nonlinear_wall_fields": 27,
+    "nonlinear_quaternion_edge_checks": 1500,
+    "original_4D_plaquette_checks": 3072,
+    "parallel_axis_controls": 80,
+    "positive_finite_KL_laws": 36,
+    "smooth_involution_layer_checks": 35,
+    "weak_noncommuting_anchor_checks": 2
+  },
+  "environment": {
+    "numpy": "2.3.5",
+    "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+    "python": "3.12.16",
+    "scipy": "1.17.0"
+  },
+  "max_abs_errors_or_positive_violations": {
+    "KL_optimal_fiber_redraw": 4.440892098500626e-16,
+    "KL_parity_chain": 8.881784197001252e-16,
+    "S3_Haar_cap_bound": 0.0,
+    "actual_4D_plaquette_deficit": 0.0,
+    "connection_direct_coercivity": 0.0,
+    "connection_energy_envelope": 0.0,
+    "connection_quadratic_form": 7.958078640513122e-13,
+    "connection_spectral_lower_bound": 0.0,
+    "continuous_Haar_F0": 2.7755575615628914e-16,
+    "continuous_Haar_thermal_energy": 3.774758283725532e-15,
+    "explicit_uniform_path_action": 1.865174681370263e-14,
+    "full_wall_classical_lower": 0.0,
+    "full_wall_longitudinal_lower": 0.0,
+    "global_R_reverses_axis": 0.0,
+    "parallel_axis_current_zero": 1.6653345369377348e-16,
+    "same_layer_transverse_invariance": 2.220446049250313e-16,
+    "smooth_map_involution": 2.220446049250313e-16,
+    "soft_twist_even_identity": 4.440892098500626e-16,
+    "two_anchor_holonomies": 0.0,
+    "wall_local_AMGM_step": 0.0,
+    "wall_local_first_step": 0.0,
+    "wall_local_second_step": 0.0,
+    "weak_noncommuting_anchor_deficit": 2.222224818439547e-16
+  },
+  "records": {
+    "connection_spectra": [
+      {
+        "N0": 4,
+        "N1": 4,
+        "epsilon": 0.05,
+        "max_loop_length": 10,
+        "max_unoriented_edge_uses": 16,
+        "numerical_lambda_min": 0.0024901334536879803,
+        "proven_lambda": 6.244793402467792e-05
+      },
+      {
+        "N0": 4,
+        "N1": 4,
+        "epsilon": 0.2,
+        "max_loop_length": 10,
+        "max_unoriented_edge_uses": 16,
+        "numerical_lambda_min": 0.03758333189617973,
+        "proven_lambda": 0.0009867375749639364
+      },
+      {
+        "N0": 4,
+        "N1": 4,
+        "epsilon": 0.6,
+        "max_loop_length": 10,
+        "max_unoriented_edge_uses": 16,
+        "numerical_lambda_min": 0.2209756583326753,
+        "proven_lambda": 0.00797052806904158
+      },
+      {
+        "N0": 8,
+        "N1": 4,
+        "epsilon": 0.05,
+        "max_loop_length": 10,
+        "max_unoriented_edge_uses": 16,
+        "numerical_lambda_min": 0.002490133453683185,
+        "proven_lambda": 6.244793402467792e-05
+      },
+      {
+        "N0": 8,
+        "N1": 4,
+        "epsilon": 0.2,
+        "max_loop_length": 10,
+        "max_unoriented_edge_uses": 16,
+        "numerical_lambda_min": 0.03758333189618095,
+        "proven_lambda": 0.0009867375749639364
+      },
+      {
+        "N0": 8,
+        "N1": 4,
+        "epsilon": 0.6,
+        "max_loop_length": 10,
+        "max_unoriented_edge_uses": 16,
+        "numerical_lambda_min": 0.22097565833267346,
+        "proven_lambda": 0.00797052806904158
+      },
+      {
+        "N0": 12,
+        "N1": 6,
+        "epsilon": 0.05,
+        "max_loop_length": 10,
+        "max_unoriented_edge_uses": 16,
+        "numerical_lambda_min": 0.0024901334536875375,
+        "proven_lambda": 6.244793402467792e-05
+      },
+      {
+        "N0": 12,
+        "N1": 6,
+        "epsilon": 0.2,
+        "max_loop_length": 10,
+        "max_unoriented_edge_uses": 16,
+        "numerical_lambda_min": 0.037583331896184485,
+        "proven_lambda": 0.0009867375749639364
+      },
+      {
+        "N0": 12,
+        "N1": 6,
+        "epsilon": 0.6,
+        "max_loop_length": 10,
+        "max_unoriented_edge_uses": 16,
+        "numerical_lambda_min": 0.22097565833266142,
+        "proven_lambda": 0.00797052806904158
+      }
+    ],
+    "diamond_controls": [
+      {
+        "branch_swap_KL": 0,
+        "cut_KL": 0.4158883083359672,
+        "diamonds": 1,
+        "exp_2J": 2,
+        "upper_bias": 0
+      },
+      {
+        "branch_swap_KL": 0,
+        "cut_KL": 0.8788898309344879,
+        "diamonds": 1,
+        "exp_2J": 3,
+        "upper_bias": 0
+      },
+      {
+        "branch_swap_KL": 0,
+        "cut_KL": 0.8317766166719344,
+        "diamonds": 2,
+        "exp_2J": 2,
+        "upper_bias": 0
+      },
+      {
+        "branch_swap_KL": 0,
+        "cut_KL": 1.7577796618689758,
+        "diamonds": 2,
+        "exp_2J": 3,
+        "upper_bias": 0
+      },
+      {
+        "branch_swap_KL": 0,
+        "cut_KL": 1.2476649250079015,
+        "diamonds": 3,
+        "exp_2J": 2,
+        "upper_bias": 0
+      },
+      {
+        "branch_swap_KL": 0,
+        "cut_KL": 2.6366694928034633,
+        "diamonds": 3,
+        "exp_2J": 3,
+        "upper_bias": 0
+      },
+      {
+        "branch_swap_KL": 0,
+        "cut_KL": 1.6635532333438687,
+        "diamonds": 4,
+        "exp_2J": 2,
+        "upper_bias": 0
+      },
+      {
+        "branch_swap_KL": 0,
+        "cut_KL": 3.5155593237379517,
+        "diamonds": 4,
+        "exp_2J": 3,
+        "upper_bias": 0
+      }
+    ],
+    "moving_scale_bounds": [
+      {
+        "M": 65536,
+        "beta": 16,
+        "no_free_energy_or_typical_exterior_claim": true,
+        "specified_coherent_involution_KL_lower": 5390.514891554389,
+        "specified_coherent_involution_KL_upper": 29069.55523215118,
+        "w": 178,
+        "weak_curvature_classical_action_lower": 78948.10145427573,
+        "weak_curvature_classical_action_upper": 815222.5867407885
+      },
+      {
+        "M": 16777216,
+        "beta": 24,
+        "no_free_energy_or_typical_exterior_claim": true,
+        "specified_coherent_involution_KL_lower": 2137206.345030518,
+        "specified_coherent_involution_KL_upper": 4967509.011000395,
+        "w": 400,
+        "weak_curvature_classical_action_lower": 25009450.01392529,
+        "weak_curvature_classical_action_upper": 256552282.0834484
+      },
+      {
+        "M": 4294967296,
+        "beta": 32,
+        "no_free_energy_or_typical_exterior_claim": true,
+        "specified_coherent_involution_KL_lower": 533809879.32059264,
+        "specified_coherent_involution_KL_upper": 955257666.847229,
+        "w": 710,
+        "weak_curvature_classical_action_lower": 7436346228.718118,
+        "weak_curvature_classical_action_upper": 75933395908.22559
+      },
+      {
+        "M": 1099511627776,
+        "beta": 40,
+        "no_free_energy_or_typical_exterior_claim": true,
+        "specified_coherent_involution_KL_lower": 124850831812.83157,
+        "specified_coherent_involution_KL_upper": 195526802821.875,
+        "w": 1110,
+        "weak_curvature_classical_action_lower": 2136677461079.1658,
+        "weak_curvature_classical_action_upper": 21755539984435.07
+      }
+    ],
+    "one_spin_Haar_controls": [
+      {
+        "beta": 0.5,
+        "involution_KL": 0.12744356149069336,
+        "mean_two_bond_W": 0.2548871229813867
+      },
+      {
+        "beta": 2.0,
+        "involution_KL": 2.184517506992561,
+        "mean_two_bond_W": 1.0922587534962804
+      },
+      {
+        "beta": 8.0,
+        "involution_KL": 14.52490320895681,
+        "mean_two_bond_W": 1.8156129011196012
+      },
+      {
+        "beta": 32.0,
+        "involution_KL": 62.50595285737699,
+        "mean_two_bond_W": 1.953311026793031
+      }
+    ]
+  },
+  "scope": [
+    "finite exact rational/integer diamond controls",
+    "continuous quaternion algebra and deterministic geometry",
+    "ordinary floating spectra, not interval certificates",
+    "one-spin continuous Haar quadrature, not Wilson Gibbs sampling",
+    "no typical-exterior, free-energy or physical mass-gap conclusion"
+  ],
+  "seed": 31080627,
+  "status": "PASS"
+}

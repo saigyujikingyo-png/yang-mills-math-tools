@@ -1,0 +1,138 @@
+{
+  "status": "PASS",
+  "scope": "Exact finite algebra and floating finite positive-kernel checks; no Wilson Gibbs sampling.",
+  "killed_hitting": {
+    "kernels": 60,
+    "source_power_cases": 720,
+    "row_thinning_counterexample": {
+      "actual_two_step_survival": "6561/10000",
+      "naive_two_step_survival": "1187541/2000000"
+    },
+    "strictly_positive_transport_improvement": {
+      "epsilon": "1/10000",
+      "source_mass": "1/4",
+      "one_step_quantile_reserve": 6.249437524999375e-05,
+      "two_step_quantile_reserve": 0.015678113907593643,
+      "ratio": 250.87240003403681
+    }
+  },
+  "grounded_flow": {
+    "finite_source_cases": 600,
+    "max_numerical_violation": 0.0
+  },
+  "balanced_coarse_lift": {
+    "balanced_lift_cases": 40,
+    "max_divergence_error": 2.7755575615628914e-16,
+    "max_fine_over_coarse_energy": 0.9839682079417416,
+    "coarse_average_counterexample": {
+      "epsilon": 1e-05,
+      "actual_loss": 3.750031249222241e-06,
+      "naive_coarse_resistance": 3.4999850002250037,
+      "false_coarse_loss_lower_bound": 0.008928609693467551,
+      "limiting_coarse_resistance": "7/2"
+    }
+  },
+  "capacity_cut_matching": {
+    "transport_problems": 64,
+    "exact_positive_excess_cuts": 2661,
+    "positive_capacity_cases": 52,
+    "max_lp_cut_difference": 1.1102230246251565e-16,
+    "max_coupling_marginal_error": 1.6653345369377348e-16,
+    "sparse_matching_capacity": "1/10",
+    "sparse_product_minorant": "0",
+    "positive_matching_capacity": "100001/1000000",
+    "positive_product_minorant": "1/1000000"
+  },
+  "rare_mode_scope": {
+    "exact_families": 6,
+    "rows": [
+      {
+        "epsilon": 0.1,
+        "trap_mass": 0.01,
+        "even_gap": 0.19,
+        "odd_norm_squared": 0.79574319,
+        "actual_grounded_mean_resistance": 1.063264221158958,
+        "bounded_trap_loss": 0.0020425681,
+        "flow_loss_bound": 4.7025e-05,
+        "normalized_trap_source_supnorm": 10
+      },
+      {
+        "epsilon": 0.03333333333333333,
+        "trap_mass": 0.0011111111111111111,
+        "even_gap": 0.06555555555555556,
+        "odd_norm_squared": 0.9324417326002133,
+        "actual_grounded_mean_resistance": 1.0180803529345224,
+        "bounded_trap_loss": 7.506474155531846e-05,
+        "flow_loss_bound": 6.063214449016919e-07,
+        "normalized_trap_source_supnorm": 30
+      },
+      {
+        "epsilon": 0.01,
+        "trap_mass": 0.0001,
+        "even_gap": 0.0199,
+        "odd_norm_squared": 0.9799059794030199,
+        "actual_grounded_mean_resistance": 1.00512563819196,
+        "bounded_trap_loss": 2.00940205969801e-06,
+        "flow_loss_bound": 4.9745025e-09,
+        "normalized_trap_source_supnorm": 100
+      },
+      {
+        "epsilon": 0.0033333333333333335,
+        "trap_mass": 1.1111111111111112e-05,
+        "even_gap": 0.006655555555555555,
+        "odd_norm_squared": 0.9933224441950659,
+        "actual_grounded_mean_resistance": 1.0016805788660126,
+        "bounded_trap_loss": 7.41950644992683e-08,
+        "flow_loss_bound": 6.162482967535437e-11,
+        "normalized_trap_source_supnorm": 300
+      },
+      {
+        "epsilon": 0.001,
+        "trap_mass": 1e-06,
+        "even_gap": 0.001999,
+        "odd_norm_squared": 0.997999005997994,
+        "actual_grounded_mean_resistance": 1.0005012506263131,
+        "bounded_trap_loss": 2.000994002005997e-09,
+        "flow_loss_bound": 4.9974950025e-13,
+        "normalized_trap_source_supnorm": 1000
+      },
+      {
+        "epsilon": 0.0001,
+        "trap_mass": 1e-08,
+        "even_gap": 0.00019999,
+        "odd_norm_squared": 0.9997999900059998,
+        "actual_grounded_mean_resistance": 1.000050012500625,
+        "bounded_trap_loss": 2.0000999400020007e-12,
+        "flow_loss_bound": 4.9997499500025e-17,
+        "normalized_trap_source_supnorm": 10000
+      }
+    ]
+  },
+  "center_blind_input_obstruction": {
+    "mean_N": "3/4",
+    "second_moment_N": "5/6",
+    "P_N_at_least_3_over_8_lower_bound": "27/160",
+    "cases": [
+      {
+        "t": 0.9,
+        "row_loss": 0.19,
+        "noncommutation_probability_lower_bound": 0.16875
+      },
+      {
+        "t": 0.99,
+        "row_loss": 0.0199,
+        "noncommutation_probability_lower_bound": 0.16875
+      },
+      {
+        "t": 0.999,
+        "row_loss": 0.001999,
+        "noncommutation_probability_lower_bound": 0.16875
+      },
+      {
+        "t": 0.999999,
+        "row_loss": 1.999999e-06,
+        "noncommutation_probability_lower_bound": 0.16875
+      }
+    ]
+  }
+}

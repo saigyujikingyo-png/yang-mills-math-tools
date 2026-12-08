@@ -1,0 +1,441 @@
+{
+  "packet": "ETD31B-ACTUAL-GRAM-TRANSPORT",
+  "date": "2026-12-08",
+  "status": "COMPLETED",
+  "completed_genuine_etd_cycles": 20,
+  "user_required_minimum": 20,
+  "quota_met": true,
+  "counting_policy": "One distinct obstacle, scoped actual public-source retrieval/distillation, and substantive return. Linked returns may share inputs; theorem subparts, numerical counts, reviews, corrections, concurrent intake, writing and publication add zero. No reconstructed per-cycle timestamps.",
+  "chain_counts": {
+    "LI": 5,
+    "RR": 5,
+    "RC": 5,
+    "QT": 4,
+    "GA": 1
+  },
+  "events": [
+    {
+      "id": "LI1",
+      "obstacle": "Raw-link replica mismatch is gauge dependent; an actual non-Abelian local observable still lacked a uniform exterior-conditioned input.",
+      "read": [
+        {
+          "url": "https://dlmf.nist.gov/10.32.E2",
+          "scope": "S3 Haar normalization"
+        },
+        {
+          "url": "https://dlmf.nist.gov/10.29.E4",
+          "scope": "radial derivatives of the scalar integral"
+        }
+      ],
+      "mechanism": "Choose two same-base closed plaquettes with two genuinely plaquette-disjoint private links; use the exact vMF second moment.",
+      "return": "Actual conditional mean E N >=12 a(6 beta)^2 for a gauge- and center-invariant commutator deficit, with exact source exclusion.",
+      "artifact": "LOCAL-NONCOMMUTATION.md sections 1-2",
+      "status": "PROVED-DRAFT",
+      "chain": "LI",
+      "counts_as": 1,
+      "chain_ledger": "local_input/EVENT-LEDGER.json"
+    },
+    {
+      "id": "LI2",
+      "obstacle": "A lower mean alone could be supported by rare large local values and would not give occupied cells.",
+      "read": [
+        {
+          "url": "https://arxiv.org/pdf/1010.3346",
+          "scope": "equations (1)-(3), positive-order I-function Turan inequality and order log-concavity; not K-function inequalities"
+        }
+      ],
+      "mechanism": "Bound fourth moment coefficients by products of second-moment coefficients and prove a uniform PSD quadratic-form second-moment inequality.",
+      "return": "E N^2 <=9(E N)^2; conditional probability at least 1/36 at threshold6 a_beta^2; exact disjoint-link geometry then gives exponential occupation. Geometry and Chernoff corollaries remain within this one return.",
+      "artifact": "LOCAL-NONCOMMUTATION.md sections 2-3",
+      "status": "PROVED-DRAFT",
+      "chain": "LI",
+      "counts_as": 1,
+      "chain_ledger": "local_input/EVENT-LEDGER.json"
+    },
+    {
+      "id": "LI3",
+      "obstacle": "Weak noncommutation need not give a fixed adjoint anchor or a physical spectral gap.",
+      "read": [
+        {
+          "url": "https://arxiv.org/pdf/1204.3873",
+          "scope": "sections1.2-1.3, connection energy and its distinction from scalar transport"
+        },
+        {
+          "url": "https://dlmf.nist.gov/10.40.E1",
+          "scope": "fixed-order Bessel large-argument asymptotics"
+        }
+      ],
+      "mechanism": "Compute the exact two-loop adjoint anchor eigenvalue and retain its scale; check the Gaussian tangent limit and keep the inherited actual energy estimate as a conditional corollary.",
+      "return": "kappa=4N/(L+sqrt(L^2-2N)) >=2N/L; actual weak-anchor occupation with explicit energy cost. Gaussian UV control shows why this does not establish an infrared gap.",
+      "artifact": "LOCAL-NONCOMMUTATION.md sections4-6",
+      "status": "PROVED-DRAFT; improved energy corollary CONDITIONAL on inherited cap bound",
+      "chain": "LI",
+      "counts_as": 1,
+      "chain_ledger": "local_input/EVENT-LEDGER.json"
+    },
+    {
+      "id": "LI4",
+      "obstacle": "Radial cancellation alone might be misread as smallness of absolute first-moment sums of the remaining R_e.",
+      "read": [
+        {
+          "url": "https://dlmf.nist.gov/10.29",
+          "scope": "reread first-moment derivative relations"
+        },
+        {
+          "url": "https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/6a3f88d10048c7ea004b506a67a53f89b7df93cb/research/convergence-airy-gccr-20261206/etd29-orbit-stability-20261208/ALGEBRA.md",
+          "scope": "reuse verified exact ETD27 response and h<=L contract"
+        }
+      ],
+      "mechanism": "Return to four opposite parallel private links of an actual star; conditional first moments give a transverse Gram lower bound.",
+      "return": "E R_e>=m_beta=(3/2)A(6beta)(1-A(6beta)^2)~3/(4beta), including a source-compatible but initially shrinking occupation probability.",
+      "artifact": "ACTUAL-GRAM-LOWER.md equations1-5",
+      "status": "PROVED-DRAFT",
+      "chain": "LI",
+      "counts_as": 1,
+      "chain_ledger": "local_input/EVENT-LEDGER.json"
+    },
+    {
+      "id": "LI5",
+      "obstacle": "The LI4 occupation probability was only O(1/beta), so it still allowed sparse large responses.",
+      "read": [
+        {
+          "url": "https://econwpa.ub.uni-muenchen.de/econ-wp/game/papers/9611/9611002.pdf",
+          "scope": "An 1995 primary manuscript, Lemma1 and Proposition1, printed pp4-7"
+        }
+      ],
+      "mechanism": "Derive the exact arbitrary-tilt S3 projection density and its log-concavity; use increasing hazard and survival submultiplicativity to prove E Z^2<=2(E Z)^2 for nonnegative affine projections.",
+      "return": "For the same actual four-staple conditional law, E D_T^2<=4(E D_T)^2 and P(R_e>=m_beta/2|exterior)>=1/16. At least n/32 occupied stars with failure<=exp(-n/128). This changes the beta dependence of occupation, not just a numerical constant.",
+      "artifact": "ACTUAL-GRAM-LOWER.md equations6-9",
+      "status": "PROVED-DRAFT",
+      "chain": "LI",
+      "counts_as": 1,
+      "chain_ledger": "local_input/EVENT-LEDGER.json"
+    },
+    {
+      "id": "RR1",
+      "title": "Actual killed-path reachability",
+      "obstacle": "The one-step row-loss quantile ignores transport out of low-loss rows.",
+      "sources": [
+        "S1",
+        "S3"
+      ],
+      "return": "Positive spectral moments and actual C-killing give h_k=1-C^k1, norm loss at least integral(h_k|f|^2)/k, and h_k>=alpha P_D(hit A by k-1).",
+      "new_evidence": "Strictly positive finite model has a transported quantile reserve over 100 times the original one; independent row-thinning is explicitly disproved.",
+      "proof_location": "README.md Section 2",
+      "check_functions": [
+        "killed_hitting_exact"
+      ],
+      "status": "PROVED-DRAFT",
+      "open_input": "Actual mesoscopic D-hitting of a row-loss reservoir.",
+      "chain": "RR",
+      "counts_as": 1,
+      "chain_ledger": "row_reserve/EVENT-LEDGER.json"
+    },
+    {
+      "id": "RR2",
+      "title": "Distributed grounded flow for bounded markers",
+      "obstacle": "Uniform hitting and normalized rare-set estimates can be too strong and can reintroduce full-gap requirements.",
+      "sources": [
+        "S2",
+        "S3",
+        "S5"
+      ],
+      "return": "Any actual grounded current of energy R_S gives loss at least (m-r)_+^2/(2R_S), with a reciprocal cumulative budget. A positive rare-trap family has bounded R while both even and odd gaps vanish.",
+      "new_evidence": "Constructive current witness, propagation bound, exact rare-mode scope separation; not a global Poincare hypothesis.",
+      "proof_location": "README.md Section 3",
+      "check_functions": [
+        "flow_checks",
+        "rare_trap_exact"
+      ],
+      "status": "PROVED-DRAFT",
+      "open_input": "An actual Wilson current with controlled energy and preserved source/marginal law.",
+      "chain": "RR",
+      "counts_as": 1,
+      "chain_ledger": "row_reserve/EVENT-LEDGER.json"
+    },
+    {
+      "id": "RR3",
+      "title": "Failure of coarse averaging and exact balanced lifting",
+      "obstacle": "A well-connected coarse chain can hide a fixed-mass fine trap.",
+      "sources": [
+        "S4"
+      ],
+      "return": "Explicit four-state bounded-source counterexample; a fine coupling with exact conditional marginals and actual conductance domination lifts any coarse current with a proved energy bound.",
+      "new_evidence": "Counterexample has positive colored kernels; 40 fine-lift witnesses execute with exact structural divergence and floating residual checks.",
+      "proof_location": "README.md Section 4",
+      "check_functions": [
+        "lifted_coarse_flows"
+      ],
+      "status": "PROVED-DRAFT",
+      "open_input": "Fine conditional-marginal couplings dominated by actual D conductance.",
+      "chain": "RR",
+      "counts_as": 1,
+      "chain_ledger": "row_reserve/EVENT-LEDGER.json"
+    },
+    {
+      "id": "RR4",
+      "title": "Capacity cuts construct the balanced couplings",
+      "obstacle": "Global product minorants can vanish even when balanced transport is abundant, leaving the previous lift impractical.",
+      "sources": [
+        "S7"
+      ],
+      "return": "Finite capacitated Hall inequalities are necessary and sufficient; the optimal capacity is an explicit minimum over excess-mass cuts. A continuous submeasure lift specifies exactly what a Wilson estimate must pay.",
+      "new_evidence": "Sparse matching has positive capacity with zero product minorant; strictly positive perturbation retains order-one capacity while the product minorant tends to zero.",
+      "proof_location": "README.md Section 5",
+      "check_functions": [
+        "capacity_cut_matching"
+      ],
+      "status": "PROVED-DRAFT application of classical max-flow/min-cut",
+      "open_input": "Verified actual continuous conductance submeasures; averaged coarse capacities alone remain insufficient.",
+      "chain": "RR",
+      "counts_as": 1,
+      "chain_ledger": "row_reserve/EVENT-LEDGER.json"
+    },
+    {
+      "id": "RR5",
+      "title": "Local non-Abelian occupation does not pay center loss for free",
+      "obstacle": "Incoming actual noncommutation/Gram occupation could be mistaken for a center-sensitive killing reservoir.",
+      "sources": [
+        "S6"
+      ],
+      "return": "Continuous Haar tensor counterexample preserves noncommutation while d tends to zero; within ETD30 short-band hypotheses, a polynomial conversion under the same actual rows contradicts its exponentially small mean-loss upper bound.",
+      "new_evidence": "Exact Haar first/second moments and positive center-channel examples. Actual short-band consequence clearly remains conditional on inherited ETD11.",
+      "proof_location": "README.md Section 6",
+      "check_functions": [
+        "center_blind_counterexample"
+      ],
+      "status": "PROVED-DRAFT logical obstruction; actual short-band part CONDITIONAL",
+      "open_input": "A joint center-posterior/non-Abelian transport relation at a mesoscopic scale, with all source laws retained.",
+      "chain": "RR",
+      "counts_as": 1,
+      "chain_ledger": "row_reserve/EVENT-LEDGER.json"
+    },
+    {
+      "id": "RC1",
+      "obstacle": "ETD30 fixed-cut entropy may be mistaken for a necessary cost of reversing a terminal parity.",
+      "source_ids": [
+        "SRC-HOUDAYER",
+        "SRC-CANONNE"
+      ],
+      "distilled_mechanism": "Preserve the actual density through an internal energy-preserving rearrangement, not necessarily a prescribed sign cut.",
+      "return": "Exact frustrated diamonds: terminal parity fair; every deterministic separating cut has KL=2nJ tanh(2J), but branch exchange has KL=0. General KL chain rule separates unavoidable binary imbalance from conditional-shape mismatch.",
+      "evidence": "README.md RC1; checks.py exact integer/Fraction diamond enumeration and finite positive KL chain diagnostics.",
+      "status": "PROVED-DRAFT; exact finite control",
+      "scope_limit": "No assertion that the signed graph has typical Wilson weight or that a comparable rearrangement exists with arbitrary retained sources.",
+      "chain": "RC",
+      "counts_as": 1,
+      "chain_ledger": "relative_capacity/EVENT-LEDGER.json"
+    },
+    {
+      "id": "RC2",
+      "obstacle": "A smooth collective rotation appears cheap only after silently removing the actual noncommuting outside connection and signed thermal current.",
+      "source_ids": [
+        "SRC-MMR",
+        "SRC-CANONNE"
+      ],
+      "distilled_mechanism": "Angle-dependent deformation with its full edge action and actual density ratio retained.",
+      "return": "Exact averaged plus/minus soft-twist KL under the actual conditional law, with a signed connection-current term. Quaternion transport gives |C-kappa/2| <= sqrt(2 kappa deficit), showing explicitly what a parallel-axis construction must pay.",
+      "evidence": "README.md RC2; checks.py 1000 continuous SO4 edge identities, near-aligned controls, parallel-axis tests.",
+      "status": "PROVED-DRAFT; exact finite conditional identity",
+      "scope_limit": "Angles and axes are fixed from retained/reference data, and additional cap/source factors must be invariant or paid. A large upper bound does not lower-bound mixture KL.",
+      "chain": "RC",
+      "counts_as": 1,
+      "chain_ledger": "relative_capacity/EVENT-LEDGER.json"
+    },
+    {
+      "id": "RC3",
+      "obstacle": "The coherent rotor cost beta M/w is merely a classical envelope unless one controls the actual thermal mean uniformly as width and volume grow.",
+      "source_ids": [
+        "SRC-FSS"
+      ],
+      "distilled_mechanism": "Check finite-volume structural hypotheses before using an infrared estimate; replace unsupported generalization by a direct Haar-cap/log-partition argument.",
+      "return": "For a specified coherent original-Wilson conditional band and smooth Haar-preserving involution, KL=beta Mw(1-cos(pi/w))[1-O(log beta/beta)], uniformly in M,w. At w~beta log M the map still costs order M/log M.",
+      "evidence": "README.md RC3 proof; checks.py involution identities, continuous one-spin Haar controls, cap bounds, and explicit growing-scale analytic bounds.",
+      "status": "PROVED-DRAFT; actual special conditional-law entropy bound",
+      "scope_limit": "Not a typical-exterior statement, not the optimum over transports, and not a moving-volume partition-ratio asymptotic.",
+      "chain": "RC",
+      "counts_as": 1,
+      "chain_ledger": "relative_capacity/EVENT-LEDGER.json"
+    },
+    {
+      "id": "RC4",
+      "obstacle": "Small original face curvature is often used to assume a globally parallel adjoint rotation axis on a large transverse torus.",
+      "source_ids": [
+        "SRC-BSS"
+      ],
+      "distilled_mechanism": "Based weak holonomies can give a volume-uniform lower bound on the connection-Laplacian quadratic form.",
+      "return": "An explicit original 4D Wilson link pattern with every nonzero deficit 1-cos epsilon has adjoint coercivity lambda>=sin^2(epsilon)/40, by two noncommuting loops of length<=10 and edge reuse<=16.",
+      "evidence": "README.md RC4 analytic four-column count; checks.py original 4D plaquettes, based-loop incidence, covariant spectra and direct quadratic-form controls.",
+      "status": "PROVED-DRAFT; deterministic original-Wilson configuration",
+      "scope_limit": "No positive typical outer probability is inferred for this configuration; the gap vanishes as epsilon tends to zero.",
+      "chain": "RC",
+      "counts_as": 1,
+      "chain_ledger": "relative_capacity/EVENT-LEDGER.json"
+    },
+    {
+      "id": "RC5",
+      "obstacle": "A linear covariant gap does not itself bound nonlinear motion between the two center endpoints, especially through transversely inhomogeneous paths.",
+      "source_ids": [
+        "SRC-MODICA"
+      ],
+      "distilled_mechanism": "Combine the true longitudinal gradient and an induced potential to bound the total variation of the real quaternion coordinate.",
+      "return": "Finite nonlinear inequality gives S_def>=2M sqrt(lambda)/(1+sqrt(lambda)) for every width and every path. RC4 yields a classical action >=c M sqrt(beta) at epsilon=beta^-1/2, with an explicit matching-order upper path and crossover M max(1/w,epsilon).",
+      "evidence": "README.md RC5; checks.py quaternion edge inequalities, full transverse fields, explicit upper paths and weak anchor commutator identity.",
+      "status": "PROVED-DRAFT; nonlinear classical barrier",
+      "scope_limit": "This return uses RC4 as input but resolves a different nonlinear obstruction. Continuous fluctuation entropy/free energy and actual exterior occupancy remain unpaid.",
+      "chain": "RC",
+      "counts_as": 1,
+      "chain_ledger": "relative_capacity/EVENT-LEDGER.json"
+    },
+    {
+      "id": "QT1",
+      "obstacle": "ETD30 fixed projected endpoints impose an entropy cost; mere existence of transport might hide the unknown class normalizer.",
+      "source_intake": [
+        "S1 Moser main volume-form theorem and flow proof",
+        "S2 Jarzynski mapped work/Jacobian and perfect-map discussion"
+      ],
+      "return": "Exact optimal TV and KL for label reversal preserving H; monotonicity under coarsening; smooth normalized transport on SU2^n/global center; exact Jacobian exposes unknown log(Z-/Z+).",
+      "verification": "90 positive rational finite laws; exact TV and signed accepted-flux identities; floating KL/coarsening checks. Analytic quotient-lift and smoothness proof in README.",
+      "status": "PROVED-DRAFT finite theorem; no actual scalar smallness",
+      "deduplication": "Observation-preserving label/word KL chain rule independently overlaps concurrent ETD31 R4. Credit both; count that shared return once in merged tally.",
+      "counts_as": 1,
+      "chain": "QT",
+      "chain_ledger": "quotient_transport/EVENT-LEDGER.json"
+    },
+    {
+      "id": "QT2",
+      "obstacle": "Deterministic conjugation-equivariant maps cannot send central tuples to noncentral twist-eaters; arbitrary adaptive rotations need not preserve Haar.",
+      "source_intake": [
+        "S3 gauge-equivariant flow, triangular frozen-variable Haar mechanism",
+        "S2 exact mapped-density compensation"
+      ],
+      "return": "One auxiliary common Haar frame gives an actual full-two-seam paired-toron involution; full Wilson action reduces to transverse 3x3 tensors plus all mixed corners; b=E[s(1-A)] exactly.",
+      "verification": "16 independent random algebra inputs on a 4^4 periodic lattice check involution, site-gauge covariance, unchanged exterior and full action ledger; 12 flat twist-eater controls.",
+      "status": "PROVED-DRAFT actual-law identities; acceptance and signed rejection estimate OPEN",
+      "deduplication": "Rotor tensor language inherited ETD16; new counted return is this source-compatible paired-toron label involution and its exact signed cost, not rotor theory again.",
+      "counts_as": 1,
+      "concurrent_overlap": "ETD30-WORD-FIBER 907ed433 GEOMETRY-CONTINUATION.md C5/WG5 independently has the same collective X2->iX2, X3->jX3 idea and coherent flat control; its sharp raw price 2 beta F4 is credited. QT2 retains the tree/common-frame arbitrary-exterior augmented involution, exact tensor/corner ledger and source-compatible signed rejection interface. No additional cycle for the shared proposal or integration review.",
+      "chain": "QT",
+      "chain_ledger": "quotient_transport/EVENT-LEDGER.json"
+    },
+    {
+      "id": "QT4",
+      "obstacle": "Moving endpoints might be claimed to allow a uniformly bounded-density exact center shift; product-Haar word formulas alone omit actual Wilson residuals.",
+      "source_intake": [
+        "S4 Frobenius character moments",
+        "inherited ETD28 explicit SU2 commutator densities"
+      ],
+      "return": "Single commutator cap imbalance forbids bounded-density exact center transport; two commutators admit conditional stochastic fiber transport with density ratio [1/2,2]; full actual residual and exact signed scalar retained.",
+      "verification": "Reference density normalization, 2000 ratio points, four shrinking cap checks; 80 finite positive residual-compression and KL identities.",
+      "status": "PROVED-DRAFT reference obstruction/construction and exact actual interface; concurrent ETD31 supplies one specified actual normalized-shape realization",
+      "deduplication": "p1, p2 and 1/3 are inherited, not new. The actual opposite-fiber entropy compression overlaps concurrent ETD31 R4 and QT1 and is not separately recounted. The distinct QT4 return is the density obstruction versus stochastic repair.",
+      "counts_as": 1,
+      "chain": "QT",
+      "chain_ledger": "quotient_transport/EVENT-LEDGER.json"
+    },
+    {
+      "id": "QT5",
+      "obstacle": "The bounded two-commutator density ratio might suggest an everywhere smooth invertible exact center-shift flow.",
+      "source_intake": [
+        "S5 Proposition 4.1(3), fused double and fusion mechanism"
+      ],
+      "return": "For every finite genus, differential image is common-centralizer orthogonal complement; -I is regular but the all-identity tuple has zero differential. No global C1 diffeomorphism can implement C_g -> -C_g even a.e.",
+      "verification": "140 random derivative points for genus 1--4; finite differences and independent common-centralizer rank; rank 0/2/3 controls. Complete analytic annihilator argument in README.",
+      "status": "PROVED-DRAFT smoothness obstruction; does not exclude stochastic fiber redraw",
+      "counts_as": 1,
+      "chain": "QT",
+      "chain_ledger": "quotient_transport/EVENT-LEDGER.json"
+    },
+    {
+      "id": "GA1",
+      "obstacle": "Positive local anchor density does not exclude an anchor-free region supporting a low-energy covariant field; previous full connection bound concerned a special deterministic exterior.",
+      "source_distillation": [
+        {
+          "url": "https://www2.stat.duke.edu/~scs/Courses/Stat376/Papers/ConvergeRates/ComparisonReversMC_DiaconisSalaffCoste_AAP1993.pdf",
+          "authors": "Persi Diaconis and Laurent Saloff-Coste",
+          "title": "Comparison Theorems for Reversible Markov Chains",
+          "scope": "Section 2B, Theorem 2.1, path-length times edge-use comparison; Section 2C located but not used. Scalar theorem rederived directly for orthogonal vector transport.",
+          "tool_refs": [
+            "turn634721770view0",
+            "turn663154615view0",
+            "turn210229848view0",
+            "turn210229848view1"
+          ]
+        },
+        {
+          "url": "https://arxiv.org/pdf/1204.3873",
+          "authors": "Afonso S. Bandeira; Amit Singer; Daniel A. Spielman",
+          "title": "A Cheeger Inequality for the Graph Connection Laplacian",
+          "scope": "Section 1.3, connection quadratic form and normalized/unnormalized distinction; no synchronization theorem used as a probability input.",
+          "tool_refs": [
+            "turn634721770view1",
+            "turn663154615view1"
+          ]
+        }
+      ],
+      "mechanism": "Use the actual LI2 conditional independence to cover every coarse box, including arbitrary rectangular remainders; choose an occupied seed before the test field; parallel transport all box vertices to it and bound the exact path congestion by M D.",
+      "return": "With failure at most B(35/36)^P, the full original adjoint connection Laplacian has lambda_min >= kappa0/[M*(2+sqrt(kappa0 D))^2]. Balanced logarithmic boxes give a beta^-2/log(V/delta) lower bound in the explicitly stated path-scale regime.",
+      "genuinely_new_payment": "High-probability actual Wilson coverage and a simultaneous all-test-field finite-volume connection bound. No ETD11 tail or external independence assumption.",
+      "limitation": "Full four-dimensional center-blind adjoint energy only. It does not give a transverse-slice gap, an odd T=q xi reserve, transfer-matrix spectrum or physical mass gap.",
+      "artifact": "GLOBAL-ADJOINT-COVERAGE.md",
+      "status": "PROVED-DRAFT",
+      "chain": "GA",
+      "counts_as": 1,
+      "chain_ledger": "global_adjoint/EVENT-LEDGER.json"
+    }
+  ],
+  "inherited_returns": [
+    {
+      "id": "QT3",
+      "obstacle": "A Gram-preserving Haar reflection could be mistaken for a gauge or global-center quotient coordinate change.",
+      "source_intake": [
+        "S3 conjugation/gauge symmetry restrictions",
+        "actual four-factor Wilson word from project contract"
+      ],
+      "return": "Rank-four oriented Gram identity gives explicit equal-Gram Wilson traces -1 and +1; distinguishes SO4 gauge action from O4 reflection and G_n from SO3^n.",
+      "verification": "1200 quaternion quadruples, reflection and two-sided orientation identities; exact standard-basis trace counterexample.",
+      "status": "INHERITED / NON-CYCLE; originally misclassified as new, corrected after exact prior-file read",
+      "counts_as": 0,
+      "prior_proof": "ETD28B commit 34ba90ce7261dc8df2830ec680eb6e3ddeb9eb6d, STAR-GRAM-REPAIR.md SG3.1-SG3.2 and Minimal real quotient repair",
+      "deduplication": "The entire oriented-Gram identity, identical basis counterexample, and rank-sensitive SO4/O4 repair are already proved there. Global-center covering degree bookkeeping does not create a replacement cycle.",
+      "chain": "QT",
+      "chain_ledger": "quotient_transport/EVENT-LEDGER.json"
+    }
+  ],
+  "concurrent_counts_added": 0,
+  "scope": "Same-model collaborative natural-language proof drafts and checks. Not an external-model or formal proof certificate.",
+  "not_done": [
+    "independent external-model review",
+    "Lean",
+    "full interacting Wilson Gibbs sampling",
+    "independent ETD11 joint-tail audit",
+    "physical spectrum and continuum construction"
+  ],
+  "deduplication": "QT3 inherited from ETD28B SG3 counts zero. Related concurrent QT1/QT2/QT4 mechanisms credited and counted only for the distinct return specified in each record. GA1 is the subsequent actual local-to-global coverage return, not a re-count of the local anchor.",
+  "ancillary_events": [
+    {
+      "event": "All numerical and exact check cases",
+      "counts_as": 0
+    },
+    {
+      "event": "All same-model internal reviews",
+      "counts_as": 0
+    },
+    {
+      "event": "Scope and stdout-contract corrections",
+      "counts_as": 0
+    },
+    {
+      "event": "All concurrent ETD30/31/32, ASR20 and ETD30B intake",
+      "counts_as": 0
+    },
+    {
+      "event": "Signed rejection-matrix and signed-potential/ground-flow direct adapters",
+      "counts_as": 0
+    },
+    {
+      "event": "Publication and navigation synchronization",
+      "counts_as": 0
+    }
+  ]
+}

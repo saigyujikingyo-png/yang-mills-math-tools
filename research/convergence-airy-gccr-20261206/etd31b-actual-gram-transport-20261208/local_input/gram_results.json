@@ -1,0 +1,108 @@
+{
+  "status": "PASS",
+  "seed": 2026120832,
+  "scope": "Actual conditional action and pointwise response algebra; no Gibbs sampling",
+  "geometry": [
+    {
+      "dims": [
+        4,
+        4,
+        4,
+        4
+      ],
+      "selected_stars": 1,
+      "private_links": 4,
+      "faces_checked": 1536
+    },
+    {
+      "dims": [
+        5,
+        6,
+        7,
+        8
+      ],
+      "selected_stars": 2,
+      "private_links": 8,
+      "faces_checked": 10080
+    },
+    {
+      "dims": [
+        8,
+        8,
+        8,
+        8
+      ],
+      "selected_stars": 16,
+      "private_links": 64,
+      "faces_checked": 24576
+    },
+    {
+      "dims": [
+        9,
+        10,
+        11,
+        12
+      ],
+      "selected_stars": 24,
+      "private_links": 96,
+      "faces_checked": 71280
+    }
+  ],
+  "actual_conditional_action": {
+    "private_factors": 4,
+    "cases": 400,
+    "max_original_action_linearity_error": 3.552713678800501e-15,
+    "staple_norms": [
+      7.54455551850536,
+      10.579681908652876,
+      5.695566121837923,
+      15.76075406219753
+    ]
+  },
+  "response_cases": 6000,
+  "max_lower_bound_violation": 0.0,
+  "nonnegative_affine_moment_cases": 5000,
+  "max_affine_moment_ratio": 1.6666666866058457,
+  "independent_pair_moment_cases": 2000,
+  "max_pair_moment_ratio": 1.6665509537413605,
+  "smallest_response_slack": 1.1342292901565747e-15,
+  "conditional_first_moment_cases": 1000,
+  "smallest_DT_mean_slack": 1.4916224809091716e-05,
+  "asymptotic": [
+    {
+      "beta": 1.0,
+      "m_beta": 0.47851405145593834,
+      "beta_times_m": 0.47851405145593834,
+      "pre_logconcavity_probability_lower": 0.014953564107998073,
+      "final_analytic_probability_lower": 0.0625
+    },
+    {
+      "beta": 10.0,
+      "m_beta": 0.07191660157038424,
+      "beta_times_m": 0.7191660157038424,
+      "pre_logconcavity_probability_lower": 0.0022473937990745074,
+      "final_analytic_probability_lower": 0.0625
+    },
+    {
+      "beta": 100.0,
+      "m_beta": 0.007468791660156619,
+      "beta_times_m": 0.746879166015662,
+      "pre_logconcavity_probability_lower": 0.00023339973937989435,
+      "final_analytic_probability_lower": 0.0625
+    },
+    {
+      "beta": 1000.0,
+      "m_beta": 0.0007496875416659991,
+      "beta_times_m": 0.7496875416659992,
+      "pre_logconcavity_probability_lower": 2.3427735677062473e-05,
+      "final_analytic_probability_lower": 0.0625
+    },
+    {
+      "beta": 10000.0,
+      "m_beta": 7.499687504194834e-05,
+      "beta_times_m": 0.7499687504194834,
+      "pre_logconcavity_probability_lower": 2.3436523450608855e-06,
+      "final_analytic_probability_lower": 0.0625
+    }
+  ]
+}

@@ -1,0 +1,104 @@
+{
+  "status": "PASS",
+  "seed": 2026120831,
+  "scope": "Analytic geometry, continuous-Haar quadrature and algebra; no full Wilson Gibbs sampling",
+  "python": "3.12.16",
+  "numpy": "2.3.5",
+  "scipy": "1.17.0",
+  "geometry": [
+    {
+      "dims": [
+        4,
+        4,
+        4,
+        4
+      ],
+      "cells": 1,
+      "original_faces_checked": 1536,
+      "private_links": 2,
+      "private_link_degree": 6
+    },
+    {
+      "dims": [
+        5,
+        6,
+        7,
+        8
+      ],
+      "cells": 2,
+      "original_faces_checked": 10080,
+      "private_links": 4,
+      "private_link_degree": 6
+    },
+    {
+      "dims": [
+        8,
+        8,
+        8,
+        8
+      ],
+      "cells": 16,
+      "original_faces_checked": 24576,
+      "private_links": 32,
+      "private_link_degree": 6
+    },
+    {
+      "dims": [
+        9,
+        10,
+        11,
+        12
+      ],
+      "cells": 24,
+      "original_faces_checked": 71280,
+      "private_links": 48,
+      "private_link_degree": 6
+    }
+  ],
+  "actual_conditional_action": {
+    "samples": 100,
+    "incident_original_faces": 12,
+    "max_factorization_error": 3.552713678800501e-15,
+    "beta_max": 7.0,
+    "staple_norms": [
+      5.5662483432712655,
+      5.080820651402024
+    ]
+  },
+  "bessel_concentrations_checked": 301,
+  "psd_quadratic_cases": 3000,
+  "max_quadratic_second_mean_square_ratio": 2.9969078209411997,
+  "independent_Haar_quadratures": 21,
+  "max_quadrature_normalized_error": 1.3582572105043109e-14,
+  "quaternion_cases": 2000,
+  "max_commutator_error": 8.881784197001252e-16,
+  "max_adjoint_anchor_error": 3.419486915845482e-14,
+  "max_gauge_center_invariance_error": 1.870031907102998e-15,
+  "gaussian_control": [
+    {
+      "h": 10.0,
+      "h2_mean": 8.755590491472278,
+      "h4_second_moment": 208.02862074912875
+    },
+    {
+      "h": 100.0,
+      "h2_mean": 11.64359550061156,
+      "h4_second_moment": 442.91973551972586
+    },
+    {
+      "h": 1000.0,
+      "h2_mean": 11.964035995500007,
+      "h4_second_moment": 476.1734155415953
+    },
+    {
+      "h": 10000.0,
+      "h2_mean": 11.9964003599955,
+      "h4_second_moment": 479.61613437552205
+    },
+    {
+      "h": 1000000.0,
+      "h2_mean": 11.999964000036005,
+      "h4_second_moment": 479.99616001344
+    }
+  ]
+}

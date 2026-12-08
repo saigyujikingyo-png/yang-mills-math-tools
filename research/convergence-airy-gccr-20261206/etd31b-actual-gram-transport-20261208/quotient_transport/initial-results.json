@@ -1,0 +1,116 @@
+{
+  "seed": 2026120831,
+  "gibbs_sampling": false,
+  "external_review": false,
+  "interval_or_lean_proof": false,
+  "QT1": {
+    "rational_instances": 90,
+    "max_kl_error": 1.1102230246251565e-16,
+    "tv_flux_and_signed_identity": "exact Fractions"
+  },
+  "QT2": {
+    "lattice": [
+      4,
+      4,
+      4,
+      4
+    ],
+    "random_identity_checks": 16,
+    "flat_twist_eater_checks": 12,
+    "max_errors": {
+      "involution": 4.218847493575595e-15,
+      "gauge_covariance": 3.774758283725532e-15,
+      "action_ledger": 3.375077994860476e-14,
+      "exterior_unchanged": 0.0,
+      "flat_corrected_faces": 8.881784197001252e-16
+    }
+  },
+  "QT3": {
+    "random_quadruples": 1200,
+    "max_errors": {
+      "gram_word": 3.3306690738754696e-16,
+      "reflection": 5.551115123125783e-16,
+      "two_sided_orientation": 8.881784197001252e-16
+    },
+    "basis_reflection_trace_pair": [
+      -1,
+      1
+    ]
+  },
+  "QT4": {
+    "reference_density_norms": [
+      1.0,
+      0.9999999999999999
+    ],
+    "density_ratio_grid_points": 2000,
+    "max_ratio_error": 2.4492852190860503e-11,
+    "one_commutator_caps": [
+      {
+        "epsilon": 0.1,
+        "near_I": 0.004889837491988014,
+        "near_minus_I": 0.00010599722998621976,
+        "cap_ratio": 46.13174790156045,
+        "I_asymptotic_ratio": 0.9779674983976026,
+        "minus_I_asymptotic_ratio": 0.999000357076727
+      },
+      {
+        "epsilon": 0.01,
+        "near_I": 4.9893481100356796e-05,
+        "near_minus_I": 1.0610223436543234e-07,
+        "cap_ratio": 470.2396834407465,
+        "I_asymptotic_ratio": 0.9978696220071359,
+        "minus_I_asymptotic_ratio": 0.999990000035714
+      },
+      {
+        "epsilon": 0.001,
+        "near_I": 4.998938550485505e-07,
+        "near_minus_I": 1.0610328478426773e-10,
+        "cap_ratio": 4711.38905892451,
+        "I_asymptotic_ratio": 0.999787710097101,
+        "minus_I_asymptotic_ratio": 0.9999999000000035
+      },
+      {
+        "epsilon": 0.0001,
+        "near_I": 4.999893892538047e-09,
+        "near_minus_I": 1.061032952884936e-13,
+        "cap_ratio": 47122.889811700894,
+        "I_asymptotic_ratio": 0.9999787785076094,
+        "minus_I_asymptotic_ratio": 0.9999999989999999
+      }
+    ],
+    "finite_actual_residual_examples": 80,
+    "max_bias_error": 2.0816681711721685e-16,
+    "max_kl_error": 3.3306690738754696e-16
+  },
+  "QT5": {
+    "random_differential_points": 140,
+    "max_finite_difference_error": 1.3462310433087765e-10,
+    "rank_controls": [
+      {
+        "g": 1,
+        "identity_rank": 0,
+        "common_torus_rank": 2,
+        "minus_I_rank": 3
+      },
+      {
+        "g": 2,
+        "identity_rank": 0,
+        "common_torus_rank": 2,
+        "minus_I_rank": 3
+      },
+      {
+        "g": 3,
+        "identity_rank": 0,
+        "common_torus_rank": 2,
+        "minus_I_rank": 3
+      },
+      {
+        "g": 4,
+        "identity_rank": 0,
+        "common_torus_rank": 2,
+        "minus_I_rank": 3
+      }
+    ]
+  },
+  "status": "PASS"
+}

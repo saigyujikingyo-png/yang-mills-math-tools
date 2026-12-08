@@ -1,0 +1,167 @@
+{
+  "packet": "ETD31B row-reserve chain",
+  "recorded_date": "2026-12-08",
+  "provenance_scope": "Primary sources read in scoped passages; direct proofs and finite diagnostics are separate. No full external peer review or claimed novelty.",
+  "repository_inputs": [
+    {
+      "name": "ETD30-RELATIVE-REFLECTION-SIGNED-MINCUT.md",
+      "baseline_commit": "2585ba1ca1a4ca6edbe2f1004f3b335e1f423bc8",
+      "read_scope": "Full local supplied source; R6 is the starting interface, R5 used only with inherited ETD11 hypotheses.",
+      "sha256": "e26ac41156582d69ca08143107b27711329440ba79c8b56e599b4fc27586b3a2"
+    },
+    {
+      "name": "ETD31-ACTUAL-LONG-HOLONOMY-TRANSPORT.md",
+      "concurrent_head_prefix": "0329d83a",
+      "read_scope": "Local full text inspected, but review conclusion confined to R1/R2 normalized-shape/source compatibility and actual-D entry conditions. No full decoder audit.",
+      "sha256": "54e86e196103abd05bd7b6febe8a3cfd1b6d3dcc03b9df3772d1509d00f05efa"
+    },
+    {
+      "name": "root/LOCAL-NONCOMMUTATION.md and root messages",
+      "read_scope": "Incoming actual Wilson local moments supplied by parent; algebra checks communicated to parent. Those proofs belong to root; only the new N-to-d obstruction is counted in this chain."
+    }
+  ],
+  "discovery": [
+    {
+      "service": "SciSpace connected search",
+      "query": "How do spectral profiles, capacities, and hitting probabilities give quantitative contraction bounds for reversible killed Markov chains without assuming a uniform global spectral gap? limit:8",
+      "used_result_ids": [
+        "mixing-time-bounds-via-the-spectral-profile-1gj1uctk02",
+        "mixing-time-bounds-via-the-spectral-profile-2mgd7fixuf"
+      ],
+      "scope": "Discovery metadata only; substantive claims checked in primary author/publisher sources. No show_table call."
+    },
+    {
+      "service": "Web search",
+      "query": "Ford Fulkerson Maximal flow through a network 1956 Canadian Journal Mathematics original max flow min cut pdf",
+      "scope": "Discovery followed by original publisher PDF Section 1."
+    }
+  ],
+  "primary_sources": [
+    {
+      "id": "S1",
+      "authors": "Sharad Goel; Ravi Montenegro; Prasad Tetali",
+      "title": "Mixing Time Bounds via the Spectral Profile",
+      "url": "https://arxiv.org/pdf/math/0505690",
+      "tool_refs": [
+        "turn494092656view1",
+        "turn737137731view1"
+      ],
+      "read_scope": "Introduction; Dirichlet form; restricted-set and spectral-profile definitions around Definitions 1.4-1.5. Not a complete 26-page proof audit.",
+      "distillation": "Retain set-sensitive and source-mass-sensitive reserve instead of assuming a global even gap.",
+      "used_in_cycles": [
+        1
+      ]
+    },
+    {
+      "id": "S2",
+      "authors": "Peter G. Doyle; J. Laurie Snell",
+      "title": "Random Walks and Electric Networks",
+      "url": "https://arxiv.org/pdf/math/0001057",
+      "tool_refs": [
+        "turn494092656view0",
+        "turn737137731view0",
+        "turn591857659view3"
+      ],
+      "read_scope": "Current-energy integration by parts and Thomson principle proof around printed pages 48-50.",
+      "distillation": "A distributed source current with grounded killing yields an explicit energy witness; the actual inequality is proved in README Section 3.",
+      "used_in_cycles": [
+        2
+      ]
+    },
+    {
+      "id": "S3",
+      "authors": "David Aldous; James Allen Fill",
+      "title": "Reversible Markov Chains and Random Walks on Graphs",
+      "urls": [
+        "https://www.stat.berkeley.edu/~aldous/RWG/Book_Ralph/Ch3.S6.html",
+        "https://www.stat.berkeley.edu/~aldous/RWG/Book_Ralph/Ch3.S7.html"
+      ],
+      "tool_refs": [
+        "turn135909767view0",
+        "turn494092656view2"
+      ],
+      "read_scope": "Variational formulations, set-hitting Theorem 3.36, equations 3.91/3.95, Thomson Proposition 3.39.",
+      "distillation": "Actual hitting and actual conductance can be certified without replacing the chain by independent row killing.",
+      "used_in_cycles": [
+        1,
+        2
+      ]
+    },
+    {
+      "id": "S4",
+      "authors": "Mark Jerrum; Jung-Bae Son; Prasad Tetali; Eric Vigoda",
+      "title": "Elementary bounds on Poincare and log-Sobolev constants for decomposable Markov chains",
+      "url": "https://arxiv.org/pdf/math/0503537",
+      "doi": "10.1214/105051604000000639",
+      "tool_refs": [
+        "turn591857659view0",
+        "turn358319797view0",
+        "turn358319797view1"
+      ],
+      "read_scope": "Introduction, Theorem 1, conditional exit-marginal comparison near equation 18, Corollaries 2-3 and fractional-matching discussion.",
+      "distillation": "Coarse transitions need fine conditional-marginal control. Our exact coupling lift is proved directly; no decomposition gap theorem imported without its hypotheses.",
+      "used_in_cycles": [
+        3
+      ]
+    },
+    {
+      "id": "S5",
+      "authors": "Jonathan Hermon",
+      "title": "Relaxation times are stationary hitting times of large sets",
+      "url": "https://arxiv.org/pdf/2304.05878",
+      "tool_refs": [
+        "turn591857659view1"
+      ],
+      "read_scope": "Theorem 1.1 and opening scope.",
+      "distillation": "A maximum over all large targets with rare-complement normalization is not the fixed-reservoir distributed-current criterion used here.",
+      "used_in_cycles": [
+        2
+      ]
+    },
+    {
+      "id": "S6",
+      "authors": "Lorenz von Smekal; Philippe de Forcrand",
+      "title": "Electric flux sectors and confinement",
+      "url": "https://arxiv.org/pdf/hep-lat/0209149",
+      "tool_refs": [
+        "turn591857659view2"
+      ],
+      "read_scope": "Opening discussion and center/twist-sector construction, approximately first section; no numerical confinement result used.",
+      "distillation": "Keep class partition-function data distinct from a local gauge-invariant noncommutation observable; the counterexample and conditional short-band contradiction are direct derivations.",
+      "used_in_cycles": [
+        5
+      ]
+    },
+    {
+      "id": "S7",
+      "authors": "L. R. Ford Jr.; D. R. Fulkerson",
+      "title": "Maximal Flow Through a Network",
+      "year": 1956,
+      "doi": "10.4153/CJM-1956-045-5",
+      "url": "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/5D6E55D3B06C4F7B1043BC1D82D40764/S0008414X00036890a.pdf/maximal_flow_through_a_network.pdf",
+      "tool_refs": [
+        "turn767407000search0",
+        "turn805952018view0"
+      ],
+      "read_scope": "Section 1, complete minimal-cut theorem proof. The finite directed residual-network justification needed here is also given explicitly in README.",
+      "distillation": "Capacitated matching becomes an exact all-cut criterion; sparse balanced transport can pay a coupling even when the global product minorant is zero.",
+      "used_in_cycles": [
+        4
+      ]
+    }
+  ],
+  "unused_or_limited_leads": [
+    {
+      "title": "Lawler-Sokal killing/Cheeger paper",
+      "scope": "Search/first-page abstract lead only; no theorem from it used in the proof."
+    },
+    {
+      "title": "Diaconis-Miclo quantitative quasi-stationarity",
+      "scope": "SciSpace discovery lead only; no theorem imported."
+    },
+    {
+      "title": "Yale mirror of Ford-Fulkerson",
+      "scope": "A find call returned an access error; the original Cambridge publisher PDF was successfully opened and used instead."
+    }
+  ]
+}

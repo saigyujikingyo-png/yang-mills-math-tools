@@ -1,0 +1,90 @@
+{
+  "round": "ETD31B",
+  "date": "2026-12-08",
+  "chain": "GA: actual global adjoint coverage",
+  "count": 1,
+  "last_clock_observation_utc": "2026-12-08 22:08:53 UTC",
+  "counting_note": "One adaptive obstacle/source/return after LI3. Geometry, deterministic path lemma, high-dimensional extension, counterexample, tests and review are parts of this one return, not separately counted. No fixed-total target is used.",
+  "prior_work_check": [
+    {
+      "artifact": "context/ETD29-ACTUAL-ROUTE-SCALE-WEAK-SOURCE.md R5-R6",
+      "finding": "Conditional loop inequality and weak-anchor scale only; no actual global coverage."
+    },
+    {
+      "artifact": "root/LOCAL-NONCOMMUTATION.md LI2-LI3",
+      "finding": "Actual conditionally independent local occupation and exact anchor formula are inherited, not newly counted."
+    },
+    {
+      "artifact": "relative_capacity/README.md RC4-RC5",
+      "finding": "Deterministic global connection bound for a specially constructed exterior; its actual Wilson probability is explicitly unpaid. The basic loop/path method is inherited."
+    }
+  ],
+  "events": [
+    {
+      "id": "GA1",
+      "obstacle": "Positive local anchor density does not exclude an anchor-free region supporting a low-energy covariant field; previous full connection bound concerned a special deterministic exterior.",
+      "source_distillation": [
+        {
+          "url": "https://www2.stat.duke.edu/~scs/Courses/Stat376/Papers/ConvergeRates/ComparisonReversMC_DiaconisSalaffCoste_AAP1993.pdf",
+          "authors": "Persi Diaconis and Laurent Saloff-Coste",
+          "title": "Comparison Theorems for Reversible Markov Chains",
+          "scope": "Section 2B, Theorem 2.1, path-length times edge-use comparison; Section 2C located but not used. Scalar theorem rederived directly for orthogonal vector transport.",
+          "tool_refs": [
+            "turn634721770view0",
+            "turn663154615view0",
+            "turn210229848view0",
+            "turn210229848view1"
+          ]
+        },
+        {
+          "url": "https://arxiv.org/pdf/1204.3873",
+          "authors": "Afonso S. Bandeira; Amit Singer; Daniel A. Spielman",
+          "title": "A Cheeger Inequality for the Graph Connection Laplacian",
+          "scope": "Section 1.3, connection quadratic form and normalized/unnormalized distinction; no synchronization theorem used as a probability input.",
+          "tool_refs": [
+            "turn634721770view1",
+            "turn663154615view1"
+          ]
+        }
+      ],
+      "mechanism": "Use the actual LI2 conditional independence to cover every coarse box, including arbitrary rectangular remainders; choose an occupied seed before the test field; parallel transport all box vertices to it and bound the exact path congestion by M D.",
+      "return": "With failure at most B(35/36)^P, the full original adjoint connection Laplacian has lambda_min >= kappa0/[M*(2+sqrt(kappa0 D))^2]. Balanced logarithmic boxes give a beta^-2/log(V/delta) lower bound in the explicitly stated path-scale regime.",
+      "genuinely_new_payment": "High-probability actual Wilson coverage and a simultaneous all-test-field finite-volume connection bound. No ETD11 tail or external independence assumption.",
+      "limitation": "Full four-dimensional center-blind adjoint energy only. It does not give a transverse-slice gap, an odd T=q xi reserve, transfer-matrix spectrum or physical mass gap.",
+      "artifact": "GLOBAL-ADJOINT-COVERAGE.md",
+      "status": "PROVED-DRAFT"
+    }
+  ],
+  "review": {
+    "parent": "Root read the complete proof and supported block remainders, local loop factor four, Minkowski/path constant, degree-eight normalization and delta choice.",
+    "correction": "Added epsilon=pi/2 to make the transverse-only counterexample satisfy the exact occupied-seed threshold, not merely an unspecified positive anchor.",
+    "external_or_formal_review": false,
+    "cycle_increment": 0
+  },
+  "tests": {
+    "command": "OPENBLAS_NUM_THREADS=1 python checks.py",
+    "stdout_contract": "Exactly one complete JSON object with status PASS; no progress prefix.",
+    "evidence": [
+      "checks.py",
+      "CHECKS.json",
+      "CHECKS.log"
+    ],
+    "scope": "Only new partition, coverage, covariant-path and scope risks. No interacting Wilson Gibbs simulation, no repetition of the inherited continuous local moment tests.",
+    "cases": {
+      "axis_partitions": 840,
+      "rectangular_tori": 24,
+      "boxes": 200,
+      "exact_exterior_mixtures": 24,
+      "balanced_probability_cases": 4,
+      "connections": 16,
+      "test_fields_including_minimizers": 48
+    },
+    "result": "PASS",
+    "note": "The initial short-box probability diagnostic was replaced by a nontrivial union-bound regime before final replay; no mathematical assertion or numerical tolerance changed.",
+    "cycle_increment": 0
+  },
+  "source_contract": "Actual nonnegative source must avoid all deterministic selected private links; label mixtures keep actual weights. Target-sensitive uses need their additional target-prior/source contract.",
+  "written_directory": "etd31-work/global_adjoint/",
+  "other_files_modified": false,
+  "publication_actions": false
+}

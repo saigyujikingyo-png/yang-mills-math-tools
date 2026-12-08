@@ -1,0 +1,28 @@
+{
+  "status": "PASS",
+  "scope": "Targeted finite geometry and covariant-energy diagnostics; no interacting Wilson Gibbs sampling.",
+  "partitions": {
+    "axis_partitions": 840,
+    "rectangular_tori": 24,
+    "boxes": 200
+  },
+  "conditional_coverage": {
+    "exact_exterior_mixtures": 24,
+    "balanced_probability_cases": 4,
+    "max_failure_over_union_bound": 0.30410346796239823
+  },
+  "covariant_energy": {
+    "connections": 16,
+    "test_fields_including_minimizers": 48,
+    "max_telescoping_error": 1.5700924586837751e-15,
+    "max_gauge_energy_error": 2.2737367544323206e-13,
+    "max_certificate_over_actual_smallest_eigenvalue": 0.020949902579392173
+  },
+  "transverse_scope_counterexample": {
+    "seed_anchor_strength": 4.0,
+    "seed_commutator_deficit": 2,
+    "transverse_energy": 0.0,
+    "full_energy": 512.0,
+    "meaning": "Actual original-link configuration; no claimed typical probability."
+  }
+}

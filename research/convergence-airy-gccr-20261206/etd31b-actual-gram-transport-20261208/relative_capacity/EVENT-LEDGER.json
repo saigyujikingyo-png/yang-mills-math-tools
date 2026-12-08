@@ -1,0 +1,69 @@
+{
+  "packet": "ETD31B-relative-capacity",
+  "baseline": "2585ba1ca1a4ca6edbe2f1004f3b335e1f423bc8",
+  "date": "2026-12-08",
+  "counting_rule": "A return is counted only when a distinct obstruction triggered a scoped primary-source mechanism read and a new proof or substantive explicit counterexample. Numerical cases, constant changes, audits, and statements of open work are not separate returns.",
+  "proposed_completed_returns": 5,
+  "independent_external_model_runs": 0,
+  "events": [
+    {
+      "id": "RC1",
+      "obstacle": "ETD30 fixed-cut entropy may be mistaken for a necessary cost of reversing a terminal parity.",
+      "source_ids": ["SRC-HOUDAYER", "SRC-CANONNE"],
+      "distilled_mechanism": "Preserve the actual density through an internal energy-preserving rearrangement, not necessarily a prescribed sign cut.",
+      "return": "Exact frustrated diamonds: terminal parity fair; every deterministic separating cut has KL=2nJ tanh(2J), but branch exchange has KL=0. General KL chain rule separates unavoidable binary imbalance from conditional-shape mismatch.",
+      "evidence": "README.md RC1; checks.py exact integer/Fraction diamond enumeration and finite positive KL chain diagnostics.",
+      "status": "PROVED-DRAFT; exact finite control",
+      "scope_limit": "No assertion that the signed graph has typical Wilson weight or that a comparable rearrangement exists with arbitrary retained sources."
+    },
+    {
+      "id": "RC2",
+      "obstacle": "A smooth collective rotation appears cheap only after silently removing the actual noncommuting outside connection and signed thermal current.",
+      "source_ids": ["SRC-MMR", "SRC-CANONNE"],
+      "distilled_mechanism": "Angle-dependent deformation with its full edge action and actual density ratio retained.",
+      "return": "Exact averaged plus/minus soft-twist KL under the actual conditional law, with a signed connection-current term. Quaternion transport gives |C-kappa/2| <= sqrt(2 kappa deficit), showing explicitly what a parallel-axis construction must pay.",
+      "evidence": "README.md RC2; checks.py 1000 continuous SO4 edge identities, near-aligned controls, parallel-axis tests.",
+      "status": "PROVED-DRAFT; exact finite conditional identity",
+      "scope_limit": "Angles and axes are fixed from retained/reference data, and additional cap/source factors must be invariant or paid. A large upper bound does not lower-bound mixture KL."
+    },
+    {
+      "id": "RC3",
+      "obstacle": "The coherent rotor cost beta M/w is merely a classical envelope unless one controls the actual thermal mean uniformly as width and volume grow.",
+      "source_ids": ["SRC-FSS"],
+      "distilled_mechanism": "Check finite-volume structural hypotheses before using an infrared estimate; replace unsupported generalization by a direct Haar-cap/log-partition argument.",
+      "return": "For a specified coherent original-Wilson conditional band and smooth Haar-preserving involution, KL=beta Mw(1-cos(pi/w))[1-O(log beta/beta)], uniformly in M,w. At w~beta log M the map still costs order M/log M.",
+      "evidence": "README.md RC3 proof; checks.py involution identities, continuous one-spin Haar controls, cap bounds, and explicit growing-scale analytic bounds.",
+      "status": "PROVED-DRAFT; actual special conditional-law entropy bound",
+      "scope_limit": "Not a typical-exterior statement, not the optimum over transports, and not a moving-volume partition-ratio asymptotic."
+    },
+    {
+      "id": "RC4",
+      "obstacle": "Small original face curvature is often used to assume a globally parallel adjoint rotation axis on a large transverse torus.",
+      "source_ids": ["SRC-BSS"],
+      "distilled_mechanism": "Based weak holonomies can give a volume-uniform lower bound on the connection-Laplacian quadratic form.",
+      "return": "An explicit original 4D Wilson link pattern with every nonzero deficit 1-cos epsilon has adjoint coercivity lambda>=sin^2(epsilon)/40, by two noncommuting loops of length<=10 and edge reuse<=16.",
+      "evidence": "README.md RC4 analytic four-column count; checks.py original 4D plaquettes, based-loop incidence, covariant spectra and direct quadratic-form controls.",
+      "status": "PROVED-DRAFT; deterministic original-Wilson configuration",
+      "scope_limit": "No positive typical outer probability is inferred for this configuration; the gap vanishes as epsilon tends to zero."
+    },
+    {
+      "id": "RC5",
+      "obstacle": "A linear covariant gap does not itself bound nonlinear motion between the two center endpoints, especially through transversely inhomogeneous paths.",
+      "source_ids": ["SRC-MODICA"],
+      "distilled_mechanism": "Combine the true longitudinal gradient and an induced potential to bound the total variation of the real quaternion coordinate.",
+      "return": "Finite nonlinear inequality gives S_def>=2M sqrt(lambda)/(1+sqrt(lambda)) for every width and every path. RC4 yields a classical action >=c M sqrt(beta) at epsilon=beta^-1/2, with an explicit matching-order upper path and crossover M max(1/w,epsilon).",
+      "evidence": "README.md RC5; checks.py quaternion edge inequalities, full transverse fields, explicit upper paths and weak anchor commutator identity.",
+      "status": "PROVED-DRAFT; nonlinear classical barrier",
+      "scope_limit": "This return uses RC4 as input but resolves a different nonlinear obstruction. Continuous fluctuation entropy/free energy and actual exterior occupancy remain unpaid."
+    }
+  ],
+  "validation": {
+    "command": "OPENBLAS_NUM_THREADS=1 python checks.py > checks.json",
+    "random_seed": 31080627,
+    "status": "PASS",
+    "script_policy": "The first complete execution passed; adding an explicit weak-commutator control and growing-M scale records did not require relaxing any assertion.",
+    "not_done": ["interval arithmetic", "Lean", "interacting full Wilson Gibbs sampling", "independent model review", "physical spectrum matching"]
+  },
+  "uncounted_scoped_audit": "CONCURRENT-R5-AUDIT.md reviews ETD31 detour-complement logic conditional on inherited ETD11 inputs; it is not a sixth primary-source cycle and does not replay the author's unavailable scripts.",
+  "remaining_gate": "Actual source-compatible signed transport-cost distribution or paid internal rearrangement after sufficient joint integration of the complement at w~beta log M."
+}
