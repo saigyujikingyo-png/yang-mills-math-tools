@@ -1,0 +1,108 @@
+{
+  "date": "2026-12-08",
+  "baseline": "10e058e3b34d2b09ab4b1ede226e79eb94182a45",
+  "stream": "source_price",
+  "genuine_count": 5,
+  "events": [
+    {
+      "id": "SP1",
+      "obstacle": "Exponential density-minimum price for finite fundamental sources",
+      "source": [
+        "https://www.mdpi.com/2075-1680/14/10/743",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC4180038/",
+        "https://dlmf.nist.gov/10.29",
+        "https://dlmf.nist.gov/10.40.E1"
+      ],
+      "read_scope": "vMF moment theorem and expectation/second-moment construction; Bessel ratio Riccati; fixed-order asymptotic",
+      "mechanism": "Differentiate the actual Haar normalizer; retain the constant mode in the full Gram matrix",
+      "new_return": "Uniform five-dimensional coercivity c1(1+h)^-2 with a sharp h-power and explicit constant",
+      "proof": "SP1-FUNDAMENTAL-GRAM.md",
+      "count": 1,
+      "status": "PROVED-DRAFT",
+      "trigger_record": "TRIGGERS.md",
+      "retrieval_after_trigger": true,
+      "verification": "check_source_price.py; CHECKS.json",
+      "novelty_scope": "Project-specific reattack, not a claim of literature priority"
+    },
+    {
+      "id": "SP2",
+      "obstacle": "Fundamental-only coercivity cannot admit higher finite representations",
+      "source": [
+        "https://arxiv.org/pdf/1304.2585v1"
+      ],
+      "read_scope": "Section 1, Theorems 1.2-1.3 and proof, Corollaries 1.4-1.5",
+      "mechanism": "Transverse Fischer decomposition plus exact positive Cauchy moment matrices on a shrinking cap",
+      "new_return": "Full degree-L coercivity cL(1+h)^-2L, explicit rational-matrix constants and sharpness",
+      "proof": "SP2-ALL-FINITE-DEGREES.md",
+      "count": 1,
+      "status": "PROVED-DRAFT",
+      "trigger_record": "TRIGGERS.md",
+      "retrieval_after_trigger": true,
+      "verification": "check_source_price.py; CHECKS.json",
+      "novelty_scope": "Project-specific reattack, not a claim of literature priority"
+    },
+    {
+      "id": "SP3",
+      "obstacle": "Interacting adjacent links prohibit multiplying independent heatbath laws",
+      "source": [
+        "https://arxiv.org/pdf/hep-lat/0108014",
+        "https://numdam.org/item/10.5802/smai-jcm.24.pdf"
+      ],
+      "read_scope": "Sections 3.2-3.3 eqs 3.6-3.9; published Section 2.2 eqs 2.6-2.7",
+      "mechanism": "Keep every conditional expectation in the original law while Haar-integrating positive squared-polynomial forms; use the full reproducing diagonal",
+      "new_return": "Actual correlated Wilson Gram lower bound and normalized source price exp[O(sum L log beta)]",
+      "proof": "SP3-INTERACTING-SOURCE-PRICE.md",
+      "count": 1,
+      "status": "PROVED-DRAFT",
+      "trigger_record": "TRIGGERS.md",
+      "retrieval_after_trigger": true,
+      "verification": "check_source_price.py; CHECKS.json",
+      "novelty_scope": "Project-specific reattack, not a claim of literature priority"
+    },
+    {
+      "id": "SP4",
+      "obstacle": "An internal source changes the private-star integral and can invalidate nonnegative Gram response",
+      "source": [
+        "https://arxiv.org/pdf/hep-lat/9902002"
+      ],
+      "read_scope": "v3 PDF page 6, multihit eqs 12-13 and adjoining representation distinction",
+      "mechanism": "Average the entire inserted operator under the real conditional law",
+      "new_return": "Exact positive tensor-Gram source message, class log-odds increment bound, and actual gauge-invariant internal-source counterexample R_source<0 at D=0",
+      "proof": "SP4-INTERNAL-SOURCE-MESSAGE.md",
+      "count": 1,
+      "status": "PROVED-DRAFT",
+      "trigger_record": "TRIGGERS.md",
+      "retrieval_after_trigger": true,
+      "verification": "check_source_price.py; CHECKS.json",
+      "novelty_scope": "Project-specific reattack, not a claim of literature priority"
+    },
+    {
+      "id": "SP5",
+      "obstacle": "Even polynomial-beta source price charged to every lattice edge grows with a physical loop perimeter",
+      "source": [
+        "https://arxiv.org/pdf/hep-lat/0203014"
+      ],
+      "read_scope": "v2 Section 2, PDF indices 6-7, based maximal-tree construction and residual link coordinates",
+      "mechanism": "Exact rooted-tree Haar change in the complete Wilson law, followed by original six-face conditionals only on source chords",
+      "new_return": "Gauge-invariant source-graph chord-degree price; a simple-loop source span costs a fixed beta power independently of perimeter",
+      "proof": "SP5-GAUGE-CYCLE-PRICE.md",
+      "count": 1,
+      "status": "PROVED-DRAFT",
+      "trigger_record": "TRIGGERS.md",
+      "retrieval_after_trigger": true,
+      "verification": "check_source_price.py; CHECKS.json",
+      "novelty_scope": "Project-specific reattack, not a claim of literature priority"
+    }
+  ],
+  "zero_count": [
+    "SP5 exceptional-event/source-matrix adapters inherited from ETD30B W4",
+    "SP1/SP2 review by phase_geometry",
+    "SP3/SP5 review by boundary_transport",
+    "all rational, numerical and gauge checks",
+    "public laboratory artifact refresh",
+    "publication and concurrent intake"
+  ],
+  "external_model_review": false,
+  "lean_run": false,
+  "wilson_gibbs_sampling": false
+}

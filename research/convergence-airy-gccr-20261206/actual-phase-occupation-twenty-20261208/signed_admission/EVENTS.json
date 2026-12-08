@@ -1,0 +1,66 @@
+{
+  "date": "2026-12-08",
+  "baseline": "10e058e3b34d2b09ab4b1ede226e79eb94182a45",
+  "gate": "P1-ACTUAL-WORD-FIBER-SIGNED-CAPACITY",
+  "stream": "signed_admission",
+  "genuine_cycles": 5,
+  "status": "PROVED-DRAFT with explicit inherited energy, source and geometry hypotheses",
+  "events": [
+    {
+      "id": "SA1",
+      "trigger_recorded_before_retrieval": true,
+      "obstacle": "Existing independent stars avoid target crossings; existing whole-target private regions contain multi-private faces.",
+      "primary_sources": ["https://arxiv.org/pdf/hep-lat/0510108", "https://dlmf.nist.gov/10.32"],
+      "mechanism": "Exact fundamental single-link Haar integration after auditing original face incidence.",
+      "return": "Alternating two-level private direction-2 links cover every canonical t23 face exactly once and every original face at most once; exact actual posterior tanh L with all other labels and outside factors retained.",
+      "next_obstacle": "No actual law estimate on the integrated field L.",
+      "count": 1
+    },
+    {
+      "id": "SA2",
+      "trigger_recorded_before_retrieval": true,
+      "obstacle": "Raw curvature and divergent KL alone do not control integrated bounded overlap.",
+      "primary_sources": ["https://dlmf.nist.gov/10.29", "https://dlmf.nist.gov/10.32"],
+      "mechanism": "Bessel Riccati comparison combined with a six-staple norm-difference inequality.",
+      "return": "Pointwise true-class integrated likelihood lower bound; original no-RP energy input gives reverse-label KL=2 beta M-O(M), and near-maximal bounded work gives O(1/beta) harmonic/common overlap.",
+      "next_obstacle": "Optimal nonlinear class detection might lie outside a fixed representation source truncation.",
+      "count": 1,
+      "zero_count_corollaries": ["Bayes error", "bounded overlap", "fixed-retained-map entropy obstruction"]
+    },
+    {
+      "id": "SA3",
+      "trigger_recorded_before_retrieval": true,
+      "obstacle": "SA2 does not itself refute the actual finite-source signed admission gate.",
+      "primary_sources": ["https://arxiv.org/pdf/gr-qc/9411007v1"],
+      "mechanism": "A retained ribbon trace is a finite gauge-invariant representation contraction.",
+      "return": "An explicit six-link Wilson loop G independent of every twist label satisfies E[sG]>=1-4 C_E/beta; the actual signed compression on span{1,G} has norm at least the same bound.",
+      "next_obstacle": "G is not individually projective-link measurable, so the fate of its source matrix under center quotient must be paid.",
+      "count": 1
+    },
+    {
+      "id": "SA4",
+      "trigger_recorded_before_retrieval": true,
+      "obstacle": "Uniformly averaging away the bare loop center character changes the actual conditional source law.",
+      "primary_sources": ["https://www.math.ucla.edu/~tao/247a.1.06f/notes2.pdf"],
+      "mechanism": "Conditional projection preserves source products through a matrix message.",
+      "return": "Exact two-by-two center-bit messages; if coarse posterior absolute mass is a, the normalized signed scalarization defect is at least 1-4 C_E/beta-a, with an actual positive-probability fiber-defect bound.",
+      "next_obstacle": "Need an exact characterization of source center currents that avoid the microscopic target bit while preserving the original contract.",
+      "count": 1
+    },
+    {
+      "id": "SA5",
+      "trigger_recorded_before_retrieval": true,
+      "obstacle": "Scalar erasure cannot substitute for source-matrix control; the microscopic ribbon channel must be separated from legitimate target-compatible sources.",
+      "primary_sources": ["https://arxiv.org/pdf/hep-lat/0002031v1"],
+      "mechanism": "Exact finite center-character expansion with source boundary currents and global twist parity.",
+      "return": "Full original-law signed source formula; target-independent sources with specified target-even fillings of area <=r require signed surfaces of size >=N2 N3-2r. This yields fixed-geometry small-beta finite-source admission and exactly explains the bare ribbon beta^2/16 channel.",
+      "next_obstacle": "High-beta actual target-odd surface/source cancellation, full source coverage and spectrum matching remain unpaid.",
+      "count": 1,
+      "guards": ["All other k signs retained", "Signed tanh activities are not a positive polymer law", "Label dressing is a different source contract", "No high-beta contraction inferred"]
+    }
+  ],
+  "not_counted": ["SA2 corollaries", "source searches by themselves", "geometry and numerical checks", "root same-team review", "BT5 same-team review", "public source refresh", "publication"],
+  "external_model_review": false,
+  "lean_replay": false,
+  "production_wilson_gibbs": false
+}

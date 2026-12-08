@@ -1,0 +1,99 @@
+{
+  "status": "PASS",
+  "seed": 2026120817,
+  "scope": "Exact integer incidence; floating continuous algebra, quadrature and finite-law identities. No Wilson Gibbs sampling.",
+  "geometry": {
+    "exact_face_incidence_checks": 14352,
+    "exact_stars": 100,
+    "geometries": [
+      {
+        "periods": [
+          4,
+          4,
+          4,
+          4
+        ],
+        "private": 16,
+        "target": 16,
+        "incident_faces": 96
+      },
+      {
+        "periods": [
+          4,
+          6,
+          5,
+          7
+        ],
+        "private": 24,
+        "target": 24,
+        "incident_faces": 144
+      },
+      {
+        "periods": [
+          6,
+          4,
+          6,
+          5
+        ],
+        "private": 24,
+        "target": 24,
+        "incident_faces": 144
+      },
+      {
+        "periods": [
+          6,
+          6,
+          4,
+          4
+        ],
+        "private": 36,
+        "target": 36,
+        "incident_faces": 216
+      }
+    ]
+  },
+  "action": {
+    "floating_actual_action_decompositions": 24,
+    "max_absolute_error": 3.588240815588506e-13
+  },
+  "score": {
+    "floating_score_configurations": 6000,
+    "bessel_ratio_points": 4000,
+    "minimum_norm_slack": 1.3063061743423532e-10,
+    "minimum_score_slack": 0.21576889608513738,
+    "largest_lipschitz_excess": 0.0
+  },
+  "haar": {
+    "continuous_haar_quadratures": 12,
+    "max_scaled_error": 4.440892098500626e-16
+  },
+  "posterior": {
+    "finite_positive_law_diagnostics": 240,
+    "max_identity_error": 1.0658141036401503e-14
+  },
+  "ribbon": {
+    "exact_twist_independence_checks": 64,
+    "exact_boundary_links": 6,
+    "floating_ribbon_configurations": 360,
+    "pointwise_true_sign_checks": 720,
+    "max_trace_gauge_center_error": 8.881784197001252e-16,
+    "minimum_energy_slack": 0.19646044024861442,
+    "exact_beta_squared_coefficient": "1/16"
+  },
+  "matrix_fiber": {
+    "floating_positive_center_fibers": 400,
+    "max_matrix_error": 1.5543122344752192e-15
+  },
+  "binary_current": {
+    "exact_rational_complete_center_sums": 6,
+    "center_states_per_case": 8192,
+    "exact_coordinate_torus_surface_states": 65536,
+    "minimum_surface_orders": {
+      "scalar": 16,
+      "compatible": 14,
+      "bare_detector": 2,
+      "dressed_detector": 14
+    },
+    "scope": "Cubic-patch full center algebra and coordinate-torus support selection; not enumeration of the full 4D partition function."
+  }
+}

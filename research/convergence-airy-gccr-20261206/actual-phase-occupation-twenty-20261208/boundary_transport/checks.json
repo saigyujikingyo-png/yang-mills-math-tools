@@ -1,0 +1,122 @@
+{
+  "incidence": {
+    "tori": 3,
+    "original_faces": 10752,
+    "domino_blocks": 112,
+    "status": "PASS"
+  },
+  "eleven_face_reduction": {
+    "frozen_exteriors": 8,
+    "continuous_pair_tests": 96,
+    "max_action_error": 3.9968028886505635e-15,
+    "status": "PASS"
+  },
+  "joint_cdf_map": {
+    "parameter_pairs": 6,
+    "full_6d_jacobians": 6,
+    "max_inverse_error": 3.7255230898516406e-14,
+    "max_SO4_covariance_error": 1.8845381797480414e-14,
+    "max_log_jacobian_error": 1.0297308450368803e-08,
+    "max_independent_normalizer_error": 1.3322676295501878e-15,
+    "status": "PASS"
+  },
+  "haar_message": {
+    "haar_integrals": 8,
+    "max_log_integral_error": 4.49293380277993e-16,
+    "nonlinear_field_pairs": 50,
+    "continuous_remainder_tests": 6400,
+    "minimum_remainder": 0.0003355819295947516,
+    "minimum_upper_bound_slack": 0.001150626883614927,
+    "max_logR_observed": 0.09983969390927427,
+    "max_analytic_logR_bound": 0.12853304604384794,
+    "max_fixedpoint_residual": 2.7755575615628914e-16,
+    "status": "PASS"
+  },
+  "irreducible_information": {
+    "quadrature_rows": [
+      {
+        "beta": 1,
+        "mutual_information": 0.027320504813048707,
+        "marginal_product_affinity": 0.9931971351513377,
+        "best_product_affinity": 0.9932175354375032,
+        "scaled_log_normalizer": -5.878767656831645
+      },
+      {
+        "beta": 2,
+        "mutual_information": 0.03439495828677863,
+        "marginal_product_affinity": 0.9914066203887388,
+        "best_product_affinity": 0.9914471051320624,
+        "scaled_log_normalizer": -5.82759040244092
+      },
+      {
+        "beta": 4,
+        "mutual_information": 0.03824496390017629,
+        "marginal_product_affinity": 0.9904194081366031,
+        "best_product_affinity": 0.990474494904303,
+        "scaled_log_normalizer": -5.805257309554823
+      },
+      {
+        "beta": 8,
+        "mutual_information": 0.04023245897910499,
+        "marginal_product_affinity": 0.9899063530666974,
+        "best_product_affinity": 0.9899700066201191,
+        "scaled_log_normalizer": -5.794737604069812
+      },
+      {
+        "beta": 16,
+        "mutual_information": 0.041240073356817675,
+        "marginal_product_affinity": 0.9896453896652717,
+        "best_product_affinity": 0.9897136530194877,
+        "scaled_log_normalizer": -5.789624671739654
+      },
+      {
+        "beta": 32,
+        "mutual_information": 0.04174714379746547,
+        "marginal_product_affinity": 0.9895138498607348,
+        "best_product_affinity": 0.9895845006485026,
+        "scaled_log_normalizer": -5.787103318676856
+      },
+      {
+        "beta": 64,
+        "mutual_information": 0.04200147038955038,
+        "marginal_product_affinity": 0.9894478216239206,
+        "best_product_affinity": 0.9895196868600569,
+        "scaled_log_normalizer": -5.7858512304071965
+      },
+      {
+        "beta": 128,
+        "mutual_information": 0.042128828534487184,
+        "marginal_product_affinity": 0.9894147436852933,
+        "best_product_affinity": 0.9894872213396191,
+        "scaled_log_normalizer": -5.785227310284409
+      },
+      {
+        "beta": 256,
+        "mutual_information": 0.04219255594853166,
+        "marginal_product_affinity": 0.9893981888548596,
+        "best_product_affinity": 0.98947097401882,
+        "scaled_log_normalizer": -5.784915878386119
+      }
+    ],
+    "limits": {
+      "mutual_information": 0.04225631545004434,
+      "marginal_product_affinity": 0.9893816234880667,
+      "best_product_affinity": 0.9894547170275977,
+      "scaled_log_normalizer": -5.784604797523575
+    },
+    "max_180_to_260_node_change": 3.3861802251067274e-14,
+    "gaussian_kernel_eigenfunction_tests": 5,
+    "max_eigenfunction_error": 1.1102230246251565e-16,
+    "status": "PASS"
+  },
+  "actual_outer_affinity_identity": {
+    "positive_finite_laws": 32,
+    "outer_states_per_law": 3,
+    "dominoes_per_law": 3,
+    "direct_joint_states_per_law": 192,
+    "max_error": 5.551115123125783e-16,
+    "status": "PASS"
+  },
+  "scope": "Deterministic finite incidence and floating-point continuous quadrature diagnostics. No Markov-chain/Gibbs data, no independent model validation, no continuum proof. Analytic arguments, not samples, establish the asymptotic statements.",
+  "overall": "PASS"
+}

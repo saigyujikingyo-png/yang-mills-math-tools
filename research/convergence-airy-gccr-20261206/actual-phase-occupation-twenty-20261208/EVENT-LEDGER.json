@@ -1,0 +1,368 @@
+{
+  "id": "APO20-ACTUAL-PHASE-OCCUPATION",
+  "date": "2026-12-08",
+  "initial_live_baseline": "10e058e3b34d2b09ab4b1ede226e79eb94182a45",
+  "integration_checkpoint": "99cebc229306e1f5a07271cb5bf92b742d050fc4",
+  "requested_minimum": 20,
+  "completed_genuine_etd_cycles": 20,
+  "quota_met": true,
+  "chain_counts": {
+    "PG": 5,
+    "SP": 5,
+    "BT": 5,
+    "SA": 5
+  },
+  "ordering": "Four linked chains in parallel; each numbered stream records its trigger before the corresponding targeted retrieval. This is not a fabricated wall-clock log or twenty independent model calls.",
+  "events": [
+    {
+      "id": "PG1",
+      "trigger_recorded_before_retrieval": true,
+      "obstacle": "Isolated Wilson rotor spectrum had not retained the four-dimensional side plaquettes and open-chain caps.",
+      "primary_read": [
+        "Luescher-Weisz hep-lat/0108014v1 Sections 3.2-3.3, equations 3.6-3.9"
+      ],
+      "distilled_mechanism": "Normalize true sublattice conditioning with all affected action factors retained.",
+      "substantive_return": "Legal 4D frozen assignment cancels four interior side staples and all five external endpoint staples; actual continuous conditional action is an exact rotor product. Haar endpoint marginals and the single global-center quotient are derived.",
+      "status": "PROVED-DRAFT finite conditional construction; local endpoint parity is not global magnetic m",
+      "cycle_count": 1,
+      "stream": "phase_geometry",
+      "count": 1,
+      "detailed_ledger": "phase_geometry/EVENTS.json"
+    },
+    {
+      "id": "PG2",
+      "trigger_recorded_before_retrieval": true,
+      "obstacle": "Exact spectrum did not establish the actual projective phase-cycle occupation or its beta-scaled survival.",
+      "primary_read": [
+        "Baudoin-Bonnefont 0802.3320v2 Section 3.2 and Lemma 3.3",
+        "Alonso-Oran et al. 1807.11072v2 Theorem 1.1 and Section 2 proof",
+        "NIST DLMF 10.40.1"
+      ],
+      "distilled_mechanism": "Riemannian S3 heat normalization, radial monotonicity, and fixed-order expansion with a separately retained all-spin tail.",
+      "substantive_return": "Reflection proof of full Wilson-kernel signs; a negative RP3 four-cycle cap event with positive row weight; uniform lower bound for w/beta in a positive compact interval.",
+      "status": "PROVED-DRAFT actual one-line conditional occupation; no physical time or global class identification",
+      "cycle_count": 1,
+      "stream": "phase_geometry",
+      "count": 1,
+      "detailed_ledger": "phase_geometry/EVENTS.json"
+    },
+    {
+      "id": "PG3",
+      "trigger_recorded_before_retrieval": true,
+      "obstacle": "One-line positive occupation might disappear when the actual conditional contains a growing transverse number of lines.",
+      "primary_read": [
+        "Shepp 1965 Sections 2-3, finite-product Hellinger and separating-coordinate mechanism"
+      ],
+      "distilled_mechanism": "Finite-product affinity multiplication and distinguishability of two product endpoint laws.",
+      "substantive_return": "Actual d <= (1-a2^(4w))^(M/2) and kappa4 <= (1-a2^(8w))^(M/2), while the actual signed gap equals 1-a2^(2w). Proves a fixed-cycle false negative on homogeneous actual rows.",
+      "status": "PROVED-DRAFT obstruction to necessity or dimension-uniformity of the fixed four-cycle certificate",
+      "cycle_count": 1,
+      "stream": "phase_geometry",
+      "count": 1,
+      "detailed_ledger": "phase_geometry/EVENTS.json"
+    },
+    {
+      "id": "PG4",
+      "trigger_recorded_before_retrieval": true,
+      "obstacle": "The fixed cycle is exponentially blind despite a real conditional gap; a new criterion alone would not resolve the same gate.",
+      "primary_read": [
+        "Fitzsimmons-Pitman-Yor Proposition 1 and equations 2.6-2.8",
+        "Sinclair 1992 Theorem 5 proof and Corollary 6"
+      ],
+      "distilled_mechanism": "Exact bridge endpoint normalization and length-weighted signed telescoping with actual edge marginals.",
+      "substantive_return": "General 2k-cycle row loss d+kappa/(2k^2), signed endpoint-square identity, and full-spin k=O(log M) repair: kappa>1/3 and row loss>=1/(6k^2) on every row of the same actual conditional.",
+      "status": "PROVED-DRAFT actual conditional occupation theorem with explicit finite parameter condition",
+      "cycle_count": 1,
+      "stream": "phase_geometry",
+      "count": 1,
+      "detailed_ledger": "phase_geometry/EVENTS.json"
+    },
+    {
+      "id": "PG5",
+      "trigger_recorded_before_retrieval": true,
+      "obstacle": "The engineered conditioning value has Haar mass zero; actual marginal changes, neighborhood price and physical typicality were unpaid.",
+      "primary_read": [
+        "Barthe-Klartag 2020 Proposition 5 and proof"
+      ],
+      "distilled_mechanism": "Bounded-oscillation comparison before variational minimization, with the new norm and all normalizations retained.",
+      "substantive_return": "Exact conditional-gap comparison; direct signed phase and two-bridge perturbation bound; all-row occupation on an explicit positive exterior neighborhood; original side/cap/source budget; finite actual probability lower price; invariant side-energy cost and restricted actual moment upper bound showing rarity.",
+      "status": "PROVED-DRAFT stable actual conditional occupation plus admission obstruction; typical-exterior gate remains OPEN",
+      "cycle_count": 1,
+      "late_intake_overlap": "ETD33 root R5 at shared head 99cebc229306e1f5a07271cb5bf92b742d050fc4 already supplies complete actual four-cycle positive-relative-error stability. k=2 overlap is credited with zero additional count. PG5 is counted for the growing-k stable actual neighborhood plus full original side/cap/source and probability/rarity price.",
+      "stream": "phase_geometry",
+      "count": 1,
+      "detailed_ledger": "phase_geometry/EVENTS.json"
+    },
+    {
+      "id": "SP1",
+      "obstacle": "Exponential density-minimum price for finite fundamental sources",
+      "source": [
+        "https://www.mdpi.com/2075-1680/14/10/743",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC4180038/",
+        "https://dlmf.nist.gov/10.29",
+        "https://dlmf.nist.gov/10.40.E1"
+      ],
+      "read_scope": "vMF moment theorem and expectation/second-moment construction; Bessel ratio Riccati; fixed-order asymptotic",
+      "mechanism": "Differentiate the actual Haar normalizer; retain the constant mode in the full Gram matrix",
+      "new_return": "Uniform five-dimensional coercivity c1(1+h)^-2 with a sharp h-power and explicit constant",
+      "proof": "SP1-FUNDAMENTAL-GRAM.md",
+      "count": 1,
+      "status": "PROVED-DRAFT",
+      "trigger_record": "TRIGGERS.md",
+      "retrieval_after_trigger": true,
+      "verification": "check_source_price.py; CHECKS.json",
+      "novelty_scope": "Project-specific reattack, not a claim of literature priority",
+      "stream": "source_price",
+      "detailed_ledger": "source_price/EVENT-LEDGER.json"
+    },
+    {
+      "id": "SP2",
+      "obstacle": "Fundamental-only coercivity cannot admit higher finite representations",
+      "source": [
+        "https://arxiv.org/pdf/1304.2585v1"
+      ],
+      "read_scope": "Section 1, Theorems 1.2-1.3 and proof, Corollaries 1.4-1.5",
+      "mechanism": "Transverse Fischer decomposition plus exact positive Cauchy moment matrices on a shrinking cap",
+      "new_return": "Full degree-L coercivity cL(1+h)^-2L, explicit rational-matrix constants and sharpness",
+      "proof": "SP2-ALL-FINITE-DEGREES.md",
+      "count": 1,
+      "status": "PROVED-DRAFT",
+      "trigger_record": "TRIGGERS.md",
+      "retrieval_after_trigger": true,
+      "verification": "check_source_price.py; CHECKS.json",
+      "novelty_scope": "Project-specific reattack, not a claim of literature priority",
+      "stream": "source_price",
+      "detailed_ledger": "source_price/EVENT-LEDGER.json"
+    },
+    {
+      "id": "SP3",
+      "obstacle": "Interacting adjacent links prohibit multiplying independent heatbath laws",
+      "source": [
+        "https://arxiv.org/pdf/hep-lat/0108014",
+        "https://numdam.org/item/10.5802/smai-jcm.24.pdf"
+      ],
+      "read_scope": "Sections 3.2-3.3 eqs 3.6-3.9; published Section 2.2 eqs 2.6-2.7",
+      "mechanism": "Keep every conditional expectation in the original law while Haar-integrating positive squared-polynomial forms; use the full reproducing diagonal",
+      "new_return": "Actual correlated Wilson Gram lower bound and normalized source price exp[O(sum L log beta)]",
+      "proof": "SP3-INTERACTING-SOURCE-PRICE.md",
+      "count": 1,
+      "status": "PROVED-DRAFT",
+      "trigger_record": "TRIGGERS.md",
+      "retrieval_after_trigger": true,
+      "verification": "check_source_price.py; CHECKS.json",
+      "novelty_scope": "Project-specific reattack, not a claim of literature priority",
+      "stream": "source_price",
+      "detailed_ledger": "source_price/EVENT-LEDGER.json"
+    },
+    {
+      "id": "SP4",
+      "obstacle": "An internal source changes the private-star integral and can invalidate nonnegative Gram response",
+      "source": [
+        "https://arxiv.org/pdf/hep-lat/9902002"
+      ],
+      "read_scope": "v3 PDF page 6, multihit eqs 12-13 and adjoining representation distinction",
+      "mechanism": "Average the entire inserted operator under the real conditional law",
+      "new_return": "Exact positive tensor-Gram source message, class log-odds increment bound, and actual gauge-invariant internal-source counterexample R_source<0 at D=0",
+      "proof": "SP4-INTERNAL-SOURCE-MESSAGE.md",
+      "count": 1,
+      "status": "PROVED-DRAFT",
+      "trigger_record": "TRIGGERS.md",
+      "retrieval_after_trigger": true,
+      "verification": "check_source_price.py; CHECKS.json",
+      "novelty_scope": "Project-specific reattack, not a claim of literature priority",
+      "stream": "source_price",
+      "detailed_ledger": "source_price/EVENT-LEDGER.json"
+    },
+    {
+      "id": "SP5",
+      "obstacle": "Even polynomial-beta source price charged to every lattice edge grows with a physical loop perimeter",
+      "source": [
+        "https://arxiv.org/pdf/hep-lat/0203014"
+      ],
+      "read_scope": "v2 Section 2, PDF indices 6-7, based maximal-tree construction and residual link coordinates",
+      "mechanism": "Exact rooted-tree Haar change in the complete Wilson law, followed by original six-face conditionals only on source chords",
+      "new_return": "Gauge-invariant source-graph chord-degree price; a simple-loop source span costs a fixed beta power independently of perimeter",
+      "proof": "SP5-GAUGE-CYCLE-PRICE.md",
+      "count": 1,
+      "status": "PROVED-DRAFT",
+      "trigger_record": "TRIGGERS.md",
+      "retrieval_after_trigger": true,
+      "verification": "check_source_price.py; CHECKS.json",
+      "novelty_scope": "Project-specific reattack, not a claim of literature priority",
+      "stream": "source_price",
+      "detailed_ledger": "source_price/EVENT-LEDGER.json"
+    },
+    {
+      "id": "BT1",
+      "stream": "boundary_transport",
+      "count": 1,
+      "obstacle": "RT6's old-neighbor map does not transport the actual two-link joint law",
+      "primary_retrieval": "Accepted 2009 Carlier–Galichon–Santambrogio conditional rearrangement definition/proof mechanism",
+      "substantive_return": "Actual eleven-face domino density; true F0 marginal message; updated conditional transport; full Jacobian; explicitly Haar-augmented SO(4) covariance",
+      "status": "PROVED-DRAFT finite conditional. Corrects local joint map, leaves outer scalar and target boundary unpaid.",
+      "trigger_recorded_before_retrieval": true,
+      "detailed_ledger": "boundary_transport/EVENTS.md"
+    },
+    {
+      "id": "BT2",
+      "stream": "boundary_transport",
+      "count": 1,
+      "obstacle": "Exact BT1 message has raw oscillation growing with beta",
+      "primary_retrieval": "Ruiz-Antolín–Segura Riccati comparison and Bessel barrier proof",
+      "substantive_return": "Actual log-Haar covariance bound; unique self-consistent marginal axis; exact Bregman remainder and uniform normalized correction/minorization",
+      "status": "PROVED-DRAFT under explicit staple dominance. No Euclidean convex surrogate or missing scalar.",
+      "trigger_recorded_before_retrieval": true,
+      "detailed_ledger": "boundary_transport/EVENTS.md"
+    },
+    {
+      "id": "BT3",
+      "stream": "boundary_transport",
+      "count": 1,
+      "obstacle": "BT2's field condition has not been shown to occur under the actual law",
+      "primary_retrieval": "Impagliazzo–Kabanets subset-to-threshold concentration proof",
+      "substantive_return": "Legal interacting domino packing; actual bad-field witnesses; mean-energy occupancy and correlated subset tail",
+      "status": "Geometry/mean consequence PROVED-DRAFT, inherited JT upgrade CONDITIONAL; occupation is of message admissibility only.",
+      "trigger_recorded_before_retrieval": true,
+      "detailed_ledger": "boundary_transport/EVENTS.md"
+    },
+    {
+      "id": "BT4",
+      "stream": "boundary_transport",
+      "count": 1,
+      "obstacle": "Many bounded local prices may still compound; RT6 tests only one map",
+      "primary_retrieval": "Normalized compact Laplace/Hellinger mechanism and centered Gaussian affinity",
+      "substantive_return": "Minimum product KL tends to 1.5 log(36/35); full Haar-normalized saddle; nontrivial marginal-product affinity",
+      "status": "PROVED-DRAFT fixed actual exterior, explicitly not a typical-outer-law conclusion.",
+      "trigger_recorded_before_retrieval": true,
+      "detailed_ledger": "boundary_transport/EVENTS.md"
+    },
+    {
+      "id": "BT5",
+      "stream": "boundary_transport",
+      "count": 1,
+      "obstacle": "BT4's fixed exterior and chosen marginal product are too narrow",
+      "primary_retrieval": "van Erven–Harremoës finite product additivity and Kakutani proof",
+      "substantive_return": "Best affinity over all within-block products; uniform near-flat compact localization; actual mean-energy occupation; global affinity bound with the exact correlated outer marginal",
+      "status": "PROVED-DRAFT with stated inherited mean input. TV tends to one against every conditional independent-star replacement. Joint block maps and collective quotient dynamics remain open.",
+      "trigger_recorded_before_retrieval": true,
+      "detailed_ledger": "boundary_transport/EVENTS.md"
+    },
+    {
+      "id": "SA1",
+      "trigger_recorded_before_retrieval": true,
+      "obstacle": "Existing independent stars avoid target crossings; existing whole-target private regions contain multi-private faces.",
+      "primary_sources": [
+        "https://arxiv.org/pdf/hep-lat/0510108",
+        "https://dlmf.nist.gov/10.32"
+      ],
+      "mechanism": "Exact fundamental single-link Haar integration after auditing original face incidence.",
+      "return": "Alternating two-level private direction-2 links cover every canonical t23 face exactly once and every original face at most once; exact actual posterior tanh L with all other labels and outside factors retained.",
+      "next_obstacle": "No actual law estimate on the integrated field L.",
+      "count": 1,
+      "stream": "signed_admission",
+      "detailed_ledger": "signed_admission/EVENTS.json"
+    },
+    {
+      "id": "SA2",
+      "trigger_recorded_before_retrieval": true,
+      "obstacle": "Raw curvature and divergent KL alone do not control integrated bounded overlap.",
+      "primary_sources": [
+        "https://dlmf.nist.gov/10.29",
+        "https://dlmf.nist.gov/10.32"
+      ],
+      "mechanism": "Bessel Riccati comparison combined with a six-staple norm-difference inequality.",
+      "return": "Pointwise true-class integrated likelihood lower bound; original no-RP energy input gives reverse-label KL=2 beta M-O(M), and near-maximal bounded work gives O(1/beta) harmonic/common overlap.",
+      "next_obstacle": "Optimal nonlinear class detection might lie outside a fixed representation source truncation.",
+      "count": 1,
+      "zero_count_corollaries": [
+        "Bayes error",
+        "bounded overlap",
+        "fixed-retained-map entropy obstruction"
+      ],
+      "stream": "signed_admission",
+      "detailed_ledger": "signed_admission/EVENTS.json"
+    },
+    {
+      "id": "SA3",
+      "trigger_recorded_before_retrieval": true,
+      "obstacle": "SA2 does not itself refute the actual finite-source signed admission gate.",
+      "primary_sources": [
+        "https://arxiv.org/pdf/gr-qc/9411007v1"
+      ],
+      "mechanism": "A retained ribbon trace is a finite gauge-invariant representation contraction.",
+      "return": "An explicit six-link Wilson loop G independent of every twist label satisfies E[sG]>=1-4 C_E/beta; the actual signed compression on span{1,G} has norm at least the same bound.",
+      "next_obstacle": "G is not individually projective-link measurable, so the fate of its source matrix under center quotient must be paid.",
+      "count": 1,
+      "stream": "signed_admission",
+      "detailed_ledger": "signed_admission/EVENTS.json"
+    },
+    {
+      "id": "SA4",
+      "trigger_recorded_before_retrieval": true,
+      "obstacle": "Uniformly averaging away the bare loop center character changes the actual conditional source law.",
+      "primary_sources": [
+        "https://www.math.ucla.edu/~tao/247a.1.06f/notes2.pdf"
+      ],
+      "mechanism": "Conditional projection preserves source products through a matrix message.",
+      "return": "Exact two-by-two center-bit messages; if coarse posterior absolute mass is a, the normalized signed scalarization defect is at least 1-4 C_E/beta-a, with an actual positive-probability fiber-defect bound.",
+      "next_obstacle": "Need an exact characterization of source center currents that avoid the microscopic target bit while preserving the original contract.",
+      "count": 1,
+      "stream": "signed_admission",
+      "detailed_ledger": "signed_admission/EVENTS.json"
+    },
+    {
+      "id": "SA5",
+      "trigger_recorded_before_retrieval": true,
+      "obstacle": "Scalar erasure cannot substitute for source-matrix control; the microscopic ribbon channel must be separated from legitimate target-compatible sources.",
+      "primary_sources": [
+        "https://arxiv.org/pdf/hep-lat/0002031v1"
+      ],
+      "mechanism": "Exact finite center-character expansion with source boundary currents and global twist parity.",
+      "return": "Full original-law signed source formula; target-independent sources with specified target-even fillings of area <=r require signed surfaces of size >=N2 N3-2r. This yields fixed-geometry small-beta finite-source admission and exactly explains the bare ribbon beta^2/16 channel.",
+      "next_obstacle": "High-beta actual target-odd surface/source cancellation, full source coverage and spectrum matching remain unpaid.",
+      "count": 1,
+      "guards": [
+        "All other k signs retained",
+        "Signed tanh activities are not a positive polymer law",
+        "Label dressing is a different source contract",
+        "No high-beta contraction inferred"
+      ],
+      "stream": "signed_admission",
+      "detailed_ledger": "signed_admission/EVENTS.json"
+    }
+  ],
+  "additional_zero_count_records": [
+    {
+      "id": "PG-CHECKS",
+      "cycle_count": 0,
+      "status": "PASS",
+      "evidence": "checks.py, checks.log, checks.json: 6796 assertions; 79872 original faces enumerated; 40 exact rational full-action checks; 21951 rational bridge-cycle states; 12 positive joint-law reweightings; six continuous convolution quadratures. No Gibbs/Lean/interval certification.",
+      "stream": "phase_geometry",
+      "count": 0,
+      "detailed_ledger": "phase_geometry/EVENTS.json"
+    },
+    {
+      "id": "PG-REVIEW-SP1-SP2",
+      "cycle_count": 0,
+      "status": "same-team proof reconstruction; no blocking error found",
+      "evidence": "REVIEW-SP1-SP2.md, including SP4 cold-review addendum; same-team, zero count, not outside independent verification",
+      "stream": "phase_geometry",
+      "count": 0,
+      "detailed_ledger": "phase_geometry/EVENTS.json"
+    }
+  ],
+  "deduplication": [
+    "Generic source-event and source-matrix adapters inherited from ETD30B count zero",
+    "Concurrent ETD33 k=2 positive-relative-error stability credited; PG5 counts growing-k actual neighborhood and complete exterior probability price",
+    "SA2 entropy/overlap/Bayes corollaries count within SA2, not separately",
+    "BT4 exact flat optimum and BT5 uniform actual-outer-law promotion address distinct recorded obstacles",
+    "All internal reviews, source refreshes, code tests, concurrent intake and publication count zero"
+  ],
+  "packaging_correction": "Initial aggregation attempted to sort a zero-count PG-CHECKS record as a numeric event and stopped before writing; corrected by explicit event-ID and count filtering. No mathematical/checker failure and no quota inflation.",
+  "gates_remaining_open": [
+    "P1-ACTUAL-SIGNED-MESSAGE-GRAM",
+    "P1-ACTUAL-SIGNED-CYCLE-SOURCE-ADMISSION",
+    "P1-ACTUAL-COLLECTIVE-QUOTIENT-TRANSPORT",
+    "physical Gauss neutral/electric dynamics, spatial extension and continuum mass gap"
+  ]
+}
