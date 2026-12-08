@@ -1,0 +1,365 @@
+{
+  "scope": "Exact rational Haar/inertia controls plus floating finite positive-operator and continuous quadrature diagnostics. No Wilson Gibbs simulation, interval eigenvalue proof, external model review, or Lean run.",
+  "finite_positive_operators": {
+    "cases": 36,
+    "max_power_spectral_discrepancy": 1.5543122344752192e-15,
+    "records": [
+      {
+        "case": 0,
+        "N": 1,
+        "cut_error_budget": 0.01224015880236895,
+        "observed_relative_cut_error": 0.0022976315250319854,
+        "completion_budget": 0.0234832074749326
+      },
+      {
+        "case": 0,
+        "N": 3,
+        "cut_error_budget": 0.01224015880236895,
+        "observed_relative_cut_error": 0.0011799681341126942,
+        "completion_budget": 0.03808163764136607
+      },
+      {
+        "case": 0,
+        "N": 5,
+        "cut_error_budget": 0.01224015880236895,
+        "observed_relative_cut_error": 0.0011799288773005558,
+        "completion_budget": 0.07405348053541727
+      },
+      {
+        "case": 1,
+        "N": 1,
+        "cut_error_budget": 0.010050243924740188,
+        "observed_relative_cut_error": 0.002553698104144795,
+        "completion_budget": 0.022623712708618293
+      },
+      {
+        "case": 1,
+        "N": 3,
+        "cut_error_budget": 0.010050243924740188,
+        "observed_relative_cut_error": 0.0018113499458561264,
+        "completion_budget": 0.04613320795945908
+      },
+      {
+        "case": 1,
+        "N": 5,
+        "cut_error_budget": 0.010050243924740188,
+        "observed_relative_cut_error": 0.0018113123740220011,
+        "completion_budget": 0.07078054977171766
+      },
+      {
+        "case": 2,
+        "N": 1,
+        "cut_error_budget": 0.008198190298600805,
+        "observed_relative_cut_error": 0.004258119382601866,
+        "completion_budget": 0.017642318510535215
+      },
+      {
+        "case": 2,
+        "N": 3,
+        "cut_error_budget": 0.008198190298600805,
+        "observed_relative_cut_error": 0.004181738590202974,
+        "completion_budget": 0.05089549317568631
+      },
+      {
+        "case": 2,
+        "N": 5,
+        "cut_error_budget": 0.008198190298600805,
+        "observed_relative_cut_error": 0.004181733148212674,
+        "completion_budget": 0.06680031752430515
+      },
+      {
+        "case": 3,
+        "N": 1,
+        "cut_error_budget": 0.00642087272908376,
+        "observed_relative_cut_error": 0.0031350322962568422,
+        "completion_budget": 0.014355035633796143
+      },
+      {
+        "case": 3,
+        "N": 3,
+        "cut_error_budget": 0.00642087272908376,
+        "observed_relative_cut_error": 0.002991792055248158,
+        "completion_budget": 0.05112571229858043
+      },
+      {
+        "case": 3,
+        "N": 5,
+        "cut_error_budget": 0.00642087272908376,
+        "observed_relative_cut_error": 0.0029917886655937446,
+        "completion_budget": 0.07331139445836565
+      },
+      {
+        "case": 4,
+        "N": 1,
+        "cut_error_budget": 0.0039882217637441375,
+        "observed_relative_cut_error": 0.0020577409788221767,
+        "completion_budget": 0.016242975224860956
+      },
+      {
+        "case": 4,
+        "N": 3,
+        "cut_error_budget": 0.0039882217637441375,
+        "observed_relative_cut_error": 0.0018552985505130252,
+        "completion_budget": 0.04609395746445877
+      },
+      {
+        "case": 4,
+        "N": 5,
+        "cut_error_budget": 0.0039882217637441375,
+        "observed_relative_cut_error": 0.0018552741276063624,
+        "completion_budget": 0.07390428107858682
+      },
+      {
+        "case": 5,
+        "N": 1,
+        "cut_error_budget": 0.008399463260014728,
+        "observed_relative_cut_error": 0.004918325568371861,
+        "completion_budget": 0.021791130717710994
+      },
+      {
+        "case": 5,
+        "N": 3,
+        "cut_error_budget": 0.008399463260014728,
+        "observed_relative_cut_error": 0.00431244484762841,
+        "completion_budget": 0.04966741003336006
+      },
+      {
+        "case": 5,
+        "N": 5,
+        "cut_error_budget": 0.008399463260014728,
+        "observed_relative_cut_error": 0.0043124434907878,
+        "completion_budget": 0.07177905199173695
+      },
+      {
+        "case": 6,
+        "N": 1,
+        "cut_error_budget": 0.011083581523121722,
+        "observed_relative_cut_error": 0.0024444996756613343,
+        "completion_budget": 0.01703172333758407
+      },
+      {
+        "case": 6,
+        "N": 3,
+        "cut_error_budget": 0.011083581523121722,
+        "observed_relative_cut_error": 0.0020067415107610184,
+        "completion_budget": 0.0504369098837717
+      },
+      {
+        "case": 6,
+        "N": 5,
+        "cut_error_budget": 0.011083581523121722,
+        "observed_relative_cut_error": 0.002006741124492157,
+        "completion_budget": 0.07284893252284375
+      },
+      {
+        "case": 7,
+        "N": 1,
+        "cut_error_budget": 0.006828267647952191,
+        "observed_relative_cut_error": 0.004283579266536427,
+        "completion_budget": 0.016016051256247055
+      },
+      {
+        "case": 7,
+        "N": 3,
+        "cut_error_budget": 0.006828267647952191,
+        "observed_relative_cut_error": 0.003588029836945276,
+        "completion_budget": 0.03772085999624508
+      },
+      {
+        "case": 7,
+        "N": 5,
+        "cut_error_budget": 0.006828267647952191,
+        "observed_relative_cut_error": 0.0035877367296504987,
+        "completion_budget": 0.07962993047588007
+      },
+      {
+        "case": 8,
+        "N": 1,
+        "cut_error_budget": 0.00832003716662777,
+        "observed_relative_cut_error": 0.003995816073573843,
+        "completion_budget": 0.020785731521267836
+      },
+      {
+        "case": 8,
+        "N": 3,
+        "cut_error_budget": 0.00832003716662777,
+        "observed_relative_cut_error": 0.0034906466440803845,
+        "completion_budget": 0.04733089273543667
+      },
+      {
+        "case": 8,
+        "N": 5,
+        "cut_error_budget": 0.00832003716662777,
+        "observed_relative_cut_error": 0.003490646212662891,
+        "completion_budget": 0.07078490259906345
+      },
+      {
+        "case": 9,
+        "N": 1,
+        "cut_error_budget": 0.0017142475742063512,
+        "observed_relative_cut_error": 0.000923249351221355,
+        "completion_budget": 0.010944784548538644
+      },
+      {
+        "case": 9,
+        "N": 3,
+        "cut_error_budget": 0.0017142475742063512,
+        "observed_relative_cut_error": 0.0008675215496447352,
+        "completion_budget": 0.026574213722242224
+      },
+      {
+        "case": 9,
+        "N": 5,
+        "cut_error_budget": 0.0017142475742063512,
+        "observed_relative_cut_error": 0.0008675214621331858,
+        "completion_budget": 0.06695654472353507
+      },
+      {
+        "case": 10,
+        "N": 1,
+        "cut_error_budget": 0.003759314674666836,
+        "observed_relative_cut_error": 0.0027613654305986388,
+        "completion_budget": 0.0170327214638597
+      },
+      {
+        "case": 10,
+        "N": 3,
+        "cut_error_budget": 0.003759314674666836,
+        "observed_relative_cut_error": 0.0025386061525992498,
+        "completion_budget": 0.03407319018976607
+      },
+      {
+        "case": 10,
+        "N": 5,
+        "cut_error_budget": 0.003759314674666836,
+        "observed_relative_cut_error": 0.0025385967740601477,
+        "completion_budget": 0.07745888612282603
+      },
+      {
+        "case": 11,
+        "N": 1,
+        "cut_error_budget": 0.005547460509369495,
+        "observed_relative_cut_error": 0.0035013490150302795,
+        "completion_budget": 0.01764150007259402
+      },
+      {
+        "case": 11,
+        "N": 3,
+        "cut_error_budget": 0.005547460509369495,
+        "observed_relative_cut_error": 0.0032865283552215396,
+        "completion_budget": 0.04909139582763378
+      },
+      {
+        "case": 11,
+        "N": 5,
+        "cut_error_budget": 0.005547460509369495,
+        "observed_relative_cut_error": 0.003286519462663548,
+        "completion_budget": 0.07840625594033268
+      }
+    ],
+    "scope": "Finite H=(Z2)^2-equivariant positive controls with exact Gauss-zero structure; not sampled Wilson matrices."
+  },
+  "exact_rational": {
+    "haar_source_gram": [
+      [
+        "1",
+        "0",
+        "0"
+      ],
+      [
+        "0",
+        "1",
+        "0"
+      ],
+      [
+        "0",
+        "0",
+        "1"
+      ]
+    ],
+    "commutator_matrix": [
+      [
+        "1/4",
+        "1/4",
+        "-1/12"
+      ],
+      [
+        "1/4",
+        "1/2",
+        "1/6"
+      ],
+      [
+        "-1/12",
+        "1/6",
+        "2/3"
+      ]
+    ],
+    "triangle": "-1/288",
+    "sphere_relation_cases": 256,
+    "inertia_diagonal": [
+      "6",
+      "-1",
+      "-2"
+    ],
+    "rayleigh_lower": "10",
+    "finite_control_q_upper": "47/100",
+    "scope": "Exact Fraction/SymPy proof identities and finite certificate control; no four-dimensional matrix evaluated."
+  },
+  "continuous_su2_commutator": {
+    "quadrature_nodes": [
+      36,
+      36,
+      36
+    ],
+    "max_exact_moment_discrepancy": 1.1102230246251565e-15,
+    "full_exponential_cases": [
+      {
+        "gamma": 0.0009765625,
+        "edges": [
+          0.00024418038568588263,
+          0.00016280017541288013,
+          -8.136034302720901e-05
+        ],
+        "triangle_product": -3.2342859550764256e-12
+      },
+      {
+        "gamma": 0.0078125,
+        "edges": [
+          0.001955680560814077,
+          0.0013046379033263547,
+          -0.0006497715845596769
+        ],
+        "triangle_product": -1.65786294946959e-09
+      },
+      {
+        "gamma": 0.03125,
+        "edges": [
+          0.007853987841537208,
+          0.005249758261660272,
+          -0.0025839153259109545
+        ],
+        "triangle_product": -1.0653880180722002e-07
+      },
+      {
+        "gamma": 0.0625,
+        "edges": [
+          0.015794166845211233,
+          0.010585335572702881,
+          -0.005127689558478669
+        ],
+        "triangle_product": -8.572807582771787e-07
+      },
+      {
+        "gamma": 0.125,
+        "edges": [
+          0.031952696728017316,
+          0.021532133563474356,
+          -0.010096824910294365
+        ],
+        "triangle_product": -6.946713817351952e-06
+      }
+    ],
+    "scope": "Deterministic continuous SU2^2 Haar quadrature; sign theorem uses analytic full remainder, not quadrature confidence."
+  },
+  "assertions": 3956
+}

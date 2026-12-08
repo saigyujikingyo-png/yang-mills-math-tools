@@ -1,0 +1,281 @@
+{
+  "scope": "exact finite Fraction identities and floating continuous diagnostics; no Gibbs/Lean/interval",
+  "seed": 34011208,
+  "CP1": {
+    "joint_models": 48,
+    "power_source_cases": 288,
+    "exact_fraction": true,
+    "max_signed_loss_over_unsigned_loss_in_controls": 1.0367849712493795
+  },
+  "CP2_full_tail": {
+    "bessel_order_cases": 567,
+    "orthogonality_max_abs_error": 2.7755575615628914e-17,
+    "examples": [
+      {
+        "beta": 8,
+        "w": 2,
+        "M": 16,
+        "k": 7,
+        "exact_B_norm": 0.45046862708882657,
+        "signed_power_upper_B_norm": 0.6063056009814662,
+        "guaranteed_gap": 0.39369439901853376,
+        "explicit_sqrt_r_upper": 0.6711695963680316
+      },
+      {
+        "beta": 16,
+        "w": 4,
+        "M": 256,
+        "k": 11,
+        "exact_B_norm": 0.46129446683146585,
+        "signed_power_upper_B_norm": 0.6321359230691068,
+        "guaranteed_gap": 0.3678640769308932,
+        "explicit_sqrt_r_upper": 0.679186621505066
+      },
+      {
+        "beta": 32,
+        "w": 8,
+        "M": 1024,
+        "k": 13,
+        "exact_B_norm": 0.46682502007372173,
+        "signed_power_upper_B_norm": 0.6428225913172199,
+        "guaranteed_gap": 0.35717740868278014,
+        "explicit_sqrt_r_upper": 0.6832459440594739
+      },
+      {
+        "beta": 64,
+        "w": 16,
+        "M": 4096,
+        "k": 15,
+        "exact_B_norm": 0.46959665484091684,
+        "signed_power_upper_B_norm": 0.6489416908470516,
+        "guaranteed_gap": 0.35105830915294844,
+        "explicit_sqrt_r_upper": 0.685271227209283
+      },
+      {
+        "beta": 128,
+        "w": 32,
+        "M": 65536,
+        "k": 19,
+        "exact_B_norm": 0.47098206135849413,
+        "signed_power_upper_B_norm": 0.6540297785027133,
+        "guaranteed_gap": 0.34597022149728673,
+        "explicit_sqrt_r_upper": 0.686281328143564
+      }
+    ],
+    "omitted_tail_bound": "sum_{d>96} d^2 a^(d-1) for uniform density and sum d^2 a^(2d-2) for L2; all theorem series untruncated"
+  },
+  "CP2_likelihood": {
+    "target_limits": [
+      8,
+      16
+    ],
+    "rows": [
+      {
+        "beta": 8,
+        "steps": 12,
+        "a": 0.09140998753469827,
+        "mean_over_a2": 8.140635898759204,
+        "variance_over_a2": 16.104598847203498,
+        "one_coordinate_TV": 0.15517259759255134,
+        "M_near_tau1": 120,
+        "profile_TV_tau1": 0.9544997361036416
+      },
+      {
+        "beta": 8,
+        "steps": 20,
+        "a": 0.018549096027160268,
+        "mean_over_a2": 8.006717805009075,
+        "variance_over_a2": 16.006100513812807,
+        "one_coordinate_TV": 0.031490160600434774,
+        "M_near_tau1": 2906,
+        "profile_TV_tau1": 0.9544997361036416
+      },
+      {
+        "beta": 16,
+        "steps": 28,
+        "a": 0.06666898736267857,
+        "mean_over_a2": 8.07875534474686,
+        "variance_over_a2": 16.063263912605205,
+        "one_coordinate_TV": 0.11317975496658728,
+        "M_near_tau1": 225,
+        "profile_TV_tau1": 0.9544997361036416
+      },
+      {
+        "beta": 16,
+        "steps": 44,
+        "a": 0.014186666168858763,
+        "mean_over_a2": 8.00400885667245,
+        "variance_over_a2": 16.00372598444946,
+        "one_coordinate_TV": 0.02408421642004452,
+        "M_near_tau1": 4969,
+        "profile_TV_tau1": 0.9544997361036416
+      },
+      {
+        "beta": 32,
+        "steps": 60,
+        "a": 0.057455018269876666,
+        "mean_over_a2": 8.059572127848613,
+        "variance_over_a2": 16.049064337721674,
+        "one_coordinate_TV": 0.0975385535188592,
+        "M_near_tau1": 303,
+        "profile_TV_tau1": 0.9544997361036416
+      },
+      {
+        "beta": 32,
+        "steps": 90,
+        "a": 0.013771839434231103,
+        "mean_over_a2": 8.003787336937037,
+        "variance_over_a2": 16.0035301747221,
+        "one_coordinate_TV": 0.023379979450881855,
+        "M_near_tau1": 5272,
+        "profile_TV_tau1": 0.9544997361036416
+      }
+    ],
+    "method": "deterministic SU2 trace quadrature; not product sampling"
+  },
+  "CP3_CP5_original_geometry": {
+    "original_faces_enumerated": 12288,
+    "corridor_geometries": [
+      {
+        "w": 2,
+        "M": 4,
+        "affected_faces": 64,
+        "shared_faces": 8,
+        "one_private_faces": 56,
+        "cap_external_faces": 5
+      },
+      {
+        "w": 3,
+        "M": 4,
+        "affected_faces": 84,
+        "shared_faces": 12,
+        "one_private_faces": 72,
+        "cap_external_faces": 5
+      },
+      {
+        "w": 4,
+        "M": 4,
+        "affected_faces": 104,
+        "shared_faces": 16,
+        "one_private_faces": 88,
+        "cap_external_faces": 5
+      }
+    ],
+    "full_action_configurations": 36,
+    "max_full_action_discrepancy": 1.7763568394002505e-14,
+    "rectangle_p_q_histogram": {
+      "[4, 2]": 4,
+      "[3, 3]": 8,
+      "[2, 4]": 4
+    }
+  },
+  "CP4_covariance_MGF": {
+    "gram_gauge_cases": 600,
+    "max_gauge_discrepancy": 1.3322676295501878e-15,
+    "independent_1D_sphere_integrals": 12,
+    "max_mgf_quadrature_error": 8.881784197001252e-16,
+    "rows": [
+      {
+        "beta": 0.5,
+        "cos_internal": -0.8,
+        "formula": 0.7117460478162803,
+        "quadrature": 0.7117460478162811,
+        "bound": 0.7881321940422121
+      },
+      {
+        "beta": 0.5,
+        "cos_internal": -0.2,
+        "formula": 0.6183903893762912,
+        "quadrature": 0.6183903893762913,
+        "bound": 0.7881321940422121
+      },
+      {
+        "beta": 0.5,
+        "cos_internal": 0.4,
+        "formula": 0.5401793401325066,
+        "quadrature": 0.5401793401325062,
+        "bound": 0.7881321940422121
+      },
+      {
+        "beta": 0.5,
+        "cos_internal": 0.9,
+        "formula": 0.48439532630661125,
+        "quadrature": 0.48439532630661136,
+        "bound": 0.7881321940422121
+      },
+      {
+        "beta": 2.0,
+        "cos_internal": -0.8,
+        "formula": 0.03289265370667121,
+        "quadrature": 0.032892653706671195,
+        "bound": 0.07779197747227631
+      },
+      {
+        "beta": 2.0,
+        "cos_internal": -0.2,
+        "formula": 0.011157201899538234,
+        "quadrature": 0.011157201899538246,
+        "bound": 0.07779197747227631
+      },
+      {
+        "beta": 2.0,
+        "cos_internal": 0.4,
+        "formula": 0.0042678020548208235,
+        "quadrature": 0.004267802054820826,
+        "bound": 0.07779197747227631
+      },
+      {
+        "beta": 2.0,
+        "cos_internal": 0.9,
+        "formula": 0.0020482504792683157,
+        "quadrature": 0.0020482504792683136,
+        "bound": 0.07779197747227631
+      },
+      {
+        "beta": 8.0,
+        "cos_internal": -0.8,
+        "formula": 8.836852622842868e-09,
+        "quadrature": 8.83685262349349e-09,
+        "bound": 5.650724702856977e-07
+      },
+      {
+        "beta": 8.0,
+        "cos_internal": -0.2,
+        "formula": 5.607378254927699e-11,
+        "quadrature": 5.607381700438395e-11,
+        "bound": 5.650724702856977e-07
+      },
+      {
+        "beta": 8.0,
+        "cos_internal": 0.4,
+        "formula": 6.920192399565404e-13,
+        "quadrature": 6.920212783209244e-13,
+        "bound": 5.650724702856977e-07
+      },
+      {
+        "beta": 8.0,
+        "cos_internal": 0.9,
+        "formula": 2.528009563388073e-14,
+        "quadrature": 2.528424331540392e-14,
+        "bound": 5.650724702856977e-07
+      }
+    ]
+  },
+  "CP5_interacting_remainder": {
+    "noncollinear_field_cases": 2160,
+    "radial_ratio_cases": 180,
+    "minimum_geometric_inequality_margin": 0.159592201430489,
+    "p3_cancellation_exact": true,
+    "beta_grid": [
+      0.25,
+      1.0,
+      4.0,
+      16.0,
+      64.0,
+      256.0
+    ]
+  },
+  "assertions": 22636,
+  "runtime_seconds": 0.8653936386108398,
+  "passed": true
+}

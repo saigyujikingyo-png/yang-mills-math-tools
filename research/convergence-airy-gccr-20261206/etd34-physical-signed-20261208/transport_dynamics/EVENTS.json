@@ -1,0 +1,72 @@
+{
+  "baseline": "afbccabc773be13c5164844eda5b67dc888bc015",
+  "chain": "transport_dynamics",
+  "completed_genuine_etd_cycles": 5,
+  "status": "PROVED-DRAFT",
+  "accounting": "TD2–TD6 are five linked obstacle→primary-source-distillation→return events. TD1 inherited duplicate, validation, corrections, cross-review and publication each count zero.",
+  "events": [
+    {
+      "id": "TD1",
+      "status": "INHERITED-DUPLICATE",
+      "credit": 0,
+      "obstacle": "Adaptive sparse proposals appear to evade a fixed-observation decoder.",
+      "return_result": "Reading ETD11 R10 revealed the same adaptive sparse-map obstruction already proved; abandoned as new work.",
+      "remaining": "No new theorem claimed."
+    },
+    {
+      "id": "TD2",
+      "status": "PROVED-DRAFT",
+      "credit": 1,
+      "obstacle": "Diffuse all-link deformations evade support cardinality, and arbitrary pushforward marginals are not the original law.",
+      "sources": "S1, S2; inherited actual R1",
+      "return_result": "Accepted opposite-class subcouplings with two dominated original marginals pay squared displacement at least M(a−2epsilon); site-gauge optimization allowed.",
+      "proof": "TD2-ACTUAL-DISPLACEMENT.md",
+      "remaining": "No a priori accepted motion budget or entropy price for a candidate transport."
+    },
+    {
+      "id": "TD3",
+      "status": "PROVED-DRAFT",
+      "credit": 1,
+      "obstacle": "TD2 only sees the central plaquette stack and misses the nested surrounding geometry.",
+      "sources": "S3 plus self-contained non-Abelian path swaps; inherited actual R1",
+      "return_result": "Disjoint nested rectangles and L2 marginal domination give order M log beta canonical motion cost for order-one accepted mass; no low-field conditioning or independent plaquettes.",
+      "proof": "TD3-ANNULAR-MOTION.md",
+      "remaining": "Source insertion and independent center-lift coordinate changes remain unpaid here."
+    },
+    {
+      "id": "TD4",
+      "status": "PROVED-DRAFT",
+      "credit": 1,
+      "obstacle": "Source-free curvature means do not survive arbitrary admitted source tilts; separate face prices lose radius.",
+      "sources": "S4; inherited restricted actual R2 MGF and SP5 cycle source price",
+      "return_result": "A patch pays one source relative entropy H; H=o(sqrt(beta)) preserves radius beta^(1/4), including fixed cycle-rank/degree scalar Wilson sources.",
+      "proof": "TD4-SOURCE-ENTROPY.md",
+      "remaining": "Full growing physical source coverage and center-sensitive phase reserve."
+    },
+    {
+      "id": "TD5",
+      "status": "PROVED-DRAFT",
+      "credit": 1,
+      "obstacle": "Canonical annular geometry is not invariant under independent center-lift changes of each endpoint.",
+      "sources": "S5, S6; inherited actual R2 correlated tail",
+      "return_result": "Intrinsic SO(3)-link motion floor pi²M/768 outside a paid cellular-cycle bad event, uniform in center lifts and endpoint gauges; logarithmic strengthening withheld.",
+      "proof": "TD5-INTRINSIC-CENTER-QUOTIENT.md",
+      "remaining": "Intrinsic logarithmic strengthening, physical transport cost/rejection and signed cancellation."
+    },
+    {
+      "id": "TD6",
+      "status": "PROVED-DRAFT",
+      "credit": 1,
+      "obstacle": "The established geometric motion floor might be misused as a class-mixing or entropy obstruction.",
+      "sources": "S7, S8; exact derived torus handle integral and actual R1 d=2",
+      "return_result": "Full two-dimensional Wilson torus has bias tending to zero and maximal opposite-class coupling mass tending to one despite divergent mandatory canonical motion.",
+      "proof": "TD6-EXACT-WILSON-COUNTERCONTROL.md",
+      "remaining": "Actual four-dimensional accepted motion or entropy control at a physical scale."
+    }
+  ],
+  "verification": "checks.py, checks.log, checks.json; original-law sampling=false; floating versus rational checks explicitly separated",
+  "physical_mass_gap": "OPEN",
+  "no_external_model_review": true,
+  "no_lean": true,
+  "no_interacting_wilson_gibbs": true
+}

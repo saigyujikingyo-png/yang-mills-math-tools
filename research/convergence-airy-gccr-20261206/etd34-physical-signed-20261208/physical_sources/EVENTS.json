@@ -1,0 +1,169 @@
+{
+  "packet": "ETD34-PHYSICAL-SIGNED20",
+  "stream": "physical_sources",
+  "author_task": "/root/physical_sources",
+  "session_date": "2026-12-08",
+  "base_commit": "afbccabc773be13c5164844eda5b67dc888bc015",
+  "concurrent_head_preserved_by_coordinator": "5f0f9b7",
+  "genuine_event_count": 5,
+  "shortfall": 0,
+  "event_execution_order": [
+    "PS1",
+    "PS2",
+    "PS3",
+    "PS5",
+    "PS4"
+  ],
+  "physical_mass_gap": "OPEN",
+  "three_lab_refresh": "../root/SOURCES.md (shared coordinator retrieval; methodological only)",
+  "events": [
+    {
+      "id": "ETD34-PHYSICAL-SIGNED20-PS1",
+      "execution_order": 1,
+      "proof": "PS1-PHYSICAL-SPECTRAL-ESCAPE.md",
+      "status": "PROVED-DRAFT",
+      "count": 1,
+      "trigger": "The inherited static all-L2 bare-graph estimate has no paid vacuum-limit source coverage or physical energy implication.",
+      "recorded_before_lookup": "TRIGGERS.md#ps1",
+      "sources": [
+        {
+          "url": "https://bib-pubdb1.desy.de/record/396349/files/7611148.pdf",
+          "read": "Section II B Proposition 1 and Section II C (25)-(30), Proposition 2, vacuum reconstruction",
+          "mechanism": "positive physical transfer and fixed-lattice Perron vacuum limit"
+        }
+      ],
+      "reattack": "Source geometry independent of the time-circle length lets conditional Haarization pass to the actual vacuum. Proves ||P Pi_Gamma||<=delta, bounded-energy overlap<=exp(aE)delta, and mean source energy>=a^-1 log(1/delta).",
+      "law": "Original isotropic finite spatial SU2 Wilson with fixed static magnetic twist, untwisted time, N to infinity before refinement.",
+      "normalization": "Actual Haar-normalized Perron Omega; pi=Omega^2 Haar; centered physical Gauss sources and all needed electric sectors.",
+      "inherited_zero_count": "ETD31/32 conditional Haarization and static maximal correlation.",
+      "next_obstacle": "Time filtering can recover a physical state, but its actual source Gram may be tiny."
+    },
+    {
+      "id": "ETD34-PHYSICAL-SIGNED20-PS2",
+      "execution_order": 2,
+      "proof": "PS2-FILTERED-SOURCE-GRAM.md",
+      "status": "PROVED-DRAFT",
+      "count": 1,
+      "trigger": "Using an additive bare-source error after physical Euclidean filtering ignores a collapsing actual source Gram.",
+      "recorded_before_lookup": "TRIGGERS.md#ps2",
+      "sources": [
+        {
+          "url": "https://arxiv.org/pdf/0902.1265v2",
+          "read": "Introduction (1.1)-(1.2), section 2 (2.1)-(2.17)",
+          "mechanism": "filtered physical states and generalized correlation Gram"
+        }
+      ],
+      "reattack": "Actual G_tau<=delta^2 G0 and ordered generalized-eigenvalue error <=(epsilonC+epsilonG)/(1-epsilonG) in the true filtered metric. Exact reversible hidden-slow-mode control separates source escape from physical spectral absence.",
+      "law": "Same actual Wilson physical source application; separately labeled strictly positive reversible four-state control.",
+      "normalization": "G_tau=F*exp(-2tau H)F on original pi; all linear source interference retained; no Haar or rare-sector substitution.",
+      "next_obstacle": "A finite control does not isolate the continuum gauge-field perimeter mechanism."
+    },
+    {
+      "id": "ETD34-PHYSICAL-SIGNED20-PS3",
+      "execution_order": 3,
+      "proof": "PS3-MAXWELL-PERIMETER-CONTROL.md",
+      "status": "PROVED-DRAFT-CONTROL-MODEL",
+      "count": 1,
+      "trigger": "Rapidly vanishing bare-loop correlations could still be misread as physical confinement without a true gapless gauge-field source control.",
+      "recorded_before_lookup": "TRIGGERS.md#ps3",
+      "sources": [
+        {
+          "url": "https://arxiv.org/pdf/gr-qc/0001050v1",
+          "read": "Sections 3-4, (35)-(38)",
+          "mechanism": "spatially smeared Fock holonomy"
+        },
+        {
+          "url": "https://arxiv.org/pdf/1110.3522v1",
+          "read": "Section 3 smooth-loop perimeter/width discussion",
+          "mechanism": "ultraviolet perimeter source price; its 4D coefficient is not imported"
+        },
+        {
+          "url": "https://arxiv.org/pdf/1006.4518v3",
+          "read": "(1.4), (2.11)-(2.12)",
+          "mechanism": "linear heat smoothing and separation of flow time from physical time"
+        }
+      ],
+      "reattack": "Exact normalized complex/real smeared loop correlations; spatial perimeter coefficient e^2 P/(8 sqrt(pi)); fixed-width physical tails t^-4 and t^-8. Bare phase Haarization coexists with zero spectral bottom.",
+      "law": "Infinite-volume free noncompact Maxwell vacuum only; not a Wilson SU2 or compact-U1 substitution.",
+      "normalization": "Exact centered loop variance in each smearing width; physical time distinct from flow time.",
+      "inherited_zero_count": "ETD16 magnetic-energy composite control is different and explicitly credited, not recounted.",
+      "next_obstacle": "Four-dimensional flow has the inherited positive-time support obstruction; spatial flow needs a paid source regularity budget."
+    },
+    {
+      "id": "ETD34-PHYSICAL-SIGNED20-PS5",
+      "execution_order": 4,
+      "proof": "PS5-SPATIAL-FLOW-SOURCE-LAW.md",
+      "status": "PROVED-DRAFT",
+      "count": 1,
+      "trigger": "A legal spatial source diffeomorphism still lacks explicit original-law derivative/Jacobian costs on fixed physical smoothing-radius refinement.",
+      "recorded_before_lookup": "TRIGGERS.md#ps5",
+      "sources": [
+        {
+          "url": "https://arxiv.org/pdf/0907.5491v3",
+          "read": "Sections 2.1-2.3 and 3.1-3.2, (2.5)-(2.8), (3.2)-(3.9)",
+          "mechanism": "finite flow, variational differential, exact Jacobian"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2211.15176v2",
+          "read": "Section II A-B (1)-(4)",
+          "mechanism": "spatial-only flow prescription; no measured spectral conclusion imported"
+        }
+      ],
+      "reattack": "Actual 3D SU2 action gives log j=-12 integral sum w, ||Hess E||<=16 independent of volume, and original-pushforward source gradient factors exp(plus/minus32|tau|). Fixed physical width gives an unpaid exp(O(a^-2)) generic budget.",
+      "law": "Original finite isotropic Wilson transfer, fixed magnetic background, spatial-only unit-S3-metric flow.",
+      "normalization": "Actual pi_tau pushforward and exact transformed Perron sqrt Jacobians; all Gauss/electric projections intertwined.",
+      "inherited_zero_count": "ETD16 general finite flow diffeomorphism and physical unitary conjugacy; sections 1-2 are not new events.",
+      "next_obstacle": "Quantitatively repairing full time-flow requires actual positive-half projection with a physical rather than ordinary-L2 source norm."
+    },
+    {
+      "id": "ETD34-PHYSICAL-SIGNED20-PS4",
+      "execution_order": 5,
+      "proof": "PS4-POSITIVE-HALF-FLOW-PRICE.md",
+      "status": "PROVED-DRAFT",
+      "count": 1,
+      "trigger": "Novelty audit rejects recounting the ETD16 reflection counterexample. The unproved replacement is an actual-law positive-half source projection with explicit locality and physical-Gram error.",
+      "recorded_before_lookup": "TRIGGERS.md#ps4-return-revised-after-novelty-audit",
+      "sources": [
+        {
+          "url": "https://arxiv.org/pdf/0902.0025v1",
+          "read": "Section 3 (3.23)-(3.30); section 5 Lemma16 (5.19)-(5.28)",
+          "mechanism": "differentiate classical flow, nonnegative matrix domination, factorial interaction paths"
+        },
+        {
+          "url": "https://arxiv.org/pdf/0907.5491v3",
+          "read": "Section 3 finite smooth compact-group flow, reused from PS5",
+          "mechanism": "finite flow existence only"
+        }
+      ],
+      "reattack": "For actual 4D SU2 flow ||D_f Phi_e||<=(exp tau N)_ef with row sum24. Exact-law positive-half conditional projection has L-infinity/L2 error<=pi L_S sum_(n>=d)(24tau)^n/n!. Reflection Gram error is <=2theta G0 and relative error needs actual Cplus>=gamma G0. The sufficient collar scale fails fixed physical flow refinement.",
+      "law": "Original finite reflection-positive isotropic Wilson measure, fixed static spatial twist and untwisted time. No independent exterior or gauge-breaking frozen coordinate.",
+      "normalization": "All original Wilson scalars retained in conditional expectation; ordinary L2 source variance is explicitly distinguished from physical OS Gram.",
+      "inherited_zero_count": "Companion PS4-FLOW-REFLECTION-GUARD is only an inherited ETD16 regression and adds zero.",
+      "next_obstacle": "Diffusive actual-law influence with a true physical source Gram lower bound, or spatial-only source coverage."
+    }
+  ],
+  "zero_count_items": {
+    "old_static_Haarization": 0,
+    "old_4D_flow_reflection_obstruction": 0,
+    "old_spatial_flow_unitary_conjugacy": 0,
+    "tests_and_replays": 0,
+    "source_searches": 0,
+    "same_team_reviews": 0,
+    "publication": 0,
+    "incoming_concurrent_packet": 0
+  },
+  "evidence": {
+    "checker": "checks.py",
+    "results": "CHECKS.json",
+    "log": "checks.log",
+    "external_model_reviews": 0,
+    "Lean_runs": 0,
+    "interacting_Wilson_Gibbs_samples": 0,
+    "same_team_reviews": [
+      "../root/REVIEW-OTHER-CHAINS.md",
+      "../cycle_physics/REVIEW-PHYSICAL-SOURCES.md"
+    ],
+    "outgoing_zero_cycle_review": "REVIEW-ROOT-AND-CYCLES.md"
+  },
+  "remaining_gate": "Actual low-energy source overlap and finite-source tail under the actual spatially extended physical source law; full same-law signed contraction and continuum matching remain open."
+}

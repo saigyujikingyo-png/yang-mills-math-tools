@@ -1,0 +1,87 @@
+{
+  "status": "PASS",
+  "date": "2026-12-08",
+  "replay_count": 4,
+  "environment": {
+    "python": "3.12.16",
+    "numpy": "2.3.5",
+    "scipy": "1.17.0",
+    "sympy": "1.14.0"
+  },
+  "records": [
+    {
+      "chain": "root",
+      "command": [
+        "python",
+        "root/checks.py"
+      ],
+      "exit_code": 0,
+      "seconds": 1.0089621820006869,
+      "script_sha256_before": "62a27a50b3b3c8ea4fe33828d56e2ba49cbb7cc4bae213d6ac871d3f2ba79ed7",
+      "script_sha256_after": "62a27a50b3b3c8ea4fe33828d56e2ba49cbb7cc4bae213d6ac871d3f2ba79ed7",
+      "script_unchanged": true,
+      "stdout": "root/checks.log",
+      "stderr": "root/checks.stderr",
+      "stderr_empty": true,
+      "result": "root/CHECKS.json",
+      "result_json_valid": true,
+      "result_sha256": "12946a2e51e214fb52cf54dc32e72eb420aad535271d3d5b1430b2a4355ed6ff"
+    },
+    {
+      "chain": "cycle_physics",
+      "command": [
+        "python",
+        "cycle_physics/checks.py"
+      ],
+      "exit_code": 0,
+      "seconds": 1.3607426310009032,
+      "script_sha256_before": "5c6a2ecc5a6a2988ff8e2a1c8f3bd4b562ead4c67ca35bab2ae7cddbdbe332ac",
+      "script_sha256_after": "5c6a2ecc5a6a2988ff8e2a1c8f3bd4b562ead4c67ca35bab2ae7cddbdbe332ac",
+      "script_unchanged": true,
+      "stdout": "cycle_physics/checks.log",
+      "stderr": "cycle_physics/checks.stderr",
+      "stderr_empty": true,
+      "result": "cycle_physics/CHECKS.json",
+      "result_json_valid": true,
+      "result_sha256": "ad40fcb52ccb64222023807dbca7aa70b1ce98fe7d953c7cd6b792347548fdda"
+    },
+    {
+      "chain": "physical_sources",
+      "command": [
+        "python",
+        "physical_sources/checks.py"
+      ],
+      "exit_code": 0,
+      "seconds": 2.1539506190001703,
+      "script_sha256_before": "1434404c3e6cce855f51f2ab4a6120c6047073d837fe9261846a4f0f9fda8a34",
+      "script_sha256_after": "1434404c3e6cce855f51f2ab4a6120c6047073d837fe9261846a4f0f9fda8a34",
+      "script_unchanged": true,
+      "stdout": "physical_sources/checks.log",
+      "stderr": "physical_sources/checks.stderr",
+      "stderr_empty": true,
+      "result": "physical_sources/CHECKS.json",
+      "result_json_valid": true,
+      "result_sha256": "ce81095734567d2e76a190a3b327389568270c119cb1510f79fe12ce5c0cdb0d"
+    },
+    {
+      "chain": "transport_dynamics",
+      "command": [
+        "python",
+        "transport_dynamics/checks.py"
+      ],
+      "exit_code": 0,
+      "seconds": 4.239649823999571,
+      "script_sha256_before": "5eb2339ccc2f1c89d56fb2690607bd59b79c34f0a4c80a542ca567adb105f5d9",
+      "script_sha256_after": "5eb2339ccc2f1c89d56fb2690607bd59b79c34f0a4c80a542ca567adb105f5d9",
+      "script_unchanged": true,
+      "stdout": "transport_dynamics/checks.log",
+      "stderr": "transport_dynamics/checks.stderr",
+      "stderr_empty": true,
+      "result": "transport_dynamics/checks.json",
+      "result_json_valid": true,
+      "result_sha256": "32365ce37727dfbe82b4ee84b4a691d9ecd5f69178563c0b188385d11a0f2a73"
+    }
+  ],
+  "scope": "Root replay of four same-team programs. Exact finite checks, high-precision evaluations and ordinary floating diagnostics remain separate. No external independent review, Lean, interval physical eigenvalue certificate or interacting Wilson Gibbs sampling.",
+  "new_etd_events_from_replay": 0
+}

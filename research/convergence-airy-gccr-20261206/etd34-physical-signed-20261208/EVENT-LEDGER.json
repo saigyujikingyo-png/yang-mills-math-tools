@@ -1,0 +1,413 @@
+{
+  "id": "ETD34-PHYSICAL-SIGNED20",
+  "date": "2026-12-08",
+  "initial_live_baseline": "afbccabc773be13c5164844eda5b67dc888bc015",
+  "concurrent_intake": "5f0f9b7cef0a39c33ccd5832fc53e4808fc27c54",
+  "completed_genuine_etd_cycles": 20,
+  "user_required_minimum": 20,
+  "quota_met": true,
+  "chain_counts": {
+    "root": 5,
+    "cycle_physics": 5,
+    "physical_sources": 5,
+    "transport_dynamics": 5
+  },
+  "events": [
+    {
+      "id": "ETD34-PHYSICAL-SIGNED20-R1",
+      "credit": 1,
+      "obstacle": "A generic finite signed message is not the physical selfadjoint transfer; cutting each time step accumulates error and changes the vacuum.",
+      "sources": "Luescher DESY76/54 Proposition1 and eqs17,20–23; Helffer section7.1.3; inherited ETD12 SW3 read in full.",
+      "return": "One reflection-centered positive kinetic cut with exact magnetic/Gauss halves; independently positive omitted characters give form order, full physical finite Gram and complete one-sided spectral enclosure with Perron-relative error independent of block length.",
+      "proof": "root/R1-SINGLE-CUT-PHYSICAL-SPECTRUM.md",
+      "remaining": "No actual uniform finite Gram contraction; nonpolynomial messages still require evaluated completion.",
+      "short_id": "R1",
+      "chain": "root",
+      "recorded_trigger": "root/TRIGGERS.md",
+      "source_ledger": "root/SOURCES.md",
+      "chain_ledger": "root/EVENTS.json"
+    },
+    {
+      "id": "ETD34-PHYSICAL-SIGNED20-R2",
+      "credit": 1,
+      "obstacle": "Auxiliary corridor lift parity and raw gauge exchange do not identify the physical global electric sector.",
+      "sources": "deForcrand/vonSmekal hep-lat/0107018v2 eqs2–10; Lange et al.1502.06299v3 switching/cycle definitions and proof.",
+      "return": "Actual Gauss/vacuum center quotient gives a single positive gluing law, exact sector unitary and twisted trace identity; local gauge and section changes cannot fabricate signed cycle loss.",
+      "proof": "root/R2-PHYSICAL-CENTER-QUOTIENT.md",
+      "remaining": "Actual source-uniform phase reserve and unknown vacuum representation.",
+      "short_id": "R2",
+      "chain": "root",
+      "recorded_trigger": "root/TRIGGERS.md",
+      "source_ledger": "root/SOURCES.md",
+      "chain_ledger": "root/EVENTS.json"
+    },
+    {
+      "id": "ETD34-PHYSICAL-SIGNED20-R3",
+      "credit": 1,
+      "obstacle": "Unknown vacuum caps and omitted row normalizers make an apparent signed contraction circular or change its physical spectrum.",
+      "sources": "Li/Li2111.12642v1 eqs1.5–1.7 and Lemma2.1 proof; Helffer section13.4 generalized minmax mechanism.",
+      "return": "The finite positive cut Perron function supplies a true common cap, brackets Lu/u, and pays complete neutral/electric spectra through exact half-density congruence and kappa loss.",
+      "proof": "root/R3-PAID-PERRON-CAP.md",
+      "remaining": "The actual cap-channel norm still needs a uniform physical-scale estimate.",
+      "short_id": "R3",
+      "chain": "root",
+      "recorded_trigger": "root/TRIGGERS.md",
+      "source_ledger": "root/SOURCES.md",
+      "chain_ledger": "root/EVENTS.json"
+    },
+    {
+      "id": "ETD34-PHYSICAL-SIGNED20-R4",
+      "credit": 1,
+      "obstacle": "The finite physical Gram still contains nonpolynomial exact paths; a floating cutoff omits states and exp of a compressed magnetic action loses returns.",
+      "sources": "Diez/Miaskiwskyi2203.11607v1 Corollary4.3 and Theorem4.6 proof; Ammon et al.1610.01931 section2; inherited thermal trace certificate read in full.",
+      "return": "Symmetric all-factor polynomial completion with original Perron-relative full-tail error; exact rational Gauss/center polynomial range and generalized inertia/Rayleigh acceptance for every physical mode.",
+      "proof": "root/R4-RATIONAL-PHYSICAL-REALIZATION.md",
+      "remaining": "Huge complete matrix has not been evaluated on a target refining 4D family; no uniform margin or complexity bound.",
+      "short_id": "R4",
+      "chain": "root",
+      "recorded_trigger": "root/TRIGGERS.md",
+      "source_ledger": "root/SOURCES.md",
+      "chain_ledger": "root/EVENTS.json"
+    },
+    {
+      "id": "ETD34-PHYSICAL-SIGNED20-R5",
+      "credit": 1,
+      "obstacle": "Pointwise kernel positivity and raw gauge-coordinate effects cannot distinguish non-Abelian physical signed interference; an individual negative matrix entry is phase dependent.",
+      "sources": "Burgio et al.hep-lat/9911019v1 full invariant Haar equations1–5; reused Lange switching/cycle mechanism.",
+      "return": "Exact continuous Haar physical commutator character triangle has entries1/4,1/6,−1/12; full exponential sign survives gamma≤1/8 and actual positive kinetic weights, with U1 zero control and explicit basis-phase scope.",
+      "proof": "root/R5-PHYSICAL-COMMUTATOR-SIGN.md",
+      "remaining": "Reduced neutral-cell sign is not four-dimensional center-channel phase occupation or arbitrary-unitary basis invariant.",
+      "short_id": "R5",
+      "chain": "root",
+      "recorded_trigger": "root/TRIGGERS.md",
+      "source_ledger": "root/SOURCES.md",
+      "chain_ledger": "root/EVENTS.json"
+    },
+    {
+      "id": "ETD34-PHYSICAL-SIGNED20-CP1",
+      "obstacle": "Absolute survival destroys signed inter-path cancellation; negative-cycle telescoping pays k².",
+      "sources_read_or_reused": "S1; inherited ASR20/APO20 actual bridge normalization",
+      "return": "Retain |B^k| before modulus, exact spectral-Jensen and true J_k bound; h_k>=kappa_(2k).",
+      "proof": "cycle_physics/CP1-SIGNED-POWER.md",
+      "remaining": "Actual physical h_k occupation and source admission remain OPEN.",
+      "verification": "checks.py and CHECKS.json; exact and floating scopes separated",
+      "short_id": "CP1",
+      "chain": "cycle_physics",
+      "credit": 1,
+      "recorded_trigger": "cycle_physics/TRIGGERS.md",
+      "source_ledger": "cycle_physics/SOURCES.md",
+      "chain_ledger": "cycle_physics/EVENTS.json"
+    },
+    {
+      "id": "ETD34-PHYSICAL-SIGNED20-CP2",
+      "obstacle": "CP1 linearization still loses1/k; prior product L-infinity price hides fixed conditional norm.",
+      "sources_read_or_reused": "S2 Turan order inequality; S3 full product-distance proof",
+      "return": "All-spin actual SU2 conditional L2 estimate yields fixed contraction at logarithmic depth; exact center-information cutoff likelihood profile.",
+      "proof": "cycle_physics/CP2-CUTOFF-DEPTH.md",
+      "remaining": "Original conditional cancelling exterior remains engineered and its parity is not magnetic m.",
+      "verification": "checks.py and CHECKS.json; exact and floating scopes separated",
+      "short_id": "CP2",
+      "chain": "cycle_physics",
+      "credit": 1,
+      "recorded_trigger": "cycle_physics/TRIGGERS.md",
+      "source_ledger": "cycle_physics/SOURCES.md",
+      "chain_ledger": "cycle_physics/EVENTS.json"
+    },
+    {
+      "id": "ETD34-PHYSICAL-SIGNED20-CP3",
+      "obstacle": "Useful rotor conditional cancels original side and endpoint cap fields.",
+      "sources_read_or_reused": "S4 pure fundamental six-staple conditional; S6 fixed-order F0 asymptotic",
+      "return": "Full-action coherent cap conditional gives exponential lift-parity locking and every-power mean-reserve obstruction.",
+      "proof": "cycle_physics/CP3-COHERENT-CAPS.md",
+      "remaining": "Actual probability of coherent covariant caps not yet paid in this return.",
+      "verification": "checks.py and CHECKS.json; exact and floating scopes separated",
+      "short_id": "CP3",
+      "chain": "cycle_physics",
+      "credit": 1,
+      "recorded_trigger": "cycle_physics/TRIGGERS.md",
+      "source_ledger": "cycle_physics/SOURCES.md",
+      "chain_ledger": "cycle_physics/EVENTS.json"
+    },
+    {
+      "id": "ETD34-PHYSICAL-SIGNED20-CP4",
+      "obstacle": "Raw-coordinate flat exterior alone pays no actual typicality.",
+      "sources_read_or_reused": "S5 normalized actual sublattice and outer law; inherited fully read R1 mean-energy theorem",
+      "return": "Gauge-covariant good caps occupy true outer mass>=1-20epsilon; exact MGF gives ||T_R||² lower bound and all-power obstruction without RP.",
+      "proof": "cycle_physics/CP4-ACTUAL-COVARIANT-CAPS.md",
+      "remaining": "Source tilt price, full private geometry and correct physical label remain distinct.",
+      "verification": "checks.py and CHECKS.json; exact and floating scopes separated",
+      "short_id": "CP4",
+      "chain": "cycle_physics",
+      "credit": 1,
+      "recorded_trigger": "cycle_physics/TRIGGERS.md",
+      "source_ledger": "cycle_physics/SOURCES.md",
+      "chain_ledger": "cycle_physics/EVENTS.json"
+    },
+    {
+      "id": "ETD34-PHYSICAL-SIGNED20-CP5",
+      "obstacle": "Five-exterior-one-internal corridor result does not cover wider interacting private sets.",
+      "sources_read_or_reused": "S6 exact Haar logarithmic derivative and Riccati mechanism",
+      "return": "Non-collinear field domination proves four-exterior-two-internal boundary record; original-law typicality and explicit3/3 cancellation threshold.",
+      "proof": "cycle_physics/CP5-PRIVATE-BOUNDARY-THRESHOLD.md",
+      "remaining": "p<=3 is not a mixing theorem; physical collective boundary erasure still OPEN.",
+      "verification": "checks.py and CHECKS.json; exact and floating scopes separated",
+      "short_id": "CP5",
+      "chain": "cycle_physics",
+      "credit": 1,
+      "recorded_trigger": "cycle_physics/TRIGGERS.md",
+      "source_ledger": "cycle_physics/SOURCES.md",
+      "chain_ledger": "cycle_physics/EVENTS.json"
+    },
+    {
+      "id": "ETD34-PHYSICAL-SIGNED20-PS1",
+      "execution_order": 1,
+      "proof": "physical_sources/PS1-PHYSICAL-SPECTRAL-ESCAPE.md",
+      "status": "PROVED-DRAFT",
+      "count": 1,
+      "trigger": "The inherited static all-L2 bare-graph estimate has no paid vacuum-limit source coverage or physical energy implication.",
+      "recorded_before_lookup": "TRIGGERS.md#ps1",
+      "sources": [
+        {
+          "url": "https://bib-pubdb1.desy.de/record/396349/files/7611148.pdf",
+          "read": "Section II B Proposition 1 and Section II C (25)-(30), Proposition 2, vacuum reconstruction",
+          "mechanism": "positive physical transfer and fixed-lattice Perron vacuum limit"
+        }
+      ],
+      "reattack": "Source geometry independent of the time-circle length lets conditional Haarization pass to the actual vacuum. Proves ||P Pi_Gamma||<=delta, bounded-energy overlap<=exp(aE)delta, and mean source energy>=a^-1 log(1/delta).",
+      "law": "Original isotropic finite spatial SU2 Wilson with fixed static magnetic twist, untwisted time, N to infinity before refinement.",
+      "normalization": "Actual Haar-normalized Perron Omega; pi=Omega^2 Haar; centered physical Gauss sources and all needed electric sectors.",
+      "inherited_zero_count": "ETD31/32 conditional Haarization and static maximal correlation.",
+      "next_obstacle": "Time filtering can recover a physical state, but its actual source Gram may be tiny.",
+      "short_id": "PS1",
+      "chain": "physical_sources",
+      "credit": 1,
+      "recorded_trigger": "physical_sources/TRIGGERS.md",
+      "source_ledger": "physical_sources/SOURCES.md",
+      "chain_ledger": "physical_sources/EVENTS.json"
+    },
+    {
+      "id": "ETD34-PHYSICAL-SIGNED20-PS2",
+      "execution_order": 2,
+      "proof": "physical_sources/PS2-FILTERED-SOURCE-GRAM.md",
+      "status": "PROVED-DRAFT",
+      "count": 1,
+      "trigger": "Using an additive bare-source error after physical Euclidean filtering ignores a collapsing actual source Gram.",
+      "recorded_before_lookup": "TRIGGERS.md#ps2",
+      "sources": [
+        {
+          "url": "https://arxiv.org/pdf/0902.1265v2",
+          "read": "Introduction (1.1)-(1.2), section 2 (2.1)-(2.17)",
+          "mechanism": "filtered physical states and generalized correlation Gram"
+        }
+      ],
+      "reattack": "Actual G_tau<=delta^2 G0 and ordered generalized-eigenvalue error <=(epsilonC+epsilonG)/(1-epsilonG) in the true filtered metric. Exact reversible hidden-slow-mode control separates source escape from physical spectral absence.",
+      "law": "Same actual Wilson physical source application; separately labeled strictly positive reversible four-state control.",
+      "normalization": "G_tau=F*exp(-2tau H)F on original pi; all linear source interference retained; no Haar or rare-sector substitution.",
+      "next_obstacle": "A finite control does not isolate the continuum gauge-field perimeter mechanism.",
+      "short_id": "PS2",
+      "chain": "physical_sources",
+      "credit": 1,
+      "recorded_trigger": "physical_sources/TRIGGERS.md",
+      "source_ledger": "physical_sources/SOURCES.md",
+      "chain_ledger": "physical_sources/EVENTS.json"
+    },
+    {
+      "id": "ETD34-PHYSICAL-SIGNED20-PS3",
+      "execution_order": 3,
+      "proof": "physical_sources/PS3-MAXWELL-PERIMETER-CONTROL.md",
+      "status": "PROVED-DRAFT-CONTROL-MODEL",
+      "count": 1,
+      "trigger": "Rapidly vanishing bare-loop correlations could still be misread as physical confinement without a true gapless gauge-field source control.",
+      "recorded_before_lookup": "TRIGGERS.md#ps3",
+      "sources": [
+        {
+          "url": "https://arxiv.org/pdf/gr-qc/0001050v1",
+          "read": "Sections 3-4, (35)-(38)",
+          "mechanism": "spatially smeared Fock holonomy"
+        },
+        {
+          "url": "https://arxiv.org/pdf/1110.3522v1",
+          "read": "Section 3 smooth-loop perimeter/width discussion",
+          "mechanism": "ultraviolet perimeter source price; its 4D coefficient is not imported"
+        },
+        {
+          "url": "https://arxiv.org/pdf/1006.4518v3",
+          "read": "(1.4), (2.11)-(2.12)",
+          "mechanism": "linear heat smoothing and separation of flow time from physical time"
+        }
+      ],
+      "reattack": "Exact normalized complex/real smeared loop correlations; spatial perimeter coefficient e^2 P/(8 sqrt(pi)); fixed-width physical tails t^-4 and t^-8. Bare phase Haarization coexists with zero spectral bottom.",
+      "law": "Infinite-volume free noncompact Maxwell vacuum only; not a Wilson SU2 or compact-U1 substitution.",
+      "normalization": "Exact centered loop variance in each smearing width; physical time distinct from flow time.",
+      "inherited_zero_count": "ETD16 magnetic-energy composite control is different and explicitly credited, not recounted.",
+      "next_obstacle": "Four-dimensional flow has the inherited positive-time support obstruction; spatial flow needs a paid source regularity budget.",
+      "short_id": "PS3",
+      "chain": "physical_sources",
+      "credit": 1,
+      "recorded_trigger": "physical_sources/TRIGGERS.md",
+      "source_ledger": "physical_sources/SOURCES.md",
+      "chain_ledger": "physical_sources/EVENTS.json"
+    },
+    {
+      "id": "ETD34-PHYSICAL-SIGNED20-PS5",
+      "execution_order": 4,
+      "proof": "physical_sources/PS5-SPATIAL-FLOW-SOURCE-LAW.md",
+      "status": "PROVED-DRAFT",
+      "count": 1,
+      "trigger": "A legal spatial source diffeomorphism still lacks explicit original-law derivative/Jacobian costs on fixed physical smoothing-radius refinement.",
+      "recorded_before_lookup": "TRIGGERS.md#ps5",
+      "sources": [
+        {
+          "url": "https://arxiv.org/pdf/0907.5491v3",
+          "read": "Sections 2.1-2.3 and 3.1-3.2, (2.5)-(2.8), (3.2)-(3.9)",
+          "mechanism": "finite flow, variational differential, exact Jacobian"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2211.15176v2",
+          "read": "Section II A-B (1)-(4)",
+          "mechanism": "spatial-only flow prescription; no measured spectral conclusion imported"
+        }
+      ],
+      "reattack": "Actual 3D SU2 action gives log j=-12 integral sum w, ||Hess E||<=16 independent of volume, and original-pushforward source gradient factors exp(plus/minus32|tau|). Fixed physical width gives an unpaid exp(O(a^-2)) generic budget.",
+      "law": "Original finite isotropic Wilson transfer, fixed magnetic background, spatial-only unit-S3-metric flow.",
+      "normalization": "Actual pi_tau pushforward and exact transformed Perron sqrt Jacobians; all Gauss/electric projections intertwined.",
+      "inherited_zero_count": "ETD16 general finite flow diffeomorphism and physical unitary conjugacy; sections 1-2 are not new events.",
+      "next_obstacle": "Quantitatively repairing full time-flow requires actual positive-half projection with a physical rather than ordinary-L2 source norm.",
+      "short_id": "PS5",
+      "chain": "physical_sources",
+      "credit": 1,
+      "recorded_trigger": "physical_sources/TRIGGERS.md",
+      "source_ledger": "physical_sources/SOURCES.md",
+      "chain_ledger": "physical_sources/EVENTS.json"
+    },
+    {
+      "id": "ETD34-PHYSICAL-SIGNED20-PS4",
+      "execution_order": 5,
+      "proof": "physical_sources/PS4-POSITIVE-HALF-FLOW-PRICE.md",
+      "status": "PROVED-DRAFT",
+      "count": 1,
+      "trigger": "Novelty audit rejects recounting the ETD16 reflection counterexample. The unproved replacement is an actual-law positive-half source projection with explicit locality and physical-Gram error.",
+      "recorded_before_lookup": "TRIGGERS.md#ps4-return-revised-after-novelty-audit",
+      "sources": [
+        {
+          "url": "https://arxiv.org/pdf/0902.0025v1",
+          "read": "Section 3 (3.23)-(3.30); section 5 Lemma16 (5.19)-(5.28)",
+          "mechanism": "differentiate classical flow, nonnegative matrix domination, factorial interaction paths"
+        },
+        {
+          "url": "https://arxiv.org/pdf/0907.5491v3",
+          "read": "Section 3 finite smooth compact-group flow, reused from PS5",
+          "mechanism": "finite flow existence only"
+        }
+      ],
+      "reattack": "For actual 4D SU2 flow ||D_f Phi_e||<=(exp tau N)_ef with row sum24. Exact-law positive-half conditional projection has L-infinity/L2 error<=pi L_S sum_(n>=d)(24tau)^n/n!. Reflection Gram error is <=2theta G0 and relative error needs actual Cplus>=gamma G0. The sufficient collar scale fails fixed physical flow refinement.",
+      "law": "Original finite reflection-positive isotropic Wilson measure, fixed static spatial twist and untwisted time. No independent exterior or gauge-breaking frozen coordinate.",
+      "normalization": "All original Wilson scalars retained in conditional expectation; ordinary L2 source variance is explicitly distinguished from physical OS Gram.",
+      "inherited_zero_count": "Companion PS4-FLOW-REFLECTION-GUARD is only an inherited ETD16 regression and adds zero.",
+      "next_obstacle": "Diffusive actual-law influence with a true physical source Gram lower bound, or spatial-only source coverage.",
+      "short_id": "PS4",
+      "chain": "physical_sources",
+      "credit": 1,
+      "recorded_trigger": "physical_sources/TRIGGERS.md",
+      "source_ledger": "physical_sources/SOURCES.md",
+      "chain_ledger": "physical_sources/EVENTS.json"
+    },
+    {
+      "id": "ETD34-PHYSICAL-SIGNED20-TD2",
+      "status": "PROVED-DRAFT",
+      "credit": 1,
+      "obstacle": "Diffuse all-link deformations evade support cardinality, and arbitrary pushforward marginals are not the original law.",
+      "sources": "S1, S2; inherited actual R1",
+      "return_result": "Accepted opposite-class subcouplings with two dominated original marginals pay squared displacement at least M(a−2epsilon); site-gauge optimization allowed.",
+      "proof": "transport_dynamics/TD2-ACTUAL-DISPLACEMENT.md",
+      "remaining": "No a priori accepted motion budget or entropy price for a candidate transport.",
+      "short_id": "TD2",
+      "chain": "transport_dynamics",
+      "recorded_trigger": "transport_dynamics/TRIGGERS.md",
+      "source_ledger": "transport_dynamics/SOURCES.md",
+      "chain_ledger": "transport_dynamics/EVENTS.json"
+    },
+    {
+      "id": "ETD34-PHYSICAL-SIGNED20-TD3",
+      "status": "PROVED-DRAFT",
+      "credit": 1,
+      "obstacle": "TD2 only sees the central plaquette stack and misses the nested surrounding geometry.",
+      "sources": "S3 plus self-contained non-Abelian path swaps; inherited actual R1",
+      "return_result": "Disjoint nested rectangles and L2 marginal domination give order M log beta canonical motion cost for order-one accepted mass; no low-field conditioning or independent plaquettes.",
+      "proof": "transport_dynamics/TD3-ANNULAR-MOTION.md",
+      "remaining": "Source insertion and independent center-lift coordinate changes remain unpaid here.",
+      "short_id": "TD3",
+      "chain": "transport_dynamics",
+      "recorded_trigger": "transport_dynamics/TRIGGERS.md",
+      "source_ledger": "transport_dynamics/SOURCES.md",
+      "chain_ledger": "transport_dynamics/EVENTS.json"
+    },
+    {
+      "id": "ETD34-PHYSICAL-SIGNED20-TD4",
+      "status": "PROVED-DRAFT",
+      "credit": 1,
+      "obstacle": "Source-free curvature means do not survive arbitrary admitted source tilts; separate face prices lose radius.",
+      "sources": "S4; inherited restricted actual R2 MGF and SP5 cycle source price",
+      "return_result": "A patch pays one source relative entropy H; H=o(sqrt(beta)) preserves radius beta^(1/4), including fixed cycle-rank/degree scalar Wilson sources.",
+      "proof": "transport_dynamics/TD4-SOURCE-ENTROPY.md",
+      "remaining": "Full growing physical source coverage and center-sensitive phase reserve.",
+      "short_id": "TD4",
+      "chain": "transport_dynamics",
+      "recorded_trigger": "transport_dynamics/TRIGGERS.md",
+      "source_ledger": "transport_dynamics/SOURCES.md",
+      "chain_ledger": "transport_dynamics/EVENTS.json"
+    },
+    {
+      "id": "ETD34-PHYSICAL-SIGNED20-TD5",
+      "status": "PROVED-DRAFT",
+      "credit": 1,
+      "obstacle": "Canonical annular geometry is not invariant under independent center-lift changes of each endpoint.",
+      "sources": "S5, S6; inherited actual R2 correlated tail",
+      "return_result": "Intrinsic SO(3)-link motion floor pi²M/768 outside a paid cellular-cycle bad event, uniform in center lifts and endpoint gauges; logarithmic strengthening withheld.",
+      "proof": "transport_dynamics/TD5-INTRINSIC-CENTER-QUOTIENT.md",
+      "remaining": "Intrinsic logarithmic strengthening, physical transport cost/rejection and signed cancellation.",
+      "short_id": "TD5",
+      "chain": "transport_dynamics",
+      "recorded_trigger": "transport_dynamics/TRIGGERS.md",
+      "source_ledger": "transport_dynamics/SOURCES.md",
+      "chain_ledger": "transport_dynamics/EVENTS.json"
+    },
+    {
+      "id": "ETD34-PHYSICAL-SIGNED20-TD6",
+      "status": "PROVED-DRAFT",
+      "credit": 1,
+      "obstacle": "The established geometric motion floor might be misused as a class-mixing or entropy obstruction.",
+      "sources": "S7, S8; exact derived torus handle integral and actual R1 d=2",
+      "return_result": "Full two-dimensional Wilson torus has bias tending to zero and maximal opposite-class coupling mass tending to one despite divergent mandatory canonical motion.",
+      "proof": "transport_dynamics/TD6-EXACT-WILSON-COUNTERCONTROL.md",
+      "remaining": "Actual four-dimensional accepted motion or entropy control at a physical scale.",
+      "short_id": "TD6",
+      "chain": "transport_dynamics",
+      "recorded_trigger": "transport_dynamics/TRIGGERS.md",
+      "source_ledger": "transport_dynamics/SOURCES.md",
+      "chain_ledger": "transport_dynamics/EVENTS.json"
+    }
+  ],
+  "zero_count_events": [
+    {
+      "chain": "transport_dynamics",
+      "id": "TD1",
+      "status": "INHERITED-DUPLICATE",
+      "credit": 0,
+      "obstacle": "Adaptive sparse proposals appear to evade a fixed-observation decoder.",
+      "return_result": "Reading ETD11 R10 revealed the same adaptive sparse-map obstruction already proved; abandoned as new work.",
+      "remaining": "No new theorem claimed."
+    }
+  ],
+  "additional_zero_count_items": [
+    "PS4 inherited temporal-flow reflection counterexample",
+    "PS5 inherited general spatial-flow unitary conjugacy",
+    "R1 ETD12 positive polynomial and general Perron envelope",
+    "public laboratory refresh, internal reviews, corrections and code replay",
+    "six deductions in concurrent ETD34 open-bridge pinning",
+    "publication and metadata updates"
+  ],
+  "accounting": "Four linked parallel obstacle/source/return chains; no sequential outside-model or individual numerical-check count. Stream execution order and failed duplicate triggers are preserved in their original ledgers.",
+  "status": "PROVED-DRAFT",
+  "physical_mass_gap": "OPEN"
+}
