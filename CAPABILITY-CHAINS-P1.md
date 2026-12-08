@@ -354,3 +354,31 @@ Second concurrent a7f40c5 adds a stronger same-tree-gauge toron hybrid obstructi
 Current companion gate: **P1-ACTUAL-WORD-FIBER-SIGNED-CAPACITY (OPEN)**. Keep the concurrent whole-path reference error Delta(max eta) on its same actual even law. Long bare-holonomy Haarization leaves original class normalization unpaid; isolated-edge detours do not automatically apply to the complete-seam private region. P2/P3, spatial extension and continuum physical matching remain OPEN.
 
 Twenty genuine events are counted once across W/A/WG/DS, with all read-only integration, internal cold review, repairs, replay and publication excluded. Eight scripts replayed successfully; no external independent model, Lean or interacting Wilson Gibbs certificate.
+
+## ETD30B — actual Gram moments to collective quotient transport (2026-12-08)
+
+Resolve live RESEARCH-STATE.json and read the
+[twenty-return packet](research/convergence-airy-gccr-20261206/etd30-signed-transport-20261208/README.md)
+with its [ETD29–31 integration](research/convergence-airy-gccr-20261206/etd30-signed-transport-20261208/CONCURRENT-INTEGRATION.md).
+Earlier gate names in this file are historical, not a request to reset
+the live priority.
+
+| Input card | Paid output | Remaining composition price |
+|---|---|---|
+| R1 periodic closing-tree elimination | Original unweighted energy estimate with matched powers and explicit prior price | Source/frozen-exterior/defect-interpolation extensions |
+| R2 closed-cochain reflection | Dyadic uniform-coordinate-prior actual scaled Gram moments and local endpoint remainders; new conservative joint tail | Whole-band relative normalization and arbitrary source/prior scope |
+| G4–G6 complete coherent strip | Minimum-manifold determinant, beta prefactor and bounded-s antipodal crossover | Growing graph/width uniformity and actual outer occupation |
+| W1–W5 actual signed/source adapters | Accuracy-dependent weak reserve, row-profile integration, normalized-source tails, full Gram and approximation budgets | Prove the actual quantitative profile and source family budgets |
+| H3/H5 fixed-anchor orbital chain | Full-tail all-common-source reference bound and true finite Wilson-chain angular price | Actual joint four-dimensional embedding, side-weight oscillation and anchor occupation |
+| Concurrent ETD31 original selected links | Actual joint conditional Haarization of specified bare long loops and paid word-shape comparison | Retained class scalar after the intended full-band quotient; fine-complement decoder is not preserved by further erasure |
+
+Primary gate: **P1-ACTUAL-COLLECTIVE-QUOTIENT-TRANSPORT**, with actual
+relative row-cut and mesoscopic weak-reserve routes. Use incoming ETD29's
+band-count-independent Delta(max eta) only on the unchanged actual even
+law. Keep T distinct from B=T*T when applying the ETD30 row-loss profile.
+Do not use a pinned reflection-amplitude fiber as a center-even G1 bridge.
+Do not turn local Gram accuracy into a global measure replacement or
+Gaussian noncommutation into an interacting mass scale. All physical
+source/spectrum and continuum gates remain OPEN.
+
+ETD30B final publication additionally preserves907ed433 (actual full word fiber) and b8080e9f (ETD32 paid skeleton / boundary entropy). [Late intake](research/convergence-airy-gccr-20261206/etd30-signed-transport-20261208/LATE-INTAKE.md) records the actual new objects, source and pin guards, and unchanged collective class problem. No incoming cycles or checker counts are added to ETD30B.

@@ -1,6 +1,20 @@
 # Unified AIRY–GCCR attack: source-weighted clock and physical boundary stability
 
-## Latest additive packet: ASR20 actual phase-cycle row reserve (2026-12-08)
+## Latest additive packet: ETD30B — actual Gram moments and signed transport (2026-12-08)
+
+Proof/data checkpoint: [225e6dd2](https://github.com/saigyujikingyo-png/yang-mills-math-tools/commit/225e6dd21bf81c0ffccbd47c58b6a7dac0b55e47). [Concurrent ASR20 index merge](etd30b-concurrent-asr-index-20261208/README.md) preserves both research lines.
+
+[Complete Chinese report and proofs](etd30-signed-transport-20261208/README.md) · [20-event ledger](etd30-signed-transport-20261208/EVENT-LEDGER.json) · [concurrent ETD29–31 integration](etd30-signed-transport-20261208/CONCURRENT-INTEGRATION.md) · [audit](etd30-signed-transport-20261208/AUDIT.md) · [executed checks](etd30-signed-transport-20261208/REPLAY.json).
+
+Twenty genuine linked returns R1–R4, G1–G6, W1–W5 and H1–H5 meet this group's inherited quota. Actual periodic Wilson energy bounds and a new restricted cochain-reflection proof pay local scaled Gram moments and isotropic endpoint mean remainders. Continuous-star and Gaussian-color controls prevent unpaid global replacements and overinterpretation of noncommutation. Complete coherent-band Morse–Bott/crossover asymptotics, accuracy-dependent weak profiles, full source-Gram budgets and fixed-anchor Wilson-chain transport are established in their stated scopes.
+
+Preserves the incoming [ETD29 orbit stability](etd29-orbit-stability-20261208/README.md), [ETD30 actual relative reflection/mincut](ETD30-RELATIVE-REFLECTION-SIGNED-MINCUT.md), and [ETD31 actual long holonomy/transport](ETD31-ACTUAL-LONG-HOLONOMY-TRANSPORT.md). The latest integration uses the sharp band-count-independent reference error, distinguishes actual bare-loop Haarization from retained class mass, and annotates six flux bits as 64 classes. Incoming author-local checker archives were not replayed or counted.
+
+Priority: **P1-ACTUAL-COLLECTIVE-QUOTIENT-TRANSPORT**, with actual row-loss/weak-reserve, signed Gram, source-coverage and physical matching gates still OPEN. Five main checkers executed; scoped same-model cross-review only. No new Lean, external-model audit, interacting Wilson Gibbs or physical mass-gap claim.
+
+[Late ETD30B integration](etd30-signed-transport-20261208/LATE-INTAKE.md) also preserves the full word-fiber packet below and [ETD32 paid skeleton / boundary entropy](ETD32-SKELETON-PINNING-BOUNDARY-ENTROPY.md) at b8080e9f. Their events and tests remain separately attributed.
+
+## Concurrent additive packet: ASR20 actual phase-cycle row reserve (2026-12-08)
 
 [Chinese main report](ASR20-ACTUAL-PHASE-CYCLE-ROW-RESERVE.md) · [complete packet](actual-signed-reserve-twenty-20261208/README.md) · [twenty-event ledger](https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/264a3e45d7f725b119e2b24fc198d1fce0ea4cd6/research/convergence-airy-gccr-20261206/actual-signed-reserve-twenty-20261208/EVENT-LEDGER.json) · [executed checks](https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/264a3e45d7f725b119e2b24fc198d1fce0ea4cd6/research/convergence-airy-gccr-20261206/actual-signed-reserve-twenty-20261208/REPLAY.json) · [scoped internal review](https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/264a3e45d7f725b119e2b24fc198d1fce0ea4cd6/research/convergence-airy-gccr-20261206/actual-signed-reserve-twenty-20261208/REVIEW.md).
 
@@ -12,7 +26,7 @@ Pinned proof commit: **264a3e45d7f725b119e2b24fc198d1fce0ea4cd6**. The separatel
 
 ---
 
-## Current additive packet: ETD30-WORD-FIBER (2026-12-08)
+## Concurrent additive packet: ETD30-WORD-FIBER (2026-12-08)
 
 [完整中文数学报告](ETD30-ACTUAL-WORD-FIBER-SIGNED-CAPACITY.md) · [proofs and code](etd30-word-fiber-signed-capacity-20261208/README.md) · [twenty genuine events](etd30-word-fiber-signed-capacity-20261208/EVENT-LEDGER.json) · [fresh eight-program replay](etd30-word-fiber-signed-capacity-20261208/CHECKS.json) · [concurrent integration and scope](etd30-word-fiber-signed-capacity-20261208/CONCURRENT-INTEGRATION.md).
 
@@ -25,7 +39,7 @@ Current gate: **P1-ACTUAL-WORD-FIBER-SIGNED-CAPACITY — OPEN**, alongside the e
 ---
 
 
-## Latest additive packet: ETD29-ORBIT-STABILITY (2026-12-08)
+## Previous additive packet: ETD29-ORBIT-STABILITY (2026-12-08)
 
 [Complete proofs and Chinese handoff](etd29-orbit-stability-20261208/README.md) · [late concurrent integration and bounded-source theorem](etd29-orbit-stability-20261208/LATE-INTEGRATION.md) · [internal review](etd29-orbit-stability-20261208/REVIEW.md) · [replay](etd29-orbit-stability-20261208/REPLAY.json) · [source intake](etd29-orbit-stability-20261208/SOURCES.md).
 

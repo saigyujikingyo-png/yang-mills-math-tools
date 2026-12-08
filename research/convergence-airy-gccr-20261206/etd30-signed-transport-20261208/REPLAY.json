@@ -1,0 +1,290 @@
+{
+  "date": "2026-12-08",
+  "status": "FIVE MAIN SCRIPTS EXECUTED AND PASSED",
+  "execution_scope": "Team executions actually performed in this active group; agent runs are not relabeled as independent root replays.",
+  "dependencies": [
+    "Python3.12",
+    "NumPy",
+    "SciPy",
+    "mpmath",
+    "SymPy"
+  ],
+  "runs": [
+    {
+      "script": "root/checks.py",
+      "execution_by": "root task",
+      "reported_exit_code": 0,
+      "reproduction_command": "python checks.py",
+      "reproduction_working_directory": "root",
+      "outputs": [
+        "root/CHECKS.json",
+        "root/checks.log"
+      ],
+      "script_sha256": "489182b356ea77b5742b76ca698503c31553d589766df905c4a3a2f1be21afe0",
+      "output_sha256": "54ca35944b17fe2bd113881a4ca1e19f81ba5191d9a79689375589aac66147c6",
+      "results": {
+        "scope": "finite geometry, exact pairing, continuous local controls; no Wilson Gibbs sampling",
+        "periodic_tree": {
+          "triangular_incidence_pairs": 3832,
+          "max_continuous_reconstruction_error": 2.1094237467877974e-15
+        },
+        "cochain_reflection": {
+          "all_twist_assignments": 64,
+          "cube_closure_cases": 65536,
+          "translated_flux_cases": 6144,
+          "half_flux_cases": 12288,
+          "cell_half_support_cases": 14336,
+          "dyadic_dissemination_cases": 320,
+          "maximum_face_multiplicity": 4
+        },
+        "partition_scalars": {
+          "scalar_parameter_cases": 7,
+          "c": "0.0860040918218653044917921405028365029148355630599415379588846",
+          "C0_d4": "115.603738936389988904019488963081975494141364734504638758388",
+          "C1_d4": "0.0231442999018053805711584497754015887616320133987084729197557"
+        },
+        "gaussian_friche": {
+          "exact_pairing_identities": 5,
+          "covariance_coefficients": {
+            "rho2": 432,
+            "rho4": 324
+          },
+          "quaternion_cases": 1200,
+          "Fricke_max_absolute_error": 7.434933338478292e-16,
+          "domination_max_positive_residual": 0.0,
+          "max_scaled_tangent_errors": {
+            "50": 0.22884665618394792,
+            "500": 0.02518365535402964,
+            "5000": 0.0025427481411760835,
+            "50000": 0.00025452008710884026
+          }
+        },
+        "continuous_star_hellinger": {
+          "gamma_mean_r": "-1/16",
+          "gamma_variance_r": "3/32",
+          "continuous_parameter_cases": 8,
+          "precision_digits": 55
+        },
+        "runtime": {
+          "python": "3.12.16",
+          "numpy": "2.3.5",
+          "mpmath": "1.3.0",
+          "seconds": 23.806307992000256
+        },
+        "all_checks_pass": true
+      },
+      "independent_root_replay_of_agent_run": null
+    },
+    {
+      "script": "gram/checks.py",
+      "execution_by": "gram task agent",
+      "reported_exit_code": 0,
+      "reproduction_command": "python checks.py",
+      "reproduction_working_directory": "gram",
+      "outputs": [
+        "gram/CHECKS.json",
+        "gram/checks.log"
+      ],
+      "script_sha256": "46fc698aa4058f5e6b04cd7fc2b9dfab7299fa2143e22dae5a8ebe370e97bab5",
+      "output_sha256": "e5263b6ad49895c1fb211f6a4d040f64b83d3e74e80da099d1e9868a4c85b174",
+      "results": {
+        "seed": 2026120830,
+        "scope": "finite deterministic checks; no interacting Wilson Gibbs samples; no Lean; no interval arithmetic",
+        "G1_exact_row_TV": {
+          "rational_cases": 240,
+          "sharp_two_state_case": "TV=4/5, cross-ratio=81",
+          "passed": true
+        },
+        "G1_full_bridge": {
+          "cases": 32,
+          "quadrature_nodes": 64,
+          "max_thermodynamic_identity_error": 3.3803507326054865e-16,
+          "max_actual_to_influence_bound": 0.3616670939609248,
+          "passed": true,
+          "arithmetic": "ordinary floating; full discrete path sums by transfer matrices"
+        },
+        "G2_quadratic_capacity": {
+          "exact_rational_cases": 180,
+          "passed": true,
+          "quantity": "complete Gaussian log-ratio difference via exact Schur complement/effective path conductance"
+        },
+        "G3_quartic_bridge": {
+          "quadrature_cases_w2_d1": 45,
+          "reported_quadrature_error_max": 3.9672035396178024e-12,
+          "max_actual_to_bound": 0.996189428501924,
+          "exact_Gaussian_moment_cases": 108,
+          "passed": true,
+          "arithmetic": "SciPy deterministic 1D quadrature; Fraction moment identities; not a Wilson model"
+        },
+        "G4_actual_full_band": {
+          "exact_rational_w3_M16_rank_B": 31,
+          "exact_zero_modes_in_full_Hessian": 2,
+          "finite_difference_cases": 60,
+          "max_finite_difference_error": 4.881459911842967e-07,
+          "passed": true,
+          "scope": "all transverse edges of 4x4 torus retained; coherent deterministic exterior, no outer probability"
+        },
+        "G5_SU2_character_chain": {
+          "cases": 16,
+          "mpmath_decimal_digits": 150,
+          "largest_log10_relative_character_tail": -187.0488452062268,
+          "max_relative_det_identity_error": 3.0549363634996047e-150,
+          "passed": true,
+          "scope": "auxiliary M=1 exact character formula evaluated at high precision, not transverse Wilson integration; Bessel evaluations not interval-certified"
+        },
+        "all_passed": true
+      },
+      "independent_root_replay_of_agent_run": false
+    },
+    {
+      "script": "gram/crossover_checks.py",
+      "execution_by": "gram task agent",
+      "reported_exit_code": 0,
+      "reproduction_command": "python crossover_checks.py",
+      "reproduction_working_directory": "gram",
+      "outputs": [
+        "gram/CROSSOVER-CHECKS.json",
+        "gram/crossover-checks.log"
+      ],
+      "script_sha256": "c385ea5dd0aa879dc48b11bcc1e243df02ff1f96be2f8b9a4a1436608e614b98",
+      "output_sha256": "b3a62b371ba40a7d042cda96d78d9b700a23fc170bcb4026c9ecd3d36e206acf",
+      "results": {
+        "scope": "G6 fixed-geometry diagnostic; no interacting Gibbs samples; no interval certificate",
+        "boundary_tilt": {
+          "cases": 80,
+          "M": 16,
+          "max_log_identity_error": 5.066169705969514e-12,
+          "arithmetic": "ordinary floating identity test with every transverse edge retained",
+          "passed": true
+        },
+        "character_crossover": {
+          "cases": 54,
+          "mpmath_digits": 180,
+          "largest_relative_character_tail": "7.5229299e-230",
+          "passed": true,
+          "scope": "auxiliary M=1; bounded s grid is a diagnostic, analytic uniformity proved separately"
+        },
+        "all_passed": true
+      },
+      "independent_root_replay_of_agent_run": false
+    },
+    {
+      "script": "weak_source/checks.py",
+      "execution_by": "weak/source task agent",
+      "reported_exit_code": 0,
+      "reproduction_command": "python checks.py",
+      "reproduction_working_directory": "weak_source",
+      "outputs": [
+        "weak_source/checks.json",
+        "weak_source/checks.log"
+      ],
+      "script_sha256": "d5c38dd61df7fb340f4e681ddcd6c7ef0659b2024a4a5c3f001ec0c09ed57131",
+      "output_sha256": "e2b40bc98f6c3fd448192d94f8fb9c8a9b0ed8d01aa9c3c7643ab5a05b53d4ed",
+      "results": {
+        "status": "ALL CHECKS PASS",
+        "seed": 2026120830,
+        "exact_counts": {
+          "W1_exact_actual_weighted_kernel_cap_cases": 1024,
+          "W2_exact_rare_event_normalization_controls": 5,
+          "W3_exact_UI_failure_source_mass_cases": 5,
+          "W4_exact_rare_span_Gram_controls": 8
+        },
+        "numeric_counts": {
+          "W1_numeric_inhomogeneous_profile_products": 400,
+          "W1_numeric_target_tolerance_bounds": 1600,
+          "W1_numeric_polynomial_profile_bounds": 1200,
+          "W1_numeric_nonlinear_rate_sequences": 120,
+          "W1_rare_profile_checkpoints": 18,
+          "W2_numeric_normalized_source_tilts": 240,
+          "W2_numeric_rare_conditioning_entropy_checks": 5,
+          "W3_numeric_actual_Lp_steps": 1552,
+          "W3_numeric_actual_Orlicz_steps": 388,
+          "W3_numeric_terminal_clipping_bounds": 500,
+          "W3_numeric_terminal_Lp_lifts": 400,
+          "W3_numeric_terminal_Orlicz_lifts": 400,
+          "W3_numeric_exterior_Lp_lifts": 400,
+          "W3_numeric_square_tail_bounds": 500,
+          "W3_numeric_normalized_Bernoulli_Lp_checks": 15,
+          "W4_numeric_complex_source_Gram_cases": 160,
+          "W4_numeric_terminal_Gram_cases": 80,
+          "W5_numeric_actual_projection_coverage_cases": 120,
+          "W5_strictly_positive_even_kernel_rare_source_cases": 5,
+          "W5_numeric_continuous_SU2_gauge_source_cases": 80,
+          "W5_numeric_weighted_SU2_Haar_Gram_quadratures": 6
+        },
+        "maximum_positive_inequality_residual": 2.220446049250313e-16,
+        "maximum_scaled_equality_residual": 1.5307439316103455e-08,
+        "scope": "Finite exact rational and floating-point controls; no interacting Wilson Gibbs samples, no proof-kernel run, no uniform Wilson profile, source-tail estimate, or physical mass-gap conclusion."
+      },
+      "independent_root_replay_of_agent_run": false
+    },
+    {
+      "script": "holonomy/checks.py",
+      "execution_by": "holonomy task agent",
+      "reported_exit_code": 0,
+      "reproduction_command": "python checks.py",
+      "reproduction_working_directory": "holonomy",
+      "outputs": [
+        "holonomy/CHECKS.json",
+        "holonomy/checks.log"
+      ],
+      "script_sha256": "0bf3b0d52e0b0d3e29e4112c7bdf8b5d8cf33eecf4041319006ff63991c553fe",
+      "output_sha256": "8af1fbb5e2f348720c7763016d19b363b45f1484b5dace615293183bdbc842a3",
+      "results": {
+        "status": "PASS",
+        "scope": "exact rational finite algebra and floating continuous group/orbit controls; no interacting Wilson sampling",
+        "python": "3.12.16",
+        "numpy": "2.3.5",
+        "scipy": "1.17.0",
+        "counts": {
+          "exact_rational": {
+            "support": 80,
+            "zero_trace_flip": 80,
+            "common_gauge_word": 80,
+            "fricke_identity": 80
+          },
+          "H1_continuous_full_matrix_integrals": 16,
+          "H1_angle_grids_even_dimensions_2_through_400": 151,
+          "H2_two_orbit_character_moments": 128,
+          "H3_four_anchor_backgrounds": 4,
+          "H3_positive_terminal_quadratures": 28,
+          "H4_SU2_fiber_vs_S2_heat_integrals": 25,
+          "H5_exact_Wilson_axis_character_moments": 102,
+          "H5_Wilson_fiber_integrals": 30
+        },
+        "errors": {
+          "H1_schur_max_abs": 2.162791304566299e-15,
+          "H2_uniform_trace_moment_max_abs": 3.058230751973312e-14,
+          "H3_closed_vs_4096_modes_max_abs": 3.6792442426047955e-08,
+          "H4_heat_projection_max_abs": 8.881784197001252e-16,
+          "H5_axis_moment_max_abs": 1.1390888232654106e-13,
+          "H5_Wilson_fiber_max_abs": 1.4210854715202004e-13
+        },
+        "script_sha256": "0bf3b0d52e0b0d3e29e4112c7bdf8b5d8cf33eecf4041319006ff63991c553fe"
+      },
+      "independent_root_replay_of_agent_run": false
+    }
+  ],
+  "retained_initial_diagnostic": "gram/hessian-diagnostic.log",
+  "diagnostic_resolution": "Interrupted slow unnormalized symbolic rank elimination replaced by normalized exact Fraction elimination; completed mathematical checks passed.",
+  "new_R2_joint_tail_corollary": "Analytic proof and separately tasked primary-text review; no additional numerical replay claimed.",
+  "concurrent_ETD29_30_31_author_archives_replayed": false,
+  "no_production_Wilson_Gibbs": true,
+  "no_Lean_kernel_run": true,
+  "no_interval_certification": true,
+  "no_external_model_execution": true,
+  "physical_mass_gap": "OPEN",
+  "auxiliary_exact_scalar_checks": [
+    {
+      "script": "root/rounding_check.py",
+      "executed_by": "root task",
+      "exit_code": 0,
+      "output": "root/ROUNDING-CHECK.json",
+      "status": "PASS",
+      "scope": "Outward numerical display constants from exact rational Machin/character envelopes; no added ETD cycle.",
+      "script_sha256": "fa4e34eeaea59c567156b18ae32e7e680b195ad6efb686be7c975c9b1baf6903",
+      "output_sha256": "c09d4c0736b069889938511da7377377053f94cc3938fb5719e9b6d6dc520439"
+    }
+  ],
+  "late_word_fiber_and_ETD32_replayed_by_this_packet": false
+}

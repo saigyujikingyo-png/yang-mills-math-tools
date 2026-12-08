@@ -1,0 +1,147 @@
+{
+  "status": "PASS",
+  "scope": "exact rational finite algebra and floating continuous group/orbit controls; no interacting Wilson sampling",
+  "python": "3.12.16",
+  "numpy": "2.3.5",
+  "scipy": "1.17.0",
+  "counts": {
+    "exact_rational": {
+      "support": 80,
+      "zero_trace_flip": 80,
+      "common_gauge_word": 80,
+      "fricke_identity": 80
+    },
+    "H1_continuous_full_matrix_integrals": 16,
+    "H1_angle_grids_even_dimensions_2_through_400": 151,
+    "H2_two_orbit_character_moments": 128,
+    "H3_four_anchor_backgrounds": 4,
+    "H3_positive_terminal_quadratures": 28,
+    "H4_SU2_fiber_vs_S2_heat_integrals": 25,
+    "H5_exact_Wilson_axis_character_moments": 102,
+    "H5_Wilson_fiber_integrals": 30
+  },
+  "errors": {
+    "H1_schur_max_abs": 2.162791304566299e-15,
+    "H2_uniform_trace_moment_max_abs": 3.058230751973312e-14,
+    "H3_closed_vs_4096_modes_max_abs": 3.6792442426047955e-08,
+    "H4_heat_projection_max_abs": 8.881784197001252e-16,
+    "H5_axis_moment_max_abs": 1.1390888232654106e-13,
+    "H5_Wilson_fiber_max_abs": 1.4210854715202004e-13
+  },
+  "examples": {
+    "support_source_bias_ha4": 0.999329299739067,
+    "H2_same_a_point1_support": [
+      -0.98,
+      1.0
+    ],
+    "H3_a_point1_K5": {
+      "even_lower": 0.7615543820669628,
+      "odd_upper": 0.07301520253035405,
+      "bias_upper": 0.09587654440669201,
+      "sampled_max_ratio": 0.035217166083724584,
+      "uniform_series_tail_max": 0.00024909766860524435
+    },
+    "H4_heat": [
+      {
+        "t": 0.05,
+        "sharp_trace_zero_bias": 0.9998926304304002,
+        "orbit_uniform_error": 4.347202053734316,
+        "log10_degree64_tail_upper": -370.50739417733274
+      },
+      {
+        "t": 0.1,
+        "sharp_trace_zero_bias": 0.9650236569524494,
+        "orbit_uniform_error": 1.8622722982879922,
+        "log10_degree64_tail_upper": -743.1320596503243
+      },
+      {
+        "t": 0.25,
+        "sharp_trace_zero_bias": 0.4010779870896337,
+        "orbit_uniform_error": 0.41844263863105513,
+        "log10_degree64_tail_upper": -1861.0060560692943
+      },
+      {
+        "t": 0.5,
+        "sharp_trace_zero_bias": 0.05494522895468945,
+        "orbit_uniform_error": 0.05497763799222863,
+        "log10_degree64_tail_upper": -3724.1293834342446
+      },
+      {
+        "t": 1.0,
+        "sharp_trace_zero_bias": 0.001006387883517573,
+        "orbit_uniform_error": 0.0010063880724642629,
+        "log10_degree64_tail_upper": -7450.376038164144
+      }
+    ],
+    "H5_Wilson_chains": [
+      {
+        "beta": 0.25,
+        "N": 9,
+        "one_step_sharp_bias_rounded": 0.007782035557423594,
+        "one_step_bias_deficit": 0.9922179644425765,
+        "orbital_error_sum64": 1.5955329179961423e-23,
+        "log10_orbital_tail_after64_upper": -1408.0229145010708,
+        "geometric_E": 6.062571280531564e-22,
+        "universal_E": 0.002934462399035287,
+        "universal_four_chain_bias": 0.10749292299417035
+      },
+      {
+        "beta": 1.0,
+        "N": 14,
+        "one_step_sharp_bias_rounded": 0.11741312570133754,
+        "one_step_bias_deficit": 0.8825868742986626,
+        "orbital_error_sum64": 6.123768825037182e-20,
+        "log10_orbital_tail_after64_upper": -1125.260515987055,
+        "geometric_E": 1.3578368922303582e-17,
+        "universal_E": 0.002934462399035287,
+        "universal_four_chain_bias": 0.10749292299417035
+      },
+      {
+        "beta": 4.0,
+        "N": 35,
+        "one_step_sharp_bias_rounded": 0.8374237775380551,
+        "one_step_bias_deficit": 0.1625762224619449,
+        "orbital_error_sum64": 1.4653251631676167e-16,
+        "log10_orbital_tail_after64_upper": -824.8129692454852,
+        "geometric_E": 5.690069278221787e-13,
+        "universal_E": 0.002934462399035287,
+        "universal_four_chain_bias": 0.10749292299417035
+      },
+      {
+        "beta": 16.0,
+        "N": 118,
+        "one_step_sharp_bias_rounded": 0.9999977614794275,
+        "one_step_bias_deficit": 2.2385205723407833e-06,
+        "orbital_error_sum64": 1.929168606652946e-13,
+        "log10_orbital_tail_after64_upper": -642.2044432794816,
+        "geometric_E": 3.668423713118313e-10,
+        "universal_E": 0.002934462399035287,
+        "universal_four_chain_bias": 0.10749292299417035
+      },
+      {
+        "beta": 64.0,
+        "N": 451,
+        "one_step_sharp_bias_rounded": 1.0,
+        "one_step_bias_deficit": 6.419602037710392e-27,
+        "orbital_error_sum64": 1.3827934035411662e-12,
+        "log10_orbital_tail_after64_upper": -599.3440902234948,
+        "geometric_E": 1.6744398045473408e-09,
+        "universal_E": 0.002934462399035287,
+        "universal_four_chain_bias": 0.10749292299417035
+      },
+      {
+        "beta": 256.0,
+        "N": 1782,
+        "one_step_sharp_bias_rounded": 1.0,
+        "one_step_bias_deficit": 5.304446475762172e-110,
+        "orbital_error_sum64": 2.297054649704169e-12,
+        "log10_orbital_tail_after64_upper": -588.5390797847061,
+        "geometric_E": 2.455276852432418e-09,
+        "universal_E": 0.002934462399035287,
+        "universal_four_chain_bias": 0.10749292299417035
+      }
+    ]
+  },
+  "script_sha256": "0bf3b0d52e0b0d3e29e4112c7bdf8b5d8cf33eecf4041319006ff63991c553fe"
+}
+ALL HOLONOMY CHECKS PASS

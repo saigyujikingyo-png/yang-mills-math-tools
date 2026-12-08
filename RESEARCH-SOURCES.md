@@ -287,3 +287,26 @@ reusable; do not repeat the rejected unsigned-clock route as a fresh attack.
 Pinned OpenAI math231fff3d Family119 scope, Anthropic formal-math6bb031d7 README, and DeepMind superhuman cec5818b Aletheia README were actually fetched. Independent-noise assumptions are not transplanted to Wilson. These and the community normalization critique are methodology/scope refreshes, not extra ETD events, external model executions or Lean acceptance.
 
 Second concurrent intake: Magee-Puder arXiv1902.04873v2 introduction and Theorem1.1 reopened for the classical compact-group surface-word character moment. Distinct independent Haar inputs are essential. The incoming explicit SU2 two-commutator ratio was scoped-reviewed; actual Wilson realization and relative residual remain unpaid. [Review scope](research/convergence-airy-gccr-20261206/etd28b-concurrent-a7f40c5-20261208/README.md).
+
+## ETD30B — actual local moments, full-band asymptotics and source transport (2026-12-08)
+
+[Primary-source map](research/convergence-airy-gccr-20261206/etd30-signed-transport-20261208/sources/SOURCE-MAP.md)
+and [twenty-return ledger](research/convergence-airy-gccr-20261206/etd30-signed-transport-20261208/EVENT-LEDGER.json)
+record SciSpace discovery followed by primary passages: Chatterjee1602.01222v6,
+Faria da Veiga–O'Carroll2205.07376v2 SectionVI, Biskup math-ph/0610025v2
+closed-block chessboard, Ayanbayev et al.2108.04598v3 AppendixA, Isserlis/Wick
+and Sheffield Gaussian-field controls; bridge comparison and conditional
+Brascamp–Lieb; Ludewig's normal-bundle Laplace theorem and Temme's uniform
+asymptotics; weak Poincare profiles, source entropy, actual Gram envelopes
+and spin-network coverage; orbital character tails and exact Wilson
+stabilizer-fiber integration.
+
+The pinned three-laboratory methodology cards are reused with explicit
+provenance, not counted as new invocations or independent audits. New
+original-law RP applies only to the stated uniform coordinate-subgroup
+prior and dyadic source-free geometry. Reference asymptotics and chain
+mixing do not prove actual collective class balance. Incoming ETD29–31
+were separately attributed and scope-reviewed; their author-local
+checker archives were not replayed. No physical-gap theorem is imported.
+
+ETD30B final publication additionally preserves907ed433 (actual full word fiber) and b8080e9f (ETD32 paid skeleton / boundary entropy). [Late intake](research/convergence-airy-gccr-20261206/etd30-signed-transport-20261208/LATE-INTAKE.md) records the actual new objects, source and pin guards, and unchanged collective class problem. No incoming cycles or checker counts are added to ETD30B.

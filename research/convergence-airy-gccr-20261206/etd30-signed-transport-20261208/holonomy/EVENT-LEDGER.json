@@ -1,0 +1,118 @@
+{
+  "date": "2026-12-08",
+  "chain": "ETD30 conditional anchored holonomy / orbital transport",
+  "baseline_commit_supplied_by_parent": "e3581554d0722292821d91de3c0fea03be494dde",
+  "work_scope": "holonomy/ only; no governance edits or publication",
+  "counting_rule": "A cycle counts one newly exposed obstacle, an actual primary-source retrieval/read, and a substantive mathematical return with executed finite controls. Metadata fetches, source reopens, reviews, reruns, inherited lemmas and packaging are not extra cycles.",
+  "completed_cycles": 5,
+  "status": "Five linked finite compact-group/chain cycles completed; original interacting four-dimensional Wilson embedding and physical dynamics remain OPEN.",
+  "cycles": [
+    {
+      "id": "H1",
+      "trigger": "ETD28 independent-Haar word laws leave both the anchor holonomy law and the actual boundary law unpaid.",
+      "failed_shortcut": "Treat a retained rooted Q as another independent Haar letter.",
+      "primary_return": [
+        {
+          "source": "Magee–Puder arXiv:1902.04873v2",
+          "read": "Theorem 1.1; Section 2 matrix coefficient integration"
+        }
+      ],
+      "operation": "Perform exactly one Schur integral while keeping Q fixed; retain its full Fourier matrix instead of a scalar fully averaged moment.",
+      "new_result": "Conditional Fourier matrix chi_n(Q) rho_n(Q^-1)/n; exact Haar-L2 odd norm |Re Q|; exactly traceless anchors give an explicit measure-preserving center flip.",
+      "controls": "80 rational zero-trace flips; 16 continuous full-matrix integrals; 151 finite even-spin grids.",
+      "next_obstacle": "The bound is in the Haar Hilbert space; arbitrary actual terminal weighting may concentrate on singular support.",
+      "proof": "H1-CONDITIONAL-SCHUR.md",
+      "status": "PROVED-DRAFT"
+    },
+    {
+      "id": "H2",
+      "trigger": "H1's small odd Haar norm does not itself control an arbitrary positive boundary/source reweighting.",
+      "failed_shortcut": "Promote low-spin or L2 contraction, or mere absolute continuity, to a source-uniform class ratio.",
+      "primary_return": [
+        {
+          "source": "Alex Wright author manuscript Sums of Adjoint Orbits and L2–Singular Dichotomy for SU(m)",
+          "read": "Theorems 1.1–1.2; conjugacy supports and distinction between L2 and bounded density, pp. 1–2"
+        }
+      ],
+      "operation": "Compute exact translated conjugacy supports and the scalar interval of two independent orbital convolutions.",
+      "new_result": "For any nonzero trace a, one center law is mutually singular with the other and smooth positive W_h gives tanh(ha). For two nontraceless anchors, the absolutely continuous L2 density can still have an unmatched center cap and bias approaching one.",
+      "controls": "80 exact rational support identities; 128 character moment checks against the exact two-orbit trace-interval law.",
+      "next_obstacle": "A robust source bound requires a uniformly positive even density and control of the complete odd representation tail after sufficient convolution.",
+      "proof": "H2-SUPPORT-AND-SOURCE-NOGO.md",
+      "status": "PROVED-DRAFT / NO-GO"
+    },
+    {
+      "id": "H3",
+      "trigger": "H2 shows that two orbit factors may be L2 yet retain an all-source support obstruction.",
+      "failed_shortcut": "Discard high representations or use an absolute-continuity threshold as a minorization theorem.",
+      "primary_return": [
+        {
+          "source": "Hare–Wilson–Yee DOI 10.1017/S1446788700001841",
+          "read": "Section 5 orbital Fourier identity, Proposition 5.1 and Remark 5.1"
+        }
+      ],
+      "operation": "Apply the explicit SU(2) character formula to four fixed anchors; split parity and sum the entire n^-2 tail.",
+      "new_result": "p+>=1-(pi^2/8-1)/(1-a^2)^2 and |p-|<=o_K(a). Four arbitrary anchors |Re Q_j|<=0.1 yield every common positive terminal-source bias <=0.09587654440669201 with genuinely independent Haar conjugators.",
+      "controls": "Four fixed-anchor Fourier backgrounds, full analytic tail after 4096 modes, independent equal-anchor cubic formula, 28 positive terminal quadratures.",
+      "next_obstacle": "The uniform reference theorem still assumes Haar angular laws of independent conjugators.",
+      "proof": "H3-FOUR-ANCHORED-CONVOLUTIONS.md",
+      "status": "PROVED-DRAFT"
+    },
+    {
+      "id": "H4",
+      "trigger": "H3's conditional Haar hypothesis is an unpaid equilibrium replacement.",
+      "failed_shortcut": "Use gauge symmetry or an unspecified heat-time analogy to declare the conjugator axis uniform.",
+      "primary_return": [
+        {
+          "source": "Baudoin–Bonnefont arXiv:0802.3320v2",
+          "read": "Riemannian Delta in Section 2 and Section 3.2 equation (3.2), Lemma 3.3"
+        },
+        {
+          "source": "Alonso-Orán–Chamizo–Martínez–Mas DOI 10.1007/s13163-021-00417-8",
+          "read": "Theorems 1–2, full maximum-principle proof and Corollary 7"
+        }
+      ],
+      "operation": "Project the specified finite SU(2) heat law onto its conjugacy sphere, retain the exact angular spectrum and use radial monotonicity to locate the worst antipodal source.",
+      "new_result": "Sharp trace-zero source contrast c_t equals the odd/even spherical heat sums. Four near-traceless anchors have an explicit tanh(atanh c_K+4 atanh E_t) price at finite heat time; nonzero-trace single-factor singularity persists.",
+      "controls": "25 independent SU(2) fiber-versus-S2 expansion integrals; positive analytic tail recorded without underflow-as-zero.",
+      "next_obstacle": "An auxiliary geometric heat law is not yet the actual Wilson link/chain kernel.",
+      "proof": "H4-ORBITAL-HEAT-PRICE.md",
+      "status": "PROVED-DRAFT"
+    },
+    {
+      "id": "H5",
+      "trigger": "H4 has not identified its auxiliary heat dynamics with any original Wilson factor or paid omitted side couplings.",
+      "failed_shortcut": "Equate lattice length to heat time by analogy, or generate physical relative-axis motion by random gauge coordinates.",
+      "primary_return": [
+        {
+          "source": "Lüscher–Weisz arXiv:hep-lat/0108014v1",
+          "read": "Sections 3.2–3.3 equations (3.6)–(3.9), exact conditional normalization"
+        },
+        {
+          "source": "NIST DLMF 10.32.2 and 10.29.1–2",
+          "read": "Official Bessel integral and recurrences reopened"
+        }
+      ],
+      "operation": "Integrate the actual Wilson stabilizer fiber; derive exact I_(2l+1)/I1 orbit spectrum for a genuine open chain; retain every remaining class/boundary/source factor in an explicit comparison contract.",
+      "new_result": "h_beta(u)=I0(beta sqrt((1+u)/2))/F0(beta). Four independent length ceil((1+beta)log1024) Wilson chains with fixed anchors |Re Q_j|<=0.1 yield every common terminal-source bias <0.108. Residual oscillation Omega adds Omega/2 to the log odds. Gauge randomization acts as identity on the required rooted gauge-invariant words.",
+      "controls": "102 exact-Wilson-axis character moment quadratures; 30 Wilson fiber quadratures; six length/coupling envelopes; 80 exact common-gauge/Fricke controls.",
+      "next_obstacle": "Prove an actual four-dimensional conditional embedding with affordable integrated side-weight residual and adequate anchor occupation, then signed cancellation and physical source/spectrum matching.",
+      "proof": "H5-WILSON-ORBITAL-CHAIN.md",
+      "status": "PROVED-DRAFT for chain / OPEN for actual embedding"
+    }
+  ],
+  "reused_not_new": [
+    "ETD26 Bessel ratio argument, reproduced in H5",
+    "ETD28 positive odds comparison",
+    "ETD28 Fricke identity as an executed control",
+    "Previously recorded OAI-119-POSTERIOR, ANTHROPIC-DAG and GDM-DYADIC methodological cards"
+  ],
+  "execution_record": "CHECKS.json; checks.log; CHECK-RECORD.md",
+  "evidence_limits": [
+    "Same-session derivations and controls only",
+    "No external model dispatch or independent cross-model review",
+    "No Lean or interval arithmetic certificate",
+    "No sampling from the interacting four-dimensional Wilson measure",
+    "No actual Wilson mesoscopic transport or continuum mass gap claim"
+  ]
+}
