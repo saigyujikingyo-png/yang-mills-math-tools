@@ -1,0 +1,19 @@
+{
+  "scope": "Exact finite probability algebra and floating quadrature; no Wilson Gibbs sampling.",
+  "pairing_exact_cases": 256,
+  "conditional_cumulant": {
+    "cases": 128,
+    "nonzero_source_correction": 128
+  },
+  "orbit_classifier_exact_cases": 96,
+  "fixed_sign_homotopy": {
+    "cases": 64,
+    "max_abs_error": 2.220446049250313e-16,
+    "l2_adapter_cases": 64
+  },
+  "moving_observable_guard": {
+    "exact_derivative": "-5/24",
+    "omitted_score_only_result": "0"
+  },
+  "status": "ALL CHECKS PASS"
+}

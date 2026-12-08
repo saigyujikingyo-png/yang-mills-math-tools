@@ -1,0 +1,52 @@
+{
+  "date": "2026-12-08",
+  "base_commit": "09a6e00cb4e0a00bf80f17fb86662e703b468a88",
+  "python": "3.12.16",
+  "numpy": "2.3.5",
+  "scipy": "1.17.0",
+  "commands": [
+    {
+      "command": "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python checks/orbit_erasure_checks.py",
+      "working_directory": "research/convergence-airy-gccr-20261206/etd28-quotient-gram-20261208",
+      "exit_code": 0,
+      "status": "PASS",
+      "log": "checks/orbit_erasure_checks.log",
+      "results": "checks/orbit_erasure_results.json",
+      "evidence": "ordinary floating continuous diagnostic; no Wilson sampling"
+    },
+    {
+      "command": "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python checks/check_gram_control.py",
+      "working_directory": "research/convergence-airy-gccr-20261206/etd28-quotient-gram-20261208",
+      "exit_code": 0,
+      "status": "ALL CHECKS PASS",
+      "log": "checks/check_gram_control.log",
+      "results": "checks/gram_control_results.json",
+      "evidence": "ordinary floating continuous diagnostic; no Wilson sampling"
+    },
+    {
+      "command": "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python checks/fricke_gram_checks.py",
+      "working_directory": "research/convergence-airy-gccr-20261206/etd28-quotient-gram-20261208",
+      "exit_code": 0,
+      "status": "PASS",
+      "log": "checks/fricke_gram_checks.log",
+      "results": "checks/fricke_gram_results.json",
+      "evidence": "exact rational finite algebra"
+    },
+    {
+      "command": "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python checks/signed_interface_checks.py",
+      "working_directory": "research/convergence-airy-gccr-20261206/etd28-quotient-gram-20261208",
+      "exit_code": 0,
+      "status": "ALL CHECKS PASS",
+      "log": "checks/signed_interface_checks.log",
+      "results": "checks/signed_interface_results.json",
+      "evidence": "mixed exact rational algebra and floating quadrature"
+    }
+  ],
+  "limits": [
+    "No Lean run",
+    "No interval arithmetic",
+    "No interacting Wilson Gibbs samples",
+    "No uniform physical-scale inference from finite checks"
+  ],
+  "earlier_checks": "ETD27 conversation-only archive not replayed."
+}

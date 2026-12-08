@@ -9,13 +9,17 @@
   "live_branch_url": "https://github.com/saigyujikingyo-png/yang-mills-math-tools/tree/research/convergence-airy-gccr-20261206",
   "research_readme": "https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/research/convergence-airy-gccr-20261206/research/convergence-airy-gccr-20261206/README.md",
   "review_discussion": "https://github.com/saigyujikingyo-png/yang-mills-math-tools/pull/1",
-  "checkpoint": "81ca4851a5bf88ea1d340314e6699fdade6c9683",
-  "checkpoint_note": "Publication-parent checkpoint, not a self-reference to the result commit: ETD28 quotient/holonomy packet starts at ETD27 09a6e00c and incorporates the concurrent odd-transfer addition 81ca4851 unchanged. Resolve live branch HEAD for this result. Five genuine retrieval-and-reattack cycles in this packet; no claim of twenty. Statistical Wilson detector, signed physical contraction and P1/P2/P3 remain OPEN.",
+  "checkpoint": "a7f40c598a07e87b6ae8cca5f1bada058b23df69",
+  "checkpoint_note": "Publication-parent checkpoint for the additive ETD28 Gram/quotient packet: derivations began at ETD27 09a6e00; concurrent odd-transfer81ca4851 and quotient/commutator a7f40c59 are preserved with separate evidence. Resolve live HEAD for the final result commit. Five new genuine cycles here; inherited twenty quota unmet; actual dynamics and P1-P3 OPEN.",
   "read_first": [
     "AGENTS.md",
     "RESEARCH-WORKFLOW.md",
     "RESEARCH-SOURCES.md",
     "RESEARCH-STATE.json",
+    "research/convergence-airy-gccr-20261206/etd28-quotient-gram-20261208/README.md",
+    "research/convergence-airy-gccr-20261206/etd28-quotient-gram-20261208/HANDOFF-ZH.md",
+    "research/convergence-airy-gccr-20261206/etd28-quotient-gram-20261208/AUDIT.md",
+    "research/convergence-airy-gccr-20261206/etd28-quotient-gram-20261208/CONCURRENT-INTEGRATION.md",
     "research/convergence-airy-gccr-20261206/ETD28-QUOTIENT-DETECTOR-COMMUTATOR-CHANNEL.md",
     "research/convergence-airy-gccr-20261206/etd28-signed-quotient-20261208/README.md",
     "research/convergence-airy-gccr-20261206/etd28-signed-quotient-20261208/CONCURRENT-INTEGRATION.md",
@@ -63,6 +67,16 @@
   ],
   "gates": [
     {
+      "id": "P1-SIGNED-GRAM-QUOTIENT-REMAINDER",
+      "status": "OPEN",
+      "target": "Prove an actual common-Wilson boundary-information distribution or signed quotient sign-weight comparison after full-band integration; alternatively control the positive Gram reference class scalar and its same-source signed connected residual. Retain low alignment, weak defect layers, all original label priors and physical limit order. Deterministic w^-2 detector threshold does not imply a high-probability detector or erasure. P2/P3 remain separate.",
+      "dependencies": [
+        "research/convergence-airy-gccr-20261206/etd28-quotient-gram-20261208/README.md",
+        "research/convergence-airy-gccr-20261206/etd28-quotient-gram-20261208/proofs/SIGNED-REMAINDER.md",
+        "https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/09a6e00cb4e0a00bf80f17fb86662e703b468a88/research/convergence-airy-gccr-20261206/ETD27-SIGNED-GRAM-MULTIBAND-ORBIT.md"
+      ]
+    },
+    {
       "id": "P1-SIGNED-QUOTIENT-HOLONOMY-RESPONSE",
       "status": "OPEN",
       "target": "Bound the actual source-compatible signed posterior E[s|I] after complete ETD27 band integration, or prove actual statistical classification/overlap under its original quotient law. Retained original plaquette topology is cut but a nonlinear flat-field holonomy detector survives; small-curvature same-orbit completions defeat deterministic UV-only inference. Neither actual persistence nor erasure is proved. Pay full torus holonomy, actual hybrid factors, common source and class weights. Independent-Haar two-commutator reference requires an actual Wilson realization and paid r0/r1 residual. Couple to the concurrent actual odd-transfer gate without independent exterior substitution. P2/P3 and physical gap OPEN.",
@@ -78,8 +92,10 @@
       "target": "Concurrent draft: on actual conditional Wilson slice marginals and stipulated source support, prove physical-scale occupation of sum gamma_i delta_fr,i (or gamma_i p_fr,i) for signed Doob kernels, with rare modes and all boundary messages retained. Abstract ||T||^2<=1-gamma*delta_fr/8 alone does not pay even mixing or route disagreement. Sharp weak-reference substitution e_i=2eta_i/(1+sqrt(1-eta_i^2)) must retain the SAME actual even q_i. Toron hybrids and correlated-commutator controls forbid replacing these costs by local actual D_e or correct separate Haar marginals. Mere sign invariance of a nonlocal source is insufficient for the chain factorization: preserve outside-private support or pay an enlarged state/block realization.",
       "dependencies": [
         "https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/81ca4851a5bf88ea1d340314e6699fdade6c9683/research/convergence-airy-gccr-20261206/ETD28-CONDITIONAL-ODD-PARITY-FRUSTRATION.md",
-        "https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/research/convergence-airy-gccr-20261206/research/convergence-airy-gccr-20261206/etd28-signed-quotient-20261208/CONCURRENT-INTEGRATION.md"
-      ]
+        "https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/research/convergence-airy-gccr-20261206/research/convergence-airy-gccr-20261206/etd28-signed-quotient-20261208/CONCURRENT-INTEGRATION.md",
+        "research/convergence-airy-gccr-20261206/etd28-quotient-gram-20261208/CONCURRENT-INTEGRATION.md"
+      ],
+      "gram_comparison_scope": "The local weighted Gram action is distinct from a full weak-band kernel; its full-band replacement requires the paid relative log-integral condition in the ETD28 Gram reconciliation."
     },
     {
       "id": "P1-ACTUAL-AXIAL-PERIOD-COLLAR-SCALAR",
@@ -582,13 +598,13 @@
     "public_sources": "RESEARCH-SOURCES.md",
     "event_protocol": "https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/research/convergence-airy-gccr-20261206/research/convergence-airy-gccr-20261206/EVENT-TRIGGERED-DISTILLATION.md",
     "external_model_dispatch": "No assumption that external model sessions run; explicit handoff evidence required.",
-    "last_completed_cycle_ledger": "https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/5bce7b11f374f530d0be2089d85fb19f2b4c7ed9/research/convergence-airy-gccr-20261206/ETD25-CONTINUOUS-CROSS-CHAIN-COLLAR.md",
+    "last_completed_cycle_ledger": "research/convergence-airy-gccr-20261206/etd28-quotient-gram-20261208/EVENT-LEDGER.json",
     "minimum_genuine_etd_cycles_per_active_research_turn": 5,
     "cycle_definition": "Attack → concrete obstacle → actual public retrieval and distillation → reattack same gate; inner proof checks alone do not count. See §8.",
-    "previous_completed_cycle_ledger": "https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/b86f09784b965427c78fa8dfaa4fb15209ae5fb4/research/convergence-airy-gccr-20261206/ETD24-PROJECTED-MODULE-GROUPED-FIBER.md",
+    "previous_completed_cycle_ledger": "https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/5bce7b11f374f530d0be2089d85fb19f2b4c7ed9/research/convergence-airy-gccr-20261206/ETD25-CONTINUOUS-CROSS-CHAIN-COLLAR.md",
     "current_user_requested_minimum_genuine_etd_cycles": 20,
-    "last_completed_genuine_etd_cycles": 8,
-    "higher_quota_note": "Eight linked obstacle/source/return records, related retrieval grouped and inherited geometry explicitly separated. Prior twenty-return quota not filled. Literature intake alone, replays and publication add zero. No external model session.",
+    "last_completed_genuine_etd_cycles": 5,
+    "higher_quota_note": "ETD28 records five genuine linked cycles. The inherited requested minimum20 is unmet. Reviews/replays/publication count zero. Actual common-measure dynamics remains open.",
     "capability_chains": "CAPABILITY-CHAINS.md",
     "source_type_contract": "https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/32986a9493e9a47868ccb89311d043223e661ab4/research/convergence-airy-gccr-20261206/actual-bridge-scalar-twenty-20261207/ACTUAL-LAW-INTEGRATION.md",
     "collaboration_availability": {
@@ -612,24 +628,33 @@
   },
   "live_state_url": "https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/research/convergence-airy-gccr-20261206/RESEARCH-STATE.json",
   "latest_result": {
-    "id": "ETD28-QUOTIENT-DETECTOR-COMMUTATOR-CHANNEL",
+    "id": "ETD28-QUOTIENT-GRAM-SIGNED-REMAINDER",
     "status": "PROVED-DRAFT",
+    "date": "2026-12-08",
+    "base_commit": "09a6e00cb4e0a00bf80f17fb86662e703b468a88",
     "completed_genuine_etd_cycles": 5,
-    "scope": "Retained-plaquette ambient H2 obstruction, retained nonlinear flat holonomy detector and small-curvature same-orbit ambiguity; exact coherent band and U1 action controls; same-tree-gauge flat-toron integrated-star hybrid obstruction; sharp R<=min(8,4D/5) and sharp Mobius error; exact one-commutator entropy and two-independent-commutator 1/3 common-terminal-weight bound with 3^-k repetition, explicit residual contract and dependence counterexample; correct conditional-replica normalization. Actual Wilson detector probability, commutator realization and signed physical contraction OPEN.",
-    "proof": "https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/research/convergence-airy-gccr-20261206/research/convergence-airy-gccr-20261206/ETD28-QUOTIENT-DETECTOR-COMMUTATOR-CHANNEL.md",
-    "checks": "https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/research/convergence-airy-gccr-20261206/research/convergence-airy-gccr-20261206/etd28-signed-quotient-20261208/CHECK-RECORD.md",
-    "checks_json": "https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/research/convergence-airy-gccr-20261206/research/convergence-airy-gccr-20261206/etd28-signed-quotient-20261208/CHECKS.json",
-    "baseline": "09a6e00cb4e0a00bf80f17fb86662e703b468a88",
-    "publication_parent_checkpoint": "81ca4851a5bf88ea1d340314e6699fdade6c9683",
-    "concurrent_result": "https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/81ca4851a5bf88ea1d340314e6699fdade6c9683/research/convergence-airy-gccr-20261206/ETD28-CONDITIONAL-ODD-PARITY-FRUSTRATION.md",
-    "concurrent_scope": "Preserved parallel PROVED-DRAFT actual Doob odd-transfer and gamma*delta frustration interface. Read-only mathematical interface audit; its local conversation code/log was not retrieved or replayed and its counts are excluded from this packet. Center-sign invariance alone does not preserve nearest-neighbor Markov factorization for arbitrary nonlocal sources; keep the stated outside-source guard or enlarge/fuse states and recompute constants.",
-    "review_scope": "Three same-model subagents and primary-agent derivation/replay; no independent external-model or peer review, Lean, interval certificate, interacting Wilson Gibbs or independently re-proved ETD11 tail.",
+    "inherited_requested_minimum": 20,
+    "quota_met": false,
+    "scope": "Sharp full-band deterministic detector threshold and exact finite-beta fair boundary; coherent-band stiffness with explicit nonuniform entropy price; shared-anchor Gaussian hybrid obstruction; weighted Gram action and strong-window response bounds with weak-layer countercontrol; Fricke-Gram non-Abelian diagnostic; flat opposite-posterior equal-band control; exact same-source signed remainder and quotient-pairing interfaces. Actual class balance and P1-P3 OPEN.",
+    "proof": "research/convergence-airy-gccr-20261206/etd28-quotient-gram-20261208/README.md",
+    "handoff": "research/convergence-airy-gccr-20261206/etd28-quotient-gram-20261208/HANDOFF-ZH.md",
+    "ledger": "research/convergence-airy-gccr-20261206/etd28-quotient-gram-20261208/EVENT-LEDGER.json",
+    "checks": "research/convergence-airy-gccr-20261206/etd28-quotient-gram-20261208/REPLAY.json",
+    "audit": "research/convergence-airy-gccr-20261206/etd28-quotient-gram-20261208/AUDIT.md",
+    "review_scope": "Root plus three separately assigned same-team task agents, scoped analytical cross-checks. No external Fable/Neon/human review, Lean or Gibbs production.",
     "inherited_results": [
       "ETD27-SIGNED-GRAM-MULTIBAND-ORBIT",
       "ETD26-DOUBLE-SEAM-HAAR-BLOCK-RESPONSE",
-      "ETD25-CONTINUOUS-CROSS-CHAIN-COLLAR"
+      "ETD25B-PROJECTIVE-COLLECTIVE-DETECTOR"
     ],
-    "physical_mass_gap": "OPEN"
+    "physical_mass_gap": "OPEN",
+    "publication_parent": "a7f40c598a07e87b6ae8cca5f1bada058b23df69",
+    "concurrent_result_preserved": "ETD28-CONDITIONAL-ODD-PARITY-FRUSTRATION",
+    "concurrent_reconciliation": "research/convergence-airy-gccr-20261206/etd28-quotient-gram-20261208/CONCURRENT-INTEGRATION.md",
+    "concurrent_results_preserved": [
+      "ETD28-CONDITIONAL-ODD-PARITY-FRUSTRATION",
+      "ETD28-QUOTIENT-DETECTOR-COMMUTATOR-CHANNEL"
+    ]
   },
   "mathematical_results": [
     {
@@ -1128,6 +1153,69 @@
     }
   ],
   "recent_results": [
+    {
+      "id": "ETD28-QUOTIENT-GRAM-SIGNED-REMAINDER",
+      "status": "PROVED-DRAFT",
+      "date": "2026-12-08",
+      "base_commit": "09a6e00cb4e0a00bf80f17fb86662e703b468a88",
+      "completed_genuine_etd_cycles": 5,
+      "inherited_requested_minimum": 20,
+      "quota_met": false,
+      "scope": "Sharp full-band deterministic detector threshold and exact finite-beta fair boundary; coherent-band stiffness with explicit nonuniform entropy price; shared-anchor Gaussian hybrid obstruction; weighted Gram action and strong-window response bounds with weak-layer countercontrol; Fricke-Gram non-Abelian diagnostic; flat opposite-posterior equal-band control; exact same-source signed remainder and quotient-pairing interfaces. Actual class balance and P1-P3 OPEN.",
+      "proof": "research/convergence-airy-gccr-20261206/etd28-quotient-gram-20261208/README.md",
+      "handoff": "research/convergence-airy-gccr-20261206/etd28-quotient-gram-20261208/HANDOFF-ZH.md",
+      "ledger": "research/convergence-airy-gccr-20261206/etd28-quotient-gram-20261208/EVENT-LEDGER.json",
+      "checks": "research/convergence-airy-gccr-20261206/etd28-quotient-gram-20261208/REPLAY.json",
+      "audit": "research/convergence-airy-gccr-20261206/etd28-quotient-gram-20261208/AUDIT.md",
+      "review_scope": "Root plus three separately assigned same-team task agents, scoped analytical cross-checks. No external Fable/Neon/human review, Lean or Gibbs production.",
+      "inherited_results": [
+        "ETD27-SIGNED-GRAM-MULTIBAND-ORBIT",
+        "ETD26-DOUBLE-SEAM-HAAR-BLOCK-RESPONSE",
+        "ETD25B-PROJECTIVE-COLLECTIVE-DETECTOR"
+      ],
+      "physical_mass_gap": "OPEN",
+      "publication_parent": "a7f40c598a07e87b6ae8cca5f1bada058b23df69",
+      "concurrent_result_preserved": "ETD28-CONDITIONAL-ODD-PARITY-FRUSTRATION",
+      "concurrent_reconciliation": "research/convergence-airy-gccr-20261206/etd28-quotient-gram-20261208/CONCURRENT-INTEGRATION.md",
+      "concurrent_results_preserved": [
+        "ETD28-CONDITIONAL-ODD-PARITY-FRUSTRATION",
+        "ETD28-QUOTIENT-DETECTOR-COMMUTATOR-CHANNEL"
+      ]
+    },
+    {
+      "id": "ETD28-QUOTIENT-DETECTOR-COMMUTATOR-CHANNEL",
+      "status": "PROVED-DRAFT",
+      "completed_genuine_etd_cycles": 5,
+      "scope": "Retained-plaquette ambient H2 obstruction, retained nonlinear flat holonomy detector and small-curvature same-orbit ambiguity; exact coherent band and U1 action controls; same-tree-gauge flat-toron integrated-star hybrid obstruction; sharp R<=min(8,4D/5) and sharp Mobius error; exact one-commutator entropy and two-independent-commutator 1/3 common-terminal-weight bound with 3^-k repetition, explicit residual contract and dependence counterexample; correct conditional-replica normalization. Actual Wilson detector probability, commutator realization and signed physical contraction OPEN.",
+      "proof": "https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/research/convergence-airy-gccr-20261206/research/convergence-airy-gccr-20261206/ETD28-QUOTIENT-DETECTOR-COMMUTATOR-CHANNEL.md",
+      "checks": "https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/research/convergence-airy-gccr-20261206/research/convergence-airy-gccr-20261206/etd28-signed-quotient-20261208/CHECK-RECORD.md",
+      "checks_json": "https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/research/convergence-airy-gccr-20261206/research/convergence-airy-gccr-20261206/etd28-signed-quotient-20261208/CHECKS.json",
+      "baseline": "09a6e00cb4e0a00bf80f17fb86662e703b468a88",
+      "publication_parent_checkpoint": "81ca4851a5bf88ea1d340314e6699fdade6c9683",
+      "concurrent_result": "https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/81ca4851a5bf88ea1d340314e6699fdade6c9683/research/convergence-airy-gccr-20261206/ETD28-CONDITIONAL-ODD-PARITY-FRUSTRATION.md",
+      "concurrent_scope": "Preserved parallel PROVED-DRAFT actual Doob odd-transfer and gamma*delta frustration interface. Read-only mathematical interface audit; its local conversation code/log was not retrieved or replayed and its counts are excluded from this packet. Center-sign invariance alone does not preserve nearest-neighbor Markov factorization for arbitrary nonlocal sources; keep the stated outside-source guard or enlarge/fuse states and recompute constants.",
+      "review_scope": "Three same-model subagents and primary-agent derivation/replay; no independent external-model or peer review, Lean, interval certificate, interacting Wilson Gibbs or independently re-proved ETD11 tail.",
+      "inherited_results": [
+        "ETD27-SIGNED-GRAM-MULTIBAND-ORBIT",
+        "ETD26-DOUBLE-SEAM-HAAR-BLOCK-RESPONSE",
+        "ETD25-CONTINUOUS-CROSS-CHAIN-COLLAR"
+      ],
+      "physical_mass_gap": "OPEN",
+      "commit": "a7f40c598a07e87b6ae8cca5f1bada058b23df69",
+      "intake_by_this_packet": "Scoped algebra, group-integral and geometry compatibility review; no replay of its scripts and no additional ETD count."
+    },
+    {
+      "id": "ETD28-CONDITIONAL-ODD-PARITY-FRUSTRATION",
+      "status": "PROVED-DRAFT",
+      "date": "2026-12-08",
+      "commit": "81ca4851a5bf88ea1d340314e6699fdade6c9683",
+      "proof": "https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/81ca4851a5bf88ea1d340314e6699fdade6c9683/research/convergence-airy-gccr-20261206/ETD28-CONDITIONAL-ODD-PARITY-FRUSTRATION.md",
+      "scope": "Concurrent actual conditional Doob odd transfer; finite even-reserve times frustration norm bound; two-route experiment and same-actual-even-law weak-band substitution; continuous sign and rare-trap controls. Actual physical occupation and P1-P3 OPEN.",
+      "reported_linked_returns": 6,
+      "counting_note": "Incoming reported returns are not added to this packet's five genuine cycles; intake/review count zero.",
+      "review_scope": "Root plus three same-team agents scoped-reviewed R1-R6 on intake. Its conversation-only checker archive was unavailable and was not replayed.",
+      "reconciliation": "research/convergence-airy-gccr-20261206/etd28-quotient-gram-20261208/CONCURRENT-INTEGRATION.md"
+    },
     {
       "id": "ETD25-CONTINUOUS-CROSS-CHAIN-COLLAR",
       "status": "PROVED-DRAFT",
@@ -1639,15 +1727,23 @@
     }
   ],
   "starting_cycle_checkpoint": "09a6e00cb4e0a00bf80f17fb86662e703b468a88",
-  "concurrent_integration_checkpoint": "81ca4851a5bf88ea1d340314e6699fdade6c9683",
+  "concurrent_integration_checkpoint": "a7f40c598a07e87b6ae8cca5f1bada058b23df69",
   "research_readme_note": "The historical integrated research README is covered by an older SHA256SUMS manifest and remains byte-preserved. Current proof navigation is latest_result, read_first and the newly pinned packet README.",
   "current_attack_priority": [
-    "P1-SIGNED-QUOTIENT-HOLONOMY-RESPONSE",
+    "P1-SIGNED-GRAM-QUOTIENT-REMAINDER",
     "P1-ACTUAL-ODD-PARITY-FRUSTRATION",
+    "P1-SIGNED-QUOTIENT-HOLONOMY-RESPONSE",
+    "P1-SIGNED-GRAM-MULTIBAND-OCCUPATION",
     "P1-RELATIVE-PHYSICAL-CLASS-SCALAR",
     "P1-HEAT-COLLISION-RELATIVE",
     "P1-RES-RELATIVE-UNIFORM",
     "P1-PHYSICAL-HANDLE-CHANNEL",
     "P1-POSITIVE-HEAT-NETWORK"
+  ],
+  "previous_concurrent_integration_checkpoint": "81ca4851a5bf88ea1d340314e6699fdade6c9683",
+  "concurrent_integration_history": [
+    "8047981ee6b836a853928f6cfd9ead326ea46835",
+    "81ca4851a5bf88ea1d340314e6699fdade6c9683",
+    "a7f40c598a07e87b6ae8cca5f1bada058b23df69"
   ]
 }

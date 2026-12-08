@@ -1,0 +1,221 @@
+{
+  "scope": "ordinary floating diagnostics; no interval certification or Wilson Gibbs samples",
+  "uniform_star_cases": {
+    "total": 20000,
+    "h_ge_L_over_2": 10833,
+    "largest_lower_violation": 0.0,
+    "largest_upper_violation": 0.0
+  },
+  "response_reference_cases": {
+    "count": 10833,
+    "largest_lower_violation": 0.0,
+    "largest_upper_violation": 0.0
+  },
+  "abelian_shared_anchor_family": [
+    {
+      "c": 0.5,
+      "limits": {
+        "psi": 0.16666666666666666,
+        "beta_R": 0.05555555555555555,
+        "beta_D": 1.0,
+        "log_hybrid_ratio": -0.6666666666666666
+      },
+      "rows": [
+        {
+          "beta": 100.0,
+          "psi": 0.1663772780631234,
+          "beta_R": 0.055729197901976946,
+          "beta_D": 1.0006257824728415,
+          "Q": 0.16677096374558614,
+          "log_hybrid_ratio": -0.6653696632711217,
+          "activation_lower_bound": 0.4859165451942218
+        },
+        {
+          "beta": 1000.0,
+          "psi": 0.16663773111213231,
+          "beta_R": 0.05557291698332634,
+          "beta_D": 1.0000625078134817,
+          "Q": 0.16667708463527084,
+          "log_hybrid_ratio": -0.6665370299633651,
+          "activation_lower_bound": 0.486516318950331
+        },
+        {
+          "beta": 10000.0,
+          "psi": 0.16666377314686542,
+          "beta_R": 0.05555729166495382,
+          "beta_D": 1.0000062500892248,
+          "Q": 0.16666770834811448,
+          "log_hybrid_ratio": -0.666653703636257,
+          "activation_lower_bound": 0.48657622548254353
+        },
+        {
+          "beta": 100000.0,
+          "psi": 0.16666637733578682,
+          "beta_R": 0.05555572912818718,
+          "beta_D": 1.0000006249732962,
+          "Q": 0.1666667708380401,
+          "log_hybrid_ratio": -0.666665370343253,
+          "activation_lower_bound": 0.48658221541234425
+        }
+      ]
+    },
+    {
+      "c": 1.0,
+      "limits": {
+        "psi": 0.6666666666666666,
+        "beta_R": 0.2222222222222222,
+        "beta_D": 4.0,
+        "log_hybrid_ratio": -2.6666666666666665
+      },
+      "rows": [
+        {
+          "beta": 100.0,
+          "psi": 0.6670423484900994,
+          "beta_R": 0.22333792973618927,
+          "beta_D": 4.010050314704028,
+          "Q": 0.6683417191174592,
+          "log_hybrid_ratio": -2.665927902155545,
+          "activation_lower_bound": 0.9304651979035587
+        },
+        {
+          "beta": 1000.0,
+          "psi": 0.6667037564693601,
+          "beta_R": 0.22233337905586126,
+          "beta_D": 4.001000500312379,
+          "Q": 0.6668334167191403,
+          "log_hybrid_ratio": -2.666592612160457,
+          "activation_lower_bound": 0.9305114030239977
+        },
+        {
+          "beta": 10000.0,
+          "psi": 0.6666703708979185,
+          "beta_R": 0.2222333337842386,
+          "beta_D": 4.000100004999396,
+          "Q": 0.6666833341640401,
+          "log_hybrid_ratio": -2.6666592594556278,
+          "activation_lower_bound": 0.9305160340967054
+        },
+        {
+          "beta": 100000.0,
+          "psi": 0.6666670370614156,
+          "beta_R": 0.22222333337929,
+          "beta_D": 4.000010000027032,
+          "Q": 0.6666683332905292,
+          "log_hybrid_ratio": -2.6666659258771688,
+          "activation_lower_bound": 0.9305164973045684
+        }
+      ]
+    },
+    {
+      "c": 2.0,
+      "limits": {
+        "psi": 2.6666666666666665,
+        "beta_R": 0.8888888888888888,
+        "beta_D": 16.0,
+        "log_hybrid_ratio": -10.666666666666666
+      },
+      "rows": [
+        {
+          "beta": 100.0,
+          "psi": 2.693192892450952,
+          "beta_R": 0.9002133768830856,
+          "beta_D": 16.163282309383042,
+          "Q": 2.6938803848971453,
+          "log_hybrid_ratio": -10.736230808218352,
+          "activation_lower_bound": 0.9999782572634563
+        },
+        {
+          "beta": 1000.0,
+          "psi": 2.6692651211924385,
+          "beta_R": 0.8900020870137304,
+          "beta_D": 16.016032080224285,
+          "Q": 2.6693386800368506,
+          "log_hybrid_ratio": -10.673495322511371,
+          "activation_lower_bound": 0.9999768495264637
+        },
+        {
+          "beta": 10000.0,
+          "psi": 2.6669259844056796,
+          "beta_R": 0.8890000208205961,
+          "beta_D": 16.001600320079135,
+          "Q": 2.666933386673937,
+          "log_hybrid_ratio": -10.6673482862534,
+          "activation_lower_bound": 0.9999767067813834
+        },
+        {
+          "beta": 100000.0,
+          "psi": 2.6666925931349397,
+          "beta_R": 0.8889000001843783,
+          "beta_D": 16.000160003226682,
+          "Q": 2.666693333820389,
+          "log_hybrid_ratio": -10.666734816273674,
+          "activation_lower_bound": 0.999976692487309
+        }
+      ]
+    }
+  ],
+  "general_tangent_cases": {
+    "count": 500,
+    "largest_psi_error": 9.356848462260814e-06,
+    "largest_beta_R_error": 1.920675357869328e-05
+  },
+  "weak_layer_scope_control": [
+    {
+      "beta": 100.0,
+      "lambda": 0.0,
+      "Q": 0.0,
+      "Q_lambda": 8.0,
+      "beta_response_error": -5.992462251773478
+    },
+    {
+      "beta": 100.0,
+      "lambda": 0.01,
+      "Q": 0.07998400319934422,
+      "Q_lambda": 7.996800959744064,
+      "beta_response_error": -5.672558465270683
+    },
+    {
+      "beta": 1000.0,
+      "lambda": 0.0,
+      "Q": 0.0,
+      "Q_lambda": 8.0,
+      "beta_response_error": -5.999249624754732
+    },
+    {
+      "beta": 1000.0,
+      "lambda": 0.001,
+      "Q": 0.007999983999842825,
+      "Q_lambda": 7.999968000096001,
+      "beta_response_error": -5.967249720780998
+    },
+    {
+      "beta": 10000.0,
+      "lambda": 0.0,
+      "Q": 0.0,
+      "Q_lambda": 8.0,
+      "beta_response_error": -5.999924996267225
+    },
+    {
+      "beta": 10000.0,
+      "lambda": 0.0001,
+      "Q": 0.0007999999856181733,
+      "Q_lambda": 7.999999680000009,
+      "beta_response_error": -5.996724996339964
+    },
+    {
+      "beta": 100000.0,
+      "lambda": 0.0,
+      "Q": 0.0,
+      "Q_lambda": 8.0,
+      "beta_response_error": -5.999992499994278
+    },
+    {
+      "beta": 100000.0,
+      "lambda": 1e-05,
+      "Q": 8.000002706686046e-05,
+      "Q_lambda": 7.9999999968,
+      "beta_response_error": -5.999672499967801
+    }
+  ],
+  "status": "ALL CHECKS PASS"
+}
