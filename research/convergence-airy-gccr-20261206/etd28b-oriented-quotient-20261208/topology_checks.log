@@ -1,0 +1,158 @@
+{
+  "status": "PASS",
+  "baseline": "09a6e00cb4e0a00bf80f17fb86662e703b468a88",
+  "scope": "Exact binary incidence; floating continuous SU2 geometry; no Gibbs sample.",
+  "totals": {
+    "cochain_faces": 51072,
+    "cubes": 34048,
+    "planes": 1476,
+    "retained_links": 33408,
+    "floating_faces": 153216,
+    "gauge_orbit_links": 33408
+  },
+  "cases": [
+    {
+      "periods": [
+        4,
+        4,
+        4,
+        8
+      ],
+      "lower": 1,
+      "width": 2,
+      "counts": {
+        "cochain_faces": 3072,
+        "cubes": 2048,
+        "planes": 144,
+        "retained_links": 2032,
+        "floating_faces": 9216,
+        "gauge_orbit_links": 2032
+      },
+      "nonzero_faces": 32,
+      "cochain_support": 16,
+      "maximum_deficit": 0.9999999999999999,
+      "total_deficit": 31.999999999999996,
+      "max_quaternion_face_error": 8.881784197001252e-16
+    },
+    {
+      "periods": [
+        4,
+        4,
+        4,
+        8
+      ],
+      "lower": 1,
+      "width": 4,
+      "counts": {
+        "cochain_faces": 3072,
+        "cubes": 2048,
+        "planes": 144,
+        "retained_links": 2000,
+        "floating_faces": 9216,
+        "gauge_orbit_links": 2000
+      },
+      "nonzero_faces": 64,
+      "cochain_support": 16,
+      "maximum_deficit": 0.2928932188134524,
+      "total_deficit": 18.745166004060955,
+      "max_quaternion_face_error": 1.1102230246251565e-15
+    },
+    {
+      "periods": [
+        4,
+        6,
+        5,
+        12
+      ],
+      "lower": 1,
+      "width": 3,
+      "counts": {
+        "cochain_faces": 8640,
+        "cubes": 5760,
+        "planes": 254,
+        "retained_links": 5712,
+        "floating_faces": 25920,
+        "gauge_orbit_links": 5712
+      },
+      "nonzero_faces": 72,
+      "cochain_support": 24,
+      "maximum_deficit": 0.4999999999999999,
+      "total_deficit": 35.99999999999999,
+      "max_quaternion_face_error": 1.1102230246251565e-15
+    },
+    {
+      "periods": [
+        4,
+        6,
+        5,
+        12
+      ],
+      "lower": 1,
+      "width": 8,
+      "counts": {
+        "cochain_faces": 8640,
+        "cubes": 5760,
+        "planes": 254,
+        "retained_links": 5592,
+        "floating_faces": 25920,
+        "gauge_orbit_links": 5592
+      },
+      "nonzero_faces": 192,
+      "cochain_support": 24,
+      "maximum_deficit": 0.07612046748871326,
+      "total_deficit": 14.615129757832946,
+      "max_quaternion_face_error": 1.1102230246251565e-15
+    },
+    {
+      "periods": [
+        6,
+        4,
+        6,
+        16
+      ],
+      "lower": 1,
+      "width": 5,
+      "counts": {
+        "cochain_faces": 13824,
+        "cubes": 9216,
+        "planes": 340,
+        "retained_links": 9120,
+        "floating_faces": 41472,
+        "gauge_orbit_links": 9120
+      },
+      "nonzero_faces": 120,
+      "cochain_support": 24,
+      "maximum_deficit": 0.19098300562505255,
+      "total_deficit": 22.917960675006306,
+      "max_quaternion_face_error": 1.1102230246251565e-15
+    },
+    {
+      "periods": [
+        6,
+        4,
+        6,
+        16
+      ],
+      "lower": 1,
+      "width": 12,
+      "counts": {
+        "cochain_faces": 13824,
+        "cubes": 9216,
+        "planes": 340,
+        "retained_links": 8952,
+        "floating_faces": 41472,
+        "gauge_orbit_links": 8952
+      },
+      "nonzero_faces": 288,
+      "cochain_support": 24,
+      "maximum_deficit": 0.03407417371093169,
+      "total_deficit": 9.813362028748326,
+      "max_quaternion_face_error": 1.3322676295501878e-15
+    }
+  ],
+  "spectral_identity": {
+    "cases": 300,
+    "max_error": 2.6645352591003757e-15
+  },
+  "script_sha256": "8c169ccf943f8b5426701726ed14c8d576a7d63946fb58f9eadcb5a465635d2b"
+}
