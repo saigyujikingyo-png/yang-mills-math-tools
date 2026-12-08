@@ -1,5 +1,17 @@
 # Unified AIRY–GCCR attack: source-weighted clock and physical boundary stability
 
+## Latest additive packet: ASR20 actual phase-cycle row reserve (2026-12-08)
+
+[Chinese main report](ASR20-ACTUAL-PHASE-CYCLE-ROW-RESERVE.md) · [complete packet](actual-signed-reserve-twenty-20261208/README.md) · [twenty-event ledger](https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/264a3e45d7f725b119e2b24fc198d1fce0ea4cd6/research/convergence-airy-gccr-20261206/actual-signed-reserve-twenty-20261208/EVENT-LEDGER.json) · [executed checks](https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/264a3e45d7f725b119e2b24fc198d1fce0ea4cd6/research/convergence-airy-gccr-20261206/actual-signed-reserve-twenty-20261208/REPLAY.json) · [scoped internal review](https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/264a3e45d7f725b119e2b24fc198d1fce0ea4cd6/research/convergence-airy-gccr-20261206/actual-signed-reserve-twenty-20261208/REVIEW.md).
+
+The principal positive interface is the actual signed row potential **I-T* T >= M_(d+kappa4/8)**, built from a normalized positive four-cycle with the true edge marginals. It strengthens bounded-marker contraction without an assumed even spectral gap; actual mesoscopic occupation remains OPEN. Matched finite-period Wilson normalization gives source-free **O(1/beta)** mean energy without RP. Strong short-route tails remain conditional on inherited RP. Exact continuous conditional transport and an eleven-plaquette two-link counterexample expose old-context gluing failure. Actual non-Abelian long-loop/probe estimates retain the original sector scalar.
+
+Four linked five-event chains meet this packet's twenty-cycle count. RT4, review, replay, source refresh and concurrent intake have zero extra credit. Five final scripts exited zero; exact finite checks and floating diagnostics are separate. No outside independent model, Lean, interval certification, full Wilson Gibbs or inherited-tail audit was run. Full physical source/spectrum matching and the mass gap remain OPEN.
+
+Pinned proof commit: **264a3e45d7f725b119e2b24fc198d1fce0ea4cd6**. The separately authored ETD30-WORD-FIBER, ETD31 long-holonomy and ETD32 sparse-pinning work are preserved and credited in [the intake record](actual-signed-reserve-twenty-20261208/CONCURRENT-INTEGRATION.md). Main priority: **P1-ACTUAL-PHASE-CYCLE-ROW-OCCUPATION**, alongside the actual word-fiber signed-source and pinned-boundary alternatives.
+
+---
+
 ## Current additive packet: ETD30-WORD-FIBER (2026-12-08)
 
 [完整中文数学报告](ETD30-ACTUAL-WORD-FIBER-SIGNED-CAPACITY.md) · [proofs and code](etd30-word-fiber-signed-capacity-20261208/README.md) · [twenty genuine events](etd30-word-fiber-signed-capacity-20261208/EVENT-LEDGER.json) · [fresh eight-program replay](etd30-word-fiber-signed-capacity-20261208/CHECKS.json) · [concurrent integration and scope](etd30-word-fiber-signed-capacity-20261208/CONCURRENT-INTEGRATION.md).

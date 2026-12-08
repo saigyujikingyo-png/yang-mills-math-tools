@@ -9,19 +9,27 @@
   "live_branch_url": "https://github.com/saigyujikingyo-png/yang-mills-math-tools/tree/research/convergence-airy-gccr-20261206",
   "research_readme": "https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/research/convergence-airy-gccr-20261206/research/convergence-airy-gccr-20261206/README.md",
   "review_discussion": "https://github.com/saigyujikingyo-png/yang-mills-math-tools/pull/1",
-  "checkpoint": "0329d83a0ebe1fbab7baa1ee147ea8ee28cc2e58",
-  "checkpoint_note": "Publication-parent checkpoint for ETD30-WORD-FIBER, not a self-hash. Resolve live HEAD. Additive tree preserves all existing work through 0329d83a, including separately authored ETD30 reflection and ETD31 long-holonomy results. Full result IDs distinguish concurrent numbering.",
+  "checkpoint": "264a3e45d7f725b119e2b24fc198d1fce0ea4cd6",
+  "checkpoint_note": "Pinned ASR20 proof commit; navigation changes live in its subsequent additive commit. Resolve live branch HEAD for all concurrent work. All mathematical/released files preceding the publication parent are preserved.",
   "read_first": [
     "AGENTS.md",
     "RESEARCH-WORKFLOW.md",
     "RESEARCH-SOURCES.md",
     "RESEARCH-STATE.json",
+    "research/convergence-airy-gccr-20261206/actual-signed-reserve-twenty-20261208/README.md",
+    "research/convergence-airy-gccr-20261206/ASR20-ACTUAL-PHASE-CYCLE-ROW-RESERVE.md",
+    "research/convergence-airy-gccr-20261206/actual-signed-reserve-twenty-20261208/EVENT-LEDGER.json",
+    "research/convergence-airy-gccr-20261206/actual-signed-reserve-twenty-20261208/REVIEW.md",
+    "research/convergence-airy-gccr-20261206/actual-signed-reserve-twenty-20261208/VERIFICATION.md",
+    "research/convergence-airy-gccr-20261206/actual-signed-reserve-twenty-20261208/CONCURRENT-INTEGRATION.md",
+    "research/convergence-airy-gccr-20261206/actual-signed-reserve-twenty-20261208/LATE-INTAKE.md",
+    "research/convergence-airy-gccr-20261206/ETD32-SKELETON-PINNING-BOUNDARY-ENTROPY.md",
+    "research/convergence-airy-gccr-20261206/ETD31-ACTUAL-LONG-HOLONOMY-TRANSPORT.md",
     "research/convergence-airy-gccr-20261206/ETD30-ACTUAL-WORD-FIBER-SIGNED-CAPACITY.md",
     "research/convergence-airy-gccr-20261206/etd30-word-fiber-signed-capacity-20261208/README.md",
     "research/convergence-airy-gccr-20261206/etd30-word-fiber-signed-capacity-20261208/CONCURRENT-INTEGRATION.md",
     "research/convergence-airy-gccr-20261206/etd30-word-fiber-signed-capacity-20261208/EVENT-LEDGER.json",
     "research/convergence-airy-gccr-20261206/etd30-word-fiber-signed-capacity-20261208/CHECK-RECORD.md",
-    "research/convergence-airy-gccr-20261206/ETD31-ACTUAL-LONG-HOLONOMY-TRANSPORT.md",
     "research/convergence-airy-gccr-20261206/ETD30-RELATIVE-REFLECTION-SIGNED-MINCUT.md",
     "research/convergence-airy-gccr-20261206/etd29-orbit-stability-20261208/README.md",
     "research/convergence-airy-gccr-20261206/etd29-orbit-stability-20261208/LATE-INTEGRATION.md",
@@ -84,6 +92,58 @@
     "research/convergence-airy-gccr-20261206/etd28b-oriented-quotient-20261208/CONCURRENT-ETD28-RECONCILIATION.md"
   ],
   "gates": [
+    {
+      "id": "P1-ACTUAL-PHASE-CYCLE-ROW-OCCUPATION",
+      "status": "OPEN",
+      "target": "At a legal mesoscopic band scale and sufficiently large fixed physical geometry, prove source-compatible actual majority-row lower bounds for ell_i=d_i+kappa4_i/8 and a cutoff-uniform lower-tail bound on their cumulative reserve; or prove comparably strong signed cancellation with the actual full source/cap law.",
+      "proved_interfaces": [
+        "Actual two-bridge four-cycle with all four edge marginals D*pi^2",
+        "I-T*T >= multiplication by d+kappa4/8",
+        "Bounded-marker propagation epsilon+(1-epsilon)*sqrt(r+(1-r)*exp(-A))",
+        "Matched Wilson mean action O(1/beta) on logarithmic physical refinement without RP"
+      ],
+      "guards": [
+        "Actual occupation is not supplied by the abstract kernel theorem",
+        "Rare slow-source mass floor cannot be dropped; not a full L2 or physical spectrum theorem",
+        "Sufficiently short routes remain obstructed under inherited unaudited RP/joint-tail input",
+        "Actual even kernels, marginals, caps and source contract must agree; weak-reference substitution pays its one total Delta(max eta)",
+        "The finite phase-cycle inequality is group-blind until its actual SU2 dynamics are controlled"
+      ],
+      "dependencies": [
+        "https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/264a3e45d7f725b119e2b24fc198d1fce0ea4cd6/research/convergence-airy-gccr-20261206/actual-signed-reserve-twenty-20261208/row_occupation/REPORT.md",
+        "https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/264a3e45d7f725b119e2b24fc198d1fce0ea4cd6/research/convergence-airy-gccr-20261206/actual-signed-reserve-twenty-20261208/coarea_tail/REPORT.md"
+      ],
+      "physical_mass_gap": "OPEN"
+    },
+    {
+      "id": "P1-TARGET-COMMUTATOR-EMBEDDING-WITH-SCALAR",
+      "status": "OPEN",
+      "target": "Connect the original target m in an actual full Wilson kernel to a useful non-Abelian word channel while retaining or bounding all sector scalars, source weights, caps and representation tails. Actual loop smoothing and a new probe sign do not identify m.",
+      "dependencies": [
+        "https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/264a3e45d7f725b119e2b24fc198d1fce0ea4cd6/research/convergence-airy-gccr-20261206/actual-signed-reserve-twenty-20261208/commutator_realization/REPORT.md",
+        "research/convergence-airy-gccr-20261206/ETD30-ACTUAL-WORD-FIBER-SIGNED-CAPACITY.md"
+      ],
+      "physical_mass_gap": "OPEN"
+    },
+    {
+      "id": "P1-ACTUAL-QUOTIENT-TRANSPORT-OVERLAP",
+      "status": "OPEN",
+      "target": "Construct a genuine gauge-covariant parity-changing transport of retained quotient variables with enough actual bounded harmonic overlap. Pay the complete integrated scalar and current joint conditional messages; old-neighbor perfect local maps cannot be glued across interacting colors.",
+      "dependencies": [
+        "https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/264a3e45d7f725b119e2b24fc198d1fce0ea4cd6/research/convergence-airy-gccr-20261206/actual-signed-reserve-twenty-20261208/relative_transport/REPORT.md"
+      ],
+      "physical_mass_gap": "OPEN"
+    },
+    {
+      "id": "P1-PINNED-TRANSVERSE-BOUNDARY-TRANSPORT",
+      "status": "OPEN",
+      "target": "Preserve the incoming ETD32 paid sparse-pinning partition identity while jointly integrating or moving the retained boundary base-field H with all actual cell and boundary masses. Its fixed-H entropy obstruction is conditional on inherited ETD11; do not apply incompatible axial gauge fixes or dense raw pinning.",
+      "origin": "Concurrent ETD32, scoped intake only; no independent RP/decoder certification by ASR20.",
+      "dependencies": [
+        "https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/b8080e9fbaef0be7cc72b3100e0aa26975743482/research/convergence-airy-gccr-20261206/ETD32-SKELETON-PINNING-BOUNDARY-ENTROPY.md"
+      ],
+      "physical_mass_gap": "OPEN"
+    },
     {
       "id": "P1-ACTUAL-WORD-FIBER-SIGNED-CAPACITY",
       "status": "OPEN",
@@ -704,13 +764,13 @@
     "public_sources": "RESEARCH-SOURCES.md",
     "event_protocol": "https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/research/convergence-airy-gccr-20261206/research/convergence-airy-gccr-20261206/EVENT-TRIGGERED-DISTILLATION.md",
     "external_model_dispatch": "No assumption that external model sessions run; explicit handoff evidence required.",
-    "last_completed_cycle_ledger": "https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/research/convergence-airy-gccr-20261206/research/convergence-airy-gccr-20261206/etd30-word-fiber-signed-capacity-20261208/EVENT-LEDGER.json",
+    "last_completed_cycle_ledger": "https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/264a3e45d7f725b119e2b24fc198d1fce0ea4cd6/research/convergence-airy-gccr-20261206/actual-signed-reserve-twenty-20261208/EVENT-LEDGER.json",
     "minimum_genuine_etd_cycles_per_active_research_turn": 5,
     "cycle_definition": "Attack → concrete obstacle → actual public retrieval and distillation → reattack same gate; inner proof checks alone do not count. See §8.",
-    "previous_completed_cycle_ledger": "https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/research/convergence-airy-gccr-20261206/research/convergence-airy-gccr-20261206/etd29-orbit-stability-20261208/EVENT-LEDGER.json",
+    "previous_completed_cycle_ledger": "https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/research/convergence-airy-gccr-20261206/research/convergence-airy-gccr-20261206/etd30-word-fiber-signed-capacity-20261208/EVENT-LEDGER.json",
     "current_user_requested_minimum_genuine_etd_cycles": 20,
     "last_completed_genuine_etd_cycles": 20,
-    "higher_quota_note": "ETD30-WORD-FIBER completes twenty substantive attack/source/return events as four linked parallel chains W1-W5,A1-A5,WG1-WG5,DS1-DS5. The shared word discovery counts once. Review, replays, fixes, concurrent intake and publication count zero. This does not retroactively change older packets' counts or unmet quotas.",
+    "higher_quota_note": "ASR20 completes twenty genuine linked obstacle/source/return events in four parallel streams. RT4 is zero credit; RT6 supplies the fifth transport event. The separately authored ETD30-WORD-FIBER twenty-event ledger remains preserved; counts are not pooled or used to revise older shortfalls.",
     "capability_chains": "CAPABILITY-CHAINS.md",
     "source_type_contract": "https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/32986a9493e9a47868ccb89311d043223e661ab4/research/convergence-airy-gccr-20261206/actual-bridge-scalar-twenty-20261207/ACTUAL-LAW-INTEGRATION.md",
     "collaboration_availability": {
@@ -739,38 +799,60 @@
   },
   "live_state_url": "https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/research/convergence-airy-gccr-20261206/RESEARCH-STATE.json",
   "latest_result": {
-    "id": "ETD30-ACTUAL-WORD-FIBER-SIGNED-CAPACITY",
-    "short_id": "ETD30-WORD-FIBER",
+    "id": "ASR20-ACTUAL-PHASE-CYCLE-ROW-RESERVE",
     "status": "PROVED-DRAFT",
     "date": "2026-12-08",
     "completed_genuine_etd_cycles": 20,
     "user_required_minimum": 20,
     "quota_met": true,
-    "scope": "Four linked five-event chains: all-dimensional shared-generator word cancellation, non-Haar reflection and exact large-angle capacity; positive pairwise-Haar/directional/Gram-coupling countermodels; complete original-Wilson three-seam kernel and surviving integrated word fiber; paid positive overlap and class-map action; actual finite-source matrix pencil, nonnormal full-matrix propagation with complete leakage and uncertainty; concentrating-source and invisible-slow-mode quantifier controls. Actual Wilson moment/admission/source-tail estimates, physical spectral matching and mass gap remain OPEN.",
-    "proof": "https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/research/convergence-airy-gccr-20261206/research/convergence-airy-gccr-20261206/ETD30-ACTUAL-WORD-FIBER-SIGNED-CAPACITY.md",
-    "packet": "https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/research/convergence-airy-gccr-20261206/research/convergence-airy-gccr-20261206/etd30-word-fiber-signed-capacity-20261208/README.md",
-    "events": "https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/research/convergence-airy-gccr-20261206/research/convergence-airy-gccr-20261206/etd30-word-fiber-signed-capacity-20261208/EVENT-LEDGER.json",
-    "checks": "https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/research/convergence-airy-gccr-20261206/research/convergence-airy-gccr-20261206/etd30-word-fiber-signed-capacity-20261208/CHECKS.json",
-    "check_record": "https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/research/convergence-airy-gccr-20261206/research/convergence-airy-gccr-20261206/etd30-word-fiber-signed-capacity-20261208/CHECK-RECORD.md",
-    "review": "https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/research/convergence-airy-gccr-20261206/research/convergence-airy-gccr-20261206/etd30-word-fiber-signed-capacity-20261208/CONCURRENT-INTEGRATION.md",
-    "provenance": "https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/research/convergence-airy-gccr-20261206/research/convergence-airy-gccr-20261206/etd30-word-fiber-signed-capacity-20261208/PROVENANCE.json",
-    "checksum_manifest": "https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/research/convergence-airy-gccr-20261206/research/convergence-airy-gccr-20261206/etd30-word-fiber-signed-capacity-20261208/SHA256SUMS",
-    "initial_live_baseline": "e3581554d0722292821d91de3c0fea03be494dde",
-    "publication_parent": "0329d83a0ebe1fbab7baa1ee147ea8ee28cc2e58",
-    "validation_scope": "Eight final checkers freshly replayed with zero exit codes, empty stderr and unchanged script hashes. Exact integer/Fraction evidence is distinguished from quadrature and independent Haar Monte Carlo. Same-model team derivation and scoped review only.",
-    "no_lean": true,
-    "no_interacting_wilson_gibbs": true,
-    "no_independent_external_model_review": true,
-    "no_independent_etd11_tail_audit": true,
-    "physical_mass_gap": "OPEN",
-    "concurrent_results_preserved": [
-      "ETD29-ORBIT-STABILITY@6a3f88d1",
-      "ETD30-RELATIVE-REFLECTION-SIGNED-MINCUT@2585ba1c",
-      "ETD31-ACTUAL-LONG-HOLONOMY-TRANSPORT@0329d83a"
-    ],
-    "next_gate": "P1-ACTUAL-WORD-FIBER-SIGNED-CAPACITY"
+    "scope": "Actual normalized signed four-cycle row potential I-T*T >= M_(d+kappa4/8) and bounded-marker propagation; matched finite-period Wilson partition powers and O(1/beta) mean energy without RP; conditional growing-set action/short-route tails and paid finite-representation sources; exact actual conditional commutators, all-spin long-loop smoothing and retained sector scalar; bounded overlap and covariant S3 transport; genuine eleven-plaquette two-link old-context gluing obstruction with nonvanishing conditional KL limit. Actual mesoscopic occupation, full physical sources/spectrum and continuum mass gap remain OPEN.",
+    "proof": "https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/264a3e45d7f725b119e2b24fc198d1fce0ea4cd6/research/convergence-airy-gccr-20261206/ASR20-ACTUAL-PHASE-CYCLE-ROW-RESERVE.md",
+    "packet": "https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/264a3e45d7f725b119e2b24fc198d1fce0ea4cd6/research/convergence-airy-gccr-20261206/actual-signed-reserve-twenty-20261208/README.md",
+    "events": "https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/264a3e45d7f725b119e2b24fc198d1fce0ea4cd6/research/convergence-airy-gccr-20261206/actual-signed-reserve-twenty-20261208/EVENT-LEDGER.json",
+    "checks": "https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/264a3e45d7f725b119e2b24fc198d1fce0ea4cd6/research/convergence-airy-gccr-20261206/actual-signed-reserve-twenty-20261208/REPLAY.json",
+    "check_record": "https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/264a3e45d7f725b119e2b24fc198d1fce0ea4cd6/research/convergence-airy-gccr-20261206/actual-signed-reserve-twenty-20261208/VERIFICATION.md",
+    "review": "https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/264a3e45d7f725b119e2b24fc198d1fce0ea4cd6/research/convergence-airy-gccr-20261206/actual-signed-reserve-twenty-20261208/REVIEW.md",
+    "source_intake": "https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/264a3e45d7f725b119e2b24fc198d1fce0ea4cd6/research/convergence-airy-gccr-20261206/actual-signed-reserve-twenty-20261208/SOURCES.md",
+    "provenance": "https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/264a3e45d7f725b119e2b24fc198d1fce0ea4cd6/research/convergence-airy-gccr-20261206/actual-signed-reserve-twenty-20261208/PROVENANCE.json",
+    "checksum_manifest": "https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/264a3e45d7f725b119e2b24fc198d1fce0ea4cd6/research/convergence-airy-gccr-20261206/actual-signed-reserve-twenty-20261208/SHA256SUMS",
+    "concurrent_integration": "https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/264a3e45d7f725b119e2b24fc198d1fce0ea4cd6/research/convergence-airy-gccr-20261206/actual-signed-reserve-twenty-20261208/CONCURRENT-INTEGRATION.md",
+    "baseline": "2585ba1ca1a4ca6edbe2f1004f3b335e1f423bc8",
+    "publication_parent": "b8080e9fbaef0be7cc72b3100e0aa26975743482",
+    "proof_commit": "264a3e45d7f725b119e2b24fc198d1fce0ea4cd6",
+    "cycle_accounting": "Four linked five-event chains. RT4 optimal lift is a zero-count refinement; RT6 is a distinct actual Wilson gluing return. Sources refresh, reviews, checks, concurrent intake and publication add zero.",
+    "concurrent_overlap": "ETD31 long-loop Haarization overlaps CR3/CR5 and is credited without exclusive novelty. Incoming ETD30-WORD-FIBER and ETD32 are preserved and scoped, not added to this packet's cycle or execution count.",
+    "validation_scope": "Five final programs replayed with exit0; exact integer/Fraction checks distinguished from floating continuous diagnostics. Same-team/model-family scoped derivations only; no external independent model, Lean, interval proof, full Wilson Gibbs or inherited RP audit.",
+    "physical_occupation": "OPEN",
+    "physical_mass_gap": "OPEN"
   },
   "mathematical_results": [
+    {
+      "id": "ASR20-ACTUAL-PHASE-CYCLE-ROW-RESERVE",
+      "status": "PROVED-DRAFT",
+      "date": "2026-12-08",
+      "completed_genuine_etd_cycles": 20,
+      "user_required_minimum": 20,
+      "quota_met": true,
+      "scope": "Actual normalized signed four-cycle row potential I-T*T >= M_(d+kappa4/8) and bounded-marker propagation; matched finite-period Wilson partition powers and O(1/beta) mean energy without RP; conditional growing-set action/short-route tails and paid finite-representation sources; exact actual conditional commutators, all-spin long-loop smoothing and retained sector scalar; bounded overlap and covariant S3 transport; genuine eleven-plaquette two-link old-context gluing obstruction with nonvanishing conditional KL limit. Actual mesoscopic occupation, full physical sources/spectrum and continuum mass gap remain OPEN.",
+      "proof": "https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/264a3e45d7f725b119e2b24fc198d1fce0ea4cd6/research/convergence-airy-gccr-20261206/ASR20-ACTUAL-PHASE-CYCLE-ROW-RESERVE.md",
+      "packet": "https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/264a3e45d7f725b119e2b24fc198d1fce0ea4cd6/research/convergence-airy-gccr-20261206/actual-signed-reserve-twenty-20261208/README.md",
+      "events": "https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/264a3e45d7f725b119e2b24fc198d1fce0ea4cd6/research/convergence-airy-gccr-20261206/actual-signed-reserve-twenty-20261208/EVENT-LEDGER.json",
+      "checks": "https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/264a3e45d7f725b119e2b24fc198d1fce0ea4cd6/research/convergence-airy-gccr-20261206/actual-signed-reserve-twenty-20261208/REPLAY.json",
+      "check_record": "https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/264a3e45d7f725b119e2b24fc198d1fce0ea4cd6/research/convergence-airy-gccr-20261206/actual-signed-reserve-twenty-20261208/VERIFICATION.md",
+      "review": "https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/264a3e45d7f725b119e2b24fc198d1fce0ea4cd6/research/convergence-airy-gccr-20261206/actual-signed-reserve-twenty-20261208/REVIEW.md",
+      "source_intake": "https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/264a3e45d7f725b119e2b24fc198d1fce0ea4cd6/research/convergence-airy-gccr-20261206/actual-signed-reserve-twenty-20261208/SOURCES.md",
+      "provenance": "https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/264a3e45d7f725b119e2b24fc198d1fce0ea4cd6/research/convergence-airy-gccr-20261206/actual-signed-reserve-twenty-20261208/PROVENANCE.json",
+      "checksum_manifest": "https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/264a3e45d7f725b119e2b24fc198d1fce0ea4cd6/research/convergence-airy-gccr-20261206/actual-signed-reserve-twenty-20261208/SHA256SUMS",
+      "concurrent_integration": "https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/264a3e45d7f725b119e2b24fc198d1fce0ea4cd6/research/convergence-airy-gccr-20261206/actual-signed-reserve-twenty-20261208/CONCURRENT-INTEGRATION.md",
+      "baseline": "2585ba1ca1a4ca6edbe2f1004f3b335e1f423bc8",
+      "publication_parent": "b8080e9fbaef0be7cc72b3100e0aa26975743482",
+      "proof_commit": "264a3e45d7f725b119e2b24fc198d1fce0ea4cd6",
+      "cycle_accounting": "Four linked five-event chains. RT4 optimal lift is a zero-count refinement; RT6 is a distinct actual Wilson gluing return. Sources refresh, reviews, checks, concurrent intake and publication add zero.",
+      "concurrent_overlap": "ETD31 long-loop Haarization overlaps CR3/CR5 and is credited without exclusive novelty. Incoming ETD30-WORD-FIBER and ETD32 are preserved and scoped, not added to this packet's cycle or execution count.",
+      "validation_scope": "Five final programs replayed with exit0; exact integer/Fraction checks distinguished from floating continuous diagnostics. Same-team/model-family scoped derivations only; no external independent model, Lean, interval proof, full Wilson Gibbs or inherited RP audit.",
+      "physical_occupation": "OPEN",
+      "physical_mass_gap": "OPEN"
+    },
     {
       "id": "ETD30-ACTUAL-WORD-FIBER-SIGNED-CAPACITY",
       "short_id": "ETD30-WORD-FIBER",
@@ -2038,11 +2120,15 @@
       "proof": "https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/09a6e00cb4e0a00bf80f17fb86662e703b468a88/research/convergence-airy-gccr-20261206/ETD27-SIGNED-GRAM-MULTIBAND-ORBIT.md"
     }
   ],
-  "starting_cycle_checkpoint": "09a6e00cb4e0a00bf80f17fb86662e703b468a88",
-  "concurrent_integration_checkpoint": "0329d83a0ebe1fbab7baa1ee147ea8ee28cc2e58",
-  "research_readme_note": "Fresh latest-branch README retained with one additive ETD30-WORD-FIBER entry. All older proof packets, release manifests and historical result/qualification records remain. The new packet records scoped intake of concurrent ETD29-ORBIT-STABILITY, ETD30 reflection and ETD31 long-holonomy; separate-branch read-only material is not implicitly merged.",
+  "starting_cycle_checkpoint": "2585ba1ca1a4ca6edbe2f1004f3b335e1f423bc8",
+  "concurrent_integration_checkpoint": "b8080e9fbaef0be7cc72b3100e0aa26975743482",
+  "research_readme_note": "Additive ASR20 entry with pinned proof and verification links. Incoming word-fiber and skeleton-pinning results, all older gates and all release artifacts are retained.",
   "current_attack_priority": [
+    "P1-ACTUAL-PHASE-CYCLE-ROW-OCCUPATION",
     "P1-ACTUAL-WORD-FIBER-SIGNED-CAPACITY",
+    "P1-TARGET-COMMUTATOR-EMBEDDING-WITH-SCALAR",
+    "P1-ACTUAL-QUOTIENT-TRANSPORT-OVERLAP",
+    "P1-PINNED-TRANSVERSE-BOUNDARY-TRANSPORT",
     "P1-MESOSCOPIC-SIGNED-WEAK-RESERVE",
     "P1-ACTUAL-ODD-OVERLAP-OR-SPECTRAL-RESERVE",
     "P1-SIGNED-GRAM-QUOTIENT-REMAINDER",
@@ -2056,7 +2142,7 @@
     "P1-POSITIVE-HEAT-NETWORK",
     "P1-ORIENTED-QUOTIENT-SIGNED-SOURCE"
   ],
-  "previous_concurrent_integration_checkpoint": "e3581554d0722292821d91de3c0fea03be494dde",
+  "previous_concurrent_integration_checkpoint": "0329d83a0ebe1fbab7baa1ee147ea8ee28cc2e58",
   "concurrent_integration_history": [
     "8047981ee6b836a853928f6cfd9ead326ea46835",
     "81ca4851a5bf88ea1d340314e6699fdade6c9683",
@@ -2064,28 +2150,41 @@
     "e3581554d0722292821d91de3c0fea03be494dde",
     "6a3f88d10048c7ea004b506a67a53f89b7df93cb",
     "2585ba1ca1a4ca6edbe2f1004f3b335e1f423bc8",
-    "0329d83a0ebe1fbab7baa1ee147ea8ee28cc2e58"
+    "0329d83a0ebe1fbab7baa1ee147ea8ee28cc2e58",
+    "907ed433daecfd4f1077455d5f211dc6efa4c719",
+    "b8080e9fbaef0be7cc72b3100e0aa26975743482"
   ],
   "latest_companion_result": {
-    "id": "ETD28B-ORIENTED-QUOTIENT-SIGNED-SOURCE",
+    "id": "ETD30-ACTUAL-WORD-FIBER-SIGNED-CAPACITY",
+    "short_id": "ETD30-WORD-FIBER",
     "status": "PROVED-DRAFT",
-    "completed_genuine_etd_cycles": 5,
+    "date": "2026-12-08",
+    "completed_genuine_etd_cycles": 20,
     "user_required_minimum": 20,
-    "quota_met": false,
-    "scope": "Actual orbit posterior and source-factorization audit; full-band hidden cocycle/smooth completion with actual-law detection OPEN; exact integrated-star flat gauge-lock obstruction and relative hybrid Gram envelope; SO4 oriented-volume boundary completion; full source quadratic compression; actual signed conditional twist comparison and optimized capacity obstruction. Concurrent ETD28 R2-R4 reviewed and independently reconstructed under actual marginal/source hypotheses. All physical occupation, complete source/spectrum, volume/continuum and mass-gap gates OPEN.",
-    "proof": "https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/34ba90ce7261dc8df2830ec680eb6e3ddeb9eb6d/research/convergence-airy-gccr-20261206/ETD28B-ORIENTED-QUOTIENT-SIGNED-SOURCE.md",
-    "packet": "https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/34ba90ce7261dc8df2830ec680eb6e3ddeb9eb6d/research/convergence-airy-gccr-20261206/etd28b-oriented-quotient-20261208/README.md",
-    "events": "https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/34ba90ce7261dc8df2830ec680eb6e3ddeb9eb6d/research/convergence-airy-gccr-20261206/etd28b-oriented-quotient-20261208/EVENT-LEDGER.json",
-    "checks": "https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/34ba90ce7261dc8df2830ec680eb6e3ddeb9eb6d/research/convergence-airy-gccr-20261206/etd28b-oriented-quotient-20261208/REPLAY.json",
-    "review": "https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/34ba90ce7261dc8df2830ec680eb6e3ddeb9eb6d/research/convergence-airy-gccr-20261206/etd28b-oriented-quotient-20261208/CONCURRENT-ETD28-REVIEW.md",
-    "source_scope": "https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/34ba90ce7261dc8df2830ec680eb6e3ddeb9eb6d/research/convergence-airy-gccr-20261206/etd28b-oriented-quotient-20261208/PUBLIC-SOURCE-GUIDE.md",
-    "concurrent_preserved_commit": "81ca4851a5bf88ea1d340314e6699fdade6c9683",
-    "internal_review": "Scoped internal separate derivations and cross-review by same model family; no external model run or independent outside expert audit.",
+    "quota_met": true,
+    "scope": "Four linked five-event chains: all-dimensional shared-generator word cancellation, non-Haar reflection and exact large-angle capacity; positive pairwise-Haar/directional/Gram-coupling countermodels; complete original-Wilson three-seam kernel and surviving integrated word fiber; paid positive overlap and class-map action; actual finite-source matrix pencil, nonnormal full-matrix propagation with complete leakage and uncertainty; concentrating-source and invisible-slow-mode quantifier controls. Actual Wilson moment/admission/source-tail estimates, physical spectral matching and mass gap remain OPEN.",
+    "proof": "https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/research/convergence-airy-gccr-20261206/research/convergence-airy-gccr-20261206/ETD30-ACTUAL-WORD-FIBER-SIGNED-CAPACITY.md",
+    "packet": "https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/research/convergence-airy-gccr-20261206/research/convergence-airy-gccr-20261206/etd30-word-fiber-signed-capacity-20261208/README.md",
+    "events": "https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/research/convergence-airy-gccr-20261206/research/convergence-airy-gccr-20261206/etd30-word-fiber-signed-capacity-20261208/EVENT-LEDGER.json",
+    "checks": "https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/research/convergence-airy-gccr-20261206/research/convergence-airy-gccr-20261206/etd30-word-fiber-signed-capacity-20261208/CHECKS.json",
+    "check_record": "https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/research/convergence-airy-gccr-20261206/research/convergence-airy-gccr-20261206/etd30-word-fiber-signed-capacity-20261208/CHECK-RECORD.md",
+    "review": "https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/research/convergence-airy-gccr-20261206/research/convergence-airy-gccr-20261206/etd30-word-fiber-signed-capacity-20261208/CONCURRENT-INTEGRATION.md",
+    "provenance": "https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/research/convergence-airy-gccr-20261206/research/convergence-airy-gccr-20261206/etd30-word-fiber-signed-capacity-20261208/PROVENANCE.json",
+    "checksum_manifest": "https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/research/convergence-airy-gccr-20261206/research/convergence-airy-gccr-20261206/etd30-word-fiber-signed-capacity-20261208/SHA256SUMS",
+    "initial_live_baseline": "e3581554d0722292821d91de3c0fea03be494dde",
+    "publication_parent": "0329d83a0ebe1fbab7baa1ee147ea8ee28cc2e58",
+    "validation_scope": "Eight final checkers freshly replayed with zero exit codes, empty stderr and unchanged script hashes. Exact integer/Fraction evidence is distinguished from quadrature and independent Haar Monte Carlo. Same-model team derivation and scoped review only.",
     "no_lean": true,
-    "no_production_wilson_sampling": true,
+    "no_interacting_wilson_gibbs": true,
+    "no_independent_external_model_review": true,
+    "no_independent_etd11_tail_audit": true,
     "physical_mass_gap": "OPEN",
-    "second_concurrent_preserved_commit": "a7f40c598a07e87b6ae8cca5f1bada058b23df69",
-    "second_concurrent_integration_path": "research/convergence-airy-gccr-20261206/etd28b-concurrent-a7f40c5-20261208/README.md"
+    "concurrent_results_preserved": [
+      "ETD29-ORBIT-STABILITY@6a3f88d1",
+      "ETD30-RELATIVE-REFLECTION-SIGNED-MINCUT@2585ba1c",
+      "ETD31-ACTUAL-LONG-HOLONOMY-TRANSPORT@0329d83a"
+    ],
+    "next_gate": "P1-ACTUAL-WORD-FIBER-SIGNED-CAPACITY"
   },
   "concurrent_preserved_commits": [
     "81ca4851a5bf88ea1d340314e6699fdade6c9683",
@@ -2095,7 +2194,9 @@
     "e3581554d0722292821d91de3c0fea03be494dde",
     "6a3f88d10048c7ea004b506a67a53f89b7df93cb",
     "2585ba1ca1a4ca6edbe2f1004f3b335e1f423bc8",
-    "0329d83a0ebe1fbab7baa1ee147ea8ee28cc2e58"
+    "0329d83a0ebe1fbab7baa1ee147ea8ee28cc2e58",
+    "907ed433daecfd4f1077455d5f211dc6efa4c719",
+    "b8080e9fbaef0be7cc72b3100e0aa26975743482"
   ],
   "integrated_parallel_results": [
     {
