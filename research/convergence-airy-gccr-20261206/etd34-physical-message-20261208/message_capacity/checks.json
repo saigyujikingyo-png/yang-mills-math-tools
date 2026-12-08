@@ -1,0 +1,266 @@
+{
+  "status": "PASS",
+  "packet": "ETD34-message-capacity",
+  "baseline": "258468b8b26108fbc62546e775164deda46e52c3",
+  "code_sha256": "b3592438c440d0f7cf1a851c988cbca7f408bdc7e02f50d096dc5c85e0c19d2b",
+  "numpy_version": "2.3.5",
+  "scipy_version": "1.17.0",
+  "seed": 340812,
+  "thermal": {
+    "status": "PASS",
+    "kind": "NUMERICAL-DIAGNOSTIC",
+    "mean_cases": 196,
+    "all_coefficient_mgf_matrix_cases": 588,
+    "largest_mean_to_ceiling_ratio": 0.9990196031128299,
+    "largest_mgf_to_bound_ratio": 0.9996322379861338,
+    "laguerre_constants_degree_0_to_6": [
+      1.5,
+      4.08113883008419,
+      7.032899038147373,
+      10.182437613815926,
+      13.457678352057581,
+      16.82097007782838,
+      20.249916365870877
+    ],
+    "quadrature_doubling_absolute_difference": 2.3803181647963356e-12
+  },
+  "color_and_sources": {
+    "status": "PASS",
+    "geometry_kind": "EXACT-FINITE-INCIDENCE",
+    "geometry": [
+      {
+        "periods": [
+          4,
+          4,
+          4,
+          4
+        ],
+        "faces": 1536,
+        "colors_used": 8
+      },
+      {
+        "periods": [
+          4,
+          4,
+          6,
+          4
+        ],
+        "faces": 2304,
+        "colors_used": 8
+      },
+      {
+        "periods": [
+          5,
+          5,
+          5,
+          5
+        ],
+        "faces": 3750,
+        "colors_used": 12,
+        "maximum_face_incidence_degree": 18
+      }
+    ],
+    "conditional_matrix_kind": "NUMERICAL-DIAGNOSTIC",
+    "two_private_link_generalized_eigenvalue_cases": 15,
+    "complex_nonfactorized_source_cases": 180,
+    "largest_tensor_mgf_to_bound_ratio": 0.9948201281465827,
+    "unconditional_Wilson_independence_claimed": false
+  },
+  "action_gram": {
+    "status": "PASS",
+    "rational_six_star_identity_cases": 96,
+    "rational_kind": "EXACT-FINITE-IDENTITY",
+    "partition_constant_cases": 18,
+    "partition_constant_max_absolute_difference": 1.8189894035458565e-12,
+    "probability_tail_or_full_Gibbs_sampling": false
+  },
+  "original_star": {
+    "status": "PASS",
+    "original_lattice_periods": [
+      4,
+      4,
+      4,
+      4
+    ],
+    "original_faces": 1536,
+    "incident_faces": 6,
+    "distinct_independent_opposite_links": 6,
+    "full_action_comparison_cases": 8,
+    "maximum_absolute_action_error": 1.8562928971732617e-13,
+    "kind": "EXACT-INCIDENCE-AND-FLOATING-SU2-ACTION"
+  },
+  "entropy": {
+    "status": "PASS",
+    "kind": "NUMERICAL-DIAGNOSTIC",
+    "continuous_mixture_cases": 18,
+    "largest_chain_rule_error": 1.0658141036401503e-13,
+    "largest_source_tilt_label_half_error": 3.3306690738754696e-15,
+    "large_h_rows": [
+      {
+        "degree": 1,
+        "h": 1024,
+        "rare_log_probability": -13.92650730102401,
+        "label_KL": 6.2701069174230915,
+        "label_KL_over_L_log_h": 0.9045852155609879,
+        "plus_conditional_KL": 0.8845572164313562,
+        "plus_conditional_KL_limit": 0.8845574413081667,
+        "minus_conditional_KL": 7.15720491578801e-07
+      },
+      {
+        "degree": 2,
+        "h": 1024,
+        "rare_log_probability": -26.417930196101292,
+        "label_KL": 12.515817917492383,
+        "label_KL_over_L_log_h": 0.9028254221117747,
+        "plus_conditional_KL": 2.3657754310307695,
+        "plus_conditional_KL_limit": 2.3657763890730426,
+        "minus_conditional_KL": 2.859151135180153e-06
+      },
+      {
+        "degree": 3,
+        "h": 1024,
+        "rare_log_probability": -38.08964598960142,
+        "label_KL": 18.351675814240767,
+        "label_KL_over_L_log_h": 0.8825290563069028,
+        "plus_conditional_KL": 4.025396272674487,
+        "plus_conditional_KL_limit": 4.025398431082541,
+        "minus_conditional_KL": 6.42471433263646e-06
+      }
+    ],
+    "fixed_project_prior_counterexample_claimed": false
+  },
+  "capacity": {
+    "status": "PASS",
+    "kind": "NUMERICAL-DIAGNOSTIC",
+    "actual_full_polynomial_concentration_eigenvalue_cases": 35,
+    "largest_capacity_to_analytic_bound_ratio": 0.9999999996312507,
+    "fixed_degree_rows": [
+      {
+        "h": 16,
+        "degree": 0,
+        "capacity": 1.969299710686094e-05,
+        "analytic_bound": 0.0006230787220801953
+      },
+      {
+        "h": 16,
+        "degree": 2,
+        "capacity": 0.03755698868430328,
+        "analytic_bound": 0.2983854362192804
+      },
+      {
+        "h": 16,
+        "degree": 6,
+        "capacity": 0.9942257007379438,
+        "analytic_bound": 1.0
+      },
+      {
+        "h": 64,
+        "degree": 0,
+        "capacity": 8.894723206768705e-21,
+        "analytic_bound": 1.156196256723201e-18
+      },
+      {
+        "h": 64,
+        "degree": 2,
+        "capacity": 5.6591109067212326e-15,
+        "analytic_bound": 1.186870696605671e-12
+      },
+      {
+        "h": 64,
+        "degree": 6,
+        "capacity": 2.0675930904375342e-07,
+        "analytic_bound": 3.4540214369719395e-05
+      },
+      {
+        "h": 256,
+        "degree": 0,
+        "capacity": 5.1119573633295705e-83,
+        "analytic_bound": 2.6774178343102528e-80
+      },
+      {
+        "h": 256,
+        "degree": 2,
+        "capacity": 9.014129482560732e-75,
+        "analytic_bound": 5.8914900324456605e-71
+      },
+      {
+        "h": 256,
+        "degree": 6,
+        "capacity": 6.013522182353179e-62,
+        "analytic_bound": 1.5544763041073751e-55
+      }
+    ],
+    "matching_degree_rows": [
+      {
+        "group": "SU2",
+        "h": 16,
+        "degree": 8,
+        "log_failure": -5.7327180232861,
+        "negative_log_failure_over_h": 0.3582948764553813,
+        "proven_limit": 0.1931471805599453
+      },
+      {
+        "group": "SU2",
+        "h": 64,
+        "degree": 32,
+        "log_failure": -15.564031472772996,
+        "negative_log_failure_over_h": 0.24318799176207806,
+        "proven_limit": 0.1931471805599453
+      },
+      {
+        "group": "SU2",
+        "h": 256,
+        "degree": 128,
+        "log_failure": -53.29722725569712,
+        "negative_log_failure_over_h": 0.2081922939675669,
+        "proven_limit": 0.1931471805599453
+      },
+      {
+        "group": "SU2",
+        "h": 512,
+        "degree": 256,
+        "log_failure": -103.08149159634115,
+        "negative_log_failure_over_h": 0.2013310382741038,
+        "proven_limit": 0.1931471805599453
+      },
+      {
+        "group": "U1_control",
+        "h": 16,
+        "degree": 8,
+        "log_failure": -5.4612613065828945,
+        "negative_log_failure_over_h": 0.3413288316614309,
+        "proven_limit": 0.1931471805599453
+      },
+      {
+        "group": "U1_control",
+        "h": 64,
+        "degree": 32,
+        "log_failure": -15.273370603011259,
+        "negative_log_failure_over_h": 0.23864641567205092,
+        "proven_limit": 0.1931471805599453
+      },
+      {
+        "group": "U1_control",
+        "h": 256,
+        "degree": 128,
+        "log_failure": -53.00838835955517,
+        "negative_log_failure_over_h": 0.20706401702951238,
+        "proven_limit": 0.1931471805599453
+      },
+      {
+        "group": "U1_control",
+        "h": 512,
+        "degree": 256,
+        "log_failure": -102.79319516227088,
+        "negative_log_failure_over_h": 0.2007679593013103,
+        "proven_limit": 0.1931471805599453
+      }
+    ],
+    "U1_control_uses_only_matching_Laplace_construction": true,
+    "generic_U1_MC1_bound_claimed": false
+  },
+  "full_interacting_Wilson_Gibbs_sampling": false,
+  "Lean": false,
+  "rigorous_interval_bounds": false,
+  "external_independent_review": false
+}

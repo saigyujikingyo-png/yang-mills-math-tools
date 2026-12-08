@@ -1,0 +1,106 @@
+{
+  "schema": "ETD obstacle-primary-proof-substantive-return",
+  "baseline": "258468b8b26108fbc62546e775164deda46e52c3",
+  "date": "2026-12-08",
+  "agent": "/root/topological_source34",
+  "count": 5,
+  "gate": "P1-ACTUAL-SIGNED-MESSAGE-GRAM / P1-PHYSICAL-GAUSS-BLOCK",
+  "law": "Original finite periodic SU(2) Wilson law; time direction 2; all original faces retained; complete label-independent initial spatial slice source; fixed static magnetic twist",
+  "prior_guard": "Absolute target-character bounds require equal target temporal-bit prior; PSD sector diagonal claims require full uniform temporal H prior. Different static-k Perron roots are not pooled.",
+  "trigger_evidence": "TRIGGERS.md entries were written before their corresponding proof lookups in tool order. Exact minute estimates were not reconstructed. TS4 and TS5 recorded clock checkpoints are retained.",
+  "events": [
+    {
+      "id": "ETD34-TS1",
+      "obstacle": "Moving a target sheet may change the microscopic six-edge source and its Gram matrix; the actual physical source contract must be identified.",
+      "primary": [
+        "Kovacs–Tomboulis hep-lat/0010076 §2",
+        "Alexandru–Haymaker hep-lat/0002031 §2 and Appendix B.5/C"
+      ],
+      "proof_read": "Haar center relocation and global twist-coset constraints; full source transformation retained.",
+      "return": "Explicit relative cochains d zeta_rs=t_*+t_rs with zeta zero on every initial-slice spatial edge, including complete twist-corner bookkeeping. Bare sources elsewhere acquire their full label-dependent center correction.",
+      "new_vs_inherited": "Generic cohomologous twist relocation inherited; full physical-source-relative representative and exact Gram correction are the returned adaptation.",
+      "artifact": "REPORT.md §1",
+      "check": "51 all-face F2 identities, 3264 six-flux corner patterns, 48 continuous all-original-action transformations.",
+      "next_obstacle": "Inherited bounded-filling rule does not cover arbitrary winding physical sources.",
+      "status": "PROVED-DRAFT"
+    },
+    {
+      "id": "ETD34-TS2",
+      "obstacle": "Finite bounded-fillable source admission omits winding spin networks and loses area proportional to the source support.",
+      "primary": [
+        "Baez gr-qc/9411007 §2 Lemmas 1–3 and proof"
+      ],
+      "proof_read": "Complete finite-graph invariant Peter–Weyl/intertwiner construction.",
+      "return": "Every signed face set with boundary on the full physical slice meets all N2*N3 disjoint stacks oddly, hence has at least N2*N3 target-orientation faces, with no minus-source-area term; electric source blocks and full L2 source coverage retained.",
+      "new_vs_inherited": "Spin-network completeness and finite center expansion inherited; relative all-slice area rule covering winding sources is new.",
+      "artifact": "REPORT.md §2",
+      "check": "160 four-dimensional relative chains and exhaustive 4x3/4x4 face patterns for source slabs w=0,1,2.",
+      "next_obstacle": "High-beta signed surface weights and actual normalizer remain uncontrolled.",
+      "status": "PROVED-DRAFT"
+    },
+    {
+      "id": "ETD34-TS3",
+      "obstacle": "The remaining full initial-slice signed Gram may not be the physical transition contraction intended by the gap criterion.",
+      "primary": [
+        "von Smekal–de Forcrand hep-ph/0205002 §2 equations 2–3, 5–6",
+        "Luscher original DESY transfer/time-zero Hilbert-space discussion"
+      ],
+      "proof_read": "Exact temporal Fourier projection, source and ensemble distinctions; transfer positivity.",
+      "return": "The full signed-source operator is multiplication by the actual positive heat-diagonal ratio r_e=d_e/d_0; its full physical-source norm equals max r_e, attainable by gauge-invariant center-even source sequences. General temporal priors require a separate Fourier sign audit.",
+      "new_vs_inherited": "ETD33 projector and positive source trace identities count zero. New return identifies the exact complete source operator and diagnoses its inequivalence to physical propagation.",
+      "artifact": "TS3-PHYSICAL-SLICE-POSTERIOR.md",
+      "check": "Exact rational eight-sector Fourier diagonal/source-charge checks and negative-Fourier positive-prior control.",
+      "next_obstacle": "A physical gap or small thermal sector weight may not control a heat-diagonal supremum.",
+      "status": "PROVED-DRAFT"
+    },
+    {
+      "id": "ETD34-TS4",
+      "obstacle": "A proposed spectral-to-full-source implication may hide a rare-coordinate ground-state normalization price.",
+      "primary": [
+        "Davies–Simon JFA59 (1984) §3 Theorem3.2 and proof",
+        "DLMF18.18.28 displayed Mehler formula"
+      ],
+      "proof_read": "Ground-state intrinsic diagonal transform and Mehler expansion.",
+      "return": "Exact massive oscillator has diagonal signed-source norm one for every time despite gap two; compact strictly positive four-state family has uniform physical gap but rare-source posterior approaching one. Actual transfer adapter pays U_m explicitly.",
+      "new_vs_inherited": "Intrinsic transform standard; explicit controls and the exact source-criterion obstruction/paid adapter are returned calculations.",
+      "artifact": "TS4-DIAGONAL-SPECTRAL-SEPARATION.md",
+      "check": "Exact rational compact paths and thermal ratios; high-precision Gaussian diagonal/trace quadrature; 28 finite intrinsic-adapter diagnostics.",
+      "next_obstacle": "Need an actual original-law quantitative estimate, and a source placement that does not replace one unpaid normalization by another.",
+      "status": "PROVED-DRAFT; controls explicitly not Wilson"
+    },
+    {
+      "id": "ETD34-TS5",
+      "obstacle": "Initial thermal-buffer repair needs purity and source-envelope control; finite actual all-source dynamics still needs a paid estimate.",
+      "primary": [
+        "Della Morte–Giusti arXiv1012.2562 §2 equations2.5–2.9; §3.1–3.2 equations3.6–3.18"
+      ],
+      "proof_read": "Actual symmetry-projected kernels, gluing and source insertion order.",
+      "return": "Exact simultaneous stack flips preserve every initial-slice source and all other original Wilson faces. Positive full-orbit averaging gives |N_e,g|/Z_g<=prod tanh(C_alpha), hence q_slice<=tanh(beta M_i)^(N N_i) and actual electric lambda_e/lambda0<=tanh(beta M_i)^N_i. Refinement loss explicitly collapses. Conditional buffer adapter recorded without counting or claiming its inputs paid.",
+      "new_vs_inherited": "ETD27 abstract orbit average counts zero. Full relative-stack geometry/source contract and actual physical electric spectral consequence are returned adaptation.",
+      "artifact": "TS5-FULL-STACK-ELECTRIC-BOUND.md",
+      "check": "64 exact rational complete orbit sums combined with verified original-law geometry; finite buffer comparator diagnostics; explicit logarithmic refinement scale audit.",
+      "next_obstacle": "Improve true correlated stack responses beyond the deterministic transverse-area price; neutral spectrum and continuum matching remain open.",
+      "status": "PROVED-DRAFT; finite physical electric sectors only"
+    }
+  ],
+  "excluded_from_count": [
+    "APO20 SA1–SA5",
+    "ETD27 generic orbit identity",
+    "ETD33 exact Gauss transfer and projector algebra",
+    "Standard finite-graph spin networks",
+    "TS5 conditional buffer adapter as a separate event",
+    "Source discovery and methodology refresh",
+    "All checks, debugging and reruns",
+    "Scoped same-model parent/sibling audits",
+    "Concurrent remote packets handled by parent"
+  ],
+  "scope_limits": [
+    "No physical continuum mass gap",
+    "No refinement-uniform signed or spectral contraction",
+    "No Wilson Gibbs sampling",
+    "No Lean proof",
+    "No outside independent-model review",
+    "No target-lattice interval certificate"
+  ]
+}
+

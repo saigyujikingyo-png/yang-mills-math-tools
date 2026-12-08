@@ -1,0 +1,30 @@
+{
+  "reviewer": "/root/physical_transfer34",
+  "scope": "Independent same-model replay of root joint_response checks.py; floating diagnostics, not interval/Gibbs/Lean validation",
+  "command": [
+    "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+    "/workspace/scratch/fa67c1eac6a3/yang-mills-math-tools/research/convergence-airy-gccr-20261206/etd34-physical-message-20261208/joint_response/checks.py"
+  ],
+  "started_utc": "2026-12-08T23:22:50.383978+00:00",
+  "finished_utc": "2026-12-08T23:22:52.667744+00:00",
+  "elapsed_seconds": 2.2840679900000396,
+  "exit_code": 0,
+  "status": "PASS",
+  "stdout": "JR-REPLAY.stdout",
+  "stderr": "JR-REPLAY.stderr",
+  "stderr_empty": true,
+  "script_sha256_before": "8b312343cbacc28e763b67cd586cc2a45c42fe10e0ee4c64c61f884db28a5761",
+  "script_sha256_after": "8b312343cbacc28e763b67cd586cc2a45c42fe10e0ee4c64c61f884db28a5761",
+  "author_detail_sha256_before": "d039bdd1f012594386b59d7fc7d684553cf414cd39a0872c6bf783b0d52807df",
+  "detail_sha256_after": "d039bdd1f012594386b59d7fc7d684553cf414cd39a0872c6bf783b0d52807df",
+  "detail_snapshot": "JR-CHECKS.json",
+  "stdout_summary": {
+    "status": "PASS",
+    "coercivity_cases": 6000,
+    "axial_cases": 12,
+    "message_cases": 4,
+    "Christoffel_cases": 16,
+    "degree_growth_cases": 12,
+    "smooth_source_cases": 12
+  }
+}

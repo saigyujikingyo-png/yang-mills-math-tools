@@ -1,0 +1,96 @@
+{
+  "packet": "ETD34-MESSAGE-CAPACITY",
+  "date": "2026-12-08",
+  "initial_live_head": "258468b8b26108fbc62546e775164deda46e52c3",
+  "gate": "P1-ACTUAL-SIGNED-MESSAGE-GRAM",
+  "companion_gate": "P1-ACTUAL-SIGNED-CYCLE-SOURCE-ADMISSION",
+  "completed_genuine_returns": 5,
+  "proof_status": "PROVED-DRAFT",
+  "physical_mass_gap": "OPEN",
+  "external_independent_model_review": false,
+  "lean_run": false,
+  "wilson_gibbs_simulation": false,
+  "rigorous_interval_arithmetic": false,
+  "events": [
+    {
+      "id": "ETD34-MC1",
+      "count": 1,
+      "frozen_trigger": "TRIGGERS.md MC1, written before orthogonal-zero search",
+      "failed_estimate": "A pointwise source envelope beta^(2L) multiplying an ordinary O(1/beta) probability is already vacuous at fixed positive degree.",
+      "obstruction": "The global supremum loses the actual conditional thermal distance from the staple direction, while a Gaussian approximation does not control all coefficient vectors or all h.",
+      "retrieved_primary": [
+        {"url": "https://www.mat.uc.pt/preprints/ps/p1743.pdf", "version": "Coimbra17-43,2017", "read": "Theorem2.1, Section2 proof steps(i)-(iv), equations2.7-2.13; Corollary3.1"},
+        {"url": "https://www.mi.sanu.ac.rs/~gvm/radovi/pp52-70.pdf", "version": "ETNA50,2018", "read": "Theorem2.6 and complete proof, printed pages56-57"}
+      ],
+      "mechanism": "Angular decomposition gives actual exponential Jacobi weights; logarithmic weight and endpoint monotonicity compare their compressed multiplication zeros with Laguerre zeros.",
+      "return": "Uniform exact source-weighted E r <= C_L <= 4L+3 and E exp(theta r) <= (1-theta)^(-C_L), simultaneous over the whole degree-L quaternion polynomial space.",
+      "actual_law_guards": ["actual continuous Haar conditional", "all source cross terms", "source fixed while varying auxiliary field", "external staple mismatch remains explicit"],
+      "evidence": ["MC1-THERMAL-SOURCE.md", "checks.json thermal"],
+      "next_obstacle": "Adjacent-link thermal radii depend on variables integrated later; naive iterative heatbath moment bounds fail."
+    },
+    {
+      "id": "ETD34-MC2",
+      "count": 1,
+      "frozen_trigger": "TRIGGERS.md MC2, written after MC1 and before dependence-coloring search",
+      "failed_estimate": "Iterate one-link exponential bounds over interacting links or claim private links stay independent after a nonfactorized source tilt.",
+      "obstruction": "Previous multipliers change subsequent conditionals and arbitrary polynomial interference destroys source-tilted independence.",
+      "retrieved_primary": [
+        {"url": "https://api.newton.ac.uk/website/v0/events/preprints/NI02024", "version": "Janson original preprint,19September2002; journal2004", "read": "Section3 proof of Theorem2.1, equations3.1-3.3"}
+      ],
+      "mechanism": "Conditional positive matrix domination on a whole private set, tensor order preserving all coefficients, followed by Holder across incidence colors in one actual global source law.",
+      "return": "Actual interacting MGF E_F exp(theta sum r_e) <= (1-q theta)^(-sum C_Le/q), with q=8 on even four-tori and q<=19 on general periods>=4, plus optimized tail.",
+      "actual_law_guards": ["no unconditional independence claim", "source-dependent exterior coefficients retained", "all original plaquettes and twist labels", "only thermal observable is controlled"],
+      "evidence": ["MC2-COLORED-INTERACTING-TAIL.md", "checks.json color_and_sources"],
+      "next_obstacle": "Thermal fluctuations still leave 6beta-|H|, the actual external Gram mismatch."
+    },
+    {
+      "id": "ETD34-MC3",
+      "count": 1,
+      "frozen_trigger": "TRIGGERS.md MC3, written before source-entropy/free-energy retrieval",
+      "failed_estimate": "Multiply the inherited source-free average action by R to control arbitrary finite polynomial source tilts.",
+      "obstruction": "The multiplicative beta-power source cost overwhelms the action gain; thermal conditional control alone misses the exterior term.",
+      "retrieved_primary": [
+        {"url": "https://arxiv.org/pdf/1310.6391", "version": "Atar-Chowdhary-Dupuis v1", "read": "Equation1.1 and Section4 proof of Theorem2.1, especially4.1-4.3"}
+      ],
+      "inherited_inputs_zero_count": ["ETD30B R1 complete source at225e6dd21bf81c0ffccbd47c58b6a7dac0b55e47", "APO20 SP2/SP3/SP5 full sources at baseline"],
+      "mechanism": "Apply relative entropy to the exact actual partition ratio z(beta/2)/z(beta), holding the same prior and source coefficients fixed, then use pointwise source-envelope entropy <= logR.",
+      "return": "beta E_F Delta <= A_beta,V + 2 KL <= A_beta,V+2logR and simultaneous actual Gram bad-star fraction bound for the complete source span. Full-support fixed per-link degree costs O_L(logbeta/beta).",
+      "zero_count_adapter": "MC3.8 combines this actual source occupation with same-round JR3 conditional domino reserve; it is not counted separately.",
+      "actual_law_guards": ["fixed positive twist prior", "complete unpinned gauge-invariant source scope for chord price", "no source translation symmetry assumed", "no RP or ETD11 tail used", "actual class scalar retained"],
+      "evidence": ["MC3-ENTROPIC-ACTION-GRAM.md", "checks.json action_gram"],
+      "next_obstacle": "Could field-independent conditional control remove logR entirely? The local source normalizer may reweight the retained exterior."
+    },
+    {
+      "id": "ETD34-MC4",
+      "count": 1,
+      "frozen_trigger": "TRIGGERS.md MC4, written before entropy-disintegration search",
+      "failed_estimate": "Infer beta-independent global finite-degree source relative entropy from a field-independent local thermal budget.",
+      "obstruction": "The source changes the retained law through its actual conditional normalizer, which conditional entropy estimates do not bound.",
+      "retrieved_primary": [
+        {"url": "https://arxiv.org/pdf/2102.09584", "version": "Vigneaux v2", "read": "Proposition3 and proof equations8-12, printed pages6-7"}
+      ],
+      "mechanism": "Exact entropy disintegration separates retained-normalizer cost from conditional source cost; realize that cost using all six original staples and the full outside action scalar.",
+      "return": "A common gauge-invariant degree-L source on a realizable continuous two-sector Wilson conditional has bounded component KL but retained label KL = Llogbeta+O_L(1), refuting the prior/exterior-uniform entropy inference.",
+      "scope": "Chosen positive prior may vary along this conditional family. This is not a counterexample for the project's fixed unconditioned prior or a typical-exterior theorem.",
+      "evidence": ["MC4-EXTERIOR-ENTROPY-OBSTRUCTION.md", "checks.json original_star", "checks.json entropy"],
+      "next_obstacle": "Finite source budgets still need a quantitative bridge to all L2 sources in the actual norm."
+    },
+    {
+      "id": "ETD34-MC5",
+      "count": 1,
+      "frozen_trigger": "TRIGGERS.md MC5, written before concentration-operator search",
+      "failed_estimate": "Qualitative density of finite polynomial sources plus fixed-degree thermal bounds completes the actual L2 source ball uniformly as beta increases.",
+      "obstruction": "Normalized sources in an exponentially rare actual cap can carry order-beta thermal defect and be missed by every small polynomial frame.",
+      "retrieved_primary": [
+        {"url": "https://geoweb.princeton.edu/people/simons/PDF/reprints/SIAM-2006.pdf", "version": "Simons-Dahlen-Wieczorek final SIAM Review48,2006", "read": "Sections4.1-4.2, equations4.1-4.17 and complete variational derivation"}
+      ],
+      "mechanism": "Use the actual weighted concentration Gram operator and its dual approximation projection; then analyze an explicit growing-degree Wilson source by its exact radial logarithmic phase.",
+      "return": "Concentration capacity is at most exp(-h delta+o(h)) for degree o(h), implying actual centered rare-source approximation error->1. Degree ceil(ch) sources attain cap concentration->1 for delta<2c with an explicit exponential rate, giving matching order Theta(beta) for concentration capacity.",
+      "nonduplication": "This concerns the actual bad-set/frame norm and quantitative degree-to-field scaling. JR4 instead concerns an internal two-link source producing conditional maximal correlation->1 at fixed beta; neither result is counted here.",
+      "scope": "Actual flat frozen Wilson star; no typical-exterior probability, sharp transition coefficient, or matching indicator-approximation upper bound claimed. The U1 matching construction is a control, not non-Abelian evidence.",
+      "evidence": ["MC5-ACTUAL-CONCENTRATION-CAPACITY.md", "checks.json capacity"],
+      "next_obstacle": "Pay physical admissibility, source-dependent completion residuals, and actual signed-cycle or full-message contraction in the interacting exterior."
+    }
+  ],
+  "excluded_from_count": ["all inherited source results", "same-round MC3/JR3 adapter", "all diagnostics and exact finite checks", "source-reference correction and QR implementation repair", "parent/topology internal review", "JR3 audit", "laboratory/community refresh", "integration and publication"]
+}

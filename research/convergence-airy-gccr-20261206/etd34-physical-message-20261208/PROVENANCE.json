@@ -1,0 +1,51 @@
+{
+  "packet": "ETD34-PHYSICAL-MESSAGE",
+  "date": "2026-12-08",
+  "generated_utc": "2026-12-08T23:37:24.135878+00:00",
+  "repository": "saigyujikingyo-png/yang-mills-math-tools",
+  "branch": "research/convergence-airy-gccr-20261206",
+  "initial_live_head": "258468b8b26108fbc62546e775164deda46e52c3",
+  "read_only_previous_source_round": "99cebc229306e1f5a07271cb5bf92b742d050fc4",
+  "concurrent_index_head": "afbccabc773be13c5164844eda5b67dc888bc015",
+  "publication_parent_checked": "f2b712fde158b61ecdd9352bebc9acbffda281ff",
+  "read_only_other_branch": "7f48d1287d0b28bb60bab76bda54637511c7c3ba",
+  "agents": {
+    "joint_response": "/root",
+    "message_capacity": "/root/message_capacity34",
+    "physical_transfer": "/root/physical_transfer34",
+    "topological_source": "/root/topological_source34"
+  },
+  "collaboration": "Same-model internal analysis and adversarial review; no independent external-model or human peer review.",
+  "primary_reads": "SOURCE-INDEX.md and chain-specific source ledgers; SciSpace discovery was followed by original proof inspection. Discovery is not theorem verification.",
+  "event_ledger": "EVENT-LEDGER.json",
+  "events": 20,
+  "dedup_removed": [
+    "ETD34-PT2"
+  ],
+  "replay": "REPLAY.json",
+  "replay_status": "PASS",
+  "unchanged_programs": 5,
+  "child_manifests_verified": {
+    "message_capacity": 18,
+    "physical_transfer": 28,
+    "topological_source": 13
+  },
+  "evidence_guards": {
+    "analytic_proofs": "PROVED-DRAFT",
+    "full_interacting_Wilson_Gibbs": false,
+    "Lean_executed": false,
+    "target_original_lattice_interval_spectrum": false,
+    "external_independent_model_review": false,
+    "inherited_ETD11_probability_tail_independently_audited": false,
+    "new_occupation_bound_depends_on_ETD11_tail": false,
+    "refinement_uniform_physical_contraction_proved": false,
+    "physical_mass_gap_proved": false
+  },
+  "publication_policy": "Additive proof tree based on fresh live head; expected-head lease, force false. Preserve previous files and result/gate objects. No release merge.",
+  "concurrent_open_bridge_ancestor": "5f0f9b7cef0a39c33ccd5832fc53e4808fc27c54",
+  "late_concurrent_signed_packet": {
+    "head": "f2b712fde158b61ecdd9352bebc9acbffda281ff",
+    "scope": "Complete README read; separate counts retained; no whole-proof cold audit or checker replay.",
+    "new_events_credited_here": 0
+  }
+}

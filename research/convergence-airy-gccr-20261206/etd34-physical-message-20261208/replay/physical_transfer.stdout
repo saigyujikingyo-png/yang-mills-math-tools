@@ -1,0 +1,193 @@
+{
+  "bridge_control": {
+    "bridge_highest_weight": 2,
+    "endpoint_invariant_multiplicity": 1,
+    "loop_highest_weights": 1,
+    "scalar_current_through_bridge": 0
+  },
+  "compression_loewner_counterexample": {
+    "difference_inertia": [
+      1,
+      1,
+      0
+    ]
+  },
+  "exact_s3_moment_recursions": 355,
+  "exact_su2_character_checks": {
+    "generated_mode_closure": 270,
+    "orthogonality": 256
+  },
+  "exact_vertex_admissibility_cases": 269,
+  "exact_z2_physical_schur_certificate": {
+    "center_dimensions": {
+      "-1": 16,
+      "1": 16
+    },
+    "certified_ratio_upper": "1/20",
+    "edges": 12,
+    "finite_low_dimension": 7,
+    "floating_actual_ratio": 0.00400184317719611,
+    "graph": "cube with four retained side plaquette weights",
+    "inertia": [
+      1,
+      6,
+      0
+    ],
+    "neutral_rayleigh_lower": "1",
+    "physical_dimension": 32,
+    "scope": "finite Z2 algebra control, not SU2 physical lattice certificate",
+    "tau": "625/1048576",
+    "x": "1/20"
+  },
+  "floating_continuous_su2_loop": {
+    "cases": [
+      {
+        "beta": 0.5,
+        "floating_ratio": 0.00022713676975880101,
+        "one_minus_projective_upper_numeric": "0.0359724199242",
+        "projective_upper_formula": "tanh(4 beta)",
+        "reference_modes": 60,
+        "reference_omitted_operator_tail_upper_numeric": "7.05463880108e-480"
+      },
+      {
+        "beta": 1.0,
+        "floating_ratio": 0.00294802478939421,
+        "one_minus_projective_upper_numeric": "0.000670700260933",
+        "projective_upper_formula": "tanh(4 beta)",
+        "reference_modes": 60,
+        "reference_omitted_operator_tail_upper_numeric": "1.44304015475e-407"
+      },
+      {
+        "beta": 2.0,
+        "floating_ratio": 0.021911890941054845,
+        "one_minus_projective_upper_numeric": "2.2507032411e-7",
+        "projective_upper_formula": "tanh(4 beta)",
+        "reference_modes": 60,
+        "reference_omitted_operator_tail_upper_numeric": "1.85481874678e-335"
+      },
+      {
+        "beta": 4.0,
+        "floating_ratio": 0.03911686912205978,
+        "one_minus_projective_upper_numeric": "2.53283310982e-14",
+        "projective_upper_formula": "tanh(4 beta)",
+        "reference_modes": 60,
+        "reference_omitted_operator_tail_upper_numeric": "3.31736109245e-264"
+      },
+      {
+        "beta": 8.0,
+        "floating_ratio": 0.03340609186110431,
+        "one_minus_projective_upper_numeric": "3.2076217811e-28",
+        "projective_upper_formula": "tanh(4 beta)",
+        "reference_modes": 60,
+        "reference_omitted_operator_tail_upper_numeric": "3.93257287753e-195"
+      },
+      {
+        "beta": 16.0,
+        "floating_ratio": 0.03118839881657895,
+        "one_minus_projective_upper_numeric": "5.14441874528e-56",
+        "projective_upper_formula": "tanh(4 beta)",
+        "reference_modes": 60,
+        "reference_omitted_operator_tail_upper_numeric": "3.24562086474e-130"
+      }
+    ],
+    "scope": "ordinary floating calculations with displayed analytic tail, not interval enclosures",
+    "successful_schur_margins": 30,
+    "worst_relative_loewner_roundoff": -8.762140054171788e-15
+  },
+  "floating_gauss_balance": {
+    "cases": 15620,
+    "max_ratio": 1.0000000000000002,
+    "tail_examples": [
+      {
+        "J": 0,
+        "beta": 1.0,
+        "physical_bound": 0.0033284851321022583,
+        "raw": 0.2401937238700899
+      },
+      {
+        "J": 2,
+        "beta": 1.0,
+        "physical_bound": 9.300216898235551e-07,
+        "raw": 0.004843096752243528
+      },
+      {
+        "J": 5,
+        "beta": 1.0,
+        "physical_bound": 4.8234576069167964e-14,
+        "raw": 2.8296779082271697e-06
+      },
+      {
+        "J": 10,
+        "beta": 1.0,
+        "physical_bound": 1.2084748508724442e-28,
+        "raw": 9.193448564639877e-13
+      },
+      {
+        "J": 0,
+        "beta": 8.0,
+        "physical_bound": 0.45046862708882657,
+        "raw": 0.8192494103556204
+      },
+      {
+        "J": 2,
+        "beta": 8.0,
+        "physical_bound": 0.1138216354746748,
+        "raw": 0.3764679392389782
+      },
+      {
+        "J": 5,
+        "beta": 8.0,
+        "physical_bound": 0.003556278263708013,
+        "raw": 0.05028173844326563
+      },
+      {
+        "J": 10,
+        "beta": 8.0,
+        "physical_bound": 5.973255478648143e-07,
+        "raw": 0.0002855812518114765
+      },
+      {
+        "J": 0,
+        "beta": 32.0,
+        "physical_bound": 0.8265869246845572,
+        "raw": 0.9535031514532271
+      },
+      {
+        "J": 2,
+        "beta": 32.0,
+        "physical_bound": 0.5924508873915849,
+        "raw": 0.7883508815654123
+      },
+      {
+        "J": 5,
+        "beta": 32.0,
+        "physical_bound": 0.24819359204118904,
+        "raw": 0.4682167565364866
+      },
+      {
+        "J": 10,
+        "beta": 32.0,
+        "physical_bound": 0.023905295365723243,
+        "raw": 0.10616681739423206
+      }
+    ]
+  },
+  "floating_su2_polynomial_allowance": {
+    "matrix_cases": 36,
+    "pointwise_envelope_checks": 1212,
+    "scope": "one SU2 plaquette-loop diagnostic; all generated polynomial modes retained; no target-lattice interval certificate",
+    "worst_relative_loewner_roundoff": -1.346046337204791e-37,
+    "worst_relative_pointwise_envelope_excess": 2.005340338229189e-15
+  },
+  "magnetic_cancellation": {
+    "checks": 256,
+    "max_error": 8.916478666520788e-16,
+    "sample_cross_ratio_log": 0.06987610272256087
+  },
+  "mpmath": "1.3.0",
+  "numpy": "2.3.5",
+  "python": "3.12.16",
+  "scipy": "1.17.0",
+  "scope": "Exact finite algebra plus floating continuous SU2 controls; no full Wilson Gibbs or interval certification",
+  "status": "PASS"
+}

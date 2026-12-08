@@ -1,0 +1,10 @@
+Traceback (most recent call last):
+  File "/workspace/scratch/fa67c1eac6a3/yang-mills-math-tools/research/convergence-airy-gccr-20261206/etd34-physical-message-20261208/message_capacity/checks.py", line 376, in <module>
+    main()
+  File "/workspace/scratch/fa67c1eac6a3/yang-mills-math-tools/research/convergence-airy-gccr-20261206/etd34-physical-message-20261208/message_capacity/checks.py", line 365, in main
+    seed=340812, thermal=thermal_check(), color_and_sources=colors_and_interference(),
+                         ^^^^^^^^^^^^^^^
+  File "/workspace/scratch/fa67c1eac6a3/yang-mills-math-tools/research/convergence-airy-gccr-20261206/etd34-physical-message-20261208/message_capacity/checks.py", line 68, in thermal_check
+    assert ratio <= 1+2e-8
+           ^^^^^^^^^^^^^^^
+AssertionError

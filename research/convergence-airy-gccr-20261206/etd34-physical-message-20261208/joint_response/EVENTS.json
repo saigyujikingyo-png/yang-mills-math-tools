@@ -1,0 +1,70 @@
+{
+  "schema": "ETD obstacle-primary-proof-substantive-return",
+  "baseline": "258468b8b26108fbc62546e775164deda46e52c3",
+  "date": "2026-12-08",
+  "agent": "/root",
+  "count": 5,
+  "events": [
+    {
+      "id": "ETD34-JR1",
+      "trigger_utc": "2026-12-08 23:05 UTC",
+      "obstacle": "The inherited tangent correlation 1/6 and weak Laplace convergence do not control rare high L2 modes of the actual two-link conditional.",
+      "primary": ["https://arxiv.org/pdf/1004.1602", "https://arxiv.org/pdf/1901.03958"],
+      "proof_read": "Peyre v2 section1.1 operator norm, Theorem1.2.6 Gaussian proof, Example1.3.3 rare modes; Schillings-Sprungk-Wacker v4 AppendixB.1 local expansion and global remainder proof.",
+      "return": "Exact actual half-density kernel and global coercivity imply uniform Hilbert-Schmidt convergence; full conditional maximal correlation tends to 1/sqrt(alpha gamma)<=1/3.",
+      "artifact": "JR1-FULL-CONDITIONAL-NORM.md",
+      "next_obstacle": "A good internal conditional norm need not control the fully integrated retained boundary message.",
+      "status": "PROVED-DRAFT",
+      "new_vs_inherited": "The eleven-face law and tangent covariance are inherited; complete rare-mode operator convergence is the new return."
+    },
+    {
+      "id": "ETD34-JR2",
+      "trigger_utc": "2026-12-08 23:09 UTC",
+      "obstacle": "The actual domino log-normalizer remains in the boundary law despite rapid internal mixing.",
+      "primary": ["https://arxiv.org/pdf/1508.01416", "https://www.imo.universite-paris-saclay.fr/~antoine.levitt/blog/schur/article.pdf", "https://dlmf.nist.gov/10.40"],
+      "proof_read": "Hnybida v2 sectionII eq4 character normalization; Levitt sections1,7,10 Schur elimination derivation; DLMF10.40.1 fixed-order formula.",
+      "return": "Exact three-factor Haar message and full character coefficients; actual boundary stiffness 5beta/7, Haar-message gap21/(10beta), and antipodal mass prefactor (7/3)^(3/2)e^(-2beta).",
+      "artifact": "JR2-BOUNDARY-MESSAGE.md",
+      "next_obstacle": "Internal source amplitudes alter the exact joint law and its two conditional denominators.",
+      "status": "PROVED-DRAFT",
+      "new_vs_inherited": "Compact-group convolution and Schur theory are standard; the actual eleven-face message calculation and normalization/scale separation are new."
+    },
+    {
+      "id": "ETD34-JR3",
+      "trigger_utc": "2026-12-08 23:11 UTC",
+      "obstacle": "An arbitrary fixed-degree internal polynomial source may cancel at the mode and make conditional source moments small.",
+      "primary": ["https://arxiv.org/pdf/1810.08480", "https://arxiv.org/pdf/1304.2585"],
+      "proof_read": "Pauwels-Putinar-Lasserre v2 section2 Lemma1 inverse-Gram variational proof and section3.3 algebraic quotient; Dai-Xu Theorem1.3 harmonic decomposition proof and Corollary1.5.",
+      "return": "Thermal Christoffel evaluation bound controls both actual conditional denominators; compact Gaussian-polynomial HS limits give a uniform reserve for every fixed source degree.",
+      "artifact": "JR3-FIXED-DEGREE-SOURCE-NORM.md",
+      "next_obstacle": "The reserve constants may collapse when source degree grows.",
+      "status": "PROVED-DRAFT",
+      "new_vs_inherited": "APO polynomial source prices do not imply this tilted conditional operator theorem; all coefficient interference and normalized tilted marginals are retained."
+    },
+    {
+      "id": "ETD34-JR4",
+      "trigger_utc": "2026-12-08 23:16 UTC",
+      "obstacle": "A fixed-degree reserve cannot be asserted for a growing source completion without a counterattack.",
+      "primary": ["https://tudelft.roelofkoekoek.nl/teaching/specfunc/asymptotics/watson.html"],
+      "proof_read": "Complete Watson lemma proof through the Taylor-remainder Gamma integral bound.",
+      "return": "Exact original Haar radial law for source(1+u.v)^L; conditional correlation tends to1, with explicit fixed-beta defect and Dirichlet-energy asymptotics.",
+      "artifact": "JR4-GROWING-DEGREE-DIAGONAL.md",
+      "next_obstacle": "Could an entropy or thermal Sobolev budget replace the degree restriction?",
+      "status": "PROVED-DRAFT",
+      "new_vs_inherited": "Endpoint asymptotics are standard; the normalized Wilson source law, test coefficient and scope obstruction are new."
+    },
+    {
+      "id": "ETD34-JR5",
+      "trigger_utc": "2026-12-08 23:17 UTC",
+      "obstacle": "Average source energy/entropy may leave a near-disconnected joint source support unpaid.",
+      "primary": ["https://eccc.weizmann.ac.il/report/2014/179/download/"],
+      "proof_read": "Beigi-Etesami-Gohari sections3.1-3.2, common-data construction and full component proof preceding Lemma14, printed13-16.",
+      "return": "Actual strong-field smooth source with bounded entropy and thermal-scale Dirichlet cost has conditional norm1; positive bridges give defect O(epsilon²) at the same paid budgets.",
+      "artifact": "JR5-SOURCE-SUPPORT-OBSTRUCTION.md",
+      "next_obstacle": "Full-source dynamics needs a quantitative bridge, paid spectral tail or original physical-operator certificate.",
+      "status": "PROVED-DRAFT",
+      "new_vs_inherited": "Finite common-data characterization is standard; continuous Wilson conditional construction with uniform actual normalizer and energy/entropy budgets is new."
+    }
+  ],
+  "excluded": ["Source/lab refresh", "SciSpace discovery results", "Community pointers", "Repeated proof review", "Checker executions", "Concurrent research intake", "Publication", "Inherited APO20 geometry and ETD27 orbit algebra"]
+}

@@ -1,0 +1,156 @@
+{
+  "status": "PASS",
+  "seed": 340203,
+  "evidence_scope": {
+    "exact": "F2 incidence, all 64 flux corner patterns, exhaustive 2D relative chains, rational orbit/Fourier/control matrices",
+    "floating": "independent Haar-coordinate action diagnostics, finite transfer adapters, high-precision Gaussian quadrature",
+    "not_performed": [
+      "Wilson Gibbs sampling",
+      "Lean",
+      "outside-model audit",
+      "continuum gap verification"
+    ],
+    "counts_are_checks_not_ETD_events": true
+  },
+  "checks": {
+    "relative_coboundary_whole_face_array": 51,
+    "whole_slice_fixed": 51,
+    "all_64_flux_corner_patterns": 3264,
+    "disjoint_full_stack_partition": 2,
+    "continuous_original_wilson_face_transformation": 48,
+    "continuous_all_interaction_action": 48,
+    "continuous_all_slice_links_unchanged": 48,
+    "relative_chain_boundary_on_slice": 160,
+    "relative_chain_every_stack_odd": 160,
+    "relative_chain_area": 160,
+    "exhaustive_relative_surface_bound": 6,
+    "exhaustive_relative_surface_bound_sharp": 6,
+    "exact_rational_full_orbit_normalizer": 64,
+    "exact_rational_full_orbit_signed_numerator": 64,
+    "exact_rational_signed_orbit_ratio": 64,
+    "positive_finite_center_transfer_kernel": 160,
+    "exact_electric_fourier_diagonal": 80,
+    "exact_sector_posterior_between_zero_one": 80,
+    "exact_source_charge_cross_terms_zero": 1120,
+    "positive_prior_fourier_negative_control": 1,
+    "exact_compact_pd_even_block": 5,
+    "exact_compact_pd_odd_block": 5,
+    "exact_compact_all_kernel_entries_positive": 5,
+    "exact_compact_path_return_bound": 5,
+    "exact_compact_thermal_ratio_bound": 5,
+    "exact_compact_rare_posterior": 5,
+    "compact_continuous_spectral_gap_control": 4,
+    "compact_perron_strict_positive": 4,
+    "intrinsic_diagonal_paid_adapter": 28,
+    "gaussian_mehler_diagonal_formula": 20,
+    "gaussian_exact_trace_ratio_quadrature": 4,
+    "buffer_perron_probability_above_purity": 12,
+    "buffer_positive_numerator": 42,
+    "buffer_gram_denominator_price": 42,
+    "buffer_ordered_generalized_eigen_bound": 42,
+    "vacuum_neutral_first_eigen_one": 21,
+    "scale_certified_margin_collapses": 1
+  },
+  "metrics": {
+    "max_continuous_action_absolute_error": 4.263256414560601e-14,
+    "relative_exhaustive_4x3_slab_0": {
+      "all_face_patterns": 4096,
+      "admissible_odd": 1,
+      "minimum_outside_area": 12
+    },
+    "relative_exhaustive_4x3_slab_1": {
+      "all_face_patterns": 4096,
+      "admissible_odd": 8,
+      "minimum_outside_area": 9
+    },
+    "relative_exhaustive_4x3_slab_2": {
+      "all_face_patterns": 4096,
+      "admissible_odd": 64,
+      "minimum_outside_area": 6
+    },
+    "relative_exhaustive_4x4_slab_0": {
+      "all_face_patterns": 65536,
+      "admissible_odd": 1,
+      "minimum_outside_area": 16
+    },
+    "relative_exhaustive_4x4_slab_1": {
+      "all_face_patterns": 65536,
+      "admissible_odd": 16,
+      "minimum_outside_area": 12
+    },
+    "relative_exhaustive_4x4_slab_2": {
+      "all_face_patterns": 65536,
+      "admissible_odd": 256,
+      "minimum_outside_area": 8
+    },
+    "rational_orbit_cases": 64,
+    "compact_massive_rare_state_sequence": [
+      {
+        "N": 2,
+        "epsilon": "1/16",
+        "rare_posterior": 0.8272058823529411,
+        "rare_posterior_gap_exact_to_float": 0.17279411764705882,
+        "physical_centered_norm_upper": 0.0625
+      },
+      {
+        "N": 4,
+        "epsilon": "1/256",
+        "rare_posterior": 0.9780193513502107,
+        "rare_posterior_gap_exact_to_float": 0.021980648649789325,
+        "physical_centered_norm_upper": 0.00390625
+      },
+      {
+        "N": 8,
+        "epsilon": "1/65536",
+        "rare_posterior": 0.9998508238635608,
+        "rare_posterior_gap_exact_to_float": 0.00014917613643915367,
+        "physical_centered_norm_upper": 1.52587890625e-05
+      },
+      {
+        "N": 16,
+        "epsilon": "1/4294967296",
+        "rare_posterior": 0.9999999958607886,
+        "rare_posterior_gap_exact_to_float": 4.139211429794637e-09,
+        "physical_centered_norm_upper": 2.3283064365386963e-10
+      },
+      {
+        "N": 32,
+        "epsilon": "1/18446744073709551616",
+        "rare_posterior": 1.0,
+        "rare_posterior_gap_exact_to_float": 1.831097002419963e-18,
+        "physical_centered_norm_upper": 5.421010862427522e-20
+      }
+    ],
+    "gaussian_mehler_max_error": "1.20570921008559620575916241041989907161436135768972613203834e-60",
+    "buffer_admitted_contracts": 14,
+    "buffer_unpaid_nonpositive_D_contracts": 10,
+    "isotropic_refinement_supremum_bound_scale": [
+      {
+        "inverse_a": 4,
+        "beta": 1.3862943611198906,
+        "log_upper_1_minus_Gamma": -40.89568365303677
+      },
+      {
+        "inverse_a": 8,
+        "beta": 2.0794415416798357,
+        "log_upper_1_minus_Gamma": -261.31648707109935
+      },
+      {
+        "inverse_a": 16,
+        "beta": 2.772588722239781,
+        "log_upper_1_minus_Gamma": -1413.3271011617285
+      },
+      {
+        "inverse_a": 32,
+        "beta": 3.4657359027997265,
+        "log_upper_1_minus_Gamma": -7090.2025099476805
+      },
+      {
+        "inverse_a": 64,
+        "beta": 4.1588830833596715,
+        "log_upper_1_minus_Gamma": -34060.55930553515
+      }
+    ]
+  },
+  "elapsed_seconds": 0.618633
+}

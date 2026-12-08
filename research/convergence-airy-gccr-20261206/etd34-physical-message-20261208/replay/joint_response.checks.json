@@ -1,0 +1,459 @@
+{
+  "scope": "Floating continuous conditional-law diagnostics; no interval/Gibbs/Lean proof.",
+  "JR1_coercivity": {
+    "cases": 6000,
+    "minimum_Psi_slack": 0.22574864592200633,
+    "largest_Gaussian_q": 0.3170412090030355
+  },
+  "JR1_axial_spectra": {
+    "rows": [
+      {
+        "a": 5,
+        "b": 5,
+        "beta": 2,
+        "q_modes_0_to_3": 0.1500959872060649,
+        "refinement_error": 2.4424906541753444e-15,
+        "limit": 0.16666666666666666
+      },
+      {
+        "a": 5,
+        "b": 5,
+        "beta": 10,
+        "q_modes_0_to_3": 0.163464166557163,
+        "refinement_error": 4.6351811278100286e-15,
+        "limit": 0.16666666666666666
+      },
+      {
+        "a": 5,
+        "b": 5,
+        "beta": 40,
+        "q_modes_0_to_3": 0.16587127648393696,
+        "refinement_error": 3.1058489113888754e-14,
+        "limit": 0.16666666666666666
+      },
+      {
+        "a": 5,
+        "b": 5,
+        "beta": 120,
+        "q_modes_0_to_3": 0.1664019232533701,
+        "refinement_error": 6.583622536027178e-14,
+        "limit": 0.16666666666666666
+      },
+      {
+        "a": 5,
+        "b": -5,
+        "beta": 2,
+        "q_modes_0_to_3": 0.1928248442899656,
+        "refinement_error": 2.0539125955565396e-15,
+        "limit": 0.25
+      },
+      {
+        "a": 5,
+        "b": -5,
+        "beta": 10,
+        "q_modes_0_to_3": 0.23626639390354118,
+        "refinement_error": 2.8033131371785203e-15,
+        "limit": 0.25
+      },
+      {
+        "a": 5,
+        "b": -5,
+        "beta": 40,
+        "q_modes_0_to_3": 0.2464114996680083,
+        "refinement_error": 4.549138843401579e-14,
+        "limit": 0.25
+      },
+      {
+        "a": 5,
+        "b": -5,
+        "beta": 120,
+        "q_modes_0_to_3": 0.24879121119542358,
+        "refinement_error": 5.881406472951767e-14,
+        "limit": 0.25
+      },
+      {
+        "a": 4,
+        "b": -4,
+        "beta": 2,
+        "q_modes_0_to_3": 0.23204744174782924,
+        "refinement_error": 1.609823385706477e-15,
+        "limit": 0.3333333333333333
+      },
+      {
+        "a": 4,
+        "b": -4,
+        "beta": 10,
+        "q_modes_0_to_3": 0.3061392945571336,
+        "refinement_error": 7.271960811294775e-15,
+        "limit": 0.3333333333333333
+      },
+      {
+        "a": 4,
+        "b": -4,
+        "beta": 40,
+        "q_modes_0_to_3": 0.325938598561245,
+        "refinement_error": 4.2243986086987206e-14,
+        "limit": 0.3333333333333333
+      },
+      {
+        "a": 4,
+        "b": -4,
+        "beta": 120,
+        "q_modes_0_to_3": 0.33081524580829075,
+        "refinement_error": 5.823119764158946e-14,
+        "limit": 0.3333333333333333
+      }
+    ],
+    "scope": "Numerical angular modes 0..3; analytic HS proof covers all modes."
+  },
+  "JR2_messages": {
+    "rows": [
+      {
+        "beta": 2,
+        "stiffness_over_beta": 0.5693305968411363,
+        "spectral_quad_error": 7.327471962526033e-15,
+        "beta_message_gap": 1.3679522701657119,
+        "flip_prefactor": 3.0438004803656926
+      },
+      {
+        "beta": 10,
+        "stiffness_over_beta": 0.6844463267600372,
+        "spectral_quad_error": 9.903189379656396e-13,
+        "beta_message_gap": 1.9604334891751651,
+        "flip_prefactor": 3.443599520727838
+      },
+      {
+        "beta": 40,
+        "stiffness_over_beta": 0.7067900998207761,
+        "spectral_quad_error": 1.8118839761882555e-13,
+        "beta_message_gap": 2.065140430511283,
+        "flip_prefactor": 3.533063189544578
+      },
+      {
+        "beta": 120,
+        "stiffness_over_beta": 0.7117845773671422,
+        "spectral_quad_error": 7.744915819785092e-12,
+        "beta_message_gap": 2.0883771054833566,
+        "flip_prefactor": 3.553758986629452
+      }
+    ],
+    "limits": [
+      0.7142857142857143,
+      2.1,
+      3.564225540521209
+    ]
+  },
+  "JR3_Christoffel": {
+    "rows": [
+      {
+        "L": 0,
+        "h": 1,
+        "minimum_Gram_eigenvalue": 1.0,
+        "max_sampled_thermal_quotient": 1.0
+      },
+      {
+        "L": 0,
+        "h": 10,
+        "minimum_Gram_eigenvalue": 1.0000000000003637,
+        "max_sampled_thermal_quotient": 0.9999999999996363
+      },
+      {
+        "L": 0,
+        "h": 100,
+        "minimum_Gram_eigenvalue": 0.9999999999999999,
+        "max_sampled_thermal_quotient": 1.0000000000000002
+      },
+      {
+        "L": 0,
+        "h": 1000,
+        "minimum_Gram_eigenvalue": 1.0,
+        "max_sampled_thermal_quotient": 1.0
+      },
+      {
+        "L": 1,
+        "h": 1,
+        "minimum_Gram_eigenvalue": 0.1330936957699984,
+        "max_sampled_thermal_quotient": 3.6036914440524965
+      },
+      {
+        "L": 1,
+        "h": 10,
+        "minimum_Gram_eigenvalue": 0.33587667371351304,
+        "max_sampled_thermal_quotient": 2.5066698822593705
+      },
+      {
+        "L": 1,
+        "h": 100,
+        "minimum_Gram_eigenvalue": 0.3398601157224842,
+        "max_sampled_thermal_quotient": 2.5000483217199907
+      },
+      {
+        "L": 1,
+        "h": 1000,
+        "minimum_Gram_eigenvalue": 0.34011973719646604,
+        "max_sampled_thermal_quotient": 2.500000470160191
+      },
+      {
+        "L": 2,
+        "h": 1,
+        "minimum_Gram_eigenvalue": 0.011961463799811887,
+        "max_sampled_thermal_quotient": 8.697585014413068
+      },
+      {
+        "L": 2,
+        "h": 10,
+        "minimum_Gram_eigenvalue": 0.12360637195966735,
+        "max_sampled_thermal_quotient": 4.402782876994236
+      },
+      {
+        "L": 2,
+        "h": 100,
+        "minimum_Gram_eigenvalue": 0.12819305210639476,
+        "max_sampled_thermal_quotient": 4.375170896478316
+      },
+      {
+        "L": 2,
+        "h": 1000,
+        "minimum_Gram_eigenvalue": 0.12848972414476698,
+        "max_sampled_thermal_quotient": 4.375001647214569
+      },
+      {
+        "L": 3,
+        "h": 1,
+        "minimum_Gram_eigenvalue": 0.0010111568385707728,
+        "max_sampled_thermal_quotient": 17.117957528094344
+      },
+      {
+        "L": 3,
+        "h": 10,
+        "minimum_Gram_eigenvalue": 0.04813137986511562,
+        "max_sampled_thermal_quotient": 6.642440699080503
+      },
+      {
+        "L": 3,
+        "h": 100,
+        "minimum_Gram_eigenvalue": 0.05141676405727103,
+        "max_sampled_thermal_quotient": 6.562888606892397
+      },
+      {
+        "L": 3,
+        "h": 1000,
+        "minimum_Gram_eigenvalue": 0.05160515741973478,
+        "max_sampled_thermal_quotient": 6.562503709971799
+      }
+    ],
+    "scope": "Sampled scaling only, no universal numerical constant."
+  },
+  "JR4_degree_growth": [
+    {
+      "beta": 1,
+      "L": 20,
+      "test_correlation": 0.8002831489991014,
+      "L_mean_defect": 1.223388495571152,
+      "L_correlation_defect": 3.994337020017973,
+      "expected_limit": 5.35353078691131,
+      "energy_over_L": 1.2892302273050344
+    },
+    {
+      "beta": 1,
+      "L": 200,
+      "test_correlation": 0.9741262472034472,
+      "L_mean_defect": 1.466119651616736,
+      "L_correlation_defect": 5.174750559310554,
+      "expected_limit": 5.35353078691131,
+      "energy_over_L": 1.4751312217598842
+    },
+    {
+      "beta": 1,
+      "L": 2000,
+      "test_correlation": 0.9973324676618339,
+      "L_mean_defect": 1.4965324862558074,
+      "L_correlation_defect": 5.335064676332251,
+      "expected_limit": 5.35353078691131,
+      "energy_over_L": 1.4974662393808211
+    },
+    {
+      "beta": 1,
+      "L": 20000,
+      "test_correlation": 0.9997324160963041,
+      "L_mean_defect": 1.4996524313261608,
+      "L_correlation_defect": 5.351678073917535,
+      "expected_limit": 5.35353078691131,
+      "energy_over_L": 1.4997461437413495
+    },
+    {
+      "beta": 5,
+      "L": 20,
+      "test_correlation": 0.4997947146757601,
+      "L_mean_defect": 0.7840992811892853,
+      "L_correlation_defect": 10.004105706484799,
+      "expected_limit": 25.269129093933767,
+      "energy_over_L": 0.8106890812505361
+    },
+    {
+      "beta": 5,
+      "L": 200,
+      "test_correlation": 0.8905255654016213,
+      "L_mean_defect": 1.3726041717827355,
+      "L_correlation_defect": 21.89488691967573,
+      "expected_limit": 25.269129093933767,
+      "energy_over_L": 1.380500438031074
+    },
+    {
+      "beta": 5,
+      "L": 2000,
+      "test_correlation": 0.9875575467301974,
+      "L_mean_defect": 1.4861638527193453,
+      "L_correlation_defect": 24.884906539605286,
+      "expected_limit": 25.269129093933767,
+      "energy_over_L": 1.4870847087988042
+    },
+    {
+      "beta": 5,
+      "L": 20000,
+      "test_correlation": 0.9987384917103251,
+      "L_mean_defect": 1.4986043339646251,
+      "L_correlation_defect": 25.230165793496223,
+      "expected_limit": 25.269129093933767,
+      "energy_over_L": 1.4986979154325537
+    },
+    {
+      "beta": 20,
+      "L": 20,
+      "test_correlation": 0.28519864364870307,
+      "L_mean_defect": 0.33147701483328984,
+      "L_correlation_defect": 14.296027127025939,
+      "expected_limit": 100.25471100296703,
+      "energy_over_L": 0.33613246968795724
+    },
+    {
+      "beta": 20,
+      "L": 200,
+      "test_correlation": 0.6873587865504595,
+      "L_mean_defect": 1.1073462242647718,
+      "L_correlation_defect": 62.52824268990811,
+      "expected_limit": 100.25471100296703,
+      "energy_over_L": 1.1124807225523536
+    },
+    {
+      "beta": 20,
+      "L": 2000,
+      "test_correlation": 0.9527290146155216,
+      "L_mean_defect": 1.4485068035194506,
+      "L_correlation_defect": 94.54197076895679,
+      "expected_limit": 100.25471100296703,
+      "energy_over_L": 1.449381574387803
+    },
+    {
+      "beta": 20,
+      "L": 20000,
+      "test_correlation": 0.99501737824118,
+      "L_mean_defect": 1.4946847017628573,
+      "L_correlation_defect": 99.65243517640077,
+      "expected_limit": 100.25471100296703,
+      "energy_over_L": 1.494777794330936
+    }
+  ],
+  "JR5_smooth_sources": {
+    "rows": [
+      {
+        "beta": 5,
+        "epsilon": 0,
+        "normalizer": 0.023047309678087175,
+        "test_correlation": 1.0,
+        "relative_entropy": 3.106155646353366,
+        "energy_over_beta": 344.9998213798481
+      },
+      {
+        "beta": 5,
+        "epsilon": 0.01,
+        "normalizer": 0.023844200585619618,
+        "test_correlation": 0.9878057388950581,
+        "relative_entropy": 3.057391072977097,
+        "energy_over_beta": 333.4696709027662
+      },
+      {
+        "beta": 5,
+        "epsilon": 0.001,
+        "normalizer": 0.02311799876884042,
+        "test_correlation": 0.999870512894881,
+        "relative_entropy": 3.1044143769367163,
+        "energy_over_beta": 343.944897728055
+      },
+      {
+        "beta": 5,
+        "epsilon": 0.0001,
+        "normalizer": 0.0230542885871625,
+        "test_correlation": 0.9999987011320353,
+        "relative_entropy": 3.106030358738677,
+        "energy_over_beta": 344.8953843083978
+      },
+      {
+        "beta": 20,
+        "epsilon": 0,
+        "normalizer": 0.02303763514178527,
+        "test_correlation": 0.9999999999999999,
+        "relative_entropy": 3.1065882164293837,
+        "energy_over_beta": 353.5676170692485
+      },
+      {
+        "beta": 20,
+        "epsilon": 0.01,
+        "normalizer": 0.023834226320988288,
+        "test_correlation": 0.9877695724076427,
+        "relative_entropy": 3.057807532499226,
+        "energy_over_beta": 341.7506257721081
+      },
+      {
+        "beta": 20,
+        "epsilon": 0.001,
+        "normalizer": 0.023108294259705568,
+        "test_correlation": 0.9998701176415089,
+        "relative_entropy": 3.104846778741531,
+        "energy_over_beta": 352.48649980172013
+      },
+      {
+        "beta": 20,
+        "epsilon": 0.0001,
+        "normalizer": 0.023044611053577295,
+        "test_correlation": 0.9999986971659776,
+        "relative_entropy": 3.1064629345839476,
+        "energy_over_beta": 353.4605874255953
+      },
+      {
+        "beta": 80,
+        "epsilon": 0,
+        "normalizer": 0.023035432812425698,
+        "test_correlation": 1.0000000000000002,
+        "relative_entropy": 3.106686482186538,
+        "energy_over_beta": 355.7068531034316
+      },
+      {
+        "beta": 80,
+        "epsilon": 0.01,
+        "normalizer": 0.023831955869370782,
+        "test_correlation": 0.9877589453931047,
+        "relative_entropy": 3.0579021218036564,
+        "energy_over_beta": 343.81824809076454
+      },
+      {
+        "beta": 80,
+        "epsilon": 0.001,
+        "normalizer": 0.023106085118120203,
+        "test_correlation": 0.9998700013112073,
+        "relative_entropy": 3.1049450051432244,
+        "energy_over_beta": 354.6191954931259
+      },
+      {
+        "beta": 80,
+        "epsilon": 0.0001,
+        "normalizer": 0.02304240804299515,
+        "test_correlation": 0.9999986959986782,
+        "relative_entropy": 3.106561201547477,
+        "energy_over_beta": 355.59917610583216
+      }
+    ],
+    "scope": "Exact conditional integral quadrature; no full lattice Gibbs sampling."
+  },
+  "status": "PASS"
+}
