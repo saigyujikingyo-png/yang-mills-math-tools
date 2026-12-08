@@ -331,3 +331,21 @@ The HM agent reopened public OpenAI math231fff3d lean/docs/119.md, Anthropic FLT
 [Source index](https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/258468b8b26108fbc62546e775164deda46e52c3/research/convergence-airy-gccr-20261206/actual-phase-occupation-twenty-20261208/SOURCE-INDEX.md) and each stream's trigger record pin the source proof locations. Actual transplants include the von Mises-Fisher moment and Bessel/Riccati formulas; spherical polynomial Fischer decomposition with an explicit rational cap Gram; Lüscher-Weisz conditional multilevel integration; Stephenson multihit source-representation caution; rooted maximal-tree gauge fixing; normalized signed-cycle bridges; and optimal Gaussian Hellinger product approximation. These mechanisms pay only the displayed finite-dimensional or conditional steps. None supplies the missing physical-scale Wilson signed Gram norm.
 
 Three public lab artifacts were refreshed at the exact previously pinned commits. Their scope remains discrete-cube independent noise, reported formal-math build provenance, and Aletheia proof-process provenance respectively; no Wilson-law transfer, external model review or new Lean run is inferred. SciSpace was used for targeted discovery, followed by primary-source reads. [Review and exclusions](https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/258468b8b26108fbc62546e775164deda46e52c3/research/convergence-airy-gccr-20261206/actual-phase-occupation-twenty-20261208/REVIEW.md).
+
+
+## ETD35 source increment — scopes and strict concurrent deduplication
+
+[Source index](https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/59566bd0a01a4edcf7ea95d2c4be81c0e2a95921/research/convergence-airy-gccr-20261206/etd35-signed-powers-orbit-source-20261208/SOURCE-INDEX.md), [individual theorem/read locations](https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/59566bd0a01a4edcf7ea95d2c4be81c0e2a95921/research/convergence-airy-gccr-20261206/etd35-signed-powers-orbit-source-20261208/README.md),
+and [late overlap](https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/59566bd0a01a4edcf7ea95d2c4be81c0e2a95921/research/convergence-airy-gccr-20261206/etd35-signed-powers-orbit-source-20261208/LATE-INTAKE.md) record actual primary reading:
+Löwner–Heinz, Bessel continuous integrals/Turán inequalities, eigenvalue
+rearrangement/Bingham affinities, physical cylinder sewing, positive kernel
+products/intrinsic heat diagonals, small-ball/covariant paths and plaquette
+random-cluster topology. New4D Wilson inequalities are derived under
+their own displayed hypotheses, not imported from source titles.
+
+OpenAI Family119 at231fff3d, Anthropic formal-math README at6bb031d7,
+DeepMind Aletheia README atcec5818b, Math20 and the community correction
+index were actually refreshed. These are scope/provenance records;
+no independent-noise theorem is transplanted to Wilson and no external
+model/Lean execution is claimed. Metadata-only SciSpace discovery and
+failed retrievals are disclosed. Source refresh adds0 events.

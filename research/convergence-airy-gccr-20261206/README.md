@@ -1,5 +1,16 @@
 # Unified AIRY–GCCR attack: source-weighted clock and physical boundary stability
 
+## ETD35 signed orbit/source return — 16 new events after late deduplication (2026-12-08)
+
+[Pinned proof/data 59566bd0](https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/59566bd0a01a4edcf7ea95d2c4be81c0e2a95921/research/convergence-airy-gccr-20261206/ETD35-SIGNED-POWERS-ORBIT-SOURCE.md) · [complete packet](https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/59566bd0a01a4edcf7ea95d2c4be81c0e2a95921/research/convergence-airy-gccr-20261206/etd35-signed-powers-orbit-source-20261208/README.md) · [event ledger](https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/59566bd0a01a4edcf7ea95d2c4be81c0e2a95921/research/convergence-airy-gccr-20261206/etd35-signed-powers-orbit-source-20261208/EVENT-LEDGER.json) · [five fresh replays](https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/59566bd0a01a4edcf7ea95d2c4be81c0e2a95921/research/convergence-airy-gccr-20261206/etd35-signed-powers-orbit-source-20261208/REPLAY.json) · [late concurrent reconciliation](https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/59566bd0a01a4edcf7ea95d2c4be81c0e2a95921/research/convergence-airy-gccr-20261206/etd35-signed-powers-orbit-source-20261208/LATE-INTAKE.md).
+
+20 obstacle/retrieval/return processes were actually executed. CD2,CD3,PS1,PS5 overlap late concurrent results and count0 in the final strict increment: **16 retained new events, shortfall4 against the20 target**. Earlier authors' counts and provenance remain unchanged.
+
+New increments include the local operator-root signed-power potential, complete collective orbit/Bingham action and source-parity budget, sharp two-slice charge counting and actual double-endpoint heat-diagonal comparison, beta^-1 spatial adjoint anchors with a real redundant-patch finite inverse, and signed target-forcing topology under the restricted actual R2 law.
+
+Use the physically matched open center-gluing/cap law or a direct complete physical spectral certificate for the mass-gap target. Periodic target-class posterior locking, classical adjoint connection gaps and sampler gaps are different quantities. Actual physical-scale signed loss, neutral norm, source/vacuum matching, spatial extension and continuum remain **OPEN**. No external independent audit, Lean, interval physical spectrum or full4D Gibbs sampling.
+
+
 ## Current additive packet: ETD34 physical signed twenty-cycle research (2026-12-08)
 
 Full ID **ETD34-PHYSICAL-SIGNED20**, distinct from the concurrent open-bridge ETD34 report.

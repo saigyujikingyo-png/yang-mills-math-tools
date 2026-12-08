@@ -127,3 +127,8 @@
 ## ETD34 physical signed powers and complete physical finite spectra (2026-12-08)
 
 [Capability card](methods/physical-signed-power-source-norm.md) · [pinned proof packet](https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/f2b712fde158b61ecdd9352bebc9acbffda281ff/research/convergence-airy-gccr-20261206/etd34-physical-signed-20261208/README.md) · [four-program replay](https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/f2b712fde158b61ecdd9352bebc9acbffda281ff/research/convergence-airy-gccr-20261206/etd34-physical-signed-20261208/REPLAY.json). Actual Gauss/electric-center identification, single-cut all-state spectral enclosures, explicit Perron-cap comparison, rational complete Haar/Gram/inertia realization and signed powers are available at their displayed finite scopes. The actual source normalization, boundary-cap, flow and transport countercontrols specify what these interfaces do not pay. **P1-PHYSICAL-SIGNED-POWER-SOURCE-NORM is OPEN**; no physical continuum certificate is added.
+
+
+## Research card: actual orbit/source parity
+
+[Actual collective orbit and moving-source parity](methods/actual-orbit-source-parity.md) — PROVED-DRAFT, exact common-law finite source criterion and complete Wilson orbit coordinates. Actual physical-scale R/D_F budget OPEN; keep the physical marker/cap admission guard. Evidence: [59566bd0](https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/59566bd0a01a4edcf7ea95d2c4be81c0e2a95921/research/convergence-airy-gccr-20261206/ETD35-SIGNED-POWERS-ORBIT-SOURCE.md).

@@ -459,3 +459,27 @@ New companion **P1-ACTUAL-SIGNED-CYCLE-SOURCE-ADMISSION** feeds **P1-ACTUAL-SIGN
 New companion **P1-PHYSICAL-SIGNED-POWER-SOURCE-NORM (OPEN)**. All earlier collective-quotient, paired-toron, signed-message, cycle-source and pinned-low-spectrum routes are preserved. Four chains contribute five genuine returns each; inherited results, concurrent open-bridge deductions, reviews and replays count zero. Full physical mass gap remains OPEN.
 
 Late companion **P1-ACTUAL-PHYSICAL-MAGNETIC-SCHUR** from ETD34-PHYSICAL-MESSAGE is preserved at0e055af4. Its Gauss tail/magnetic Schur and smoothed pin-evaluation interfaces complement the single-cut route; keep the separate tail, source and pin prices. [Integration scope](research/convergence-airy-gccr-20261206/ETD34-PHYSICAL-SIGNED20-LATE-INTEGRATION.md).
+
+
+## ETD35 — Actual collective orbit and moving-source parity
+
+Proof/data [59566bd0](https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/59566bd0a01a4edcf7ea95d2c4be81c0e2a95921/research/convergence-airy-gccr-20261206/ETD35-SIGNED-POWERS-ORBIT-SOURCE.md); [typed card](methods/actual-orbit-source-parity.md).
+For the exact two-seam retained law, all original faces give a100-coordinate
+biquadratic orbit tensor. Conditional roots are Bingham; sorted eigenframe
+alignment optimizes KL/affinity but retains the relative class scalar.
+
+For an actual sign-flipping involution F and source row Phi under common mu,
+let B=E Phi*Phi, A=E s Phi*Phi, R=E(1-a_F)Phi*Phi and
+D_F=E a_F(Phi-PhiF)*(Phi-PhiF). If R<=delta B,D_F<=4epsilon B,
+delta,epsilon>=0,delta+2epsilon<1, then
+-qB<=A<=qB with q=delta+2sqrt(epsilon(1-delta-epsilon)).
+All actual source completion costs remain. This is not a physical gluing
+transport until its cap/Gauss/marker law is proved to match.
+
+Companions: CD1 gives I-T*T>=M_(1-c_k^(1/k)) after SIGNED powers; TG4
+pays an O(beta) mean inverse on a real redundant private-link patch.
+Neither supplies actual uniform physical loss by itself.
+Strict final count16/20; late overlap and all evidence scopes are in the
+linked packet. Existing physical magnetic-Schur, pinned and signed-power
+gates are preserved.
+
