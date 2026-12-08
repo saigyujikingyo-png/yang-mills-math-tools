@@ -264,3 +264,11 @@ additions are preserved; the new proof is based on8047981.
 the independently overlapping actual short-prefix obstruction and connects
 its source/degeneracy guards to TW5. Incoming R11–R20 and intake reviews count
 zero toward this group's20; unavailable external scripts are not reported as replayed.
+
+## 2026-12-08 — ETD28B: five actual returns and preserved concurrent ETD28
+
+[Packet](https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/34ba90ce7261dc8df2830ec680eb6e3ddeb9eb6d/research/convergence-airy-gccr-20261206/etd28b-oriented-quotient-20261208/README.md) and [event ledger](https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/34ba90ce7261dc8df2830ec680eb6e3ddeb9eb6d/research/convergence-airy-gccr-20261206/etd28b-oriented-quotient-20261208/EVENT-LEDGER.json) record T1, SG1-SG2, SG3, LS1 and TC: five genuine retrieval/reattack events. The current requested minimum remains20 and is not fulfilled. No new waiver or lowered quota is inferred. Audit, stronger algebra constants, all reviews, six program replays, source refresh and publication count zero.
+
+Concurrent ETD28 arrived at81ca4851 before publication, was read and byte-preserved, and received scoped R2-R4 internal review plus independently written finite rational controls. Its overlapping smooth-completion discovery is attributed separately, and its unpublished author checker archive was not replayed. Our main packet is ETD28B. Fable remains paused; internal separate derivations are not an independent outside-model validation.
+
+The actual quantitative blocker is joint source-compatible even-mixing/parity-frustration occupation or full physical source-compressed signed control. Finite obstruction/control results do not pay it; neither does a low local action deficit. The scalar-angle capacity bound limits a comparison certificate, not the actual free energy. Physical mass gap remains OPEN.

@@ -320,3 +320,18 @@ Routing: use projected module and paired-fiber giant theorem as stronger, explic
 | COHERENT-COLLAR | On exact original gauge-fixed conditional law T=I, other labels zero, fixed lattice, all base variables integrated: Z1^base/Z0^base asymp_Lambda beta^-1/2. Both classes zero classical deficit, but reduced two-holonomy orders beta^-1 vs beta^-3/2. | Fixed geometry beta->infty only, not moving-cutoff limit, typical exterior claim or physical gap obstruction. |
 
 Routing: attack **P1-ACTUAL-AXIAL-PERIOD-COLLAR-SCALAR** on the genuine R1–R5 same-source marginal, with all source/mark/period scalars and C_Gamma retained. Large perforated continuous integration alone does not suffice. Need true joint transverse/period integration or relative estimate, not separate normalization, sign rank deletion or mere locality. P1/P2/P3 OPEN.
+
+## ETD28B — oriented quotient and actual signed conditional comparison (2026-12-08)
+
+[Proof and full packet](https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/34ba90ce7261dc8df2830ec680eb6e3ddeb9eb6d/research/convergence-airy-gccr-20261206/etd28b-oriented-quotient-20261208/README.md); [actual replay](https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/34ba90ce7261dc8df2830ec680eb6e3ddeb9eb6d/research/convergence-airy-gccr-20261206/etd28b-oriented-quotient-20261208/REPLAY.json); [concurrent ETD28 integration](https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/34ba90ce7261dc8df2830ec680eb6e3ddeb9eb6d/research/convergence-airy-gccr-20261206/etd28b-oriented-quotient-20261208/CONCURRENT-ETD28-RECONCILIATION.md). Five genuine ETD cycles, inherited twenty quota unfulfilled. Internal same-model reviews, no external model session, Lean or production Wilson sampling.
+
+| Adapter | Established result | Remaining actual-law price |
+|---|---|---|
+| Orbit posterior | F=E_mu[s|I], Bayes error=(1-E_ev|F|)/2; full-kernel character repair for nonfactorized sources | Actual retained detector or signed quotient/source balance |
+| Full-width erasure | Opposite-twist smooth completions with identical retained orbit; overlaps concurrent ETD28 R1 | Actual entropy and kernel weights; no statistical decoder conclusion |
+| Integrated hybrid Gram | Flat original replicas still lock after true star integration; relative hybrid oscillation envelope | Legal gauge alignment, joint activities and all source/factor supports |
+| Oriented boundary | SO4 rank-four Gram orbit needs determinant volumes; exact Wilson witness | Oriented transport and cross-star gluing under actual measure |
+| Signed thermal twist | Actual two-boundary expectation interval and exact Cap=beta M/w obstruction to scalar-angle absolute certificates | Thermal signed cancellation, not more profile optimization |
+| Full source compression | -qG<=H<=qG, including off-diagonal/source interference and singular G | Complete admissible physical source class and spectral matching |
+
+Primary current gate: P1-ACTUAL-ODD-PARITY-FRUSTRATION from concurrent ETD28. Its finite norm theorem is reviewed; actual joint occupation of even gap times signed disagreement is unpaid. Companion P1-ORIENTED-QUOTIENT-SIGNED-SOURCE and ETD27 occupation remain OPEN. P2/P3, volume and continuum are unchanged.
