@@ -1,0 +1,523 @@
+{
+  "id": "ASR20-ACTUAL-PHASE-CYCLE-ROW-RESERVE",
+  "date": "2026-12-08",
+  "baseline": "2585ba1ca1a4ca6edbe2f1004f3b335e1f423bc8",
+  "publication_parent_checkpoint": "b8080e9fbaef0be7cc72b3100e0aa26975743482",
+  "requested_genuine_cycles": 20,
+  "completed_genuine_cycles": 20,
+  "quota_met": true,
+  "definition": "Concrete obstacle recorded before targeted source retrieval/distillation, followed by substantive reattack of the linked actual-law gate. Four parallel chains; not twenty sequential outside-model calls.",
+  "stream_counts": {
+    "row_occupation": 5,
+    "coarea_tail": 5,
+    "commutator_realization": 5,
+    "relative_transport": 5
+  },
+  "events": [
+    {
+      "id": "ASR-RO1",
+      "stream": "row_occupation",
+      "count": 1,
+      "detail": "row_occupation/EVENTS.json",
+      "proof": "row_occupation/REPORT.md",
+      "sources": "row_occupation/SOURCES.md",
+      "record": {
+        "id": "ASR-RO1",
+        "trigger_record": "OBSTACLES.md RO1, written before the first targeted query",
+        "obstacle": "Multiplying C_i=|T_i* T_i| across distinct physical slice spaces is unjustified; need a legal actual-law auxiliary dynamics.",
+        "retrieval": [
+          "Cygan et al. arXiv:2504.17879v1 defining discrete Feynman-Kac path product",
+          "Aldous-Fill section 3.4 spectral representation and powers"
+        ],
+        "return": "Exact edge-killing identity C^n along the actual stationary D=Q*Q chain; source moment bound ||Tf||² <= m^(1-1/n)<|f|,C^n|f|>^(1/n).",
+        "status": "PROVED-DRAFT",
+        "next_obstacle": "The required nth root may prevent any amplification of tiny mean loss."
+      }
+    },
+    {
+      "id": "ASR-RO2",
+      "stream": "row_occupation",
+      "count": 1,
+      "detail": "row_occupation/EVENTS.json",
+      "proof": "row_occupation/REPORT.md",
+      "sources": "row_occupation/SOURCES.md",
+      "record": {
+        "id": "ASR-RO2",
+        "trigger_record": "OBSTACLES.md RO2, written before Blakley-Roy retrieval",
+        "obstacle": "Stationary survival after many auxiliary route steps might be mistaken for a stronger physical per-band reserve.",
+        "retrieval": [
+          "Conlon-Kim-Lee-Lee section 2.1, stationary tree walk and entropy proofs",
+          "MathOverflow Blakley-Roy discussion as community cross-check"
+        ],
+        "return": "All-n inequality <1,C^n1> >= <1,C1>^n; a degree-biased stationary entropy proof rules out lowering the root-survival certificate below 1-delta. Actual inherited UV small delta cannot be amplified this way at any auxiliary count.",
+        "status": "PROVED-DRAFT; short-Wilson consequence CONDITIONAL on inherited ETD11/29 input",
+        "next_obstacle": "Need access and loss resolved by row/set rather than averaged survival."
+      }
+    },
+    {
+      "id": "ASR-RO3",
+      "stream": "row_occupation",
+      "count": 1,
+      "detail": "row_occupation/EVENTS.json",
+      "proof": "row_occupation/REPORT.md",
+      "sources": "row_occupation/SOURCES.md",
+      "record": {
+        "id": "ASR-RO3",
+        "trigger_record": "OBSTACLES.md RO3, written before killed Cheeger/spectral-profile retrieval",
+        "obstacle": "Actual access to loss is unpaid, and imposing a separate even WPI may be unnecessarily strong.",
+        "retrieval": [
+          "Goel-Montenegro-Tetali Lemma 2.4 full coarea/Cauchy-Schwarz proof"
+        ],
+        "return": "Actual killed weak Cheeger profile combines escape and d=1-C1; bounded-source energy >=h_r²(m-r)_+²/(2m). Also h_r<=delta, exposing the remaining absolute-phase loss.",
+        "status": "PROVED-DRAFT; actual profile bound OPEN",
+        "next_obstacle": "A valid joint law has delta tending to zero while odd norm squared tends to 3/4. Absolute C discards real contraction."
+      }
+    },
+    {
+      "id": "ASR-RO4",
+      "stream": "row_occupation",
+      "count": 1,
+      "detail": "row_occupation/EVENTS.json",
+      "proof": "row_occupation/REPORT.md",
+      "sources": "row_occupation/SOURCES.md",
+      "record": {
+        "id": "ASR-RO4",
+        "trigger_record": "OBSTACLES.md RO4, written after concrete triangle counterexample and before signed-proof retrieval; abstract discovery during RO3 disclosed",
+        "obstacle": "Absolute-kernel killing cannot capture phase frustration, even for strictly positive pair/parity laws.",
+        "retrieval": [
+          "Atay-Liu arXiv:1411.3530v4 section 4 signed threshold Lemmas 4.1-4.2 and proof"
+        ],
+        "return": "Signed killed coarea profile on the actual measurable slice; explicit bounded-source rare-mass floor. Strict-positive triangle family: delta=2e-e², ||T||²=3(1-e)²/4.",
+        "status": "PROVED-DRAFT; finite controls EXACT-FINITE-CERTIFICATE",
+        "next_obstacle": "An infimum over all signed measurable cuts is still not a constructive actual Wilson occupation estimate."
+      }
+    },
+    {
+      "id": "ASR-RO5",
+      "stream": "row_occupation",
+      "count": 1,
+      "detail": "row_occupation/EVENTS.json",
+      "proof": "row_occupation/REPORT.md",
+      "sources": "row_occupation/SOURCES.md",
+      "record": {
+        "id": "ASR-RO5",
+        "trigger_record": "OBSTACLES.md RO5, written before negative-cycle/congestion retrieval",
+        "obstacle": "Need a positive law-preserving negative-cycle witness with paid marginal congestion; unnormalized traces or unequal-length routes can silently lose normalization.",
+        "retrieval": [
+          "Sinclair extended abstract Theorem 5 full path proof, page screenshot, and section 4 flow formulation"
+        ],
+        "return": "Exact actual normalized four-cycle with each edge marginal D*pi²; weighted negative-phase root density kappa4 and edge domination by C. Direct signed telescoping proves I-B >= M_(d+kappa4/8); actual bounded-source floor r, cumulative reserve sum alpha, no even WPI. Unequal 1+2 routes explicitly pay min(D,D²) overlap.",
+        "status": "PROVED-DRAFT; actual majority-row occupation and physical gap OPEN",
+        "next_obstacle": "Prove mesoscopic actual occupation of d+kappa4/8 under full Wilson sources/labels and accumulate usable reserve."
+      }
+    },
+    {
+      "id": "AT1",
+      "stream": "coarea_tail",
+      "count": 1,
+      "detail": "coarea_tail/EVENTS.json",
+      "proof": "coarea_tail/REPORT.md",
+      "sources": "coarea_tail/SOURCES.md",
+      "record": {
+        "id": "AT1",
+        "trigger": "Whole-path action is lost by a single large-deficit witness.",
+        "primary_retrieval": "Biskup Theorem5.8 closed-block functions and full folding proof",
+        "substantive_return": "Unequal-threshold actual joint tail and upper-orthant excess-action moment bound",
+        "next_obstacle": "Cap normalization still loses log beta.",
+        "count": 1,
+        "trigger_record": "TRIGGERS.md",
+        "proof": "REPORT.md"
+      }
+    },
+    {
+      "id": "AT2",
+      "stream": "coarea_tail",
+      "count": 1,
+      "detail": "coarea_tail/EVENTS.json",
+      "proof": "coarea_tail/REPORT.md",
+      "sources": "coarea_tail/SOURCES.md",
+      "record": {
+        "id": "AT2",
+        "trigger": "Trivial partition upper bound loses a common Gaussian power of beta.",
+        "primary_retrieval": "Faria da Veiga–O Carroll 2205.07376v2 Theorem1 and proof, enhanced temporal gauge",
+        "substantive_return": "Actual SU2 forest/cap matched finite-period partition bound; per-face O(1/beta) energy along refinement without RP",
+        "next_obstacle": "Mean energy does not pay joint M-column occupation.",
+        "count": 1,
+        "trigger_record": "TRIGGERS.md",
+        "proof": "REPORT.md"
+      }
+    },
+    {
+      "id": "AT3",
+      "stream": "coarea_tail",
+      "count": 1,
+      "detail": "coarea_tail/EVENTS.json",
+      "proof": "coarea_tail/REPORT.md",
+      "sources": "coarea_tail/SOURCES.md",
+      "record": {
+        "id": "AT3",
+        "trigger": "Need a growing-set action moment and true correlated posterior leg bound.",
+        "primary_retrieval": "Biskup Theorem5.8 full dimension iteration; Faria da Veiga–O Carroll Theorem4 proof of multireflection and Holder",
+        "substantive_return": "Conditional RP action MGF with bounded per-cell cost, then actual whole-path no-go for w at most c sqrt(beta)",
+        "next_obstacle": "Positive moments still do not determine signed circulation at longer widths.",
+        "count": 1,
+        "trigger_record": "TRIGGERS.md",
+        "proof": "REPORT.md"
+      }
+    },
+    {
+      "id": "AT4",
+      "stream": "coarea_tail",
+      "count": 1,
+      "detail": "coarea_tail/EVENTS.json",
+      "proof": "coarea_tail/REPORT.md",
+      "sources": "coarea_tail/SOURCES.md",
+      "record": {
+        "id": "AT4",
+        "trigger": "Could positive action moments alone control the mesoscopic signed channel?",
+        "primary_retrieval": "Bandeira–Singer–Spielman 1204.3873v1 sections1.1–2.1 connection energy/sign frustration",
+        "substantive_return": "Exact strictly-positive two-by-two posterior countercontrol with SU2 great-circle legs satisfies the whole moment envelope but has different parity loss",
+        "next_obstacle": "Actual Wilson-specific signed dynamics is indispensable; countercontrol is not Wilson sampling.",
+        "count": 1,
+        "trigger_record": "TRIGGERS.md",
+        "proof": "REPORT.md"
+      }
+    },
+    {
+      "id": "AT5",
+      "stream": "coarea_tail",
+      "count": 1,
+      "detail": "coarea_tail/EVENTS.json",
+      "proof": "coarea_tail/REPORT.md",
+      "sources": "coarea_tail/SOURCES.md",
+      "record": {
+        "id": "AT5",
+        "trigger": "Source normalization can concentrate on rare events and invalidate source-free probabilities.",
+        "primary_retrieval": "Nursultanov–Ruzhansky–Tikhonov 1403.3430v1 p=2 proof, Lemma4.1 and Theorem4.2",
+        "substantive_return": "Actual finite Peter–Weyl source likelihood bound D exp(2 beta P(S)); extends short-route no-go to specified physical exterior loop sources",
+        "next_obstacle": "Complete source tails and actual mesoscopic occupation remain OPEN.",
+        "count": 1,
+        "trigger_record": "TRIGGERS.md",
+        "proof": "REPORT.md"
+      }
+    },
+    {
+      "id": "CR1",
+      "stream": "commutator_realization",
+      "count": 1,
+      "detail": "commutator_realization/EVENTS.json",
+      "proof": "commutator_realization/REPORT.md",
+      "sources": "commutator_realization/SOURCES.md",
+      "record": {
+        "id": "CR1",
+        "status": "COMPLETED",
+        "obstacle": "The inherited independent-Haar commutator bound has no actual Wilson link realization. A frozen flat exterior produces a strongly biased SU(2) heat bath, so the first task is to quantify its exact conjugation channel and whether local non-Abelian averaging retains any cutoff-uniform reserve.",
+        "before_retrieval": true,
+        "reattack": "Exact actual two-private-link heat-bath commutator deficit 12 A(h)A(k)/(hk), including flat-exterior beta^-2 suppression.",
+        "counted_cycle": true,
+        "derived_theorems": "CR1.1–CR1.5",
+        "actual_retrieval_scope": "hep-lat/0510108v2 §II equations (2)–(4),(9), fundamental coupling only; NIST DLMF10.32.2–3,10.40.1",
+        "distilled_mechanism": "Actual single-link conditional law is a staple-centered exponential, not Haar. Character integration gives exact conjugation channel.",
+        "evidence_status": "PROVED-DRAFT; flat asymptotic follows Bessel expansion.",
+        "next_obstacle": "Conditional flat obstruction alone has no actual occupation estimate."
+      }
+    },
+    {
+      "id": "CR2",
+      "stream": "commutator_realization",
+      "count": 1,
+      "detail": "commutator_realization/EVENTS.json",
+      "proof": "commutator_realization/REPORT.md",
+      "sources": "commutator_realization/SOURCES.md",
+      "record": {
+        "id": "CR2",
+        "status": "COMPLETED",
+        "before_retrieval": true,
+        "obstacle": "CR1 alone is a fixed-exterior calculation, not an actual-probability obstruction. Need show whether weak staple fields occur frequently enough under the actual full Wilson measure to supply Haar-like commutator blocks; simple expectations do not control the joint occupation.",
+        "reattack": "Weak staple h<=kappa beta forces one of six actual corrected faces to have deficit>=1−kappa/6. Exact checkerboard geometry makes witnesses distinct, yielding all-set occupancy <=[6 p_beta(1−kappa/6)]^n conditional on inherited ETD11; actual mean-energy alone gives a weaker unconditional density and commutator-deficit bound.",
+        "counted_cycle": true,
+        "derived_theorems": "CR2.1–CR2.6",
+        "actual_retrieval_scope": "Biskup LNM1970 Theorem5.8 full proof printed pp50–52; ETD11 R1 reopened",
+        "distilled_mechanism": "Chessboard controls specified joint witnesses; each low-staple event forces one of six distinct face witnesses.",
+        "evidence_status": "Mean-energy implication PROVED-DRAFT; joint tail, cluster bound and sharp actual microscopic asymptotic E deficit~1/(3 beta^2) CONDITIONAL on inherited ETD11.",
+        "next_obstacle": "Actual weak-staple density is too small for constant microscopic reservoirs; test products."
+      }
+    },
+    {
+      "id": "CR3",
+      "stream": "commutator_realization",
+      "count": 1,
+      "detail": "commutator_realization/EVENTS.json",
+      "proof": "commutator_realization/REPORT.md",
+      "sources": "commutator_realization/SOURCES.md",
+      "record": {
+        "id": "CR3",
+        "status": "COMPLETED",
+        "before_retrieval": true,
+        "obstacle": "CR2 rules out a positive density of Haar-like single-star residuals. Can a mesoscopic product of many genuinely independent conditional residuals restore a non-Abelian conjugation reserve without deleting Wilson interactions, and what length and topological cost does this require?",
+        "reattack": "Actual centered checkerboard products have uniform density mixing: ||p_l−1||_infty <= (1+z)/(1−z)^3−1, z=[4beta/(4beta+1)]^l. Thus l=O(beta log(1/delta)) yields a genuine conditional near-Haar four-input double-commutator observable with paid (1±delta)^4 density comparison.",
+        "counted_cycle": true,
+        "derived_theorems": "CR3.1–CR3.5",
+        "actual_retrieval_scope": "Borda1906.09432v1 §2.1 and Proposition7 Fourier step; Hornik–Grün2013 §§1–2 and Theorem3 proof",
+        "distilled_mechanism": "Multiply representation coefficients under true conditional independence; derive self-contained Riccati barrier and full-representation series.",
+        "evidence_status": "Uniform actual conditional near-Haar product and paid double-commutator density PROVED-DRAFT.",
+        "next_obstacle": "Normalized word density does not identify target twist or eliminate scalar mass."
+      }
+    },
+    {
+      "id": "CR4",
+      "stream": "commutator_realization",
+      "count": 1,
+      "detail": "commutator_realization/EVENTS.json",
+      "proof": "commutator_realization/REPORT.md",
+      "sources": "commutator_realization/SOURCES.md",
+      "record": {
+        "id": "CR4",
+        "status": "COMPLETED",
+        "before_retrieval": true,
+        "obstacle": "The positive CR3 actual conditional word channel is not yet an embedding of target twist m. A normalized word law could conceal class-dependent radial/exterior scalar masses; need a rigorous topological and normalization test before using its 1/3-type contraction.",
+        "reattack": "Exact raw Wilson sector disintegration K_m(z)=exp(S_out,m) product F0(h_e,m). Actual frozen all-I exterior with target twist stack disjoint from private links has K0/K1=exp(2 beta A) while every long residual word has identical near-Haar law in both sectors. Hence actual normalized word mixing alone cannot bound target class bias.",
+        "counted_cycle": true,
+        "derived_theorems": "CR4.1–CR4.3",
+        "actual_retrieval_scope": "Lévy math-ph/0501014v1 Lemma3.7, Theorem4.1 and Proposition4.7/4.9 proof",
+        "distilled_mechanism": "Haar-preserving word changes retain topology-dependent partition factors; do not import 2D into4D.",
+        "evidence_status": "Original-Wilson frozen exterior counterexample PROVED-DRAFT; positive neighborhood only finite cutoff.",
+        "next_obstacle": "Test genuine Wilson-loop realization and UV mechanism."
+      }
+    },
+    {
+      "id": "CR5",
+      "stream": "commutator_realization",
+      "count": 1,
+      "detail": "commutator_realization/EVENTS.json",
+      "proof": "commutator_realization/REPORT.md",
+      "sources": "commutator_realization/SOURCES.md",
+      "record": {
+        "id": "CR5",
+        "status": "COMPLETED",
+        "before_retrieval": true,
+        "obstacle": "CR4 identifies a scalar/topology mismatch. Could realizing the same products as genuine based Wilson loop holonomies, rather than auxiliary staple residual words, eliminate it? Need actual multihit integration with all action factors and a control distinguishing ultraviolet perimeter smoothing from target-twist screening.",
+        "counted_cycle": true,
+        "derived_theorems": "CR5.1–CR5.3",
+        "actual_retrieval_scope": "Pennanen–Green–Michael hep-lat/9804004v1 §2.3 eq7; Lüscher §3.3.2 eq3.29–3.30 and outer factors",
+        "distilled_mechanism": "Integrate each nonincident loop link once, preserving matrix order and outer partition weights.",
+        "evidence_status": "Actual loop distribution and new-sign probe contraction PROVED-DRAFT; target embedding OPEN.",
+        "next_obstacle": "Need true quotient/topology map carrying original m into same corrected terminal word with sector scalar/source/cap/Jacobian paid.",
+        "reattack": "Genuine based Wilson-loop density mixing and uniform non-Abelian new-sign probe contraction; exact target-scalar obstruction survives; U1 distinguishes commutator mechanism from bare-loop UV smoothing."
+      }
+    },
+    {
+      "id": "ASR-RT1",
+      "stream": "relative_transport",
+      "count": 1,
+      "detail": "relative_transport/EVENTS.json",
+      "proof": "relative_transport/REPORT.md",
+      "sources": "relative_transport/SOURCES.md",
+      "record": {
+        "id": "ASR-RT1",
+        "sequence": 1,
+        "date": "2026-12-08",
+        "base_commit": "2585ba1ca1a4ca6edbe2f1004f3b335e1f423bc8",
+        "gate": "P1-ACTUAL-RELATIVE-ROW-CUT-RESERVE",
+        "trigger_record": "WORKLOG.md",
+        "trigger_recorded_before_targeted_lookup": true,
+        "obstacle": "Mean KL can be dominated by rare large positive signed work, making the ETD30 sufficient entropy test useless even when parity-changing overlap remains large.",
+        "primary_sources_actually_read": [
+          "RTS1",
+          "RTS2"
+        ],
+        "mechanism": "Bounded harmonic overlap and likelihood reversal.",
+        "substantive_reattack": "Derived |E s|^2 <= 1-U and U/2 <= overlap <= U; exact two-orbit rare-tail family has U->1 and KL->infinity.",
+        "next_obstacle": "Bounded overlap still collapses on raw relative gauge coordinates; need a true conditional continuous transport.",
+        "status": "PROVED-DRAFT",
+        "actual_physical_occupation_proved": false,
+        "count_as_ETD_cycle": true,
+        "evidence": [
+          "REPORT.md",
+          "checks.py",
+          "checks.log"
+        ]
+      }
+    },
+    {
+      "id": "ASR-RT2",
+      "stream": "relative_transport",
+      "count": 1,
+      "detail": "relative_transport/EVENTS.json",
+      "proof": "relative_transport/REPORT.md",
+      "sources": "relative_transport/SOURCES.md",
+      "record": {
+        "id": "ASR-RT2",
+        "sequence": 2,
+        "date": "2026-12-08",
+        "base_commit": "2585ba1ca1a4ca6edbe2f1004f3b335e1f423bc8",
+        "gate": "P1-ACTUAL-RELATIVE-ROW-CUT-RESERVE",
+        "trigger_record": "WORKLOG.md",
+        "trigger_recorded_before_targeted_lookup": true,
+        "obstacle": "Raw-link transport may pay arbitrary conditional orientation mismatch even after an exterior transformation is fixed.",
+        "primary_sources_actually_read": [
+          "RTS3"
+        ],
+        "mechanism": "Targeted transformation with full Jacobian and conditional probability integral transform.",
+        "substantive_reattack": "Constructed measurable SO(4)-equivariant S3 conditional CDF lift on every genuine private star; full likelihood is exactly the retained integrated marginal likelihood.",
+        "next_obstacle": "The surviving scalar log F0(h) may stay large despite perfect normalized conditional transport.",
+        "status": "PROVED-DRAFT",
+        "actual_physical_occupation_proved": false,
+        "count_as_ETD_cycle": true,
+        "evidence": [
+          "REPORT.md",
+          "checks.py",
+          "checks.log"
+        ]
+      }
+    },
+    {
+      "id": "ASR-RT3",
+      "stream": "relative_transport",
+      "count": 1,
+      "detail": "relative_transport/EVENTS.json",
+      "proof": "relative_transport/REPORT.md",
+      "sources": "relative_transport/SOURCES.md",
+      "record": {
+        "id": "ASR-RT3",
+        "sequence": 3,
+        "date": "2026-12-08",
+        "base_commit": "2585ba1ca1a4ca6edbe2f1004f3b335e1f423bc8",
+        "gate": "P1-ACTUAL-RELATIVE-ROW-CUT-RESERVE",
+        "trigger_record": "WORKLOG.md",
+        "trigger_recorded_before_targeted_lookup": true,
+        "obstacle": "A perfect normalized conditional map might be mistaken for a small full Wilson likelihood cost.",
+        "primary_sources_actually_read": [
+          "RTS4"
+        ],
+        "mechanism": "Bessel recurrence ODE comparison and large-field normalizer asymptotics.",
+        "substantive_reattack": "Proved all-beta radial KL bounds and its finite large-field limit; legal local flat-toron hybrid has bounded aligned conditional KL but local marginal scalar grows (6-sqrt(26))*beta.",
+        "next_obstacle": "Could a correlated full-band fiber transport do better than the true retained marginal, keeping the same projected endpoints?",
+        "status": "PROVED-DRAFT",
+        "actual_physical_occupation_proved": false,
+        "count_as_ETD_cycle": true,
+        "evidence": [
+          "REPORT.md",
+          "checks.py",
+          "checks.log"
+        ]
+      }
+    },
+    {
+      "id": "ASR-RT5",
+      "stream": "relative_transport",
+      "count": 1,
+      "detail": "relative_transport/EVENTS.json",
+      "proof": "relative_transport/REPORT.md",
+      "sources": "relative_transport/SOURCES.md",
+      "record": {
+        "id": "ASR-RT5",
+        "sequence": 5,
+        "date": "2026-12-08",
+        "base_commit": "2585ba1ca1a4ca6edbe2f1004f3b335e1f423bc8",
+        "gate": "P1-ACTUAL-RELATIVE-ROW-CUT-RESERVE",
+        "trigger_record": "WORKLOG.md",
+        "trigger_recorded_before_targeted_lookup": true,
+        "obstacle": "Allowing endpoint motion is too vague unless the displacement of robust retained topological data is measured under the actual law.",
+        "primary_sources_actually_read": [
+          "RTS6"
+        ],
+        "mechanism": "Transport support restrictions versus prescribed marginals.",
+        "substantive_reattack": "Proved robust detector displacement bound with TV error and no rare-class denominator; SU2 commutator detector is 2-Lipschitz on the gauge/center holonomy quotient, requiring d_H>=c on mass >=1-2epsilon-tau.",
+        "next_obstacle": "Construct a genuine parity-changing quotient transport with positive actual harmonic work overlap, or prove signed quotient cancellation; actual detector occupation and all physical gap inputs remain open.",
+        "status": "PROVED-DRAFT",
+        "actual_physical_occupation_proved": false,
+        "count_as_ETD_cycle": true,
+        "evidence": [
+          "REPORT.md",
+          "checks.py",
+          "checks.log"
+        ]
+      }
+    },
+    {
+      "id": "ASR-RT6",
+      "stream": "relative_transport",
+      "count": 1,
+      "detail": "relative_transport/EVENTS.json",
+      "proof": "relative_transport/REPORT.md",
+      "sources": "relative_transport/SOURCES.md",
+      "record": {
+        "id": "ASR-RT6",
+        "sequence": 6,
+        "date": "2026-12-08",
+        "base_commit": "0329d83a0ebe1fbab7baa1ee147ea8ee28cc2e58",
+        "gate": "P1-ACTUAL-QUOTIENT-TRANSPORT-OVERLAP",
+        "trigger_record": "WORKLOG.md",
+        "trigger_recorded_before_targeted_lookup": true,
+        "obstacle": "Exact local normalized S3 transports might be glued across interacting checkerboard colors using old neighbor fields, without any correct full joint target transport.",
+        "primary_sources_actually_read": [
+          "RTS7",
+          "RTS8"
+        ],
+        "mechanism": "Graph-color conditional independence and the need to evaluate exact corrections in the current joint context.",
+        "substantive_reattack": "Original isotropic 4D two-link conditional with all 11 affected plaquettes; two perfect old-context conditional transports glue into an invertible involution with full Jacobian but strictly positive KL from the known center-coboundary target. Correct marginal then updated-conditional rule established. Proved nonvanishing high-beta KL limit (3/2)(1/2-log(3/2))+15/56 by an explicit one-dimensional dominated-convergence argument; physical-refinement limit is not claimed.",
+        "next_obstacle": "Construct a real quotient-changing transport with current full-band messages, or pay its whole residual likelihood; actual positive row overlap remains open.",
+        "status": "PROVED-DRAFT",
+        "actual_physical_occupation_proved": false,
+        "count_as_ETD_cycle": true,
+        "evidence": [
+          "REPORT.md",
+          "gluing_checks.py",
+          "gluing_checks.log"
+        ]
+      }
+    }
+  ],
+  "zero_count_refinements": [
+    {
+      "id": "ASR-RT4",
+      "stream": "relative_transport",
+      "count": 0,
+      "detail": "relative_transport/EVENTS.json",
+      "proof": "relative_transport/REPORT.md",
+      "sources": "relative_transport/SOURCES.md",
+      "record": {
+        "id": "ASR-RT4",
+        "sequence": 4,
+        "date": "2026-12-08",
+        "base_commit": "2585ba1ca1a4ca6edbe2f1004f3b335e1f423bc8",
+        "gate": "P1-ACTUAL-RELATIVE-ROW-CUT-RESERVE",
+        "trigger_record": "WORKLOG.md",
+        "trigger_recorded_before_targeted_lookup": true,
+        "obstacle": "It is unclear whether repeated or correlated interior transport can remove the remaining integrated likelihood without changing retained quotient endpoints.",
+        "primary_sources_actually_read": [
+          "RTS5"
+        ],
+        "mechanism": "Data processing with equality through a common conditional channel.",
+        "substantive_reattack": "Proved exact variational minimum KL and maximum harmonic overlap over all lifts of a fixed retained map. Fixed-cap optimum is U=1-r^2 and KL=r log((1+r)/(1-r)), attained by full actual conditional refresh.",
+        "next_obstacle": "Escaping the fixed-cap barrier requires actual retained endpoint motion; pure gauge relabeling may still be insufficient.",
+        "status": "PROVED-DRAFT",
+        "actual_physical_occupation_proved": false,
+        "count_as_ETD_cycle": false,
+        "evidence": [
+          "REPORT.md",
+          "checks.py",
+          "checks.log"
+        ],
+        "accounting_reason": "Zero-count optimal-attainment refinement: ETD30-R5 already excluded all fixed-cap parity reversals. Retained for correctness and connection, not a new physical no-go."
+      }
+    }
+  ],
+  "other_zero_count": [
+    "Public three-lab methodology refresh",
+    "All author/internal reviews and finite/continuous verification",
+    "Concurrent ETD31, ETD30-WORD-FIBER and ETD32 read/preservation",
+    "Corollaries within existing cycles, including CR2.6 and RT6.7",
+    "Integration, publication, navigation and PR handoff"
+  ],
+  "counting_notes": [
+    "RT4 optimal fixed-cap attainment is retained but has zero credit because ETD30 already covered all fixed-cap reversals.",
+    "CR long-loop Haarization overlaps independently incoming ETD31. Actual pre-intake derivation events are recorded, but no exclusive novelty or additional intake credit is claimed.",
+    "Incoming ETD30-WORD-FIBER has its own twenty-event ledger; it is not added to this packet total.",
+    "These events do not retroactively change older packets counts or close physical dynamics."
+  ],
+  "physical_occupation": "OPEN",
+  "physical_mass_gap": "OPEN",
+  "external_independent_model_runs": 0
+}

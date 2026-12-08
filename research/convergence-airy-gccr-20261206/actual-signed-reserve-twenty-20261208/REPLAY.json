@@ -1,0 +1,44 @@
+{
+  "status": "PASS",
+  "python": "3.12.16",
+  "runs": [
+    {
+      "script": "row_occupation/checks.py",
+      "sha256": "d6c652993ae36a0485dd0ee9410bafd6f027ca1811cff9892ab985a6a9a6a804",
+      "exit_code": 0,
+      "seconds": 1.108,
+      "log": "replay/row_occupation__checks.py.log"
+    },
+    {
+      "script": "coarea_tail/checks.py",
+      "sha256": "7c3c8467686f4d988262952fbc027ee550e63bdb5deb794a91940ef0eb5cc6ac",
+      "exit_code": 0,
+      "seconds": 2.23,
+      "log": "replay/coarea_tail__checks.py.log"
+    },
+    {
+      "script": "commutator_realization/checks.py",
+      "sha256": "e9a7f0c0f1c6056163004583c3cee11d31c14f0d95c896925a47da797baec352",
+      "exit_code": 0,
+      "seconds": 2.416,
+      "log": "replay/commutator_realization__checks.py.log"
+    },
+    {
+      "script": "relative_transport/checks.py",
+      "sha256": "93c4cfcea9392335aa4bbb93598cbdbd0311d68ad85641f1feee81bddcc0f47c",
+      "exit_code": 0,
+      "seconds": 2.859,
+      "log": "replay/relative_transport__checks.py.log"
+    },
+    {
+      "script": "relative_transport/gluing_checks.py",
+      "sha256": "ba08862425db96046a8be4b67023f90aa6788baea2ee3e9194f6509daafbd78e",
+      "exit_code": 0,
+      "seconds": 0.941,
+      "log": "replay/relative_transport__gluing_checks.py.log"
+    }
+  ],
+  "additional_etd_cycles": 0,
+  "scope": "Exact finite algebra/incidence plus floating continuous diagnostics; not Lean, interval proof, reflection-positivity audit, or interacting Wilson sampling.",
+  "scoped_rerun_reason": "RT6 analytic asymptotic added two diagnostic beta values after initial root replay; only the changed checker was rerun."
+}

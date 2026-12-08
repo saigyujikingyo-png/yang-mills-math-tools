@@ -1,0 +1,11 @@
+RT1 harmonic overlap: 240 positive paired laws, 960 exact assertions PASS
+RT4 optimal conditional lift: 120 correlated finite fibers, 480 exact assertions PASS; KL error 2.220446049250313e-16
+RT2 continuous S3 conditional map: 72 inverse/covariance/Haar-CDF cases PASS {"inverse": 3.0614742757710675e-14, "covariance": 1.30066785273941e-15, "cdf": 1.892930256985892e-14, "norm": 1.3322676295501878e-15}
+RT2 Haar Jacobian: 24 independent radial finite-difference checks PASS; max relative error 1.430311313832533e-09
+RT2 continuous Haar quantile integration: 6 strength values x 128 Gauss nodes PASS; max mean error 4.135255586179554e-06
+RT3 Bessel radial bounds: 1800 continuous parameter pairs PASS
+RT3 toron local integral separation: [{"beta": 1.0, "conditional_KL": 0.01647686789039504, "local_scalar": 0.6707244428335786, "scalar_over_beta": 0.6707244428335786}, {"beta": 4.0, "conditional_KL": 0.018377306171476704, "local_scalar": 3.362749351725057, "scalar_over_beta": 0.8406873379312643}, {"beta": 16.0, "conditional_KL": 0.018716283826659463, "local_scalar": 14.172319148153775, "scalar_over_beta": 0.885769946759611}, {"beta": 64.0, "conditional_KL": 0.018795659504675655, "local_scalar": 57.418857376111134, "scalar_over_beta": 0.8971696465017365}, {"beta": 256.0, "conditional_KL": 0.018815194137488334, "local_scalar": 230.40698088938598, "scalar_over_beta": 0.900027269099164}, {"beta": 1024.0, "conditional_KL": 0.01882005883533111, "local_scalar": 922.3599620672912, "scalar_over_beta": 0.9007421504563391}]
+RT5 robust-detector displacement: 180 parity-changing stochastic transports, 360 exact assertions PASS; 180 nonzero bounds
+RT5 SU2 holonomy Lipschitz/gauge-center invariance: 1600 continuous cases PASS; max invariance error 1.6653345369377348e-15
+COUNTS {"RT1_fraction_assertions": 960, "RT2_Haar_quadrature_cases": 6, "RT2_continuous_map_cases": 72, "RT2_jacobian_cases": 24, "RT3_radial_inequalities": 3600, "RT4_fraction_assertions": 480, "RT5_SU2_continuous_cases": 1600, "RT5_fraction_coupling_assertions": 360, "RT5_nonzero_displacement_bounds": 180}
+ALL CHECKS PASS. Exact finite identities and floating diagnostics only; no Lean, interval enclosure, or interacting Wilson Gibbs sampling.

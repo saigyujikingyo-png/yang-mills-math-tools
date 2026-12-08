@@ -1,0 +1,41 @@
+{
+  "id": "ASR20-ACTUAL-PHASE-CYCLE-ROW-RESERVE",
+  "date": "2026-12-08",
+  "repository": "saigyujikingyo-png/yang-mills-math-tools",
+  "working_branch": "research/actual-signed-reserve-20261208",
+  "integrated_branch": "research/convergence-airy-gccr-20261206",
+  "baseline": "2585ba1ca1a4ca6edbe2f1004f3b335e1f423bc8",
+  "publication_parent_checkpoint": "b8080e9fbaef0be7cc72b3100e0aa26975743482",
+  "preserved_concurrent_commits": [
+    "0329d83a0ebe1fbab7baa1ee147ea8ee28cc2e58",
+    "907ed433daecfd4f1077455d5f211dc6efa4c719",
+    "b8080e9fbaef0be7cc72b3100e0aa26975743482"
+  ],
+  "main_entry": "../ASR20-ACTUAL-PHASE-CYCLE-ROW-RESERVE.md",
+  "primary_gate": "P1-ACTUAL-PHASE-CYCLE-ROW-OCCUPATION",
+  "companion_gates": [
+    "P1-ACTUAL-WORD-FIBER-SIGNED-CAPACITY",
+    "P1-TARGET-COMMUTATOR-EMBEDDING-WITH-SCALAR",
+    "P1-ACTUAL-QUOTIENT-TRANSPORT-OVERLAP",
+    "P1-PINNED-TRANSVERSE-BOUNDARY-TRANSPORT"
+  ],
+  "status": "PROVED-DRAFT; inherited-RP/joint-tail consequences CONDITIONAL; actual mesoscopic occupation OPEN",
+  "agents": {
+    "coordinator": "root / matched action AT1-AT5 and integration",
+    "row_occupation": "RO1-RO5 and AT/CR scoped review",
+    "commutator_realization": "CR1-CR5 and RT2/4/6 scoped review",
+    "relative_transport": "RT1,RT2,RT3,RT5,RT6, RT4 zero-count refinement, RO5 scoped review"
+  },
+  "review_scope": "Separate same-team/model-family derivations, not external independent model audit.",
+  "source_scope": "Primary mathematical papers and official formula references; SciSpace discovery explicitly separated from proof retrieval; public lab methodology refresh not model execution.",
+  "verification": "REPLAY.json",
+  "event_ledger": "EVENT-LEDGER.json",
+  "genuine_cycles": 20,
+  "no_lean": true,
+  "no_interval_proof": true,
+  "no_full_wilson_gibbs": true,
+  "inherited_RP_audit": "NOT PERFORMED",
+  "main_release_changed": false,
+  "physical_mass_gap": "OPEN",
+  "main_release_observed_head": "c405a2a3e3aa0c7f2a4576520ba44f5e3c173ab3"
+}

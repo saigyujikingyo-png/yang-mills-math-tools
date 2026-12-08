@@ -1,0 +1,67 @@
+{
+  "base_commit": "2585ba1ca1a4ca6edbe2f1004f3b335e1f423bc8",
+  "date": "2026-12-08",
+  "gate": "P1-ACTUAL-PHASE-CYCLE-ROW-OCCUPATION",
+  "genuine_etd_cycles": 5,
+  "external_independent_model_runs": 0,
+  "methodology_refresh_cycles": 0,
+  "check_replay_cycles": 0,
+  "physical_occupation_status": "OPEN",
+  "events": [
+    {
+      "id": "ASR-RO1",
+      "trigger_record": "OBSTACLES.md RO1, written before the first targeted query",
+      "obstacle": "Multiplying C_i=|T_i* T_i| across distinct physical slice spaces is unjustified; need a legal actual-law auxiliary dynamics.",
+      "retrieval": ["Cygan et al. arXiv:2504.17879v1 defining discrete Feynman-Kac path product", "Aldous-Fill section 3.4 spectral representation and powers"],
+      "return": "Exact edge-killing identity C^n along the actual stationary D=Q*Q chain; source moment bound ||Tf||² <= m^(1-1/n)<|f|,C^n|f|>^(1/n).",
+      "status": "PROVED-DRAFT",
+      "next_obstacle": "The required nth root may prevent any amplification of tiny mean loss."
+    },
+    {
+      "id": "ASR-RO2",
+      "trigger_record": "OBSTACLES.md RO2, written before Blakley-Roy retrieval",
+      "obstacle": "Stationary survival after many auxiliary route steps might be mistaken for a stronger physical per-band reserve.",
+      "retrieval": ["Conlon-Kim-Lee-Lee section 2.1, stationary tree walk and entropy proofs", "MathOverflow Blakley-Roy discussion as community cross-check"],
+      "return": "All-n inequality <1,C^n1> >= <1,C1>^n; a degree-biased stationary entropy proof rules out lowering the root-survival certificate below 1-delta. Actual inherited UV small delta cannot be amplified this way at any auxiliary count.",
+      "status": "PROVED-DRAFT; short-Wilson consequence CONDITIONAL on inherited ETD11/29 input",
+      "next_obstacle": "Need access and loss resolved by row/set rather than averaged survival."
+    },
+    {
+      "id": "ASR-RO3",
+      "trigger_record": "OBSTACLES.md RO3, written before killed Cheeger/spectral-profile retrieval",
+      "obstacle": "Actual access to loss is unpaid, and imposing a separate even WPI may be unnecessarily strong.",
+      "retrieval": ["Goel-Montenegro-Tetali Lemma 2.4 full coarea/Cauchy-Schwarz proof"],
+      "return": "Actual killed weak Cheeger profile combines escape and d=1-C1; bounded-source energy >=h_r²(m-r)_+²/(2m). Also h_r<=delta, exposing the remaining absolute-phase loss.",
+      "status": "PROVED-DRAFT; actual profile bound OPEN",
+      "next_obstacle": "A valid joint law has delta tending to zero while odd norm squared tends to 3/4. Absolute C discards real contraction."
+    },
+    {
+      "id": "ASR-RO4",
+      "trigger_record": "OBSTACLES.md RO4, written after concrete triangle counterexample and before signed-proof retrieval; abstract discovery during RO3 disclosed",
+      "obstacle": "Absolute-kernel killing cannot capture phase frustration, even for strictly positive pair/parity laws.",
+      "retrieval": ["Atay-Liu arXiv:1411.3530v4 section 4 signed threshold Lemmas 4.1-4.2 and proof"],
+      "return": "Signed killed coarea profile on the actual measurable slice; explicit bounded-source rare-mass floor. Strict-positive triangle family: delta=2e-e², ||T||²=3(1-e)²/4.",
+      "status": "PROVED-DRAFT; finite controls EXACT-FINITE-CERTIFICATE",
+      "next_obstacle": "An infimum over all signed measurable cuts is still not a constructive actual Wilson occupation estimate."
+    },
+    {
+      "id": "ASR-RO5",
+      "trigger_record": "OBSTACLES.md RO5, written before negative-cycle/congestion retrieval",
+      "obstacle": "Need a positive law-preserving negative-cycle witness with paid marginal congestion; unnormalized traces or unequal-length routes can silently lose normalization.",
+      "retrieval": ["Sinclair extended abstract Theorem 5 full path proof, page screenshot, and section 4 flow formulation"],
+      "return": "Exact actual normalized four-cycle with each edge marginal D*pi²; weighted negative-phase root density kappa4 and edge domination by C. Direct signed telescoping proves I-B >= M_(d+kappa4/8); actual bounded-source floor r, cumulative reserve sum alpha, no even WPI. Unequal 1+2 routes explicitly pay min(D,D²) overlap.",
+      "status": "PROVED-DRAFT; actual majority-row occupation and physical gap OPEN",
+      "next_obstacle": "Prove mesoscopic actual occupation of d+kappa4/8 under full Wilson sources/labels and accumulate usable reserve."
+    }
+  ],
+  "executed_check_summary": {
+    "command": "python research/convergence-airy-gccr-20261206/actual-signed-reserve-twenty-20261208/row_occupation/checks.py",
+    "exit_code": 0,
+    "exact_rational_assertions": 19831,
+    "strictly_positive_random_joint_laws": 48,
+    "triangle_controls": 4,
+    "rare_trap_controls": 1,
+    "wilson_gibbs_samples": 0,
+    "lean_runs": 0
+  }
+}

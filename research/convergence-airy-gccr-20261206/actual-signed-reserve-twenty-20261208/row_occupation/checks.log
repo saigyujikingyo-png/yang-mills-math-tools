@@ -1,0 +1,90 @@
+{
+  "status": "PASS",
+  "random_positive_joint_laws": 48,
+  "triangle_controls": [
+    {
+      "delta": "0",
+      "kappa": [
+        "1/5",
+        "1/5",
+        "1/5"
+      ],
+      "ell": [
+        "1/40",
+        "1/40",
+        "1/40"
+      ],
+      "epsilon": "0",
+      "odd_norm_squared": "3/4"
+    },
+    {
+      "delta": "1999/1000000",
+      "kappa": [
+        "2976083832209832083976003/15003994003999000000000000",
+        "2976083832209832083976003/15003994003999000000000000",
+        "2976083832209832083976003/15003994003999000000000000"
+      ],
+      "ell": [
+        "3216027704321784091976003/120031952031992000000000000",
+        "3216027704321784091976003/120031952031992000000000000",
+        "3216027704321784091976003/120031952031992000000000000"
+      ],
+      "epsilon": "1/1000",
+      "odd_norm_squared": "2994003/4000000"
+    },
+    {
+      "delta": "19/100",
+      "kappa": [
+        "129140163/1534390000",
+        "129140163/1534390000",
+        "129140163/1534390000"
+      ],
+      "ell": [
+        "2461412963/12275120000",
+        "2461412963/12275120000",
+        "2461412963/12275120000"
+      ],
+      "epsilon": "1/10",
+      "odd_norm_squared": "243/400"
+    },
+    {
+      "delta": "3/4",
+      "kappa": [
+        "1/1360",
+        "1/1360",
+        "1/1360"
+      ],
+      "ell": [
+        "8161/10880",
+        "8161/10880",
+        "8161/10880"
+      ],
+      "epsilon": "1/2",
+      "odd_norm_squared": "3/16"
+    }
+  ],
+  "rare_trap_mass": "1/1000",
+  "checks_by_kind": {
+    "four_cycle_root_normalization": 183,
+    "phase_root_bound": 183,
+    "four_cycle_edge_marginal": 2580,
+    "weighted_edge_congestion": 2580,
+    "triangle_overlap_marginal": 1935,
+    "triangle_overlap_mass": 53,
+    "phase_cycle_operator_PSD_minor": 563,
+    "Blakley_Roy_all_n": 364,
+    "unsigned_profile_mean_loss_ceiling": 156,
+    "killed_weak_Cheeger": 1247,
+    "signed_weak_Cheeger": 1247,
+    "phase_cycle_source_energy": 1247,
+    "auxiliary_moment_interpolation": 6235,
+    "actual_majority_row_contraction": 1247,
+    "strict_positive_triangle_exact_spectrum": 4,
+    "triangle_small_loss_formula": 4,
+    "rare_trap_retained": 1,
+    "rare_bounded_source_floor": 1,
+    "rare_trap_blocks_full_gap": 1
+  },
+  "total_exact_assertions": 19831,
+  "scope": "Exact finite rational controls; no Wilson Gibbs sampling, no continuum claim."
+}

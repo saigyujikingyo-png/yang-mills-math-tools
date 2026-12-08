@@ -1,0 +1,134 @@
+{
+  "status": "PASS",
+  "evidence_scope": "exact finite geometry and Fraction algebra; floating continuous Haar quadrature and Fourier diagnostics; no full Wilson Gibbs sampling",
+  "counts": {
+    "geometry_plaquettes": 23040,
+    "geometry_private_stars": 96,
+    "geometry_loop_private_occurrences": 96,
+    "geometry_retained_twist_faces": 240,
+    "exact_quaternion_commutators": 240,
+    "exact_word_reorderings": 240,
+    "exact_probe_mixture_inequalities": 300,
+    "exact_scalar_counterexamples": 40,
+    "haar_single_link_quadratures": 14,
+    "haar_commutator_quadratures": 10,
+    "floating_star_witnesses": 1200,
+    "bessel_ratio_tests": 2400,
+    "full_density_grid_cases": 12,
+    "density_grid_points": 513
+  },
+  "errors": {
+    "single_link_max_abs_error": 3.3306690738754696e-16,
+    "commutator_max_abs_error": 4.440892098500626e-16
+  },
+  "mixing_cases": [
+    {
+      "beta": 0.2,
+      "delta": 0.25,
+      "length": 5,
+      "density_envelope": 0.07215843788906362,
+      "observed_grid_deviation": 0.007327053945809681,
+      "truncation_majorant": 7.307763381587846e-208,
+      "probe_bound": 0.8782870022539444
+    },
+    {
+      "beta": 0.2,
+      "delta": 0.1,
+      "length": 6,
+      "density_envelope": 0.031371429909437865,
+      "observed_grid_deviation": 0.0020760191739626066,
+      "truncation_majorant": 3.958894342231243e-250,
+      "probe_bound": 0.6339034121027816
+    },
+    {
+      "beta": 0.2,
+      "delta": 0.03125,
+      "length": 7,
+      "density_envelope": 0.013808201809837106,
+      "observed_grid_deviation": 0.0005884490139582699,
+      "truncation_majorant": 2.156604600199334e-292,
+      "probe_bound": 0.4395027194272679
+    },
+    {
+      "beta": 1.0,
+      "delta": 0.25,
+      "length": 16,
+      "density_envelope": 0.12009369135080483,
+      "observed_grid_deviation": 0.0525800584699232,
+      "truncation_majorant": 1.291083031454032e-182,
+      "probe_bound": 0.8782870022539444
+    },
+    {
+      "beta": 1.0,
+      "delta": 0.1,
+      "length": 20,
+      "density_envelope": 0.04733813447106705,
+      "observed_grid_deviation": 0.01776564195153263,
+      "truncation_majorant": 3.860644000962378e-229,
+      "probe_bound": 0.6339034121027816
+    },
+    {
+      "beta": 1.0,
+      "delta": 0.03125,
+      "length": 25,
+      "density_envelope": 0.015240892876257517,
+      "observed_grid_deviation": 0.004584494002523032,
+      "truncation_majorant": 2.736546778182821e-287,
+      "probe_bound": 0.4395027194272679
+    },
+    {
+      "beta": 5.0,
+      "delta": 0.25,
+      "length": 72,
+      "density_envelope": 0.12768486437139437,
+      "observed_grid_deviation": 0.10340590101097691,
+      "truncation_majorant": 1.26879577114367e-179,
+      "probe_bound": 0.8782870022539444
+    },
+    {
+      "beta": 5.0,
+      "delta": 0.1,
+      "length": 90,
+      "density_envelope": 0.05095958082487417,
+      "observed_grid_deviation": 0.04124780350244661,
+      "truncation_majorant": 2.1215064414708237e-225,
+      "probe_bound": 0.6339034121027816
+    },
+    {
+      "beta": 5.0,
+      "delta": 0.03125,
+      "length": 114,
+      "density_envelope": 0.015496813391750575,
+      "observed_grid_deviation": 0.01216412594369043,
+      "truncation_majorant": 1.9845337913577538e-286,
+      "probe_bound": 0.4395027194272679
+    },
+    {
+      "beta": 20.0,
+      "delta": 0.25,
+      "length": 279,
+      "density_envelope": 0.13428109320151171,
+      "observed_grid_deviation": 0.12133297150739408,
+      "truncation_majorant": 3.5803202881130715e-177,
+      "probe_bound": 0.8782870022539444
+    },
+    {
+      "beta": 20.0,
+      "delta": 0.1,
+      "length": 353,
+      "density_envelope": 0.051273163838573055,
+      "observed_grid_deviation": 0.04768051297765785,
+      "truncation_majorant": 4.340669582439828e-225,
+      "probe_bound": 0.6339034121027816
+    },
+    {
+      "beta": 20.0,
+      "delta": 0.03125,
+      "length": 447,
+      "density_envelope": 0.015641491168506327,
+      "observed_grid_deviation": 0.014635010002933324,
+      "truncation_majorant": 5.994805918322473e-286,
+      "probe_bound": 0.4395027194272679
+    }
+  ]
+}
