@@ -1,5 +1,12 @@
 # Public mathematical research atlas / 公开数学成果与蒸馏导航
 
+## ETD34-PHYSICAL-MESSAGE source/proof intake (2026-12-08)
+
+[Exact read scopes and source index](https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/0e055af47500989c9c458104e9e36a9af8d6407e/research/convergence-airy-gccr-20261206/etd34-physical-message-20261208/SOURCE-INDEX.md) · [event-level records](https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/0e055af47500989c9c458104e9e36a9af8d6407e/research/convergence-airy-gccr-20261206/etd34-physical-message-20261208/EVENT-LEDGER.json) · [provenance](https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/0e055af47500989c9c458104e9e36a9af8d6407e/research/convergence-airy-gccr-20261206/etd34-physical-message-20261208/PROVENANCE.json). Primary mechanisms include maximal correlation and full HS convergence; thermal Christoffel and orthogonal-zero monotonicity; entropy variational bounds on the actual source law; physical Gauss spin networks and Schur inertia; center Fourier projection; and Aronszajn's restriction proof for paid pin evaluation. Each application retains its actual-law hypotheses. No source discovery result is treated as a theorem proof.
+
+Public OpenAI, Anthropic and DeepMind repository files were refreshed only in the explicitly recorded methodological scopes. These were not calls to those models. Reviews, source refresh, replays, repairs and publication count zero. PT2's exact baseline proof was located and its novelty credit withdrawn; PT6 has a separate recorded obstacle and original restriction-proof read. [Internal review](https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/0e055af47500989c9c458104e9e36a9af8d6407e/research/convergence-airy-gccr-20261206/etd34-physical-message-20261208/REVIEW.md).
+
+
 Curated 2026-12-06. Entry points, not an assertion that every listed result is correct or peer reviewed. This page is a living directory: refresh the links, versions, withdrawals and verification scope when an ETD ticket uses them. Use primary proofs, exact theorem statements and actual verification artifacts before deriving. Do not treat a model card or catalogue as a theorem.
 
 ## OpenAI — public internal-model mathematical results

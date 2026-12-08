@@ -1,5 +1,16 @@
 # Unified AIRY–GCCR attack: source-weighted clock and physical boundary stability
 
+## ETD34-PHYSICAL-MESSAGE — completed additive round (2026-12-08)
+
+[中文主报告](https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/0e055af47500989c9c458104e9e36a9af8d6407e/research/convergence-airy-gccr-20261206/ETD34-PHYSICAL-MESSAGE-SOURCE-CERTIFICATE.md) · [complete proof/data packet](https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/0e055af47500989c9c458104e9e36a9af8d6407e/research/convergence-airy-gccr-20261206/etd34-physical-message-20261208/README.md) · [20-event ledger](https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/0e055af47500989c9c458104e9e36a9af8d6407e/research/convergence-airy-gccr-20261206/etd34-physical-message-20261208/EVENT-LEDGER.json) · [five-program replay](https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/0e055af47500989c9c458104e9e36a9af8d6407e/research/convergence-airy-gccr-20261206/etd34-physical-message-20261208/REPLAY.json). Proof checkpoint `0e055af4`; all analytic claims **PROVED-DRAFT**, physical mass gap **OPEN**.
+
+Actual source geometry now pays `A + 2 log R_F`, allowing full-support fixed-per-link-degree gauge sources. Complete conditional HS control and a fixed-degree source reserve are proved; the fully integrated boundary remains stiff. Full-slice relative cochains, physical Gauss high-spin tails, the actual magnetic Schur residual and paid pin evaluation give concrete next interfaces. They do not yet give a refinement-uniform physical-time contraction.
+
+PT2 is inherited and counts zero; counted chains are JR1–JR5, MC1–MC5, TS1–TS5 and PT1/PT3–PT6. The five unchanged programs passed root replay; exact finite checks and numerical diagnostics retain their scopes. No external independent-model review, Lean, target-lattice interval spectrum or full Wilson Gibbs run was performed. [Scope, repairs and hashes](https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/0e055af47500989c9c458104e9e36a9af8d6407e/research/convergence-airy-gccr-20261206/etd34-physical-message-20261208/CHECK-RECORD.md).
+
+New gate **P1-ACTUAL-PHYSICAL-MAGNETIC-SCHUR** remains OPEN alongside the prior signed-message/cycle/quotient gates and the concurrent signed-power and pinned-spectrum interfaces. The separate open-bridge `5f0f9b7c` and signed-physical `f2b712fd` packets are preserved without adding their event counts. Midpoint `7f48d128` was read on its own branch, not merged. [Concurrent intake and deduplication](https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/0e055af47500989c9c458104e9e36a9af8d6407e/research/convergence-airy-gccr-20261206/etd34-physical-message-20261208/CONCURRENT-INTEGRATION.md).
+
+
 ## Current additive packet: APO20 actual phase occupation (2026-12-08)
 
 Full ID **APO20-ACTUAL-PHASE-OCCUPATION**. [Pinned proof/data 258468b8](https://github.com/saigyujikingyo-png/yang-mills-math-tools/commit/258468b8b26108fbc62546e775164deda46e52c3) · [中文主报告](APO20-GROWING-CYCLES-GAUGE-SOURCE-PRICE.md) · [complete packet](actual-phase-occupation-twenty-20261208/README.md) · [twenty-event ledger](actual-phase-occupation-twenty-20261208/EVENT-LEDGER.json) · [four-program replay](actual-phase-occupation-twenty-20261208/REPLAY.json).
