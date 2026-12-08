@@ -1,0 +1,101 @@
+{
+  "orientation": {
+    "rational_quadruples": 240,
+    "basis_loop_values": [
+      -1,
+      1
+    ],
+    "status": "EXACT_FINITE_ALGEBRA"
+  },
+  "integrated_star_swap": {
+    "su2": [
+      {
+        "beta": 1,
+        "swap_ratio_haar_mean": 0.32486175874886397,
+        "scaled_by_beta_3_over_2": 0.32486175874886397,
+        "quadrature_reported_error": 3.6066900438323425e-15,
+        "elementary_upper_bound": 0.8724249971851488
+      },
+      {
+        "beta": 4,
+        "swap_ratio_haar_mean": 0.046098364466186946,
+        "scaled_by_beta_3_over_2": 0.36878691572949557,
+        "quadrature_reported_error": 1.0406493103039696e-15,
+        "elementary_upper_bound": 0.5961754718418277
+      },
+      {
+        "beta": 16,
+        "swap_ratio_haar_mean": 0.00579061871972209,
+        "scaled_by_beta_3_over_2": 0.37059959806221376,
+        "quadrature_reported_error": 1.9252820366015825e-15,
+        "elementary_upper_bound": 0.19053321277610025
+      },
+      {
+        "beta": 64,
+        "swap_ratio_haar_mean": 0.000724184087632092,
+        "scaled_by_beta_3_over_2": 0.3707822528676311,
+        "quadrature_reported_error": 4.997549802013561e-16,
+        "elementary_upper_bound": 0.028786990511855227
+      },
+      {
+        "beta": 256,
+        "swap_ratio_haar_mean": 9.053073363848609e-05,
+        "scaled_by_beta_3_over_2": 0.37081388498323903,
+        "quadrature_reported_error": 9.687598297580672e-14,
+        "elementary_upper_bound": 0.00372333703765132
+      },
+      {
+        "beta": 1024,
+        "swap_ratio_haar_mean": 1.1316557378358457e-05,
+        "scaled_by_beta_3_over_2": 0.3708209521740499,
+        "quadrature_reported_error": 1.1916150071633127e-14,
+        "elementary_upper_bound": 0.00046918023450168676
+      },
+      {
+        "beta": 4096,
+        "swap_ratio_haar_mean": 1.4145762136778339e-06,
+        "scaled_by_beta_3_over_2": 0.3708226669583621,
+        "quadrature_reported_error": 1.4837953176248741e-15,
+        "elementary_upper_bound": 5.8764135852393905e-05
+      }
+    ],
+    "su2_asymptotic_constant": 0.37082323394226197,
+    "u1": [
+      {
+        "beta": 1,
+        "swap_ratio_haar_mean": 0.34932312779864055,
+        "scaled_by_sqrt_beta": 0.34932312779864055
+      },
+      {
+        "beta": 16,
+        "swap_ratio_haar_mean": 0.07767512457295041,
+        "scaled_by_sqrt_beta": 0.31070049829180163
+      },
+      {
+        "beta": 256,
+        "swap_ratio_haar_mean": 0.01932016173083198,
+        "scaled_by_sqrt_beta": 0.3091225876933117
+      },
+      {
+        "beta": 4096,
+        "swap_ratio_haar_mean": 0.00482852822302289,
+        "scaled_by_sqrt_beta": 0.309025806273465
+      }
+    ],
+    "u1_asymptotic_constant": 0.30901936161855165,
+    "status": "NUMERICAL_DIAGNOSTIC"
+  },
+  "relative_gram": {
+    "legal_path_color_permutations": 2400,
+    "status": "NUMERICAL_DIAGNOSTIC"
+  },
+  "haar_integral": {
+    "integrals": 8,
+    "max_absolute_scaled_error": 4.440892098500626e-16,
+    "status": "NUMERICAL_DIAGNOSTIC"
+  },
+  "wilson_sampling": false,
+  "interval_arithmetic": false,
+  "lean": false
+}
+ALL STAR-GRAM CHECKS PASS
