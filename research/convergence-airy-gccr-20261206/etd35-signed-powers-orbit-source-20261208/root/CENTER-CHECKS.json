@@ -1,0 +1,141 @@
+{
+  "status": "PASS",
+  "seed": 2026120835,
+  "scope": "Fraction/GF2 certificates and ordinary floating diagnostics; no Wilson Gibbs",
+  "finite": {
+    "models": 32,
+    "binary_assignments": 512,
+    "consistent_augmented_states": 3816,
+    "exact_source_principal_minors": 448,
+    "exact_reversible_kernels": 8,
+    "spectral_controls": [
+      {
+        "gap": 0.13555555555555565,
+        "label_rayleigh_bound": 0.5873513615148768,
+        "free_probability": 0.5829508196721311
+      },
+      {
+        "gap": 0.5172300652131512,
+        "label_rayleigh_bound": 0.6305643879173289,
+        "free_probability": 0.41411913016073115
+      },
+      {
+        "gap": 0.1562500000000001,
+        "label_rayleigh_bound": 0.30099509300252336,
+        "free_probability": 0.21950207468879668
+      },
+      {
+        "gap": 0.24999999999999956,
+        "label_rayleigh_bound": 0.52079107505071,
+        "free_probability": 0.52079107505071
+      },
+      {
+        "gap": 0.513888888888889,
+        "label_rayleigh_bound": 0.5450606585788561,
+        "free_probability": 0.16534181240063592
+      },
+      {
+        "gap": 0.3228358621650079,
+        "label_rayleigh_bound": 1.0,
+        "free_probability": 1.0
+      },
+      {
+        "gap": 0.505,
+        "label_rayleigh_bound": 0.5848642172523962,
+        "free_probability": 0.2902014339364971
+      },
+      {
+        "gap": 0.4935113854692157,
+        "label_rayleigh_bound": 0.6394787644787645,
+        "free_probability": 0.4362264150943396
+      }
+    ],
+    "max_float_detailed_balance_error": 8.326672684688674e-17
+  },
+  "topology": {
+    "geometries": [
+      {
+        "shape": [
+          4,
+          4,
+          4,
+          4
+        ],
+        "faces": 1536,
+        "edges": 1024,
+        "cubes": 1024,
+        "max_face_degree": 20
+      },
+      {
+        "shape": [
+          4,
+          4,
+          4,
+          8
+        ],
+        "faces": 3072,
+        "edges": 2048,
+        "cubes": 2048,
+        "max_face_degree": 20
+      },
+      {
+        "shape": [
+          4,
+          8,
+          4,
+          4
+        ],
+        "faces": 3072,
+        "edges": 2048,
+        "cubes": 2048,
+        "max_face_degree": 20
+      }
+    ],
+    "original_faces": 7680,
+    "free_cocycle_cases": 48,
+    "closed_components_checked": 400,
+    "forced_chain_witnesses": 12
+  },
+  "bounds": {
+    "pointwise_inactivity_cases": 6006,
+    "conservative_tail_controls": [
+      {
+        "beta": 300000.0,
+        "log_M": 0.0,
+        "q": 0.0022349964819263807,
+        "epsilon_4power4": 2.551064461275623e-11
+      },
+      {
+        "beta": 1000000.0,
+        "log_M": 0.0,
+        "q": 1.459674920319595e-09,
+        "epsilon_4power4": 2.2952997536633103e-110
+      },
+      {
+        "beta": 300000.0,
+        "log_M": 100.0,
+        "q": 0.002385345125664374,
+        "epsilon_4power4": 7.337017448434877e-11
+      },
+      {
+        "beta": 1000000.0,
+        "log_M": 100.0,
+        "q": 1.5578675333027085e-09,
+        "epsilon_4power4": 6.50473336004541e-110
+      },
+      {
+        "beta": 300000.0,
+        "log_M": 1000.0,
+        "q": 0.004285688948826161,
+        "epsilon_4power4": 1.0651487060640264e-06
+      },
+      {
+        "beta": 1000000.0,
+        "log_M": 1000.0,
+        "q": 2.798980994144786e-09,
+        "epsilon_4power4": 7.669027759175526e-106
+      }
+    ],
+    "note": "Large constants retained; no practical-beta or Gibbs-frequency claim."
+  }
+}

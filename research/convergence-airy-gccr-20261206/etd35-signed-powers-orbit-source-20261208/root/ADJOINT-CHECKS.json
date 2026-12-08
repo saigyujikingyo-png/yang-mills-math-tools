@@ -1,0 +1,350 @@
+{
+  "status": "PASS",
+  "seed": 2026120834,
+  "scope": "Exact geometry and ordinary floating diagnostics; no interval/Lean/full Wilson Gibbs",
+  "moments": {
+    "cases": 6000,
+    "formula_error": 6.661338147750939e-16,
+    "minimum_margin": 3.1077849182992168e-09
+  },
+  "algebra": {
+    "cases": 6000,
+    "max_anchor_error": 4.951594689828198e-13
+  },
+  "projection": {
+    "density_cases": 12000,
+    "max_bound_ratio": 0.03978076604378348,
+    "normalizations": [
+      {
+        "h": 0.0,
+        "field_fraction": 0.0,
+        "integral": 1.0,
+        "error_estimate": 1.1102230246251565e-14
+      },
+      {
+        "h": 0.0,
+        "field_fraction": 0.5,
+        "integral": 1.0,
+        "error_estimate": 1.1102230246251565e-14
+      },
+      {
+        "h": 0.0,
+        "field_fraction": 1.0,
+        "integral": 1.0,
+        "error_estimate": 1.1102230246251565e-14
+      },
+      {
+        "h": 0.3,
+        "field_fraction": 0.0,
+        "integral": 0.9999999999999998,
+        "error_estimate": 1.1102230246251562e-14
+      },
+      {
+        "h": 0.3,
+        "field_fraction": 0.5,
+        "integral": 0.9999999999999996,
+        "error_estimate": 1.110223024625156e-14
+      },
+      {
+        "h": 0.3,
+        "field_fraction": 1.0,
+        "integral": 0.9999999999999998,
+        "error_estimate": 1.1102230246251562e-14
+      },
+      {
+        "h": 3.0,
+        "field_fraction": 0.0,
+        "integral": 1.0,
+        "error_estimate": 1.1102230246251565e-14
+      },
+      {
+        "h": 3.0,
+        "field_fraction": 0.5,
+        "integral": 1.0000000000000002,
+        "error_estimate": 1.1102230246251569e-14
+      },
+      {
+        "h": 3.0,
+        "field_fraction": 1.0,
+        "integral": 1.0000000000000002,
+        "error_estimate": 1.1102230246251569e-14
+      },
+      {
+        "h": 30.0,
+        "field_fraction": 0.0,
+        "integral": 1.0000000000000004,
+        "error_estimate": 1.1102230246251565e-14
+      },
+      {
+        "h": 30.0,
+        "field_fraction": 0.5,
+        "integral": 0.9999999999999978,
+        "error_estimate": 2.7362803155734424e-14
+      },
+      {
+        "h": 30.0,
+        "field_fraction": 1.0,
+        "integral": 0.9999999999999996,
+        "error_estimate": 1.1237694209873588e-14
+      },
+      {
+        "h": 300.0,
+        "field_fraction": 0.0,
+        "integral": 0.9999999999999919,
+        "error_estimate": 3.7743562706325497e-13
+      },
+      {
+        "h": 300.0,
+        "field_fraction": 0.5,
+        "integral": 1.0000000000000102,
+        "error_estimate": 9.590600399899847e-14
+      },
+      {
+        "h": 300.0,
+        "field_fraction": 1.0,
+        "integral": 1.0000000000000087,
+        "error_estimate": 1.121229534192668e-14
+      },
+      {
+        "h": 1000.0,
+        "field_fraction": 0.0,
+        "integral": 1.0000000000000022,
+        "error_estimate": 7.34313690689474e-14
+      },
+      {
+        "h": 1000.0,
+        "field_fraction": 0.5,
+        "integral": 0.9999999999999631,
+        "error_estimate": 8.164422168858564e-14
+      },
+      {
+        "h": 1000.0,
+        "field_fraction": 1.0,
+        "integral": 1.000000000000005,
+        "error_estimate": 1.1050906405083396e-14
+      }
+    ],
+    "bessel_bound_cases": 2002
+  },
+  "incidence": {
+    "original_4d_faces": 21936,
+    "geometries": [
+      {
+        "shape": [
+          4,
+          4,
+          4,
+          4
+        ],
+        "faces": 1536,
+        "slice_seeds": 1,
+        "private_links": 2
+      },
+      {
+        "shape": [
+          8,
+          4,
+          4,
+          4
+        ],
+        "faces": 3072,
+        "slice_seeds": 2,
+        "private_links": 4
+      },
+      {
+        "shape": [
+          8,
+          8,
+          4,
+          8
+        ],
+        "faces": 12288,
+        "slice_seeds": 8,
+        "private_links": 16
+      },
+      {
+        "shape": [
+          5,
+          6,
+          4,
+          7
+        ],
+        "faces": 5040,
+        "slice_seeds": 1,
+        "private_links": 2
+      }
+    ]
+  },
+  "partitions": {
+    "one_axis_partitions": 1128
+  },
+  "spatial": {
+    "open_box_connection_cases": 12,
+    "cases": [
+      {
+        "open_box_side": 2,
+        "kappa": 1.7184985913692226,
+        "true_min_eigenvalue": 0.45705183467827515,
+        "proved_lower_bound": 0.008262079554244392
+      },
+      {
+        "open_box_side": 2,
+        "kappa": 0.6964778484543593,
+        "true_min_eigenvalue": 0.2802495201650965,
+        "proved_lower_bound": 0.004766127719492467
+      },
+      {
+        "open_box_side": 2,
+        "kappa": 0.002059969708251658,
+        "true_min_eigenvalue": 0.1649261150703901,
+        "proved_lower_bound": 3.0469755870509873e-05
+      },
+      {
+        "open_box_side": 2,
+        "kappa": 2.0140603787844955,
+        "true_min_eigenvalue": 0.32541547379351043,
+        "proved_lower_bound": 0.009008325249581997
+      },
+      {
+        "open_box_side": 3,
+        "kappa": 2.090390140674998,
+        "true_min_eigenvalue": 0.5981369655363391,
+        "proved_lower_bound": 0.0019080615214004581
+      },
+      {
+        "open_box_side": 3,
+        "kappa": 0.431357615408169,
+        "true_min_eigenvalue": 0.5994866097795595,
+        "proved_lower_bound": 0.0008114391713264996
+      },
+      {
+        "open_box_side": 3,
+        "kappa": 1.2016295433859843,
+        "true_min_eigenvalue": 0.5280678509670468,
+        "proved_lower_bound": 0.0014640211636589959
+      },
+      {
+        "open_box_side": 3,
+        "kappa": 0.41479018616253943,
+        "true_min_eigenvalue": 0.6179137037449348,
+        "proved_lower_bound": 0.0007913624041648038
+      },
+      {
+        "open_box_side": 4,
+        "kappa": 0.8959009046589076,
+        "true_min_eigenvalue": 0.7856829946095122,
+        "proved_lower_bound": 0.0004357346513878277
+      },
+      {
+        "open_box_side": 4,
+        "kappa": 1.9116251251562568,
+        "true_min_eigenvalue": 0.6776703036472772,
+        "proved_lower_bound": 0.0006137278205112344
+      },
+      {
+        "open_box_side": 4,
+        "kappa": 0.9115032808875123,
+        "true_min_eigenvalue": 0.6819565854886215,
+        "proved_lower_bound": 0.0004394968561492916
+      },
+      {
+        "open_box_side": 4,
+        "kappa": 2.460692286469767,
+        "true_min_eigenvalue": 0.7282944146261816,
+        "proved_lower_bound": 0.0006772973506281797
+      }
+    ],
+    "max_gauge_energy_error": 2.2737367544323206e-13,
+    "scope": "Open boxes test deterministic comparison; not periodic Wilson sampling."
+  },
+  "inverse": {
+    "redundant_inverse_quadratures": [
+      {
+        "power": 0.1,
+        "uniform_sum_integral": 1.012942670261538,
+        "formula": 1.0129426702615378
+      },
+      {
+        "power": 0.5,
+        "uniform_sum_integral": 1.104569499661587,
+        "formula": 1.1045694996615871
+      },
+      {
+        "power": 0.9,
+        "uniform_sum_integral": 1.3049720461144214,
+        "formula": 1.3049720461144207
+      },
+      {
+        "power": 1.0,
+        "uniform_sum_integral": 1.3862943611198906,
+        "formula": 1.3862943611198906
+      },
+      {
+        "power": 1.1,
+        "uniform_sum_integral": 1.4881557436265014,
+        "formula": 1.488155743626501
+      },
+      {
+        "power": 1.5,
+        "uniform_sum_integral": 2.343145750507619,
+        "formula": 2.3431457505076194
+      },
+      {
+        "power": 1.9,
+        "uniform_sum_integral": 10.313628194041389,
+        "formula": 10.31362819404118
+      }
+    ],
+    "single_pair_divergence_controls": [
+      {
+        "epsilon": 0.1,
+        "haar_rayleigh_truncated_inverse_lower": 0.5756462732485115
+      },
+      {
+        "epsilon": 0.01,
+        "haar_rayleigh_truncated_inverse_lower": 1.151292546497023
+      },
+      {
+        "epsilon": 0.001,
+        "haar_rayleigh_truncated_inverse_lower": 1.7269388197455344
+      },
+      {
+        "epsilon": 0.0001,
+        "haar_rayleigh_truncated_inverse_lower": 2.302585092994046
+      },
+      {
+        "epsilon": 1e-05,
+        "haar_rayleigh_truncated_inverse_lower": 2.8782313662425576
+      },
+      {
+        "epsilon": 1e-06,
+        "haar_rayleigh_truncated_inverse_lower": 3.453877639491069
+      },
+      {
+        "epsilon": 1e-07,
+        "haar_rayleigh_truncated_inverse_lower": 4.02952391273958
+      },
+      {
+        "epsilon": 1e-08,
+        "haar_rayleigh_truncated_inverse_lower": 4.605170185988092
+      },
+      {
+        "epsilon": 1e-09,
+        "haar_rayleigh_truncated_inverse_lower": 5.1808164592366035
+      },
+      {
+        "epsilon": 1e-10,
+        "haar_rayleigh_truncated_inverse_lower": 5.756462732485115
+      },
+      {
+        "epsilon": 1e-11,
+        "haar_rayleigh_truncated_inverse_lower": 6.332109005733626
+      },
+      {
+        "epsilon": 1e-12,
+        "haar_rayleigh_truncated_inverse_lower": 6.907755278982138
+      }
+    ],
+    "note": "Divergence is proved from the linear lower CDF, not a finite numerical trend."
+  }
+}

@@ -1,0 +1,187 @@
+{
+  "branch_base_commit": "afbccabc773be13c5164844eda5b67dc888bc015",
+  "date": "2026-12-08",
+  "provisional_packet": "ETD34-PS",
+  "coordinator_assembly_round": "ETD35 after concurrent ETD34 commit 5f0f9b7cef0a39c33ccd5832fc53e4808fc27c54",
+  "chronology_note": "Triggers are recorded in TRIGGERS.md before the corresponding primary retrieval. No reconstructed wall-clock timestamps are asserted. This ledger records ordered research returns, not five independent external reviews.",
+  "proposed_new_events": 5,
+  "count_status": "Five linked candidate cycles; final deduplication and combined-round count belong to the coordinator.",
+  "events": [
+    {
+      "id": "PS1",
+      "count": 1,
+      "trigger_anchor": "TRIGGERS.md: PS1",
+      "obstacle": "The inherited specified-filling bound loses twice the source area, while the six-edge detector includes the chosen temporal direction and does not define an initial-slice physical source.",
+      "primary_retrieval": [
+        {
+          "source": "S1",
+          "scope": "Hatcher printed p.111 Proposition 2.9 proof and retraction definition"
+        },
+        {
+          "source": "S2",
+          "scope": "Alexandru-Haymaker Section 2 exact finite center expansion"
+        }
+      ],
+      "new_return": "An explicit cubical projection shows boundary(F) in one spatial slice implies a spatial filling that removes no 23 faces; target-odd F therefore has at least N2 N3 temporal target faces. Expanding only outside the source slice extends this selection to all integrable same-slice source products and complete matrix entries without a degree or Fourier coefficient cost.",
+      "law_scope": "Original four-dimensional finite Wilson law, equal target prior at each original k; arbitrary retained nonnegative k prior.",
+      "positivity_guard": "The topological selection needs no Fourier-positive other prior. The additional positive same-slice electric trace statement uses zero other temporal twists or a stated positive subgroup projection.",
+      "inherited_zero_count": [
+        "APO20 SA5 center expansion",
+        "ETD33-GAUSS physical transfer",
+        "ETD12 Fourier-positive prior guard"
+      ],
+      "status": "PROVED-DRAFT",
+      "validation": [
+        "6816 original 4D face chain-map checks",
+        "360 generated one-slice 4D chains",
+        "exhaustive small 2D face-set checks"
+      ],
+      "next_obstacle": "Two observed slices need not have a filling supported in one spatial slice."
+    },
+    {
+      "id": "PS2",
+      "count": 1,
+      "trigger_anchor": "TRIGGERS.md: PS2; sharpened by the two-slice obstruction returned from PS1",
+      "obstacle": "Moving a center seam changes a raw source by a target-label factor, and two-slice center-odd currents can follow the complementary temporal arc.",
+      "primary_retrieval": [
+        {
+          "source": "S2",
+          "scope": "Appendix C printed pp.28-29 twist-coset formulas"
+        },
+        {
+          "source": "S3",
+          "scope": "Temporal-twist electric-sector Fourier projection, printed p.2 equation (5)"
+        }
+      ],
+      "new_return": "Direct temporal face parity gives the sharp count N3[d(j xor e3)+(N2-d)j] for two spatial currents. The seam relocation formula retains the full original source record and common normalizer.",
+      "law_scope": "Original four-dimensional cubical geometry and exact Wilson center expansion; complete source cross terms preserved.",
+      "inherited_zero_count": [
+        "Cochain covariance under a link-center change",
+        "Spatial electric-sector decomposition"
+      ],
+      "status": "PROVED-DRAFT",
+      "validation": [
+        "360 generated two-slice 4D chains",
+        "44 sharp 4D examples",
+        "70144 exhaustive 2D face sets",
+        "32 complete source-matrix seam-covariance entries over 1048576 weighted finite-center states"
+      ],
+      "next_obstacle": "The source/time distinction needs a genuine continuous gauge-invariant physical control, not a raw lift-parity example."
+    },
+    {
+      "id": "PS3",
+      "count": 1,
+      "trigger_anchor": "TRIGGERS.md: PS3",
+      "obstacle": "A physical transfer gap at total time does not identify which temporal arc controls the signed two-endpoint source matrix.",
+      "primary_retrieval": [
+        {
+          "source": "S4",
+          "scope": "Section 3 printed pp.11-13, cylinder class functions, sewing, boundary measure and center projection proofs"
+        },
+        {
+          "source": "S5",
+          "scope": "DLMF 10.40.1 fixed-order large-argument Bessel asymptotic"
+        }
+      ],
+      "new_return": "For the full 1+1D SU2 Wilson cylinder with its actual temporal twist, a fixed fundamental physical source has signed endpoint Rayleigh quotient tending to one when the complementary arc is one lattice step, while the centered physical transfer at positive total physical time tends to exp(-3 tau/2)<1. Its actual second moment stays between one and two.",
+      "law_scope": "Exact full two-dimensional gauge-invariant Wilson control; not the original four-dimensional interacting law.",
+      "inherited_zero_count": [
+        "Bessel coefficient order inequality used for all-spin summability",
+        "Standard cylinder character spectrum"
+      ],
+      "status": "PROVED-DRAFT",
+      "validation": [
+        "Four independent double Haar-class quadratures; maximum absolute discrepancy 5.551115123125783e-15",
+        "Fourteen SU2 refinement diagnostics",
+        "Four uncounted U1 controls"
+      ],
+      "next_obstacle": "An actual four-dimensional transfer-to-posterior comparison must expose the additional paid quantity."
+    },
+    {
+      "id": "PS4",
+      "count": 1,
+      "trigger_anchor": "TRIGGERS.md: PS4",
+      "obstacle": "The odd physical spectral radius does not directly control the actual marginal-normalized Schur-product endpoint kernel.",
+      "primary_retrieval": [
+        {
+          "source": "S6",
+          "scope": "Aronszajn Section 8 printed p.361 product-kernel theorem and proof, actual rendered-page read"
+        },
+        {
+          "source": "S7",
+          "scope": "Davies-Simon Section 3 printed pp.343-346, ground-state change and intrinsic kernel/operator equivalences"
+        }
+      ],
+      "new_return": "For the actual positive four-dimensional physical transfer and the stated temporal prior, 0 <= S_(w,v) <= q^(v-r) M_(k_(w+r)(x,x)/h_(w+v)(x)). This keeps the true Perron scalar, actual endpoint marginals and complete cross-source matrix, and identifies the additional heat-diagonal or weighted-source-Gram price.",
+      "law_scope": "Original finite 4D Wilson physical transfer; the theorem is a conditional quantitative adapter and does not estimate q or H uniformly.",
+      "inherited_zero_count": [
+        "ETD33-GAUSS positive physical transfer",
+        "Actual half-density normalization",
+        "Finite-frame weighted-Gram adapter"
+      ],
+      "status": "PROVED-DRAFT",
+      "validation": [
+        "Exact rational matrix comparisons within 18 transfer cases and 900 principal-minor tests",
+        "200 floating positive-kernel comparisons with actual marginals",
+        "Scoped same-team PS4 review by signed_transport, no blocking issue"
+      ],
+      "next_obstacle": "Could the additional heat-diagonal price be deleted merely because the physical spectrum has a fixed gap?"
+    },
+    {
+      "id": "PS5",
+      "count": 1,
+      "trigger_anchor": "TRIGGERS.md: PS5",
+      "obstacle": "Long time arcs and a fixed full spectral gap might appear to remove all endpoint localization costs.",
+      "primary_retrieval": [
+        {
+          "source": "S8",
+          "scope": "Author PDF printed p.161 spectral representation and pp.163-164 complete Theorem 12.4 proof retaining stationary-density factors"
+        }
+      ],
+      "new_return": "A strictly positive four-state center-equivariant transfer with every nonvacuum eigenvalue equal to a fixed q<1 has long-arc signed source eigenvalue tending to one when the Perron mass of one orbit is o(q^N). Exact formulas retain source mass, scalar bias and the heat-diagonal factor. No slow physical mode is hidden.",
+      "law_scope": "Exact finite positive-transfer countercontrol; not a Wilson dynamical assertion.",
+      "inherited_zero_count": [
+        "General spectral-versus-pointwise distinction",
+        "ETD33-FC rare-source warning"
+      ],
+      "deduplication_difference": "ETD33-FC constructs a rare slow mode. PS5 keeps the entire centered physical spectrum fixed at q and obtains locking only in the actual closed-path signed posterior; PS3 instead uses a nonrare source and a short complementary arc.",
+      "status": "PROVED-DRAFT",
+      "validation": [
+        "Exact rational formulas, actual joint normalizers and source eigenvectors in 18 cases",
+        "N=32 example: physical ratio 2.3283064365386963e-10 and signed source ratio 0.9999999990686916"
+      ],
+      "next_obstacle": "Prove an actual admitted-source weighted-Gram price, or use the compatible direct physical bridge-spectral route without requiring the stronger posterior norm."
+    }
+  ],
+  "cross_review": {
+    "file": "REVIEW-CENTER-HOMOLOGY.md",
+    "count": 0,
+    "scope": "Coordinator CF complementary cocycle, component closure, target-specific area, degree-20 count, inactive-tail consequence, source remainder and sampler corollary.",
+    "result": "No blocking issue found in listed derivations.",
+    "limitation": "The exact stated R2.12 inherited moment input is assumed; its site-reflection proof and M constant were not independently audited here."
+  },
+  "concurrent_deduplication": {
+    "commit": "5f0f9b7cef0a39c33ccd5832fc53e4808fc27c54",
+    "file": "ETD34-OPEN-BRIDGE-PINNED-SPECTRAL-MATCH.md",
+    "read_scope": "Complete report",
+    "conclusion": "Compatible direct physical bridge-Gram spectral route. Its spectrum matching does not require the signed two-endpoint posterior norm. No bridge construction or source adapter from that packet is re-counted."
+  },
+  "evidence_exclusions": [
+    "No external independent-model audit",
+    "No Lean verification",
+    "No interval arithmetic certificate",
+    "No four-dimensional Wilson Gibbs simulation",
+    "No actual four-dimensional high-beta signed occupation or physical-gap proof",
+    "No claim of twenty completed genuine ETD cycles by this five-event packet"
+  ],
+  "incoming_directory_is_not_a_deliverable": true,
+  "coordinator_final_counting": {
+    "executed_processes": 5,
+    "approved_new_events": 3,
+    "excluded": {
+      "PS1": "Late TS2 proves the identical full single-slice temporal-area rule; our cubical projection is an alternate proof.",
+      "PS5": "Late TS4 already has fixed-fast-spectrum rare-orbit localization; its two-arc extension is direct, so our cleaner rational family is a regression certificate."
+    },
+    "note": "Original pre-integration author count retained as chronology; root aggregate ledger controls final strict count."
+  }
+}

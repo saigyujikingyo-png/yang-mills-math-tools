@@ -1,0 +1,102 @@
+{
+  "status": "PROVED-DRAFT",
+  "date": "2026-12-08",
+  "base": "afbccabc773be13c5164844eda5b67dc888bc015",
+  "count": 5,
+  "events": [
+    {
+      "id": "CD1",
+      "gate": "P1-ACTUAL-SIGNED-CYCLE-SOURCE-ADMISSION",
+      "obstacle": "APO20 k^-2 long-cycle reserve loses scale; ETD31B |B|^k discards cancellations before composition.",
+      "sources": [
+        "LH"
+      ],
+      "reattack": "Exact actual-marginal signed power Schur bound B^k<=M_c_k, then positive operator root: I-B>=M_(1-c_k^(1/k))>=M_(1-J_k^(1/(2k))).",
+      "scope": "All L2 actual endpoint sources; no physical estimate for c_k inferred.",
+      "validation": [
+        "signed_powers"
+      ],
+      "next_obstacle": "Fixed J_k<1 still loses log M in the rotor control."
+    },
+    {
+      "id": "CD2",
+      "gate": "P1-ACTUAL-SIGNED-CYCLE-SOURCE-ADMISSION",
+      "obstacle": "The CD1 constant-J substitution retains a logarithmic certificate loss while the exact conditional spectrum has a fixed reserve.",
+      "sources": [
+        "BB",
+        "D32",
+        "D40"
+      ],
+      "reattack": "Retain global odd parity and all representations in Parseval; actual D^k lower bound gives J_k<=32M q^(4wk), and k=max(1,ceil(log(32M)/(2w log(1/q)))) gives gap certificate>=1-q^w independent of M.",
+      "scope": "Original 4D engineered conditional with all 5w+6 faces; endpoint lift parity only.",
+      "validation": [
+        "rotor"
+      ],
+      "next_obstacle": "Engineered cancellation of the side and endpoint fields has no ordinary-exterior admission."
+    },
+    {
+      "id": "CD3",
+      "gate": "P1-ACTUAL-SIGNED-CYCLE-SOURCE-ADMISSION",
+      "obstacle": "Replacing the engineered exterior by coherent original Wilson staples restores endpoint fields, defeating the free-rotor inference.",
+      "sources": [
+        "LW",
+        "D32"
+      ],
+      "reattack": "Exact flat exterior chain action including both endpoint caps; true endpoint field beta(5I+v) and Haar cap give width-uniform near-unit lift-parity norm with O(beta^(3/2)e^(-3beta)) gap upper bound.",
+      "scope": "A specified original continuous Wilson conditional; not a probability statement for typical exterior.",
+      "validation": [
+        "flat_geometry",
+        "hemisphere"
+      ],
+      "next_obstacle": "A probability-zero exterior cannot by itself obstruct ordinary outer-law contraction."
+    },
+    {
+      "id": "CD4",
+      "gate": "P1-ACTUAL-SIGNED-CYCLE-SOURCE-ADMISSION",
+      "obstacle": "CD3 has no actual-outer probability, so a typical-law conclusion is still unpaid.",
+      "sources": [
+        "KS",
+        "SC",
+        "ETD30B-R1"
+      ],
+      "reattack": "Use an exterior-staple section as a unitary equivalent variational witness; E_out(1-||T_eta,z||)<=2(E delta_p+E delta_q), hence <=4 epsilon_beta,V with the actual source-free mean-energy contract.",
+      "scope": "Actual Wilson exterior marginal, no ETD11/RP, arbitrary width subject to retained endpoint staple geometry; auxiliary eta only.",
+      "validation": [
+        "sections",
+        "gauge_forest"
+      ],
+      "next_obstacle": "Large conditional norms may be gauge/frame dependent and need not survive erasing the exterior."
+    },
+    {
+      "id": "CD5",
+      "gate": "P1-ACTUAL-SIGNED-CYCLE-SOURCE-ADMISSION",
+      "obstacle": "Conditional near-optimal sources depend on the frozen frame; averaging conditional norms cannot settle the fully integrated physical channel.",
+      "sources": [
+        "SC"
+      ],
+      "reattack": "Exact gauge-orbit Haar forest independence under the full original invariant law. Fixed raw lift parity has T_eta=0 after erasure, whereas original magnetic marker has T_s=b_G times the constant projection; unknown class scalar survives.",
+      "scope": "Unpinned gauge-invariant source and forest endpoints. Not a holonomy-loop Haarization or physical gap claim.",
+      "validation": [
+        "gauge_forest",
+        "sections"
+      ],
+      "next_obstacle": "Need same original target, legal physical source and actual c_k/J_k dynamics, retaining original b_G."
+    }
+  ],
+  "zero_count": [
+    "initial D^k J_k refinement",
+    "same-model review",
+    "replays",
+    "source scope refresh",
+    "publication"
+  ],
+  "coordinator_final_counting": {
+    "executed_processes": 5,
+    "approved_new_events": 3,
+    "excluded": {
+      "CD2": "Late CP2 already proves the same logarithmic-depth rotor mechanism; our denominator-paid calculation is retained as alternate proof.",
+      "CD3": "Late CP3 already proves coherent-cap locking; local envelope difference is not a new research mechanism."
+    },
+    "note": "Original pre-integration author count retained as chronology; root aggregate ledger controls final strict count."
+  }
+}

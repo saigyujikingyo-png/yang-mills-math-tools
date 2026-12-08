@@ -1,0 +1,177 @@
+{
+  "date": "2026-12-08",
+  "base": "afbccabc773be13c5164844eda5b67dc888bc015",
+  "local_provisional_round": "ETD34",
+  "parent_assembly_round": "ETD35",
+  "concurrent_head_reported_by_parent": "5f0f9b7cef0a39c33ccd5832fc53e4808fc27c54",
+  "count": 5,
+  "status": "PROVED-DRAFT",
+  "gate": "P1-ACTUAL-PAIRED-TORON-SIGNED-REJECTION",
+  "new_open_input": "P1-ACTUAL-ORBIT-ALIGNED-SOURCE-PARITY-BUDGET",
+  "events": [
+    {
+      "id": "ST1",
+      "gate": "P1-ACTUAL-PAIRED-TORON-SIGNED-REJECTION",
+      "obstacle": "QT2's zero-cost identity-flat example does not extend to generic commuting flat torons; changing auxiliary axes need not make the transformed holonomies anticommute.",
+      "prelookup_record": "TRIGGERS.md#st1",
+      "sources": [
+        {
+          "id": "Goldman-2009",
+          "url": "https://arxiv.org/pdf/0901.1404",
+          "read": "Eq. (2.2.8), printed p.12 and adjacent proof"
+        },
+        {
+          "id": "Ho-Jeffrey-Selick-Xia-v4",
+          "url": "https://arxiv.org/pdf/2005.07390",
+          "read": "Section 2.1, Lemmas 2.1\u20132.2 and Corollary 2.3"
+        },
+        {
+          "id": "DLMF-7.2.5",
+          "url": "https://dlmf.nist.gov/7.2",
+          "read": "Dawson defining integral"
+        }
+      ],
+      "mechanism": "Use the commutator character identity to retain genuine flat root holonomies rather than infer acceptance from plaquette curvature.",
+      "reattack": "Derived the complete-action quartic f=A\u00b2x\u00b2+B\u00b2y\u00b2+D\u00b2z\u00b2\u22122ABDxyz, f>=min(A\u00b2,B\u00b2,D\u00b2)/6, and the every-axis actual QT2 acceptance upper bound exp[-beta M min(A\u00b2,B\u00b2,D\u00b2)/3]. Derived the exact degenerate-axis Haar integral and its 1/(4 beta M sin\u00b2alpha) asymptotic.",
+      "new_over_inherited": "The nontrivial exactly-flat commuting-holonomy obstruction and its every-axis/full-action quantitative cost; not QT2's inherited identity-flat pair.",
+      "scope": "All original 4D plaquettes, zero non-target twists, explicit commuting flat torons. No typical-exterior probability or no-go for other transports.",
+      "validation": [
+        "CHECKS.json:ST1"
+      ],
+      "status": "PROVED-DRAFT",
+      "next_obstacle": "No auxiliary axis can repair the generic example. Integrate the full independent two-seam collective root actions."
+    },
+    {
+      "id": "ST2",
+      "gate": "P1-ACTUAL-PAIRED-TORON-SIGNED-REJECTION",
+      "obstacle": "A full collective group average must not hide the original Haar disintegration, mixed corner actions, or the exterior's class-dependent posterior.",
+      "prelookup_record": "TRIGGERS.md#st2",
+      "sources": [
+        {
+          "id": "Kume-Walker",
+          "url": "https://www.kent.ac.uk/smsas/personal/ak96/gibbs1.pdf",
+          "read": "Section 1.1 pp.1\u20133, spectral reduction and squared-coordinate Eq.(1)"
+        }
+      ],
+      "mechanism": "Diagonalize the true quadratic root conditional and exploit the exact S3 squared-coordinate/Hopf law.",
+      "reattack": "Derived exact root/shape Haar coordinates for both entire seams. Every original face gives an even quadratic or biquadratic root term, hence a unique 100-coordinate action tensor. Integrated one complete S3 root through an exact one-dimensional Bingham normalizer and retained the other root plus the actual K_++K_- outer weighting.",
+      "new_over_inherited": "Actual full two-seam action compression/integration with arbitrary real Wilson exterior and fixed other labels. Generic QT1 optimal redraw and ETD28 coherent commutator scalar are explicitly inherited.",
+      "scope": "Original finite 4D Wilson law, all plaquettes and fixed label signs; root-dependent sources must remain in the integral or pay ST4.",
+      "validation": [
+        "CHECKS.json:ST2",
+        "CHECKS.json:ST3.independent_hopf_normalizer_quadratures"
+      ],
+      "status": "PROVED-DRAFT",
+      "next_obstacle": "Conditional normalized Bingham kernels may pay only an eigenframe mismatch, yet class scalar and moved source costs remain."
+    },
+    {
+      "id": "ST3",
+      "gate": "P1-ACTUAL-PAIRED-TORON-SIGNED-REJECTION",
+      "obstacle": "The exact actual orbital Bingham kernel still pays a large orientation discrepancy even when the normalized conditional laws are orthogonally equivalent. An adaptive map must preserve the prior without changing its frozen conditioning.",
+      "prelookup_record": "TRIGGERS.md#st3",
+      "sources": [
+        {
+          "id": "Ky-Fan-1949",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC1063101/",
+          "read": "Original scanned pp.652\u2013653; Theorem1 and full proof p.653. Public image retrieval used after PDF CAPTCHA."
+        }
+      ],
+      "mechanism": "Conditional triangular Haar preservation, ordered moments, trace rearrangement, and Ky Fan eigenvalue majorization.",
+      "reattack": "Proved exact global conditional O(4)/SO(4) optima for Bingham KL and Hellinger affinity, attained by aligned sorted eigenframes. Constructed a measurable auxiliary-frame covariant class-flip involution and retained the sech\u00b2(log class-mass ratio/2) factor in the acceptance lower bound.",
+      "new_over_inherited": "Exact optimization in the actual full-orbit conditional family and its legal finite map; not a claim that generic spectral rearrangement is new.",
+      "scope": "Frozen Q, shape and exterior; arbitrary symmetric 4x4 actual conditional matrices. Optimum only among conditional orthogonal root maps, not arbitrary transports.",
+      "validation": [
+        "CHECKS.json:ST3"
+      ],
+      "status": "PROVED-DRAFT",
+      "next_obstacle": "The optimized finite displacement moves physical source amplitudes. Scalar acceptance does not pay that motion."
+    },
+    {
+      "id": "ST4",
+      "gate": "P1-ACTUAL-PAIRED-TORON-SIGNED-REJECTION",
+      "obstacle": "QT2's matrix adapter required pointwise invariant sources. ETD33's infinitesimal path cost and ETD28B's abstract Gram norm do not bound finite accepted source displacement.",
+      "prelookup_record": "TRIGGERS.md#st4",
+      "sources": [
+        {
+          "id": "Tierney-1998",
+          "url": "https://www2.stat.duke.edu/~scs/Courses/Stat376/Papers/TransdimMCMC/TierneyAAP1998.pdf",
+          "read": "Section2 pp.2\u20133, Proposition1, Theorem2 and proofs"
+        },
+        {
+          "id": "Andrieu-Lee-Livingstone-v1",
+          "url": "https://arxiv.org/pdf/2012.14881v1",
+          "read": "Theorem3 pp.8\u20139, Proposition2 p.11, AppendixA proof pp.43\u201344, triangular Jacobian proof"
+        }
+      ],
+      "mechanism": "Use invariance of the actual accepted measure, then decompose amplitudes into its even/odd involution parts before taking any absolute bound.",
+      "reattack": "Proved the finite accepted-flux matrix defect, B=R+G_++G_- and A=R_s+H+H*. Derived source-uniform Loewner contraction from R<=delta B and D_F<=4 epsilon B with delta,epsilon>=0 and delta+2epsilon<1: q=delta+2sqrt(epsilon(1-delta-epsilon)).",
+      "new_over_inherited": "Finite accepted displacement and parity interference under a genuine actual-law involution. Abstract signed Gram normalization and invariant-source rejection are not recounted.",
+      "scope": "Finite L2 source span in the original augmented common law or an actual conditional; no rare-label division. Physical scaling of the two matrix budgets remains open.",
+      "validation": [
+        "CHECKS.json:ST4"
+      ],
+      "status": "PROVED-DRAFT",
+      "next_obstacle": "Could perfect acceptance and mere invariance of the source span remove the displacement budget? Need an original Wilson countercontrol."
+    },
+    {
+      "id": "ST5",
+      "gate": "P1-ACTUAL-PAIRED-TORON-SIGNED-REJECTION",
+      "obstacle": "The inherited abstract off-diagonal example does not establish the failure inside a complete isotropic Wilson conditional. Need all five non-target staple cancellations and the other global target-stack scalar accounted for.",
+      "prelookup_record": "TRIGGERS.md#st5",
+      "sources": [
+        {
+          "id": "DLMF-10.32.2",
+          "url": "https://dlmf.nist.gov/10.32",
+          "read": "Modified Bessel integral representation"
+        },
+        {
+          "id": "DLMF-10.29",
+          "url": "https://dlmf.nist.gov/10.29",
+          "read": "Recurrence and derivative formulas 10.29.1\u201310.29.2"
+        },
+        {
+          "id": "DLMF-10.40.1",
+          "url": "https://dlmf.nist.gov/10.40",
+          "read": "Fixed-order large-argument expansion"
+        }
+      ],
+      "mechanism": "Engineer a legal six-face cancellation exterior, retain its complete label scalar, and compute its continuous conditional moments exactly.",
+      "reattack": "Specified a complete periodic 4D Wilson exterior with S_s(u)=C+beta s u0. Its local class-flip involution has acceptance1 and b0, but for the gauge-invariant target-independent span (1,bare target plaquette), the relative signed matrix norm is (I2/I1)/sqrt(1-3I2/(beta I1))=1-3/(4 beta\u00b2)+O(beta^-3). Included a full 4D U1 cancellation control.",
+      "new_over_inherited": "Actual complete isotropic conditional embedding and perfect-acceptance source failure; not generic Bessel moments, abstract off-diagonal hazards, or APO20's different typical-law detector.",
+      "scope": "Engineered exterior, not a typical-law event. The U23 source is temporal under the actual physical tau=2 slicing and is not an admitted one-slice spatial source. No physical target refutation.",
+      "validation": [
+        "CHECKS.json:ST5"
+      ],
+      "status": "PROVED-DRAFT",
+      "next_obstacle": "Prove a rejection plus finite-source-parity/displacement budget for genuinely admitted physical sources under the true ordinary-exterior marginal."
+    }
+  ],
+  "excluded_from_count": [
+    "Inherited QT1\u2013QT5 and ETD28/ETD28B identities",
+    "Literature-only searches and unavailable full text",
+    "All numerical/exact checks and reruns",
+    "Root same-model separate-task review and wording repairs",
+    "Review of root TG1/TG2 and sibling PS4",
+    "Common methodology refresh, integration, renumbering, and publication"
+  ],
+  "evidence_limits": {
+    "external_model_run": false,
+    "lean": false,
+    "interval_arithmetic": false,
+    "interacting_wilson_gibbs_samples": false,
+    "physical_gap_proved": false
+  },
+  "common_three_lab_refresh": "Recorded by parent; not represented as five laboratory invocations",
+  "review_files": [
+    "ROOT-REVIEW.md",
+    "REVIEW-TG1-TG2-PS4.md"
+  ],
+  "checks": "CHECKS.json",
+  "trigger_sequence": "Each ST1\u2013ST5 trigger was written in TRIGGERS.md before its corresponding primary retrieval.",
+  "coordinator_final_counting": {
+    "executed_processes": 5,
+    "approved_new_events": 5,
+    "excluded": {},
+    "note": "Original pre-integration author count retained as chronology; root aggregate ledger controls final strict count."
+  }
+}

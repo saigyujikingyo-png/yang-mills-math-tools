@@ -1,0 +1,613 @@
+{
+  "base_commit": "afbccabc773be13c5164844eda5b67dc888bc015",
+  "theorem_status": "PROVED-DRAFT; finite checks are not universal proofs",
+  "topology_4d": {
+    "exact": true,
+    "projection_faces": 6816,
+    "one_slice_chains": 360,
+    "two_slice_chains": 360,
+    "sharp_examples": 44
+  },
+  "topology_2d_exhaustive": {
+    "exact": true,
+    "all_face_sets": 70144,
+    "one_slice_admitted": 6,
+    "two_slice_admitted": 28,
+    "sharp_minima": [
+      [
+        3,
+        3,
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        3,
+        3,
+        1,
+        0,
+        1,
+        9
+      ],
+      [
+        3,
+        3,
+        1,
+        1,
+        0,
+        3
+      ],
+      [
+        3,
+        3,
+        1,
+        1,
+        1,
+        6
+      ],
+      [
+        3,
+        3,
+        2,
+        0,
+        0,
+        0
+      ],
+      [
+        3,
+        3,
+        2,
+        0,
+        1,
+        9
+      ],
+      [
+        3,
+        3,
+        2,
+        1,
+        0,
+        6
+      ],
+      [
+        3,
+        3,
+        2,
+        1,
+        1,
+        3
+      ],
+      [
+        3,
+        4,
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        3,
+        4,
+        1,
+        0,
+        1,
+        12
+      ],
+      [
+        3,
+        4,
+        1,
+        1,
+        0,
+        4
+      ],
+      [
+        3,
+        4,
+        1,
+        1,
+        1,
+        8
+      ],
+      [
+        3,
+        4,
+        2,
+        0,
+        0,
+        0
+      ],
+      [
+        3,
+        4,
+        2,
+        0,
+        1,
+        12
+      ],
+      [
+        3,
+        4,
+        2,
+        1,
+        0,
+        8
+      ],
+      [
+        3,
+        4,
+        2,
+        1,
+        1,
+        4
+      ],
+      [
+        4,
+        4,
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        4,
+        4,
+        1,
+        0,
+        1,
+        16
+      ],
+      [
+        4,
+        4,
+        1,
+        1,
+        0,
+        4
+      ],
+      [
+        4,
+        4,
+        1,
+        1,
+        1,
+        12
+      ],
+      [
+        4,
+        4,
+        2,
+        0,
+        0,
+        0
+      ],
+      [
+        4,
+        4,
+        2,
+        0,
+        1,
+        16
+      ],
+      [
+        4,
+        4,
+        2,
+        1,
+        0,
+        8
+      ],
+      [
+        4,
+        4,
+        2,
+        1,
+        1,
+        8
+      ],
+      [
+        4,
+        4,
+        3,
+        0,
+        0,
+        0
+      ],
+      [
+        4,
+        4,
+        3,
+        0,
+        1,
+        16
+      ],
+      [
+        4,
+        4,
+        3,
+        1,
+        0,
+        12
+      ],
+      [
+        4,
+        4,
+        3,
+        1,
+        1,
+        4
+      ]
+    ]
+  },
+  "center_seam_covariance": {
+    "exact": true,
+    "center_link_states": 262144,
+    "two_representative_label_states": 1048576,
+    "full_source_matrix_entries": 32,
+    "actual_common_unnormalized_mass": 1024000000000,
+    "finite_positive_center_control": true,
+    "continuous_Wilson_claim": false
+  },
+  "continuous_Wilson_control": {
+    "exact_model": "full 1+1 dimensional Wilson, character calculations",
+    "floating_diagnostics_not_interval_certified": true,
+    "su2_continuum_rows": [
+      {
+        "beta": 16.0,
+        "L": 4,
+        "w": 4,
+        "v": 1,
+        "Z": 1.00580932995035,
+        "B": 1.0057757765586017,
+        "A": 0.6886063465597716,
+        "signed_Rayleigh": 0.6846519498768718,
+        "physical_centered_norm": 0.1445258769753163,
+        "analytic_series_tail_bound": 3.377119096814316e-68,
+        "a": 0.25,
+        "continuum_time": 1,
+        "expected_physical_limit": 0.22313016014842982
+      },
+      {
+        "beta": 64.0,
+        "L": 8,
+        "w": 8,
+        "v": 1,
+        "Z": 1.0107302174666442,
+        "B": 1.0106163022349715,
+        "A": 0.8404009084879767,
+        "signed_Rayleigh": 0.831572681570083,
+        "physical_centered_norm": 0.18254974800264184,
+        "analytic_series_tail_bound": 1.2522022757817057e-66,
+        "a": 0.125,
+        "continuum_time": 1,
+        "expected_physical_limit": 0.22313016014842982
+      },
+      {
+        "beta": 256.0,
+        "L": 16,
+        "w": 16,
+        "v": 1,
+        "Z": 1.0141494249842806,
+        "B": 1.0139520120365892,
+        "A": 0.9251650828307749,
+        "signed_Rayleigh": 0.9124347817728771,
+        "physical_centered_norm": 0.20253029539679512,
+        "analytic_series_tail_bound": 3.0624679951279705e-66,
+        "a": 0.0625,
+        "continuum_time": 1,
+        "expected_physical_limit": 0.22313016014842982
+      },
+      {
+        "beta": 1024.0,
+        "L": 32,
+        "w": 32,
+        "v": 1,
+        "Z": 1.0161351876052562,
+        "B": 1.0158789773271037,
+        "A": 0.9704363934055336,
+        "signed_Rayleigh": 0.955267718954934,
+        "physical_centered_norm": 0.21275149300180224,
+        "analytic_series_tail_bound": 3.826853192060766e-66,
+        "a": 0.03125,
+        "continuum_time": 1,
+        "expected_physical_limit": 0.22313016014842982
+      },
+      {
+        "beta": 4096.0,
+        "L": 64,
+        "w": 64,
+        "v": 1,
+        "Z": 1.0172025073338327,
+        "B": 1.0169115856575321,
+        "A": 0.9939092786558982,
+        "signed_Rayleigh": 0.9773802291899736,
+        "physical_centered_norm": 0.21792082334411664,
+        "analytic_series_tail_bound": 4.045877287009064e-66,
+        "a": 0.015625,
+        "continuum_time": 1,
+        "expected_physical_limit": 0.22313016014842982
+      },
+      {
+        "beta": 16384.0,
+        "L": 128,
+        "w": 128,
+        "v": 1,
+        "Z": 1.0177555345327853,
+        "B": 1.0174457754640818,
+        "A": 1.0058718435653877,
+        "signed_Rayleigh": 0.9886245221339537,
+        "physical_centered_norm": 0.22052044116429947,
+        "analytic_series_tail_bound": 4.1025516996939137e-66,
+        "a": 0.0078125,
+        "continuum_time": 1,
+        "expected_physical_limit": 0.22313016014842982
+      },
+      {
+        "beta": 65536.0,
+        "L": 256,
+        "w": 256,
+        "v": 1,
+        "Z": 1.0180369911519782,
+        "B": 1.0177174221651497,
+        "A": 1.011911933816679,
+        "signed_Rayleigh": 0.9942955792816048,
+        "physical_centered_norm": 0.22182403116404031,
+        "analytic_series_tail_bound": 4.1168431028738036e-66,
+        "a": 0.00390625,
+        "continuum_time": 1,
+        "expected_physical_limit": 0.22313016014842982
+      },
+      {
+        "beta": 16.0,
+        "L": 4,
+        "w": 16,
+        "v": 1,
+        "Z": 1.0000000250019545,
+        "B": 1.0000000250019538,
+        "A": 0.6791866622798003,
+        "signed_Rayleigh": 0.6791866452988071,
+        "physical_centered_norm": 0.0013925637484352733,
+        "analytic_series_tail_bound": 6.25667490626053e-272,
+        "a": 0.25,
+        "continuum_time": 4,
+        "expected_physical_limit": 0.0024787521766663585
+      },
+      {
+        "beta": 64.0,
+        "L": 8,
+        "w": 32,
+        "v": 1,
+        "Z": 1.000000060077767,
+        "B": 1.0000000600777632,
+        "A": 0.8278111772394656,
+        "signed_Rayleigh": 0.8278111275064247,
+        "physical_centered_norm": 0.001957632674632941,
+        "analytic_series_tail_bound": 1.1372445222110437e-265,
+        "a": 0.125,
+        "continuum_time": 4,
+        "expected_physical_limit": 0.0024787521766663585
+      },
+      {
+        "beta": 256.0,
+        "L": 16,
+        "w": 64,
+        "v": 1,
+        "Z": 1.0000000849108142,
+        "B": 1.0000000849108068,
+        "A": 0.9103435865679596,
+        "signed_Rayleigh": 0.9103435092699577,
+        "physical_centered_norm": 0.0022302014964719393,
+        "analytic_series_tail_bound": 4.028236542585003e-264,
+        "a": 0.0625,
+        "continuum_time": 4,
+        "expected_physical_limit": 0.0024787521766663585
+      },
+      {
+        "beta": 1024.0,
+        "L": 32,
+        "w": 128,
+        "v": 1,
+        "Z": 1.0000000985335216,
+        "B": 1.000000098533512,
+        "A": 0.9541849216906911,
+        "signed_Rayleigh": 0.9541848276715089,
+        "physical_centered_norm": 0.0023582668993406405,
+        "analytic_series_tail_bound": 9.797388036367997e-264,
+        "a": 0.03125,
+        "continuum_time": 4,
+        "expected_physical_limit": 0.0024787521766663585
+      },
+      {
+        "beta": 4096.0,
+        "L": 64,
+        "w": 256,
+        "v": 1,
+        "Z": 1.0000001055099605,
+        "B": 1.0000001055099494,
+        "A": 0.9768323365783234,
+        "signed_Rayleigh": 0.9768322335128038,
+        "physical_centered_norm": 0.002419552126240932,
+        "analytic_series_tail_bound": 1.2232699093598439e-263,
+        "a": 0.015625,
+        "continuum_time": 4,
+        "expected_physical_limit": 0.0024787521766663585
+      },
+      {
+        "beta": 16384.0,
+        "L": 128,
+        "w": 512,
+        "v": 1,
+        "Z": 1.000000109019484,
+        "B": 1.0000001090194721,
+        "A": 0.9883494031463432,
+        "signed_Rayleigh": 0.9883492953970248,
+        "physical_centered_norm": 0.0024494244120204654,
+        "analytic_series_tail_bound": 1.2930633302065323e-263,
+        "a": 0.0078125,
+        "continuum_time": 4,
+        "expected_physical_limit": 0.0024787521766663585
+      },
+      {
+        "beta": 65536.0,
+        "L": 256,
+        "w": 1024,
+        "v": 1,
+        "Z": 1.000000110776942,
+        "B": 1.0000001107769299,
+        "A": 0.994157824223655,
+        "signed_Rayleigh": 0.9941577140939156,
+        "physical_centered_norm": 0.002464157792381227,
+        "analytic_series_tail_bound": 1.3111241813161207e-263,
+        "a": 0.00390625,
+        "continuum_time": 4,
+        "expected_physical_limit": 0.0024787521766663585
+      }
+    ],
+    "independent_Haar_class_quadrature": [
+      {
+        "beta": 2.0,
+        "L": 1,
+        "w": 2,
+        "v": 1,
+        "absolute_errors": [
+          5.329070518200751e-15,
+          3.885780586188048e-16,
+          4.440892098500626e-16
+        ]
+      },
+      {
+        "beta": 5.0,
+        "L": 2,
+        "w": 3,
+        "v": 2,
+        "absolute_errors": [
+          5.551115123125783e-15,
+          1.1102230246251565e-16,
+          6.661338147750939e-16
+        ]
+      },
+      {
+        "beta": 20.0,
+        "L": 3,
+        "w": 4,
+        "v": 1,
+        "absolute_errors": [
+          5.551115123125783e-15,
+          7.771561172376096e-16,
+          6.661338147750939e-16
+        ]
+      },
+      {
+        "beta": 32.0,
+        "L": 4,
+        "w": 4,
+        "v": 3,
+        "absolute_errors": [
+          5.551115123125783e-15,
+          3.3306690738754696e-16,
+          2.220446049250313e-16
+        ]
+      }
+    ],
+    "max_quadrature_absolute_error": 5.551115123125783e-15,
+    "u1_control": [
+      {
+        "n": 4,
+        "actual_B": 1.0,
+        "signed_Rayleigh": 0.8946934113121725,
+        "physical_centered_norm": 0.5242646332023695,
+        "expected_physical_limit": 0.6065306597126334
+      },
+      {
+        "n": 16,
+        "actual_B": 1.0,
+        "signed_Rayleigh": 0.9706460441869674,
+        "physical_centered_norm": 0.5872578236873927,
+        "expected_physical_limit": 0.6065306597126334
+      },
+      {
+        "n": 64,
+        "actual_B": 1.0,
+        "signed_Rayleigh": 0.9923185520055541,
+        "physical_centered_norm": 0.6017732879412915,
+        "expected_physical_limit": 0.6065306597126334
+      },
+      {
+        "n": 256,
+        "actual_B": 1.0,
+        "signed_Rayleigh": 0.9980552735954694,
+        "physical_centered_norm": 0.6053448673703118,
+        "expected_physical_limit": 0.6065306597126334
+      }
+    ]
+  },
+  "rational_transfer_controls": {
+    "exact_rational": true,
+    "transfer_cases": 18,
+    "nonnegative_principal_minors": 900,
+    "fast_spectrum_sequence": [
+      {
+        "w": 1,
+        "v": 1,
+        "N": 2,
+        "epsilon": 0.22145328719723184,
+        "physical_centered_norm": 0.25,
+        "scalar_signed_mean": 0.4,
+        "actual_source_second_moment": 0.3328719723183391,
+        "signed_source_eigenvalue": 0.7338877338877339,
+        "exact_eigenvalue": "353/481"
+      },
+      {
+        "w": 4,
+        "v": 4,
+        "N": 8,
+        "epsilon": 6.1033293647482466e-05,
+        "physical_centered_norm": 0.00390625,
+        "scalar_signed_mean": 0.007782101167315175,
+        "actual_source_second_moment": 0.003951608910039331,
+        "signed_source_eigenvalue": 0.9855764896814821,
+        "exact_eigenvalue": "4299030529/4361945089"
+      },
+      {
+        "w": 8,
+        "v": 8,
+        "N": 16,
+        "epsilon": 9.313225741817976e-10,
+        "physical_centered_norm": 1.52587890625e-05,
+        "scalar_signed_mean": 3.051711247081801e-05,
+        "actual_source_second_moment": 1.525948752956191e-05,
+        "signed_source_eigenvalue": 0.9999392069728127,
+        "exact_eigenvalue": "18446748463166128129/18447869965026459649"
+      },
+      {
+        "w": 16,
+        "v": 16,
+        "N": 32,
+        "epsilon": 2.168404344971009e-19,
+        "physical_centered_norm": 2.3283064365386963e-10,
+        "scalar_signed_mean": 4.6566128719931904e-10,
+        "actual_source_second_moment": 2.3283064381649995e-10,
+        "signed_source_eigenvalue": 0.9999999990686916,
+        "exact_eigenvalue": "340282366920943299129759577801047932929/340282367237851113483538469658524909569"
+      }
+    ]
+  },
+  "positive_kernel_diagnostics": {
+    "floating_cases": 200,
+    "min_signed_eigenvalue": -2.852707000141623e-17,
+    "min_paid_comparison_eigenvalue": 4.93706173645383e-05,
+    "max_signed_operator_norm": 0.959880244015403,
+    "max_actual_marginal_error": 2.220446049250313e-16,
+    "not_Wilson_samples": true
+  },
+  "elapsed_seconds": 0.9072697129995504,
+  "all_checks_passed": true,
+  "evidence_exclusions": [
+    "no 4D Wilson Gibbs sampling",
+    "no interval arithmetic",
+    "no Lean verification",
+    "no independent external model review",
+    "no high-beta 4D occupation or physical-gap proof"
+  ]
+}

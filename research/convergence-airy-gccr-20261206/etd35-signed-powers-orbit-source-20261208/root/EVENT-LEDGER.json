@@ -1,0 +1,95 @@
+{
+  "id": "ETD35-ROOT",
+  "date": "2026-12-08",
+  "status": "PROVED-DRAFT",
+  "base": "afbccabc773be13c5164844eda5b67dc888bc015",
+  "count": 5,
+  "events": [
+    {
+      "id": "TG1",
+      "gate": "P1-ACTUAL-COLLECTIVE-QUOTIENT-TRANSPORT",
+      "obstacle": "Inherited adjoint anchor uses a unit denominator and loses a beta power despite thermally small holonomies.",
+      "sources": [
+        "SB",
+        "B29",
+        "BP"
+      ],
+      "reattack": "Compare E N to E L conditionally, use the inherited exact fourth moment plus a simultaneous upper tail of L. P(kappa>=a(6beta)/36|ext)>=1/72, restoring beta^-1 scale.",
+      "scope": "Original Wilson private-link conditional, arbitrary exterior and fixed/mixture labels; source must avoid selected private links.",
+      "proof": "THERMAL-ADJOINT-SLICES.md",
+      "next": "A full four-dimensional connection bound is not a spatial-slice bound."
+    },
+    {
+      "id": "TG2",
+      "gate": "P1-ACTUAL-COLLECTIVE-QUOTIENT-TRANSPORT",
+      "obstacle": "Inherited GA1 has zero-spatial-energy controls; all-4D anchors do not bound the physical spatial connection.",
+      "sources": [
+        "PATH",
+        "SB",
+        "ETD31B-GA1"
+      ],
+      "reattack": "Use spatial U01/U03 loops sharing one frozen edge but with noncofacial private links. Re-pay shared-edge factor8 and box paths; all slices get a true spatial adjoint gap with explicit beta/log-volume cost.",
+      "scope": "Classical covariant spatial Laplacian under the original Wilson law, not the physical transfer/Hamiltonian or center-sensitive sector.",
+      "proof": "THERMAL-ADJOINT-SLICES.md",
+      "next": "Selecting positive-proportion anchors does not justify averaging their inverse."
+    },
+    {
+      "id": "TG3",
+      "gate": "P1-ACTUAL-COLLECTIVE-QUOTIENT-TRANSPORT",
+      "obstacle": "A constant-probability positive anchor leaves the inverse response near the commuting locus uncontrolled.",
+      "sources": [
+        "B32",
+        "B29",
+        "BP"
+      ],
+      "reattack": "Exact two-plane vMF S3 density gives P(kappa<=t|ext)<=min(1,32(1+6beta)t), while a positive linear lower bound proves E kappa^-p infinite for p>=1 at every finite beta.",
+      "scope": "True two-private-link conditional; upper fractional inverse moments only for p<1.",
+      "proof": "THERMAL-ADJOINT-SLICES.md",
+      "next": "A transport relying on mean inverse needs actual geometric redundancy."
+    },
+    {
+      "id": "TG4",
+      "gate": "P1-ACTUAL-COLLECTIVE-QUOTIENT-TRANSPORT",
+      "obstacle": "The previous two-holonomy mean inverse diverges; a surrogate independent copy would change the Wilson law.",
+      "sources": [
+        "RV",
+        "B32"
+      ],
+      "reattack": "Construct two spatial pairs with four noncofacial private links and a frozen four-edge stem. Add transported adjoint matrices; exact conditional independence gives E lambda_min^-1 <=64(1+6beta) log2.",
+      "scope": "Actual redundant local patch; finite p-th inverse bounds for 0<p<2, no center-odd or physical-gap implication.",
+      "proof": "THERMAL-ADJOINT-SLICES.md",
+      "next": "Need connect the paid local inverse to a complete original signed transport and source cost."
+    },
+    {
+      "id": "CF",
+      "gate": "P1-ACTUAL-SIGNED-MESSAGE-GRAM",
+      "obstacle": "Raw replica connectivity is gauge locking; positive center forcing can still lose the topological sign, and a single-face energy estimate does not control its complement.",
+      "sources": [
+        "DS1",
+        "DS2",
+        "R2"
+      ],
+      "reattack": "Retain the original target bit in positive SO3/center constraint augmentation. Under the narrow R2 law, prove all-set inactivity, connected complementary cocycle area >=N0N1, and explicit vanishing probability of no target forcing. Keep b=E Phi and the source free-part matrix remainder; unsigned forcing alone cannot balance classes.",
+      "scope": "General exact posterior algebra; probabilistic tail only under the restricted R2 contract. Inherited augmentation/rank identities, finite-source adapter and sampler corollary count zero.",
+      "proof": "CENTER-HOMOLOGY.md",
+      "next": "Estimate the signed forced-surface matrix or move the actual SO3 quotient with paid source parity."
+    }
+  ],
+  "zero_count": [
+    "CF1/CF2/CF3 internal subdivisions merged into one CF event",
+    "inherited center augmentation and rank criterion",
+    "simple source and sampler corollaries",
+    "TG3 improvement of TG2 floor",
+    "same-model review",
+    "checks and replay",
+    "source refresh",
+    "concurrent intake",
+    "publication"
+  ],
+  "coordinator_final_counting": {
+    "executed_processes": 5,
+    "approved_new_events": 5,
+    "excluded": {},
+    "note": "Original pre-integration author count retained as chronology; root aggregate ledger controls final strict count."
+  }
+}

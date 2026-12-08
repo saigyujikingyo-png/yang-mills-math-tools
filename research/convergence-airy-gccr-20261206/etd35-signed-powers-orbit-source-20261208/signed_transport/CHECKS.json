@@ -1,0 +1,169 @@
+{
+  "ST1": {
+    "complete_4d_flat_toron_instances": 16,
+    "continuous_dawson_quadratures": 12,
+    "continuous_quartic_and_every_axis_bound_instances": 5000,
+    "max_bound_violation": 0.0,
+    "max_complete_action_error": 5.258016244624741e-13,
+    "max_dawson_error": 4.440892098500626e-15,
+    "max_quartic_commutator_error": 2.1094237467877974e-15,
+    "scope": "engineered flat fields and algebra inputs; no typical-law frequency"
+  },
+  "ST2": {
+    "all_original_plaquettes_retained": true,
+    "coefficients_per_class_tensor": 100,
+    "complete_4d_plaquette_incidence_checks": 3840,
+    "fresh_continuous_full_action_comparisons": 480,
+    "max_biquadratic_full_action_error": 3.197442310920451e-14,
+    "max_complete_action_gauge_error": 1.2434497875801753e-14,
+    "max_conditional_quadratic_full_action_error": 3.197442310920451e-14,
+    "non_target_twist_bit_vectors_tested": [
+      [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        1,
+        0,
+        1,
+        1,
+        0
+      ]
+    ],
+    "original_action_tensor_constructions": 4
+  },
+  "ST3": {
+    "acceptance_quadratures": 10,
+    "actual_full_action_aligned_moves": 32,
+    "independent_hopf_normalizer_quadratures": 10,
+    "matrix_pairs": 36,
+    "max_acceptance_lower_bound_violation": 0.0,
+    "max_actual_full_action_displacement_error": 4.618527782440651e-14,
+    "max_actual_inverse_error": 1.3322676295501878e-15,
+    "max_aligned_kl_formula_error": 1.2212453270876722e-15,
+    "max_aligned_log_affinity_formula_error": 1.1102230246251565e-15,
+    "max_auxiliary_frame_gauge_covariance_error": 1.4391265956703592e-14,
+    "max_hopf_log_normalizer_error": 8.881784197001252e-16,
+    "max_kl_optimality_violation": 0.0,
+    "max_log_affinity_optimality_violation": 0.0,
+    "max_scalar_shift_error": 4.163336342344337e-17,
+    "orthogonal_competitors": 720,
+    "scalar_shift_equality_cases": 7
+  },
+  "ST4": {
+    "exact_engine": "fractions.Fraction",
+    "exact_matrix_entries_checked": 1296,
+    "exact_positive_paired_models": 48,
+    "exact_rational_rayleigh_inequalities": 768,
+    "exact_state_count": 480,
+    "max_paid_contraction_q": 0.4320988563592343,
+    "max_paid_loewner_violation": 0.0,
+    "paid_loewner_numeric_instances": 24,
+    "scope": "universal finite accepted-flux identities; not interacting-law sampling",
+    "source_dimension": 3
+  },
+  "ST5": {
+    "complete_4d_conditional_action_comparisons": 240,
+    "continuous_s3_moment_quadratures": 8,
+    "gauge_transformed_complete_field_checks": 12,
+    "geometries": [
+      [
+        4,
+        4,
+        4,
+        4
+      ],
+      [
+        4,
+        4,
+        4,
+        6
+      ],
+      [
+        6,
+        4,
+        4,
+        4
+      ]
+    ],
+    "max_complete_conditional_action_error": 3.2615576905925536e-13,
+    "max_gauge_action_or_source_error": 3.885780586188048e-16,
+    "max_perfect_acceptance_involution_error": 2.2737367544323206e-13,
+    "max_u1_complete_conditional_error": 2.3736568266485847e-13,
+    "max_vmf_moment_error": 4.440892098500626e-16,
+    "physical_source_admission_or_continuum_contraction_claimed": false,
+    "source_matrix_values": [
+      {
+        "beta": 0.0,
+        "beta_squared_norm_deficit": 0.0,
+        "mean": 0.0,
+        "relative_source_matrix_norm": 0.0,
+        "second_moment": 0.25
+      },
+      {
+        "beta": 0.1,
+        "beta_squared_norm_deficit": 0.009500520085806726,
+        "mean": 0.02498958983941267,
+        "relative_source_matrix_norm": 0.049947991419327625,
+        "second_moment": 0.2503123048176199
+      },
+      {
+        "beta": 1.0,
+        "beta_squared_norm_deficit": 0.5456047093687862,
+        "mean": 0.2401937238700899,
+        "relative_source_matrix_norm": 0.45439529063121376,
+        "second_moment": 0.2794188283897303
+      },
+      {
+        "beta": 2.0,
+        "beta_squared_norm_deficit": 1.072815372060627,
+        "mean": 0.4331274267223117,
+        "relative_source_matrix_norm": 0.7317961569848432,
+        "second_moment": 0.3503088599165325
+      },
+      {
+        "beta": 8.0,
+        "beta_squared_norm_deficit": 1.0061749992104225,
+        "mean": 0.8192494103556204,
+        "relative_source_matrix_norm": 0.9842785156373371,
+        "second_moment": 0.6927814711166423
+      },
+      {
+        "beta": 32.0,
+        "beta_squared_norm_deficit": 0.8104374888962411,
+        "mean": 0.9535031514532271,
+        "relative_source_matrix_norm": 0.9992085571397498,
+        "second_moment": 0.91060907955126
+      },
+      {
+        "beta": 128.0,
+        "beta_squared_norm_deficit": 0.7647675412335957,
+        "mean": 0.9883043188560566,
+        "relative_source_matrix_norm": 0.9999533222936259,
+        "second_moment": 0.9768366175268112
+      },
+      {
+        "beta": 512.0,
+        "beta_squared_norm_deficit": 0.7536696036695503,
+        "mean": 0.9970717458126286,
+        "relative_source_matrix_norm": 0.9999971249786237,
+        "second_moment": 0.9941577827393792
+      }
+    ],
+    "typical_exterior_probability_claimed": false,
+    "u1_full_conditional_action_comparisons": 62
+  },
+  "base": "afbccabc773be13c5164844eda5b67dc888bc015",
+  "external_model_review": false,
+  "gibbs_sampling": false,
+  "lean_or_interval_proof": false,
+  "new_linked_events": 5,
+  "numpy": "2.3.5",
+  "scipy": "1.17.0",
+  "scope": "finite identities, complete-plaquette engineered exteriors, continuous quadrature",
+  "seed": 2026120834,
+  "status": "PASS"
+}

@@ -1,0 +1,191 @@
+{
+  "round": "ETD35-SIGNED-POWERS-ORBIT-SOURCE",
+  "date": "2026-12-08",
+  "initial_live_base": "afbccabc773be13c5164844eda5b67dc888bc015",
+  "concurrent_preserved": [
+    "5f0f9b7cef0a39c33ccd5832fc53e4808fc27c54",
+    "f2b712fde158b61ecdd9352bebc9acbffda281ff",
+    "0e055af47500989c9c458104e9e36a9af8d6407e",
+    "48d33b0074ea41b416828a1576476fc352046a84"
+  ],
+  "completed_genuine_etd_cycles": 16,
+  "user_required_minimum": 20,
+  "quota_met": false,
+  "chain_counts": {
+    "cycle_dynamics": 5,
+    "signed_transport": 5,
+    "physical_sources": 5,
+    "root": 5
+  },
+  "events": [
+    {
+      "id": "CD1",
+      "stream": "cycle_dynamics",
+      "counts_as": 1,
+      "ledger": "cycle_dynamics/EVENT-LEDGER.json",
+      "status": "PROVED-DRAFT"
+    },
+    {
+      "id": "CD2",
+      "stream": "cycle_dynamics",
+      "counts_as": 0,
+      "ledger": "cycle_dynamics/EVENT-LEDGER.json",
+      "status": "PROVED-DRAFT"
+    },
+    {
+      "id": "CD3",
+      "stream": "cycle_dynamics",
+      "counts_as": 0,
+      "ledger": "cycle_dynamics/EVENT-LEDGER.json",
+      "status": "PROVED-DRAFT"
+    },
+    {
+      "id": "CD4",
+      "stream": "cycle_dynamics",
+      "counts_as": 1,
+      "ledger": "cycle_dynamics/EVENT-LEDGER.json",
+      "status": "PROVED-DRAFT"
+    },
+    {
+      "id": "CD5",
+      "stream": "cycle_dynamics",
+      "counts_as": 1,
+      "ledger": "cycle_dynamics/EVENT-LEDGER.json",
+      "status": "PROVED-DRAFT"
+    },
+    {
+      "id": "ST1",
+      "stream": "signed_transport",
+      "counts_as": 1,
+      "ledger": "signed_transport/EVENT-LEDGER.json",
+      "status": "PROVED-DRAFT"
+    },
+    {
+      "id": "ST2",
+      "stream": "signed_transport",
+      "counts_as": 1,
+      "ledger": "signed_transport/EVENT-LEDGER.json",
+      "status": "PROVED-DRAFT"
+    },
+    {
+      "id": "ST3",
+      "stream": "signed_transport",
+      "counts_as": 1,
+      "ledger": "signed_transport/EVENT-LEDGER.json",
+      "status": "PROVED-DRAFT"
+    },
+    {
+      "id": "ST4",
+      "stream": "signed_transport",
+      "counts_as": 1,
+      "ledger": "signed_transport/EVENT-LEDGER.json",
+      "status": "PROVED-DRAFT"
+    },
+    {
+      "id": "ST5",
+      "stream": "signed_transport",
+      "counts_as": 1,
+      "ledger": "signed_transport/EVENT-LEDGER.json",
+      "status": "PROVED-DRAFT"
+    },
+    {
+      "id": "PS1",
+      "stream": "physical_sources",
+      "counts_as": 0,
+      "ledger": "physical_sources/EVENT-LEDGER.json",
+      "status": "PROVED-DRAFT"
+    },
+    {
+      "id": "PS2",
+      "stream": "physical_sources",
+      "counts_as": 1,
+      "ledger": "physical_sources/EVENT-LEDGER.json",
+      "status": "PROVED-DRAFT"
+    },
+    {
+      "id": "PS3",
+      "stream": "physical_sources",
+      "counts_as": 1,
+      "ledger": "physical_sources/EVENT-LEDGER.json",
+      "status": "PROVED-DRAFT"
+    },
+    {
+      "id": "PS4",
+      "stream": "physical_sources",
+      "counts_as": 1,
+      "ledger": "physical_sources/EVENT-LEDGER.json",
+      "status": "PROVED-DRAFT"
+    },
+    {
+      "id": "PS5",
+      "stream": "physical_sources",
+      "counts_as": 0,
+      "ledger": "physical_sources/EVENT-LEDGER.json",
+      "status": "PROVED-DRAFT"
+    },
+    {
+      "id": "TG1",
+      "stream": "root",
+      "counts_as": 1,
+      "ledger": "root/EVENT-LEDGER.json",
+      "status": "PROVED-DRAFT"
+    },
+    {
+      "id": "TG2",
+      "stream": "root",
+      "counts_as": 1,
+      "ledger": "root/EVENT-LEDGER.json",
+      "status": "PROVED-DRAFT"
+    },
+    {
+      "id": "TG3",
+      "stream": "root",
+      "counts_as": 1,
+      "ledger": "root/EVENT-LEDGER.json",
+      "status": "PROVED-DRAFT"
+    },
+    {
+      "id": "TG4",
+      "stream": "root",
+      "counts_as": 1,
+      "ledger": "root/EVENT-LEDGER.json",
+      "status": "PROVED-DRAFT"
+    },
+    {
+      "id": "CF",
+      "stream": "root",
+      "counts_as": 1,
+      "ledger": "root/EVENT-LEDGER.json",
+      "status": "PROVED-DRAFT"
+    }
+  ],
+  "deduplication": "CF subdivisions count once. Inherited formulas, simple adapters, corrections, scoped same-model reviews, source refreshes, replays, concurrent ETD34 and publication all count zero.",
+  "chronology": "Prelookup triggers and later primary reading scopes are retained in each stream; no invented clock timestamps or external sessions.",
+  "independent_external_review": false,
+  "physical_mass_gap": "OPEN",
+  "publication_base": "0e055af47500989c9c458104e9e36a9af8d6407e",
+  "concurrent_overlap": {
+    "CD1": "Shared signed-power core; stronger local operator-root order",
+    "CD2": "Shared log-depth rotor result; alternate denominator-paid certificate",
+    "CD3": "Shared coherent-cap mechanism; independent reconstruction",
+    "CD4": "Shared actual cap obstruction; one-exterior-face mean-bound scope extension"
+  },
+  "count_basis": "Strict shared-repository mechanism deduplication after late concurrent publication. Four completed independent research processes retained as parallel reconstructions and assigned count0.",
+  "executed_obstacle_retrieval_return_processes": 20,
+  "shortfall": 4,
+  "excluded_parallel_reconstructions": {
+    "CD2": "Late CP2 already proves the same logarithmic-depth rotor mechanism; our denominator-paid calculation is retained as alternate proof.",
+    "CD3": "Late CP3 already proves coherent-cap locking; local envelope difference is not a new research mechanism.",
+    "PS1": "Late TS2 proves the identical full single-slice temporal-area rule; our cubical projection is an alternate proof.",
+    "PS5": "Late TS4 already has fixed-fast-spectrum rare-orbit localization; its two-arc extension is direct, so our cleaner rational family is a regression certificate."
+  },
+  "approved_chain_counts": {
+    "cycle_dynamics": 3,
+    "signed_transport": 5,
+    "physical_sources": 3,
+    "root": 5
+  },
+  "publication_parent": "8229988695e29d7fe756f6c6de6f29fbd8bed66a",
+  "prepared_parent": "48d33b0074ea41b416828a1576476fc352046a84",
+  "publication_rebase_note": "Initial lease/ref operation returned a GraphQL error; readback showed concurrent navigation822998. Preserved it and rebuilt additively; initial dangling0332147 is not the integrated publication."
+}

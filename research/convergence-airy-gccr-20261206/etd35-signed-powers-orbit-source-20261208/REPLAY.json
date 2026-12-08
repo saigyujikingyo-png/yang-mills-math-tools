@@ -1,0 +1,125 @@
+{
+  "date": "2026-12-08",
+  "round": "ETD35",
+  "status": "PASS",
+  "programs": 5,
+  "python": "3.12.16",
+  "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+  "numpy": "2.3.5",
+  "scipy": "1.17.0",
+  "mpmath": "1.3.0",
+  "scope": "Exact finite Fraction/GF2 checks and floating/high-precision diagnostics; no interval arithmetic, Lean, or interacting 4D Wilson Gibbs.",
+  "checks": [
+    {
+      "script": "cycle_dynamics/checks.py",
+      "command": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+        "cycle_dynamics/checks.py"
+      ],
+      "exit_code": 0,
+      "elapsed_seconds": 4.530431421000685,
+      "script_sha256_before": "9dde0dcda2cac1f5fa240e2174fe121d31c785462ef2761db0cce45b3ba95287",
+      "script_sha256_after": "9dde0dcda2cac1f5fa240e2174fe121d31c785462ef2761db0cce45b3ba95287",
+      "stdout": "cycle_dynamics/CHECKS.log",
+      "stderr": "cycle_dynamics/CHECKS.stderr",
+      "stderr_bytes": 0,
+      "result": "cycle_dynamics/CHECKS.json",
+      "json_complete": true,
+      "stdout_equals_result": true,
+      "reported_pass": true,
+      "result_sha256": "9e4c862916e1e130d9d0c3864a845280091d4994f9abb6f7ae4d5866add236c0",
+      "stdout_sha256": "6f1358085140d504506ba012113c6df332bf4d6cbe8335762a780eea8bb95cfb",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "passed": true
+    },
+    {
+      "script": "signed_transport/checks.py",
+      "command": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+        "signed_transport/checks.py"
+      ],
+      "exit_code": 0,
+      "elapsed_seconds": 4.765525400000115,
+      "script_sha256_before": "6996151a740e0be53824e90835e63ba3ba0d31e34ed68c317969d52bcf04b771",
+      "script_sha256_after": "6996151a740e0be53824e90835e63ba3ba0d31e34ed68c317969d52bcf04b771",
+      "stdout": "signed_transport/RUN.log",
+      "stderr": "signed_transport/RUN.stderr",
+      "stderr_bytes": 0,
+      "result": "signed_transport/CHECKS.json",
+      "json_complete": true,
+      "stdout_equals_result": true,
+      "reported_pass": true,
+      "result_sha256": "d4c6bddcbe8c1998826863c94791d67882d1b99e26d591ac4bdabc62320327e1",
+      "stdout_sha256": "d4c6bddcbe8c1998826863c94791d67882d1b99e26d591ac4bdabc62320327e1",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "passed": true
+    },
+    {
+      "script": "physical_sources/checks.py",
+      "command": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+        "physical_sources/checks.py"
+      ],
+      "exit_code": 0,
+      "elapsed_seconds": 1.276925732001473,
+      "script_sha256_before": "79b89b41a2f03784b845c288554cdc6c3586987611cfac6122b5778db00a67df",
+      "script_sha256_after": "79b89b41a2f03784b845c288554cdc6c3586987611cfac6122b5778db00a67df",
+      "stdout": "physical_sources/checks.run.log",
+      "stderr": "physical_sources/checks.stderr",
+      "stderr_bytes": 0,
+      "result": "physical_sources/CHECKS.json",
+      "json_complete": true,
+      "stdout_equals_result": true,
+      "reported_pass": true,
+      "result_sha256": "aa5cfe73501d88134f2c67cb8f155f4c1f04c26278548014aa2828ae60ec836c",
+      "stdout_sha256": "aa5cfe73501d88134f2c67cb8f155f4c1f04c26278548014aa2828ae60ec836c",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "passed": true
+    },
+    {
+      "script": "root/check_adjoint.py",
+      "command": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+        "root/check_adjoint.py"
+      ],
+      "exit_code": 0,
+      "elapsed_seconds": 2.0104719040009513,
+      "script_sha256_before": "6a19ec24d2e1aa2058452e3b3b816c3ea0b0243e70cb5756bed735269b2bd92b",
+      "script_sha256_after": "6a19ec24d2e1aa2058452e3b3b816c3ea0b0243e70cb5756bed735269b2bd92b",
+      "stdout": "root/ADJOINT-CHECKS.log",
+      "stderr": "root/ADJOINT-CHECKS.stderr",
+      "stderr_bytes": 0,
+      "result": "root/ADJOINT-CHECKS.json",
+      "json_complete": true,
+      "stdout_equals_result": true,
+      "reported_pass": true,
+      "result_sha256": "585974ef6646fc903be48329ce996391f4a75546b8242e6f401212f015f4cbd5",
+      "stdout_sha256": "585974ef6646fc903be48329ce996391f4a75546b8242e6f401212f015f4cbd5",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "passed": true
+    },
+    {
+      "script": "root/check_center.py",
+      "command": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+        "root/check_center.py"
+      ],
+      "exit_code": 0,
+      "elapsed_seconds": 1.239721746000214,
+      "script_sha256_before": "3caaaa98ad11c3dc66aabae123fdfeb2ae6915fc4b1c364b94d2f44ee0fe5e56",
+      "script_sha256_after": "3caaaa98ad11c3dc66aabae123fdfeb2ae6915fc4b1c364b94d2f44ee0fe5e56",
+      "stdout": "root/CENTER-CHECKS.log",
+      "stderr": "root/CENTER-CHECKS.stderr",
+      "stderr_bytes": 0,
+      "result": "root/CENTER-CHECKS.json",
+      "json_complete": true,
+      "stdout_equals_result": true,
+      "reported_pass": true,
+      "result_sha256": "6e741fdb8df07937ec4df787d3a52f960e1d5276da308662151834cea928bd7c",
+      "stdout_sha256": "6e741fdb8df07937ec4df787d3a52f960e1d5276da308662151834cea928bd7c",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "passed": true
+    }
+  ],
+  "events_added": 0
+}
