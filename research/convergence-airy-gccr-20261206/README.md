@@ -1,6 +1,20 @@
 # Unified AIRY–GCCR attack: source-weighted clock and physical boundary stability
 
-## Current additive packet: ETD31B — actual Gram occupation and signed transport (2026-12-08)
+## Current additive packet: ETD33 actual source regularity (2026-12-08)
+
+Full ID **ETD33-ACTUAL-SOURCE-REGULARITY**; distinct from the concurrent Gauss-charge/pinned-transfer ETD33. [Pinned proof/data ba936e44](https://github.com/saigyujikingyo-png/yang-mills-math-tools/commit/ba936e449315c6300aee8bb13dc217557722dd62) · [中文主报告](ETD33-ACTUAL-SOURCE-REGULARITY.md) · [complete proof packet](etd33-actual-source-regularity-20261208/README.md) · [twenty-event ledger](etd33-actual-source-regularity-20261208/EVENT-LEDGER.json) · [four-program replay](etd33-actual-source-regularity-20261208/REPLAY.json).
+
+Holding the original actual Wilson marginals fixed gives a full-L2 signed operator error1-kappa under a positive relative factor approximation. Replacing only complete interior crossing plaquettes leaves both half-block Wilson integrals exact and yields the finite-message certificate **||T_s|| <= ||G_L^(1/2) C_s G_R^(1/2)|| +1-kappa**. Actual finite Gram contraction at physical scale remains OPEN.
+
+Two-sided actual source tails, regularizer-plus-phase-reserve composition and dimension-free normalized four-cycle stability connect this certificate to ASR20. Actual Ward/source regularity and covariant seam/point-capacity calculations distinguish average smoothness, complete source norm and physical dynamics. The original class scalar, all mixed faces and source/exterior budgets remain explicit.
+
+Twenty linked returns R5+FC5+HM5+SR5; four final programs replayed successfully.50 new proof/data blobs were checked and all1484 previous base blobs preserved. Exact rational controls and floating diagnostics are separate. No external independent model review, Lean, interval proof or interacting Wilson Gibbs run. Concurrent ETD31B local occupation/adjoint coverage and ETD33 non-Gauss all-L2 complement are credited; physical Gauss/electric/neutral dynamics, spatial extension and continuum remain OPEN.
+
+New companion **P1-ACTUAL-SIGNED-MESSAGE-GRAM** supports the preserved collective-quotient, phase-cycle and word-fiber priorities. [Concurrent compatibility](etd33-actual-source-regularity-20261208/CONCURRENT-INTEGRATION.md) · [review and stopped inferences](etd33-actual-source-regularity-20261208/REVIEW.md).
+
+---
+
+## Prior additive packet: ETD31B — actual Gram occupation and signed transport (2026-12-08)
 
 Pinned proof/data: [4ac1748a](https://github.com/saigyujikingyo-png/yang-mills-math-tools/commit/4ac1748a467099bcaa68806c4593eb3995ee56a5). [中文主报告](ETD31B-ACTUAL-GRAM-TRANSPORT.md) · [complete proof packet](etd31b-actual-gram-transport-20261208/README.md) · [twenty deduplicated events](etd31b-actual-gram-transport-20261208/EVENT-LEDGER.json) · [six-program replay](etd31b-actual-gram-transport-20261208/REPLAY.json) · [scoped review](etd31b-actual-gram-transport-20261208/REVIEW.md) · [late concurrent integration](etd31b-actual-gram-transport-20261208/LATE-INTAKE.md).
 
@@ -299,3 +313,4 @@ No invocation of an independent model has occurred in this session. A GitHub han
 - A positive result must pass a massive Gaussian control, weak-coupling compact U(1) shadow (no group-blind mass proof), jump/rare slow source countermodels, and original center-sector checks.
 - No universal Poincare bound from local conditional variance, no conversion of heat-bath algorithm time to physical time, no finite-state/one-link result promoted to four-dimensional gap.
 - Need uniform retained dynamics or actual boundary-law stability and full field/phase matching. Existence/uniqueness status remains the independent YM group's scoped assessment; mass gap unresolved. This is a proof draft and an attack contract, not a novelty claim or verified release.
+

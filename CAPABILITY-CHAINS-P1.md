@@ -397,3 +397,20 @@ ETD30B final publication additionally preserves907ed433 (actual full word fiber)
 | Relative-transport controls | Expensive fixed cuts can coexist with zero-cost interior branch permutation; paid special-map KL and nonlinear connection examples | Typical exterior and integrated free energy, with compatible retained observations |
 
 Twenty genuine events after removing inherited QT3; all numerical cases, same-model review, direct integration and publication count zero. New companion gate **P1-ACTUAL-PAIRED-TORON-SIGNED-REJECTION (OPEN)** supports the preserved collective-quotient, phase-cycle and actual-source routes. Physical mass gap remains OPEN.
+
+
+## ETD33-ACTUAL-SOURCE-REGULARITY — all-source signed message certificate (2026-12-08)
+
+[Proof/data](https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/ba936e449315c6300aee8bb13dc217557722dd62/research/convergence-airy-gccr-20261206/etd33-actual-source-regularity-20261208/README.md) · [actual marginals and separator](https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/ba936e449315c6300aee8bb13dc217557722dd62/research/convergence-airy-gccr-20261206/etd33-actual-source-regularity-20261208/wilson_high_modes/REPORT.md) · [full-source completion](https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/ba936e449315c6300aee8bb13dc217557722dd62/research/convergence-airy-gccr-20261206/etd33-actual-source-regularity-20261208/fisher_completion/REPORT.md) · [stable cycle and actual information](https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/ba936e449315c6300aee8bb13dc217557722dd62/research/convergence-airy-gccr-20261206/etd33-actual-source-regularity-20261208/root_regularities/REPORT.md) · [seam/source geometry](https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/ba936e449315c6300aee8bb13dc217557722dd62/research/convergence-airy-gccr-20261206/etd33-actual-source-regularity-20261208/seam_response/REPORT.md).
+
+| Adapter | Paid mathematical interface | Actual input remaining |
+| --- | --- | --- |
+| Original marginal positive replacement | All-L2 norm error1-kappa, no separate rare-class normalization | Original true marginal/Gram integrals |
+| Complete interior separator | Exact half-block message frame; finite matrix norm plus explicit omitted-source error | Uniform actual signed matrix contraction; cross-cut source/exterior factorization |
+| Two endpoint tails | Finite core plus both residuals controls full norm | Valid actual endpoint and symmetry contracts |
+| Regularizer plus phase reserve | Full-L2 two-step norm via lambda,delta and bad-frame theta | Actual mesoscopic reserve and same-law exceptional-set Gram |
+| Stable actual four-cycle | Dimension-free positive lifted-kernel relative-error transfer | Useful actual negative-cycle occupation |
+| Wilson/source information | Average18 beta q, paid source energy, positive density sieve | Reverse conditional sup budgets for unrestricted operator improvements |
+| Covariant seam/path | Holonomy centralizer, actual profile energy, tangent point capacity, intersecting-source Ward | Small actual profile/source budget in retained physical block |
+
+Companion gate **P1-ACTUAL-SIGNED-MESSAGE-GRAM (OPEN)**. Preserve all prior shared priorities and original class scalars. Credit concurrent non-Gauss full-L2 complement suppression; this is not the retained physical Gauss/electric/neutral gap. Twenty events counted once; prior positive Taylor envelope, intake, review, replay and lab refresh count zero.

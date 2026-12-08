@@ -9,13 +9,16 @@
   "live_branch_url": "https://github.com/saigyujikingyo-png/yang-mills-math-tools/tree/research/convergence-airy-gccr-20261206",
   "research_readme": "https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/research/convergence-airy-gccr-20261206/research/convergence-airy-gccr-20261206/README.md",
   "review_discussion": "https://github.com/saigyujikingyo-png/yang-mills-math-tools/pull/1",
-  "checkpoint": "4ac1748a467099bcaa68806c4593eb3995ee56a5",
-  "checkpoint_note": "Pinned ETD31B proof/data commit; resolve live branch HEAD for later navigation and concurrent work. All prior research and released certificate checkpoint preserved.",
+  "checkpoint": "ba936e449315c6300aee8bb13dc217557722dd62",
+  "checkpoint_note": "Pinned ETD33-ACTUAL-SOURCE-REGULARITY proof/data commit; latest branch may include its index and concurrent research. Every earlier gate and result is retained.",
   "read_first": [
     "AGENTS.md",
     "RESEARCH-WORKFLOW.md",
     "RESEARCH-SOURCES.md",
     "RESEARCH-STATE.json",
+    "research/convergence-airy-gccr-20261206/ETD33-ACTUAL-SOURCE-REGULARITY.md",
+    "research/convergence-airy-gccr-20261206/etd33-actual-source-regularity-20261208/README.md",
+    "research/convergence-airy-gccr-20261206/etd33-actual-source-regularity-20261208/CONCURRENT-INTEGRATION.md",
     "research/convergence-airy-gccr-20261206/ETD31B-ACTUAL-GRAM-TRANSPORT.md",
     "research/convergence-airy-gccr-20261206/etd31b-actual-gram-transport-20261208/README.md",
     "research/convergence-airy-gccr-20261206/etd31b-actual-gram-transport-20261208/OPEN-INPUTS.md",
@@ -855,6 +858,12 @@
         "open": "Actual center-sensitive reservoir, source-compatible conductance/flow energy and outer lower tails.",
         "proof": "https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/4ac1748a467099bcaa68806c4593eb3995ee56a5/research/convergence-airy-gccr-20261206/etd31b-actual-gram-transport-20261208/row_reserve/README.md",
         "late_proof": "https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/4ac1748a467099bcaa68806c4593eb3995ee56a5/research/convergence-airy-gccr-20261206/etd31b-actual-gram-transport-20261208/LATE-INTAKE.md"
+      },
+      "etd33_source_adapter": {
+        "proved": "Positive lifted-kernel relative perturbation controls ell uniformly; a preceding actual regularizer and bad-set frame Gram upgrade a paid reserve to full L2.",
+        "open": "Actual mesoscopic signed reserve and bad-frame concentration, compatible marginals, uniform physical source/spectral matching.",
+        "proof": "https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/ba936e449315c6300aee8bb13dc217557722dd62/research/convergence-airy-gccr-20261206/etd33-actual-source-regularity-20261208/root_regularities/REPORT.md",
+        "full_source": "https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/ba936e449315c6300aee8bb13dc217557722dd62/research/convergence-airy-gccr-20261206/etd33-actual-source-regularity-20261208/fisher_completion/REPORT.md"
       }
     },
     {
@@ -875,6 +884,34 @@
         "https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/264a3e45d7f725b119e2b24fc198d1fce0ea4cd6/research/convergence-airy-gccr-20261206/actual-signed-reserve-twenty-20261208/relative_transport/REPORT.md"
       ],
       "physical_mass_gap": "OPEN"
+    },
+    {
+      "id": "P1-ACTUAL-SIGNED-MESSAGE-GRAM",
+      "status": "OPEN",
+      "target": "At a legal physical-scale block prove the actual signed message Gram norm q_msg plus certified crossing-face error below1 with source/exterior/refinement margin; alternatively pay an actual row reserve lambda, actual finite-frame bad-set concentration theta, and preceding all-source tail delta<sqrt(1-theta). Retain original class scalars, compatible true marginals and required physical Gauss/electric/neutral sectors.",
+      "proved_interfaces": [
+        "Fixed original marginals: ||T-Tsharp||<=1-kappa for all endpoint L2 sources",
+        "Complete interior separator: ||T||<=||G_L^(1/2)C_s G_R^(1/2)||+1-kappa",
+        "Two-sided tails complete an actual finite core",
+        "Actual regularizer plus row reserve gives full-L2 two-step contraction",
+        "Positive lifted-kernel multiplicative error transfers the entire actual four-cycle with explicit dimension-free cost"
+      ],
+      "guards": [
+        "Finite rank can grow exponentially in physical cut area; no feasible fixed rank claimed",
+        "Cross-cut source, hidden exterior and class-indicator separation remain obligations",
+        "Average O(beta) Wilson Fisher is not a reverse essential-supremum operator budget",
+        "Small actual bad-row probability alone does not control finite-frame bad Gram",
+        "Not automatically the physical selfadjoint transfer; physical time and spectrum matching remain required",
+        "Concurrent non-Gauss source complement already credited; retained physical Gauss dynamics unpaid"
+      ],
+      "dependencies": [
+        "https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/ba936e449315c6300aee8bb13dc217557722dd62/research/convergence-airy-gccr-20261206/etd33-actual-source-regularity-20261208/README.md",
+        "https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/ba936e449315c6300aee8bb13dc217557722dd62/research/convergence-airy-gccr-20261206/etd33-actual-source-regularity-20261208/wilson_high_modes/REPORT.md",
+        "https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/ba936e449315c6300aee8bb13dc217557722dd62/research/convergence-airy-gccr-20261206/etd33-actual-source-regularity-20261208/fisher_completion/REPORT.md",
+        "https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/ba936e449315c6300aee8bb13dc217557722dd62/research/convergence-airy-gccr-20261206/etd33-actual-source-regularity-20261208/root_regularities/REPORT.md",
+        "https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/ba936e449315c6300aee8bb13dc217557722dd62/research/convergence-airy-gccr-20261206/etd33-actual-source-regularity-20261208/CONCURRENT-INTEGRATION.md"
+      ],
+      "physical_mass_gap": "OPEN"
     }
   ],
   "workflow": {
@@ -882,13 +919,13 @@
     "public_sources": "RESEARCH-SOURCES.md",
     "event_protocol": "https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/research/convergence-airy-gccr-20261206/research/convergence-airy-gccr-20261206/EVENT-TRIGGERED-DISTILLATION.md",
     "external_model_dispatch": "No assumption that external model sessions run; explicit handoff evidence required.",
-    "last_completed_cycle_ledger": "https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/4ac1748a467099bcaa68806c4593eb3995ee56a5/research/convergence-airy-gccr-20261206/etd31b-actual-gram-transport-20261208/EVENT-LEDGER.json",
+    "last_completed_cycle_ledger": "https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/ba936e449315c6300aee8bb13dc217557722dd62/research/convergence-airy-gccr-20261206/etd33-actual-source-regularity-20261208/EVENT-LEDGER.json",
     "minimum_genuine_etd_cycles_per_active_research_turn": 5,
     "cycle_definition": "Attack → concrete obstacle → actual public retrieval and distillation → reattack same gate; inner proof checks alone do not count. See §8.",
     "previous_completed_cycle_ledger": "research/convergence-airy-gccr-20261206/etd30-signed-transport-20261208/EVENT-LEDGER.json",
     "current_user_requested_minimum_genuine_etd_cycles": 20,
     "last_completed_genuine_etd_cycles": 20,
-    "higher_quota_note": "ETD31B completes twenty deduplicated linked returns: LI5, RR5, RC5, QT4 and GA1. QT3 is inherited, not new. The actual global coverage return is separate from the inherited local anchor. Same-model review, repair, numerical cases, direct concurrent adapters and publication add zero. Earlier counts remain unchanged.",
+    "higher_quota_note": "ETD33-ACTUAL-SOURCE-REGULARITY completes20 substantive obstacle/primary-mechanism/return events: R5+FC5+HM5+SR5. All prior quotas and full-ID-separated concurrent work remain unchanged. Source refresh, reviews, corrections, numerical cases, intake and publication add zero.",
     "capability_chains": "CAPABILITY-CHAINS.md",
     "source_type_contract": "https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/32986a9493e9a47868ccb89311d043223e661ab4/research/convergence-airy-gccr-20261206/actual-bridge-scalar-twenty-20261207/ACTUAL-LAW-INTEGRATION.md",
     "collaboration_availability": {
@@ -989,57 +1026,64 @@
         "last_completed_cycle_ledger": "research/convergence-airy-gccr-20261206/etd28-quotient-gram-20261208/EVENT-LEDGER.json",
         "last_completed_genuine_etd_cycles": 5
       }
+    },
+    "etd33_source_prior_cycle_summary": {
+      "last_completed_cycle_ledger": "https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/4ac1748a467099bcaa68806c4593eb3995ee56a5/research/convergence-airy-gccr-20261206/etd31b-actual-gram-transport-20261208/EVENT-LEDGER.json",
+      "last_completed_genuine_etd_cycles": 20,
+      "higher_quota_note": "ETD31B completes twenty deduplicated linked returns: LI5, RR5, RC5, QT4 and GA1. QT3 is inherited, not new. The actual global coverage return is separate from the inherited local anchor. Same-model review, repair, numerical cases, direct concurrent adapters and publication add zero. Earlier counts remain unchanged."
     }
   },
   "live_state_url": "https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/research/convergence-airy-gccr-20261206/RESEARCH-STATE.json",
   "latest_result": {
-    "id": "ETD31B-ACTUAL-GRAM-TRANSPORT",
-    "short_id": "ETD31B",
+    "id": "ETD33-ACTUAL-SOURCE-REGULARITY",
+    "short_id": "ETD33-SOURCE",
     "date": "2026-12-08",
     "status": "PROVED-DRAFT",
-    "commit": "4ac1748a467099bcaa68806c4593eb3995ee56a5",
-    "publication_parent": "6e48f2bc1c63e148cf7345eee2866a0366188355",
-    "initial_live_baseline": "2585ba1ca1a4ca6edbe2f1004f3b335e1f423bc8",
+    "commit": "ba936e449315c6300aee8bb13dc217557722dd62",
+    "publication_parent": "78d53ec6dc32fb2fff26dba7d650534e2e83fe46",
+    "initial_live_baseline": "a2ab6fc7dd543155b6affefe624bcf6f0e9583b8",
     "completed_genuine_etd_cycles": 20,
     "user_required_minimum": 20,
     "quota_met": true,
     "chain_counts": {
-      "LI": 5,
-      "RR": 5,
-      "RC": 5,
-      "QT": 4,
-      "GA": 1
+      "R": 5,
+      "FC": 5,
+      "HM": 5,
+      "SR": 5
     },
-    "deduplication": "QT3 inherited in full from ETD28B SG3 and counted zero. Related concurrent mechanisms credited. GA1 is one later actual local-to-global coverage return. Reviews, fixes, adapters, replays and intake count zero.",
-    "scope": "Actual conditional noncommutation and Gram-response lower occupation; P(R_e>=m_beta/2|ext)>=1/16, m_beta~3/(4 beta), exponential fixed-proportion occupation; actual every-box coverage gives full four-dimensional adjoint connection lower bound with beta/volume/source cost. Actual killed-path, grounded-flow and balanced-capacity bounded-marker interfaces; exact relative-twist costs and collective-rearrangement controls; gauge-covariant full-two-seam signed rejection and inherited-orientation/word-map obstructions. Center-sensitive actual occupation and physical matching remain unpaid.",
-    "proof": "https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/4ac1748a467099bcaa68806c4593eb3995ee56a5/research/convergence-airy-gccr-20261206/ETD31B-ACTUAL-GRAM-TRANSPORT.md",
-    "packet": "https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/4ac1748a467099bcaa68806c4593eb3995ee56a5/research/convergence-airy-gccr-20261206/etd31b-actual-gram-transport-20261208/README.md",
-    "events": "https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/4ac1748a467099bcaa68806c4593eb3995ee56a5/research/convergence-airy-gccr-20261206/etd31b-actual-gram-transport-20261208/EVENT-LEDGER.json",
-    "checks": "https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/4ac1748a467099bcaa68806c4593eb3995ee56a5/research/convergence-airy-gccr-20261206/etd31b-actual-gram-transport-20261208/REPLAY.json",
-    "check_record": "https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/4ac1748a467099bcaa68806c4593eb3995ee56a5/research/convergence-airy-gccr-20261206/etd31b-actual-gram-transport-20261208/CHECK-RECORD.md",
-    "review": "https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/4ac1748a467099bcaa68806c4593eb3995ee56a5/research/convergence-airy-gccr-20261206/etd31b-actual-gram-transport-20261208/REVIEW.md",
-    "provenance": "https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/4ac1748a467099bcaa68806c4593eb3995ee56a5/research/convergence-airy-gccr-20261206/etd31b-actual-gram-transport-20261208/PROVENANCE.json",
-    "checksum_manifest": "https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/4ac1748a467099bcaa68806c4593eb3995ee56a5/research/convergence-airy-gccr-20261206/etd31b-actual-gram-transport-20261208/SHA256SUMS",
-    "open_inputs": "https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/4ac1748a467099bcaa68806c4593eb3995ee56a5/research/convergence-airy-gccr-20261206/etd31b-actual-gram-transport-20261208/OPEN-INPUTS.md",
-    "late_intake": "https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/4ac1748a467099bcaa68806c4593eb3995ee56a5/research/convergence-airy-gccr-20261206/etd31b-actual-gram-transport-20261208/LATE-INTAKE.md",
-    "validation_scope": "Six final programs freshly replayed with exit0, complete PASS JSON, empty stderr and matched input/result hashes. Exact finite arithmetic, incidence and ordinary floating continuous Haar/matrix diagnostics are separately identified. Initial stdout-framing failure and repair retained.",
+    "deduplication": "ETD12 positive Wilson polynomial and old source-free path smoothing reused with zero count. Actual-marginal norm bridge, interior exact-message frame, posterior/source regularity, two-sided completion, regularizer-plus-phase-reserve and private-sheet/source geometry have separate triggers. Intake, source refresh, same-team review, corrections, replays and publication count zero.",
+    "scope": "Original actual-marginal signed operator approximation with full-L2 error1-kappa; complete interior separator with exact Wilson half-block messages and actual finite Gram norm; two-sided source completion and actual regularizer-plus-row-reserve theorem; dimension-free positive lifted-kernel four-cycle stability; actual averaged Ward/source budgets, positive Hellinger truncation and conserved class scalar; covariant seam stabilizer/profile and Gaussian toron point capacity; transported intersecting-source Ward and growing-skeleton entropy budget. Actual physical-scale signed matrix contraction, physical Gauss/electric/neutral spectrum matching and continuum remain OPEN.",
+    "proof": "https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/ba936e449315c6300aee8bb13dc217557722dd62/research/convergence-airy-gccr-20261206/ETD33-ACTUAL-SOURCE-REGULARITY.md",
+    "packet": "https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/ba936e449315c6300aee8bb13dc217557722dd62/research/convergence-airy-gccr-20261206/etd33-actual-source-regularity-20261208/README.md",
+    "events": "https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/ba936e449315c6300aee8bb13dc217557722dd62/research/convergence-airy-gccr-20261206/etd33-actual-source-regularity-20261208/EVENT-LEDGER.json",
+    "checks": "https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/ba936e449315c6300aee8bb13dc217557722dd62/research/convergence-airy-gccr-20261206/etd33-actual-source-regularity-20261208/REPLAY.json",
+    "check_record": "https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/ba936e449315c6300aee8bb13dc217557722dd62/research/convergence-airy-gccr-20261206/etd33-actual-source-regularity-20261208/CHECK-RECORD.md",
+    "review": "https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/ba936e449315c6300aee8bb13dc217557722dd62/research/convergence-airy-gccr-20261206/etd33-actual-source-regularity-20261208/REVIEW.md",
+    "provenance": "https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/ba936e449315c6300aee8bb13dc217557722dd62/research/convergence-airy-gccr-20261206/etd33-actual-source-regularity-20261208/PROVENANCE.json",
+    "checksum_manifest": "https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/ba936e449315c6300aee8bb13dc217557722dd62/research/convergence-airy-gccr-20261206/etd33-actual-source-regularity-20261208/SHA256SUMS",
+    "source_intake": "https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/ba936e449315c6300aee8bb13dc217557722dd62/research/convergence-airy-gccr-20261206/etd33-actual-source-regularity-20261208/SOURCE-INDEX.md",
+    "concurrent_integration": "https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/ba936e449315c6300aee8bb13dc217557722dd62/research/convergence-airy-gccr-20261206/etd33-actual-source-regularity-20261208/CONCURRENT-INTEGRATION.md",
+    "validation_scope": "Four final programs freshly replayed with exit0, PASS, empty stderr and unchanged script hashes.50 published proof/data blobs checked against local Git blob IDs; all1484 pre-existing base blobs preserved. Exact rational finite certificates, high precision and ordinary floating diagnostics remain separately labeled.",
     "independent_external_model_review": false,
     "lean_verified": false,
+    "interval_verified": false,
     "full_interacting_wilson_gibbs": false,
     "independent_etd11_tail_audit": false,
-    "local_and_global_occupation_need_etd11": false,
+    "new_proofs_need_etd11": false,
     "physical_mass_gap": "OPEN",
-    "next_gate": "P1-ACTUAL-COLLECTIVE-QUOTIENT-TRANSPORT",
-    "companion_gate": "P1-ACTUAL-PAIRED-TORON-SIGNED-REJECTION",
+    "next_gate": "P1-ACTUAL-SIGNED-MESSAGE-GRAM",
+    "preserved_primary_gate": "P1-ACTUAL-COLLECTIVE-QUOTIENT-TRANSPORT",
     "concurrent_results_preserved": [
-      "ETD30-RELATIVE-REFLECTION@2585ba1c",
       "ETD31-LONG-HOLONOMY@0329d83a",
       "ETD30-WORD-FIBER@907ed433",
       "ETD32-SKELETON@b8080e9f",
       "ASR20@264a3e45",
       "ETD30B@225e6dd2",
-      "ETD33@6e48f2bc"
-    ]
+      "ETD31B@4ac1748a",
+      "ETD33-GAUSS@6e48f2bc"
+    ],
+    "source_complement_scope": "Concurrent Gauss nonphysical full-L2 complement suppression is already paid in its stated vacuum Doob space. The retained physical Gauss block and electric/neutral dynamics remain open.",
+    "number_collision_guard": "This full ID is distinct from ETD33-GAUSS-CHARGE-AND-PINNED-PHYSICAL-TRANSFER."
   },
   "mathematical_results": [
     {
@@ -1883,9 +1927,111 @@
       "validation_scope": "Five final programs replayed with exit0; exact integer/Fraction checks distinguished from floating continuous diagnostics. Same-team/model-family scoped derivations only; no external independent model, Lean, interval proof, full Wilson Gibbs or inherited RP audit.",
       "physical_occupation": "OPEN",
       "physical_mass_gap": "OPEN"
+    },
+    {
+      "id": "ETD33-ACTUAL-SOURCE-REGULARITY",
+      "short_id": "ETD33-SOURCE",
+      "date": "2026-12-08",
+      "status": "PROVED-DRAFT",
+      "commit": "ba936e449315c6300aee8bb13dc217557722dd62",
+      "publication_parent": "78d53ec6dc32fb2fff26dba7d650534e2e83fe46",
+      "initial_live_baseline": "a2ab6fc7dd543155b6affefe624bcf6f0e9583b8",
+      "completed_genuine_etd_cycles": 20,
+      "user_required_minimum": 20,
+      "quota_met": true,
+      "chain_counts": {
+        "R": 5,
+        "FC": 5,
+        "HM": 5,
+        "SR": 5
+      },
+      "deduplication": "ETD12 positive Wilson polynomial and old source-free path smoothing reused with zero count. Actual-marginal norm bridge, interior exact-message frame, posterior/source regularity, two-sided completion, regularizer-plus-phase-reserve and private-sheet/source geometry have separate triggers. Intake, source refresh, same-team review, corrections, replays and publication count zero.",
+      "scope": "Original actual-marginal signed operator approximation with full-L2 error1-kappa; complete interior separator with exact Wilson half-block messages and actual finite Gram norm; two-sided source completion and actual regularizer-plus-row-reserve theorem; dimension-free positive lifted-kernel four-cycle stability; actual averaged Ward/source budgets, positive Hellinger truncation and conserved class scalar; covariant seam stabilizer/profile and Gaussian toron point capacity; transported intersecting-source Ward and growing-skeleton entropy budget. Actual physical-scale signed matrix contraction, physical Gauss/electric/neutral spectrum matching and continuum remain OPEN.",
+      "proof": "https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/ba936e449315c6300aee8bb13dc217557722dd62/research/convergence-airy-gccr-20261206/ETD33-ACTUAL-SOURCE-REGULARITY.md",
+      "packet": "https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/ba936e449315c6300aee8bb13dc217557722dd62/research/convergence-airy-gccr-20261206/etd33-actual-source-regularity-20261208/README.md",
+      "events": "https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/ba936e449315c6300aee8bb13dc217557722dd62/research/convergence-airy-gccr-20261206/etd33-actual-source-regularity-20261208/EVENT-LEDGER.json",
+      "checks": "https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/ba936e449315c6300aee8bb13dc217557722dd62/research/convergence-airy-gccr-20261206/etd33-actual-source-regularity-20261208/REPLAY.json",
+      "check_record": "https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/ba936e449315c6300aee8bb13dc217557722dd62/research/convergence-airy-gccr-20261206/etd33-actual-source-regularity-20261208/CHECK-RECORD.md",
+      "review": "https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/ba936e449315c6300aee8bb13dc217557722dd62/research/convergence-airy-gccr-20261206/etd33-actual-source-regularity-20261208/REVIEW.md",
+      "provenance": "https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/ba936e449315c6300aee8bb13dc217557722dd62/research/convergence-airy-gccr-20261206/etd33-actual-source-regularity-20261208/PROVENANCE.json",
+      "checksum_manifest": "https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/ba936e449315c6300aee8bb13dc217557722dd62/research/convergence-airy-gccr-20261206/etd33-actual-source-regularity-20261208/SHA256SUMS",
+      "source_intake": "https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/ba936e449315c6300aee8bb13dc217557722dd62/research/convergence-airy-gccr-20261206/etd33-actual-source-regularity-20261208/SOURCE-INDEX.md",
+      "concurrent_integration": "https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/ba936e449315c6300aee8bb13dc217557722dd62/research/convergence-airy-gccr-20261206/etd33-actual-source-regularity-20261208/CONCURRENT-INTEGRATION.md",
+      "validation_scope": "Four final programs freshly replayed with exit0, PASS, empty stderr and unchanged script hashes.50 published proof/data blobs checked against local Git blob IDs; all1484 pre-existing base blobs preserved. Exact rational finite certificates, high precision and ordinary floating diagnostics remain separately labeled.",
+      "independent_external_model_review": false,
+      "lean_verified": false,
+      "interval_verified": false,
+      "full_interacting_wilson_gibbs": false,
+      "independent_etd11_tail_audit": false,
+      "new_proofs_need_etd11": false,
+      "physical_mass_gap": "OPEN",
+      "next_gate": "P1-ACTUAL-SIGNED-MESSAGE-GRAM",
+      "preserved_primary_gate": "P1-ACTUAL-COLLECTIVE-QUOTIENT-TRANSPORT",
+      "concurrent_results_preserved": [
+        "ETD31-LONG-HOLONOMY@0329d83a",
+        "ETD30-WORD-FIBER@907ed433",
+        "ETD32-SKELETON@b8080e9f",
+        "ASR20@264a3e45",
+        "ETD30B@225e6dd2",
+        "ETD31B@4ac1748a",
+        "ETD33-GAUSS@6e48f2bc"
+      ],
+      "source_complement_scope": "Concurrent Gauss nonphysical full-L2 complement suppression is already paid in its stated vacuum Doob space. The retained physical Gauss block and electric/neutral dynamics remain open.",
+      "number_collision_guard": "This full ID is distinct from ETD33-GAUSS-CHARGE-AND-PINNED-PHYSICAL-TRANSFER."
     }
   ],
   "recent_results": [
+    {
+      "id": "ETD33-ACTUAL-SOURCE-REGULARITY",
+      "short_id": "ETD33-SOURCE",
+      "date": "2026-12-08",
+      "status": "PROVED-DRAFT",
+      "commit": "ba936e449315c6300aee8bb13dc217557722dd62",
+      "publication_parent": "78d53ec6dc32fb2fff26dba7d650534e2e83fe46",
+      "initial_live_baseline": "a2ab6fc7dd543155b6affefe624bcf6f0e9583b8",
+      "completed_genuine_etd_cycles": 20,
+      "user_required_minimum": 20,
+      "quota_met": true,
+      "chain_counts": {
+        "R": 5,
+        "FC": 5,
+        "HM": 5,
+        "SR": 5
+      },
+      "deduplication": "ETD12 positive Wilson polynomial and old source-free path smoothing reused with zero count. Actual-marginal norm bridge, interior exact-message frame, posterior/source regularity, two-sided completion, regularizer-plus-phase-reserve and private-sheet/source geometry have separate triggers. Intake, source refresh, same-team review, corrections, replays and publication count zero.",
+      "scope": "Original actual-marginal signed operator approximation with full-L2 error1-kappa; complete interior separator with exact Wilson half-block messages and actual finite Gram norm; two-sided source completion and actual regularizer-plus-row-reserve theorem; dimension-free positive lifted-kernel four-cycle stability; actual averaged Ward/source budgets, positive Hellinger truncation and conserved class scalar; covariant seam stabilizer/profile and Gaussian toron point capacity; transported intersecting-source Ward and growing-skeleton entropy budget. Actual physical-scale signed matrix contraction, physical Gauss/electric/neutral spectrum matching and continuum remain OPEN.",
+      "proof": "https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/ba936e449315c6300aee8bb13dc217557722dd62/research/convergence-airy-gccr-20261206/ETD33-ACTUAL-SOURCE-REGULARITY.md",
+      "packet": "https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/ba936e449315c6300aee8bb13dc217557722dd62/research/convergence-airy-gccr-20261206/etd33-actual-source-regularity-20261208/README.md",
+      "events": "https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/ba936e449315c6300aee8bb13dc217557722dd62/research/convergence-airy-gccr-20261206/etd33-actual-source-regularity-20261208/EVENT-LEDGER.json",
+      "checks": "https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/ba936e449315c6300aee8bb13dc217557722dd62/research/convergence-airy-gccr-20261206/etd33-actual-source-regularity-20261208/REPLAY.json",
+      "check_record": "https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/ba936e449315c6300aee8bb13dc217557722dd62/research/convergence-airy-gccr-20261206/etd33-actual-source-regularity-20261208/CHECK-RECORD.md",
+      "review": "https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/ba936e449315c6300aee8bb13dc217557722dd62/research/convergence-airy-gccr-20261206/etd33-actual-source-regularity-20261208/REVIEW.md",
+      "provenance": "https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/ba936e449315c6300aee8bb13dc217557722dd62/research/convergence-airy-gccr-20261206/etd33-actual-source-regularity-20261208/PROVENANCE.json",
+      "checksum_manifest": "https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/ba936e449315c6300aee8bb13dc217557722dd62/research/convergence-airy-gccr-20261206/etd33-actual-source-regularity-20261208/SHA256SUMS",
+      "source_intake": "https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/ba936e449315c6300aee8bb13dc217557722dd62/research/convergence-airy-gccr-20261206/etd33-actual-source-regularity-20261208/SOURCE-INDEX.md",
+      "concurrent_integration": "https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/ba936e449315c6300aee8bb13dc217557722dd62/research/convergence-airy-gccr-20261206/etd33-actual-source-regularity-20261208/CONCURRENT-INTEGRATION.md",
+      "validation_scope": "Four final programs freshly replayed with exit0, PASS, empty stderr and unchanged script hashes.50 published proof/data blobs checked against local Git blob IDs; all1484 pre-existing base blobs preserved. Exact rational finite certificates, high precision and ordinary floating diagnostics remain separately labeled.",
+      "independent_external_model_review": false,
+      "lean_verified": false,
+      "interval_verified": false,
+      "full_interacting_wilson_gibbs": false,
+      "independent_etd11_tail_audit": false,
+      "new_proofs_need_etd11": false,
+      "physical_mass_gap": "OPEN",
+      "next_gate": "P1-ACTUAL-SIGNED-MESSAGE-GRAM",
+      "preserved_primary_gate": "P1-ACTUAL-COLLECTIVE-QUOTIENT-TRANSPORT",
+      "concurrent_results_preserved": [
+        "ETD31-LONG-HOLONOMY@0329d83a",
+        "ETD30-WORD-FIBER@907ed433",
+        "ETD32-SKELETON@b8080e9f",
+        "ASR20@264a3e45",
+        "ETD30B@225e6dd2",
+        "ETD31B@4ac1748a",
+        "ETD33-GAUSS@6e48f2bc"
+      ],
+      "source_complement_scope": "Concurrent Gauss nonphysical full-L2 complement suppression is already paid in its stated vacuum Doob space. The retained physical Gauss block and electric/neutral dynamics remain open.",
+      "number_collision_guard": "This full ID is distinct from ETD33-GAUSS-CHARGE-AND-PINNED-PHYSICAL-TRANSFER."
+    },
     {
       "id": "ETD31B-ACTUAL-GRAM-TRANSPORT",
       "short_id": "ETD31B",
@@ -2769,7 +2915,8 @@
     "P1-POSITIVE-HEAT-NETWORK",
     "P1-ORIENTED-QUOTIENT-SIGNED-SOURCE",
     "P1-TARGET-COMMUTATOR-EMBEDDING-WITH-SCALAR",
-    "P1-ACTUAL-QUOTIENT-TRANSPORT-OVERLAP"
+    "P1-ACTUAL-QUOTIENT-TRANSPORT-OVERLAP",
+    "P1-ACTUAL-SIGNED-MESSAGE-GRAM"
   ],
   "previous_concurrent_integration_checkpoint": "a2ab6fc7dd543155b6affefe624bcf6f0e9583b8",
   "concurrent_integration_history": [
@@ -2823,7 +2970,8 @@
     "225e6dd21bf81c0ffccbd47c58b6a7dac0b55e47",
     "10e058e3b34d2b09ab4b1ede226e79eb94182a45",
     "d4ff999734e8bbe90cd943bd6d6b8a49c12dd711",
-    "6e48f2bc1c63e148cf7345eee2866a0366188355"
+    "6e48f2bc1c63e148cf7345eee2866a0366188355",
+    "78d53ec6dc32fb2fff26dba7d650534e2e83fe46"
   ],
   "latest_companion_result": {
     "id": "ASR20-ACTUAL-PHASE-CYCLE-ROW-RESERVE",
@@ -2869,7 +3017,8 @@
     "225e6dd21bf81c0ffccbd47c58b6a7dac0b55e47",
     "10e058e3b34d2b09ab4b1ede226e79eb94182a45",
     "d4ff999734e8bbe90cd943bd6d6b8a49c12dd711",
-    "6e48f2bc1c63e148cf7345eee2866a0366188355"
+    "6e48f2bc1c63e148cf7345eee2866a0366188355",
+    "78d53ec6dc32fb2fff26dba7d650534e2e83fe46"
   ],
   "integrated_parallel_results": [
     {
@@ -3111,5 +3260,54 @@
     "second_concurrent_integration_path": "research/convergence-airy-gccr-20261206/etd28b-concurrent-a7f40c5-20261208/README.md"
   },
   "starting_round_checkpoint": "2585ba1ca1a4ca6edbe2f1004f3b335e1f423bc8",
-  "previous_latest_result_id": "ETD30B-ACTUAL-GRAM-MOMENTS-SIGNED-TRANSPORT"
+  "previous_latest_result_id": "ETD30B-ACTUAL-GRAM-MOMENTS-SIGNED-TRANSPORT",
+  "etd33_source_previous_latest_result": {
+    "id": "ETD31B-ACTUAL-GRAM-TRANSPORT",
+    "short_id": "ETD31B",
+    "date": "2026-12-08",
+    "status": "PROVED-DRAFT",
+    "commit": "4ac1748a467099bcaa68806c4593eb3995ee56a5",
+    "publication_parent": "6e48f2bc1c63e148cf7345eee2866a0366188355",
+    "initial_live_baseline": "2585ba1ca1a4ca6edbe2f1004f3b335e1f423bc8",
+    "completed_genuine_etd_cycles": 20,
+    "user_required_minimum": 20,
+    "quota_met": true,
+    "chain_counts": {
+      "LI": 5,
+      "RR": 5,
+      "RC": 5,
+      "QT": 4,
+      "GA": 1
+    },
+    "deduplication": "QT3 inherited in full from ETD28B SG3 and counted zero. Related concurrent mechanisms credited. GA1 is one later actual local-to-global coverage return. Reviews, fixes, adapters, replays and intake count zero.",
+    "scope": "Actual conditional noncommutation and Gram-response lower occupation; P(R_e>=m_beta/2|ext)>=1/16, m_beta~3/(4 beta), exponential fixed-proportion occupation; actual every-box coverage gives full four-dimensional adjoint connection lower bound with beta/volume/source cost. Actual killed-path, grounded-flow and balanced-capacity bounded-marker interfaces; exact relative-twist costs and collective-rearrangement controls; gauge-covariant full-two-seam signed rejection and inherited-orientation/word-map obstructions. Center-sensitive actual occupation and physical matching remain unpaid.",
+    "proof": "https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/4ac1748a467099bcaa68806c4593eb3995ee56a5/research/convergence-airy-gccr-20261206/ETD31B-ACTUAL-GRAM-TRANSPORT.md",
+    "packet": "https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/4ac1748a467099bcaa68806c4593eb3995ee56a5/research/convergence-airy-gccr-20261206/etd31b-actual-gram-transport-20261208/README.md",
+    "events": "https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/4ac1748a467099bcaa68806c4593eb3995ee56a5/research/convergence-airy-gccr-20261206/etd31b-actual-gram-transport-20261208/EVENT-LEDGER.json",
+    "checks": "https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/4ac1748a467099bcaa68806c4593eb3995ee56a5/research/convergence-airy-gccr-20261206/etd31b-actual-gram-transport-20261208/REPLAY.json",
+    "check_record": "https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/4ac1748a467099bcaa68806c4593eb3995ee56a5/research/convergence-airy-gccr-20261206/etd31b-actual-gram-transport-20261208/CHECK-RECORD.md",
+    "review": "https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/4ac1748a467099bcaa68806c4593eb3995ee56a5/research/convergence-airy-gccr-20261206/etd31b-actual-gram-transport-20261208/REVIEW.md",
+    "provenance": "https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/4ac1748a467099bcaa68806c4593eb3995ee56a5/research/convergence-airy-gccr-20261206/etd31b-actual-gram-transport-20261208/PROVENANCE.json",
+    "checksum_manifest": "https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/4ac1748a467099bcaa68806c4593eb3995ee56a5/research/convergence-airy-gccr-20261206/etd31b-actual-gram-transport-20261208/SHA256SUMS",
+    "open_inputs": "https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/4ac1748a467099bcaa68806c4593eb3995ee56a5/research/convergence-airy-gccr-20261206/etd31b-actual-gram-transport-20261208/OPEN-INPUTS.md",
+    "late_intake": "https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/4ac1748a467099bcaa68806c4593eb3995ee56a5/research/convergence-airy-gccr-20261206/etd31b-actual-gram-transport-20261208/LATE-INTAKE.md",
+    "validation_scope": "Six final programs freshly replayed with exit0, complete PASS JSON, empty stderr and matched input/result hashes. Exact finite arithmetic, incidence and ordinary floating continuous Haar/matrix diagnostics are separately identified. Initial stdout-framing failure and repair retained.",
+    "independent_external_model_review": false,
+    "lean_verified": false,
+    "full_interacting_wilson_gibbs": false,
+    "independent_etd11_tail_audit": false,
+    "local_and_global_occupation_need_etd11": false,
+    "physical_mass_gap": "OPEN",
+    "next_gate": "P1-ACTUAL-COLLECTIVE-QUOTIENT-TRANSPORT",
+    "companion_gate": "P1-ACTUAL-PAIRED-TORON-SIGNED-REJECTION",
+    "concurrent_results_preserved": [
+      "ETD30-RELATIVE-REFLECTION@2585ba1c",
+      "ETD31-LONG-HOLONOMY@0329d83a",
+      "ETD30-WORD-FIBER@907ed433",
+      "ETD32-SKELETON@b8080e9f",
+      "ASR20@264a3e45",
+      "ETD30B@225e6dd2",
+      "ETD33@6e48f2bc"
+    ]
+  }
 }
