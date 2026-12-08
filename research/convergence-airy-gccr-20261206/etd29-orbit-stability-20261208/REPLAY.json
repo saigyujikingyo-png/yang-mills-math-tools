@@ -1,0 +1,623 @@
+{
+  "round": "ETD29",
+  "context_date": "2026-12-08",
+  "runner": "root integrated replay",
+  "environment": {
+    "python": "3.12.16 (main, Oct 26 2026, 14:08:45) [Clang 23.1.3 ]",
+    "executable": "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+    "numpy": "2.3.5",
+    "scipy": "1.17.0",
+    "platform": "Linux-6.18.64-x86_64-with-glibc2.41"
+  },
+  "scope": "Exact finite F2/Fraction checks and floating diagnostics; no production Wilson Gibbs, interval proof, Lean, or external-model review.",
+  "checks": [
+    {
+      "script": "algebra_checks.py",
+      "script_sha256": "e7ac6b830fdbc3507ebd175f402c8e97a464879b062515bedae835df210e4bea",
+      "source_unchanged": true,
+      "exit_code": 0,
+      "duration_seconds": 1.755153,
+      "stdout_sha256": "8ae5951177241dd762fdca1ec1cd595d92246bd5fddc710fd9f7b0c585351347",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "command": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+        "algebra_checks.py"
+      ],
+      "diagnostic_summary": {
+        "status": "PASS",
+        "scope": "Finite algebra and floating single-star evidence only; no Wilson Gibbs sampling.",
+        "reference_and_overlap_exact": {
+          "cases": 4827,
+          "max_effective_rho_over_max_rho": 1.0
+        },
+        "orbit_bayes_exact": {
+          "families": 36,
+          "states_enumerated": 2268
+        },
+        "gram": {
+          "cases": 10123,
+          "maximum_numerical_bound_violation": 4.440892098500626e-16,
+          "maximum_R_over_D": 0.7999079995801209,
+          "finite_difference_cases": 24,
+          "maximum_finite_difference_error": 1.00373487299521e-10,
+          "sharp_family": [
+            {
+              "epsilon": 1.0,
+              "beta": 1.0,
+              "lambda": 0.125,
+              "R": 2.5236521133013667,
+              "D": 13.5,
+              "R_over_D": 0.18693719357787902
+            },
+            {
+              "epsilon": 0.5,
+              "beta": 4.0,
+              "lambda": 0.125,
+              "R": 4.694381701386471,
+              "D": 11.875,
+              "R_over_D": 0.39531635380096597
+            },
+            {
+              "epsilon": 0.1,
+              "beta": 99.99999999999999,
+              "lambda": 0.125,
+              "R": 7.3572035564534435,
+              "D": 10.395,
+              "R_over_D": 0.7077636898945112
+            },
+            {
+              "epsilon": 0.01,
+              "beta": 10000.0,
+              "lambda": 0.125,
+              "R": 7.9395515582046325,
+              "D": 10.03995,
+              "R_over_D": 0.7907959260957109
+            },
+            {
+              "epsilon": 0.001,
+              "beta": 1000000.0,
+              "lambda": 0.125,
+              "R": 7.993995501505729,
+              "D": 10.003999499999999,
+              "R_over_D": 0.7990799581213224
+            },
+            {
+              "epsilon": 0.0001,
+              "beta": 99999999.99999999,
+              "lambda": 0.125,
+              "R": 7.999399955001502,
+              "D": 10.000399995,
+              "R_over_D": 0.7999079995801209
+            }
+          ]
+        },
+        "reference_sharpness": [
+          {
+            "eta": 0.001,
+            "difference": 0.001000000250000125,
+            "sharp_bound": 0.001000000250000125
+          },
+          {
+            "eta": 0.1,
+            "difference": 0.10025125786760092,
+            "sharp_bound": 0.10025125786760092
+          },
+          {
+            "eta": 0.5,
+            "difference": 0.5358983848622454,
+            "sharp_bound": 0.5358983848622454
+          },
+          {
+            "eta": 0.9,
+            "difference": 1.253578012546517,
+            "sharp_bound": 1.2535780125465172
+          },
+          {
+            "eta": 0.999,
+            "difference": 1.9124921365120788,
+            "sharp_bound": 1.91249213651208
+          }
+        ]
+      },
+      "trailing_stdout": "",
+      "json_output_parsed": true,
+      "status": "PASS"
+    },
+    {
+      "script": "geometry_checks.py",
+      "script_sha256": "8c76b22e2db0f97c015c3d4793874ceabd9adf53897535a38c9a12c3b6943492",
+      "source_unchanged": true,
+      "exit_code": 0,
+      "duration_seconds": 0.732044,
+      "stdout_sha256": "a0d5e0200ec1b61a0d8849004e89eccae5d6bcf0a26556b91a018e9515d48312",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "command": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+        "geometry_checks.py"
+      ],
+      "diagnostic_summary": {
+        "geometry": [
+          {
+            "name": "no-erasure-control",
+            "periods": [
+              4,
+              4,
+              4,
+              4
+            ],
+            "private_links": 0,
+            "retained_faces": 1536,
+            "boundary_matrix_rank": 765,
+            "observable_twist_rank": 6,
+            "hidden_class_kernel": [
+              0
+            ],
+            "surviving_target_cycle_faces": 16
+          },
+          {
+            "name": "one-X-band",
+            "periods": [
+              4,
+              4,
+              4,
+              6
+            ],
+            "private_links": 32,
+            "retained_faces": 2192,
+            "boundary_matrix_rank": 1117,
+            "observable_twist_rank": 5,
+            "hidden_class_kernel": [
+              0,
+              32
+            ],
+            "cochain_certificates": 1
+          },
+          {
+            "name": "one-Y-band",
+            "periods": [
+              4,
+              4,
+              6,
+              4
+            ],
+            "private_links": 32,
+            "retained_faces": 2192,
+            "boundary_matrix_rank": 1117,
+            "observable_twist_rank": 5,
+            "hidden_class_kernel": [
+              0,
+              32
+            ],
+            "cochain_certificates": 1
+          },
+          {
+            "name": "two-X-bands",
+            "periods": [
+              4,
+              4,
+              4,
+              8
+            ],
+            "private_links": 32,
+            "retained_faces": 2944,
+            "boundary_matrix_rank": 1500,
+            "observable_twist_rank": 5,
+            "hidden_class_kernel": [
+              0,
+              32
+            ],
+            "cochain_certificates": 2
+          },
+          {
+            "name": "two-Y-bands",
+            "periods": [
+              4,
+              4,
+              8,
+              4
+            ],
+            "private_links": 32,
+            "retained_faces": 2944,
+            "boundary_matrix_rank": 1500,
+            "observable_twist_rank": 5,
+            "hidden_class_kernel": [
+              0,
+              32
+            ],
+            "cochain_certificates": 2
+          },
+          {
+            "name": "two-X-and-two-Y",
+            "periods": [
+              4,
+              4,
+              8,
+              8
+            ],
+            "private_links": 64,
+            "retained_faces": 5888,
+            "boundary_matrix_rank": 3002,
+            "observable_twist_rank": 5,
+            "hidden_class_kernel": [
+              0,
+              32
+            ],
+            "cochain_certificates": 4
+          },
+          {
+            "name": "X-band-one-transverse-column-unerased",
+            "periods": [
+              4,
+              4,
+              4,
+              6
+            ],
+            "private_links": 30,
+            "retained_faces": 2195,
+            "boundary_matrix_rank": 1119,
+            "observable_twist_rank": 6,
+            "hidden_class_kernel": [
+              0
+            ],
+            "surviving_target_cycle_faces": 24
+          }
+        ],
+        "coherent_filling": [
+          {
+            "width": 2,
+            "minimum_deficit_per_column": 1.9999999999999996,
+            "maximum_face_deficit": 0.9999999999999999
+          },
+          {
+            "width": 3,
+            "minimum_deficit_per_column": 1.4999999999999996,
+            "maximum_face_deficit": 0.5000000000000001
+          },
+          {
+            "width": 4,
+            "minimum_deficit_per_column": 1.17157287525381,
+            "maximum_face_deficit": 0.29289321881345254
+          },
+          {
+            "width": 8,
+            "minimum_deficit_per_column": 0.6089637399097059,
+            "maximum_face_deficit": 0.07612046748871326
+          },
+          {
+            "width": 16,
+            "minimum_deficit_per_column": 0.30743551354831283,
+            "maximum_face_deficit": 0.01921471959676968
+          },
+          {
+            "width": 32,
+            "minimum_deficit_per_column": 0.15408874648969964,
+            "maximum_face_deficit": 0.004815273327803182
+          },
+          {
+            "width": 64,
+            "minimum_deficit_per_column": 0.07709080286896687,
+            "maximum_face_deficit": 0.001204543794827706
+          },
+          {
+            "width": 128,
+            "minimum_deficit_per_column": 0.03855120688585982,
+            "maximum_face_deficit": 0.00030118130379586106
+          }
+        ],
+        "holonomy": {
+          "exact_flat_twist_eater_planes": 8,
+          "perturbed_and_gauge_controls": 400,
+          "maximum_observed_stokes_ratio": 0.3019703650495665
+        }
+      },
+      "trailing_stdout": "PASS: exact F2 geometry/ranks; explicit coherent SU2 collar and holonomy diagnostics",
+      "json_output_parsed": true,
+      "status": "PASS"
+    },
+    {
+      "script": "replica_checks.py",
+      "script_sha256": "5570f6cc15e065e0a2a0c9e2673b54174149702023912d7e8e969f6188d06d58",
+      "source_unchanged": true,
+      "exit_code": 0,
+      "duration_seconds": 0.316019,
+      "stdout_sha256": "ae65469b1ed7b9a0109bc9ce2edf617c3188f8c8580d5e70ef9517afd8fdeeb9",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "command": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+        "replica_checks.py"
+      ],
+      "diagnostic_summary": {
+        "cases": 20,
+        "conditional_good_band_example": 6.434641116973993e-06,
+        "moment_controls": 9,
+        "pair_states": 5456,
+        "quadruple_states": 17472,
+        "rare_environments": [
+          {
+            "bias": 0.5007248222827911,
+            "mean_Q": 1.56201171875,
+            "moment_ratio": 0.5412706106314262,
+            "r": 4
+          },
+          {
+            "bias": 0.7470794855083376,
+            "mean_Q": 3.0058586597442627,
+            "moment_ratio": 0.2509770776762619,
+            "r": 16
+          },
+          {
+            "bias": 0.8747864026206799,
+            "mean_Q": 6.000427245278843,
+            "moment_ratio": 0.12501780242987498,
+            "r": 64
+          },
+          {
+            "bias": 0.9374856949939664,
+            "mean_Q": 12.00002861022864,
+            "moment_ratio": 0.06250029802354658,
+            "r": 256
+          },
+          {
+            "bias": 0.9687490761284461,
+            "mean_Q": 24.000001847743988,
+            "moment_ratio": 0.03125000481183348,
+            "r": 1024
+          }
+        ],
+        "scope": "Exact finite rational identities; no actual Wilson moment estimate",
+        "status": "PASS"
+      },
+      "trailing_stdout": "",
+      "json_output_parsed": true,
+      "status": "PASS"
+    },
+    {
+      "script": "operator_checks.py",
+      "script_sha256": "6697a258bc6a2c2cf22ee0f26463e6454b5a0d2946fd33c4894376256cfd2f0c",
+      "source_unchanged": true,
+      "exit_code": 0,
+      "duration_seconds": 0.343227,
+      "stdout_sha256": "ce7f488da199d01c7ef69bb5ca844a1131127ce790c7a6ef94938cd883e35c0d",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "command": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+        "operator_checks.py"
+      ],
+      "diagnostic_summary": {
+        "adversarial_controls": {
+          "counterexample_to_omitting_gamma_confirmed": true,
+          "pure_amplitude": [
+            {
+              "delta_amp": 0.96,
+              "delta_fr": 0.96,
+              "delta_phase": 0.0,
+              "gamma": 0.6692891050239476,
+              "norm_squared": 0.040000000000000015
+            },
+            {
+              "delta_amp": 0.3599999999999997,
+              "delta_fr": 0.3600000000000001,
+              "delta_phase": 0.0,
+              "gamma": 0.6777428593577509,
+              "norm_squared": 0.6400000000000002
+            }
+          ],
+          "pure_sign_cancellation": [
+            {
+              "delta_amp": 0.0,
+              "delta_fr": 0.75,
+              "delta_phase": 0.75,
+              "gamma": 1.0,
+              "norm_squared": 0.25
+            },
+            {
+              "delta_amp": 1.999999000079633e-06,
+              "delta_fr": 0.75000049999975,
+              "delta_phase": 0.74999850000075,
+              "gamma": 1.0,
+              "norm_squared": 0.24999950000025004
+            }
+          ],
+          "rare_traps": [
+            {
+              "certified_norm_loss": 0.005387693671100649,
+              "delta_fr": 0.7424999926265,
+              "epsilon": 0.01,
+              "false_gamma_one_bound_excess": 0.25103971383401213,
+              "gamma": 0.01990000000000003,
+              "norm_squared": 0.9803013384018191
+            },
+            {
+              "certified_norm_loss": 5.414496809757389e-05,
+              "delta_fr": 0.7425000000507576,
+              "epsilon": 0.0001,
+              "false_gamma_one_bound_excess": 0.2705403873374541,
+              "gamma": 0.0001999900000002608,
+              "norm_squared": 0.9998020099310674
+            },
+            {
+              "certified_norm_loss": 5.414764842165825e-07,
+              "delta_fr": 0.7425000000514999,
+              "epsilon": 1e-06,
+              "false_gamma_one_bound_excess": 0.2707363972075971,
+              "gamma": 1.9999990005237223e-06,
+              "norm_squared": 0.999998019801013
+            },
+            {
+              "certified_norm_loss": 5.414767665513579e-09,
+              "delta_fr": 0.7425000000514999,
+              "epsilon": 1e-08,
+              "false_gamma_one_bound_excess": 0.2707383574065837,
+              "gamma": 2.0000000433562093e-08,
+              "norm_squared": 0.9999999799999996
+            }
+          ]
+        },
+        "bounded_source_weak_controls": {
+          "rare_trap_paths": [
+            {
+              "actual_marker_L2": 0.03760266547097858,
+              "epsilon": 0.01,
+              "global_odd_norm_squared": 0.9803013384018191,
+              "invalid_unbounded_source_excess": 0.23584868156503247,
+              "new_marker_L2_bound": 0.20100756405000605,
+              "omega": 0.01,
+              "s": 1.0203040506070808,
+              "steps": 100,
+              "zeta": 0.013468013601759457
+            },
+            {
+              "actual_marker_L2": 0.09903117692525651,
+              "epsilon": 0.0001,
+              "global_odd_norm_squared": 0.9998020099310674,
+              "invalid_unbounded_source_excess": 0.26048824203832854,
+              "new_marker_L2_bound": 0.20100756304501866,
+              "omega": 0.01,
+              "s": 1.0002000300040004,
+              "steps": 100,
+              "zeta": 0.01346801346709279
+            },
+            {
+              "actual_marker_L2": 0.09999026446936202,
+              "epsilon": 1e-06,
+              "global_odd_norm_squared": 0.999998019801013,
+              "invalid_unbounded_source_excess": 0.2607358757310799,
+              "new_marker_L2_bound": 0.20100756304491782,
+              "omega": 0.01,
+              "s": 1.000002000003,
+              "steps": 100,
+              "zeta": 0.013468013467079322
+            },
+            {
+              "actual_marker_L2": 0.09999990165004517,
+              "epsilon": 1e-08,
+              "global_odd_norm_squared": 0.9999999799999996,
+              "invalid_unbounded_source_excess": 0.2607383521918162,
+              "new_marker_L2_bound": 0.20100756304491782,
+              "omega": 0.01,
+              "s": 1.0000000200000003,
+              "steps": 100,
+              "zeta": 0.013468013467079326
+            }
+          ],
+          "scope": "Finite actual matrix laws with proved good-set or block WPI inputs; no Wilson WPI estimate.",
+          "unbounded_source_misuse_rejected": true
+        },
+        "counts": {
+          "actual_good_set_WPI_models": 24,
+          "bounded_source_path_steps": 400,
+          "bounded_source_rare_trap_models": 4,
+          "bounded_source_vectors": 512,
+          "near_sharp_nonstationary_paths": 10,
+          "nonstationary_positive_paths": 60,
+          "path_unchanged_connector_edges": 108,
+          "pure_amplitude_controls": 2,
+          "pure_sign_cancellation_controls": 2,
+          "random_nonuniform_joint_cases": 96,
+          "rare_trap_controls": 4,
+          "reference_comparisons": 100,
+          "sharp_reference_control_pairs": 2,
+          "weighted_joint_operator_evaluations": 236
+        },
+        "environment": {
+          "absolute_tolerance": 2e-11,
+          "dtype": "float64",
+          "implementation": "CPython",
+          "machine": "x86_64",
+          "numpy": "2.3.5",
+          "python": "3.12.16"
+        },
+        "limitations": [
+          "Floating finite diagnostics, not interval or formal certificates.",
+          "All reference comparisons preserve the same finite even kernels and actual marginals.",
+          "No estimate of physical-scale even gaps, trace reserves, actual source-weighted occupation, or a Yang-Mills mass gap."
+        ],
+        "maximum_absolute_errors_and_positive_bound_excesses": {
+          "B_PSD_positive_excess": 2.1311360197449712e-16,
+          "B_kernel_weight_conversion": 6.661338147750939e-16,
+          "D_Markov_rows": 5.551115123125783e-16,
+          "D_PSD_positive_excess": 1.552216507100059e-16,
+          "D_kernel_weight_conversion": 6.661338147750939e-16,
+          "D_pair_law_normalization": 4.440892098500626e-16,
+          "Gram_pointwise_domination_positive_excess": 0.0,
+          "T_contraction_positive_excess": 0.0,
+          "amplitude_conditional_mean_identity": 3.885780586188048e-16,
+          "amplitude_overlap_variance_identity": 4.396483177474261e-16,
+          "bounded_source_affine_path_positive_excess": 0.0,
+          "centered_even_radius_positive_excess": 0.0,
+          "dimension_free_Gram_kernel_positive_excess": 0.0,
+          "dimension_free_Gram_operator_positive_excess": 0.0,
+          "dimension_free_four_cycle_trace_positive_excess": 0.0,
+          "dimension_free_frustration_positive_excess": 0.0,
+          "dimension_free_path_operator_positive_excess": 0.0,
+          "dimension_free_single_operator_positive_excess": 6.938893903907228e-18,
+          "even_actual_input_marginal": 2.220446049250313e-16,
+          "even_actual_output_marginal": 3.3306690738754696e-16,
+          "even_four_cycle_integral": 1.1102230246251565e-15,
+          "even_path_contraction_positive_excess": 4.440892098500626e-16,
+          "frustration_amp_plus_phase": 4.440892098500626e-16,
+          "joint_normalization": 4.440892098500626e-16,
+          "near_sharp_nonstationary_path": 3.3306690738754696e-16,
+          "near_sharp_path_bound_positive_excess": 0.0,
+          "new_bounded_source_step_positive_excess": 0.0,
+          "new_gamma_delta_norm_bound_positive_excess": 0.0,
+          "nonnegative_phase_loss_positive_excess": 0.0,
+          "overlap_lower_bound_positive_excess": 2.498001805406602e-16,
+          "paid_bounded_WPI_input_positive_excess": 0.0,
+          "parity_amplitude_positive_excess": 0.0,
+          "path_actual_backward_marginal": 3.3306690738754696e-16,
+          "path_actual_forward_marginal": 2.220446049250313e-16,
+          "path_positive_kernel_domination_positive_excess": 0.0,
+          "pfr_lower_frustration_positive_excess": 0.0,
+          "pfr_upper_frustration_positive_excess": 0.0,
+          "positive_phase_formula": 2.220446049250313e-16,
+          "posterior_normalization": 3.3306690738754696e-16,
+          "posterior_phase_amplitude_positive_excess": 0.0,
+          "posterior_signed_Gram": 4.440892098500626e-16,
+          "pure_amplitude_loss": 1.6653345369377348e-16,
+          "pure_amplitude_no_phase_loss": 0.0,
+          "pure_amplitude_norm": 1.1102230246251565e-16,
+          "pure_phase_amplitude_loss": 0.0,
+          "pure_phase_norm": 5.551115123125783e-17,
+          "pure_phase_signed_loss": 0.0,
+          "rare_trap_even_gap": 5.335620908532e-16,
+          "rare_trap_large_mean_frustration_positive_excess": 0.0,
+          "rare_trap_near_unit_norm_positive_excess": 0.0,
+          "reference_rho_envelope_positive_excess": 0.0,
+          "same_remainder_bounded_step_positive_excess": 0.0,
+          "same_remainder_improves_old_coefficient_positive_excess": 0.0,
+          "signed_four_cycle_integral": 1.3322676295501878e-15
+        },
+        "maximum_observed_comparison_ratios": {
+          "Gram_kernel_over_Delta_D": 0.9999999999000001,
+          "Gram_operator_over_Delta": 0.5169411564987603,
+          "four_cycle_trace_difference_over_Delta_L4": 0.41292593620340645,
+          "frustration_difference_over_Delta": 0.49763942122588883,
+          "near_sharp_path_over_Delta": 0.9999999999999999,
+          "path_entry_over_Delta_Qpath": 0.8942443066483068,
+          "path_operator_over_Delta": 0.5756463112042189,
+          "single_operator_over_Delta": 1.0000000000000002
+        },
+        "random_path_cases_by_length": {
+          "1": 6,
+          "10": 6,
+          "2": 6,
+          "3": 6,
+          "4": 6,
+          "5": 6,
+          "6": 6,
+          "7": 6,
+          "8": 6,
+          "9": 6
+        },
+        "scope": "Synthetic finite positive joint laws and nonstationary Markov paths; no Wilson Gibbs sampling or continuum certification.",
+        "seed": 29081223,
+        "status": "PASS"
+      },
+      "trailing_stdout": "",
+      "json_output_parsed": true,
+      "status": "PASS"
+    }
+  ],
+  "status": "PASS"
+}

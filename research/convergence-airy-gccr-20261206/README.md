@@ -1,4 +1,15 @@
 # Unified AIRY–GCCR attack: source-weighted clock and physical boundary stability
+
+## Latest additive packet: ETD29-ORBIT-STABILITY (2026-12-08)
+
+[Complete proofs and Chinese handoff](etd29-orbit-stability-20261208/README.md) · [late concurrent integration and bounded-source theorem](etd29-orbit-stability-20261208/LATE-INTEGRATION.md) · [internal review](etd29-orbit-stability-20261208/REVIEW.md) · [replay](etd29-orbit-stability-20261208/REPLAY.json) · [source intake](etd29-orbit-stability-20261208/SOURCES.md).
+
+This additive packet proves a sharp reference error independent of band count, including the full actual nonstationary odd path; exact conditional overlap replica moments; retained face-cohomology and holonomy scope; and strengthened full-gap and bounded-source weak-coercivity inequalities. Its final parent is e3581554d0722292821d91de3c0fea03be494dde; the late ETD28B oriented-source packet and all intervening navigation updates are also preserved. The separately authored [ETD29 actual-route/weak-source result](ETD29-ACTUAL-ROUTE-SCALE-WEAK-SOURCE.md), both newer ETD28 quotient packets and original odd-transfer packet are preserved and explicitly credited.
+
+Priority: **P1-MESOSCOPIC-SIGNED-WEAK-RESERVE**, alongside actual overlap and signed Gram gates. Physical-law occupation and complete source/spectrum/continuum matching remain OPEN. Five linked attack returns are recorded; the inherited twenty-cycle quota is unmet. Internal same-model review and finite diagnostic replay are not Lean, external review or Wilson Gibbs sampling.
+
+---
+
 2026-12-06. Research coordination and proof draft, not a verified toolkit release.
 
 ## 2026-12-08: ETD28 quotient/holonomy and concurrent signed transfer

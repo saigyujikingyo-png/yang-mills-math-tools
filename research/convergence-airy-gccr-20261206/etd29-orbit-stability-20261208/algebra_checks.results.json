@@ -1,0 +1,96 @@
+{
+  "gram": {
+    "cases": 10123,
+    "finite_difference_cases": 24,
+    "maximum_R_over_D": 0.7999079995801209,
+    "maximum_finite_difference_error": 1.00373487299521e-10,
+    "maximum_numerical_bound_violation": 4.440892098500626e-16,
+    "sharp_family": [
+      {
+        "D": 13.5,
+        "R": 2.5236521133013667,
+        "R_over_D": 0.18693719357787902,
+        "beta": 1.0,
+        "epsilon": 1.0,
+        "lambda": 0.125
+      },
+      {
+        "D": 11.875,
+        "R": 4.694381701386471,
+        "R_over_D": 0.39531635380096597,
+        "beta": 4.0,
+        "epsilon": 0.5,
+        "lambda": 0.125
+      },
+      {
+        "D": 10.395,
+        "R": 7.3572035564534435,
+        "R_over_D": 0.7077636898945112,
+        "beta": 99.99999999999999,
+        "epsilon": 0.1,
+        "lambda": 0.125
+      },
+      {
+        "D": 10.03995,
+        "R": 7.9395515582046325,
+        "R_over_D": 0.7907959260957109,
+        "beta": 10000.0,
+        "epsilon": 0.01,
+        "lambda": 0.125
+      },
+      {
+        "D": 10.003999499999999,
+        "R": 7.993995501505729,
+        "R_over_D": 0.7990799581213224,
+        "beta": 1000000.0,
+        "epsilon": 0.001,
+        "lambda": 0.125
+      },
+      {
+        "D": 10.000399995,
+        "R": 7.999399955001502,
+        "R_over_D": 0.7999079995801209,
+        "beta": 99999999.99999999,
+        "epsilon": 0.0001,
+        "lambda": 0.125
+      }
+    ]
+  },
+  "orbit_bayes_exact": {
+    "families": 36,
+    "states_enumerated": 2268
+  },
+  "reference_and_overlap_exact": {
+    "cases": 4827,
+    "max_effective_rho_over_max_rho": 1.0
+  },
+  "reference_sharpness": [
+    {
+      "difference": 0.001000000250000125,
+      "eta": 0.001,
+      "sharp_bound": 0.001000000250000125
+    },
+    {
+      "difference": 0.10025125786760092,
+      "eta": 0.1,
+      "sharp_bound": 0.10025125786760092
+    },
+    {
+      "difference": 0.5358983848622454,
+      "eta": 0.5,
+      "sharp_bound": 0.5358983848622454
+    },
+    {
+      "difference": 1.253578012546517,
+      "eta": 0.9,
+      "sharp_bound": 1.2535780125465172
+    },
+    {
+      "difference": 1.9124921365120788,
+      "eta": 0.999,
+      "sharp_bound": 1.91249213651208
+    }
+  ],
+  "scope": "Finite algebra and floating single-star evidence only; no Wilson Gibbs sampling.",
+  "status": "PASS"
+}

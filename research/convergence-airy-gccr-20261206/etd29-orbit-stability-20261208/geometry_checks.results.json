@@ -1,0 +1,175 @@
+{
+  "coherent_filling": [
+    {
+      "maximum_face_deficit": 0.9999999999999999,
+      "minimum_deficit_per_column": 1.9999999999999996,
+      "width": 2
+    },
+    {
+      "maximum_face_deficit": 0.5000000000000001,
+      "minimum_deficit_per_column": 1.4999999999999996,
+      "width": 3
+    },
+    {
+      "maximum_face_deficit": 0.29289321881345254,
+      "minimum_deficit_per_column": 1.17157287525381,
+      "width": 4
+    },
+    {
+      "maximum_face_deficit": 0.07612046748871326,
+      "minimum_deficit_per_column": 0.6089637399097059,
+      "width": 8
+    },
+    {
+      "maximum_face_deficit": 0.01921471959676968,
+      "minimum_deficit_per_column": 0.30743551354831283,
+      "width": 16
+    },
+    {
+      "maximum_face_deficit": 0.004815273327803182,
+      "minimum_deficit_per_column": 0.15408874648969964,
+      "width": 32
+    },
+    {
+      "maximum_face_deficit": 0.001204543794827706,
+      "minimum_deficit_per_column": 0.07709080286896687,
+      "width": 64
+    },
+    {
+      "maximum_face_deficit": 0.00030118130379586106,
+      "minimum_deficit_per_column": 0.03855120688585982,
+      "width": 128
+    }
+  ],
+  "geometry": [
+    {
+      "boundary_matrix_rank": 765,
+      "hidden_class_kernel": [
+        0
+      ],
+      "name": "no-erasure-control",
+      "observable_twist_rank": 6,
+      "periods": [
+        4,
+        4,
+        4,
+        4
+      ],
+      "private_links": 0,
+      "retained_faces": 1536,
+      "surviving_target_cycle_faces": 16
+    },
+    {
+      "boundary_matrix_rank": 1117,
+      "cochain_certificates": 1,
+      "hidden_class_kernel": [
+        0,
+        32
+      ],
+      "name": "one-X-band",
+      "observable_twist_rank": 5,
+      "periods": [
+        4,
+        4,
+        4,
+        6
+      ],
+      "private_links": 32,
+      "retained_faces": 2192
+    },
+    {
+      "boundary_matrix_rank": 1117,
+      "cochain_certificates": 1,
+      "hidden_class_kernel": [
+        0,
+        32
+      ],
+      "name": "one-Y-band",
+      "observable_twist_rank": 5,
+      "periods": [
+        4,
+        4,
+        6,
+        4
+      ],
+      "private_links": 32,
+      "retained_faces": 2192
+    },
+    {
+      "boundary_matrix_rank": 1500,
+      "cochain_certificates": 2,
+      "hidden_class_kernel": [
+        0,
+        32
+      ],
+      "name": "two-X-bands",
+      "observable_twist_rank": 5,
+      "periods": [
+        4,
+        4,
+        4,
+        8
+      ],
+      "private_links": 32,
+      "retained_faces": 2944
+    },
+    {
+      "boundary_matrix_rank": 1500,
+      "cochain_certificates": 2,
+      "hidden_class_kernel": [
+        0,
+        32
+      ],
+      "name": "two-Y-bands",
+      "observable_twist_rank": 5,
+      "periods": [
+        4,
+        4,
+        8,
+        4
+      ],
+      "private_links": 32,
+      "retained_faces": 2944
+    },
+    {
+      "boundary_matrix_rank": 3002,
+      "cochain_certificates": 4,
+      "hidden_class_kernel": [
+        0,
+        32
+      ],
+      "name": "two-X-and-two-Y",
+      "observable_twist_rank": 5,
+      "periods": [
+        4,
+        4,
+        8,
+        8
+      ],
+      "private_links": 64,
+      "retained_faces": 5888
+    },
+    {
+      "boundary_matrix_rank": 1119,
+      "hidden_class_kernel": [
+        0
+      ],
+      "name": "X-band-one-transverse-column-unerased",
+      "observable_twist_rank": 6,
+      "periods": [
+        4,
+        4,
+        4,
+        6
+      ],
+      "private_links": 30,
+      "retained_faces": 2195,
+      "surviving_target_cycle_faces": 24
+    }
+  ],
+  "holonomy": {
+    "exact_flat_twist_eater_planes": 8,
+    "maximum_observed_stokes_ratio": 0.3019703650495665,
+    "perturbed_and_gauge_controls": 400
+  }
+}

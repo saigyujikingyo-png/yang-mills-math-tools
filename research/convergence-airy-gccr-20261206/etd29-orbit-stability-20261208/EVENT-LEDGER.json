@@ -1,0 +1,131 @@
+{
+  "schema_version": 1,
+  "round": "ETD29",
+  "date": "2026-12-08",
+  "baseline_commit": "09a6e00cb4e0a00bf80f17fb86662e703b468a88",
+  "integrated_parent": "e3581554d0722292821d91de3c0fea03be494dde",
+  "accounting": {
+    "completed_linked_attack_returns": 5,
+    "inherited_requested_minimum": 20,
+    "shortfall": 15,
+    "record_order": "Logical dependency order; no fabricated wall-clock chronology or claim of five external-model sessions.",
+    "not_counted": [
+      "Gram constant optimization within the algebra return",
+      "Repeated source searches",
+      "Internal cross-review",
+      "Concurrent ETD28/AUX intake by itself",
+      "Smooth collar rediscovery already present in concurrent ETD28 R1",
+      "New integration estimates are part of T05, not additional cycles",
+      "Checker replay",
+      "Navigation and publication"
+    ],
+    "limitation": "Five substantive obstacle/source/return units completed. This packet does not satisfy the inherited twenty-cycle quota; no Wilson occupation theorem was obtained."
+  },
+  "events": [
+    {
+      "id": "ETD29-T01",
+      "gate": "P1-SIGNED-GRAM-MULTIBAND-OCCUPATION",
+      "attack": "Can the complete-band retained observation still determine the twist through a closed retained face product?",
+      "obstacle": "A detector criterion stated for an abstract invariant field does not establish whether a target-pairing two-cycle survives the actual erased links.",
+      "retrieved": [
+        "S04 §3 equations (8)–(12); distinction between cube and torus constraints",
+        "Pinned ETD27 R4 actual band geometry",
+        "Pinned ETD25B collective detector"
+      ],
+      "reading_scope": "The cited sections and actual repository geometry; no assumption that arbitrary finite-beta face signs form a closed cocycle.",
+      "distilled": "Use the annihilator of the restricted retained-link coboundary, and move the target sheet by an explicit center cochain.",
+      "return_result": "Exact delta c=tau23+relocated tau23; target sheet erased by one full band; ker Phi=span(t23), rank5. An untouched transverse column restores rank6.",
+      "proof": "DETECTOR.md §§1–2",
+      "evidence": "geometry_checks.py exact F2 four-dimensional incidence/rank controls",
+      "next_obstacle": "Rank5 excludes only retained plaquette-sign topology; continuous nonlinear orbit observables remain."
+    },
+    {
+      "id": "ETD29-T02",
+      "gate": "P1-RETAINED-NONLINEAR-DETECTOR",
+      "attack": "After the linear target class is erased, test retained long-loop invariants rather than infer loss of all information.",
+      "obstacle": "The actual retained geometry still contains two noncontractible loops. A near-flat local criterion may accumulate error over their spanning surface.",
+      "retrieved": [
+        "S04 §4 equations (18)–(19) and appendix (26)–(31)",
+        "S05 equations (10),(16), extension-ensemble normalization",
+        "Pinned ETD24 cap/convexity energy estimate"
+      ],
+      "reading_scope": "Twist-eater and Polyakov-loop relations; source-free cap estimate; not a general flat construction for all twist vectors.",
+      "distilled": "Noncommuting periods can encode a central twist even when no retained face cycle does. Ordered non-Abelian Stokes controls their error only with the full area paid.",
+      "return_result": "Retained D_hol=sign ReTr[P2,P3]; deterministic error indicator <= K S_plane; actual source-free fixed-lattice error O(K² log beta/beta); unsigned orbit product tends1 at fixed lattice. Physical-refinement bound fails.",
+      "proof": "DETECTOR.md §§5–6",
+      "evidence": "Eight exact flat representatives and 400 quaternion/Stokes/gauge/lift diagnostics; analytic probability bound",
+      "next_obstacle": "No cutoff-uniform decoder or unsigned no-go follows for K~a^-2, beta~log(1/a). Smooth collars and their action cost forbid a naive local near-flat inference."
+    },
+    {
+      "id": "ETD29-T03",
+      "gate": "P1-MULTIBAND-REFERENCE-ERROR",
+      "attack": "Avoid reference error accumulated over a growing number of bands.",
+      "obstacle": "A factor-by-factor telescoping estimate discards parity structure and gives r eta despite all factors being biases of binary channels.",
+      "retrieved": [
+        "S01 §II equations (2)–(3), classical bias multiplication and box-plus",
+        "S02 PDF p15 Theorem6 proof, check-node Lipschitz continuity",
+        "S03 DLMF10.29/10.32 for the auxiliary radial audit"
+      ],
+      "reading_scope": "Exact binary formulas and the stated continuity passage; source does not supply our sharp uniform constant.",
+      "distilled": "Analyze the full parity map in half log-odds before taking absolute errors; use the l1 gradient bound for a uniform input perturbation.",
+      "return_result": "Pointwise sharp |prod xi-prod d|<=2eta/(1+sqrt(1-eta²)); exact actual-law transfer independent of band count. Occupation version can absorb fixed eta with no additive term. Ancillary local Gram constant improves to4/5, with sharp adverse family.",
+      "proof": "ALGEBRA.md §§1–3",
+      "evidence": "algebra_checks.py Fraction parity/orbit cases, Bessel diagnostics and explicit sharp families",
+      "next_obstacle": "No algebraic error improvement bounds the actual relative response product or its source-weighted law."
+    },
+    {
+      "id": "ETD29-T04",
+      "gate": "P1-ACTUAL-ORBIT-OVERLAP-MOMENTS",
+      "attack": "Replace raw-link replica connectivity, known to gauge-lock, by a variable defined after exact continuous band integration.",
+      "obstacle": "Gauge-mismatched raw replicas create false locks; an unconditional replica pairing also misses the same-environment conditional variance. A first moment alone can be carried by rare environments.",
+      "retrieved": [
+        "S06 §II, exact averaging over exchange colors and connected-correlation estimator",
+        "S12 positive-factor exchange construction and its scope limits",
+        "Pinned ETD27 R4–R6 orbit factorization and raw-gauge obstruction"
+      ],
+      "reading_scope": "Finite color averaging mechanism, not a theorem of physical SU(2) cluster decay.",
+      "distilled": "Condition first on the full actual orbit-invariant exterior, then sample its finite center labels exactly. Preserve the actual outer distribution.",
+      "return_result": "Conditional two/four replica identities E(2N12|I)=Q and E(4N12N34|I)=Q²; two-moment finite contraction theorem; strictly positive rare-environment counterexample to mean-overlap sufficiency.",
+      "proof": "ORBIT-REPLICAS.md",
+      "evidence": "replica_checks.py exact Fraction pairs/quadruples, representative changes, same-I control, rare environments",
+      "next_obstacle": "Actual Wilson first/second moments or high-probability overlap remain unproved. Exact conditional sampling is not a proven fast sampler."
+    },
+    {
+      "id": "ETD29-T05",
+      "gate": "P1-ACTUAL-ODD-OVERLAP-OR-SPECTRAL-RESERVE",
+      "attack": "Turn the finite signed scalar into a source-correct odd-channel contraction interface while retaining possible rare slow modes.",
+      "obstacle": "Small mean sign does not imply a physical transfer gap; averaged parity frustration can coexist with a nearly trapped even mode. Four-cycle weights are not probability-normalized.",
+      "retrieved": [
+        "S07 gauge-theory Theorem2 and distinction from spin-system mass-gap statements",
+        "S05 extended-ensemble Fourier normalization",
+        "Concurrent ETD28 R2–R4 actual conditional odd kernels",
+        "Concurrent ETD28-AUX AUX5 localized spectral criterion",
+        "S13 arXiv2312.11689v1 §2.1 Definition3, §2.4 Theorem19; concurrent67af R1/R2/R4"
+      ],
+      "reading_scope": "Scoped source/interface audit; AUX1–4 probability inputs and unavailable prior code are not certified.",
+      "distilled": "Retain the actual conditional Markov law, its rare modes and endpoints. Compare complete odd path products before norms; split two-route frustration into amplitude and sign cancellation.",
+      "return_result": "New norm-product error <=Delta(eta) without r; strengthened coercivity ||T||²<=1-gamma delta/(2+delta); exact delta_amp and delta_phase decomposition; four-cycle error pays Delta L4. AUX5 audited but its actual reserve remains open. Late extension: bounded-source weak coercivity and3zeta floor, preserving the concurrent short-route restriction; see LATE-INTEGRATION.md.",
+      "proof": "CONCURRENT-INTEGRATION.md and LATE-INTEGRATION.md",
+      "evidence": "operator_checks.py nonstationary weighted-path matrices and rare-mode/phase controls; analytic proofs cross-checked",
+      "next_obstacle": "Need actual source-weighted occupation of gamma delta or localized spectral reserve, then spatial extension, source coverage, physical spectral matching and continuum construction."
+    }
+  ],
+  "methodology": {
+    "sources": "SOURCES.md §5 (OpenAI, Anthropic, Google DeepMind, leanblueprint)",
+    "used_for": "Separate statement from proof, enumerate adversarial controls, record repairs, preserve provenance.",
+    "external_model_sessions": 0,
+    "lean_runs": 0,
+    "production_wilson_gibbs_runs": 0
+  },
+  "late_concurrent_intake": {
+    "preserved_commits": [
+      "a7f40c598a07e87b6ae8cca5f1bada058b23df69",
+      "ca02345c10478827c47e058365148ebf271ce09e",
+      "67af884240291c7073040cc90d420b1e1f4aba7e",
+      "e3581554d0722292821d91de3c0fea03be494dde"
+    ],
+    "attribution": "Same 4/5 local bound and coherent collar are independently overlapping; no exclusive novelty claimed. Same numbered ETD29 packets distinguished by complete identifiers.",
+    "new_same_return_strengthening": "T05 extended to bounded-source step delta/[s(2+delta)] and3zeta floor, with no band-count reference error; primary WPI definitions/sticky-set limits read.",
+    "added_cycles": 0
+  }
+}
