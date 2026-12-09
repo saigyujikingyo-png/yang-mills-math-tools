@@ -1,0 +1,84 @@
+{
+  "status": "PASS",
+  "tube": {
+    "paths": 1280,
+    "kinetic_steps": 28416,
+    "magnetic_checks": 27136,
+    "cap_checks": 15,
+    "endpoint_checks": 5120,
+    "max_magnetic_identity_error": 3.4065090158408307e-15,
+    "max_cap_potential_excess": -0.8155865687941848,
+    "max_log_integrand_bound_excess": -232.8118975465075
+  },
+  "variance": {
+    "exact_cases": 1200,
+    "localized_guard_cases": 1181
+  },
+  "rare_trap": [
+    {
+      "rare_mass": 0.01,
+      "second_ratio": 0.9900000000000001,
+      "cap_relative_kernel_min": 1.01
+    },
+    {
+      "rare_mass": 0.0001,
+      "second_ratio": 0.9999,
+      "cap_relative_kernel_min": 1.0001
+    },
+    {
+      "rare_mass": 1e-06,
+      "second_ratio": 0.999999,
+      "cap_relative_kernel_min": 1.0000010000000001
+    },
+    {
+      "rare_mass": 1e-08,
+      "second_ratio": 0.99999999,
+      "cap_relative_kernel_min": 1.00000001
+    }
+  ],
+  "constants": {
+    "radius_factor": 0.25,
+    "step_factor": 4.0,
+    "asymptotic_tube_coefficient": 41.22063556256725,
+    "one_step_log_cost": 52.48374325737719,
+    "scope": "leading exponent coefficient in analytic lower bound; not exact tunneling action"
+  },
+  "abelian": [
+    {
+      "beta": 16.0,
+      "gap": 0.031772244571840136,
+      "beta_gap": 0.5083559131494422,
+      "minus_log_gap_over_sqrt_beta": 0.8622905456311616
+    },
+    {
+      "beta": 64.0,
+      "gap": 0.007843506451188476,
+      "beta_gap": 0.5019844128760624,
+      "minus_log_gap_over_sqrt_beta": 0.6060086616474784
+    },
+    {
+      "beta": 256.0,
+      "gap": 0.0019550398450612905,
+      "beta_gap": 0.5004902003356904,
+      "minus_log_gap_over_sqrt_beta": 0.38983404404043626
+    },
+    {
+      "beta": 1024.0,
+      "gap": 0.0004884005758827303,
+      "beta_gap": 0.5001221897039159,
+      "minus_log_gap_over_sqrt_beta": 0.2382617073939797
+    },
+    {
+      "beta": 4096.0,
+      "gap": 0.00012207776490036348,
+      "beta_gap": 0.5000305250318888,
+      "minus_log_gap_over_sqrt_beta": 0.14079456717310923
+    },
+    {
+      "beta": 16384.0,
+      "gap": 3.051804381482004e-05,
+      "beta_gap": 0.5000076298620115,
+      "minus_log_gap_over_sqrt_beta": 0.08122806600618426
+    }
+  ]
+}

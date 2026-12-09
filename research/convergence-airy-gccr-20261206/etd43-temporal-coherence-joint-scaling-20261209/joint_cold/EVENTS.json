@@ -1,0 +1,49 @@
+{
+  "baseline": "09b434494a4fb1aa8c26fca410f9e54113dd3ead",
+  "date": "2026-12-09",
+  "gate": "P1-ACTUAL-THERMAL-BOUNDARY-DRESSED-GLUING",
+  "workstream": "joint_cold",
+  "retained_new_events": 3,
+  "workstream_aspirational_target": 5,
+  "workstream_shortfall": 2,
+  "root_user_quota": 20,
+  "root_quota_status": "aggregated and deduplicated by root; not claimed complete here",
+  "events": [
+    {
+      "id": "JC1",
+      "status": "PROVED-DRAFT",
+      "count": 1,
+      "obstacle": "Fixed-graph Gaussian seed convergence has an unpaid growing-face norm budget.",
+      "primary_sources": ["arXiv:1901.03958v4 section2.2", "arXiv:2301.02168v2 AppendixE.1", "DLMF10.40.1"],
+      "return": "Actual original planar magnetic seed has per-face affinity loss1/(32 beta²), giving exact M/beta² product threshold; covariance calibration leaves fourth-Hermite cost5/(192 beta²).",
+      "proof": "JC1-ACTUAL-SEED-ORTHOGONALITY.md",
+      "merged_zero_count": ["covariance score optimization", "symbolic moment checks"]
+    },
+    {
+      "id": "JC2",
+      "status": "PROVED-DRAFT",
+      "count": 1,
+      "obstacle": "Gaussian and covariance repairs fail; nonlinear correction needs positive Jacobian, paid tails and honest transformed dynamics.",
+      "primary_sources": ["arXiv:0907.5491v3 sections2.3–4.3"],
+      "return": "Explicit positive radial transport reduces affinity loss to2721/(81920 beta⁴); exact CDF transport makes the actual planar seed Gaussian for every M,beta and retains the exact nonlinear actual kinetic kernel.",
+      "proof": "JC2-NONLINEAR-SEED-TRANSPORT.md",
+      "merged_zero_count": ["exact quantile completion of the same repair", "inverse-CDF numerical checks"]
+    },
+    {
+      "id": "JC3",
+      "status": "PROVED-DRAFT",
+      "count": 1,
+      "obstacle": "Fine-configuration norm failure does not determine the accuracy of a retained coarse holonomy.",
+      "primary_sources": ["arXiv:math/0101239v1 Theorem1.6.1 proof", "arXiv:1606.02008v1 Theorem2 proof"],
+      "return": "Exact original Wilson boundary convolution with a complete Bessel-tail bound; full coarse TV-to-Haar and uniform heat-law convergence despite the extensive fine-law obstruction.",
+      "proof": "JC3-COARSE-HOLONOMY-COMPARISON.md",
+      "merged_zero_count": ["Haar coefficient checks", "finite-plus-infinite-tail numerical evaluation"]
+    }
+  ],
+  "scope_limits": [
+    "Exact original free-boundary planar magnetic law, not full4D Gibbs law.",
+    "Complete temporal kernel is conjugated exactly but not bounded in joint geometry.",
+    "No full4D transfer certificate, Gibbs sampler, external-model audit or Lean verification.",
+    "Physical continuum mass gap remains OPEN."
+  ]
+}

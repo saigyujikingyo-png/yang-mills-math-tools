@@ -1,0 +1,98 @@
+{
+  "date": "2026-12-09",
+  "scope": "Four frozen original checker files executed in fresh temporary directories; stored input/output files not rewritten. This is same-environment replay, not independent theorem validation or interval certification.",
+  "python": "3.12.16",
+  "numerical_thread_environment": {
+    "OPENBLAS_NUM_THREADS": null,
+    "OMP_NUM_THREADS": null,
+    "MKL_NUM_THREADS": null
+  },
+  "cases": [
+    {
+      "name": "time_block",
+      "source": "check_time_block.py",
+      "source_sha256": "b440176ab097fa197e89b22f062edd789c3d041ca2ffb81c50321ca220222adc",
+      "baseline": "checks/time_block_checks.json",
+      "baseline_sha256": "3169398e2d951de0f6fe2723ed3d740af6448cd6fd88fd2b602212c5373bae5c",
+      "output_sha256": "3169398e2d951de0f6fe2723ed3d740af6448cd6fd88fd2b602212c5373bae5c",
+      "command_in_fresh_directory": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+        "-B",
+        "check_time_block.py",
+        "--output",
+        "out"
+      ],
+      "exit_code": 0,
+      "stderr_bytes": 0,
+      "result_byte_identical": true,
+      "source_and_baseline_unchanged": true,
+      "elapsed_seconds": 1.337,
+      "status": "PASS"
+    },
+    {
+      "name": "joint_cold",
+      "source": "joint_cold/checks.py",
+      "source_sha256": "6b0faa47db820c7f41306bf86affe462221dfb71b1cfcf82f9473a5416b77099",
+      "baseline": "joint_cold/checks.json",
+      "baseline_sha256": "0c3956af788b5a8ec422da204ac88c3fd63844e5def06564ef452b1c6367ed67",
+      "output_sha256": "0c3956af788b5a8ec422da204ac88c3fd63844e5def06564ef452b1c6367ed67",
+      "command_in_fresh_directory": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+        "-B",
+        "checks.py",
+        "--output",
+        "result.json"
+      ],
+      "exit_code": 0,
+      "stderr_bytes": 0,
+      "result_byte_identical": true,
+      "source_and_baseline_unchanged": true,
+      "elapsed_seconds": 16.88,
+      "status": "PASS"
+    },
+    {
+      "name": "nonabelian_ir",
+      "source": "nonabelian_ir/checks.py",
+      "source_sha256": "5fce9c979c0162a37aaba7aae1bbf6e1b55af12a67e1873128247136bb8931d3",
+      "baseline": "nonabelian_ir/checks.json",
+      "baseline_sha256": "739921074b53ff1500c24afe4bcbed136c0e4baa74212f72957373140e33c188",
+      "output_sha256": "739921074b53ff1500c24afe4bcbed136c0e4baa74212f72957373140e33c188",
+      "command_in_fresh_directory": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+        "-B",
+        "checks.py"
+      ],
+      "exit_code": 0,
+      "stderr_bytes": 0,
+      "result_byte_identical": true,
+      "source_and_baseline_unchanged": true,
+      "elapsed_seconds": 6.057,
+      "status": "PASS"
+    },
+    {
+      "name": "temporal_trial",
+      "source": "temporal_trial/checks.py",
+      "source_sha256": "15f053ba79c1b230005260eb6e7c097f2b2723f69b62f81c119bce43b1d55b0c",
+      "baseline": "temporal_trial/results.json",
+      "baseline_sha256": "6896686c282bc10890759b396f4dad62e90abd2ef097b10aea5f7f28764de94b",
+      "output_sha256": "6896686c282bc10890759b396f4dad62e90abd2ef097b10aea5f7f28764de94b",
+      "command_in_fresh_directory": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+        "-B",
+        "checks.py"
+      ],
+      "exit_code": 0,
+      "stderr_bytes": 0,
+      "result_byte_identical": true,
+      "source_and_baseline_unchanged": true,
+      "elapsed_seconds": 5.966,
+      "status": "PASS"
+    }
+  ],
+  "status": "PASS",
+  "external_model_runs": 0,
+  "Lean_runs": 0,
+  "target_4d_Gibbs_samples": 0,
+  "target_4d_spectrum_certificates": 0,
+  "new_ETD_events_from_replay": 0
+}

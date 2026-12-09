@@ -1,0 +1,46 @@
+{
+  "source_commit": "cc5605c3a7a51490b64a918e92a32c310f7c1130",
+  "source_paths": {
+    "README.md": {
+      "sha256": "9ef84041bf9656372920cf8181535819f41445f9a0136fa1ab787d6fbf0c50e4",
+      "matches_commit_object": true
+    },
+    "checks.json": {
+      "sha256": "b41aa9be815ec298e83b5e8fa3cb3e42c00f0b7807ccb007ef2c489d5afa982e",
+      "matches_commit_object": true
+    },
+    "checks.py": {
+      "sha256": "14d01b6750e6ccbdecd4ec50ac1cd26424f485303bc582e98d080c2a688e5b96",
+      "matches_commit_object": true
+    },
+    "cube_checks.json": {
+      "sha256": "9e33c9648579801a2466096624c8a1dc431f2069d4e851a885a7a2b42a5640b9",
+      "matches_commit_object": true
+    },
+    "cube_checks.py": {
+      "sha256": "2b1772055b78b178665068f3ead19cc54abb61e20b6c5c0752fd1e9b021bfe98",
+      "matches_commit_object": true
+    }
+  },
+  "runs": {
+    "checks.py": {
+      "exit_code": 0,
+      "elapsed_seconds": 20.17877419000024,
+      "stderr_bytes": 0,
+      "stdout_sha256": "b41aa9be815ec298e83b5e8fa3cb3e42c00f0b7807ccb007ef2c489d5afa982e",
+      "exact_stdout_match_incoming": true,
+      "status": "PASS",
+      "semantic_json_match_incoming": true
+    },
+    "cube_checks.py": {
+      "exit_code": 0,
+      "elapsed_seconds": 4.019379998000204,
+      "stderr_bytes": 0,
+      "stdout_sha256": "9e33c9648579801a2466096624c8a1dc431f2069d4e851a885a7a2b42a5640b9",
+      "exact_stdout_match_incoming": true,
+      "status": "PASS",
+      "semantic_json_match_incoming": true
+    }
+  },
+  "scope": "fresh temporary directory, unchanged incoming checker source; no edits to incoming or frozen packet"
+}

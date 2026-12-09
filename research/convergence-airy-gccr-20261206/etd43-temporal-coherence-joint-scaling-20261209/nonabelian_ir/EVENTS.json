@@ -1,0 +1,52 @@
+{
+  "baseline": "09b434494a4fb1aa8c26fca410f9e54113dd3ead",
+  "gate": "P1-ACTUAL-THERMAL-BOUNDARY-DRESSED-GLUING",
+  "status": "OPEN",
+  "requested_session_strict_cycles": 20,
+  "packet_distinct_reattacks": 4,
+  "root_may_merge_NI3_with_NI2": true,
+  "does_not_claim_session_quota_completion": true,
+  "events": [
+    {
+      "id": "NI1",
+      "trigger": "The fixed-graph isolated magnetic minimum and positive Hessian hypotheses fail on the original untwisted spatial torus.",
+      "primary_proof_mechanism": "van Baal--Koller section 2: commuting holonomies, gauge quotient and charged covariant transversality; finite lattice proof given afresh.",
+      "return": "Exact original-link Hessian, Bianchi identity, charged shift, generic/center ranks and correct residual modes.",
+      "scope": "Original L^3 periodic spatial SU(2) Wilson geometry, L>=2, no twist; no full quantum spectrum.",
+      "deduplication": "Not SK1 planar isolated well, nor old period-one SK3--SK7 quartic coercivity.",
+      "proof": "REPORT.md section 1"
+    },
+    {
+      "id": "NI2",
+      "trigger": "A finite shifted normal-frequency sum has no evident sign or useful uniform volume scale; absolute estimates are extensive.",
+      "primary_proof_mechanism": "van Baal--Koller Appendix A winding reorganization and Ciaurri et al. section 2 exact discrete heat proof.",
+      "return": "Exact positive discrete-time harmonic winding coefficients; uniform O(1/L); uniform limiting winding series via Delta^2 f distribution.",
+      "scope": "Complete linearized transverse harmonic normal reference; comparison to the actual nonlinear transfer is OPEN.",
+      "deduplication": "Does not repeat continuous-time continuum one-loop formula: preserves original finite lattice and epsilon=2 asinh(sqrt(s)/2), with an explicit uniform bound.",
+      "proof": "REPORT.md section 2"
+    },
+    {
+      "id": "NI3",
+      "trigger": "The positive harmonic cost is minimized exactly where charged quadratic modes become zero, invalidating global harmonic fiber elimination.",
+      "primary_proof_mechanism": "van Baal--Koller sections 2--3 adiabatic failure and quartic matching; van Baal section 3 effective-Hamiltonian scope.",
+      "return": "Actual original constant-link metric and Wilson pullback; exact frozen-normal discarded-quartic ratio 1/(16 beta |theta|^3), identifying the uneliminable beta^-1/3 layer with its L factor.",
+      "scope": "Original submanifold geometry plus explicit oscillator comparison; not a restriction theorem for the full Hilbert space.",
+      "deduplication": "SK4 quartic coercivity gets zero new credit; 3.7--3.8 soft-profile/logarithmic budget are supporting consequences, not extra cycles. Parent may merge NI3 into NI2.",
+      "proof": "REPORT.md section 3"
+    },
+    {
+      "id": "NI4",
+      "trigger": "Replacing an unknown actual vacuum distribution by the positive bare spatial magnetic density ignores kinetic selection along flat valleys.",
+      "primary_proof_mechanism": "Austing--Wheater sections 2--3 and Appendix A: complete near-commuting-volume argument, then compact Haar tube reattack.",
+      "return": "Zmag>=c beta^-2, center-cap magnetic mass bound, and conditional actual TV>=1-C beta^-1/10 and squared vacuum overlap<=C beta^-1/10. Downstream strengthening: Zmag<=13 beta^-2, paid uniform actual seed Rayleigh bound, and failure of N=o(log beta) temporal dressing.",
+      "scope": "Actual compact one-site SU(2)^3 three-commutator Wilson graph, conditional on inherited actual SK7 Perron first moment; exact U(1) contrast.",
+      "deduplication": "SK7 is an input, not re-counted. The new result separates two actual measures and a concrete physical trial vector. Temporal agent suggested the late Jensen/depth consequence; its paid bound and corollary remain within NI4 and add zero events.",
+      "proof": "REPORT.md section 4"
+    }
+  ],
+  "not_counted": ["numeric test cases", "source refresh", "old SK3--SK7 theorems", "Maxwell comparison", "soft-profile power counting", "free logarithmic denominator sum", "derivative corollaries", "methodological three-lab reads"],
+  "no_external_independent_model_audit": true,
+  "no_Lean_verification": true,
+  "no_full_4d_Gibbs_sampling": true,
+  "no_continuum_mass_gap_claim": true
+}

@@ -1,0 +1,90 @@
+{
+  "id": "ETD43-TEMPORAL-COHERENCE-JOINT-SCALING",
+  "date": "2026-12-09",
+  "initial_head": "09b434494a4fb1aa8c26fca410f9e54113dd3ead",
+  "publication_parent": "f6254eb43d5822c4df12efa8440e7f49f1d15de7",
+  "additional_preserved_parent_commits": [
+    "cc5605c3a7a51490b64a918e92a32c310f7c1130",
+    "80eb471246021fc86e2d274e01e9be60a3b6bed2"
+  ],
+  "publication_scope": "Additive proof/data merge; old base files untouched; subsequent navigation is separate. Expected-head fast-forward update, no force push.",
+  "incoming_exact_files": [
+    {
+      "commit": "cc5605c3a7a51490b64a918e92a32c310f7c1130",
+      "path": "research/convergence-airy-gccr-20261206/etd44-commuting-valley-tunnel-20261209/README.md",
+      "mode": "100644",
+      "git_blob": "012bc19ca478a174862270a7d31ad90b272c4eab",
+      "sha256": "9ef84041bf9656372920cf8181535819f41445f9a0136fa1ab787d6fbf0c50e4"
+    },
+    {
+      "commit": "cc5605c3a7a51490b64a918e92a32c310f7c1130",
+      "path": "research/convergence-airy-gccr-20261206/etd44-commuting-valley-tunnel-20261209/checks.json",
+      "mode": "100644",
+      "git_blob": "704d5151090c5a5b0385d837b9ab04865f565919",
+      "sha256": "b41aa9be815ec298e83b5e8fa3cb3e42c00f0b7807ccb007ef2c489d5afa982e"
+    },
+    {
+      "commit": "cc5605c3a7a51490b64a918e92a32c310f7c1130",
+      "path": "research/convergence-airy-gccr-20261206/etd44-commuting-valley-tunnel-20261209/checks.py",
+      "mode": "100644",
+      "git_blob": "cb3167f880080546ae2b31a4f07ad200fa8f0f4a",
+      "sha256": "14d01b6750e6ccbdecd4ec50ac1cd26424f485303bc582e98d080c2a688e5b96"
+    },
+    {
+      "commit": "cc5605c3a7a51490b64a918e92a32c310f7c1130",
+      "path": "research/convergence-airy-gccr-20261206/etd44-commuting-valley-tunnel-20261209/cube_checks.json",
+      "mode": "100644",
+      "git_blob": "cb4c786221551985f43e0565a66dd1d419a6403e",
+      "sha256": "9e33c9648579801a2466096624c8a1dc431f2069d4e851a885a7a2b42a5640b9"
+    },
+    {
+      "commit": "cc5605c3a7a51490b64a918e92a32c310f7c1130",
+      "path": "research/convergence-airy-gccr-20261206/etd44-commuting-valley-tunnel-20261209/cube_checks.py",
+      "mode": "100644",
+      "git_blob": "42fdcd147c5747751e53e607a2d219ea50ebada3",
+      "sha256": "2b1772055b78b178665068f3ead19cc54abb61e20b6c5c0752fd1e9b021bfe98"
+    },
+    {
+      "commit": "80eb471246021fc86e2d274e01e9be60a3b6bed2",
+      "path": "research/convergence-airy-gccr-20261206/etd43-phase-response-20261209/README.md",
+      "mode": "100644",
+      "git_blob": "b3e90059a13c98a21f5da2ae42228b60ede9fc7e",
+      "sha256": "240fe0d28c21615d865388ec826c53dd8f26d120ffcd8ce8d4417c9b391b929a"
+    }
+  ],
+  "existing_gate_count": 62,
+  "existing_gate_ids_and_statuses_unchanged": true,
+  "existing_gates_sha256": "d3c16ed732e12e86ba6478d890c2992d0adbff050f802b9ea951745fa13772da",
+  "released_certificate_checkpoint": "930c434a1ea313c1067c5296d7ee076a83f9df9b",
+  "own_frozen_replay_programs": 4,
+  "incoming_frozen_replay_programs": 2,
+  "strict_new_events": 6,
+  "requested_minimum": 20,
+  "shortfall": 14,
+  "external_independent_model_audit": false,
+  "Lean_verification": false,
+  "target_4d_Gibbs_sampling": false,
+  "target_4d_spectrum_certificate": false,
+  "physical_mass_gap": "OPEN",
+  "main_report_sha256": "9f18037ec135ac1d5644994c6860a23c44778f87fd26cca3a231a12adbf916da",
+  "incoming_shared_history": [
+    {
+      "proof": "8cc63fe8f74c416ea820a79a4489cdd03b5d3a5b",
+      "navigation": "e008ecb38153443593d16f9566e94eccdf619335",
+      "read_scope": "Root main, PK proof, open inputs, ledger; same-team full BP and SL2/SL3 scope review; no checker replay."
+    },
+    {
+      "proof": "38b987e0e3e750641a4d71bb2af263c45e7538f8",
+      "navigation": "f6254eb43d5822c4df12efa8440e7f49f1d15de7",
+      "read_scope": "Root complete main/open/ledger; three scoped same-team proof comparisons; no checker replay."
+    }
+  ],
+  "failed_expected_head_attempt": {
+    "commit": "f4150a3bb7ccdfbc5464582857b3a7ffeed37a36",
+    "expected": "66aee05806622036bd6eec2b56ee8e5b82d9145d",
+    "observed_after_failure": "e008ecb38153443593d16f9566e94eccdf619335",
+    "published": false,
+    "action": "Preserved incoming heads and rebuilt; no force update."
+  },
+  "final_count_scope": "JC1 withdrawn after JS-NG1 overlap; JC2 first jet and TT2 shared state/spectrum zero; final root ledger controls frozen historical child counts."
+}
