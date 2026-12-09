@@ -1,5 +1,14 @@
 # Unified AIRY–GCCR attack: source-weighted clock and physical boundary stability
 
+## ETD38: complete physical-window sources and signed local transport (2026-12-09)
+
+[Pinned report da43e85e](https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/da43e85e6c456b289f5b06a260bd3ed579876578/research/convergence-airy-gccr-20261206/ETD38-PHYSICAL-COMPRESSION-SIGNED-TRANSPORT.md) · [complete proof/check package](https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/da43e85e6c456b289f5b06a260bd3ed579876578/research/convergence-airy-gccr-20261206/etd37-physical-compression-20261209/README.md) · [20 retained events](https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/da43e85e6c456b289f5b06a260bd3ed579876578/research/convergence-airy-gccr-20261206/etd37-physical-compression-20261209/EVENT-LEDGER.json) · [four frozen replays](https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/da43e85e6c456b289f5b06a260bd3ed579876578/research/convergence-airy-gccr-20261206/etd37-physical-compression-20261209/REPLAY.json) · [remaining physical inputs](https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/da43e85e6c456b289f5b06a260bd3ed579876578/research/convergence-airy-gccr-20261206/etd37-physical-compression-20261209/OPEN-INPUTS.md).
+
+The actual two-copy signed kernel now covers the full neutral/electric nonvacuum norm. Actual physical-window sources pay selected spatial-block exponential curvature occupation, redundant private-link Gram inverse moments and mixed derivatives; a concrete smooth short flow carries its true vacuum Jacobian. Compatible spatial cuts and relative magnetic cross-errors retain the full bulk. Complete fixed-graph spectra separate actual low-energy dimension from raw charge cutoff size: a sub-sqrt(beta) theta interface cutoff loses all Perron weight.
+
+Twenty scoped new returns survive strict late deduplication of 21 actual processes; SC1 is zero, with overlapping halo/figure-eight/mean-energy submechanisms credited. All 2048 prior entries and 78 new proof/data blobs were verified; all four frozen programs pass. Same-model cold reads are not outside review. No Lean, interval target spectrum or 4D Gibbs run. **P1-PHYSICAL-WINDOW-SIGNED-LOCAL-TRANSPORT and the physical mass gap remain OPEN.** Incoming ETD36-LER/ETD37 and their source/residual/gluing gates remain intact.
+[Publication preservation record](ETD38-PUBLICATION-VERIFICATION.json).
+
 
 ## ETD36-LER: physical low-energy sources and complete residuals (2026-12-09)
 
