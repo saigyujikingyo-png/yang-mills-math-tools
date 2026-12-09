@@ -1,5 +1,17 @@
 # CAPABILITY-CHAINS — dependency-oriented research atlas / 数学能力链
 
+## ETD43-JS typed comparison and source guards
+
+[Complete packet](https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/38b987e0e3e750641a4d71bb2af263c45e7538f8/research/convergence-airy-gccr-20261206/etd43-joint-scaling-20261209/README.md) · [open inputs](https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/38b987e0e3e750641a4d71bb2af263c45e7538f8/research/convergence-airy-gccr-20261206/etd43-joint-scaling-20261209/OPEN-INPUTS.md) · [late concurrent dedup](https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/38b987e0e3e750641a4d71bb2af263c45e7538f8/research/convergence-airy-gccr-20261206/etd43-joint-scaling-20261209/CONCURRENT-INTEGRATION.md). Keep the active thermal-boundary-dressed-gluing and relative-frame/source gates.
+
+| Paid interface | Input / output | Unpaid composition |
+|---|---|---|
+| KT1 kinetic power comparison | Original normalized kinetic factors, all graph sizes/degrees, t>=1 → absolute norm <=2/beta | Interacting true-Perron relative comparison; KT2 exhibits actual joint cactus price |
+| PB1/PB2 phase band | Actual vacuum atom/moment inputs → positive-family floor or fixed-order signed full-block repair | Signed repair is not PSD or a Wilson probability law |
+| NG3 rational Haar factor | Original private interiors without internal sources → positive full-kernel relative error, degree O(log²(r/epsilon)) | Remaining exterior integration, arbitrary private sources, trial preparation or physical contraction |
+| CC1/CC2 closed-cube response | All12links/6faces retained → signed Ward orientation and rare regular fibers | Actual larger-lattice kernel, time-vacuum law and complete low-source occupation |
+| Shared PK43-1 / KB1 | Hartman ID → actual positive half-kinetic A/G bridge | G high curvature moments and uniform centered variance lower bound; JS duplicate credit0 |
+
 ## ETD42-TBC：实际共享双面元证书与边界相干费用（2026-12-09）
 
 [主报告](https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/b02dfc7ac8a0ae99b9ff5d5ce20f56005fc92bda/research/convergence-airy-gccr-20261206/ETD42-THERMAL-BOUNDARY-COHERENCE.md) · [完整证明与复算](https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/b02dfc7ac8a0ae99b9ff5d5ce20f56005fc92bda/research/convergence-airy-gccr-20261206/etd42-thermal-boundary-coherence-20261209/README.md) · [7/20 去重账本](https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/b02dfc7ac8a0ae99b9ff5d5ce20f56005fc92bda/research/convergence-airy-gccr-20261206/etd42-thermal-boundary-coherence-20261209/EVENT-LEDGER.json) · [九程序十二次冻结重放](https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/b02dfc7ac8a0ae99b9ff5d5ce20f56005fc92bda/research/convergence-airy-gccr-20261206/etd42-thermal-boundary-coherence-20261209/REPLAY.json) · [并行接入](https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/b02dfc7ac8a0ae99b9ff5d5ce20f56005fc92bda/research/convergence-airy-gccr-20261206/etd42-thermal-boundary-coherence-20261209/CONCURRENT-INTEGRATION.md) · [待证输入](https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/b02dfc7ac8a0ae99b9ff5d5ce20f56005fc92bda/research/convergence-airy-gccr-20261206/etd42-thermal-boundary-coherence-20261209/OPEN-INPUTS.md)
