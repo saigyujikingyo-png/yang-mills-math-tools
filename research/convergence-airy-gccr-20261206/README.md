@@ -1,5 +1,16 @@
 # Unified AIRY–GCCR attack: source-weighted clock and physical boundary stability
 
+## ETD40-PKR：相对 Gram 与真实正核证书（2026-12-09）
+
+[主报告](https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/379d88ab860c9cfe90062f938a9e54e7a975316b/research/convergence-airy-gccr-20261206/ETD40-POSITIVE-KERNEL-RELATIVE-FRAME.md) · [完整包](https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/379d88ab860c9cfe90062f938a9e54e7a975316b/research/convergence-airy-gccr-20261206/etd39-positive-kernel-residual-20261209/README.md) · [16/20 台账](https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/379d88ab860c9cfe90062f938a9e54e7a975316b/research/convergence-airy-gccr-20261206/etd39-positive-kernel-residual-20261209/EVENT-LEDGER.json) · [七项冻结复放](https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/379d88ab860c9cfe90062f938a9e54e7a975316b/research/convergence-airy-gccr-20261206/etd39-positive-kernel-residual-20261209/REPLAY.json) · [待证输入](https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/379d88ab860c9cfe90062f938a9e54e7a975316b/research/convergence-airy-gccr-20261206/etd39-positive-kernel-residual-20261209/OPEN-INPUTS.md)
+
+新增解析链是可事后对齐的相对 Gram 逆矩及完整正原生谱证书。四锚点 p=3/2 阈值尖锐；O(log beta) 个真实锚点恢复每个固定逆矩。原始 Wilson 热数据、正残差、无白化惯性与非交换高矩形成可认证接口；实际磁性 SU2 方形13项区间案例中11通过、2失败如实保留。同N=2的cycle在beta32改善到q<0.8681。原始四维固定物理时间收缩仍未证明。
+
+严格计数16/20，短缺4；SO1并发重合计零。七程序新目录复放逐字节一致。全文与数据均在不可变证明提交 379d88ab860c9cfe90062f938a9e54e7a975316b。历史目录仍为ETD39-PKR；公开轮次ETD40-PKR。保留全部并发Gram/Ward、源方差与边界荷结果；没有外部独立审查、Lean或四维Gibbs数据。
+
+---
+
+
 
 ## 2026-12-09 — actual Gram Ward transport and complete quartic spectrum
 
@@ -426,4 +437,5 @@ No invocation of an independent model has occurred in this session. A GitHub han
 
 
 Post-proof concurrent preservation (2026-12-09): [ETD37-BOUNDARY-CHARGE-SPECTRAL-GLUING](https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/20f6f7c90592b235c4f5a2546bb31408b2fe8d1e/research/convergence-airy-gccr-20261206/ETD37-BOUNDARY-CHARGE-SPECTRAL-GLUING.md) arrived as a direct descendant of the ETD36-LER proof commit before navigation publication. Root read the complete report. Its boundary-charge fusion, interacting charge cutoff/cross-face halo, complete local block-norm and physical-pair variance gluing interfaces are complementary to full thermal spectral compression and positive residual completion; no incoming cycle or checker is added to ETD36-LER. The incoming local archives were not replayed. Its companion **P1-ACTUAL-BOUNDARY-CHARGE-BLOCK-GLUING remains OPEN**, with all prior source/physical gates preserved.
+
 
