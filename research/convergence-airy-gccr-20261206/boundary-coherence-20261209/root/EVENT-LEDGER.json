@@ -1,0 +1,51 @@
+{
+  "date": "2026-12-09",
+  "gate": "P1-ACTUAL-THERMAL-BOUNDARY-DRESSED-GLUING",
+  "completed_source_return_processes": 3,
+  "retained_new_events": 3,
+  "provisional_subtask_aim": 5,
+  "subtask_shortfall": 2,
+  "primary_scope_record": "SOURCES.md",
+  "events": [
+    {
+      "id": "BC1",
+      "obstacle": "After the neutral-reference failure, a thermal label range alone does not construct a vacuum with an actual Rayleigh reserve.",
+      "primary_read": "Hall1707.02355v1 sections1.2-1.3; DLMF10.25.2,10.29.1,10.32.1-3",
+      "return": "An explicit complete heat-character trial, its s-dependent actual kinetic-Gram Rayleigh limit and optimal width sqrt2; full deflation and exact-rational finite-beta acceptance validate that construction.",
+      "geometry_law": "Actual four-link one-magnetic-face continuous SU2 square, full physical class space, fixed graph.",
+      "status": "PROVED-DRAFT; scoped EXACT-FINITE-CERTIFICATE checks separately",
+      "new_event_credit": 1,
+      "zero_credit": "Inherited full cold spectrum, generic Gaussian construction, generic residual/min-max criterion, incoming MN1 square certificate and BDR correlated-trial conclusion; numerical checks and certificate executions are validation, not new events.",
+      "artifact": "BC1-ACTUAL-HEAT-DRESSED-VACUUM.md",
+      "next_obstacle": "Can the identical thermal charge probability law alone pay that actual denominator?"
+    },
+    {
+      "id": "BC2",
+      "obstacle": "The constructed heat vacuum has large thermal charges, but charge probabilities do not specify coherence or phase.",
+      "primary_read": "Baumgratz-Cramer-Plenio1311.0275v3 equations2-3; DLMF10.29.1 and fixed-order10.40.1",
+      "return": "Full infinite-character Rayleigh upper bound by kappa_beta(1+C_l1); charge coherence width o(sqrtbeta) and full dephasing both fail, even with the exact vacuum diagonal law.",
+      "geometry_law": "Same actual continuous square; all density operators and full representation tails; U1 control retained.",
+      "status": "PROVED-DRAFT",
+      "new_event_credit": 1,
+      "zero_credit": "Bandwidth and block-width corollaries, l1 definition itself, numerical beta cases.",
+      "artifact": "BC2-THERMAL-CHARGE-COHERENCE-COST.md",
+      "next_obstacle": "A sqrtbeta character list may require much larger raw-edge Schmidt storage."
+    },
+    {
+      "id": "BC3",
+      "obstacle": "The repaired coherent trial's representation label count is not its original-edge bipartition approximation rank.",
+      "primary_read": "Donnelly1109.0036v2 sectionII equations14,19,24,27,32 and Schur proof",
+      "return": "Exact two-path Schmidt spectrum; fixed-fidelity optimal rank asymptotic for the heat trial and Theta(beta^(3/2)) cost for the actual Gram vacuum by uniform overlap continuity.",
+      "geometry_law": "Original square edges split into two length-two paths, complete physical embedding; no artificial physical tensor factorization.",
+      "status": "PROVED-DRAFT",
+      "new_event_credit": 1,
+      "zero_credit": "General Gauss/Schur decomposition, entropy corollary, U1 control and numerical checks. Incoming BDR generic full-window rank result receives separate attribution.",
+      "artifact": "BC3-ACTUAL-VACUUM-SCHMIDT-COST.md",
+      "next_obstacle": "Retain exact singlets symbolically while paying actual multiplicity and phase dynamics on growing target blocks."
+    }
+  ],
+  "mass_gap_4d": "OPEN",
+  "outside_review": false,
+  "lean_execution": false,
+  "three_lab_public_scope_refresh_new_credit": 0
+}

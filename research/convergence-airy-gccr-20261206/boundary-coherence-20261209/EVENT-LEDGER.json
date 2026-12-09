@@ -1,0 +1,212 @@
+{
+  "date": "2026-12-09",
+  "round": "ETD41-BCV",
+  "named_gate": "P1-ACTUAL-THERMAL-BOUNDARY-DRESSED-GLUING",
+  "initial_live_base": "e1a424c19cc205fcf4473c560eec08178b52f046",
+  "late_integrated_base": "d40e0478e61623c76158b1da538c68f610002103",
+  "actual_completed_source_return_processes": 12,
+  "retained_new_events": 10,
+  "user_required_minimum": 20,
+  "quota_met": false,
+  "shortfall": 10,
+  "chain_counts": {
+    "BC": 3,
+    "DT": 2,
+    "IR": 3,
+    "SV": 2
+  },
+  "counted_ids": [
+    "BC1",
+    "BC2",
+    "BC3",
+    "DT2",
+    "DT3",
+    "IR1",
+    "IR2",
+    "IR4",
+    "SV1",
+    "SV2"
+  ],
+  "zero_new_ids": [
+    "DT1",
+    "IR3"
+  ],
+  "rejected_before_full_return": [
+    {
+      "id": "SV0",
+      "reason": "Inherited paired angular-singlet bridge factor in ETD38-GRAM; no additional completed primary-source return claimed."
+    }
+  ],
+  "events": [
+    {
+      "id": "BC1",
+      "stream": "root",
+      "credit": 1,
+      "obstacle": "A growing thermal label window does not construct an actual useful vacuum denominator.",
+      "primary": "Hall1707.02355v1 heat-kernel definition; DLMF10.25/10.29/10.32",
+      "returned_result": "Explicit full heat-character family and width-dependent actual Gram Rayleigh limit, with optimized width and complete deflation.",
+      "scope": "Actual continuous four-link square, fixed graph.",
+      "proof": "root/BC1-ACTUAL-HEAT-DRESSED-VACUUM.md",
+      "guard": "Generic cold spectrum and native square certificates inherited; exact-rational executions are validation, not additional events.",
+      "status": "PROVED-DRAFT",
+      "source_record": "root/SOURCES.md"
+    },
+    {
+      "id": "BC2",
+      "stream": "root",
+      "credit": 1,
+      "obstacle": "Correct thermal probabilities can erase inter-charge phase.",
+      "primary": "Baumgratz-Cramer-Plenio1311.0275v3 definitions; DLMF fixed-order asymptotic",
+      "returned_result": "Actual all-density l1/coherence-bandwidth Rayleigh bound, including exact-vacuum diagonal dephasing.",
+      "scope": "Complete continuous square class space; U1 control.",
+      "proof": "root/BC2-THERMAL-CHARGE-COHERENCE-COST.md",
+      "guard": "A necessary phase/coherence cost, not sufficient vacuum construction or confinement.",
+      "status": "PROVED-DRAFT",
+      "source_record": "root/SOURCES.md"
+    },
+    {
+      "id": "BC3",
+      "stream": "root",
+      "credit": 1,
+      "obstacle": "A short character-label list may still require large original-path Schmidt rank.",
+      "primary": "Donnelly1109.0036v2 sectionII Schur proof",
+      "returned_result": "Exact heat-trial Schmidt spectrum and Theta(beta^1.5) fixed-fidelity cost for the actual Gram vacuum.",
+      "scope": "Original two-path partition of the full square.",
+      "proof": "root/BC3-ACTUAL-VACUUM-SCHMIDT-COST.md",
+      "guard": "No entropy-asymptotic transfer from L2 continuity, no target area extrapolation.",
+      "status": "PROVED-DRAFT",
+      "source_record": "root/SOURCES.md"
+    },
+    {
+      "id": "DT1",
+      "stream": "dressed_trial",
+      "credit": 0,
+      "obstacle": "Independent face dressing misses shared-link covariance.",
+      "primary": "Recorded in dressed_trial/SOURCES.md S1/S2",
+      "returned_result": "Actual compact correlated shared-edge trial and actual Gram transport.",
+      "scope": "Original seven-link two-face graph.",
+      "proof": "dressed_trial/RESULTS.md",
+      "guard": "CONCURRENT-DUPLICATE: incoming ETD40-BDR R3 already reaches this result; deflation corollary adds no novelty.",
+      "status": "PROVED-DRAFT / CONCURRENT-DUPLICATE",
+      "source_record": "dressed_trial/SOURCES.md"
+    },
+    {
+      "id": "DT2",
+      "stream": "dressed_trial",
+      "credit": 1,
+      "obstacle": "Dense vacuum precision cannot be truncated without a global loss budget.",
+      "primary": "Benzi-Razouk matrix-function decay proofs, exact scope in stream sources",
+      "returned_result": "Original interacting-strip full fixed-b limit and explicit logarithmic-range compact trial with full deflation below0.215.",
+      "scope": "sup_b limsup_beta, fixed b inside; all original shared links/faces.",
+      "proof": "dressed_trial/RESULTS.md",
+      "guard": "No exchanged limit or uniform beta threshold; rooted transports retained.",
+      "status": "PROVED-DRAFT",
+      "source_record": "dressed_trial/SOURCES.md"
+    },
+    {
+      "id": "DT3",
+      "stream": "dressed_trial",
+      "credit": 1,
+      "obstacle": "Could fixed range already suffice, with logarithmic range only a proof artifact?",
+      "primary": "Banchi-Braunstein-Pirandola1507.01941v1 pure Gaussian fidelity",
+      "returned_result": "Exact Gram-filtered moment ratio gives exp(-c_L b+o(b)) actual Rayleigh loss for every fixed L in this family.",
+      "scope": "Same original interacting strip in the stated ordered limit.",
+      "proof": "dressed_trial/RESULTS.md",
+      "guard": "Not a prohibition of all finite-range ansatzes; actual gap stays positive on this control.",
+      "status": "PROVED-DRAFT",
+      "source_record": "dressed_trial/SOURCES.md"
+    },
+    {
+      "id": "IR1",
+      "stream": "ir_obstruction",
+      "credit": 1,
+      "obstacle": "Full joint boundary-charge law may still be insufficient for a true low-window trial.",
+      "primary": "Marvian-Spekkens1312.0680v2 charge-mode coherence",
+      "returned_result": "An actual partial center phase preserves all charge probabilities but causes O(beta^-0.5) Rayleigh collapse.",
+      "scope": "Original untwisted/unpinned4D physical Gram, conditional on ETD39 full-window occupation.",
+      "proof": "ir_obstruction/IR1-SAME-CHARGE-PHASE-FAILURE.md",
+      "guard": "Vacuum-only occupation yields overlap, not full Rayleigh conclusion.",
+      "status": "PROVED-DRAFT",
+      "source_record": "ir_obstruction/SOURCES.md"
+    },
+    {
+      "id": "IR2",
+      "stream": "ir_obstruction",
+      "credit": 1,
+      "obstacle": "Optimizing every charge-parity block and combining incoherently could evade the single-phase example.",
+      "primary": "Marvian-Spekkens1312.0680v2 group-average/Fourier attenuation",
+      "returned_result": "All parity-incoherent actual states obey Rayleigh<=2^-b+3(C/beta)^(1/3), with arbitrary charges/multiplicities.",
+      "scope": "Original torus partial-center incidence; inherited full-window contract.",
+      "proof": "ir_obstruction/IR2-COLLECTIVE-PARITY-COHERENCE.md",
+      "guard": "No statistical independence or mass-generation implication.",
+      "status": "PROVED-DRAFT",
+      "source_record": "ir_obstruction/SOURCES.md"
+    },
+    {
+      "id": "IR3",
+      "stream": "ir_obstruction",
+      "credit": 0,
+      "obstacle": "Keeping charges and phases could still permit an arbitrarily small raw Schmidt trial.",
+      "primary": "Donnelly1109.0036v2 full boundary Schur proof",
+      "returned_result": "Actual full-window thermal-charge smooth-rank obstruction.",
+      "scope": "Original-edge partition, conditional ETD39.",
+      "proof": "ir_obstruction/IR3-THERMAL-SCHMIDT-LOWER-BOUND.md",
+      "guard": "CONCURRENT-DUPLICATE of BDR R1; its R2 stronger joint bound is attributed there.",
+      "status": "PROVED-DRAFT / CONCURRENT-DUPLICATE",
+      "source_record": "ir_obstruction/SOURCES.md"
+    },
+    {
+      "id": "IR4",
+      "stream": "ir_obstruction",
+      "credit": 1,
+      "obstacle": "Many individually small phase errors may accumulate while all joint label probabilities remain exact.",
+      "primary": "Banchi-Braunstein-Pirandola1507.01941v1; DLMF18.18.28 Mehler",
+      "returned_result": "Exact noncommuting quadratic-phase finite-time determinant, total phase budget and complete centered-source loss.",
+      "scope": "Fully specified complete reversible Gaussian comparator.",
+      "proof": "ir_obstruction/IR4-QUADRATIC-PHASE-BUDGET.md",
+      "guard": "One comparator event only; preserves soft Maxwell failure and supplies no Wilson gap.",
+      "status": "PROVED-DRAFT",
+      "source_record": "ir_obstruction/SOURCES.md"
+    },
+    {
+      "id": "SV1",
+      "stream": "source_variance",
+      "credit": 1,
+      "obstacle": "The known Gram orientation ambiguity had no actual complete physical spectral weight.",
+      "primary": "Baez gr-qc/9411007v1 spin networks; Pumir-Singer-Boumal1907.01145v2 Gram/O(d) proof",
+      "returned_result": "Actual chiral eigenfamily and whole odd-sector norm; actual pair-Gram conditional expectation deletes that sector.",
+      "scope": "Defined connected filled-cactus Wilson graphs with true bridge law/Perron.",
+      "proof": "source_variance/SV1-ACTUAL-CHIRAL-GRAM-SECTOR.md",
+      "guard": "No target cross-cell faces or winding sectors; old pointwise ambiguity and pair factor credited0.",
+      "status": "PROVED-DRAFT",
+      "source_record": "source_variance/SOURCES-AND-EVENTS.md"
+    },
+    {
+      "id": "SV2",
+      "stream": "source_variance",
+      "credit": 1,
+      "obstacle": "Matching lock leaves the actual EX3 source variance unpaid, especially on a growing coherent source family.",
+      "primary": "Cohen-Migliorati1608.00512v1 projector diagonal; Sason-Verdu1508.00335v7 divergence definitions",
+      "returned_result": "Actual conditional-variance matrix lower bound on all binom(M,3) chiral combinations, with explicit fixed-depth cold price.",
+      "scope": "Same actual filled-cactus common source law.",
+      "proof": "source_variance/SV2-ACTUAL-CHIRAL-SOURCE-VARIANCE.md",
+      "guard": "Depth price grows exponentially; no complete-source fixed-physical-time target bound.",
+      "status": "PROVED-DRAFT",
+      "source_record": "source_variance/SOURCES-AND-EVENTS.md"
+    }
+  ],
+  "excluded_credit": [
+    "Generic algebra and corollaries",
+    "Numerical parameter points or assertion counts",
+    "Exact certificates as validation of BC1",
+    "Same-team review/replays",
+    "Primary source refresh",
+    "Concurrent publication/integration",
+    "Other rounds' independent events"
+  ],
+  "mass_gap_status": "OPEN",
+  "outside_model_audit": false,
+  "lean_execution": false,
+  "target4d_gibbs": false,
+  "target4d_interval_spectrum": false
+}

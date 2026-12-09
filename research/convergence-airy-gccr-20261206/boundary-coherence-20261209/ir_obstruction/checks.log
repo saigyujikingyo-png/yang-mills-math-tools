@@ -1,0 +1,304 @@
+{
+  "status": "PASS",
+  "seed": 2026120917,
+  "scope": "finite exact algebra and separately labeled floating continuous-group/Gaussian diagnostics",
+  "versions": {
+    "python": "3.12.16",
+    "numpy": "2.3.5",
+    "scipy": "1.17.0",
+    "sympy": "1.14.0"
+  },
+  "geometry": {
+    "label": "EXACT-INTEGER original spatial torus incidence",
+    "checks": 17408,
+    "geometries": [
+      {
+        "periods": [
+          8,
+          8,
+          8
+        ],
+        "selected_switches": 32,
+        "independent_selected_face_signs": true
+      },
+      {
+        "periods": [
+          16,
+          16,
+          16
+        ],
+        "selected_switches": 128,
+        "independent_selected_face_signs": true
+      }
+    ]
+  },
+  "continuous_Wilson_phase": {
+    "label": "NUMERICAL-DIAGNOSTIC actual continuous SU2 character Gram; all full-tail inequalities analytic, coefficients evaluated floating",
+    "cross_window_checks": 96,
+    "rows": [
+      {
+        "beta": 2.0,
+        "character_cutoff": 27,
+        "perron": 0.22109625150969156,
+        "second_ratio": 0.021911890941054814,
+        "center_phase_rayleigh_raw": 0.8976099476662719,
+        "vacuum_phase_overlap_squared": 0.895337726993904,
+        "all_charge_probabilities_bitwise_identical": true,
+        "window_dimensions": {
+          "0.9": 1,
+          "0.1": 1,
+          "0.01": 2,
+          "0.001": 2
+        },
+        "grid_only_occupation_constant": 1.5066498261779153,
+        "analytic_omitted_norm_cap_evaluated_floating": 1.080805870011098e-62,
+        "roundoff_caveat": "A raw Rayleigh value of order1e-14 is a floating floor, not a certified positive rate."
+      },
+      {
+        "beta": 4.0,
+        "character_cutoff": 34,
+        "perron": 0.12123089739352746,
+        "second_ratio": 0.03911686912205965,
+        "center_phase_rayleigh_raw": 0.2532427097394493,
+        "vacuum_phase_overlap_squared": 0.23154892994011442,
+        "all_charge_probabilities_bitwise_identical": true,
+        "window_dimensions": {
+          "0.9": 1,
+          "0.1": 1,
+          "0.01": 2,
+          "0.001": 3
+        },
+        "grid_only_occupation_constant": 1.8220944834699702,
+        "analytic_omitted_norm_cap_evaluated_floating": 8.892743748521123e-64,
+        "roundoff_caveat": "A raw Rayleigh value of order1e-14 is a floating floor, not a certified positive rate."
+      },
+      {
+        "beta": 8.0,
+        "character_cutoff": 44,
+        "perron": 0.09101819104552912,
+        "second_ratio": 0.033406091861104305,
+        "center_phase_rayleigh_raw": 0.002519580312823794,
+        "vacuum_phase_overlap_squared": 0.001388356569801047,
+        "all_charge_probabilities_bitwise_identical": true,
+        "window_dimensions": {
+          "0.9": 1,
+          "0.1": 1,
+          "0.01": 2,
+          "0.001": 3
+        },
+        "grid_only_occupation_constant": 1.867295857359086,
+        "analytic_omitted_norm_cap_evaluated_floating": 1.9962561080650797e-65,
+        "roundoff_caveat": "A raw Rayleigh value of order1e-14 is a floating floor, not a certified positive rate."
+      },
+      {
+        "beta": 16.0,
+        "character_cutoff": 58,
+        "perron": 0.08011048595751853,
+        "second_ratio": 0.031188398816578915,
+        "center_phase_rayleigh_raw": 7.34073284887796e-08,
+        "vacuum_phase_overlap_squared": 7.502113581942515e-09,
+        "all_charge_probabilities_bitwise_identical": true,
+        "window_dimensions": {
+          "0.9": 1,
+          "0.1": 1,
+          "0.01": 2,
+          "0.001": 3
+        },
+        "grid_only_occupation_constant": 1.8881178934297385,
+        "analytic_omitted_norm_cap_evaluated_floating": 7.26354665766651e-67,
+        "roundoff_caveat": "A raw Rayleigh value of order1e-14 is a floating floor, not a certified positive rate."
+      },
+      {
+        "beta": 32.0,
+        "character_cutoff": 78,
+        "perron": 0.07538596069982947,
+        "second_ratio": 0.030265728179056244,
+        "center_phase_rayleigh_raw": 1.452755893055515e-17,
+        "vacuum_phase_overlap_squared": 4.479686345735847e-20,
+        "all_charge_probabilities_bitwise_identical": true,
+        "window_dimensions": {
+          "0.9": 1,
+          "0.1": 1,
+          "0.01": 2,
+          "0.001": 2
+        },
+        "grid_only_occupation_constant": 1.898626383071545,
+        "analytic_omitted_norm_cap_evaluated_floating": 2.913229856516929e-68,
+        "roundoff_caveat": "A raw Rayleigh value of order1e-14 is a floating floor, not a certified positive rate."
+      },
+      {
+        "beta": 64.0,
+        "character_cutoff": 106,
+        "perron": 0.07317925144087851,
+        "second_ratio": 0.029840782809124423,
+        "center_phase_rayleigh_raw": 4.64377067585861e-17,
+        "vacuum_phase_overlap_squared": 6.933347799794049e-31,
+        "all_charge_probabilities_bitwise_identical": true,
+        "window_dimensions": {
+          "0.9": 1,
+          "0.1": 1,
+          "0.01": 2,
+          "0.001": 2
+        },
+        "grid_only_occupation_constant": 1.9039012269201891,
+        "analytic_omitted_norm_cap_evaluated_floating": 1.0829753353247156e-68,
+        "roundoff_caveat": "A raw Rayleigh value of order1e-14 is a floating floor, not a certified positive rate."
+      }
+    ]
+  },
+  "center_Fourier": {
+    "label": "EXACT-FRACTION center Fourier/spectral algebra on an explicitly synthetic PSD tensor model, not a Wilson replacement",
+    "assertions": 4293,
+    "rows": [
+      {
+        "b": 1,
+        "q": "1/3",
+        "exact_dephased_rayleigh": "2/3"
+      },
+      {
+        "b": 1,
+        "q": "1/100",
+        "exact_dephased_rayleigh": "101/200"
+      },
+      {
+        "b": 1,
+        "q": "1/1000000",
+        "exact_dephased_rayleigh": "1000001/2000000"
+      },
+      {
+        "b": 2,
+        "q": "1/3",
+        "exact_dephased_rayleigh": "4/9"
+      },
+      {
+        "b": 2,
+        "q": "1/100",
+        "exact_dephased_rayleigh": "10201/40000"
+      },
+      {
+        "b": 2,
+        "q": "1/1000000",
+        "exact_dephased_rayleigh": "1000002000001/4000000000000"
+      },
+      {
+        "b": 3,
+        "q": "1/3",
+        "exact_dephased_rayleigh": "8/27"
+      },
+      {
+        "b": 3,
+        "q": "1/100",
+        "exact_dephased_rayleigh": "1030301/8000000"
+      },
+      {
+        "b": 3,
+        "q": "1/1000000",
+        "exact_dephased_rayleigh": "1000003000003000001/8000000000000000000"
+      },
+      {
+        "b": 4,
+        "q": "1/3",
+        "exact_dephased_rayleigh": "16/81"
+      },
+      {
+        "b": 4,
+        "q": "1/100",
+        "exact_dephased_rayleigh": "104060401/1600000000"
+      },
+      {
+        "b": 4,
+        "q": "1/1000000",
+        "exact_dephased_rayleigh": "1000004000006000004000001/16000000000000000000000000"
+      },
+      {
+        "b": 5,
+        "q": "1/3",
+        "exact_dephased_rayleigh": "32/243"
+      },
+      {
+        "b": 5,
+        "q": "1/100",
+        "exact_dephased_rayleigh": "10510100501/320000000000"
+      },
+      {
+        "b": 5,
+        "q": "1/1000000",
+        "exact_dephased_rayleigh": "1000005000010000010000005000001/32000000000000000000000000000000"
+      }
+    ]
+  },
+  "Schmidt": {
+    "exact_Fraction_rank_capture_checks": 288,
+    "floating_explicit_pure_Gauss_singlet_partial_trace_checks": 32,
+    "scope": "Schur/Schmidt mechanism on finite allowed representation and multiplicity spaces; actual full-window thermal input is analytic and inherited, not sampled"
+  },
+  "Gaussian_phase": {
+    "exact_rational_complex_determinant_assertions": 64,
+    "floating_bounds_quadrature_and_source_checks": 255,
+    "growing_boundary_phase_budget": [
+      {
+        "modes": 1,
+        "fixed_phase_rayleigh": 0.9874406319167053,
+        "fixed_total_phase_budget_rayleigh": 0.9874406319167053
+      },
+      {
+        "modes": 4,
+        "fixed_phase_rayleigh": 0.9507010545632433,
+        "fixed_total_phase_budget_rayleigh": 0.9873218397486611
+      },
+      {
+        "modes": 16,
+        "fixed_phase_rayleigh": 0.81691317928485,
+        "fixed_total_phase_budget_rayleigh": 0.9872916706344116
+      },
+      {
+        "modes": 64,
+        "fixed_phase_rayleigh": 0.4453522085886092,
+        "fixed_total_phase_budget_rayleigh": 0.9872840983605665
+      },
+      {
+        "modes": 256,
+        "fixed_phase_rayleigh": 0.03933819616210321,
+        "fixed_total_phase_budget_rayleigh": 0.9872822034085791
+      }
+    ],
+    "massless_soft_mode": [
+      {
+        "frequency": 1.0,
+        "complete_centered_phase_source_loss": 0.9862894666405032,
+        "quadratic_small_phase_loss": 0.9816843611112658
+      },
+      {
+        "frequency": 0.3,
+        "complete_centered_phase_source_loss": 0.7573733156216057,
+        "quadratic_small_phase_loss": 0.6988057880877978
+      },
+      {
+        "frequency": 0.1,
+        "complete_centered_phase_source_loss": 0.39907644017355587,
+        "quadratic_small_phase_loss": 0.3296799539643609
+      },
+      {
+        "frequency": 0.03,
+        "complete_centered_phase_source_loss": 0.14717139393142878,
+        "quadratic_small_phase_loss": 0.11307956328284252
+      },
+      {
+        "frequency": 0.01,
+        "complete_centered_phase_source_loss": 0.05238943413536433,
+        "quadratic_small_phase_loss": 0.0392105608476766
+      },
+      {
+        "frequency": 0.003,
+        "complete_centered_phase_source_loss": 0.01609621311063631,
+        "quadratic_small_phase_loss": 0.011928287138069371
+      },
+      {
+        "frequency": 0.001,
+        "complete_centered_phase_source_loss": 0.005402558335611624,
+        "quadratic_small_phase_loss": 0.0039920106560084045
+      }
+    ],
+    "scope": "complete exactly defined Gaussian/OU comparator, no comparison theorem to interacting Wilson"
+  }
+}

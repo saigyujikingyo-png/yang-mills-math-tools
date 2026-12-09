@@ -1,0 +1,299 @@
+{
+  "status": "PASS if all assertions return; PROVED-DRAFT math, numerical diagnostics only",
+  "actual_group": "Continuous SU(2), normalized Haar; no finite subgroup replacement",
+  "graph": "M filled square loops connected by original bridge-tree edges",
+  "environment": {
+    "python": "3.12.16",
+    "numpy": "2.3.5",
+    "scipy": "1.17.0",
+    "sympy": "1.14.0"
+  },
+  "exact_algebra": {
+    "cauchy_binet_exact": 40,
+    "same_gram_opposite_determinants_exact": 40,
+    "epsilon_squared_sum": 6,
+    "tensor_selection_enumerations": 1364,
+    "odd_singlet_cases_checked": 527,
+    "adjoint_pair_intertwiner_exact": 40
+  },
+  "continuous_bridge_haar": [
+    {
+      "beta": 0.25,
+      "continuous_haar_adjoint_scalar": 0.002594036347543331,
+      "original_bessel_c2": 0.0025940363475433605,
+      "absolute_difference": 2.949029909160572e-17,
+      "quadrature_reported_abs_error_before_normalization": 8.714151950905417e-15
+    },
+    {
+      "beta": 1.0,
+      "continuous_haar_adjoint_scalar": 0.039225104519641056,
+      "original_bessel_c2": 0.03922510451964104,
+      "absolute_difference": 1.3877787807814457e-17,
+      "quadrature_reported_abs_error_before_normalization": 4.616538603612877e-15
+    },
+    {
+      "beta": 4.0,
+      "continuous_haar_adjoint_scalar": 0.34195273264064047,
+      "original_bessel_c2": 0.3419527326406404,
+      "absolute_difference": 5.551115123125783e-17,
+      "quadrature_reported_abs_error_before_normalization": 2.6984749877808165e-15
+    },
+    {
+      "beta": 16.0,
+      "continuous_haar_adjoint_scalar": 0.7730462885298126,
+      "original_bessel_c2": 0.7730462885298124,
+      "absolute_difference": 2.220446049250313e-16,
+      "quadrature_reported_abs_error_before_normalization": 4.14423457147856e-15
+    },
+    {
+      "beta": 64.0,
+      "continuous_haar_adjoint_scalar": 0.9389590304127177,
+      "original_bessel_c2": 0.938959030412718,
+      "absolute_difference": 3.3306690738754696e-16,
+      "quadrature_reported_abs_error_before_normalization": 8.127544228588085e-15
+    },
+    {
+      "beta": 256.0,
+      "continuous_haar_adjoint_scalar": 0.9844664629763594,
+      "original_bessel_c2": 0.9844664629763592,
+      "absolute_difference": 2.220446049250313e-16,
+      "quadrature_reported_abs_error_before_normalization": 1.9196993792719194e-15
+    }
+  ],
+  "continuous_rooted_wilson_spectra": [
+    {
+      "beta": 1.0,
+      "max_raw_label": 26,
+      "continuous_haar_quadrature_nodes": 260,
+      "lambda0": 0.4161411903645977,
+      "class_q0": 0.0029480247893942067,
+      "spin_one_r": 0.0031958269946618756,
+      "c2_bridge": 0.03922510451964104,
+      "three_neighbour_chiral_ratio": 5.0220149533948424e-11,
+      "no_bridge_chiral_ratio": 3.2639972377490315e-08,
+      "kinetic_cap_absolute_norm_diagnostic": 2.2613501053433703e-151,
+      "radial_blocks": {
+        "0": {
+          "top_eigenvalue": 0.4161411903645977,
+          "second_eigenvalue": 0.0012267945450828476,
+          "basis_quadrature_orthogonality_error": 2.3070434451710753e-13,
+          "perron_reconstruction_norm": 0.9999999999999993,
+          "bounded_class_g_mean": 0.41549799625357947,
+          "bounded_class_g_one_step_covariance": 0.00014909345721289546,
+          "perron_min_on_quadrature_nodes": 0.5682486961528014
+        },
+        "1": {
+          "top_eigenvalue": 0.0013299152497579076,
+          "second_eigenvalue": 8.897223158338552e-07,
+          "basis_quadrature_orthogonality_error": 1.1057821325266559e-13
+        }
+      },
+      "one_refinement_absolute_differences": {
+        "lambda0": 6.106226635438361e-16,
+        "class_q0": 6.071532165918825e-18,
+        "spin_one_r": 4.336808689942018e-18,
+        "three_neighbour_chiral_ratio": 2.0679515313825692e-25,
+        "bounded_class_covariance": 2.7755575615628914e-17
+      },
+      "refined_max_raw_label": 38,
+      "refined_haar_quadrature_nodes": 308
+    },
+    {
+      "beta": 4.0,
+      "max_raw_label": 36,
+      "continuous_haar_quadrature_nodes": 260,
+      "lambda0": 0.12123089739352752,
+      "class_q0": 0.03911686912205954,
+      "spin_one_r": 0.10230453187266272,
+      "c2_bridge": 0.3419527326406404,
+      "three_neighbour_chiral_ratio": 0.00012520358797340385,
+      "no_bridge_chiral_ratio": 0.0010707414553881407,
+      "kinetic_cap_absolute_norm_diagnostic": 1.2668284804738402e-137,
+      "radial_blocks": {
+        "0": {
+          "top_eigenvalue": 0.12123089739352752,
+          "second_eigenvalue": 0.004742173146892445,
+          "basis_quadrature_orthogonality_error": 5.944134073843088e-13,
+          "perron_reconstruction_norm": 1.0000000000000004,
+          "bounded_class_g_mean": 0.3318063426525155,
+          "bounded_class_g_one_step_covariance": 0.0016538389907986006,
+          "perron_min_on_quadrature_nodes": 0.023729753160913532
+        },
+        "1": {
+          "top_eigenvalue": 0.012402470206347641,
+          "second_eigenvalue": 0.0003792017237670739,
+          "basis_quadrature_orthogonality_error": 1.4599432773820809e-13
+        }
+      },
+      "one_refinement_absolute_differences": {
+        "lambda0": 5.689893001203927e-16,
+        "class_q0": 4.787836793695988e-16,
+        "spin_one_r": 5.551115123125783e-17,
+        "three_neighbour_chiral_ratio": 2.168404344971009e-19,
+        "bounded_class_covariance": 9.71445146547012e-17
+      },
+      "refined_max_raw_label": 48,
+      "refined_haar_quadrature_nodes": 308
+    },
+    {
+      "beta": 16.0,
+      "max_raw_label": 56,
+      "continuous_haar_quadrature_nodes": 260,
+      "lambda0": 0.080110485957515,
+      "class_q0": 0.03118839881657862,
+      "spin_one_r": 0.15819937835065875,
+      "c2_bridge": 0.7730462885298124,
+      "three_neighbour_chiral_ratio": 0.00236605761959863,
+      "no_bridge_chiral_ratio": 0.00395926269368163,
+      "kinetic_cap_absolute_norm_diagnostic": 1.418274295603036e-126,
+      "radial_blocks": {
+        "0": {
+          "top_eigenvalue": 0.080110485957515,
+          "second_eigenvalue": 0.0024985177854328993,
+          "basis_quadrature_orthogonality_error": 1.1746159600534156e-12,
+          "perron_reconstruction_norm": 1.0000000000000033,
+          "bounded_class_g_mean": 0.34877769850882856,
+          "bounded_class_g_one_step_covariance": 0.0014411836788695703,
+          "perron_min_on_quadrature_nodes": 1.4977088716464858e-11
+        },
+        "1": {
+          "top_eigenvalue": 0.012673429077848053,
+          "second_eigenvalue": 0.0004100290842505424,
+          "basis_quadrature_orthogonality_error": 1.6053824936079764e-13
+        }
+      },
+      "one_refinement_absolute_differences": {
+        "lambda0": 3.1225022567582528e-15,
+        "class_q0": 6.106226635438361e-16,
+        "spin_one_r": 9.353628982466944e-15,
+        "three_neighbour_chiral_ratio": 4.202367620553815e-16,
+        "bounded_class_covariance": 3.7470027081099033e-16
+      },
+      "refined_max_raw_label": 68,
+      "refined_haar_quadrature_nodes": 308
+    },
+    {
+      "beta": 64.0,
+      "max_raw_label": 96,
+      "continuous_haar_quadrature_nodes": 260,
+      "lambda0": 0.07317925144086058,
+      "class_q0": 0.029840782809132736,
+      "spin_one_r": 0.1683962429784236,
+      "c2_bridge": 0.938959030412718,
+      "three_neighbour_chiral_ratio": 0.0042100812752056795,
+      "no_bridge_chiral_ratio": 0.004775261879965564,
+      "kinetic_cap_absolute_norm_diagnostic": 2.0282372291585132e-115,
+      "radial_blocks": {
+        "0": {
+          "top_eigenvalue": 0.07317925144086058,
+          "second_eigenvalue": 0.0021837261483816347,
+          "basis_quadrature_orthogonality_error": 1.4148682225822995e-12,
+          "perron_reconstruction_norm": 1.0000000000000029,
+          "bounded_class_g_mean": 0.35239493828531754,
+          "bounded_class_g_one_step_covariance": 0.001403955773039367,
+          "perron_min_on_quadrature_nodes": -4.362051972008787e-40
+        },
+        "1": {
+          "top_eigenvalue": 0.012323111006614314,
+          "second_eigenvalue": 0.00037131551874827664,
+          "basis_quadrature_orthogonality_error": 8.189005029635155e-13
+        }
+      },
+      "one_refinement_absolute_differences": {
+        "lambda0": 2.4771851236948805e-14,
+        "class_q0": 4.1321113197767545e-15,
+        "spin_one_r": 4.030109579389318e-14,
+        "three_neighbour_chiral_ratio": 3.0227556568895864e-15,
+        "bounded_class_covariance": 1.1102230246251565e-16
+      },
+      "refined_max_raw_label": 108,
+      "refined_haar_quadrature_nodes": 308
+    },
+    {
+      "beta": 256.0,
+      "max_raw_label": 176,
+      "continuous_haar_quadrature_nodes": 416,
+      "lambda0": 0.07158705869307216,
+      "class_q0": 0.0295362292922081,
+      "spin_one_r": 0.17078826550147086,
+      "c2_bridge": 0.9844664629763592,
+      "three_neighbour_chiral_ratio": 0.004828096432030173,
+      "no_bridge_chiral_ratio": 0.00498166000365156,
+      "kinetic_cap_absolute_norm_diagnostic": 1.3834107906196937e-104,
+      "radial_blocks": {
+        "0": {
+          "top_eigenvalue": 0.07158705869307216,
+          "second_eigenvalue": 0.0021144117799133384,
+          "basis_quadrature_orthogonality_error": 3.3958391654209663e-12,
+          "perron_reconstruction_norm": 1.000000000000003,
+          "bounded_class_g_mean": 0.3532658714086993,
+          "bounded_class_g_one_step_covariance": 0.0013954473157590658,
+          "perron_min_on_quadrature_nodes": -2.0644886425982687e-57
+        },
+        "1": {
+          "top_eigenvalue": 0.012226229586541786,
+          "second_eigenvalue": 0.000361998275295917,
+          "basis_quadrature_orthogonality_error": 1.1610712391529887e-12
+        }
+      },
+      "one_refinement_absolute_differences": {
+        "lambda0": 1.0016987239680475e-13,
+        "class_q0": 5.494563137808939e-14,
+        "spin_one_r": 3.456679387170425e-13,
+        "three_neighbour_chiral_ratio": 2.931509202053206e-14,
+        "bounded_class_covariance": 1.4085954624931674e-14
+      },
+      "refined_max_raw_label": 188,
+      "refined_haar_quadrature_nodes": 464
+    }
+  ],
+  "abstract_matching_controls": {
+    "positive_law_controls": 80,
+    "maximum_harmonic_minus_affinity": -0.02501654988511648,
+    "minimum_affinity_increase_under_observation": 0.013502897924574375,
+    "scope": "Finite positive-law controls only; not Wilson sampling."
+  },
+  "analytic_controls": {
+    "rho": 0.1715728752538099,
+    "rho_squared": 0.029437251522859413,
+    "rho_cubed": 0.005050633883346584,
+    "rho_sixth": 2.5508902623608595e-05,
+    "stationary_chart_coordinate_variance": 0.7071067811865475,
+    "bounded_g_limit_mean": 0.3535533905932738,
+    "bounded_g_limit_one_step_covariance": 0.0013926746901544533,
+    "cold_affinity_constants": [
+      {
+        "N": 1,
+        "gamma_N": "0.00139267469015445338994381",
+        "minus_log_t_star": "0.000000242442907853154412239868",
+        "leading_M_per_beta_12_over_minus_log_t": "49496189.0461580215510766"
+      },
+      {
+        "N": 2,
+        "gamma_N": "0.0000406306170252224610451839",
+        "minus_log_t_star": "2.06355880023869912925161e-10",
+        "leading_M_per_beta_12_over_minus_log_t": "58151965423.092948206389"
+      },
+      {
+        "N": 4,
+        "gamma_N": "3.51990074443282008223002e-8",
+        "minus_log_t_star": "1.5487126563323403642394e-16",
+        "leading_M_per_beta_12_over_minus_log_t": "77483708491272919.5759803"
+      },
+      {
+        "N": 8,
+        "gamma_N": "2.64313502633114050832605e-14",
+        "minus_log_t_star": "8.73270345927314853534714e-29",
+        "leading_M_per_beta_12_over_minus_log_t": "1.37414490895798713400047e+29"
+      }
+    ],
+    "clock_warning": "Fixed N only. Required M coefficient grows like rho^(-4N); this is not a fixed-positive-physical-time target estimate."
+  },
+  "not_performed": [
+    "No full four-dimensional Wilson Gibbs sampling",
+    "No interval or directed-rounding spectral certificate",
+    "No outside-model independent audit or Lean proof",
+    "No full-target neutral/electric source completion"
+  ],
+  "elapsed_seconds": 0.28304243087768555
+}

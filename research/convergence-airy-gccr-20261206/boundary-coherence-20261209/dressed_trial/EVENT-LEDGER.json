@@ -1,0 +1,96 @@
+{
+  "date": "2026-12-09",
+  "agent": "dressed_trial",
+  "base_commit": "e1a424c19cc205fcf4473c560eec08178b52f046",
+  "gate": "P1-ACTUAL-THERMAL-BOUNDARY-DRESSED-GLUING",
+  "subtask_initial_aim": 5,
+  "genuine_new_events": 2,
+  "subtask_shortfall": 3,
+  "count_note": "Three actual source-to-return chains were performed. Incoming ETD40-BDR R3 independently reaches DT1 compact correlated trial and Gram Rayleigh conclusion, so DT1 receives zero new event credit. DT2 and DT3 remain genuinely different from its R4 root-identified separable cell control: these use a strip with every adjacent cell sharing an original electric link. Initial subtask aim five, final new count two, shortfall three; no padding. Root maintains the full-round quota.",
+  "events": [
+    {
+      "id": "DT1-COMPACT-CORRELATED-VACUUM",
+      "obstacle": "The original shared-edge spectrum is known, but ETD39's independent neutral reference fails and an independent face width does not match the actual coupled vacuum.",
+      "primary_sources_read": [
+        "S1 Gaussian completion and norm convergence proof",
+        "S2 normal-mode vacuum covariance"
+      ],
+      "substantive_return": "Explicit globally coercive smooth SU(2) compact trial on the original seven-link two-square graph, with exact Gram dressing V. Actual Perron Rayleigh fraction tends to one and complete deflated residual ratio tends to rho_3 squared.",
+      "status": "PROVED-DRAFT",
+      "law_geometry": "All seven original electric links and two crossing magnetic faces; normalized Haar; complete physical singlets; beta to infinity at fixed graph.",
+      "paid_comparison": "Inherited full HS convergence, new global compact coercivity and normalized L2 trial convergence, exact A=V*V and G=VV* transfer.",
+      "controls": [
+        "U1 tangent multiplicity and lack of singlet selection",
+        "independent face dressed trial",
+        "neutral trial",
+        "all spin modes analytically"
+      ],
+      "verification": "Continuous SU2 character-matrix diagnostics at beta 4,16,64 and two cutoffs each; global quaternion coercivity/invariance checks; all finite spectra labeled numerical.",
+      "excluded_credit": [
+        "incoming ETD38 SC6 / duplicate PST20 T5 HS limit and spectrum",
+        "general rank-one deflation algebra"
+      ],
+      "next_obstacle": "A fixed per-face covariance error may accumulate over a growing spatial interface.",
+      "new_event_credit": 0,
+      "novelty_status": "WITHDRAWN-CONCURRENT-DUPLICATE; valid independent reconstruction and numerical validation retained",
+      "incoming_overlap": "ETD40-BDR R3 at d40e0478e61623c76158b1da538c68f610002103: compact correlated SU2 trial, actual Gram transport and cold Rayleigh tending to one. Full deflation follows directly from the inherited complete spectrum and projector continuity, so it does not earn an event."
+    },
+    {
+      "id": "DT2-LOG-RANGE-STRIP-DRESSING",
+      "obstacle": "An exact correlated precision matrix is dense; merely truncating distant correlations does not quantify total trial Rayleigh loss as the number of faces grows.",
+      "primary_sources_read": [
+        "S3 Theorems 3.4 and 3.5 with proofs"
+      ],
+      "substantive_return": "Original rooted strip kernel and complete fixed-b HS limit; explicit positive Stieltjes precision polynomial with range L, compact-group coercivity, global infidelity at most 3 b C0^2 4^(-L-1), and logarithmic L(b) yielding a full actual Gram deflation bound below 0.215 in the displayed ordered limit.",
+      "status": "PROVED-DRAFT",
+      "law_geometry": "Original b-square open width-one strip, 3b+1 links; complete physical singlets; supremum over b outside fixed-b cold limsup.",
+      "paid_comparison": "Exact tree Haar integration, cycle covariance C C^T, full HS domination at each fixed b, all coefficients and fidelity normalization, exact Gram mapping.",
+      "controls": [
+        "original integer face-edge geometry",
+        "U1 gives a contraction too",
+        "massive Gaussian full spectrum",
+        "no target winding-electric sectors"
+      ],
+      "verification": "Exact original graph identities for b=1,...,64; numerical coefficient, fidelity and full-residual inequalities through b=65536.",
+      "excluded_credit": [
+        "Gaussian diagonalization alone",
+        "the elementary generic Rayleigh/deflation acceptance inequality"
+      ],
+      "next_obstacle": "Is range growth merely a sufficient estimate, or does keeping this thermal trial family at fixed range actually fail?",
+      "new_event_credit": 1,
+      "incoming_nonoverlap": "ETD40-BDR R4 uses root-identified disjoint theta cells without cross-cell spatial faces. Here the original strip shares an electric edge at every adjacent face; its exact covariance, finite-range correlated trial and extensive Gram mismatch do not tensorize by cells."
+    },
+    {
+      "id": "DT3-FIXED-RANGE-RAYLEIGH-LOSS",
+      "obstacle": "The logarithmic-range bound could be a proof artifact; an explicit original-model failure is needed before changing the spatial trial architecture.",
+      "primary_sources_read": [
+        "S4 pure Gaussian fidelity and tensor multiplicativity proof/formulas"
+      ],
+      "substantive_return": "Exact Gram-filtered Gaussian moment ratio on the actual strip limit; every fixed L in the displayed trial family has Rayleigh fraction exp(-c_L b+o(b)), with explicit positive integral c_L, while the true physical ratio stays at most (2-sqrt(3))^2. Its full rank-one deflation certificate therefore diverges in the ordered limit.",
+      "status": "PROVED-DRAFT / REFUTED fixed-range success within this explicit family",
+      "law_geometry": "Same original strip family and ordered limits as DT2; no independent interacting-field surrogate.",
+      "paid_comparison": "Two exact Gaussian transfer moments, actual Gram conversion, Riemann-sum positive rate, inherited full fixed-b HS comparison.",
+      "controls": [
+        "U1 has the same obstruction",
+        "uniformly gapped coupled massive Gaussian",
+        "no claim against every finite-range ansatz or the Yang-Mills gap"
+      ],
+      "verification": "Positive rate integrals for L=0,1,2,3 and finite-b convergence at b=65536.",
+      "excluded_credit": [
+        "ETD39 generic vacuum deflation lower bound",
+        "mere repetition of fidelity multiplicativity"
+      ],
+      "next_obstacle": "Pay a joint beta/volume comparison and actual complete physical-time contraction on a three-dimensional spatial block with required electric sectors.",
+      "new_event_credit": 1,
+      "incoming_nonoverlap": "ETD40-BDR R4 uses root-identified disjoint theta cells without cross-cell spatial faces. Here the original strip shares an electric edge at every adjacent face; its exact covariance, finite-range correlated trial and extensive Gram mismatch do not tensorize by cells."
+    }
+  ],
+  "open_inputs": [
+    "No rate uniform in strip length for HS convergence; ordered limits cannot be exchanged.",
+    "No target three-dimensional spatial geometry, flat toron coverage, or winding electric-sector theorem.",
+    "No non-Abelian infrared discriminator: U1 also passes the strip contraction.",
+    "No external audit, Lean run, interval spectral certificate, or full Wilson Gibbs simulation."
+  ],
+  "incoming_deduplication_commit": "d40e0478e61623c76158b1da538c68f610002103",
+  "retained_independent_returns": 3
+}

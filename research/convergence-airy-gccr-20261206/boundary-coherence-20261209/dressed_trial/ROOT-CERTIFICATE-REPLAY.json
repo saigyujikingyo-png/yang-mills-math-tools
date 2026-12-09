@@ -1,0 +1,24 @@
+{
+  "status": "PASS",
+  "scope": "Same-team cold read and frozen-code replay; not an external independent audit; zero event credit",
+  "source_sha256": "4baf1b13d55861f1695e3da9e4139bee58ebf1febb4a55fc433baa097873730a",
+  "records": [
+    {
+      "beta": 16,
+      "cutoff": 40,
+      "full_routine_replay_matches_saved_record": true,
+      "independent_exact_margin_recompute_positive": true,
+      "trial_integer_nonnegativity": true,
+      "display_only_residual_upper": 0.038781938438632105
+    },
+    {
+      "beta": 64,
+      "cutoff": 80,
+      "full_routine_replay_matches_saved_record": true,
+      "independent_exact_margin_recompute_positive": true,
+      "trial_integer_nonnegativity": true,
+      "display_only_residual_upper": 0.030374806104238598
+    }
+  ],
+  "elapsed_seconds": 0.26851216800059774
+}

@@ -1,0 +1,139 @@
+{
+  "status": "PASS",
+  "floating": [
+    {
+      "beta": 4,
+      "cutoff": 34,
+      "lambda0_diagnostic": 0.12123089739352742,
+      "complete_second_ratio_diagnostic": 0.03911686912205952,
+      "neutral_rayleigh_fraction": 0.7372330129760255,
+      "heat_trial_rayleigh_fraction": 0.9948082034622033,
+      "trial_vacuum_overlap_squared_diagnostic": 0.9945981945236558,
+      "full_deflated_ratio_diagnostic": 0.044509337858528446,
+      "dephased_same_charge_rayleigh_fraction": 0.5771343922281016,
+      "coherence_l1_over_sqrt_beta": 0.6826858596195566,
+      "fusion_error": 4.163336342344337e-17,
+      "coherence_blocks": [
+        {
+          "block_width": 1,
+          "rayleigh_fraction": 0.5771343922281017
+        },
+        {
+          "block_width": 4,
+          "rayleigh_fraction": 0.9948068843731983
+        },
+        {
+          "block_width": 2,
+          "rayleigh_fraction": 0.962157221126736
+        }
+      ]
+    },
+    {
+      "beta": 16,
+      "cutoff": 58,
+      "lambda0_diagnostic": 0.08011048595751853,
+      "complete_second_ratio_diagnostic": 0.03118839881657896,
+      "neutral_rayleigh_fraction": 0.15189898924107642,
+      "heat_trial_rayleigh_fraction": 0.9997352662310321,
+      "trial_vacuum_overlap_squared_diagnostic": 0.999726883734059,
+      "full_deflated_ratio_diagnostic": 0.03145700415678608,
+      "dephased_same_charge_rayleigh_fraction": 0.25685814216745345,
+      "coherence_l1_over_sqrt_beta": 1.0522805684723904,
+      "fusion_error": 3.469446951953614e-18,
+      "coherence_blocks": [
+        {
+          "block_width": 1,
+          "rayleigh_fraction": 0.25685814216745345
+        },
+        {
+          "block_width": 4,
+          "rayleigh_fraction": 0.8887262262363264
+        },
+        {
+          "block_width": 4,
+          "rayleigh_fraction": 0.8887262262363264
+        }
+      ]
+    },
+    {
+      "beta": 64,
+      "cutoff": 106,
+      "lambda0_diagnostic": 0.07317925144087854,
+      "complete_second_ratio_diagnostic": 0.029840782809124295,
+      "neutral_rayleigh_fraction": 0.021169825866028866,
+      "heat_trial_rayleigh_fraction": 0.9999843491467311,
+      "trial_vacuum_overlap_squared_diagnostic": 0.9999838766650303,
+      "full_deflated_ratio_diagnostic": 0.02985660235779531,
+      "dephased_same_charge_rayleigh_fraction": 0.12775799877896007,
+      "coherence_l1_over_sqrt_beta": 1.206989004872346,
+      "fusion_error": 2.190088388420719e-17,
+      "coherence_blocks": [
+        {
+          "block_width": 1,
+          "rayleigh_fraction": 0.12775799877896013
+        },
+        {
+          "block_width": 4,
+          "rayleigh_fraction": 0.43465201730831043
+        },
+        {
+          "block_width": 8,
+          "rayleigh_fraction": 0.8354508863690262
+        }
+      ]
+    },
+    {
+      "beta": 256,
+      "cutoff": 202,
+      "lambda0_diagnostic": 0.07158705869295089,
+      "complete_second_ratio_diagnostic": 0.029536229292209303,
+      "neutral_rayleigh_fraction": 0.0027171159652198754,
+      "heat_trial_rayleigh_fraction": 0.9999990348368061,
+      "trial_vacuum_overlap_squared_diagnostic": 0.9999990060210747,
+      "full_deflated_ratio_diagnostic": 0.02953720404608233,
+      "dephased_same_charge_rayleigh_fraction": 0.06379604834314918,
+      "coherence_l1_over_sqrt_beta": 1.276905342353196,
+      "fusion_error": 1.734723475976807e-17,
+      "coherence_blocks": [
+        {
+          "block_width": 1,
+          "rayleigh_fraction": 0.0637960483431492
+        },
+        {
+          "block_width": 4,
+          "rayleigh_fraction": 0.24700619952530184
+        },
+        {
+          "block_width": 16,
+          "rayleigh_fraction": 0.8071126992968982
+        }
+      ]
+    }
+  ],
+  "rational": [
+    {
+      "beta": 16,
+      "cutoff": 40,
+      "bessel_enclosures": 83,
+      "core_entries": 1681,
+      "display_only": {
+        "mu_lower": 0.08008927800663716,
+        "omitted_hs_squared_upper": 1.6804562767209774e-74,
+        "hs_ratio_upper": 0.038781938438632105
+      },
+      "PASS": true
+    },
+    {
+      "beta": 64,
+      "cutoff": 80,
+      "bessel_enclosures": 163,
+      "core_entries": 6561,
+      "display_only": {
+        "mu_lower": 0.07317810612315191,
+        "omitted_hs_squared_upper": 2.701617656162968e-83,
+        "hs_ratio_upper": 0.030374806104238598
+      },
+      "PASS": true
+    }
+  ]
+}

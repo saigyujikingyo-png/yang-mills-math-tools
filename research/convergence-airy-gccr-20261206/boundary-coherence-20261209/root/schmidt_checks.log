@@ -1,0 +1,80 @@
+{
+  "status": "PASS",
+  "continuous_haar": {
+    "continuous_haar_cases": 24,
+    "haar_nodes_per_case": 14400,
+    "max_absolute_error": 1.567633670310875e-15,
+    "status": "FLOATING-DIAGNOSTIC"
+  },
+  "heat_rank": {
+    "status": "FLOATING-DIAGNOSTIC",
+    "rows": [
+      {
+        "beta": 16,
+        "fidelity": 0.95,
+        "optimal_integer_rank": 37,
+        "rank_over_beta_1_5": 0.578125,
+        "normalization_over_beta_1_5": 0.11116564650998155,
+        "entropy_minus_1_5_log_beta": -0.8735105744550671,
+        "u1_rank": 7,
+        "u1_rank_over_sqrt_beta": 1.75,
+        "u1_entropy_minus_half_log_beta": 0.5525045575047409,
+        "coefficient_cutoff": 48
+      },
+      {
+        "beta": 64,
+        "fidelity": 0.95,
+        "optimal_integer_rank": 278,
+        "rank_over_beta_1_5": 0.54296875,
+        "normalization_over_beta_1_5": 0.0973622811395848,
+        "entropy_minus_1_5_log_beta": -0.8735105744550662,
+        "u1_rank": 14,
+        "u1_rank_over_sqrt_beta": 1.75,
+        "u1_entropy_minus_half_log_beta": 0.5525045575047414,
+        "coefficient_cutoff": 96
+      },
+      {
+        "beta": 256,
+        "fidelity": 0.95,
+        "optimal_integer_rank": 2227,
+        "rank_over_beta_1_5": 0.543701171875,
+        "normalization_over_beta_1_5": 0.09418804361380421,
+        "entropy_minus_1_5_log_beta": -0.8735105744550662,
+        "u1_rank": 27,
+        "u1_rank_over_sqrt_beta": 1.6875,
+        "u1_entropy_minus_half_log_beta": 0.5525045575047414,
+        "coefficient_cutoff": 192
+      },
+      {
+        "beta": 1024,
+        "fidelity": 0.95,
+        "optimal_integer_rank": 17738,
+        "rank_over_beta_1_5": 0.54132080078125,
+        "normalization_over_beta_1_5": 0.09341078787055819,
+        "entropy_minus_1_5_log_beta": -0.873510574455068,
+        "u1_rank": 53,
+        "u1_rank_over_sqrt_beta": 1.65625,
+        "u1_entropy_minus_half_log_beta": 0.5525045575047405,
+        "coefficient_cutoff": 384
+      },
+      {
+        "beta": 4096,
+        "fidelity": 0.95,
+        "optimal_integer_rank": 141917,
+        "rank_over_beta_1_5": 0.5413703918457031,
+        "normalization_over_beta_1_5": 0.09321747820457955,
+        "entropy_minus_1_5_log_beta": -0.8735105744550662,
+        "u1_rank": 106,
+        "u1_rank_over_sqrt_beta": 1.65625,
+        "u1_entropy_minus_half_log_beta": 0.5525045575047409,
+        "coefficient_cutoff": 768
+      }
+    ],
+    "analytic_rank_constant": 0.5412364705076653,
+    "analytic_normalization_constant": 0.09315313058931812,
+    "analytic_entropy_constant": -0.8735105744550675,
+    "scope": "explicit heat trial; entropy not transferred to actual vacuum"
+  },
+  "new_events_from_checks": 0,
+  "source_sha256": "a55b36f18dcd0dc91ddf9fb962f7a1f6e58f60a9f952cce604405159a5b743fe"
+}

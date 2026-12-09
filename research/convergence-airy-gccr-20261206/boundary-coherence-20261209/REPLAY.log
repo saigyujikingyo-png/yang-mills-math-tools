@@ -1,0 +1,132 @@
+{
+  "status": "PASS",
+  "date": "2026-12-09",
+  "programs": 5,
+  "comparison": {
+    "excluded_fields": [
+      "elapsed_seconds"
+    ],
+    "float_relative_tolerance": 1e-09,
+    "float_absolute_tolerance": 1e-10,
+    "exact_rational_integer_string_fields": "exact equality required"
+  },
+  "scope": "same-team frozen replay; zero new research events; not independent outside review",
+  "records": [
+    {
+      "id": "root_certificate",
+      "source": "root/checks.py",
+      "source_sha256": "4baf1b13d55861f1695e3da9e4139bee58ebf1febb4a55fc433baa097873730a",
+      "executed_command": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+        "checks.py"
+      ],
+      "actual_cwd": "/tmp/boundary_coherence_replay_ys67rdxb/root_certificate",
+      "portable_command": "python checks.py ",
+      "exit_code": 0,
+      "stderr_empty": true,
+      "result_status": "PASS",
+      "source_unchanged": true,
+      "frozen_result_sha256": "460e3ebf3eeac85c5c316fb906da85a24d2d77693990d5143879f3e7d5e3d214",
+      "replay_result_sha256": "460e3ebf3eeac85c5c316fb906da85a24d2d77693990d5143879f3e7d5e3d214",
+      "result_byte_identical": true,
+      "result_equal_after_only_elapsed_exclusion": true,
+      "floating_entries_different_within_declared_tolerance": 0,
+      "exact_nonfloating_entries_equal": true,
+      "elapsed_seconds": 0.5755583899990597,
+      "log_prefix": "replay_logs/root_certificate"
+    },
+    {
+      "id": "root_schmidt",
+      "source": "root/check_schmidt.py",
+      "source_sha256": "a55b36f18dcd0dc91ddf9fb962f7a1f6e58f60a9f952cce604405159a5b743fe",
+      "executed_command": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+        "check_schmidt.py"
+      ],
+      "actual_cwd": "/tmp/boundary_coherence_replay_ys67rdxb/root_schmidt",
+      "portable_command": "python check_schmidt.py ",
+      "exit_code": 0,
+      "stderr_empty": true,
+      "result_status": "PASS",
+      "source_unchanged": true,
+      "frozen_result_sha256": "fda50baf7495084561681911592b4bedbf2e55d2c74e44e87579d3651eb6e1e1",
+      "replay_result_sha256": "89aafc99461f1fec7137ddea57ed9a6ce1f8b980317dc6bd9063aed74840072a",
+      "result_byte_identical": false,
+      "result_equal_after_only_elapsed_exclusion": false,
+      "floating_entries_different_within_declared_tolerance": 1,
+      "exact_nonfloating_entries_equal": true,
+      "elapsed_seconds": 0.7607606280034815,
+      "log_prefix": "replay_logs/root_schmidt"
+    },
+    {
+      "id": "dressed_strip",
+      "source": "dressed_trial/checks.py",
+      "source_sha256": "0bcbd358a27f4c170245f558a3364edf76fd558d8a68dcd6745978a037ae9d53",
+      "executed_command": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+        "checks.py",
+        "--full"
+      ],
+      "actual_cwd": "/tmp/boundary_coherence_replay_ys67rdxb/dressed_strip",
+      "portable_command": "python checks.py --full",
+      "exit_code": 0,
+      "stderr_empty": true,
+      "result_status": "PASS",
+      "source_unchanged": true,
+      "frozen_result_sha256": "1b6b1f34a3380f7d2633a7559a37fc2684cbbfc0fcbb9c067136bd847383cf6d",
+      "replay_result_sha256": "470aadf2c828fc9a72b487ed68ab4a3dc65768269c07c8a70df9a35c221aa76a",
+      "result_byte_identical": false,
+      "result_equal_after_only_elapsed_exclusion": false,
+      "floating_entries_different_within_declared_tolerance": 1,
+      "exact_nonfloating_entries_equal": true,
+      "elapsed_seconds": 11.079111784998531,
+      "log_prefix": "replay_logs/dressed_strip"
+    },
+    {
+      "id": "ir_phase",
+      "source": "ir_obstruction/checks.py",
+      "source_sha256": "38d89eb6920713b24809f05e3dbb512421554cdda31143a9b782ffdf5534d37b",
+      "executed_command": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+        "checks.py"
+      ],
+      "actual_cwd": "/tmp/boundary_coherence_replay_ys67rdxb/ir_phase",
+      "portable_command": "python checks.py ",
+      "exit_code": 0,
+      "stderr_empty": true,
+      "result_status": "PASS",
+      "source_unchanged": true,
+      "frozen_result_sha256": "53b433fdac79dc0fdccf3be6996453de0ad7d45f934cf455a229bbcf16563cf3",
+      "replay_result_sha256": "53b433fdac79dc0fdccf3be6996453de0ad7d45f934cf455a229bbcf16563cf3",
+      "result_byte_identical": true,
+      "result_equal_after_only_elapsed_exclusion": true,
+      "floating_entries_different_within_declared_tolerance": 0,
+      "exact_nonfloating_entries_equal": true,
+      "elapsed_seconds": 4.1494876450015,
+      "log_prefix": "replay_logs/ir_phase"
+    },
+    {
+      "id": "chiral_variance",
+      "source": "source_variance/check_source_variance.py",
+      "source_sha256": "b66e3198d61e7bed4acb600f70eeee77f8a5bf12bea4693cba7d9b4deaa7be26",
+      "executed_command": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+        "check_source_variance.py"
+      ],
+      "actual_cwd": "/tmp/boundary_coherence_replay_ys67rdxb/chiral_variance",
+      "portable_command": "python check_source_variance.py ",
+      "exit_code": 0,
+      "stderr_empty": true,
+      "result_status": "PASS if all assertions return; PROVED-DRAFT math, numerical diagnostics only",
+      "source_unchanged": true,
+      "frozen_result_sha256": "c31d3867d927e0eca0681a0af02a1003d99501c1140c504b2688418d9ad27435",
+      "replay_result_sha256": "e15c6d02f49908ae3ecef864110115aed28d8b2040f9a158e82e393b6cf015c1",
+      "result_byte_identical": false,
+      "result_equal_after_only_elapsed_exclusion": true,
+      "floating_entries_different_within_declared_tolerance": 0,
+      "exact_nonfloating_entries_equal": true,
+      "elapsed_seconds": 1.0862346889989567,
+      "log_prefix": "replay_logs/chiral_variance"
+    }
+  ]
+}

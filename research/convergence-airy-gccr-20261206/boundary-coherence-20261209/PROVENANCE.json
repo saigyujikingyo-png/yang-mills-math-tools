@@ -1,0 +1,70 @@
+{
+  "date": "2026-12-09",
+  "round": "ETD41-BCV",
+  "repository": "saigyujikingyo-png/yang-mills-math-tools",
+  "shared_branch": "research/convergence-airy-gccr-20261206",
+  "isolated_branch": "research/boundary-coherence-20261209",
+  "initial_live_base": "e1a424c19cc205fcf4473c560eec08178b52f046",
+  "late_integrated_base": "d40e0478e61623c76158b1da538c68f610002103",
+  "historical_and_read_commit_locators": [
+    "094a60def8d14c8641e63a2523b0500aad5c732c",
+    "09a6e00cb4e0a00bf80f17fb86662e703b468a88",
+    "8a5d803433479bc1efd0893db475fa0bc1575880",
+    "e1a424c19cc205fcf4473c560eec08178b52f046",
+    "379d88ab860c9cfe90062f938a9e54e7a975316b",
+    "d40e0478e61623c76158b1da538c68f610002103"
+  ],
+  "read_scope_note": "Prior ETD26/27 hashes are user-supplied history, not fresh full reads in this round. Fresh exact scopes are in SOURCES and CONCURRENT-INTEGRATION.",
+  "public_lab_scope_reads": [
+    {
+      "lab": "OpenAI",
+      "repo": "openai/math",
+      "ref": "231fff3d84657fd4e36282e32c099d048bbe6b68",
+      "path": "lean/docs/119.md",
+      "encoding": "utf-8",
+      "sha": "e8de61a6f182c52430a35f4792c84eba2b14e08d",
+      "display_url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/docs/119.md",
+      "display_title": "119.md"
+    },
+    {
+      "lab": "Anthropic",
+      "repo": "anthropics/formal-math",
+      "ref": "6bb031d7ecd6f25331359cd20e5d4333f389da9b",
+      "path": "README.md",
+      "encoding": "utf-8",
+      "sha": "21c51be7e9ba369f673b7c296974a3b1c3870602",
+      "display_url": "https://github.com/anthropics/formal-math/blob/6bb031d7ecd6f25331359cd20e5d4333f389da9b/README.md",
+      "display_title": "README.md"
+    },
+    {
+      "lab": "DeepMind",
+      "repo": "google-deepmind/superhuman",
+      "ref": "cec5818b73529a492d37c2cdc09e45d21dd368a0",
+      "path": "aletheia/README.md",
+      "encoding": "utf-8",
+      "sha": "9b9cf60ca3c63b00590ae494c95c9a8892b99652",
+      "display_url": "https://github.com/google-deepmind/superhuman/blob/cec5818b73529a492d37c2cdc09e45d21dd368a0/aletheia/README.md",
+      "display_title": "README.md"
+    }
+  ],
+  "scispace_discovery": true,
+  "external_model_execution": false,
+  "review_type": "same-team cold reads, not external independent audit",
+  "scientific_programs": [
+    "root/checks.py",
+    "root/check_schmidt.py",
+    "dressed_trial/checks.py",
+    "ir_obstruction/checks.py",
+    "source_variance/check_source_variance.py"
+  ],
+  "exact_acceptance": "BC1 beta16,64 Fraction plus192bit outward grid and analytic all-character tail; integer coefficient vectors retained in checks.json",
+  "runtime": {
+    "python": "3.12.16",
+    "numpy": "2.3.5",
+    "scipy": "1.17.0",
+    "sympy": "1.14.0"
+  },
+  "initial_collaboration_comment": "https://github.com/saigyujikingyo-png/yang-mills-math-tools/pull/1#issuecomment-7537605285",
+  "main_observed": "c405a2a3e3aa0c7f2a4576520ba44f5e3c173ab3",
+  "mass_gap_status": "OPEN"
+}

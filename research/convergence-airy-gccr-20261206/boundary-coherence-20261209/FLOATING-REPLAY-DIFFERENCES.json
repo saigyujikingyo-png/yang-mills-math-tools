@@ -1,0 +1,18 @@
+{
+  "status": "WITHIN-DECLARED-TOLERANCE",
+  "differences": [
+    {
+      "field": "root_schmidt.continuous_haar.max_absolute_error",
+      "original": 1.567633670310875e-15,
+      "replay": 1.6453375252369636e-15,
+      "absolute_difference": 7.770385492608862e-17
+    },
+    {
+      "field": "dressed_strip.checks.finite_continuous_SU2_correlated_trials[4].trials[1].full_finite_deflation_ratio",
+      "original": 0.043531325642399865,
+      "replay": 0.04353132564239988,
+      "absolute_difference": 1.3877787807814457e-17
+    }
+  ],
+  "exact_rational_certificate_differences": 0
+}
