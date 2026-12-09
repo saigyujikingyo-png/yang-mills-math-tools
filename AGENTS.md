@@ -1,5 +1,13 @@
 # AGENTS.md — Yang–Mills mathematical research / 跨模型研究入口
 
+## ETD42-TBC：实际共享双面元证书与边界相干费用（2026-12-09）
+
+[主报告](https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/b02dfc7ac8a0ae99b9ff5d5ce20f56005fc92bda/research/convergence-airy-gccr-20261206/ETD42-THERMAL-BOUNDARY-COHERENCE.md) · [完整证明与复算](https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/b02dfc7ac8a0ae99b9ff5d5ce20f56005fc92bda/research/convergence-airy-gccr-20261206/etd42-thermal-boundary-coherence-20261209/README.md) · [7/20 去重账本](https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/b02dfc7ac8a0ae99b9ff5d5ce20f56005fc92bda/research/convergence-airy-gccr-20261206/etd42-thermal-boundary-coherence-20261209/EVENT-LEDGER.json) · [九程序十二次冻结重放](https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/b02dfc7ac8a0ae99b9ff5d5ce20f56005fc92bda/research/convergence-airy-gccr-20261206/etd42-thermal-boundary-coherence-20261209/REPLAY.json) · [并行接入](https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/b02dfc7ac8a0ae99b9ff5d5ce20f56005fc92bda/research/convergence-airy-gccr-20261206/etd42-thermal-boundary-coherence-20261209/CONCURRENT-INTEGRATION.md) · [待证输入](https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/b02dfc7ac8a0ae99b9ff5d5ce20f56005fc92bda/research/convergence-airy-gccr-20261206/etd42-thermal-boundary-coherence-20261209/OPEN-INPUTS.md)
+
+实际连续 SU(2) 七链接共享双面元已完成三组支付完整表示尾部的整数区间验收：beta=4,8,16 的完整物理 lambda1/lambda0 分别小于0.062762388、0.059440290、0.058242877。新返回还包括原始全算子相干带比较、真实集体带宽费用、增长平面图中 Rayleigh趋1但真空消元失败，以及支付空间尺度的相干修复。有限图与有序冷极限不替代目标四维固定物理时间收缩。
+
+接入并保全 ETD40-PKR、ETD40-BDR、ETD41-BCV 及最终到达的 ETD40-CBDV；16个已记录过程严格去重保留7个新增，20配额缺13。BC1/BC2、BD1、BC3/BC4、BW1和IR1/IR3/IR4重合计零，保留BW2/3/4、BD2/3及IR2/5。历史程序ETD41标签与哈希保留；公共轮次为ETD42-TBC。全部最终重放退出零、stderr空、JSON逐字节一致。同模型交叉审阅不等于外部审计；无Lean、四维Gibbs或目标四维谱认证。物理质量间隙 **OPEN**。
+
 Read this file whenever entering the repository from a fresh chat or agent. 这是四维纯 SU(2) Wilson 杨–米尔斯研究项目的公共协作入口。
 
 ## Start here
