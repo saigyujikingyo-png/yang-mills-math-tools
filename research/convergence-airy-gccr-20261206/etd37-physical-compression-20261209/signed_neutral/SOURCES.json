@@ -1,0 +1,86 @@
+{
+  "recorded_utc": "2026-12-09T00:51:30.632879+00:00",
+  "sources": [
+    {
+      "id": "BE2021",
+      "title": "Transportation inequalities for Markov kernels and their applications",
+      "authors": "Fabrice Baudoin; Nathaniel Eldredge",
+      "version": "arXiv:2004.02050v4, 23 March 2021",
+      "url": "https://arxiv.org/pdf/2004.02050",
+      "proof_read": "Section 3.2, Theorem 3.4 complete proof and Theorem 3.7 RPI/HKC equivalence with Lemma 3.8; printed pp.8-11. HPI implication omitted by paper is not imported.",
+      "tool_refs": [
+        "turn400005491view0",
+        "turn738246311view0",
+        "turn738246311view1",
+        "turn738246311view2"
+      ],
+      "scispace": "https://scispace.com/papers/transportation-inequalities-for-markov-kernels-and-their-164e34yf9g",
+      "mechanism": "Center the true conditional expectation and retain positive-kernel variance. Wilson score bound and complete energy-window form are rederived.",
+      "not_imported": "Curvature, diffusion estimates, dimension-free original Wilson gap, and heat-kernel physical time equivalence."
+    },
+    {
+      "id": "Pollard2012",
+      "title": "A note on insufficiency and the preservation of Fisher information",
+      "authors": "David Pollard",
+      "version": "arXiv:1107.3797v2, 20 April 2012",
+      "url": "https://arxiv.org/pdf/1107.3797",
+      "proof_read": "Theorem 7 pp.5-6 and Section 5 complete proof pp.8-11, including conditional score and orthogonal information decomposition.",
+      "tool_refs": [
+        "turn658056019view0",
+        "turn845077821view0",
+        "turn845077821view1"
+      ],
+      "scispace": "https://scispace.com/papers/a-note-on-insufficiency-and-the-preservation-of-fisher-89glss128f",
+      "mechanism": "Observed score is conditional expectation of full score; Fisher matrix splits into retained and missing positive covariance.",
+      "not_imported": "Sufficiency, positive quotient metric eigenvalue or any physical correlation bound."
+    },
+    {
+      "id": "DS1984",
+      "title": "Ultracontractivity and the heat kernel for Schrodinger operators and Dirichlet Laplacians",
+      "authors": "E. B. Davies; B. Simon",
+      "version": "J. Funct. Anal. 59 (1984) 335-395",
+      "url": "https://math.caltech.edu/SimonPapers/173.pdf",
+      "proof_read": "Lemma 2.1 and Theorems 3.1-3.2 with complete proofs; printed pp.339-347. Ground-state unitary and positive-kernel source domination.",
+      "tool_refs": [
+        "turn449067534view0",
+        "turn153817814view0",
+        "turn153817814view1"
+      ],
+      "scispace_discovery": "Query returned related intrinsic-ultracontractivity papers; exact original located through author-hosted web source.",
+      "mechanism": "Use actual ground-state-transformed positive kernel to dominate complete source forms. New bounded-field Perron row and restricted local weight bounds are proved directly.",
+      "not_imported": "Global intrinsic ultracontractivity, bounded heat trace, or Schrodinger-domain/ellipticity assumptions."
+    },
+    {
+      "id": "Hedberg1972",
+      "title": "On certain convolution inequalities",
+      "authors": "Lars Inge Hedberg",
+      "version": "Proc. Amer. Math. Soc. 36 (1972) 505-510; DOI 10.1090/S0002-9939-1972-0312232-4",
+      "url": "https://doi.org/10.1090/S0002-9939-1972-0312232-4",
+      "read_url": "https://www.scribd.com/document/357713223/On-Certain-Convolution-Inequalities",
+      "proof_read": "Original paper scan/OCR mirror: preliminary dyadic lemma and complete proof of Theorem 1, pp.505-506, lines89-127 of retrieved mirror. Original AMS PDF retrieval failed; no unseen PDF asserted.",
+      "tool_refs": [
+        "turn631446911view0",
+        "turn385293409search0"
+      ],
+      "scispace": "https://scispace.com/papers/on-certain-convolution-inequalities-2hlt8v7w58",
+      "mechanism": "Split small-energy bounded region from singular tail and optimize the threshold.",
+      "not_imported": "Convolution kernel hypotheses or the stated Euclidean Sobolev theorem; the true-row weighted form is derived directly."
+    },
+    {
+      "id": "Moser1965",
+      "title": "On the volume elements on a manifold",
+      "authors": "Jurgen Moser",
+      "version": "Trans. Amer. Math. Soc. 120 (1965) 286-294",
+      "url": "https://abel.math.harvard.edu/~dafr/M392C-2018-MorseTheory/Readings/Moser.pdf",
+      "proof_read": "Entire 9-page text retrieved; used Theorem 2 alternate proof pp.292-293, equations11-12 and flow/volume-form derivative.",
+      "tool_refs": [
+        "turn342519086view0"
+      ],
+      "scispace_discovery": "Query returned follow-up works citing the original; original located via university-hosted PDF.",
+      "mechanism": "Differentiate the transported true volume form along a complete smooth flow; retain divergence and density change.",
+      "not_imported": "An unpriced volume-preserving map, prescribed global parity change, or global signed cancellation."
+    }
+  ],
+  "source_refresh": "Shared three-lab refresh is owned by root and counts zero. No external model invocation.",
+  "primary_scope": "All mathematical imports are original authors papers or public mirrors of original papers; discovery abstracts are not proof."
+}

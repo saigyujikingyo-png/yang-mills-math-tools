@@ -1,0 +1,124 @@
+{
+  "public_round": "ETD38",
+  "working_round": "ETD37-PHYSICAL-COMPRESSION20",
+  "track": "source_dynamics",
+  "baseline": "fec2cdf76673dd65e90b7c738928c70026acb23c",
+  "late_intake_head": "1bdbe96",
+  "late_intake_proof": "4c4a477a",
+  "events": [
+    {
+      "id": "SD1",
+      "trigger_utc": "2026-12-09T00:29:21.062216+00:00",
+      "trigger_precedes_retrieval": true,
+      "named_obstacle": "kinetic images do not bound physical wavefunction gradients",
+      "primary_read": [
+        "IMS Appendix C Theorem C.1"
+      ],
+      "proof_read_locations": "SOURCE-INDEX.md",
+      "substantive_return": "weighted IMS plus raw Perron cancellation yields per-edge O(beta) full physical-window Sobolev budget",
+      "proof_file": "SD1-KINETIC-TO-PHYSICAL-SOBOLEV.md",
+      "status": "PROVED-DRAFT",
+      "proposed_new_event_credit": 1,
+      "next_obstacle": "SD2",
+      "verification": "checks.py; checks.json; checks.log",
+      "late_dedup": "LATE-ETD36-LER-DEDUP.md"
+    },
+    {
+      "id": "SD2",
+      "trigger_utc": "2026-12-09T00:32:52.536720+00:00",
+      "trigger_precedes_retrieval": true,
+      "named_obstacle": "linear entropy spends beta per edge",
+      "primary_read": [
+        "Sphere interpolation Proposition 7 complete proof"
+      ],
+      "proof_read_locations": "SOURCE-INDEX.md",
+      "substantive_return": "nonlinear sphere Sobolev pays explicit local Haar entropy O(|S| log beta) for actual full-window state marginals",
+      "proof_file": "SD2-NONLINEAR-PHYSICAL-SOURCE-ENTROPY.md",
+      "status": "PROVED-DRAFT",
+      "proposed_new_event_credit": 1,
+      "next_obstacle": "SD3",
+      "verification": "checks.py; checks.json; checks.log",
+      "late_dedup": "LATE-ETD36-LER-DEDUP.md"
+    },
+    {
+      "id": "SD3",
+      "trigger_utc": "2026-12-09T00:33:37.911649+00:00",
+      "trigger_precedes_retrieval": true,
+      "named_obstacle": "Haar rarity cannot pay actual magnetic curvature occupation",
+      "primary_read": [
+        "Douglas Theorem 1 complete proof"
+      ],
+      "proof_read_locations": "SOURCE-INDEX.md",
+      "substantive_return": "actual magnetic coupling congruence gives exponential source matrix law with displayed Perron ratio",
+      "proof_file": "SD3-MAGNETIC-TILT-SOURCE-WINDOW.md",
+      "status": "PROVED-DRAFT",
+      "proposed_new_event_credit": 1,
+      "next_obstacle": "SD4",
+      "verification": "checks.py; checks.json; checks.log",
+      "late_dedup": "LATE-ETD36-LER-DEDUP.md"
+    },
+    {
+      "id": "SD4",
+      "trigger_utc": "2026-12-09T00:34:19.716957+00:00",
+      "trigger_precedes_retrieval": true,
+      "named_obstacle": "tilted Perron ratio remains unpaid",
+      "primary_read": [
+        "Faria VI.2 Theorem 1 proof",
+        "Luescher II.B/II.C Propositions 1/2"
+      ],
+      "proof_read_locations": "SOURCE-INDEX.md",
+      "substantive_return": "matched original periodic free-energy bounds pay exp(K0 V_s) and remove log-beta volume loss",
+      "proof_file": "SD4-PAID-PHYSICAL-MAGNETIC-OCCUPATION.md",
+      "status": "PROVED-DRAFT",
+      "proposed_new_event_credit": 1,
+      "next_obstacle": "SD5",
+      "verification": "checks.py; checks.json; checks.log",
+      "late_dedup": "LATE-ETD36-LER-DEDUP.md"
+    },
+    {
+      "id": "SD5",
+      "trigger_utc": "2026-12-09T00:35:37.130664+00:00",
+      "trigger_precedes_retrieval": true,
+      "named_obstacle": "global ratio spends full volume on local sources",
+      "primary_read": [
+        "Biskup 5.3 Theorem 5.2 full proof",
+        "Faria VI.5 multireflection proof"
+      ],
+      "proof_read_locations": "SOURCE-INDEX.md",
+      "substantive_return": "source-free Wilson reflections pay arbitrary selected blocks and joint full-window source occupation with one theta price",
+      "proof_file": "SD5-LOCAL-JOINT-PHYSICAL-OCCUPATION.md",
+      "status": "PROVED-DRAFT",
+      "proposed_new_event_credit": 1,
+      "next_obstacle": "OPEN-SIGNED-TRANSPORT",
+      "verification": "checks.py; checks.json; checks.log",
+      "late_dedup": "LATE-ETD36-LER-DEDUP.md"
+    }
+  ],
+  "proposed_count": 5,
+  "final_adjudication": "root",
+  "zero_credit": [
+    "incoming TC1 all-physical mean-energy source admission",
+    "incoming TC1 four-staple Gram identity",
+    "incoming TC2 window thermal envelope",
+    "incoming TC6 thermal entropy and binary event adapter",
+    "incoming TC5 Maxwell control",
+    "inherited kinetic tilt",
+    "inherited closing-tree bound",
+    "checks",
+    "same-team reviews",
+    "source refresh"
+  ],
+  "open": [
+    "transported signed posterior source not proved admitted",
+    "neutral physical mixing",
+    "physical mass gap",
+    "full continuum source-spectrum matching",
+    "spatial extension"
+  ],
+  "limitations": [
+    "SD4/SD5 untwisted only",
+    "SD4/SD5 inherited closing-tree PROVED-DRAFT dependency",
+    "strict-window MGF not arbitrary mean-energy MGF",
+    "spatial four-staple, not all temporal six-staple variables"
+  ]
+}

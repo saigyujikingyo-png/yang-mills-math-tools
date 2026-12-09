@@ -1,0 +1,166 @@
+{
+  "status": "PASS",
+  "scope": "exact finite algebra plus 65-digit continuous diagnostics; no interval/Lean/4D Gibbs claim",
+  "exact_counts": {
+    "rational_assertions": 17178,
+    "singlet_contractions": 12
+  },
+  "u1_actual_continuous_control": [
+    {
+      "beta": "0.25",
+      "N": 40,
+      "diagonal": "1.0004733611117916145",
+      "off_diagonal": "0.9997633194441363428",
+      "tail_majorant": "1.1753429e-346",
+      "triangle_product": "-3.5771990137863643923e-10"
+    },
+    {
+      "beta": "1.0",
+      "N": 40,
+      "diagonal": "1.0796767953563376758",
+      "off_diagonal": "0.96016188431292227173",
+      "tail_majorant": "2.7221336e-248",
+      "triangle_product": "-0.0015111224678761573711"
+    },
+    {
+      "beta": "2.0",
+      "N": 40,
+      "diagonal": "1.4909609643229587165",
+      "off_diagonal": "0.75474707690848486663",
+      "tail_majorant": "6.5049053e-200",
+      "triangle_product": "-0.17156011762682071549"
+    },
+    {
+      "beta": "4.0",
+      "N": 40,
+      "diagonal": "2.3362803213912788818",
+      "off_diagonal": "0.35466758794327551861",
+      "tail_majorant": "3.3488017e-153",
+      "triangle_product": "-0.34715294742792348918"
+    },
+    {
+      "beta": "8.0",
+      "N": 40,
+      "diagonal": "3.4393739847082251477",
+      "off_diagonal": "0.059454108789349759297",
+      "tail_majorant": "1.1914272e-109",
+      "triangle_product": "-0.0081145573793424381098"
+    },
+    {
+      "beta": "16.0",
+      "N": 40,
+      "diagonal": "4.9419767080780006611",
+      "off_diagonal": "0.0011654308293507500971",
+      "tail_majorant": "1.2841991e-71",
+      "triangle_product": "-1.9092126528261889403e-7"
+    },
+    {
+      "beta": "32.0",
+      "N": 52,
+      "diagonal": "7.0404235663431695585",
+      "off_diagonal": "3.1259802967513297074e-7",
+      "tail_majorant": "9.5397225e-67",
+      "triangle_product": "-1.0659946252955678924e-17"
+    }
+  ],
+  "massive_gaussian_control": [
+    {
+      "rho": "0.25",
+      "dimension": 1,
+      "exact_physical_signed_norm": "0.25",
+      "uncertainty_upper_bound": "0.968245836551854221294816"
+    },
+    {
+      "rho": "0.25",
+      "dimension": 10,
+      "exact_physical_signed_norm": "0.25",
+      "uncertainty_upper_bound": "0.72419643402099609375"
+    },
+    {
+      "rho": "0.25",
+      "dimension": 100,
+      "exact_physical_signed_norm": "0.25",
+      "uncertainty_upper_bound": "0.0396792833732477181654153"
+    },
+    {
+      "rho": "0.5",
+      "dimension": 1,
+      "exact_physical_signed_norm": "0.5",
+      "uncertainty_upper_bound": "0.866025403784438646763723"
+    },
+    {
+      "rho": "0.5",
+      "dimension": 10,
+      "exact_physical_signed_norm": "0.5",
+      "uncertainty_upper_bound": "0.2373046875"
+    },
+    {
+      "rho": "0.5",
+      "dimension": 100,
+      "exact_physical_signed_norm": "0.5",
+      "uncertainty_upper_bound": "0.000000566321656426937624665115"
+    },
+    {
+      "rho": "0.75",
+      "dimension": 1,
+      "exact_physical_signed_norm": "0.75",
+      "uncertainty_upper_bound": "0.661437827766147647625404"
+    },
+    {
+      "rho": "0.75",
+      "dimension": 10,
+      "exact_physical_signed_norm": "0.75",
+      "uncertainty_upper_bound": "0.01602840423583984375"
+    },
+    {
+      "rho": "0.75",
+      "dimension": 100,
+      "exact_physical_signed_norm": "0.75",
+      "uncertainty_upper_bound": "1.11918754370940355699977e-18"
+    }
+  ],
+  "su2_magnetic_commutator_control": [
+    {
+      "beta": "0.5",
+      "positive_series_cutoff_diagnostic": 60,
+      "f0_partial": "1.015730795896167482531",
+      "f1_partial": "0.1266664319793128566155",
+      "analytic_normalized_commutator_lower_bound": "0.04731965489801850490226"
+    },
+    {
+      "beta": "1.0",
+      "positive_series_cutoff_diagnostic": 60,
+      "f0_partial": "1.064368424399023638928",
+      "f1_partial": "0.2642126612988353151889",
+      "analytic_normalized_commutator_lower_bound": "0.03792107550165736812956"
+    },
+    {
+      "beta": "2.0",
+      "positive_series_cutoff_diagnostic": 60,
+      "f0_partial": "1.28800133143988534842",
+      "f1_partial": "0.6379181986584363740457",
+      "analytic_normalized_commutator_lower_bound": "0.01436205606484024509548"
+    },
+    {
+      "beta": "4.0",
+      "positive_series_cutoff_diagnostic": 60,
+      "f0_partial": "2.891722914038549731189",
+      "f1_partial": "2.781463976325253211544",
+      "analytic_normalized_commutator_lower_bound": "0.001860261459547158373902"
+    },
+    {
+      "beta": "8.0",
+      "positive_series_cutoff_diagnostic": 60,
+      "f0_partial": "45.5999221678971588571",
+      "f1_partial": "65.93118589510146175945",
+      "analytic_normalized_commutator_lower_bound": "0.00008397682746991072062741"
+    },
+    {
+      "beta": "16.0",
+      "positive_series_cutoff_diagnostic": 60,
+      "f0_partial": "43298.25034684355549145",
+      "f1_partial": "74487.41772983345093773",
+      "analytic_normalized_commutator_lower_bound": "0.000002072390844120580088205"
+    }
+  ]
+}

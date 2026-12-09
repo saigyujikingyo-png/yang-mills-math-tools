@@ -1,0 +1,360 @@
+{
+  "started_utc": "2026-12-09T01:02:20.702187+00:00",
+  "status": "mathematical drafts with exact algebra and floating actual-Wilson diagnostics",
+  "fusion_and_rank": {
+    "exact_admissible_fusion_budgets": 9050,
+    "minimum_exact_margin": "0",
+    "singlet_ranks": [
+      {
+        "irrep_dimension": 1,
+        "operator_schmidt_rank": 1
+      },
+      {
+        "irrep_dimension": 2,
+        "operator_schmidt_rank": 4
+      },
+      {
+        "irrep_dimension": 3,
+        "operator_schmidt_rank": 9
+      },
+      {
+        "irrep_dimension": 4,
+        "operator_schmidt_rank": 16
+      },
+      {
+        "irrep_dimension": 5,
+        "operator_schmidt_rank": 25
+      }
+    ]
+  },
+  "actual_lattice_recoupling_witness": {
+    "commutator_squared_exact": "3/16",
+    "path_edge_count": 14,
+    "admissible_vertices": 12,
+    "full_magnetic_witness": "<M^-1 psi0,(A_seq-A_seq*)M^-1 psi1>=c1(beta)^14 sqrt(3)/4"
+  },
+  "compatible_casimirs": {
+    "exact_compatible_casimir_pairs": 4,
+    "exact_physical_complement_identities": 14,
+    "physical_four_half_spin_dimension": 2
+  },
+  "spatial_geometry": {
+    "original_cubic_vertices": 216,
+    "original_links": 648,
+    "hierarchy_nodes": 255,
+    "distinct_local_charge_conditions": 1176,
+    "maximum_per_vertex_conditions": 8,
+    "all_nontrivial_incident_masks": 62,
+    "crossing_face_counts": {
+      "4": 12,
+      "8": 18,
+      "6": 32
+    }
+  },
+  "actual_single_square_halo": [
+    {
+      "beta": 1.0,
+      "cutoff_J": 2,
+      "polynomial_degree_D": 8,
+      "nonzero_actual_cross_residual_norm": 4.825363074131421e-07,
+      "eta_poisson": 0.0002374473282611617,
+      "relative_high_charge_allowance": 0.8908987181403393,
+      "relative_error_gram_min_eigenvalue": 1.0512308844827438e-13,
+      "beyond_exact_halo_max_abs": 6.354968332491025e-41,
+      "omitted_kinetic_norm_allowance": "positive; below floating exponent range",
+      "log_omitted_kinetic_norm_allowance": -1354.9548060474492,
+      "scope": "actual continuous single-square magnetic multiplication; floating diagnostics"
+    },
+    {
+      "beta": 4.0,
+      "cutoff_J": 5,
+      "polynomial_degree_D": 20,
+      "nonzero_actual_cross_residual_norm": 8.610076865528596e-07,
+      "eta_poisson": 9.396790369174221e-05,
+      "relative_high_charge_allowance": 0.7071067811865476,
+      "relative_error_gram_min_eigenvalue": 5.714164187732751e-17,
+      "beyond_exact_halo_max_abs": 2.108301304963894e-58,
+      "omitted_kinetic_norm_allowance": "positive; below floating exponent range",
+      "log_omitted_kinetic_norm_allowance": -911.4651300958019,
+      "scope": "actual continuous single-square magnetic multiplication; floating diagnostics"
+    },
+    {
+      "beta": 12.0,
+      "cutoff_J": 12,
+      "polynomial_degree_D": 48,
+      "nonzero_actual_cross_residual_norm": 2.726082080802064e-09,
+      "eta_poisson": 5.018856502020549e-06,
+      "relative_high_charge_allowance": 0.330967601838993,
+      "relative_error_gram_min_eigenvalue": 7.093750137176818e-28,
+      "beyond_exact_halo_max_abs": 1.9329721061195296e-98,
+      "omitted_kinetic_norm_allowance": 1.74730228848412e-252,
+      "log_omitted_kinetic_norm_allowance": -579.6933703854115,
+      "scope": "actual continuous single-square magnetic multiplication; floating diagnostics"
+    }
+  ],
+  "gaussian_normalizations": [
+    {
+      "length": 1,
+      "rho": 0.3819660112501051,
+      "SU2_two_loop_centered_ratio": 0.1458980337503154,
+      "U1_two_loop_centered_ratio": 0.3819660112501051
+    },
+    {
+      "length": 2,
+      "rho": 0.2679491924311228,
+      "SU2_two_loop_centered_ratio": 0.07179676972449088,
+      "U1_two_loop_centered_ratio": 0.2679491924311228
+    },
+    {
+      "length": 4,
+      "rho": 0.1715728752538097,
+      "SU2_two_loop_centered_ratio": 0.029437251522859347,
+      "U1_two_loop_centered_ratio": 0.1715728752538097
+    },
+    {
+      "length": 8,
+      "rho": 0.10102051443364424,
+      "SU2_two_loop_centered_ratio": 0.010205144336438123,
+      "U1_two_loop_centered_ratio": 0.10102051443364424
+    },
+    {
+      "length": 16,
+      "rho": 0.05572809000084078,
+      "SU2_two_loop_centered_ratio": 0.00310562001514181,
+      "U1_two_loop_centered_ratio": 0.05572809000084078
+    }
+  ],
+  "theta_cutoff_obstruction": {
+    "actual_graph_edges": 7,
+    "actual_graph_vertices": 6,
+    "path_lengths": [
+      3,
+      3,
+      1
+    ],
+    "covariance_exact": [
+      [
+        4,
+        1
+      ],
+      [
+        1,
+        4
+      ]
+    ],
+    "covariance_eigenvalues_exact": [
+      3,
+      5
+    ],
+    "explicit_Perron_cap_lower_bound": 4.938077013018163e-21,
+    "full_theta_limiting_Perron": 0.00531368449501798,
+    "full_theta_limiting_centered_ratio": 0.04356076261040002,
+    "SU2_continuous_projection_controls": [
+      {
+        "beta": 1.0,
+        "raw_path_cutoff_J": 0,
+        "dimension": 1,
+        "actual_projection_norm_squared": 0.4158208306994169,
+        "exact_HS_bound_dJ_zbeta": 0.41582083069941683,
+        "trace_identity_relative_error": 1.3349776426036003e-16,
+        "continuous_Haar_quadrature_order": 75,
+        "beta_3over2_zbeta": 0.41582083069941683,
+        "scope": "actual continuous Wilson multiplication; bound input, not theta spectrum"
+      },
+      {
+        "beta": 4.0,
+        "raw_path_cutoff_J": 0,
+        "dimension": 1,
+        "actual_projection_norm_squared": 0.08937541975121767,
+        "exact_HS_bound_dJ_zbeta": 0.08937541975121766,
+        "trace_identity_relative_error": 1.5527521824730098e-16,
+        "continuous_Haar_quadrature_order": 88,
+        "beta_3over2_zbeta": 0.7150033580097412,
+        "scope": "actual continuous Wilson multiplication; bound input, not theta spectrum"
+      },
+      {
+        "beta": 16.0,
+        "raw_path_cutoff_J": 1,
+        "dimension": 5,
+        "actual_projection_norm_squared": 0.05249448452650333,
+        "exact_HS_bound_dJ_zbeta": 0.06084350922279254,
+        "trace_identity_relative_error": 2.280898650503168e-16,
+        "continuous_Haar_quadrature_order": 122,
+        "beta_3over2_zbeta": 0.7787969180517444,
+        "scope": "actual continuous Wilson multiplication; bound input, not theta spectrum"
+      },
+      {
+        "beta": 64.0,
+        "raw_path_cutoff_J": 1,
+        "dimension": 5,
+        "actual_projection_norm_squared": 0.007461800123600605,
+        "exact_HS_bound_dJ_zbeta": 0.007745960050048814,
+        "trace_identity_relative_error": 1.1197601490120486e-16,
+        "continuous_Haar_quadrature_order": 210,
+        "beta_3over2_zbeta": 0.7931863091249985,
+        "scope": "actual continuous Wilson multiplication; bound input, not theta spectrum"
+      },
+      {
+        "beta": 256.0,
+        "raw_path_cutoff_J": 3,
+        "dimension": 30,
+        "actual_projection_norm_squared": 0.005596464390457652,
+        "exact_HS_bound_dJ_zbeta": 0.0058353102023325585,
+        "trace_identity_relative_error": 8.918412642142228e-16,
+        "continuous_Haar_quadrature_order": 486,
+        "beta_3over2_zbeta": 0.796714352958472,
+        "scope": "actual continuous Wilson multiplication; bound input, not theta spectrum"
+      },
+      {
+        "beta": 1024.0,
+        "raw_path_cutoff_J": 4,
+        "dimension": 55,
+        "actual_projection_norm_squared": 0.0013170314317679157,
+        "exact_HS_bound_dJ_zbeta": 0.0013387321552326768,
+        "trace_identity_relative_error": 1.2957957790110042e-14,
+        "continuous_Haar_quadrature_order": 1416,
+        "beta_3over2_zbeta": 0.7975922775029882,
+        "scope": "actual continuous Wilson multiplication; bound input, not theta spectrum"
+      }
+    ],
+    "U1_continuous_projection_controls": [
+      {
+        "beta": 1.0,
+        "cutoff_J": 0,
+        "actual_projection_norm_squared": 0.4657596075936404,
+        "exact_HS_bound": 0.4657596075936404
+      },
+      {
+        "beta": 4.0,
+        "cutoff_J": 0,
+        "actual_projection_norm_squared": 0.20700192122398664,
+        "exact_HS_bound": 0.20700192122398664
+      },
+      {
+        "beta": 16.0,
+        "cutoff_J": 1,
+        "actual_projection_norm_squared": 0.2893224654909541,
+        "exact_HS_bound": 0.301632382083756
+      },
+      {
+        "beta": 64.0,
+        "cutoff_J": 1,
+        "actual_projection_norm_squared": 0.1483448264330478,
+        "exact_HS_bound": 0.14989816014707208
+      },
+      {
+        "beta": 256.0,
+        "cutoff_J": 3,
+        "actual_projection_norm_squared": 0.1719465306445631,
+        "exact_HS_bound": 0.17462265896579443
+      },
+      {
+        "beta": 1024.0,
+        "cutoff_J": 4,
+        "actual_projection_norm_squared": 0.11149182694926356,
+        "exact_HS_bound": 0.1122162204905687
+      }
+    ],
+    "scope": "analytic full-operator theorem in SC6; no numerical theta diagonalization claimed"
+  },
+  "actual_figure_eight_spectra": [
+    {
+      "beta": 4.0,
+      "raw_highest_weight_cutoff": 18,
+      "continuous_Haar_quadrature_order": 92,
+      "angular_blocks_checked": 19,
+      "max_Haar_orthogonality_error": 2.5091040356528538e-14,
+      "single_loop_ground": 0.1212308973935275,
+      "physical_ground": 0.014696930482839994,
+      "physical_centered_ratio": 0.03911686912205994,
+      "radial_first_ratio": 0.03911686912205993,
+      "paired_angular_first_ratio": 0.010466217241684603,
+      "physical_angular_tail_ratios": {
+        "0": 0.010466217241684603,
+        "1": 2.936688947285179e-05,
+        "2": 2.111361932676658e-08,
+        "3": 4.2678997377424114e-12
+      },
+      "limiting_centered_ratio": 0.029437251522859347,
+      "limiting_physical_ground": 0.005050633883346567,
+      "single_loop_kinetic_truncation_allowance": 8.122155563830605e-54,
+      "single_loop_quadrature_form_allowance_before_roundoff": 1.2598945045153323e-128,
+      "two_loop_operator_allowance_before_roundoff": 1.624431112766121e-53,
+      "scope": "all angular channels through cutoff; analytic omitted kinetic allowance; no rounding certificate"
+    },
+    {
+      "beta": 16.0,
+      "raw_highest_weight_cutoff": 28,
+      "continuous_Haar_quadrature_order": 134,
+      "angular_blocks_checked": 29,
+      "max_Haar_orthogonality_error": 4.529709940470639e-14,
+      "single_loop_ground": 0.08011048595751877,
+      "physical_ground": 0.006417689960349812,
+      "physical_centered_ratio": 0.03118839881657887,
+      "radial_first_ratio": 0.031188398816578873,
+      "paired_angular_first_ratio": 0.02502704331053223,
+      "physical_angular_tail_ratios": {
+        "0": 0.02502704331053223,
+        "1": 0.0005270357552412917,
+        "2": 9.179182843011995e-06,
+        "3": 1.298308893819736e-07
+      },
+      "limiting_centered_ratio": 0.029437251522859347,
+      "limiting_physical_ground": 0.005050633883346567,
+      "single_loop_kinetic_truncation_allowance": 2.554989524018147e-42,
+      "single_loop_quadrature_form_allowance_before_roundoff": 7.77747947228517e-98,
+      "two_loop_operator_allowance_before_roundoff": 5.109979048036294e-42,
+      "scope": "all angular channels through cutoff; analytic omitted kinetic allowance; no rounding certificate"
+    },
+    {
+      "beta": 64.0,
+      "raw_highest_weight_cutoff": 48,
+      "continuous_Haar_quadrature_order": 242,
+      "angular_blocks_checked": 49,
+      "max_Haar_orthogonality_error": 1.318944953254686e-13,
+      "single_loop_ground": 0.07317925144087865,
+      "physical_ground": 0.0053552028414473405,
+      "physical_centered_ratio": 0.02984078280912416,
+      "radial_first_ratio": 0.02984078280912416,
+      "paired_angular_first_ratio": 0.02835729464924317,
+      "physical_angular_tail_ratios": {
+        "0": 0.02835729464924317,
+        "1": 0.000775004732159222,
+        "2": 2.0396190310333196e-05,
+        "3": 5.164410393770179e-07
+      },
+      "limiting_centered_ratio": 0.029437251522859347,
+      "limiting_physical_ground": 0.005050633883346567,
+      "single_loop_kinetic_truncation_allowance": 2.2384599349658947e-33,
+      "single_loop_quadrature_form_allowance_before_roundoff": 6.726635734746564e-76,
+      "two_loop_operator_allowance_before_roundoff": 4.476919869931789e-33,
+      "scope": "all angular channels through cutoff; analytic omitted kinetic allowance; no rounding certificate"
+    },
+    {
+      "beta": 256.0,
+      "raw_highest_weight_cutoff": 88,
+      "continuous_Haar_quadrature_order": 554,
+      "angular_blocks_checked": 89,
+      "max_Haar_orthogonality_error": 2.708944180085382e-13,
+      "single_loop_ground": 0.07158705869295114,
+      "physical_ground": 0.005124706972308031,
+      "physical_centered_ratio": 0.029536229292209917,
+      "radial_first_ratio": 0.02953622929220992,
+      "paired_angular_first_ratio": 0.029168631633061003,
+      "physical_angular_tail_ratios": {
+        "0": 0.029168631633061003,
+        "1": 0.0008432750849547856,
+        "2": 2.4162279236893028e-05,
+        "3": 6.861199952944042e-07
+      },
+      "limiting_centered_ratio": 0.029437251522859347,
+      "limiting_physical_ground": 0.005050633883346567,
+      "single_loop_kinetic_truncation_allowance": 5.53357920425812e-28,
+      "single_loop_quadrature_form_allowance_before_roundoff": 5.125863183470494e-62,
+      "two_loop_operator_allowance_before_roundoff": 1.106715840851624e-27,
+      "scope": "all angular channels through cutoff; analytic omitted kinetic allowance; no rounding certificate"
+    }
+  ],
+  "completed_utc": "2026-12-09T01:02:21.330438+00:00",
+  "all_checks_passed": true
+}

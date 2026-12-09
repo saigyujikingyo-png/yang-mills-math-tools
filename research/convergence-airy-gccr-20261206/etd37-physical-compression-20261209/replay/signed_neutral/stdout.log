@@ -1,0 +1,20 @@
+{
+  "status": "PASS",
+  "geometry_faces": 24576,
+  "continuous_physical_transfer_cases": 8,
+  "ridge_differential_cases": 96,
+  "pure_gauge_cases": 5,
+  "max_spectral_refinement_change": 3.469446951953614e-17,
+  "flow": {
+    "scope": "continuous four-SU2 conditional vMF fixture; not full Wilson Gibbs",
+    "eps": 0.15,
+    "beta": 2.0,
+    "time": 0.003,
+    "jacobian_log_error": 1.5466975996410864e-10,
+    "density_log_error": 3.5041414214731503e-16,
+    "inverse_flow_error": 1.1102230246251565e-16,
+    "observed_log_RN": 0.00514330148860544,
+    "proved_log_RN_bound": 0.739427400463467
+  },
+  "scope": "NUMERICAL-DIAGNOSTIC with exact integer geometry"
+}

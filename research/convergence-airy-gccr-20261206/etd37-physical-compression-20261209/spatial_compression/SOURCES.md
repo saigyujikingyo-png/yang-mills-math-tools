@@ -1,0 +1,24 @@
+# Primary retrieval and actual read scopes
+
+This is a proof-retrieval record, not a claim that the cited papers prove the Wilson conclusions. All Wilson adaptations are proved in the SC notes. Source discovery and general classical mechanisms count zero. The pre-search obstacle records are in `TRIGGERS.md`.
+
+| Event | Primary source actually read | Scope read and use |
+|---|---|---|
+| SC1, now zero | W. Donnelly, *Decomposition of entanglement entropy in lattice gauge theory*, arXiv:1109.0036v2; https://arxiv.org/pdf/1109.0036 | PDF pp.3–4, equations (14), (18)–(20), boundary representation/multiplicity splitting and normalized singlet resolution. The entropy context is not imported as an operator-norm theorem. |
+| SC2 | S. Singh and G. Vidal, *Tensor network states and algorithms in presence of a global SU(2) symmetry*, arXiv:1208.3919v1; https://arxiv.org/pdf/1208.3919 | Appendix B, PDF pp.25–26, equations (B68)–(B76): construction of coupled bases and contraction giving the F move. Actual Wilson embedding is new local work; the old Racah coefficients are not recounted. |
+| SC3 | Same Singh–Vidal primary paper | Appendix C1/C2, PDF pp.27–28, fusion/split identity resolutions and the continuation of (C1). The compatible original-link hierarchy, local-count bound and all-cut operator-rank proof are established separately. |
+| SC4 | G. Burgio et al., *Matrix elements of the plaquette operator of Lattice Gauge Theory*, arXiv:hep-lat/9911019; https://arxiv.org/pdf/hep-lat/9911019 | Sections 2–3, complete invariant Haar resolution (2), plaquette insertion (5), contraction description and fundamental selection continuation. No finite-spin truncation imported. |
+| SC4 | T. Jacobson, *Irreducible tensor operators and the Wigner–Eckart theorem*, original course note; https://physics.umd.edu/grt/taj/623e/tops2.pdf | Entire pp.1–3, particularly generator-closed tensor-product proof of selection rules (11)–(12). The selection/halo is now inherited overlap; the relative magnetic cross-error remains the distinct return. |
+| SC5 | F. Tronarp and T. Karvonen, *Orthonormal Expansions for Translation-Invariant Kernels*, arXiv:2206.08648v4; https://arxiv.org/pdf/2206.08648 | Section 5, PDF pp.17–19: Gaussian–Hermite convolution, completed square and full expansion, extracted lines 1789–1919; Mercer comparison 2103–2188. Exact transfer normalization is derived independently in SC5. |
+| SC5 | J. Teuwen, *On the integral kernels of derivatives of the Ornstein–Uhlenbeck semigroup*, arXiv:1509.05702v2; https://arxiv.org/pdf/1509.05702 | Section 2, PDF pp.2–3, equations (5)–(12), complete Hermite basis and product eigenstructure. No derivative-kernel theorem imported. |
+| SC6 | G. Alagic and A. Russell, *Uncertainty Principles for Compact Groups*, arXiv:math/0608702v2; https://arxiv.org/pdf/math/0608702 | Proposition 2.2.1 with proof, and complete Theorem 3.1.1 Hilbert–Schmidt translation-averaging proof and operator-norm corollary, PDF pp.3–5; extracted lines 194–480. SC6 proves the finite PW weighted identity directly. |
+
+SciSpace was used for discovery for these searches. Its abstract summaries were not treated as proofs. A query for Gaussian/Mehler mechanisms also returned unvetted claimed Yang–Mills proofs; none was used. Donoho–Stark's uncertainty paper was discovered during SC6, but the complete proof actually used/read for that return was Alagic–Russell. A briefly opened Singh–Vidal arXiv:1307.1522 introduction was not used as proof. These discovery-only items receive no evidence or event credit.
+
+## Repository audit and concurrent deduplication
+
+Before the first event, the complete ETD36-KINETIC-TILT-SPATIAL-CUT report, ETD35 relative-polynomial report, and relevant physical-message PT3–PT6 proofs were read. Searches covered partial Gauss charges, operator cut rank, fusion trees and the old four-spin Racah matrix. The original baseline was `fec2cdf76673dd65e90b7c738928c70026acb23c`.
+
+At late intake `1bdbe96df246fdcef722991d5b8fe195329328b1`, the complete incoming ETD37-BOUNDARY-CHARGE-SPECTRAL-GLUING report, ETD36-LOW-ENERGY-RESIDUAL-CERTIFICATE report and publication scope were read. The full magnetic residual MR1 and MR2 proofs were additionally read to distinguish the new cross-error bound from existing positive-residual Schur arguments. This caused SC1 to be dropped from the new-event count, the SC4 charge halo to be marked inherited, and the SC5 exact figure-eight reduction/fusion/finite certificates to be marked inherited. Their original triggers are preserved rather than rewritten as if the incoming work were previously unavailable.
+
+The sibling SN review additionally read the complete ETD35 TG1–TG4 thermal-adjoint proof and its previous TG3/TG4 review. That review and all shared research-lab refreshes count zero. No theorem about the refining target gap is borrowed from a paper that was only discovered or whose proof was not inspected.

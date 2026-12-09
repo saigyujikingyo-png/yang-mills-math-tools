@@ -1,0 +1,11 @@
+Command: python spatial_compression/checks.py
+actual Wilson beta=4: q=0.0391168691221; Perron=0.0146969304828; all ell=0..18
+actual Wilson beta=16: q=0.0311883988166; Perron=0.00641768996035; all ell=0..28
+actual Wilson beta=64: q=0.0298407828091; Perron=0.00535520284145; all ell=0..48
+actual Wilson beta=256: q=0.0295362292922; Perron=0.00512470697231; all ell=0..88
+{
+  "all_checks_passed": true,
+  "exact_fusion_budgets": 9050,
+  "actual_Wilson_beta_values": 4,
+  "scope": "not four-dimensional Gibbs sampling; no interval certificate"
+}

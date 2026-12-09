@@ -1,0 +1,142 @@
+{
+  "packet": "ETD38-PHYSICAL-COMPRESSION",
+  "working_directory_name": "etd37-physical-compression-20261209",
+  "owner": "spatial_compression37",
+  "initial_baseline": "fec2cdf76673dd65e90b7c738928c70026acb23c",
+  "concurrent_intake": "1bdbe96df246fdcef722991d5b8fe195329328b1",
+  "timestamp_contract": "Trigger texts were appended before their retrieval calls. SC2-SC5 timestamps are the last verified tool-clock observation preceding the append/search, not measured durations. Return timestamps are verified clock observations after the initial proof was saved.",
+  "retained_event_count": 5,
+  "excluded_event_count": 1,
+  "events": [
+    {
+      "id": "SC1",
+      "trigger_utc": "2026-12-09T00:27:50Z",
+      "return_observed_utc": "2026-12-09T00:33:04Z",
+      "count": 0,
+      "status": "PROVED-DRAFT / inherited concurrent overlap",
+      "obstacle": "Raw boundary edge truncation pays unused bulk multiplicities.",
+      "primary_proof_read": [
+        "Donnelly arXiv:1109.0036v2 pp.3-4 equations (14),(18)-(20)"
+      ],
+      "artifact": "SC1-PARTIAL-GAUSS-CHARGE.md",
+      "return": "Actual partial Gauss charge tail and explicit operator cut-rank adapter.",
+      "dedup": "Incoming ETD37 R1/R2 already proves actual charge/fusion/kinetic-budget mechanism. Entire event zero; smaller-side allowance and rank expression not padded into a replacement event."
+    },
+    {
+      "id": "SC2",
+      "trigger_utc": "2026-12-09T00:33:04Z",
+      "return_observed_utc": "2026-12-09T00:34:04Z",
+      "count": 1,
+      "status": "PROVED-DRAFT",
+      "depends_on": [
+        "SC1 inherited interface mechanism"
+      ],
+      "obstacle": "Crossing partial-charge cutoffs need not form a genuine positive projection.",
+      "primary_proof_read": [
+        "Singh-Vidal arXiv:1208.3919v1 Appendix B pp.25-26 equations (B68)-(B76)"
+      ],
+      "artifact": "SC2-CROSSING-CUT-OBSTRUCTION.md",
+      "return": "Actual original 14-edge neutral spin-network witness makes full magnetic sequential filtering nonselfadjoint.",
+      "dedup": "Old four-half-spin Racah matrix and generic noncommutation count zero; actual full Wilson embedding is the return."
+    },
+    {
+      "id": "SC3",
+      "trigger_utc": "2026-12-09T00:34:04Z",
+      "return_observed_utc": "2026-12-09T00:35:12Z",
+      "count": 1,
+      "status": "PROVED-DRAFT",
+      "depends_on": [
+        "SC2"
+      ],
+      "obstacle": "Need simultaneous spatial interfaces after arbitrary crossing deletion fails.",
+      "primary_proof_read": [
+        "Singh-Vidal arXiv:1208.3919v1 Appendix C1/C2 pp.27-28, full fusion/split identity resolution including (C1) continuation"
+      ],
+      "artifact": "SC3-LAMINAR-SIMULTANEOUS-CUTS.md",
+      "return": "One actual positive laminar charge projection, all hierarchy-cut rank bounds, and at most 10V distinct local conditions.",
+      "dedup": "Single-cut truncation, kinetic tilt and fusion-tree identities are inherited; no extra count for each cut or check."
+    },
+    {
+      "id": "SC4",
+      "trigger_utc": "2026-12-09T00:35:12Z",
+      "return_observed_utc": "2026-12-09T00:37:04Z",
+      "count": 1,
+      "status": "PROVED-DRAFT / novelty narrowed",
+      "depends_on": [
+        "SC3"
+      ],
+      "obstacle": "Magnetic residual allowances can restore a magnetic supremum/Perron price and lose the paid high-block improvement.",
+      "primary_proof_read": [
+        "Burgio et al. hep-lat/9911019 Sections 2-3 equations (2),(5) and fundamental insertion continuation",
+        "Jacobson original Wigner-Eckart note pp.1-3, full selection proof (11)-(12)"
+      ],
+      "artifact": "SC4-MAGNETIC-CHARGE-HALO.md",
+      "return": "Actual positive relative magnetic error gives cross-error Gram bound eta^2 delta kappa^-1 M_D and full-source Schur allowance with all bulk multiplicities retained.",
+      "dedup": "Incoming ETD37 R3 charge halo and relative polynomial envelope, generic Schur identity, ETD36-LER MR1/MR2 positive-residual methods all count zero. Distinct return is the delta-enhanced magnetic cross-error."
+    },
+    {
+      "id": "SC5",
+      "trigger_utc": "2026-12-09T00:37:16Z",
+      "return_observed_utc": "2026-12-09T00:40:25Z",
+      "count": 1,
+      "status": "PROVED-DRAFT / novelty narrowed",
+      "depends_on": [
+        "SC4"
+      ],
+      "obstacle": "Generic kinetic charge budgets do not show actual magnetic low-energy compression or rule out hidden rare modes.",
+      "primary_proof_read": [
+        "Tronarp-Karvonen arXiv:2206.08648v4 Section 5 pp.17-19 Gaussian-Hermite calculation and Mercer comparison",
+        "Teuwen arXiv:1509.05702v2 Section 2 pp.2-3 equations (5)-(12), full Hermite basis"
+      ],
+      "artifact": "SC5-FULL-WILSON-MAGNETIC-CONTROL.md",
+      "return": "Entire figure-eight Wilson transfer converges in Hilbert-Schmidt norm; full singlet spectrum and beta-independent angular charge cutoff at fixed tolerance.",
+      "dedup": "Incoming exact figure-eight reduction/fusion/finite certificates, JR1 HS warning/proof pattern, and classical Hermite facts count zero. No growing-volume or shrinking-tolerance claim."
+    },
+    {
+      "id": "SC6",
+      "trigger_utc": "2026-12-09T00:50:04Z",
+      "return_observed_utc": "2026-12-09T00:56:14Z",
+      "count": 1,
+      "status": "PROVED-DRAFT",
+      "depends_on": [
+        "SC5",
+        "concurrent ETD37 theta cut"
+      ],
+      "obstacle": "Shared-vertex angular compression may fail for the actual raw partial-charge label at a crossed magnetic interface.",
+      "primary_proof_read": [
+        "Alagic-Russell arXiv:math/0608702v2 Proposition 2.2.1, complete Theorem 3.1.1 and operator corollary, pp.3-5 / extracted lines 194-480"
+      ],
+      "artifact": "SC6-CROSSED-THETA-CUTOFF-OBSTRUCTION.md",
+      "return": "Full actual theta retained norm <=d_J z_beta and explicit beta-uniform true Perron lower bound show J=o(sqrt(beta)) loses all Perron kinetic-image weight. Complete coupled HS spectrum shows finite low-energy dimensions nevertheless persist.",
+      "dedup": "Incoming exact theta graph, representation basis and cut-charge identification count zero. SC5 Haar/Mehler steps reused; changing covariance alone is not a separate event. U1 and free controls are part of this same return."
+    }
+  ],
+  "zero_count_activities": [
+    "repository audit",
+    "SciSpace/web discovery",
+    "shared research-lab refresh",
+    "concurrent intake and deduplication",
+    "primary classical identities themselves",
+    "numerical or exact executable checks",
+    "same-team cold review of SN3-SN5",
+    "same-team root and sibling review of SC5-SC6",
+    "documentation and publication preparation"
+  ],
+  "verification": {
+    "script": "checks.py",
+    "results": "CHECKS.json",
+    "log": "EXECUTION.log",
+    "completed_utc": "2026-12-09T00:58:30.102480+00:00",
+    "exit_code": 0,
+    "all_checks_passed": true,
+    "scope": "Exact algebra plus floating continuous-Wilson controls; no interval target certificate, no 4D Gibbs sampling, no formal proof."
+  },
+  "remaining_open": [
+    "full target retained magnetic bulk message/residual contraction",
+    "all physical neutral/electric sectors at refining physical scale",
+    "spatial extension",
+    "signed transport/cancellation",
+    "continuum source and spectral matching",
+    "independent external audit"
+  ]
+}

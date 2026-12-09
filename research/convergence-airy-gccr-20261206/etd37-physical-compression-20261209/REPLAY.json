@@ -1,0 +1,129 @@
+{
+  "round": "ETD38-PHYSICAL-COMPRESSION",
+  "status": "PASS",
+  "updated_utc": "2026-12-09T01:02:21.456684+00:00",
+  "runtime": {
+    "python": "3.12.16 (main, Oct 26 2026, 14:08:45) [Clang 23.1.3 ]",
+    "numpy": "2.3.5",
+    "scipy": "1.17.0",
+    "sympy": "1.14.0",
+    "mpmath": "1.3.0"
+  },
+  "scope": "Frozen program provenance; exact algebra and integer geometry remain distinct from floating continuous diagnostics.",
+  "outside_model_review": false,
+  "lean": false,
+  "interval_spectrum": false,
+  "full_4d_wilson_gibbs": false,
+  "runs": [
+    {
+      "track": "root",
+      "script": "root/check_root.py",
+      "started_utc": "2026-12-09T00:56:52.965374+00:00",
+      "elapsed_seconds": 0.848213,
+      "command": [
+        "python",
+        "<isolated-temporary-directory>/check_root.py"
+      ],
+      "environment_overrides": {
+        "OPENBLAS_NUM_THREADS": "1",
+        "OMP_NUM_THREADS": "1"
+      },
+      "exit_code": 0,
+      "stdout": "replay/root/stdout.log",
+      "stderr": "replay/root/stderr.log",
+      "stderr_empty": true,
+      "result": "replay/root/CHECK-RESULTS.json",
+      "reported_status": "PASS",
+      "script_sha256_before": "785cd2df7efc246f04c783763bad26bdb87d5214b4b7c9499b4dabb0910db590",
+      "script_sha256_after": "785cd2df7efc246f04c783763bad26bdb87d5214b4b7c9499b4dabb0910db590",
+      "temporary_script_sha256_after": "785cd2df7efc246f04c783763bad26bdb87d5214b4b7c9499b4dabb0910db590",
+      "outputs_sha256": {
+        "CHECK-RESULTS.json": "8ee3b73fe0fab6f35a0cfe0bbf371315216a84abf24b95f32c5c52ff12034ccd"
+      },
+      "passed": true
+    },
+    {
+      "track": "source_dynamics",
+      "script": "source_dynamics/checks.py",
+      "started_utc": "2026-12-09T00:56:52.965700+00:00",
+      "elapsed_seconds": 1.677939,
+      "command": [
+        "python",
+        "<isolated-temporary-directory>/checks.py"
+      ],
+      "environment_overrides": {
+        "OPENBLAS_NUM_THREADS": "1",
+        "OMP_NUM_THREADS": "1"
+      },
+      "exit_code": 0,
+      "stdout": "replay/source_dynamics/stdout.log",
+      "stderr": "replay/source_dynamics/stderr.log",
+      "stderr_empty": true,
+      "result": "replay/source_dynamics/checks.json",
+      "reported_status": "PASS",
+      "script_sha256_before": "304d8f4461958f44f85c409ce697c3608dc6d08f76e7dfe73c2cf6f994d421d2",
+      "script_sha256_after": "304d8f4461958f44f85c409ce697c3608dc6d08f76e7dfe73c2cf6f994d421d2",
+      "temporary_script_sha256_after": "304d8f4461958f44f85c409ce697c3608dc6d08f76e7dfe73c2cf6f994d421d2",
+      "outputs_sha256": {
+        "checks.json": "4c4b65093d6de00d6ac0729919f719955e293c93a0a2f428343d5c371be44a9b"
+      },
+      "passed": true
+    },
+    {
+      "track": "signed_neutral",
+      "script": "signed_neutral/check.py",
+      "started_utc": "2026-12-09T00:56:52.966243+00:00",
+      "elapsed_seconds": 1.302763,
+      "command": [
+        "python",
+        "<isolated-temporary-directory>/check.py"
+      ],
+      "environment_overrides": {
+        "OPENBLAS_NUM_THREADS": "1",
+        "OMP_NUM_THREADS": "1"
+      },
+      "exit_code": 0,
+      "stdout": "replay/signed_neutral/stdout.log",
+      "stderr": "replay/signed_neutral/stderr.log",
+      "stderr_empty": true,
+      "result": "replay/signed_neutral/CHECK-RESULT.json",
+      "reported_status": "PASS",
+      "script_sha256_before": "1f5151b17d5b2e2d93b2c3637a2240ceb7c6a44276667b74483ed558887af527",
+      "script_sha256_after": "1f5151b17d5b2e2d93b2c3637a2240ceb7c6a44276667b74483ed558887af527",
+      "temporary_script_sha256_after": "1f5151b17d5b2e2d93b2c3637a2240ceb7c6a44276667b74483ed558887af527",
+      "outputs_sha256": {
+        "CHECK-RESULT.json": "fce4a1c2d142bde6fd6e5ab2c5c16bef227be8c3078465a91f013546d1dd28d6"
+      },
+      "passed": true
+    },
+    {
+      "track": "spatial_compression",
+      "script": "spatial_compression/checks.py",
+      "started_utc": "2026-12-09T01:02:19.626879+00:00",
+      "elapsed_seconds": 1.827339,
+      "command": [
+        "python",
+        "<isolated-temporary-directory>/checks.py"
+      ],
+      "environment_overrides": {
+        "OPENBLAS_NUM_THREADS": "1",
+        "OMP_NUM_THREADS": "1"
+      },
+      "exit_code": 0,
+      "stdout": "replay/spatial_compression/stdout.log",
+      "stderr": "replay/spatial_compression/stderr.log",
+      "stderr_empty": true,
+      "result": "replay/spatial_compression/CHECKS.json",
+      "reported_status": "mathematical drafts with exact algebra and floating actual-Wilson diagnostics",
+      "reported_all_checks_passed": true,
+      "script_sha256_before": "7d18387dead1be718d85659ef90bde7bc06885cb063d1378778dc8633f071431",
+      "script_sha256_after": "7d18387dead1be718d85659ef90bde7bc06885cb063d1378778dc8633f071431",
+      "temporary_script_sha256_after": "7d18387dead1be718d85659ef90bde7bc06885cb063d1378778dc8633f071431",
+      "outputs_sha256": {
+        "CHECKS.json": "87ad0ba8bdf27ebc0ce85e4d0c8d591ebb99e99b3d409605bf0c2d1c27b86683",
+        "EXECUTION.log": "0911e7f2ac015848f878731e8af01c50a2119803f808da9f044a3e60af7f4aff"
+      },
+      "passed": true
+    }
+  ]
+}
