@@ -1,0 +1,52 @@
+{
+  "status": "PASS",
+  "geometry": {
+    "line_face_containment": 14080,
+    "reflected_face_supports": 270,
+    "spatial_faces_per_slice": 36,
+    "temporal_faces_per_step": 54
+  },
+  "actual_quaternion_controls": {
+    "history_cases": 144,
+    "alignment_checks": 936,
+    "guard_checks": 2880,
+    "good_guards": 960,
+    "bad_guards": 1920,
+    "max_alignment_excess": -0.0008329822076910024,
+    "max_bad_count_over_bound": 2.167555190070051e-05
+  },
+  "finite_operator_controls": {
+    "rational_entrywise_checks": 1728,
+    "operator_norm_diagnostics": 192,
+    "max_actual_over_bound": 0.5959085451065238
+  },
+  "su2_kinetic_controls": {
+    "continuous_kinetic_controls": 54,
+    "rows": [
+      {
+        "beta": 1.0,
+        "per_edge_log_tilt_price": 0.40858972102544205
+      },
+      {
+        "beta": 2.0,
+        "per_edge_log_tilt_price": 0.6583647195229542
+      },
+      {
+        "beta": 8.0,
+        "per_edge_log_tilt_price": 0.980237440898884
+      },
+      {
+        "beta": 32.0,
+        "per_edge_log_tilt_price": 1.027414236030047
+      },
+      {
+        "beta": 128.0,
+        "per_edge_log_tilt_price": 1.0367561913125198
+      },
+      {
+        "beta": 512.0,
+        "per_edge_log_tilt_price": 1.038986194594807
+      }
+    ]
+  }
+}
