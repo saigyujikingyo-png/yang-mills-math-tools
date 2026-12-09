@@ -1,0 +1,296 @@
+{
+  "status": "PASS",
+  "scope": "Two-state positive-transfer entropy controls, scalar budget diagnostics, and one exact PSD effective-rank countercontrol; no four-dimensional Wilson computation.",
+  "high_precision_assertions": 84,
+  "exact_fraction_assertions": 2,
+  "TC6": [
+    {
+      "L": 8,
+      "mean_energy": "0.5",
+      "thermal_event": "0.0003353501304791337755682836758",
+      "source_event": "0.06250005448086827492345441062",
+      "classical_KL": "0.2665440359741349066624517172",
+      "quantum_budget": "0.5003354063728957688315739099",
+      "rare_event_bound": "0.1491790689160067267293198256",
+      "violation_ratio_for_false_pointwise_envelope": "113.0027494029599931436549461"
+    },
+    {
+      "L": 16,
+      "mean_energy": "0.5",
+      "thermal_event": "0.0000001125351620550949905836821969",
+      "source_event": "0.03125000000000440694310182679",
+      "classical_KL": "0.3609393140804826435378944789",
+      "quantum_budget": "0.5000001125351683871768150213",
+      "rare_event_bound": "0.0745717052939483927762966443",
+      "violation_ratio_for_false_pointwise_envelope": "168428.0773838678885885062814"
+    },
+    {
+      "L": 32,
+      "mean_energy": "0.5",
+      "thermal_event": "1.266416554909401534203184929e-14",
+      "source_event": "0.01562500000000000000000000004",
+      "classical_KL": "0.4195151629320057973096270335",
+      "quantum_budget": "0.5000000000000126641655490941",
+      "rare_event_bound": "0.03728584939249867191839412095",
+      "violation_ratio_for_false_pointwise_envelope": "748335255194.7457355537556097"
+    },
+    {
+      "L": 64,
+      "mean_energy": "0.5",
+      "thermal_event": "1.603810890548637852976087034e-28",
+      "source_event": "0.0078125",
+      "classical_KL": "0.4543116109260163628061328264",
+      "quantum_budget": "0.5000000000000000000000000002",
+      "rare_event_bound": "0.0186429246962491454596442519",
+      "violation_ratio_for_false_pointwise_envelope": "29545383479619452179572911.44"
+    },
+    {
+      "L": 128,
+      "mean_energy": "0.5",
+      "thermal_event": "2.572209372642414826839538084e-56",
+      "source_event": "0.00390625",
+      "classical_KL": "0.4744405399555885687739105789",
+      "quantum_budget": "0.5",
+      "rare_event_bound": "0.009321462348124572729822125949",
+      "violation_ratio_for_false_pointwise_envelope": "9.210993532258797902582744511e+52"
+    }
+  ],
+  "TC7_budgets": [
+    {
+      "Z_star": 1,
+      "eta": "0.1",
+      "delta": "0.01",
+      "n": 1798,
+      "failure_upper": "0.00066634324395053364597"
+    },
+    {
+      "Z_star": 1,
+      "eta": "0.1",
+      "delta": "0.1",
+      "n": 1107,
+      "failure_upper": "0.018870465487473389334"
+    },
+    {
+      "Z_star": 1,
+      "eta": "0.25",
+      "delta": "0.01",
+      "n": 288,
+      "failure_upper": "0.00098644997183771957414"
+    },
+    {
+      "Z_star": 1,
+      "eta": "0.25",
+      "delta": "0.1",
+      "n": 178,
+      "failure_upper": "0.02355726476511670348"
+    },
+    {
+      "Z_star": 1,
+      "eta": "0.5",
+      "delta": "0.01",
+      "n": 72,
+      "failure_upper": "0.0017856168429504569193"
+    },
+    {
+      "Z_star": 1,
+      "eta": "0.5",
+      "delta": "0.1",
+      "n": 45,
+      "failure_upper": "0.032221085539877830067"
+    },
+    {
+      "Z_star": 1,
+      "eta": "0.9",
+      "delta": "0.01",
+      "n": 23,
+      "failure_upper": "0.003091526632462627683"
+    },
+    {
+      "Z_star": 1,
+      "eta": "0.9",
+      "delta": "0.1",
+      "n": 14,
+      "failure_upper": "0.051034974824854318031"
+    },
+    {
+      "Z_star": 2,
+      "eta": "0.1",
+      "delta": "0.01",
+      "n": 4011,
+      "failure_upper": "0.00048829505379605080546"
+    },
+    {
+      "Z_star": 2,
+      "eta": "0.1",
+      "delta": "0.1",
+      "n": 2630,
+      "failure_upper": "0.01379482600733189256"
+    },
+    {
+      "Z_star": 2,
+      "eta": "0.25",
+      "delta": "0.01",
+      "n": 642,
+      "failure_upper": "0.00076153544308590898335"
+    },
+    {
+      "Z_star": 2,
+      "eta": "0.25",
+      "delta": "0.1",
+      "n": 421,
+      "failure_upper": "0.018450314862269605411"
+    },
+    {
+      "Z_star": 2,
+      "eta": "0.5",
+      "delta": "0.01",
+      "n": 161,
+      "failure_upper": "0.0014364816434066636965"
+    },
+    {
+      "Z_star": 2,
+      "eta": "0.5",
+      "delta": "0.1",
+      "n": 106,
+      "failure_upper": "0.027347507522716756196"
+    },
+    {
+      "Z_star": 2,
+      "eta": "0.9",
+      "delta": "0.01",
+      "n": 50,
+      "failure_upper": "0.0033159205659306401494"
+    },
+    {
+      "Z_star": 2,
+      "eta": "0.9",
+      "delta": "0.1",
+      "n": 33,
+      "failure_upper": "0.046843497511672808992"
+    },
+    {
+      "Z_star": 10,
+      "eta": "0.1",
+      "delta": "0.01",
+      "n": 24883,
+      "failure_upper": "0.00023609369094080554743"
+    },
+    {
+      "Z_star": 10,
+      "eta": "0.1",
+      "delta": "0.1",
+      "n": 17975,
+      "failure_upper": "0.0066795731642174736043"
+    },
+    {
+      "Z_star": 10,
+      "eta": "0.25",
+      "delta": "0.01",
+      "n": 3982,
+      "failure_upper": "0.00041069528912438873293"
+    },
+    {
+      "Z_star": 10,
+      "eta": "0.25",
+      "delta": "0.1",
+      "n": 2876,
+      "failure_upper": "0.0099789800623775934516"
+    },
+    {
+      "Z_star": 10,
+      "eta": "0.5",
+      "delta": "0.01",
+      "n": 996,
+      "failure_upper": "0.00092793477118983391287"
+    },
+    {
+      "Z_star": 10,
+      "eta": "0.5",
+      "delta": "0.1",
+      "n": 719,
+      "failure_upper": "0.018048513097657412583"
+    },
+    {
+      "Z_star": 10,
+      "eta": "0.9",
+      "delta": "0.01",
+      "n": 308,
+      "failure_upper": "0.002721682125660583766"
+    },
+    {
+      "Z_star": 10,
+      "eta": "0.9",
+      "delta": "0.1",
+      "n": 222,
+      "failure_upper": "0.039665464090682339314"
+    },
+    {
+      "Z_star": 1000,
+      "eta": "0.1",
+      "delta": "0.01",
+      "n": 3869766,
+      "failure_upper": "0.000029514627990127051269"
+    },
+    {
+      "Z_star": 1000,
+      "eta": "0.1",
+      "delta": "0.1",
+      "n": 3178991,
+      "failure_upper": "0.00083492815725797946429"
+    },
+    {
+      "Z_star": 1000,
+      "eta": "0.25",
+      "delta": "0.01",
+      "n": 619163,
+      "failure_upper": "0.000070041578495433930872"
+    },
+    {
+      "Z_star": 1000,
+      "eta": "0.25",
+      "delta": "0.1",
+      "n": 508639,
+      "failure_upper": "0.0016981273293737342702"
+    },
+    {
+      "Z_star": 1000,
+      "eta": "0.5",
+      "delta": "0.01",
+      "n": 154791,
+      "failure_upper": "0.00025083872382752560489"
+    },
+    {
+      "Z_star": 1000,
+      "eta": "0.5",
+      "delta": "0.1",
+      "n": 127160,
+      "failure_upper": "0.0048429265873469652705"
+    },
+    {
+      "Z_star": 1000,
+      "eta": "0.9",
+      "delta": "0.01",
+      "n": 47775,
+      "failure_upper": "0.0013744517427857956147"
+    },
+    {
+      "Z_star": 1000,
+      "eta": "0.9",
+      "delta": "0.1",
+      "n": 39247,
+      "failure_upper": "0.01958678137526992214"
+    }
+  ],
+  "effective_rank_countercontrol": {
+    "V": [
+      "1/4",
+      "1/4"
+    ],
+    "C": [
+      "3/4",
+      "1/4"
+    ],
+    "r_V": "2",
+    "r_C": "4/3"
+  }
+}

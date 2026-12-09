@@ -1,0 +1,404 @@
+{
+  "packet": "ETD36-LER",
+  "initial_live_baseline": "59566bd0a01a4edcf7ea95d2c4be81c0e2a95921",
+  "late_dedup_head": "fec2cdf76673dd65e90b7c738928c70026acb23c",
+  "executed_processes": 20,
+  "retained_new_events": 20,
+  "user_required_minimum": 20,
+  "quota_met": true,
+  "chain_counts": {
+    "GS": 5,
+    "MR": 5,
+    "SP": 3,
+    "TC": 7
+  },
+  "events": [
+    {
+      "id": "ETD36-GS1",
+      "trigger": "JR4 has only fixed-beta degree asymptotics; the source degree admitted by ETD35 grows with refinement.",
+      "primary": [
+        "https://arxiv.org/pdf/0810.1700"
+      ],
+      "read_scope": "Lemma2.3 full localization/sandwich proof and section3.2 full Hessian proof.",
+      "returned": "Original normalized continuous Wilson Haar sign-locking at L=o(beta), rate2log(7/5), sharper odds and actual source budgets; legal neutral spatial winding-loop realization.",
+      "proof": "growing_sources/GS1-SUBTHERMAL-DEGREE-LOCKING.md",
+      "dedup": "Distinct from JR4 fixed-beta source; source costs are consequences inside this event, not extra events.",
+      "status": "PROVED-DRAFT",
+      "count": 1,
+      "trigger_record": "growing_sources/TRIGGERS.md",
+      "actual_law": "Exact continuous two-link eleven-face Wilson conditional, with each actual squared-source normalizer retained",
+      "physical_mass_gap": "OPEN",
+      "chain": "growing_sources"
+    },
+    {
+      "id": "ETD36-GS2",
+      "trigger": "Polynomial zeros block pointwise minorization; JR3 gives no coefficient-uniform degree-explicit overlap.",
+      "primary": [
+        "https://www.mathnet.ru/php/getFT.phtml?jrnid=im&option_lang=eng&paperid=2251&what=fullteng",
+        "https://arxiv.org/pdf/math/9908105"
+      ],
+      "read_scope": "Original1973 section3 complete localization/Theorem2/convex-body proof;1999 first-page constant verification.",
+      "returned": "Exact stereographic clearing and actual weighted normalized cap overlap kappa_L=(3/64)exp[-1200(L+1)]48^(-4L), beta>=256(L+1), all complex coefficients.",
+      "proof": "growing_sources/GS2-THERMAL-POLYNOMIAL-OVERLAP.md",
+      "dedup": "MC1 thermal budget inherited zero; new actual normalized Remez overlap.",
+      "status": "PROVED-DRAFT",
+      "count": 1,
+      "trigger_record": "growing_sources/TRIGGERS.md",
+      "actual_law": "Exact continuous two-link eleven-face Wilson conditional, with each actual squared-source normalizer retained",
+      "physical_mass_gap": "OPEN",
+      "chain": "growing_sources"
+    },
+    {
+      "id": "ETD36-GS3",
+      "trigger": "Cap overlap alone leaves rare high-L2 test modes uncontrolled.",
+      "primary": [
+        "https://www.hairer.org/papers/harris.pdf"
+      ],
+      "read_scope": "Assumptions1–2, complete Lemma2.1 and Theorem3.1 weighted metric proofs.",
+      "returned": "Actual source-conditioned thermal drift plus pairwise Harris coupling and positive self-adjoint upgrade prove full conditional L2 norm<=1-kappa_L/8.",
+      "proof": "growing_sources/GS3-GROWING-DEGREE-FULL-L2-RESERVE.md",
+      "dedup": "Strengthens JR3 existential degree constants; distinct bottleneck and proof retrieval after GS2 overlap. No physical transfer inference.",
+      "status": "PROVED-DRAFT",
+      "count": 1,
+      "trigger_record": "growing_sources/TRIGGERS.md",
+      "actual_law": "Exact continuous two-link eleven-face Wilson conditional, with each actual squared-source normalizer retained",
+      "physical_mass_gap": "OPEN",
+      "chain": "growing_sources"
+    },
+    {
+      "id": "ETD36-GS4",
+      "trigger": "GS1 budgets diverge, whereas inherited JR5 bounded-budget source is not polynomial; increasing source-space admission remains unresolved.",
+      "primary": [
+        "https://kadamandersson.github.io/OU.pdf",
+        "https://www.math.univ-toulouse.fr/~ledoux/Berlin.pdf"
+      ],
+      "read_scope": "Complete Hermite completeness/recurrence/eigenbasis proofs and Gaussian entropy semigroup proof.",
+      "returned": "For any divergent degree ceiling, actual polynomial sources with beta-dependent coefficients can have q->1, KL<=11 and local thermal gradient<=25, via H1 completion and actual-law diagonalization.",
+      "proof": "growing_sources/GS4-BOUNDED-BUDGET-POLYNOMIAL-COMPLETION.md",
+      "dedup": "Finite-polynomial completion beyond JR5 smooth counterexample; not a low physical-energy counterexample.",
+      "status": "PROVED-DRAFT",
+      "count": 1,
+      "trigger_record": "growing_sources/TRIGGERS.md",
+      "actual_law": "Exact continuous two-link eleven-face Wilson conditional, with each actual squared-source normalizer retained",
+      "physical_mass_gap": "OPEN",
+      "chain": "growing_sources"
+    },
+    {
+      "id": "ETD36-GS5",
+      "trigger": "Haar polynomial wavefunctions divided by positive approximate Perron caps become rational observables; degree and positivity alone leave the cap price uncontrolled.",
+      "primary": [
+        "https://www2.stat.duke.edu/~scs/Courses/Stat376/Papers/ConvergeRates/ComparisonReversMC_DiaconisSalaffCoste_AAP1993.pdf"
+      ],
+      "read_scope": "Section2A variational comparison and complete Theorem2.1 proof; original equations on pp698–699 rendered and inspected.",
+      "returned": "Full changed-law conditional reserve comparison with (min Q/max Q)^2 price, and original continuous Wilson rational locking with degree-four positive denominator and constant numerator.",
+      "proof": "growing_sources/GS5-RATIONAL-CAP-PRICE.md",
+      "dedup": "Original cap-price countercontrol; arbitrary denominator is explicitly not asserted to be the true Perron cap. Incidental Ledoux preview and failed Holley–Stroock PDF retrieval add zero.",
+      "status": "PROVED-DRAFT",
+      "count": 1,
+      "trigger_record": "growing_sources/TRIGGERS.md",
+      "actual_law": "Exact continuous two-link eleven-face Wilson conditional, with each actual squared-source normalizer retained",
+      "physical_mass_gap": "OPEN",
+      "chain": "growing_sources"
+    },
+    {
+      "id": "ETD36-MR1",
+      "trigger": "2026-12-08 23:54:19--23:56:15 UTC observed clock bracket",
+      "obstacle": "The absolute B_max magnetic tail loses spatial scaling; a bare relative Weyl bound discards the measured low residual U.",
+      "primary_proof": "Hansen--Pecaric--Peric math/0606590v3 section3 Theorem2 complete proof",
+      "return_file": "magnetic_residual/MR1-RELATIVE-POSITIVE-SCHUR.md",
+      "result": "Sharp noncommutative Schur majorant C*(x-D)^-1C <= U(tau-U)(x-tau+U)^-1 and actual relative finite inertia certificate.",
+      "remaining": "An affordable, sufficiently small actual residual Gram and a physical-time margin are still unpaid.",
+      "zero_count_inherited": [
+        "generic Schur complement",
+        "relative positive middle cut",
+        "finite-box completeness"
+      ],
+      "review": "signed_profile36 scoped cold read, no blocker",
+      "status": "PROVED-DRAFT",
+      "count": 1,
+      "base_commit": "59566bd0a01a4edcf7ea95d2c4be81c0e2a95921",
+      "trigger_record": "magnetic_residual/TRIGGERS.md",
+      "source_record": "magnetic_residual/SOURCES.md",
+      "checks": "magnetic_residual/CHECK-RESULTS.json",
+      "chain": "magnetic_residual"
+    },
+    {
+      "id": "ETD36-MR2",
+      "trigger": "2026-12-09 00:03:31 UTC",
+      "obstacle": "Subtracting independently approximated nearly equal full moments can erase the small residual U.",
+      "primary_proof": "Biernacki--Krzyz1955 Lemma1 complete coefficient-ratio proof, printedp136",
+      "return_file": "magnetic_residual/MR2-POSITIVE-RESIDUAL-GRAM.md",
+      "result": "Conditional Poisson tail and first-omitted-link PSD assembly yield Uhat <= U <= Uhat + delta_res*tau I directly as a Gram.",
+      "remaining": "Actual magnetic and propagation feature integration, conditioning and rank are not paid.",
+      "zero_count_inherited": [
+        "positive Wilson Taylor envelope",
+        "Peter--Weyl positivity"
+      ],
+      "review": "signed_profile36 complete scoped cold read, no blocker",
+      "status": "PROVED-DRAFT",
+      "count": 1,
+      "base_commit": "59566bd0a01a4edcf7ea95d2c4be81c0e2a95921",
+      "trigger_record": "magnetic_residual/TRIGGERS.md",
+      "source_record": "magnetic_residual/SOURCES.md",
+      "checks": "magnetic_residual/CHECK-RESULTS.json",
+      "chain": "magnetic_residual"
+    },
+    {
+      "id": "ETD36-MR3",
+      "trigger": "2026-12-09 00:07:54 UTC",
+      "obstacle": "The inherited unprojected pin evaluation price H_theta^|W| charges forest gauge coordinates as physical constraints.",
+      "primary_proof": "Freidel--Livine hep-th/0205268v2 section2.1 and section4.3 Proposition5/Theorem3 complete proofs",
+      "return_file": "magnetic_residual/MR3-CYCLE-RANK-PIN-PRICE.md",
+      "result": "Exact partial-forest Haar isometry gives physical smoothing cost H_theta^b1(W) and unchanged full physical spectrum for forest pins.",
+      "remaining": "Cycle pinning, magnetic normalization and refinement costs remain.",
+      "zero_count_inherited": [
+        "tree/chord coordinates",
+        "PT6 fractional restriction",
+        "PT3 Gauss kinetic tail"
+      ],
+      "review": "root scoped cold read, no blocker",
+      "status": "PROVED-DRAFT",
+      "count": 1,
+      "base_commit": "59566bd0a01a4edcf7ea95d2c4be81c0e2a95921",
+      "trigger_record": "magnetic_residual/TRIGGERS.md",
+      "source_record": "magnetic_residual/SOURCES.md",
+      "checks": "magnetic_residual/CHECK-RESULTS.json",
+      "chain": "magnetic_residual"
+    },
+    {
+      "id": "ETD36-MR4",
+      "trigger": "2026-12-09 00:09:33 UTC",
+      "obstacle": "A winding cycle pin domain may exclude center actions even after forest reduction.",
+      "primary_proof": "vanBaal1989 section3 equations12--15 full construction; deForcrand--vonSmekal hep-lat/0107018v2 equations2--10 full center/Fourier construction",
+      "return_file": "magnetic_residual/MR4-CENTER-COMPLETE-PIN-FIBERS.md",
+      "result": "Exact center stabilizer is cycle-homology annihilator; its minimal normalized2^k fiber orbit restores the action without extra heat norm factor.",
+      "remaining": "Restoring center actions does not restore continuous cycle holonomies or unpinned spectra.",
+      "zero_count_inherited": [
+        "center character decomposition",
+        "MR3 tree reduction",
+        "SMA20 BS5 protected-set cochain criterion and pin invariance; MR4 retained for normalized cross-fiber operator"
+      ],
+      "review": "growing_sources36 scoped cold read, theta range made explicit, no blocker",
+      "status": "PROVED-DRAFT",
+      "count": 1,
+      "base_commit": "59566bd0a01a4edcf7ea95d2c4be81c0e2a95921",
+      "trigger_record": "magnetic_residual/TRIGGERS.md",
+      "source_record": "magnetic_residual/SOURCES.md",
+      "checks": "magnetic_residual/CHECK-RESULTS.json",
+      "chain": "magnetic_residual"
+    },
+    {
+      "id": "ETD36-MR5",
+      "trigger": "2026-12-09 00:13:04 UTC",
+      "obstacle": "Center-complete pinning still lacks a controlled comparison to the original continuous physical spectral rate.",
+      "primary_proof": "Watson1918 section11 lemma and complete remainder proof, printedp133",
+      "return_file": "magnetic_residual/MR5-CENTER-PIN-ARTIFICIAL-SLOW-MODE.md",
+      "result": "Actual continuous SU2 Wilson cycle: original gap~3ell/(2beta), central orbit-pin gap<=poly(beta)exp(-2beta/ell), with a fixed rotor-time mismatch.",
+      "remaining": "This refutes automatic two-sided rate matching, not a paid one-sided comparison or the4D mass gap.",
+      "zero_count_inherited": [
+        "PT6 high-spin alias obstruction",
+        "Bessel coefficient monotonicity",
+        "SMA20 JB3 local exponential center locking; MR5 retained for original/pinned normalized spectral-rate comparison"
+      ],
+      "review": "growing_sources36 full scoped cold read and PT6 deduplication, no blocker",
+      "status": "PROVED-DRAFT",
+      "count": 1,
+      "base_commit": "59566bd0a01a4edcf7ea95d2c4be81c0e2a95921",
+      "trigger_record": "magnetic_residual/TRIGGERS.md",
+      "source_record": "magnetic_residual/SOURCES.md",
+      "checks": "magnetic_residual/CHECK-RESULTS.json",
+      "chain": "magnetic_residual"
+    },
+    {
+      "id": "ETD36-SP1",
+      "chain": "signed_profile",
+      "count": 1,
+      "status": "PROVED-DRAFT",
+      "proof": "signed_profile/SP1-ACTUAL-SIGNED-COAREA.md",
+      "obstacle": "Average signed loss permits support avoidance; a presumed neutral Poincare gap would be circular.",
+      "primary": [
+        "https://arxiv.org/pdf/1502.06299"
+      ],
+      "read_scope": "Complete threshold/coarea and Cauchy–Schwarz proof of Theorem4.1, definitions3.4–3.5 and Lemmas4.3–4.4.",
+      "returned": "Actual signed support escape plus internal frustration, all-source h²/2<=1-||T||<=2h.",
+      "remaining": "Actual uniform signed profile and neutral completion.",
+      "trigger_record": "signed_profile/TRIGGERS.md",
+      "trigger_time_scope": "Recorded before primary lookup in tool order; no invented wall-clock timestamp.",
+      "source_record": "signed_profile/SOURCES.md",
+      "dedup": "Source normalization, direct entropy/cap adapters and inherited spectral completion count zero; see LATE-SMA20-DEDUP.md."
+    },
+    {
+      "id": "ETD36-SP2",
+      "chain": "signed_profile",
+      "count": 1,
+      "status": "PROVED-DRAFT",
+      "proof": "signed_profile/SP2-LOCAL-CAP-CAPACITY.md",
+      "obstacle": "Worst cap row ratios can spend the entire margin on a localized excess.",
+      "primary": [
+        "https://users.mai.liu.se/vlama82/pdf/Dpaper.pdf"
+      ],
+      "read_scope": "Section2 Proposition1 and section3 Lemma1, full proofs.",
+      "returned": "Signed capacity K<=Lambda<=12K absorbs actual local cap potential in the exact physical congruence.",
+      "remaining": "Every relevant actual high-row capacity and separate neutral complement.",
+      "trigger_record": "signed_profile/TRIGGERS.md",
+      "trigger_time_scope": "Recorded before primary lookup in tool order; no invented wall-clock timestamp.",
+      "source_record": "signed_profile/SOURCES.md",
+      "dedup": "Source normalization, direct entropy/cap adapters and inherited spectral completion count zero; see LATE-SMA20-DEDUP.md."
+    },
+    {
+      "id": "ETD36-SP3",
+      "chain": "signed_profile",
+      "count": 1,
+      "status": "PROVED-DRAFT",
+      "proof": "signed_profile/SP3-SOURCE-ACCESSIBLE-PROFILE.md",
+      "obstacle": "Discarding rare supports is invalid unless the deleted coarea mass is paid by source concentration.",
+      "primary": [
+        "https://arxiv.org/pdf/math/0505690"
+      ],
+      "read_scope": "Full Lemma2.1, Theorem2.1 and Theorem1.1 proofs; positive constant-shift mechanism explicitly not transplanted.",
+      "returned": "Actual signed coarea rounding on sets of paid reference mass; thermal-window source scale and complete charged-sector high-energy completion.",
+      "remaining": "Actual h_theta lower bound and usable physical heat budget.",
+      "trigger_record": "signed_profile/TRIGGERS.md",
+      "trigger_time_scope": "Recorded before primary lookup in tool order; no invented wall-clock timestamp.",
+      "source_record": "signed_profile/SOURCES.md",
+      "dedup": "Source normalization, direct entropy/cap adapters and inherited spectral completion count zero; see LATE-SMA20-DEDUP.md."
+    },
+    {
+      "id": "ETD36-TC1",
+      "title": "Physical energy controls the spatial action",
+      "time": "2026-12-09 00:02:24 UTC",
+      "file": "thermal_compression/TC1-PHYSICAL-ENERGY-OCCUPATION.md",
+      "obstacle": "Polynomial degree and local thermal-gradient bounds are not physical-energy admission.",
+      "primary": [
+        "https://arxiv.org/pdf/1112.0098"
+      ],
+      "scope": "Hansen Theorem5.2 complete proof and Corollary5.1; compact logarithmic form extension proved in card.",
+      "returned": "Actual full-window spatial defect/Gram bound with true Perron scalar and explicit vacuum free-energy price.",
+      "remaining": "No specified-local-row bound or signed physical profile.",
+      "dedup": "MC3 source degree price replaced by actual mean physical Hamiltonian energy; not the concurrent kinetic-image representation-label bound.",
+      "status": "PROVED-DRAFT",
+      "count": 1,
+      "trigger_record": "thermal_compression/TRIGGERS.md",
+      "chain": "thermal_compression"
+    },
+    {
+      "id": "ETD36-TC2",
+      "title": "Actual thermal diagonal admits the complete low-energy window",
+      "time": "2026-12-09 00:04:19 UTC",
+      "file": "thermal_compression/TC2-THERMAL-DIAGONAL-ENVELOPE.md",
+      "obstacle": "Mean spatial action does not control source occupation of a specified rare set or source dimension.",
+      "primary": [
+        "https://www.math.uni-bielefeld.de/~grigor/noteps.pdf"
+      ],
+      "scope": "Grigoryan sections2.2–2.3, expansion equations2.6–2.12 and full derivation, printedpp4–7.",
+      "returned": "Pointwise strict-window envelope e^(tE)Z_t against actual thermal diagonal, complete Gram concentration and rank price.",
+      "remaining": "Uniform physical heat budget and source-accessible actual profile are unpaid.",
+      "dedup": "Not the previous sector thermal trace or TS4 worst diagonal criterion; full-window source admission is the return.",
+      "status": "PROVED-DRAFT",
+      "count": 1,
+      "trigger_record": "thermal_compression/TRIGGERS.md",
+      "chain": "thermal_compression"
+    },
+    {
+      "id": "ETD36-TC3",
+      "title": "Actual midpoint features compress the full physical transfer",
+      "time": "2026-12-09 00:08:10 UTC",
+      "file": "thermal_compression/TC3-ACTUAL-THERMAL-FEATURES.md",
+      "obstacle": "Positive polynomial full-range rank remains exponential; low-energy counting does not construct an all-mode matrix.",
+      "primary": [
+        "https://www.jmlr.org/papers/volume18/15-178/15-178.pdf"
+      ],
+      "scope": "Bach2017 section2.2 equation4 and complete AppendixB.1 covariance/variance proof.",
+      "returned": "Exact normalized thermal feature covariance equals P^N/Z_t; all-eight-sector finite Gram and full-tail spectral acceptance.",
+      "remaining": "Actual kernel integrals/sampling and a physical margin; elementary discovery cost is quadratic in heat trace.",
+      "dedup": "Whole-space spectral compression, not interface Schmidt rank; original feature law and Perron cancellation are explicit.",
+      "status": "PROVED-DRAFT",
+      "count": 1,
+      "trigger_record": "thermal_compression/TRIGGERS.md",
+      "chain": "thermal_compression"
+    },
+    {
+      "id": "ETD36-TC4",
+      "title": "Deterministic residual from two physical circumferences",
+      "time": "2026-12-09 00:09:43 UTC",
+      "file": "thermal_compression/TC4-DETERMINISTIC-TWO-TIME-RESIDUAL.md",
+      "obstacle": "A sample probability is not a deterministic mathematical spectral certificate.",
+      "primary": [
+        "https://www.jmlr.org/papers/volume13/gretton12a/gretton12a.pdf"
+      ],
+      "scope": "Gretton etal2012 full proofs of Lemmas3,4,6, printedpp726–729.",
+      "returned": "Exact all-mode Hilbert–Schmidt discrepancy for arbitrary nodes using Z,Z2 and N/2N kernels; certified interval acceptance.",
+      "remaining": "Four-dimensional original integral enclosures and uniform spectral margin.",
+      "dedup": "Pays biased/adaptive-node error deterministically; not another sampling assertion or a re-count of TC3 covariance.",
+      "status": "PROVED-DRAFT",
+      "count": 1,
+      "trigger_record": "thermal_compression/TRIGGERS.md",
+      "chain": "thermal_compression"
+    },
+    {
+      "id": "ETD36-TC5",
+      "title": "Massless radiative lattice theory can have a uniform fixed-box heat budget",
+      "time": "2026-12-09 00:11:38 UTC",
+      "file": "thermal_compression/TC5-RADIATIVE-HEAT-BUDGET-CONTROL.md",
+      "obstacle": "A finite fixed-time heat budget might accidentally encode the desired mass gap.",
+      "primary": [
+        "https://arxiv.org/pdf/1207.0320",
+        "https://arxiv.org/pdf/hep-lat/0701020"
+      ],
+      "scope": "Berg–McDargh free-field mode proof equations11–23; Gliozzi zero-mode/product derivation equations8–25. Mehler and uniform bounds derived explicitly.",
+      "returned": "Exact discrete-time noncompact Gaussian radiative Maxwell trace, uniform refinement bound, continuum product, and vanishing large-box gap.",
+      "remaining": "Interacting SU2 heat bound; compact/zero-mode sectors deliberately not claimed.",
+      "dedup": "Complete refining lattice radiative control, beyond a single oscillator or bare loop perimeter example.",
+      "status": "PROVED-DRAFT",
+      "count": 1,
+      "trigger_record": "thermal_compression/TRIGGERS.md",
+      "chain": "thermal_compression"
+    },
+    {
+      "id": "ETD36-TC6",
+      "title": "Mean physical energy gives quantum-to-configuration entropy admission",
+      "time": "2026-12-09 00:18:15 UTC",
+      "file": "thermal_compression/TC6-MEAN-PHYSICAL-ENERGY-ENTROPY.md",
+      "obstacle": "A finite mean energy allows a high-energy component and cannot use TC2's strict-window pointwise envelope.",
+      "primary": [
+        "https://arxiv.org/pdf/1512.06117"
+      ],
+      "scope": "Mueller-Hermes–Reeb Theorem1 and full sectionIII proof, including Theorem2 and finite-to-separable-space limit.",
+      "returned": "D(|psi|²dx||nu_t)<=t<E>+logZ_t for full physical form domain, with rare-event price and explicit countercontrol to false pointwise extension.",
+      "remaining": "Actual thermal event/moment estimates and signed profile.",
+      "dedup": "Old entropy source tilts assumed or bounded entropy from degree; this derives it from full physical mean energy. SP3 binary adapter adds zero.",
+      "status": "PROVED-DRAFT",
+      "count": 1,
+      "trigger_record": "thermal_compression/TRIGGERS.md",
+      "chain": "thermal_compression"
+    },
+    {
+      "id": "ETD36-TC7",
+      "title": "Linear heat-trace operator-discovery budget",
+      "time": "2026-12-09 00:19:26 UTC",
+      "file": "thermal_compression/TC7-LINEAR-HEAT-TRACE-DISCOVERY.md",
+      "obstacle": "TC3's quadratic heat-trace cost squares the physical-volume price.",
+      "primary": [
+        "https://arxiv.org/pdf/1112.5448"
+      ],
+      "scope": "Minsker Theorem3.1 complete proof equations3.2–3.9, compact-operator extension and full AppendixA proof.",
+      "returned": "Actual unit-feature variance proxy yields n>=3Z_* eta^-2 log(4Z_*/delta) for complete operator error eta/Z_t and all-sector spectral return.",
+      "remaining": "This is probabilistic discovery; deterministic TC4 HS certification can still cost Z_t². Actual heat bound and physical margin remain open.",
+      "dedup": "Distinct quantitative operator-norm return beyond TC3's HS bound, not a new count for center algebra or a deterministic complexity claim.",
+      "status": "PROVED-DRAFT",
+      "count": 1,
+      "trigger_record": "thermal_compression/TRIGGERS.md",
+      "chain": "thermal_compression"
+    }
+  ],
+  "zero_count": [
+    "all checks and rigorous continuous-cycle interval verification",
+    "same-model reviews and repairs",
+    "pinned laboratory/community refresh",
+    "direct same-round adapters",
+    "concurrent intake and publication"
+  ],
+  "late_scope": "MR4 cochain criterion and MR5 local locking are credited inherited subcomponents; normalized fiber completion and original/pinned spectral-time comparison remain counted. No whole event was removed by the scoped late report-level audit.",
+  "novelty_scope": "Substantive actual-object returns; standard primary theorems are credited. Not a claim of exhaustive literature novelty or twenty outside model calls.",
+  "physical_mass_gap": "OPEN"
+}

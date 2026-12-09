@@ -1,0 +1,106 @@
+{
+  "status": "PASS",
+  "program_count": 5,
+  "checks": [
+    {
+      "name": "growing_sources",
+      "script": "growing_sources/checks.py",
+      "start_utc": "2026-12-09T00:27:19.625944+00:00",
+      "seconds": 5.683,
+      "exit_code": 0,
+      "stderr_empty": true,
+      "input_sha256_before": "725e4da9252a2c049163eefd7c360c7d16a4ab47ff509e8008b4087bb2dde4fc",
+      "input_sha256_after": "725e4da9252a2c049163eefd7c360c7d16a4ab47ff509e8008b4087bb2dde4fc",
+      "copied_script_sha256": "725e4da9252a2c049163eefd7c360c7d16a4ab47ff509e8008b4087bb2dde4fc",
+      "report_status": "PASS",
+      "report": "replay_logs/growing_sources.report.json",
+      "report_sha256": "78a1b268fc4a66ba8aa00553786915401f1ef9e8de19a4ba2ac75c0ba5fde4ae",
+      "counts": null,
+      "pass": true
+    },
+    {
+      "name": "magnetic_residual",
+      "script": "magnetic_residual/check_magnetic_residual.py",
+      "start_utc": "2026-12-09T00:27:19.627168+00:00",
+      "seconds": 34.493,
+      "exit_code": 0,
+      "stderr_empty": true,
+      "input_sha256_before": "f6b0dc22f48a4ac49b9ee8601ad68df371ecf40b573332d87d2c525f90875055",
+      "input_sha256_after": "f6b0dc22f48a4ac49b9ee8601ad68df371ecf40b573332d87d2c525f90875055",
+      "copied_script_sha256": "f6b0dc22f48a4ac49b9ee8601ad68df371ecf40b573332d87d2c525f90875055",
+      "report_status": "PASS",
+      "report": "replay_logs/magnetic_residual.report.json",
+      "report_sha256": "89ae434c692c7bbdfef2f1285497828520895c3a4b98a32f36c7a55149647bb1",
+      "counts": {
+        "exact": 798,
+        "geometry_exact": 2241,
+        "high_precision": 673,
+        "quadrature": 104
+      },
+      "pass": true
+    },
+    {
+      "name": "signed_profile",
+      "script": "signed_profile/check_signed_profile.py",
+      "start_utc": "2026-12-09T00:27:19.628323+00:00",
+      "seconds": 2.277,
+      "exit_code": 0,
+      "stderr_empty": true,
+      "input_sha256_before": "bf50f050cab179e96e5ebc5776ac47fe5c65a93c8d378f7c6db1c3e94d01aa36",
+      "input_sha256_after": "bf50f050cab179e96e5ebc5776ac47fe5c65a93c8d378f7c6db1c3e94d01aa36",
+      "copied_script_sha256": "bf50f050cab179e96e5ebc5776ac47fe5c65a93c8d378f7c6db1c3e94d01aa36",
+      "report_status": "PASS",
+      "report": "replay_logs/signed_profile.report.json",
+      "report_sha256": "0f032606ec18dfa37c6a381663eff3ec9113553969fcdba01954f3124de7f1cc",
+      "counts": {
+        "finite_models": 8,
+        "support_phase_assignments": 514,
+        "capacity_boundary_phase_assignments": 514,
+        "principal_minor_certificates": 500,
+        "restricted_real_source_inequalities": 2056,
+        "restricted_complex_source_inequalities": 274,
+        "continuous_group_parameter_pairs": 10,
+        "continuous_quadrature_runs": 20
+      },
+      "pass": true
+    },
+    {
+      "name": "thermal_checks",
+      "script": "thermal_checks/rigorous_su2_intervals.py",
+      "start_utc": "2026-12-09T00:27:21.906114+00:00",
+      "seconds": 1.289,
+      "exit_code": 0,
+      "stderr_empty": true,
+      "input_sha256_before": "da86c4d048d3dbf3cb016ae297926ed89f35bedbe614b286eacc7856d2f10c02",
+      "input_sha256_after": "da86c4d048d3dbf3cb016ae297926ed89f35bedbe614b286eacc7856d2f10c02",
+      "copied_script_sha256": "da86c4d048d3dbf3cb016ae297926ed89f35bedbe614b286eacc7856d2f10c02",
+      "report_status": "PASS_FOR_THE_STATED_INTERVAL_VERIFICATION",
+      "report": "replay_logs/thermal_checks.report.json",
+      "report_sha256": "c20cff43ba4dcc8bbdd297245e74da5b9eb7f848664b43ba2968e8f1b28ab1ec",
+      "counts": {
+        "bessel_intervals": 253,
+        "positive_series_terms": 13393,
+        "physical_block_certificates": 7,
+        "representation_order_checks": 385
+      },
+      "pass": true
+    },
+    {
+      "name": "thermal_compression",
+      "script": "thermal_compression/check_entropy_budget.py",
+      "start_utc": "2026-12-09T00:27:23.198227+00:00",
+      "seconds": 0.073,
+      "exit_code": 0,
+      "stderr_empty": true,
+      "input_sha256_before": "5d37e061ec54b450ca3217216d2e5166b8c4d82c64af284cedc8c46f421b2ea2",
+      "input_sha256_after": "5d37e061ec54b450ca3217216d2e5166b8c4d82c64af284cedc8c46f421b2ea2",
+      "copied_script_sha256": "5d37e061ec54b450ca3217216d2e5166b8c4d82c64af284cedc8c46f421b2ea2",
+      "report_status": "PASS",
+      "report": "replay_logs/thermal_compression.report.json",
+      "report_sha256": "bca7ef6beb79c6d0093bff62a4cab28abe7dbf58f7f342d4df142ea58daa6f5b",
+      "counts": null,
+      "pass": true
+    }
+  ],
+  "scope": "Frozen same-team replay in isolated temporary directories. Exact/interval/ordinary-numeric scopes remain distinct; no extra ETD events or full 4D Wilson computation."
+}

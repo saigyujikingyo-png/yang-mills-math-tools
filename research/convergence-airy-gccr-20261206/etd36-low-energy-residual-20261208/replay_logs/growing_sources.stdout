@@ -1,0 +1,264 @@
+RUN original_toron_geometry
+PASS original_toron_geometry
+RUN full_Haar_monomial_locking
+PASS full_Haar_monomial_locking
+RUN exact_stereographic
+PASS exact_stereographic
+RUN complex_conditional_rows
+PASS complex_conditional_rows
+RUN exact_Harris
+PASS exact_Harris
+RUN Hermite_completion
+PASS Hermite_completion
+RUN rational_cap
+PASS rational_cap
+{
+  "status": "PASS",
+  "scope": "Exact identities and ordinary quadrature diagnostics; no interval, external-model, Lean or full Gibbs certificate",
+  "utc": "2026-12-09T00:27:20.410912+00:00",
+  "seed": 20261209,
+  "versions": {
+    "python": "3.12.16",
+    "numpy": "2.3.5",
+    "scipy": "1.17.0",
+    "sympy": "1.14.0"
+  },
+  "script_sha256": "725e4da9252a2c049163eefd7c360c7d16a4ab47ff509e8008b4087bb2dde4fc",
+  "original_toron_geometry": {
+    "faces": 1536,
+    "conditional_faces": 11,
+    "shared_faces": 1,
+    "continuous_quaternion_trials": 12,
+    "local_gauge_trials": 3,
+    "action_max_abs_error": 3.552713678800501e-15,
+    "winding_max_abs_error": 0.0,
+    "gauge_max_abs_error": 1.1102230246251565e-15
+  },
+  "full_Haar_monomial_locking": [
+    {
+      "beta": 10000,
+      "L": 2,
+      "log_opposite_odds": -1.5230848314211727,
+      "opposite_probability": 0.17900771139052937,
+      "outer_quadrature_orders": [
+        180,
+        320
+      ],
+      "asymptotic_log_odds": -1.514125064795458,
+      "exact_Gaussian_log_odds": -1.5231550195293302,
+      "quadrature_log_odds_difference": 7.630466924979373e-08,
+      "thermal_gradient_cost": 14.117502909288612,
+      "thermal_gradient_per_L": 7.058751454644306,
+      "conditional_KL": 3.5586624118714028,
+      "KL_per_L": 1.7793312059357014
+    },
+    {
+      "beta": 10000,
+      "L": 4,
+      "log_opposite_odds": -2.864664325527663,
+      "opposite_probability": 0.05392823096765451,
+      "outer_quadrature_orders": [
+        72,
+        112
+      ],
+      "asymptotic_log_odds": -2.8600140112803096,
+      "exact_Gaussian_log_odds": -2.864879783730405,
+      "quadrature_log_odds_difference": 5.739675401628119e-09,
+      "thermal_gradient_cost": 23.13428882414599,
+      "thermal_gradient_per_L": 5.783572206036498,
+      "conditional_KL": 7.758885505922368,
+      "KL_per_L": 1.939721376480592
+    },
+    {
+      "beta": 100000,
+      "L": 8,
+      "log_opposite_odds": -5.554237996572915,
+      "opposite_probability": 0.00385609008374333,
+      "outer_quadrature_orders": [
+        72,
+        112
+      ],
+      "asymptotic_log_odds": -5.551791904250012,
+      "exact_Gaussian_log_odds": -5.554312111003913,
+      "quadrature_log_odds_difference": 1.2576606422953773e-12,
+      "thermal_gradient_cost": 42.50781418545156,
+      "thermal_gradient_per_L": 5.313476773181445,
+      "conditional_KL": 15.916483660404737,
+      "KL_per_L": 1.989560457550592
+    },
+    {
+      "beta": 100000,
+      "L": 16,
+      "log_opposite_odds": -10.936355782526022,
+      "opposite_probability": 1.77989056731957e-05,
+      "outer_quadrature_orders": [
+        72,
+        112
+      ],
+      "asymptotic_log_odds": -10.935347690189419,
+      "exact_Gaussian_log_odds": -10.936629077561491,
+      "quadrature_log_odds_difference": 0.0,
+      "thermal_gradient_cost": 82.36183136494701,
+      "thermal_gradient_per_L": 5.147614460309188,
+      "conditional_KL": 31.931339571737233,
+      "KL_per_L": 1.995708723233577
+    },
+    {
+      "beta": 1000000,
+      "L": 32,
+      "log_opposite_odds": -21.70300038932868,
+      "opposite_probability": 3.7541073737140245e-10,
+      "outer_quadrature_orders": [
+        72,
+        112
+      ],
+      "asymptotic_log_odds": -21.70245926206823,
+      "exact_Gaussian_log_odds": -21.703105171844626,
+      "quadrature_log_odds_difference": 1.4210854715202004e-14,
+      "thermal_gradient_cost": 162.32608684564465,
+      "thermal_gradient_per_L": 5.072690213926395,
+      "conditional_KL": 63.927283039043104,
+      "KL_per_L": 1.997727594970097
+    },
+    {
+      "beta": 1000000,
+      "L": 64,
+      "log_opposite_odds": -43.236596496333334,
+      "opposite_probability": 1.669493472521461e-19,
+      "outer_quadrature_orders": [
+        72,
+        112
+      ],
+      "asymptotic_log_odds": -43.23668240582586,
+      "exact_Gaussian_log_odds": -43.237006649280715,
+      "quadrature_log_odds_difference": 1.4210854715202004e-14,
+      "thermal_gradient_cost": 322.3051934123067,
+      "thermal_gradient_per_L": 5.0360186470672925,
+      "conditional_KL": 127.92438564948611,
+      "KL_per_L": 1.9988185257732205
+    }
+  ],
+  "exact_stereographic": {
+    "exact_complex_clearing_identities": 16,
+    "degree_bounds_checked": 4
+  },
+  "complex_conditional_rows": {
+    "actual_continuous_moment_checks": 12,
+    "max_moment_to_proved_budget_ratio": 0.4999837133546618,
+    "overlap_diagnostics": [
+      {
+        "L": 1,
+        "beta": 512,
+        "complex_near_zero_sections_overlap": 0.8148387075154232,
+        "analytic_log_overlap_lower_bound": -2418.5450748383228
+      },
+      {
+        "L": 2,
+        "beta": 768,
+        "complex_near_zero_sections_overlap": 0.44119392942516544,
+        "analytic_log_overlap_lower_bound": -3634.0298788819546
+      },
+      {
+        "L": 3,
+        "beta": 1024,
+        "complex_near_zero_sections_overlap": 0.2108811096974974,
+        "analytic_log_overlap_lower_bound": -4849.514682925586
+      },
+      {
+        "L": 4,
+        "beta": 1280,
+        "complex_near_zero_sections_overlap": 0.09012874531074253,
+        "analytic_log_overlap_lower_bound": -6064.999486969218
+      }
+    ]
+  },
+  "exact_Harris": {
+    "exact_rational_weighted_coupling_cases": 2040,
+    "explicit_inherited_drift_constant": "176/27 < 7"
+  },
+  "Hermite_completion": {
+    "scope": "Gaussian polynomial completion diagnostic; actual Wilson diagonal transfer is analytic",
+    "rows": [
+      {
+        "degree": 4,
+        "Gaussian_sign_correlation": 0.9840537659638329,
+        "Gaussian_thermal_gradient": 8.439848760878771,
+        "Gaussian_KL": 2.0506615181684067,
+        "Hermite_norm_residual": 6.591949208711867e-17
+      },
+      {
+        "degree": 8,
+        "Gaussian_sign_correlation": 0.9948256017518596,
+        "Gaussian_thermal_gradient": 8.809422980347064,
+        "Gaussian_KL": 2.0693444330361115,
+        "Hermite_norm_residual": 4.85722573273506e-17
+      },
+      {
+        "degree": 12,
+        "Gaussian_sign_correlation": 0.9972608333488915,
+        "Gaussian_thermal_gradient": 8.955170146644075,
+        "Gaussian_KL": 2.0679026999533017,
+        "Hermite_norm_residual": 4.85722573273506e-17
+      },
+      {
+        "degree": 20,
+        "Gaussian_sign_correlation": 0.9988238395073109,
+        "Gaussian_thermal_gradient": 9.092682898963734,
+        "Gaussian_KL": 2.06536220472121,
+        "Hermite_norm_residual": 5.551115123125783e-17
+      },
+      {
+        "degree": 32,
+        "Gaussian_sign_correlation": 0.9994395073103041,
+        "Gaussian_thermal_gradient": 9.187793957022768,
+        "Gaussian_KL": 2.0638219541588345,
+        "Hermite_norm_residual": 4.85722573273506e-17
+      },
+      {
+        "degree": 48,
+        "Gaussian_sign_correlation": 0.9996926048772599,
+        "Gaussian_thermal_gradient": 9.253313852508272,
+        "Gaussian_KL": 2.062965954299887,
+        "Hermite_norm_residual": 6.591949208711867e-17
+      }
+    ]
+  },
+  "rational_cap": {
+    "actual_continuous_rational_rows": [
+      {
+        "beta": 2,
+        "epsilon": 0.1,
+        "opposite_probability": 0.24137770894573052,
+        "sign_correlation": 0.517244582108539,
+        "resolution_difference": 9.46465128492946e-15,
+        "mismatch_over_epsilon": 2.413777089457305
+      },
+      {
+        "beta": 2,
+        "epsilon": 0.03,
+        "opposite_probability": 0.15589995392883865,
+        "sign_correlation": 0.6882000921423227,
+        "resolution_difference": 9.686695889854491e-15,
+        "mismatch_over_epsilon": 5.196665130961288
+      },
+      {
+        "beta": 2,
+        "epsilon": 0.01,
+        "opposite_probability": 0.09416255127426784,
+        "sign_correlation": 0.8116748974514643,
+        "resolution_difference": 7.480127628411992e-15,
+        "mismatch_over_epsilon": 9.416255127426783
+      },
+      {
+        "beta": 2,
+        "epsilon": 0.003,
+        "opposite_probability": 0.046332604802197135,
+        "sign_correlation": 0.9073347903956057,
+        "resolution_difference": 4.246603069191224e-15,
+        "mismatch_over_epsilon": 15.444201600732377
+      }
+    ],
+    "finite_nonlocal_comparison_regressions": 160,
+    "worst_negative_comparison_residual": 0
+  }
+}

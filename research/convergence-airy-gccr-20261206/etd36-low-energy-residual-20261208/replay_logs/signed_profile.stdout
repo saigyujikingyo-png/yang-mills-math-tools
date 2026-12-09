@@ -1,0 +1,83 @@
+{
+  "status": "PASS",
+  "counts": {
+    "finite_models": 8,
+    "support_phase_assignments": 514,
+    "capacity_boundary_phase_assignments": 514,
+    "principal_minor_certificates": 500,
+    "restricted_real_source_inequalities": 2056,
+    "restricted_complex_source_inequalities": 274,
+    "continuous_group_parameter_pairs": 10,
+    "continuous_quadrature_runs": 20
+  },
+  "local_cap_control": {
+    "h": "80281/5551112",
+    "capacitary_potentials": [
+      {
+        "V": [
+          "0",
+          "829/20825"
+        ],
+        "K": "829/20825"
+      }
+    ],
+    "inputs": {
+      "Q": [
+        [
+          "825/833",
+          "8/833"
+        ],
+        [
+          "825/833",
+          "8/833"
+        ]
+      ],
+      "T": [
+        [
+          "3267/3332",
+          "0"
+        ],
+        [
+          "0",
+          "0"
+        ]
+      ],
+      "pi": [
+        "825/833",
+        "8/833"
+      ],
+      "theta": [
+        "825/833",
+        "8/833"
+      ]
+    },
+    "exact_capacities": {
+      "0": "53625/2775556",
+      "1": "8/833",
+      "0,1": "80281/2775556"
+    },
+    "pi": [
+      "825/833",
+      "8/833"
+    ],
+    "r": [
+      "2499/2500",
+      "833/800"
+    ],
+    "physical_odd_norm": "9801/10000",
+    "physical_vacuum": "1",
+    "threshold_x": "4999/5000",
+    "cap_norm": "3267/3332",
+    "worst_row_bound": "27225/26656",
+    "local_capacity_K": "829/20825",
+    "twelve_K": "9948/20825"
+  },
+  "max_continuous_energy_error": 5.551115123125783e-16,
+  "max_coarea_order_change": 0.0001975210377092168,
+  "limits": [
+    "Finite rational positive center lifts are controls, not Wilson measurements.",
+    "Continuous quadrature has ordinary floating-point precision, not interval certification.",
+    "No actual four-dimensional Wilson Gibbs sampling, Lean, or external-model review.",
+    "No Wilson refinement-uniform h_theta or signed-capacity estimate is claimed."
+  ]
+}

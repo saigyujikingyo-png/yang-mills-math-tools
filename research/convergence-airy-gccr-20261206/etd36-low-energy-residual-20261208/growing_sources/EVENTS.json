@@ -1,0 +1,95 @@
+{
+  "baseline": "59566bd0a01a4edcf7ea95d2c4be81c0e2a95921",
+  "packet": "growing_sources",
+  "counted_events": 5,
+  "events": [
+    {
+      "id": "ETD36-GS1",
+      "trigger": "JR4 has only fixed-beta degree asymptotics; the source degree admitted by ETD35 grows with refinement.",
+      "primary": [
+        "https://arxiv.org/pdf/0810.1700"
+      ],
+      "read_scope": "Lemma2.3 full localization/sandwich proof and section3.2 full Hessian proof.",
+      "returned": "Original normalized continuous Wilson Haar sign-locking at L=o(beta), rate2log(7/5), sharper odds and actual source budgets; legal neutral spatial winding-loop realization.",
+      "proof": "GS1-SUBTHERMAL-DEGREE-LOCKING.md",
+      "dedup": "Distinct from JR4 fixed-beta source; source costs are consequences inside this event, not extra events.",
+      "status": "PROVED-DRAFT",
+      "count": 1,
+      "trigger_record": "TRIGGERS.md",
+      "actual_law": "Exact continuous two-link eleven-face Wilson conditional, with each actual squared-source normalizer retained",
+      "physical_mass_gap": "OPEN"
+    },
+    {
+      "id": "ETD36-GS2",
+      "trigger": "Polynomial zeros block pointwise minorization; JR3 gives no coefficient-uniform degree-explicit overlap.",
+      "primary": [
+        "https://www.mathnet.ru/php/getFT.phtml?jrnid=im&option_lang=eng&paperid=2251&what=fullteng",
+        "https://arxiv.org/pdf/math/9908105"
+      ],
+      "read_scope": "Original1973 section3 complete localization/Theorem2/convex-body proof;1999 first-page constant verification.",
+      "returned": "Exact stereographic clearing and actual weighted normalized cap overlap kappa_L=(3/64)exp[-1200(L+1)]48^(-4L), beta>=256(L+1), all complex coefficients.",
+      "proof": "GS2-THERMAL-POLYNOMIAL-OVERLAP.md",
+      "dedup": "MC1 thermal budget inherited zero; new actual normalized Remez overlap.",
+      "status": "PROVED-DRAFT",
+      "count": 1,
+      "trigger_record": "TRIGGERS.md",
+      "actual_law": "Exact continuous two-link eleven-face Wilson conditional, with each actual squared-source normalizer retained",
+      "physical_mass_gap": "OPEN"
+    },
+    {
+      "id": "ETD36-GS3",
+      "trigger": "Cap overlap alone leaves rare high-L2 test modes uncontrolled.",
+      "primary": [
+        "https://www.hairer.org/papers/harris.pdf"
+      ],
+      "read_scope": "Assumptions1\u20132, complete Lemma2.1 and Theorem3.1 weighted metric proofs.",
+      "returned": "Actual source-conditioned thermal drift plus pairwise Harris coupling and positive self-adjoint upgrade prove full conditional L2 norm<=1-kappa_L/8.",
+      "proof": "GS3-GROWING-DEGREE-FULL-L2-RESERVE.md",
+      "dedup": "Strengthens JR3 existential degree constants; distinct bottleneck and proof retrieval after GS2 overlap. No physical transfer inference.",
+      "status": "PROVED-DRAFT",
+      "count": 1,
+      "trigger_record": "TRIGGERS.md",
+      "actual_law": "Exact continuous two-link eleven-face Wilson conditional, with each actual squared-source normalizer retained",
+      "physical_mass_gap": "OPEN"
+    },
+    {
+      "id": "ETD36-GS4",
+      "trigger": "GS1 budgets diverge, whereas inherited JR5 bounded-budget source is not polynomial; increasing source-space admission remains unresolved.",
+      "primary": [
+        "https://kadamandersson.github.io/OU.pdf",
+        "https://www.math.univ-toulouse.fr/~ledoux/Berlin.pdf"
+      ],
+      "read_scope": "Complete Hermite completeness/recurrence/eigenbasis proofs and Gaussian entropy semigroup proof.",
+      "returned": "For any divergent degree ceiling, actual polynomial sources with beta-dependent coefficients can have q->1, KL<=11 and local thermal gradient<=25, via H1 completion and actual-law diagonalization.",
+      "proof": "GS4-BOUNDED-BUDGET-POLYNOMIAL-COMPLETION.md",
+      "dedup": "Finite-polynomial completion beyond JR5 smooth counterexample; not a low physical-energy counterexample.",
+      "status": "PROVED-DRAFT",
+      "count": 1,
+      "trigger_record": "TRIGGERS.md",
+      "actual_law": "Exact continuous two-link eleven-face Wilson conditional, with each actual squared-source normalizer retained",
+      "physical_mass_gap": "OPEN"
+    },
+    {
+      "id": "ETD36-GS5",
+      "trigger": "Haar polynomial wavefunctions divided by positive approximate Perron caps become rational observables; degree and positivity alone leave the cap price uncontrolled.",
+      "primary": [
+        "https://www2.stat.duke.edu/~scs/Courses/Stat376/Papers/ConvergeRates/ComparisonReversMC_DiaconisSalaffCoste_AAP1993.pdf"
+      ],
+      "read_scope": "Section2A variational comparison and complete Theorem2.1 proof; original equations on pp698\u2013699 rendered and inspected.",
+      "returned": "Full changed-law conditional reserve comparison with (min Q/max Q)^2 price, and original continuous Wilson rational locking with degree-four positive denominator and constant numerator.",
+      "proof": "GS5-RATIONAL-CAP-PRICE.md",
+      "dedup": "Original cap-price countercontrol; arbitrary denominator is explicitly not asserted to be the true Perron cap. Incidental Ledoux preview and failed Holley\u2013Stroock PDF retrieval add zero.",
+      "status": "PROVED-DRAFT",
+      "count": 1,
+      "trigger_record": "TRIGGERS.md",
+      "actual_law": "Exact continuous two-link eleven-face Wilson conditional, with each actual squared-source normalizer retained",
+      "physical_mass_gap": "OPEN"
+    }
+  ],
+  "zero_count": [
+    "Inherited JR3/JR4/JR5/MC1 and ETD35 intake",
+    "Shared laboratory/community refresh handled by root",
+    "All diagnostics, corrections, checks and same-team reviews"
+  ],
+  "limitation": "No full interacting Gibbs sampling, independent model, Lean or interval proof; no typical-exterior or bounded physical-energy claim for controls."
+}

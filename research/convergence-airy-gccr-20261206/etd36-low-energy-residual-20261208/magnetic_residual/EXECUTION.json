@@ -1,0 +1,31 @@
+{
+  "command": "python research/convergence-airy-gccr-20261206/etd36-low-energy-residual-20261208/magnetic_residual/check_magnetic_residual.py",
+  "working_directory": "/workspace/scratch/fa67c1eac6a3/yang-mills-math-tools",
+  "final_exit_code": 0,
+  "status": "PASS",
+  "observed_completion_utc": "2026-12-09 00:21:37 UTC",
+  "assertion_counts": {
+    "exact": 798,
+    "geometry_exact": 2241,
+    "high_precision": 673,
+    "quadrature": 104
+  },
+  "artifacts": {
+    "check_magnetic_residual.py": {
+      "bytes": 21671,
+      "sha256": "f6b0dc22f48a4ac49b9ee8601ad68df371ecf40b573332d87d2c525f90875055"
+    },
+    "CHECK-RESULTS.json": {
+      "bytes": 8308,
+      "sha256": "89ae434c692c7bbdfef2f1285497828520895c3a4b98a32f36c7a55149647bb1"
+    },
+    "CHECK.stdout.log": {
+      "bytes": 8308,
+      "sha256": "89ae434c692c7bbdfef2f1285497828520895c3a4b98a32f36c7a55149647bb1"
+    },
+    "CHECK.stderr.log": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  }
+}

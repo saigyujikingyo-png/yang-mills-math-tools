@@ -1,0 +1,14 @@
+RUN original_toron_geometry
+PASS original_toron_geometry
+RUN full_Haar_monomial_locking
+Traceback (most recent call last):
+  File "/workspace/scratch/fa67c1eac6a3/yang-mills-math-tools/research/convergence-airy-gccr-20261206/etd36-low-energy-residual-20261208/growing_sources/checks.py", line 325, in <module>
+    if __name__=='__main__':main()
+                            ^^^^^^
+  File "/workspace/scratch/fa67c1eac6a3/yang-mills-math-tools/research/convergence-airy-gccr-20261206/etd36-low-energy-residual-20261208/growing_sources/checks.py", line 320, in main
+    print('RUN',name,flush=True);result[name]=fun();print('PASS',name,flush=True)
+                                              ^^^^^
+  File "/workspace/scratch/fa67c1eac6a3/yang-mills-math-tools/research/convergence-airy-gccr-20261206/etd36-low-energy-residual-20261208/growing_sources/checks.py", line 151, in monomial_checks
+    assert abs(lo-lod)<2e-7
+           ^^^^^^^^^^^^^^^^
+AssertionError

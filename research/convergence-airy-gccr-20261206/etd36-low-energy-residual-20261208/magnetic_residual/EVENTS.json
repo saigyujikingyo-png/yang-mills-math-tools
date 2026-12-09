@@ -1,0 +1,137 @@
+{
+  "base_commit": "59566bd0a01a4edcf7ea95d2c4be81c0e2a95921",
+  "chain": "magnetic_residual36",
+  "actual_event_count": 5,
+  "parent_requested_total": 20,
+  "this_chain_alone_meets_parent_total": false,
+  "events": [
+    {
+      "id": "ETD36-MR1",
+      "trigger": "2026-12-08 23:54:19--23:56:15 UTC observed clock bracket",
+      "obstacle": "The absolute B_max magnetic tail loses spatial scaling; a bare relative Weyl bound discards the measured low residual U.",
+      "primary_proof": "Hansen--Pecaric--Peric math/0606590v3 section3 Theorem2 complete proof",
+      "return_file": "MR1-RELATIVE-POSITIVE-SCHUR.md",
+      "result": "Sharp noncommutative Schur majorant C*(x-D)^-1C <= U(tau-U)(x-tau+U)^-1 and actual relative finite inertia certificate.",
+      "remaining": "An affordable, sufficiently small actual residual Gram and a physical-time margin are still unpaid.",
+      "zero_count_inherited": [
+        "generic Schur complement",
+        "relative positive middle cut",
+        "finite-box completeness"
+      ],
+      "review": "signed_profile36 scoped cold read, no blocker",
+      "status": "PROVED-DRAFT",
+      "count": 1,
+      "base_commit": "59566bd0a01a4edcf7ea95d2c4be81c0e2a95921",
+      "trigger_record": "TRIGGERS.md",
+      "source_record": "SOURCES.md",
+      "checks": "CHECK-RESULTS.json"
+    },
+    {
+      "id": "ETD36-MR2",
+      "trigger": "2026-12-09 00:03:31 UTC",
+      "obstacle": "Subtracting independently approximated nearly equal full moments can erase the small residual U.",
+      "primary_proof": "Biernacki--Krzyz1955 Lemma1 complete coefficient-ratio proof, printedp136",
+      "return_file": "MR2-POSITIVE-RESIDUAL-GRAM.md",
+      "result": "Conditional Poisson tail and first-omitted-link PSD assembly yield Uhat <= U <= Uhat + delta_res*tau I directly as a Gram.",
+      "remaining": "Actual magnetic and propagation feature integration, conditioning and rank are not paid.",
+      "zero_count_inherited": [
+        "positive Wilson Taylor envelope",
+        "Peter--Weyl positivity"
+      ],
+      "review": "signed_profile36 complete scoped cold read, no blocker",
+      "status": "PROVED-DRAFT",
+      "count": 1,
+      "base_commit": "59566bd0a01a4edcf7ea95d2c4be81c0e2a95921",
+      "trigger_record": "TRIGGERS.md",
+      "source_record": "SOURCES.md",
+      "checks": "CHECK-RESULTS.json"
+    },
+    {
+      "id": "ETD36-MR3",
+      "trigger": "2026-12-09 00:07:54 UTC",
+      "obstacle": "The inherited unprojected pin evaluation price H_theta^|W| charges forest gauge coordinates as physical constraints.",
+      "primary_proof": "Freidel--Livine hep-th/0205268v2 section2.1 and section4.3 Proposition5/Theorem3 complete proofs",
+      "return_file": "MR3-CYCLE-RANK-PIN-PRICE.md",
+      "result": "Exact partial-forest Haar isometry gives physical smoothing cost H_theta^b1(W) and unchanged full physical spectrum for forest pins.",
+      "remaining": "Cycle pinning, magnetic normalization and refinement costs remain.",
+      "zero_count_inherited": [
+        "tree/chord coordinates",
+        "PT6 fractional restriction",
+        "PT3 Gauss kinetic tail"
+      ],
+      "review": "root scoped cold read, no blocker",
+      "status": "PROVED-DRAFT",
+      "count": 1,
+      "base_commit": "59566bd0a01a4edcf7ea95d2c4be81c0e2a95921",
+      "trigger_record": "TRIGGERS.md",
+      "source_record": "SOURCES.md",
+      "checks": "CHECK-RESULTS.json"
+    },
+    {
+      "id": "ETD36-MR4",
+      "trigger": "2026-12-09 00:09:33 UTC",
+      "obstacle": "A winding cycle pin domain may exclude center actions even after forest reduction.",
+      "primary_proof": "vanBaal1989 section3 equations12--15 full construction; deForcrand--vonSmekal hep-lat/0107018v2 equations2--10 full center/Fourier construction",
+      "return_file": "MR4-CENTER-COMPLETE-PIN-FIBERS.md",
+      "result": "Exact center stabilizer is cycle-homology annihilator; its minimal normalized2^k fiber orbit restores the action without extra heat norm factor.",
+      "remaining": "Restoring center actions does not restore continuous cycle holonomies or unpinned spectra.",
+      "zero_count_inherited": [
+        "center character decomposition",
+        "MR3 tree reduction",
+        "SMA20 BS5 protected-set cochain criterion and pin invariance; MR4 retained for normalized cross-fiber operator"
+      ],
+      "review": "growing_sources36 scoped cold read, theta range made explicit, no blocker",
+      "status": "PROVED-DRAFT",
+      "count": 1,
+      "base_commit": "59566bd0a01a4edcf7ea95d2c4be81c0e2a95921",
+      "trigger_record": "TRIGGERS.md",
+      "source_record": "SOURCES.md",
+      "checks": "CHECK-RESULTS.json"
+    },
+    {
+      "id": "ETD36-MR5",
+      "trigger": "2026-12-09 00:13:04 UTC",
+      "obstacle": "Center-complete pinning still lacks a controlled comparison to the original continuous physical spectral rate.",
+      "primary_proof": "Watson1918 section11 lemma and complete remainder proof, printedp133",
+      "return_file": "MR5-CENTER-PIN-ARTIFICIAL-SLOW-MODE.md",
+      "result": "Actual continuous SU2 Wilson cycle: original gap~3ell/(2beta), central orbit-pin gap<=poly(beta)exp(-2beta/ell), with a fixed rotor-time mismatch.",
+      "remaining": "This refutes automatic two-sided rate matching, not a paid one-sided comparison or the4D mass gap.",
+      "zero_count_inherited": [
+        "PT6 high-spin alias obstruction",
+        "Bessel coefficient monotonicity",
+        "SMA20 JB3 local exponential center locking; MR5 retained for original/pinned normalized spectral-rate comparison"
+      ],
+      "review": "growing_sources36 full scoped cold read and PT6 deduplication, no blocker",
+      "status": "PROVED-DRAFT",
+      "count": 1,
+      "base_commit": "59566bd0a01a4edcf7ea95d2c4be81c0e2a95921",
+      "trigger_record": "TRIGGERS.md",
+      "source_record": "SOURCES.md",
+      "checks": "CHECK-RESULTS.json"
+    }
+  ],
+  "shared_public_refresh": "../SOURCE-REFRESH.md",
+  "verification_status": "final checker exited0/PASS; empty stderr",
+  "zero_count": [
+    "all tests and replays",
+    "same-model scoped reviews",
+    "public source refresh",
+    "underflow serialization repair",
+    "publication"
+  ],
+  "not_claimed": [
+    "external independent model or human review",
+    "Lean",
+    "interval certificate",
+    "4D interacting Wilson Gibbs sampling",
+    "continuum mass gap"
+  ],
+  "packet_alias": "ETD36-LER",
+  "late_concurrent_audit": {
+    "root_reported_live_head": "fec2cdf76673dd65e90b7c738928c70026acb23c",
+    "record": "LATE-CONCURRENT-REVIEW.md",
+    "additional_event_count": 0,
+    "retained_event_count": 5,
+    "scope": "Complete supplied kinetic report, SMA20 README/late-integration, local TC1--TC7; not all individual incoming proofs or executables"
+  }
+}

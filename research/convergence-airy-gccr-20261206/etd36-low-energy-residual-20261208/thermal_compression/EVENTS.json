@@ -1,0 +1,134 @@
+{
+  "public_packet_id": "ETD36-LER",
+  "base_commit": "59566bd0a01a4edcf7ea95d2c4be81c0e2a95921",
+  "counted_events": 7,
+  "events": [
+    {
+      "id": "ETD36-TC1",
+      "title": "Physical energy controls the spatial action",
+      "time": "2026-12-09 00:02:24 UTC",
+      "file": "TC1-PHYSICAL-ENERGY-OCCUPATION.md",
+      "obstacle": "Polynomial degree and local thermal-gradient bounds are not physical-energy admission.",
+      "primary": [
+        "https://arxiv.org/pdf/1112.0098"
+      ],
+      "scope": "Hansen Theorem5.2 complete proof and Corollary5.1; compact logarithmic form extension proved in card.",
+      "returned": "Actual full-window spatial defect/Gram bound with true Perron scalar and explicit vacuum free-energy price.",
+      "remaining": "No specified-local-row bound or signed physical profile.",
+      "dedup": "MC3 source degree price replaced by actual mean physical Hamiltonian energy; not the concurrent kinetic-image representation-label bound.",
+      "status": "PROVED-DRAFT",
+      "count": 1,
+      "trigger_record": "TRIGGERS.md"
+    },
+    {
+      "id": "ETD36-TC2",
+      "title": "Actual thermal diagonal admits the complete low-energy window",
+      "time": "2026-12-09 00:04:19 UTC",
+      "file": "TC2-THERMAL-DIAGONAL-ENVELOPE.md",
+      "obstacle": "Mean spatial action does not control source occupation of a specified rare set or source dimension.",
+      "primary": [
+        "https://www.math.uni-bielefeld.de/~grigor/noteps.pdf"
+      ],
+      "scope": "Grigoryan sections2.2–2.3, expansion equations2.6–2.12 and full derivation, printedpp4–7.",
+      "returned": "Pointwise strict-window envelope e^(tE)Z_t against actual thermal diagonal, complete Gram concentration and rank price.",
+      "remaining": "Uniform physical heat budget and source-accessible actual profile are unpaid.",
+      "dedup": "Not the previous sector thermal trace or TS4 worst diagonal criterion; full-window source admission is the return.",
+      "status": "PROVED-DRAFT",
+      "count": 1,
+      "trigger_record": "TRIGGERS.md"
+    },
+    {
+      "id": "ETD36-TC3",
+      "title": "Actual midpoint features compress the full physical transfer",
+      "time": "2026-12-09 00:08:10 UTC",
+      "file": "TC3-ACTUAL-THERMAL-FEATURES.md",
+      "obstacle": "Positive polynomial full-range rank remains exponential; low-energy counting does not construct an all-mode matrix.",
+      "primary": [
+        "https://www.jmlr.org/papers/volume18/15-178/15-178.pdf"
+      ],
+      "scope": "Bach2017 section2.2 equation4 and complete AppendixB.1 covariance/variance proof.",
+      "returned": "Exact normalized thermal feature covariance equals P^N/Z_t; all-eight-sector finite Gram and full-tail spectral acceptance.",
+      "remaining": "Actual kernel integrals/sampling and a physical margin; elementary discovery cost is quadratic in heat trace.",
+      "dedup": "Whole-space spectral compression, not interface Schmidt rank; original feature law and Perron cancellation are explicit.",
+      "status": "PROVED-DRAFT",
+      "count": 1,
+      "trigger_record": "TRIGGERS.md"
+    },
+    {
+      "id": "ETD36-TC4",
+      "title": "Deterministic residual from two physical circumferences",
+      "time": "2026-12-09 00:09:43 UTC",
+      "file": "TC4-DETERMINISTIC-TWO-TIME-RESIDUAL.md",
+      "obstacle": "A sample probability is not a deterministic mathematical spectral certificate.",
+      "primary": [
+        "https://www.jmlr.org/papers/volume13/gretton12a/gretton12a.pdf"
+      ],
+      "scope": "Gretton etal2012 full proofs of Lemmas3,4,6, printedpp726–729.",
+      "returned": "Exact all-mode Hilbert–Schmidt discrepancy for arbitrary nodes using Z,Z2 and N/2N kernels; certified interval acceptance.",
+      "remaining": "Four-dimensional original integral enclosures and uniform spectral margin.",
+      "dedup": "Pays biased/adaptive-node error deterministically; not another sampling assertion or a re-count of TC3 covariance.",
+      "status": "PROVED-DRAFT",
+      "count": 1,
+      "trigger_record": "TRIGGERS.md"
+    },
+    {
+      "id": "ETD36-TC5",
+      "title": "Massless radiative lattice theory can have a uniform fixed-box heat budget",
+      "time": "2026-12-09 00:11:38 UTC",
+      "file": "TC5-RADIATIVE-HEAT-BUDGET-CONTROL.md",
+      "obstacle": "A finite fixed-time heat budget might accidentally encode the desired mass gap.",
+      "primary": [
+        "https://arxiv.org/pdf/1207.0320",
+        "https://arxiv.org/pdf/hep-lat/0701020"
+      ],
+      "scope": "Berg–McDargh free-field mode proof equations11–23; Gliozzi zero-mode/product derivation equations8–25. Mehler and uniform bounds derived explicitly.",
+      "returned": "Exact discrete-time noncompact Gaussian radiative Maxwell trace, uniform refinement bound, continuum product, and vanishing large-box gap.",
+      "remaining": "Interacting SU2 heat bound; compact/zero-mode sectors deliberately not claimed.",
+      "dedup": "Complete refining lattice radiative control, beyond a single oscillator or bare loop perimeter example.",
+      "status": "PROVED-DRAFT",
+      "count": 1,
+      "trigger_record": "TRIGGERS.md"
+    },
+    {
+      "id": "ETD36-TC6",
+      "title": "Mean physical energy gives quantum-to-configuration entropy admission",
+      "time": "2026-12-09 00:18:15 UTC",
+      "file": "TC6-MEAN-PHYSICAL-ENERGY-ENTROPY.md",
+      "obstacle": "A finite mean energy allows a high-energy component and cannot use TC2's strict-window pointwise envelope.",
+      "primary": [
+        "https://arxiv.org/pdf/1512.06117"
+      ],
+      "scope": "Mueller-Hermes–Reeb Theorem1 and full sectionIII proof, including Theorem2 and finite-to-separable-space limit.",
+      "returned": "D(|psi|²dx||nu_t)<=t<E>+logZ_t for full physical form domain, with rare-event price and explicit countercontrol to false pointwise extension.",
+      "remaining": "Actual thermal event/moment estimates and signed profile.",
+      "dedup": "Old entropy source tilts assumed or bounded entropy from degree; this derives it from full physical mean energy. SP3 binary adapter adds zero.",
+      "status": "PROVED-DRAFT",
+      "count": 1,
+      "trigger_record": "TRIGGERS.md"
+    },
+    {
+      "id": "ETD36-TC7",
+      "title": "Linear heat-trace operator-discovery budget",
+      "time": "2026-12-09 00:19:26 UTC",
+      "file": "TC7-LINEAR-HEAT-TRACE-DISCOVERY.md",
+      "obstacle": "TC3's quadratic heat-trace cost squares the physical-volume price.",
+      "primary": [
+        "https://arxiv.org/pdf/1112.5448"
+      ],
+      "scope": "Minsker Theorem3.1 complete proof equations3.2–3.9, compact-operator extension and full AppendixA proof.",
+      "returned": "Actual unit-feature variance proxy yields n>=3Z_* eta^-2 log(4Z_*/delta) for complete operator error eta/Z_t and all-sector spectral return.",
+      "remaining": "This is probabilistic discovery; deterministic TC4 HS certification can still cost Z_t². Actual heat bound and physical margin remain open.",
+      "dedup": "Distinct quantitative operator-norm return beyond TC3's HS bound, not a new count for center algebra or a deterministic complexity claim.",
+      "status": "PROVED-DRAFT",
+      "count": 1,
+      "trigger_record": "TRIGGERS.md"
+    }
+  ],
+  "zero_count": [
+    "same-team cross-review",
+    "all numerical checks and the continuous-cycle interval certificate",
+    "shared laboratory refresh",
+    "direct entropy/profile/cap adapters",
+    "concurrent intake and publication"
+  ]
+}

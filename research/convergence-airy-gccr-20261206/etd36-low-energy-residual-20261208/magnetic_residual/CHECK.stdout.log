@@ -1,0 +1,311 @@
+{
+  "MR1_continuous_single_plaquette_controls": [
+    {
+      "beta": 1,
+      "cut_degree": 10,
+      "magnetic": 0.5,
+      "omitted_character_diagonal_high_precision_bound": "1.12285523407090198e-859",
+      "quadrature_change": 6.661338147750939e-16,
+      "second_over_top": 0.0032259411945548817,
+      "tau_over_ftop": 3.323358775130912e-05,
+      "threshold_over_ftop": 0.75
+    },
+    {
+      "beta": 1,
+      "cut_degree": 10,
+      "magnetic": 2.0,
+      "omitted_character_diagonal_high_precision_bound": "1.12285523407090198e-859",
+      "quadrature_change": 6.661338147750939e-16,
+      "second_over_top": 0.002157012219753602,
+      "tau_over_ftop": 3.323358775130912e-05,
+      "threshold_over_ftop": 0.75
+    },
+    {
+      "beta": 2,
+      "cut_degree": 12,
+      "magnetic": 0.5,
+      "omitted_character_diagonal_high_precision_bound": "1.33564166782729681e-726",
+      "quadrature_change": 4.440892098500626e-16,
+      "second_over_top": 0.033989459431882224,
+      "tau_over_ftop": 0.0010956169107518411,
+      "threshold_over_ftop": 0.75
+    },
+    {
+      "beta": 2,
+      "cut_degree": 12,
+      "magnetic": 2.0,
+      "omitted_character_diagonal_high_precision_bound": "1.33564166782729681e-726",
+      "quadrature_change": 6.661338147750939e-16,
+      "second_over_top": 0.021911890941054803,
+      "tau_over_ftop": 0.0010956169107518411,
+      "threshold_over_ftop": 0.75
+    },
+    {
+      "beta": 4,
+      "cut_degree": 16,
+      "magnetic": 0.5,
+      "omitted_character_diagonal_high_precision_bound": "7.617614146436215e-595",
+      "quadrature_change": 4.440892098500626e-16,
+      "second_over_top": 0.17768267598870535,
+      "tau_over_ftop": 0.015011356610820132,
+      "threshold_over_ftop": 0.75
+    },
+    {
+      "beta": 4,
+      "cut_degree": 16,
+      "magnetic": 2.0,
+      "omitted_character_diagonal_high_precision_bound": "7.617614146436215e-595",
+      "quadrature_change": 4.440892098500626e-16,
+      "second_over_top": 0.09795777199879786,
+      "tau_over_ftop": 0.015011356610820136,
+      "threshold_over_ftop": 0.75
+    },
+    {
+      "beta": 8,
+      "cut_degree": 24,
+      "magnetic": 0.5,
+      "omitted_character_diagonal_high_precision_bound": "3.00337072535463633e-466",
+      "quadrature_change": 1.3322676295501878e-15,
+      "second_over_top": 0.40691926386028526,
+      "tau_over_ftop": 0.09447297106170138,
+      "threshold_over_ftop": 0.75
+    },
+    {
+      "beta": 8,
+      "cut_degree": 24,
+      "magnetic": 2.0,
+      "omitted_character_diagonal_high_precision_bound": "3.00337072535463633e-466",
+      "quadrature_change": 8.881784197001252e-16,
+      "second_over_top": 0.19172863114568703,
+      "tau_over_ftop": 0.09447297106170138,
+      "threshold_over_ftop": 0.75
+    }
+  ],
+  "MR1_exact_operator_cases": 34,
+  "MR2": {
+    "conditional_tail_points": 180,
+    "exact_character_cases": 6,
+    "minimum_relative_lower_slack": "0.000000000000000000000000000337020441487365610069977260647321124292596077233158046357391321707068031274213104042250717"
+  },
+  "MR3_exact_Z2_graph_control": {
+    "forest_subsets": 24,
+    "physical_cycle_modes": 4,
+    "pin_subsets": 32
+  },
+  "MR4_torus_geometry": {
+    "orbit_control_sectors": 8,
+    "periods": [
+      4,
+      4,
+      4
+    ],
+    "pin_graphs": [
+      {
+        "center_image_rank": 0,
+        "cycle_rank": 0,
+        "pinned_edges": 0
+      },
+      {
+        "center_image_rank": 0,
+        "cycle_rank": 1,
+        "pinned_edges": 4
+      },
+      {
+        "center_image_rank": 1,
+        "cycle_rank": 1,
+        "pinned_edges": 4
+      },
+      {
+        "center_image_rank": 2,
+        "cycle_rank": 2,
+        "pinned_edges": 8
+      },
+      {
+        "center_image_rank": 3,
+        "cycle_rank": 3,
+        "pinned_edges": 12
+      },
+      {
+        "center_image_rank": 3,
+        "cycle_rank": 129,
+        "pinned_edges": 192
+      },
+      {
+        "center_image_rank": 0,
+        "cycle_rank": 0,
+        "pinned_edges": 1
+      },
+      {
+        "center_image_rank": 0,
+        "cycle_rank": 0,
+        "pinned_edges": 1
+      },
+      {
+        "center_image_rank": 0,
+        "cycle_rank": 0,
+        "pinned_edges": 1
+      },
+      {
+        "center_image_rank": 0,
+        "cycle_rank": 0,
+        "pinned_edges": 3
+      },
+      {
+        "center_image_rank": 0,
+        "cycle_rank": 0,
+        "pinned_edges": 3
+      },
+      {
+        "center_image_rank": 0,
+        "cycle_rank": 0,
+        "pinned_edges": 3
+      },
+      {
+        "center_image_rank": 0,
+        "cycle_rank": 0,
+        "pinned_edges": 7
+      },
+      {
+        "center_image_rank": 0,
+        "cycle_rank": 0,
+        "pinned_edges": 7
+      },
+      {
+        "center_image_rank": 0,
+        "cycle_rank": 0,
+        "pinned_edges": 7
+      },
+      {
+        "center_image_rank": 0,
+        "cycle_rank": 0,
+        "pinned_edges": 15
+      },
+      {
+        "center_image_rank": 0,
+        "cycle_rank": 0,
+        "pinned_edges": 15
+      },
+      {
+        "center_image_rank": 0,
+        "cycle_rank": 0,
+        "pinned_edges": 15
+      },
+      {
+        "center_image_rank": 0,
+        "cycle_rank": 0,
+        "pinned_edges": 30
+      },
+      {
+        "center_image_rank": 0,
+        "cycle_rank": 0,
+        "pinned_edges": 30
+      },
+      {
+        "center_image_rank": 0,
+        "cycle_rank": 0,
+        "pinned_edges": 30
+      },
+      {
+        "center_image_rank": 1,
+        "cycle_rank": 6,
+        "pinned_edges": 60
+      },
+      {
+        "center_image_rank": 2,
+        "cycle_rank": 8,
+        "pinned_edges": 60
+      },
+      {
+        "center_image_rank": 2,
+        "cycle_rank": 3,
+        "pinned_edges": 60
+      },
+      {
+        "center_image_rank": 3,
+        "cycle_rank": 58,
+        "pinned_edges": 120
+      },
+      {
+        "center_image_rank": 3,
+        "cycle_rank": 57,
+        "pinned_edges": 120
+      },
+      {
+        "center_image_rank": 3,
+        "cycle_rank": 58,
+        "pinned_edges": 120
+      }
+    ]
+  },
+  "MR5_continuous_Wilson_cycle": [
+    {
+      "beta": 1,
+      "center_complete_pin_gap": "0.9866863343279937653803",
+      "character_terms": 24,
+      "ell": 4,
+      "original_gap": "0.9966715148678977498344",
+      "pin_over_original_gap": "0.9899814729417370231336",
+      "proved_upper_bound": "1",
+      "relative_center_kernel_error": "8.7900391e-128",
+      "relative_diagonal_error": "8.5578621e-128"
+    },
+    {
+      "beta": 8,
+      "center_complete_pin_gap": "0.008210822647063289134583",
+      "character_terms": 44,
+      "ell": 4,
+      "original_gap": "0.5495313729111730875432",
+      "pin_over_original_gap": "0.01494149934255072346644",
+      "proved_upper_bound": "1",
+      "relative_center_kernel_error": "2.0619014e-121",
+      "relative_diagonal_error": "8.5008347e-124"
+    },
+    {
+      "beta": 32,
+      "center_complete_pin_gap": "2.196858943429750696382e-14",
+      "character_terms": 74,
+      "ell": 4,
+      "original_gap": "0.1734130753154423771777",
+      "pin_over_original_gap": "1.266835813524218800262e-13",
+      "proved_upper_bound": "1",
+      "relative_center_kernel_error": "4.5933756e-106",
+      "relative_diagonal_error": "5.0627933e-120"
+    },
+    {
+      "beta": 128,
+      "center_complete_pin_gap": "1.276878882929079531087e-62",
+      "character_terms": 258,
+      "ell": 4,
+      "original_gap": "0.04596837148014982018142",
+      "pin_over_original_gap": "2.777733562913936679715e-61",
+      "proved_upper_bound": "6.61847355024631057902e-10",
+      "relative_center_kernel_error": "1.4279064e-69",
+      "relative_diagonal_error": "0.0"
+    }
+  ],
+  "assertion_counts": {
+    "exact": 798,
+    "geometry_exact": 2241,
+    "high_precision": 673,
+    "quadrature": 104
+  },
+  "scope": {
+    "continuous": "SU2 single-plaquette and cycle Haar quadratures; not interval enclosures",
+    "exact": "Rational matrix/character and F2 geometry controls only",
+    "not_claimed": [
+      "4D interacting Wilson sampler",
+      "continuum gap",
+      "Lean proof",
+      "external model review"
+    ]
+  },
+  "script_sha256": "f6b0dc22f48a4ac49b9ee8601ad68df371ecf40b573332d87d2c525f90875055",
+  "status": "PASS",
+  "versions": {
+    "mpmath": "1.3.0",
+    "numpy": "2.3.5",
+    "python": "3.12.16",
+    "scipy": "1.17.0",
+    "sympy": "1.14.0"
+  }
+}

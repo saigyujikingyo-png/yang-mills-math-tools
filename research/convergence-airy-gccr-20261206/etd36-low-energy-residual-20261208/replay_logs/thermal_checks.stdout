@@ -1,0 +1,81 @@
+{
+  "status": "PASS_FOR_THE_STATED_INTERVAL_VERIFICATION",
+  "counts": {
+    "bessel_intervals": 253,
+    "positive_series_terms": 13393,
+    "physical_block_certificates": 7,
+    "representation_order_checks": 385
+  },
+  "display_only": [
+    {
+      "beta": "1",
+      "N": 2,
+      "Z": 1.0000110788188787,
+      "sqrt_R": 8.338106591581831e-12,
+      "certificate_q_display": 1.1078821612917381e-05,
+      "true_q_display": 1.1078813274625734e-05,
+      "status": "CERTIFIED"
+    },
+    {
+      "beta": "4",
+      "N": 2,
+      "Z": 1.0353477839162377,
+      "sqrt_R": 0.0002758141729074312,
+      "certificate_q_display": 0.03545646777998943,
+      "true_q_display": 0.035160635818505405,
+      "status": "CERTIFIED"
+    },
+    {
+      "beta": "8",
+      "N": 2,
+      "Z": 1.218087797809716,
+      "sqrt_R": 0.01927378361804378,
+      "certificate_q_display": 0.23189545460827837,
+      "true_q_display": 0.2029219839912926,
+      "status": "CERTIFIED"
+    },
+    {
+      "beta": "16",
+      "N": 2,
+      "Z": 1.612379784052457,
+      "sqrt_R": 0.1433901510206189,
+      "certificate_q_display": 0.8811273024773842,
+      "true_q_display": 0.4612944668314657,
+      "status": "CERTIFIED"
+    },
+    {
+      "beta": "16",
+      "N": 4,
+      "Z": 1.2295153009903255,
+      "sqrt_R": 0.020886284074463586,
+      "certificate_q_display": 0.24478646660929212,
+      "true_q_display": 0.21279258512932617,
+      "status": "CERTIFIED"
+    },
+    {
+      "beta": "32",
+      "N": 2,
+      "Z": 2.2571010528739244,
+      "sqrt_R": 0.3511974194473109,
+      "certificate_q_display": 3.842615194261659,
+      "true_q_display": 0.6832459440594746,
+      "status": "NOT_CERTIFIED_BY_THESE_TWO_NODES"
+    },
+    {
+      "beta": "32",
+      "N": 8,
+      "Z": 1.2356554890485099,
+      "sqrt_R": 0.022001642150641845,
+      "certificate_q_display": 0.2519821275827918,
+      "true_q_display": 0.2179255993668315,
+      "status": "CERTIFIED"
+    }
+  ],
+  "limits": [
+    "No floating-point special function is used in certificate arithmetic.",
+    "A failed two-node gate is not a proof of a gapless rotor.",
+    "Longer block controls change physical time explicitly.",
+    "This one-cycle Gauss model is not the four-dimensional interacting Wilson field.",
+    "Verification only; zero new ETD events."
+  ]
+}
