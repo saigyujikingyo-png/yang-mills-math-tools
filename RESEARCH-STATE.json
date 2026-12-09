@@ -9,9 +9,14 @@
   "live_branch_url": "https://github.com/saigyujikingyo-png/yang-mills-math-tools/tree/research/convergence-airy-gccr-20261206",
   "research_readme": "https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/research/convergence-airy-gccr-20261206/research/convergence-airy-gccr-20261206/README.md",
   "review_discussion": "https://github.com/saigyujikingyo-png/yang-mills-math-tools/pull/1",
-  "checkpoint": "b240c08e5058f83be01b110d23629f8db59e35bf",
-  "checkpoint_note": "ETD41-BCV proof/data checkpoint; resolve the live shared head before continuing. Includes preserved ETD40-PKR and ETD40-BDR.",
+  "checkpoint": "8da5f3ff505dde4059d4eb5ff61f67d6458363e4",
+  "checkpoint_note": "Immutable proof checkpoint; resolve live shared research HEAD before each new session. Navigation may be later.",
   "read_first": [
+    "research/convergence-airy-gccr-20261206/ETD40-COHERENT-BOUNDARY-DRESSED-VACUUM.md",
+    "research/convergence-airy-gccr-20261206/etd40-dressed-boundary-20261209/OPEN-INPUTS.md",
+    "research/convergence-airy-gccr-20261206/etd40-dressed-boundary-20261209/EVENT-LEDGER.json",
+    "research/convergence-airy-gccr-20261206/etd40-dressed-boundary-20261209/CONCURRENT-INTEGRATION.md",
+    "methods/coherent-boundary-preparation.md",
     "research/convergence-airy-gccr-20261206/ETD41-BOUNDARY-COHERENCE-SIGNED-SOURCES.md",
     "research/convergence-airy-gccr-20261206/boundary-coherence-20261209/OPEN-INPUTS.md",
     "research/convergence-airy-gccr-20261206/boundary-coherence-20261209/EVENT-LEDGER.json",
@@ -1304,15 +1309,20 @@
         "Independently neutral product trials fail under those stated assumptions",
         "Correct entire joint charge law can still lose actual Rayleigh mass through center phase; IR1/IR2 inherit ETD39 full-window conditions",
         "DT2 proves sup_b limsup_beta on original width-one strips, not a joint refinement path",
-        "Retain exact Gauss singlets before compressing multiplicity; raw Schmidt rank is not a prohibition of symbolic singlet encoding"
+        "Retain exact Gauss singlets before compressing multiplicity; raw Schmidt rank is not a prohibition of symbolic singlet encoding",
+        "Correct complete regional reduced states plus every spatial face deficit O(1/beta) can still be exactly orthogonal to vacuum; R2 does not imply physical low-energy admission.",
+        "DV2 connected disk pays sup_L limsup_beta at n=N~L/2, not beta~logL; quantitative beta0(L) and all torus electric sectors remain unpaid.",
+        "Complete free compact Maxwell control includes torons and electric/magnetic flux; its gap closes with physical box size."
       ],
       "dependencies": [
         "https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/8a5d803433479bc1efd0893db475fa0bc1575880/research/convergence-airy-gccr-20261206/ETD39-BOUNDARY-THERMAL-WINDOW-NONNEUTRAL.md",
         "https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/b240c08e5058f83be01b110d23629f8db59e35bf/research/convergence-airy-gccr-20261206/ETD41-BOUNDARY-COHERENCE-SIGNED-SOURCES.md",
-        "https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/d40e0478e61623c76158b1da538c68f610002103/research/convergence-airy-gccr-20261206/ETD40-BDR-JOINT-BOUNDARY-RANK-DRESSED-TRIAL.md"
+        "https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/d40e0478e61623c76158b1da538c68f610002103/research/convergence-airy-gccr-20261206/ETD40-BDR-JOINT-BOUNDARY-RANK-DRESSED-TRIAL.md",
+        "https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/8da5f3ff505dde4059d4eb5ff61f67d6458363e4/research/convergence-airy-gccr-20261206/ETD40-COHERENT-BOUNDARY-DRESSED-VACUUM.md"
       ],
       "physical_mass_gap": "OPEN",
-      "etd41_bcv_progress": "Constructive complete trials and exact square acceptance paid on specified graphs; actual4D phase obstruction proved conditionally; target coherent multiplicity residual and fixed-physical-time contraction still OPEN."
+      "etd41_bcv_progress": "Constructive complete trials and exact square acceptance paid on specified graphs; actual4D phase obstruction proved conditionally; target coherent multiplicity residual and fixed-physical-time contraction still OPEN.",
+      "etd40_cbdv_progress": "Actual sharp partial-charge vector coherence and sparse-label loss; exact low-curvature wrong-phase regression; explicit connected compact-disk preparation with strict cold-first residual<.13. Target original3D joint refinement/full physical-time loss stillOPEN."
     },
     {
       "id": "P1-ACTUAL-RELATIVE-FRAME-SIGNED-LOSS",
@@ -1368,13 +1378,13 @@
     "public_sources": "RESEARCH-SOURCES.md",
     "event_protocol": "https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/research/convergence-airy-gccr-20261206/research/convergence-airy-gccr-20261206/EVENT-TRIGGERED-DISTILLATION.md",
     "external_model_dispatch": "No assumption that external model sessions run; explicit handoff evidence required.",
-    "last_completed_cycle_ledger": "https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/b240c08e5058f83be01b110d23629f8db59e35bf/research/convergence-airy-gccr-20261206/boundary-coherence-20261209/EVENT-LEDGER.json",
+    "last_completed_cycle_ledger": "https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/8da5f3ff505dde4059d4eb5ff61f67d6458363e4/research/convergence-airy-gccr-20261206/etd40-dressed-boundary-20261209/EVENT-LEDGER.json",
     "minimum_genuine_etd_cycles_per_active_research_turn": 5,
     "cycle_definition": "Attack → concrete obstacle → actual public retrieval and distillation → reattack same gate; inner proof checks alone do not count. See §8.",
     "previous_completed_cycle_ledger": "research/convergence-airy-gccr-20261206/etd30-signed-transport-20261208/EVENT-LEDGER.json",
     "current_user_requested_minimum_genuine_etd_cycles": 20,
-    "last_completed_genuine_etd_cycles": 10,
-    "higher_quota_note": "12 completed source-to-return processes retain10 new events; DT1/IR3 overlap incoming BDR and count0. SV0 was rejected during intake. Requested20 remains unmet, shortfall10. Reviews, numerical cases, certificates as validation, three-lab scope refresh and publication add0; every prior count/shortfall is preserved.",
+    "last_completed_genuine_etd_cycles": 8,
+    "higher_quota_note": "ETD40-CBDV:11 executed source-to-return processes retain8 after BA2/DV1 overlap BDR and R1 overlap BCV. Requested20 remains unmet,shortfall12. Child frozen ledgers are pre-deduplication; root ledger supersedes their new-event counts. All old counts preserved. Reviews,replays,standard tools,refinements and publication add0.",
     "capability_chains": "CAPABILITY-CHAINS.md",
     "source_type_contract": "https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/32986a9493e9a47868ccb89311d043223e661ab4/research/convergence-airy-gccr-20261206/actual-bridge-scalar-twenty-20261207/ACTUAL-LAW-INTEGRATION.md",
     "collaboration_availability": {
@@ -1518,61 +1528,51 @@
   },
   "live_state_url": "https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/research/convergence-airy-gccr-20261206/RESEARCH-STATE.json",
   "latest_result": {
-    "id": "ETD41-BOUNDARY-COHERENCE-SIGNED-SOURCES",
-    "short_id": "ETD41-BCV",
+    "id": "ETD40-COHERENT-BOUNDARY-DRESSED-VACUUM",
+    "short_id": "ETD40-CBDV",
     "date": "2026-12-09",
     "status": "PROVED-DRAFT",
-    "commit": "b240c08e5058f83be01b110d23629f8db59e35bf",
-    "publication_parent": "d40e0478e61623c76158b1da538c68f610002103",
+    "commit": "8da5f3ff505dde4059d4eb5ff61f67d6458363e4",
+    "publication_parent": "aa3c6a90c331fc85ab675ece0ff6a176d6e5e7ea",
     "initial_live_baseline": "e1a424c19cc205fcf4473c560eec08178b52f046",
-    "actual_obstacle_source_return_processes": 12,
-    "completed_genuine_etd_cycles": 10,
-    "retained_new_events": 10,
+    "actual_obstacle_source_return_processes": 11,
+    "completed_genuine_etd_cycles": 8,
+    "retained_new_events": 8,
     "user_required_minimum": 20,
     "quota_met": false,
-    "shortfall": 10,
-    "chain_counts": {
-      "BC": 3,
-      "DT": 2,
-      "IR": 3,
-      "SV": 2
-    },
+    "shortfall": 12,
     "counted_ids": [
-      "BC1",
-      "BC2",
-      "BC3",
-      "DT2",
-      "DT3",
-      "IR1",
-      "IR2",
-      "IR4",
-      "SV1",
-      "SV2"
+      "R2",
+      "BA1",
+      "BA3",
+      "DV2",
+      "IG1",
+      "IG2",
+      "IG3",
+      "IG4"
     ],
     "excluded_overlap": [
-      "DT1 incoming ETD40-BDR R3 correlated trial",
-      "IR3 incoming ETD40-BDR R1 raw-rank floor; R2 stronger and preserved",
-      "SV0 withdrawn at intake: inherited NR3 paired angular transport"
+      "BA2:BDR-R1 Schur/Schmidt core; stronger BDR-R2 preserved",
+      "DV1:BDR-R3 identical compact correlated trial",
+      "R1:BCV-IR1/IR2 original partial-center phase/collective dephasing"
     ],
-    "scope": "Explicit actual heat-character vacuum and complete square certificates; all-charge-law phase/coherence obstruction; original shared-link strip logarithmic-range trial in sup_b limsup_beta; actual chiral spectral sector and growing-family conditional source variance; one complete Gaussian phase comparator. No target4D fixed-positive-time contraction.",
-    "proof": "https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/b240c08e5058f83be01b110d23629f8db59e35bf/research/convergence-airy-gccr-20261206/ETD41-BOUNDARY-COHERENCE-SIGNED-SOURCES.md",
-    "packet": "https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/b240c08e5058f83be01b110d23629f8db59e35bf/research/convergence-airy-gccr-20261206/boundary-coherence-20261209/README.md",
-    "events": "https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/b240c08e5058f83be01b110d23629f8db59e35bf/research/convergence-airy-gccr-20261206/boundary-coherence-20261209/EVENT-LEDGER.json",
-    "checks": "https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/b240c08e5058f83be01b110d23629f8db59e35bf/research/convergence-airy-gccr-20261206/boundary-coherence-20261209/REPLAY.json",
-    "check_record": "https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/b240c08e5058f83be01b110d23629f8db59e35bf/research/convergence-airy-gccr-20261206/boundary-coherence-20261209/CHECK-RECORD.md",
-    "review": "https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/b240c08e5058f83be01b110d23629f8db59e35bf/research/convergence-airy-gccr-20261206/boundary-coherence-20261209/REVIEW.md",
-    "source_intake": "https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/b240c08e5058f83be01b110d23629f8db59e35bf/research/convergence-airy-gccr-20261206/boundary-coherence-20261209/SOURCES.md",
-    "provenance": "https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/b240c08e5058f83be01b110d23629f8db59e35bf/research/convergence-airy-gccr-20261206/boundary-coherence-20261209/PROVENANCE.json",
-    "checksum_manifest": "https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/b240c08e5058f83be01b110d23629f8db59e35bf/research/convergence-airy-gccr-20261206/boundary-coherence-20261209/SHA256SUMS",
-    "concurrent_integration": "https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/b240c08e5058f83be01b110d23629f8db59e35bf/research/convergence-airy-gccr-20261206/boundary-coherence-20261209/CONCURRENT-INTEGRATION.md",
-    "method_card": "https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/b240c08e5058f83be01b110d23629f8db59e35bf/research/convergence-airy-gccr-20261206/boundary-coherence-20261209/METHOD-CARD.md",
-    "next_open_inputs": "https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/b240c08e5058f83be01b110d23629f8db59e35bf/research/convergence-airy-gccr-20261206/boundary-coherence-20261209/OPEN-INPUTS.md",
+    "proof": "https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/8da5f3ff505dde4059d4eb5ff61f67d6458363e4/research/convergence-airy-gccr-20261206/ETD40-COHERENT-BOUNDARY-DRESSED-VACUUM.md",
+    "packet": "https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/8da5f3ff505dde4059d4eb5ff61f67d6458363e4/research/convergence-airy-gccr-20261206/etd40-dressed-boundary-20261209/README.md",
+    "events": "https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/8da5f3ff505dde4059d4eb5ff61f67d6458363e4/research/convergence-airy-gccr-20261206/etd40-dressed-boundary-20261209/EVENT-LEDGER.json",
+    "checks": "https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/8da5f3ff505dde4059d4eb5ff61f67d6458363e4/research/convergence-airy-gccr-20261206/etd40-dressed-boundary-20261209/REPLAY.json",
+    "review": "https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/8da5f3ff505dde4059d4eb5ff61f67d6458363e4/research/convergence-airy-gccr-20261206/etd40-dressed-boundary-20261209/REVIEW.md",
+    "source_intake": "https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/8da5f3ff505dde4059d4eb5ff61f67d6458363e4/research/convergence-airy-gccr-20261206/etd40-dressed-boundary-20261209/SOURCES.md",
+    "concurrent_integration": "https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/8da5f3ff505dde4059d4eb5ff61f67d6458363e4/research/convergence-airy-gccr-20261206/etd40-dressed-boundary-20261209/CONCURRENT-INTEGRATION.md",
+    "next_open_inputs": "https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/8da5f3ff505dde4059d4eb5ff61f67d6458363e4/research/convergence-airy-gccr-20261206/etd40-dressed-boundary-20261209/OPEN-INPUTS.md",
+    "checksum_manifest": "https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/8da5f3ff505dde4059d4eb5ff61f67d6458363e4/research/convergence-airy-gccr-20261206/etd40-dressed-boundary-20261209/SHA256SUMS",
+    "scope": "Actual complete partial-charge magnetic coherence; low-curvature exactly orthogonal physical gluing; compact connected-disk G^n1 with cold-first full deflation below.13; full-mode Gaussian and complete compact Maxwell controls. No joint4D refinement.",
     "validation": {
-      "frozen_programs": 5,
-      "exact_rational_complete_square_certificates": 2,
-      "target4d_interval_spectrum": false,
+      "frozen_programs": 4,
+      "new_blob_entries": 84,
+      "preserved_preexisting_entries": 2575,
       "outside_independent_audit": false,
       "lean_execution": false,
+      "target4d_interval_spectrum": false,
       "target4d_gibbs": false
     },
     "mass_gap_status": "OPEN"
@@ -3468,9 +3468,109 @@
         "P1-ACTUAL-PHYSICAL-GRAM-SIGNED-COMPARISON",
         "P1-ACTUAL-THERMAL-BOUNDARY-DRESSED-GLUING"
       ]
+    },
+    {
+      "id": "ETD40-COHERENT-BOUNDARY-DRESSED-VACUUM",
+      "short_id": "ETD40-CBDV",
+      "date": "2026-12-09",
+      "status": "PROVED-DRAFT",
+      "commit": "8da5f3ff505dde4059d4eb5ff61f67d6458363e4",
+      "publication_parent": "aa3c6a90c331fc85ab675ece0ff6a176d6e5e7ea",
+      "initial_live_baseline": "e1a424c19cc205fcf4473c560eec08178b52f046",
+      "actual_obstacle_source_return_processes": 11,
+      "completed_genuine_etd_cycles": 8,
+      "retained_new_events": 8,
+      "user_required_minimum": 20,
+      "quota_met": false,
+      "shortfall": 12,
+      "counted_ids": [
+        "R2",
+        "BA1",
+        "BA3",
+        "DV2",
+        "IG1",
+        "IG2",
+        "IG3",
+        "IG4"
+      ],
+      "excluded_overlap": [
+        "BA2:BDR-R1 Schur/Schmidt core; stronger BDR-R2 preserved",
+        "DV1:BDR-R3 identical compact correlated trial",
+        "R1:BCV-IR1/IR2 original partial-center phase/collective dephasing"
+      ],
+      "proof": "https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/8da5f3ff505dde4059d4eb5ff61f67d6458363e4/research/convergence-airy-gccr-20261206/ETD40-COHERENT-BOUNDARY-DRESSED-VACUUM.md",
+      "packet": "https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/8da5f3ff505dde4059d4eb5ff61f67d6458363e4/research/convergence-airy-gccr-20261206/etd40-dressed-boundary-20261209/README.md",
+      "events": "https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/8da5f3ff505dde4059d4eb5ff61f67d6458363e4/research/convergence-airy-gccr-20261206/etd40-dressed-boundary-20261209/EVENT-LEDGER.json",
+      "checks": "https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/8da5f3ff505dde4059d4eb5ff61f67d6458363e4/research/convergence-airy-gccr-20261206/etd40-dressed-boundary-20261209/REPLAY.json",
+      "review": "https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/8da5f3ff505dde4059d4eb5ff61f67d6458363e4/research/convergence-airy-gccr-20261206/etd40-dressed-boundary-20261209/REVIEW.md",
+      "source_intake": "https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/8da5f3ff505dde4059d4eb5ff61f67d6458363e4/research/convergence-airy-gccr-20261206/etd40-dressed-boundary-20261209/SOURCES.md",
+      "concurrent_integration": "https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/8da5f3ff505dde4059d4eb5ff61f67d6458363e4/research/convergence-airy-gccr-20261206/etd40-dressed-boundary-20261209/CONCURRENT-INTEGRATION.md",
+      "next_open_inputs": "https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/8da5f3ff505dde4059d4eb5ff61f67d6458363e4/research/convergence-airy-gccr-20261206/etd40-dressed-boundary-20261209/OPEN-INPUTS.md",
+      "checksum_manifest": "https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/8da5f3ff505dde4059d4eb5ff61f67d6458363e4/research/convergence-airy-gccr-20261206/etd40-dressed-boundary-20261209/SHA256SUMS",
+      "scope": "Actual complete partial-charge magnetic coherence; low-curvature exactly orthogonal physical gluing; compact connected-disk G^n1 with cold-first full deflation below.13; full-mode Gaussian and complete compact Maxwell controls. No joint4D refinement.",
+      "validation": {
+        "frozen_programs": 4,
+        "new_blob_entries": 84,
+        "preserved_preexisting_entries": 2575,
+        "outside_independent_audit": false,
+        "lean_execution": false,
+        "target4d_interval_spectrum": false,
+        "target4d_gibbs": false
+      },
+      "mass_gap_status": "OPEN"
     }
   ],
   "recent_results": [
+    {
+      "id": "ETD40-COHERENT-BOUNDARY-DRESSED-VACUUM",
+      "short_id": "ETD40-CBDV",
+      "date": "2026-12-09",
+      "status": "PROVED-DRAFT",
+      "commit": "8da5f3ff505dde4059d4eb5ff61f67d6458363e4",
+      "publication_parent": "aa3c6a90c331fc85ab675ece0ff6a176d6e5e7ea",
+      "initial_live_baseline": "e1a424c19cc205fcf4473c560eec08178b52f046",
+      "actual_obstacle_source_return_processes": 11,
+      "completed_genuine_etd_cycles": 8,
+      "retained_new_events": 8,
+      "user_required_minimum": 20,
+      "quota_met": false,
+      "shortfall": 12,
+      "counted_ids": [
+        "R2",
+        "BA1",
+        "BA3",
+        "DV2",
+        "IG1",
+        "IG2",
+        "IG3",
+        "IG4"
+      ],
+      "excluded_overlap": [
+        "BA2:BDR-R1 Schur/Schmidt core; stronger BDR-R2 preserved",
+        "DV1:BDR-R3 identical compact correlated trial",
+        "R1:BCV-IR1/IR2 original partial-center phase/collective dephasing"
+      ],
+      "proof": "https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/8da5f3ff505dde4059d4eb5ff61f67d6458363e4/research/convergence-airy-gccr-20261206/ETD40-COHERENT-BOUNDARY-DRESSED-VACUUM.md",
+      "packet": "https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/8da5f3ff505dde4059d4eb5ff61f67d6458363e4/research/convergence-airy-gccr-20261206/etd40-dressed-boundary-20261209/README.md",
+      "events": "https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/8da5f3ff505dde4059d4eb5ff61f67d6458363e4/research/convergence-airy-gccr-20261206/etd40-dressed-boundary-20261209/EVENT-LEDGER.json",
+      "checks": "https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/8da5f3ff505dde4059d4eb5ff61f67d6458363e4/research/convergence-airy-gccr-20261206/etd40-dressed-boundary-20261209/REPLAY.json",
+      "review": "https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/8da5f3ff505dde4059d4eb5ff61f67d6458363e4/research/convergence-airy-gccr-20261206/etd40-dressed-boundary-20261209/REVIEW.md",
+      "source_intake": "https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/8da5f3ff505dde4059d4eb5ff61f67d6458363e4/research/convergence-airy-gccr-20261206/etd40-dressed-boundary-20261209/SOURCES.md",
+      "concurrent_integration": "https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/8da5f3ff505dde4059d4eb5ff61f67d6458363e4/research/convergence-airy-gccr-20261206/etd40-dressed-boundary-20261209/CONCURRENT-INTEGRATION.md",
+      "next_open_inputs": "https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/8da5f3ff505dde4059d4eb5ff61f67d6458363e4/research/convergence-airy-gccr-20261206/etd40-dressed-boundary-20261209/OPEN-INPUTS.md",
+      "checksum_manifest": "https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/8da5f3ff505dde4059d4eb5ff61f67d6458363e4/research/convergence-airy-gccr-20261206/etd40-dressed-boundary-20261209/SHA256SUMS",
+      "scope": "Actual complete partial-charge magnetic coherence; low-curvature exactly orthogonal physical gluing; compact connected-disk G^n1 with cold-first full deflation below.13; full-mode Gaussian and complete compact Maxwell controls. No joint4D refinement.",
+      "validation": {
+        "frozen_programs": 4,
+        "new_blob_entries": 84,
+        "preserved_preexisting_entries": 2575,
+        "outside_independent_audit": false,
+        "lean_execution": false,
+        "target4d_interval_spectrum": false,
+        "target4d_gibbs": false
+      },
+      "mass_gap_status": "OPEN"
+    },
     {
       "id": "ETD41-BOUNDARY-COHERENCE-SIGNED-SOURCES",
       "short_id": "ETD41-BCV",
@@ -6884,5 +6984,27 @@
       "SV0 withdrawn at intake: inherited NR3 paired angular transport"
     ],
     "count_scope": "Only this packet10; prior packet quotas/shortfalls remain unchanged."
+  },
+  "etd40_cbdv_previous_latest_result": {
+    "id": "ETD41-BOUNDARY-COHERENCE-SIGNED-SOURCES",
+    "commit": "b240c08e5058f83be01b110d23629f8db59e35bf",
+    "events": 10,
+    "shortfall": 10,
+    "proof": "https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/b240c08e5058f83be01b110d23629f8db59e35bf/research/convergence-airy-gccr-20261206/ETD41-BOUNDARY-COHERENCE-SIGNED-SOURCES.md"
+  },
+  "etd40_cbdv_previous_checkpoint": "b240c08e5058f83be01b110d23629f8db59e35bf",
+  "etd40_cbdv_previous_cycle_summary": {
+    "last_completed_cycle_ledger": "https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/b240c08e5058f83be01b110d23629f8db59e35bf/research/convergence-airy-gccr-20261206/boundary-coherence-20261209/EVENT-LEDGER.json",
+    "last_completed_genuine_etd_cycles": 10,
+    "higher_quota_note": "12 completed source-to-return processes retain10 new events; DT1/IR3 overlap incoming BDR and count0. SV0 was rejected during intake. Requested20 remains unmet, shortfall10. Reviews, numerical cases, certificates as validation, three-lab scope refresh and publication add0; every prior count/shortfall is preserved."
+  },
+  "etd40_cbdv_intake": {
+    "preserved": [
+      "ETD40-PKR@379d88ab860c9cfe90062f938a9e54e7a975316b",
+      "ETD40-BDR@d40e0478e61623c76158b1da538c68f610002103",
+      "ETD41-BCV@b240c08e5058f83be01b110d23629f8db59e35bf"
+    ],
+    "final_integrated_head": "aa3c6a90c331fc85ab675ece0ff6a176d6e5e7ea",
+    "scope": "https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/8da5f3ff505dde4059d4eb5ff61f67d6458363e4/research/convergence-airy-gccr-20261206/etd40-dressed-boundary-20261209/CONCURRENT-INTEGRATION.md"
   }
 }

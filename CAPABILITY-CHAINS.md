@@ -458,3 +458,11 @@ Route `P1-SIGNED-QUOTIENT-HOLONOMY-RESPONSE` together with
 full holonomy and all hybrid factors; a retained detector or auxiliary group
 convolution alone decides no physical gap. Preserve original labels, sources,
 Perron/spectral matching and limit order. Five actual cycles, not twenty.
+
+## ETD40-CBDV — actual phase admission and paid preparation depth
+
+[完整证明](https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/8da5f3ff505dde4059d4eb5ff61f67d6458363e4/research/convergence-airy-gccr-20261206/ETD40-COHERENT-BOUNDARY-DRESSED-VACUUM.md) · [完整代码与检查包](https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/8da5f3ff505dde4059d4eb5ff61f67d6458363e4/research/convergence-airy-gccr-20261206/etd40-dressed-boundary-20261209/README.md) · [最终8/20账本](https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/8da5f3ff505dde4059d4eb5ff61f67d6458363e4/research/convergence-airy-gccr-20261206/etd40-dressed-boundary-20261209/EVENT-LEDGER.json) · [四程序冻结重放](https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/8da5f3ff505dde4059d4eb5ff61f67d6458363e4/research/convergence-airy-gccr-20261206/etd40-dressed-boundary-20261209/REPLAY.json) · [并发去重](https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/8da5f3ff505dde4059d4eb5ff61f67d6458363e4/research/convergence-airy-gccr-20261206/etd40-dressed-boundary-20261209/CONCURRENT-INTEGRATION.md)
+
+Chain: original partial-gauge orbit → sharp full angular magnetic blocks → actual amplitude/alignment form → thermal charge anti-concentration. Separate positive branch: actual compact G^n1 → localized M1 seed → full fixed-graph spectrum → complete cold-first disk deflation <0.13. Regression: even unchanged two regional density matrices and O(1/beta) every-face deficits allow exact vacuum orthogonality. Preserve the actual joint phase and multiplicity dynamics; neither a histogram nor a local curvature test pays them.
+
+Input guards: ETD39 full-window hypotheses vs vacuum-only input; SK1/SK2 fixed-graph rate; no positivity of Wilson K^(1/2) kernel; no cold/volume limit interchange; no unprojected oscillator heat trace; no conversion of Gaussian/freeMaxwell controls into Wilson comparison. PKR positive native residual, BDR rank floor and BCV chiral source variance remain parallel scoped inputs. Gate P1-ACTUAL-THERMAL-BOUNDARY-DRESSED-GLUING staysOPEN.

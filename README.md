@@ -404,3 +404,7 @@ The research host checks for changes every minute while its monitor is running. 
 | 三百二十二 | [phase-test](methods/phase-test.md) | 假设和适用条件见相应工具卡 |
 | 三百二十七 | [phase-test](methods/phase-test.md) | 假设和适用条件见相应工具卡 |
 | 三百二十九 | [phase-test](methods/phase-test.md) | 假设和适用条件见相应工具卡 |
+
+### Coherent boundary preparation and phase checks
+
+[ETD40-CBDV research report](https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/8da5f3ff505dde4059d4eb5ff61f67d6458363e4/research/convergence-airy-gccr-20261206/ETD40-COHERENT-BOUNDARY-DRESSED-VACUUM.md) · [reproducible package](https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/8da5f3ff505dde4059d4eb5ff61f67d6458363e4/research/convergence-airy-gccr-20261206/etd40-dressed-boundary-20261209/README.md) · [method card](methods/coherent-boundary-preparation.md). Preserves the parallel ETD41-BCV,PKR and BDR work. Actual charge coherence and a connected-disk preparation theorem are proved at draft scopes; the four-dimensional physical continuum mass gap remainsOPEN.

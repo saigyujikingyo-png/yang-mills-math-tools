@@ -1,5 +1,14 @@
 # Unified AIRY–GCCR attack: source-weighted clock and physical boundary stability
 
+## ETD40-CBDV：真实荷相干与连接区域准备深度（2026-12-09）
+
+[完整证明](https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/8da5f3ff505dde4059d4eb5ff61f67d6458363e4/research/convergence-airy-gccr-20261206/ETD40-COHERENT-BOUNDARY-DRESSED-VACUUM.md) · [完整代码与检查包](https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/8da5f3ff505dde4059d4eb5ff61f67d6458363e4/research/convergence-airy-gccr-20261206/etd40-dressed-boundary-20261209/README.md) · [最终8/20账本](https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/8da5f3ff505dde4059d4eb5ff61f67d6458363e4/research/convergence-airy-gccr-20261206/etd40-dressed-boundary-20261209/EVENT-LEDGER.json) · [四程序冻结重放](https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/8da5f3ff505dde4059d4eb5ff61f67d6458363e4/research/convergence-airy-gccr-20261206/etd40-dressed-boundary-20261209/REPLAY.json) · [并发去重](https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/8da5f3ff505dde4059d4eb5ff61f67d6458363e4/research/convergence-airy-gccr-20261206/etd40-dressed-boundary-20261209/CONCURRENT-INTEGRATION.md)
+
+原始部分规范荷的完整磁块范数1/2及向量正分解，把实际小曲率转成振幅与相位相干约束。可数荷多边形给出与真空严格正交、两侧完整约化态不变且每个空间面元亏损仍为O(1/beta)的真实物理态；没有声称其物理能量低。完整原始LxL Wilson方格的实际G^n1准备在n=N~L/2时有严格的冷极限顺序证书小于0.13；未支付beta0(L)，不能交换极限。全模式有质量Gaussian与含toron/全部通量的自由compactMaxwell对照保留。
+
+严格11次执行、8次保留新增、20次配额缺12；晚到BDR重合BA2/DV1，BCV重合R1，均归零。完整保留ETD41-BCV、ETD40-PKR/BDR及全部旧输入，不改其历史计数。全部解析结论仍PROVED-DRAFT/注明条件；同团队交叉审读及四份程序重放通过，没有外部独立审查、Lean或完整4D Gibbs/区间谱。目标物理质量间隙继续OPEN。
+
+
 ## Latest coherent-boundary companion — ETD41-BCV, 2026-12-09
 
 [Main proof](https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/b240c08e5058f83be01b110d23629f8db59e35bf/research/convergence-airy-gccr-20261206/ETD41-BOUNDARY-COHERENCE-SIGNED-SOURCES.md) · [complete packet](https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/b240c08e5058f83be01b110d23629f8db59e35bf/research/convergence-airy-gccr-20261206/boundary-coherence-20261209/README.md) · [open inputs](https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/b240c08e5058f83be01b110d23629f8db59e35bf/research/convergence-airy-gccr-20261206/boundary-coherence-20261209/OPEN-INPUTS.md) · [deduplication](https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/b240c08e5058f83be01b110d23629f8db59e35bf/research/convergence-airy-gccr-20261206/boundary-coherence-20261209/CONCURRENT-INTEGRATION.md). Ten new returns after two concurrent overlaps; twenty-event quota unmet. Preserves ETD39, ETD40-PKR and [ETD40-BDR](https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/d40e0478e61623c76158b1da538c68f610002103/research/convergence-airy-gccr-20261206/ETD40-BDR-JOINT-BOUNDARY-RANK-DRESSED-TRIAL.md). Explicit actual coherent trials, original4D conditional phase obstruction, interacting strips with ordered limits, and chiral source variance; physical mass gap remains OPEN.
