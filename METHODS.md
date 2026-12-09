@@ -132,3 +132,8 @@
 ## Research card: actual orbit/source parity
 
 [Actual collective orbit and moving-source parity](methods/actual-orbit-source-parity.md) — PROVED-DRAFT, exact common-law finite source criterion and complete Wilson orbit coordinates. Actual physical-scale R/D_F budget OPEN; keep the physical marker/cap admission guard. Evidence: [59566bd0](https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/59566bd0a01a4edcf7ea95d2c4be81c0e2a95921/research/convergence-airy-gccr-20261206/ETD35-SIGNED-POWERS-ORBIT-SOURCE.md).
+
+
+## Research card: physical thermal sources and residuals
+
+[Physical-energy admission and complete spectral residuals](methods/physical-thermal-signed-residual.md) — PROVED-DRAFT interfaces. Strict-window thermal envelope, mean-energy quantum entropy, all-sector midpoint Grams, exact N/2N residual, and sharp positive magnetic completion. [ETD36-LER proof/data](https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/4c4a477ac42da5f8abee628efcfa9f82d690e17a/research/convergence-airy-gccr-20261206/ETD36-LOW-ENERGY-RESIDUAL-CERTIFICATE.md) and [strict tiny continuous-cycle checks](https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/4c4a477ac42da5f8abee628efcfa9f82d690e17a/research/convergence-airy-gccr-20261206/etd36-low-energy-residual-20261208/thermal_checks/README.md). Actual4D heat budget, deterministic physical margin and continuum mass gap remain OPEN; linear probability-based discovery is not linear deterministic HS acceptance.

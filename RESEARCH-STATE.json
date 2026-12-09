@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated": "2026-12-08",
+  "updated": "2026-12-09",
   "project": "4D pure SU(2) Wilson Yang–Mills mass-gap research",
   "mass_gap_status": "OPEN",
   "released_certificate_checkpoint": "930c434a1ea313c1067c5296d7ee076a83f9df9b",
@@ -9,10 +9,15 @@
   "live_branch_url": "https://github.com/saigyujikingyo-png/yang-mills-math-tools/tree/research/convergence-airy-gccr-20261206",
   "research_readme": "https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/research/convergence-airy-gccr-20261206/research/convergence-airy-gccr-20261206/README.md",
   "review_discussion": "https://github.com/saigyujikingyo-png/yang-mills-math-tools/pull/1",
-  "checkpoint": "ee990509ca795af1c764cd8262ef5aea59fff45e",
-  "checkpoint_note": "Pinned SMA20 proof/data commit;20 executed processes,16 final new events after strict late-concurrent deduplication. Resolve the live branch for subsequent additions. Previous packets and gates preserved.",
+  "checkpoint": "4c4a477ac42da5f8abee628efcfa9f82d690e17a",
+  "checkpoint_note": "ETD36-LER proof/data checkpoint; live branch may advance with additive governance. All prior released certificates and concurrent results retained.",
   "read_first": [
     "AGENTS.md",
+    "research/convergence-airy-gccr-20261206/ETD36-LOW-ENERGY-RESIDUAL-CERTIFICATE.md",
+    "research/convergence-airy-gccr-20261206/etd36-low-energy-residual-20261208/README.md",
+    "research/convergence-airy-gccr-20261206/etd36-low-energy-residual-20261208/OPEN-INPUTS.md",
+    "research/convergence-airy-gccr-20261206/etd36-low-energy-residual-20261208/EVENT-LEDGER.json",
+    "research/convergence-airy-gccr-20261206/etd36-low-energy-residual-20261208/CONCURRENT-INTEGRATION.md",
     "research/convergence-airy-gccr-20261206/SMA20-PHYSICAL-SOURCE-MESSAGE-MOMENTS.md",
     "research/convergence-airy-gccr-20261206/signed-message-admission-twenty-20261208/README.md",
     "research/convergence-airy-gccr-20261206/signed-message-admission-twenty-20261208/EVENT-LEDGER.json",
@@ -128,7 +133,8 @@
     "research/convergence-airy-gccr-20261206/etd34-physical-signed-20261208/CONCURRENT-INTEGRATION.md",
     "research/convergence-airy-gccr-20261206/ETD34-OPEN-BRIDGE-PINNED-SPECTRAL-MATCH.md",
     "research/convergence-airy-gccr-20261206/ETD34-PHYSICAL-SIGNED20-LATE-INTEGRATION.md",
-    "research/convergence-airy-gccr-20261206/ETD36-KINETIC-TILT-SPATIAL-CUT.md"
+    "research/convergence-airy-gccr-20261206/ETD36-KINETIC-TILT-SPATIAL-CUT.md",
+    "research/convergence-airy-gccr-20261206/ETD37-BOUNDARY-CHARGE-SPECTRAL-GLUING.md"
   ],
   "gates": [
     {
@@ -1132,6 +1138,51 @@
         "https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/c63544a759db09b09f2df961d4a472c062c055c1/research/convergence-airy-gccr-20261206/ETD36-KINETIC-TILT-SPATIAL-CUT.md"
       ],
       "physical_mass_gap": "OPEN"
+    },
+    {
+      "id": "P1-PHYSICAL-THERMAL-SIGNED-RESIDUAL",
+      "status": "OPEN",
+      "target": "Uniform original complete physical nonvacuum contraction at fixed positive physical time via actual thermal source admission and a paid signed-profile, deterministic midpoint-kernel residual, or positive magnetic residual Gram.",
+      "proved_interfaces": [
+        "Physical mean-energy spatial action bound",
+        "Strict-window thermal envelope and mean-energy configuration entropy",
+        "All-sector actual thermal feature covariance and deterministic N/2N residual",
+        "Linear heat-trace operator discovery, probability scope only",
+        "Sharp positive-error Schur/relative residual Gram",
+        "Signed support/capacity admission and cycle-rank pin scope"
+      ],
+      "remaining_inputs": [
+        "Usable refinement-uniform original heat budgets",
+        "Actual4D original kernel/trace or residual Gram enclosures",
+        "Uniform charged and neutral nonvacuum spectral margin",
+        "Spatial extension and continuum source/vacuum matching"
+      ],
+      "dependencies": [
+        "https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/4c4a477ac42da5f8abee628efcfa9f82d690e17a/research/convergence-airy-gccr-20261206/ETD36-LOW-ENERGY-RESIDUAL-CERTIFICATE.md",
+        "https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/4c4a477ac42da5f8abee628efcfa9f82d690e17a/research/convergence-airy-gccr-20261206/etd36-low-energy-residual-20261208/OPEN-INPUTS.md"
+      ],
+      "physical_mass_gap": "OPEN"
+    },
+    {
+      "id": "P1-ACTUAL-BOUNDARY-CHARGE-BLOCK-GLUING",
+      "status": "OPEN",
+      "target": "Pay the complete actual crossed local block norms and true vacuum Rayleigh lower bound, or actual-pair conditional variance reserves, at physical scale.",
+      "proved_interfaces": [
+        "Split-reference paired boundary-charge suppression",
+        "Actual interacting kinetic-image charge cutoff",
+        "Cross-face charge halo and monotone kinetic-Gram spectral price",
+        "Complete local-multiplicity block-norm gluing"
+      ],
+      "guards": [
+        "Split face-deleted reference is not full spatial action",
+        "Finite boundary charge labels leave infinite bulk multiplicities",
+        "Local gaps, low cut rank and bounded crossing weights alone do not ensure full gap",
+        "Tiny figure-eight/theta controls do not certify4D dynamics"
+      ],
+      "dependencies": [
+        "https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/20f6f7c90592b235c4f5a2546bb31408b2fe8d1e/research/convergence-airy-gccr-20261206/ETD37-BOUNDARY-CHARGE-SPECTRAL-GLUING.md"
+      ],
+      "physical_mass_gap": "OPEN"
     }
   ],
   "workflow": {
@@ -1139,12 +1190,12 @@
     "public_sources": "RESEARCH-SOURCES.md",
     "event_protocol": "https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/research/convergence-airy-gccr-20261206/research/convergence-airy-gccr-20261206/EVENT-TRIGGERED-DISTILLATION.md",
     "external_model_dispatch": "No assumption that external model sessions run; explicit handoff evidence required.",
-    "last_completed_cycle_ledger": "https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/59566bd0a01a4edcf7ea95d2c4be81c0e2a95921/research/convergence-airy-gccr-20261206/etd35-signed-powers-orbit-source-20261208/EVENT-LEDGER.json",
+    "last_completed_cycle_ledger": "https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/4c4a477ac42da5f8abee628efcfa9f82d690e17a/research/convergence-airy-gccr-20261206/etd36-low-energy-residual-20261208/EVENT-LEDGER.json",
     "minimum_genuine_etd_cycles_per_active_research_turn": 5,
     "cycle_definition": "Attack → concrete obstacle → actual public retrieval and distillation → reattack same gate; inner proof checks alone do not count. See §8.",
     "previous_completed_cycle_ledger": "research/convergence-airy-gccr-20261206/etd30-signed-transport-20261208/EVENT-LEDGER.json",
     "current_user_requested_minimum_genuine_etd_cycles": 20,
-    "last_completed_genuine_etd_cycles": 16,
+    "last_completed_genuine_etd_cycles": 20,
     "higher_quota_note": "20 actual obstacle/retrieval/return processes were completed before late concurrent publications were discovered. Strict shared-repository mechanism dedup retains16 new events. CD2/CD3/PS1/PS5 are useful parallel reconstructions and count0; CD1/CD4/PS2/PS4 retain their precise stronger or extended scope. Review, direct adapters, replays, source refresh and intake count0.",
     "capability_chains": "CAPABILITY-CHAINS.md",
     "source_type_contract": "https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/32986a9493e9a47868ccb89311d043223e661ab4/research/convergence-airy-gccr-20261206/actual-bridge-scalar-twenty-20261207/ACTUAL-LAW-INTEGRATION.md",
@@ -1276,89 +1327,88 @@
       "higher_quota_note": "PT2 ordered kinetic-before-magnetic sandwich and actual all-sector Gram were already proved in the sector-weight baseline and receive zero credit. PT6 is a later recorded null-set pin-evaluation obstacle with actual original restriction-proof retrieval. Reviews, direct adapters, all checks, source refresh, concurrent packets and publication count zero. Four linked parallel chains, not twenty external-model calls or a claim of exclusive novelty over concurrent work."
     },
     "last_executed_research_processes": 20,
-    "last_round_quota_met": false,
-    "last_round_shortfall": 4
+    "last_round_quota_met": true,
+    "last_round_shortfall": 0,
+    "etd36_ler_previous_cycle_summary": {
+      "ledger": "https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/59566bd0a01a4edcf7ea95d2c4be81c0e2a95921/research/convergence-airy-gccr-20261206/etd35-signed-powers-orbit-source-20261208/EVENT-LEDGER.json",
+      "count": 16,
+      "quota_met": false,
+      "shortfall": 4
+    }
   },
   "live_state_url": "https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/research/convergence-airy-gccr-20261206/RESEARCH-STATE.json",
   "latest_result": {
-    "id": "SMA20-SIGNED-MESSAGE-ADMISSION",
-    "short_id": "SMA20",
-    "date": "2026-12-08",
+    "id": "ETD36-LER",
+    "short_id": "ETD36-LER",
+    "date": "2026-12-09",
     "status": "PROVED-DRAFT",
-    "commit": "ee990509ca795af1c764cd8262ef5aea59fff45e",
-    "publication_parent": "e40cf781b1028e1a5f1b3826b192f4de3a912acf",
-    "initial_live_baseline": "afbccabc773be13c5164844eda5b67dc888bc015",
+    "commit": "4c4a477ac42da5f8abee628efcfa9f82d690e17a",
+    "publication_parent": "fec2cdf76673dd65e90b7c738928c70026acb23c",
+    "initial_live_baseline": "59566bd0a01a4edcf7ea95d2c4be81c0e2a95921",
     "executed_obstacle_source_reattacks": 20,
-    "completed_genuine_etd_cycles": 16,
+    "completed_genuine_etd_cycles": 20,
+    "retained_new_events": 20,
     "user_required_minimum": 20,
-    "shortfall": 4,
-    "quota_met": false,
-    "final_chain_counts": {
-      "SM": 4,
-      "PM": 4,
-      "BS": 3,
-      "JB": 5
+    "shortfall": 0,
+    "quota_met": true,
+    "chain_counts": {
+      "GS": 5,
+      "MR": 5,
+      "SP": 3,
+      "TC": 7
     },
-    "final_zero_count_ids": [
-      "SM1",
-      "PM1",
-      "BS2",
-      "BS5"
-    ],
-    "deduplication": "Twenty executed histories, sixteen retained new returns. SM1 is a consequence of incoming JR3 thermal Christoffel; PM1 overlaps CP1/CP2 and CD1 including D^kJ; BS2 is covered by stronger TS2/PS1; BS5 protected cochains overlap TS1. Explicit constants, proofs and executions remain reconstruction evidence. No adapters, reviews, incoming work, checks or publication fill the shortfall.",
-    "scope": "Actual private-source Gram adapter and equal-bare-prior Wilson mixture obstruction; paid finite-beta domino and complete quartic-loop source moments; transported posterior source matrix with epsilon-squared completion; exact source memory, normalized matrix polar cycles and CP directional-loss propagation; physical time/source admission and entire ETD27 seam interiors; complete 21-face Haar convolution, holonomy insufficiency, source-matrix center locking and 13M-face connected-sheet packing obstruction.",
-    "proof": "https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/ee990509ca795af1c764cd8262ef5aea59fff45e/research/convergence-airy-gccr-20261206/SMA20-PHYSICAL-SOURCE-MESSAGE-MOMENTS.md",
-    "packet": "https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/ee990509ca795af1c764cd8262ef5aea59fff45e/research/convergence-airy-gccr-20261206/signed-message-admission-twenty-20261208/README.md",
-    "events": "https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/ee990509ca795af1c764cd8262ef5aea59fff45e/research/convergence-airy-gccr-20261206/signed-message-admission-twenty-20261208/EVENT-LEDGER.json",
-    "checks": "https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/ee990509ca795af1c764cd8262ef5aea59fff45e/research/convergence-airy-gccr-20261206/signed-message-admission-twenty-20261208/REPLAY.json",
-    "check_record": "https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/ee990509ca795af1c764cd8262ef5aea59fff45e/research/convergence-airy-gccr-20261206/signed-message-admission-twenty-20261208/CHECK-RECORD.md",
-    "review": "https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/ee990509ca795af1c764cd8262ef5aea59fff45e/research/convergence-airy-gccr-20261206/signed-message-admission-twenty-20261208/REVIEW.md",
-    "source_intake": "https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/ee990509ca795af1c764cd8262ef5aea59fff45e/research/convergence-airy-gccr-20261206/signed-message-admission-twenty-20261208/SOURCES.md",
-    "provenance": "https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/ee990509ca795af1c764cd8262ef5aea59fff45e/research/convergence-airy-gccr-20261206/signed-message-admission-twenty-20261208/PROVENANCE.json",
-    "checksum_manifest": "https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/ee990509ca795af1c764cd8262ef5aea59fff45e/research/convergence-airy-gccr-20261206/signed-message-admission-twenty-20261208/SHA256SUMS",
-    "concurrent_integration": "https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/ee990509ca795af1c764cd8262ef5aea59fff45e/research/convergence-airy-gccr-20261206/signed-message-admission-twenty-20261208/CONCURRENT-INTEGRATION.md",
-    "late_integration": "https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/ee990509ca795af1c764cd8262ef5aea59fff45e/research/convergence-airy-gccr-20261206/signed-message-admission-twenty-20261208/LATE-INTEGRATION.md",
-    "open_inputs": "https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/ee990509ca795af1c764cd8262ef5aea59fff45e/research/convergence-airy-gccr-20261206/signed-message-admission-twenty-20261208/OPEN-INPUTS.md",
-    "validation_scope": "Four frozen programs freshly replayed from byte-identical temporary copies: four exit0/PASS, empty stderr, unchanged script hashes. 86 additive proof/data files, remote tree identical to local; all1845 existing parent blobs preserved. 85-entry root SHA256 manifest. Exact rational/F2 checks and continuous diagnostics remain distinct.",
+    "scope": "Actual physical-energy spatial-defect admission; strict-window thermal diagonal and mean-energy quantum entropy; complete midpoint-feature covariance and deterministic two-time residual; linear heat-trace operator discovery; sharp positive magnetic remainder Schur/Gram; signed support/capacity profiles; growing-degree source and center-complete pin spectral controls.",
+    "proof": "https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/4c4a477ac42da5f8abee628efcfa9f82d690e17a/research/convergence-airy-gccr-20261206/ETD36-LOW-ENERGY-RESIDUAL-CERTIFICATE.md",
+    "packet": "https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/4c4a477ac42da5f8abee628efcfa9f82d690e17a/research/convergence-airy-gccr-20261206/etd36-low-energy-residual-20261208/README.md",
+    "events": "https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/4c4a477ac42da5f8abee628efcfa9f82d690e17a/research/convergence-airy-gccr-20261206/etd36-low-energy-residual-20261208/EVENT-LEDGER.json",
+    "checks": "https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/4c4a477ac42da5f8abee628efcfa9f82d690e17a/research/convergence-airy-gccr-20261206/etd36-low-energy-residual-20261208/REPLAY.json",
+    "check_record": "https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/4c4a477ac42da5f8abee628efcfa9f82d690e17a/research/convergence-airy-gccr-20261206/etd36-low-energy-residual-20261208/CHECK-RECORD.md",
+    "review": "https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/4c4a477ac42da5f8abee628efcfa9f82d690e17a/research/convergence-airy-gccr-20261206/etd36-low-energy-residual-20261208/REVIEW.md",
+    "source_intake": "https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/4c4a477ac42da5f8abee628efcfa9f82d690e17a/research/convergence-airy-gccr-20261206/etd36-low-energy-residual-20261208/SOURCES.md",
+    "provenance": "https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/4c4a477ac42da5f8abee628efcfa9f82d690e17a/research/convergence-airy-gccr-20261206/etd36-low-energy-residual-20261208/PROVENANCE.json",
+    "checksum_manifest": "https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/4c4a477ac42da5f8abee628efcfa9f82d690e17a/research/convergence-airy-gccr-20261206/etd36-low-energy-residual-20261208/SHA256SUMS",
+    "concurrent_integration": "https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/4c4a477ac42da5f8abee628efcfa9f82d690e17a/research/convergence-airy-gccr-20261206/etd36-low-energy-residual-20261208/CONCURRENT-INTEGRATION.md",
+    "open_inputs": "https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/4c4a477ac42da5f8abee628efcfa9f82d690e17a/research/convergence-airy-gccr-20261206/etd36-low-energy-residual-20261208/OPEN-INPUTS.md",
+    "validation_scope": "Five byte-identical isolated checker replays, all exit0/PASS, empty stderr. 114 new proof/data blobs match local Git blob identities; all1932 prior blobs unchanged. 113-entry root SHA256 manifest. Strict rational/outward interval acceptance only on an actual continuous SU2 one-cycle model, all character tails included; other check types separately labeled.",
+    "interval_verified": true,
+    "interval_scope": "Continuous SU2 four-link Gauss cycle, no spatial magnetic plaquettes:253 Bessel enclosures, seven block tests; beta32,N2 two-node gate honestly fails. Not4D or a refinement sequence.",
     "independent_external_model_review": false,
     "lean_verified": false,
-    "interval_verified": false,
     "full_interacting_wilson_gibbs": false,
+    "growing_lattice_interval_spectrum": false,
     "independent_etd11_tail_audit": false,
     "physical_mass_gap": "OPEN",
-    "next_gate": "P1-ACTUAL-TRANSPORTED-POSTERIOR-SOURCE-GRAM",
+    "next_gate": "P1-PHYSICAL-THERMAL-SIGNED-RESIDUAL",
     "critical_guards": [
-      "Source moment constants are fixed-degree/finite-block and do not delete the actual exterior or class source Gram.",
-      "Time2 makes t23 temporal; the modified six-link detector is spatial only for time0, where the target is magnetic.",
-      "Full ETD27 seam-variable integration is not arbitrary full4D slab erasure; source factors occur once in the outer measure.",
-      "BS4 subgroup priors and incoming full temporal group have different denominators. Worst diagonal source rows are not a necessary physical gap criterion.",
-      "All21 elementary-loop faces and all8M mixed sheet faces remain; a local K_s ratio does not remove global C_s.",
-      "Incoming source-weighted volume occupation, full-slice selection, complete pin-to-physical spectral matching and polynomial low-energy admission are credited as paid interfaces at their stated scopes.",
-      "Actual physical norm, transported H or matrix-loss occupation and growing-source budgets remain unpaid. Neutral excitations require their own complete channel; a single electric sign is insufficient."
+      "TC1–TC7 use original untwisted unpinned physical transfer; actual heat trace and all sectors retained.",
+      "Strict spectral-window pointwise admission differs from finite-mean-energy entropy admission; local degree/gradient is not physical H.",
+      "Linear heat-trace probability-based operator discovery does not imply linear deterministic Hilbert–Schmidt certification.",
+      "Empirical covariance difference and magnetic sandwich error need not be positive; MR1 requires a genuinely positive remainder.",
+      "Single-cut Schmidt rank does not equal complete physical spectral rank; interface-only retained bulk may remain infinite rank.",
+      "MR4 cochain solvability and MR5 general local locking are inherited subcomponents; new credit is normalized fiber completion and original/pinned physical spectral-time mismatch.",
+      "Forest pins are exact gauge reduction; arbitrary cycle pins do not acquire two-sided rate matching by restoring centers.",
+      "Continuous small-cycle interval certificates do not prove4D physical dynamics; neutral completion, spatial extension and continuum remain required."
     ],
     "concurrent_results_preserved": [
-      "ETD34-OPEN-BRIDGE@5f0f9b7c",
-      "ETD34-PHYSICAL-SIGNED20@f2b712fd",
-      "ETD34-MESSAGE@0e055af4",
+      "ETD36-KINETIC@c63544a7",
+      "SMA20@ee990509/fec2cdf7",
+      "ETD35-SIGNED-ORBIT@59566bd0",
       "ETD35-RELATIVE-POLYNOMIAL@48d33b00",
-      "ETD35-SIGNED-ORBIT@59566bd0"
+      "ETD34-MESSAGE@0e055af4",
+      "ETD34-PHYSICAL-SIGNED20@f2b712fd",
+      "ETD34-OPEN-BRIDGE@5f0f9b7c"
     ],
-    "companion_gates": [
-      "P1-PHYSICAL-SIGNED-POWER-SOURCE-NORM",
-      "P1-ACTUAL-PHYSICAL-MAGNETIC-SCHUR",
-      "P1-PINNED-LOW-SPECTRUM-NORM",
-      "P1-PINNED-RELATIVE-POLYNOMIAL-LOW-SPECTRUM",
-      "P1-ACTUAL-ORBIT-ALIGNED-SOURCE-PARITY-BUDGET"
-    ],
+    "deduplication": "Twenty scoped new actual-object returns after late report-level audit. Standard primary results and shared auxiliary lemmas are credited; MR4/MR5 attribution narrowed. Reviews, corrections, interval tests, source refresh, adapters, incoming results and publication count zero. No claim of exhaustive literature novelty.",
     "post_proof_preserved_result": {
-      "id": "ETD36-KINETIC-TILT-SPATIAL-CUT",
-      "status": "PROVED-DRAFT / EXACT-FINITE-CERTIFICATE / NUMERICAL-DIAGNOSTIC, each scoped",
-      "commit": "c63544a759db09b09f2df961d4a472c062c055c1",
-      "proof": "https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/c63544a759db09b09f2df961d4a472c062c055c1/research/convergence-airy-gccr-20261206/ETD36-KINETIC-TILT-SPATIAL-CUT.md",
-      "scope": "Actual Perron-relative kinetic tilt on chosen original edges, joint low-energy kinetic-image representation budget and a one-spatial-cut interface rank bound retaining bulk interactions. Two connected finite-graph rational certificates; no target4D spectral computation.",
-      "sma20_intake": "Root read the complete77-line report after SMA20 proof publication. Scoped interface read only; conversation-local checker archive not replayed. Feature-label admission is not the bare source law or the transported signed H.",
-      "incoming_events_added_to_sma20": 0,
-      "physical_mass_gap": "OPEN"
+      "id": "ETD37-BOUNDARY-CHARGE-SPECTRAL-GLUING",
+      "commit": "20f6f7c90592b235c4f5a2546bb31408b2fe8d1e",
+      "proof": "https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/20f6f7c90592b235c4f5a2546bb31408b2fe8d1e/research/convergence-airy-gccr-20261206/ETD37-BOUNDARY-CHARGE-SPECTRAL-GLUING.md",
+      "status": "PROVED-DRAFT / EXACT-FINITE-CERTIFICATE / NUMERICAL-DIAGNOSTIC, scoped by the incoming author",
+      "scope": "Actual split-reference boundary-charge fusion, full interacting kinetic-image charge budget, cross-face magnetic halo and spectral price, complete local-block norm gluing and actual-pair conditional variance interface; three tiny connected figure-eight rational certificates.",
+      "intake": "Root read complete103-line report after ETD36-LER proof publication. Report-level scope review, not an independent proof audit or replay of conversation-local incoming programs.",
+      "incoming_events_added": 0,
+      "physical_mass_gap": "OPEN",
+      "next_gate": "P1-ACTUAL-BOUNDARY-CHARGE-BLOCK-GLUING"
     }
   },
   "mathematical_results": [
@@ -2596,9 +2646,157 @@
       "sma20_intake": "Root read the complete77-line report after SMA20 proof publication. Scoped interface read only; conversation-local checker archive not replayed. Feature-label admission is not the bare source law or the transported signed H.",
       "incoming_events_added_to_sma20": 0,
       "physical_mass_gap": "OPEN"
+    },
+    {
+      "id": "ETD36-LER",
+      "short_id": "ETD36-LER",
+      "date": "2026-12-09",
+      "status": "PROVED-DRAFT",
+      "commit": "4c4a477ac42da5f8abee628efcfa9f82d690e17a",
+      "publication_parent": "fec2cdf76673dd65e90b7c738928c70026acb23c",
+      "initial_live_baseline": "59566bd0a01a4edcf7ea95d2c4be81c0e2a95921",
+      "executed_obstacle_source_reattacks": 20,
+      "completed_genuine_etd_cycles": 20,
+      "retained_new_events": 20,
+      "user_required_minimum": 20,
+      "shortfall": 0,
+      "quota_met": true,
+      "chain_counts": {
+        "GS": 5,
+        "MR": 5,
+        "SP": 3,
+        "TC": 7
+      },
+      "scope": "Actual physical-energy spatial-defect admission; strict-window thermal diagonal and mean-energy quantum entropy; complete midpoint-feature covariance and deterministic two-time residual; linear heat-trace operator discovery; sharp positive magnetic remainder Schur/Gram; signed support/capacity profiles; growing-degree source and center-complete pin spectral controls.",
+      "proof": "https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/4c4a477ac42da5f8abee628efcfa9f82d690e17a/research/convergence-airy-gccr-20261206/ETD36-LOW-ENERGY-RESIDUAL-CERTIFICATE.md",
+      "packet": "https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/4c4a477ac42da5f8abee628efcfa9f82d690e17a/research/convergence-airy-gccr-20261206/etd36-low-energy-residual-20261208/README.md",
+      "events": "https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/4c4a477ac42da5f8abee628efcfa9f82d690e17a/research/convergence-airy-gccr-20261206/etd36-low-energy-residual-20261208/EVENT-LEDGER.json",
+      "checks": "https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/4c4a477ac42da5f8abee628efcfa9f82d690e17a/research/convergence-airy-gccr-20261206/etd36-low-energy-residual-20261208/REPLAY.json",
+      "check_record": "https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/4c4a477ac42da5f8abee628efcfa9f82d690e17a/research/convergence-airy-gccr-20261206/etd36-low-energy-residual-20261208/CHECK-RECORD.md",
+      "review": "https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/4c4a477ac42da5f8abee628efcfa9f82d690e17a/research/convergence-airy-gccr-20261206/etd36-low-energy-residual-20261208/REVIEW.md",
+      "source_intake": "https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/4c4a477ac42da5f8abee628efcfa9f82d690e17a/research/convergence-airy-gccr-20261206/etd36-low-energy-residual-20261208/SOURCES.md",
+      "provenance": "https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/4c4a477ac42da5f8abee628efcfa9f82d690e17a/research/convergence-airy-gccr-20261206/etd36-low-energy-residual-20261208/PROVENANCE.json",
+      "checksum_manifest": "https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/4c4a477ac42da5f8abee628efcfa9f82d690e17a/research/convergence-airy-gccr-20261206/etd36-low-energy-residual-20261208/SHA256SUMS",
+      "concurrent_integration": "https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/4c4a477ac42da5f8abee628efcfa9f82d690e17a/research/convergence-airy-gccr-20261206/etd36-low-energy-residual-20261208/CONCURRENT-INTEGRATION.md",
+      "open_inputs": "https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/4c4a477ac42da5f8abee628efcfa9f82d690e17a/research/convergence-airy-gccr-20261206/etd36-low-energy-residual-20261208/OPEN-INPUTS.md",
+      "validation_scope": "Five byte-identical isolated checker replays, all exit0/PASS, empty stderr. 114 new proof/data blobs match local Git blob identities; all1932 prior blobs unchanged. 113-entry root SHA256 manifest. Strict rational/outward interval acceptance only on an actual continuous SU2 one-cycle model, all character tails included; other check types separately labeled.",
+      "interval_verified": true,
+      "interval_scope": "Continuous SU2 four-link Gauss cycle, no spatial magnetic plaquettes:253 Bessel enclosures, seven block tests; beta32,N2 two-node gate honestly fails. Not4D or a refinement sequence.",
+      "independent_external_model_review": false,
+      "lean_verified": false,
+      "full_interacting_wilson_gibbs": false,
+      "growing_lattice_interval_spectrum": false,
+      "independent_etd11_tail_audit": false,
+      "physical_mass_gap": "OPEN",
+      "next_gate": "P1-PHYSICAL-THERMAL-SIGNED-RESIDUAL",
+      "critical_guards": [
+        "TC1–TC7 use original untwisted unpinned physical transfer; actual heat trace and all sectors retained.",
+        "Strict spectral-window pointwise admission differs from finite-mean-energy entropy admission; local degree/gradient is not physical H.",
+        "Linear heat-trace probability-based operator discovery does not imply linear deterministic Hilbert–Schmidt certification.",
+        "Empirical covariance difference and magnetic sandwich error need not be positive; MR1 requires a genuinely positive remainder.",
+        "Single-cut Schmidt rank does not equal complete physical spectral rank; interface-only retained bulk may remain infinite rank.",
+        "MR4 cochain solvability and MR5 general local locking are inherited subcomponents; new credit is normalized fiber completion and original/pinned physical spectral-time mismatch.",
+        "Forest pins are exact gauge reduction; arbitrary cycle pins do not acquire two-sided rate matching by restoring centers.",
+        "Continuous small-cycle interval certificates do not prove4D physical dynamics; neutral completion, spatial extension and continuum remain required."
+      ],
+      "concurrent_results_preserved": [
+        "ETD36-KINETIC@c63544a7",
+        "SMA20@ee990509/fec2cdf7",
+        "ETD35-SIGNED-ORBIT@59566bd0",
+        "ETD35-RELATIVE-POLYNOMIAL@48d33b00",
+        "ETD34-MESSAGE@0e055af4",
+        "ETD34-PHYSICAL-SIGNED20@f2b712fd",
+        "ETD34-OPEN-BRIDGE@5f0f9b7c"
+      ],
+      "deduplication": "Twenty scoped new actual-object returns after late report-level audit. Standard primary results and shared auxiliary lemmas are credited; MR4/MR5 attribution narrowed. Reviews, corrections, interval tests, source refresh, adapters, incoming results and publication count zero. No claim of exhaustive literature novelty.",
+      "post_proof_preserved_result": {
+        "id": "ETD37-BOUNDARY-CHARGE-SPECTRAL-GLUING",
+        "commit": "20f6f7c90592b235c4f5a2546bb31408b2fe8d1e",
+        "proof": "https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/20f6f7c90592b235c4f5a2546bb31408b2fe8d1e/research/convergence-airy-gccr-20261206/ETD37-BOUNDARY-CHARGE-SPECTRAL-GLUING.md",
+        "status": "PROVED-DRAFT / EXACT-FINITE-CERTIFICATE / NUMERICAL-DIAGNOSTIC, scoped by the incoming author",
+        "scope": "Actual split-reference boundary-charge fusion, full interacting kinetic-image charge budget, cross-face magnetic halo and spectral price, complete local-block norm gluing and actual-pair conditional variance interface; three tiny connected figure-eight rational certificates.",
+        "intake": "Root read complete103-line report after ETD36-LER proof publication. Report-level scope review, not an independent proof audit or replay of conversation-local incoming programs.",
+        "incoming_events_added": 0,
+        "physical_mass_gap": "OPEN",
+        "next_gate": "P1-ACTUAL-BOUNDARY-CHARGE-BLOCK-GLUING"
+      }
     }
   ],
   "recent_results": [
+    {
+      "id": "ETD36-LER",
+      "short_id": "ETD36-LER",
+      "date": "2026-12-09",
+      "status": "PROVED-DRAFT",
+      "commit": "4c4a477ac42da5f8abee628efcfa9f82d690e17a",
+      "publication_parent": "fec2cdf76673dd65e90b7c738928c70026acb23c",
+      "initial_live_baseline": "59566bd0a01a4edcf7ea95d2c4be81c0e2a95921",
+      "executed_obstacle_source_reattacks": 20,
+      "completed_genuine_etd_cycles": 20,
+      "retained_new_events": 20,
+      "user_required_minimum": 20,
+      "shortfall": 0,
+      "quota_met": true,
+      "chain_counts": {
+        "GS": 5,
+        "MR": 5,
+        "SP": 3,
+        "TC": 7
+      },
+      "scope": "Actual physical-energy spatial-defect admission; strict-window thermal diagonal and mean-energy quantum entropy; complete midpoint-feature covariance and deterministic two-time residual; linear heat-trace operator discovery; sharp positive magnetic remainder Schur/Gram; signed support/capacity profiles; growing-degree source and center-complete pin spectral controls.",
+      "proof": "https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/4c4a477ac42da5f8abee628efcfa9f82d690e17a/research/convergence-airy-gccr-20261206/ETD36-LOW-ENERGY-RESIDUAL-CERTIFICATE.md",
+      "packet": "https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/4c4a477ac42da5f8abee628efcfa9f82d690e17a/research/convergence-airy-gccr-20261206/etd36-low-energy-residual-20261208/README.md",
+      "events": "https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/4c4a477ac42da5f8abee628efcfa9f82d690e17a/research/convergence-airy-gccr-20261206/etd36-low-energy-residual-20261208/EVENT-LEDGER.json",
+      "checks": "https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/4c4a477ac42da5f8abee628efcfa9f82d690e17a/research/convergence-airy-gccr-20261206/etd36-low-energy-residual-20261208/REPLAY.json",
+      "check_record": "https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/4c4a477ac42da5f8abee628efcfa9f82d690e17a/research/convergence-airy-gccr-20261206/etd36-low-energy-residual-20261208/CHECK-RECORD.md",
+      "review": "https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/4c4a477ac42da5f8abee628efcfa9f82d690e17a/research/convergence-airy-gccr-20261206/etd36-low-energy-residual-20261208/REVIEW.md",
+      "source_intake": "https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/4c4a477ac42da5f8abee628efcfa9f82d690e17a/research/convergence-airy-gccr-20261206/etd36-low-energy-residual-20261208/SOURCES.md",
+      "provenance": "https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/4c4a477ac42da5f8abee628efcfa9f82d690e17a/research/convergence-airy-gccr-20261206/etd36-low-energy-residual-20261208/PROVENANCE.json",
+      "checksum_manifest": "https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/4c4a477ac42da5f8abee628efcfa9f82d690e17a/research/convergence-airy-gccr-20261206/etd36-low-energy-residual-20261208/SHA256SUMS",
+      "concurrent_integration": "https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/4c4a477ac42da5f8abee628efcfa9f82d690e17a/research/convergence-airy-gccr-20261206/etd36-low-energy-residual-20261208/CONCURRENT-INTEGRATION.md",
+      "open_inputs": "https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/4c4a477ac42da5f8abee628efcfa9f82d690e17a/research/convergence-airy-gccr-20261206/etd36-low-energy-residual-20261208/OPEN-INPUTS.md",
+      "validation_scope": "Five byte-identical isolated checker replays, all exit0/PASS, empty stderr. 114 new proof/data blobs match local Git blob identities; all1932 prior blobs unchanged. 113-entry root SHA256 manifest. Strict rational/outward interval acceptance only on an actual continuous SU2 one-cycle model, all character tails included; other check types separately labeled.",
+      "interval_verified": true,
+      "interval_scope": "Continuous SU2 four-link Gauss cycle, no spatial magnetic plaquettes:253 Bessel enclosures, seven block tests; beta32,N2 two-node gate honestly fails. Not4D or a refinement sequence.",
+      "independent_external_model_review": false,
+      "lean_verified": false,
+      "full_interacting_wilson_gibbs": false,
+      "growing_lattice_interval_spectrum": false,
+      "independent_etd11_tail_audit": false,
+      "physical_mass_gap": "OPEN",
+      "next_gate": "P1-PHYSICAL-THERMAL-SIGNED-RESIDUAL",
+      "critical_guards": [
+        "TC1–TC7 use original untwisted unpinned physical transfer; actual heat trace and all sectors retained.",
+        "Strict spectral-window pointwise admission differs from finite-mean-energy entropy admission; local degree/gradient is not physical H.",
+        "Linear heat-trace probability-based operator discovery does not imply linear deterministic Hilbert–Schmidt certification.",
+        "Empirical covariance difference and magnetic sandwich error need not be positive; MR1 requires a genuinely positive remainder.",
+        "Single-cut Schmidt rank does not equal complete physical spectral rank; interface-only retained bulk may remain infinite rank.",
+        "MR4 cochain solvability and MR5 general local locking are inherited subcomponents; new credit is normalized fiber completion and original/pinned physical spectral-time mismatch.",
+        "Forest pins are exact gauge reduction; arbitrary cycle pins do not acquire two-sided rate matching by restoring centers.",
+        "Continuous small-cycle interval certificates do not prove4D physical dynamics; neutral completion, spatial extension and continuum remain required."
+      ],
+      "concurrent_results_preserved": [
+        "ETD36-KINETIC@c63544a7",
+        "SMA20@ee990509/fec2cdf7",
+        "ETD35-SIGNED-ORBIT@59566bd0",
+        "ETD35-RELATIVE-POLYNOMIAL@48d33b00",
+        "ETD34-MESSAGE@0e055af4",
+        "ETD34-PHYSICAL-SIGNED20@f2b712fd",
+        "ETD34-OPEN-BRIDGE@5f0f9b7c"
+      ],
+      "deduplication": "Twenty scoped new actual-object returns after late report-level audit. Standard primary results and shared auxiliary lemmas are credited; MR4/MR5 attribution narrowed. Reviews, corrections, interval tests, source refresh, adapters, incoming results and publication count zero. No claim of exhaustive literature novelty.",
+      "post_proof_preserved_result": {
+        "id": "ETD37-BOUNDARY-CHARGE-SPECTRAL-GLUING",
+        "commit": "20f6f7c90592b235c4f5a2546bb31408b2fe8d1e",
+        "proof": "https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/20f6f7c90592b235c4f5a2546bb31408b2fe8d1e/research/convergence-airy-gccr-20261206/ETD37-BOUNDARY-CHARGE-SPECTRAL-GLUING.md",
+        "status": "PROVED-DRAFT / EXACT-FINITE-CERTIFICATE / NUMERICAL-DIAGNOSTIC, scoped by the incoming author",
+        "scope": "Actual split-reference boundary-charge fusion, full interacting kinetic-image charge budget, cross-face magnetic halo and spectral price, complete local-block norm gluing and actual-pair conditional variance interface; three tiny connected figure-eight rational certificates.",
+        "intake": "Root read complete103-line report after ETD36-LER proof publication. Report-level scope review, not an independent proof audit or replay of conversation-local incoming programs.",
+        "incoming_events_added": 0,
+        "physical_mass_gap": "OPEN",
+        "next_gate": "P1-ACTUAL-BOUNDARY-CHARGE-BLOCK-GLUING"
+      }
+    },
     {
       "id": "SMA20-SIGNED-MESSAGE-ADMISSION",
       "short_id": "SMA20",
@@ -3845,6 +4043,7 @@
   "concurrent_integration_checkpoint": "6e48f2bc1c63e148cf7345eee2866a0366188355",
   "research_readme_note": "Read latest ETD30B with actual R1/R2 law restrictions and concurrent ETD29–31 integration; local moment bounds and bare-word mixing do not pay retained class mass.",
   "current_attack_priority": [
+    "P1-PHYSICAL-THERMAL-SIGNED-RESIDUAL",
     "P1-ACTUAL-TRANSPORTED-POSTERIOR-SOURCE-GRAM",
     "P1-ACTUAL-PHYSICAL-MAGNETIC-SCHUR",
     "P1-PHYSICAL-SIGNED-POWER-SOURCE-NORM",
@@ -3874,7 +4073,8 @@
     "P1-TARGET-COMMUTATOR-EMBEDDING-WITH-SCALAR",
     "P1-ACTUAL-QUOTIENT-TRANSPORT-OVERLAP",
     "P1-ACTUAL-SIGNED-MESSAGE-GRAM",
-    "P1-ACTUAL-SPATIAL-CUT-RELATIVE-NORM"
+    "P1-ACTUAL-SPATIAL-CUT-RELATIVE-NORM",
+    "P1-ACTUAL-BOUNDARY-CHARGE-BLOCK-GLUING"
   ],
   "previous_concurrent_integration_checkpoint": "a2ab6fc7dd543155b6affefe624bcf6f0e9583b8",
   "concurrent_integration_history": [
@@ -4727,5 +4927,22 @@
     "sma20_intake": "Root read the complete77-line report after SMA20 proof publication. Scoped interface read only; conversation-local checker archive not replayed. Feature-label admission is not the bare source law or the transported signed H.",
     "incoming_events_added_to_sma20": 0,
     "physical_mass_gap": "OPEN"
+  },
+  "etd36_ler_previous_latest": {
+    "id": "SMA20-SIGNED-MESSAGE-ADMISSION",
+    "commit": "ee990509ca795af1c764cd8262ef5aea59fff45e",
+    "checkpoint": "ee990509ca795af1c764cd8262ef5aea59fff45e"
+  },
+  "etd36_ler_governance_parent": "20f6f7c90592b235c4f5a2546bb31408b2fe8d1e",
+  "etd36_ler_post_proof_intake": {
+    "id": "ETD37-BOUNDARY-CHARGE-SPECTRAL-GLUING",
+    "commit": "20f6f7c90592b235c4f5a2546bb31408b2fe8d1e",
+    "proof": "https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/20f6f7c90592b235c4f5a2546bb31408b2fe8d1e/research/convergence-airy-gccr-20261206/ETD37-BOUNDARY-CHARGE-SPECTRAL-GLUING.md",
+    "status": "PROVED-DRAFT / EXACT-FINITE-CERTIFICATE / NUMERICAL-DIAGNOSTIC, scoped by the incoming author",
+    "scope": "Actual split-reference boundary-charge fusion, full interacting kinetic-image charge budget, cross-face magnetic halo and spectral price, complete local-block norm gluing and actual-pair conditional variance interface; three tiny connected figure-eight rational certificates.",
+    "intake": "Root read complete103-line report after ETD36-LER proof publication. Report-level scope review, not an independent proof audit or replay of conversation-local incoming programs.",
+    "incoming_events_added": 0,
+    "physical_mass_gap": "OPEN",
+    "next_gate": "P1-ACTUAL-BOUNDARY-CHARGE-BLOCK-GLUING"
   }
 }
