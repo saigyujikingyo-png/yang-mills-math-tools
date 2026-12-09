@@ -1,5 +1,20 @@
 # CAPABILITY-CHAINS — dependency-oriented research atlas / 数学能力链
 
+## ETD43-TCJS: state, measure and time contracts
+
+[完整证明与代码](https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/616bbf400df6f59fccba7cfd1f06e285e5be27b6/research/convergence-airy-gccr-20261206/etd43-temporal-coherence-joint-scaling-20261209/README.md) · [待证输入](https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/616bbf400df6f59fccba7cfd1f06e285e5be27b6/research/convergence-airy-gccr-20261206/etd43-temporal-coherence-joint-scaling-20261209/OPEN-INPUTS.md) · [并行接入与去重](https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/616bbf400df6f59fccba7cfd1f06e285e5be27b6/research/convergence-airy-gccr-20261206/etd43-temporal-coherence-joint-scaling-20261209/LATE-INTAKE.md).
+
+| Paid statement | Exact scope | Remaining input |
+|---|---|---|
+| Magnetic seed / Perron separation | Actual one-site SU(2) three-commutator transfer, inherited SK7 | Joint growing geometry and useful prepared vacuum reserve |
+| Exact radial CDF | Known planar magnetic seed, full physical unitary conjugation | Nonlinear transformed kinetic dynamics |
+| Mixed local probes | Original planar physical eigenstate, fixed-L cold-first limit | Target simultaneous refinement and complete collective source loss |
+| Toron winding reference | Original periodic Hessian, full harmonic normal cost and quartic crossover | Nonlinear gauge-quotient comparison, all center sectors |
+| T1 = PB0 | Complete actual G^N, inherited positive Jackson comparison, all charges | Actual full block evaluation and nonvacuum margin |
+| Incoming ETD44 | Fixed-cell complete electric tunneling order, SK3/SK7 | Relative coarse-holonomy transport on growing lattices |
+
+PK43 supplies positive fractional Wilson kernels and true Perron common law; it does not make Jackson phase-averaged kernels coordinate-positive. JS PB2 is a signed Hermitian correction and can lose PSD. The center-even NI4 seed must not be assigned the electric tunneling preparation time. All physical dynamical gates remain OPEN.
+
 ## ETD43-JS typed comparison and source guards
 
 [Complete packet](https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/38b987e0e3e750641a4d71bb2af263c45e7538f8/research/convergence-airy-gccr-20261206/etd43-joint-scaling-20261209/README.md) · [open inputs](https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/38b987e0e3e750641a4d71bb2af263c45e7538f8/research/convergence-airy-gccr-20261206/etd43-joint-scaling-20261209/OPEN-INPUTS.md) · [late concurrent dedup](https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/38b987e0e3e750641a4d71bb2af263c45e7538f8/research/convergence-airy-gccr-20261206/etd43-joint-scaling-20261209/CONCURRENT-INTEGRATION.md). Keep the active thermal-boundary-dressed-gluing and relative-frame/source gates.

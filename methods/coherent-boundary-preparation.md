@@ -1,5 +1,9 @@
 # Actual boundary coherence and preparation depth
 
+## ETD43-TCJS preparation update
+
+[主报告](https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/616bbf400df6f59fccba7cfd1f06e285e5be27b6/research/convergence-airy-gccr-20261206/ETD43-TEMPORAL-COHERENCE-JOINT-SCALING.md) · [完整证明与代码](https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/616bbf400df6f59fccba7cfd1f06e285e5be27b6/research/convergence-airy-gccr-20261206/etd43-temporal-coherence-joint-scaling-20261209/README.md) · [待证输入](https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/616bbf400df6f59fccba7cfd1f06e285e5be27b6/research/convergence-airy-gccr-20261206/etd43-temporal-coherence-joint-scaling-20261209/OPEN-INPUTS.md). A specified magnetic seed can have asymptotically vanishing true-vacuum fidelity even when its entire spatial magnetic law is exact. On the actual one-site commutator graph, inherited SK7 plus the new compact integral and Rayleigh estimates prove that o(log beta) temporal depth is insufficient. This is necessary depth for that center-even seed, not a sufficient scheme or the electric-sector tunneling time. Exact CDF Gaussianization prepares the known planar magnetic seed only and leaves the actual kinetic kernel. Root dedup withdraws JC1 as a second JS-NG1 event, while preserving its proof and reproducible constants. The final full-space fixed-physical-time residual remains the acceptance target.
+
 Status: PROVED-DRAFT with the explicitly inherited conditional inputs below.
 Gate: **P1-ACTUAL-THERMAL-BOUNDARY-DRESSED-GLUING**.
 Source: [ETD40-CBDV proof8da5f3ff](https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/8da5f3ff505dde4059d4eb5ff61f67d6458363e4/research/convergence-airy-gccr-20261206/ETD40-COHERENT-BOUNDARY-DRESSED-VACUUM.md).
