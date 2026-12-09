@@ -1,0 +1,118 @@
+{
+  "baseline": "afbccabc773be13c5164844eda5b67dc888bc015",
+  "completed_genuine_etd_cycles": 5,
+  "events": [
+    {
+      "id": "JB1",
+      "count": 1,
+      "gate": "P1-ACTUAL-SIGNED-CYCLE-SOURCE-ADMISSION",
+      "obstacle": "The eleven-face domino has no internal cyclic interaction; closing it into an original plaquette invalidates multiplied open/link scalar messages.",
+      "sources": [
+        {
+          "url": "https://link.springer.com/content/pdf/10.1007/s10955-025-03420-1.pdf",
+          "version": "Journal of Statistical Physics192:38 (2025)",
+          "read": "Section3, Lemmas3.2–3.3 and their change-of-variable/induction proofs, pp8–10."
+        }
+      ],
+      "mechanism": "Keep the complete ordered boundary holonomy while commuting only central convolution kernels.",
+      "return": "Exact original21-face conditional integral is a fivefold central convolution evaluated at sG, with arbitrary external field strengths/directions and explicit all-representation tails.",
+      "new_scope": "Four oriented boundary links, unlike the older20-face parallel-link rotor. No four-dimensional planar reduction.",
+      "next_obstacle": "The message retains G; local external Gram data may not determine it.",
+      "status": "PROVED-DRAFT"
+    },
+    {
+      "id": "JB2",
+      "count": 1,
+      "gate": "P1-ACTUAL-SIGNED-CYCLE-SOURCE-ADMISSION",
+      "obstacle": "Available within-link external Gram mismatch and radial field bounds omit the ordered loop holonomy appearing in JB1.",
+      "sources": [
+        {
+          "url": "https://davidtong.org/pdfs/teaching/gauge-theory/gauge4.pdf",
+          "read": "Section4.2.1, link endpoint gauge law4.8 and closed Wilson product, printed pp206–208."
+        }
+      ],
+      "mechanism": "Construct from original periodic links and keep conjugacy-invariant ordered products.",
+      "return": "Actual periodic exteriors have all four h_i=5beta and zero five-staple external Gram mismatch while Re G sweeps[-1,1]; the exact local center contrast changes sign and vanishes at Re G=0.",
+      "new_scope": "Explicit distant compensating original curvature retained; no contradiction to the old six-staple Gram bound.",
+      "next_obstacle": "Does joint continuous integration wash out a strongly aligned cyclic center barrier?",
+      "status": "PROVED-DRAFT"
+    },
+    {
+      "id": "JB3",
+      "count": 1,
+      "gate": "P1-ACTUAL-SIGNED-CYCLE-SOURCE-ADMISSION",
+      "obstacle": "The single cyclic message might still mix the center after all12 internal continuous coordinates are integrated, so the classical sign alone is insufficient.",
+      "sources": [
+        {
+          "url": "https://arxiv.org/pdf/0810.1700",
+          "version": "v2,5June2010",
+          "read": "Theorem1.1, Section3.2 proof and Corollary3.4; unique nondegenerate saddle and Hessian normalization."
+        }
+      ],
+      "mechanism": "Prove the full global minimizer before applying finite-dimensional localization; retain the determinant in every color.",
+      "return": "Both true flat21-face channels have unique saddle atI; full Hessians5I±11^T give K-/K+~27exp(-2beta). A separate exact positive-integral inequality gives K-/K+≤9^6exp(-2beta) for allbeta. U1control has prefactor3.",
+      "new_scope": "Fixed12dimensional compact Haar integral, not an arbitrary growing-dimensional Gaussian approximation.",
+      "next_obstacle": "The flat boundary has no typical-probability certificate and finite sources can amplify a mean-energy bad set.",
+      "status": "PROVED-DRAFT"
+    },
+    {
+      "id": "JB4",
+      "count": 1,
+      "gate": "P1-ACTUAL-SIGNED-CYCLE-SOURCE-ADMISSION",
+      "obstacle": "The center-lock barrier must be admitted under the actual exterior law and the entire finite internal source matrix; O(1/beta) Markov control cannot in general pay polynomial source normalization.",
+      "sources": [
+        {
+          "url": "https://arxiv.org/html/math-ph/0610025v2#S5.SS3",
+          "version": "v2,27April2009",
+          "read": "Section5.3 closed shared-boundary blocks, Theorem5.2 and normalized reflection proof."
+        },
+        {
+          "repository_path": "research/convergence-airy-gccr-20261206/etd30-signed-transport-20261208/root/R2-COCHAIN-REFLECTION-MOMENTS.md",
+          "read": "Full direct cochain RP proof and exact scope; one-face moment. Existing theorem reused without recount."
+        },
+        {
+          "repository_path": "research/convergence-airy-gccr-20261206/actual-phase-occupation-twenty-20261208/source_price/SP5-GAUGE-CYCLE-PRICE.md",
+          "read": "Original-law finite gauge-source chord price and pins/caps restriction; reused zero count."
+        }
+      ],
+      "mechanism": "Translate the actual sampled block to a common flat reference, control action by corrected energy, then use actual exponential moment and Loewner finite-source comparisons.",
+      "return": "D≤1/168 implies K_-s/K_s≤9^6e^-beta and M_-s≤R_int9^6e^-beta M_s. Under restricted actual cochain law, Pbad≤M_beta,V e^(-beta/112896); full unpinned fixed gauge-source insertion pays R_C.",
+      "new_scope": "Full internal source interference retained; outside class factor C_s remains; restricted dyadic/uniform-coordinate-prior RP scope explicit.",
+      "next_obstacle": "Independent local blocks must satisfy actual multiband orbit geometry before any product or global class conclusion.",
+      "status": "PROVED-DRAFT"
+    },
+    {
+      "id": "JB5",
+      "count": 1,
+      "gate": "P1-ACTUAL-SIGNED-CYCLE-SOURCE-ADMISSION",
+      "obstacle": "Treating the elementary-loop local messages as an independent orbit family would ignore cross-block original faces and possible retained target2cycles.",
+      "sources": [
+        {
+          "url": "https://arxiv.org/pdf/hep-lat/0107018",
+          "version": "v2,22June2002",
+          "read": "pp1–2: coclosed twisted plaquette set, compatibility Eq3 and total center flux."
+        },
+        {
+          "url": "https://arxiv.org/pdf/hep-lat/0108014",
+          "version": "v1,13August2001",
+          "read": "Sections3.2–3.3,Eqs3.6–3.9: boundary-fixed normalized block laws and exact hierarchical integration."
+        }
+      ],
+      "mechanism": "Check original incidence and closed-surface cochain pairing before factorizing or constructing target-center flips.",
+      "return": "Target-boundary blocks interact through4 original faces for every transverse nearest neighbor. Independent sets contain≤M/2 blocks and leave intact target-detecting23tori. Integrating allM gives one coupled region with13M affected faces, including8M mixed faces.",
+      "new_scope": "Packing-specific no-go for this candidate geometry; generic cohomology mechanism credited to ETD28B. Does not exclude nonlinear collective transports or full joint sheet integration.",
+      "next_obstacle": "Construct and estimate the connected target-sheet message or a legal separator decomposition retaining all8M mixed interactions.",
+      "status": "PROVED-DRAFT"
+    }
+  ],
+  "zero_count": [
+    "Existing21face incidence",
+    "Old20face parallel-link cycle",
+    "Generic central convolution",
+    "ETD30B R2 and APO20 SP3/SP5",
+    "Root SM5 block moment proof",
+    "Primary lab refresh managed byroot",
+    "Checks,serialization fix,scoped review and publication",
+    "Late ETD35 manuscript intake; no incoming script or certificate-byte replay"
+  ]
+}

@@ -1,0 +1,108 @@
+{
+  "stream": "band_source",
+  "completed_genuine_cycles": 5,
+  "events": [
+    {
+      "id": "BS1",
+      "title": "time-oriented spatial detector",
+      "counts_as_genuine_etd": true,
+      "count": 1,
+      "obstacle": "Discarding an unadmitted temporal source is insufficient: a spatial12 pivot produces a neutral initial-time0 detector.",
+      "primary_read": "Luescher DESY76/54 equal-time states/Prop2; GKSW1412.5148v2 Sec4",
+      "reattack": "Explicit six-edge12/23 source satisfies E[sG]>=1-4C_E/beta and all ordinary gauge/global-center conditions for time0; physical target then magnetic, not time2 temporal.",
+      "next_obstacle": "Correct-time initial sources require a derived admission rule, not an arbitrary exclusion.",
+      "status": "PROVED-DRAFT with displayed scope",
+      "evidence": [
+        "REPORT.md",
+        "checks.py",
+        "checks.json"
+      ],
+      "physical_mass_gap": "OPEN"
+    },
+    {
+      "id": "BS2",
+      "title": "charged physical pair-current admission",
+      "counts_as_genuine_etd": true,
+      "count": 1,
+      "obstacle": "Neutral individual fillings do not cover the charged physical source sectors.",
+      "primary_read": "Hatcher AT Ch3 printed190-191,198-199; GKSW1412.5148v2 Sec4",
+      "reattack": "Every fixed electric-character finite spatial spin-network block has target-even pair-current fillings in the time2 slice, via a reference winding current; all8sectors covered.",
+      "next_obstacle": "Automatic topology still does not show that complete seam integration preserves sources.",
+      "status": "PROVED-DRAFT with displayed scope",
+      "evidence": [
+        "REPORT.md",
+        "checks.py",
+        "checks.json"
+      ],
+      "physical_mass_gap": "OPEN"
+    },
+    {
+      "id": "BS3",
+      "title": "complete seam-band source compatibility",
+      "counts_as_genuine_etd": true,
+      "count": 1,
+      "obstacle": "Star integration and full band integration have different retained variables; projecting an internal source classwise can change the protocol.",
+      "primary_read": "Luescher-Weisz hep-lat0108014v1 Sec3.2-3.3 eq3.6-3.9",
+      "reattack": "Place all ETD27-defined internal seam-link integrations and orbit flips to leave the entire time2 initial-source algebra unchanged; actual source matrices stay in outer law. Quantify internal-source matrix/variance cost separately.",
+      "next_obstacle": "Source retention leaves the all-source norm as an actual dynamical problem.",
+      "status": "PROVED-DRAFT with displayed scope",
+      "evidence": [
+        "REPORT.md",
+        "checks.py",
+        "checks.json"
+      ],
+      "physical_mass_gap": "OPEN"
+    },
+    {
+      "id": "BS4",
+      "title": "physical temporal source matrix and endpoint obstruction",
+      "counts_as_genuine_etd": true,
+      "count": 1,
+      "obstacle": "A scalar temporal twist ratio does not bound the complete source-compressed signed norm.",
+      "primary_read": "Luescher DESY76/54 pure-gauge factors20-21, Props1-2; priorETD33 exact temporal gluing reused",
+      "reattack": "Actual initial-source matrix obeys0<=A<=B; its complete neutral polynomial extremum equals esssup d_minus/d_plus. Actual fixed-N U=I boundary forces ratio toward1 with explicit full-action cap/entropy price.",
+      "next_obstacle": "The fixed-geometry bound cannot be exchanged with physical refinement or repaired by untracked stack relocation.",
+      "status": "PROVED-DRAFT with displayed scope",
+      "evidence": [
+        "REPORT.md",
+        "checks.py",
+        "checks.json"
+      ],
+      "physical_mass_gap": "OPEN"
+    },
+    {
+      "id": "BS5",
+      "title": "source-protected cochain relocation",
+      "counts_as_genuine_etd": true,
+      "count": 1,
+      "obstacle": "Moving the twist stack may alter the source and hide a class-dependent normalization.",
+      "primary_read": "GKSW1412.5148v2 AppC C.3,C.6,C.7,C.14; Hatcher ATCh3 relative cochains",
+      "reattack": "Exact protected-link F2 solvability condition, source dressing law, and explicit temporal-stack moves fixing every initial spatial link. Pinned-initial kernels unchanged pointwise.",
+      "next_obstacle": "Physical-scale worst-row/message contraction and neutral/electric spectral matching remain open.",
+      "status": "PROVED-DRAFT with displayed scope",
+      "evidence": [
+        "REPORT.md",
+        "checks.py",
+        "checks.json"
+      ],
+      "physical_mass_gap": "OPEN"
+    }
+  ],
+  "zero_count": [
+    "Existing ETD27 orbit identity",
+    "APO20 source bound and signed-current expansion",
+    "ETD33 scalar temporal Fourier trace",
+    "Source refresh",
+    "Exact/floating checks",
+    "SM1-SM3 same-team review",
+    "Publication"
+  ],
+  "executed_processes": 5,
+  "final_new_events_after_late_deduplication": 3,
+  "final_zero_count_ids": [
+    "BS2",
+    "BS5"
+  ],
+  "final_count_authority": "../EVENT-LEDGER.json",
+  "late_deduplication": "TS2/PS1 already give stronger physical source selection; TS1 already gives protected canonical cochains. Original execution history preserved, final new counts are zero for BS2/BS5."
+}

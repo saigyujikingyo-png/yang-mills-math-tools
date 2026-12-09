@@ -1,0 +1,104 @@
+{
+  "id": "SM-CONDITIONAL-MOMENTS-COMPOSITION",
+  "date": "2026-12-08",
+  "baseline": "afbccabc773be13c5164844eda5b67dc888bc015",
+  "events": [
+    {
+      "id": "SM1",
+      "counted": true,
+      "count": 1,
+      "status": "PROVED-DRAFT",
+      "gate": "P1-ACTUAL-SIGNED-CYCLE-SOURCE-ADMISSION",
+      "obstacle": "A beta-polynomial pointwise source price destroys weak actual bad-event bounds; Haar comparison loses an exponential tilt price.",
+      "primary_read": "Dai-Xu exact harmonic decomposition and spherical evaluation diagonal; see SOURCES.md.",
+      "reattack": "Uniform-in-field finite-degree L2p/L2 theorem in the actual SU2 heatbath, including Hilbert-valued sources.",
+      "evidence": [
+        "SM1-UNIFORM-TILTED-MOMENTS.md",
+        "checks.py",
+        "checks.json"
+      ],
+      "remaining_obstacle": "Global class/exterior source normalization is still required."
+    },
+    {
+      "id": "SM2",
+      "counted": true,
+      "count": 1,
+      "status": "PROVED-DRAFT",
+      "gate": "P1-ACTUAL-SIGNED-CYCLE-SOURCE-ADMISSION",
+      "obstacle": "A power of a conditional second moment cannot be iterated through an interacting marginal as if the variables remained private.",
+      "primary_read": "Mossel-O'Donnell-Oleszkiewicz mixed-norm tensorization proof, with independence checked.",
+      "reattack": "Full interfering-source tensorization on genuine private sets and an exact original-law outer source Gram inequality.",
+      "evidence": [
+        "SM2-PRIVATE-SOURCE-MATRIX.md",
+        "checks.py",
+        "checks.json"
+      ],
+      "remaining_obstacle": "The actual weighted exterior matrix is not controlled by an averaged bad-event probability."
+    },
+    {
+      "id": "SM3",
+      "counted": true,
+      "count": 1,
+      "status": "PROVED-DRAFT",
+      "gate": "P1-ACTUAL-SIGNED-CYCLE-SOURCE-ADMISSION",
+      "obstacle": "Hiding the class can undo uniform conditional source moments; a prior-tuned toy would not test the fixed bare prior.",
+      "primary_read": "Conditional density/data-processing proofs in van Erven-Harremoes, plus original plaquette realization.",
+      "reattack": "Equal-bare-prior periodic Wilson conditional with remote frozen target-face tuning and a source moment ratio growing as beta^(2L(p-1)).",
+      "evidence": [
+        "SM3-ACTUAL-CLASS-MIXTURE.md",
+        "checks.py",
+        "checks.json"
+      ],
+      "remaining_obstacle": "No typical-exterior or time-2 initial-slice source counterexample has been proved."
+    },
+    {
+      "id": "SM4",
+      "counted": true,
+      "count": 1,
+      "status": "PROVED-DRAFT",
+      "gate": "P1-ACTUAL-SIGNED-CYCLE-SOURCE-ADMISSION",
+      "obstacle": "Adjacent private candidates share a plaquette and retain correlation; the product theorem cannot apply.",
+      "primary_read": "Exact DLMF Bessel integral and Luescher-Weisz normalized joint integration.",
+      "reattack": "Paid two-sided, unequal-reference comparison gives beta-uniform finite-source moments for the actual eleven-face correlated domino.",
+      "evidence": [
+        "SM4-CORRELATED-DOMINO-MOMENTS.md",
+        "checks.py",
+        "checks.json"
+      ],
+      "remaining_obstacle": "The open domino does not contain a complete plaquette source."
+    },
+    {
+      "id": "SM5",
+      "counted": true,
+      "count": 1,
+      "status": "PROVED-DRAFT",
+      "gate": "P1-ACTUAL-SIGNED-CYCLE-SOURCE-ADMISSION",
+      "obstacle": "A complete gauge-invariant loop contains a quartic non-Abelian interaction and 20 external faces.",
+      "primary_read": "Luescher-Weisz ordered loop tensors and boundary-fixed normalized integration.",
+      "reattack": "Simultaneous-frame contraction, exact quartic remainder and fixed-class source moments on all 21 faces, with actual source-free strong-field occupation.",
+      "evidence": [
+        "SM5-COMPLETE-LOOP-SOURCE-MOMENTS.md",
+        "checks.py",
+        "checks.json"
+      ],
+      "remaining_obstacle": "Class pooling, the signed exterior message, growing sources and physical norm remain open."
+    }
+  ],
+  "completed_genuine_etd_cycles": 5,
+  "deduplication": "Harmonic/coercivity geometry, private links and eleven-/21-face incidence are inherited or independently checked with zero extra count. The five events address conditional moment uniformity, actual tensorization, fixed-prior mixture failure, correlated pair comparison and complete quartic-loop occupation. Late concurrent ETD34 overlap is credited without exclusive novelty; no incoming events are added.",
+  "zero_count": [
+    "direct Holder adapters",
+    "same-team review",
+    "numerical checks",
+    "public-lab refresh",
+    "concurrent intake",
+    "publication"
+  ],
+  "executed_processes": 5,
+  "final_new_events_after_late_deduplication": 4,
+  "final_zero_count_ids": [
+    "SM1"
+  ],
+  "final_count_authority": "../EVENT-LEDGER.json",
+  "late_deduplication": "JR3 thermal Christoffel already implies finite higher moments. Explicit Cauchy constants and independent checks remain supplements; historical execution records unchanged."
+}

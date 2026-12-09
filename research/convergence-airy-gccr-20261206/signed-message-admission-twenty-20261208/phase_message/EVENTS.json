@@ -1,0 +1,112 @@
+{
+  "id": "PM-POSTERIOR-MEMORY-MATRIX",
+  "date": "2026-12-08",
+  "baseline": "afbccabc773be13c5164844eda5b67dc888bc015",
+  "events": [
+    {
+      "id": "PM1",
+      "counted": true,
+      "count": 1,
+      "gate": "P1-ACTUAL-SIGNED-CYCLE-SOURCE-ADMISSION",
+      "status": "PROVED-DRAFT",
+      "obstacle": "Cycle telescoping loses k^2 at k=O(log M) despite constant exact conditional reserve.",
+      "primary_read": "Conditional-operator chi-square norm mechanism, Raginsky Section3.2.",
+      "retrieved_source_scope": "See SOURCES.md exact proof locations; not discovery snippets.",
+      "reattack": "B^(2k)<=M_(D^kJ_k); in inherited full-action rotor k>=log(16M)/(w log(1/q)) gives ||T||^2<=q^w, independent of M.",
+      "evidence": [
+        "REPORT.md",
+        "checks.py",
+        "CHECKS.json"
+      ],
+      "remaining_obstacle": "Typical actual Wilson J_k and physical endpoint/magnetic matching remain open."
+    },
+    {
+      "id": "PM2",
+      "counted": true,
+      "count": 1,
+      "gate": "P1-ACTUAL-SIGNED-CYCLE-SOURCE-ADMISSION",
+      "status": "PROVED-DRAFT",
+      "obstacle": "A small mean J_k permits a normalized rare source with near-unit norm.",
+      "primary_read": "Actual finite Gram/orthogonal projection, Cohen-Migliorati Section1.2/2.2; inherited ETD33 range tail.",
+      "retrieved_source_scope": "See SOURCES.md exact proof locations; not discovery snippets.",
+      "reattack": "Transported posterior Gram theta gives ||TP_F||^2<=theta^(1/(2k)); paid adjoint-range tail epsilon yields ||T||^2<=theta^(1/(2k))+epsilon^2.",
+      "evidence": [
+        "REPORT.md",
+        "checks.py",
+        "CHECKS.json"
+      ],
+      "remaining_obstacle": "The actual interacting H matrix, nonlinear message frame complexity, and physical-source admission are unpaid."
+    },
+    {
+      "id": "PM3",
+      "counted": true,
+      "count": 1,
+      "gate": "P1-ACTUAL-SIGNED-CYCLE-SOURCE-ADMISSION",
+      "status": "PROVED-DRAFT",
+      "obstacle": "Iterating a coarsened one-step message erases the intermediate source record and need not equal the complete block.",
+      "primary_read": "Chorin-Hald-Kupferman Section2 exact resolved/unresolved memory.",
+      "retrieved_source_scope": "See SOURCES.md exact proof locations; not discovery snippets.",
+      "reattack": "Positive memory identity and leakage bound; exact continuous S3 kernel has PTP=0 in observed odd space but PT*TP f=a2^2 f.",
+      "evidence": [
+        "REPORT.md",
+        "checks.py",
+        "CHECKS.json"
+      ],
+      "remaining_obstacle": "The control is a positive continuous single-face kernel, not a full4D physical-source counterexample; actual Gauss symmetry is preserved."
+    },
+    {
+      "id": "PM4",
+      "counted": true,
+      "count": 1,
+      "gate": "P1-ACTUAL-SIGNED-CYCLE-SOURCE-ADMISSION",
+      "status": "PROVED-DRAFT",
+      "obstacle": "Scalar sign/trace occupation does not control internal source directions.",
+      "primary_read": "Bandeira-Singer-Spielman covariant energy plus inherited actual normalized bridges.",
+      "retrieved_source_scope": "See SOURCES.md exact proof locations; not discovery snippets.",
+      "reattack": "Actual matrix polar kernel B=DR gives I-B>=M_(K+A_(2k)/(8k^2)); exact gauge covariance and noncommon-axis criterion.",
+      "evidence": [
+        "REPORT.md",
+        "checks.py",
+        "CHECKS.json"
+      ],
+      "remaining_obstacle": "Actual Wilson fiber representation and matrix cycle occurrence need proof; original scalar class cannot be dropped."
+    },
+    {
+      "id": "PM5",
+      "counted": true,
+      "count": 1,
+      "gate": "P1-ACTUAL-SIGNED-CYCLE-SOURCE-ADMISSION",
+      "status": "PROVED-DRAFT",
+      "obstacle": "A product of minimum singular values annihilates a cycle certificate even when directional loss propagates to all vectors.",
+      "primary_read": "Watrous Theorem2.22 Kraus positivity, direct conditional Jensen.",
+      "retrieved_source_scope": "See SOURCES.md exact proof locations; not discovery snippets.",
+      "reattack": "Completely-positive map L propagates integrated directional loss; B^(2n)<=M_(L^nI); exact rank-deficient control contracts with bound(43/48)^(1/4).",
+      "evidence": [
+        "REPORT.md",
+        "checks.py",
+        "CHECKS.json"
+      ],
+      "remaining_obstacle": "Typical physical-scale matrix-loss occupation and full Wilson source embedding remain open."
+    }
+  ],
+  "completed_genuine_etd_cycles": 5,
+  "deduplication": "Full Wilson rotor geometry/all-spin estimates, scalar cycle normalization, existing finite-source event adapters, ETD33 separator, spin-network homology, old adjoint anchors and rootSM adapter are reused with zero count. Five returns attack distinct failures, not source reads or verification subtasks.",
+  "zero_count": [
+    "public-lab refresh",
+    "internal review",
+    "checker execution",
+    "publication",
+    "old spin-network route excluded after overlap search",
+    "concurrent ETD34 scoped intake at 0e055af47500989c9c458104e9e36a9af8d6407e; CP1-CP2 overlap credited, no exclusive discovery or added count",
+    "late ETD35 intake at 59566bd0a01a4edcf7ea95d2c4be81c0e2a95921; zero new events, no incoming script execution"
+  ],
+  "late_concurrent_deduplication": {
+    "executed_cycles": 5,
+    "retained_new_events": 4,
+    "zero_final_new_credit": [
+      "PM1"
+    ],
+    "reason": "ETD34 CP1/CP2 and ETD35 CD1/CD2 cover the signed-power main mechanism; CD1 explicitly records the D^k J multiplication bound. Original executed event history is preserved.",
+    "evidence": "LATE-ETD35-INTAKE.md"
+  }
+}

@@ -1,0 +1,485 @@
+{
+  "id": "SMA20-SIGNED-MESSAGE-ADMISSION",
+  "task_date": "2026-12-08",
+  "baseline": "afbccabc773be13c5164844eda5b67dc888bc015",
+  "gate": "P1-ACTUAL-SIGNED-CYCLE-SOURCE-ADMISSION",
+  "next_companion_gate": "P1-ACTUAL-TRANSPORTED-POSTERIOR-SOURCE-GRAM",
+  "executed_obstacle_source_reattacks": 20,
+  "completed_genuine_etd_cycles": 16,
+  "final_new_events_after_strict_deduplication": 16,
+  "inherited_requested_minimum": 20,
+  "shortfall": 4,
+  "quota_met": false,
+  "final_chain_counts": {
+    "source_moments": 4,
+    "phase_message": 4,
+    "band_source": 3,
+    "joint_block": 5
+  },
+  "final_zero_count_ids": [
+    "SM1",
+    "PM1",
+    "BS2",
+    "BS5"
+  ],
+  "events": [
+    {
+      "id": "SM1",
+      "counted": false,
+      "count": 0,
+      "status": "PROVED-DRAFT",
+      "gate": "P1-ACTUAL-SIGNED-CYCLE-SOURCE-ADMISSION",
+      "obstacle": "A beta-polynomial pointwise source price destroys weak actual bad-event bounds; Haar comparison loses an exponential tilt price.",
+      "primary_read": "Dai-Xu exact harmonic decomposition and spherical evaluation diagonal; see SOURCES.md.",
+      "reattack": "Uniform-in-field finite-degree L2p/L2 theorem in the actual SU2 heatbath, including Hilbert-valued sources.",
+      "evidence": [
+        "SM1-UNIFORM-TILTED-MOMENTS.md",
+        "checks.py",
+        "checks.json"
+      ],
+      "remaining_obstacle": "Global class/exterior source normalization is still required.",
+      "stream": "source_moments",
+      "source_record": "source_moments/EVENTS.json",
+      "paths_relative_to": "source_moments",
+      "executed_count": 1,
+      "late_deduplication_reason": "JR3 thermal Christoffel directly implies fixed-degree higher moments; explicit constants retained as supplement."
+    },
+    {
+      "id": "SM2",
+      "counted": true,
+      "count": 1,
+      "status": "PROVED-DRAFT",
+      "gate": "P1-ACTUAL-SIGNED-CYCLE-SOURCE-ADMISSION",
+      "obstacle": "A power of a conditional second moment cannot be iterated through an interacting marginal as if the variables remained private.",
+      "primary_read": "Mossel-O'Donnell-Oleszkiewicz mixed-norm tensorization proof, with independence checked.",
+      "reattack": "Full interfering-source tensorization on genuine private sets and an exact original-law outer source Gram inequality.",
+      "evidence": [
+        "SM2-PRIVATE-SOURCE-MATRIX.md",
+        "checks.py",
+        "checks.json"
+      ],
+      "remaining_obstacle": "The actual weighted exterior matrix is not controlled by an averaged bad-event probability.",
+      "stream": "source_moments",
+      "source_record": "source_moments/EVENTS.json",
+      "paths_relative_to": "source_moments",
+      "executed_count": 1
+    },
+    {
+      "id": "SM3",
+      "counted": true,
+      "count": 1,
+      "status": "PROVED-DRAFT",
+      "gate": "P1-ACTUAL-SIGNED-CYCLE-SOURCE-ADMISSION",
+      "obstacle": "Hiding the class can undo uniform conditional source moments; a prior-tuned toy would not test the fixed bare prior.",
+      "primary_read": "Conditional density/data-processing proofs in van Erven-Harremoes, plus original plaquette realization.",
+      "reattack": "Equal-bare-prior periodic Wilson conditional with remote frozen target-face tuning and a source moment ratio growing as beta^(2L(p-1)).",
+      "evidence": [
+        "SM3-ACTUAL-CLASS-MIXTURE.md",
+        "checks.py",
+        "checks.json"
+      ],
+      "remaining_obstacle": "No typical-exterior or time-2 initial-slice source counterexample has been proved.",
+      "stream": "source_moments",
+      "source_record": "source_moments/EVENTS.json",
+      "paths_relative_to": "source_moments",
+      "executed_count": 1
+    },
+    {
+      "id": "SM4",
+      "counted": true,
+      "count": 1,
+      "status": "PROVED-DRAFT",
+      "gate": "P1-ACTUAL-SIGNED-CYCLE-SOURCE-ADMISSION",
+      "obstacle": "Adjacent private candidates share a plaquette and retain correlation; the product theorem cannot apply.",
+      "primary_read": "Exact DLMF Bessel integral and Luescher-Weisz normalized joint integration.",
+      "reattack": "Paid two-sided, unequal-reference comparison gives beta-uniform finite-source moments for the actual eleven-face correlated domino.",
+      "evidence": [
+        "SM4-CORRELATED-DOMINO-MOMENTS.md",
+        "checks.py",
+        "checks.json"
+      ],
+      "remaining_obstacle": "The open domino does not contain a complete plaquette source.",
+      "stream": "source_moments",
+      "source_record": "source_moments/EVENTS.json",
+      "paths_relative_to": "source_moments",
+      "executed_count": 1
+    },
+    {
+      "id": "SM5",
+      "counted": true,
+      "count": 1,
+      "status": "PROVED-DRAFT",
+      "gate": "P1-ACTUAL-SIGNED-CYCLE-SOURCE-ADMISSION",
+      "obstacle": "A complete gauge-invariant loop contains a quartic non-Abelian interaction and 20 external faces.",
+      "primary_read": "Luescher-Weisz ordered loop tensors and boundary-fixed normalized integration.",
+      "reattack": "Simultaneous-frame contraction, exact quartic remainder and fixed-class source moments on all 21 faces, with actual source-free strong-field occupation.",
+      "evidence": [
+        "SM5-COMPLETE-LOOP-SOURCE-MOMENTS.md",
+        "checks.py",
+        "checks.json"
+      ],
+      "remaining_obstacle": "Class pooling, the signed exterior message, growing sources and physical norm remain open.",
+      "stream": "source_moments",
+      "source_record": "source_moments/EVENTS.json",
+      "paths_relative_to": "source_moments",
+      "executed_count": 1
+    },
+    {
+      "id": "PM1",
+      "counted": false,
+      "count": 0,
+      "gate": "P1-ACTUAL-SIGNED-CYCLE-SOURCE-ADMISSION",
+      "status": "PROVED-DRAFT",
+      "obstacle": "Cycle telescoping loses k^2 at k=O(log M) despite constant exact conditional reserve.",
+      "primary_read": "Conditional-operator chi-square norm mechanism, Raginsky Section3.2.",
+      "retrieved_source_scope": "See SOURCES.md exact proof locations; not discovery snippets.",
+      "reattack": "B^(2k)<=M_(D^kJ_k); in inherited full-action rotor k>=log(16M)/(w log(1/q)) gives ||T||^2<=q^w, independent of M.",
+      "evidence": [
+        "REPORT.md",
+        "checks.py",
+        "CHECKS.json"
+      ],
+      "remaining_obstacle": "Typical actual Wilson J_k and physical endpoint/magnetic matching remain open.",
+      "stream": "phase_message",
+      "source_record": "phase_message/EVENTS.json",
+      "paths_relative_to": "phase_message",
+      "executed_count": 1,
+      "late_deduplication_reason": "CP1/CP2 and CD1 share the signed-power mechanism, including the D^k J majorant."
+    },
+    {
+      "id": "PM2",
+      "counted": true,
+      "count": 1,
+      "gate": "P1-ACTUAL-SIGNED-CYCLE-SOURCE-ADMISSION",
+      "status": "PROVED-DRAFT",
+      "obstacle": "A small mean J_k permits a normalized rare source with near-unit norm.",
+      "primary_read": "Actual finite Gram/orthogonal projection, Cohen-Migliorati Section1.2/2.2; inherited ETD33 range tail.",
+      "retrieved_source_scope": "See SOURCES.md exact proof locations; not discovery snippets.",
+      "reattack": "Transported posterior Gram theta gives ||TP_F||^2<=theta^(1/(2k)); paid adjoint-range tail epsilon yields ||T||^2<=theta^(1/(2k))+epsilon^2.",
+      "evidence": [
+        "REPORT.md",
+        "checks.py",
+        "CHECKS.json"
+      ],
+      "remaining_obstacle": "The actual interacting H matrix, nonlinear message frame complexity, and physical-source admission are unpaid.",
+      "stream": "phase_message",
+      "source_record": "phase_message/EVENTS.json",
+      "paths_relative_to": "phase_message",
+      "executed_count": 1
+    },
+    {
+      "id": "PM3",
+      "counted": true,
+      "count": 1,
+      "gate": "P1-ACTUAL-SIGNED-CYCLE-SOURCE-ADMISSION",
+      "status": "PROVED-DRAFT",
+      "obstacle": "Iterating a coarsened one-step message erases the intermediate source record and need not equal the complete block.",
+      "primary_read": "Chorin-Hald-Kupferman Section2 exact resolved/unresolved memory.",
+      "retrieved_source_scope": "See SOURCES.md exact proof locations; not discovery snippets.",
+      "reattack": "Positive memory identity and leakage bound; exact continuous S3 kernel has PTP=0 in observed odd space but PT*TP f=a2^2 f.",
+      "evidence": [
+        "REPORT.md",
+        "checks.py",
+        "CHECKS.json"
+      ],
+      "remaining_obstacle": "The control is a positive continuous single-face kernel, not a full4D physical-source counterexample; actual Gauss symmetry is preserved.",
+      "stream": "phase_message",
+      "source_record": "phase_message/EVENTS.json",
+      "paths_relative_to": "phase_message",
+      "executed_count": 1
+    },
+    {
+      "id": "PM4",
+      "counted": true,
+      "count": 1,
+      "gate": "P1-ACTUAL-SIGNED-CYCLE-SOURCE-ADMISSION",
+      "status": "PROVED-DRAFT",
+      "obstacle": "Scalar sign/trace occupation does not control internal source directions.",
+      "primary_read": "Bandeira-Singer-Spielman covariant energy plus inherited actual normalized bridges.",
+      "retrieved_source_scope": "See SOURCES.md exact proof locations; not discovery snippets.",
+      "reattack": "Actual matrix polar kernel B=DR gives I-B>=M_(K+A_(2k)/(8k^2)); exact gauge covariance and noncommon-axis criterion.",
+      "evidence": [
+        "REPORT.md",
+        "checks.py",
+        "CHECKS.json"
+      ],
+      "remaining_obstacle": "Actual Wilson fiber representation and matrix cycle occurrence need proof; original scalar class cannot be dropped.",
+      "stream": "phase_message",
+      "source_record": "phase_message/EVENTS.json",
+      "paths_relative_to": "phase_message",
+      "executed_count": 1
+    },
+    {
+      "id": "PM5",
+      "counted": true,
+      "count": 1,
+      "gate": "P1-ACTUAL-SIGNED-CYCLE-SOURCE-ADMISSION",
+      "status": "PROVED-DRAFT",
+      "obstacle": "A product of minimum singular values annihilates a cycle certificate even when directional loss propagates to all vectors.",
+      "primary_read": "Watrous Theorem2.22 Kraus positivity, direct conditional Jensen.",
+      "retrieved_source_scope": "See SOURCES.md exact proof locations; not discovery snippets.",
+      "reattack": "Completely-positive map L propagates integrated directional loss; B^(2n)<=M_(L^nI); exact rank-deficient control contracts with bound(43/48)^(1/4).",
+      "evidence": [
+        "REPORT.md",
+        "checks.py",
+        "CHECKS.json"
+      ],
+      "remaining_obstacle": "Typical physical-scale matrix-loss occupation and full Wilson source embedding remain open.",
+      "stream": "phase_message",
+      "source_record": "phase_message/EVENTS.json",
+      "paths_relative_to": "phase_message",
+      "executed_count": 1
+    },
+    {
+      "id": "BS1",
+      "title": "time-oriented spatial detector",
+      "counts_as_genuine_etd": true,
+      "count": 1,
+      "obstacle": "Discarding an unadmitted temporal source is insufficient: a spatial12 pivot produces a neutral initial-time0 detector.",
+      "primary_read": "Luescher DESY76/54 equal-time states/Prop2; GKSW1412.5148v2 Sec4",
+      "reattack": "Explicit six-edge12/23 source satisfies E[sG]>=1-4C_E/beta and all ordinary gauge/global-center conditions for time0; physical target then magnetic, not time2 temporal.",
+      "next_obstacle": "Correct-time initial sources require a derived admission rule, not an arbitrary exclusion.",
+      "status": "PROVED-DRAFT with displayed scope",
+      "evidence": [
+        "REPORT.md",
+        "checks.py",
+        "checks.json"
+      ],
+      "physical_mass_gap": "OPEN",
+      "stream": "band_source",
+      "source_record": "band_source/EVENTS.json",
+      "paths_relative_to": "band_source",
+      "executed_count": 1,
+      "counted": true
+    },
+    {
+      "id": "BS2",
+      "title": "charged physical pair-current admission",
+      "counts_as_genuine_etd": true,
+      "count": 0,
+      "obstacle": "Neutral individual fillings do not cover the charged physical source sectors.",
+      "primary_read": "Hatcher AT Ch3 printed190-191,198-199; GKSW1412.5148v2 Sec4",
+      "reattack": "Every fixed electric-character finite spatial spin-network block has target-even pair-current fillings in the time2 slice, via a reference winding current; all8sectors covered.",
+      "next_obstacle": "Automatic topology still does not show that complete seam integration preserves sources.",
+      "status": "PROVED-DRAFT with displayed scope",
+      "evidence": [
+        "REPORT.md",
+        "checks.py",
+        "checks.json"
+      ],
+      "physical_mass_gap": "OPEN",
+      "stream": "band_source",
+      "source_record": "band_source/EVENTS.json",
+      "paths_relative_to": "band_source",
+      "executed_count": 1,
+      "counted": false,
+      "late_deduplication_reason": "TS2/PS1 already supply stronger full-slice source selection without area deduction."
+    },
+    {
+      "id": "BS3",
+      "title": "complete seam-band source compatibility",
+      "counts_as_genuine_etd": true,
+      "count": 1,
+      "obstacle": "Star integration and full band integration have different retained variables; projecting an internal source classwise can change the protocol.",
+      "primary_read": "Luescher-Weisz hep-lat0108014v1 Sec3.2-3.3 eq3.6-3.9",
+      "reattack": "Place all ETD27-defined internal seam-link integrations and orbit flips to leave the entire time2 initial-source algebra unchanged; actual source matrices stay in outer law. Quantify internal-source matrix/variance cost separately.",
+      "next_obstacle": "Source retention leaves the all-source norm as an actual dynamical problem.",
+      "status": "PROVED-DRAFT with displayed scope",
+      "evidence": [
+        "REPORT.md",
+        "checks.py",
+        "checks.json"
+      ],
+      "physical_mass_gap": "OPEN",
+      "stream": "band_source",
+      "source_record": "band_source/EVENTS.json",
+      "paths_relative_to": "band_source",
+      "executed_count": 1,
+      "counted": true
+    },
+    {
+      "id": "BS4",
+      "title": "physical temporal source matrix and endpoint obstruction",
+      "counts_as_genuine_etd": true,
+      "count": 1,
+      "obstacle": "A scalar temporal twist ratio does not bound the complete source-compressed signed norm.",
+      "primary_read": "Luescher DESY76/54 pure-gauge factors20-21, Props1-2; priorETD33 exact temporal gluing reused",
+      "reattack": "Actual initial-source matrix obeys0<=A<=B; its complete neutral polynomial extremum equals esssup d_minus/d_plus. Actual fixed-N U=I boundary forces ratio toward1 with explicit full-action cap/entropy price.",
+      "next_obstacle": "The fixed-geometry bound cannot be exchanged with physical refinement or repaired by untracked stack relocation.",
+      "status": "PROVED-DRAFT with displayed scope",
+      "evidence": [
+        "REPORT.md",
+        "checks.py",
+        "checks.json"
+      ],
+      "physical_mass_gap": "OPEN",
+      "stream": "band_source",
+      "source_record": "band_source/EVENTS.json",
+      "paths_relative_to": "band_source",
+      "executed_count": 1,
+      "counted": true
+    },
+    {
+      "id": "BS5",
+      "title": "source-protected cochain relocation",
+      "counts_as_genuine_etd": true,
+      "count": 0,
+      "obstacle": "Moving the twist stack may alter the source and hide a class-dependent normalization.",
+      "primary_read": "GKSW1412.5148v2 AppC C.3,C.6,C.7,C.14; Hatcher ATCh3 relative cochains",
+      "reattack": "Exact protected-link F2 solvability condition, source dressing law, and explicit temporal-stack moves fixing every initial spatial link. Pinned-initial kernels unchanged pointwise.",
+      "next_obstacle": "Physical-scale worst-row/message contraction and neutral/electric spectral matching remain open.",
+      "status": "PROVED-DRAFT with displayed scope",
+      "evidence": [
+        "REPORT.md",
+        "checks.py",
+        "checks.json"
+      ],
+      "physical_mass_gap": "OPEN",
+      "stream": "band_source",
+      "source_record": "band_source/EVENTS.json",
+      "paths_relative_to": "band_source",
+      "executed_count": 1,
+      "counted": false,
+      "late_deduplication_reason": "TS1 already supplies full-slice protected canonical cochains; remaining extensions are direct adapters."
+    },
+    {
+      "id": "JB1",
+      "count": 1,
+      "gate": "P1-ACTUAL-SIGNED-CYCLE-SOURCE-ADMISSION",
+      "obstacle": "The eleven-face domino has no internal cyclic interaction; closing it into an original plaquette invalidates multiplied open/link scalar messages.",
+      "sources": [
+        {
+          "url": "https://link.springer.com/content/pdf/10.1007/s10955-025-03420-1.pdf",
+          "version": "Journal of Statistical Physics192:38 (2025)",
+          "read": "Section3, Lemmas3.2–3.3 and their change-of-variable/induction proofs, pp8–10."
+        }
+      ],
+      "mechanism": "Keep the complete ordered boundary holonomy while commuting only central convolution kernels.",
+      "return": "Exact original21-face conditional integral is a fivefold central convolution evaluated at sG, with arbitrary external field strengths/directions and explicit all-representation tails.",
+      "new_scope": "Four oriented boundary links, unlike the older20-face parallel-link rotor. No four-dimensional planar reduction.",
+      "next_obstacle": "The message retains G; local external Gram data may not determine it.",
+      "status": "PROVED-DRAFT",
+      "stream": "joint_block",
+      "source_record": "joint_block/EVENTS.json",
+      "paths_relative_to": "joint_block",
+      "executed_count": 1,
+      "counted": true
+    },
+    {
+      "id": "JB2",
+      "count": 1,
+      "gate": "P1-ACTUAL-SIGNED-CYCLE-SOURCE-ADMISSION",
+      "obstacle": "Available within-link external Gram mismatch and radial field bounds omit the ordered loop holonomy appearing in JB1.",
+      "sources": [
+        {
+          "url": "https://davidtong.org/pdfs/teaching/gauge-theory/gauge4.pdf",
+          "read": "Section4.2.1, link endpoint gauge law4.8 and closed Wilson product, printed pp206–208."
+        }
+      ],
+      "mechanism": "Construct from original periodic links and keep conjugacy-invariant ordered products.",
+      "return": "Actual periodic exteriors have all four h_i=5beta and zero five-staple external Gram mismatch while Re G sweeps[-1,1]; the exact local center contrast changes sign and vanishes at Re G=0.",
+      "new_scope": "Explicit distant compensating original curvature retained; no contradiction to the old six-staple Gram bound.",
+      "next_obstacle": "Does joint continuous integration wash out a strongly aligned cyclic center barrier?",
+      "status": "PROVED-DRAFT",
+      "stream": "joint_block",
+      "source_record": "joint_block/EVENTS.json",
+      "paths_relative_to": "joint_block",
+      "executed_count": 1,
+      "counted": true
+    },
+    {
+      "id": "JB3",
+      "count": 1,
+      "gate": "P1-ACTUAL-SIGNED-CYCLE-SOURCE-ADMISSION",
+      "obstacle": "The single cyclic message might still mix the center after all12 internal continuous coordinates are integrated, so the classical sign alone is insufficient.",
+      "sources": [
+        {
+          "url": "https://arxiv.org/pdf/0810.1700",
+          "version": "v2,5June2010",
+          "read": "Theorem1.1, Section3.2 proof and Corollary3.4; unique nondegenerate saddle and Hessian normalization."
+        }
+      ],
+      "mechanism": "Prove the full global minimizer before applying finite-dimensional localization; retain the determinant in every color.",
+      "return": "Both true flat21-face channels have unique saddle atI; full Hessians5I±11^T give K-/K+~27exp(-2beta). A separate exact positive-integral inequality gives K-/K+≤9^6exp(-2beta) for allbeta. U1control has prefactor3.",
+      "new_scope": "Fixed12dimensional compact Haar integral, not an arbitrary growing-dimensional Gaussian approximation.",
+      "next_obstacle": "The flat boundary has no typical-probability certificate and finite sources can amplify a mean-energy bad set.",
+      "status": "PROVED-DRAFT",
+      "stream": "joint_block",
+      "source_record": "joint_block/EVENTS.json",
+      "paths_relative_to": "joint_block",
+      "executed_count": 1,
+      "counted": true
+    },
+    {
+      "id": "JB4",
+      "count": 1,
+      "gate": "P1-ACTUAL-SIGNED-CYCLE-SOURCE-ADMISSION",
+      "obstacle": "The center-lock barrier must be admitted under the actual exterior law and the entire finite internal source matrix; O(1/beta) Markov control cannot in general pay polynomial source normalization.",
+      "sources": [
+        {
+          "url": "https://arxiv.org/html/math-ph/0610025v2#S5.SS3",
+          "version": "v2,27April2009",
+          "read": "Section5.3 closed shared-boundary blocks, Theorem5.2 and normalized reflection proof."
+        },
+        {
+          "repository_path": "research/convergence-airy-gccr-20261206/etd30-signed-transport-20261208/root/R2-COCHAIN-REFLECTION-MOMENTS.md",
+          "read": "Full direct cochain RP proof and exact scope; one-face moment. Existing theorem reused without recount."
+        },
+        {
+          "repository_path": "research/convergence-airy-gccr-20261206/actual-phase-occupation-twenty-20261208/source_price/SP5-GAUGE-CYCLE-PRICE.md",
+          "read": "Original-law finite gauge-source chord price and pins/caps restriction; reused zero count."
+        }
+      ],
+      "mechanism": "Translate the actual sampled block to a common flat reference, control action by corrected energy, then use actual exponential moment and Loewner finite-source comparisons.",
+      "return": "D≤1/168 implies K_-s/K_s≤9^6e^-beta and M_-s≤R_int9^6e^-beta M_s. Under restricted actual cochain law, Pbad≤M_beta,V e^(-beta/112896); full unpinned fixed gauge-source insertion pays R_C.",
+      "new_scope": "Full internal source interference retained; outside class factor C_s remains; restricted dyadic/uniform-coordinate-prior RP scope explicit.",
+      "next_obstacle": "Independent local blocks must satisfy actual multiband orbit geometry before any product or global class conclusion.",
+      "status": "PROVED-DRAFT",
+      "stream": "joint_block",
+      "source_record": "joint_block/EVENTS.json",
+      "paths_relative_to": "joint_block",
+      "executed_count": 1,
+      "counted": true
+    },
+    {
+      "id": "JB5",
+      "count": 1,
+      "gate": "P1-ACTUAL-SIGNED-CYCLE-SOURCE-ADMISSION",
+      "obstacle": "Treating the elementary-loop local messages as an independent orbit family would ignore cross-block original faces and possible retained target2cycles.",
+      "sources": [
+        {
+          "url": "https://arxiv.org/pdf/hep-lat/0107018",
+          "version": "v2,22June2002",
+          "read": "pp1–2: coclosed twisted plaquette set, compatibility Eq3 and total center flux."
+        },
+        {
+          "url": "https://arxiv.org/pdf/hep-lat/0108014",
+          "version": "v1,13August2001",
+          "read": "Sections3.2–3.3,Eqs3.6–3.9: boundary-fixed normalized block laws and exact hierarchical integration."
+        }
+      ],
+      "mechanism": "Check original incidence and closed-surface cochain pairing before factorizing or constructing target-center flips.",
+      "return": "Target-boundary blocks interact through4 original faces for every transverse nearest neighbor. Independent sets contain≤M/2 blocks and leave intact target-detecting23tori. Integrating allM gives one coupled region with13M affected faces, including8M mixed faces.",
+      "new_scope": "Packing-specific no-go for this candidate geometry; generic cohomology mechanism credited to ETD28B. Does not exclude nonlinear collective transports or full joint sheet integration.",
+      "next_obstacle": "Construct and estimate the connected target-sheet message or a legal separator decomposition retaining all8M mixed interactions.",
+      "status": "PROVED-DRAFT",
+      "stream": "joint_block",
+      "source_record": "joint_block/EVENTS.json",
+      "paths_relative_to": "joint_block",
+      "executed_count": 1,
+      "counted": true
+    }
+  ],
+  "accounting": "Four executed five-process chains. Strict late-concurrent audit counts SM1,PM1,BS2,BS5 as zero new events. Their proofs and execution histories remain regression/reconstruction evidence. No incoming events, direct adapters, reviews or checks fill the shortfall.",
+  "final_count_authority": "This root ledger supersedes initial stream counts for final new-event accounting.",
+  "zero_count": [
+    "same-team review",
+    "source refresh",
+    "direct corollaries",
+    "numerical checks",
+    "four root replays",
+    "concurrent intake",
+    "publication"
+  ],
+  "physical_mass_gap": "OPEN"
+}

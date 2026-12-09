@@ -1,0 +1,26 @@
+{
+  "status": "PASS",
+  "stream_manifests": {
+    "source_moments": 14,
+    "phase_message": 12,
+    "band_source": 14,
+    "joint_block": 14
+  },
+  "hash_mismatches": [],
+  "local_markdown_targets_checked": 75,
+  "broken_local_links": [],
+  "json_and_python_syntax": "PASS",
+  "initial_link_parser_false_positives": [
+    {
+      "file": "phase_message/REPORT.md",
+      "target": "z",
+      "reason": "indented mathematical operator evaluation, not a Markdown link"
+    },
+    {
+      "file": "band_source/CONCURRENT-ETD34-INTAKE.md",
+      "target": "x,x",
+      "reason": "inline-code mathematical diagonal evaluation, not a Markdown link"
+    }
+  ],
+  "repair": "Exclude code and display mathematics before interpreting Markdown links; no scientific claim or test changed."
+}
