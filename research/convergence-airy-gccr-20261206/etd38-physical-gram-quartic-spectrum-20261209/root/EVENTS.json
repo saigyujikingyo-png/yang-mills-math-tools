@@ -1,0 +1,97 @@
+{
+  "stream": "GI",
+  "date": "2026-12-09",
+  "baseline": "fec2cdf76673dd65e90b7c738928c70026acb23c",
+  "retained_new_events": 6,
+  "events": [
+    {
+      "id": "GI1",
+      "obstacle": "Four-holonomy pair-minimum bound misses finite second inverse",
+      "mechanism": "Shared-axis conditional distance argument",
+      "return": "Sharp actual tail exponent q-1 and finite inverse moments p<q-1",
+      "proof": "GI1-SHARED-AXIS-INVERSE.md",
+      "source_ledger": "SOURCES.md",
+      "trigger": "TRIGGERS.md",
+      "retained_new_event": 1,
+      "status": "PROVED-DRAFT",
+      "physical_mass_gap": "OPEN"
+    },
+    {
+      "id": "GI2",
+      "obstacle": "All physical low-energy sources depend on the private links",
+      "mechanism": "Schur domination and positive spectral calculus",
+      "return": "Uniform genuine midpoint moments lift to complete source form with theta^-2",
+      "proof": "GI2-PHYSICAL-BRIDGE-SOURCES.md",
+      "source_ledger": "SOURCES.md",
+      "trigger": "TRIGGERS.md",
+      "retained_new_event": 0,
+      "status": "PROVED-DRAFT",
+      "physical_mass_gap": "OPEN",
+      "late_overlap": "ETD38 SN3 at da43e85e6c456b289f5b06a260bd3ed579876578; independent bridge proof retained, no new count."
+    },
+    {
+      "id": "GI3",
+      "obstacle": "Choosing one anchor pays an avoidable box-volume factor",
+      "mechanism": "Scalar modulus and subset Poincare",
+      "return": "Dense actual anchors improve the spatial classical connection gap",
+      "proof": "GI3-DENSE-ANCHOR-SOURCE-GAP.md",
+      "source_ledger": "SOURCES.md",
+      "trigger": "TRIGGERS.md",
+      "retained_new_event": 1,
+      "status": "PROVED-DRAFT",
+      "physical_mass_gap": "OPEN"
+    },
+    {
+      "id": "GI4",
+      "obstacle": "Rare fields can dominate an unbounded global inverse",
+      "mechanism": "Full path congestion and Cauchy-Schwarz",
+      "return": "Actual global inverse expectation includes and pays the bad event",
+      "proof": "GI4-PAID-GLOBAL-INVERSE.md",
+      "source_ledger": "SOURCES.md",
+      "trigger": "TRIGGERS.md",
+      "retained_new_event": 1,
+      "status": "PROVED-DRAFT",
+      "physical_mass_gap": "OPEN"
+    },
+    {
+      "id": "GI5",
+      "obstacle": "Replacing every mode by the smallest eigenvalue overpays trace response",
+      "mechanism": "Vector-walk heat domination and Neumann bracketing",
+      "return": "Uniform normalized adjoint Green trace under complete strict-window sources",
+      "proof": "GI5-UNIFORM-ADJOINT-TRACE.md",
+      "source_ledger": "SOURCES.md",
+      "trigger": "TRIGGERS.md",
+      "retained_new_event": 1,
+      "status": "PROVED-DRAFT",
+      "physical_mass_gap": "OPEN"
+    },
+    {
+      "id": "GI6",
+      "obstacle": "Mean physical energy does not by itself admit an inverse observable",
+      "mechanism": "Positive Bessel series and exact continuous polynomial sources",
+      "return": "Centered-neutral actual electric Wilson countercontrol has bounded energy and unbounded inverse",
+      "proof": "GI6-MEAN-ENERGY-INVERSE-OBSTRUCTION.md",
+      "source_ledger": "SOURCES.md",
+      "trigger": "TRIGGERS.md",
+      "retained_new_event": 1,
+      "status": "PROVED-DRAFT",
+      "physical_mass_gap": "OPEN"
+    },
+    {
+      "id": "GI7",
+      "obstacle": "Pointwise ridge removal can conceal a Gram-singular derivative or boundary flux",
+      "mechanism": "Stable pseudoinverse differential plus primary Sobolev cutoff/removability proof",
+      "return": "Actual unregularized exact field has complete-source strong partial Sobolev convergence, a true weak Ward identity and a closable skew-symmetric physical operator",
+      "proof": "GI7-UNREGULARIZED-GRAM-WARD.md",
+      "source_ledger": "SOURCES.md",
+      "trigger": "TRIGGERS.md",
+      "retained_new_event": 1,
+      "status": "PROVED-DRAFT",
+      "physical_mass_gap": "OPEN"
+    }
+  ],
+  "late_intakes": [
+    "da43e85e6c456b289f5b06a260bd3ed579876578",
+    "78e72c35b4196e35c9c2e6ab08cae549f28554a4"
+  ]
+}

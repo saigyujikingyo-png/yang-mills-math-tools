@@ -1,0 +1,103 @@
+{
+  "status": "PASS",
+  "scope": "Exact finite character/Haar algebra and 70-digit actual electric Wilson energies; not interval or target4D Gibbs",
+  "exact_fraction_checks": 65,
+  "spectral_source_cases": [
+    {
+      "N": 1,
+      "actual_source_energy": 0.052314590576214674,
+      "four_loop_unmixed_energy": 25.90750652598873,
+      "proved_energy_upper_B": 247.61262814668595,
+      "lambda_inverse_square_lower": 5.6091197742390986e-05,
+      "vacuum_overlap_m": 0.25
+    },
+    {
+      "N": 2,
+      "actual_source_energy": 0.050479008115325914,
+      "four_loop_unmixed_energy": 42.042263985765466,
+      "proved_energy_upper_B": 416.43314276019845,
+      "lambda_inverse_square_lower": 7.504205787481042e-05,
+      "vacuum_overlap_m": 0.08163265306122448
+    },
+    {
+      "N": 3,
+      "actual_source_energy": 0.050048973636551766,
+      "four_loop_unmixed_energy": 56.498758168115884,
+      "proved_energy_upper_B": 564.4347332514898,
+      "lambda_inverse_square_lower": 9.842689027218705e-05,
+      "vacuum_overlap_m": 0.035870064279155185
+    },
+    {
+      "N": 4,
+      "actual_source_energy": 0.04984319898350192,
+      "four_loop_unmixed_energy": 69.81579486387159,
+      "proved_energy_upper_B": 700.3542738797785,
+      "lambda_inverse_square_lower": 0.00012394520715162572,
+      "vacuum_overlap_m": 0.018786248716318645
+    },
+    {
+      "N": 8,
+      "actual_source_energy": 0.04931128998959946,
+      "four_loop_unmixed_energy": 116.16268439383529,
+      "proved_energy_upper_B": 1177.8507966262478,
+      "lambda_inverse_square_lower": 0.0002387823659886231,
+      "vacuum_overlap_m": 0.003344851748278671
+    },
+    {
+      "N": 16,
+      "actual_source_energy": 0.04839478667338812,
+      "four_loop_unmixed_energy": 191.7305650687335,
+      "proved_energy_upper_B": 1980.9010251734876,
+      "lambda_inverse_square_lower": 0.0005065736296109686,
+      "vacuum_overlap_m": 0.0005067755177005937
+    },
+    {
+      "N": 32,
+      "actual_source_energy": 0.04694865129431467,
+      "four_loop_unmixed_energy": 312.81559050950585,
+      "proved_energy_upper_B": 3331.4651420815876,
+      "lambda_inverse_square_lower": 0.0011350111253565075,
+      "vacuum_overlap_m": 7.005061762521305e-05
+    },
+    {
+      "N": 64,
+      "actual_source_energy": 0.044998720888592074,
+      "four_loop_unmixed_energy": 504.24074389517955,
+      "proved_energy_upper_B": 5602.834191038228,
+      "lambda_inverse_square_lower": 0.002618342501078093,
+      "vacuum_overlap_m": 9.218950458513746e-06
+    },
+    {
+      "N": 128,
+      "actual_source_energy": 0.04264294380681495,
+      "four_loop_unmixed_energy": 803.632405333525,
+      "proved_energy_upper_B": 9422.806373009982,
+      "lambda_inverse_square_lower": 0.006132063815457835,
+      "vacuum_overlap_m": 1.182783386408304e-06
+    }
+  ],
+  "proved_large_N_growth": [
+    {
+      "N": 100,
+      "proved_inverse_square_lower": 0.004523529949451558
+    },
+    {
+      "N": 10000,
+      "proved_inverse_square_lower": 1.402560413571286
+    },
+    {
+      "N": 1000000,
+      "proved_inverse_square_lower": 443.44074076227633
+    },
+    {
+      "N": 100000000,
+      "proved_inverse_square_lower": 140227.99716053737
+    },
+    {
+      "N": 10000000000,
+      "proved_inverse_square_lower": 44343985.39708131
+    }
+  ],
+  "centered_neutral_spectator_energy": 12.953753262994365,
+  "precision_decimal_digits": 70
+}

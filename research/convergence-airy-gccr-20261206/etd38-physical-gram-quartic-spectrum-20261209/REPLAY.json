@@ -1,0 +1,199 @@
+{
+  "round": "ETD38-PHYSICAL-GRAM-QUARTIC-SPECTRUM",
+  "date": "2026-12-09",
+  "started_utc": "2026-12-09T01:28:51.021201+00:00",
+  "completed_utc": "2026-12-09T01:28:53.355160+00:00",
+  "status": "PASS",
+  "programs": 8,
+  "runs": [
+    {
+      "id": "GI1-GI5",
+      "script": "root/checks.py",
+      "command": [
+        "python",
+        "root/checks.py"
+      ],
+      "execution": "byte-identical isolated copy, independent temporary working directory",
+      "exit_code": 0,
+      "status": "PASS",
+      "stderr_bytes": 0,
+      "elapsed_seconds": 1.084325,
+      "script_sha256_before": "af5a2c317f8c5790d220821a66310e076391909a87473438f00290ddac474e09",
+      "script_sha256_after": "af5a2c317f8c5790d220821a66310e076391909a87473438f00290ddac474e09",
+      "result": "replay/GI1-GI5.json",
+      "result_sha256": "dacf13f57757b3189e8948a60521a45a90a0a369f41e5a1430c9285258f1905a",
+      "author_result_sha256": "dacf13f57757b3189e8948a60521a45a90a0a369f41e5a1430c9285258f1905a",
+      "author_result_bytes_match": true,
+      "stdout": "replay/GI1-GI5.stdout",
+      "stderr": "replay/GI1-GI5.stderr"
+    },
+    {
+      "id": "GI6",
+      "script": "root/checks_gi6.py",
+      "command": [
+        "python",
+        "root/checks_gi6.py"
+      ],
+      "execution": "byte-identical isolated copy, independent temporary working directory",
+      "exit_code": 0,
+      "status": "PASS",
+      "stderr_bytes": 0,
+      "elapsed_seconds": 0.351429,
+      "script_sha256_before": "9eaf541290562240598a8852e7fe50b11c316ee4bff711d502204eda172e5a7b",
+      "script_sha256_after": "9eaf541290562240598a8852e7fe50b11c316ee4bff711d502204eda172e5a7b",
+      "result": "replay/GI6.json",
+      "result_sha256": "b75b2b95519fc57eca59be5d24c72a68cef69ece471adbcf20d97ff016eda85f",
+      "author_result_sha256": "b75b2b95519fc57eca59be5d24c72a68cef69ece471adbcf20d97ff016eda85f",
+      "author_result_bytes_match": true,
+      "stdout": "replay/GI6.stdout",
+      "stderr": "replay/GI6.stderr"
+    },
+    {
+      "id": "SK1-SK6",
+      "script": "spatial_kinetic/checks.py",
+      "command": [
+        "python",
+        "spatial_kinetic/checks.py"
+      ],
+      "execution": "byte-identical isolated copy, independent temporary working directory",
+      "exit_code": 0,
+      "status": "PASS",
+      "stderr_bytes": 0,
+      "elapsed_seconds": 1.24969,
+      "script_sha256_before": "fb233588eca5fff136d89e5f402ec6b30ff446eabb02904811872030b3fe0c0c",
+      "script_sha256_after": "fb233588eca5fff136d89e5f402ec6b30ff446eabb02904811872030b3fe0c0c",
+      "result": "replay/SK1-SK6.json",
+      "result_sha256": "15ba1aa4d94f05acb5ce3534b7a3d8d54cd793d1f4b99e0708f73e83bfae9e69",
+      "author_result_sha256": "15ba1aa4d94f05acb5ce3534b7a3d8d54cd793d1f4b99e0708f73e83bfae9e69",
+      "author_result_bytes_match": true,
+      "stdout": "replay/SK1-SK6.stdout",
+      "stderr": "replay/SK1-SK6.stderr"
+    },
+    {
+      "id": "OP1-OP6",
+      "script": "orbit_physical/checks.py",
+      "command": [
+        "python",
+        "orbit_physical/checks.py"
+      ],
+      "execution": "byte-identical isolated copy, independent temporary working directory",
+      "exit_code": 0,
+      "status": "ALL_CHECKS_PASSED",
+      "stderr_bytes": 0,
+      "elapsed_seconds": 10.706211,
+      "script_sha256_before": "8c83edecc2241282c1d27a50fb11838883e5fe98b6b754b9dade70aa21a2cdea",
+      "script_sha256_after": "8c83edecc2241282c1d27a50fb11838883e5fe98b6b754b9dade70aa21a2cdea",
+      "result": "replay/OP1-OP6.json",
+      "result_sha256": "16ceca011e29024312fbd389e8cc3a077686680786edfc48a199dba9d9356a6b",
+      "author_result_sha256": "16ceca011e29024312fbd389e8cc3a077686680786edfc48a199dba9d9356a6b",
+      "author_result_bytes_match": true,
+      "stdout": "replay/OP1-OP6.stdout",
+      "stderr": "replay/OP1-OP6.stderr"
+    },
+    {
+      "id": "NR1-NR2",
+      "script": "neutral_replica/checks.py",
+      "command": [
+        "python",
+        "neutral_replica/checks.py"
+      ],
+      "execution": "byte-identical isolated copy, independent temporary working directory",
+      "exit_code": 0,
+      "status": "PASS",
+      "stderr_bytes": 0,
+      "elapsed_seconds": 0.777751,
+      "script_sha256_before": "99a91d3657ad28fa35e7d74b4809503969eae1ec8697c517c1f00257e93426a8",
+      "script_sha256_after": "99a91d3657ad28fa35e7d74b4809503969eae1ec8697c517c1f00257e93426a8",
+      "result": "replay/NR1-NR2.json",
+      "result_sha256": "f15828c6fce7076ab5a1a4738142b5eb70afa5b499f2679b55291ba32173cbfb",
+      "author_result_sha256": "f15828c6fce7076ab5a1a4738142b5eb70afa5b499f2679b55291ba32173cbfb",
+      "author_result_bytes_match": true,
+      "stdout": "replay/NR1-NR2.stdout",
+      "stderr": "replay/NR1-NR2.stderr"
+    },
+    {
+      "id": "GI7",
+      "script": "root/checks_gi7.py",
+      "command": [
+        "python",
+        "root/checks_gi7.py"
+      ],
+      "execution": "byte-identical isolated copy, independent temporary working directory",
+      "exit_code": 0,
+      "status": "PASS",
+      "stderr_bytes": 0,
+      "elapsed_seconds": 2.332724,
+      "script_sha256_before": "3d28527a9f7bb3c397e214231c2d4129f9bf5e38d71ac8830a2266293b868e31",
+      "script_sha256_after": "3d28527a9f7bb3c397e214231c2d4129f9bf5e38d71ac8830a2266293b868e31",
+      "result": "replay/GI7.json",
+      "result_sha256": "87654aa0e1af5ac4261ae4f256711a1eae8bfc92787622b9a6f41280f8fc4054",
+      "author_result_sha256": "87654aa0e1af5ac4261ae4f256711a1eae8bfc92787622b9a6f41280f8fc4054",
+      "author_result_bytes_match": true,
+      "stdout": "replay/GI7.stdout",
+      "stderr": "replay/GI7.stderr"
+    },
+    {
+      "id": "SK7-review",
+      "script": "spatial_kinetic/REVIEW-SK7-OP-CHECKS.py",
+      "command": [
+        "python",
+        "spatial_kinetic/REVIEW-SK7-OP-CHECKS.py"
+      ],
+      "execution": "byte-identical isolated copy, independent temporary working directory",
+      "exit_code": 0,
+      "status": "PASS",
+      "stderr_bytes": 0,
+      "elapsed_seconds": 0.929552,
+      "script_sha256_before": "a2a7bbb2bd2351c342a37ab656f263ed6bf33067c44e440b746570d9e9d87945",
+      "script_sha256_after": "a2a7bbb2bd2351c342a37ab656f263ed6bf33067c44e440b746570d9e9d87945",
+      "result": "replay/SK7-review.json",
+      "result_sha256": "7e16651cbcbdf587ebb5d4cf311d71834100cff5810d9aed0b68c8fe4f06cfd8",
+      "author_result_sha256": "7e16651cbcbdf587ebb5d4cf311d71834100cff5810d9aed0b68c8fe4f06cfd8",
+      "author_result_bytes_match": true,
+      "stdout": "replay/SK7-review.stdout",
+      "stderr": "replay/SK7-review.stderr"
+    },
+    {
+      "id": "NR3-D",
+      "script": "neutral_replica/check_depth.py",
+      "command": [
+        "python",
+        "neutral_replica/check_depth.py"
+      ],
+      "execution": "byte-identical isolated copy, independent temporary working directory",
+      "exit_code": 0,
+      "status": "PASS",
+      "stderr_bytes": 0,
+      "elapsed_seconds": 0.438019,
+      "script_sha256_before": "c8d39f0cfd355045ebe39c47cfd43761280f27fdbd2eee6b2824d200259d7816",
+      "script_sha256_after": "c8d39f0cfd355045ebe39c47cfd43761280f27fdbd2eee6b2824d200259d7816",
+      "result": "replay/NR3-D.json",
+      "result_sha256": "705e7bf7f4875492852ce4537f86bcd1b40c55e5ea7ce089c9f610cb29f256e6",
+      "author_result_sha256": "705e7bf7f4875492852ce4537f86bcd1b40c55e5ea7ce089c9f610cb29f256e6",
+      "author_result_bytes_match": true,
+      "stdout": "replay/NR3-D.stdout",
+      "stderr": "replay/NR3-D.stderr"
+    }
+  ],
+  "prior_five_program_run": {
+    "started_utc": "2026-12-09T01:05:34.657173+00:00",
+    "completed_utc": "2026-12-09T01:05:45.367966+00:00"
+  },
+  "execution_note": "The first five programs were already replayed and byte-verified; only the three new programs were added in this invocation.",
+  "runner_repair": "Initial wrapper expected PASS for every program; OP intentionally emits ALL_CHECKS_PASSED. The wrapper now accepts that explicit per-program success value. Mathematical programs and tolerances were unchanged.",
+  "versions": {
+    "python": "3.12.16",
+    "numpy": "2.3.5",
+    "scipy": "1.17.0",
+    "mpmath": "1.3.0",
+    "sympy": "1.14.0"
+  },
+  "environment": {
+    "OPENBLAS_NUM_THREADS": "1",
+    "OMP_NUM_THREADS": "1",
+    "MKL_NUM_THREADS": "1",
+    "PYTHONHASHSEED": "0"
+  },
+  "scope": "Exact finite identities and ordinary numerical/high-precision diagnostics; no interval or formal proof, external model review, full interacting4D Gibbs or target physical spectrum",
+  "physical_mass_gap": "OPEN"
+}

@@ -1,0 +1,158 @@
+{
+  "date": "2026-12-09",
+  "baseline": "fec2cdf76673dd65e90b7c738928c70026acb23c",
+  "mid_intake": "1bdbe96df246fdcef722991d5b8fe195329328b1",
+  "workstream": "neutral_replica",
+  "target": "Complete physical neutral and electric contraction under the actual Gauss/Perron law",
+  "attempt_triggers_recorded": 6,
+  "retained_new_events": 3,
+  "local_aim": 5,
+  "local_shortfall": 2,
+  "global_quota_owner": "root; inherited user quota 20 is not reset by this workstream",
+  "events": [
+    {
+      "id": "NR1",
+      "count": 1,
+      "prelookup_triggers": [
+        "NR1",
+        "NR2"
+      ],
+      "obstacle": "The neutral vacuum complement lacks the original center marker, and raw replica exchange can be pure-gauge locking. A positive physical operator need not have a positive determinant kernel.",
+      "primary_sources": [
+        "S1 Karlin-McGregor complete first-coincidence proof",
+        "S2 Luscher complete positivity proof"
+      ],
+      "public_cards": "Three lab artifacts plus community entry refreshed; see SOURCES.md",
+      "mechanism": "Exterior-power admission with actual pair marginal, then physical feature metric and invariant negative determinant triangle.",
+      "return": "After exact Gauss integration, two independent original plaquette observables give an explicit positive rank-two mixed-log metric. Three physical directions force a negative closed triangle, which no pair-order rephasing can remove. All original magnetic/Perron factors are retained and cancel only from that local cross-ratio metric.",
+      "status": "PROVED-DRAFT",
+      "evidence": [
+        "REPORT.md Sections 1-2",
+        "checks.py exact quotient/source/power checks",
+        "checks.json continuous SU2 sign/axis controls"
+      ],
+      "controls": [
+        "U1 two physical loop coordinates",
+        "massive Gaussian rank-two metric",
+        "explicit continuous SU2 one-loop negative triangle"
+      ],
+      "not_counted_separately": [
+        "Exterior-spectrum adapter",
+        "Block-power injectivity extension",
+        "Finite examples and numerical checks"
+      ],
+      "next_obstacle": "Positive measure of some frustrated triangles gives no quantitative actual source-weighted phase occupation on the target lattice."
+    },
+    {
+      "id": "NR2",
+      "count": 1,
+      "prelookup_triggers": [
+        "NR3",
+        "NR5"
+      ],
+      "obstacle": "An exact physical exchange representation may still have near-zero absolute row cancellation on typical high-volume pairs, even when no rare corner or slow physical mode is present.",
+      "primary_sources": [
+        "S3 Ben-David-Blais complete finite fidelity-factorization proof",
+        "S2 actual transfer positivity/factorization",
+        "S4 Mehler formula normalization"
+      ],
+      "public_cards": "Reuse the explicitly checked lab/community cards with no Wilson independence inference",
+      "mechanism": "Hellinger separation of actual observed product channels, binary Gaussian posterior and full-source transported Gram, then a connected all-original-face Wilson cactus countercontrol.",
+      "return": "On the complete connected filled Wilson cactus, a volume-uniform physical spectral gap coexists with typical pair-row locking and regular one-square transported-source Gram locking at every fixed depth. Every original magnetic face and Gauss constraint of that graph is retained.",
+      "status": "PROVED-DRAFT",
+      "evidence": [
+        "REPORT.md Section 3",
+        "checks.py Gaussian whole-source quadrature",
+        "checks.json"
+      ],
+      "controls": [
+        "Fixed nonrare one-square physical source",
+        "Massive Gaussian complete norm q",
+        "Topology change adding an unfilled actual rotor cycle"
+      ],
+      "not_counted_separately": [
+        "Inherited logarithmic-depth principle",
+        "Gaussian formulas within the same mechanism",
+        "Cactus bridge charge-fusion overlap with incoming ETD37",
+        "Source/cap and independent-center projection adapters",
+        "Incoming ETD38 R3 and PST20 EX2-EX3 Gaussian typical/source saturation; supplemental controls only"
+      ],
+      "next_obstacle": "Prove actual signed source/profile propagation on the full interacting spatial slice, where crossing magnetic faces invalidate the product comparison.",
+      "late_novelty_boundary": "Gaussian typical lock and source controls overlap incoming ETD38 R3/PST20 EX2-EX3 and receive no separate credit. Retained NR2 increment is the actual connected filled Wilson cactus, complete Gauss physical gap, and regular transported-source Gram obstruction under its actual law."
+    },
+    {
+      "id": "NR3-D",
+      "count": 1,
+      "prelookup_triggers": [
+        "TRIGGER-NR3-DEPTH.md"
+      ],
+      "obstacle": "Fixed-depth actual cactus source locking does not say whether growing exact signed powers can pay a complete source bound without an exponential-in-volume measure comparison or cold raw-gauge modes.",
+      "primary_sources": [
+        "Csiszar-Shields 2004, Section4 equation4.1 and complete Lemma4.1 proof, printed p448"
+      ],
+      "public_cards": "Reuse the three pinned lab/community cards at their already recorded proof scopes; no new model call.",
+      "inherited_inputs": [
+        "Exact arbitrary-tree bridge integration, zero-count old NR3 adapter",
+        "Incoming ETD38 SC5 complete rooted-cell cold norm limit",
+        "Incoming ETD38 R1 physical exchange admission"
+      ],
+      "mechanism": "Exact correlated bridge/Gauss law as commuting positive Markov postprocessing; binary triangular-divergence contraction; paid true-Perron row smoothing.",
+      "return": "For the original connected continuous Wilson cactus, the entire transported source Gram obeys H_n <= min(1,4M(exp(4beta)-1)^2 q_root^(2n-4)) G once the paid local density error is at most1/2. For sufficiently large beta, n>=ceil(5+(log M+8beta)/log4) gives H_n<=4^(-n)G uniformly in tree shape. A true class eigenfunction proves a necessary depth of order log M at fixed beta.",
+      "status": "PROVED-DRAFT",
+      "proof": "NR3-D-COMPLETE-SOURCE-DEPTH.md",
+      "evidence": [
+        "check_depth.py",
+        "depth_checks.json",
+        "depth_run.stdout",
+        "depth_run.stderr",
+        "REVIEW-NR3-D-SPATIAL.md"
+      ],
+      "controls": [
+        "Complete source space, including high modes and all interference",
+        "U1 filled-cactus guard",
+        "Fixed-beta physical class eigenfunction depth lower bound",
+        "Unfilled connector-cycle rotor topology guard"
+      ],
+      "not_counted_separately": [
+        "General logarithmic product mixing",
+        "Old NR3 charge fusion",
+        "Inherited rooted cold limit",
+        "Gaussian parameter substitutions",
+        "Reviews/checks/source refresh"
+      ],
+      "next_obstacle": "Crossing target-lattice magnetic faces destroy the exact postprocessing factorization; their actual-law price and fixed physical-time source contraction remain open."
+    }
+  ],
+  "zero_count_attempts_and_overlap": [
+    {
+      "trigger": "NR3",
+      "result": "Exact arbitrary-tree bridge averaging and cold complete scalar/charge bound retained in REPORT Section 4",
+      "reason": "Main charge-fusion mechanism overlaps incoming ETD37 R1/R6, read at mid-round intake; concurrent SK1 owns the fixed-graph cold norm limit."
+    },
+    {
+      "trigger": "NR4",
+      "result": "Exact independent-center projection ordering and own-law Perron-cap adapter; continuous U1 sector guard",
+      "reason": "Correct adapters and source/sector guard, but no new quantitative target-Wilson input."
+    }
+  ],
+  "excluded_from_count": [
+    "Source refresh",
+    "Late intake",
+    "Cross-reviews",
+    "Repeated checks",
+    "Artifact creation",
+    "Any eventual root publication",
+    "Late ETD38/PST20 scope reconciliation",
+    "GI7 cold review",
+    "Root-authorized additive file synchronization"
+  ],
+  "limitations": [
+    "No external independent audit",
+    "No Lean execution",
+    "No interval spectrum",
+    "No full four-dimensional Gibbs sampling",
+    "Target interacting physical gap and continuum matching remain OPEN"
+  ],
+  "late_ETD38_proof": "da43e85e6c456b289f5b06a260bd3ed579876578",
+  "late_PST20_proof": "78e72c35b4196e35c9c2e6ab08cae549f28554a4"
+}

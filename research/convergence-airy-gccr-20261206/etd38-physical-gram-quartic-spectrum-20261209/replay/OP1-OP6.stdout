@@ -1,0 +1,15 @@
+RUN exact_polynomial_checks
+PASS exact_polynomial_checks
+RUN check_op1
+PASS check_op1
+RUN check_geometry_and_flip
+PASS check_geometry_and_flip
+RUN check_op2_op3
+PASS check_op2_op3
+RUN check_op4
+PASS check_op4
+RUN check_op5
+PASS check_op5
+RUN check_op6
+PASS check_op6
+{"status": "ALL_CHECKS_PASSED", "checks_file": "CHECKS.json"}
