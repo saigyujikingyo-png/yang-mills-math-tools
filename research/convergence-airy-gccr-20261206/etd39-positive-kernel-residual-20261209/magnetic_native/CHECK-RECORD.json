@@ -1,0 +1,65 @@
+{
+  "status": "SUBAGENT_EXECUTED_AND_INTERNAL_ANALYTIC_REVIEW_COMPLETE",
+  "public_round": "ETD40-PKR",
+  "programs": [
+    {
+      "command": "python native_su2_intervals.py > native_su2_intervals.log",
+      "exit_code": 0,
+      "script_sha256": "c0c2ef08b95275a12ca67d1d6fe82ce3867bb8c240b202530c12516b1a7d82f2",
+      "output_sha256": "14ac7a00731a09572cff345888152e9cbe02e712b46e6624b9a3a1f91e375a49",
+      "log_sha256": "212763c665ccd720add5f729ea95736dca75ace36992d856dbf15de8c500182a",
+      "scope": "Strict rational finite-graph continuous-Haar spectral certificate;12 rank-one outputs10 pass2 fail,plus1 p2 accepted. All infinite character tails paid.",
+      "counts": {
+        "magnetic_fusion_entries": 28836,
+        "strict_native_certificates": 12,
+        "strict_native_passes": 10,
+        "strict_native_failures": 2,
+        "exponential_positive_series_terms": 588,
+        "strict_noncommuting_second_moment_certificates": 1,
+        "bessel_intervals": 548,
+        "positive_series_terms": 25437,
+        "physical_block_certificates": 0,
+        "representation_order_checks": 0
+      }
+    },
+    {
+      "command": "python gauge_curvature_exact.py > gauge_curvature_exact.log",
+      "exit_code": 0,
+      "script_sha256": "448960234e92c7d83f85a524721255a5291208cc2391ec9fae3593e468f162eb",
+      "output_sha256": "c517c6587f02b6860cb487ffde8aede2d32c3acb61e16a39c110aa06b28fc56c",
+      "log_sha256": "c517c6587f02b6860cb487ffde8aede2d32c3acb61e16a39c110aa06b28fc56c",
+      "scope": "Exact integer algebra/incidence tests on original4x4x4 spatial geometry,using Q8 configurations only as test values. Not a measure replacement or Wilson Gibbs sampler.",
+      "total_checks": 2097
+    }
+  ],
+  "internal_reviews": [
+    {
+      "reviewer": "same-model sibling /root/positive_kernel39",
+      "artifact": "MN2-OFF-WELL-NATIVE-NO-GO.md",
+      "result": "PASS of one-link normalization constants,quadratic action minimization,nativeGram Vandermonde/Gershgorin,and true Perron cap path lower bound;fixed-graph one-step guard explicit.",
+      "scope": "Internal same-model algebra/normalization audit,not external independent review."
+    },
+    {
+      "reviewer": "root",
+      "artifact": "MN2-OFF-WELL-NATIVE-NO-GO.md",
+      "result": "Parent reported independent in-session reading of fullMN2 and PASS of original Perron path constants.",
+      "scope": "Internal same-model review only."
+    },
+    {
+      "reviewer": "same-model sibling /root/positive_kernel39",
+      "artifact": "MN3-ORIGINAL-WILSON-GAUGE-QUOTIENT.md",
+      "result": "PASS of chord-Lipschitz constant4,curvaturecostD/9,gauge-invariantRayleigh removal ofG,actualtemporalcap probabilities,exp(-20P),relativebetaexponent9E/2,and displayedthresholds.",
+      "repair": "Clarified that H-|1><1| is operator-positive,not pointwise nonnegative. Only diagonal nonnegativity is used.",
+      "scope": "Internal same-model cold read;no promotion to external-reviewed status."
+    }
+  ],
+  "limitations": [
+    "All analytic statements remainPROVED-DRAFT.",
+    "NoLean or external independentmodel run.",
+    "No full4D Gibbs sampling.",
+    "MN3 has no evaluated torus full-spectrum intervalcertificate.",
+    "No fixed-positive-physical-time or continuum gap proved.",
+    "Primary source PDFs remain outsidepublicationpacket."
+  ],
+  "new_etd_credit": 0
+}

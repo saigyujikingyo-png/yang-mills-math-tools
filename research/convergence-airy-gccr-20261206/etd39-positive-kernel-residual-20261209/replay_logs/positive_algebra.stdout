@@ -1,0 +1,26 @@
+{
+  "status": "EXACT-FINITE-CERTIFICATE",
+  "scope": "PK1--PK5 finite rational algebra regression controls; no 4D Gibbs or continuum certificate",
+  "seed": 390391,
+  "checks": {
+    "native_order": 24,
+    "unwhitened_inertia": 24,
+    "redundant_noncommuting_upper_gram": 24,
+    "ridge_conditional": 6,
+    "interval_upper_pencil": 24,
+    "source_energy_repair": 5,
+    "dynamics_countercontrols": 4,
+    "finite_galerkin": 24
+  },
+  "total_test_families": 135,
+  "observations": [
+    "TC empirical residual indefinite; native residual positive",
+    "actual PSD native residual can have negative offdiagonal entries",
+    "U(1) heat Fourier eigenpair rho=.99 forbids a .9 full-spectrum certificate",
+    "pointwise positivity and underestimated Gram inverse controls rejected"
+  ],
+  "all_comparisons_exact": true,
+  "floating_eigenvalue_tolerance": null,
+  "external_independent_review": false,
+  "script_sha256": "0ce210bfb874f17dbfa958f6b4fbd5eb18298779e8bbf08d185d07db2a50662d"
+}

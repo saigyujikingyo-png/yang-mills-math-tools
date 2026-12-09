@@ -1,0 +1,58 @@
+{
+  "public_round": "ETD40-PKR",
+  "date": "2026-12-09",
+  "initial_live_head": "22df1319d068a766aaba15e5e0357a74a13317a3",
+  "concurrent_proof_intake": "c7e803a2dade74b161a27aac43c107afbccc9828",
+  "navigation_baseline": "e1a424c19cc205fcf4473c560eec08178b52f046",
+  "public_number_note": "ETD39 provisional directory retained; actual concurrent ETD39 boundary work credited, public report namedETD40-PKR.",
+  "actual_research_contract": {
+    "retained_new_events": 16,
+    "requested_minimum": 20,
+    "shortfall": 4,
+    "quota_met": false,
+    "prelookup_trigger_files": [
+      "ROOT-TRIGGERS.md",
+      "PM4-TRIGGER.md",
+      "positive_kernel/TRIGGERS.md",
+      "magnetic_native/TRIGGERS.json",
+      "signed_occupation/TRIGGERS.md"
+    ],
+    "timestamp_correction": "RootPM3 estimated clock typo disclosed and corrected in original trigger; only prelookup tool order claimed."
+  },
+  "authors_and_review": "Root plus3 same-model agents; internal cold reads, not external independent model/human review. No external model call implied by public scope files.",
+  "validation": {
+    "fresh_programs": 7,
+    "status": "PASS",
+    "all_script_byte_identical": true,
+    "all_result_byte_identical": true,
+    "strict_continuous_certificates": {
+      "unfilled_su2_cycle": 5,
+      "filled_magnetic_su2_square": 13,
+      "filled_passed": 11,
+      "filled_rejected": 2
+    },
+    "no_full_4d_certificate": true
+  },
+  "inherited_program_dependencies": [
+    {
+      "path": "etd36-low-energy-residual-20261208/thermal_checks/rigorous_su2_intervals.py",
+      "sha256": "da86c4d048d3dbf3cb016ae297926ed89f35bedbe614b286eacc7856d2f10c02",
+      "copy_sha256": "da86c4d048d3dbf3cb016ae297926ed89f35bedbe614b286eacc7856d2f10c02"
+    },
+    {
+      "path": "etd36-low-energy-residual-20261208/thermal_checks/SU2-INTERVALS.json",
+      "sha256": "c20cff43ba4dcc8bbdd297245e74da5b9eb7f848664b43ba2968e8f1b28ab1ec",
+      "copy_sha256": "c20cff43ba4dcc8bbdd297245e74da5b9eb7f848664b43ba2968e8f1b28ab1ec"
+    }
+  ],
+  "source_reading": "SOURCES.md and child source ledgers; all PDF caches outside repository packet",
+  "versioned_proof_status": "PROVED-DRAFT with separately scoped EXACT-FINITE-CERTIFICATE output",
+  "open": [
+    "Physical mass gap",
+    "Actual4Dkernelintegration and thermaldiscovery",
+    "Center-sensitive signed source variance or posterior loss",
+    "Coherent boundary charged gluing",
+    "Spatialextension and continuum source/vacuum matching"
+  ],
+  "publication": "Additive proof/data commit then separate latest-head-leased root navigation. Final remote proof hashes and parent preservation recorded outside packet."
+}

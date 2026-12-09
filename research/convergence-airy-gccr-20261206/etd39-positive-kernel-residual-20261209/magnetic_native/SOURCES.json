@@ -1,0 +1,76 @@
+{
+  "status": "ACTUALLY_READ_PRIMARY_PROOFS",
+  "primary": [
+    {
+      "id": "MN-P1",
+      "title": "Continuous analogues of matrix factorizations",
+      "authors": [
+        "Alex Townsend",
+        "Lloyd N. Trefethen"
+      ],
+      "year": 2015,
+      "url": "https://people.maths.ox.ac.uk/trefethen/analogues.pdf",
+      "doi": "10.1098/rspa.2014.0585",
+      "read_scope": "Sections 8–9, printed pp.15–19; complete proofs Theorems8.1 and9.1, plus algorithms and limitations.",
+      "sha256": "fcf981ad0ce9d87be94e7c8d34422f3ff61f0ab5726207bd0ef9731da50c3e21",
+      "mechanism": "Continuous native rank-one elimination preserves a positive residual; complete operator acceptance must include truncation and arithmetic prices.",
+      "not_imported": "No unverified Chebfun numerical output or uniform analyticity/convergence constant.",
+      "event": "MN1"
+    },
+    {
+      "id": "MN-P2",
+      "title": "Laplace Meets Moreau: Smooth Approximation to Infimal Convolutions Using Laplace’s Method",
+      "authors": [
+        "Ryan J. Tibshirani",
+        "Samy Wu Fung",
+        "Howard Heaton",
+        "Stanley Osher"
+      ],
+      "year": 2025,
+      "url": "https://jmlr.org/papers/volume26/24-0944/24-0944.pdf",
+      "read_scope": "Theorems1–2 and complete AppendixA.1–A.2 proofs, printed pp.27–32.",
+      "sha256": "3e240e4f2c2974937b92645e952fb9352081d8a929d35ff095c836018932f0f7",
+      "mechanism": "Quantitatively separate exponential off-minimum action from polynomial mass near the actual minimizer; combine phases by infimal convolution.",
+      "not_imported": "No Euclidean Laplace theorem or Gaussian approximation asserted as a Wilson theorem. All group and Perron prices proved directly.",
+      "event": "MN2"
+    },
+    {
+      "id": "MN-P3",
+      "title": "Learning with Group Invariant Features: A Kernel Perspective",
+      "authors": [
+        "Youssef Mroueh",
+        "Stephen Voinea",
+        "Tomaso Poggio"
+      ],
+      "year": 2015,
+      "version": "MIT-hosted manuscript dated4December2015",
+      "url": "https://cbmm.mit.edu/sites/default/files/publications/LearningInvarianceKernel_NIPS2015.pdf",
+      "read_scope": "Section1.1 Haar integration; invariant feature construction; complete Theorem1 proof in AppendixA pp.9–11. Theorem2 proof was not used.",
+      "sha256": "cdebe417e0e87a2f28bd599e37e5b8cad580c449c428872ba7e5f5feeef1b075",
+      "mechanism": "Exact Haar orbit-averaged positive feature kernels. Distinguish average orbit distance from the minimizing quotient metric required for a Wilson exponential bound.",
+      "not_imported": "No Gaussian-template approximation, learning bound, or averaged-distance substitution. The original Wilson magnetic action, complete gauge law and Perron prices are proved directly.",
+      "event": "MN3"
+    }
+  ],
+  "discovery": [
+    {
+      "tool": "SciSpace",
+      "query": "How can positive kernel interpolation or pivoted Cholesky certify complete eigenvalue residuals of trace-class integral operators with rigorously bounded infinite series? oa:true limit:6",
+      "used": "Townsend–Trefethen located, then original PDF read.",
+      "count": 0
+    },
+    {
+      "url": "https://edoc.unibas.ch/38484/7/Postprint_HarbrechtEtAl_Efficient_Approximation.pdf",
+      "status": "Old link redirected to a metadata page; not counted as proof read."
+    },
+    {
+      "urls": [
+        "https://onlinelibrary.wiley.com/doi/pdf/10.1002/cpa.3160200210",
+        "https://arxiv.org/abs/0810.1700"
+      ],
+      "status": "Search discovery only; neither used as a proof read."
+    }
+  ],
+  "three_labs_and_community": "Round-level refresh owned by root; no claim this subtask independently ran other models.",
+  "cache_policy": "Downloaded original PDFs are outside the publication packet; source hashes and reading scopes are retained here."
+}

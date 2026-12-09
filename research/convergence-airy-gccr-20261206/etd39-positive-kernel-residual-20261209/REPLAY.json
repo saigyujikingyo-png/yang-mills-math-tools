@@ -1,0 +1,224 @@
+{
+  "public_round": "ETD40-PKR",
+  "status": "PASS",
+  "scope": "Fresh-directory replay of seven unchanged programs; same-model environment, not independent external verification. No Gibbs or growing4D interval claim.",
+  "python": "3.12.16",
+  "dependencies": [
+    {
+      "path": "etd36-low-energy-residual-20261208/thermal_checks/rigorous_su2_intervals.py",
+      "sha256": "da86c4d048d3dbf3cb016ae297926ed89f35bedbe614b286eacc7856d2f10c02",
+      "copy_sha256": "da86c4d048d3dbf3cb016ae297926ed89f35bedbe614b286eacc7856d2f10c02"
+    },
+    {
+      "path": "etd36-low-energy-residual-20261208/thermal_checks/SU2-INTERVALS.json",
+      "sha256": "c20cff43ba4dcc8bbdd297245e74da5b9eb7f848664b43ba2968e8f1b28ab1ec",
+      "copy_sha256": "c20cff43ba4dcc8bbdd297245e74da5b9eb7f848664b43ba2968e8f1b28ab1ec"
+    }
+  ],
+  "programs": [
+    {
+      "label": "root_moments",
+      "script": "root_checks/check_moments.py",
+      "command": [
+        "python",
+        "/workspace/scratch/fa67c1eac6a3/etd40-frozen-replay-20261209/research/convergence-airy-gccr-20261206/etd39-positive-kernel-residual-20261209/root_checks/check_moments.py"
+      ],
+      "cwd": "/workspace/scratch/fa67c1eac6a3/etd40-frozen-replay-20261209/research/convergence-airy-gccr-20261206/etd39-positive-kernel-residual-20261209/root_checks",
+      "started_utc": "2026-12-09T01:44:49.935007+00:00",
+      "ended_utc": "2026-12-09T01:44:50.915124+00:00",
+      "elapsed_seconds": 0.980513,
+      "exit_code": 0,
+      "stderr_empty": true,
+      "script_sha256": "a306aaa67d17e49e8f4a9e131f8c81bc190691125a3783ff041759bab13527dc",
+      "copied_script_sha256_before": "a306aaa67d17e49e8f4a9e131f8c81bc190691125a3783ff041759bab13527dc",
+      "copied_script_sha256_after": "a306aaa67d17e49e8f4a9e131f8c81bc190691125a3783ff041759bab13527dc",
+      "result": "root_checks/check_moments.json",
+      "result_sha256": "9b7ce3adbc2b9f0b2a51dd9b54144043bb453fa9dd6a1d0b23df9576984666df",
+      "author_result_sha256": "9b7ce3adbc2b9f0b2a51dd9b54144043bb453fa9dd6a1d0b23df9576984666df",
+      "stdout_sha256": "d230e21c3ea7694bad0f458097cb4857df6d126c925a56c847305fa751b13d14",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "script_byte_identical": true,
+      "result_byte_identical": true,
+      "pass": true,
+      "portable_command_from_packet_root": [
+        "python",
+        "root_checks/check_moments.py"
+      ]
+    },
+    {
+      "label": "root_even",
+      "script": "root_checks/check_positive_even.py",
+      "command": [
+        "python",
+        "/workspace/scratch/fa67c1eac6a3/etd40-frozen-replay-20261209/research/convergence-airy-gccr-20261206/etd39-positive-kernel-residual-20261209/root_checks/check_positive_even.py"
+      ],
+      "cwd": "/workspace/scratch/fa67c1eac6a3/etd40-frozen-replay-20261209/research/convergence-airy-gccr-20261206/etd39-positive-kernel-residual-20261209/root_checks",
+      "started_utc": "2026-12-09T01:44:49.935647+00:00",
+      "ended_utc": "2026-12-09T01:44:50.715257+00:00",
+      "elapsed_seconds": 0.779802,
+      "exit_code": 0,
+      "stderr_empty": true,
+      "script_sha256": "6198a318567f00ad44f291bbc1a9d090b531445c7bcbd99376a65f1854d96f9d",
+      "copied_script_sha256_before": "6198a318567f00ad44f291bbc1a9d090b531445c7bcbd99376a65f1854d96f9d",
+      "copied_script_sha256_after": "6198a318567f00ad44f291bbc1a9d090b531445c7bcbd99376a65f1854d96f9d",
+      "result": "root_checks/check_positive_even.json",
+      "result_sha256": "06de2db05f72ab7db72ace4e16a50f5fe9decfacc7d0bde8439e12d9fe175391",
+      "author_result_sha256": "06de2db05f72ab7db72ace4e16a50f5fe9decfacc7d0bde8439e12d9fe175391",
+      "stdout_sha256": "06de2db05f72ab7db72ace4e16a50f5fe9decfacc7d0bde8439e12d9fe175391",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "script_byte_identical": true,
+      "result_byte_identical": true,
+      "pass": true,
+      "portable_command_from_packet_root": [
+        "python",
+        "root_checks/check_positive_even.py"
+      ]
+    },
+    {
+      "label": "positive_algebra",
+      "script": "positive_kernel/check_positive_kernel.py",
+      "command": [
+        "python",
+        "/workspace/scratch/fa67c1eac6a3/etd40-frozen-replay-20261209/research/convergence-airy-gccr-20261206/etd39-positive-kernel-residual-20261209/positive_kernel/check_positive_kernel.py"
+      ],
+      "cwd": "/workspace/scratch/fa67c1eac6a3/etd40-frozen-replay-20261209/research/convergence-airy-gccr-20261206/etd39-positive-kernel-residual-20261209/positive_kernel",
+      "started_utc": "2026-12-09T01:44:49.936596+00:00",
+      "ended_utc": "2026-12-09T01:44:50.159609+00:00",
+      "elapsed_seconds": 0.223184,
+      "exit_code": 0,
+      "stderr_empty": true,
+      "script_sha256": "0ce210bfb874f17dbfa958f6b4fbd5eb18298779e8bbf08d185d07db2a50662d",
+      "copied_script_sha256_before": "0ce210bfb874f17dbfa958f6b4fbd5eb18298779e8bbf08d185d07db2a50662d",
+      "copied_script_sha256_after": "0ce210bfb874f17dbfa958f6b4fbd5eb18298779e8bbf08d185d07db2a50662d",
+      "result": "positive_kernel/CHECK-RESULTS.json",
+      "result_sha256": "63be9b58c5df5c7ed5430cc22329aa959193f73bd90bab20aebdff8a1a263232",
+      "author_result_sha256": "63be9b58c5df5c7ed5430cc22329aa959193f73bd90bab20aebdff8a1a263232",
+      "stdout_sha256": "63be9b58c5df5c7ed5430cc22329aa959193f73bd90bab20aebdff8a1a263232",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "script_byte_identical": true,
+      "result_byte_identical": true,
+      "pass": true,
+      "portable_command_from_packet_root": [
+        "python",
+        "positive_kernel/check_positive_kernel.py"
+      ]
+    },
+    {
+      "label": "positive_su2",
+      "script": "positive_kernel/check_native_su2_cycle.py",
+      "command": [
+        "python",
+        "/workspace/scratch/fa67c1eac6a3/etd40-frozen-replay-20261209/research/convergence-airy-gccr-20261206/etd39-positive-kernel-residual-20261209/positive_kernel/check_native_su2_cycle.py"
+      ],
+      "cwd": "/workspace/scratch/fa67c1eac6a3/etd40-frozen-replay-20261209/research/convergence-airy-gccr-20261206/etd39-positive-kernel-residual-20261209/positive_kernel",
+      "started_utc": "2026-12-09T01:44:50.160251+00:00",
+      "ended_utc": "2026-12-09T01:44:50.319737+00:00",
+      "elapsed_seconds": 0.159676,
+      "exit_code": 0,
+      "stderr_empty": true,
+      "script_sha256": "02b6fe5bf9435d78486b0a54eb6e5121751cbb49d67514ecf092c72acfc67fec",
+      "copied_script_sha256_before": "02b6fe5bf9435d78486b0a54eb6e5121751cbb49d67514ecf092c72acfc67fec",
+      "copied_script_sha256_after": "02b6fe5bf9435d78486b0a54eb6e5121751cbb49d67514ecf092c72acfc67fec",
+      "result": "positive_kernel/NATIVE-SU2-CYCLE.json",
+      "result_sha256": "1cf7d9a08ad572c4c2c4eb282ccb3d2db981734c1667252aff8b8bab7d1fea88",
+      "author_result_sha256": "1cf7d9a08ad572c4c2c4eb282ccb3d2db981734c1667252aff8b8bab7d1fea88",
+      "stdout_sha256": "95465bb1b40c9b75832fd596c5a2b8dbfce6e08ca078c76f8217f7e0c20f873c",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "script_byte_identical": true,
+      "result_byte_identical": true,
+      "pass": true,
+      "portable_command_from_packet_root": [
+        "python",
+        "positive_kernel/check_native_su2_cycle.py"
+      ]
+    },
+    {
+      "label": "magnetic_su2",
+      "script": "magnetic_native/native_su2_intervals.py",
+      "command": [
+        "python",
+        "/workspace/scratch/fa67c1eac6a3/etd40-frozen-replay-20261209/research/convergence-airy-gccr-20261206/etd39-positive-kernel-residual-20261209/magnetic_native/native_su2_intervals.py"
+      ],
+      "cwd": "/workspace/scratch/fa67c1eac6a3/etd40-frozen-replay-20261209/research/convergence-airy-gccr-20261206/etd39-positive-kernel-residual-20261209/magnetic_native",
+      "started_utc": "2026-12-09T01:44:50.320567+00:00",
+      "ended_utc": "2026-12-09T01:44:54.393992+00:00",
+      "elapsed_seconds": 4.073737,
+      "exit_code": 0,
+      "stderr_empty": true,
+      "script_sha256": "c0c2ef08b95275a12ca67d1d6fe82ce3867bb8c240b202530c12516b1a7d82f2",
+      "copied_script_sha256_before": "c0c2ef08b95275a12ca67d1d6fe82ce3867bb8c240b202530c12516b1a7d82f2",
+      "copied_script_sha256_after": "c0c2ef08b95275a12ca67d1d6fe82ce3867bb8c240b202530c12516b1a7d82f2",
+      "result": "magnetic_native/NATIVE-SU2-INTERVALS.json",
+      "result_sha256": "14ac7a00731a09572cff345888152e9cbe02e712b46e6624b9a3a1f91e375a49",
+      "author_result_sha256": "14ac7a00731a09572cff345888152e9cbe02e712b46e6624b9a3a1f91e375a49",
+      "stdout_sha256": "212763c665ccd720add5f729ea95736dca75ace36992d856dbf15de8c500182a",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "script_byte_identical": true,
+      "result_byte_identical": true,
+      "pass": true,
+      "portable_command_from_packet_root": [
+        "python",
+        "magnetic_native/native_su2_intervals.py"
+      ]
+    },
+    {
+      "label": "gauge_curvature",
+      "script": "magnetic_native/gauge_curvature_exact.py",
+      "command": [
+        "python",
+        "/workspace/scratch/fa67c1eac6a3/etd40-frozen-replay-20261209/research/convergence-airy-gccr-20261206/etd39-positive-kernel-residual-20261209/magnetic_native/gauge_curvature_exact.py"
+      ],
+      "cwd": "/workspace/scratch/fa67c1eac6a3/etd40-frozen-replay-20261209/research/convergence-airy-gccr-20261206/etd39-positive-kernel-residual-20261209/magnetic_native",
+      "started_utc": "2026-12-09T01:44:50.715800+00:00",
+      "ended_utc": "2026-12-09T01:44:51.425204+00:00",
+      "elapsed_seconds": 0.709594,
+      "exit_code": 0,
+      "stderr_empty": true,
+      "script_sha256": "448960234e92c7d83f85a524721255a5291208cc2391ec9fae3593e468f162eb",
+      "copied_script_sha256_before": "448960234e92c7d83f85a524721255a5291208cc2391ec9fae3593e468f162eb",
+      "copied_script_sha256_after": "448960234e92c7d83f85a524721255a5291208cc2391ec9fae3593e468f162eb",
+      "result": "magnetic_native/GAUGE-CURVATURE-EXACT.json",
+      "result_sha256": "c517c6587f02b6860cb487ffde8aede2d32c3acb61e16a39c110aa06b28fc56c",
+      "author_result_sha256": "c517c6587f02b6860cb487ffde8aede2d32c3acb61e16a39c110aa06b28fc56c",
+      "stdout_sha256": "c517c6587f02b6860cb487ffde8aede2d32c3acb61e16a39c110aa06b28fc56c",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "script_byte_identical": true,
+      "result_byte_identical": true,
+      "pass": true,
+      "portable_command_from_packet_root": [
+        "python",
+        "magnetic_native/gauge_curvature_exact.py"
+      ]
+    },
+    {
+      "label": "relative_frame",
+      "script": "signed_occupation/check.py",
+      "command": [
+        "python",
+        "/workspace/scratch/fa67c1eac6a3/etd40-frozen-replay-20261209/research/convergence-airy-gccr-20261206/etd39-positive-kernel-residual-20261209/signed_occupation/check.py"
+      ],
+      "cwd": "/workspace/scratch/fa67c1eac6a3/etd40-frozen-replay-20261209/research/convergence-airy-gccr-20261206/etd39-positive-kernel-residual-20261209/signed_occupation",
+      "started_utc": "2026-12-09T01:44:50.915977+00:00",
+      "ended_utc": "2026-12-09T01:44:51.808766+00:00",
+      "elapsed_seconds": 0.893017,
+      "exit_code": 0,
+      "stderr_empty": true,
+      "script_sha256": "dd7a629e6de6ebc1aa457f692199aa810075cd672a768fee41906545db2a57ab",
+      "copied_script_sha256_before": "dd7a629e6de6ebc1aa457f692199aa810075cd672a768fee41906545db2a57ab",
+      "copied_script_sha256_after": "dd7a629e6de6ebc1aa457f692199aa810075cd672a768fee41906545db2a57ab",
+      "result": "signed_occupation/CHECK-RESULT.json",
+      "result_sha256": "dce33871cc5f67127784cfc4e291497de7702792385bdb55dfa7b093608de565",
+      "author_result_sha256": "dce33871cc5f67127784cfc4e291497de7702792385bdb55dfa7b093608de565",
+      "stdout_sha256": "4ba8ec7850a46543506b00102b74218c20516edbde28cdf1132678b87fe8ad7a",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "script_byte_identical": true,
+      "result_byte_identical": true,
+      "pass": true,
+      "portable_command_from_packet_root": [
+        "python",
+        "signed_occupation/check.py"
+      ]
+    }
+  ],
+  "metadata_correction": "Final internal audit replaced the initial shortened command notation with the absolute command actually executed; recorded cwd and all program/output bytes are unchanged. Portable commands are separately given relative to the packet root. No program was rerun for this metadata-only repair."
+}

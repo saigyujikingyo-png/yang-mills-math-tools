@@ -1,0 +1,116 @@
+{
+  "public_round": "ETD40-PKR",
+  "historical_working_round": "ETD39",
+  "date": "2026-12-09",
+  "baseline": "22df1319d068a766aaba15e5e0357a74a13317a3",
+  "concurrent_intake": "c7e803a2dade74b161a27aac43c107afbccc9828",
+  "processes_executed": 5,
+  "new_events_retained": 4,
+  "new_events_excluded": 1,
+  "analytic_status": "PROVED-DRAFT",
+  "triggers_persisted_before_primary_lookup": true,
+  "global_20_event_quota_owned_by": "root; no claim this child alone satisfies it",
+  "events": [
+    {
+      "id": "SO1",
+      "trigger_utc": "2026-12-09 01:22:02 UTC",
+      "trigger_file": "TRIGGERS.md",
+      "obstacle_before_lookup": "SN3 one-slice admission cannot simply be applied to an arbitrary joint endpoint-source Gram.",
+      "primary_sources_full_relevant_proof_read": [
+        "LRZ"
+      ],
+      "return": "Pointwise actual pinned-bridge insertion with complete endpoint-source Gram/nullspace preservation.",
+      "card": "SO1-PINNED-BRIDGE-GRAM.md",
+      "new_event_credit": 0,
+      "scope_and_dedup_guard": "Concurrent GI2 already contains the pointwise middle-bridge and multipatch mechanism; endpoint-Gram conversion is a corollary.",
+      "status": "PROVED-DRAFT",
+      "checks": "check.py / CHECK-RESULT.json",
+      "internal_review": "REVIEW.md",
+      "same_actual_model": "Original continuous SU(2) Wilson links and full physical transfer with genuine Gauss/magnetic/Perron data; stated finite-volume scopes retained."
+    },
+    {
+      "id": "SO2",
+      "trigger_utc": "2026-12-09 01:22:02 UTC",
+      "trigger_file": "TRIGGERS.md",
+      "obstacle_before_lookup": "A four-link local Gram flow may leave a gauge-invariant loop that identifies the complete replica sheet.",
+      "primary_sources_full_relevant_proof_read": [
+        "FN",
+        "HATCHER"
+      ],
+      "return": "Actual Haar-null cycle detector implies adaptive whole physical-swap support at least b1(G); tree/chord construction is sharp as a support statement.",
+      "card": "SO2-PHYSICAL-SWAP-SUPPORT.md",
+      "new_event_credit": 1,
+      "scope_and_dedup_guard": "Distinct from R1/PST physical replica spectral identities; no action invariance or local physical-time intertwining.",
+      "status": "PROVED-DRAFT",
+      "checks": "check.py / CHECK-RESULT.json",
+      "internal_review": "REVIEW.md",
+      "same_actual_model": "Original continuous SU(2) Wilson links and full physical transfer with genuine Gauss/magnetic/Perron data; stated finite-volume scopes retained."
+    },
+    {
+      "id": "SO3",
+      "trigger_utc": "2026-12-09 01:25:54 UTC",
+      "trigger_file": "TRIGGERS.md",
+      "obstacle_before_lookup": "A fixed externally chosen alignment estimate does not control relative alignment selected using the same private variables.",
+      "primary_sources_full_relevant_proof_read": [
+        "VERSHYNIN-NET"
+      ],
+      "return": "Actual two-copy four-anchor frame uniform over all root alignments, sharp-range upper tail and p<3/2 inverse/source budgets.",
+      "card": "SO3-UNIFORM-RELATIVE-FRAME.md",
+      "new_event_credit": 1,
+      "scope_and_dedup_guard": "GI1 is one-copy; the three additional relative-root parameters change the actual observable. Source adapters have zero separate credit.",
+      "status": "PROVED-DRAFT",
+      "checks": "check.py / CHECK-RESULT.json",
+      "internal_review": "REVIEW.md",
+      "same_actual_model": "Original continuous SU(2) Wilson links and full physical transfer with genuine Gauss/magnetic/Perron data; stated finite-volume scopes retained."
+    },
+    {
+      "id": "SO4",
+      "trigger_utc": "2026-12-09 01:27:39 UTC",
+      "trigger_file": "TRIGGERS.md",
+      "obstacle_before_lookup": "SO3 p<3/2 might be a covering artifact; using the old one-copy inverse range has no proof.",
+      "primary_sources_full_relevant_proof_read": [
+        "WEYL-TUBE"
+      ],
+      "return": "Explicit rank-nine relative zero family and true positive-law tube imply divergence at every p>=3/2.",
+      "card": "SO4-SHARP-RELATIVE-MOMENT.md",
+      "new_event_credit": 1,
+      "scope_and_dedup_guard": "A generic non-diagonal stratum is used; not the insufficient A=B diagonal. No divergence claim for every special vanishing source.",
+      "status": "PROVED-DRAFT",
+      "checks": "check.py / CHECK-RESULT.json",
+      "internal_review": "REVIEW.md",
+      "same_actual_model": "Original continuous SU(2) Wilson links and full physical transfer with genuine Gauss/magnetic/Perron data; stated finite-volume scopes retained."
+    },
+    {
+      "id": "SO5",
+      "trigger_utc": "2026-12-09 01:31:14 UTC",
+      "trigger_file": "TRIGGERS.md",
+      "obstacle_before_lookup": "A fixed four-anchor sharp threshold and O(beta^(8p/3)) price cannot pay stronger relative source transport.",
+      "primary_sources_full_relevant_proof_read": [
+        "RV-SMALLBALL"
+      ],
+      "return": "O(log beta) genuine noncofacial anchors give every fixed normalized relative inverse moment at O(beta^p), full pair-window admission and paid derivative form.",
+      "card": "SO5-GROWING-RELATIVE-ANCHORS.md",
+      "new_event_credit": 1,
+      "scope_and_dedup_guard": "GI3 is a dense one-copy spatial connection-gap theorem; no signed posterior contraction follows from this new relative-frame input.",
+      "status": "PROVED-DRAFT",
+      "checks": "check.py / CHECK-RESULT.json",
+      "internal_review": "REVIEW.md",
+      "same_actual_model": "Original continuous SU(2) Wilson links and full physical transfer with genuine Gauss/magnetic/Perron data; stated finite-volume scopes retained."
+    }
+  ],
+  "zero_credit_items": [
+    "Late intake and source refresh",
+    "Inherited SN1–SN4/TG4 source and conditional-law adapters",
+    "Endpoint Gram conversion",
+    "All numerical/exact regression checks",
+    "Same-model internal review",
+    "Public round renaming and metadata",
+    "Independent SO1 derivation after known-priority adjustment"
+  ],
+  "open_targets": [
+    "Actual transported signed posterior/source-variance control",
+    "Fixed positive physical-time full neutral/electric contraction",
+    "Spatial extension and continuum/source matching",
+    "Physical Yang–Mills mass gap"
+  ]
+}

@@ -1,0 +1,71 @@
+{
+  "retained_genuine_events": 3,
+  "events": [
+    {
+      "id": "MN1",
+      "trigger_utc": "2026-12-09T01:19:54.560743+00:00",
+      "trigger_recorded_before_lookup": true,
+      "obstacle": "Prior rigorous TC4 control has no magnetic plaquette; applying it to A=M K_beta^4 M requires true noncommuting magnetic column Gram and full infinite character tail. A truncated eigenvalue list cannot certify the residual. Need a strictly outward-enclosed positive native certificate with original Perron and all class modes.",
+      "primary_proof_read": "MN-P1",
+      "return": "Exact noncommuting magnetic fusion integrals with complete rational tail budgets;12 original continuous Gauss-space native certificates,10 pass2 fail.",
+      "artifact": "MN1-ACTUAL-MAGNETIC-NATIVE-CERTIFICATE.md",
+      "count": 1,
+      "evidence_status": [
+        "PROVED-DRAFT",
+        "EXACT-FINITE-CERTIFICATE"
+      ],
+      "nonclaims": [
+        "No4DfullWilsoncertificate",
+        "NoLean",
+        "Noexternalindependentmodelreview"
+      ]
+    },
+    {
+      "id": "MN2",
+      "trigger_utc": "2026-12-09T01:21:52.518954+00:00",
+      "trigger_recorded_before_lookup": true,
+      "obstacle": "Actual one-plaquette exploratory native rank-one trace certificate with fixed cos(theta)=1/2 degrades from q~0.0726 at beta4 to q~3.051 at beta16 and ~19006.7 at beta64, while thermal-scale cos(theta)=1−1/beta remains ~0.03. SC5 local chart convergence does not control columns whose chart radius tends to infinity. Need an actual finite-beta no-go for fixed off-identity native nodes, not a Gaussian surrogate.",
+      "primary_proof_read": "MN-P2",
+      "return": "Explicit finite-beta original Wilson off-diagonal path action, positive native Gram conditioning, exponentially small retained trace, and independent actual Perron lower bound;fixed off-well finite node sets lose all relative Perron mass.",
+      "artifact": "MN2-OFF-WELL-NATIVE-NO-GO.md",
+      "count": 1,
+      "evidence_status": [
+        "PROVED-DRAFT"
+      ],
+      "nonclaims": [
+        "No4DfullWilsoncertificate",
+        "NoLean",
+        "Noexternalindependentmodelreview"
+      ]
+    },
+    {
+      "id": "MN3",
+      "trigger_utc": "2026-12-09T01:30:43.308126+00:00",
+      "trigger_recorded_before_lookup": true,
+      "obstacle": "MN2 only uses a filled-cycle magnetic well at identity. Its raw link distance is not gauge invariant on the target spatial torus, and flat torons/pure gauges invalidate that naive phase cost. Extending off-well native collapse to actual original Wilson requires the quotient metric, true plaquette defect, Gauss average, full center orbit and actual Perron normalization; the whole-volume constants must be exposed.",
+      "primary_proof_read": "MN-P3",
+      "return": "Original isotropic finite4D Wilson single-step gauge-quotient chord localization;curvature exponent D/9;full center-orbit native columns;explicit actual Perron E/P-volume costs and quantitative thresholds. Pure gauges and flat torons are not suppressed.",
+      "artifact": "MN3-ORIGINAL-WILSON-GAUGE-QUOTIENT.md",
+      "count": 1,
+      "evidence_status": [
+        "PROVED-DRAFT"
+      ],
+      "verification": "2097 exact integer geometry/gauge/chord controls on a4x4x4 spatial slice. No continuous-Haar spectral evaluation on that torus.",
+      "nonclaims": [
+        "No refinement-uniform physical-time bound",
+        "No propagation of the no-go from A to A^N with growingN",
+        "No full4D Gibbs simulation",
+        "No external review"
+      ]
+    }
+  ],
+  "zero_credit": [
+    "Generic native projection shared withthe PK track",
+    "ETD36 positive Bessel interval engine",
+    "ETD38 SC5 Gauss reduction and full fixed-graph Gaussian limit",
+    "One actual magnetic p2 replay for root PM2",
+    "Literature discovery, source refresh, execution, review and publication",
+    "MN3 exact Q8 test configurations verify algebra only;not a discrete replacement for continuous Haar"
+  ],
+  "quota_scope": "Root aggregates the actual round count; this subtask does not pretend to supply five or twenty events."
+}

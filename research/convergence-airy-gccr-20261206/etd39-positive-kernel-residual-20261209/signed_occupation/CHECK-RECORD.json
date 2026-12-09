@@ -1,0 +1,31 @@
+{
+  "date": "2026-12-09",
+  "command": "python check.py > CHECK.log",
+  "exit_code": 0,
+  "seed": 391209,
+  "status": "PASS",
+  "python": "3.12.16",
+  "numpy": "2.3.5",
+  "scipy": "1.17.0",
+  "original_4d_faces": 136512,
+  "exact_minor": "16",
+  "integer_cube_subsets": 4096,
+  "outside_model_review": false,
+  "Lean": false,
+  "full_4d_Gibbs": false,
+  "target_spectrum_interval_certificate": false,
+  "artifacts": {
+    "check.py": {
+      "bytes": 13798,
+      "sha256": "dd7a629e6de6ebc1aa457f692199aa810075cd672a768fee41906545db2a57ab"
+    },
+    "CHECK-RESULT.json": {
+      "bytes": 8637,
+      "sha256": "dce33871cc5f67127784cfc4e291497de7702792385bdb55dfa7b093608de565"
+    },
+    "CHECK.log": {
+      "bytes": 195,
+      "sha256": "4ba8ec7850a46543506b00102b74218c20516edbde28cdf1132678b87fe8ad7a"
+    }
+  }
+}

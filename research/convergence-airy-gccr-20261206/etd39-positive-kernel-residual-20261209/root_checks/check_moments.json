@@ -1,0 +1,46 @@
+{
+  "status": "PASS",
+  "scope": "exact rational algebraic controls; no Wilson sampling",
+  "seed": 20261209,
+  "statistics": {
+    "native_positive_constructions": 12,
+    "noncommuting_moment_identities": 84,
+    "rejection_operator_identities": 12,
+    "higher_moment_drifts": 72,
+    "negative_offdiagonal_residuals": 6,
+    "singular_duplicate_controls": 12,
+    "orbit_order_controls": 9,
+    "precision_bound_controls": 7,
+    "cost_sharpness_controls": 12
+  },
+  "invalid_negative_upper_rejected": true,
+  "witnesses": {
+    "negative_offdiagonal": [
+      [
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      [
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      [
+        "0",
+        "0",
+        "4712881/50684463",
+        "-41426/50684463"
+      ],
+      [
+        "0",
+        "0",
+        "-41426/50684463",
+        "4960153/50684463"
+      ]
+    ]
+  },
+  "script_sha256": "a306aaa67d17e49e8f4a9e131f8c81bc190691125a3783ff041759bab13527dc"
+}

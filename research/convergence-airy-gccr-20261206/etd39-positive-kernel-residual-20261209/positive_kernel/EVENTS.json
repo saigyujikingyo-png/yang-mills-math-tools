@@ -1,0 +1,91 @@
+{
+  "public_round": "ETD40-PKR",
+  "historical_directory_round": "ETD39-PKR",
+  "date": "2026-12-09",
+  "child": "positive_kernel39",
+  "initial_live_head": "22df1319d068a766aaba15e5e0357a74a13317a3",
+  "concurrent_live_head_reported_by_root": "c7e803a2dade74b161a27aac43c107afbccc9828",
+  "status": "PROVED-DRAFT",
+  "retained_child_events": 5,
+  "global_final_count_owned_by_parent": true,
+  "chronology": "Each trigger was recorded before its targeted primary-proof retrieval. Trigger times are actual tool clock records; no unrecorded proof-read timestamp is invented.",
+  "events": [
+    {
+      "id": "PK1",
+      "trigger_utc": "2026-12-09T01:18:45Z",
+      "obstacle": "TC3/TC4 empirical covariance is positive but its residual from the actual physical thermal operator can be indefinite, blocking sharp positive-residual MR1 completion.",
+      "primary_source": "Alex Gittens, arXiv:1110.5305v1, Theorem 1 complete proof, printed page 6; discovered through Gittens-Mahoney JMLR 17(117), section 4.1 Lemma 1.",
+      "primary_url": "https://arxiv.org/pdf/1110.5305v1",
+      "full_relevant_proof_read": true,
+      "return": "Continuous actual Wilson midpoint sections give a native F below L=A^N, all electric center blocks with exact common nullspaces, and actual first/second/third power matrices for the complete low residual and sharp inertia interface.",
+      "card": "PK1-ACTUAL-NATIVE-POSITIVE-COMPRESSION.md",
+      "checks": ["check_positive_kernel.py", "check_native_su2_cycle.py"],
+      "excluded": "Generic Nyström projection identity, TC7 discovery and inherited MR1 are credited prior inputs, not separate new events. No finite-matrix sampling law transplanted.",
+      "count": 1
+    },
+    {
+      "id": "PK2",
+      "trigger_utc": "2026-12-09T01:21:40Z",
+      "obstacle": "Actual native Gram inverses can have arbitrarily small positive eigenvalues near gauge/orbit redundancy; an arbitrary ridge can discard the physical modes being sought.",
+      "primary_source": "Francis Bach, Sharp analysis of low-rank kernel matrix approximations, PMLR 30 (COLT 2013), Appendix B.2 complete proof, printed pages 15-17, identity (8) and the inverse-order derivation.",
+      "primary_url": "https://proceedings.mlr.press/v30/Bach13.pdf",
+      "full_relevant_proof_read": true,
+      "return": "Actual thermal covariance data choose delta=eta*d_+/(1-eta), giving deterministic native positivity and condition number at most 1/eta, and a conditional full residual bound at the actual Perron scale without using the Perron root as an input. Raw Wilson normalization and overestimate cost are explicit.",
+      "card": "PK2-THERMAL-DATA-RIDGE.md",
+      "checks": ["check_positive_kernel.py"],
+      "excluded": "No regression-risk theorem, finite-design probability law or arbitrary-source sampling guarantee is imported. Root residual-moment discovery and adaptive pivot results are separate.",
+      "count": 1
+    },
+    {
+      "id": "PK3",
+      "trigger_utc": "2026-12-09T01:22:53Z",
+      "obstacle": "The stable source ridge does not control the propagated range Gram B, whose inverse square root in the direct MR1 coordinates may still be singular or ill-conditioned.",
+      "primary_source": "Berkolaiko, Canzani, Cox and Marzuola, arXiv:2004.12931v3, Appendix A Theorem A.1 and Lemma A.5, complete proofs on printed pages 26-28.",
+      "primary_url": "https://arxiv.org/pdf/2004.12931v3",
+      "full_relevant_proof_read": true,
+      "return": "The exact actual-kernel Hermitian pencil J+(x-tau)B-B R^{-1}B-x(x-tau)R has the sharp MR1 positive index without B^{-1/2}. The proof includes exact redundant columns, an arbitrary positive R mixing null directions, the original neutral Rayleigh denominator and all charged sectors.",
+      "card": "PK3-UNWHITENED-SHARP-INERTIA.md",
+      "checks": ["check_positive_kernel.py", "check_native_su2_cycle.py"],
+      "excluded": "Haynsworth's inaccessible 1968 publisher PDF is not counted as read. Generic Sylvester/inertia statements and internal proof audits add zero events.",
+      "count": 1
+    },
+    {
+      "id": "PK4",
+      "trigger_utc": "2026-12-09T01:24:28Z",
+      "obstacle": "Replacing an exact propagated physical column by an arbitrarily L2-close approximation can inject weight into arbitrarily small omitted physical eigenmodes and destroy native positivity.",
+      "primary_source": "R. G. Douglas, Proc. AMS 17 (1966), 413-415, Theorem 1 complete proof and added-in-proof extension to different domains; university-hosted original scan.",
+      "primary_url": "https://home.agh.edu.pl/~rudol/Operat/DouglasFactorizationLemma.pdf",
+      "full_relevant_proof_read": true,
+      "return": "An obstruction in the actual infinite-dimensional compact neutral Wilson spectrum rules out L2-only column replacement. The exact admissibility norm uses the L^{-1/2} quadratic form; a paid source-energy repair and actual propagated Galerkin sources retain all representation tails and original moments.",
+      "card": "PK4-ACTUAL-SOURCE-ENERGY-ADMISSION.md",
+      "checks": ["check_positive_kernel.py"],
+      "excluded": "Douglas factorization is standard and credited. No bounded inverse of L, physical representation cutoff or thermal discovery law for arbitrary source lists is asserted.",
+      "count": 1
+    },
+    {
+      "id": "PK5",
+      "trigger_utc": "2026-12-09T01:26:36Z",
+      "obstacle": "Interval data for actual continuous T,B,J cannot be safely inserted as midpoint matrices: Gram underestimation can destroy F<=L, and output-column replacement is obstructed by PK4.",
+      "primary_source": "S. M. Rump, Verified bounds for singular values, in particular for the spectral norm of a matrix and its inverse, BIT 51 (2011), author manuscript section 2 Lemma 2.1 complete proof, PDF page 2, preceding Neumann argument and following rectangular counterexample.",
+      "primary_url": "https://www.tuhh.de/ti3/paper/rump/Ru10a.pdf",
+      "full_relevant_proof_read": true,
+      "return": "An exact rational upper source Gram defines a legal actual native approximation with explicit extra ridge price. A Hermitian upper inertia pencil pays noncommuting B/J errors, certified inverse residuals and neutral Rayleigh endpoint errors, including exact coefficient nulls.",
+      "card": "PK5-INTERVAL-GRAM-AND-INERTIA.md",
+      "checks": ["check_positive_kernel.py"],
+      "excluded": "No computed inverse or spectral norm is accepted without a certificate. Generic perturbation bounds are not separately counted.",
+      "count": 1
+    }
+  ],
+  "zero_count_work": [
+    "135 exact finite rational control families and their deterministic replay",
+    "Five full continuous SU2 cycle interval certificates, including same-time beta=32 improvement",
+    "Internal root review of PK1-PK5",
+    "Internal child review of root PM2-PM4, sibling MN2-MN3 and sibling SO4-SO5",
+    "Concurrent intake, publication renumbering, source discovery, logs and checksums"
+  ],
+  "independent_external_review": false,
+  "lean_verification": false,
+  "full_4d_gibbs_sampling": false,
+  "growing_lattice_interval_spectrum": false,
+  "physical_mass_gap": "OPEN"
+}

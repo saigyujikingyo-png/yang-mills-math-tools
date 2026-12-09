@@ -1,0 +1,85 @@
+{
+  "public_round": "ETD40-PKR",
+  "historical_working_ids": "ETD39 SO1–SO5",
+  "sources": [
+    {
+      "id": "LRZ",
+      "title": "Reciprocal processes. A measure-theoretical point of view",
+      "url": "https://arxiv.org/pdf/1308.0576v2",
+      "version_or_cache_name": "LRZ.pdf",
+      "bytes": 362996,
+      "sha256": "ec82170e7fd1a498e95e27a7813a5b45fda2e486f52fb246cd22d114cef58ecb",
+      "proof_read_scope": "Proposition 1.8 and Theorem 1.9 with full proofs; Corollary 1.10; Theorem 2.13 with full proof.",
+      "mechanism_and_credit_guard": "Exact endpoint disintegration. Wilson bridge domination is derived in SO1 and receives zero new credit after GI2 intake.",
+      "source_pdf_in_packet": false
+    },
+    {
+      "id": "FN",
+      "title": "Fadell and Neuwirth, Configuration Spaces, Math. Scand. 10 (1962), 111–118",
+      "url": "https://ncatlab.org/nlab/files/FadellNeuwirth-ConfigSpaces.pdf",
+      "version_or_cache_name": "FN.pdf",
+      "bytes": 155966,
+      "sha256": "c9094521c16e090dbfc265aae6bbe012014cc383c0a728f5426504690895e9a3",
+      "proof_read_scope": "Original printed pages 111–112: Theorem 1 and its complete local-product/cross-section proof, viewed as scan images.",
+      "mechanism_and_credit_guard": "Exchange/configuration-space distinction; no generic configuration-space theorem is substituted for the actual loop detector.",
+      "source_pdf_in_packet": false
+    },
+    {
+      "id": "HATCHER",
+      "title": "Allen Hatcher, Algebraic Topology, Chapter 1",
+      "url": "https://pi.math.cornell.edu/~hatcher/AT/ATch1.pdf",
+      "version_or_cache_name": "Hatcher1.pdf",
+      "bytes": 1087780,
+      "sha256": "50b1632a200c66eeef2efba61fec49bb6d80442269f766df38817f23a01bde7c",
+      "proof_read_scope": "Section 1.3 Proposition 1.30 and proof via the complete covering-lift argument in Section 1.1 pp.30–31; Appendix 1.A Propositions 1A.1–1A.2 and full proofs, pp.84–85.",
+      "mechanism_and_credit_guard": "Deck exchange and spanning-tree framework; new return is the actual gauge-invariant adaptive support obstruction.",
+      "source_pdf_in_packet": false
+    },
+    {
+      "id": "VERSHYNIN-NET",
+      "title": "Roman Vershynin, Introduction to the non-asymptotic analysis of random matrices",
+      "url": "https://arxiv.org/pdf/1011.3027v7",
+      "version_or_cache_name": "Vershynin.pdf",
+      "bytes": 685849,
+      "sha256": "4e8c5b3684f9d0ae41f749ec773166624ed1c847e8c1a74d6959f423e584d8ca",
+      "proof_read_scope": "Section 5.2.2, Lemmas 5.2–5.4 and complete proofs.",
+      "mechanism_and_credit_guard": "Separated-set packing and net uniformization. Actual S2/S3/Hopf constants and Wilson conditional-law return are derived; no unconditioned Wilson independence imported.",
+      "source_pdf_in_packet": false
+    },
+    {
+      "id": "WEYL-TUBE",
+      "title": "Hermann Weyl, On the Volume of Tubes, AJM 61 (1939), 461–472",
+      "url": "https://math.uchicago.edu/~shmuel/AAT-readings/Data%20Analysis%20/Tubes/Weyl%2C%20volume%20of%20tubes.pdf",
+      "version_or_cache_name": "Weyl.pdf",
+      "bytes": 630919,
+      "sha256": "f2a475d1303ae8dc24378a761acbec4ab9b5026cd350ed1f3f3cd7f43207c8e2",
+      "proof_read_scope": "Section 2, printed pp.462–464, equations (3)–(8), complete local normal-coordinate/Jacobian derivation; read original scan pages.",
+      "mechanism_and_credit_guard": "Only the local codimension/tube Jacobian mechanism is used. No global tube formula for a gauge quotient is asserted.",
+      "source_pdf_in_packet": false
+    },
+    {
+      "id": "RV-SMALLBALL",
+      "title": "Rudelson and Vershynin, Small Ball Probabilities for Linear Images of High-Dimensional Distributions",
+      "url": "https://arxiv.org/pdf/1402.4492v2",
+      "version_or_cache_name": "RV-arxiv.pdf",
+      "bytes": 202668,
+      "sha256": "5964b6926d62543bcbbaba91c5006cf31577f0c37e9bd2054557b965d17b1d70",
+      "proof_read_scope": "Section 6, Lemma 6.1 and complete proof plus Corollary 6.3 and complete proof, pp.10–12. First read in author March 4 2014 PDF via web; then read in this cached arXiv version on 2026-12-09 for hashable reproducibility.",
+      "mechanism_and_credit_guard": "Conditional iterative lower-tail integration with dimension-dependent factors. SO5 derives its exact simplex factorial directly from the genuine Hopf density; no independent surrogate is used.",
+      "source_pdf_in_packet": false
+    }
+  ],
+  "retrieval_notes": [
+    {
+      "url": "https://public.websites.umich.edu/rudelson/papers/rv-smallball.pdf",
+      "status": "Original author PDF full Lemma 6.1/Corollary 6.3 proofs were returned and read through the web tool; direct local download returned HTTP 403. Cached arXiv v2 was subsequently fully read at the same proof locations and its exact SHA256 is recorded."
+    }
+  ],
+  "discovery_only": [
+    "SciSpace discovery metadata",
+    "Mendelson small-ball search result",
+    "Community covering/configuration-space pointers"
+  ],
+  "discovery_only_credit": 0,
+  "public_source_caches_in_packet": false
+}

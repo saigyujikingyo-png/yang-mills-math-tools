@@ -1,0 +1,28 @@
+{"beta": 1, "node": "identity", "q_upper_display": 0.01059232915411841, "status": "CERTIFIED"}
+{"beta": 1, "node": "thermal_scale", "q_upper_display": 0.0037257532066952517, "status": "CERTIFIED"}
+{"beta": 1, "node": "fixed_bulk", "q_upper_display": 0.0038410564641958253, "status": "CERTIFIED"}
+{"beta": 4, "node": "identity", "q_upper_display": 0.09612586340350654, "status": "CERTIFIED"}
+{"beta": 4, "node": "thermal_scale", "q_upper_display": 0.04260800211699803, "status": "CERTIFIED"}
+{"beta": 4, "node": "thermal_scale", "residual_power": 2, "q_upper_display": 0.040480172280243254, "status": "CERTIFIED"}
+{"beta": 4, "node": "fixed_bulk", "q_upper_display": 0.07257904391458068, "status": "CERTIFIED"}
+{"beta": 16, "node": "identity", "q_upper_display": 0.07981103954674743, "status": "CERTIFIED"}
+{"beta": 16, "node": "thermal_scale", "q_upper_display": 0.032804085186365926, "status": "CERTIFIED"}
+{"beta": 16, "node": "fixed_bulk", "q_upper_display": 3.0510552353413196, "status": "NOT_CERTIFIED_BY_THIS_NODE"}
+{"beta": 64, "node": "identity", "q_upper_display": 0.07700061997946517, "status": "CERTIFIED"}
+{"beta": 64, "node": "thermal_scale", "q_upper_display": 0.03117325997396374, "status": "CERTIFIED"}
+{"beta": 64, "node": "fixed_bulk", "q_upper_display": 19006.711462168932, "status": "NOT_CERTIFIED_BY_THIS_NODE"}
+{
+  "status": "PASS_FOR_STATED_STRICT_INTERVAL_VERIFICATION",
+  "counts": {
+    "magnetic_fusion_entries": 28836,
+    "strict_native_certificates": 12,
+    "strict_native_passes": 10,
+    "strict_native_failures": 2,
+    "exponential_positive_series_terms": 588,
+    "strict_noncommuting_second_moment_certificates": 1,
+    "bessel_intervals": 548,
+    "positive_series_terms": 25437,
+    "physical_block_certificates": 0,
+    "representation_order_checks": 0
+  }
+}

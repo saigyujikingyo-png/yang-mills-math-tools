@@ -1,0 +1,436 @@
+{
+  "round": "ETD40-PKR",
+  "working_ids": "ETD39 SO1-SO5",
+  "seed": 391209,
+  "scope": "Exact finite algebra/incidence plus continuous-Haar diagnostics; no 4D Gibbs, interval spectrum or Lean.",
+  "bridge_gram": {
+    "status": "EXACT-FINITE-CONTROL",
+    "source_dimension": 4,
+    "actual_rank": 3,
+    "principal_minors": 15,
+    "C": "19/6",
+    "false_loewner_witness": "-5/6"
+  },
+  "sharp_tube": {
+    "status": "EXACT-RANK-PLUS-NUMERICAL-GEOMETRY",
+    "matrix": [
+      [
+        2,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        2,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        2,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        2,
+        0,
+        -2,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        2,
+        0,
+        1,
+        0,
+        0
+      ],
+      [
+        2,
+        0,
+        -2,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        2,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        2,
+        0,
+        0,
+        1,
+        0
+      ],
+      [
+        2,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        2,
+        0,
+        -1,
+        -1,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        -1,
+        1,
+        0,
+        0,
+        0,
+        1
+      ]
+    ],
+    "rows": [
+      0,
+      1,
+      2,
+      4,
+      5,
+      6,
+      8,
+      10,
+      11
+    ],
+    "minor_determinant": "16",
+    "rank": 9,
+    "normal_dimension": 3,
+    "finite_difference_error": 4.999999998773687e-07,
+    "zero_family_cases": 32,
+    "largest_zero_loss": 4.097608549678283e-30
+  },
+  "hopf": {
+    "status": "NUMERICAL-DIAGNOSTIC",
+    "sphere_quadrature_nodes": 51200,
+    "fiber_nodes": 2048,
+    "records": [
+      {
+        "field_norm": 0.0,
+        "sphere_integral": 1.0,
+        "max_density": 1.0,
+        "proved_density_cap": 1.0,
+        "max_scaled_fiber_error": 0.0
+      },
+      {
+        "field_norm": 0.5,
+        "sphere_integral": 1.0,
+        "max_density": 1.030928666622838,
+        "proved_density_cap": 1.25,
+        "max_scaled_fiber_error": 3.3306690738754696e-16
+      },
+      {
+        "field_norm": 2.0,
+        "sphere_integral": 1.0000000000000002,
+        "max_density": 1.4331106958050452,
+        "proved_density_cap": 2.0,
+        "max_scaled_fiber_error": 2.220446049250313e-16
+      },
+      {
+        "field_norm": 8.0,
+        "sphere_integral": 1.0000000000000033,
+        "max_density": 4.276831358027138,
+        "proved_density_cap": 5.0,
+        "max_scaled_fiber_error": 1.3877787807814457e-16
+      },
+      {
+        "field_norm": 32.0,
+        "sphere_integral": 0.9999999999999941,
+        "max_density": 16.25397156122631,
+        "proved_density_cap": 17.0,
+        "max_scaled_fiber_error": 1.8041124150158794e-16
+      },
+      {
+        "field_norm": 128.0,
+        "sphere_integral": 0.9999999999999968,
+        "max_density": 64.23453854800904,
+        "proved_density_cap": 65.0,
+        "max_scaled_fiber_error": 3.469446951953614e-16
+      }
+    ]
+  },
+  "relative_gauge": {
+    "status": "NUMERICAL-DIAGNOSTIC",
+    "independent_gauge_cases": 80,
+    "max_covariance_error": 4.085620730620576e-14,
+    "abelian_cases": 25,
+    "max_abelian_axis_loss": 2.465190328815662e-31
+  },
+  "geometry": [
+    {
+      "status": "EXACT-INTEGER-GEOMETRY",
+      "anchors": 4,
+      "periods": [
+        5,
+        16,
+        4,
+        4
+      ],
+      "original_faces_checked": 6912,
+      "cofacial_violations": 0,
+      "degree_per_private_link": {
+        "spatial": 4,
+        "temporal": 2
+      },
+      "invalid_adjacent_time_control_rejected": true
+    },
+    {
+      "status": "EXACT-INTEGER-GEOMETRY",
+      "anchors": 8,
+      "periods": [
+        5,
+        28,
+        4,
+        4
+      ],
+      "original_faces_checked": 12096,
+      "cofacial_violations": 0,
+      "degree_per_private_link": {
+        "spatial": 4,
+        "temporal": 2
+      },
+      "invalid_adjacent_time_control_rejected": true
+    },
+    {
+      "status": "EXACT-INTEGER-GEOMETRY",
+      "anchors": 34,
+      "periods": [
+        5,
+        106,
+        4,
+        4
+      ],
+      "original_faces_checked": 45792,
+      "cofacial_violations": 0,
+      "degree_per_private_link": {
+        "spatial": 4,
+        "temporal": 2
+      },
+      "invalid_adjacent_time_control_rejected": true
+    },
+    {
+      "status": "EXACT-INTEGER-GEOMETRY",
+      "anchors": 54,
+      "periods": [
+        5,
+        166,
+        4,
+        4
+      ],
+      "original_faces_checked": 71712,
+      "cofacial_violations": 0,
+      "degree_per_private_link": {
+        "spatial": 4,
+        "temporal": 2
+      },
+      "invalid_adjacent_time_control_rejected": true
+    }
+  ],
+  "swap_support": {
+    "status": "EXACT-GRAPH-PLUS-CONTINUOUS-DIAGNOSTIC",
+    "cube_vertices": 8,
+    "cube_edges": 12,
+    "subsets": 4096,
+    "retained_forests": 2656,
+    "minimum_swap_support": 5,
+    "tree_gauge_chord_swap_cases": 64,
+    "max_error": 1.3322676295501878e-15
+  },
+  "growing_anchor_budgets": {
+    "status": "NUMERICAL-BUDGET-DIAGNOSTIC",
+    "records": [
+      {
+        "beta": 1,
+        "p": 2,
+        "r": 34,
+        "tail_budget": 0.9085419940124785,
+        "moment_over_T_power": 1.0615960673906766
+      },
+      {
+        "beta": 1,
+        "p": 3,
+        "r": 34,
+        "tail_budget": 0.9085419940124785,
+        "moment_over_T_power": 1.0956359993697347
+      },
+      {
+        "beta": 1,
+        "p": 5,
+        "r": 34,
+        "tail_budget": 0.9085419940124785,
+        "moment_over_T_power": 1.1714230177382035
+      },
+      {
+        "beta": 4,
+        "p": 2,
+        "r": 39,
+        "tail_budget": 0.9085419940124817,
+        "moment_over_T_power": 1.052669101102173
+      },
+      {
+        "beta": 4,
+        "p": 3,
+        "r": 39,
+        "tail_budget": 0.9085419940124817,
+        "moment_over_T_power": 1.081361969613058
+      },
+      {
+        "beta": 4,
+        "p": 5,
+        "r": 39,
+        "tail_budget": 0.9085419940124817,
+        "moment_over_T_power": 1.1442130149226162
+      },
+      {
+        "beta": 16,
+        "p": 2,
+        "r": 44,
+        "tail_budget": 0.9085419940124785,
+        "moment_over_T_power": 1.0460021262791128
+      },
+      {
+        "beta": 16,
+        "p": 3,
+        "r": 44,
+        "tail_budget": 0.9085419940124785,
+        "moment_over_T_power": 1.0707954800529205
+      },
+      {
+        "beta": 16,
+        "p": 5,
+        "r": 44,
+        "tail_budget": 0.9085419940124785,
+        "moment_over_T_power": 1.1244578073989697
+      },
+      {
+        "beta": 64,
+        "p": 2,
+        "r": 49,
+        "tail_budget": 0.9085419940124785,
+        "moment_over_T_power": 1.0408333480455045
+      },
+      {
+        "beta": 64,
+        "p": 3,
+        "r": 49,
+        "tail_budget": 0.9085419940124785,
+        "moment_over_T_power": 1.0626580685525848
+      },
+      {
+        "beta": 64,
+        "p": 5,
+        "r": 49,
+        "tail_budget": 0.9085419940124785,
+        "moment_over_T_power": 1.109462890844877
+      },
+      {
+        "beta": 256,
+        "p": 2,
+        "r": 54,
+        "tail_budget": 0.9085419940124785,
+        "moment_over_T_power": 1.0367087674348476
+      },
+      {
+        "beta": 256,
+        "p": 3,
+        "r": 54,
+        "tail_budget": 0.9085419940124785,
+        "moment_over_T_power": 1.056198473856442
+      },
+      {
+        "beta": 256,
+        "p": 5,
+        "r": 54,
+        "tail_budget": 0.9085419940124785,
+        "moment_over_T_power": 1.0976926875282236
+      },
+      {
+        "beta": 4096,
+        "p": 2,
+        "r": 64,
+        "tail_budget": 0.9085419940124785,
+        "moment_over_T_power": 1.030539226689495
+      },
+      {
+        "beta": 4096,
+        "p": 3,
+        "r": 64,
+        "tail_budget": 0.9085419940124785,
+        "moment_over_T_power": 1.046591897128845
+      },
+      {
+        "beta": 4096,
+        "p": 5,
+        "r": 64,
+        "tail_budget": 0.9085419940124785,
+        "moment_over_T_power": 1.0804019463727856
+      }
+    ]
+  },
+  "status": "PASS"
+}
