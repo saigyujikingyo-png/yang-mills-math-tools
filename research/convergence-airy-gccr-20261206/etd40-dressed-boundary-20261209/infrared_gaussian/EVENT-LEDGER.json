@@ -1,0 +1,102 @@
+{
+  "base_requested": "e1a424c19cc205fcf4473c560eec08178b52f046",
+  "parent": "P1-ACTUAL-THERMAL-BOUNDARY-DRESSED-GLUING",
+  "events": [
+    {
+      "id": "IG1",
+      "trigger_utc": "2026-12-09T01:52:31.977953+00:00",
+      "failed_estimate": "Thermal boundary-charge admission or even matching every one-side Gaussian reduced state has no proved aggregate Perron-relative Rayleigh reserve when the number of boundary modes diverges.",
+      "failure_type": "Missing coherent cross-boundary covariance/relative phase; accumulated mode error.",
+      "law": "Full finite positive coupled Gaussian oscillator Hamiltonian, all real modes, true Perron normalization; no comparison to Wilson asserted.",
+      "plan": "Read primary Gaussian Schmidt decomposition/fidelity proof; compute full-state overlap and fixed-physical-time Rayleigh, including a massive equal-marginal countercontrol and exact coherent joint trial.",
+      "status": "PROVED-DRAFT",
+      "source": "Botero and Reznik, arXiv:quant-ph/0209026v4, section II pp.2-3, full theorem-1 proof; primary PDF opened 2026-12-09",
+      "reading_scope": "Read Williamson/Schmidt proof equations (2)-(12); directly rederived real-positive wavefunction special case by whitening/SVD and Mehler. No spatial-locality claim for side transformations.",
+      "completed_utc": "2026-12-09T02:09:00.347823+00:00",
+      "proof_file": "IG1-COHERENT-FULL-MODE-VACUUM.md",
+      "actual_return": "Complete noncommuting Gaussian fidelity/Rayleigh determinant and heat-budget comparison; constructive spatial Schmidt-pair repair with exact omitted-correlation cost; all-mode harmonic-chain diagnostics.",
+      "verification": "checks.py; checks.log; results.json. Floating NUMERICAL-DIAGNOSTIC only; analytical derivation not promoted to interval or Lean certificate.",
+      "proposed_retained_count": 1,
+      "next_obstacle": "Original4D SU2 coherent boundary construction and full physical-time contraction, with uniform refinement/volume and continuum matching, remain OPEN.",
+      "deduplication": "Identical-marginal phase countercontrol belongs to parent R1 and is not independently counted here. Generic Gaussian formulas and Schmidt theorem are not claimed novel; new return is their full normalization/cutoff use and constructive spatial repair."
+    },
+    {
+      "id": "IG2",
+      "trigger_utc": "2026-12-09T01:54:06.178969+00:00",
+      "failed_estimate": "Finite lattice-layer joint boundary dressing has no cutoff-uniform full-mode Rayleigh reserve; knowing required covariance without a construction risks assuming the vacuum.",
+      "failure_type": "Physical thickness shrinks with a, so aggregate UV preparation error may diverge even for a massive exact Gaussian field.",
+      "law": "All-mode nearest-time lattice Gaussian transfer with its exact Hermite width, true Perron root and integer physical times; massive case keeps zero momentum.",
+      "plan": "Retrieve extension/Dirichlet-to-Neumann proof; construct normalized actual integrated finite-slab state, compute exact full-spectrum Rayleigh and continuum/volume depth scaling.",
+      "status": "PROVED-DRAFT",
+      "source": "Caffarelli and Silvestre, arXiv:math/0608640v2, sections1 and3.2 pp.1,5-6, complete Fourier/energy proof read 2026-12-09",
+      "reading_scope": "Read square-root DtN positivity argument and Fourier minimizer proof, not importing nonlinear regularity statements. Finite-slab and exact lattice Gaussian formulas derived here.",
+      "completed_utc": "2026-12-09T02:09:00.347823+00:00",
+      "proof_file": "IG2-INTEGRATED-SLAB-DEPTH.md",
+      "actual_return": "Actual finite local Gaussian slab integration gives tanh/coth joint trial; exact integer-time Rayleigh and fidelity; positive fixed-physical-depth reserve and shrinking-depth failure, including sharp mesoscopic 3D coefficient.",
+      "verification": "checks.py; checks.log; results.json. Floating NUMERICAL-DIAGNOSTIC only; analytical derivation not promoted to interval or Lean certificate.",
+      "proposed_retained_count": 1,
+      "next_obstacle": "Original4D SU2 coherent boundary construction and full physical-time contraction, with uniform refinement/volume and continuum matching, remain OPEN.",
+      "deduplication": "TC5 exact free dispersion and heat-budget domination inherited at zero credit. DV2 original compact-Wilson planar application separately credits these Gaussian coordinate-integral formulas; no claim that a full oscillator product is an invariant-subspace heat trace."
+    },
+    {
+      "id": "IG3",
+      "trigger_utc": "2026-12-09T01:56:15.552219+00:00",
+      "failed_estimate": "Finite Euclidean integration gives a nonlocal boundary kernel; it does not justify replacing that kernel by fixed-range local precision or treating a finite-depth spatial circuit as equivalent.",
+      "failure_type": "Local Hamiltonian matrix does not imply a local square-root vacuum matrix; shrinking physical range may have extensive relative covariance error.",
+      "law": "Complete periodic massive Gaussian lattice, all Fourier modes and original kinetic/magnetic Gaussian factors.",
+      "plan": "Retrieve primary harmonic-system correlation/locality proof; derive exact fixed-range precision obstruction and separate real-space covariance/circuit restriction.",
+      "status": "PROVED-DRAFT",
+      "completed_utc": "2026-12-09T02:09:00.347823+00:00",
+      "proof_file": "IG3-LOCALITY-PRICE.md",
+      "actual_return": "Nonlocal square-root and covariance kernels; any fixed-range translation-invariant precision loses exp(-c_R n^3) fidelity; any centered fixed-depth local Gaussian unitary trial loses actual fixed-time Rayleigh at least O(a^1/4) in massive 3D fixed box.",
+      "verification": "checks.py; checks.log; results.json. Floating NUMERICAL-DIAGNOSTIC only; analytical derivation not promoted to interval or Lean certificate.",
+      "proposed_retained_count": 1,
+      "next_obstacle": "Original4D SU2 coherent boundary construction and full physical-time contraction, with uniform refinement/volume and continuum matching, remain OPEN.",
+      "source": "Cramer and Eisert, arXiv:quant-ph/0509167v3, covariance equations(12)-(20), section3.1 theorem1 proof and section3.4 theorem6 matrix-function proof.",
+      "reading_scope": "Read range-of-powers induction, inverse-square-root series tail, and full finite-range polynomial approximation argument, pp.11-13 and15-17; derived fixed-cutoff locality obstruction independently rather than importing cutoff-uniform constants."
+    },
+    {
+      "id": "IG4",
+      "trigger_utc": "2026-12-09T01:56:29.651321+00:00",
+      "failed_estimate": "A radiative Maxwell comparator with removed k=0 modes cannot certify full physical-space behavior; a noncompact zero mode has no normalizable vacuum.",
+      "failure_type": "Missing harmonic toron and electric/magnetic flux sectors in the comparison law.",
+      "law": "Continuum free compact U(1) Maxwell on spatial cubic T^3 with zero theta angle, oscillator photons plus all electric/magnetic fluxes; explicitly not compact lattice Wilson.",
+      "plan": "Retrieve primary abelian gauge partition/Hodge proof; construct complete spectrum and actual toron-integrated preparation, identify full fixed-time gap and spatial-extension dependence.",
+      "status": "PROVED-DRAFT",
+      "completed_utc": "2026-12-09T02:09:00.347823+00:00",
+      "proof_file": "IG4-COMPLETE-MAXWELL-SECTORS.md",
+      "actual_return": "Complete compact free-Maxwell Hilbert space with torons, photons, and electric/magnetic fluxes; exact complete gap and actual integrated rotor trial show UV repair does not create IR mass and Rayleigh alone can misidentify vacuum when volume heat budget diverges.",
+      "verification": "checks.py; checks.log; results.json. Floating NUMERICAL-DIAGNOSTIC only; analytical derivation not promoted to interval or Lean certificate.",
+      "proposed_retained_count": 1,
+      "next_obstacle": "Original4D SU2 coherent boundary construction and full physical-time contraction, with uniform refinement/volume and continuum matching, remain OPEN.",
+      "source": "Dolan and Sun, arXiv:1411.2563v2, zero-mode quantization(3.5)-(3.9), pp.6-7, and transverse oscillator/Hamiltonian/Fock proof(4.23)-(4.31), pp.12-13.",
+      "reading_scope": "Read complete six-integer harmonic-sector derivation and two-polarization Fock factorization. Our action normalization and cubic-torus energies are explicitly rederived; no six-dimensional duality or regularized vacuum-energy claim imported."
+    }
+  ],
+  "counting": {
+    "proposed_retained_events": 4,
+    "local_goal_up_to": 5,
+    "shortfall_against_five": 1,
+    "parent_quota": "Parent integrates inherited global20 quota; this substream does not claim20 or5. Root final deduplication controls retained count.",
+    "zero_credit": [
+      "TC5 radiative heat budget",
+      "ETD38 rootR3 massive matching-lock control",
+      "ETD38 SC5/SC6 fixed graph HS limits",
+      "ETD38 Gram/Ward and quartic/electric cell spectra",
+      "ETD39 lower thermal-charge window and neutral-product no-go",
+      "PST20 source variance/common spatial interfaces",
+      "Parent same-marginal phase countercontrol",
+      "DV2 re-use of the Gaussian formulas",
+      "Cross-review, replay, typo repairs, and publication"
+    ]
+  },
+  "review": {
+    "root_cold_read": "2026-12-09: root read IG1/IG2/IG3; determinant, slab formulas, covariance HS bound and D<=16exp(4S) accepted at draft scope; requested zero-limit-polynomial sentence and inline math repair, both made. This is same-team same-model review, not external audit.",
+    "outside_model": false,
+    "human_peer_review": false,
+    "lean": false,
+    "interval_target_spectrum": false,
+    "full_Wilson_Gibbs": false
+  },
+  "public_research_refresh": "Parent root handles current all-three-lab/community methodological refresh; this child records only its actual SciSpace discovery and original mathematical proof retrieval. No separate lab searches claimed."
+}

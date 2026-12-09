@@ -1,0 +1,20 @@
+{
+  "date": "2026-12-09",
+  "agent": "/root/dressed_vacuum40",
+  "parent": "/root",
+  "initial_local_head": "22df1319d068a766aaba15e5e0357a74a13317a3",
+  "fresh_live_intake_and_working_head": "e1a424c19cc205fcf4473c560eec08178b52f046",
+  "mutation_scope": "Only additive files in this dressed_vacuum directory; no git or external writes by this child.",
+  "program_executed": "OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 python -u checks.py > EXECUTION.log 2> EXECUTION.stderr",
+  "exit_code": 0,
+  "stderr_empty": true,
+  "retained_event_ids": ["DV1", "DV2"],
+  "retained_count": 2,
+  "attempt_goal": 5,
+  "shortfall": 3,
+  "analytic_status": "PROVED-DRAFT, using inherited full-operator fixed-graph drafts",
+  "numerical_status": "NUMERICAL-DIAGNOSTIC for all floating finite-cutoff and product results; exact rational Racah subchecks listed separately",
+  "review": "Same-team parent cold read documented in REVIEW.md; no external review or Lean",
+  "target4D_mass_gap": "OPEN",
+  "remaining_limit": "No beta0(L) bound or joint beta~logL control; no physical infinite-volume or continuum result"
+}

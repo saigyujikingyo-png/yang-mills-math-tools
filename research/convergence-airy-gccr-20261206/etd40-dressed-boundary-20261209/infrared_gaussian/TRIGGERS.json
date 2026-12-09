@@ -1,0 +1,46 @@
+{
+  "base_requested": "e1a424c19cc205fcf4473c560eec08178b52f046",
+  "parent": "P1-ACTUAL-THERMAL-BOUNDARY-DRESSED-GLUING",
+  "events": [
+    {
+      "id": "IG1",
+      "trigger_utc": "2026-12-09T01:52:31.977953+00:00",
+      "failed_estimate": "Thermal boundary-charge admission or even matching every one-side Gaussian reduced state has no proved aggregate Perron-relative Rayleigh reserve when the number of boundary modes diverges.",
+      "failure_type": "Missing coherent cross-boundary covariance/relative phase; accumulated mode error.",
+      "law": "Full finite positive coupled Gaussian oscillator Hamiltonian, all real modes, true Perron normalization; no comparison to Wilson asserted.",
+      "plan": "Read primary Gaussian Schmidt decomposition/fidelity proof; compute full-state overlap and fixed-physical-time Rayleigh, including a massive equal-marginal countercontrol and exact coherent joint trial.",
+      "status": "REATTACK_IN_PROGRESS",
+      "source": "Botero and Reznik, arXiv:quant-ph/0209026v4, section II pp.2-3, full theorem-1 proof; primary PDF opened 2026-12-09",
+      "reading_scope": "Read Williamson/Schmidt proof equations (2)-(12); will directly rederive real-positive wavefunction special case by whitening/SVD and Mehler, not assume arbitrary local transformations are spatially local."
+    },
+    {
+      "id": "IG2",
+      "trigger_utc": "2026-12-09T01:54:06.178969+00:00",
+      "failed_estimate": "Finite lattice-layer joint boundary dressing has no cutoff-uniform full-mode Rayleigh reserve; knowing required covariance without a construction risks assuming the vacuum.",
+      "failure_type": "Physical thickness shrinks with a, so aggregate UV preparation error may diverge even for a massive exact Gaussian field.",
+      "law": "All-mode nearest-time lattice Gaussian transfer with its exact Hermite width, true Perron root and integer physical times; massive case keeps zero momentum.",
+      "plan": "Retrieve extension/Dirichlet-to-Neumann proof; construct normalized actual integrated finite-slab state, compute exact full-spectrum Rayleigh and continuum/volume depth scaling.",
+      "status": "REATTACK_IN_PROGRESS",
+      "source": "Caffarelli and Silvestre, arXiv:math/0608640v2, sections1 and3.2 pp.1,5-6, complete Fourier/energy proof read 2026-12-09",
+      "reading_scope": "Read square-root DtN positivity argument and Fourier minimizer proof, not importing nonlinear regularity statements. Finite-slab and exact lattice Gaussian formulas derived here."
+    },
+    {
+      "id": "IG3",
+      "trigger_utc": "2026-12-09T01:56:15.552219+00:00",
+      "failed_estimate": "Finite Euclidean integration gives a nonlocal boundary kernel; it does not justify replacing that kernel by fixed-range local precision or treating a finite-depth spatial circuit as equivalent.",
+      "failure_type": "Local Hamiltonian matrix does not imply a local square-root vacuum matrix; shrinking physical range may have extensive relative covariance error.",
+      "law": "Complete periodic massive Gaussian lattice, all Fourier modes and original kinetic/magnetic Gaussian factors.",
+      "plan": "Retrieve primary harmonic-system correlation/locality proof; derive exact fixed-range precision obstruction and separate real-space covariance/circuit restriction.",
+      "status": "TRIGGERED"
+    },
+    {
+      "id": "IG4",
+      "trigger_utc": "2026-12-09T01:56:29.651321+00:00",
+      "failed_estimate": "A radiative Maxwell comparator with removed k=0 modes cannot certify full physical-space behavior; a noncompact zero mode has no normalizable vacuum.",
+      "failure_type": "Missing harmonic toron and electric/magnetic flux sectors in the comparison law.",
+      "law": "Continuum free compact U(1) Maxwell on spatial cubic T^3 with zero theta angle, oscillator photons plus all electric/magnetic fluxes; explicitly not compact lattice Wilson.",
+      "plan": "Retrieve primary abelian gauge partition/Hodge proof; construct complete spectrum and actual toron-integrated preparation, identify full fixed-time gap and spatial-extension dependence.",
+      "status": "TRIGGERED"
+    }
+  ]
+}

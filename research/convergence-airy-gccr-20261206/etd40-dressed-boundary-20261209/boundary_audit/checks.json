@@ -1,0 +1,762 @@
+{
+  "scope": "BA1/BA2/BA3 finite Haar and actual continuous one-face controls; no 4D Gibbs, interval core, Lean or continuum claim",
+  "versions": {
+    "python": "3.12.16",
+    "numpy": "2.3.5",
+    "scipy": "1.17.0"
+  },
+  "exact_inverse_deficit": {
+    "status": "EXACT-FINITE-CERTIFICATE for the rational integral identity only",
+    "exact_entries": 625,
+    "matrix_formula": "2*(min(n,m)+1)",
+    "spectral_status": "NUMERICAL-DIAGNOSTIC",
+    "spectral": [
+      {
+        "J": 0,
+        "exact_character_top_formula": 2.0000000000000004,
+        "numerical_top": 2.0,
+        "BA1_envelope": 2.1346359991057637,
+        "envelope_ratio": 1.0673179995528819
+      },
+      {
+        "J": 1,
+        "exact_character_top_formula": 5.236067977499791,
+        "numerical_top": 5.23606797749979,
+        "BA1_envelope": 6.241713526012997,
+        "envelope_ratio": 1.1920612094485068
+      },
+      {
+        "J": 2,
+        "exact_character_top_formula": 10.097834679044613,
+        "numerical_top": 10.097834679044606,
+        "BA1_envelope": 12.399643137957062,
+        "envelope_ratio": 1.2279506975578887
+      },
+      {
+        "J": 4,
+        "exact_character_top_formula": 24.687075039354102,
+        "numerical_top": 24.687075039354113,
+        "BA1_envelope": 30.872060895368453,
+        "envelope_ratio": 1.2505353852635333
+      },
+      {
+        "J": 8,
+        "exact_character_top_formula": 73.32078933404844,
+        "numerical_top": 73.32078933404873,
+        "BA1_envelope": 92.44577534129645,
+        "envelope_ratio": 1.2608398815800317
+      },
+      {
+        "J": 16,
+        "exact_character_top_formula": 248.40363375203438,
+        "numerical_top": 248.40363375203202,
+        "BA1_envelope": 314.1106365026061,
+        "envelope_ratio": 1.2645170755278317
+      },
+      {
+        "J": 32,
+        "exact_character_top_formula": 909.8282717310477,
+        "numerical_top": 909.828271731006,
+        "BA1_envelope": 1151.5110293032621,
+        "envelope_ratio": 1.2656355766044063
+      },
+      {
+        "J": 64,
+        "exact_character_top_formula": 3477.7123364316703,
+        "numerical_top": 3477.712336431744,
+        "BA1_envelope": 4402.594846204491,
+        "envelope_ratio": 1.2659456620617762
+      }
+    ]
+  },
+  "geometric_constants": {
+    "status": "NUMERICAL-DIAGNOSTIC",
+    "coefficients": [
+      {
+        "b": 1,
+        "joint_coefficient": 2.1346359991057633,
+        "universal_envelope": 9.109212634179562
+      },
+      {
+        "b": 2,
+        "joint_coefficient": 1.4202480846149885,
+        "universal_envelope": 9.109212634179562
+      },
+      {
+        "b": 3,
+        "joint_coefficient": 1.3769693121706124,
+        "universal_envelope": 9.109212634179562
+      },
+      {
+        "b": 4,
+        "joint_coefficient": 1.3792591136248535,
+        "universal_envelope": 9.109212634179562
+      },
+      {
+        "b": 8,
+        "joint_coefficient": 1.4195276029241524,
+        "universal_envelope": 9.109212634179562
+      },
+      {
+        "b": 16,
+        "joint_coefficient": 1.465100308328787,
+        "universal_envelope": 9.109212634179562
+      },
+      {
+        "b": 32,
+        "joint_coefficient": 1.5001348452427603,
+        "universal_envelope": 9.109212634179562
+      },
+      {
+        "b": 64,
+        "joint_coefficient": 1.523674204595006,
+        "universal_envelope": 9.109212634179562
+      },
+      {
+        "b": 128,
+        "joint_coefficient": 1.5384100907058718,
+        "universal_envelope": 9.109212634179562
+      },
+      {
+        "b": 1024,
+        "joint_coefficient": 1.5553054368191488,
+        "universal_envelope": 9.109212634179562
+      }
+    ],
+    "caps": [
+      {
+        "delta": 0.001,
+        "haar_cap": 1.8977487186700705e-05,
+        "envelope": 1.8980334491124724e-05,
+        "reported_quadrature_error": 1.7787691892340307e-18
+      },
+      {
+        "delta": 0.01,
+        "haar_cap": 0.0005993097557010024,
+        "envelope": 0.0006002108774380708,
+        "reported_quadrature_error": 5.62158826433734e-16
+      },
+      {
+        "delta": 0.1,
+        "haar_cap": 0.01869303673424933,
+        "envelope": 0.018980334491124726,
+        "reported_quadrature_error": 2.6711272083090876e-14
+      },
+      {
+        "delta": 0.5,
+        "haar_cap": 0.19550110947788535,
+        "envelope": 0.21220659078919382,
+        "reported_quadrature_error": 2.1704983308211173e-16
+      },
+      {
+        "delta": 1,
+        "haar_cap": 0.49999999999999994,
+        "envelope": 0.6002108774380708,
+        "reported_quadrature_error": 2.275957200481571e-15
+      },
+      {
+        "delta": 1.5,
+        "haar_cap": 0.804498890522115,
+        "envelope": 1.1026577908435842,
+        "reported_quadrature_error": 2.7755575615628914e-15
+      },
+      {
+        "delta": 2,
+        "haar_cap": 1.0,
+        "envelope": 1.6976527263135506,
+        "reported_quadrature_error": 1.4765966227514582e-14
+      }
+    ]
+  },
+  "sharp_harmonic_blocks": {
+    "exact_status": "EXACT-FINITE-CERTIFICATE for rational squared coefficients only",
+    "exact_angular_coefficients": 2145,
+    "quadrature_status": "NUMERICAL-DIAGNOSTIC",
+    "normalized_radial_quadratures": 66,
+    "maximum_quadrature_error": 9.536815781530095e-14,
+    "complete_angular_vector_identity": [
+      {
+        "cutoff": 1,
+        "error": 2.498001805406602e-16
+      },
+      {
+        "cutoff": 2,
+        "error": 4.440892098500626e-16
+      },
+      {
+        "cutoff": 3,
+        "error": 2.220446049250313e-16
+      },
+      {
+        "cutoff": 5,
+        "error": 1.1102230246251565e-16
+      },
+      {
+        "cutoff": 8,
+        "error": 0.0
+      }
+    ]
+  },
+  "one_face": {
+    "status": "NUMERICAL-DIAGNOSTIC",
+    "cases": [
+      {
+        "beta": 4.0,
+        "cutoff": 34,
+        "lambda0_floating": 0.12123089739352748,
+        "second_ratio": 0.039116869122059625,
+        "theta": 0.02,
+        "window_dimension": 2,
+        "window_deficit_norm": 1.16138636182006,
+        "positive_omitted_A_spectrum_bound_floating": 1.977022284421538e-127,
+        "omitted_bound_relative_to_core_top": 1.6307907694553543e-126,
+        "window_overlap": [
+          {
+            "J": 0,
+            "actual_cutoff_window_overlap": 0.9734352827732602,
+            "BA1_bound_from_actual_curvature": 1.0
+          },
+          {
+            "J": 1,
+            "actual_cutoff_window_overlap": 0.999918515221102,
+            "BA1_bound_from_actual_curvature": 1.0
+          },
+          {
+            "J": 2,
+            "actual_cutoff_window_overlap": 0.9999998834417833,
+            "BA1_bound_from_actual_curvature": 1.0
+          }
+        ],
+        "entanglement": [
+          {
+            "state_id": 0,
+            "source": "vacuum",
+            "actual_deficit": 0.506137356519436,
+            "entropy": 1.027778409071863,
+            "representation_entropy": 0.3884592918977026,
+            "shannon_entropy": 0.6393191171741602,
+            "BA2_lower_from_actual_deficit": 0.0,
+            "BA3_charge_profile": 0.506137356519436,
+            "BA3_charge_alignment": 0.0,
+            "BA3_maximum_charge_probability": 0.7275658230852983,
+            "BA3_atom_bound_from_actual_deficit": 1.0,
+            "BA3_smooth_phase_deficit": 0.5549983549420154,
+            "BA3_smooth_phase_upper_bound": 1.1341966753474624,
+            "fidelity": [
+              {
+                "rank": 1,
+                "exact_finite_core_best_fidelity": 0.7275658230852983,
+                "BA2_bound_from_actual_deficit": 1.0
+              },
+              {
+                "rank": 2,
+                "exact_finite_core_best_fidelity": 0.7923773075771317,
+                "BA2_bound_from_actual_deficit": 1.0
+              },
+              {
+                "rank": 4,
+                "exact_finite_core_best_fidelity": 0.9220002765607985,
+                "BA2_bound_from_actual_deficit": 1.0
+              },
+              {
+                "rank": 16,
+                "exact_finite_core_best_fidelity": 0.9998625613970463,
+                "BA2_bound_from_actual_deficit": 1.0
+              },
+              {
+                "rank": 64,
+                "exact_finite_core_best_fidelity": 0.9999999993927094,
+                "BA2_bound_from_actual_deficit": 1.0
+              },
+              {
+                "rank": 256,
+                "exact_finite_core_best_fidelity": 0.9999999999999997,
+                "BA2_bound_from_actual_deficit": 1.0
+              },
+              {
+                "rank": 1024,
+                "exact_finite_core_best_fidelity": 0.9999999999999997,
+                "BA2_bound_from_actual_deficit": 1.0
+              }
+            ]
+          },
+          {
+            "state_id": 1,
+            "source": "complex two-mode interference",
+            "actual_deficit": 0.739327820519326,
+            "entropy": 1.8073907189133211,
+            "representation_entropy": 0.8135919380938177,
+            "shannon_entropy": 0.9937987808195036,
+            "BA2_lower_from_actual_deficit": 0.0,
+            "BA3_charge_profile": 0.3261971016768711,
+            "BA3_charge_alignment": 0.4131307188424549,
+            "BA3_maximum_charge_probability": 0.48671764138663,
+            "BA3_atom_bound_from_actual_deficit": 1.0,
+            "BA3_smooth_phase_deficit": 0.5343157572312724,
+            "BA3_smooth_phase_upper_bound": 1.4723277467197022,
+            "fidelity": [
+              {
+                "rank": 1,
+                "exact_finite_core_best_fidelity": 0.48671764138663,
+                "BA2_bound_from_actual_deficit": 1.0
+              },
+              {
+                "rank": 2,
+                "exact_finite_core_best_fidelity": 0.5843375909824252,
+                "BA2_bound_from_actual_deficit": 1.0
+              },
+              {
+                "rank": 4,
+                "exact_finite_core_best_fidelity": 0.7795774901740156,
+                "BA2_bound_from_actual_deficit": 1.0
+              },
+              {
+                "rank": 16,
+                "exact_finite_core_best_fidelity": 0.996296548353098,
+                "BA2_bound_from_actual_deficit": 1.0
+              },
+              {
+                "rank": 64,
+                "exact_finite_core_best_fidelity": 0.999999941412126,
+                "BA2_bound_from_actual_deficit": 1.0
+              },
+              {
+                "rank": 256,
+                "exact_finite_core_best_fidelity": 0.9999999999999997,
+                "BA2_bound_from_actual_deficit": 1.0
+              },
+              {
+                "rank": 1024,
+                "exact_finite_core_best_fidelity": 0.9999999999999997,
+                "BA2_bound_from_actual_deficit": 1.0
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "beta": 16.0,
+        "cutoff": 58,
+        "lambda0_floating": 0.0801104859575185,
+        "second_ratio": 0.03118839881657895,
+        "theta": 0.02,
+        "window_dimension": 2,
+        "window_deficit_norm": 0.34414390836146785,
+        "positive_omitted_A_spectrum_bound_floating": 1.3189777512024583e-133,
+        "omitted_bound_relative_to_core_top": 1.6464483212620807e-132,
+        "window_overlap": [
+          {
+            "J": 0,
+            "actual_cutoff_window_overlap": 0.3180640246041225,
+            "BA1_bound_from_actual_curvature": 0.7346219756613444
+          },
+          {
+            "J": 1,
+            "actual_cutoff_window_overlap": 0.7781303066661789,
+            "BA1_bound_from_actual_curvature": 1.0
+          },
+          {
+            "J": 2,
+            "actual_cutoff_window_overlap": 0.9637334613634375,
+            "BA1_bound_from_actual_curvature": 1.0
+          },
+          {
+            "J": 4,
+            "actual_cutoff_window_overlap": 0.9997248736051731,
+            "BA1_bound_from_actual_curvature": 1.0
+          }
+        ],
+        "entanglement": [
+          {
+            "state_id": 0,
+            "source": "vacuum",
+            "actual_deficit": 0.131119298154843,
+            "entropy": 3.2452449821881117,
+            "representation_entropy": 1.752082423916225,
+            "shannon_entropy": 1.493162558271887,
+            "BA2_lower_from_actual_deficit": 0.27335155733126437,
+            "BA3_charge_profile": 0.13111929815484297,
+            "BA3_charge_alignment": 0.0,
+            "BA3_maximum_charge_probability": 0.3382040026154311,
+            "BA3_atom_bound_from_actual_deficit": 0.5120923708762766,
+            "BA3_smooth_phase_deficit": 0.14988854472506866,
+            "BA3_smooth_phase_upper_bound": 0.29039239087391205,
+            "fidelity": [
+              {
+                "rank": 1,
+                "exact_finite_core_best_fidelity": 0.1463624872507754,
+                "BA2_bound_from_actual_deficit": 1.0
+              },
+              {
+                "rank": 2,
+                "exact_finite_core_best_fidelity": 0.23091348790463317,
+                "BA2_bound_from_actual_deficit": 1.0
+              },
+              {
+                "rank": 4,
+                "exact_finite_core_best_fidelity": 0.40001548921234875,
+                "BA2_bound_from_actual_deficit": 1.0
+              },
+              {
+                "rank": 16,
+                "exact_finite_core_best_fidelity": 0.8092614384957639,
+                "BA2_bound_from_actual_deficit": 1.0
+              },
+              {
+                "rank": 64,
+                "exact_finite_core_best_fidelity": 0.9916272225334265,
+                "BA2_bound_from_actual_deficit": 1.0
+              },
+              {
+                "rank": 256,
+                "exact_finite_core_best_fidelity": 0.9999970098731241,
+                "BA2_bound_from_actual_deficit": 1.0
+              },
+              {
+                "rank": 1024,
+                "exact_finite_core_best_fidelity": 0.9999999999999996,
+                "BA2_bound_from_actual_deficit": 1.0
+              }
+            ]
+          },
+          {
+            "state_id": 1,
+            "source": "complex two-mode interference",
+            "actual_deficit": 0.21250835647581967,
+            "entropy": 3.9227531531231845,
+            "representation_entropy": 2.0846034876741815,
+            "shannon_entropy": 1.838149665449003,
+            "BA2_lower_from_actual_deficit": 0.0,
+            "BA3_charge_profile": 0.10962650487705732,
+            "BA3_charge_alignment": 0.10288185159876245,
+            "BA3_maximum_charge_probability": 0.23652242696163822,
+            "BA3_atom_bound_from_actual_deficit": 0.6519330586430169,
+            "BA3_smooth_phase_deficit": 0.15794727106039702,
+            "BA3_smooth_phase_upper_bound": 0.4067416211365738,
+            "fidelity": [
+              {
+                "rank": 1,
+                "exact_finite_core_best_fidelity": 0.1590320123020612,
+                "BA2_bound_from_actual_deficit": 1.0
+              },
+              {
+                "rank": 2,
+                "exact_finite_core_best_fidelity": 0.21816261904247075,
+                "BA2_bound_from_actual_deficit": 1.0
+              },
+              {
+                "rank": 4,
+                "exact_finite_core_best_fidelity": 0.3364238325232899,
+                "BA2_bound_from_actual_deficit": 1.0
+              },
+              {
+                "rank": 16,
+                "exact_finite_core_best_fidelity": 0.5725750997143797,
+                "BA2_bound_from_actual_deficit": 1.0
+              },
+              {
+                "rank": 64,
+                "exact_finite_core_best_fidelity": 0.9130957471976675,
+                "BA2_bound_from_actual_deficit": 1.0
+              },
+              {
+                "rank": 256,
+                "exact_finite_core_best_fidelity": 0.999832350607739,
+                "BA2_bound_from_actual_deficit": 1.0
+              },
+              {
+                "rank": 1024,
+                "exact_finite_core_best_fidelity": 0.9999999999997854,
+                "BA2_bound_from_actual_deficit": 1.0
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "beta": 64.0,
+        "cutoff": 106,
+        "lambda0_floating": 0.0731792514408785,
+        "second_ratio": 0.02984078280912427,
+        "theta": 0.02,
+        "window_dimension": 2,
+        "window_deficit_norm": 0.08913854355040904,
+        "positive_omitted_A_spectrum_bound_floating": 2.9320889423042007e-137,
+        "omitted_bound_relative_to_core_top": 4.0067216930649186e-136,
+        "window_overlap": [
+          {
+            "J": 0,
+            "actual_cutoff_window_overlap": 0.04901416368102411,
+            "BA1_bound_from_actual_curvature": 0.19027834397056004
+          },
+          {
+            "J": 1,
+            "actual_cutoff_window_overlap": 0.2028133404998915,
+            "BA1_bound_from_actual_curvature": 0.5563772529676867
+          },
+          {
+            "J": 2,
+            "actual_cutoff_window_overlap": 0.43262689072900773,
+            "BA1_bound_from_actual_curvature": 1.0
+          },
+          {
+            "J": 8,
+            "actual_cutoff_window_overlap": 0.9969134951137782,
+            "BA1_bound_from_actual_curvature": 1.0
+          }
+        ],
+        "entanglement": [
+          {
+            "state_id": 0,
+            "source": "vacuum",
+            "actual_deficit": 0.0330538407451422,
+            "entropy": 5.355071297305109,
+            "representation_entropy": 3.150051313415439,
+            "shannon_entropy": 2.2050199838896707,
+            "BA2_lower_from_actual_deficit": 1.651321369372845,
+            "BA3_charge_profile": 0.033053840745142185,
+            "BA3_charge_alignment": 0.0,
+            "BA3_maximum_charge_probability": 0.17403689950266174,
+            "BA3_atom_bound_from_actual_deficit": 0.25711414097689067,
+            "BA3_smooth_phase_deficit": 0.03763578886771651,
+            "BA3_smooth_phase_upper_bound": 0.07300560836725352,
+            "fidelity": [
+              {
+                "rank": 1,
+                "exact_finite_core_best_fidelity": 0.02028050274618581,
+                "BA2_bound_from_actual_deficit": 1.0
+              },
+              {
+                "rank": 2,
+                "exact_finite_core_best_fidelity": 0.038022764896654765,
+                "BA2_bound_from_actual_deficit": 1.0
+              },
+              {
+                "rank": 4,
+                "exact_finite_core_best_fidelity": 0.07350728919759267,
+                "BA2_bound_from_actual_deficit": 1.0
+              },
+              {
+                "rank": 16,
+                "exact_finite_core_best_fidelity": 0.23982402609574655,
+                "BA2_bound_from_actual_deficit": 1.0
+              },
+              {
+                "rank": 64,
+                "exact_finite_core_best_fidelity": 0.5977729828805889,
+                "BA2_bound_from_actual_deficit": 1.0
+              },
+              {
+                "rank": 256,
+                "exact_finite_core_best_fidelity": 0.9386742802177427,
+                "BA2_bound_from_actual_deficit": 1.0
+              },
+              {
+                "rank": 1024,
+                "exact_finite_core_best_fidelity": 0.9997044065424386,
+                "BA2_bound_from_actual_deficit": 1.0
+              }
+            ]
+          },
+          {
+            "state_id": 1,
+            "source": "complex two-mode interference",
+            "actual_deficit": 0.05470938706074906,
+            "entropy": 6.036690509536518,
+            "representation_entropy": 3.482816717097362,
+            "shannon_entropy": 2.553873792439156,
+            "BA2_lower_from_actual_deficit": 1.1474238344687584,
+            "BA3_charge_profile": 0.02830798844149687,
+            "BA3_charge_alignment": 0.02640139861925218,
+            "BA3_maximum_charge_probability": 0.11759618501624569,
+            "BA3_atom_bound_from_actual_deficit": 0.3307850875137785,
+            "BA3_smooth_phase_deficit": 0.04182719274336636,
+            "BA3_smooth_phase_upper_bound": 0.10387002299997136,
+            "fidelity": [
+              {
+                "rank": 1,
+                "exact_finite_core_best_fidelity": 0.024507081840512056,
+                "BA2_bound_from_actual_deficit": 1.0
+              },
+              {
+                "rank": 2,
+                "exact_finite_core_best_fidelity": 0.04374259720689991,
+                "BA2_bound_from_actual_deficit": 1.0
+              },
+              {
+                "rank": 4,
+                "exact_finite_core_best_fidelity": 0.0822136279396756,
+                "BA2_bound_from_actual_deficit": 1.0
+              },
+              {
+                "rank": 16,
+                "exact_finite_core_best_fidelity": 0.23163593127837076,
+                "BA2_bound_from_actual_deficit": 1.0
+              },
+              {
+                "rank": 64,
+                "exact_finite_core_best_fidelity": 0.4495681635742915,
+                "BA2_bound_from_actual_deficit": 1.0
+              },
+              {
+                "rank": 256,
+                "exact_finite_core_best_fidelity": 0.7303073271699551,
+                "BA2_bound_from_actual_deficit": 1.0
+              },
+              {
+                "rank": 1024,
+                "exact_finite_core_best_fidelity": 0.991827107212109,
+                "BA2_bound_from_actual_deficit": 1.0
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "beta": 256.0,
+        "cutoff": 202,
+        "lambda0_floating": 0.07158705869295086,
+        "second_ratio": 0.029536229292209944,
+        "theta": 0.02,
+        "window_dimension": 2,
+        "window_deficit_norm": 0.02248005897697858,
+        "positive_omitted_A_spectrum_bound_floating": 8.714363759227693e-136,
+        "omitted_bound_relative_to_core_top": 1.2173099325962097e-134,
+        "window_overlap": [
+          {
+            "J": 0,
+            "actual_cutoff_window_overlap": 0.006443868745528412,
+            "BA1_bound_from_actual_curvature": 0.047986743154279164
+          },
+          {
+            "J": 1,
+            "actual_cutoff_window_overlap": 0.030720217163671404,
+            "BA1_bound_from_actual_curvature": 0.14031408818217708
+          },
+          {
+            "J": 2,
+            "actual_cutoff_window_overlap": 0.08013409326178336,
+            "BA1_bound_from_actual_curvature": 0.2787447090347625
+          },
+          {
+            "J": 4,
+            "actual_cutoff_window_overlap": 0.25577722027272687,
+            "BA1_bound_from_actual_curvature": 0.6940057496687569
+          },
+          {
+            "J": 16,
+            "actual_cutoff_window_overlap": 0.9919960156094427,
+            "BA1_bound_from_actual_curvature": 1.0
+          }
+        ],
+        "entanglement": [
+          {
+            "state_id": 0,
+            "source": "vacuum",
+            "actual_deficit": 0.008280666017583415,
+            "entropy": 7.441836941076423,
+            "representation_entropy": 4.540393436034057,
+            "shannon_entropy": 2.9014435050423666,
+            "BA2_lower_from_actual_deficit": 3.0355357369906217,
+            "BA3_charge_profile": 0.0082806660175834,
+            "BA3_charge_alignment": 0.0,
+            "BA3_maximum_charge_probability": 0.0868684185878843,
+            "BA3_atom_bound_from_actual_deficit": 0.12869083897141564,
+            "BA3_smooth_phase_deficit": 0.009364429010717615,
+            "BA3_smooth_phase_upper_bound": 0.018276968453296894,
+            "fidelity": [
+              {
+                "rank": 1,
+                "exact_finite_core_best_fidelity": 0.002599258928179891,
+                "BA2_bound_from_actual_deficit": 0.5318076009641881
+              },
+              {
+                "rank": 2,
+                "exact_finite_core_best_fidelity": 0.005113599605383714,
+                "BA2_bound_from_actual_deficit": 0.7520895218566539
+              },
+              {
+                "rank": 4,
+                "exact_finite_core_best_fidelity": 0.01014228095979136,
+                "BA2_bound_from_actual_deficit": 1.0
+              },
+              {
+                "rank": 16,
+                "exact_finite_core_best_fidelity": 0.03847005434849107,
+                "BA2_bound_from_actual_deficit": 1.0
+              },
+              {
+                "rank": 64,
+                "exact_finite_core_best_fidelity": 0.13498789612042575,
+                "BA2_bound_from_actual_deficit": 1.0
+              },
+              {
+                "rank": 256,
+                "exact_finite_core_best_fidelity": 0.3960442815917198,
+                "BA2_bound_from_actual_deficit": 1.0
+              },
+              {
+                "rank": 1024,
+                "exact_finite_core_best_fidelity": 0.8033708155701532,
+                "BA2_bound_from_actual_deficit": 1.0
+              }
+            ]
+          },
+          {
+            "state_id": 1,
+            "source": "complex two-mode interference",
+            "actual_deficit": 0.013777285313099385,
+            "entropy": 8.124190669715208,
+            "representation_entropy": 4.8735486237847825,
+            "shannon_entropy": 3.2506420459304257,
+            "BA2_lower_from_actual_deficit": 2.526437894833195,
+            "BA3_charge_profile": 0.007140719469556462,
+            "BA3_charge_alignment": 0.006636565843542928,
+            "BA3_maximum_charge_probability": 0.060324355326331236,
+            "BA3_atom_bound_from_actual_deficit": 0.16599569460139252,
+            "BA3_smooth_phase_deficit": 0.010676520328737274,
+            "BA3_smooth_phase_upper_bound": 0.026105141225686412,
+            "fidelity": [
+              {
+                "rank": 1,
+                "exact_finite_core_best_fidelity": 0.003221934372764205,
+                "BA2_bound_from_actual_deficit": 0.68596780331783
+              },
+              {
+                "rank": 2,
+                "exact_finite_core_best_fidelity": 0.006256556247061855,
+                "BA2_bound_from_actual_deficit": 0.970104970803355
+              },
+              {
+                "rank": 4,
+                "exact_finite_core_best_fidelity": 0.012325799995657156,
+                "BA2_bound_from_actual_deficit": 1.0
+              },
+              {
+                "rank": 16,
+                "exact_finite_core_best_fidelity": 0.04484358158021127,
+                "BA2_bound_from_actual_deficit": 1.0
+              },
+              {
+                "rank": 64,
+                "exact_finite_core_best_fidelity": 0.14238575992318633,
+                "BA2_bound_from_actual_deficit": 1.0
+              },
+              {
+                "rank": 256,
+                "exact_finite_core_best_fidelity": 0.3391568191487444,
+                "BA2_bound_from_actual_deficit": 1.0
+              },
+              {
+                "rank": 1024,
+                "exact_finite_core_best_fidelity": 0.5645753962621911,
+                "BA2_bound_from_actual_deficit": 1.0
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "passed": true
+}

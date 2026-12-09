@@ -1,0 +1,126 @@
+{
+  "round": "ETD40-COHERENT-BOUNDARY-DRESSED-VACUUM",
+  "python": "3.12.16",
+  "scope": "Same-team frozen fresh-directory replay; not an outside model, Lean, interval spectrum or four-dimensional Wilson Gibbs run.",
+  "float_comparison": {
+    "absolute_tolerance": 1e-11,
+    "relative_tolerance": 1e-09
+  },
+  "records": [
+    {
+      "label": "root_phase",
+      "script": "check_phase_obstruction.py",
+      "script_sha256": "e2ff98957470424d25b7d03dacadc725339fbe8de3279f3742475e216348004a",
+      "frozen_bytes_unchanged": true,
+      "command": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+        "-u",
+        "frozen-replay/root_phase/check_phase_obstruction.py"
+      ],
+      "environment_overrides": {
+        "OPENBLAS_NUM_THREADS": "1",
+        "OMP_NUM_THREADS": "1",
+        "MKL_NUM_THREADS": "1",
+        "PYTHONHASHSEED": "0"
+      },
+      "exit_code": 0,
+      "elapsed_seconds": 2.124603052998282,
+      "author_result": "phase-check-results.json",
+      "author_result_sha256": "b6f659b4e6c8073dfe98884be8112b535b6ec37879d9bfd365e75ac9c24dd667",
+      "replay_result": "frozen-replay/root_phase/phase-check-results.json",
+      "replay_result_sha256": "b6f659b4e6c8073dfe98884be8112b535b6ec37879d9bfd365e75ac9c24dd667",
+      "stderr_bytes": 0,
+      "result_bytes_identical": true,
+      "ignored_nondeterministic_json_paths": [],
+      "comparison_differences": [],
+      "status": "PASS"
+    },
+    {
+      "label": "boundary",
+      "script": "boundary_audit/checks.py",
+      "script_sha256": "ca5f96fb13c1306c80080f551c503f4887c2dd2f84072fd6be9e723e6e69e050",
+      "frozen_bytes_unchanged": true,
+      "command": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+        "-u",
+        "frozen-replay/boundary/checks.py"
+      ],
+      "environment_overrides": {
+        "OPENBLAS_NUM_THREADS": "1",
+        "OMP_NUM_THREADS": "1",
+        "MKL_NUM_THREADS": "1",
+        "PYTHONHASHSEED": "0"
+      },
+      "exit_code": 0,
+      "elapsed_seconds": 1.0693586130000767,
+      "author_result": "boundary_audit/checks.json",
+      "author_result_sha256": "7b6147e7630f7de05e728e164ae9c738df7f275aa81351f2a0d59b1e36c8ea60",
+      "replay_result": "frozen-replay/boundary/checks.json",
+      "replay_result_sha256": "7b6147e7630f7de05e728e164ae9c738df7f275aa81351f2a0d59b1e36c8ea60",
+      "stderr_bytes": 0,
+      "result_bytes_identical": true,
+      "ignored_nondeterministic_json_paths": [],
+      "comparison_differences": [],
+      "status": "PASS"
+    },
+    {
+      "label": "dressed",
+      "script": "dressed_vacuum/checks.py",
+      "script_sha256": "b9d887c439345668c3d82f11e365cda2ddc83c7b07df122e60040493314b36ad",
+      "frozen_bytes_unchanged": true,
+      "command": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+        "-u",
+        "frozen-replay/dressed/checks.py"
+      ],
+      "environment_overrides": {
+        "OPENBLAS_NUM_THREADS": "1",
+        "OMP_NUM_THREADS": "1",
+        "MKL_NUM_THREADS": "1",
+        "PYTHONHASHSEED": "0"
+      },
+      "exit_code": 0,
+      "elapsed_seconds": 1.7268240379999042,
+      "author_result": "dressed_vacuum/CHECKS.json",
+      "author_result_sha256": "4ba5ef6cfc93a03721a4b22b3bc0048ef9d9e5cdf2905d75386fbf5186b82813",
+      "replay_result": "frozen-replay/dressed/CHECKS.json",
+      "replay_result_sha256": "1121e8f620d4a0a94c966f2651a152d1a9163d8f1ecb8460c11b198a27620b2a",
+      "stderr_bytes": 0,
+      "result_bytes_identical": false,
+      "ignored_nondeterministic_json_paths": [
+        "root.seconds"
+      ],
+      "comparison_differences": [],
+      "status": "PASS"
+    },
+    {
+      "label": "gaussian",
+      "script": "infrared_gaussian/checks.py",
+      "script_sha256": "f1328d290e7b29135b9fe95d3fab90dcbb31b1483077f822e8fcf031303d8f21",
+      "frozen_bytes_unchanged": true,
+      "command": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+        "-u",
+        "frozen-replay/gaussian/checks.py"
+      ],
+      "environment_overrides": {
+        "OPENBLAS_NUM_THREADS": "1",
+        "OMP_NUM_THREADS": "1",
+        "MKL_NUM_THREADS": "1",
+        "PYTHONHASHSEED": "0"
+      },
+      "exit_code": 0,
+      "elapsed_seconds": 1.1687840220001817,
+      "author_result": "infrared_gaussian/results.json",
+      "author_result_sha256": "f8591288422772b12eb32e77ff0248a1ac00c0b7f7d9ab3d8a4388d29c478727",
+      "replay_result": "frozen-replay/gaussian/results.json",
+      "replay_result_sha256": "f8591288422772b12eb32e77ff0248a1ac00c0b7f7d9ab3d8a4388d29c478727",
+      "stderr_bytes": 0,
+      "result_bytes_identical": true,
+      "ignored_nondeterministic_json_paths": [],
+      "comparison_differences": [],
+      "status": "PASS"
+    }
+  ],
+  "status": "PASS"
+}

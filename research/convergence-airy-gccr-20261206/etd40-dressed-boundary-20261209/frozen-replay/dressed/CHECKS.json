@@ -1,0 +1,462 @@
+{
+  "versions": {
+    "python": "3.12.16",
+    "numpy": "2.3.5",
+    "scipy": "1.17.0",
+    "sympy": "1.14.0"
+  },
+  "fusion_checks": {
+    "exact_Racah_squared_entry_checks": 117,
+    "three_interior_multiplication_commutators_max_error": 5.551115123125783e-17,
+    "scope": "exact finite fusion identities plus floating interior commutators"
+  },
+  "theta_limit": {
+    "Perron": 0.005313684495017987,
+    "full_physical_ratio": 0.0435607626104,
+    "joint_a": 0.6708203932499369,
+    "joint_cross": 0.046471111288018174,
+    "local_M_trial": {
+      "alpha": 0.5,
+      "A_Rayleigh_fraction": 0.9088708388108021,
+      "A_vacuum_overlap_squared": 0.9056692460343366,
+      "G_Rayleigh_fraction": 0.9966153769604384,
+      "G_vacuum_overlap_squared": 0.9964773952032012,
+      "G_full_deflation_upper": 0.047089299584164544
+    },
+    "scalar_near_optimal_trial": {
+      "alpha": 0.7157845613716322,
+      "A_Rayleigh_fraction": 0.9969506518399901,
+      "A_vacuum_overlap_squared": 0.9968486827604063,
+      "G_Rayleigh_fraction": 0.9999014263706969,
+      "G_vacuum_overlap_squared": 0.9998977190301289,
+      "G_full_deflation_upper": 0.043662892152968355
+    }
+  },
+  "planar_uniform_bound": {
+    "kappa": 1.6209939789535077,
+    "fidelity_squared_uniform_lower": 0.981045304412145,
+    "physical_ratio_uniform_upper": 0.10102051443364375,
+    "full_deflation_uniform_upper": 0.12034143213500607,
+    "scope": "analytic bound, floating evaluation only; \u03b2\u2192\u221e at each fixed L"
+  },
+  "planar_full_mode_products": [
+    {
+      "L": 1,
+      "dressing_steps": 1,
+      "propagation_steps": 1,
+      "cold_vacuum_fidelity_squared": 0.9987004539668456,
+      "cold_true_Rayleigh_fraction": 0.9987386688143122,
+      "cold_physical_nonvacuum_ratio": 0.029437251522859424,
+      "cold_full_deflation_upper": 0.030737312423294062,
+      "log_fidelity": -0.0013003911753806953,
+      "log_Rayleigh": -0.0012621273334088362
+    },
+    {
+      "L": 1,
+      "dressing_steps": 1,
+      "propagation_steps": 1,
+      "cold_vacuum_fidelity_squared": 0.9987004539668456,
+      "cold_true_Rayleigh_fraction": 0.9987386688143122,
+      "cold_physical_nonvacuum_ratio": 0.029437251522859424,
+      "cold_full_deflation_upper": 0.030737312423294062,
+      "log_fidelity": -0.0013003911753806953,
+      "log_Rayleigh": -0.0012621273334088362
+    },
+    {
+      "L": 1,
+      "dressing_steps": 1,
+      "propagation_steps": 1,
+      "cold_vacuum_fidelity_squared": 0.9987004539668456,
+      "cold_true_Rayleigh_fraction": 0.9987386688143122,
+      "cold_physical_nonvacuum_ratio": 0.029437251522859424,
+      "cold_full_deflation_upper": 0.030737312423294062,
+      "log_fidelity": -0.0013003911753806953,
+      "log_Rayleigh": -0.0012621273334088362
+    },
+    {
+      "L": 2,
+      "dressing_steps": 1,
+      "propagation_steps": 2,
+      "cold_vacuum_fidelity_squared": 0.9893140877800216,
+      "cold_true_Rayleigh_fraction": 0.9893558500441688,
+      "cold_physical_nonvacuum_ratio": 0.005154776142871565,
+      "cold_full_deflation_upper": 0.015955436940883156,
+      "log_fidelity": -0.010743416604727605,
+      "log_Rayleigh": -0.01070120414336138
+    },
+    {
+      "L": 2,
+      "dressing_steps": 1,
+      "propagation_steps": 2,
+      "cold_vacuum_fidelity_squared": 0.9893140877800216,
+      "cold_true_Rayleigh_fraction": 0.9893558500441688,
+      "cold_physical_nonvacuum_ratio": 0.005154776142871565,
+      "cold_full_deflation_upper": 0.015955436940883156,
+      "log_fidelity": -0.010743416604727605,
+      "log_Rayleigh": -0.01070120414336138
+    },
+    {
+      "L": 2,
+      "dressing_steps": 2,
+      "propagation_steps": 2,
+      "cold_vacuum_fidelity_squared": 0.9999577884295672,
+      "cold_true_Rayleigh_fraction": 0.9999579958562888,
+      "cold_physical_nonvacuum_ratio": 0.005154776142871565,
+      "cold_full_deflation_upper": 0.005196988417156511,
+      "log_fidelity": -4.2212461366223696e-05,
+      "log_Rayleigh": -4.200502590999559e-05
+    },
+    {
+      "L": 4,
+      "dressing_steps": 1,
+      "propagation_steps": 3,
+      "cold_vacuum_fidelity_squared": 0.9147067268359261,
+      "cold_true_Rayleigh_fraction": 0.915002171371486,
+      "cold_physical_nonvacuum_ratio": 0.006156984736632943,
+      "cold_full_deflation_upper": 0.09937146748341762,
+      "log_fidelity": -0.0891517822024123,
+      "log_Rayleigh": -0.08882884062584023
+    },
+    {
+      "L": 4,
+      "dressing_steps": 2,
+      "propagation_steps": 3,
+      "cold_vacuum_fidelity_squared": 0.9981427824038598,
+      "cold_true_Rayleigh_fraction": 0.9981532666329438,
+      "cold_physical_nonvacuum_ratio": 0.006156984736632943,
+      "cold_full_deflation_upper": 0.008017573793428276,
+      "log_fidelity": -0.0018589443630591266,
+      "log_Rayleigh": -0.0018484406814141116
+    },
+    {
+      "L": 4,
+      "dressing_steps": 3,
+      "propagation_steps": 3,
+      "cold_vacuum_fidelity_squared": 0.9999421304223859,
+      "cold_true_Rayleigh_fraction": 0.9999424810547822,
+      "cold_physical_nonvacuum_ratio": 0.006156984736632943,
+      "cold_full_deflation_upper": 0.006214855484073093,
+      "log_fidelity": -5.78712521227003e-05,
+      "log_Rayleigh": -5.7520599495708844e-05
+    },
+    {
+      "L": 8,
+      "dressing_steps": 1,
+      "propagation_steps": 5,
+      "cold_vacuum_fidelity_squared": 0.5412359419346473,
+      "cold_true_Rayleigh_fraction": 0.5421816420619159,
+      "cold_physical_nonvacuum_ratio": 0.007723876150884123,
+      "cold_full_deflation_upper": 0.8538549842607837,
+      "log_fidelity": -0.6138999733336559,
+      "log_Rayleigh": -0.6121542007314319
+    },
+    {
+      "L": 8,
+      "dressing_steps": 2,
+      "propagation_steps": 5,
+      "cold_vacuum_fidelity_squared": 0.9599752177917932,
+      "cold_true_Rayleigh_fraction": 0.9602065832783849,
+      "cold_physical_nonvacuum_ratio": 0.007723876150884123,
+      "cold_full_deflation_upper": 0.049405526606970666,
+      "log_fidelity": -0.04084780965367825,
+      "log_Rayleigh": -0.040606826755514636
+    },
+    {
+      "L": 8,
+      "dressing_steps": 5,
+      "propagation_steps": 5,
+      "cold_vacuum_fidelity_squared": 0.9999095701091485,
+      "cold_true_Rayleigh_fraction": 0.9999102617531899,
+      "cold_physical_nonvacuum_ratio": 0.007723876150884123,
+      "cold_full_deflation_upper": 0.00781430881483143,
+      "log_fidelity": -9.043397988062329e-05,
+      "log_Rayleigh": -8.974227352755278e-05
+    },
+    {
+      "L": 16,
+      "dressing_steps": 1,
+      "propagation_steps": 9,
+      "cold_vacuum_fidelity_squared": 0.03218898362512565,
+      "cold_true_Rayleigh_fraction": 0.03236034259707912,
+      "cold_physical_nonvacuum_ratio": 0.009239122933684854,
+      "cold_full_deflation_upper": 29.916506954381866,
+      "log_fidelity": -3.436131008412654,
+      "log_Rayleigh": -3.4308215997935276
+    },
+    {
+      "L": 16,
+      "dressing_steps": 4,
+      "propagation_steps": 9,
+      "cold_vacuum_fidelity_squared": 0.9716659920046669,
+      "cold_true_Rayleigh_fraction": 0.9718781669978096,
+      "cold_physical_nonvacuum_ratio": 0.009239122933684854,
+      "cold_full_deflation_upper": 0.0383909741086191,
+      "log_fidelity": -0.028743163200714742,
+      "log_Rayleigh": -0.02852482497258354
+    },
+    {
+      "L": 16,
+      "dressing_steps": 9,
+      "propagation_steps": 9,
+      "cold_vacuum_fidelity_squared": 0.9998707066292704,
+      "cold_true_Rayleigh_fraction": 0.9998718902692326,
+      "cold_physical_nonvacuum_ratio": 0.009239122933684854,
+      "cold_full_deflation_upper": 0.009368421933079378,
+      "log_fidelity": -0.00012930172983799696,
+      "log_Rayleigh": -0.00012811793751979196
+    },
+    {
+      "L": 32,
+      "dressing_steps": 1,
+      "propagation_steps": 17,
+      "cold_vacuum_fidelity_squared": 5.9009986737006894e-08,
+      "cold_true_Rayleigh_fraction": 5.961045311831007e-08,
+      "cold_physical_nonvacuum_ratio": 0.010333738743779634,
+      "cold_full_deflation_upper": 16775580.276417071,
+      "log_fidelity": -16.645559140635758,
+      "log_Rayleigh": -16.635434890362657
+    },
+    {
+      "L": 32,
+      "dressing_steps": 5,
+      "propagation_steps": 17,
+      "cold_vacuum_fidelity_squared": 0.843601220296062,
+      "cold_true_Rayleigh_fraction": 0.844517649956703,
+      "cold_physical_nonvacuum_ratio": 0.010333738743779634,
+      "cold_full_deflation_upper": 0.19551555177902608,
+      "log_fidelity": -0.17007538384458792,
+      "log_Rayleigh": -0.16898964306315803
+    },
+    {
+      "L": 32,
+      "dressing_steps": 17,
+      "propagation_steps": 17,
+      "cold_vacuum_fidelity_squared": 0.9998381791840291,
+      "cold_true_Rayleigh_fraction": 0.999839835364808,
+      "cold_physical_nonvacuum_ratio": 0.010333738743779634,
+      "cold_full_deflation_upper": 0.010495568364593269,
+      "log_fidelity": -0.00016183391037177371,
+      "log_Rayleigh": -0.0001601774629168902
+    },
+    {
+      "L": 64,
+      "dressing_steps": 1,
+      "propagation_steps": 33,
+      "cold_vacuum_fidelity_squared": 7.821022336658848e-33,
+      "cold_true_Rayleigh_fraction": 7.934188684189931e-33,
+      "cold_physical_nonvacuum_ratio": 0.01099935733030191,
+      "cold_full_deflation_upper": 1.2603683121283101e+32,
+      "log_fidelity": -73.92849278920309,
+      "log_Rayleigh": -73.9141269652712
+    },
+    {
+      "L": 64,
+      "dressing_steps": 8,
+      "propagation_steps": 33,
+      "cold_vacuum_fidelity_squared": 0.7091631762386432,
+      "cold_true_Rayleigh_fraction": 0.710535581134738,
+      "cold_physical_nonvacuum_ratio": 0.01099935733030191,
+      "cold_full_deflation_upper": 0.42029867450883823,
+      "log_fidelity": -0.34366962908748355,
+      "log_Rayleigh": -0.341736253691521
+    },
+    {
+      "L": 64,
+      "dressing_steps": 33,
+      "propagation_steps": 33,
+      "cold_vacuum_fidelity_squared": 0.9998165642537917,
+      "cold_true_Rayleigh_fraction": 0.9998185615974688,
+      "cold_physical_nonvacuum_ratio": 0.01099935733030191,
+      "cold_full_deflation_upper": 0.011182804391355071,
+      "log_fidelity": -0.00018345257260249972,
+      "log_Rayleigh": -0.0001814548644693138
+    },
+    {
+      "L": 128,
+      "dressing_steps": 1,
+      "propagation_steps": 65,
+      "cold_vacuum_fidelity_squared": 1.6745992106910458e-136,
+      "cold_true_Rayleigh_fraction": 1.7037288898320596e-136,
+      "cold_physical_nonvacuum_ratio": 0.011367555316020404,
+      "cold_full_deflation_upper": 5.869478447938816e+135,
+      "log_fidelity": -312.6359987877439,
+      "log_Rayleigh": -312.6187533336524
+    },
+    {
+      "L": 128,
+      "dressing_steps": 11,
+      "propagation_steps": 65,
+      "cold_vacuum_fidelity_squared": 0.3507788800536321,
+      "cold_true_Rayleigh_fraction": 0.35218376006178304,
+      "cold_physical_nonvacuum_ratio": 0.011367555316020404,
+      "cold_full_deflation_upper": 1.8547380440099734,
+      "log_fidelity": -1.0475992253887771,
+      "log_Rayleigh": -1.0436021939723883
+    },
+    {
+      "L": 128,
+      "dressing_steps": 65,
+      "propagation_steps": 65,
+      "cold_vacuum_fidelity_squared": 0.9998040079683137,
+      "cold_true_Rayleigh_fraction": 0.9998062127405819,
+      "cold_physical_nonvacuum_ratio": 0.011367555316020404,
+      "cold_full_deflation_upper": 0.01156356026809848,
+      "log_fidelity": -0.0001960112406344498,
+      "log_Rayleigh": -0.00019380603859519524
+    }
+  ],
+  "actual_theta_numerical_diagnostics": [
+    {
+      "beta": 1,
+      "cutoff": 11,
+      "physical_basis_dimension": 489,
+      "Perron_float": 0.1731738871931225,
+      "second_ratio_float": 0.002966576176190725,
+      "trials": {
+        "one_exact_G_step": {
+          "G_Rayleigh_fraction_float": 0.9999999864453906,
+          "G_vacuum_overlap_squared_float": 0.9999999864050606,
+          "full_deflation_upper_float": 0.0029665897710106637,
+          "partial_charge_Casimir_over_beta_float": 0.00230964690071368,
+          "partial_charge_zero_weight_float": 0.9992301726228442
+        },
+        "coupled_holonomy": {
+          "G_Rayleigh_fraction_float": 0.9999587622625062,
+          "G_vacuum_overlap_squared_float": 0.9999586397921044,
+          "full_deflation_upper_float": 0.0030079377264252793,
+          "partial_charge_Casimir_over_beta_float": 0.0031456837899590047,
+          "partial_charge_zero_weight_float": 0.9989515422483768
+        }
+      },
+      "scope": "continuous SU2 fusion; finite cutoff float diagnostic, not interval spectrum"
+    },
+    {
+      "beta": 1,
+      "cutoff": 15,
+      "physical_basis_dimension": 1124,
+      "Perron_float": 0.1731738871931225,
+      "second_ratio_float": 0.002966576176190725,
+      "trials": {
+        "one_exact_G_step": {
+          "G_Rayleigh_fraction_float": 0.9999999864453903,
+          "G_vacuum_overlap_squared_float": 0.9999999864050608,
+          "full_deflation_upper_float": 0.0029665897710104434,
+          "partial_charge_Casimir_over_beta_float": 0.0023096469007136797,
+          "partial_charge_zero_weight_float": 0.9992301726228442
+        },
+        "coupled_holonomy": {
+          "G_Rayleigh_fraction_float": 0.999958762262506,
+          "G_vacuum_overlap_squared_float": 0.9999586397921046,
+          "full_deflation_upper_float": 0.003007937726425059,
+          "partial_charge_Casimir_over_beta_float": 0.003145683789959005,
+          "partial_charge_zero_weight_float": 0.9989515422483768
+        }
+      },
+      "scope": "continuous SU2 fusion; finite cutoff float diagnostic, not interval spectrum"
+    },
+    {
+      "beta": 4,
+      "cutoff": 16,
+      "physical_basis_dimension": 1341,
+      "Perron_float": 0.014915212740745252,
+      "second_ratio_float": 0.045896707307580026,
+      "trials": {
+        "one_exact_G_step": {
+          "G_Rayleigh_fraction_float": 0.9987679619503445,
+          "G_vacuum_overlap_squared_float": 0.9987096745952432,
+          "full_deflation_upper_float": 0.04718594590566796,
+          "partial_charge_Casimir_over_beta_float": 0.21193606590608607,
+          "partial_charge_zero_weight_float": 0.7375993999313697
+        },
+        "coupled_holonomy": {
+          "G_Rayleigh_fraction_float": 0.999538262775738,
+          "G_vacuum_overlap_squared_float": 0.9995162014728155,
+          "full_deflation_upper_float": 0.046379716316840694,
+          "partial_charge_Casimir_over_beta_float": 0.244786317578588,
+          "partial_charge_zero_weight_float": 0.70239133830171
+        }
+      },
+      "scope": "continuous SU2 fusion; finite cutoff float diagnostic, not interval spectrum"
+    },
+    {
+      "beta": 4,
+      "cutoff": 20,
+      "physical_basis_dimension": 2486,
+      "Perron_float": 0.014915212740745252,
+      "second_ratio_float": 0.04589670730758002,
+      "trials": {
+        "one_exact_G_step": {
+          "G_Rayleigh_fraction_float": 0.9987679619503442,
+          "G_vacuum_overlap_squared_float": 0.9987096745952445,
+          "full_deflation_upper_float": 0.047185945905666694,
+          "partial_charge_Casimir_over_beta_float": 0.2119360659060861,
+          "partial_charge_zero_weight_float": 0.7375993999313697
+        },
+        "coupled_holonomy": {
+          "G_Rayleigh_fraction_float": 0.999538262775738,
+          "G_vacuum_overlap_squared_float": 0.9995162014728164,
+          "full_deflation_upper_float": 0.04637971631683984,
+          "partial_charge_Casimir_over_beta_float": 0.244786317578588,
+          "partial_charge_zero_weight_float": 0.70239133830171
+        }
+      },
+      "scope": "continuous SU2 fusion; finite cutoff float diagnostic, not interval spectrum"
+    },
+    {
+      "beta": 16,
+      "cutoff": 26,
+      "physical_basis_dimension": 5201,
+      "Perron_float": 0.00669221156609373,
+      "second_ratio_float": 0.043604242042925144,
+      "trials": {
+        "one_exact_G_step": {
+          "G_Rayleigh_fraction_float": 0.9970915338811572,
+          "G_vacuum_overlap_squared_float": 0.9969700032137282,
+          "full_deflation_upper_float": 0.046637762467935696,
+          "partial_charge_Casimir_over_beta_float": 0.43911417521646984,
+          "partial_charge_zero_weight_float": 0.15206710524172626
+        },
+        "coupled_holonomy": {
+          "G_Rayleigh_fraction_float": 0.9999832858647854,
+          "G_vacuum_overlap_squared_float": 0.999982570842826,
+          "full_deflation_upper_float": 0.04362164031290555,
+          "partial_charge_Casimir_over_beta_float": 0.4750306160852115,
+          "partial_charge_zero_weight_float": 0.13878166562381494
+        }
+      },
+      "scope": "continuous SU2 fusion; finite cutoff float diagnostic, not interval spectrum"
+    },
+    {
+      "beta": 16,
+      "cutoff": 30,
+      "physical_basis_dimension": 7816,
+      "Perron_float": 0.0066922115660943155,
+      "second_ratio_float": 0.0436042420429404,
+      "trials": {
+        "one_exact_G_step": {
+          "G_Rayleigh_fraction_float": 0.9970915338811435,
+          "G_vacuum_overlap_squared_float": 0.9969700032137135,
+          "full_deflation_upper_float": 0.04663776246796565,
+          "partial_charge_Casimir_over_beta_float": 0.4391141752164731,
+          "partial_charge_zero_weight_float": 0.15206710524172573
+        },
+        "coupled_holonomy": {
+          "G_Rayleigh_fraction_float": 0.9999832858647846,
+          "G_vacuum_overlap_squared_float": 0.9999825708428252,
+          "full_deflation_upper_float": 0.04362164031292169,
+          "partial_charge_Casimir_over_beta_float": 0.4750306160854154,
+          "partial_charge_zero_weight_float": 0.13878166562378025
+        }
+      },
+      "scope": "continuous SU2 fusion; finite cutoff float diagnostic, not interval spectrum"
+    }
+  ],
+  "seconds": 0.8224153518676758,
+  "status": "PASS",
+  "limitations": [
+    "No interval eigensolver or four-dimensional Gibbs sampling.",
+    "Cutoff comparison alone is not a rigorous infinite-spin error certificate.",
+    "Gaussian graph limits are inherited SC6/SK1/SK2, not new spectrum claims.",
+    "Connected-planar theorem uses sequential fixed-graph cold then spatial limit."
+  ]
+}

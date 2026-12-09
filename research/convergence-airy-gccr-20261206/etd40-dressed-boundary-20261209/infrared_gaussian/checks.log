@@ -1,0 +1,27 @@
+{
+  "status": "PASS",
+  "checks": {
+    "versions": {
+      "python": "3.12.16",
+      "numpy": "2.3.5",
+      "scipy": "1.17.0"
+    },
+    "noncommuting_mehler_checks": {
+      "cases": 48,
+      "maximum_absolute_log_error": 1.7319479184152442e-14,
+      "maximum_heat_budget_violation": 0.0
+    },
+    "independent_heat_kernel_quadrature": {
+      "cases": 3,
+      "maximum_absolute_error": 4.864997293907436e-13
+    },
+    "nonlocal_kernel_integrals": {
+      "cases": 18,
+      "maximum_absolute_error": 1.1588241477511474e-10
+    }
+  },
+  "spatial_rows": 4,
+  "slab_rows": 16,
+  "local_rows": 6,
+  "flux_rows": 5
+}

@@ -1,0 +1,462 @@
+{
+  "scope": "NUMERICAL-DIAGNOSTIC; finite exact-formula evaluations, no interval certificate",
+  "versions": {
+    "python": "3.12.16",
+    "numpy": "2.3.5",
+    "scipy": "1.17.0"
+  },
+  "noncommuting_mehler_checks": {
+    "cases": 48,
+    "maximum_absolute_log_error": 1.7319479184152442e-14,
+    "maximum_heat_budget_violation": 0.0
+  },
+  "independent_heat_kernel_quadrature": {
+    "cases": 3,
+    "maximum_absolute_error": 4.864997293907436e-13
+  },
+  "spatial_coherent_joint_repair": [
+    {
+      "sites": 16,
+      "a": 0.5,
+      "mass": 1.0,
+      "length": 8.0,
+      "physical_gap": 0.9898658461890538,
+      "all_modes": 16,
+      "largest_canonical_cut_singular_value": 0.40711886384290025,
+      "trials": [
+        {
+          "retained_joint_Schmidt_pairs": 0,
+          "fidelity_squared": 0.9140462500618761,
+          "physical_time_Rayleigh": 0.9168325977197006
+        },
+        {
+          "retained_joint_Schmidt_pairs": 1,
+          "fidelity_squared": 0.9573904789432782,
+          "physical_time_Rayleigh": 0.958646120664664
+        },
+        {
+          "retained_joint_Schmidt_pairs": 2,
+          "fidelity_squared": 0.9999296667400347,
+          "physical_time_Rayleigh": 0.9999321532868548
+        },
+        {
+          "retained_joint_Schmidt_pairs": 4,
+          "fidelity_squared": 0.9999999809868394,
+          "physical_time_Rayleigh": 0.9999999812713704
+        },
+        {
+          "retained_joint_Schmidt_pairs": 8,
+          "fidelity_squared": 1.0,
+          "physical_time_Rayleigh": 1.0
+        }
+      ]
+    },
+    {
+      "sites": 32,
+      "a": 0.25,
+      "mass": 1.0,
+      "length": 8.0,
+      "physical_gap": 0.997413975371542,
+      "all_modes": 32,
+      "largest_canonical_cut_singular_value": 0.5209280838474716,
+      "trials": [
+        {
+          "retained_joint_Schmidt_pairs": 0,
+          "fidelity_squared": 0.8504022607506326,
+          "physical_time_Rayleigh": 0.8533738895731737
+        },
+        {
+          "retained_joint_Schmidt_pairs": 1,
+          "fidelity_squared": 0.9233277083078884,
+          "physical_time_Rayleigh": 0.9247379513982388
+        },
+        {
+          "retained_joint_Schmidt_pairs": 2,
+          "fidelity_squared": 0.9994212059581316,
+          "physical_time_Rayleigh": 0.999432125661286
+        },
+        {
+          "retained_joint_Schmidt_pairs": 4,
+          "fidelity_squared": 0.999998696297223,
+          "physical_time_Rayleigh": 0.9999987171729885
+        },
+        {
+          "retained_joint_Schmidt_pairs": 8,
+          "fidelity_squared": 0.9999999999998579,
+          "physical_time_Rayleigh": 0.9999999999998654
+        },
+        {
+          "retained_joint_Schmidt_pairs": 16,
+          "fidelity_squared": 1.0,
+          "physical_time_Rayleigh": 1.0
+        }
+      ]
+    },
+    {
+      "sites": 64,
+      "a": 0.125,
+      "mass": 1.0,
+      "length": 8.0,
+      "physical_gap": 0.9993501000886449,
+      "all_modes": 64,
+      "largest_canonical_cut_singular_value": 0.6112424978105986,
+      "trials": [
+        {
+          "retained_joint_Schmidt_pairs": 0,
+          "fidelity_squared": 0.7814009977569594,
+          "physical_time_Rayleigh": 0.7844875997654168
+        },
+        {
+          "retained_joint_Schmidt_pairs": 1,
+          "fidelity_squared": 0.8843561581345426,
+          "physical_time_Rayleigh": 0.885902482639882
+        },
+        {
+          "retained_joint_Schmidt_pairs": 2,
+          "fidelity_squared": 0.9976814461099732,
+          "physical_time_Rayleigh": 0.9977108065939861
+        },
+        {
+          "retained_joint_Schmidt_pairs": 4,
+          "fidelity_squared": 0.9999835056611129,
+          "physical_time_Rayleigh": 0.999983723615866
+        },
+        {
+          "retained_joint_Schmidt_pairs": 8,
+          "fidelity_squared": 0.9999999998043734,
+          "physical_time_Rayleigh": 0.9999999998045324
+        },
+        {
+          "retained_joint_Schmidt_pairs": 32,
+          "fidelity_squared": 0.9999999999999432,
+          "physical_time_Rayleigh": 1.0
+        }
+      ]
+    },
+    {
+      "sites": 128,
+      "a": 0.0625,
+      "mass": 1.0,
+      "length": 8.0,
+      "physical_gap": 0.9998373110673577,
+      "all_modes": 128,
+      "largest_canonical_cut_singular_value": 0.6813136761092302,
+      "trials": [
+        {
+          "retained_joint_Schmidt_pairs": 0,
+          "fidelity_squared": 0.7123515398916958,
+          "physical_time_Rayleigh": 0.7154368319576642
+        },
+        {
+          "retained_joint_Schmidt_pairs": 1,
+          "fidelity_squared": 0.8427602869819266,
+          "physical_time_Rayleigh": 0.8443971914434925
+        },
+        {
+          "retained_joint_Schmidt_pairs": 2,
+          "fidelity_squared": 0.9938335550295684,
+          "physical_time_Rayleigh": 0.9938938618378833
+        },
+        {
+          "retained_joint_Schmidt_pairs": 4,
+          "fidelity_squared": 0.9999042640011847,
+          "physical_time_Rayleigh": 0.9999052524777303
+        },
+        {
+          "retained_joint_Schmidt_pairs": 8,
+          "fidelity_squared": 0.9999999882989529,
+          "physical_time_Rayleigh": 0.9999999883257656
+        },
+        {
+          "retained_joint_Schmidt_pairs": 64,
+          "fidelity_squared": 0.9999999999998295,
+          "physical_time_Rayleigh": 1.0
+        }
+      ]
+    }
+  ],
+  "actual_integer_slab_preparation": [
+    {
+      "sites_per_axis": 8,
+      "all_modes": 512,
+      "a": 0.5,
+      "layers": 1,
+      "physical_thickness": 0.5,
+      "physical_time": 1.0,
+      "log_fidelity_squared": -0.35969131986826736,
+      "log_Rayleigh": -0.3465753664333005,
+      "physical_gap": 0.9898658461890538
+    },
+    {
+      "sites_per_axis": 8,
+      "all_modes": 512,
+      "a": 0.5,
+      "layers": 2,
+      "physical_thickness": 1.0,
+      "physical_time": 1.0,
+      "log_fidelity_squared": -0.013115953434966864,
+      "log_Rayleigh": -0.0117153747638774,
+      "physical_gap": 0.9898658461890538
+    },
+    {
+      "sites_per_axis": 16,
+      "all_modes": 4096,
+      "a": 0.25,
+      "layers": 1,
+      "physical_thickness": 0.25,
+      "physical_time": 1.0,
+      "log_fidelity_squared": -4.026641002770456,
+      "log_Rayleigh": -3.982447157786518,
+      "physical_gap": 0.997413975371542
+    },
+    {
+      "sites_per_axis": 16,
+      "all_modes": 4096,
+      "a": 0.25,
+      "layers": 2,
+      "physical_thickness": 0.5,
+      "physical_time": 1.0,
+      "log_fidelity_squared": -0.24690786301986006,
+      "log_Rayleigh": -0.23513597712164327,
+      "physical_gap": 0.997413975371542
+    },
+    {
+      "sites_per_axis": 24,
+      "all_modes": 13824,
+      "a": 0.16666666666666666,
+      "layers": 1,
+      "physical_thickness": 0.16666666666666666,
+      "physical_time": 1.0,
+      "log_fidelity_squared": -14.870225206181496,
+      "log_Rayleigh": -14.798921070056235,
+      "physical_gap": 0.9988461946102375
+    },
+    {
+      "sites_per_axis": 24,
+      "all_modes": 13824,
+      "a": 0.16666666666666666,
+      "layers": 2,
+      "physical_thickness": 0.3333333333333333,
+      "physical_time": 1.0,
+      "log_fidelity_squared": -1.1080862559377702,
+      "log_Rayleigh": -1.0811803088710001,
+      "physical_gap": 0.9988461946102375
+    },
+    {
+      "sites_per_axis": 24,
+      "all_modes": 13824,
+      "a": 0.16666666666666666,
+      "layers": 3,
+      "physical_thickness": 0.5,
+      "physical_time": 1.0,
+      "log_fidelity_squared": -0.23318418038850702,
+      "log_Rayleigh": -0.22162683469634803,
+      "physical_gap": 0.9988461946102375
+    },
+    {
+      "sites_per_axis": 32,
+      "all_modes": 32768,
+      "a": 0.125,
+      "layers": 1,
+      "physical_thickness": 0.125,
+      "physical_time": 1.0,
+      "log_fidelity_squared": -36.56564789917913,
+      "log_Rayleigh": -36.47325363350221,
+      "physical_gap": 0.9993501000886449
+    },
+    {
+      "sites_per_axis": 32,
+      "all_modes": 32768,
+      "a": 0.125,
+      "layers": 2,
+      "physical_thickness": 0.25,
+      "physical_time": 1.0,
+      "log_fidelity_squared": -2.98865312096111,
+      "log_Rayleigh": -2.9461621781058747,
+      "physical_gap": 0.9993501000886449
+    },
+    {
+      "sites_per_axis": 32,
+      "all_modes": 32768,
+      "a": 0.125,
+      "layers": 4,
+      "physical_thickness": 0.5,
+      "physical_time": 1.0,
+      "log_fidelity_squared": -0.22885926452884187,
+      "log_Rayleigh": -0.21737504288337411,
+      "physical_gap": 0.9993501000886449
+    },
+    {
+      "sites_per_axis": 48,
+      "all_modes": 110592,
+      "a": 0.08333333333333333,
+      "layers": 1,
+      "physical_thickness": 0.08333333333333333,
+      "physical_time": 1.0,
+      "log_fidelity_squared": -127.06426893728442,
+      "log_Rayleigh": -126.94262373188161,
+      "physical_gap": 0.9997108739709517
+    },
+    {
+      "sites_per_axis": 48,
+      "all_modes": 110592,
+      "a": 0.08333333333333333,
+      "layers": 2,
+      "physical_thickness": 0.16666666666666666,
+      "physical_time": 1.0,
+      "log_fidelity_squared": -11.264893984727781,
+      "log_Rayleigh": -11.195036853557383,
+      "physical_gap": 0.9997108739709517
+    },
+    {
+      "sites_per_axis": 48,
+      "all_modes": 110592,
+      "a": 0.08333333333333333,
+      "layers": 6,
+      "physical_thickness": 0.5,
+      "physical_time": 1.0,
+      "log_fidelity_squared": -0.22588710850596727,
+      "log_Rayleigh": -0.21445452096120643,
+      "physical_gap": 0.9997108739709517
+    },
+    {
+      "sites_per_axis": 64,
+      "all_modes": 262144,
+      "a": 0.0625,
+      "layers": 1,
+      "physical_thickness": 0.0625,
+      "physical_time": 1.0,
+      "log_fidelity_squared": -304.5723161704643,
+      "log_Rayleigh": -304.43179338429474,
+      "physical_gap": 0.9998373110673577
+    },
+    {
+      "sites_per_axis": 64,
+      "all_modes": 262144,
+      "a": 0.0625,
+      "layers": 2,
+      "physical_thickness": 0.125,
+      "physical_time": 1.0,
+      "log_fidelity_squared": -27.930583847074036,
+      "log_Rayleigh": -27.839346129487502,
+      "physical_gap": 0.9998373110673577
+    },
+    {
+      "sites_per_axis": 64,
+      "all_modes": 262144,
+      "a": 0.0625,
+      "layers": 8,
+      "physical_thickness": 0.5,
+      "physical_time": 1.0,
+      "log_fidelity_squared": -0.2248679958554295,
+      "log_Rayleigh": -0.2134533646848795,
+      "physical_gap": 0.9998373110673577
+    }
+  ],
+  "optimized_scalar_local_magnetic_dressing": [
+    {
+      "sites_per_axis": 8,
+      "best_scalar_magnetic_alpha": 0.6634907537832428,
+      "log_fidelity_squared": -1.1119152971269841,
+      "loss_per_mode": 0.002171709564701141,
+      "log_Rayleigh": -1.0830099263826616
+    },
+    {
+      "sites_per_axis": 16,
+      "best_scalar_magnetic_alpha": 0.6704161073652061,
+      "log_fidelity_squared": -11.269029289170703,
+      "loss_per_mode": 0.002751227853801441,
+      "log_Rayleigh": -11.197045995284519
+    },
+    {
+      "sites_per_axis": 24,
+      "best_scalar_magnetic_alpha": 0.6718299777650026,
+      "log_fidelity_squared": -40.29862273401886,
+      "loss_per_mode": 0.002915120278791874,
+      "log_Rayleigh": -40.1970698782414
+    },
+    {
+      "sites_per_axis": 32,
+      "best_scalar_magnetic_alpha": 0.67233810183832,
+      "log_fidelity_squared": -97.71565879487389,
+      "loss_per_mode": 0.0029820452513084073,
+      "log_Rayleigh": -97.59373938384599
+    },
+    {
+      "sites_per_axis": 48,
+      "best_scalar_magnetic_alpha": 0.672706019493523,
+      "log_fidelity_squared": -335.6323223950312,
+      "loss_per_mode": 0.0030348698133231267,
+      "log_Rayleigh": -335.4846834714998
+    },
+    {
+      "sites_per_axis": 64,
+      "best_scalar_magnetic_alpha": 0.6728358952433993,
+      "log_fidelity_squared": -800.8120062488015,
+      "loss_per_mode": 0.0030548553705169734,
+      "log_Rayleigh": -800.6489408950029
+    }
+  ],
+  "nonlocal_kernel_integrals": {
+    "cases": 18,
+    "maximum_absolute_error": 1.1588241477511474e-10
+  },
+  "compact_Maxwell_all_sector_comparator": [
+    {
+      "length": 2.0,
+      "electric_gap": 0.25,
+      "magnetic_gap": 9.869604401089358,
+      "photon_gap": 3.141592653589793,
+      "complete_gap": 0.25,
+      "centered_physical_time_ratio": 0.7788007830714049,
+      "toron_fidelity_squared_at_ell_0p5": 0.022448390265645827,
+      "toron_Rayleigh_at_t1": 0.35355339626841675,
+      "finite_sum_scope": "-120..120 per rotor; floating diagnostic, analytic theta formula in proof"
+    },
+    {
+      "length": 4.0,
+      "electric_gap": 0.125,
+      "magnetic_gap": 4.934802200544679,
+      "photon_gap": 1.5707963267948966,
+      "complete_gap": 0.125,
+      "centered_physical_time_ratio": 0.8824969025845955,
+      "toron_fidelity_squared_at_ell_0p5": 0.00793670449178012,
+      "toron_Rayleigh_at_t1": 0.35355339059327356,
+      "finite_sum_scope": "-120..120 per rotor; floating diagnostic, analytic theta formula in proof"
+    },
+    {
+      "length": 8.0,
+      "electric_gap": 0.0625,
+      "magnetic_gap": 2.4674011002723395,
+      "photon_gap": 0.7853981633974483,
+      "complete_gap": 0.0625,
+      "centered_physical_time_ratio": 0.9394130628134758,
+      "toron_fidelity_squared_at_ell_0p5": 0.002806048783205726,
+      "toron_Rayleigh_at_t1": 0.3535533905932737,
+      "finite_sum_scope": "-120..120 per rotor; floating diagnostic, analytic theta formula in proof"
+    },
+    {
+      "length": 16.0,
+      "electric_gap": 0.03125,
+      "magnetic_gap": 1.2337005501361697,
+      "photon_gap": 0.39269908169872414,
+      "complete_gap": 0.03125,
+      "centered_physical_time_ratio": 0.9692332344763441,
+      "toron_fidelity_squared_at_ell_0p5": 0.000992088061472515,
+      "toron_Rayleigh_at_t1": 0.3535533905932739,
+      "finite_sum_scope": "-120..120 per rotor; floating diagnostic, analytic theta formula in proof"
+    },
+    {
+      "length": 32.0,
+      "electric_gap": 0.015625,
+      "magnetic_gap": 0.6168502750680849,
+      "photon_gap": 0.19634954084936207,
+      "complete_gap": 0.015625,
+      "centered_physical_time_ratio": 0.9844964370054085,
+      "toron_fidelity_squared_at_ell_0p5": 0.00035075609790071604,
+      "toron_Rayleigh_at_t1": 0.35355339059327395,
+      "finite_sum_scope": "-120..120 per rotor; floating diagnostic, analytic theta formula in proof"
+    }
+  ],
+  "status": "PASS"
+}

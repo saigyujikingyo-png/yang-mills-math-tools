@@ -1,0 +1,196 @@
+{
+  "status": "PASS",
+  "scope": "exact finite incidence + continuous-group floating diagnostics",
+  "versions": {
+    "numpy": "2.3.5",
+    "scipy": "1.17.0"
+  },
+  "geometry": {
+    "exact_original_spatial_faces": 9720,
+    "exact_all_one_region_faces_unchanged": 8488,
+    "exact_private_witnesses": 77,
+    "continuous_quaternion_cases": 240,
+    "largest_quaternion_error": 0.0,
+    "tori": [
+      {
+        "period": 8,
+        "private_switches": 16
+      },
+      {
+        "period": 10,
+        "private_switches": 25
+      },
+      {
+        "period": 12,
+        "private_switches": 36
+      }
+    ]
+  },
+  "square": {
+    "continuous_su2_square_cases": 7,
+    "floating_window_checks": 35,
+    "rows": [
+      {
+        "beta": 2.0,
+        "cutoff": 33,
+        "perron": 0.22109625150969156,
+        "physical_second_ratio": 0.021911890941054814,
+        "vacuum_deficit": 0.837027681209953,
+        "shifted_deficit": 1.1629723187900471,
+        "same_joint_charge_probability_error": 0.0,
+        "same_two_regional_reductions": "exact analytic identity, not sampled",
+        "center_overlap_squared": 0.895337726993904,
+        "shifted_rayleigh_one_step": 0.8976099476662719,
+        "shifted_rayleigh_eight_steps": 0.8953377269939096,
+        "floating_omitted_operator_norm_bound": 7.826021572315972e-81,
+        "warning": "Very small phase values hit floating precision; no relative-error claim."
+      },
+      {
+        "beta": 4.0,
+        "cutoff": 40,
+        "perron": 0.12123089739352746,
+        "physical_second_ratio": 0.03911686912205965,
+        "vacuum_deficit": 0.5061373565194359,
+        "shifted_deficit": 1.493862643480564,
+        "same_joint_charge_probability_error": 0.0,
+        "same_two_regional_reductions": "exact analytic identity, not sampled",
+        "center_overlap_squared": 0.23154892994011442,
+        "shifted_rayleigh_one_step": 0.25324270973944935,
+        "shifted_rayleigh_eight_steps": 0.23154892994309836,
+        "floating_omitted_operator_norm_bound": 2.477735607447753e-79,
+        "warning": "Very small phase values hit floating precision; no relative-error claim."
+      },
+      {
+        "beta": 8.0,
+        "cutoff": 50,
+        "perron": 0.09101819104552912,
+        "physical_second_ratio": 0.033406091861104305,
+        "vacuum_deficit": 0.2593466468554283,
+        "shifted_deficit": 1.7406533531445718,
+        "same_joint_charge_probability_error": 0.0,
+        "same_two_regional_reductions": "exact analytic identity, not sampled",
+        "center_overlap_squared": 0.001388356569801047,
+        "shifted_rayleigh_one_step": 0.0025195803128237673,
+        "shifted_rayleigh_eight_steps": 0.0013883565698426352,
+        "floating_omitted_operator_norm_bound": 1.4441614220847472e-78,
+        "warning": "Very small phase values hit floating precision; no relative-error claim."
+      },
+      {
+        "beta": 16.0,
+        "cutoff": 64,
+        "perron": 0.08011048595751852,
+        "physical_second_ratio": 0.03118839881657889,
+        "vacuum_deficit": 0.1311192981548428,
+        "shifted_deficit": 1.8688807018451572,
+        "same_joint_charge_probability_error": 0.0,
+        "same_two_regional_reductions": "exact analytic identity, not sampled",
+        "center_overlap_squared": 7.502113582019444e-09,
+        "shifted_rayleigh_one_step": 7.340732851584323e-08,
+        "shifted_rayleigh_eight_steps": 7.50211358268322e-09,
+        "floating_omitted_operator_norm_bound": 9.706044241808335e-78,
+        "warning": "Very small phase values hit floating precision; no relative-error claim."
+      },
+      {
+        "beta": 32.0,
+        "cutoff": 84,
+        "perron": 0.07538596069982939,
+        "physical_second_ratio": 0.03026572817905622,
+        "vacuum_deficit": 0.0659245271899842,
+        "shifted_deficit": 1.9340754728100158,
+        "same_joint_charge_probability_error": 0.0,
+        "same_two_regional_reductions": "exact analytic identity, not sampled",
+        "center_overlap_squared": 4.479716893408355e-20,
+        "shifted_rayleigh_one_step": 2.9700441091655157e-17,
+        "shifted_rayleigh_eight_steps": 4.4797145449697196e-20,
+        "floating_omitted_operator_norm_bound": 4.7291427956306235e-77,
+        "warning": "Very small phase values hit floating precision; no relative-error claim."
+      },
+      {
+        "beta": 64.0,
+        "cutoff": 112,
+        "perron": 0.07317925144087851,
+        "physical_second_ratio": 0.02984078280912438,
+        "vacuum_deficit": 0.03305384074514239,
+        "shifted_deficit": 1.9669461592548576,
+        "same_joint_charge_probability_error": 0.0,
+        "same_two_regional_reductions": "exact analytic identity, not sampled",
+        "center_overlap_squared": 6.933347799794049e-31,
+        "shifted_rayleigh_one_step": 4.265300640974749e-31,
+        "shifted_rayleigh_eight_steps": 7.88860905222125e-31,
+        "floating_omitted_operator_norm_bound": 1.405947881800632e-75,
+        "warning": "Very small phase values hit floating precision; no relative-error claim."
+      },
+      {
+        "beta": 128.0,
+        "cutoff": 152,
+        "perron": 0.07211198881954915,
+        "physical_second_ratio": 0.029636458517483238,
+        "vacuum_deficit": 0.016549855087547805,
+        "shifted_deficit": 1.9834501449124522,
+        "same_joint_charge_probability_error": 0.0,
+        "same_two_regional_reductions": "exact analytic identity, not sampled",
+        "center_overlap_squared": 3.0814879110195774e-33,
+        "shifted_rayleigh_one_step": 1.764666525546293e-32,
+        "shifted_rayleigh_eight_steps": 3.081487911972486e-33,
+        "floating_omitted_operator_norm_bound": 4.988147264150001e-74,
+        "warning": "Very small phase values hit floating precision; no relative-error claim."
+      }
+    ]
+  },
+  "polygon": {
+    "generic_probability_polygons": 60,
+    "generic_max_closure_error": 1.1793364165765202e-15,
+    "actual_square_phase_winding_cases": 3,
+    "rows": [
+      {
+        "radius": 0.15974945856291983,
+        "closure_error": 2.9820219477292406e-16,
+        "max_phase_step": 0.3853441141519216,
+        "largest_probability": 0.06159181744635342,
+        "beta": 512.0,
+        "cutoff": 288,
+        "true_square_second_ratio": 0.02948658566881142,
+        "original_deficit": 0.004141768210839447,
+        "rotated_deficit": 0.048066017839535014,
+        "rotated_beta_deficit": 24.609801133841927,
+        "overlap_error": 3.128760264938135e-16,
+        "rotated_rayleigh": 0.006278749979202094,
+        "exact_deflation_ratio_lower_bound_float": 159.26737062511293,
+        "scope": "continuous SU2 character matrix, floating finite cutoff"
+      },
+      {
+        "radius": 0.15945122649004576,
+        "closure_error": 2.622101262362251e-16,
+        "max_phase_step": 0.27298800686822117,
+        "largest_probability": 0.04364118049298909,
+        "beta": 1024.0,
+        "cutoff": 400,
+        "true_square_second_ratio": 0.02946188011987887,
+        "original_deficit": 0.0020712429779061736,
+        "rotated_deficit": 0.024185058866962983,
+        "rotated_beta_deficit": 24.765500279770094,
+        "overlap_error": 2.628661135549713e-16,
+        "rotated_rayleigh": 0.006266673938979577,
+        "exact_deflation_ratio_lower_bound_float": 159.57428290306632,
+        "scope": "continuous SU2 character matrix, floating finite cutoff"
+      },
+      {
+        "radius": 0.15930284298156863,
+        "closure_error": 1.1274076824949896e-16,
+        "max_phase_step": 0.19347029046625352,
+        "largest_probability": 0.03085529442858431,
+        "beta": 2048.0,
+        "cutoff": 560,
+        "true_square_second_ratio": 0.029449556228290433,
+        "original_deficit": 0.0010357112160114257,
+        "rotated_deficit": 0.012130726134053638,
+        "rotated_beta_deficit": 24.84372712254185,
+        "overlap_error": 1.0719587931894921e-16,
+        "rotated_rayleigh": 0.006260648996177732,
+        "exact_deflation_ratio_lower_bound_float": 159.72784939876402,
+        "scope": "continuous SU2 character matrix, floating finite cutoff"
+      }
+    ]
+  }
+}
+ALL PHASE CHECKS PASS

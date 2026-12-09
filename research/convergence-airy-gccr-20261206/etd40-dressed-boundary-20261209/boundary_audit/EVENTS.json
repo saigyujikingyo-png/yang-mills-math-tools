@@ -1,0 +1,59 @@
+{
+  "date": "2026-12-09",
+  "base_commit": "e1a424c19cc205fcf4473c560eec08178b52f046",
+  "incoming_etd39_commit": "8a5d803433479bc1efd0893db475fa0bc1575880",
+  "gate": "P1-ACTUAL-THERMAL-BOUNDARY-DRESSED-GLUING",
+  "retained_new_events": 3,
+  "subtask_five_event_shortfall": 2,
+  "counting_note": "Do not pad the shortfall. Main-round quota is reported by the root. Cold reviews, inherited formulas, corollaries, numerical checks and replay count zero.",
+  "events": [
+    {
+      "id": "ETD40-BA1",
+      "trigger_record": "TRIGGERS.md#ba1--weak-capmarkov-uncertainty-at-the-actual-boundary-recorded-before-retrieval",
+      "obstruction": "Cap plus Markov discards the integrable SU(2) inverse deficit and gives weak charge admission; per-site range does not constrain arbitrary correlated joint selections.",
+      "primary_source": "https://www.math.toronto.edu/almut/rearrange.pdf",
+      "read_scope": "Burchard 2009 section1.2 equation1.3, Lemma1.4 and complete Lemma1.6 proof, printed pp4-6; rendered pp5-6 inspected.",
+      "return": "BA1-JOINT-ORBIT-CAPACITY.md",
+      "new_actual_result": "All-source inverse-deficit projection estimate, joint orbit-capacity lower bound and sharper neutral Rayleigh obstruction.",
+      "status": "PROVED-DRAFT conditional on the displayed ETD39 full-window input",
+      "count": 1
+    },
+    {
+      "id": "ETD40-BA2",
+      "trigger_record": "TRIGGERS.md",
+      "obstruction": "Orbit harmonic dimension cannot be identified with entanglement or Schmidt capacity; all representation and multiplicity factors must be retained.",
+      "primary_sources": [
+        "https://scoap3-prod-backend.s3.cern.ch/media/files/13597/10.1007/JHEP01(2016)136_a.pdf",
+        "https://arxiv.org/pdf/1109.0036"
+      ],
+      "read_scope": "Soni-Trivedi section2.2 equations2.17-2.30 complete derivation, printed pp7-9 and rendered p8; Donnelly1109.0036v2 sectionII equations18-32 cross-check, split-link convention distinguished.",
+      "return": "BA2-ACTUAL-BOUNDARY-ENTANGLEMENT.md",
+      "new_actual_result": "Uniform actual kinetic-window boundary representation entropy growth and a direct all-trial Schmidt-fidelity obstruction.",
+      "deduplication": "The Gauss/Schur decomposition is inherited; the actual complete-Wilson-window beta-dependent bounds are this return. PST20-IC1's fixed representation nonseparability is not recounted.",
+      "status": "PROVED-DRAFT conditional on the displayed ETD39 full-window input",
+      "count": 1
+    },
+    {
+      "id": "ETD40-BA3",
+      "trigger_record": "TRIGGERS.md",
+      "obstruction": "Thermal charge support does not quantify the full-vector coherence paid by the original crossing face; an unsharp norm-one selection rule loses the charge-chain reserve.",
+      "primary_source": "https://www.gradimirmilovanovic.prof/pdfs/F5-04.pdf",
+      "read_scope": "Milovanovic-Marinkovic1990 section2 equation2.13 and section3 normalized Gegenbauer recurrence derivation, printed pp30-31. DLMF18.3/18.9 formulas cross-checked. Lindblom1709.08020v1 section2 equations1-9 read only as formula convention, not proof (paper explicitly omits proofs). Inaccessible Szego scan not credited.",
+      "return": "BA3-ACTUAL-CHARGE-COHERENCE.md",
+      "new_actual_result": "Sharp full-orbit magnetic block transfer, actual positive amplitude/alignment deficit, complete-window charge anti-concentration and sparse-charge Rayleigh loss; phase-gradient stability shared with root R2.",
+      "deduplication": "Existing finite-graph Gegenbauer radial basis and fundamental selection rules count zero; new original partial-orbit/all-source coherence return is counted once. All consequences and root reuse count zero here.",
+      "status": "PROVED-DRAFT; kinematic identities unconditional, low-window applications conditional on ETD39",
+      "count": 1
+    }
+  ],
+  "zero_count_items": [
+    "BA0 cold audit of incoming ETD39",
+    "Cold read of root R1 and R2",
+    "Inherited ETD36 kinetic tails and ETD38 SD3/SD5",
+    "Inherited Gauss/Schur and Gegenbauer identities",
+    "Finite exact checks, continuous floating diagnostics and replays",
+    "All corollaries and cross-workstream reuse"
+  ],
+  "source_refresh_scope": "The root owns the active-round public three-lab/community and SciSpace intake. This subtask records only its actual primary mathematics reads and does not claim external model audit.",
+  "physical_mass_gap": "OPEN"
+}

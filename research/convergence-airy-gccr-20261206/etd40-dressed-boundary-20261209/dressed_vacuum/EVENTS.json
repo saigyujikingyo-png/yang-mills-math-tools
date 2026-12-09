@@ -1,0 +1,56 @@
+{
+  "date": "2026-12-09",
+  "workstream": "dressed_vacuum40",
+  "live_intake": "e1a424c19cc205fcf4473c560eec08178b52f046",
+  "named_gate": "P1-ACTUAL-THERMAL-BOUNDARY-DRESSED-GLUING",
+  "attempt_goal": 5,
+  "retained_new_events": 2,
+  "shortfall_against_workstream_goal": 3,
+  "scope": "Actual continuous SU2 Wilson graphs, with explicitly paid full-tail fixed-graph cold limits; not target4D refinement",
+  "events": [
+    {
+      "id": "DV1",
+      "trigger_file": "TRIGGERS.md",
+      "obstacle": "ETD39's independently partial-Gauss-neutral reference loses the actual Perron denominator; an explicit charged coherent trial with paid complete deflation is missing.",
+      "retrieval": [
+        {"source": "arXiv:0707.2860v3", "scope": "section II equations2-14, covariance/free limit; section VI omitted-kernel-derivative caveat"},
+        {"source": "DLMF18.18", "scope": "Mehler equation28 and L2 Hermite completeness"}
+      ],
+      "actual_return": "Explicit original-holonomy coupled trial on the full seven-link two-face Wilson graph has true A/G Rayleigh and vacuum overlap tending1 and complete deflation tending rho3^2. Simpler exact G1 dressing already gives limiting Rayleigh.996615 and complete-deflation bound.0470893. Actual thermal charge support and all fusion channels retained.",
+      "proof": "DV1-ACTUAL-COUPLED-VACUUM.md",
+      "evidence": ["checks.py", "CHECKS.json", "EXECUTION.log", "EXECUTION.stderr"],
+      "status": "PROVED-DRAFT",
+      "deduplication": "SC5/SC6 exact graph, full HS limit and spectrum; incoming SK1; Mehler algebra; A/G mapping and trial consequences counted only as parts of this event.",
+      "next_obstacle": "The trial's normalization and accuracy can accumulate across an actual connected growing region.",
+      "new_count": 1
+    },
+    {
+      "id": "DV2",
+      "trigger_file": "TRIGGERS.md",
+      "obstacle": "One-step dressed theta reserve cannot be copied across a connected original rectangle with its known soft collective mode; finite-depth actual trial normalization and full physical-time deflation must be evaluated.",
+      "retrieval": [
+        {"source": "arXiv:1102.3941v1", "scope": "section III equations57-59 transfer vacuum measure and section II equations5-7 free/local kernel limitations"}
+      ],
+      "actual_return": "For actual compact Wilson G^n1, the exact V A^(n-1)M1 identity pays the constant seed and square root. Complete fixed-graph operator convergence gives all-mode fidelity/Rayleigh products. On connected LxL original graph in sequential beta-first limit, n=o(L) and N~L lose the true Rayleigh denominator, whereas n=N=ceil((L+1)/2) give uniform full-deflation bound.1203415<.13.",
+      "proof": "DV2-CONNECTED-WILSON-DRESSING-DEPTH.md",
+      "evidence": ["checks.py", "CHECKS.json", "EXECUTION.log"],
+      "status": "PROVED-DRAFT",
+      "deduplication": "SK1/SK2 complete rectangle spectrum and Gaussian soft mode inherited. Parallel IG2 Gaussian products credited there with zero repeated algebra novelty; this event is the original compact connected-state return and paid depth theorem.",
+      "next_obstacle": "No quantitative beta0(L), joint beta~logL control, three-dimensional target topology/electric sectors or non-Abelian infrared mass input.",
+      "new_count": 1
+    }
+  ],
+  "not_counted": [
+    "Fresh repository intake and source searches by themselves",
+    "117 exact fusion identities, finite-cutoff replay and diagnostic mode products",
+    "Direct A/G identities, charge support corollaries and deflation algebra within DV1",
+    "Inherited and parallel Gaussian formulas and spectra",
+    "Source reopens, publication or any same-team review"
+  ],
+  "limitations": [
+    "No external model or human peer review or Lean verification claimed.",
+    "No target4D Gibbs sampling or interval-certified physical spectrum.",
+    "Actual finite cutoff floats do not themselves certify infinite-spin tails.",
+    "Two genuine returns retained; no padding to meet five or the parent quota."
+  ]
+}

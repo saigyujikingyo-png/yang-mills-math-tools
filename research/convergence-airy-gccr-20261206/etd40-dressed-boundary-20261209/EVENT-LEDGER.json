@@ -1,0 +1,153 @@
+{
+  "date": "2026-12-09",
+  "round": "ETD40-COHERENT-BOUNDARY-DRESSED-VACUUM",
+  "gate": "P1-ACTUAL-THERMAL-BOUNDARY-DRESSED-GLUING",
+  "initial_live_checkpoint": "e1a424c19cc205fcf4473c560eec08178b52f046",
+  "late_intake_checkpoint": "aa3c6a90c331fc85ab675ece0ff6a176d6e5e7ea",
+  "inherited_user_quota": 20,
+  "executed_obstacle_source_return_processes": 11,
+  "withdrawn_duplicate_events": [
+    "BA2",
+    "DV1",
+    "R1"
+  ],
+  "retained_new_events": 8,
+  "shortfall": 12,
+  "author_child_ledgers": "Frozen before late BDR intake; this root ledger explicitly supersedes their novelty counts. Proof and check bytes preserved.",
+  "events": [
+    {
+      "id": "R1",
+      "trigger": "ROOT-TRIGGERS.md#r1--charge-admission-does-not-yet-pay-relative-phases",
+      "primary": "Donnelly1109.0036v2 sectionII and Ghosh-Soni-Trivedi1501.02593v4 section4 full relevant derivations",
+      "obstacle": "Exact boundary charges and full regional states do not yet pay coherent cross-boundary phases in the original Wilson law.",
+      "return": "R1-ACTUAL-SAME-MARGINAL-PHASE-OBSTRUCTION.md",
+      "result": "Physical partial-center states preserve both complete reduced density matrices but their actual fixed-time Rayleigh ratio vanishes under inherited full-window deficit.",
+      "status": "PROVED-DRAFT; actual-law quantitative part CONDITIONAL on ETD39 window input",
+      "final_new_count": 0,
+      "late_deduplication": "Withdrawn after BCV: IR1 has same original partial-center phase collapse; IR2 covers collective dephasing. Full regional-state preservation and N-step bound remain supplemental refinements, not replacement events."
+    },
+    {
+      "id": "R2",
+      "trigger": "ROOT-TRIGGERS.md#r2--local-coherent-charge-gradients-may-still-wind-globally",
+      "primary": "Kourimska-Skuppin-Springborn1506.08069v2 complete section2; countable extension proved here",
+      "obstacle": "R1 changes curvature; perhaps small every-face deficit plus exact regional data would fix the vacuum phase.",
+      "return": "R2-LOW-CURVATURE-ORTHOGONAL-GLUING.md",
+      "result": "Countable small-atom cyclic polygon and actual charge-block coherence yield exact vacuum orthogonality with unchanged regional states and all original spatial deficits at most64Cvac/beta.",
+      "status": "PROVED-DRAFT conditional on vacuum-only deficit; no physical low-energy admission",
+      "final_new_count": 1
+    },
+    {
+      "id": "BA1",
+      "author_ledger": "boundary_audit/EVENTS.json",
+      "return": "boundary_audit/BA1-JOINT-ORBIT-CAPACITY.md",
+      "executed_obstacle_source_return": true,
+      "author_pre_intake_count": 1,
+      "final_new_count": 1,
+      "status": "PROVED-DRAFT conditional on the displayed ETD39 full-window input",
+      "late_deduplication": "Retain integrable inverse-deficit uncertainty; do not claim better raw-rank exponent than BDR-R2 forest."
+    },
+    {
+      "id": "BA2",
+      "author_ledger": "boundary_audit/EVENTS.json",
+      "return": "boundary_audit/BA2-ACTUAL-BOUNDARY-ENTANGLEMENT.md",
+      "executed_obstacle_source_return": true,
+      "author_pre_intake_count": 1,
+      "final_new_count": 0,
+      "status": "PROVED-DRAFT conditional on the displayed ETD39 full-window input",
+      "late_deduplication": "Withdrawn: same actual original-edge Schur/Schmidt/entropy core as BDR-R1; BDR-R2 has stronger growing-plane rank theorem. Explicit constants retained without replacement event."
+    },
+    {
+      "id": "BA3",
+      "author_ledger": "boundary_audit/EVENTS.json",
+      "return": "boundary_audit/BA3-ACTUAL-CHARGE-COHERENCE.md",
+      "executed_obstacle_source_return": true,
+      "author_pre_intake_count": 1,
+      "final_new_count": 1,
+      "status": "PROVED-DRAFT; kinematic identities unconditional, low-window applications conditional on ETD39",
+      "late_deduplication": "Reviewed against PKR/BDR and incoming scope; standard sources, inherited lemmas and corollaries add0."
+    },
+    {
+      "id": "DV1",
+      "author_ledger": "dressed_vacuum/EVENTS.json",
+      "return": "dressed_vacuum/DV1-ACTUAL-COUPLED-VACUUM.md",
+      "executed_obstacle_source_return": true,
+      "author_pre_intake_count": 1,
+      "final_new_count": 0,
+      "status": "PROVED-DRAFT",
+      "late_deduplication": "Withdrawn: same coupled original-holonomy trial and A/G Perron reserve as BDR-R3. G1/full-deflation/thermal refinements preserved, not split."
+    },
+    {
+      "id": "DV2",
+      "author_ledger": "dressed_vacuum/EVENTS.json",
+      "return": "dressed_vacuum/DV2-CONNECTED-WILSON-DRESSING-DEPTH.md",
+      "executed_obstacle_source_return": true,
+      "author_pre_intake_count": 1,
+      "final_new_count": 1,
+      "status": "PROVED-DRAFT",
+      "late_deduplication": "Retain actual fully connected compact disk and paid G^n1 seed/depth return; SK1/SK2 full spectra and IG2 Gaussian algebra count0. BDR-R4 bouquet differs."
+    },
+    {
+      "id": "IG1",
+      "author_ledger": "infrared_gaussian/EVENT-LEDGER.json",
+      "return": "infrared_gaussian/IG1-COHERENT-FULL-MODE-VACUUM.md",
+      "executed_obstacle_source_return": true,
+      "author_pre_intake_count": 1,
+      "final_new_count": 1,
+      "status": "PROVED-DRAFT",
+      "late_deduplication": "Reviewed against PKR/BDR and incoming scope; standard sources, inherited lemmas and corollaries add0."
+    },
+    {
+      "id": "IG2",
+      "author_ledger": "infrared_gaussian/EVENT-LEDGER.json",
+      "return": "infrared_gaussian/IG2-INTEGRATED-SLAB-DEPTH.md",
+      "executed_obstacle_source_return": true,
+      "author_pre_intake_count": 1,
+      "final_new_count": 1,
+      "status": "PROVED-DRAFT",
+      "late_deduplication": "Reviewed against PKR/BDR and incoming scope; standard sources, inherited lemmas and corollaries add0."
+    },
+    {
+      "id": "IG3",
+      "author_ledger": "infrared_gaussian/EVENT-LEDGER.json",
+      "return": "infrared_gaussian/IG3-LOCALITY-PRICE.md",
+      "executed_obstacle_source_return": true,
+      "author_pre_intake_count": 1,
+      "final_new_count": 1,
+      "status": "PROVED-DRAFT",
+      "late_deduplication": "Reviewed against PKR/BDR and incoming scope; standard sources, inherited lemmas and corollaries add0."
+    },
+    {
+      "id": "IG4",
+      "author_ledger": "infrared_gaussian/EVENT-LEDGER.json",
+      "return": "infrared_gaussian/IG4-COMPLETE-MAXWELL-SECTORS.md",
+      "executed_obstacle_source_return": true,
+      "author_pre_intake_count": 1,
+      "final_new_count": 1,
+      "status": "PROVED-DRAFT",
+      "late_deduplication": "Reviewed against PKR/BDR and incoming scope; standard sources, inherited lemmas and corollaries add0."
+    }
+  ],
+  "zero_count": [
+    "BA0 and all same-team scoped cold reviews",
+    "Inherited ETD36/38/39 inputs, SK1/SK2/SC5/SC6 spectra, TC5 heat budget",
+    "Late PKR/BDR proof intake and all other authors results",
+    "DV2 reuse of parallel IG2 Gaussian formulas",
+    "Standard primary tools and all direct corollaries/refinements",
+    "Exact rational identities, floating checks and four frozen replays",
+    "Three-lab methodological refresh, source rediscovery, plot, publication"
+  ],
+  "verification_scope": {
+    "same_team_review": true,
+    "outside_model_review": false,
+    "human_peer_review": false,
+    "lean": false,
+    "four_dimensional_Wilson_Gibbs": false,
+    "target_interval_spectrum": false
+  },
+  "physical_continuum_mass_gap": "OPEN",
+  "late_proof_checkpoints": [
+    "379d88ab860c9cfe90062f938a9e54e7a975316b",
+    "d40e0478e61623c76158b1da538c68f610002103",
+    "b240c08e5058f83be01b110d23629f8db59e35bf"
+  ]
+}
