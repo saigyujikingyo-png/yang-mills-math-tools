@@ -1,0 +1,42 @@
+{
+  "status": "PASS",
+  "tilt": {
+    "cases": 160,
+    "exact_entrywise_checks": 1440,
+    "max_norm_to_bound": 0.7571369988632695
+  },
+  "adaptive": {
+    "cases": 120,
+    "short_increments": 1568,
+    "retained_long_increments": 832,
+    "good_endpoint_cases": 41,
+    "bad_endpoint_cases": 79,
+    "exact_endpoint_checks": 164,
+    "symmetric_weight_checks": 120
+  },
+  "geometry": {
+    "fixed_field_cases": 90,
+    "exact_spatial_face_incidences": 192,
+    "alignment_checks": 34560,
+    "block_guard_checks": 23040,
+    "max_bad_count_to_budget": 0.0020138012505081042
+  },
+  "rare": [
+    {
+      "p": 0.01,
+      "nonvacuum_ratio": 0.9899999999999999
+    },
+    {
+      "p": 0.0001,
+      "nonvacuum_ratio": 0.9998999999999998
+    },
+    {
+      "p": 1e-06,
+      "nonvacuum_ratio": 0.9999990000000005
+    },
+    {
+      "p": 1e-08,
+      "nonvacuum_ratio": 0.9999999899999997
+    }
+  ]
+}
