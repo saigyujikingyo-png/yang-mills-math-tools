@@ -1,5 +1,13 @@
 # Public mathematical research atlas / 公开数学成果与蒸馏导航
 
+## ETD43-PBSD：原始证明及读取边界（2026-12-09）
+
+[完整来源记录](https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/8cc63fe8f74c416ea820a79a4489cdd03b5d3a5b/research/convergence-airy-gccr-20261206/etd43-signed-boundary-preparation-20261209/SOURCES.md) · [Hartman 源文与适配审读](https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/8cc63fe8f74c416ea820a79a4489cdd03b5d3a5b/research/convergence-airy-gccr-20261206/etd43-signed-boundary-preparation-20261209/validation/PK43-1-PRIMARY-ADAPTATION-REVIEW.md) · [事件账本](https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/8cc63fe8f74c416ea820a79a4489cdd03b5d3a5b/research/convergence-airy-gccr-20261206/etd43-signed-boundary-preparation-20261209/EVENT-LEDGER.json)。
+
+本轮实际读取 Hartman1976 的无限可分、Green/主解/卷积阵列原始证明及正式勘误，并明确补全所需无穷端点 passage；适配到原始 Wilson/Gauss/真实Perron桥。其他原文机制包括完整Fourier局部极限、孤立特征数据、完整源窗投影、相关小球与二次型集中、单位表示纤维支配和角色路径比较。各文件保留精确版本、PDF哈希、读取范围和未读上游依赖，不把发现摘要当作证明。
+
+已刷新固定提交的OpenAI/math119、Anthropic/formal-math及DeepMind/Aletheia公开来源边界；此项与SciSpace发现本身计零，未调用外部模型或运行其Lean工程。7新增返回、20缺13。并行PCVC来源与检查声明另行保存，不自动升级为本轮复算证据。全目标质量间隙OPEN。
+
 ## ETD42-TBC：实际共享双面元证书与边界相干费用（2026-12-09）
 
 [主报告](https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/b02dfc7ac8a0ae99b9ff5d5ce20f56005fc92bda/research/convergence-airy-gccr-20261206/ETD42-THERMAL-BOUNDARY-COHERENCE.md) · [完整证明与复算](https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/b02dfc7ac8a0ae99b9ff5d5ce20f56005fc92bda/research/convergence-airy-gccr-20261206/etd42-thermal-boundary-coherence-20261209/README.md) · [7/20 去重账本](https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/b02dfc7ac8a0ae99b9ff5d5ce20f56005fc92bda/research/convergence-airy-gccr-20261206/etd42-thermal-boundary-coherence-20261209/EVENT-LEDGER.json) · [九程序十二次冻结重放](https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/b02dfc7ac8a0ae99b9ff5d5ce20f56005fc92bda/research/convergence-airy-gccr-20261206/etd42-thermal-boundary-coherence-20261209/REPLAY.json) · [并行接入](https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/b02dfc7ac8a0ae99b9ff5d5ce20f56005fc92bda/research/convergence-airy-gccr-20261206/etd42-thermal-boundary-coherence-20261209/CONCURRENT-INTEGRATION.md) · [待证输入](https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/b02dfc7ac8a0ae99b9ff5d5ce20f56005fc92bda/research/convergence-airy-gccr-20261206/etd42-thermal-boundary-coherence-20261209/OPEN-INPUTS.md)
