@@ -1,5 +1,9 @@
 # Mathematical tools / 数学工具
 
+## PST20：完整物理副本与条件源方差
+
+[方法卡](methods/physical-replica-source-variance.md) · [完整中文报告](https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/78e72c35b4196e35c9c2e6ab08cae549f28554a4/research/convergence-airy-gccr-20261206/physical-source-transport-twenty-20261209/README.md) · [完整物理源适配](https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/78e72c35b4196e35c9c2e6ab08cae549f28554a4/research/convergence-airy-gccr-20261206/physical-source-transport-twenty-20261209/PHYSICAL-ADAPTER.md)。真实多副本标准表示覆盖完整非真空谱；完整桥的幅度损失和条件源方差给出精确正分解。均匀物理收缩输入仍 **OPEN**。21 次执行／14 次新增／配额缺 6 次，详见 [最终事件账本](https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/78e72c35b4196e35c9c2e6ab08cae549f28554a4/research/convergence-airy-gccr-20261206/physical-source-transport-twenty-20261209/EVENT-LEDGER.json)。
+
 ## 组合路线
 
 ### 从相邻块的字符重叠经整圆倾斜到谱阈值

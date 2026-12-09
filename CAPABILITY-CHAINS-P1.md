@@ -1,5 +1,18 @@
 # Capability chain — P1 physical class balance (2026-12-07)
 
+## PST20：物理副本—完整源—条件方差（2026-12-09）
+
+[完整中文报告](https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/78e72c35b4196e35c9c2e6ab08cae549f28554a4/research/convergence-airy-gccr-20261206/physical-source-transport-twenty-20261209/README.md) · [完整物理源适配](https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/78e72c35b4196e35c9c2e6ab08cae549f28554a4/research/convergence-airy-gccr-20261206/physical-source-transport-twenty-20261209/PHYSICAL-ADAPTER.md) · [未完成输入](https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/78e72c35b4196e35c9c2e6ab08cae549f28554a4/research/convergence-airy-gccr-20261206/physical-source-transport-twenty-20261209/OPEN-INPUTS.md)。新伴随门槛 **P1-ACTUAL-PHYSICAL-REPLICA-SOURCE-VARIANCE**，状态 **OPEN**。
+
+| 接口 | 已证明的草稿输出 | 尚需支付 |
+|---|---|---|
+| 实际完整薄层、Perron 真空、全部物理扇区 | 标准置换表示的副本通道范数等于完整非真空物理范数；真实源等距嵌入 | 固定正物理时间、细化一致的收缩 |
+| 同一可逆正参考桥与实际有符号矩阵核 | 完整桥 CP 条件方差；源范数损失严格等于幅度损失加条件源方差 | 对整个低能源空间的一致正下界 |
+| 原始物理谱窗口及动力学像 | 条件超额、实际耦合块、私有颜色联合占有率和有限加权移动 | 六时空 staple／实际长桥输运方差；不可把条件超额等同 Gram 失配 |
+| 实际空间作用与完整边界电荷重数 | 非交换共同特征误差及有符号行列范数接口；正乘积障碍 | 真正的空间拼接、完整范数及物理时间预算 |
+
+ETD38 已支付其明确几何下的空间曲率／四空间 staple Gram 入场，不能继续把该部分列作全然缺失。ETD37 边界电荷、ETD36 热残差及旧有真实有符号 Gram 门槛保留。所有新解析结果 PROVED-DRAFT；检查、来源、去重和范围分别见 [最终事件账本](https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/78e72c35b4196e35c9c2e6ab08cae549f28554a4/research/convergence-airy-gccr-20261206/physical-source-transport-twenty-20261209/EVENT-LEDGER.json)、[四程序冻结重跑](https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/78e72c35b4196e35c9c2e6ab08cae549f28554a4/research/convergence-airy-gccr-20261206/physical-source-transport-twenty-20261209/REPLAY.json)、[最终并行去重](https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/78e72c35b4196e35c9c2e6ab08cae549f28554a4/research/convergence-airy-gccr-20261206/physical-source-transport-twenty-20261209/FINAL-INTAKE-ETD38.md)。
+
 ## ETD34-PHYSICAL-MESSAGE — completed additive round (2026-12-08)
 
 [中文主报告](https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/0e055af47500989c9c458104e9e36a9af8d6407e/research/convergence-airy-gccr-20261206/ETD34-PHYSICAL-MESSAGE-SOURCE-CERTIFICATE.md) · [complete proof/data packet](https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/0e055af47500989c9c458104e9e36a9af8d6407e/research/convergence-airy-gccr-20261206/etd34-physical-message-20261208/README.md) · [20-event ledger](https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/0e055af47500989c9c458104e9e36a9af8d6407e/research/convergence-airy-gccr-20261206/etd34-physical-message-20261208/EVENT-LEDGER.json) · [five-program replay](https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/0e055af47500989c9c458104e9e36a9af8d6407e/research/convergence-airy-gccr-20261206/etd34-physical-message-20261208/REPLAY.json). Proof checkpoint `0e055af4`; all analytic claims **PROVED-DRAFT**, physical mass gap **OPEN**.

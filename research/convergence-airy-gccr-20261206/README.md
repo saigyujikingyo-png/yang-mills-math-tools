@@ -1,5 +1,15 @@
 # Unified AIRY–GCCR attack: source-weighted clock and physical boundary stability
 
+## PST20：完整物理副本与条件源方差（2026-12-09）
+
+[完整中文报告](https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/78e72c35b4196e35c9c2e6ab08cae549f28554a4/research/convergence-airy-gccr-20261206/physical-source-transport-twenty-20261209/README.md) · [最终事件账本](https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/78e72c35b4196e35c9c2e6ab08cae549f28554a4/research/convergence-airy-gccr-20261206/physical-source-transport-twenty-20261209/EVENT-LEDGER.json) · [四程序冻结重跑](https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/78e72c35b4196e35c9c2e6ab08cae549f28554a4/research/convergence-airy-gccr-20261206/physical-source-transport-twenty-20261209/REPLAY.json) · [完整物理源适配](https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/78e72c35b4196e35c9c2e6ab08cae549f28554a4/research/convergence-airy-gccr-20261206/physical-source-transport-twenty-20261209/PHYSICAL-ADAPTER.md) · [未完成输入](https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/78e72c35b4196e35c9c2e6ab08cae549f28554a4/research/convergence-airy-gccr-20261206/physical-source-transport-twenty-20261209/OPEN-INPUTS.md)。证明提交 `78e72c35`，全部解析结果 **PROVED-DRAFT**，四维物理质量间隙 **OPEN**。
+
+新增核心是完整多副本标准表示的物理谱对应、真实排列后验的方向损失，以及完整桥积分后的正条件源方差。完整低能源的条件超额、耦合块和联合颜色估计、有限磁性加权移动、非交换共同空间压缩及固定空间格的完整各向异性时间比较提供配套输入。谱对应涵盖中性与电中心激发；仍须证明真实物理尺度上对格距一致的源方差下界。
+
+严格记录 **21 次执行、14 次保留新增、20 次配额短缺 6 次**。EX1/EX2/L4/T4/T5/IC5/IC6 与并行 ETD36–38 的实质重叠撤回计数，推导和检查保留；详见 [最终并行去重](https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/78e72c35b4196e35c9c2e6ab08cae549f28554a4/research/convergence-airy-gccr-20261206/physical-source-transport-twenty-20261209/FINAL-INTAKE-ETD38.md)。PST20 的数字表示请求配额。四个原样程序在新目录重跑通过；有限精确检验与浮点连续积分分列，不冒称外部模型、Lean 或目标四维谱认证。
+
+下一伴随门槛 **P1-ACTUAL-PHYSICAL-REPLICA-SOURCE-VARIANCE** 保持 OPEN。已有物理窗口、真实源 Gram、热残差及边界电荷拼接门槛全部保留。[发表保全核对](PST20-PUBLICATION-VERIFICATION.json)。
+
 ## ETD38: complete physical-window sources and signed local transport (2026-12-09)
 
 [Pinned report da43e85e](https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/da43e85e6c456b289f5b06a260bd3ed579876578/research/convergence-airy-gccr-20261206/ETD38-PHYSICAL-COMPRESSION-SIGNED-TRANSPORT.md) · [complete proof/check package](https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/da43e85e6c456b289f5b06a260bd3ed579876578/research/convergence-airy-gccr-20261206/etd37-physical-compression-20261209/README.md) · [20 retained events](https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/da43e85e6c456b289f5b06a260bd3ed579876578/research/convergence-airy-gccr-20261206/etd37-physical-compression-20261209/EVENT-LEDGER.json) · [four frozen replays](https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/da43e85e6c456b289f5b06a260bd3ed579876578/research/convergence-airy-gccr-20261206/etd37-physical-compression-20261209/REPLAY.json) · [remaining physical inputs](https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/da43e85e6c456b289f5b06a260bd3ed579876578/research/convergence-airy-gccr-20261206/etd37-physical-compression-20261209/OPEN-INPUTS.md).

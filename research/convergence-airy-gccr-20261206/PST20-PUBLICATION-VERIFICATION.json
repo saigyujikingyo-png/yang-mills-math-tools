@@ -1,0 +1,49 @@
+{
+  "date": "2026-12-09",
+  "status": "PASS",
+  "proof_commit": "78e72c35b4196e35c9c2e6ab08cae549f28554a4",
+  "proof_parent": "22df1319d068a766aaba15e5e0357a74a13317a3",
+  "proof_tree": "5064df3bb7c8e75ffd96939a9d539ccd96069eeb",
+  "expected_local_tree": "5064df3bb7c8e75ffd96939a9d539ccd96069eeb",
+  "baseline_entries_preserved": 2128,
+  "baseline_removed_or_changed": 0,
+  "new_proof_data_blobs": 109,
+  "all_new_blobs_match_local_bytes": true,
+  "manifests": [
+    {
+      "path": "research/convergence-airy-gccr-20261206/physical-source-transport-twenty-20261209/SHA256SUMS",
+      "entries": 107
+    },
+    {
+      "path": "research/convergence-airy-gccr-20261206/physical-source-transport-twenty-20261209/interface_compression/SHA256SUMS",
+      "entries": 22
+    },
+    {
+      "path": "research/convergence-airy-gccr-20261206/physical-source-transport-twenty-20261209/physical_time/SHA256SUMS",
+      "entries": 20
+    },
+    {
+      "path": "research/convergence-airy-gccr-20261206/physical-source-transport-twenty-20261209/signed_transport/SHA256SUMS",
+      "entries": 20
+    },
+    {
+      "path": "research/convergence-airy-gccr-20261206/physical-source-transport-twenty-20261209/source_occupation/SHA256SUMS",
+      "entries": 14
+    }
+  ],
+  "executed": 21,
+  "retained_new": 14,
+  "quota": 20,
+  "shortfall": 6,
+  "four_replay_programs": "unchanged and PASS; mathematical replay not repeated during publication",
+  "final_same_team_read": "signed_transport read root README,PHYSICAL-ADAPTER,OPEN-INPUTS; no material measure/scope blocker; no edits or reruns",
+  "prepublication_mismatch": "One literal CR in IC README TeX rm command was detected by full tree mismatch and corrected before ref update; manifests regenerated; no checker or output changed.",
+  "shared_ref_update": "Expected-head compare-and-swap, force=false,22df131 to78e72c35 succeeded",
+  "branch": "research/physical-source-transport-20261209",
+  "physical_mass_gap": "OPEN",
+  "external_independent_review": false,
+  "Lean": false,
+  "interval_target_lattice_spectrum": false,
+  "full_interacting_Wilson_Gibbs": false,
+  "publication_adds_events": 0
+}
