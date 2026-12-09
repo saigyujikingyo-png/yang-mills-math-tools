@@ -1,0 +1,126 @@
+{
+  "round": "PST20",
+  "date": "2026-12-09",
+  "status": "PASS",
+  "python": "3.12.16",
+  "packages": {
+    "numpy": "2.3.5",
+    "scipy": "1.17.0",
+    "sympy": "1.14.0",
+    "mpmath": "1.3.0"
+  },
+  "environment": {
+    "OPENBLAS_NUM_THREADS": "1",
+    "OMP_NUM_THREADS": "1",
+    "MKL_NUM_THREADS": "1",
+    "PYTHONHASHSEED": "0",
+    "isolated_python": true,
+    "assertions_disabled": false
+  },
+  "programs": [
+    {
+      "stream": "source_occupation",
+      "status": "PASS",
+      "script": "source_occupation/checks.py",
+      "command": [
+        "python",
+        "-I",
+        "-B",
+        "checks.py"
+      ],
+      "exit_code": 0,
+      "script_sha256_before": "8225a73283b2ac485b8f7bf494cd3fed9c63f9e864efb33df1d437b9515b0b5a",
+      "script_sha256_after": "8225a73283b2ac485b8f7bf494cd3fed9c63f9e864efb33df1d437b9515b0b5a",
+      "fresh_copy_sha256_after": "8225a73283b2ac485b8f7bf494cd3fed9c63f9e864efb33df1d437b9515b0b5a",
+      "elapsed_seconds": 1.356249,
+      "stdout": "replay/source_occupation.stdout",
+      "stdout_sha256": "b13c32d96bc165b7bfbf91fcf7b0db4cb4ad14d6b93ab5c4b61e009b3e8d4638",
+      "stderr": "replay/source_occupation.stderr",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stderr_bytes": 0,
+      "report": "replay/source_occupation.report.json",
+      "scope": "Exact finite checks and numerical diagnostics retain the authored scopes.",
+      "report_sha256": "b13c32d96bc165b7bfbf91fcf7b0db4cb4ad14d6b93ab5c4b61e009b3e8d4638"
+    },
+    {
+      "stream": "signed_transport",
+      "status": "PASS",
+      "script": "signed_transport/check_signed_transport.py",
+      "command": [
+        "python",
+        "-I",
+        "-B",
+        "check_signed_transport.py"
+      ],
+      "exit_code": 0,
+      "script_sha256_before": "7ca4a14044e0fd9374c96709e29a2fa1e477a97cfaf410ae7dea7c28e58a048b",
+      "script_sha256_after": "7ca4a14044e0fd9374c96709e29a2fa1e477a97cfaf410ae7dea7c28e58a048b",
+      "fresh_copy_sha256_after": "7ca4a14044e0fd9374c96709e29a2fa1e477a97cfaf410ae7dea7c28e58a048b",
+      "elapsed_seconds": 3.277408,
+      "stdout": "replay/signed_transport.stdout",
+      "stdout_sha256": "220d90199d87f3f6f7d5b53826a2e92095c69ce149a07896ed2fa859529beb04",
+      "stderr": "replay/signed_transport.stderr",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stderr_bytes": 0,
+      "report": "replay/signed_transport.report.json",
+      "scope": "Exact finite checks and numerical diagnostics retain the authored scopes.",
+      "report_sha256": "d2ff85516e4c6f826b920462cd2eaecf2f1831fa88ca23fa45dfc61877cc1e0f"
+    },
+    {
+      "stream": "interface_compression",
+      "status": "PASS",
+      "script": "interface_compression/checks.py",
+      "command": [
+        "python",
+        "-I",
+        "-B",
+        "checks.py"
+      ],
+      "exit_code": 0,
+      "script_sha256_before": "41887be8d25bb845b16ff4701d457a362d43960b132cc99329490d00894d914c",
+      "script_sha256_after": "41887be8d25bb845b16ff4701d457a362d43960b132cc99329490d00894d914c",
+      "fresh_copy_sha256_after": "41887be8d25bb845b16ff4701d457a362d43960b132cc99329490d00894d914c",
+      "elapsed_seconds": 3.861105,
+      "stdout": "replay/interface_compression.stdout",
+      "stdout_sha256": "fd98a75b12a53dcbb5f31757ba74db1aeb8b69a968d6b21eae72143fd3a4dab5",
+      "stderr": "replay/interface_compression.stderr",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stderr_bytes": 0,
+      "report": "replay/interface_compression.report.json",
+      "scope": "Exact finite checks and numerical diagnostics retain the authored scopes.",
+      "report_sha256": "fd98a75b12a53dcbb5f31757ba74db1aeb8b69a968d6b21eae72143fd3a4dab5"
+    },
+    {
+      "stream": "physical_time",
+      "status": "PASS",
+      "script": "physical_time/checks.py",
+      "command": [
+        "python",
+        "-I",
+        "-B",
+        "checks.py"
+      ],
+      "exit_code": 0,
+      "script_sha256_before": "694b591482893dd74ff05bbd0f0eb3a30475788f8b9c5a0ff8a11546f3955dbf",
+      "script_sha256_after": "694b591482893dd74ff05bbd0f0eb3a30475788f8b9c5a0ff8a11546f3955dbf",
+      "fresh_copy_sha256_after": "694b591482893dd74ff05bbd0f0eb3a30475788f8b9c5a0ff8a11546f3955dbf",
+      "elapsed_seconds": 7.234827,
+      "stdout": "replay/physical_time.stdout",
+      "stdout_sha256": "fcbd3f75afd38e2626f85587dedc78dab0694c5184dee6394d41209059ce29fb",
+      "stderr": "replay/physical_time.stderr",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stderr_bytes": 0,
+      "report": "replay/physical_time.report.json",
+      "scope": "Exact finite checks and numerical diagnostics retain the authored scopes.",
+      "report_sha256": "7a7038728d65609def4746e0c8508011ead640039c5b5341c26eace8b4d3ad0a"
+    }
+  ],
+  "not_performed": [
+    "Independent outside-model or human review",
+    "Lean kernel verification",
+    "Interval-certified target-lattice physical spectrum",
+    "Interacting four-dimensional Wilson Gibbs sampling",
+    "Replay of concurrent ETD36-LER or ETD37 programs"
+  ],
+  "event_credit": 0
+}

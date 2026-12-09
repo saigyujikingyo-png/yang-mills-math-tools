@@ -1,0 +1,43 @@
+{
+  "status": "PASS",
+  "date": "2026-12-09",
+  "input_head": "22df1319d068a766aaba15e5e0357a74a13317a3",
+  "submanifests": [
+    {
+      "manifest": "interface_compression/SHA256SUMS",
+      "entries_verified": 22
+    },
+    {
+      "manifest": "physical_time/SHA256SUMS",
+      "entries_verified": 20
+    },
+    {
+      "manifest": "signed_transport/SHA256SUMS",
+      "entries_verified": 20
+    },
+    {
+      "manifest": "source_occupation/SHA256SUMS",
+      "entries_verified": 14
+    }
+  ],
+  "all_relative_markdown_links": "existing; math/code excluded from link syntax",
+  "JSON": "strict finite JSON parsed",
+  "executed": 21,
+  "retained_new": 14,
+  "quota_shortfall": 6,
+  "withdrawn": [
+    "EX1",
+    "EX2",
+    "IC5",
+    "IC6",
+    "L4",
+    "T4",
+    "T5"
+  ],
+  "four_programs": "unchanged before/after fresh-copy replay; PASS, exit0, empty stderr",
+  "baseline_tracked_files_modified": [],
+  "event_credit": 0,
+  "scope": "Artifact consistency only, not mathematical certification",
+  "packaging_note": "Initial naive regex mistook two mathematical function expressions for links and checked the manifest before creation. Parser corrected; no proof changed. Final ETD38 intake changed only attribution/metadata, not checker/output bytes. A pre-publication remote-tree mismatch exposed one literal CR in the IC README TeX rm command; fixed to a literal backslash-r, then regenerated manifests. No mathematical formula, checker or output changed.",
+  "navigation_intake": "22df131 ETD38 index preserved after the final mathematical intake; no proof/checker/output changes"
+}

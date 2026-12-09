@@ -1,0 +1,249 @@
+{
+  "status": "PASS",
+  "scope": "exact finite identities and floating diagnostics; not an interval certificate or full4D spectrum",
+  "bessel_min_barrier_slack": "7.1595371551778824937e-7",
+  "fixed_beta_high_order_obstruction": [
+    {
+      "beta": 8,
+      "n": 8,
+      "d_over_C_over_2beta": "0.96317000968535949"
+    },
+    {
+      "beta": 8,
+      "n": 32,
+      "d_over_C_over_2beta": "0.659270911316129349"
+    },
+    {
+      "beta": 8,
+      "n": 128,
+      "d_over_C_over_2beta": "0.315674467757274583"
+    },
+    {
+      "beta": 8,
+      "n": 512,
+      "d_over_C_over_2beta": "0.12081053988884876"
+    },
+    {
+      "beta": 8,
+      "n": 2048,
+      "d_over_C_over_2beta": "0.0409490940398627279"
+    }
+  ],
+  "joint_power_max_error_to_bound": 0.1358603325774515,
+  "actual_square_anisotropic_diagnostic": [
+    {
+      "N": 8,
+      "beta_temporal": 20.0,
+      "beta_spatial": 0.0625,
+      "ratio_at_t1": 0.0824231622635424,
+      "Hamiltonian_ratio": 0.08750073771051531,
+      "absolute_difference": 0.005077575446972904,
+      "analytic_normalized_error": 5.207017891328702
+    },
+    {
+      "N": 16,
+      "beta_temporal": 40.0,
+      "beta_spatial": 0.03125,
+      "ratio_at_t1": 0.0849366557828115,
+      "Hamiltonian_ratio": 0.08750073771051531,
+      "absolute_difference": 0.0025640819277038124,
+      "analytic_normalized_error": 1.9070189241427313
+    },
+    {
+      "N": 32,
+      "beta_temporal": 80.0,
+      "beta_spatial": 0.015625,
+      "ratio_at_t1": 0.08621296562264187,
+      "Hamiltonian_ratio": 0.08750073771051531,
+      "absolute_difference": 0.0012877720878734372,
+      "analytic_normalized_error": 1.0472628297265965
+    },
+    {
+      "N": 64,
+      "beta_temporal": 160.0,
+      "beta_spatial": 0.0078125,
+      "ratio_at_t1": 0.08685548739069321,
+      "Hamiltonian_ratio": 0.08750073771051531,
+      "absolute_difference": 0.0006452503198220993,
+      "analytic_normalized_error": 0.6314136658285192
+    },
+    {
+      "N": 128,
+      "beta_temporal": 320.0,
+      "beta_spatial": 0.00390625,
+      "ratio_at_t1": 0.08717777973871159,
+      "Hamiltonian_ratio": 0.08750073771051531,
+      "absolute_difference": 0.00032295797180371955,
+      "analytic_normalized_error": 0.39209510533188197
+    },
+    {
+      "N": 256,
+      "beta_temporal": 640.0,
+      "beta_spatial": 0.001953125,
+      "ratio_at_t1": 0.08733917653564022,
+      "Hamiltonian_ratio": 0.08750073771051531,
+      "absolute_difference": 0.00016156117487509114,
+      "analytic_normalized_error": 0.25007141932359017
+    }
+  ],
+  "actual_square_isotropic_diagnostic": [
+    {
+      "beta": 4,
+      "R": 40,
+      "top_scaled": 0.12123089739352746,
+      "ratio": 0.03911686912205974,
+      "limit": 0.029437251522859347,
+      "ground_limit": 0.07106781186547513,
+      "R_plus10_difference": 1.3877787807814457e-17
+    },
+    {
+      "beta": 8,
+      "R": 49,
+      "top_scaled": 0.09101819104552931,
+      "ratio": 0.03340609186110427,
+      "limit": 0.029437251522859347,
+      "ground_limit": 0.07106781186547513,
+      "R_plus10_difference": 1.1221492485224971e-17
+    },
+    {
+      "beta": 16,
+      "R": 60,
+      "top_scaled": 0.08011048595751873,
+      "ratio": 0.031188398816578804,
+      "limit": 0.029437251522859347,
+      "ground_limit": 0.07106781186547513,
+      "R_plus10_difference": 1.0259263057144086e-17
+    },
+    {
+      "beta": 32,
+      "R": 77,
+      "top_scaled": 0.07538596069982968,
+      "ratio": 0.030265728179056206,
+      "limit": 0.029437251522859347,
+      "ground_limit": 0.07106781186547513,
+      "R_plus10_difference": 1.3877787807814457e-17
+    },
+    {
+      "beta": 64,
+      "R": 100,
+      "top_scaled": 0.07317925144087874,
+      "ratio": 0.029840782809124188,
+      "limit": 0.029437251522859347,
+      "ground_limit": 0.07106781186547513,
+      "R_plus10_difference": 1.5612511283791264e-17
+    },
+    {
+      "beta": 128,
+      "R": 134,
+      "top_scaled": 0.07211198881954939,
+      "ratio": 0.029636458517483245,
+      "limit": 0.029437251522859347,
+      "ground_limit": 0.07106781186547513,
+      "R_plus10_difference": 1.474514954580286e-17
+    },
+    {
+      "beta": 256,
+      "R": 180,
+      "top_scaled": 0.07158705869295105,
+      "ratio": 0.029536229292209792,
+      "limit": 0.029437251522859347,
+      "ground_limit": 0.07106781186547513,
+      "R_plus10_difference": 1.3877787807814457e-17
+    }
+  ],
+  "mehler_exact_limits": {
+    "SU2_square": 0.029437251522859413,
+    "SU2_two_face": 0.04356076261039998,
+    "U1_square": 0.1715728752538099,
+    "U1_two_face": 0.20871215252208,
+    "shared_covariance": [
+      [
+        4,
+        1
+      ],
+      [
+        1,
+        4
+      ]
+    ]
+  },
+  "actual_connected_two_face_isotropic_diagnostic": [
+    {
+      "beta": 4,
+      "R": 10,
+      "states": 506,
+      "R_plus2_states": 819,
+      "top_scaled": 0.014915212740745247,
+      "ratio": 0.04589670730758,
+      "limit": 0.04356076261040087,
+      "ground_limit": 0.00531368449501798,
+      "R_plus2_eigenvalue_difference": 1.508775743230828e-15,
+      "seconds": 0.05895614299879526
+    },
+    {
+      "beta": 8,
+      "R": 12,
+      "states": 819,
+      "R_plus2_states": 1240,
+      "top_scaled": 0.008560918802935259,
+      "ratio": 0.04391387883459472,
+      "limit": 0.04356076261040087,
+      "ground_limit": 0.00531368449501798,
+      "R_plus2_eigenvalue_difference": 1.2472787017624165e-12,
+      "seconds": 0.09111566000137827
+    },
+    {
+      "beta": 16,
+      "R": 16,
+      "states": 1785,
+      "R_plus2_states": 2470,
+      "top_scaled": 0.006692211566061845,
+      "ratio": 0.04360424202092331,
+      "limit": 0.04356076261040087,
+      "ground_limit": 0.00531368449501798,
+      "R_plus2_eigenvalue_difference": 2.2563707358699142e-11,
+      "seconds": 0.2322162849995948
+    },
+    {
+      "beta": 32,
+      "R": 22,
+      "states": 4324,
+      "R_plus2_states": 5525,
+      "top_scaled": 0.005952650017142822,
+      "ratio": 0.04356454671608598,
+      "limit": 0.04356076261040087,
+      "ground_limit": 0.00531368449501798,
+      "R_plus2_eigenvalue_difference": 1.3623035357668116e-10,
+      "seconds": 1.2552448969981924
+    },
+    {
+      "beta": 64,
+      "R": 30,
+      "states": 10416,
+      "R_plus2_states": 12529,
+      "top_scaled": 0.005621702646731918,
+      "ratio": 0.043559484950598804,
+      "limit": 0.04356076261040087,
+      "ground_limit": 0.00531368449501798,
+      "R_plus2_eigenvalue_difference": 9.355150860251328e-10,
+      "seconds": 3.604717286001687
+    }
+  ],
+  "counts": {
+    "all_spin_Bessel_70digit_cases": 256,
+    "exact_Casimir_sum_identities": 128,
+    "complete_joint_label_power_cases": 480,
+    "exact_noncommuting_run_expansions": 56,
+    "actual_square_anisotropic_spectral_cases": 6,
+    "actual_square_isotropic_two_cutoff_cases": 7,
+    "exact_rational_Racah_squared_checks": 252,
+    "exact_shared_covariance_and_Mehler_identities": 10,
+    "actual_connected_two_face_two_cutoff_cases": 5
+  },
+  "elapsed_seconds": 6.744052454003395,
+  "limitations": [
+    "Finite floating spectral checks are not interval enclosures.",
+    "Two-face diagnostics use a finite magnetic multiplication compression and a kinetic representation cutoff; the analytic T5 limit is proved independently.",
+    "No full periodic4D Wilson spectrum, Gibbs sampling, Lean or external review."
+  ]
+}

@@ -1,0 +1,115 @@
+{
+  "date": "2026-12-09",
+  "derivation_base": "fec2cdf76673dd65e90b7c738928c70026acb23c",
+  "late_integration": "da43e85e6c456b289f5b06a260bd3ed579876578",
+  "gate": "P1-ACTUAL-SPATIAL-CUT-RELATIVE-NORM",
+  "physical_gap": "OPEN",
+  "executed_returns": 6,
+  "counted_returns": 4,
+  "stream_aim": 5,
+  "round_inherited_user_quota": 20,
+  "quota_scope": "Six mathematical returns were executed, but IC5 and IC6 are independently duplicated by late incoming ETD37/ETD38. Four remain counted; stream aim five has shortfall one. No new event is opened to fill it. Root reports the round total against the inherited quota 20.",
+  "provenance": "Consolidated index of the active task/messages, actual primary retrievals, proofs and executed checks. No artificial per-event timestamps or external-model calls are asserted.",
+  "events": [
+    {
+      "id": "IC1",
+      "count": 1,
+      "obstacle": "A positive full Wilson operator with finite interface rank need not admit positive product factors; that unproved premise would replace signed noncommuting boundary data.",
+      "primary_read": [
+        "IC-S1 Peres equations (1)-(6)",
+        "IC-S2 Donnelly section II equations (4)-(14)"
+      ],
+      "return": "Compress the complete original Wilson transfer to a fundamental plaquette spin network. Obtain c times a dimension-four maximally entangled projector, c>0 despite all magnetic bulk, and exact positive-separable cone distance c/6.",
+      "proof": "IC1-POSITIVE-PRODUCT-OBSTRUCTION.md",
+      "scope": "Full finite Wilson operator obstruction; no uniform lower bound on c/lambda0 or confinement inference.",
+      "next_obstacle": "Signed tensor factors need an actual operator norm certificate."
+    },
+    {
+      "id": "IC2",
+      "count": 1,
+      "obstacle": "Scalar sums of signed factor norms can spend the entire interface rank; positive separable replacement is excluded by IC1.",
+      "primary_read": [
+        "IC-S3 Timoney pages 124-127 row/column factorization and coefficient changes"
+      ],
+      "return": "Signed coefficient-balanced row/column norm and rational Schur LMI, exactly sharp on the actual entangled Wilson compression. Preserve physical Gram adjoints and price one-sided versus two-sided Perron approximation separately.",
+      "proof": "IC2-SIGNED-ROW-COLUMN-NORM.md",
+      "scope": "The finite LMI is executable once actual half-block forms are paid; it does not bound infinite bulk by interface rank alone.",
+      "next_obstacle": "Several feature cuts must define one positive actual operator."
+    },
+    {
+      "id": "IC3",
+      "count": 1,
+      "obstacle": "Spatial fusion projections for different cuts may fail to commute; replacing their product by an intersection or independent cut models has no paid error.",
+      "primary_read": [
+        "IC-S4 Gao Theorem 1",
+        "IC-S5 O'Donnell-Venkateswaran full section 2 proof"
+      ],
+      "return": "One common positive original-feature sandwich has error at most four times the sum of individual all-source losses, including a central physical-time insertion. Exact rational controls refute the constant-one noncommuting claim and previous-range preservation.",
+      "proof": "IC3-NONCOMMUTING-COMMON-CUT.md",
+      "scope": "Error and positivity are paid; simultaneous rank compatibility remains unpaid until IC6's laminar restriction.",
+      "next_obstacle": "Even retained charge blocks need real dynamical control, not a neutral isolated-block assumption."
+    },
+    {
+      "id": "IC4",
+      "count": 1,
+      "obstacle": "Previously certified neutral isolated-face spectra do not establish contraction uniform over all actual exterior representation charges.",
+      "primary_read": [
+        "IC-S6 Baricz Theorem 2.1 lower-bound proof",
+        "IC-S7 DLMF product integral",
+        "IC-S8 Jarvis-Rudolph fusion/projector mechanism"
+      ],
+      "inherited_zero_count": "THETA T1 paired-endpoint recoupling, existing isolated two-face certificates",
+      "return": "Two tent vectors in a charge-2L four-edge Wilson face yield lambda1/lambda0 >= exp(-C)(1-beta delta) on the complete infinite-label reduced multiplicity operator. For fixed beta, the ratio tends to one as L grows. Twelve rational evaluations are executed.",
+      "proof": "IC4-CHARGED-WILSON-FACE-SLOWDOWN.md",
+      "scope": "An actual charged square, not full4D or a typical exterior. External representation-index degeneracy is removed.",
+      "next_obstacle": "Pay actual charge occupation and keep bulk multiplicities during interface compression."
+    },
+    {
+      "id": "IC5",
+      "count": 0,
+      "reason": "Late full read of ETD37 R1-R2 revealed material duplicate of the central fused-charge kinetic truncation and singlet decomposition.",
+      "primary_read": [
+        "IC-S2 Donnelly",
+        "IC-S8 Jarvis-Rudolph section 2"
+      ],
+      "return_retained": "One-side convex fusion cost, actual Perron-relative cutoff, weighted operator-Schmidt rank and planar entropy estimate; retained as a compatible refinement rather than counted event.",
+      "proof": "IC5-FUSION-CHARGE-INTERFACE.md",
+      "scope": "Concurrent integration; inherited ETD36 tilt and magnetic polynomial also count zero.",
+      "next_obstacle": "One-cut fused ranks still do not supply one operator with simultaneous compatible ranks."
+    },
+    {
+      "id": "IC6",
+      "count": 0,
+      "obstacle": "IC3's sequential common compression can escape earlier charge supports; demanding arbitrary simultaneous pair caps can instead force a raw electric cutoff by Gauss Casimir closure.",
+      "primary_read": [
+        "IC-S9 Major section 5 equations (33)-(34) and disjoint-bundle proof",
+        "IC-S8 newly read Appendix A.1 coupled-state tree construction (A-1)"
+      ],
+      "joint_derivation": "Root proposed the laminar/complement construction; this stream derived and checked the theorem.",
+      "return": "For one laminar family of original link partitions, all cut projections commute and ancestors localize to the opposite side by Gauss complement equality. A single positive full-action approximation has error sum(delta_C)+2 eta and all prescribed per-cut Schmidt ranks simultaneously. The magnetic approximation covers a face union once.",
+      "proof": "IC6-LAMINAR-COMMON-COMPRESSION.md",
+      "scope": "Final concurrent duplicate, zero retained event credit. No replacement event; actual signed half-block norm and physical-time uniform contraction remain OPEN.",
+      "next_obstacle": "Compute complete retained half-block row/column forms with true magnetic bulk and original Perron norm.",
+      "reason": "Final full read of ETD38 SC3 at da43e85e6c456b289f5b06a260bd3ed579876578 reveals a materially duplicate laminar common-projection, Gauss-complement and simultaneous-rank theorem. Preserve the independent proof, withdraw event credit."
+    }
+  ],
+  "zero_count_items": [
+    "Existing isolated two-face certificate and THETA recoupling",
+    "ETD35 rational/Poisson spectrum adapters and ETD36 kinetic tilt",
+    "IC1 disjoint-plaquette corollary and IC2 complete-spectrum adapter",
+    "IC3 central-insertion reuse and IC6 incompatible-pair control within its event",
+    "IC5 concurrent overlap withdrawal and its refinements",
+    "All exact/numerical checks, source reopens, same-team reviews, repairs, documentation and publication",
+    "IC6 final concurrent overlap with ETD38 SC3, including its nonlaminar control; no replacement event."
+  ],
+  "outside_model_review": false,
+  "lean_run": false,
+  "full4D_Gibbs_sampling": false,
+  "full4D_interval_spectrum": false,
+  "late_integration_history": [
+    "1bdbe96df246fdcef722991d5b8fe195329328b1",
+    "da43e85e6c456b289f5b06a260bd3ed579876578"
+  ],
+  "stream_shortfall": 1,
+  "execution_output_snapshot": "CHECKS.json and main checker bytes are frozen from the 1bdbe96-stage execution. Their metadata is historical; this final ledger governs event credit after da43e85."
+}

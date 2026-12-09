@@ -1,0 +1,40 @@
+{
+  "date": "2026-12-09",
+  "agent": "physical_time",
+  "base_commit": "fec2cdf76673dd65e90b7c738928c70026acb23c",
+  "branch": "research/physical-source-transport-20261209",
+  "scope": "Additive files in physical_time only; no commits, pushes or root document edits by this agent",
+  "primary_source_scope": "SOURCES.md",
+  "event_scope": "EVENT-LEDGER.json",
+  "proof_status": "PROVED-DRAFT",
+  "review_status": "Root completed same-model scoped review of T1-T5 and reported no blocking defect; not an outside-model or human audit. Sibling L1/L3 review is separately documented and adds zero event credit",
+  "command": "python -I -B research/convergence-airy-gccr-20261206/physical-source-transport-twenty-20261209/physical_time/checks.py",
+  "final_replay_status": "PASS",
+  "final_replay_elapsed_seconds": 12.397720046999893,
+  "exact_finite_check_count": 446,
+  "numerical_diagnostic_case_count": 754,
+  "full_4d_physical_gap_proved": false,
+  "uniform_isotropic_refinement_or_volume_claim": false,
+  "continuous_limit_constructed": false,
+  "outside_model_invoked": false,
+  "Lean_run": false,
+  "original_4d_Gibbs_sampling": false,
+  "numerical_eigenspectra_are_interval_certificates": false,
+  "copyrighted_primary_PDFs_republished": false,
+  "notes": [
+    "The complete all-spin operator limits are analytic proofs; sampled spectra are independent diagnostics and are not their premises.",
+    "The exact finite identities certify only the displayed algebra.",
+    "Earlier finite theta certificates and one-square reductions are explicitly inherited at zero novelty.",
+    "Public model methodology cards are reused from the root's round-level refresh, not counted as independent mathematical events."
+  ],
+  "completed_historical_returns": 5,
+  "retained_new_event_candidates": 3,
+  "withdrawn_concurrent_duplicates": [
+    "T4",
+    "T5"
+  ],
+  "final_intake": "LATE-INTAKE-ETD38.md",
+  "retained_new_events_final": 3,
+  "final_count_approved_by_root": true,
+  "root_fresh_replay_reported": "PASS on unchanged check scripts; this metadata-only closure did not rerun them"
+}

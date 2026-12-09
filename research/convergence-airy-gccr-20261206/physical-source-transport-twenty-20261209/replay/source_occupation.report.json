@@ -1,0 +1,846 @@
+{
+  "status": "PASS",
+  "seed": 27092026,
+  "scope": "Exact rational algebra and incidence; floating continuous Haar and finite physical graph diagnostics only.",
+  "cauchy": {
+    "status": "EXACT-FINITE-CERTIFICATE",
+    "cauchy_matrices": 55,
+    "inverse_diagonal_identities": 220
+  },
+  "joint_degree": {
+    "status": "EXACT-FINITE-CERTIFICATE",
+    "joint_label_cases": 2560,
+    "tail_constant_cases": 6
+  },
+  "geometry": {
+    "status": "EXACT-FINITE-CERTIFICATE",
+    "face_incidence_checks": 1200,
+    "original_link_field_checks": 1200,
+    "stationary_guard_zero_event": [
+      {
+        "periods": [
+          4,
+          4,
+          4
+        ],
+        "spatial_faces": 192,
+        "magnetic_deficit": 16,
+        "all_conditional_excesses": 0,
+        "minimum_staple_norm": 2
+      },
+      {
+        "periods": [
+          4,
+          6,
+          8
+        ],
+        "spatial_faces": 576,
+        "magnetic_deficit": 32,
+        "all_conditional_excesses": 0,
+        "minimum_staple_norm": 2
+      },
+      {
+        "periods": [
+          6,
+          4,
+          6
+        ],
+        "spatial_faces": 432,
+        "magnetic_deficit": 24,
+        "all_conditional_excesses": 0,
+        "minimum_staple_norm": 2
+      }
+    ]
+  },
+  "kernel_comparison": {
+    "status": "NUMERICAL-DIAGNOSTIC",
+    "haar_reference_quaternions_not_gibbs": 960,
+    "gradient_checks": 960,
+    "harnack_checks": 2880,
+    "finite_difference_checks": 960,
+    "max_gradient_bound_fraction": 0.8696331992372036
+  },
+  "thermal": {
+    "status": "NUMERICAL-DIAGNOSTIC",
+    "complete_matrix_checks": 24,
+    "records": [
+      {
+        "fields": [
+          0.0
+        ],
+        "total_degree": 3,
+        "full_basis_dimension": 30,
+        "largest_thermal_energy": 0.0,
+        "bound": 15,
+        "mgf": [
+          {
+            "t": 0.2,
+            "largest": 1.0000000000000009,
+            "bound": 28.421709430403983
+          },
+          {
+            "t": 0.5,
+            "largest": 1.0000000000000009,
+            "bound": 32768.0
+          },
+          {
+            "t": 0.8,
+            "largest": 1.0000000000000009,
+            "bound": 30517578125.000103
+          }
+        ]
+      },
+      {
+        "fields": [
+          0.5
+        ],
+        "total_degree": 3,
+        "full_basis_dimension": 30,
+        "largest_thermal_energy": 0.8953232405475022,
+        "bound": 15,
+        "mgf": [
+          {
+            "t": 0.2,
+            "largest": 1.1963285667142012,
+            "bound": 28.421709430403983
+          },
+          {
+            "t": 0.5,
+            "largest": 1.5664991282178609,
+            "bound": 32768.0
+          },
+          {
+            "t": 0.8,
+            "largest": 2.0528456475674735,
+            "bound": 30517578125.000103
+          }
+        ]
+      },
+      {
+        "fields": [
+          16.0
+        ],
+        "total_degree": 3,
+        "full_basis_dimension": 30,
+        "largest_thermal_energy": 9.953193067264861,
+        "bound": 15,
+        "mgf": [
+          {
+            "t": 0.2,
+            "largest": 9.026435713077461,
+            "bound": 28.421709430403983
+          },
+          {
+            "t": 0.5,
+            "largest": 674.8505564791735,
+            "bound": 32768.0
+          },
+          {
+            "t": 0.8,
+            "largest": 322854.73689236084,
+            "bound": 30517578125.000103
+          }
+        ]
+      },
+      {
+        "fields": [
+          0.5,
+          4.0
+        ],
+        "total_degree": 2,
+        "full_basis_dimension": 43,
+        "largest_thermal_energy": 5.671490871643512,
+        "bound": 14,
+        "mgf": [
+          {
+            "t": 0.2,
+            "largest": 3.244062142103135,
+            "bound": 22.737367544323188
+          },
+          {
+            "t": 0.5,
+            "largest": 21.849035086208254,
+            "bound": 16384.0
+          },
+          {
+            "t": 0.8,
+            "largest": 168.39915257756377,
+            "bound": 6103515625.000019
+          }
+        ]
+      },
+      {
+        "fields": [
+          4.0,
+          16.0
+        ],
+        "total_degree": 2,
+        "full_basis_dimension": 43,
+        "largest_thermal_energy": 8.548048632765658,
+        "bound": 14,
+        "mgf": [
+          {
+            "t": 0.2,
+            "largest": 6.567587248245673,
+            "bound": 22.737367544323188
+          },
+          {
+            "t": 0.5,
+            "largest": 263.42584788222814,
+            "bound": 16384.0
+          },
+          {
+            "t": 0.8,
+            "largest": 73583.30862183106,
+            "bound": 6103515625.000019
+          }
+        ]
+      },
+      {
+        "fields": [
+          0.0,
+          1.0,
+          8.0
+        ],
+        "total_degree": 2,
+        "full_basis_dimension": 88,
+        "largest_thermal_energy": 7.406480476363854,
+        "bound": 17,
+        "mgf": [
+          {
+            "t": 0.2,
+            "largest": 4.996986635155354,
+            "bound": 44.40892098500622
+          },
+          {
+            "t": 0.5,
+            "largest": 95.55333112340898,
+            "bound": 131072.0
+          },
+          {
+            "t": 0.8,
+            "largest": 3547.6596813325696,
+            "bound": 762939453125.0029
+          }
+        ]
+      }
+    ],
+    "note": "Full reduced quaternion polynomial bases; conditional product only."
+  },
+  "physical_square": {
+    "status": "NUMERICAL-DIAGNOSTIC",
+    "complete_matrix_checks": 105,
+    "max_source_gram_error": 1.6608936448392342e-13,
+    "records": [
+      {
+        "beta": 1.0,
+        "cutoff": 90,
+        "quadrature": 500,
+        "lambda0_shifted": 0.41614119036459735,
+        "gap_ratio_diagnostic": 0.002948024789394204,
+        "source_windows": [
+          {
+            "theta": 0.5,
+            "dimension": 1,
+            "score_squared_norm": 7.403121257684944e-06,
+            "score_bound": 23.54428423497231,
+            "torque_norm": 0.7202254516675162,
+            "caps": [
+              {
+                "delta": 0.25,
+                "largest_cap_gram": 0.8487768244003737,
+                "theorem_bound": 1.0
+              },
+              {
+                "delta": 0.5,
+                "largest_cap_gram": 0.647958853116995,
+                "theorem_bound": 1.0
+              },
+              {
+                "delta": 1.0,
+                "largest_cap_gram": 0.2982327712107891,
+                "theorem_bound": 1.0
+              }
+            ],
+            "adaptive_motion": [
+              {
+                "rho": 0.01,
+                "full_window_norm": 2.460044957022704e-05,
+                "theorem_bound": 0.13724565269214148
+              },
+              {
+                "rho": 0.1,
+                "full_window_norm": 0.0002470511860309763,
+                "theorem_bound": 1.3758575638726498
+              }
+            ]
+          },
+          {
+            "theta": 0.01,
+            "dimension": 1,
+            "score_squared_norm": 7.403121257684944e-06,
+            "score_bound": 58860.71058743077,
+            "torque_norm": 0.7202254516675162,
+            "caps": [
+              {
+                "delta": 0.25,
+                "largest_cap_gram": 0.8487768244003737,
+                "theorem_bound": 1.0
+              },
+              {
+                "delta": 0.5,
+                "largest_cap_gram": 0.647958853116995,
+                "theorem_bound": 1.0
+              },
+              {
+                "delta": 1.0,
+                "largest_cap_gram": 0.2982327712107891,
+                "theorem_bound": 1.0
+              }
+            ],
+            "adaptive_motion": [
+              {
+                "rho": 0.01,
+                "full_window_norm": 2.460044957022704e-05,
+                "theorem_bound": 6.862282634607074
+              },
+              {
+                "rho": 0.1,
+                "full_window_norm": 0.0002470511860309763,
+                "theorem_bound": 68.79287819363249
+              }
+            ]
+          },
+          {
+            "theta": 0.0001,
+            "dimension": 2,
+            "score_squared_norm": 3.250230652163646,
+            "score_bound": 588607105.8743076,
+            "torque_norm": 0.776539911812228,
+            "caps": [
+              {
+                "delta": 0.25,
+                "largest_cap_gram": 0.9988916455551891,
+                "theorem_bound": 1.0
+              },
+              {
+                "delta": 0.5,
+                "largest_cap_gram": 0.9866589925436693,
+                "theorem_bound": 1.0
+              },
+              {
+                "delta": 1.0,
+                "largest_cap_gram": 0.8364438980985709,
+                "theorem_bound": 1.0
+              }
+            ],
+            "adaptive_motion": [
+              {
+                "rho": 0.01,
+                "full_window_norm": 0.016299683822404706,
+                "theorem_bound": 686.2282634607074
+              },
+              {
+                "rho": 0.1,
+                "full_window_norm": 0.16368701712779382,
+                "theorem_bound": 6879.287819363248
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "beta": 4.0,
+        "cutoff": 90,
+        "quadrature": 500,
+        "lambda0_shifted": 0.12123089739352742,
+        "gap_ratio_diagnostic": 0.03911686912206002,
+        "source_windows": [
+          {
+            "theta": 0.5,
+            "dimension": 1,
+            "score_squared_norm": 0.09046401572302035,
+            "score_bound": 94.17713693988924,
+            "torque_norm": 0.43709369181023494,
+            "caps": [
+              {
+                "delta": 0.25,
+                "largest_cap_gram": 0.4548088299075738,
+                "theorem_bound": 1.0
+              },
+              {
+                "delta": 0.5,
+                "largest_cap_gram": 0.15538712783309236,
+                "theorem_bound": 1.0
+              },
+              {
+                "delta": 1.0,
+                "largest_cap_gram": 0.012705957836881792,
+                "theorem_bound": 1.0
+              }
+            ],
+            "adaptive_motion": [
+              {
+                "rho": 0.005,
+                "full_window_norm": 0.0011866512306831396,
+                "theorem_bound": 0.13724565269214148
+              },
+              {
+                "rho": 0.05,
+                "full_window_norm": 0.011940401125276105,
+                "theorem_bound": 1.3758575638726498
+              }
+            ]
+          },
+          {
+            "theta": 0.01,
+            "dimension": 2,
+            "score_squared_norm": 7.207676261584926,
+            "score_bound": 235442.84234972307,
+            "torque_norm": 0.8351754712047298,
+            "caps": [
+              {
+                "delta": 0.25,
+                "largest_cap_gram": 0.9745405465346832,
+                "theorem_bound": 1.0
+              },
+              {
+                "delta": 0.5,
+                "largest_cap_gram": 0.8044012571068213,
+                "theorem_bound": 1.0
+              },
+              {
+                "delta": 1.0,
+                "largest_cap_gram": 0.2681516619907638,
+                "theorem_bound": 1.0
+              }
+            ],
+            "adaptive_motion": [
+              {
+                "rho": 0.005,
+                "full_window_norm": 0.010249070723438364,
+                "theorem_bound": 6.862282634607074
+              },
+              {
+                "rho": 0.05,
+                "full_window_norm": 0.10268401461976534,
+                "theorem_bound": 68.79287819363249
+              }
+            ]
+          },
+          {
+            "theta": 0.0001,
+            "dimension": 3,
+            "score_squared_norm": 13.215015924083934,
+            "score_bound": 2354428423.4972305,
+            "torque_norm": 0.8652524202113561,
+            "caps": [
+              {
+                "delta": 0.25,
+                "largest_cap_gram": 0.9998470583601827,
+                "theorem_bound": 1.0
+              },
+              {
+                "delta": 0.5,
+                "largest_cap_gram": 0.9936205249189494,
+                "theorem_bound": 1.0
+              },
+              {
+                "delta": 1.0,
+                "largest_cap_gram": 0.8033642049956053,
+                "theorem_bound": 1.0
+              }
+            ],
+            "adaptive_motion": [
+              {
+                "rho": 0.005,
+                "full_window_norm": 0.014017026369255153,
+                "theorem_bound": 686.2282634607074
+              },
+              {
+                "rho": 0.05,
+                "full_window_norm": 0.14467828682982825,
+                "theorem_bound": 6879.287819363248
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "beta": 16.0,
+        "cutoff": 90,
+        "quadrature": 500,
+        "lambda0_shifted": 0.08011048595751852,
+        "gap_ratio_diagnostic": 0.031188398816578873,
+        "source_windows": [
+          {
+            "theta": 0.5,
+            "dimension": 1,
+            "score_squared_norm": 1.1487286565853776,
+            "score_bound": 376.70854775955695,
+            "torque_norm": 0.127122179443025,
+            "caps": [
+              {
+                "delta": 0.25,
+                "largest_cap_gram": 0.010396211585285042,
+                "theorem_bound": 1.0
+              },
+              {
+                "delta": 0.5,
+                "largest_cap_gram": 4.878115439397018e-05,
+                "theorem_bound": 1.0
+              },
+              {
+                "delta": 1.0,
+                "largest_cap_gram": 3.373389779831127e-10,
+                "theorem_bound": 1.0
+              }
+            ],
+            "adaptive_motion": [
+              {
+                "rho": 0.0025,
+                "full_window_norm": 0.0012191203836838889,
+                "theorem_bound": 0.13724565269214148
+              },
+              {
+                "rho": 0.025,
+                "full_window_norm": 0.01220156673958653,
+                "theorem_bound": 1.3758575638726498
+              }
+            ]
+          },
+          {
+            "theta": 0.01,
+            "dimension": 2,
+            "score_squared_norm": 34.79632989244995,
+            "score_bound": 941771.3693988923,
+            "torque_norm": 0.32626273288206853,
+            "caps": [
+              {
+                "delta": 0.25,
+                "largest_cap_gram": 0.2126798271171163,
+                "theorem_bound": 1.0
+              },
+              {
+                "delta": 0.5,
+                "largest_cap_gram": 0.0043103438146636424,
+                "theorem_bound": 1.0
+              },
+              {
+                "delta": 1.0,
+                "largest_cap_gram": 1.5485120161005166e-07,
+                "theorem_bound": 1.0
+              }
+            ],
+            "adaptive_motion": [
+              {
+                "rho": 0.0025,
+                "full_window_norm": 0.005910303408456027,
+                "theorem_bound": 6.862282634607074
+              },
+              {
+                "rho": 0.025,
+                "full_window_norm": 0.0587492368523389,
+                "theorem_bound": 68.79287819363249
+              }
+            ]
+          },
+          {
+            "theta": 0.0001,
+            "dimension": 3,
+            "score_squared_norm": 67.64734194319382,
+            "score_bound": 9417713693.988922,
+            "torque_norm": 0.5223839255544629,
+            "caps": [
+              {
+                "delta": 0.25,
+                "largest_cap_gram": 0.7456541390981972,
+                "theorem_bound": 1.0
+              },
+              {
+                "delta": 0.5,
+                "largest_cap_gram": 0.07698972221394099,
+                "theorem_bound": 1.0
+              },
+              {
+                "delta": 1.0,
+                "largest_cap_gram": 1.721924380034528e-05,
+                "theorem_bound": 1.0
+              }
+            ],
+            "adaptive_motion": [
+              {
+                "rho": 0.0025,
+                "full_window_norm": 0.010551987178858876,
+                "theorem_bound": 686.2282634607074
+              },
+              {
+                "rho": 0.025,
+                "full_window_norm": 0.10723036451843422,
+                "theorem_bound": 6879.287819363248
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "beta": 64.0,
+        "cutoff": 90,
+        "quadrature": 500,
+        "lambda0_shifted": 0.07317925144087847,
+        "gap_ratio_diagnostic": 0.029840782809124333,
+        "source_windows": [
+          {
+            "theta": 0.5,
+            "dimension": 1,
+            "score_squared_norm": 5.510157232513901,
+            "score_bound": 1506.8341910382278,
+            "torque_norm": 0.032808512686427024,
+            "caps": [
+              {
+                "delta": 0.25,
+                "largest_cap_gram": 6.303612798903485e-10,
+                "theorem_bound": 1.0
+              },
+              {
+                "delta": 0.5,
+                "largest_cap_gram": 8.26756829003151e-20,
+                "theorem_bound": 1.0
+              },
+              {
+                "delta": 1.0,
+                "largest_cap_gram": 2.526125088696593e-41,
+                "theorem_bound": 1.0
+              }
+            ],
+            "adaptive_motion": [
+              {
+                "rho": 0.00125,
+                "full_window_norm": 0.0006843541222114198,
+                "theorem_bound": 0.13724565269214148
+              },
+              {
+                "rho": 0.0125,
+                "full_window_norm": 0.006843436913536592,
+                "theorem_bound": 1.3758575638726498
+              }
+            ]
+          },
+          {
+            "theta": 0.01,
+            "dimension": 2,
+            "score_squared_norm": 145.09500630697164,
+            "score_bound": 3767085.477595569,
+            "torque_norm": 0.08806693251108859,
+            "caps": [
+              {
+                "delta": 0.25,
+                "largest_cap_gram": 2.235384062557349e-07,
+                "theorem_bound": 1.0
+              },
+              {
+                "delta": 0.5,
+                "largest_cap_gram": 1.2805885163261801e-16,
+                "theorem_bound": 1.0
+              },
+              {
+                "delta": 1.0,
+                "largest_cap_gram": 1.9963670726439076e-37,
+                "theorem_bound": 1.0
+              }
+            ],
+            "adaptive_motion": [
+              {
+                "rho": 0.00125,
+                "full_window_norm": 0.00304121333896207,
+                "theorem_bound": 6.862282634607074
+              },
+              {
+                "rho": 0.0125,
+                "full_window_norm": 0.030297306755902108,
+                "theorem_bound": 68.79287819363249
+              }
+            ]
+          },
+          {
+            "theta": 0.0001,
+            "dimension": 3,
+            "score_squared_norm": 288.64802750346803,
+            "score_bound": 37670854775.95569,
+            "torque_norm": 0.1493455400616072,
+            "caps": [
+              {
+                "delta": 0.25,
+                "largest_cap_gram": 1.9706255859819138e-05,
+                "theorem_bound": 1.0
+              },
+              {
+                "delta": 0.5,
+                "largest_cap_gram": 5.395759246015354e-14,
+                "theorem_bound": 1.0
+              },
+              {
+                "delta": 1.0,
+                "largest_cap_gram": 4.499754542620905e-34,
+                "theorem_bound": 1.0
+              }
+            ],
+            "adaptive_motion": [
+              {
+                "rho": 0.00125,
+                "full_window_norm": 0.005681189184879684,
+                "theorem_bound": 686.2282634607074
+              },
+              {
+                "rho": 0.0125,
+                "full_window_norm": 0.05725321257160421,
+                "theorem_bound": 6879.287819363248
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "beta": 256.0,
+        "cutoff": 90,
+        "quadrature": 500,
+        "lambda0_shifted": 0.07158705869295105,
+        "gap_ratio_diagnostic": 0.029536229292210173,
+        "source_windows": [
+          {
+            "theta": 0.5,
+            "dimension": 1,
+            "score_squared_norm": 22.97883783699527,
+            "score_bound": 6027.336764152911,
+            "torque_norm": 0.008265399436112772,
+            "caps": [
+              {
+                "delta": 0.25,
+                "largest_cap_gram": 1.2077606140934469e-39,
+                "theorem_bound": 1.0
+              },
+              {
+                "delta": 0.5,
+                "largest_cap_gram": 8.361074976326734e-80,
+                "theorem_bound": 1.0
+              },
+              {
+                "delta": 1.0,
+                "largest_cap_gram": 1.0549266618435069e-144,
+                "theorem_bound": 1.0
+              }
+            ],
+            "adaptive_motion": [
+              {
+                "rho": 0.000625,
+                "full_window_norm": 0.0003514174302739372,
+                "theorem_bound": 0.13724565269214148
+              },
+              {
+                "rho": 0.00625,
+                "full_window_norm": 0.003513964590985953,
+                "theorem_bound": 1.3758575638726498
+              }
+            ]
+          },
+          {
+            "theta": 0.01,
+            "dimension": 2,
+            "score_squared_norm": 586.1820012679159,
+            "score_bound": 15068341.910382276,
+            "torque_norm": 0.022413748456003076,
+            "caps": [
+              {
+                "delta": 0.25,
+                "largest_cap_gram": 7.146596751643607e-36,
+                "theorem_bound": 1.0
+              },
+              {
+                "delta": 0.5,
+                "largest_cap_gram": 2.1338940941180406e-75,
+                "theorem_bound": 1.0
+              },
+              {
+                "delta": 1.0,
+                "largest_cap_gram": 1.1282858924615653e-142,
+                "theorem_bound": 1.0
+              }
+            ],
+            "adaptive_motion": [
+              {
+                "rho": 0.000625,
+                "full_window_norm": 0.0015312775284050612,
+                "theorem_bound": 6.862282634607074
+              },
+              {
+                "rho": 0.00625,
+                "full_window_norm": 0.015282464453986584,
+                "theorem_bound": 68.79287819363249
+              }
+            ]
+          },
+          {
+            "theta": 0.0001,
+            "dimension": 3,
+            "score_squared_norm": 1171.8965516995895,
+            "score_bound": 150683419103.82275,
+            "torque_norm": 0.03847483092973402,
+            "caps": [
+              {
+                "delta": 0.25,
+                "largest_cap_gram": 1.2112963105290671e-32,
+                "theorem_bound": 1.0
+              },
+              {
+                "delta": 0.5,
+                "largest_cap_gram": 1.5951999901388538e-71,
+                "theorem_bound": 1.0
+              },
+              {
+                "delta": 1.0,
+                "largest_cap_gram": 1.2916733466162909e-139,
+                "theorem_bound": 1.0
+              }
+            ],
+            "adaptive_motion": [
+              {
+                "rho": 0.000625,
+                "full_window_norm": 0.002888715047598143,
+                "theorem_bound": 686.2282634607074
+              },
+              {
+                "rho": 0.00625,
+                "full_window_norm": 0.028998680497448404,
+                "theorem_bound": 6879.287819363248
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "analytic_bound_evaluations": [
+      {
+        "beta": 1000.0,
+        "delta": 1.0,
+        "J": 62,
+        "theta": 0.5,
+        "log_cap_bound": 0.0
+      },
+      {
+        "beta": 10000.0,
+        "delta": 1.0,
+        "J": 625,
+        "theta": 0.5,
+        "log_cap_bound": -9.94843977895523
+      },
+      {
+        "beta": 100000.0,
+        "delta": 1.0,
+        "J": 6250,
+        "theta": 0.5,
+        "log_cap_bound": -129.91613450592786
+      }
+    ],
+    "scope": "One original continuous four-edge physical face graph; not full4D or interval-certified spectrum."
+  }
+}

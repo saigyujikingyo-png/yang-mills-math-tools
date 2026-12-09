@@ -1,0 +1,37 @@
+{
+  "round": "PST20",
+  "date": "2026-12-09",
+  "client_timezone": "Europe/London",
+  "repository": "saigyujikingyo-png/yang-mills-math-tools",
+  "derivation_base": "fec2cdf76673dd65e90b7c738928c70026acb23c",
+  "integration_parent": "22df1319d068a766aaba15e5e0357a74a13317a3",
+  "local_branch": "research/physical-source-transport-20261209",
+  "shared_branch": "research/convergence-airy-gccr-20261206",
+  "main_observed": "c405a2a3e3aa0c7f2a4576520ba44f5e3c173ab3",
+  "authors": "Root plus interface_compression, physical_time and signed_transport subagents of the same model/session team",
+  "external_independent_review": false,
+  "Lean_run": false,
+  "interval_target_lattice_spectrum": false,
+  "interacting_Wilson_Gibbs": false,
+  "primary_sources": "SOURCES.md and each stream source map",
+  "internal_review": "REVIEW.md",
+  "concurrent_intake": "CONCURRENT-INTEGRATION.md",
+  "actual_replay": "REPLAY.json",
+  "root_runner": "run_checks.py",
+  "event_accounting": "21 executed, 14 retained, target20 shortfall6; seven duplicate/interface-overlap processes retain proofs and checks at zero credit",
+  "negative_evidence": [
+    "signed_transport/checks.attempt1.stderr.log",
+    "IC5 radical-rounding direction repaired with exact regression",
+    "Haar/Doob source-motion factor and rη squared-norm clarification"
+  ],
+  "publication_policy": "Additive proof/data commit followed by separate pinned navigation commit; no force, no main/release write, no automatic PR merge; shared ref updated only with expected-head CAS.",
+  "first_integration_parent": "1bdbe96df246fdcef722991d5b8fe195329328b1",
+  "final_intake": "FINAL-INTAKE-ETD38.md",
+  "replay_snapshot_note": "Four unchanged scripts replayed before final ETD38 metadata intake; code/output bytes remain unchanged. No incoming checker replay.",
+  "proof_intake_checkpoint": "da43e85e6c456b289f5b06a260bd3ed579876578",
+  "final_navigation_intake": {
+    "commit": "22df1319d068a766aaba15e5e0357a74a13317a3",
+    "scope": "ETD38 governance and publication verification only; seven existing files preserved; no new mathematical result or checker imported",
+    "event_credit": 0
+  }
+}

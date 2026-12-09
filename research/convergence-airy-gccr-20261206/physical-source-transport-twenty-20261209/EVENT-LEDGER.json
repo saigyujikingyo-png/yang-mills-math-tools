@@ -1,0 +1,551 @@
+{
+  "round": "PST20-PHYSICAL-SOURCE-TRANSPORT",
+  "date": "2026-12-09",
+  "timezone": "Europe/London",
+  "derivation_base": "fec2cdf76673dd65e90b7c738928c70026acb23c",
+  "late_integration_base": "1bdbe96df246fdcef722991d5b8fe195329328b1",
+  "starting_gate": "P1-ACTUAL-TRANSPORTED-POSTERIOR-SOURCE-GRAM",
+  "next_gate": "P1-ACTUAL-PHYSICAL-REPLICA-SOURCE-VARIANCE",
+  "gate_status": "OPEN",
+  "requested_minimum_new_events": 20,
+  "executed_obstacle_source_reattacks": 21,
+  "retained_new_events": 14,
+  "shortfall": 6,
+  "quota_met": false,
+  "chain_counts": {
+    "EX": {
+      "executed": 5,
+      "retained": 3
+    },
+    "L": {
+      "executed": 5,
+      "retained": 4
+    },
+    "T": {
+      "executed": 5,
+      "retained": 3
+    },
+    "IC": {
+      "executed": 6,
+      "retained": 4
+    }
+  },
+  "counted_ids": [
+    "EX3",
+    "EX4",
+    "EX5",
+    "IC1",
+    "IC2",
+    "IC3",
+    "IC4",
+    "L1",
+    "L2",
+    "L3",
+    "L5",
+    "T1",
+    "T2",
+    "T3"
+  ],
+  "withdrawn_ids": [
+    "EX1",
+    "EX2",
+    "IC5",
+    "IC6",
+    "L4",
+    "T4",
+    "T5"
+  ],
+  "previous_round_unchanged": {
+    "round": "SMA20",
+    "executed": 20,
+    "retained_new": 16,
+    "shortfall": 4
+  },
+  "events": [
+    {
+      "id": "EX1",
+      "count": 0,
+      "trigger": "Original center/target signed channels do not automatically contain the centered neutral physical spectrum; an auxiliary algebraic two-lift is not a paid physical admission.",
+      "primary_source": "S1: Karlin-McGregor, Coincidence probabilities, 1959, Section 5 Theorem 1 and complete permutation-pairing proof",
+      "mechanism": "Keep the determinant through a complete independent-copy transition integral; do not import ordered noncollision positivity.",
+      "return": "Actual physical two-replica determinant/permanent channel has norm exactly (lambda_1/lambda_0)^N, with explicit vacuum-wedge source isometry, actual Perron law, ordered/unordered normalization and endpoint Gauss invariance.",
+      "proof": "signed_transport/EX1-EXTERIOR-SQUARE-PHYSICAL-MATCH.md",
+      "status": "PROVED-DRAFT",
+      "inherited_not_recounted": "SMA20 actual posterior power and transported Gram formulas",
+      "remaining": "Quantitative signed source contraction at fixed positive physical time under the true Perron product probability",
+      "count_status": "WITHDRAWN_DUPLICATE",
+      "incoming_overlap": {
+        "commit": "da43e85e6c456b289f5b06a260bd3ed579876578",
+        "event": "ETD38-R1",
+        "proof": "research/convergence-airy-gccr-20261206/etd37-physical-compression-20261209/root/PHYSICAL-EXCHANGE.md",
+        "decision": "Full new-event credit withdrawn; original proof and checks preserved; extra corollaries do not restore a count."
+      },
+      "stream": "signed_transport",
+      "root_retained_new_event_count": 0,
+      "stream_record": "signed_transport/EVENT-LEDGER.json",
+      "root_deduplication": "ETD38 R1 complete physical replica admission"
+    },
+    {
+      "id": "EX2",
+      "count": 0,
+      "trigger": "Even after exact physical matching, unsigned whole-replica posterior occupation might be an unnecessarily strong certificate.",
+      "primary_source": "S2: Teuwen, arXiv:1509.05702v2, Sections 1-2, Mehler/Hermite normalization and complete basis",
+      "mechanism": "Compute a full gapped Gaussian transfer and exact association affinity under its own posterior law.",
+      "return": "Dimension-independent physical gap coexists with posterior second moment tending to one; every finite powered Gaussian worst-row certificate has essential supremum one. Compact binary and continuous SU2/U1 controls preserve the distinction.",
+      "proof": "signed_transport/EX2-GAPPED-POSTERIOR-SATURATION.md",
+      "status": "PROVED-DRAFT",
+      "inherited_not_recounted": "SU2 single-rotor spectrum and generic rare-row counterexamples",
+      "remaining": "Identify and control signed source variation rather than infer dynamics from posterior ambiguity",
+      "count_status": "WITHDRAWN_DUPLICATE",
+      "incoming_overlap": {
+        "commit": "da43e85e6c456b289f5b06a260bd3ed579876578",
+        "event": "ETD38-R3",
+        "proof": "research/convergence-airy-gccr-20261206/etd37-physical-compression-20261209/root/MATCHING-LOCK-MASSIVE.md",
+        "decision": "Full new-event credit withdrawn; original proof and checks preserved; extra corollaries do not restore a count."
+      },
+      "stream": "signed_transport",
+      "root_retained_new_event_count": 0,
+      "stream_record": "signed_transport/EVENT-LEDGER.json",
+      "root_deduplication": "ETD38 R3 massive matching-lock control"
+    },
+    {
+      "id": "EX3",
+      "count": 1,
+      "trigger": "Stepwise CP squaring erases interference among complete bridge histories, while a pointwise amplitude majorant can lose all contraction of the physically matched source.",
+      "primary_source": "S3: Hansen-Pedersen, arXiv:math/0204049v1, Theorem 2.1 and complete Section 4 proof",
+      "mechanism": "Exact positive conditional matrix covariance for ordered bridge products",
+      "return": "Completely positive bridge-coarsening defect, ordered partition comparison, and exact source Gram G-L-E; in the matched massive Gaussian control amplitude loss vanishes but endpoint source variance tends to the full physical gap reserve.",
+      "proof": "signed_transport/EX3-BLOCKED-CP-SOURCE-VARIANCE.md",
+      "status": "PROVED-DRAFT",
+      "inherited_not_recounted": "PM1 posterior powers, PM5 one-step CP map, basic source-norm adapters, and incoming SP3 coarea",
+      "remaining": "Wilson-weighted lower bound on the complete admitted L+E matrix",
+      "count_status": "RETAINED_NEW_AFTER_LATE_AUDIT",
+      "stream": "signed_transport",
+      "root_retained_new_event_count": 1,
+      "stream_record": "signed_transport/EVENT-LEDGER.json"
+    },
+    {
+      "id": "EX4",
+      "count": 1,
+      "trigger": "An r-replica alternating determinant with r at least three multiplies distinct excited eigenvalues and can conceal an arbitrarily slow first excitation.",
+      "primary_source": "S4: Kowalski Representation theory notes, 2011-09-23, Section 4.3.1 Proposition 4.3.1 and full invariant-projection proof",
+      "mechanism": "Finite permutation averaging on the coordinate space tensored with the standard source representation",
+      "return": "An actual r!-weight posterior and standard-fiber invariant projector give complete physical norm equality for every r at least two, with explicit isometric source map; r=3 pays a genuine two-dimensional physical matrix admission.",
+      "proof": "signed_transport/EX4-STANDARD-REPLICA-PHYSICAL-ADMISSION.md",
+      "status": "PROVED-DRAFT",
+      "inherited_not_recounted": "Abstract PM4 matrix-mark calculus and generic group averaging",
+      "remaining": "Directional physical-time contraction under the original Wilson source law",
+      "count_status": "RETAINED_NEW_AFTER_LATE_AUDIT",
+      "stream": "signed_transport",
+      "root_retained_new_event_count": 1,
+      "stream_record": "signed_transport/EVENT-LEDGER.json"
+    },
+    {
+      "id": "EX5",
+      "count": 1,
+      "trigger": "A free orthogonal-matrix ensemble may not be the posterior of three physical slabs, and a scalar trace can hide nearly isometric transport.",
+      "primary_source": "S5: Caputo-Liggett-Richthammer, arXiv:0906.1238v4, Sections 1.1-1.2, Dirichlet form and one-particle projection argument",
+      "mechanism": "Exact permutation covariance and its actual weighted transposition graph; no interchange-gap theorem imported",
+      "return": "The six actual weights obey the even/odd product identity; their full standard-fiber singular values, relative-support subgroup rank, and weighted graph loss are explicit. A positive PSD kernel and SU2/U1 rotor endpoint test realize zero trace with norm approaching one.",
+      "proof": "signed_transport/EX5-ACTUAL-PERMUTATION-DIRECTIONAL-LOSS.md",
+      "status": "PROVED-DRAFT",
+      "inherited_not_recounted": "Generic two-axis anchoring, trace-is-not-coercivity warning, and PM5 loss propagation",
+      "remaining": "Occupation or signed cancellation of the genuine directional loss, with complete source weights",
+      "count_status": "RETAINED_NEW_AFTER_LATE_AUDIT",
+      "stream": "signed_transport",
+      "root_retained_new_event_count": 1,
+      "stream_record": "signed_transport/EVENT-LEDGER.json"
+    },
+    {
+      "id": "L1",
+      "gate": "P1-ACTUAL-TRANSPORTED-POSTERIOR-SOURCE-GRAM",
+      "obstacle": "Finite-degree conditional thermal bounds do not admit arbitrary low-energy physical sources; inherited MC5 permits rare-cap concentration at degree proportional to beta.",
+      "sources": [
+        "Simons–Dahlen–Wieczorek 2006 §§4.1–4.2, restriction/Gram variational proof",
+        "Castillo–Costa–Rafaeli Coimbra 17–43, Theorem 2.1 and Section 2 proof; inherited MC1"
+      ],
+      "mechanism": "A restriction norm is a full source Gram; admit the actual kinetic range before applying the conditional polynomial estimate.",
+      "return": "Volume-independent cap norm bound on the entire actual Wilson low-energy spectral space, with explicit selected-link kinetic tail and exponentially small conditional-excess error.",
+      "proof": "source_occupation/L1-LOW-ENERGY-CONDITIONAL-EXCESS.md",
+      "next_obstacle": "A one-link conditional excess does not detect cooperative changes in a coupled block.",
+      "new_event_count": 1,
+      "status": "PROVED-DRAFT",
+      "execution": "Actual trigger, primary read and substantive return in this active round",
+      "review": "Internal same-model review only; see packet REVIEW.md",
+      "check_scope": "Exact finite algebra/incidence and floating Haar/finite-graph diagnostics in checks.py",
+      "base_commit": "fec2cdf76673dd65e90b7c738928c70026acb23c",
+      "stream": "source_occupation",
+      "root_retained_new_event_count": 1,
+      "stream_record": "source_occupation/EVENT-LEDGER.json"
+    },
+    {
+      "id": "L2",
+      "gate": "P1-ACTUAL-TRANSPORTED-POSTERIOR-SOURCE-GRAM",
+      "obstacle": "Independent one-link heatbaths delete mixed faces and cannot control a collective action-improving block.",
+      "sources": [
+        "Cohen–Migliorati 2017 §2.2 equations (2.6)–(2.7)",
+        "Inherited APO20 SP2/SP3, rechecked complete coercivity proof"
+      ],
+      "mechanism": "Price the complete polynomial evaluation Gram under the original conditional measure; derive its growing-degree constant and a cap lower bound at the true coupled maximizer.",
+      "return": "All-physical-source block-action barrier exclusion with every affected original face retained and explicit degree/beta/block-size cost.",
+      "proof": "source_occupation/L2-COUPLED-BLOCK-BARRIER.md",
+      "next_obstacle": "A one-link union bound pays too much for a source distributed over many actual private links.",
+      "new_event_count": 1,
+      "status": "PROVED-DRAFT",
+      "execution": "Actual trigger, primary read and substantive return in this active round",
+      "review": "Internal same-model review only; see packet REVIEW.md",
+      "check_scope": "Exact finite algebra/incidence and floating Haar/finite-graph diagnostics in checks.py",
+      "base_commit": "fec2cdf76673dd65e90b7c738928c70026acb23c",
+      "stream": "source_occupation",
+      "root_retained_new_event_count": 1,
+      "stream_record": "source_occupation/EVENT-LEDGER.json"
+    },
+    {
+      "id": "L3",
+      "gate": "P1-ACTUAL-TRANSPORTED-POSTERIOR-SOURCE-GRAM",
+      "obstacle": "Separate per-link degree bounds lose the common kinetic budget and do not yield a source-uniform joint occupation estimate.",
+      "sources": [
+        "Dai–Xu arXiv:1304.2585, printed v1, §1 Theorems 1.2–1.3 proofs and Corollaries 1.4–1.5",
+        "Castillo–Costa–Rafaeli Theorem 2.1 proof, reused at the new radial-simplex measure"
+      ],
+      "mechanism": "Product harmonic decomposition, a single total radial variable and monotone orthogonal-polynomial zero comparison retain total degree rather than a sum of worst per-link degrees.",
+      "return": "Joint thermal bound 4D+3b, exact joint kinetic admission, and exponential specified-set conditional-excess occupation on an original spatial private color.",
+      "proof": "source_occupation/L3-JOINT-COLOR-OCCUPATION.md",
+      "next_obstacle": "Cap concentration does not control a moving source or its derivative.",
+      "new_event_count": 1,
+      "status": "PROVED-DRAFT",
+      "execution": "Actual trigger, primary read and substantive return in this active round",
+      "review": "Internal same-model review only; see packet REVIEW.md",
+      "check_scope": "Exact finite algebra/incidence and floating Haar/finite-graph diagnostics in checks.py",
+      "base_commit": "fec2cdf76673dd65e90b7c738928c70026acb23c",
+      "stream": "source_occupation",
+      "root_retained_new_event_count": 1,
+      "stream_record": "source_occupation/EVENT-LEDGER.json"
+    },
+    {
+      "id": "L4",
+      "gate": "P1-ACTUAL-TRANSPORTED-POSTERIOR-SOURCE-GRAM",
+      "obstacle": "A source derivative estimate based on a bare polynomial cutoff or global magnetic supremum loses the original Perron normalization.",
+      "sources": [
+        "F.-Y. Wang arXiv:1203.4023v4, Introduction equations (1.1)–(1.4), §2.1 Theorem 2.1 and proof",
+        "DLMF 10.32.2, exact modified-Bessel integral"
+      ],
+      "mechanism": "Differentiate the original kernel, compare its positive absolute derivative to a lower-coupling kernel, and preserve the magnetic sandwich.",
+      "return": "Specified-link weighted-score norm and O(1/beta) magnetic torque bound for every actual low-energy physical source, uniformly in volume.",
+      "proof": "source_occupation/L4-PHYSICAL-SCORE-REGULARITY.md",
+      "next_obstacle": "A fixed infinitesimal derivative does not justify an adaptive finite alignment map.",
+      "new_event_count": 0,
+      "status": "PROVED-DRAFT",
+      "execution": "Actual trigger, primary read and substantive return in this active round",
+      "review": "Internal same-model review only; see packet REVIEW.md",
+      "check_scope": "Exact finite algebra/incidence and floating Haar/finite-graph diagnostics in checks.py",
+      "base_commit": "fec2cdf76673dd65e90b7c738928c70026acb23c",
+      "final_deduplication": "Conservative interface-level withdrawal against ETD38 SD1 complete physical-source Sobolev mechanism. Positive-kernel proof, weighted-score constants and torque consequence retained as supplements.",
+      "stream": "source_occupation",
+      "root_retained_new_event_count": 0,
+      "stream_record": "source_occupation/EVENT-LEDGER.json",
+      "root_deduplication": "Conservative mechanism-level overlap with ETD38 SD1 physical-source Sobolev"
+    },
+    {
+      "id": "L5",
+      "gate": "P1-ACTUAL-TRANSPORTED-POSTERIOR-SOURCE-GRAM",
+      "obstacle": "An exterior-dependent finite map need not preserve Haar, the source, or polynomial degree; an unpriced pullback would omit a real magnetic factor.",
+      "sources": [
+        "F.-Y. Wang arXiv:1203.4023v4 §2.1 Definition 2.1, Theorem 2.1 and proof",
+        "Arnaudon–Thalmaier–Wang 2006, Introduction and Section 2 coupling construction through equations (2.5)–(2.8)"
+      ],
+      "mechanism": "Use a uniform rowwise finite-shift comparison before changing any integration variable; differentiate only the motion parameter.",
+      "return": "Actual adaptive magnetic-weighted source transport bound and a vanishing finite-motion modulus on fixed link sets, with the bare-pullback action price explicit.",
+      "proof": "source_occupation/L5-ADAPTIVE-MAGNETIC-TRANSPORT.md",
+      "next_obstacle": "The source estimates do not control relative staple Gram mismatch or the signed complete-slab variance at physical time.",
+      "new_event_count": 1,
+      "status": "PROVED-DRAFT",
+      "execution": "Actual trigger, primary read and substantive return in this active round",
+      "review": "Internal same-model review only; see packet REVIEW.md",
+      "check_scope": "Exact finite algebra/incidence and floating Haar/finite-graph diagnostics in checks.py",
+      "base_commit": "fec2cdf76673dd65e90b7c738928c70026acb23c",
+      "stream": "source_occupation",
+      "root_retained_new_event_count": 1,
+      "stream_record": "source_occupation/EVENT-LEDGER.json"
+    },
+    {
+      "id": "T1",
+      "prior_attempt": "Replace the complete Wilson kinetic logarithm by a quadratic Casimir generator in an all-representation order comparison.",
+      "encountered_obstacle": "At fixed beta, high representation order has logarithm of order n log n; a positive quadratic generator lower bound fails even on physical loop states.",
+      "targeted_primary_retrieval": [
+        {
+          "source_id": "S1",
+          "url": "https://arxiv.org/pdf/1606.02008v1",
+          "read_scope": "Riccati nullcline proof and ratio/recurrence sections, printed pages 2-6; Theorem 1 proof and relevant Theorems 2-4, recurrence 17"
+        },
+        {
+          "source_id": "S2",
+          "url": "https://dlmf.nist.gov/10.41.E1",
+          "read_scope": "Fixed-argument large-order formula and stated asymptotic regime"
+        }
+      ],
+      "distilled_mechanism": "Bound each adjacent-order ratio by a Riccati barrier, then telescope its logarithm before estimating the Casimir error.",
+      "substantive_return": "Explicit all-spin logarithmic envelope, two-sided error against C_n/(2 beta), and d_beta(n)>=C_n/[2(beta+n+1/2)]; direct high-spin no-go proof from the positive Bessel series.",
+      "proof": "physical_time/T1-ALL-SPIN-KINETIC-CLOCK.md",
+      "checks": [
+        "256 high-precision Bessel cases",
+        "128 exact Casimir sum identities"
+      ],
+      "status": "PROVED-DRAFT",
+      "new_event_credit_candidate": 1,
+      "remaining_obstacle": "Generator comparison fails globally; a complete propagator comparison must retain its damping before taking a norm.",
+      "final_new_event_credit": 1,
+      "stream": "physical_time",
+      "root_retained_new_event_count": 1,
+      "stream_record": "physical_time/EVENT-LEDGER.json"
+    },
+    {
+      "id": "T2",
+      "prior_attempt": "Telescope one-step kinetic errors over N time steps or sum independent edge error bounds.",
+      "encountered_obstacle": "The former loses the positive macroscopic lag as N grows with beta; the latter inserts an unnecessary spatial link-count factor.",
+      "targeted_primary_retrieval": [
+        {
+          "source_id": "S4",
+          "url": "https://www.kurims.kyoto-u.ac.jp/~kyodo/kokyuroku/contents/pdf/1208-11.pdf",
+          "read_scope": "Section 2 spectral-theorem and resolvent-semigroup proof, printed pages 130-131; damaged OCR in the continuation on page 132 is not an imported premise"
+        },
+        {
+          "source_id": "S3",
+          "url": "https://arxiv.org/pdf/0905.3458v1",
+          "read_scope": "Norm-convergence versus strong-convergence scope and section 4 semigroup proof mechanisms"
+        }
+      ],
+      "distilled_mechanism": "Sum the generator over the full joint representation label, apply exponential damping, and only then take the scalar spectral supremum.",
+      "substantive_return": "Explicit norm comparison of K_beta^N with exp[-N D/(2 beta)], uniform in the number of original links and all representation labels; uniform complete-run error for later magnetic insertions.",
+      "proof": "physical_time/T2-DIMENSION-FREE-KINETIC-POWER.md",
+      "checks": [
+        "480 complete joint-label power diagnostics on up to 256 links"
+      ],
+      "status": "PROVED-DRAFT",
+      "new_event_credit_candidate": 1,
+      "remaining_obstacle": "The actual magnetic multipliers interleave kinetic factors and do not commute with the kinetic generator.",
+      "final_new_event_credit": 1,
+      "stream": "physical_time",
+      "root_retained_new_event_count": 1,
+      "stream_record": "physical_time/EVENT-LEDGER.json"
+    },
+    {
+      "id": "T3",
+      "prior_attempt": "Use the kinetic norm clock directly inside the complete original Wilson magnetic transfer.",
+      "encountered_obstacle": "A complete kinetic-power estimate is not stable under arbitrary interleaved multipliers, and naive per-step replacement accumulates a nonvanishing error.",
+      "targeted_primary_retrieval": [
+        {
+          "source_id": "S3",
+          "url": "https://arxiv.org/pdf/0905.3458v1",
+          "read_scope": "Sections 1-2 hypotheses and section 4 norm-product proof; commutator and time-partition mechanism"
+        },
+        {
+          "source_id": "S5",
+          "url": "https://link.springer.com/content/pdf/10.1007/s00220-004-1239-8.pdf",
+          "read_scope": "Primary indexed correction statement on the additional whole-half-line hypothesis; no corrected global-time assertion used"
+        }
+      ],
+      "distilled_mechanism": "Expand exact bounded magnetic insertions into complete kinetic runs and separately prove a compact-manifold smooth-potential commutator bound.",
+      "substantive_return": "Explicit full-action anisotropic Wilson-to-Hamiltonian norm convergence on every fixed spatial lattice, followed by the true global Perron normalization and complete normalized-spectrum control.",
+      "proof": "physical_time/T3-ACTUAL-ANISOTROPIC-MAGNETIC-LIMIT.md",
+      "checks": [
+        "56 exact noncommuting insertion expansions",
+        "6 actual anisotropic one-square spectral diagnostics"
+      ],
+      "status": "PROVED-DRAFT",
+      "new_event_credit_candidate": 1,
+      "remaining_obstacle": "The displayed magnetic and normalization constants are volume dependent, and this temporal scaling does not equal isotropic spatial refinement.",
+      "final_new_event_credit": 1,
+      "stream": "physical_time",
+      "root_retained_new_event_count": 1,
+      "stream_record": "physical_time/EVENT-LEDGER.json"
+    },
+    {
+      "id": "T4",
+      "prior_attempt": "Calibrate an actual isotropic magnetic block from the anisotropic kinetic clock or fixed-cutoff large-beta spectra.",
+      "encountered_obstacle": "The isotropic magnetic coupling grows rather than shrinks, and the relevant representations grow with beta, invalidating an unpriced fixed-cutoff limit.",
+      "targeted_primary_retrieval": [
+        {
+          "source_id": "S3",
+          "url": "https://arxiv.org/pdf/0905.3458v1",
+          "read_scope": "Section 3 harmonic-oscillator Gaussian-kernel derivation and error mechanism"
+        },
+        {
+          "source_id": "S6",
+          "url": "https://dlmf.nist.gov/18.18.E28",
+          "read_scope": "Mehler formula, domain, and Hermite L2 completeness section; all Gaussian coefficients are directly rematched in the new proof"
+        }
+      ],
+      "distilled_mechanism": "Take the full Haar kernel to a Gaussian kernel under a unitary local chart, establish a global integrable domination, then impose the true Gauss singlet space.",
+      "substantive_return": "All-spin Hilbert-Schmidt convergence for the actual isotropic four-link square and exact physical limiting first ratio 17-12 sqrt(2), with an explicit U(1) control.",
+      "proof": "physical_time/T4-ISOTROPIC-SQUARE-MEHLER.md",
+      "checks": [
+        "7 actual square spectra at two representation cutoffs",
+        "Exact Mehler parameter identities"
+      ],
+      "status": "PROVED-DRAFT",
+      "new_event_credit_candidate": 0,
+      "zero_credit_inherited": "Exact one-square character reduction, earlier finite whole-spectrum certificates and their numerical values",
+      "remaining_obstacle": "Adjacent faces share original links; tensoring independent one-face limits deletes a real interaction.",
+      "novelty_status": "WITHDRAWN-CONCURRENT-DUPLICATE",
+      "duplicate_of": "ETD38 SC5 sections 2-3",
+      "final_intake": "LATE-INTAKE-ETD38.md",
+      "final_new_event_credit": 0,
+      "stream": "physical_time",
+      "root_retained_new_event_count": 0,
+      "stream_record": "physical_time/EVENT-LEDGER.json",
+      "root_deduplication": "ETD38 SC5 complete single-loop Haar HS limit"
+    },
+    {
+      "id": "T5",
+      "prior_attempt": "Extend the single-square isotropic limit by multiplying independent face limits.",
+      "encountered_obstacle": "The original seven-link two-face graph has one shared kinetic link and a coupled physical representation label; its soft mode is lost under the independent-face replacement.",
+      "targeted_primary_retrieval": [
+        {
+          "source_id": "S7",
+          "url": "https://arxiv.org/pdf/gr-qc/9411007v1",
+          "read_scope": "Section 2, printed pages 2-5, graph Hilbert-space construction and complete proofs of Lemmas 1-3"
+        },
+        {
+          "source_id": "S6",
+          "url": "https://dlmf.nist.gov/18.18.E28",
+          "read_scope": "Reuse of the already-read Mehler identity after exact coupled covariance diagonalization"
+        }
+      ],
+      "distilled_mechanism": "Retain the shared original rotor as a common latent integration, then diagonalize its coupled Gaussian covariance before selecting simultaneous-conjugation singlets.",
+      "substantive_return": "Exact common-rotor kernel and complete Hilbert-Schmidt limit with covariance [[4,1],[1,4]] tensor I_3; first physical limiting ratio (23-5 sqrt(21))/2, different from independent faces.",
+      "proof": "physical_time/T5-CONNECTED-TWO-FACE-MEHLER.md",
+      "checks": [
+        "252 exact squared-Racah checks",
+        "5 actual connected two-face spectra at two cutoffs",
+        "Exact shared-covariance identities"
+      ],
+      "status": "PROVED-DRAFT",
+      "new_event_credit_candidate": 0,
+      "zero_credit_inherited": "ETD36 theta basis; all earlier two-plaquette-spectrum and THETA finite certificates, jointly covering beta 1,2,2.299188,4,8,16; existing CP two-terminal extension",
+      "remaining_obstacle": "An isolated microscopic graph has no growing physical volume or exterior charges. Uniform physical-time contraction and its non-Abelian distinction remain unproved.",
+      "novelty_status": "WITHDRAWN-CONCURRENT-DUPLICATE",
+      "duplicate_of": "ETD38 SC6 section 5",
+      "final_intake": "LATE-INTAKE-ETD38.md",
+      "final_new_event_credit": 0,
+      "stream": "physical_time",
+      "root_retained_new_event_count": 0,
+      "stream_record": "physical_time/EVENT-LEDGER.json",
+      "root_deduplication": "ETD38 SC6 complete shared-link Haar HS limit"
+    },
+    {
+      "id": "IC1",
+      "count": 1,
+      "obstacle": "A positive full Wilson operator with finite interface rank need not admit positive product factors; that unproved premise would replace signed noncommuting boundary data.",
+      "primary_read": [
+        "IC-S1 Peres equations (1)-(6)",
+        "IC-S2 Donnelly section II equations (4)-(14)"
+      ],
+      "return": "Compress the complete original Wilson transfer to a fundamental plaquette spin network. Obtain c times a dimension-four maximally entangled projector, c>0 despite all magnetic bulk, and exact positive-separable cone distance c/6.",
+      "proof": "interface_compression/IC1-POSITIVE-PRODUCT-OBSTRUCTION.md",
+      "scope": "Full finite Wilson operator obstruction; no uniform lower bound on c/lambda0 or confinement inference.",
+      "next_obstacle": "Signed tensor factors need an actual operator norm certificate.",
+      "stream": "interface_compression",
+      "root_retained_new_event_count": 1,
+      "stream_record": "interface_compression/EVENT-LEDGER.json"
+    },
+    {
+      "id": "IC2",
+      "count": 1,
+      "obstacle": "Scalar sums of signed factor norms can spend the entire interface rank; positive separable replacement is excluded by IC1.",
+      "primary_read": [
+        "IC-S3 Timoney pages 124-127 row/column factorization and coefficient changes"
+      ],
+      "return": "Signed coefficient-balanced row/column norm and rational Schur LMI, exactly sharp on the actual entangled Wilson compression. Preserve physical Gram adjoints and price one-sided versus two-sided Perron approximation separately.",
+      "proof": "interface_compression/IC2-SIGNED-ROW-COLUMN-NORM.md",
+      "scope": "The finite LMI is executable once actual half-block forms are paid; it does not bound infinite bulk by interface rank alone.",
+      "next_obstacle": "Several feature cuts must define one positive actual operator.",
+      "stream": "interface_compression",
+      "root_retained_new_event_count": 1,
+      "stream_record": "interface_compression/EVENT-LEDGER.json"
+    },
+    {
+      "id": "IC3",
+      "count": 1,
+      "obstacle": "Spatial fusion projections for different cuts may fail to commute; replacing their product by an intersection or independent cut models has no paid error.",
+      "primary_read": [
+        "IC-S4 Gao Theorem 1",
+        "IC-S5 O'Donnell-Venkateswaran full section 2 proof"
+      ],
+      "return": "One common positive original-feature sandwich has error at most four times the sum of individual all-source losses, including a central physical-time insertion. Exact rational controls refute the constant-one noncommuting claim and previous-range preservation.",
+      "proof": "interface_compression/IC3-NONCOMMUTING-COMMON-CUT.md",
+      "scope": "Error and positivity are paid; simultaneous rank compatibility remains unpaid until IC6's laminar restriction.",
+      "next_obstacle": "Even retained charge blocks need real dynamical control, not a neutral isolated-block assumption.",
+      "stream": "interface_compression",
+      "root_retained_new_event_count": 1,
+      "stream_record": "interface_compression/EVENT-LEDGER.json"
+    },
+    {
+      "id": "IC4",
+      "count": 1,
+      "obstacle": "Previously certified neutral isolated-face spectra do not establish contraction uniform over all actual exterior representation charges.",
+      "primary_read": [
+        "IC-S6 Baricz Theorem 2.1 lower-bound proof",
+        "IC-S7 DLMF product integral",
+        "IC-S8 Jarvis-Rudolph fusion/projector mechanism"
+      ],
+      "inherited_zero_count": "THETA T1 paired-endpoint recoupling, existing isolated two-face certificates",
+      "return": "Two tent vectors in a charge-2L four-edge Wilson face yield lambda1/lambda0 >= exp(-C)(1-beta delta) on the complete infinite-label reduced multiplicity operator. For fixed beta, the ratio tends to one as L grows. Twelve rational evaluations are executed.",
+      "proof": "interface_compression/IC4-CHARGED-WILSON-FACE-SLOWDOWN.md",
+      "scope": "An actual charged square, not full4D or a typical exterior. External representation-index degeneracy is removed.",
+      "next_obstacle": "Pay actual charge occupation and keep bulk multiplicities during interface compression.",
+      "stream": "interface_compression",
+      "root_retained_new_event_count": 1,
+      "stream_record": "interface_compression/EVENT-LEDGER.json"
+    },
+    {
+      "id": "IC5",
+      "count": 0,
+      "reason": "Late full read of ETD37 R1-R2 revealed material duplicate of the central fused-charge kinetic truncation and singlet decomposition.",
+      "primary_read": [
+        "IC-S2 Donnelly",
+        "IC-S8 Jarvis-Rudolph section 2"
+      ],
+      "return_retained": "One-side convex fusion cost, actual Perron-relative cutoff, weighted operator-Schmidt rank and planar entropy estimate; retained as a compatible refinement rather than counted event.",
+      "proof": "interface_compression/IC5-FUSION-CHARGE-INTERFACE.md",
+      "scope": "Concurrent integration; inherited ETD36 tilt and magnetic polynomial also count zero.",
+      "next_obstacle": "One-cut fused ranks still do not supply one operator with simultaneous compatible ranks.",
+      "stream": "interface_compression",
+      "root_retained_new_event_count": 0,
+      "stream_record": "interface_compression/EVENT-LEDGER.json",
+      "root_deduplication": "ETD37 R1/R2 actual fusion-charge cutoff"
+    },
+    {
+      "id": "IC6",
+      "count": 0,
+      "obstacle": "IC3's sequential common compression can escape earlier charge supports; demanding arbitrary simultaneous pair caps can instead force a raw electric cutoff by Gauss Casimir closure.",
+      "primary_read": [
+        "IC-S9 Major section 5 equations (33)-(34) and disjoint-bundle proof",
+        "IC-S8 newly read Appendix A.1 coupled-state tree construction (A-1)"
+      ],
+      "joint_derivation": "Root proposed the laminar/complement construction; this stream derived and checked the theorem.",
+      "return": "For one laminar family of original link partitions, all cut projections commute and ancestors localize to the opposite side by Gauss complement equality. A single positive full-action approximation has error sum(delta_C)+2 eta and all prescribed per-cut Schmidt ranks simultaneously. The magnetic approximation covers a face union once.",
+      "proof": "interface_compression/IC6-LAMINAR-COMMON-COMPRESSION.md",
+      "scope": "Final concurrent duplicate, zero retained event credit. No replacement event; actual signed half-block norm and physical-time uniform contraction remain OPEN.",
+      "next_obstacle": "Compute complete retained half-block row/column forms with true magnetic bulk and original Perron norm.",
+      "reason": "Final full read of ETD38 SC3 at da43e85e6c456b289f5b06a260bd3ed579876578 reveals a materially duplicate laminar common-projection, Gauss-complement and simultaneous-rank theorem. Preserve the independent proof, withdraw event credit.",
+      "stream": "interface_compression",
+      "root_retained_new_event_count": 0,
+      "stream_record": "interface_compression/EVENT-LEDGER.json",
+      "root_deduplication": "ETD38 SC3 simultaneous laminar compression"
+    }
+  ],
+  "zero_credit": [
+    "Three-lab source refresh and all discovery-only results",
+    "Inherited MC1, SP2/SP3, kinetic tilt, Perron conventions, fixed-graph reductions and finite theta/figure-eight spectra",
+    "Cross-reviews, repairs, exact or numerical checker cases, unchanged-script replays",
+    "PHYSICAL-ADAPTER and source-envelope compositions",
+    "Incoming ETD36-LER and ETD37 events and execution logs",
+    "Code packaging, checksums, GitHub integration and research-thread handoff"
+  ],
+  "evidence_scope": "Analytic results PROVED-DRAFT; exact finite certificates and numerical diagnostics retain their separate scopes. Internal same-model review only; no outside audit, Lean, interval target-lattice spectrum or full interacting Wilson Gibbs run.",
+  "final_intake_base": "da43e85e6c456b289f5b06a260bd3ed579876578",
+  "final_intake": "FINAL-INTAKE-ETD38.md",
+  "provisional_first_intake_count": 20,
+  "provisional_count_superseded": true
+}

@@ -1,0 +1,29 @@
+PASS all_spin_Bessel_70digit_cases: 256
+PASS exact_Casimir_sum_identities: 128
+PASS complete_joint_label_power_cases: 480
+PASS exact_noncommuting_run_expansions: 56
+PASS actual_square_anisotropic_spectral_cases: 6
+PASS actual_square_isotropic_two_cutoff_cases: 7
+PASS exact_rational_Racah_squared_checks: 252
+PASS exact_shared_covariance_and_Mehler_identities: 10
+theta beta=4, states=819, ratio=0.0458967073076, cutoff_difference=1.51e-15
+theta beta=8, states=1240, ratio=0.0439138788346, cutoff_difference=1.25e-12
+theta beta=16, states=2470, ratio=0.0436042420209, cutoff_difference=2.26e-11
+theta beta=32, states=5525, ratio=0.0435645467161, cutoff_difference=1.36e-10
+theta beta=64, states=12529, ratio=0.0435594849506, cutoff_difference=9.36e-10
+PASS actual_connected_two_face_two_cutoff_cases: 5
+{
+  "status": "PASS",
+  "counts": {
+    "all_spin_Bessel_70digit_cases": 256,
+    "exact_Casimir_sum_identities": 128,
+    "complete_joint_label_power_cases": 480,
+    "exact_noncommuting_run_expansions": 56,
+    "actual_square_anisotropic_spectral_cases": 6,
+    "actual_square_isotropic_two_cutoff_cases": 7,
+    "exact_rational_Racah_squared_checks": 252,
+    "exact_shared_covariance_and_Mehler_identities": 10,
+    "actual_connected_two_face_two_cutoff_cases": 5
+  },
+  "elapsed_seconds": 12.397720046999893
+}

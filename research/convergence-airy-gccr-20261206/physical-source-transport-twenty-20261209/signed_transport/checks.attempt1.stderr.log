@@ -1,0 +1,9 @@
+Traceback (most recent call last):
+  File "/workspace/scratch/2685124fbaa8/yang-mills-physical-transport/research/convergence-airy-gccr-20261206/physical-source-transport-twenty-20261209/signed_transport/check_signed_transport.py", line 524, in <module>
+    main()
+  File "/workspace/scratch/2685124fbaa8/yang-mills-physical-transport/research/convergence-airy-gccr-20261206/physical-source-transport-twenty-20261209/signed_transport/check_signed_transport.py", line 513, in main
+    check_cp(data, J)
+  File "/workspace/scratch/2685124fbaa8/yang-mills-physical-transport/research/convergence-airy-gccr-20261206/physical-source-transport-twenty-20261209/signed_transport/check_signed_transport.py", line 321, in check_cp
+    assert loss.det() > 0
+           ^^^^^^^^^^^^^^
+AssertionError

@@ -1,0 +1,45 @@
+{
+  "date": "2026-12-09",
+  "author_task": "/root/signed_transport",
+  "derivation_base": "fec2cdf76673dd65e90b7c738928c70026acb23c",
+  "integration_base": "da43e85e6c456b289f5b06a260bd3ed579876578",
+  "worktree_branch": "research/physical-source-transport-20261209",
+  "write_scope": "research/convergence-airy-gccr-20261206/physical-source-transport-twenty-20261209/signed_transport",
+  "git_mutations_by_this_task": false,
+  "proof_status": "PROVED-DRAFT",
+  "formal_kernel_run": false,
+  "external_independent_review": false,
+  "interacting_Wilson_Gibbs_sample": false,
+  "interval_arithmetic": false,
+  "physical_mass_gap": "OPEN",
+  "initial_check_exit": 1,
+  "final_check_exit": 0,
+  "initial_error_retained": "checks.attempt1.stderr.log",
+  "final_result": "CHECKS.json",
+  "final_stdout": "checks.log",
+  "final_stderr": "checks.stderr.log",
+  "late_intake_replayed": false,
+  "earlier_integration_base": "1bdbe96df246fdcef722991d5b8fe195329328b1",
+  "executed_events": [
+    "EX1",
+    "EX2",
+    "EX3",
+    "EX4",
+    "EX5"
+  ],
+  "executed_process_count": 5,
+  "retained_new_events": [
+    "EX3",
+    "EX4",
+    "EX5"
+  ],
+  "withdrawn_duplicate_events": [
+    "EX1",
+    "EX2"
+  ],
+  "strict_new_count": 3,
+  "stream_aim": 5,
+  "shortfall": 2,
+  "final_late_intake": "LATE-INTAKE-ETD38.md",
+  "checker_and_replay_unchanged_in_final_deduplication": true
+}
