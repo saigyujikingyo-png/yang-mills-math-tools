@@ -1,0 +1,155 @@
+{
+  "status": "PASS",
+  "scope": "exact polynomial checks and floating continuous Wilson diagnostics",
+  "exact_algebra": {
+    "sum_of_cubes": "n*(n + 2)*(2*n**2 + 4*n + 3)/8",
+    "moments": [
+      [
+        "3*sqrt(2)/8",
+        "15/32"
+      ],
+      [
+        "7*sqrt(2)/8",
+        "75/32"
+      ]
+    ],
+    "a0": "5/64 - 3*sqrt(2)/8",
+    "a1": "5/16 - sqrt(2)/2",
+    "bstar": "1/2 - 5*sqrt(2)/96",
+    "calibrated_q_coefficient": "5/24"
+  },
+  "amos_barriers": {
+    "cases": 42,
+    "smallest_numeric_margin": "1.42431289805e-11",
+    "precision_digits": 60
+  },
+  "complete_product_examples": {
+    "cases": 210,
+    "largest_beta_times_error": "0.18393735907691",
+    "largest_case": {
+      "beta": 256,
+      "labels_and_multiplicities": [
+        [
+          1,
+          4
+        ]
+      ],
+      "power": "42.6666666666666666666666666666666666666666666666666666666667"
+    },
+    "note": "finite examples; the infinite theorem is proved in KT1"
+  },
+  "continuous_one_face": {
+    "cases": 7,
+    "target_perron_coefficient": -0.45220508588991065,
+    "target_q_coefficient": -0.3946067811865475,
+    "target_calibrated_q_coefficient": 0.20833333333333334,
+    "rows": [
+      {
+        "beta": 16,
+        "cutoff_R": 60,
+        "lambda_w": 0.0801104859575187,
+        "lambda_h": 0.08215650107454013,
+        "q_w": 0.031188398816579015,
+        "q_h": 0.03195956294706989,
+        "beta_log_perron_ratio": -0.4035075464023813,
+        "beta_log_q_ratio": -0.39080404704372224,
+        "beta_log_calibrated_perron_ratio": -0.0028036290859971527,
+        "beta_log_calibrated_q_ratio": 0.203631961673936,
+        "evaluated_omitted_positive_kinetic_tail_w": 9.496802144138485e-141,
+        "evaluated_omitted_positive_kinetic_tail_h": 2.3756817187101062e-209,
+        "cactus_log_perron_ratio_M_1million": -25219.22165014883
+      },
+      {
+        "beta": 32,
+        "cutoff_R": 79,
+        "lambda_w": 0.07538596069982968,
+        "lambda_h": 0.0764022836457973,
+        "q_w": 0.030265728179055974,
+        "q_h": 0.03063981114871936,
+        "beta_log_perron_ratio": -0.4285288420980472,
+        "beta_log_q_ratio": -0.393094148523559,
+        "beta_log_calibrated_perron_ratio": -0.0016734176121443465,
+        "beta_log_calibrated_q_ratio": 0.20610210669590703,
+        "evaluated_omitted_positive_kinetic_tail_w": 2.7912154176581107e-139,
+        "evaluated_omitted_positive_kinetic_tail_h": 8.69485651740623e-179,
+        "cactus_log_perron_ratio_M_1million": -13391.526315563975
+      },
+      {
+        "beta": 64,
+        "cutoff_R": 108,
+        "lambda_w": 0.07317925144087874,
+        "lambda_h": 0.07368469639856,
+        "q_w": 0.029840782809124188,
+        "q_h": 0.030025026543692174,
+        "beta_log_perron_ratio": -0.44052479162867714,
+        "beta_log_q_ratio": -0.3939355825587215,
+        "beta_log_calibrated_perron_ratio": -0.0008969504966257703,
+        "beta_log_calibrated_q_ratio": 0.20724589357042672,
+        "evaluated_omitted_positive_kinetic_tail_w": 8.517818913048894e-142,
+        "evaluated_omitted_positive_kinetic_tail_h": 6.251305638038938e-165,
+        "cactus_log_perron_ratio_M_1million": -6883.199869198081
+      },
+      {
+        "beta": 128,
+        "cutoff_R": 147,
+        "lambda_w": 0.0721119888195494,
+        "lambda_h": 0.07236392025746899,
+        "q_w": 0.02963645851748308,
+        "q_h": 0.02972789140821154,
+        "beta_log_perron_ratio": -0.4464032369757773,
+        "beta_log_q_ratio": -0.3942911623635243,
+        "beta_log_calibrated_perron_ratio": -0.0004626936630996122,
+        "beta_log_calibrated_q_ratio": 0.20779646338115967,
+        "evaluated_omitted_positive_kinetic_tail_w": 3.4948742757476834e-139,
+        "evaluated_omitted_positive_kinetic_tail_h": 2.2599643574068143e-151,
+        "cactus_log_perron_ratio_M_1million": -3487.52528887326
+      },
+      {
+        "beta": 256,
+        "cutoff_R": 204,
+        "lambda_w": 0.07158705869295111,
+        "lambda_h": 0.07171281370220846,
+        "q_w": 0.029536229292209233,
+        "q_h": 0.029581774834563493,
+        "beta_log_perron_ratio": -0.44931359806589366,
+        "beta_log_q_ratio": -0.3944538156100516,
+        "beta_log_calibrated_perron_ratio": -0.00023480228988571978,
+        "beta_log_calibrated_q_ratio": 0.20806658761123475,
+        "evaluated_omitted_positive_kinetic_tail_w": 2.4504891752817898e-138,
+        "evaluated_omitted_positive_kinetic_tail_h": 1.0500270136692923e-144,
+        "cactus_log_perron_ratio_M_1million": -1755.131242444897
+      },
+      {
+        "beta": 512,
+        "cutoff_R": 283,
+        "lambda_w": 0.0713267302739494,
+        "lambda_h": 0.07138955354378863,
+        "q_w": 0.02948658566881134,
+        "q_h": 0.029509315883514246,
+        "beta_log_perron_ratio": -0.45076168429910474,
+        "beta_log_q_ratio": -0.3945314910875418,
+        "beta_log_calibrated_perron_ratio": -0.00011825297032369432,
+        "beta_log_calibrated_q_ratio": 0.20820037993728377,
+        "evaluated_omitted_positive_kinetic_tail_w": 2.2676534683302572e-135,
+        "evaluated_omitted_positive_kinetic_tail_h": 1.608806875546468e-138,
+        "cactus_log_perron_ratio_M_1million": -880.3939146466889
+      },
+      {
+        "beta": 1024,
+        "cutoff_R": 396,
+        "lambda_w": 0.0711970954881564,
+        "lambda_h": 0.0712284933734332,
+        "q_w": 0.029461880119878377,
+        "q_h": 0.029473234609360625,
+        "beta_log_perron_ratio": -0.4514839685939718,
+        "beta_log_q_ratio": -0.3945694320642716,
+        "beta_log_calibrated_perron_ratio": -5.933795820539566e-05,
+        "beta_log_calibrated_q_ratio": 0.20826696115217083,
+        "evaluated_omitted_positive_kinetic_tail_w": 1.5705085562617027e-133,
+        "evaluated_omitted_positive_kinetic_tail_h": 4.3411017667293315e-135,
+        "cactus_log_perron_ratio_M_1million": -440.90231308005053
+      }
+    ],
+    "scope": "floating character matrices and evaluated analytic positive tails; no outward-rounded certificate"
+  }
+}

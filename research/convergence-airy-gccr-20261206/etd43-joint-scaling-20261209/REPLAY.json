@@ -1,0 +1,128 @@
+{
+  "status": "PASS",
+  "date": "2026-12-09",
+  "programs": 5,
+  "invocations": 5,
+  "all_exit_zero": true,
+  "all_stderr_empty": true,
+  "all_programs_unchanged": true,
+  "all_results_byte_identical": false,
+  "records": [
+    {
+      "part": "root",
+      "program": "check_kinetic.py",
+      "result": "kinetic_results.json",
+      "args": [],
+      "program_sha256": "e148a840596522857d27d2cfc2c0dad8686982cd25641877d1a84b279e9a799e",
+      "baseline_result_sha256": "4580a1a9c1ce5a25bb37e7a2068f4cab43ac57e7c26bd457246b1b0bbff741d1",
+      "command": "OPENBLAS_NUM_THREADS=1 python check_kinetic.py > checks.log 2> checks.stderr",
+      "exit_code": 0,
+      "stderr_empty": true,
+      "program_unchanged": true,
+      "replay_result_sha256": "fede1bfdf9939af7a09897391b3bd7ceb7d78fdcb03aa5c80c065d6af3de0a9e",
+      "result_byte_identical": false,
+      "json_difference_count": 3,
+      "json_differences": [
+        [
+          "/continuous_one_face/rows/5/beta_log_calibrated_q_ratio",
+          0.20820037993728377,
+          0.20820037993944293,
+          2.1591617382910044e-12
+        ],
+        [
+          "/continuous_one_face/rows/5/beta_log_q_ratio",
+          -0.3945314910875418,
+          -0.394531491085437,
+          2.104816321235603e-12
+        ],
+        [
+          "/continuous_one_face/rows/5/q_w",
+          0.02948658566881134,
+          0.02948658566881146,
+          1.214306433183765e-16
+        ]
+      ]
+    },
+    {
+      "part": "propagator_band",
+      "program": "check_propagator_band.py",
+      "result": "results.json",
+      "args": [],
+      "program_sha256": "4165643b993ae0dfbadc5341db3a717f2bc6985a161521ccb30e8b8e16a53e7a",
+      "baseline_result_sha256": "221d118b658b0ca500a4e6cf48ab9bca62f72cd49d9b20331d736fd5089de885",
+      "command": "OPENBLAS_NUM_THREADS=1 python check_propagator_band.py > checks.log 2> checks.stderr",
+      "exit_code": 0,
+      "stderr_empty": true,
+      "program_unchanged": true,
+      "replay_result_sha256": "221d118b658b0ca500a4e6cf48ab9bca62f72cd49d9b20331d736fd5089de885",
+      "result_byte_identical": true,
+      "json_difference_count": 0,
+      "json_differences": []
+    },
+    {
+      "part": "local_nongaussian",
+      "program": "checks.py",
+      "result": "checks.json",
+      "args": [
+        "--quick"
+      ],
+      "program_sha256": "4fd0f1629746c42a2fbea188ec9688a34e4a0b2ea11ea45e74fdfcb30d93991e",
+      "baseline_result_sha256": "3778b264b5066db3f35821a35f7bf2402099f4337d6b843b65fe5bf1568cb033",
+      "command": "OPENBLAS_NUM_THREADS=1 python checks.py --quick > checks.log 2> checks.stderr",
+      "exit_code": 0,
+      "stderr_empty": true,
+      "program_unchanged": true,
+      "replay_result_sha256": "3778b264b5066db3f35821a35f7bf2402099f4337d6b843b65fe5bf1568cb033",
+      "result_byte_identical": true,
+      "json_difference_count": 0,
+      "json_differences": []
+    },
+    {
+      "part": "closed_cell",
+      "program": "check_closed_cube.py",
+      "result": "RESULTS.json",
+      "args": [],
+      "program_sha256": "71c3eb5f86724715df90eaeba467b04285c3955c0a59584e59b25b3780134c47",
+      "baseline_result_sha256": "5d13f970122fe4fa4d343a3ab3eb26fcb1669ac80b3fab96d2090e807ae68b5d",
+      "command": "OPENBLAS_NUM_THREADS=1 python check_closed_cube.py > checks.log 2> checks.stderr",
+      "exit_code": 0,
+      "stderr_empty": true,
+      "program_unchanged": true,
+      "replay_result_sha256": "5d13f970122fe4fa4d343a3ab3eb26fcb1669ac80b3fab96d2090e807ae68b5d",
+      "result_byte_identical": true,
+      "json_difference_count": 0,
+      "json_differences": []
+    },
+    {
+      "part": "positive_kinetic",
+      "source_part": "closed_cell",
+      "program": "check_positive_kinetic.py",
+      "result": "KINETIC-RESULTS.json",
+      "replay_result": "kinetic_results.json",
+      "args": [
+        "--out",
+        "kinetic_results.json"
+      ],
+      "program_sha256": "62f99a04d57c67d823139b0393cad41b5af3c07707281957ccb54f947fff439f",
+      "baseline_result_sha256": "12e54420e41048c3463bf10e3389f8c7182b8a623138e35b40abb20457074aff",
+      "replay_result_sha256": "12e54420e41048c3463bf10e3389f8c7182b8a623138e35b40abb20457074aff",
+      "command": "OPENBLAS_NUM_THREADS=1 python check_positive_kinetic.py --out kinetic_results.json > checks.log 2> checks.stderr",
+      "exit_code": 0,
+      "stderr_empty": true,
+      "program_unchanged": true,
+      "result_byte_identical": true,
+      "json_difference_count": 0,
+      "json_differences": []
+    }
+  ],
+  "scope": "Frozen root replay of exact finite algebra and floating continuous integrals/operator diagnostics. No external-model audit, Lean, target4D Gibbs or interval spectrum.",
+  "byte_identical_result_count": 4,
+  "floating_difference_acceptance": {
+    "only_numeric_differences": true,
+    "count": 3,
+    "maximum_absolute_difference": 2.1591617382910044e-12,
+    "comparison_tolerance": 1e-10,
+    "all_original_assertions_passed": true,
+    "cause_scope": "Initial KT eigensolve used its default BLAS threading; replay fixes OPENBLAS_NUM_THREADS=1. The two distinct outputs remain preserved."
+  }
+}

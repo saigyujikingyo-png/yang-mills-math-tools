@@ -1,0 +1,26 @@
+{
+  "base_commit": "09b434494a4fb1aa8c26fca410f9e54113dd3ead",
+  "command": "OPENBLAS_NUM_THREADS=1 python check_propagator_band.py > checks.log 2> checks.stderr",
+  "external_audit": false,
+  "full4d_gibbs": false,
+  "lean": false,
+  "new_events": [
+    "PB1",
+    "PB2"
+  ],
+  "numpy": "2.3.5",
+  "observed_exit_code": 0,
+  "python": "3.12.16",
+  "results_sha256": "221d118b658b0ca500a4e6cf48ab9bca62f72cd49d9b20331d736fd5089de885",
+  "scipy": "1.17.0",
+  "script_sha256": "4165643b993ae0dfbadc5341db3a717f2bc6985a161521ccb30e8b8e16a53e7a",
+  "stderr_bytes": 0,
+  "target4d_spectrum": false,
+  "zero_count": [
+    "PB0",
+    "checks",
+    "same-team reviews",
+    "source refresh",
+    "publication"
+  ]
+}

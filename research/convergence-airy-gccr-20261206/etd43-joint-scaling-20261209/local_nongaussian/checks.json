@@ -1,0 +1,289 @@
+{
+  "status": "PASS",
+  "scope": "Exact finite algebra/geometry and floating 1D diagnostics; no interval or Gibbs certificate",
+  "precision_decimal_digits": 60,
+  "exact": {
+    "polynomial_moments": {
+      "geo_raw": {
+        "mean": "0",
+        "affinity_coefficient": "1/32"
+      },
+      "geo_calibrated": {
+        "mean": "0",
+        "affinity_coefficient": "5/192"
+      },
+      "chord_first_precision": {
+        "mean": "0",
+        "affinity_coefficient": "45/2048"
+      },
+      "chord_calibrated": {
+        "mean": "0",
+        "affinity_coefficient": "15/4096"
+      },
+      "u1_geo_calibrated": {
+        "mean": "0",
+        "affinity_coefficient": "1/192"
+      },
+      "u1_chord_calibrated": {
+        "mean": "0",
+        "affinity_coefficient": "3/4096"
+      }
+    },
+    "geometry": [
+      {
+        "shape": [
+          4,
+          4,
+          4,
+          4
+        ],
+        "sites": 256,
+        "private_links": 128,
+        "faces_checked": 1536,
+        "marked_faces": 768
+      },
+      {
+        "shape": [
+          4,
+          6,
+          4,
+          6
+        ],
+        "sites": 576,
+        "private_links": 288,
+        "faces_checked": 3456,
+        "marked_faces": 1728
+      },
+      {
+        "shape": [
+          6,
+          4,
+          6,
+          4
+        ],
+        "sites": 576,
+        "private_links": 288,
+        "faces_checked": 3456,
+        "marked_faces": 1728
+      }
+    ]
+  },
+  "rational": {
+    "newman_grid": [
+      {
+        "n": 5,
+        "grid_points": 850,
+        "delta": 0.32063377698115725,
+        "maximum_observed_abs_error": 0.07425905241354847
+      },
+      {
+        "n": 9,
+        "grid_points": 850,
+        "delta": 0.14936120510359183,
+        "maximum_observed_abs_error": 0.010586827889310535
+      },
+      {
+        "n": 16,
+        "grid_points": 850,
+        "delta": 0.054946916666202536,
+        "maximum_observed_abs_error": 0.00147804551762877
+      },
+      {
+        "n": 25,
+        "grid_points": 850,
+        "delta": 0.0202138409972564,
+        "maximum_observed_abs_error": 0.0004179630837114494
+      },
+      {
+        "n": 64,
+        "grid_points": 850,
+        "delta": 0.0010063878837075356,
+        "maximum_observed_abs_error": 1.2405141511240606e-05
+      },
+      {
+        "n": 100,
+        "grid_points": 850,
+        "delta": 0.00013619978928745456,
+        "maximum_observed_abs_error": 1.3258664663133713e-06
+      },
+      {
+        "n": 256,
+        "grid_points": 850,
+        "delta": 3.3760552415777734e-07,
+        "maximum_observed_abs_error": 2.0201425869874977e-09
+      }
+    ],
+    "actual_radial_integrals": [
+      {
+        "h": 0,
+        "n": 9,
+        "normalizer_ratio": 1.2520531929786736,
+        "normalizer_ratio_bound": 1.50712691409918,
+        "affinity": 0.9985653797867904,
+        "affinity_lower": 0.8936935220432751
+      },
+      {
+        "h": 0,
+        "n": 25,
+        "normalizer_ratio": 1.034311372531813,
+        "normalizer_ratio_bound": 1.0686321645565218,
+        "affinity": 0.9999521827773629,
+        "affinity_lower": 0.9832735346699636
+      },
+      {
+        "h": 0,
+        "n": 64,
+        "normalizer_ratio": 1.001708498713105,
+        "normalizer_ratio_bound": 1.00341699426901,
+        "affinity": 0.999999860589259,
+        "affinity_lower": 0.9991468437002644
+      },
+      {
+        "h": 0.5,
+        "n": 9,
+        "normalizer_ratio": 1.228305982305322,
+        "normalizer_ratio_bound": 1.50712691409918,
+        "affinity": 0.9989792009372261,
+        "affinity_lower": 0.9022911890916445
+      },
+      {
+        "h": 0.5,
+        "n": 25,
+        "normalizer_ratio": 1.031168456579551,
+        "normalizer_ratio_bound": 1.0686321645565218,
+        "affinity": 0.9999676379929908,
+        "affinity_lower": 0.9847708627059231
+      },
+      {
+        "h": 0.5,
+        "n": 64,
+        "normalizer_ratio": 1.0015521278872364,
+        "normalizer_ratio_bound": 1.00341699426901,
+        "affinity": 0.9999999069493117,
+        "affinity_lower": 0.9992248383023232
+      },
+      {
+        "h": 4,
+        "n": 9,
+        "normalizer_ratio": 1.1607021556315251,
+        "normalizer_ratio_bound": 1.50712691409918,
+        "affinity": 0.9999498942383104,
+        "affinity_lower": 0.9281958118675926
+      },
+      {
+        "h": 4,
+        "n": 25,
+        "normalizer_ratio": 1.0225053920005942,
+        "normalizer_ratio_bound": 1.0686321645565218,
+        "affinity": 0.9999989496425792,
+        "affinity_lower": 0.988933745374746
+      },
+      {
+        "h": 4,
+        "n": 64,
+        "normalizer_ratio": 1.0011217831576198,
+        "normalizer_ratio_bound": 1.00341699426901,
+        "affinity": 0.9999999972371504,
+        "affinity_lower": 0.9994395798795271
+      },
+      {
+        "h": 16,
+        "n": 9,
+        "normalizer_ratio": 1.143990328197156,
+        "normalizer_ratio_bound": 1.50712691409918,
+        "affinity": 0.9999981729217884,
+        "affinity_lower": 0.9349509422288657
+      },
+      {
+        "h": 16,
+        "n": 25,
+        "normalizer_ratio": 1.0206549729016625,
+        "normalizer_ratio_bound": 1.0686321645565218,
+        "affinity": 0.999999976216788,
+        "affinity_lower": 0.9898297941283072
+      },
+      {
+        "h": 16,
+        "n": 64,
+        "normalizer_ratio": 1.0010310844843429,
+        "normalizer_ratio_bound": 1.00341699426901,
+        "affinity": 0.9999999999424438,
+        "affinity_lower": 0.9994848560912856
+      },
+      {
+        "h": 64,
+        "n": 9,
+        "normalizer_ratio": 1.1400692862430875,
+        "normalizer_ratio_bound": 1.50712691409918,
+        "affinity": 0.9999998912515561,
+        "affinity_lower": 0.9365573512508324
+      },
+      {
+        "h": 64,
+        "n": 25,
+        "normalizer_ratio": 1.020264650797256,
+        "normalizer_ratio_bound": 1.0686321645565218,
+        "affinity": 0.999999998703973,
+        "affinity_lower": 0.9900191153516538
+      },
+      {
+        "h": 64,
+        "n": 64,
+        "normalizer_ratio": 1.0010123953014611,
+        "normalizer_ratio_bound": 1.00341699426901,
+        "affinity": 0.9999999999969619,
+        "affinity_lower": 0.9994941863793836
+      }
+    ]
+  },
+  "asymptotic_diagnostics": [
+    {
+      "h": 16,
+      "chart": "geo",
+      "optimal_precision": "15.8503209037751148820265730585",
+      "affinity": "0.99989540106225491609285717932842697836289100370771",
+      "scaled_defect": "0.0267773280627414802285620919227",
+      "asymptotic_target": "0.0260416666666666666666666666667"
+    },
+    {
+      "h": 16,
+      "chart": "chord",
+      "optimal_precision": "16.2716088860028059991689666497",
+      "affinity": "0.99999991506843842651334998027082330144680111044048",
+      "scaled_defect": "0.00556607481928002109569297132412",
+      "asymptotic_target": "0.003662109375"
+    },
+    {
+      "h": 64,
+      "chart": "geo",
+      "optimal_precision": "63.8371513086543519015860035653",
+      "affinity": "0.99999358813143089681727361890395331482549265208387",
+      "scaled_defect": "0.0262630136590466364472569694072",
+      "asymptotic_target": "0.0260416666666666666666666666667"
+    },
+    {
+      "h": 64,
+      "chart": "chord",
+      "optimal_precision": "64.2550006541355877893984158236",
+      "affinity": "0.99999999975971637013035303538470261473969722106892",
+      "scaled_defect": "0.00403129035958711896909520113675",
+      "asymptotic_target": "0.003662109375"
+    },
+    {
+      "h": 256,
+      "chart": "geo",
+      "optimal_precision": "255.834263534117121686357463404",
+      "affinity": "0.99999960176444361436797796956304148368798587925556",
+      "scaled_defect": "0.0260987654232887801957867165133",
+      "asymptotic_target": "0.0260416666666666666666666666667"
+    },
+    {
+      "h": 256,
+      "chart": "chord",
+      "optimal_precision": "256.251227907367253862162310308",
+      "affinity": "0.99999999999912700770906633812035208499378589312764",
+      "scaled_defect": "0.00374947333922019507860968294628",
+      "asymptotic_target": "0.003662109375"
+    }
+  ]
+}

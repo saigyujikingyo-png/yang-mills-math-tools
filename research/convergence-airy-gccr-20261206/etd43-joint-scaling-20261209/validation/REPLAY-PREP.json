@@ -1,0 +1,36 @@
+[
+  {
+    "part": "root",
+    "program": "check_kinetic.py",
+    "result": "kinetic_results.json",
+    "args": [],
+    "program_sha256": "e148a840596522857d27d2cfc2c0dad8686982cd25641877d1a84b279e9a799e",
+    "baseline_result_sha256": "4580a1a9c1ce5a25bb37e7a2068f4cab43ac57e7c26bd457246b1b0bbff741d1"
+  },
+  {
+    "part": "propagator_band",
+    "program": "check_propagator_band.py",
+    "result": "results.json",
+    "args": [],
+    "program_sha256": "4165643b993ae0dfbadc5341db3a717f2bc6985a161521ccb30e8b8e16a53e7a",
+    "baseline_result_sha256": "221d118b658b0ca500a4e6cf48ab9bca62f72cd49d9b20331d736fd5089de885"
+  },
+  {
+    "part": "local_nongaussian",
+    "program": "checks.py",
+    "result": "checks.json",
+    "args": [
+      "--quick"
+    ],
+    "program_sha256": "4fd0f1629746c42a2fbea188ec9688a34e4a0b2ea11ea45e74fdfcb30d93991e",
+    "baseline_result_sha256": "3778b264b5066db3f35821a35f7bf2402099f4337d6b843b65fe5bf1568cb033"
+  },
+  {
+    "part": "closed_cell",
+    "program": "check_closed_cube.py",
+    "result": "RESULTS.json",
+    "args": [],
+    "program_sha256": "71c3eb5f86724715df90eaeba467b04285c3955c0a59584e59b25b3780134c47",
+    "baseline_result_sha256": "5d13f970122fe4fa4d343a3ab3eb26fcb1669ac80b3fab96d2090e807ae68b5d"
+  }
+]

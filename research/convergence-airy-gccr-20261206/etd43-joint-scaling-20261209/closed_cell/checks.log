@@ -1,0 +1,140 @@
+{
+  "analytic_limits": {
+    "beta_E_xi_squared": "1/3",
+    "beta_KL": "1/6",
+    "beta_affinity_deficit": "1/24",
+    "beta_squared_E_chi": "-1",
+    "endpoint_ratio": "9 beta exp(-3 beta/2)",
+    "sqrt_beta_TV": "1/(3 sqrt(pi))"
+  },
+  "bulk": [
+    {
+      "Ward_relative_error": 0.00879613715451683,
+      "beta": 16,
+      "beta_squared_times_chi_mean": -0.8594795859629134,
+      "beta_times_Hellinger_affinity_deficit": 0.03544072323594882,
+      "beta_times_orientation_bias_second_moment": 0.2706171758751423,
+      "beta_times_relative_entropy": 0.13858094376991115,
+      "character_cutoff": 96,
+      "character_tail_last_term": 7.24844917955518e-207,
+      "exact_Ward_chi": -0.003328067990166568,
+      "normalization_check": 0.9999735757616877,
+      "quadrature_chi": -0.0033573421326676305,
+      "sobol_points": 65536,
+      "sqrt_beta_times_total_variation": 0.17282423237052794
+    },
+    {
+      "Ward_relative_error": 0.009192080018301525,
+      "beta": 64,
+      "beta_squared_times_chi_mean": -0.9719332615052645,
+      "beta_times_Hellinger_affinity_deficit": 0.04038828056097543,
+      "beta_times_orientation_bias_second_moment": 0.3183336923314746,
+      "beta_times_relative_entropy": 0.16041843317439453,
+      "character_cutoff": 152,
+      "character_tail_last_term": 2.2029172914636154e-184,
+      "exact_Ward_chi": -0.00023512708692470172,
+      "normalization_check": 1.0000118749216012,
+      "quadrature_chi": -0.0002372883939221837,
+      "sobol_points": 65536,
+      "sqrt_beta_times_total_variation": 0.18464944708297007
+    },
+    {
+      "Ward_relative_error": 0.00907544109589879,
+      "beta": 256,
+      "beta_squared_times_chi_mean": -0.9997669503309108,
+      "beta_times_Hellinger_affinity_deficit": 0.04162856375691604,
+      "beta_times_orientation_bias_second_moment": 0.3317014842017723,
+      "beta_times_relative_entropy": 0.16620322542628305,
+      "character_cutoff": 264,
+      "character_tail_last_term": 2.0687348564523222e-162,
+      "exact_Ward_chi": -1.5118030214064522e-05,
+      "normalization_check": 1.0000038316605022,
+      "quadrature_chi": -1.5255233006758282e-05,
+      "sobol_points": 65536,
+      "sqrt_beta_times_total_variation": 0.18756938634470954
+    },
+    {
+      "Ward_relative_error": 0.00903245420822088,
+      "beta": 1024,
+      "beta_squared_times_chi_mean": -1.0067057489857283,
+      "beta_times_Hellinger_affinity_deficit": 0.041938904916378306,
+      "beta_times_orientation_bias_second_moment": 0.33517017628043533,
+      "beta_times_relative_entropy": 0.1676760135264881,
+      "character_cutoff": 488,
+      "character_tail_last_term": 7.959214875493988e-145,
+      "exact_Ward_chi": -9.514752602675843e-07,
+      "normalization_check": 1.0000010079640196,
+      "quadrature_chi": -9.600694169862063e-07,
+      "sobol_points": 65536,
+      "sqrt_beta_times_total_variation": 0.18829844423650424
+    }
+  ],
+  "endpoint": [
+    {
+      "beta": 4,
+      "endpoint_conditional_variance": "0.23958367025579989256008550214211809",
+      "endpoint_ratio": "0.068365488875216983970108663825847469",
+      "ratio_to_9beta_exp_minus_3beta_over_2": "0.766127963707494249979823797843"
+    },
+    {
+      "beta": 16,
+      "endpoint_conditional_variance": "0.000000020696274169329474758825899738092114",
+      "endpoint_ratio": "0.0000000051740685958743399437878539653126644",
+      "ratio_to_9beta_exp_minus_3beta_over_2": "0.951781492668771665394826260602"
+    },
+    {
+      "beta": 64,
+      "endpoint_conditional_variance": "4.6260774070057475012916026880900945e-39",
+      "endpoint_ratio": "1.1565193517514368753229006720225236e-39",
+      "ratio_to_9beta_exp_minus_3beta_over_2": "0.988554650228108727236482116868"
+    },
+    {
+      "beta": 256,
+      "endpoint_conditional_variance": "1.5639765311801851031406955746777372e-163",
+      "endpoint_ratio": "3.909941327950462757851738936694343e-164",
+      "ratio_to_9beta_exp_minus_3beta_over_2": "0.997169109953659151450183906087"
+    }
+  ],
+  "geometry": {
+    "exact_real_quaternion_generator_contraction": [
+      [
+        -6,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        -6,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        -6,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        -6
+      ]
+    ],
+    "max_cube_word_error": 9.992007221626409e-16,
+    "max_full_local_gauge_face_error": 1.5543122344752192e-15,
+    "max_gauge_invariance_error": 7.771561172376096e-16,
+    "max_orientation_formula_error": 3.3306690738754696e-16,
+    "original_cube_configurations": 1200,
+    "original_face_count": 6,
+    "original_link_count": 12
+  },
+  "scope": "Continuous six-face cube magnetic Wilson law, no kinetic spectrum or target4D Gibbs claim",
+  "status": "PASS; floating integration diagnostics, exact finite generator identity",
+  "versions": {
+    "mpmath": "1.3.0",
+    "numpy": "2.3.5",
+    "scipy": "1.17.0"
+  }
+}

@@ -1,0 +1,90 @@
+{
+  "base_commit": "09b434494a4fb1aa8c26fca410f9e54113dd3ead",
+  "gate": "P1-ACTUAL-THERMAL-BOUNDARY-DRESSED-GLUING",
+  "status": "PROVED-DRAFT; scoped same-team review passed; final late-intake dedup withdraws CC3 credit",
+  "aim": 5,
+  "candidate_new_count": 2,
+  "shortfall": 3,
+  "events": [
+    {
+      "id": "CC1",
+      "obstacle": "A closed original cube has a transported non-Abelian Bianchi constraint. Independent face laws or an inherited inversion-symmetric cactus projection do not describe its actual boundary kernel.",
+      "primary_mechanisms": [
+        "Borisenko–Voloshin–Faber hep-lat/0508003 section2.1, connector equations14–23",
+        "Nguyen–Tanizaki–Unsal 2104.01824v2 sectionII character sewing",
+        "inherited compact Haar Ward and Gram-orbit cards"
+      ],
+      "return": "Exact original twelve-link cube change of variables gives p_beta(A)p_beta(B)p_beta(C)p_beta^{*3}(ABC)/p_beta^{*6}(1). Its actual orientation response has an exact Ward determinant mean and beta E_even xi^2 -> 1/3, with typical non-Abelian cubic response coefficient beta^(-1/2).",
+      "scope": "Complete magnetic Gibbs law of one continuous six-face SU(2) cube, no kinetic transfer spectrum or target4D marginal claim.",
+      "credit": 1,
+      "components_not_separate_events": [
+        "tree gauge formula",
+        "exact signed Ward observable",
+        "cold Gaussian moment",
+        "TV/KL/affinity corollaries",
+        "numerical cases"
+      ]
+    },
+    {
+      "id": "CC2",
+      "obstacle": "CC1's small mean orientation response does not justify uniform conditional variance for arbitrary normalized physical sources.",
+      "primary_mechanisms": [
+        "DLMF10.40.1 fixed-order Bessel asymptotic",
+        "positive one-dimensional endpoint Laplace integrals",
+        "Becherer conditional L2 projection, with direct two-point derivation"
+      ],
+      "return": "On the regular i,j,k Gram fiber the true convolution ratio is h_beta(-1)/h_beta(1) ~ 9 beta exp(-3 beta/2). Centered source bump combinations supported near this fiber have conditional residual as small as 36 beta exp(-3 beta/2), despite mean conditional variance tending to1.",
+      "scope": "Actual cube magnetic source law; low-energy spectral admission of the rare-fiber sources remains unpaid and is not asserted.",
+      "credit": 1,
+      "components_not_separate_events": [
+        "endpoint quadratures",
+        "generic conditional projection algebra",
+        "source centering repair"
+      ]
+    },
+    {
+      "id": "CC3/KB1",
+      "obstacle": "The actual spectral K^(1/2) was not known here to preserve coordinate positivity; hence a probabilistic G-native source bridge could not be assumed while trying to transfer local moments.",
+      "primary_mechanisms": [
+        "Hartman1976 Theorem1.0(a), equations1.2/1.3, printed267–268; infinite-divisibility proof printed276–277",
+        "exponential tilt and convolution roots",
+        "inherited exact Perron and conditional-variance algebra"
+      ],
+      "return": "The exponentially tilted Hartman infinitely divisible clock gives positive smooth original Wilson fractional convolutions with coefficients c_n^alpha. Actual Q=K^(1/2) yields an exact positive G bridge with latent A-vacuum law Omega_A^2, all complex physical source variances, and exact low-window source-space transport.",
+      "scope": "Every fixed original finite spatial graph and beta>0, retaining all magnetic Wilson terms and physical Gauss/electric sectors. No G third-curvature moment, uniform residual contraction, or physical mass gap.",
+      "credit": 0,
+      "dedup": "WITHDRAWN: the late incoming etd43-signed-boundary-preparation-20261209/root/PK43-1-POSITIVE-FRACTIONAL-WILSON-BRIDGE.md at shared e008ecb3 already proves the same Hartman ID extension and actual A/G source bridge. All derivations/checks preserved; spectral-window corollaries do not restore novelty.",
+      "components_not_separate_events": [
+        "smoothness and semigroup corollaries",
+        "generic conditional variance identity",
+        "source window singular values",
+        "Fourier and bridge checks",
+        "A-window moment adapter",
+        "failed naive G degree3 extension"
+      ],
+      "historical_execution_credit": 1,
+      "dedup_prior_66aee058": "ETD17 alpha=1 mixture inherited. ETD18 collective heat generators do not prove fractional Wilson positivity. Incoming ETD43-PHYSICAL-CONDITIONAL-VARIANCE-AND-COLLECTIVE-OBSTRUCTION at66aee058 is A-native and does not pay this Q hypothesis.",
+      "duplicate_of": "PK43-1",
+      "erratum_audit": "Official Hartman1976 p725 visually read; corrected basis indices and deleted remark do not retract Theorem1.0 or affect the n=2,k=1 Bessel input used here; no deleted remark used."
+    }
+  ],
+  "zero_credit": [
+    "O3 versus SO3 Gram ambiguity already known",
+    "new beta values",
+    "matrix generator checks",
+    "source reopens",
+    "cold review",
+    "publication",
+    "any independent cube multiplication inference",
+    "SD5 A-window third moment adapter",
+    "failed naive G moment transfer",
+    "generic conditional variance algebra",
+    "incoming companion intake",
+    "CC3/KB1 late duplicate of incoming PK43-1, with historical process retained"
+  ],
+  "target4D_mass_gap": "OPEN",
+  "executed_source_return_processes": 3,
+  "pre_late_intake_candidate_count": 3,
+  "retained_new_count": 2,
+  "late_intake_head": "e008ecb38153443593d16f9566e94eccdf619335"
+}

@@ -1,0 +1,39 @@
+{
+  "base_commit": "09b434494a4fb1aa8c26fca410f9e54113dd3ead",
+  "gate": "P1-ACTUAL-THERMAL-BOUNDARY-DRESSED-GLUING",
+  "aim": 5,
+  "retained_new": 2,
+  "shortfall": 3,
+  "events": [
+    {
+      "id": "KT1",
+      "obstacle": "A single-link kinetic heat approximation telescoped over edges and physical powers incurs an unpaid dimension and time factor. Fixed-order Bessel expansion does not control all representations.",
+      "source": "Hornik–Gruen Amos-type ratio barriers, 2013 primary paper section3; full needed Riccati proof independently supplied.",
+      "return": "Complete product spectral-energy split proves ||K_W^t-K_H^t||<=min(1,2/beta) uniformly all finite original graphs and t>=1, including physical Gauss and center reducing spaces.",
+      "proof": "KT1-COMPLETE-KINETIC-COMPARISON.md",
+      "scope": "Original normalized kinetic factors only; no interacting Perron-relative theorem.",
+      "credit": 1
+    },
+    {
+      "id": "KT2",
+      "obstacle": "Even a dimension-uniform absolute kinetic norm error may be large relative to the original magnetically dressed Perron root.",
+      "source": "Primary integer Bessel Fourier integral and uniform Laplace expansion derived here; Kloeckner arXiv:1703.09425v2 introductory isolated-eigenvalue proof and Proposition4.2 full proof.",
+      "return": "Complete first-order Wilson/heat magnetic comparison and exact connected-cactus integration yield log(lambda_W,M/lambda_H,M)=(M/beta)(5/64-3/(4sqrt2)+o(1)), uniformly M. Scalar calibration preserves a nonzero q shift; one heat-clock shift cancelling the vacuum coefficient leaves 5/(24beta) normalized excitation mismatch.",
+      "proof": "KT2-MAGNETIC-PERRON-PRICE.md",
+      "scope": "Actual connected magnetic cactus, same original Wilson magnetic multiplier, all rooted sectors in Perron comparison; excitation statement on its genuine physical class modes. No4D comparison.",
+      "credit": 1
+    }
+  ],
+  "zero_credit": [
+    "Hartman–Watson representation already ETD17",
+    "complete cold one-face spectrum inherited",
+    "one-circle t~beta sharpness corollary",
+    "counterterm consequence of KT2",
+    "numerical beta values",
+    "reviews",
+    "source refresh",
+    "publication"
+  ],
+  "target_mass_gap": "OPEN",
+  "evidence_status": "PROVED-DRAFT"
+}

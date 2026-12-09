@@ -1,0 +1,66 @@
+{
+  "base_commit": "09b434494a4fb1aa8c26fca410f9e54113dd3ead",
+  "gate": "P1-ACTUAL-THERMAL-BOUNDARY-DRESSED-GLUING",
+  "subtask_aim": 5,
+  "executed_recorded_returns": 3,
+  "new_count": 2,
+  "shortfall_to_subtask_aim": 3,
+  "round_quota_owned_by_root": 20,
+  "events": [
+    {
+      "id": "PB0",
+      "counted": false,
+      "count": 0,
+      "status": "PROVED-DRAFT",
+      "obstacle": "Microscopic repetition gives an N-fold charge-band norm cost.",
+      "sources": [
+        "Inherited ETD42 BW2 and ETD36 actual kinetic tilt"
+      ],
+      "return": "Apply the existing full operator moment mechanism directly to X_t=(G/lambda)^t, t>=1; exact external endpoint band, no time-step factor.",
+      "novelty": "Useful corollary/new placement, not a new event; central-cut result is explicitly retained.",
+      "proof": "REPORT.md#2-pb0-band-the-full-block-at-a-cost-independent-of-its-time-length",
+      "remaining": "Complete actual block evaluation and all physical centered dynamics."
+    },
+    {
+      "id": "PB1",
+      "counted": true,
+      "count": 1,
+      "status": "PROVED-DRAFT-CONDITIONAL-ON-INHERITED-VACUUM-CURVATURE",
+      "obstacle": "The specific Jackson cold lower bound does not rule out a better positive finite-band phase kernel.",
+      "sources": [
+        "Haagerup-de la Harpe 1992 Proposition 1 and Theorem 2, complete needed proofs",
+        "Patton-Putinar 2005 preprint section 1 equation (3)",
+        "Inherited CBDV BA3 actual atom bound"
+      ],
+      "return": "Finite-beta universal positive phase-band lower error and Perron-projector norm loss of order beta/(W+sqrt(beta))^2, with exact h,zeta formulas, on the full actual interacting vacuum.",
+      "reading_scope": "SOURCES.md",
+      "proof": "REPORT.md#3-pb1-every-positive-finite-band-phase-average-has-a-quadratic-price",
+      "remaining": "Does not determine q_t; positive full-power loss includes explicit factor 1-q_t. No independent audit of vacuum curvature."
+    },
+    {
+      "id": "PB2",
+      "counted": true,
+      "count": 1,
+      "status": "PROVED-DRAFT",
+      "obstacle": "Positive-kernel saturation blocks higher tolerance order, while multiplying corrected local signed maps threatens an exponential boundary norm budget.",
+      "sources": [
+        "Wang-Cao arXiv:1409.3923v1 Definition 2.1 and full Theorem 4.1 direct-estimate induction",
+        "Actual all-order kinetic tilt moments derived from inherited ETD36"
+      ],
+      "return": "One global Boolean correction I-(I-Phi)^r has full-operator error <=pi^(2r)D_(2r)(beta sum w_x^(-2))^r uniformly t>=1; same exact endpoint band; map norm <=2^r-1 independent of boundary size. Exact negative minor proves actual one-face stationary nonpositivity for r=2,w=2.",
+      "reading_scope": "SOURCES.md",
+      "proof": "REPORT.md#4-pb2-collective-signed-cancellation-at-fixed-correction-order",
+      "remaining": "r fixed with explicit rapidly growing constants; full block integration and original positive-residual acceptance remain unpaid."
+    }
+  ],
+  "not_counted": [
+    "parameter cases",
+    "proof/algebra corollaries",
+    "source reopens",
+    "checks and replay",
+    "stationary nonpositivity control separate from PB2",
+    "publication",
+    "internal reviews"
+  ],
+  "scope": "No complete 4D physical-time contraction, external audit, Lean or target Gibbs/spectrum."
+}

@@ -1,0 +1,393 @@
+{
+  "round": "ETD43-JOINT-SCALING",
+  "short_id": "ETD43-JS",
+  "date": "2026-12-09",
+  "initial_shared_head": "09b434494a4fb1aa8c26fca410f9e54113dd3ead",
+  "late_shared_intake": "e008ecb38153443593d16f9566e94eccdf619335",
+  "main_gate": "P1-ACTUAL-THERMAL-BOUNDARY-DRESSED-GLUING",
+  "user_required_minimum": 20,
+  "recorded_returns_including_zero_credit_adapter": 11,
+  "retained_new_events": 9,
+  "completed_genuine_etd_cycles": 9,
+  "quota_met": false,
+  "shortfall": 11,
+  "chain_counts": {
+    "root": 2,
+    "propagator_band": 2,
+    "local_nongaussian": 3,
+    "closed_cell": 2
+  },
+  "counted_ids": [
+    "KT1",
+    "KT2",
+    "PB1",
+    "PB2",
+    "NG1",
+    "NG2",
+    "NG3",
+    "CC1",
+    "CC2"
+  ],
+  "definition": "Each retained item records a concrete obstacle, actually retrieved primary mechanism and substantive actual-law return. Short corollaries, parameter values, tests, review, refresh and publication are not events. No literature priority claim.",
+  "events": [
+    {
+      "id": "KT1",
+      "obstacle": "A single-link kinetic heat approximation telescoped over edges and physical powers incurs an unpaid dimension and time factor. Fixed-order Bessel expansion does not control all representations.",
+      "source": "Hornik–Gruen Amos-type ratio barriers, 2013 primary paper section3; full needed Riccati proof independently supplied.",
+      "return": "Complete product spectral-energy split proves ||K_W^t-K_H^t||<=min(1,2/beta) uniformly all finite original graphs and t>=1, including physical Gauss and center reducing spaces.",
+      "proof": "KT1-COMPLETE-KINETIC-COMPARISON.md",
+      "scope": "Original normalized kinetic factors only; no interacting Perron-relative theorem.",
+      "credit": 1,
+      "retained_credit": 1,
+      "stream": "root",
+      "local_ledger": "root/EVENTS.json"
+    },
+    {
+      "id": "KT2",
+      "obstacle": "Even a dimension-uniform absolute kinetic norm error may be large relative to the original magnetically dressed Perron root.",
+      "source": "Primary integer Bessel Fourier integral and uniform Laplace expansion derived here; Kloeckner arXiv:1703.09425v2 introductory isolated-eigenvalue proof and Proposition4.2 full proof.",
+      "return": "Complete first-order Wilson/heat magnetic comparison and exact connected-cactus integration yield log(lambda_W,M/lambda_H,M)=(M/beta)(5/64-3/(4sqrt2)+o(1)), uniformly M. Scalar calibration preserves a nonzero q shift; one heat-clock shift cancelling the vacuum coefficient leaves 5/(24beta) normalized excitation mismatch.",
+      "proof": "KT2-MAGNETIC-PERRON-PRICE.md",
+      "scope": "Actual connected magnetic cactus, same original Wilson magnetic multiplier, all rooted sectors in Perron comparison; excitation statement on its genuine physical class modes. No4D comparison.",
+      "credit": 1,
+      "retained_credit": 1,
+      "stream": "root",
+      "local_ledger": "root/EVENTS.json"
+    },
+    {
+      "id": "PB0",
+      "counted": false,
+      "count": 0,
+      "status": "PROVED-DRAFT",
+      "obstacle": "Microscopic repetition gives an N-fold charge-band norm cost.",
+      "sources": [
+        "Inherited ETD42 BW2 and ETD36 actual kinetic tilt"
+      ],
+      "return": "Apply the existing full operator moment mechanism directly to X_t=(G/lambda)^t, t>=1; exact external endpoint band, no time-step factor.",
+      "novelty": "Useful corollary/new placement, not a new event; central-cut result is explicitly retained.",
+      "proof": "REPORT.md#2-pb0-band-the-full-block-at-a-cost-independent-of-its-time-length",
+      "remaining": "Complete actual block evaluation and all physical centered dynamics.",
+      "retained_credit": 0,
+      "stream": "propagator_band",
+      "local_ledger": "propagator_band/EVENTS.json"
+    },
+    {
+      "id": "PB1",
+      "counted": true,
+      "count": 1,
+      "status": "PROVED-DRAFT-CONDITIONAL-ON-INHERITED-VACUUM-CURVATURE",
+      "obstacle": "The specific Jackson cold lower bound does not rule out a better positive finite-band phase kernel.",
+      "sources": [
+        "Haagerup-de la Harpe 1992 Proposition 1 and Theorem 2, complete needed proofs",
+        "Patton-Putinar 2005 preprint section 1 equation (3)",
+        "Inherited CBDV BA3 actual atom bound"
+      ],
+      "return": "Finite-beta universal positive phase-band lower error and Perron-projector norm loss of order beta/(W+sqrt(beta))^2, with exact h,zeta formulas, on the full actual interacting vacuum.",
+      "reading_scope": "SOURCES.md",
+      "proof": "REPORT.md#3-pb1-every-positive-finite-band-phase-average-has-a-quadratic-price",
+      "remaining": "Does not determine q_t; positive full-power loss includes explicit factor 1-q_t. No independent audit of vacuum curvature.",
+      "retained_credit": 1,
+      "stream": "propagator_band",
+      "local_ledger": "propagator_band/EVENTS.json"
+    },
+    {
+      "id": "PB2",
+      "counted": true,
+      "count": 1,
+      "status": "PROVED-DRAFT",
+      "obstacle": "Positive-kernel saturation blocks higher tolerance order, while multiplying corrected local signed maps threatens an exponential boundary norm budget.",
+      "sources": [
+        "Wang-Cao arXiv:1409.3923v1 Definition 2.1 and full Theorem 4.1 direct-estimate induction",
+        "Actual all-order kinetic tilt moments derived from inherited ETD36"
+      ],
+      "return": "One global Boolean correction I-(I-Phi)^r has full-operator error <=pi^(2r)D_(2r)(beta sum w_x^(-2))^r uniformly t>=1; same exact endpoint band; map norm <=2^r-1 independent of boundary size. Exact negative minor proves actual one-face stationary nonpositivity for r=2,w=2.",
+      "reading_scope": "SOURCES.md",
+      "proof": "REPORT.md#4-pb2-collective-signed-cancellation-at-fixed-correction-order",
+      "remaining": "r fixed with explicit rapidly growing constants; full block integration and original positive-residual acceptance remain unpaid.",
+      "retained_credit": 1,
+      "stream": "propagator_band",
+      "local_ledger": "propagator_band/EVENTS.json"
+    },
+    {
+      "id": "NG1",
+      "count": 1,
+      "obstacle": "A fixed-star Gaussian/Laplace error does not control a growing original Wilson slab, and exterior links are correlated.",
+      "retrieval": [
+        "Ouimet arXiv:2312.17202v1 Theorem1 and full proof",
+        "Schillings-Sprungk-Wacker arXiv:1901.03958v4 section2.2 and AppendixB.1"
+      ],
+      "mechanism": "Normalized square-root expansion plus exact conditional disintegration, retaining the true exterior rather than an independent surrogate.",
+      "return": "Optimal geodesic radial-Gaussian private-star affinity loss5/(192h^2); actual full-law affinity <=exp[-c r/(1+6beta)^2], allowing any retained reference marginal.",
+      "proof": "REPORT.md sections1-2",
+      "scope": "Original finite Wilson law; sources only outside private links; centered isotropic conditionally independent Gaussian family.",
+      "next_obstacle": "The leading nonGaussian correction may be a chart effect.",
+      "retained_credit": 1,
+      "stream": "local_nongaussian",
+      "local_ledger": "local_nongaussian/EVENTS.json"
+    },
+    {
+      "id": "NG2",
+      "count": 1,
+      "obstacle": "Geodesic quartic mismatch cannot be called coordinate invariant: a chord chart makes the Wilson exponent exactly quadratic.",
+      "retrieval": [
+        "Schillings-Sprungk-Wacker arXiv:1901.03958v4 equation23 and coordinate-Jacobian discussion",
+        "Ouimet circular expansion and U1 control, reused"
+      ],
+      "mechanism": "Transfer the local nonquadratic action into the exact measure Jacobian, then optimize the Gaussian covariance before measuring its residual.",
+      "return": "Exact SU2 chord Jacobian sqrt(1-|y|^2/4); optimized affinity loss15/(4096h^4) and actual global lower comparison obstruction exp[-c r/(1+6beta)^4].",
+      "proof": "REPORT.md section3",
+      "scope": "Explicit chord chart and radial Gaussian family, not arbitrary transports; scalar constants non-effective on compact h.",
+      "next_obstacle": "Any fixed-order local Gaussian replacement still loses the logarithmic-coupling volume path.",
+      "retained_credit": 1,
+      "stream": "local_nongaussian",
+      "local_ledger": "local_nongaussian/EVENTS.json"
+    },
+    {
+      "id": "NG3",
+      "count": 1,
+      "obstacle": "Increasing formal local expansion order hides factorial constants and the Haar Jacobian endpoint singularity; a positive growing-size representation needs a uniform budget.",
+      "retrieval": [
+        "Newman1964 original scanned pp11-12 upper theorem and complete proof",
+        "Telgarsky2017 appendixA.1 positivity cross-check"
+      ],
+      "mechanism": "Even rational approximation with positive denominator; add its certified analytic uniform error to form an upper Haar envelope; pay original conditional and full partition normalizers.",
+      "return": "Positive Gaussian-times-rational original-law representation: u_n=(32/pi)exp(-sqrt(n)), affinity >=(1+u_n)^(-r/2), fixed-endpoint slab K<=K_n<=(1+u_n)^rK; degree O(log^2(r/epsilon)).",
+      "proof": "REPORT.md section4",
+      "scope": "All exterior interactions retained; no private-link interior sources; degree is not total complexity or actual spectral contraction.",
+      "next_obstacle": "Actual nonAbelian collective exterior dynamics, vacuum admission and fixed-time centered contraction remain unpaid.",
+      "retained_credit": 1,
+      "stream": "local_nongaussian",
+      "local_ledger": "local_nongaussian/EVENTS.json"
+    },
+    {
+      "id": "CC1",
+      "obstacle": "A closed original cube has a transported non-Abelian Bianchi constraint. Independent face laws or an inherited inversion-symmetric cactus projection do not describe its actual boundary kernel.",
+      "primary_mechanisms": [
+        "Borisenko–Voloshin–Faber hep-lat/0508003 section2.1, connector equations14–23",
+        "Nguyen–Tanizaki–Unsal 2104.01824v2 sectionII character sewing",
+        "inherited compact Haar Ward and Gram-orbit cards"
+      ],
+      "return": "Exact original twelve-link cube change of variables gives p_beta(A)p_beta(B)p_beta(C)p_beta^{*3}(ABC)/p_beta^{*6}(1). Its actual orientation response has an exact Ward determinant mean and beta E_even xi^2 -> 1/3, with typical non-Abelian cubic response coefficient beta^(-1/2).",
+      "scope": "Complete magnetic Gibbs law of one continuous six-face SU(2) cube, no kinetic transfer spectrum or target4D marginal claim.",
+      "credit": 1,
+      "components_not_separate_events": [
+        "tree gauge formula",
+        "exact signed Ward observable",
+        "cold Gaussian moment",
+        "TV/KL/affinity corollaries",
+        "numerical cases"
+      ],
+      "retained_credit": 1,
+      "stream": "closed_cell",
+      "local_ledger": "closed_cell/EVENTS.json"
+    },
+    {
+      "id": "CC2",
+      "obstacle": "CC1's small mean orientation response does not justify uniform conditional variance for arbitrary normalized physical sources.",
+      "primary_mechanisms": [
+        "DLMF10.40.1 fixed-order Bessel asymptotic",
+        "positive one-dimensional endpoint Laplace integrals",
+        "Becherer conditional L2 projection, with direct two-point derivation"
+      ],
+      "return": "On the regular i,j,k Gram fiber the true convolution ratio is h_beta(-1)/h_beta(1) ~ 9 beta exp(-3 beta/2). Centered source bump combinations supported near this fiber have conditional residual as small as 36 beta exp(-3 beta/2), despite mean conditional variance tending to1.",
+      "scope": "Actual cube magnetic source law; low-energy spectral admission of the rare-fiber sources remains unpaid and is not asserted.",
+      "credit": 1,
+      "components_not_separate_events": [
+        "endpoint quadratures",
+        "generic conditional projection algebra",
+        "source centering repair"
+      ],
+      "retained_credit": 1,
+      "stream": "closed_cell",
+      "local_ledger": "closed_cell/EVENTS.json"
+    },
+    {
+      "id": "CC3/KB1",
+      "obstacle": "The actual spectral K^(1/2) was not known here to preserve coordinate positivity; hence a probabilistic G-native source bridge could not be assumed while trying to transfer local moments.",
+      "primary_mechanisms": [
+        "Hartman1976 Theorem1.0(a), equations1.2/1.3, printed267–268; infinite-divisibility proof printed276–277",
+        "exponential tilt and convolution roots",
+        "inherited exact Perron and conditional-variance algebra"
+      ],
+      "return": "The exponentially tilted Hartman infinitely divisible clock gives positive smooth original Wilson fractional convolutions with coefficients c_n^alpha. Actual Q=K^(1/2) yields an exact positive G bridge with latent A-vacuum law Omega_A^2, all complex physical source variances, and exact low-window source-space transport.",
+      "scope": "Every fixed original finite spatial graph and beta>0, retaining all magnetic Wilson terms and physical Gauss/electric sectors. No G third-curvature moment, uniform residual contraction, or physical mass gap.",
+      "credit": 0,
+      "dedup": "WITHDRAWN: the late incoming etd43-signed-boundary-preparation-20261209/root/PK43-1-POSITIVE-FRACTIONAL-WILSON-BRIDGE.md at shared e008ecb3 already proves the same Hartman ID extension and actual A/G source bridge. All derivations/checks preserved; spectral-window corollaries do not restore novelty.",
+      "components_not_separate_events": [
+        "smoothness and semigroup corollaries",
+        "generic conditional variance identity",
+        "source window singular values",
+        "Fourier and bridge checks",
+        "A-window moment adapter",
+        "failed naive G degree3 extension"
+      ],
+      "historical_execution_credit": 1,
+      "dedup_prior_66aee058": "ETD17 alpha=1 mixture inherited. ETD18 collective heat generators do not prove fractional Wilson positivity. Incoming ETD43-PHYSICAL-CONDITIONAL-VARIANCE-AND-COLLECTIVE-OBSTRUCTION at66aee058 is A-native and does not pay this Q hypothesis.",
+      "duplicate_of": "PK43-1",
+      "erratum_audit": "Official Hartman1976 p725 visually read; corrected basis indices and deleted remark do not retract Theorem1.0 or affect the n=2,k=1 Bessel input used here; no deleted remark used.",
+      "retained_credit": 0,
+      "stream": "closed_cell",
+      "local_ledger": "closed_cell/EVENTS.json",
+      "canonical_id": "CC3",
+      "alias": "KB1"
+    }
+  ],
+  "zero_credit_details": [
+    {
+      "stream": "root",
+      "item": "Hartman–Watson representation already ETD17"
+    },
+    {
+      "stream": "root",
+      "item": "complete cold one-face spectrum inherited"
+    },
+    {
+      "stream": "root",
+      "item": "one-circle t~beta sharpness corollary"
+    },
+    {
+      "stream": "root",
+      "item": "counterterm consequence of KT2"
+    },
+    {
+      "stream": "root",
+      "item": "numerical beta values"
+    },
+    {
+      "stream": "root",
+      "item": "reviews"
+    },
+    {
+      "stream": "root",
+      "item": "source refresh"
+    },
+    {
+      "stream": "root",
+      "item": "publication"
+    },
+    {
+      "stream": "propagator_band",
+      "item": "parameter cases"
+    },
+    {
+      "stream": "propagator_band",
+      "item": "proof/algebra corollaries"
+    },
+    {
+      "stream": "propagator_band",
+      "item": "source reopens"
+    },
+    {
+      "stream": "propagator_band",
+      "item": "checks and replay"
+    },
+    {
+      "stream": "propagator_band",
+      "item": "stationary nonpositivity control separate from PB2"
+    },
+    {
+      "stream": "propagator_band",
+      "item": "publication"
+    },
+    {
+      "stream": "propagator_band",
+      "item": "internal reviews"
+    },
+    {
+      "stream": "local_nongaussian",
+      "item": "ETD27 exact private-star identity"
+    },
+    {
+      "stream": "local_nongaussian",
+      "item": "basic tensorization and kernel-norm corollaries"
+    },
+    {
+      "stream": "local_nongaussian",
+      "item": "U1/Gaussian controls"
+    },
+    {
+      "stream": "local_nongaussian",
+      "item": "same-team reviews and repairs"
+    },
+    {
+      "stream": "local_nongaussian",
+      "item": "all numerical cases and replay"
+    },
+    {
+      "stream": "local_nongaussian",
+      "item": "publication and laboratory scope refresh"
+    },
+    {
+      "stream": "closed_cell",
+      "item": "O3 versus SO3 Gram ambiguity already known"
+    },
+    {
+      "stream": "closed_cell",
+      "item": "new beta values"
+    },
+    {
+      "stream": "closed_cell",
+      "item": "matrix generator checks"
+    },
+    {
+      "stream": "closed_cell",
+      "item": "source reopens"
+    },
+    {
+      "stream": "closed_cell",
+      "item": "cold review"
+    },
+    {
+      "stream": "closed_cell",
+      "item": "publication"
+    },
+    {
+      "stream": "closed_cell",
+      "item": "any independent cube multiplication inference"
+    },
+    {
+      "stream": "closed_cell",
+      "item": "SD5 A-window third moment adapter"
+    },
+    {
+      "stream": "closed_cell",
+      "item": "failed naive G moment transfer"
+    },
+    {
+      "stream": "closed_cell",
+      "item": "generic conditional variance algebra"
+    },
+    {
+      "stream": "closed_cell",
+      "item": "incoming companion intake"
+    },
+    {
+      "stream": "closed_cell",
+      "item": "CC3/KB1 late full overlap with PBSD-PK43-1; actual executed derivation/checks retained, final new credit0"
+    }
+  ],
+  "incoming_results_not_counted": [
+    "ETD42-TBC b02dfc7ac8a0ae99b9ff5d5ce20f56005fc92bda",
+    "ETD43-PHASE-RESPONSE 80eb471246021fc86e2d274e01e9be60a3b6bed2",
+    "ETD43-PHYSICAL-CONDITIONAL-VARIANCE-AND-COLLECTIVE-OBSTRUCTION 66aee05806622036bd6eec2b56ee8e5b82d9145d",
+    "ETD44-COMMUTING-VALLEY-TUNNEL cc5605c3a7a51490b64a918e92a32c310f7c1130",
+    "ETD43-PBSD 8cc63fe8f74c416ea820a79a4489cdd03b5d3a5b; navigation e008ecb38153443593d16f9566e94eccdf619335"
+  ],
+  "analytic_status": "PROVED-DRAFT; actual-window applications retain inherited conditions",
+  "external_independent_audit": false,
+  "lean_run": false,
+  "physical_mass_gap": "OPEN",
+  "shared_intake_history": [
+    "09b434494a4fb1aa8c26fca410f9e54113dd3ead",
+    "66aee05806622036bd6eec2b56ee8e5b82d9145d",
+    "e008ecb38153443593d16f9566e94eccdf619335"
+  ],
+  "executed_source_return_processes": 10,
+  "late_overlap_withdrawal": {
+    "CC3/KB1": "PBSD-PK43-1 at 8cc63fe8f74c416ea820a79a4489cdd03b5d3a5b, same positive fractional Wilson law and actual A/G source bridge; triple and window consequences zero"
+  },
+  "dedup_reviews": [
+    "propagator_band/LATE-INTAKE-DEDUP.md",
+    "local_nongaussian/LATE-INTAKE-DEDUP.md"
+  ]
+}

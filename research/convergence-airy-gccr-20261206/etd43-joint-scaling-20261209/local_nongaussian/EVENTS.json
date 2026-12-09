@@ -1,0 +1,72 @@
+{
+  "base_commit": "09b434494a4fb1aa8c26fca410f9e54113dd3ead",
+  "main_gate": "P1-ACTUAL-THERMAL-BOUNDARY-DRESSED-GLUING",
+  "status": "PROVED-DRAFT",
+  "aspiration": 5,
+  "retained_new_events": 3,
+  "shortfall": 2,
+  "events": [
+    {
+      "id": "NG1",
+      "count": 1,
+      "obstacle": "A fixed-star Gaussian/Laplace error does not control a growing original Wilson slab, and exterior links are correlated.",
+      "retrieval": [
+        "Ouimet arXiv:2312.17202v1 Theorem1 and full proof",
+        "Schillings-Sprungk-Wacker arXiv:1901.03958v4 section2.2 and AppendixB.1"
+      ],
+      "mechanism": "Normalized square-root expansion plus exact conditional disintegration, retaining the true exterior rather than an independent surrogate.",
+      "return": "Optimal geodesic radial-Gaussian private-star affinity loss5/(192h^2); actual full-law affinity <=exp[-c r/(1+6beta)^2], allowing any retained reference marginal.",
+      "proof": "REPORT.md sections1-2",
+      "scope": "Original finite Wilson law; sources only outside private links; centered isotropic conditionally independent Gaussian family.",
+      "next_obstacle": "The leading nonGaussian correction may be a chart effect."
+    },
+    {
+      "id": "NG2",
+      "count": 1,
+      "obstacle": "Geodesic quartic mismatch cannot be called coordinate invariant: a chord chart makes the Wilson exponent exactly quadratic.",
+      "retrieval": [
+        "Schillings-Sprungk-Wacker arXiv:1901.03958v4 equation23 and coordinate-Jacobian discussion",
+        "Ouimet circular expansion and U1 control, reused"
+      ],
+      "mechanism": "Transfer the local nonquadratic action into the exact measure Jacobian, then optimize the Gaussian covariance before measuring its residual.",
+      "return": "Exact SU2 chord Jacobian sqrt(1-|y|^2/4); optimized affinity loss15/(4096h^4) and actual global lower comparison obstruction exp[-c r/(1+6beta)^4].",
+      "proof": "REPORT.md section3",
+      "scope": "Explicit chord chart and radial Gaussian family, not arbitrary transports; scalar constants non-effective on compact h.",
+      "next_obstacle": "Any fixed-order local Gaussian replacement still loses the logarithmic-coupling volume path."
+    },
+    {
+      "id": "NG3",
+      "count": 1,
+      "obstacle": "Increasing formal local expansion order hides factorial constants and the Haar Jacobian endpoint singularity; a positive growing-size representation needs a uniform budget.",
+      "retrieval": [
+        "Newman1964 original scanned pp11-12 upper theorem and complete proof",
+        "Telgarsky2017 appendixA.1 positivity cross-check"
+      ],
+      "mechanism": "Even rational approximation with positive denominator; add its certified analytic uniform error to form an upper Haar envelope; pay original conditional and full partition normalizers.",
+      "return": "Positive Gaussian-times-rational original-law representation: u_n=(32/pi)exp(-sqrt(n)), affinity >=(1+u_n)^(-r/2), fixed-endpoint slab K<=K_n<=(1+u_n)^rK; degree O(log^2(r/epsilon)).",
+      "proof": "REPORT.md section4",
+      "scope": "All exterior interactions retained; no private-link interior sources; degree is not total complexity or actual spectral contraction.",
+      "next_obstacle": "Actual nonAbelian collective exterior dynamics, vacuum admission and fixed-time centered contraction remain unpaid."
+    }
+  ],
+  "zero_count": [
+    "ETD27 exact private-star identity",
+    "basic tensorization and kernel-norm corollaries",
+    "U1/Gaussian controls",
+    "same-team reviews and repairs",
+    "all numerical cases and replay",
+    "publication and laboratory scope refresh"
+  ],
+  "verification": {
+    "exact_moment_identities": 6,
+    "exact_original_faces_checked": 8448,
+    "newman_grid_points": 5950,
+    "radial_quadratures": 15,
+    "high_precision_optimized_affinities": 6,
+    "decimal_precision": 60,
+    "interval_certificate": false,
+    "gibbs_sampling": false,
+    "lean": false,
+    "external_audit": false
+  }
+}
