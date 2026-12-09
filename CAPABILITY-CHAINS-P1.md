@@ -483,3 +483,21 @@ Strict final count16/20; late overlap and all evidence scopes are in the
 linked packet. Existing physical magnetic-Schur, pinned and signed-power
 gates are preserved.
 
+
+
+## SMA20 — actual transported source Gram and complete loop admission
+
+**Status PROVED-DRAFT; companion gate P1-ACTUAL-TRANSPORTED-POSTERIOR-SOURCE-GRAM OPEN.** [Proof and scope](https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/ee990509ca795af1c764cd8262ef5aea59fff45e/research/convergence-airy-gccr-20261206/signed-message-admission-twenty-20261208/README.md), [open inputs](https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/ee990509ca795af1c764cd8262ef5aea59fff45e/research/convergence-airy-gccr-20261206/signed-message-admission-twenty-20261208/OPEN-INPUTS.md).
+
+| Input contract | Available output | Remaining price |
+|---|---|---|
+| Original private heatbaths with class retained; fixed degrees | Full interfering-source moment adapter with true outer Gram | Actual exterior source matrix and growing degrees |
+| Strong actual11-/21-face fixed-class block | Paid finite-beta joint source moments | No class balance or signed boundary contraction follows |
+| Actual signed channel, B=T-star-T, D=Q-star-Q | Transported finite-source theta and norm bound theta^(1/(2k))+epsilon^2 | Actual H, legal adjoint-range tail and physical admission |
+| Actual contraction-valued matrix message | Polar cycle or CP propagated directional-loss certificate | All fiber directions and source-compatible actual occupation |
+| Correct time2 initial-slice source and ETD27-defined seam interiors | Complete source pullout once in true outer law | Other temporal supports and source messages require their own law |
+| Whole target elementary-loop sheet | Exact13M affected faces | Keep8M mixed faces; sparse independent loops leave a detecting2-cycle |
+
+Incoming physical signed-center, open-bridge, magnetic Schur and relative-polynomial low-energy interfaces are preserved. The neutral centered block is not automatically a bounded-marker channel. Complete worst-diagonal source contraction is stronger than a physical spectral gap and is not required as an intermediate theorem. Twenty executed processes yield16 new events after strict overlap audit; all physical-scale dynamical estimates remain OPEN.
+
+Post-proof preservation: [ETD36 kinetic tilt and spatial interface](https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/c63544a759db09b09f2df961d4a472c062c055c1/research/convergence-airy-gccr-20261206/ETD36-KINETIC-TILT-SPATIAL-CUT.md) arrived after ee990509 and was read in full before this navigation commit. It adds an actual relative kinetic-image representation budget and one-cut interface compression; it does not estimate the signed source H or the physical gap. Its local conversation archive was not replayed and no incoming event is counted here. The frozen SMA20 proof packet and85 hashes are unchanged.

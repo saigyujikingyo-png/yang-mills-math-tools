@@ -349,3 +349,12 @@ index were actually refreshed. These are scope/provenance records;
 no independent-noise theorem is transplanted to Wilson and no external
 model/Lean execution is claimed. Metadata-only SciSpace discovery and
 failed retrievals are disclosed. Source refresh adds0 events.
+
+
+## SMA20 actual tilted sources, posterior powers and cyclic integration
+
+[Primary-read ledger](https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/ee990509ca795af1c764cd8262ef5aea59fff45e/research/convergence-airy-gccr-20261206/signed-message-admission-twenty-20261208/SOURCES.md) records exact harmonic evaluation, mixed-norm tensorization, conditional density, Bessel/normalized sublattice integration, operator powers, source memory and matrix CP proofs. Public OpenAI/math, anthropics/formal-math and google-deepmind/superhuman files were read at explicit pins; no model was invoked and no Lean kernel was run. SciSpace discovery and failed PDF retrievals are distinguished from proof reads.
+
+[Late overlap audit](https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/ee990509ca795af1c764cd8262ef5aea59fff45e/research/convergence-airy-gccr-20261206/signed-message-admission-twenty-20261208/LATE-INTEGRATION.md) credits JR3 thermal Christoffel, CP/CD signed powers and TS protected-slice mechanisms; four independent reconstructions count zero new events. Incoming ETD34/35 proof and check claims were scoped but not independently rerun. Restricted R2 one-face moments are kept separate from unaudited historical ETD11 tails.
+
+Post-proof preservation: [ETD36 kinetic tilt and spatial interface](https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/c63544a759db09b09f2df961d4a472c062c055c1/research/convergence-airy-gccr-20261206/ETD36-KINETIC-TILT-SPATIAL-CUT.md) arrived after ee990509 and was read in full before this navigation commit. It adds an actual relative kinetic-image representation budget and one-cut interface compression; it does not estimate the signed source H or the physical gap. Its local conversation archive was not replayed and no incoming event is counted here. The frozen SMA20 proof packet and85 hashes are unchanged.
