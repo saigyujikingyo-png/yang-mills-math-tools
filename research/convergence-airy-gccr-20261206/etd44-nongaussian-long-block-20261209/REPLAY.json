@@ -1,0 +1,175 @@
+{
+  "date": "2026-12-09",
+  "new_etd_credit": 0,
+  "programs": 6,
+  "replays": [
+    {
+      "after": {
+        "result": "80890e32bccf0fe1a104c674db9290be74477948632141af213e55a9bcdeb7db",
+        "script": "88bf3f01d5932d2e1f1d92b661e4ce5dbb19a80fb76f18d11a33cd58dc74f527"
+      },
+      "before": {
+        "result": "80890e32bccf0fe1a104c674db9290be74477948632141af213e55a9bcdeb7db",
+        "script": "88bf3f01d5932d2e1f1d92b661e4ce5dbb19a80fb76f18d11a33cd58dc74f527"
+      },
+      "command": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+        "checks.py"
+      ],
+      "exit_code": 0,
+      "pass": true,
+      "replayed_result_sha256": "80890e32bccf0fe1a104c674db9290be74477948632141af213e55a9bcdeb7db",
+      "replayed_script_sha256": "88bf3f01d5932d2e1f1d92b661e4ce5dbb19a80fb76f18d11a33cd58dc74f527",
+      "same_result_bytes": true,
+      "same_script_bytes": true,
+      "script": "checks.py",
+      "seconds": 1.0472,
+      "stderr_bytes": 0,
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stdout_sha256": "80890e32bccf0fe1a104c674db9290be74477948632141af213e55a9bcdeb7db",
+      "stream": "window_audit",
+      "unchanged_inputs": true
+    },
+    {
+      "after": {
+        "result": "c053faf7cb2665687ea7448a62291c950edf9a2fa4ac775b5c378c45f5586559",
+        "script": "b1de1deb2f1b726e1f75cf10f2def6dab39ccd8bbbddf88d6ee1de47ec247126"
+      },
+      "before": {
+        "result": "c053faf7cb2665687ea7448a62291c950edf9a2fa4ac775b5c378c45f5586559",
+        "script": "b1de1deb2f1b726e1f75cf10f2def6dab39ccd8bbbddf88d6ee1de47ec247126"
+      },
+      "command": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+        "check_gc.py",
+        "--output",
+        "gc_checks.json"
+      ],
+      "exit_code": 0,
+      "pass": true,
+      "replayed_result_sha256": "c053faf7cb2665687ea7448a62291c950edf9a2fa4ac775b5c378c45f5586559",
+      "replayed_script_sha256": "b1de1deb2f1b726e1f75cf10f2def6dab39ccd8bbbddf88d6ee1de47ec247126",
+      "same_result_bytes": true,
+      "same_script_bytes": true,
+      "script": "check_gc.py",
+      "seconds": 2.9489,
+      "stderr_bytes": 0,
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stdout_sha256": "c1580189562acdc732886f295b2ba18f57b10fdbaaff5bd34fa146b70345eb4a",
+      "stream": "growing_cold_bounds",
+      "unchanged_inputs": true
+    },
+    {
+      "after": {
+        "result": "9f36fcea8161ceee9ae14c4eac770d04206de224fbde00b32396923115bd269b",
+        "script": "a9b7ee46e8239b9d3ee2c7acb1f4adcd2d763f6e5ab0b5522e01465e1ba6a3d9"
+      },
+      "before": {
+        "result": "9f36fcea8161ceee9ae14c4eac770d04206de224fbde00b32396923115bd269b",
+        "script": "a9b7ee46e8239b9d3ee2c7acb1f4adcd2d763f6e5ab0b5522e01465e1ba6a3d9"
+      },
+      "command": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+        "check_cg.py",
+        "--out",
+        "cg_checks.json"
+      ],
+      "exit_code": 0,
+      "pass": true,
+      "replayed_result_sha256": "9f36fcea8161ceee9ae14c4eac770d04206de224fbde00b32396923115bd269b",
+      "replayed_script_sha256": "a9b7ee46e8239b9d3ee2c7acb1f4adcd2d763f6e5ab0b5522e01465e1ba6a3d9",
+      "same_result_bytes": true,
+      "same_script_bytes": true,
+      "script": "check_cg.py",
+      "seconds": 1.4115,
+      "stderr_bytes": 0,
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stdout_sha256": "d358f3798042a90270d8bbf35292a43b01694410f9d087d3d6db42a08c9aa842",
+      "stream": "root",
+      "unchanged_inputs": true
+    },
+    {
+      "after": {
+        "result": "d6f6959b1fe0338ef7841b645cab05e304e01f6e14a7207c7ab5fd6a35a5497c",
+        "script": "a21842c4a604bf976a412bdd739ce30855634dd5ab0ac60c17ac3037cb89b125"
+      },
+      "before": {
+        "result": "d6f6959b1fe0338ef7841b645cab05e304e01f6e14a7207c7ab5fd6a35a5497c",
+        "script": "a21842c4a604bf976a412bdd739ce30855634dd5ab0ac60c17ac3037cb89b125"
+      },
+      "command": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+        "check_long_block.py"
+      ],
+      "exit_code": 0,
+      "pass": true,
+      "replayed_result_sha256": "d6f6959b1fe0338ef7841b645cab05e304e01f6e14a7207c7ab5fd6a35a5497c",
+      "replayed_script_sha256": "a21842c4a604bf976a412bdd739ce30855634dd5ab0ac60c17ac3037cb89b125",
+      "same_result_bytes": true,
+      "same_script_bytes": true,
+      "script": "check_long_block.py",
+      "seconds": 4.388,
+      "stderr_bytes": 0,
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stdout_sha256": "4a2d87e9324ece9d337fcd894540457bfb5de36bd5ed47cea822421921fd67e0",
+      "stream": "long_block_compression",
+      "unchanged_inputs": true
+    },
+    {
+      "after": {
+        "result": "7764f5f4311d17ba7d6a2f24c55f7b2ddb01a14241198e18008c76d1a116a551",
+        "script": "ffdc190a112ce4e1d2a7f38f2b152213473512d26a3aadab482435c4abd66610"
+      },
+      "before": {
+        "result": "7764f5f4311d17ba7d6a2f24c55f7b2ddb01a14241198e18008c76d1a116a551",
+        "script": "ffdc190a112ce4e1d2a7f38f2b152213473512d26a3aadab482435c4abd66610"
+      },
+      "command": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+        "check_memory_control.py"
+      ],
+      "exit_code": 0,
+      "pass": true,
+      "replayed_result_sha256": "7764f5f4311d17ba7d6a2f24c55f7b2ddb01a14241198e18008c76d1a116a551",
+      "replayed_script_sha256": "ffdc190a112ce4e1d2a7f38f2b152213473512d26a3aadab482435c4abd66610",
+      "same_result_bytes": true,
+      "same_script_bytes": true,
+      "script": "check_memory_control.py",
+      "seconds": 1.044,
+      "stderr_bytes": 0,
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stdout_sha256": "7b30e1ac096a7904fee0a8250bb74bbc1a860106010633665ce1e7ca6837f9cc",
+      "stream": "long_block_compression",
+      "unchanged_inputs": true
+    },
+    {
+      "after": {
+        "result": "00f3bf1fb0e1173c0b924208442ff6bbb75eca811a44ce6fbc71743f6a8c4b1a",
+        "script": "d667a218fc010c23096f3d7eaa30d3129510bd32b025c6c8ed1dbfa6ac499899"
+      },
+      "before": {
+        "result": "00f3bf1fb0e1173c0b924208442ff6bbb75eca811a44ce6fbc71743f6a8c4b1a",
+        "script": "d667a218fc010c23096f3d7eaa30d3129510bd32b025c6c8ed1dbfa6ac499899"
+      },
+      "command": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+        "check_late_pcv_geometry.py"
+      ],
+      "exit_code": 0,
+      "pass": true,
+      "replayed_result_sha256": "00f3bf1fb0e1173c0b924208442ff6bbb75eca811a44ce6fbc71743f6a8c4b1a",
+      "replayed_script_sha256": "d667a218fc010c23096f3d7eaa30d3129510bd32b025c6c8ed1dbfa6ac499899",
+      "same_result_bytes": true,
+      "same_script_bytes": true,
+      "script": "check_late_pcv_geometry.py",
+      "seconds": 0.0906,
+      "stderr_bytes": 0,
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stdout_sha256": "00f3bf1fb0e1173c0b924208442ff6bbb75eca811a44ce6fbc71743f6a8c4b1a",
+      "stream": "validation",
+      "unchanged_inputs": true
+    }
+  ],
+  "scope": "Same-container cold replay of fixed programs; no external model or Lean run.",
+  "status": "PASS"
+}

@@ -1,0 +1,83 @@
+{
+  "workstream": "ETD43-GC",
+  "date": "2026-12-09",
+  "baseline": "09b434494a4fb1aa8c26fca410f9e54113dd3ead",
+  "gate": "P1-ACTUAL-THERMAL-BOUNDARY-DRESSED-GLUING",
+  "status": "PROVED-DRAFT",
+  "executed_linked_research_events": 1,
+  "strict_new_event_count": 1,
+  "local_requested_target": "4-5 genuine research processes if substantively available; do not manufacture separate counts",
+  "shortfall_to_four": 3,
+  "events": [
+    {
+      "id": "GC1",
+      "trigger_file": "TRIGGERS.md",
+      "obstacle": "Complete fixed-graph cold convergence and a covariance-matched Gaussian do not provide an actual finite-beta error budget as connected geometry grows.",
+      "retrieval": [
+        "Lapinski arXiv:1502.03266v8, Section 2 hypotheses and Theorem 2 proof",
+        "Kloeckner arXiv:1703.09425v2, introduction proof and Section 4 eigendata perturbation"
+      ],
+      "actual_return": "Weighted O(beta^-2) actual one-face kernel expansion; nonzero fifth Hermite vacuum correction; optimized Gaussian infidelity 2645/(196608 beta^2); exact original connected-cactus joint threshold M/beta^2.",
+      "evidence": [
+        "REPORT.md",
+        "check_gc.py",
+        "gc_checks.json",
+        "checks.log",
+        "CHECKS.md"
+      ],
+      "scope": "Actual original continuous SU(2) four-link cells joined by original tree bridges, all rooted angular sectors and final Gauss projection retained.",
+      "count": 1,
+      "open_inputs": [
+        "Actual filled-rectangle or 3D filled-box growing-volume comparison",
+        "Actual source-relative local residual bound retaining signed interactions and phases",
+        "Complete fixed-physical-time target 4D contraction"
+      ]
+    }
+  ],
+  "zero_credit_items": [
+    {
+      "item": "SK1/SK2 complete fixed-graph cold limit and soft planar modes",
+      "reason": "Inherited theorem, not a new result."
+    },
+    {
+      "item": "CBDV-DV2 and ETD42-IR actual preparation and depth mechanisms",
+      "reason": "Read for de-duplication and the order-of-limits gap."
+    },
+    {
+      "item": "BDR-R4 covariance-mismatch product amplification",
+      "reason": "Inherited control; the new event uses a finite-beta non-Gaussian coefficient after optimal width tuning."
+    },
+    {
+      "item": "BW4 exact connected bridge/Gauss factorization and all-angle comparison",
+      "reason": "Inherited, explicitly retained with original dependencies."
+    },
+    {
+      "item": "Positive quartic-polynomial first-order repair and M/beta^4 sufficient budget",
+      "reason": "Immediate corollary of the same eigenvector expansion."
+    },
+    {
+      "item": "Actual U(1) counterpart",
+      "reason": "Adversarial control within the same event, not a separate dynamical attack."
+    },
+    {
+      "item": "Global Haar radial completion and tail",
+      "reason": "Technical corollary supplied to the root correlated-Gaussian proof."
+    },
+    {
+      "item": "Exact algebra, continuous diagnostics, source refresh and replay",
+      "reason": "Verification is not an extra research event."
+    },
+    {
+      "item": "CG1 correlated-Gaussian theorem",
+      "reason": "Parent-owned independent return; this child supplied only the cell input and zero-credit internal cold read."
+    }
+  ],
+  "review_status": {
+    "root_internal_review_of_this_report": "REPORT.md sections 3-6 passed same-model cross-read; see REVIEW.md",
+    "child_internal_review_of_root": "CG1-COLD-REVIEW.md; scoped same-model review",
+    "external_independent_model_audit": false,
+    "lean_verified": false,
+    "interval_spectral_certificate": false
+  },
+  "remote_write_performed_by_child": false
+}

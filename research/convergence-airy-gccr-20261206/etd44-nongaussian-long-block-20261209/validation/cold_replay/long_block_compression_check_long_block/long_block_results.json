@@ -1,0 +1,1608 @@
+{
+  "baseline": "09b434494a4fb1aa8c26fca410f9e54113dd3ead",
+  "continuous_su2": {
+    "cases": [
+      {
+        "beta": 4.0,
+        "core_max_label": 42,
+        "core_refinement_label": 50,
+        "core_second_eigenvalue_ratio": 0.0391168691220597,
+        "cross_block_norm_squared_float": 0.18442961399219215,
+        "errors": [
+          {
+            "analytic_return_bound_with_floating_inputs": 0.18748847556050244,
+            "endpoint_return_error": 3.3306690738754696e-16,
+            "outer_cut_power_error_formula": 9.060226653758576e-84,
+            "plain_cut_power_error": 1.1102230246251565e-16,
+            "power_clipping_max": 0.0,
+            "steps": 1
+          },
+          {
+            "analytic_return_bound_with_floating_inputs": 1.687396280044522,
+            "endpoint_return_error": 6.661338147750939e-16,
+            "outer_cut_power_error_formula": 2.7180679961275728e-83,
+            "plain_cut_power_error": 0.3268851701696127,
+            "power_clipping_max": 0.0,
+            "steps": 3
+          },
+          {
+            "analytic_return_bound_with_floating_inputs": 18.74884755605024,
+            "endpoint_return_error": 0.0002459831832518633,
+            "outer_cut_power_error_formula": 9.060226653758576e-83,
+            "plain_cut_power_error": 0.6801364106000658,
+            "power_clipping_max": 0.0,
+            "steps": 10
+          },
+          {
+            "analytic_return_bound_with_floating_inputs": 187488.47556050244,
+            "endpoint_return_error": 0.03458934595515417,
+            "outer_cut_power_error_formula": 9.060226653758577e-81,
+            "plain_cut_power_error": 0.7275658230852983,
+            "power_clipping_max": 0.0,
+            "steps": 1000
+          },
+          {
+            "analytic_return_bound_with_floating_inputs": 187488475560.50244,
+            "endpoint_return_error": 0.7275658230852983,
+            "outer_cut_power_error_formula": 9.060226653758577e-78,
+            "plain_cut_power_error": 0.7275658230852983,
+            "power_clipping_max": 0.0,
+            "steps": 1000000
+          }
+        ],
+        "etd36_delta_upper_formula_float": 41.31005433431695,
+        "full_electric_tail_formula_float": 3.016093308829002e-169,
+        "full_operator_normalization_error_formula": 9.060226653758576e-84,
+        "high_block_delta_float": 0.29855467684994763,
+        "largest_discarded_singular_value": 0.0,
+        "numerical_high_krylov_rank": 1,
+        "perron_core": 0.12123089739352749,
+        "perron_refine_relative_change": 0.0,
+        "refined_tail_formula_float": 1.4486309975487694e-213,
+        "retained_max_label": 0,
+        "return_depth": 1,
+        "smallest_retained_singular_value": 0.9999999999999999,
+        "svd_absolute_threshold": 1.9999999999999997e-14
+      },
+      {
+        "beta": 4.0,
+        "core_max_label": 42,
+        "core_refinement_label": 50,
+        "core_second_eigenvalue_ratio": 0.0391168691220597,
+        "cross_block_norm_squared_float": 0.18442961399219215,
+        "errors": [
+          {
+            "analytic_return_bound_with_floating_inputs": 0.01671176559572778,
+            "endpoint_return_error": 0.0,
+            "outer_cut_power_error_formula": 9.060226653758576e-84,
+            "plain_cut_power_error": 1.1102230246251565e-16,
+            "power_clipping_max": 0.0,
+            "steps": 1
+          },
+          {
+            "analytic_return_bound_with_floating_inputs": 0.4177941398931944,
+            "endpoint_return_error": 3.3306690738754696e-16,
+            "outer_cut_power_error_formula": 4.530113326879288e-83,
+            "plain_cut_power_error": 0.5097828974982124,
+            "power_clipping_max": 0.0,
+            "steps": 5
+          },
+          {
+            "analytic_return_bound_with_floating_inputs": 1.6711765595727777,
+            "endpoint_return_error": 1.477740152466822e-11,
+            "outer_cut_power_error_formula": 9.060226653758576e-83,
+            "plain_cut_power_error": 0.6801364106000658,
+            "power_clipping_max": 0.0,
+            "steps": 10
+          },
+          {
+            "analytic_return_bound_with_floating_inputs": 16711.76559572778,
+            "endpoint_return_error": 2.9915163679561374e-09,
+            "outer_cut_power_error_formula": 9.060226653758577e-81,
+            "plain_cut_power_error": 0.7275658230852983,
+            "power_clipping_max": 0.0,
+            "steps": 1000
+          },
+          {
+            "analytic_return_bound_with_floating_inputs": 16711765595.72778,
+            "endpoint_return_error": 3.0067855438797864e-06,
+            "outer_cut_power_error_formula": 9.060226653758577e-78,
+            "plain_cut_power_error": 0.7275658230852983,
+            "power_clipping_max": 0.0,
+            "steps": 1000000
+          }
+        ],
+        "etd36_delta_upper_formula_float": 41.31005433431695,
+        "full_electric_tail_formula_float": 3.016093308829002e-169,
+        "full_operator_normalization_error_formula": 9.060226653758576e-84,
+        "high_block_delta_float": 0.29855467684994763,
+        "largest_discarded_singular_value": 0.0,
+        "numerical_high_krylov_rank": 2,
+        "perron_core": 0.12123089739352749,
+        "perron_refine_relative_change": 0.0,
+        "refined_tail_formula_float": 1.4486309975487694e-213,
+        "retained_max_label": 0,
+        "return_depth": 2,
+        "smallest_retained_singular_value": 0.03165381130698066,
+        "svd_absolute_threshold": 2.8262498690267286e-14
+      },
+      {
+        "beta": 4.0,
+        "core_max_label": 42,
+        "core_refinement_label": 50,
+        "core_second_eigenvalue_ratio": 0.0391168691220597,
+        "cross_block_norm_squared_float": 0.18442961399219215,
+        "errors": [
+          {
+            "analytic_return_bound_with_floating_inputs": 0.0014896014727925299,
+            "endpoint_return_error": 4.440892098500626e-16,
+            "outer_cut_power_error_formula": 9.060226653758576e-84,
+            "plain_cut_power_error": 1.1102230246251565e-16,
+            "power_clipping_max": 0.0,
+            "steps": 1
+          },
+          {
+            "analytic_return_bound_with_floating_inputs": 0.07299047216683396,
+            "endpoint_return_error": 2.4424906541753444e-15,
+            "outer_cut_power_error_formula": 6.342158657631003e-83,
+            "plain_cut_power_error": 0.6091980651793375,
+            "power_clipping_max": 0.0,
+            "steps": 7
+          },
+          {
+            "analytic_return_bound_with_floating_inputs": 0.14896014727925297,
+            "endpoint_return_error": 3.4416913763379853e-15,
+            "outer_cut_power_error_formula": 9.060226653758576e-83,
+            "plain_cut_power_error": 0.6801364106000658,
+            "power_clipping_max": 0.0,
+            "steps": 10
+          },
+          {
+            "analytic_return_bound_with_floating_inputs": 1489.6014727925299,
+            "endpoint_return_error": 3.232969447708456e-13,
+            "outer_cut_power_error_formula": 9.060226653758577e-81,
+            "plain_cut_power_error": 0.7275658230852983,
+            "power_clipping_max": 0.0,
+            "steps": 1000
+          },
+          {
+            "analytic_return_bound_with_floating_inputs": 1489601472.7925298,
+            "endpoint_return_error": 3.231043210760731e-10,
+            "outer_cut_power_error_formula": 9.060226653758577e-78,
+            "plain_cut_power_error": 0.7275658230852983,
+            "power_clipping_max": 0.0,
+            "steps": 1000000
+          }
+        ],
+        "etd36_delta_upper_formula_float": 41.31005433431695,
+        "full_electric_tail_formula_float": 3.016093308829002e-169,
+        "full_operator_normalization_error_formula": 9.060226653758576e-84,
+        "high_block_delta_float": 0.29855467684994763,
+        "largest_discarded_singular_value": 0.0,
+        "numerical_high_krylov_rank": 3,
+        "perron_core": 0.12123089739352749,
+        "perron_refine_relative_change": 0.0,
+        "refined_tail_formula_float": 1.4486309975487694e-213,
+        "retained_max_label": 0,
+        "return_depth": 3,
+        "smallest_retained_singular_value": 3.045187309542696e-05,
+        "svd_absolute_threshold": 3.460917491814813e-14
+      },
+      {
+        "beta": 4.0,
+        "core_max_label": 42,
+        "core_refinement_label": 50,
+        "core_second_eigenvalue_ratio": 0.0391168691220597,
+        "cross_block_norm_squared_float": 0.18442961399219215,
+        "errors": [
+          {
+            "analytic_return_bound_with_floating_inputs": 0.00013277547097195522,
+            "endpoint_return_error": 0.0,
+            "outer_cut_power_error_formula": 9.060226653758576e-84,
+            "plain_cut_power_error": 1.1102230246251565e-16,
+            "power_clipping_max": 0.0,
+            "steps": 1
+          },
+          {
+            "analytic_return_bound_with_floating_inputs": 0.010754813148728372,
+            "endpoint_return_error": 3.9968028886505635e-15,
+            "outer_cut_power_error_formula": 8.154203988382718e-83,
+            "plain_cut_power_error": 0.6632314652223277,
+            "power_clipping_max": 0.0,
+            "steps": 9
+          },
+          {
+            "analytic_return_bound_with_floating_inputs": 0.01327754709719552,
+            "endpoint_return_error": 4.440892098500626e-15,
+            "outer_cut_power_error_formula": 9.060226653758576e-83,
+            "plain_cut_power_error": 0.6801364106000658,
+            "power_clipping_max": 0.0,
+            "steps": 10
+          },
+          {
+            "analytic_return_bound_with_floating_inputs": 132.7754709719552,
+            "endpoint_return_error": 4.842792833414933e-13,
+            "outer_cut_power_error_formula": 9.060226653758577e-81,
+            "plain_cut_power_error": 0.7275658230852983,
+            "power_clipping_max": 0.0,
+            "steps": 1000
+          },
+          {
+            "analytic_return_bound_with_floating_inputs": 132775470.97195524,
+            "endpoint_return_error": 4.846557599691437e-10,
+            "outer_cut_power_error_formula": 9.060226653758577e-78,
+            "plain_cut_power_error": 0.7275658230852983,
+            "power_clipping_max": 0.0,
+            "steps": 1000000
+          }
+        ],
+        "etd36_delta_upper_formula_float": 41.31005433431695,
+        "full_electric_tail_formula_float": 3.016093308829002e-169,
+        "full_operator_normalization_error_formula": 9.060226653758576e-84,
+        "high_block_delta_float": 0.29855467684994763,
+        "largest_discarded_singular_value": 0.0,
+        "numerical_high_krylov_rank": 4,
+        "perron_core": 0.12123089739352749,
+        "perron_refine_relative_change": 0.0,
+        "refined_tail_formula_float": 1.4486309975487694e-213,
+        "retained_max_label": 0,
+        "return_depth": 4,
+        "smallest_retained_singular_value": 4.522187571938666e-10,
+        "svd_absolute_threshold": 3.996113886201117e-14
+      },
+      {
+        "beta": 4.0,
+        "core_max_label": 42,
+        "core_refinement_label": 50,
+        "core_second_eigenvalue_ratio": 0.0391168691220597,
+        "cross_block_norm_squared_float": 0.0001695346620938301,
+        "errors": [
+          {
+            "analytic_return_bound_with_floating_inputs": 7.959825426535284e-10,
+            "endpoint_return_error": 5.060567942390999e-16,
+            "outer_cut_power_error_formula": 9.060226653758576e-84,
+            "plain_cut_power_error": 7.07469630214427e-16,
+            "power_clipping_max": 0.0,
+            "steps": 1
+          },
+          {
+            "analytic_return_bound_with_floating_inputs": 7.1638428838817555e-09,
+            "endpoint_return_error": 4.980938410797504e-16,
+            "outer_cut_power_error_formula": 2.7180679961275728e-83,
+            "plain_cut_power_error": 0.0003203651660274235,
+            "power_clipping_max": 0.0,
+            "steps": 3
+          },
+          {
+            "analytic_return_bound_with_floating_inputs": 7.959825426535285e-08,
+            "endpoint_return_error": 4.980938410797504e-16,
+            "outer_cut_power_error_formula": 9.060226653758576e-83,
+            "plain_cut_power_error": 0.0014123512650658565,
+            "power_clipping_max": 0.0,
+            "steps": 10
+          },
+          {
+            "analytic_return_bound_with_floating_inputs": 0.0007959825426535284,
+            "endpoint_return_error": 5.418161031017183e-16,
+            "outer_cut_power_error_formula": 9.060226653758577e-81,
+            "plain_cut_power_error": 0.14505696998483186,
+            "power_clipping_max": 0.0,
+            "steps": 1000
+          },
+          {
+            "analytic_return_bound_with_floating_inputs": 795.9825426535284,
+            "endpoint_return_error": 5.418161031017183e-16,
+            "outer_cut_power_error_formula": 9.060226653758577e-78,
+            "plain_cut_power_error": 0.9998430108512112,
+            "power_clipping_max": 0.0,
+            "steps": 1000000
+          }
+        ],
+        "etd36_delta_upper_formula_float": 8.832716109390498,
+        "full_electric_tail_formula_float": 3.016093308829002e-169,
+        "full_operator_normalization_error_formula": 9.060226653758576e-84,
+        "high_block_delta_float": 0.00076579261176519,
+        "largest_discarded_singular_value": 0.0,
+        "numerical_high_krylov_rank": 3,
+        "perron_core": 0.12123089739352749,
+        "perron_refine_relative_change": 0.0,
+        "refined_tail_formula_float": 1.4486309975487694e-213,
+        "retained_max_label": 2,
+        "return_depth": 1,
+        "smallest_retained_singular_value": 3.513146379854417e-05,
+        "svd_absolute_threshold": 2e-14
+      },
+      {
+        "beta": 4.0,
+        "core_max_label": 42,
+        "core_refinement_label": 50,
+        "core_second_eigenvalue_ratio": 0.0391168691220597,
+        "cross_block_norm_squared_float": 0.0001695346620938301,
+        "errors": [
+          {
+            "analytic_return_bound_with_floating_inputs": 4.667946684333738e-16,
+            "endpoint_return_error": 3.3861779911942886e-16,
+            "outer_cut_power_error_formula": 9.060226653758576e-84,
+            "plain_cut_power_error": 7.07469630214427e-16,
+            "power_clipping_max": 0.0,
+            "steps": 1
+          },
+          {
+            "analytic_return_bound_with_floating_inputs": 1.1669866710834346e-14,
+            "endpoint_return_error": 2.743395123449648e-16,
+            "outer_cut_power_error_formula": 4.530113326879288e-83,
+            "plain_cut_power_error": 0.0006306526957824438,
+            "power_clipping_max": 0.0,
+            "steps": 5
+          },
+          {
+            "analytic_return_bound_with_floating_inputs": 4.6679466843337384e-14,
+            "endpoint_return_error": 7.870849292415411e-16,
+            "outer_cut_power_error_formula": 9.060226653758576e-83,
+            "plain_cut_power_error": 0.0014123512650658565,
+            "power_clipping_max": 0.0,
+            "steps": 10
+          },
+          {
+            "analytic_return_bound_with_floating_inputs": 4.667946684333739e-10,
+            "endpoint_return_error": 1.1063787658796495e-13,
+            "outer_cut_power_error_formula": 9.060226653758577e-81,
+            "plain_cut_power_error": 0.14505696998483186,
+            "power_clipping_max": 0.0,
+            "steps": 1000
+          },
+          {
+            "analytic_return_bound_with_floating_inputs": 0.0004667946684333738,
+            "endpoint_return_error": 1.110044795671865e-10,
+            "outer_cut_power_error_formula": 9.060226653758577e-78,
+            "plain_cut_power_error": 0.9998430108512112,
+            "power_clipping_max": 0.0,
+            "steps": 1000000
+          }
+        ],
+        "etd36_delta_upper_formula_float": 8.832716109390498,
+        "full_electric_tail_formula_float": 3.016093308829002e-169,
+        "full_operator_normalization_error_formula": 9.060226653758576e-84,
+        "high_block_delta_float": 0.00076579261176519,
+        "largest_discarded_singular_value": 2.0089012188328355e-15,
+        "numerical_high_krylov_rank": 5,
+        "perron_core": 0.12123089739352749,
+        "perron_refine_relative_change": 0.0,
+        "refined_tail_formula_float": 1.4486309975487694e-213,
+        "retained_max_label": 2,
+        "return_depth": 2,
+        "smallest_retained_singular_value": 1.7312767922948892e-10,
+        "svd_absolute_threshold": 2.8261076410427557e-14
+      },
+      {
+        "beta": 4.0,
+        "core_max_label": 42,
+        "core_refinement_label": 50,
+        "core_second_eigenvalue_ratio": 0.0391168691220597,
+        "cross_block_norm_squared_float": 0.0001695346620938301,
+        "errors": [
+          {
+            "analytic_return_bound_with_floating_inputs": 2.7374628311750386e-22,
+            "endpoint_return_error": 3.38600089289552e-16,
+            "outer_cut_power_error_formula": 9.060226653758576e-84,
+            "plain_cut_power_error": 7.07469630214427e-16,
+            "power_clipping_max": 0.0,
+            "steps": 1
+          },
+          {
+            "analytic_return_bound_with_floating_inputs": 1.3413567872757692e-20,
+            "endpoint_return_error": 4.699982798008312e-16,
+            "outer_cut_power_error_formula": 6.342158657631003e-83,
+            "plain_cut_power_error": 0.0009430289351795025,
+            "power_clipping_max": 0.0,
+            "steps": 7
+          },
+          {
+            "analytic_return_bound_with_floating_inputs": 2.737462831175039e-20,
+            "endpoint_return_error": 7.870849292415411e-16,
+            "outer_cut_power_error_formula": 9.060226653758576e-83,
+            "plain_cut_power_error": 0.0014123512650658565,
+            "power_clipping_max": 0.0,
+            "steps": 10
+          },
+          {
+            "analytic_return_bound_with_floating_inputs": 2.737462831175039e-16,
+            "endpoint_return_error": 1.1063787658796495e-13,
+            "outer_cut_power_error_formula": 9.060226653758577e-81,
+            "plain_cut_power_error": 0.14505696998483186,
+            "power_clipping_max": 0.0,
+            "steps": 1000
+          },
+          {
+            "analytic_return_bound_with_floating_inputs": 2.7374628311750387e-10,
+            "endpoint_return_error": 1.110044795671865e-10,
+            "outer_cut_power_error_formula": 9.060226653758577e-78,
+            "plain_cut_power_error": 0.9998430108512112,
+            "power_clipping_max": 0.0,
+            "steps": 1000000
+          }
+        ],
+        "etd36_delta_upper_formula_float": 8.832716109390498,
+        "full_electric_tail_formula_float": 3.016093308829002e-169,
+        "full_operator_normalization_error_formula": 9.060226653758576e-84,
+        "high_block_delta_float": 0.00076579261176519,
+        "largest_discarded_singular_value": 7.484615378132024e-15,
+        "numerical_high_krylov_rank": 5,
+        "perron_core": 0.12123089739352749,
+        "perron_refine_relative_change": 0.0,
+        "refined_tail_formula_float": 1.4486309975487694e-213,
+        "retained_max_label": 2,
+        "return_depth": 3,
+        "smallest_retained_singular_value": 7.022051175324754e-10,
+        "svd_absolute_threshold": 3.460728391418161e-14
+      },
+      {
+        "beta": 4.0,
+        "core_max_label": 42,
+        "core_refinement_label": 50,
+        "core_second_eigenvalue_ratio": 0.0391168691220597,
+        "cross_block_norm_squared_float": 0.0001695346620938301,
+        "errors": [
+          {
+            "analytic_return_bound_with_floating_inputs": 1.6053531153675644e-28,
+            "endpoint_return_error": 3.3860678232388003e-16,
+            "outer_cut_power_error_formula": 9.060226653758576e-84,
+            "plain_cut_power_error": 7.07469630214427e-16,
+            "power_clipping_max": 0.0,
+            "steps": 1
+          },
+          {
+            "analytic_return_bound_with_floating_inputs": 1.300336023447727e-26,
+            "endpoint_return_error": 6.680239696112298e-16,
+            "outer_cut_power_error_formula": 8.154203988382718e-83,
+            "plain_cut_power_error": 0.0012558718049595586,
+            "power_clipping_max": 0.0,
+            "steps": 9
+          },
+          {
+            "analytic_return_bound_with_floating_inputs": 1.6053531153675645e-26,
+            "endpoint_return_error": 7.870849292415411e-16,
+            "outer_cut_power_error_formula": 9.060226653758576e-83,
+            "plain_cut_power_error": 0.0014123512650658565,
+            "power_clipping_max": 0.0,
+            "steps": 10
+          },
+          {
+            "analytic_return_bound_with_floating_inputs": 1.6053531153675644e-22,
+            "endpoint_return_error": 1.1063787658796495e-13,
+            "outer_cut_power_error_formula": 9.060226653758577e-81,
+            "plain_cut_power_error": 0.14505696998483186,
+            "power_clipping_max": 0.0,
+            "steps": 1000
+          },
+          {
+            "analytic_return_bound_with_floating_inputs": 1.6053531153675643e-16,
+            "endpoint_return_error": 1.110044795671865e-10,
+            "outer_cut_power_error_formula": 9.060226653758577e-78,
+            "plain_cut_power_error": 0.9998430108512112,
+            "power_clipping_max": 0.0,
+            "steps": 1000000
+          }
+        ],
+        "etd36_delta_upper_formula_float": 8.832716109390498,
+        "full_electric_tail_formula_float": 3.016093308829002e-169,
+        "full_operator_normalization_error_formula": 9.060226653758576e-84,
+        "high_block_delta_float": 0.00076579261176519,
+        "largest_discarded_singular_value": 7.574853286768755e-15,
+        "numerical_high_krylov_rank": 5,
+        "perron_core": 0.12123089739352749,
+        "perron_refine_relative_change": 0.0,
+        "refined_tail_formula_float": 1.4486309975487694e-213,
+        "retained_max_label": 2,
+        "return_depth": 4,
+        "smallest_retained_singular_value": 7.856632876267804e-10,
+        "svd_absolute_threshold": 3.995889719600053e-14
+      },
+      {
+        "beta": 16.0,
+        "core_max_label": 60,
+        "core_refinement_label": 68,
+        "core_second_eigenvalue_ratio": 0.031188398816578807,
+        "cross_block_norm_squared_float": 0.12345638768185256,
+        "errors": [
+          {
+            "analytic_return_bound_with_floating_inputs": 4.961587435611342,
+            "endpoint_return_error": 2.7755575615628914e-17,
+            "outer_cut_power_error_formula": 2.432928380052025e-69,
+            "plain_cut_power_error": 1.1102230246251565e-16,
+            "power_clipping_max": 0.0,
+            "steps": 1
+          },
+          {
+            "analytic_return_bound_with_floating_inputs": 44.654286920502074,
+            "endpoint_return_error": 7.494005416219807e-16,
+            "outer_cut_power_error_formula": 7.298785140156076e-69,
+            "plain_cut_power_error": 0.14286288504341768,
+            "power_clipping_max": 0.0,
+            "steps": 3
+          },
+          {
+            "analytic_return_bound_with_floating_inputs": 496.1587435611342,
+            "endpoint_return_error": 0.0008991210511581638,
+            "outer_cut_power_error_formula": 2.432928380052025e-68,
+            "plain_cut_power_error": 0.14636248071120722,
+            "power_clipping_max": 0.0,
+            "steps": 10
+          },
+          {
+            "analytic_return_bound_with_floating_inputs": 4961587.435611342,
+            "endpoint_return_error": 0.08580493211542056,
+            "outer_cut_power_error_formula": 2.432928380052025e-66,
+            "plain_cut_power_error": 0.14636248725043396,
+            "power_clipping_max": 0.0,
+            "steps": 1000
+          },
+          {
+            "analytic_return_bound_with_floating_inputs": 4961587435611.342,
+            "endpoint_return_error": 0.14636248690953568,
+            "outer_cut_power_error_formula": 2.432928380052025e-63,
+            "plain_cut_power_error": 0.14636248690953568,
+            "power_clipping_max": 0.0,
+            "steps": 1000000
+          }
+        ],
+        "etd36_delta_upper_formula_float": 56.52806947637489,
+        "full_electric_tail_formula_float": 9.496802144138485e-141,
+        "full_operator_normalization_error_formula": 2.432928380052025e-69,
+        "high_block_delta_float": 0.8546139197412526,
+        "largest_discarded_singular_value": 0.0,
+        "numerical_high_krylov_rank": 1,
+        "perron_core": 0.08011048595751873,
+        "perron_refine_relative_change": 0.0,
+        "refined_tail_formula_float": 2.2890476888336877e-170,
+        "retained_max_label": 0,
+        "return_depth": 1,
+        "smallest_retained_singular_value": 1.0,
+        "svd_absolute_threshold": 2e-14
+      },
+      {
+        "beta": 16.0,
+        "core_max_label": 60,
+        "core_refinement_label": 68,
+        "core_second_eigenvalue_ratio": 0.031188398816578807,
+        "cross_block_norm_squared_float": 0.12345638768185256,
+        "errors": [
+          {
+            "analytic_return_bound_with_floating_inputs": 3.623769568338707,
+            "endpoint_return_error": 8.326672684688674e-17,
+            "outer_cut_power_error_formula": 2.432928380052025e-69,
+            "plain_cut_power_error": 1.1102230246251565e-16,
+            "power_clipping_max": 0.0,
+            "steps": 1
+          },
+          {
+            "analytic_return_bound_with_floating_inputs": 90.5942392084677,
+            "endpoint_return_error": 1.970645868709653e-15,
+            "outer_cut_power_error_formula": 1.2164641900260125e-68,
+            "plain_cut_power_error": 0.14628162474262912,
+            "power_clipping_max": 0.0,
+            "steps": 5
+          },
+          {
+            "analytic_return_bound_with_floating_inputs": 362.3769568338708,
+            "endpoint_return_error": 6.695787535537789e-10,
+            "outer_cut_power_error_formula": 2.432928380052025e-68,
+            "plain_cut_power_error": 0.14636248071120722,
+            "power_clipping_max": 0.0,
+            "steps": 10
+          },
+          {
+            "analytic_return_bound_with_floating_inputs": 3623769.5683387076,
+            "endpoint_return_error": 1.350112615317034e-07,
+            "outer_cut_power_error_formula": 2.432928380052025e-66,
+            "plain_cut_power_error": 0.14636248725043396,
+            "power_clipping_max": 0.0,
+            "steps": 1000
+          },
+          {
+            "analytic_return_bound_with_floating_inputs": 3623769568338.7075,
+            "endpoint_return_error": 0.00013563515872125342,
+            "outer_cut_power_error_formula": 2.432928380052025e-63,
+            "plain_cut_power_error": 0.14636248690953568,
+            "power_clipping_max": 0.0,
+            "steps": 1000000
+          }
+        ],
+        "etd36_delta_upper_formula_float": 56.52806947637489,
+        "full_electric_tail_formula_float": 9.496802144138485e-141,
+        "full_operator_normalization_error_formula": 2.432928380052025e-69,
+        "high_block_delta_float": 0.8546139197412526,
+        "largest_discarded_singular_value": 0.0,
+        "numerical_high_krylov_rank": 2,
+        "perron_core": 0.08011048595751873,
+        "perron_refine_relative_change": 0.0,
+        "refined_tail_formula_float": 2.2890476888336877e-170,
+        "retained_max_label": 0,
+        "return_depth": 2,
+        "smallest_retained_singular_value": 0.02630586980968267,
+        "svd_absolute_threshold": 2.826899613458429e-14
+      },
+      {
+        "beta": 16.0,
+        "core_max_label": 60,
+        "core_refinement_label": 68,
+        "core_second_eigenvalue_ratio": 0.031188398816578807,
+        "cross_block_norm_squared_float": 0.12345638768185256,
+        "errors": [
+          {
+            "analytic_return_bound_with_floating_inputs": 2.646674286170205,
+            "endpoint_return_error": 1.1102230246251565e-16,
+            "outer_cut_power_error_formula": 2.432928380052025e-69,
+            "plain_cut_power_error": 1.1102230246251565e-16,
+            "power_clipping_max": 0.0,
+            "steps": 1
+          },
+          {
+            "analytic_return_bound_with_floating_inputs": 129.68704002234003,
+            "endpoint_return_error": 1.7486012637846216e-15,
+            "outer_cut_power_error_formula": 1.7030498660364176e-68,
+            "plain_cut_power_error": 0.14636062137364578,
+            "power_clipping_max": 0.0,
+            "steps": 7
+          },
+          {
+            "analytic_return_bound_with_floating_inputs": 264.6674286170205,
+            "endpoint_return_error": 2.581268532253489e-15,
+            "outer_cut_power_error_formula": 2.432928380052025e-68,
+            "plain_cut_power_error": 0.14636248071120722,
+            "power_clipping_max": 0.0,
+            "steps": 10
+          },
+          {
+            "analytic_return_bound_with_floating_inputs": 2646674.2861702046,
+            "endpoint_return_error": 2.599309656403648e-13,
+            "outer_cut_power_error_formula": 2.432928380052025e-66,
+            "plain_cut_power_error": 0.14636248725043396,
+            "power_clipping_max": 0.0,
+            "steps": 1000
+          },
+          {
+            "analytic_return_bound_with_floating_inputs": 2646674286170.2046,
+            "endpoint_return_error": 2.5999197239556793e-10,
+            "outer_cut_power_error_formula": 2.432928380052025e-63,
+            "plain_cut_power_error": 0.14636248690953568,
+            "power_clipping_max": 0.0,
+            "steps": 1000000
+          }
+        ],
+        "etd36_delta_upper_formula_float": 56.52806947637489,
+        "full_electric_tail_formula_float": 9.496802144138485e-141,
+        "full_operator_normalization_error_formula": 2.432928380052025e-69,
+        "high_block_delta_float": 0.8546139197412526,
+        "largest_discarded_singular_value": 0.0,
+        "numerical_high_krylov_rank": 3,
+        "perron_core": 0.08011048595751873,
+        "perron_refine_relative_change": 0.0,
+        "refined_tail_formula_float": 2.2890476888336877e-170,
+        "retained_max_label": 0,
+        "return_depth": 3,
+        "smallest_retained_singular_value": 3.062096728678849e-05,
+        "svd_absolute_threshold": 3.4618566826931573e-14
+      },
+      {
+        "beta": 16.0,
+        "core_max_label": 60,
+        "core_refinement_label": 68,
+        "core_second_eigenvalue_ratio": 0.031188398816578807,
+        "cross_block_norm_squared_float": 0.12345638768185256,
+        "errors": [
+          {
+            "analytic_return_bound_with_floating_inputs": 1.933038137490046,
+            "endpoint_return_error": 1.1102230246251565e-16,
+            "outer_cut_power_error_formula": 2.432928380052025e-69,
+            "plain_cut_power_error": 1.1102230246251565e-16,
+            "power_clipping_max": 0.0,
+            "steps": 1
+          },
+          {
+            "analytic_return_bound_with_floating_inputs": 156.57608913669372,
+            "endpoint_return_error": 2.220446049250313e-16,
+            "outer_cut_power_error_formula": 2.1896355420468227e-68,
+            "plain_cut_power_error": 0.146362444198715,
+            "power_clipping_max": 0.0,
+            "steps": 9
+          },
+          {
+            "analytic_return_bound_with_floating_inputs": 193.30381374900463,
+            "endpoint_return_error": 2.7755575615628914e-16,
+            "outer_cut_power_error_formula": 2.432928380052025e-68,
+            "plain_cut_power_error": 0.14636248071120722,
+            "power_clipping_max": 0.0,
+            "steps": 10
+          },
+          {
+            "analytic_return_bound_with_floating_inputs": 1933038.137490046,
+            "endpoint_return_error": 1.63202784619898e-14,
+            "outer_cut_power_error_formula": 2.432928380052025e-66,
+            "plain_cut_power_error": 0.14636248725043396,
+            "power_clipping_max": 0.0,
+            "steps": 1000
+          },
+          {
+            "analytic_return_bound_with_floating_inputs": 1933038137490.046,
+            "endpoint_return_error": 1.6249585010896794e-11,
+            "outer_cut_power_error_formula": 2.432928380052025e-63,
+            "plain_cut_power_error": 0.14636248690953568,
+            "power_clipping_max": 0.0,
+            "steps": 1000000
+          }
+        ],
+        "etd36_delta_upper_formula_float": 56.52806947637489,
+        "full_electric_tail_formula_float": 9.496802144138485e-141,
+        "full_operator_normalization_error_formula": 2.432928380052025e-69,
+        "high_block_delta_float": 0.8546139197412526,
+        "largest_discarded_singular_value": 0.0,
+        "numerical_high_krylov_rank": 4,
+        "perron_core": 0.08011048595751873,
+        "perron_refine_relative_change": 0.0,
+        "refined_tail_formula_float": 2.2890476888336877e-170,
+        "retained_max_label": 0,
+        "return_depth": 4,
+        "smallest_retained_singular_value": 1.2914683079244568e-09,
+        "svd_absolute_threshold": 3.997256122738007e-14
+      },
+      {
+        "beta": 16.0,
+        "core_max_label": 60,
+        "core_refinement_label": 68,
+        "core_second_eigenvalue_ratio": 0.031188398816578807,
+        "cross_block_norm_squared_float": 0.010597515827431929,
+        "errors": [
+          {
+            "analytic_return_bound_with_floating_inputs": 2.6182495167699386e-05,
+            "endpoint_return_error": 2.178128515014554e-15,
+            "outer_cut_power_error_formula": 2.432928380052025e-69,
+            "plain_cut_power_error": 8.200768186121037e-16,
+            "power_clipping_max": 1.5543122344752192e-15,
+            "steps": 1
+          },
+          {
+            "analytic_return_bound_with_floating_inputs": 0.00023564245650929447,
+            "endpoint_return_error": 6.716445539719421e-15,
+            "outer_cut_power_error_formula": 7.298785140156076e-69,
+            "plain_cut_power_error": 0.020932841301948675,
+            "power_clipping_max": 1.5543122344752192e-15,
+            "steps": 3
+          },
+          {
+            "analytic_return_bound_with_floating_inputs": 0.0026182495167699385,
+            "endpoint_return_error": 2.2777640323482604e-14,
+            "outer_cut_power_error_formula": 2.432928380052025e-68,
+            "plain_cut_power_error": 0.09069339595275376,
+            "power_clipping_max": 1.5543122344752192e-15,
+            "steps": 10
+          },
+          {
+            "analytic_return_bound_with_floating_inputs": 26.182495167699386,
+            "endpoint_return_error": 2.3061950439987158e-12,
+            "outer_cut_power_error_formula": 2.432928380052025e-66,
+            "plain_cut_power_error": 0.9892710975789097,
+            "power_clipping_max": 1.5543122344752192e-15,
+            "steps": 1000
+          },
+          {
+            "analytic_return_bound_with_floating_inputs": 26182495.167699385,
+            "endpoint_return_error": 2.3065070787089662e-09,
+            "outer_cut_power_error_formula": 2.432928380052025e-63,
+            "plain_cut_power_error": 0.9892938711452574,
+            "power_clipping_max": 1.5543122344752192e-15,
+            "steps": 1000000
+          }
+        ],
+        "etd36_delta_upper_formula_float": 16.31547420051168,
+        "full_electric_tail_formula_float": 9.496802144138485e-141,
+        "full_operator_normalization_error_formula": 2.432928380052025e-69,
+        "high_block_delta_float": 0.017419773175961068,
+        "largest_discarded_singular_value": 0.0,
+        "numerical_high_krylov_rank": 5,
+        "perron_core": 0.08011048595751873,
+        "perron_refine_relative_change": 0.0,
+        "refined_tail_formula_float": 2.2890476888336877e-170,
+        "retained_max_label": 4,
+        "return_depth": 1,
+        "smallest_retained_singular_value": 1.1623645210129174e-08,
+        "svd_absolute_threshold": 1.9999999999999994e-14
+      },
+      {
+        "beta": 16.0,
+        "core_max_label": 60,
+        "core_refinement_label": 68,
+        "core_second_eigenvalue_ratio": 0.031188398816578807,
+        "cross_block_norm_squared_float": 0.010597515827431929,
+        "errors": [
+          {
+            "analytic_return_bound_with_floating_inputs": 7.945038819489993e-09,
+            "endpoint_return_error": 1.81913725601163e-16,
+            "outer_cut_power_error_formula": 2.432928380052025e-69,
+            "plain_cut_power_error": 8.200768186121037e-16,
+            "power_clipping_max": 0.0,
+            "steps": 1
+          },
+          {
+            "analytic_return_bound_with_floating_inputs": 1.9862597048724982e-07,
+            "endpoint_return_error": 5.913088164692287e-16,
+            "outer_cut_power_error_formula": 1.2164641900260125e-68,
+            "plain_cut_power_error": 0.041378431948556796,
+            "power_clipping_max": 0.0,
+            "steps": 5
+          },
+          {
+            "analytic_return_bound_with_floating_inputs": 7.945038819489993e-07,
+            "endpoint_return_error": 1.165694155812527e-15,
+            "outer_cut_power_error_formula": 2.432928380052025e-68,
+            "plain_cut_power_error": 0.09069339595275376,
+            "power_clipping_max": 0.0,
+            "steps": 10
+          },
+          {
+            "analytic_return_bound_with_floating_inputs": 0.007945038819489993,
+            "endpoint_return_error": 1.0986167295234613e-13,
+            "outer_cut_power_error_formula": 2.432928380052025e-66,
+            "plain_cut_power_error": 0.9892710975789097,
+            "power_clipping_max": 0.0,
+            "steps": 1000
+          },
+          {
+            "analytic_return_bound_with_floating_inputs": 7945.038819489992,
+            "endpoint_return_error": 1.0983364797966039e-10,
+            "outer_cut_power_error_formula": 2.432928380052025e-63,
+            "plain_cut_power_error": 0.9892938711452574,
+            "power_clipping_max": 0.0,
+            "steps": 1000000
+          }
+        ],
+        "etd36_delta_upper_formula_float": 16.31547420051168,
+        "full_electric_tail_formula_float": 9.496802144138485e-141,
+        "full_operator_normalization_error_formula": 2.432928380052025e-69,
+        "high_block_delta_float": 0.017419773175961068,
+        "largest_discarded_singular_value": 2.4617232725277568e-14,
+        "numerical_high_krylov_rank": 7,
+        "perron_core": 0.08011048595751873,
+        "perron_refine_relative_change": 0.0,
+        "refined_tail_formula_float": 2.2890476888336877e-170,
+        "retained_max_label": 4,
+        "return_depth": 2,
+        "smallest_retained_singular_value": 1.524650452395725e-11,
+        "svd_absolute_threshold": 2.822607840765455e-14
+      },
+      {
+        "beta": 16.0,
+        "core_max_label": 60,
+        "core_refinement_label": 68,
+        "core_second_eigenvalue_ratio": 0.031188398816578807,
+        "cross_block_norm_squared_float": 0.010597515827431929,
+        "errors": [
+          {
+            "analytic_return_bound_with_floating_inputs": 2.410910092368768e-12,
+            "endpoint_return_error": 5.474745742726828e-16,
+            "outer_cut_power_error_formula": 2.432928380052025e-69,
+            "plain_cut_power_error": 8.200768186121037e-16,
+            "power_clipping_max": 0.0,
+            "steps": 1
+          },
+          {
+            "analytic_return_bound_with_floating_inputs": 1.1813459452606964e-10,
+            "endpoint_return_error": 3.1468734069814012e-15,
+            "outer_cut_power_error_formula": 1.7030498660364176e-68,
+            "plain_cut_power_error": 0.06141699917666165,
+            "power_clipping_max": 0.0,
+            "steps": 7
+          },
+          {
+            "analytic_return_bound_with_floating_inputs": 2.410910092368768e-10,
+            "endpoint_return_error": 4.317125612339355e-15,
+            "outer_cut_power_error_formula": 2.432928380052025e-68,
+            "plain_cut_power_error": 0.09069339595275376,
+            "power_clipping_max": 0.0,
+            "steps": 10
+          },
+          {
+            "analytic_return_bound_with_floating_inputs": 2.4109100923687683e-06,
+            "endpoint_return_error": 4.3933217559813877e-13,
+            "outer_cut_power_error_formula": 2.432928380052025e-66,
+            "plain_cut_power_error": 0.9892710975789097,
+            "power_clipping_max": 0.0,
+            "steps": 1000
+          },
+          {
+            "analytic_return_bound_with_floating_inputs": 2.4109100923687685,
+            "endpoint_return_error": 4.393346580381705e-10,
+            "outer_cut_power_error_formula": 2.432928380052025e-63,
+            "plain_cut_power_error": 0.9892938711452574,
+            "power_clipping_max": 0.0,
+            "steps": 1000000
+          }
+        ],
+        "etd36_delta_upper_formula_float": 16.31547420051168,
+        "full_electric_tail_formula_float": 9.496802144138485e-141,
+        "full_operator_normalization_error_formula": 2.432928380052025e-69,
+        "high_block_delta_float": 0.017419773175961068,
+        "largest_discarded_singular_value": 2.2102864094518283e-17,
+        "numerical_high_krylov_rank": 8,
+        "perron_core": 0.08011048595751873,
+        "perron_refine_relative_change": 0.0,
+        "refined_tail_formula_float": 2.2890476888336877e-170,
+        "retained_max_label": 4,
+        "return_depth": 3,
+        "smallest_retained_singular_value": 6.96642146869343e-14,
+        "svd_absolute_threshold": 3.455600876009854e-14
+      },
+      {
+        "beta": 16.0,
+        "core_max_label": 60,
+        "core_refinement_label": 68,
+        "core_second_eigenvalue_ratio": 0.031188398816578807,
+        "cross_block_norm_squared_float": 0.010597515827431929,
+        "errors": [
+          {
+            "analytic_return_bound_with_floating_inputs": 7.315870451415485e-16,
+            "endpoint_return_error": 1.4761366403816766e-16,
+            "outer_cut_power_error_formula": 2.432928380052025e-69,
+            "plain_cut_power_error": 8.200768186121037e-16,
+            "power_clipping_max": 0.0,
+            "steps": 1
+          },
+          {
+            "analytic_return_bound_with_floating_inputs": 5.925855065646542e-14,
+            "endpoint_return_error": 1.8006629286496577e-15,
+            "outer_cut_power_error_formula": 2.1896355420468227e-68,
+            "plain_cut_power_error": 0.08103802564736061,
+            "power_clipping_max": 0.0,
+            "steps": 9
+          },
+          {
+            "analytic_return_bound_with_floating_inputs": 7.315870451415486e-14,
+            "endpoint_return_error": 2.090277171529421e-15,
+            "outer_cut_power_error_formula": 2.432928380052025e-68,
+            "plain_cut_power_error": 0.09069339595275376,
+            "power_clipping_max": 0.0,
+            "steps": 10
+          },
+          {
+            "analytic_return_bound_with_floating_inputs": 7.315870451415485e-10,
+            "endpoint_return_error": 2.1956364072522916e-13,
+            "outer_cut_power_error_formula": 2.432928380052025e-66,
+            "plain_cut_power_error": 0.9892710975789097,
+            "power_clipping_max": 0.0,
+            "steps": 1000
+          },
+          {
+            "analytic_return_bound_with_floating_inputs": 0.0007315870451415486,
+            "endpoint_return_error": 2.1966722500535591e-10,
+            "outer_cut_power_error_formula": 2.432928380052025e-63,
+            "plain_cut_power_error": 0.9892938711452574,
+            "power_clipping_max": 0.0,
+            "steps": 1000000
+          }
+        ],
+        "etd36_delta_upper_formula_float": 16.31547420051168,
+        "full_electric_tail_formula_float": 9.496802144138485e-141,
+        "full_operator_normalization_error_formula": 2.432928380052025e-69,
+        "high_block_delta_float": 0.017419773175961068,
+        "largest_discarded_singular_value": 2.4445261371541705e-17,
+        "numerical_high_krylov_rank": 8,
+        "perron_core": 0.08011048595751873,
+        "perron_refine_relative_change": 0.0,
+        "refined_tail_formula_float": 2.2890476888336877e-170,
+        "retained_max_label": 4,
+        "return_depth": 4,
+        "smallest_retained_singular_value": 7.163427400404287e-14,
+        "svd_absolute_threshold": 3.989628560914074e-14
+      },
+      {
+        "beta": 64.0,
+        "core_max_label": 96,
+        "core_refinement_label": 104,
+        "core_second_eigenvalue_ratio": 0.02984078280912428,
+        "cross_block_norm_squared_float": 0.019857955759330845,
+        "errors": [
+          {
+            "analytic_return_bound_with_floating_inputs": 7.526136473393868,
+            "endpoint_return_error": 5.898059818321144e-17,
+            "outer_cut_power_error_formula": 1.2308394514080254e-56,
+            "plain_cut_power_error": 5.204170427930421e-17,
+            "power_clipping_max": 2.128639978642681e-16,
+            "steps": 1
+          },
+          {
+            "analytic_return_bound_with_floating_inputs": 67.73522826054483,
+            "endpoint_return_error": 1.0061396160665481e-16,
+            "outer_cut_power_error_formula": 3.692518354224076e-56,
+            "plain_cut_power_error": 0.0202717787921917,
+            "power_clipping_max": 2.128639978642681e-16,
+            "steps": 3
+          },
+          {
+            "analytic_return_bound_with_floating_inputs": 752.613647339387,
+            "endpoint_return_error": 0.0001673522368537926,
+            "outer_cut_power_error_formula": 1.2308394514080253e-55,
+            "plain_cut_power_error": 0.020280502746185387,
+            "power_clipping_max": 2.128639978642681e-16,
+            "steps": 10
+          },
+          {
+            "analytic_return_bound_with_floating_inputs": 7526136.47339387,
+            "endpoint_return_error": 0.014082913388821606,
+            "outer_cut_power_error_formula": 1.2308394514080253e-53,
+            "plain_cut_power_error": 0.020280502746145266,
+            "power_clipping_max": 2.128639978642681e-16,
+            "steps": 1000
+          },
+          {
+            "analytic_return_bound_with_floating_inputs": 7526136473393.869,
+            "endpoint_return_error": 0.02028050270565721,
+            "outer_cut_power_error_formula": 1.2308394514080252e-50,
+            "plain_cut_power_error": 0.02028050270565721,
+            "power_clipping_max": 2.128639978642681e-16,
+            "steps": 1000000
+          }
+        ],
+        "etd36_delta_upper_formula_float": 61.97729796118277,
+        "full_electric_tail_formula_float": 2.0282372291585132e-115,
+        "full_operator_normalization_error_formula": 1.2308394514080254e-56,
+        "high_block_delta_float": 0.9797384466119733,
+        "largest_discarded_singular_value": 0.0,
+        "numerical_high_krylov_rank": 1,
+        "perron_core": 0.0731792514408787,
+        "perron_refine_relative_change": 0.0,
+        "refined_tail_formula_float": 8.887515707634809e-133,
+        "retained_max_label": 0,
+        "return_depth": 1,
+        "smallest_retained_singular_value": 1.0,
+        "svd_absolute_threshold": 2e-14
+      },
+      {
+        "beta": 64.0,
+        "core_max_label": 96,
+        "core_refinement_label": 104,
+        "core_second_eigenvalue_ratio": 0.02984078280912428,
+        "cross_block_norm_squared_float": 0.019857955759330845,
+        "errors": [
+          {
+            "analytic_return_bound_with_floating_inputs": 7.224243750384784,
+            "endpoint_return_error": 5.898059818321144e-17,
+            "outer_cut_power_error_formula": 1.2308394514080254e-56,
+            "plain_cut_power_error": 5.204170427930421e-17,
+            "power_clipping_max": 2.128639978642681e-16,
+            "steps": 1
+          },
+          {
+            "analytic_return_bound_with_floating_inputs": 180.6060937596196,
+            "endpoint_return_error": 2.255140518769849e-16,
+            "outer_cut_power_error_formula": 6.154197257040126e-56,
+            "plain_cut_power_error": 0.02028049917414773,
+            "power_clipping_max": 2.128639978642681e-16,
+            "steps": 5
+          },
+          {
+            "analytic_return_bound_with_floating_inputs": 722.4243750384784,
+            "endpoint_return_error": 1.1833544907857707e-10,
+            "outer_cut_power_error_formula": 1.2308394514080253e-55,
+            "plain_cut_power_error": 0.020280502746185387,
+            "power_clipping_max": 2.128639978642681e-16,
+            "steps": 10
+          },
+          {
+            "analytic_return_bound_with_floating_inputs": 7224243.750384784,
+            "endpoint_return_error": 2.3845009838180387e-08,
+            "outer_cut_power_error_formula": 1.2308394514080253e-53,
+            "plain_cut_power_error": 0.020280502746145266,
+            "power_clipping_max": 2.128639978642681e-16,
+            "steps": 1000
+          },
+          {
+            "analytic_return_bound_with_floating_inputs": 7224243750384.783,
+            "endpoint_return_error": 2.3952075226679748e-05,
+            "outer_cut_power_error_formula": 1.2308394514080252e-50,
+            "plain_cut_power_error": 0.02028050270565721,
+            "power_clipping_max": 2.128639978642681e-16,
+            "steps": 1000000
+          }
+        ],
+        "etd36_delta_upper_formula_float": 61.97729796118277,
+        "full_electric_tail_formula_float": 2.0282372291585132e-115,
+        "full_operator_normalization_error_formula": 1.2308394514080254e-56,
+        "high_block_delta_float": 0.9797384466119733,
+        "largest_discarded_singular_value": 0.0,
+        "numerical_high_krylov_rank": 2,
+        "perron_core": 0.0731792514408787,
+        "perron_refine_relative_change": 0.0,
+        "refined_tail_formula_float": 8.887515707634809e-133,
+        "retained_max_label": 0,
+        "return_depth": 2,
+        "smallest_retained_singular_value": 0.024766877337040416,
+        "svd_absolute_threshold": 2.8270724739252205e-14
+      },
+      {
+        "beta": 64.0,
+        "core_max_label": 96,
+        "core_refinement_label": 104,
+        "core_second_eigenvalue_ratio": 0.02984078280912428,
+        "cross_block_norm_squared_float": 0.019857955759330845,
+        "errors": [
+          {
+            "analytic_return_bound_with_floating_inputs": 6.9344607222407895,
+            "endpoint_return_error": 6.591949208711867e-17,
+            "outer_cut_power_error_formula": 1.2308394514080254e-56,
+            "plain_cut_power_error": 5.204170427930421e-17,
+            "power_clipping_max": 4.440892098500626e-16,
+            "steps": 1
+          },
+          {
+            "analytic_return_bound_with_floating_inputs": 339.78857538979867,
+            "endpoint_return_error": 2.393918396847994e-16,
+            "outer_cut_power_error_formula": 8.615876159856178e-56,
+            "plain_cut_power_error": 0.020280502744885385,
+            "power_clipping_max": 4.440892098500626e-16,
+            "steps": 7
+          },
+          {
+            "analytic_return_bound_with_floating_inputs": 693.446072224079,
+            "endpoint_return_error": 3.5735303605122226e-16,
+            "outer_cut_power_error_formula": 1.2308394514080253e-55,
+            "plain_cut_power_error": 0.020280502746185387,
+            "power_clipping_max": 4.440892098500626e-16,
+            "steps": 10
+          },
+          {
+            "analytic_return_bound_with_floating_inputs": 6934460.72224079,
+            "endpoint_return_error": 4.048150703539477e-14,
+            "outer_cut_power_error_formula": 1.2308394514080253e-53,
+            "plain_cut_power_error": 0.020280502746145266,
+            "power_clipping_max": 4.440892098500626e-16,
+            "steps": 1000
+          },
+          {
+            "analytic_return_bound_with_floating_inputs": 6934460722240.79,
+            "endpoint_return_error": 4.0528538858275454e-11,
+            "outer_cut_power_error_formula": 1.2308394514080252e-50,
+            "plain_cut_power_error": 0.02028050270565721,
+            "power_clipping_max": 4.440892098500626e-16,
+            "steps": 1000000
+          }
+        ],
+        "etd36_delta_upper_formula_float": 61.97729796118277,
+        "full_electric_tail_formula_float": 2.0282372291585132e-115,
+        "full_operator_normalization_error_formula": 1.2308394514080254e-56,
+        "high_block_delta_float": 0.9797384466119733,
+        "largest_discarded_singular_value": 0.0,
+        "numerical_high_krylov_rank": 3,
+        "perron_core": 0.0731792514408787,
+        "perron_refine_relative_change": 0.0,
+        "refined_tail_formula_float": 8.887515707634809e-133,
+        "retained_max_label": 0,
+        "return_depth": 3,
+        "smallest_retained_singular_value": 2.444789301535444e-05,
+        "svd_absolute_threshold": 3.4621104283948575e-14
+      },
+      {
+        "beta": 64.0,
+        "core_max_label": 96,
+        "core_refinement_label": 104,
+        "core_second_eigenvalue_ratio": 0.02984078280912428,
+        "cross_block_norm_squared_float": 0.019857955759330845,
+        "errors": [
+          {
+            "analytic_return_bound_with_floating_inputs": 6.656301637903485,
+            "endpoint_return_error": 4.5102810375396984e-17,
+            "outer_cut_power_error_formula": 1.2308394514080254e-56,
+            "plain_cut_power_error": 5.204170427930421e-17,
+            "power_clipping_max": 2.128639978642681e-16,
+            "steps": 1
+          },
+          {
+            "analytic_return_bound_with_floating_inputs": 539.1604326701823,
+            "endpoint_return_error": 3.469446951953614e-18,
+            "outer_cut_power_error_formula": 1.1077555062672228e-55,
+            "plain_cut_power_error": 0.020280502746185116,
+            "power_clipping_max": 2.128639978642681e-16,
+            "steps": 9
+          },
+          {
+            "analytic_return_bound_with_floating_inputs": 665.6301637903485,
+            "endpoint_return_error": 3.469446951953614e-18,
+            "outer_cut_power_error_formula": 1.2308394514080253e-55,
+            "plain_cut_power_error": 0.020280502746185387,
+            "power_clipping_max": 2.128639978642681e-16,
+            "steps": 10
+          },
+          {
+            "analytic_return_bound_with_floating_inputs": 6656301.637903486,
+            "endpoint_return_error": 4.458239333260394e-15,
+            "outer_cut_power_error_formula": 1.2308394514080253e-53,
+            "plain_cut_power_error": 0.020280502746145266,
+            "power_clipping_max": 2.128639978642681e-16,
+            "steps": 1000
+          },
+          {
+            "analytic_return_bound_with_floating_inputs": 6656301637903.485,
+            "endpoint_return_error": 4.50312703792477e-12,
+            "outer_cut_power_error_formula": 1.2308394514080252e-50,
+            "plain_cut_power_error": 0.02028050270565721,
+            "power_clipping_max": 2.128639978642681e-16,
+            "steps": 1000000
+          }
+        ],
+        "etd36_delta_upper_formula_float": 61.97729796118277,
+        "full_electric_tail_formula_float": 2.0282372291585132e-115,
+        "full_operator_normalization_error_formula": 1.2308394514080254e-56,
+        "high_block_delta_float": 0.9797384466119733,
+        "largest_discarded_singular_value": 0.0,
+        "numerical_high_krylov_rank": 4,
+        "perron_core": 0.0731792514408787,
+        "perron_refine_relative_change": 0.0,
+        "refined_tail_formula_float": 8.887515707634809e-133,
+        "retained_max_label": 0,
+        "return_depth": 4,
+        "smallest_retained_singular_value": 7.36032327680666e-10,
+        "svd_absolute_threshold": 3.99756615354329e-14
+      },
+      {
+        "beta": 64.0,
+        "core_max_label": 96,
+        "core_refinement_label": 104,
+        "core_second_eigenvalue_ratio": 0.02984078280912428,
+        "cross_block_norm_squared_float": 0.04174456595892167,
+        "errors": [
+          {
+            "analytic_return_bound_with_floating_inputs": 0.0011442674578357817,
+            "endpoint_return_error": 9.21412995179357e-16,
+            "outer_cut_power_error_formula": 1.2308394514080254e-56,
+            "plain_cut_power_error": 8.844015945921731e-16,
+            "power_clipping_max": 2.128639978642681e-16,
+            "steps": 1
+          },
+          {
+            "analytic_return_bound_with_floating_inputs": 0.010298407120522034,
+            "endpoint_return_error": 1.9514023464306005e-15,
+            "outer_cut_power_error_formula": 3.692518354224076e-56,
+            "plain_cut_power_error": 0.08187838232180998,
+            "power_clipping_max": 2.128639978642681e-16,
+            "steps": 3
+          },
+          {
+            "analytic_return_bound_with_floating_inputs": 0.11442674578357816,
+            "endpoint_return_error": 5.628686802111294e-15,
+            "outer_cut_power_error_formula": 1.2308394514080253e-55,
+            "plain_cut_power_error": 0.3180277415162283,
+            "power_clipping_max": 2.128639978642681e-16,
+            "steps": 10
+          },
+          {
+            "analytic_return_bound_with_floating_inputs": 1144.2674578357814,
+            "endpoint_return_error": 5.30646091089538e-13,
+            "outer_cut_power_error_formula": 1.2308394514080253e-53,
+            "plain_cut_power_error": 0.9553908456858802,
+            "power_clipping_max": 2.128639978642681e-16,
+            "steps": 1000
+          },
+          {
+            "analytic_return_bound_with_floating_inputs": 1144267457.8357816,
+            "endpoint_return_error": 5.303487653688627e-10,
+            "outer_cut_power_error_formula": 1.2308394514080252e-50,
+            "plain_cut_power_error": 0.9553908437785349,
+            "power_clipping_max": 2.128639978642681e-16,
+            "steps": 1000000
+          }
+        ],
+        "etd36_delta_upper_formula_float": 22.893306342354723,
+        "full_electric_tail_formula_float": 2.0282372291585132e-115,
+        "full_operator_normalization_error_formula": 1.2308394514080254e-56,
+        "high_block_delta_float": 0.05684729604883595,
+        "largest_discarded_singular_value": 3.999919871700198e-16,
+        "numerical_high_krylov_rank": 7,
+        "perron_core": 0.0731792514408787,
+        "perron_refine_relative_change": 0.0,
+        "refined_tail_formula_float": 8.887515707634809e-133,
+        "retained_max_label": 8,
+        "return_depth": 1,
+        "smallest_retained_singular_value": 1.7670583055624313e-13,
+        "svd_absolute_threshold": 2e-14
+      },
+      {
+        "beta": 64.0,
+        "core_max_label": 96,
+        "core_refinement_label": 104,
+        "core_second_eigenvalue_ratio": 0.02984078280912428,
+        "cross_block_norm_squared_float": 0.04174456595892167,
+        "errors": [
+          {
+            "analytic_return_bound_with_floating_inputs": 3.6978319586373983e-06,
+            "endpoint_return_error": 6.549474443209942e-16,
+            "outer_cut_power_error_formula": 1.2308394514080254e-56,
+            "plain_cut_power_error": 8.844015945921731e-16,
+            "power_clipping_max": 2.128639978642681e-16,
+            "steps": 1
+          },
+          {
+            "analytic_return_bound_with_floating_inputs": 9.244579896593497e-05,
+            "endpoint_return_error": 2.4037262739291947e-15,
+            "outer_cut_power_error_formula": 6.154197257040126e-56,
+            "plain_cut_power_error": 0.15707721003800465,
+            "power_clipping_max": 2.128639978642681e-16,
+            "steps": 5
+          },
+          {
+            "analytic_return_bound_with_floating_inputs": 0.0003697831958637399,
+            "endpoint_return_error": 4.469122167084305e-15,
+            "outer_cut_power_error_formula": 1.2308394514080253e-55,
+            "plain_cut_power_error": 0.3180277415162283,
+            "power_clipping_max": 2.128639978642681e-16,
+            "steps": 10
+          },
+          {
+            "analytic_return_bound_with_floating_inputs": 3.697831958637398,
+            "endpoint_return_error": 4.2456326207473624e-13,
+            "outer_cut_power_error_formula": 1.2308394514080253e-53,
+            "plain_cut_power_error": 0.9553908456858802,
+            "power_clipping_max": 2.128639978642681e-16,
+            "steps": 1000
+          },
+          {
+            "analytic_return_bound_with_floating_inputs": 3697831.9586373987,
+            "endpoint_return_error": 4.242789718697583e-10,
+            "outer_cut_power_error_formula": 1.2308394514080252e-50,
+            "plain_cut_power_error": 0.9553908437785349,
+            "power_clipping_max": 2.128639978642681e-16,
+            "steps": 1000000
+          }
+        ],
+        "etd36_delta_upper_formula_float": 22.893306342354723,
+        "full_electric_tail_formula_float": 2.0282372291585132e-115,
+        "full_operator_normalization_error_formula": 1.2308394514080254e-56,
+        "high_block_delta_float": 0.05684729604883595,
+        "largest_discarded_singular_value": 6.548605840253249e-16,
+        "numerical_high_krylov_rank": 8,
+        "perron_core": 0.0731792514408787,
+        "perron_refine_relative_change": 0.0,
+        "refined_tail_formula_float": 8.887515707634809e-133,
+        "retained_max_label": 8,
+        "return_depth": 2,
+        "smallest_retained_singular_value": 6.728560949246724e-14,
+        "svd_absolute_threshold": 2.8236164353389892e-14
+      },
+      {
+        "beta": 64.0,
+        "core_max_label": 96,
+        "core_refinement_label": 104,
+        "core_second_eigenvalue_ratio": 0.02984078280912428,
+        "cross_block_norm_squared_float": 0.04174456595892167,
+        "errors": [
+          {
+            "analytic_return_bound_with_floating_inputs": 1.1949969476701227e-08,
+            "endpoint_return_error": 8.655032259582537e-16,
+            "outer_cut_power_error_formula": 1.2308394514080254e-56,
+            "plain_cut_power_error": 8.844015945921731e-16,
+            "power_clipping_max": 2.128639978642681e-16,
+            "steps": 1
+          },
+          {
+            "analytic_return_bound_with_floating_inputs": 5.855485043583603e-07,
+            "endpoint_return_error": 4.645212624346225e-15,
+            "outer_cut_power_error_formula": 8.615876159856178e-56,
+            "plain_cut_power_error": 0.22582987305949898,
+            "power_clipping_max": 2.128639978642681e-16,
+            "steps": 7
+          },
+          {
+            "analytic_return_bound_with_floating_inputs": 1.1949969476701227e-06,
+            "endpoint_return_error": 6.5796636513345565e-15,
+            "outer_cut_power_error_formula": 1.2308394514080253e-55,
+            "plain_cut_power_error": 0.3180277415162283,
+            "power_clipping_max": 2.128639978642681e-16,
+            "steps": 10
+          },
+          {
+            "analytic_return_bound_with_floating_inputs": 0.011949969476701228,
+            "endpoint_return_error": 6.366329805126365e-13,
+            "outer_cut_power_error_formula": 1.2308394514080253e-53,
+            "plain_cut_power_error": 0.9553908456858802,
+            "power_clipping_max": 2.128639978642681e-16,
+            "steps": 1000
+          },
+          {
+            "analytic_return_bound_with_floating_inputs": 11949.969476701228,
+            "endpoint_return_error": 6.364182744296544e-10,
+            "outer_cut_power_error_formula": 1.2308394514080252e-50,
+            "plain_cut_power_error": 0.9553908437785349,
+            "power_clipping_max": 2.128639978642681e-16,
+            "steps": 1000000
+          }
+        ],
+        "etd36_delta_upper_formula_float": 22.893306342354723,
+        "full_electric_tail_formula_float": 2.0282372291585132e-115,
+        "full_operator_normalization_error_formula": 1.2308394514080254e-56,
+        "high_block_delta_float": 0.05684729604883595,
+        "largest_discarded_singular_value": 1.4814046145008971e-15,
+        "numerical_high_krylov_rank": 8,
+        "perron_core": 0.0731792514408787,
+        "perron_refine_relative_change": 0.0,
+        "refined_tail_formula_float": 8.887515707634809e-133,
+        "retained_max_label": 8,
+        "return_depth": 3,
+        "smallest_retained_singular_value": 8.426409470051739e-14,
+        "svd_absolute_threshold": 3.457060073670703e-14
+      },
+      {
+        "beta": 64.0,
+        "core_max_label": 96,
+        "core_refinement_label": 104,
+        "core_second_eigenvalue_ratio": 0.02984078280912428,
+        "cross_block_norm_squared_float": 0.04174456595892167,
+        "errors": [
+          {
+            "analytic_return_bound_with_floating_inputs": 3.8617701423812555e-11,
+            "endpoint_return_error": 7.536254011512514e-16,
+            "outer_cut_power_error_formula": 1.2308394514080254e-56,
+            "plain_cut_power_error": 8.844015945921731e-16,
+            "power_clipping_max": 2.128639978642681e-16,
+            "steps": 1
+          },
+          {
+            "analytic_return_bound_with_floating_inputs": 3.1280338153288173e-09,
+            "endpoint_return_error": 4.9803359397836375e-15,
+            "outer_cut_power_error_formula": 1.1077555062672228e-55,
+            "plain_cut_power_error": 0.2886676064890736,
+            "power_clipping_max": 2.128639978642681e-16,
+            "steps": 9
+          },
+          {
+            "analytic_return_bound_with_floating_inputs": 3.861770142381255e-09,
+            "endpoint_return_error": 5.492303745057504e-15,
+            "outer_cut_power_error_formula": 1.2308394514080253e-55,
+            "plain_cut_power_error": 0.3180277415162283,
+            "power_clipping_max": 2.128639978642681e-16,
+            "steps": 10
+          },
+          {
+            "analytic_return_bound_with_floating_inputs": 3.861770142381256e-05,
+            "endpoint_return_error": 5.305271616377527e-13,
+            "outer_cut_power_error_formula": 1.2308394514080253e-53,
+            "plain_cut_power_error": 0.9553908456858802,
+            "power_clipping_max": 2.128639978642681e-16,
+            "steps": 1000
+          },
+          {
+            "analytic_return_bound_with_floating_inputs": 38.617701423812555,
+            "endpoint_return_error": 5.303486393155423e-10,
+            "outer_cut_power_error_formula": 1.2308394514080252e-50,
+            "plain_cut_power_error": 0.9553908437785349,
+            "power_clipping_max": 2.128639978642681e-16,
+            "steps": 1000000
+          }
+        ],
+        "etd36_delta_upper_formula_float": 22.893306342354723,
+        "full_electric_tail_formula_float": 2.0282372291585132e-115,
+        "full_operator_normalization_error_formula": 1.2308394514080254e-56,
+        "high_block_delta_float": 0.05684729604883595,
+        "largest_discarded_singular_value": 1.512713848452801e-15,
+        "numerical_high_krylov_rank": 8,
+        "perron_core": 0.0731792514408787,
+        "perron_refine_relative_change": 0.0,
+        "refined_tail_formula_float": 8.887515707634809e-133,
+        "retained_max_label": 8,
+        "return_depth": 4,
+        "smallest_retained_singular_value": 8.545621178959528e-14,
+        "svd_absolute_threshold": 3.991403828768329e-14
+      }
+    ],
+    "geometry": "continuous SU(2), four-link one magnetic plaquette, complete character core",
+    "not_claimed": [
+      "interval spectrum",
+      "four-dimensional Wilson spectrum",
+      "Gibbs sampling",
+      "uniform mass gap"
+    ],
+    "status": "PASS_NUMERICAL_DIAGNOSTIC"
+  },
+  "exact": {
+    "cases": [
+      {
+        "checked_later_powers": [
+          4,
+          5
+        ],
+        "complex_phases": false,
+        "delta_upper_exact": "3/163",
+        "dimension": 5,
+        "krylov_rank": 4,
+        "moment_order": 3,
+        "retained_rank": 2,
+        "return_depth": 1,
+        "seed": 0
+      },
+      {
+        "checked_later_powers": [
+          4,
+          5
+        ],
+        "complex_phases": false,
+        "delta_upper_exact": "25/1369",
+        "dimension": 5,
+        "krylov_rank": 4,
+        "moment_order": 3,
+        "retained_rank": 2,
+        "return_depth": 1,
+        "seed": 1
+      },
+      {
+        "checked_later_powers": [
+          4,
+          5
+        ],
+        "complex_phases": true,
+        "delta_upper_exact": "5/133",
+        "dimension": 4,
+        "krylov_rank": 2,
+        "moment_order": 3,
+        "retained_rank": 1,
+        "return_depth": 1,
+        "seed": 2
+      },
+      {
+        "delta_upper_exact": "3/32",
+        "dimension": 4,
+        "kind": "exact_tridiagonal_path",
+        "krylov_rank": 2,
+        "moment_order": 3,
+        "retained_rank": 1,
+        "return_depth": 1
+      },
+      {
+        "delta_upper_exact": "3/32",
+        "dimension": 5,
+        "kind": "exact_tridiagonal_path",
+        "krylov_rank": 3,
+        "moment_order": 5,
+        "retained_rank": 1,
+        "return_depth": 2
+      },
+      {
+        "delta_upper_exact": "3/32",
+        "dimension": 6,
+        "kind": "exact_tridiagonal_path",
+        "krylov_rank": 4,
+        "moment_order": 7,
+        "retained_rank": 1,
+        "return_depth": 3
+      },
+      {
+        "delta_upper_exact": "3/32",
+        "dimension": 7,
+        "kind": "exact_tridiagonal_path",
+        "krylov_rank": 5,
+        "moment_order": 9,
+        "retained_rank": 1,
+        "return_depth": 4
+      }
+    ],
+    "exact_contour_norm_inequalities": 14,
+    "exact_matrix_identities": 52,
+    "invalid_loewner_power_remainder": {
+      "determinant": "-1/160000",
+      "matrix": [
+        [
+          "1/80",
+          "1/100"
+        ],
+        [
+          "1/100",
+          "3/400"
+        ]
+      ]
+    },
+    "nonzero_first_unmatched_moments": 7,
+    "status": "PASS_EXACT_RATIONAL"
+  },
+  "script_sha256": "a21842c4a604bf976a412bdd739ce30855634dd5ab0ac60c17ac3037cb89b125",
+  "versions": {
+    "numpy": "2.3.5",
+    "scipy": "1.17.0",
+    "sympy": "1.14.0"
+  }
+}

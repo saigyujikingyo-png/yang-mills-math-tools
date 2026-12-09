@@ -1,0 +1,209 @@
+{
+  "status": "ALL_CHECKS_PASS",
+  "seed": 430039,
+  "baseline": "09b434494a4fb1aa8c26fca410f9e54113dd3ead",
+  "tree_elimination": [
+    {
+      "periods": [
+        4,
+        4
+      ],
+      "dimension": 2,
+      "vertices": 16,
+      "original_faces": 16,
+      "selected_original_faces": 15,
+      "exact_private_eliminations": 15,
+      "free_holonomies": 2
+    },
+    {
+      "periods": [
+        4,
+        6
+      ],
+      "dimension": 2,
+      "vertices": 24,
+      "original_faces": 24,
+      "selected_original_faces": 23,
+      "exact_private_eliminations": 23,
+      "free_holonomies": 2
+    },
+    {
+      "periods": [
+        6,
+        10
+      ],
+      "dimension": 2,
+      "vertices": 60,
+      "original_faces": 60,
+      "selected_original_faces": 59,
+      "exact_private_eliminations": 59,
+      "free_holonomies": 2
+    },
+    {
+      "periods": [
+        4,
+        4,
+        4
+      ],
+      "dimension": 3,
+      "vertices": 64,
+      "original_faces": 192,
+      "selected_original_faces": 126,
+      "exact_private_eliminations": 126,
+      "free_holonomies": 3
+    },
+    {
+      "periods": [
+        4,
+        6,
+        8
+      ],
+      "dimension": 3,
+      "vertices": 192,
+      "original_faces": 576,
+      "selected_original_faces": 382,
+      "exact_private_eliminations": 382,
+      "free_holonomies": 3
+    },
+    {
+      "periods": [
+        6,
+        8,
+        10
+      ],
+      "dimension": 3,
+      "vertices": 480,
+      "original_faces": 1440,
+      "selected_original_faces": 958,
+      "exact_private_eliminations": 958,
+      "free_holonomies": 3
+    },
+    {
+      "periods": [
+        4,
+        4,
+        4,
+        4
+      ],
+      "dimension": 4,
+      "vertices": 256,
+      "original_faces": 1536,
+      "selected_original_faces": 765,
+      "exact_private_eliminations": 765,
+      "free_holonomies": 4
+    },
+    {
+      "periods": [
+        4,
+        4,
+        6,
+        8
+      ],
+      "dimension": 4,
+      "vertices": 768,
+      "original_faces": 4608,
+      "selected_original_faces": 2301,
+      "exact_private_eliminations": 2301,
+      "free_holonomies": 4
+    },
+    {
+      "periods": [
+        4,
+        6,
+        8,
+        10
+      ],
+      "dimension": 4,
+      "vertices": 1920,
+      "original_faces": 11520,
+      "selected_original_faces": 5757,
+      "exact_private_eliminations": 5757,
+      "free_holonomies": 4
+    }
+  ],
+  "closed_cube_geometry": [
+    {
+      "periods": [
+        4,
+        4,
+        4
+      ],
+      "cubes": 64,
+      "original_spatial_faces": 192,
+      "six_face_incidence_total": 384,
+      "every_face_multiplicity": 2,
+      "reflected_cube_identities": 384,
+      "selected_face_coupling_checks": 2304,
+      "original_spacetime_face_half_checks": 9216
+    },
+    {
+      "periods": [
+        4,
+        6,
+        8
+      ],
+      "cubes": 192,
+      "original_spatial_faces": 576,
+      "six_face_incidence_total": 1152,
+      "every_face_multiplicity": 2,
+      "reflected_cube_identities": 1152,
+      "selected_face_coupling_checks": 6912,
+      "original_spacetime_face_half_checks": 27648
+    },
+    {
+      "periods": [
+        6,
+        8,
+        10
+      ],
+      "cubes": 480,
+      "original_spatial_faces": 1440,
+      "six_face_incidence_total": 2880,
+      "every_face_multiplicity": 2,
+      "reflected_cube_identities": 2880,
+      "selected_face_coupling_checks": 17280,
+      "original_spacetime_face_half_checks": 69120
+    },
+    {
+      "periods": [
+        4,
+        4,
+        10
+      ],
+      "cubes": 160,
+      "original_spatial_faces": 480,
+      "six_face_incidence_total": 960,
+      "every_face_multiplicity": 2,
+      "reflected_cube_identities": 960,
+      "selected_face_coupling_checks": 5760,
+      "original_spacetime_face_half_checks": 23040
+    }
+  ],
+  "exact_scalar_envelope": {
+    "exact_rational_cases": 1206,
+    "largest_envelope_ratio": 0.9772303478818251
+  },
+  "full_window_algebra": {
+    "synthetic_complex_window_cases": 216,
+    "synthetic_complex_logform_cases": 72,
+    "maximum_positive_window_violation": 0.0,
+    "maximum_positive_logform_violation": 0.0,
+    "scope": "floating finite SPD algebra, not Wilson spectrum"
+  },
+  "kinetic_commutator": {
+    "complex_neighbor_block_cases": 120,
+    "four_link_labels_per_case": 81,
+    "neighbor_pairs_per_case": 128,
+    "max_exact_identity_float_error": 1.734723475976807e-17,
+    "max_scalar_bessel_envelope_ratio": 0.13876384894259766,
+    "max_second_moment_remainder_ratio": 3.8958754924290055e-05,
+    "scope": "actual Bessel coefficients and SU2 selection pattern; synthetic W matrix"
+  },
+  "totals": {
+    "selected_original_face_eliminations": 10386,
+    "original_spacetime_face_half_checks": 129024,
+    "reflected_cube_identities": 5376,
+    "selected_face_coupling_checks": 32256
+  },
+  "code_sha256": "88bf3f01d5932d2e1f1d92b661e4ce5dbb19a80fb76f18d11a33cd58dc74f527"
+}

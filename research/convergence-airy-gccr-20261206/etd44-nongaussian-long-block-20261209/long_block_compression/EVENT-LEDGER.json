@@ -1,0 +1,75 @@
+{
+  "packet": "ETD43-LONG-BLOCK-RETURN-COMPRESSION",
+  "date": "2026-12-09",
+  "baseline_commit": "09b434494a4fb1aa8c26fca410f9e54113dd3ead",
+  "gate": "P1-ACTUAL-THERMAL-BOUNDARY-DRESSED-GLUING",
+  "agent": "/root/long_block_compression",
+  "remote_mutations": false,
+  "new_source_to_return_events": 1,
+  "child_aspirational_target": "4-5 substantive events",
+  "child_shortfall_to_four": 3,
+  "root_round_quota": 20,
+  "root_quota_accounting": "Parent aggregates its independently deduplicated ledger. This child does not claim completion of the root quota.",
+  "events": [
+    {
+      "id": "LC1-ACTUAL-LONG-BLOCK-RETURN-COMPRESSION",
+      "credit": 1,
+      "status": "PROVED-DRAFT",
+      "trigger": "A time-uniform endpoint cut leaves the actual long magnetic integral unevaluated; repeated one-step charge cuts omit high-charge excursions and accumulate their root error.",
+      "trigger_record": "TRIGGERS.md",
+      "prior_cards_audited": ["ETD36-R1/R2/R3", "ETD37", "ETD42-BW2", "PST20-T1/T2", "ETD34-PT4", "ETD36-LER-MR1"],
+      "primary_sources": [
+        {
+          "url": "https://web.stanford.edu/class/cme335/sccm93-07.pdf",
+          "scope": "Block moment/quadrature construction, Theorem 3.7, scalar and block Krylov proofs in section 4, specifically Proposition 4.3 and Theorem 4.4; not the entire paper."
+        },
+        {
+          "url": "https://arxiv.org/abs/2407.21505v3",
+          "scope": "Block-resolvent setup, Proposition 2 continued-fraction proof, section 5.1 Theorem 1 and Proposition 3 proofs; real positive Stieltjes order is not imported as a power inequality."
+        }
+      ],
+      "distilled_mechanism": "Retain the entire block-Krylov space of actual high-charge returns and use its exact matrix moments to control a complex-circle resolvent remainder.",
+      "actual_return": "For the original actual T=G/lambda and QTQ<=delta, ||T^N-P S_m^N P|| <= sqrt(delta)+delta+8 N^2 delta^(2m+1)/(1-delta). Moments through 2m+1 are exact; the needed actual time length is O(log N) at fixed tolerance.",
+      "hypotheses": [
+        "Original finite-lattice physical Wilson operator with full magnetic multiplier and correct Perron normalization.",
+        "Inherited actual ETD36 or legal ETD37 charge-tail hypothesis, without independent-band substitution.",
+        "All physical source and center-sector spaces retained.",
+        "Boundary-only cutoff leaves infinite bulk; finite-dimensional statements require finite-rank P."
+      ],
+      "adversarial_checks": [
+        "Exact rational full-matrix moments and contour norm inequalities.",
+        "Exact negative determinant refutes copying Stieltjes Loewner order to powers.",
+        "Uniformly gapped positive Jacobi family proves worst-case logarithmic return depth is necessary.",
+        "Two-sector shallow compression can change the apparent vacuum sector and send a true physical-time eigenvalue e^-1 to zero after internal normalization.",
+        "Continuous Haar SU(2) single-face diagnostic retains actual magnetic fusion and explicit representation-tail formula."
+      ],
+      "repairs_in_same_event": [
+        "Closed-span construction includes exact breakdown and infinite bulk multiplicities.",
+        "Explicit complex-contour proof pays both full resolvent norms.",
+        "Explicit positive-Gram perturbation budget retains an O(sigma/N) sufficient moment-accuracy cost.",
+        "Floating large-time error floor, SVD thresholds, and eigenvalue clipping remain diagnostic and are not certified margins."
+      ],
+      "evidence": ["LC1-ACTUAL-LONG-BLOCK-RETURN-COMPRESSION.md", "LC1-CONTROL-FIXED-MEMORY-FAILURE.md", "long_block_results.json", "memory_control_results.json"],
+      "review": "Root same-team reread checked exactness order, infinite-dimensional closure, contour constant, and endpoint error. No external independent review or Lean.",
+      "deduplication": "One linked construction. Its moment realization, budget, normalization lemma, controls, stability formula, and all parameter variants receive no additional credit. Parent confirms final concurrent deduplication."
+    },
+    {
+      "id": "LC0-TIME-UNIFORM-JACKSON",
+      "credit": 0,
+      "status": "PROVED-DRAFT-DIRECT-COROLLARY",
+      "reason": "The parent-proposed endpoint factorization T^N=T^(1/2) T^(N-1) T^(1/2) applied to already-proved BW2 charge moments gives the double-commutator and Jackson bound directly.",
+      "evidence": "LC0-TIME-UNIFORM-JACKSON.md"
+    }
+  ],
+  "not_claimed": [
+    "Five or twenty new ETD events",
+    "Fresh complete three-lab source cycle inside this child packet",
+    "Independent external model or human audit",
+    "Lean verification",
+    "Interval-certified continuous SU(2) spectrum",
+    "Full original four-dimensional Wilson physical spectrum or Gibbs sampling",
+    "New Maxwell or massive Gaussian computation in this child packet",
+    "Nonperturbative physical mass-gap estimate"
+  ],
+  "physical_mass_gap": "OPEN"
+}

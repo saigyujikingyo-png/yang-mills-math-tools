@@ -1,0 +1,95 @@
+{
+  "round": "ETD44-NONGAUSSIAN-VACUUM-LONG-BLOCK",
+  "date": "2026-12-09",
+  "initial_head": "09b434494a4fb1aa8c26fca410f9e54113dd3ead",
+  "incoming_head": "66aee05806622036bd6eec2b56ee8e5b82d9145d",
+  "main_gate": "P1-ACTUAL-THERMAL-BOUNDARY-DRESSED-GLUING",
+  "status": "PROVED-DRAFT",
+  "required_genuine_cycles": 20,
+  "retained_new_events": 3,
+  "completed_genuine_etd_cycles": 3,
+  "quota_met": false,
+  "shortfall": 17,
+  "events": [
+    {
+      "id": "WA1",
+      "stream": "window_audit",
+      "trigger": "The full-window curvature proof is restricted to dyadic periods and interior faces; audit whether this is mathematical or a blocking artefact.",
+      "source": "Biskup arXiv:math-ph/0610025v2 §5.3 complete proof",
+      "return": "Original closed unit-cube dissemination with exact face multiplicity two; actual low-window MGF on all even periods>=4.",
+      "proof": "window_audit/CLOSED-CUBE-LOCALIZATION.md",
+      "dedup": "Audit and commutator simplification count zero; old SD5 is inherited.",
+      "new_credit": 1,
+      "status": "PROVED-DRAFT"
+    },
+    {
+      "id": "GC1",
+      "stream": "growing_cold_bounds",
+      "trigger": "Fixed-graph cold limits and a product covariance mismatch do not control the actual optimized Gaussian at finite beta in simultaneous growing volume.",
+      "source": "Lapinski arXiv:1502.03266v8 Theorem2 proof; Kloeckner arXiv:1703.09425v2 §4.1 reduced-resolvent proof",
+      "return": "Weighted actual Wilson kernel/Perron expansion, nonzero fourth correction, exact Gaussian infidelity coefficient and simultaneous M/beta^2 cactus threshold.",
+      "proof": "growing_cold_bounds/REPORT.md",
+      "dedup": "WITHDRAWN on late intake: same finite-beta weighted vacuum correction and simultaneous cactus accumulation outer chain as ETD43-PBSD BP43-1. Retain the independently calculated A-coordinate optimized-Gaussian/cumulant input; coordinate and coefficient changes do not add an event.",
+      "new_credit": 0,
+      "status": "PROVED-DRAFT"
+    },
+    {
+      "id": "CG1",
+      "stream": "root",
+      "trigger": "A product Gaussian failure leaves arbitrary correlated covariance and compact-chart normalization loopholes.",
+      "source": "Munthe-Kaas/Verdier/Vilmart, A short proof of Isserlis' theorem, 2025, complete §§1–2.",
+      "return": "Candidate-adapted invariant quartic, exact global Haar chart and two covariance-scale branches give sup centered-Gaussian fidelity <=C(beta^2/M)^(1/7) on the actual connected control.",
+      "proof": "root/CG1-CORRELATED-GAUSSIAN-OBSTRUCTION.md",
+      "dedup": "Distinct all-covariance question; all sublemmas, separation algebra and numerical cases count zero.",
+      "new_credit": 1,
+      "status": "PROVED-DRAFT"
+    },
+    {
+      "id": "LC1",
+      "stream": "long_block_compression",
+      "trigger": "Per-layer cuts accumulate with time, while a cut of T^N leaves the whole long integral unpaid; prior Schur identities give no finite return-memory price.",
+      "source": "Golub-Meurant 1994 §§3.3/4.3 proofs; Zimmerling-Druskin-Simoncini arXiv:2407.21505v3 §§2/5.1 proofs.",
+      "return": "Actual high-charge return space, exact moments through2m+1 and complex-contour full power error sqrt(delta)+delta+8N^2 delta^(2m+1)/(1-delta).",
+      "proof": "long_block_compression/LC1-ACTUAL-LONG-BLOCK-RETURN-COMPRESSION.md",
+      "dedup": "One linked construction; Jackson, Gram reconstruction/precision, all countercontrols and replay count zero.",
+      "new_credit": 1,
+      "status": "PROVED-DRAFT"
+    }
+  ],
+  "zero_credit": [
+    "ETD30/38/39 inherited-chain cold audit",
+    "Second-moment commutator simplification",
+    "Local finite-mean-energy operator-log corollary",
+    "U1/Maxwell/massive Gaussian controls",
+    "Positive quartic repair and its growth-window consequence",
+    "Global-chart tail as a GC1 corollary",
+    "LC0 all-time Jackson lift",
+    "LC1 exact Gram reconstruction and precision budget",
+    "LC1 fixed-depth Jacobi and two-sector normalization controls",
+    "Parallel ETD43-PCV intake and its WA1 adapter",
+    "Four public-lab/community scope refreshes",
+    "Same-model reviews, checks, replay and publication",
+    "GC1 outer-chain credit withdrawn against late ETD43-PBSD BP43-1; child ledger is a frozen historical proposal.",
+    "ETD43-JS intake and NG/PB/CC deduplication; full-ID disambiguation.",
+    "TCJS late main/ledger and T1 comparison; companion file/history preservation, without companion replay."
+  ],
+  "review_scope": "Same-model internal only; no external human/model audit; no Lean or target-4D sampling/spectrum.",
+  "mass_gap_status": "OPEN",
+  "executed_source_return_processes": 4,
+  "final_integration_head": "616bbf400df6f59fccba7cfd1f06e285e5be27b6",
+  "parallel_proof": "8cc63fe8f74c416ea820a79a4489cdd03b5d3a5b",
+  "counted_ids": [
+    "WA1",
+    "CG1",
+    "LC1"
+  ],
+  "parallel_proofs": [
+    "66aee05806622036bd6eec2b56ee8e5b82d9145d",
+    "8cc63fe8f74c416ea820a79a4489cdd03b5d3a5b",
+    "38b987e0e3e750641a4d71bb2af263c45e7538f8",
+    "616bbf400df6f59fccba7cfd1f06e285e5be27b6"
+  ],
+  "late_js_scope": "Main report and ledger fully read; targeted NG/PB proof review at zero credit, no incoming replay. Specified global chart restriction retained. Separate ETD44 tunnel companion not fully reviewed.",
+  "final_reviewed_proof_baseline": "616bbf400df6f59fccba7cfd1f06e285e5be27b6",
+  "final_integration_head_scope": "Final reviewed proof baseline; actual Git parent and publication receipt preserve any subsequent navigation advance."
+}
