@@ -1,0 +1,79 @@
+{
+  "aim": 5,
+  "baseline": "09b434494a4fb1aa8c26fca410f9e54113dd3ead",
+  "completed_substantive_returns": 2,
+  "date": "2026-12-09",
+  "events": [
+    {
+      "id": "PC1-MAGNETIC-HOLE-SECTOR",
+      "new_credit": 1,
+      "obstacle": "Filled two-face theta has no winding sector; an independent rotor repeats an earlier control. Need full true-Perron spectrum of an actually shared-edge magnetic cell with a hole.",
+      "primary_proofs": [
+        {
+          "read_by_utc": "2026-12-09 16:31:50",
+          "read_scope": "Appendix 8 through Proposition 8.8 complete proofs, printed pp33-40",
+          "sha256": "aa9586272295dcefbfa8e2b4041e838f3ef8fcf7e7abc1b4d97ed4d2b93a6add",
+          "source": "Garofalo arXiv:1810.09756v1"
+        },
+        {
+          "read_by_utc": "2026-12-09 16:31:50",
+          "read_scope": "Theorems 2.11 and 2.13 complete statements/proofs, Appendix C.1 with explicit delegated-proof limitation",
+          "sha256": "d2ac6afb973cdfaf79a838d0df977b4856360603d56c738ede695a995c58e643",
+          "source": "Guneysu arXiv:1109.0151v3"
+        }
+      ],
+      "proof": "REPORT.md",
+      "return": "Exact Omega(U,V)=phi(U), all m block norm <=c_m^3 lambda0, actual center-odd c1^4<qodd<=c1^3 for every beta>0. All Gauss and representation tails retained.",
+      "status": "PROVED-DRAFT",
+      "trigger_utc": "2026-12-09 16:30:30"
+    },
+    {
+      "id": "PC2-COMPLETE-WINDING-WINDOW",
+      "new_credit": 1,
+      "obstacle": "One fundamental odd trial does not count the whole actual low spectral population. General character covariance was unproved and cannot be assumed.",
+      "primary_proofs": [
+        {
+          "read_by_utc": "2026-12-09 16:37:16",
+          "read_scope": "Section3 Theorem1 entire proof, printed pp2137-2138",
+          "sha256": "445c5081f64a079096cac6805ff07e447c5c875fc5f2ce70d07b50d23fcb8489",
+          "source": "Diaconis-Saloff-Coste 1993 author PDF",
+          "url": "https://pi.math.cornell.edu/~lsc/papers/comp-fg.pdf"
+        }
+      ],
+      "proof": "PC2-COMPLETE-WINDING-WINDOW.md",
+      "return": "Global character telescoping replaces unproved covariance. Actual Perron bridge produces one true eigenvalue in every admitted m, hence full-window rank Omega(sqrt(beta/N)), paid neutral/odd counts and unavoidable positive-residual rank.",
+      "status": "PROVED-DRAFT",
+      "trigger_utc": "2026-12-09 16:35:17"
+    }
+  ],
+  "failed_attempts": [
+    "HSU1977 PDF retrieval returned HTML, not read",
+    "Ginibre original retrieval returned HTML; general character covariance not claimed or used"
+  ],
+  "open": [
+    "actual growing 3D spatial slice",
+    "all target electric sectors",
+    "fixed positive physical time residual",
+    "nonperturbative dynamics",
+    "spatial extension and continuum matching"
+  ],
+  "retained_new_events": 2,
+  "review": "same-model cold reads only; no external independent audit, Lean or 4D Gibbs",
+  "scope": "Actual continuous SU2 seven-link theta complex with one original filled magnetic square and one hole; all its original actions and Gauss constraints. Not a target 4D face-deletion comparison.",
+  "shortfall": 3,
+  "status": "PROVED-DRAFT",
+  "stream": "physical_certificate43",
+  "zero_credit": [
+    "source refresh",
+    "incoming proof intake",
+    "general high-character covariance exploratory scan",
+    "native residual direct corollaries",
+    "different beta values",
+    "exact algebra checks",
+    "scalar intervals",
+    "floating spectral diagnostics",
+    "same-model reviews",
+    "fresh-directory replay",
+    "publication"
+  ]
+}

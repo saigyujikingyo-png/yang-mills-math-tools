@@ -1,0 +1,20 @@
+{
+  "byte_identical_result": true,
+  "command": [
+    "python",
+    "checks.py",
+    "--out",
+    "results.json"
+  ],
+  "copy_sha256": "921ee2f7d7fe049e18b7955b7bc77f7a1d00b0ceaf02562024374408bcdb1cca",
+  "cwd": "/workspace/scratch/fa67c1eac6a3/yang-mills-math-tools/research/convergence-airy-gccr-20261206/etd43-signed-boundary-preparation-20261209/physical_certificate/replay_hzj67il5",
+  "elapsed_seconds": 2.209329128265381,
+  "exit_code": 0,
+  "original_result_sha256": "bcfcff2880f425135c0f97ddd1b7974ccfee3f2cba26f8db2b323e12ef226694",
+  "replay_result_sha256": "bcfcff2880f425135c0f97ddd1b7974ccfee3f2cba26f8db2b323e12ef226694",
+  "scope": "same-model fresh-directory unchanged-script replay, zero new ETD credit",
+  "source_sha256": "921ee2f7d7fe049e18b7955b7bc77f7a1d00b0ceaf02562024374408bcdb1cca",
+  "status": "PASS",
+  "stderr": "",
+  "stdout": "{\"status\": \"PASS\", \"output\": \"results.json\", \"sha256\": \"bcfcff2880f425135c0f97ddd1b7974ccfee3f2cba26f8db2b323e12ef226694\", \"exact_fusion\": 121, \"exact_casimir\": 64, \"continuous_spectral_cases\": 6}\n"
+}

@@ -1,0 +1,437 @@
+{
+  "exact": {
+    "bessel_intervals": [
+      {
+        "beta": 1,
+        "c1_lower": "0.240193723870089741",
+        "c1_upper": "0.240193723870089742",
+        "q_odd_lower": "0.003328485132102250",
+        "q_odd_upper": "0.013857502512857005",
+        "series_last_k": 102,
+        "status": "EXACT-SCALAR-INTERVAL, conditional on analytic PC1 proof"
+      },
+      {
+        "beta": 2,
+        "c1_lower": "0.433127426722311758",
+        "c1_upper": "0.433127426722311759",
+        "q_odd_lower": "0.035193522791114849",
+        "q_odd_upper": "0.081254431420890486",
+        "series_last_k": 104,
+        "status": "EXACT-SCALAR-INTERVAL, conditional on analytic PC1 proof"
+      },
+      {
+        "beta": 4,
+        "c1_lower": "0.658047267359359585",
+        "c1_upper": "0.658047267359359586",
+        "q_odd_lower": "0.187511695151276914",
+        "q_odd_upper": "0.284951711605356133",
+        "series_last_k": 108,
+        "status": "EXACT-SCALAR-INTERVAL, conditional on analytic PC1 proof"
+      },
+      {
+        "beta": 8,
+        "c1_lower": "0.819249410355620542",
+        "c1_upper": "0.819249410355620543",
+        "q_odd_lower": "0.450468627088826912",
+        "q_odd_upper": "0.549855296073130006",
+        "series_last_k": 116,
+        "status": "EXACT-SCALAR-INTERVAL, conditional on analytic PC1 proof"
+      },
+      {
+        "beta": 16,
+        "c1_lower": "0.907814845880750517",
+        "c1_upper": "0.907814845880750518",
+        "q_odd_lower": "0.679186621505065915",
+        "q_odd_upper": "0.748155446660632234",
+        "series_last_k": 132,
+        "status": "EXACT-SCALAR-INTERVAL, conditional on analytic PC1 proof"
+      },
+      {
+        "beta": 32,
+        "c1_lower": "0.953503151453227170",
+        "c1_upper": "0.953503151453227171",
+        "q_odd_lower": "0.826586924684557622",
+        "q_odd_upper": "0.866894800950329891",
+        "series_last_k": 164,
+        "status": "EXACT-SCALAR-INTERVAL, conditional on analytic PC1 proof"
+      },
+      {
+        "beta": 64,
+        "c1_lower": "0.976655513396514323",
+        "c1_upper": "0.976655513396514324",
+        "q_odd_lower": "0.909841253183967411",
+        "q_odd_upper": "0.931588713424463251",
+        "series_last_k": 228,
+        "status": "EXACT-SCALAR-INTERVAL, conditional on analytic PC1 proof"
+      },
+      {
+        "beta": 128,
+        "c1_lower": "0.988304318856056644",
+        "c1_upper": "0.988304318856056645",
+        "q_odd_lower": "0.954031628519850179",
+        "q_odd_upper": "0.965321723600402305",
+        "series_last_k": 356,
+        "status": "EXACT-SCALAR-INTERVAL, conditional on analytic PC1 proof"
+      }
+    ],
+    "character_frequency_identities": 31,
+    "exact_shared_casimir_blocks": 64,
+    "fusion_identities": 121,
+    "weight_second_moments": 31
+  },
+  "limitations": [
+    "analytic claims PROVED-DRAFT",
+    "no 4D Gibbs",
+    "no Lean",
+    "no outside independent review",
+    "floating magnetic spectrum is not an interval certificate"
+  ],
+  "model": "original 7-link, one filled face + one hole SU2 theta cell",
+  "numerical": {
+    "global_character_min_slack": 0.0,
+    "global_character_samples": 500050,
+    "rank_examples": [
+      {
+        "N": 1,
+        "R": 3,
+        "beta": 64,
+        "neutral_nonvacuum_rank_lower": 1,
+        "odd_rank_lower": 2,
+        "physical_rank_lower": 4,
+        "rho": 0.5,
+        "status": "NUMERICAL-EVALUATION of analytic bound, not outward certified"
+      },
+      {
+        "N": 4,
+        "R": 1,
+        "beta": 64,
+        "neutral_nonvacuum_rank_lower": 0,
+        "odd_rank_lower": 1,
+        "physical_rank_lower": 2,
+        "rho": 0.5,
+        "status": "NUMERICAL-EVALUATION of analytic bound, not outward certified"
+      },
+      {
+        "N": 16,
+        "R": 0,
+        "beta": 64,
+        "neutral_nonvacuum_rank_lower": 0,
+        "odd_rank_lower": 0,
+        "physical_rank_lower": 1,
+        "rho": 0.5,
+        "status": "NUMERICAL-EVALUATION of analytic bound, not outward certified"
+      },
+      {
+        "N": 1,
+        "R": 7,
+        "beta": 256,
+        "neutral_nonvacuum_rank_lower": 3,
+        "odd_rank_lower": 4,
+        "physical_rank_lower": 8,
+        "rho": 0.5,
+        "status": "NUMERICAL-EVALUATION of analytic bound, not outward certified"
+      },
+      {
+        "N": 4,
+        "R": 3,
+        "beta": 256,
+        "neutral_nonvacuum_rank_lower": 1,
+        "odd_rank_lower": 2,
+        "physical_rank_lower": 4,
+        "rho": 0.5,
+        "status": "NUMERICAL-EVALUATION of analytic bound, not outward certified"
+      },
+      {
+        "N": 16,
+        "R": 1,
+        "beta": 256,
+        "neutral_nonvacuum_rank_lower": 0,
+        "odd_rank_lower": 1,
+        "physical_rank_lower": 2,
+        "rho": 0.5,
+        "status": "NUMERICAL-EVALUATION of analytic bound, not outward certified"
+      },
+      {
+        "N": 1,
+        "R": 15,
+        "beta": 1024,
+        "neutral_nonvacuum_rank_lower": 7,
+        "odd_rank_lower": 8,
+        "physical_rank_lower": 16,
+        "rho": 0.5,
+        "status": "NUMERICAL-EVALUATION of analytic bound, not outward certified"
+      },
+      {
+        "N": 4,
+        "R": 7,
+        "beta": 1024,
+        "neutral_nonvacuum_rank_lower": 3,
+        "odd_rank_lower": 4,
+        "physical_rank_lower": 8,
+        "rho": 0.5,
+        "status": "NUMERICAL-EVALUATION of analytic bound, not outward certified"
+      },
+      {
+        "N": 16,
+        "R": 3,
+        "beta": 1024,
+        "neutral_nonvacuum_rank_lower": 1,
+        "odd_rank_lower": 2,
+        "physical_rank_lower": 4,
+        "rho": 0.5,
+        "status": "NUMERICAL-EVALUATION of analytic bound, not outward certified"
+      },
+      {
+        "N": 1,
+        "R": 31,
+        "beta": 4096,
+        "neutral_nonvacuum_rank_lower": 15,
+        "odd_rank_lower": 16,
+        "physical_rank_lower": 32,
+        "rho": 0.5,
+        "status": "NUMERICAL-EVALUATION of analytic bound, not outward certified"
+      },
+      {
+        "N": 4,
+        "R": 15,
+        "beta": 4096,
+        "neutral_nonvacuum_rank_lower": 7,
+        "odd_rank_lower": 8,
+        "physical_rank_lower": 16,
+        "rho": 0.5,
+        "status": "NUMERICAL-EVALUATION of analytic bound, not outward certified"
+      },
+      {
+        "N": 16,
+        "R": 7,
+        "beta": 4096,
+        "neutral_nonvacuum_rank_lower": 3,
+        "odd_rank_lower": 4,
+        "physical_rank_lower": 8,
+        "rho": 0.5,
+        "status": "NUMERICAL-EVALUATION of analytic bound, not outward certified"
+      },
+      {
+        "N": 1,
+        "R": 63,
+        "beta": 16384,
+        "neutral_nonvacuum_rank_lower": 31,
+        "odd_rank_lower": 32,
+        "physical_rank_lower": 64,
+        "rho": 0.5,
+        "status": "NUMERICAL-EVALUATION of analytic bound, not outward certified"
+      },
+      {
+        "N": 4,
+        "R": 31,
+        "beta": 16384,
+        "neutral_nonvacuum_rank_lower": 15,
+        "odd_rank_lower": 16,
+        "physical_rank_lower": 32,
+        "rho": 0.5,
+        "status": "NUMERICAL-EVALUATION of analytic bound, not outward certified"
+      },
+      {
+        "N": 16,
+        "R": 15,
+        "beta": 16384,
+        "neutral_nonvacuum_rank_lower": 7,
+        "odd_rank_lower": 8,
+        "physical_rank_lower": 16,
+        "rho": 0.5,
+        "status": "NUMERICAL-EVALUATION of analytic bound, not outward certified"
+      }
+    ],
+    "score_identity_cases": 105,
+    "score_identity_max_abs_error": 2.812750032887834e-13,
+    "spectrum": [
+      {
+        "R": 22,
+        "all_m_ge5_relative_bound_evaluated_float": 1.0180942589115214e-09,
+        "analytic_omitted_n_absolute_bounds_evaluated_float": [
+          1.1728573543703277e-72,
+          9.529985746717079e-74,
+          2.8059458675865463e-75,
+          3.804432936640684e-77,
+          2.7645206075788834e-79
+        ],
+        "beta": 2,
+        "beta_times_odd_gap": 1.9276714090382148,
+        "lambda0_diagnostic": 0.22109625150969114,
+        "quadrature_nodes": 120,
+        "retained_block_dimensions": [
+          23,
+          45,
+          66,
+          86,
+          105
+        ],
+        "square_nonvacuum_ratio": 0.0219118909410548,
+        "status": "NUMERICAL-DIAGNOSTIC, continuous Haar; no interval spectrum claim",
+        "winding_block_top_ratios": [
+          1.0,
+          0.036164295480892575,
+          0.00034012509185146457,
+          1.1433145667907123e-06,
+          1.6803618633201874e-09
+        ]
+      },
+      {
+        "R": 24,
+        "all_m_ge5_relative_bound_evaluated_float": 3.964701772322218e-06,
+        "analytic_omitted_n_absolute_bounds_evaluated_float": [
+          7.72177440891567e-60,
+          2.2003328344509577e-60,
+          3.0875595708232737e-61,
+          2.3598395451288616e-62,
+          1.0680752768767042e-63
+        ],
+        "beta": 4,
+        "beta_times_odd_gap": 3.2012565550873493,
+        "lambda0_diagnostic": 0.1212308973935265,
+        "quadrature_nodes": 120,
+        "retained_block_dimensions": [
+          25,
+          49,
+          72,
+          94,
+          115
+        ],
+        "square_nonvacuum_ratio": 0.0391168691220596,
+        "status": "NUMERICAL-DIAGNOSTIC, continuous Haar; no interval spectrum claim",
+        "winding_block_top_ratios": [
+          1.0,
+          0.19968586122816273,
+          0.01591806478912775,
+          0.0005740549261798233,
+          1.0404297885463433e-05
+        ]
+      },
+      {
+        "R": 30,
+        "all_m_ge5_relative_bound_evaluated_float": 0.0012980162083781467,
+        "analytic_omitted_n_absolute_bounds_evaluated_float": [
+          2.2843115490296985e-56,
+          1.2560408031149944e-56,
+          4.7004545947947455e-57,
+          1.2188193084128816e-57,
+          2.2357976323662263e-58
+        ],
+        "beta": 8,
+        "beta_times_odd_gap": 4.239145656471587,
+        "lambda0_diagnostic": 0.09101819104552736,
+        "quadrature_nodes": 120,
+        "retained_block_dimensions": [
+          31,
+          61,
+          90,
+          118,
+          145
+        ],
+        "square_nonvacuum_ratio": 0.03340609186110436,
+        "status": "NUMERICAL-DIAGNOSTIC, continuous Haar; no interval spectrum claim",
+        "winding_block_top_ratios": [
+          1.0,
+          0.4701067929410516,
+          0.13574930778907165,
+          0.024577719202944964,
+          0.0028581177268117083
+        ]
+      },
+      {
+        "R": 38,
+        "all_m_ge5_relative_bound_evaluated_float": 0.035245396327745405,
+        "analytic_omitted_n_absolute_bounds_evaluated_float": [
+          6.643805977397046e-52,
+          4.970599628546066e-52,
+          3.0692583023612202e-52,
+          1.5675411216445064e-52,
+          6.640635779893735e-53
+        ],
+        "beta": 16,
+        "beta_times_odd_gap": 4.883890266138522,
+        "lambda0_diagnostic": 0.08011048595751513,
+        "quadrature_nodes": 120,
+        "retained_block_dimensions": [
+          39,
+          77,
+          114,
+          150,
+          185
+        ],
+        "square_nonvacuum_ratio": 0.031188398816578908,
+        "status": "NUMERICAL-DIAGNOSTIC, continuous Haar; no interval spectrum claim",
+        "winding_block_top_ratios": [
+          1.0,
+          0.6947568583663424,
+          0.37925869581081506,
+          0.1630606240324984,
+          0.05539529326220973
+        ]
+      },
+      {
+        "R": 48,
+        "all_m_ge5_relative_bound_evaluated_float": 0.18979909803058173,
+        "analytic_omitted_n_absolute_bounds_evaluated_float": [
+          1.604657257190612e-45,
+          1.3910690335657573e-45,
+          1.096559267622424e-45,
+          7.862143338742344e-46,
+          5.128914905475242e-46
+        ],
+        "beta": 32,
+        "beta_times_odd_gap": 5.241838631679681,
+        "lambda0_diagnostic": 0.07538596069982303,
+        "quadrature_nodes": 120,
+        "retained_block_dimensions": [
+          49,
+          97,
+          144,
+          190,
+          235
+        ],
+        "square_nonvacuum_ratio": 0.030265728179056744,
+        "status": "NUMERICAL-DIAGNOSTIC, continuous Haar; no interval spectrum claim",
+        "winding_block_top_ratios": [
+          1.0,
+          0.83619254276001,
+          0.6207229884634431,
+          0.40916211361835125,
+          0.23958884642658468
+        ]
+      },
+      {
+        "R": 64,
+        "all_m_ge5_relative_bound_evaluated_float": 0.4377153377729394,
+        "analytic_omitted_n_absolute_bounds_evaluated_float": [
+          3.1100589648378786e-42,
+          2.897295829727539e-42,
+          2.5745928119730738e-42,
+          2.1823718755740145e-42,
+          1.7647029442492576e-42
+        ],
+        "beta": 64,
+        "beta_times_odd_gap": 5.430198571214568,
+        "lambda0_diagnostic": 0.07317925144087241,
+        "quadrature_nodes": 152,
+        "retained_block_dimensions": [
+          65,
+          129,
+          192,
+          254,
+          315
+        ],
+        "square_nonvacuum_ratio": 0.02984078280912668,
+        "status": "NUMERICAL-DIAGNOSTIC, continuous Haar; no interval spectrum claim",
+        "winding_block_top_ratios": [
+          1.0,
+          0.9151531473247724,
+          0.7894532000244138,
+          0.6419663835524998,
+          0.49212072783461
+        ]
+      }
+    ]
+  },
+  "status": "PASS"
+}

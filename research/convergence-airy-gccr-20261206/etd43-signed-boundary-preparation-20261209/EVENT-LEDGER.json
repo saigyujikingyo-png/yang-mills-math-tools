@@ -1,0 +1,189 @@
+{
+  "id": "ETD43-POSITIVE-BRIDGE-SIGNED-DYNAMICS",
+  "short_id": "ETD43-PBSD",
+  "date": "2026-12-09",
+  "status": "PROVED-DRAFT",
+  "initial_live_baseline": "09b434494a4fb1aa8c26fca410f9e54113dd3ead",
+  "prepublication_live_head": "66aee05806622036bd6eec2b56ee8e5b82d9145d",
+  "executed_source_return_processes": 7,
+  "retained_new_events": 7,
+  "user_required_minimum": 20,
+  "quota_met": false,
+  "shortfall": 13,
+  "chain_counts": {
+    "PK": 1,
+    "BP": 1,
+    "SL": 3,
+    "PC": 2
+  },
+  "events": [
+    {
+      "id": "PK43-1",
+      "status": "PROVED-DRAFT",
+      "trigger_utc": "2026-12-09 16:32:40 UTC",
+      "obstacle": "Actual fractional Wilson convolution need not inherit pointwise positivity from positive Fourier eigenvalues; G-coordinate common source law was unpaid.",
+      "primary_proofs": [
+        "Hartman1976 Theorem1.0, finite-endpoint Green/principal/convolution-array proofs printed267-277, Appendix3 and entire published erratum725"
+      ],
+      "reading_record": "root/SOURCES.json",
+      "trigger_record": "root/TRIGGERS.md",
+      "return": "All positive fractional original SU2 Wilson kinetic powers are exact positive heat subordinations, preserving complete Gauss and magnetic couplings; genuine A/G true-Perron joint law and complete-source conditional variance.",
+      "proof": "root/PK43-1-POSITIVE-FRACTIONAL-WILSON-BRIDGE.md",
+      "new_count": 1,
+      "scope": "Each finite original slice; no uniform variance gap, no unknown-Perron sampler, no charged-projector positivity."
+    },
+    {
+      "id": "BP43-1",
+      "status": "PROVED-DRAFT",
+      "trigger_utc": "2026-12-09 16:28:31",
+      "obstacle": "Fixed-cell heat/Gaussian cold fidelity convergence has no simultaneous beta/volume budget; finite-beta non-Gaussian error may accumulate on the original connected graph.",
+      "original_proofs": [
+        "Chinta et al. 2025 Section3, complete original Fourier local-limit proof",
+        "Kloeckner 1703.09425v2 introduction and Sections4.1–4.4 complete isolated-eigendata proofs"
+      ],
+      "returned_result": "All fixed-order explicit full-character vacuum trials have log fidelity and log true Rayleigh losses C_k M/beta^(2k+2), D_k M/beta^(2k+2) with positive coefficients and M-uniform fixed-k remainder on the original Gauss-correlated Wilson cactus; fixed orders fail beta=kappa logM despite true q<=1/4. Explicit quartic correction supplies limited constructive simultaneous repair.",
+      "files": [
+        "boundary_prepare/REPORT.md",
+        "boundary_prepare/checks.py",
+        "boundary_prepare/results.json"
+      ],
+      "new_count": 1,
+      "lane_ledger": "boundary_prepare/EVENT-LEDGER.json",
+      "proof": "boundary_prepare/REPORT.md"
+    },
+    {
+      "id": "SL1",
+      "trigger_utc": "2026-12-09 16:28:13",
+      "lookup_after_trigger": true,
+      "read_completed_by_utc": "2026-12-09 16:30:57",
+      "return_written_utc": "2026-12-09 16:32:09",
+      "retained": 1,
+      "obstacle": "SV2 chiral source family does not cover complete actual spectral window",
+      "sources": [
+        "Cohen-Migliorati1608.00512v1 fullSection3 and tensor projector derivation",
+        "Novak-Sloan-Wozniakowski author PDF Section3 andSection4 proof"
+      ],
+      "return": "Actual complete physical-window diagonal and EX3 conditional variance bound on exact filled-cactus Wilson graph",
+      "card": "signed_loss/SL1-COMPLETE-WINDOW-VARIANCE.md",
+      "scope": "full source window; fixed-depth calibration graph; inherited gap; no target crossing faces or winding sectors",
+      "lane_ledger": "signed_loss/EVENT-LEDGER.json",
+      "new_count": 1,
+      "proof": "signed_loss/SL1-COMPLETE-WINDOW-VARIANCE.md"
+    },
+    {
+      "id": "SL2",
+      "trigger_utc": "2026-12-09 16:32:30",
+      "lookup_after_trigger": true,
+      "read_completed_by_utc": "2026-12-09 16:35:03; closing proof lines refreshed before16:39:31",
+      "return_written_utc": "2026-12-09 16:35:03",
+      "retained": 1,
+      "obstacle": "Local actual relative-frame nondegeneracy has no source-weighted signed-loss comparison",
+      "sources": [
+        "Rudelson-Vershynin1402.4492v2 Lemma6.1 and Corollary6.3 fullproofs"
+      ],
+      "return": "All-original-face planar Wilson soft physical eigenmode with high source-weighted four-anchor frame occupation after arbitrary alignment",
+      "card": "signed_loss/SL2-GOOD-RELATIVE-FRAME-SOFT-SOURCE.md",
+      "scope": "fixedL cold first then growingL; actual finite-beta diagonal sequences; not beta~logL or target4D",
+      "lane_ledger": "signed_loss/EVENT-LEDGER.json",
+      "new_count": 1,
+      "proof": "signed_loss/SL2-GOOD-RELATIVE-FRAME-SOFT-SOURCE.md"
+    },
+    {
+      "id": "SL3",
+      "trigger_utc": "2026-12-09 16:37:02",
+      "lookup_after_trigger": true,
+      "download_completed_by_utc": "2026-12-09 16:38:01",
+      "read_and_return_completed_by_utc": "2026-12-09 16:39:31",
+      "retained": 1,
+      "obstacle": "Local frame may omit collective information; test proposed repair using every original face",
+      "sources": [
+        "Hsu-Kakade-Zhang1110.2842v1 fullTheorem1/Lemma1 proofs and AppendixA.2"
+      ],
+      "return": "Extensive all-face relative frame concentrates at fixed thermal threshold under same actual soft source law, while complete signed loss vanishes",
+      "card": "signed_loss/SL3-ALL-FACE-FRAME-CONCENTRATION.md",
+      "scope": "same ordered-cold actual planar law; all correlations retained; no independent faces",
+      "novelty_check": "Root read full cards and agreed full-face fixed-threshold result does not follow from four-anchor bound divided byM",
+      "zero_extra": [
+        "second-moment version",
+        "exponential-tail version",
+        "numericalsizes"
+      ],
+      "lane_ledger": "signed_loss/EVENT-LEDGER.json",
+      "new_count": 1,
+      "proof": "signed_loss/SL3-ALL-FACE-FRAME-CONCENTRATION.md"
+    },
+    {
+      "id": "PC1-MAGNETIC-HOLE-SECTOR",
+      "new_credit": 1,
+      "obstacle": "Filled two-face theta has no winding sector; an independent rotor repeats an earlier control. Need full true-Perron spectrum of an actually shared-edge magnetic cell with a hole.",
+      "primary_proofs": [
+        {
+          "read_by_utc": "2026-12-09 16:31:50",
+          "read_scope": "Appendix 8 through Proposition 8.8 complete proofs, printed pp33-40",
+          "sha256": "aa9586272295dcefbfa8e2b4041e838f3ef8fcf7e7abc1b4d97ed4d2b93a6add",
+          "source": "Garofalo arXiv:1810.09756v1"
+        },
+        {
+          "read_by_utc": "2026-12-09 16:31:50",
+          "read_scope": "Theorems 2.11 and 2.13 complete statements/proofs, Appendix C.1 with explicit delegated-proof limitation",
+          "sha256": "d2ac6afb973cdfaf79a838d0df977b4856360603d56c738ede695a995c58e643",
+          "source": "Guneysu arXiv:1109.0151v3"
+        }
+      ],
+      "proof": "physical_certificate/REPORT.md",
+      "return": "Exact Omega(U,V)=phi(U), all m block norm <=c_m^3 lambda0, actual center-odd c1^4<qodd<=c1^3 for every beta>0. All Gauss and representation tails retained.",
+      "status": "PROVED-DRAFT",
+      "trigger_utc": "2026-12-09 16:30:30",
+      "lane_ledger": "physical_certificate/EVENTS.json",
+      "new_count": 1
+    },
+    {
+      "id": "PC2-COMPLETE-WINDING-WINDOW",
+      "new_credit": 1,
+      "obstacle": "One fundamental odd trial does not count the whole actual low spectral population. General character covariance was unproved and cannot be assumed.",
+      "primary_proofs": [
+        {
+          "read_by_utc": "2026-12-09 16:37:16",
+          "read_scope": "Section3 Theorem1 entire proof, printed pp2137-2138",
+          "sha256": "445c5081f64a079096cac6805ff07e447c5c875fc5f2ce70d07b50d23fcb8489",
+          "source": "Diaconis-Saloff-Coste 1993 author PDF",
+          "url": "https://pi.math.cornell.edu/~lsc/papers/comp-fg.pdf"
+        }
+      ],
+      "proof": "physical_certificate/PC2-COMPLETE-WINDING-WINDOW.md",
+      "return": "Global character telescoping replaces unproved covariance. Actual Perron bridge produces one true eigenvalue in every admitted m, hence full-window rank Omega(sqrt(beta/N)), paid neutral/odd counts and unavoidable positive-residual rank.",
+      "status": "PROVED-DRAFT",
+      "trigger_utc": "2026-12-09 16:35:17",
+      "lane_ledger": "physical_certificate/EVENTS.json",
+      "new_count": 1
+    }
+  ],
+  "zero_count": [
+    "standard conditional variance after actual fractional-kernel positivity",
+    "quartic preparation repair and long-time deductions in the same BP event",
+    "direct residual/rank corollaries",
+    "inherited cactus contraction and logarithmic filtering",
+    "all numerical parameter cases and exact controls",
+    "public-laboratory refresh and SciSpace discovery by themselves",
+    "same-model reviews, repairs, manifest validation, frozen replays and publication",
+    "late separately authored PCVC single grouped return, preserved but not pooled"
+  ],
+  "late_companion": {
+    "commit": "66aee05806622036bd6eec2b56ee8e5b82d9145d",
+    "path": "research/convergence-airy-gccr-20261206/ETD43-PHYSICAL-CONDITIONAL-VARIANCE-AND-COLLECTIVE-OBSTRUCTION.md",
+    "author_count": "one grouped primary-source return with linked deductions",
+    "added_to_this_round": 0,
+    "root_read_complete": true,
+    "repository_byte_replay": false
+  },
+  "verification": {
+    "frozen_core_programs": 4,
+    "byte_identical_results": true,
+    "same_model_internal_review": true,
+    "external_independent_review": false,
+    "lean": false,
+    "target4d_gibbs": false,
+    "target4d_full_spectral_interval": false
+  },
+  "physical_mass_gap": "OPEN"
+}

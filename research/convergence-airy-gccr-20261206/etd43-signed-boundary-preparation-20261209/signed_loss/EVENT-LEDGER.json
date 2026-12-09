@@ -1,0 +1,77 @@
+{
+  "round": "ETD43-SIGNED-LOSS",
+  "status": "PROVED-DRAFT",
+  "base": "09b434494a4fb1aa8c26fca410f9e54113dd3ead",
+  "executed_source_return_processes": 3,
+  "retained_new": 3,
+  "lane_target": 5,
+  "lane_shortfall": 2,
+  "overall_quota_owner": "root; do not add this5 target to the user20 quota",
+  "counts_exclude": [
+    "checks",
+    "parameter cases",
+    "direct corollaries",
+    "same-team review",
+    "intake",
+    "source refresh",
+    "publishing"
+  ],
+  "events": [
+    {
+      "id": "SL1",
+      "trigger_utc": "2026-12-09 16:28:13",
+      "lookup_after_trigger": true,
+      "read_completed_by_utc": "2026-12-09 16:30:57",
+      "return_written_utc": "2026-12-09 16:32:09",
+      "retained": 1,
+      "obstacle": "SV2 chiral source family does not cover complete actual spectral window",
+      "sources": [
+        "Cohen-Migliorati1608.00512v1 fullSection3 and tensor projector derivation",
+        "Novak-Sloan-Wozniakowski author PDF Section3 andSection4 proof"
+      ],
+      "return": "Actual complete physical-window diagonal and EX3 conditional variance bound on exact filled-cactus Wilson graph",
+      "card": "SL1-COMPLETE-WINDOW-VARIANCE.md",
+      "scope": "full source window; fixed-depth calibration graph; inherited gap; no target crossing faces or winding sectors"
+    },
+    {
+      "id": "SL2",
+      "trigger_utc": "2026-12-09 16:32:30",
+      "lookup_after_trigger": true,
+      "read_completed_by_utc": "2026-12-09 16:35:03; closing proof lines refreshed before16:39:31",
+      "return_written_utc": "2026-12-09 16:35:03",
+      "retained": 1,
+      "obstacle": "Local actual relative-frame nondegeneracy has no source-weighted signed-loss comparison",
+      "sources": [
+        "Rudelson-Vershynin1402.4492v2 Lemma6.1 and Corollary6.3 fullproofs"
+      ],
+      "return": "All-original-face planar Wilson soft physical eigenmode with high source-weighted four-anchor frame occupation after arbitrary alignment",
+      "card": "SL2-GOOD-RELATIVE-FRAME-SOFT-SOURCE.md",
+      "scope": "fixedL cold first then growingL; actual finite-beta diagonal sequences; not beta~logL or target4D"
+    },
+    {
+      "id": "SL3",
+      "trigger_utc": "2026-12-09 16:37:02",
+      "lookup_after_trigger": true,
+      "download_completed_by_utc": "2026-12-09 16:38:01",
+      "read_and_return_completed_by_utc": "2026-12-09 16:39:31",
+      "retained": 1,
+      "obstacle": "Local frame may omit collective information; test proposed repair using every original face",
+      "sources": [
+        "Hsu-Kakade-Zhang1110.2842v1 fullTheorem1/Lemma1 proofs and AppendixA.2"
+      ],
+      "return": "Extensive all-face relative frame concentrates at fixed thermal threshold under same actual soft source law, while complete signed loss vanishes",
+      "card": "SL3-ALL-FACE-FRAME-CONCENTRATION.md",
+      "scope": "same ordered-cold actual planar law; all correlations retained; no independent faces",
+      "novelty_check": "Root read full cards and agreed full-face fixed-threshold result does not follow from four-anchor bound divided byM",
+      "zero_extra": [
+        "second-moment version",
+        "exponential-tail version",
+        "numericalsizes"
+      ]
+    }
+  ],
+  "open_gate": "P1-ACTUAL-RELATIVE-FRAME-SIGNED-LOSS remains OPEN",
+  "external_review": false,
+  "lean": false,
+  "target_4D_Gibbs": false
+}

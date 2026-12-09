@@ -1,0 +1,326 @@
+{
+  "SL1_exact_spectral_algebra": {
+    "cases": 18,
+    "cases_data": [
+      {
+        "M": 1,
+        "complete_diagonal": 2,
+        "d": 1,
+        "theta": "1/4",
+        "upper": "20/1"
+      },
+      {
+        "M": 1,
+        "complete_diagonal": 3,
+        "d": 1,
+        "theta": "1/16",
+        "upper": "320/1"
+      },
+      {
+        "M": 1,
+        "complete_diagonal": 3,
+        "d": 1,
+        "theta": "1/64",
+        "upper": "5120/1"
+      },
+      {
+        "M": 2,
+        "complete_diagonal": 5,
+        "d": 2,
+        "theta": "1/4",
+        "upper": "65/1"
+      },
+      {
+        "M": 2,
+        "complete_diagonal": 12,
+        "d": 2,
+        "theta": "1/16",
+        "upper": "1040/1"
+      },
+      {
+        "M": 2,
+        "complete_diagonal": 15,
+        "d": 2,
+        "theta": "1/64",
+        "upper": "16640/1"
+      },
+      {
+        "M": 3,
+        "complete_diagonal": 9,
+        "d": 2,
+        "theta": "1/4",
+        "upper": "135/1"
+      },
+      {
+        "M": 3,
+        "complete_diagonal": 38,
+        "d": 3,
+        "theta": "1/16",
+        "upper": "2660/1"
+      },
+      {
+        "M": 3,
+        "complete_diagonal": 60,
+        "d": 3,
+        "theta": "1/64",
+        "upper": "42560/1"
+      },
+      {
+        "M": 4,
+        "complete_diagonal": 14,
+        "d": 2,
+        "theta": "1/4",
+        "upper": "230/1"
+      },
+      {
+        "M": 4,
+        "complete_diagonal": 97,
+        "d": 4,
+        "theta": "1/16",
+        "upper": "6305/1"
+      },
+      {
+        "M": 4,
+        "complete_diagonal": 208,
+        "d": 4,
+        "theta": "1/64",
+        "upper": "100880/1"
+      },
+      {
+        "M": 5,
+        "complete_diagonal": 20,
+        "d": 2,
+        "theta": "1/4",
+        "upper": "350/1"
+      },
+      {
+        "M": 5,
+        "complete_diagonal": 210,
+        "d": 4,
+        "theta": "1/16",
+        "upper": "13725/1"
+      },
+      {
+        "M": 5,
+        "complete_diagonal": 621,
+        "d": 5,
+        "theta": "1/64",
+        "upper": "232100/1"
+      },
+      {
+        "M": 6,
+        "complete_diagonal": 27,
+        "d": 2,
+        "theta": "1/4",
+        "upper": "495/1"
+      },
+      {
+        "M": 6,
+        "complete_diagonal": 403,
+        "d": 4,
+        "theta": "1/16",
+        "upper": "27295/1"
+      },
+      {
+        "M": 6,
+        "complete_diagonal": 1621,
+        "d": 6,
+        "theta": "1/64",
+        "upper": "527345/1"
+      }
+    ],
+    "physical_scope": "finite commuting-operator algebra, not a Wilson model",
+    "vectors_checked": 16380
+  },
+  "SL2_exact_smallball_constant_accept": {
+    "B_upper": "84537841287168000000000001/1000000000000000000000000000000000000000000000000",
+    "delta": "1/1000000000000000000000000",
+    "positive_squared_margin": "95462158712831999999999999/200000000000000000000000000000000000000000000000",
+    "scope": "exact check of analytic Gaussian bound constants, no finite-beta Wilson rate",
+    "source_bad_bound": "3/100000000000"
+  },
+  "all_mode_planar_analytic_diagnostics": [
+    {
+      "L": 3,
+      "M": 9,
+      "N": 1,
+      "all_face_source_bad_upper": 1.0,
+      "c_L": 0.684590550676,
+      "local_covariance_min": 0.671070299903,
+      "loss_upper": 4.44288293816,
+      "physical_first_ratio_cold": 0.126058642682,
+      "total_signed_loss_cold": 0.984109218605,
+      "trace_square_over_M2": 0.0529953917051
+    },
+    {
+      "L": 4,
+      "M": 16,
+      "N": 2,
+      "all_face_source_bad_upper": 1.0,
+      "c_L": 0.680689052607,
+      "local_covariance_min": 0.654289617221,
+      "loss_upper": 7.10861270105,
+      "physical_first_ratio_cold": 0.183283214175,
+      "total_signed_loss_cold": 0.998871528048,
+      "trace_square_over_M2": 0.0296041669885
+    },
+    {
+      "L": 8,
+      "M": 64,
+      "N": 2,
+      "all_face_source_bad_upper": 1.0,
+      "c_L": 0.674180786247,
+      "local_covariance_min": 0.65198635721,
+      "loss_upper": 3.94922927836,
+      "physical_first_ratio_cold": 0.378065510653,
+      "total_signed_loss_cold": 0.979570005903,
+      "trace_square_over_M2": 0.00732201929247
+    },
+    {
+      "L": 16,
+      "M": 256,
+      "N": 4,
+      "all_face_source_bad_upper": 1.0,
+      "c_L": 0.670569272284,
+      "local_covariance_min": 0.651966990391,
+      "loss_upper": 4.18153688297,
+      "physical_first_ratio_cold": 0.594236017874,
+      "total_signed_loss_cold": 0.984452098736,
+      "trace_square_over_M2": 0.00182041782916
+    },
+    {
+      "L": 32,
+      "M": 1024,
+      "N": 5,
+      "all_face_source_bad_upper": 1.0,
+      "c_L": 0.66865739207,
+      "local_covariance_min": 0.651966806369,
+      "loss_upper": 2.69265632616,
+      "physical_first_ratio_cold": 0.764172872137,
+      "total_signed_loss_cold": 0.9320927469,
+      "trace_square_over_M2": 0.000453830510271
+    },
+    {
+      "L": 64,
+      "M": 4096,
+      "N": 8,
+      "all_face_source_bad_upper": 1.0,
+      "c_L": 0.667672306631,
+      "local_covariance_min": 0.651966804702,
+      "loss_upper": 2.18726544648,
+      "physical_first_ratio_cold": 0.872263087332,
+      "total_signed_loss_cold": 0.887705132162,
+      "trace_square_over_M2": 0.000113297567142
+    },
+    {
+      "L": 128,
+      "M": 16384,
+      "N": 11,
+      "all_face_source_bad_upper": 0.554632479666,
+      "c_L": 0.667172111569,
+      "local_covariance_min": 0.651966804688,
+      "loss_upper": 1.5154019324,
+      "physical_first_ratio_cold": 0.933441672921,
+      "total_signed_loss_cold": 0.780255462841,
+      "trace_square_over_M2": 2.83043331669e-05
+    },
+    {
+      "L": 256,
+      "M": 65536,
+      "N": 16,
+      "all_face_source_bad_upper": 0.00636495584422,
+      "c_L": 0.666920052489,
+      "local_covariance_min": 0.651966804688,
+      "loss_upper": 1.10639886398,
+      "physical_first_ratio_cold": 0.966016543914,
+      "total_signed_loss_cold": 0.669245277776,
+      "trace_square_over_M2": 7.07357277278e-06
+    },
+    {
+      "L": 512,
+      "M": 262144,
+      "N": 22,
+      "all_face_source_bad_upper": 2.40285646803e-13,
+      "c_L": 0.666793526326,
+      "local_covariance_min": 0.651966804688,
+      "loss_upper": 0.762131966,
+      "physical_first_ratio_cold": 0.982828048027,
+      "total_signed_loss_cold": 0.533327892535,
+      "trace_square_over_M2": 1.76807917885e-06
+    }
+  ],
+  "continuous_cold_Gaussian_diagnostics": {
+    "data": [
+      {
+        "L": 8,
+        "analytic_eta_squared_upper": 2.625,
+        "draws": 64,
+        "eta_squared_empirical": 0.881640623979,
+        "source_bad_using_proved_pointwise_lower_empirical": 0.357676259514,
+        "source_norm_empirical": 1.05918711388
+      },
+      {
+        "L": 16,
+        "analytic_eta_squared_upper": 0.65625,
+        "draws": 64,
+        "eta_squared_empirical": 0.21997579866,
+        "source_bad_using_proved_pointwise_lower_empirical": 0.0,
+        "source_norm_empirical": 0.753456423972
+      },
+      {
+        "L": 32,
+        "analytic_eta_squared_upper": 0.1640625,
+        "draws": 64,
+        "eta_squared_empirical": 0.0553640187031,
+        "source_bad_using_proved_pointwise_lower_empirical": 0.0,
+        "source_norm_empirical": 1.00481176317
+      },
+      {
+        "L": 64,
+        "analytic_eta_squared_upper": 0.041015625,
+        "draws": 64,
+        "eta_squared_empirical": 0.0143397660288,
+        "source_bad_using_proved_pointwise_lower_empirical": 0.0,
+        "source_norm_empirical": 0.568783728399
+      },
+      {
+        "L": 128,
+        "analytic_eta_squared_upper": 0.01025390625,
+        "draws": 64,
+        "eta_squared_empirical": 0.00322441344616,
+        "source_bad_using_proved_pointwise_lower_empirical": 0.0,
+        "source_norm_empirical": 1.1796224933
+      }
+    ],
+    "pointwise_matrix_checks": 2560,
+    "scope": "finite draws from the explicit cold Gaussian; not actual Wilson Gibbs samples; no confidence claim"
+  },
+  "continuous_source_quadrature": {
+    "J_fourth": 5.0,
+    "fourth": 7.0,
+    "max_absolute_error": 5.95079541199e-14,
+    "mean": -4.86002227488e-16,
+    "one_copy_nodes": 125,
+    "second": 1.0,
+    "two_copy_nodes": 15625
+  },
+  "exact_source_and_concentration_constants": {
+    "J_fourth": "5/1",
+    "eta_second_constant": 168,
+    "eta_squared_below_m_squared": "16997/786432",
+    "eta_threshold": "195/512",
+    "f_fourth": "7/1",
+    "f_second": "1/1",
+    "source_weighted_squared_constant": 5040,
+    "unweighted_chebyshev_constant": 1008
+  },
+  "scope": "exact algebra plus continuous cold-Gaussian diagnostics; no 4D Wilson Gibbs or target spectrum",
+  "script_sha256": "6b19e19e91a0c21325ed239ce3026bacddd53933d6f4ae208636347798f0e41c",
+  "seed": 430912,
+  "status": "PASS",
+  "versions": {
+    "numpy": "2.3.5",
+    "python": "3.12.16",
+    "scipy": "1.17.0"
+  }
+}

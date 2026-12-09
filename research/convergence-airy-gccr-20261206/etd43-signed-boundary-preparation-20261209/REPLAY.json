@@ -1,0 +1,89 @@
+{
+  "scope": "Root same-model byte-frozen replay; not external audit or interval spectral upgrade",
+  "python": "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+  "programs": [
+    {
+      "name": "positive_bridge",
+      "command": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+        "check_positive_bridge.py"
+      ],
+      "fresh_directory": "/workspace/scratch/fa67c1eac6a3/etd43_positive_bridge_4of7z7s_",
+      "source": "root/check_positive_bridge.py",
+      "source_sha256_before": "d0c8b19377d8425402980668eb11f5286023b404e4d57b1b56848685c2f3dd4e",
+      "copied_sha256": "d0c8b19377d8425402980668eb11f5286023b404e4d57b1b56848685c2f3dd4e",
+      "source_sha256_after": "d0c8b19377d8425402980668eb11f5286023b404e4d57b1b56848685c2f3dd4e",
+      "exit_code": 0,
+      "stderr_empty": true,
+      "elapsed_seconds": 14.23062556800005,
+      "expected_output": "root/CHECKS.json",
+      "expected_sha256": "74a8b27da667a6f2c6ecc732c02c95ba850f9b22db74741ac56f5a2f3143a293",
+      "actual_sha256": "74a8b27da667a6f2c6ecc732c02c95ba850f9b22db74741ac56f5a2f3143a293",
+      "byte_identical_result": true,
+      "passed": true
+    },
+    {
+      "name": "boundary_prepare",
+      "command": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+        "checks.py"
+      ],
+      "fresh_directory": "/workspace/scratch/fa67c1eac6a3/etd43_boundary_prepare_lf9sr8zc",
+      "source": "boundary_prepare/checks.py",
+      "source_sha256_before": "f0d7fb7821e036485bdc140d36eb4854e00c851617a7d78cb3fbb214dbeed3a8",
+      "copied_sha256": "f0d7fb7821e036485bdc140d36eb4854e00c851617a7d78cb3fbb214dbeed3a8",
+      "source_sha256_after": "f0d7fb7821e036485bdc140d36eb4854e00c851617a7d78cb3fbb214dbeed3a8",
+      "exit_code": 0,
+      "stderr_empty": true,
+      "elapsed_seconds": 4.887000041999954,
+      "expected_output": "boundary_prepare/results.json",
+      "expected_sha256": "afa1b6369ed574042c93eee2e8f852de4492c929982e223b8bb0107820514528",
+      "actual_sha256": "afa1b6369ed574042c93eee2e8f852de4492c929982e223b8bb0107820514528",
+      "byte_identical_result": true,
+      "passed": true
+    },
+    {
+      "name": "signed_loss",
+      "command": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+        "check_signed_loss.py"
+      ],
+      "fresh_directory": "/workspace/scratch/fa67c1eac6a3/etd43_signed_loss_0mg_utu7",
+      "source": "signed_loss/check_signed_loss.py",
+      "source_sha256_before": "6b19e19e91a0c21325ed239ce3026bacddd53933d6f4ae208636347798f0e41c",
+      "copied_sha256": "6b19e19e91a0c21325ed239ce3026bacddd53933d6f4ae208636347798f0e41c",
+      "source_sha256_after": "6b19e19e91a0c21325ed239ce3026bacddd53933d6f4ae208636347798f0e41c",
+      "exit_code": 0,
+      "stderr_empty": true,
+      "elapsed_seconds": 1.1666688460002206,
+      "expected_output": "signed_loss/RESULTS.json",
+      "expected_sha256": "71840895601b601f17d7c2f8c221fad95882f5fd4624560772c68533d2e1a9ed",
+      "actual_sha256": "71840895601b601f17d7c2f8c221fad95882f5fd4624560772c68533d2e1a9ed",
+      "byte_identical_result": true,
+      "passed": true
+    },
+    {
+      "name": "physical_certificate",
+      "command": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+        "checks.py",
+        "--out",
+        "results.json"
+      ],
+      "fresh_directory": "/workspace/scratch/fa67c1eac6a3/etd43_physical_certificate_5w2kpudy",
+      "source": "physical_certificate/checks.py",
+      "source_sha256_before": "921ee2f7d7fe049e18b7955b7bc77f7a1d00b0ceaf02562024374408bcdb1cca",
+      "copied_sha256": "921ee2f7d7fe049e18b7955b7bc77f7a1d00b0ceaf02562024374408bcdb1cca",
+      "source_sha256_after": "921ee2f7d7fe049e18b7955b7bc77f7a1d00b0ceaf02562024374408bcdb1cca",
+      "exit_code": 0,
+      "stderr_empty": true,
+      "elapsed_seconds": 3.687854023,
+      "expected_output": "physical_certificate/results.json",
+      "expected_sha256": "bcfcff2880f425135c0f97ddd1b7974ccfee3f2cba26f8db2b323e12ef226694",
+      "actual_sha256": "bcfcff2880f425135c0f97ddd1b7974ccfee3f2cba26f8db2b323e12ef226694",
+      "byte_identical_result": true,
+      "passed": true
+    }
+  ],
+  "all_passed": true
+}

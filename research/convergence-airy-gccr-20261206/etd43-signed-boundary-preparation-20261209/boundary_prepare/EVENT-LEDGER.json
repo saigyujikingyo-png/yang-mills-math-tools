@@ -1,0 +1,63 @@
+{
+  "date": "2026-12-09",
+  "baseline": "09b434494a4fb1aa8c26fca410f9e54113dd3ead",
+  "subtask": "boundary_prepare43",
+  "target": 5,
+  "retained_new_returns": 1,
+  "shortfall": 4,
+  "events": [
+    {
+      "id": "BP43-1",
+      "status": "PROVED-DRAFT",
+      "trigger_utc": "2026-12-09 16:28:31",
+      "obstacle": "Fixed-cell heat/Gaussian cold fidelity convergence has no simultaneous beta/volume budget; finite-beta non-Gaussian error may accumulate on the original connected graph.",
+      "original_proofs": [
+        "Chinta et al. 2025 Section3, complete original Fourier local-limit proof",
+        "Kloeckner 1703.09425v2 introduction and Sections4.1–4.4 complete isolated-eigendata proofs"
+      ],
+      "returned_result": "All fixed-order explicit full-character vacuum trials have log fidelity and log true Rayleigh losses C_k M/beta^(2k+2), D_k M/beta^(2k+2) with positive coefficients and M-uniform fixed-k remainder on the original Gauss-correlated Wilson cactus; fixed orders fail beta=kappa logM despite true q<=1/4. Explicit quartic correction supplies limited constructive simultaneous repair.",
+      "files": [
+        "REPORT.md",
+        "checks.py",
+        "results.json"
+      ],
+      "new_count": 1
+    }
+  ],
+  "zero_credit": [
+    {
+      "item": "Quartic repair and width-retuning constants",
+      "reason": "linked construction/deduction within BP43-1"
+    },
+    {
+      "item": "All six beta diagnostics and exact polynomial checks",
+      "reason": "verification, not separate ETD events"
+    },
+    {
+      "item": "Original graph bridge/full-rooted spectral intake",
+      "reason": "NR3-D / BW4 inherited"
+    },
+    {
+      "item": "Exact logarithmic filtering cure",
+      "reason": "already BDR R4; not re-derived as new"
+    },
+    {
+      "item": "Internal review and Hartman Casimir convention cross-check",
+      "reason": "same-team verification, no new event"
+    }
+  ],
+  "unperformed": [
+    "external independent-model review",
+    "Lean proof",
+    "full4D Wilson Gibbs sampling",
+    "target4D full physical spectral certificate",
+    "joint target3D-space weak-coupling contraction"
+  ],
+  "target_gate": "P1-ACTUAL-THERMAL-BOUNDARY-DRESSED-GLUING remains OPEN",
+  "limits": [
+    "actual connected filled cactus only, no periodic electric winding sectors",
+    "fixed perturbative order k; no uniform growing-order remainder",
+    "no comparison that deletes target crossing magnetic faces",
+    "beta0 for the inherited fixed-cell rooted q bound exists but is not numerically certified"
+  ]
+}

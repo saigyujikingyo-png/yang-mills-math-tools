@@ -1,0 +1,220 @@
+{
+  "exact": {
+    "h1": "7*sqrt(2)*x**4/96 + x**2*(-3*sqrt(2)/8 - 15/64) + 55*sqrt(2)/1024 + 9/32",
+    "h2": "49*x**8/9216 + x**6*(-7/128 - 2661*sqrt(2)/71680) + x**4*(57599/245760 + 889*sqrt(2)/3072) + x**2*(-138115*sqrt(2)/196608 - 1705/12288) - 2005*sqrt(2)/32768 + 464049/1048576",
+    "lambda1_over_lambda0": "153/64 - 3*sqrt(2)/8",
+    "lambda2_over_lambda0": "34833/8192 - 9681*sqrt(2)/8192",
+    "C0": "15*sqrt(2)/2048 + 3571/65536",
+    "D0": "-2141/1536 + 8439*sqrt(2)/8192",
+    "C1": "120163987907/901943132160 - 29416337*sqrt(2)/402653184",
+    "D1": "-15116466493/1006632960 + 28559637279*sqrt(2)/2684354560",
+    "C0_decimal": 0.06484714523222482,
+    "D0_decimal": 0.06297382644041534,
+    "C1_decimal": 0.02991074005202616,
+    "D1_decimal": 0.02937356447852045,
+    "U1_h1": "7*sqrt(2)*x**4/96 + x**2*(-3*sqrt(2)/8 - 9/64) + 11*sqrt(2)/1024 + 3/32",
+    "U1_C0": "3*sqrt(2)/2048 + 3517/196608",
+    "U1_D0": "-25/64 + 2375*sqrt(2)/8192",
+    "U1_C0_decimal": 0.019959988942278295,
+    "optimized_width_fidelity_constant": "245/196608",
+    "optimized_width_Rayleigh_constant": "-735/1024 + 4165*sqrt(2)/8192",
+    "highest_coefficient_all_orders": "(7*sqrt(2)/96)**j/j!",
+    "checks": "exact recurrence, orthogonality, leading-power recurrence; no interval spectral acceptance"
+  },
+  "finite_continuous_group_diagnostics": [
+    {
+      "beta": 8,
+      "character_cutoff": 34,
+      "complete_class_matrix_dimension": 35,
+      "q_of_retained_matrix": 0.033406091861104194,
+      "trials": [
+        {
+          "order": 0,
+          "one_minus_fidelity": 0.001185961619140925,
+          "one_minus_Rayleigh": 0.0011468556592661198,
+          "scaled_fidelity_loss": 0.0759015436250192,
+          "scaled_Rayleigh_loss": 0.07339876219303167
+        },
+        {
+          "order": 1,
+          "one_minus_fidelity": 9.71614357774414e-06,
+          "one_minus_Rayleigh": 9.507220978091544e-06,
+          "scaled_fidelity_loss": 0.03979732409444,
+          "scaled_Rayleigh_loss": 0.03894157712626296
+        },
+        {
+          "order": 2,
+          "one_minus_fidelity": 2.025541609912345e-07,
+          "one_minus_Rayleigh": 2.0005435987044026e-07,
+          "scaled_fidelity_loss": 0.05309835797888618,
+          "scaled_Rayleigh_loss": 0.05244305011387669
+        }
+      ],
+      "analytic_tail_bound_formula": "||G-PGP|| <= 2*c_(R+1)^2; diagnostic cutoff, not interval enclosure",
+      "tail_bound_float": 4.763590917212398e-45
+    },
+    {
+      "beta": 16,
+      "character_cutoff": 49,
+      "complete_class_matrix_dimension": 50,
+      "q_of_retained_matrix": 0.031188398816579015,
+      "trials": [
+        {
+          "order": 0,
+          "one_minus_fidelity": 0.00027311626594069314,
+          "one_minus_Rayleigh": 0.0002647337689701976,
+          "scaled_fidelity_loss": 0.06991776408081744,
+          "scaled_Rayleigh_loss": 0.06777184485637058
+        },
+        {
+          "order": 1,
+          "one_minus_fidelity": 5.228390880163696e-07,
+          "one_minus_Rayleigh": 5.12628548569629e-07,
+          "scaled_fidelity_loss": 0.034264782472240796,
+          "scaled_Rayleigh_loss": 0.033595624559059206
+        },
+        {
+          "order": 2,
+          "one_minus_fidelity": 2.5928030440524292e-09,
+          "one_minus_Rayleigh": 2.563799420302371e-09,
+          "scaled_fidelity_loss": 0.04350001671552512,
+          "scaled_Rayleigh_loss": 0.04301341665508766
+        }
+      ],
+      "analytic_tail_bound_formula": "||G-PGP|| <= 2*c_(R+1)^2; diagnostic cutoff, not interval enclosure",
+      "tail_bound_float": 1.6512344831903465e-51
+    },
+    {
+      "beta": 32,
+      "character_cutoff": 68,
+      "complete_class_matrix_dimension": 69,
+      "q_of_retained_matrix": 0.030265728179056123,
+      "trials": [
+        {
+          "order": 0,
+          "one_minus_fidelity": 6.570530644434377e-05,
+          "one_minus_Rayleigh": 6.375109621969689e-05,
+          "scaled_fidelity_loss": 0.06728223379900802,
+          "scaled_Rayleigh_loss": 0.06528112252896962
+        },
+        {
+          "order": 1,
+          "one_minus_fidelity": 3.048181849873696e-08,
+          "one_minus_Rayleigh": 2.991167507711588e-08,
+          "scaled_fidelity_loss": 0.031962503314131606,
+          "scaled_Rayleigh_loss": 0.03136466460566186
+        },
+        {
+          "order": 2,
+          "one_minus_fidelity": 3.691810859279046e-11,
+          "one_minus_Rayleigh": 3.65236066490017e-11,
+          "scaled_fidelity_loss": 0.039640517259052904,
+          "scaled_Rayleigh_loss": 0.039216924022357616
+        }
+      ],
+      "analytic_tail_bound_formula": "||G-PGP|| <= 2*c_(R+1)^2; diagnostic cutoff, not interval enclosure",
+      "tail_bound_float": 1.9859840527658402e-54
+    },
+    {
+      "beta": 64,
+      "character_cutoff": 97,
+      "complete_class_matrix_dimension": 98,
+      "q_of_retained_matrix": 0.02984078280912421,
+      "trials": [
+        {
+          "order": 0,
+          "one_minus_fidelity": 1.6123334969673467e-05,
+          "one_minus_Rayleigh": 1.5650853271287273e-05,
+          "scaled_fidelity_loss": 0.06604118003578252,
+          "scaled_Rayleigh_loss": 0.06410589499919267
+        },
+        {
+          "order": 1,
+          "one_minus_fidelity": 1.8422505952355142e-09,
+          "one_minus_Rayleigh": 1.8084953675400883e-09,
+          "scaled_fidelity_loss": 0.030907836162394793,
+          "scaled_Rayleigh_loss": 0.03034151741621945
+        },
+        {
+          "order": 2,
+          "one_minus_fidelity": 5.517109362941635e-13,
+          "one_minus_Rayleigh": 5.459457211989308e-13,
+          "scaled_fidelity_loss": 0.03791328685166355,
+          "scaled_Rayleigh_loss": 0.037517104287048665
+        }
+      ],
+      "analytic_tail_bound_formula": "||G-PGP|| <= 2*c_(R+1)^2; diagnostic cutoff, not interval enclosure",
+      "tail_bound_float": 7.853719016415536e-59
+    },
+    {
+      "beta": 128,
+      "character_cutoff": 136,
+      "complete_class_matrix_dimension": 137,
+      "q_of_retained_matrix": 0.029636458517483144,
+      "trials": [
+        {
+          "order": 0,
+          "one_minus_fidelity": 3.994046966728642e-06,
+          "one_minus_Rayleigh": 3.877845713027326e-06,
+          "scaled_fidelity_loss": 0.06543846550288207,
+          "scaled_Rayleigh_loss": 0.0635346241622397
+        },
+        {
+          "order": 1,
+          "one_minus_fidelity": 1.132576995818898e-10,
+          "one_minus_Rayleigh": 1.1120332913659225e-10,
+          "scaled_fidelity_loss": 0.0304023822327756,
+          "scaled_Rayleigh_loss": 0.029850916365499226
+        },
+        {
+          "order": 2,
+          "one_minus_fidelity": 8.434372329089216e-15,
+          "one_minus_Rayleigh": 8.347203956923356e-15,
+          "scaled_fidelity_loss": 0.037094761795302945,
+          "scaled_Rayleigh_loss": 0.03671139124022027
+        }
+      ],
+      "analytic_tail_bound_formula": "||G-PGP|| <= 2*c_(R+1)^2; diagnostic cutoff, not interval enclosure",
+      "tail_bound_float": 2.0196579312998247e-60
+    },
+    {
+      "beta": 256,
+      "character_cutoff": 193,
+      "complete_class_matrix_dimension": 194,
+      "q_of_retained_matrix": 0.029536229292209306,
+      "trials": [
+        {
+          "order": 0,
+          "one_minus_fidelity": 9.939789251062925e-07,
+          "one_minus_Rayleigh": 9.651631976415524e-07,
+          "scaled_fidelity_loss": 0.06514140283576599,
+          "scaled_Rayleigh_loss": 0.06325293532063678
+        },
+        {
+          "order": 1,
+          "one_minus_fidelity": 7.020977658850643e-12,
+          "one_minus_Rayleigh": 6.8942590559547145e-12,
+          "scaled_fidelity_loss": 0.030154869430710156,
+          "scaled_Rayleigh_loss": 0.029610617175477333
+        },
+        {
+          "order": 2,
+          "one_minus_fidelity": 1.303708802235211e-16,
+          "one_minus_Rayleigh": 1.2903089066896542e-16,
+          "scaled_fidelity_loss": 0.036696140474663325,
+          "scaled_Rayleigh_loss": 0.03631896694600224
+        }
+      ],
+      "analytic_tail_bound_formula": "||G-PGP|| <= 2*c_(R+1)^2; diagnostic cutoff, not interval enclosure",
+      "tail_bound_float": 2.392660401043359e-62
+    }
+  ],
+  "scope": "original single-plaquette continuous SU(2), full analytic character tails in proof; numerical matrices are diagnostics",
+  "assertions": {
+    "h1_mean_zero": true,
+    "h2_mean_zero": true,
+    "h2_top_equals_half_h1_top_square": true,
+    "leading_power_recursion": true,
+    "width_quartic_obstruction": true
+  }
+}
