@@ -1,0 +1,488 @@
+{
+  "actual_full_4d_window_verified": false,
+  "continuous_su2": {
+    "cases": 9,
+    "geometry": "one original four-link continuous SU(2) Wilson face; split into two length-two paths",
+    "groups_discretized": false,
+    "interval_verified": false,
+    "roundoff_note": "phase ratios below 1e-12 are unresolved diagnostics; no exponent or positive lower bound inferred",
+    "rows": [
+      {
+        "R": 22,
+        "beta": 1.0,
+        "continuous_haar_original_rayleigh_abs_error": 0.0,
+        "full_second_ratio": 0.0029480247893942093,
+        "lambda0_shifted": 0.4161411903645973,
+        "parity_overlap": 0.9984558459806536,
+        "parity_pinched_norm_ratio": 0.99923019868885,
+        "phase_flip_rayleigh_positive_quadrature_raw": 0.9969231721342084,
+        "phase_flip_resolved_above_1e_minus_12": true,
+        "safe_omitted_norm_cap_over_lambda_float": 1.4167098798261427e-61,
+        "same_charge_probability_max_difference": 0.0,
+        "schmidt_entropy_original_two_path_split": 0.0073758147822531785,
+        "schmidt_rank_for_90_percent": 1,
+        "schmidt_rank_for_99_percent": 1
+      },
+      {
+        "R": 27,
+        "beta": 2.0,
+        "continuous_haar_original_rayleigh_abs_error": 1.1102230246251565e-16,
+        "full_second_ratio": 0.021911890941054855,
+        "lambda0_shifted": 0.22109625150969167,
+        "parity_overlap": 0.9462228738483887,
+        "parity_pinched_norm_ratio": 0.9736953082695062,
+        "phase_flip_rayleigh_positive_quadrature_raw": 0.8976099476662712,
+        "phase_flip_resolved_above_1e_minus_12": true,
+        "safe_omitted_norm_cap_over_lambda_float": 4.888395269621843e-62,
+        "same_charge_probability_max_difference": 0.0,
+        "schmidt_entropy_original_two_path_split": 0.16174614087668748,
+        "schmidt_rank_for_90_percent": 1,
+        "schmidt_rank_for_99_percent": 4
+      },
+      {
+        "R": 34,
+        "beta": 4.0,
+        "continuous_haar_original_rayleigh_abs_error": 0.0,
+        "full_second_ratio": 0.03911686912205963,
+        "lambda0_shifted": 0.12123089739352749,
+        "parity_overlap": 0.48119531371379126,
+        "parity_pinched_norm_ratio": 0.7480207592103125,
+        "phase_flip_rayleigh_positive_quadrature_raw": 0.25324270973944907,
+        "phase_flip_resolved_above_1e_minus_12": true,
+        "safe_omitted_norm_cap_over_lambda_float": 7.33537731693464e-63,
+        "same_charge_probability_max_difference": 0.0,
+        "schmidt_entropy_original_two_path_split": 1.027778409071864,
+        "schmidt_rank_for_90_percent": 4,
+        "schmidt_rank_for_99_percent": 8
+      },
+      {
+        "R": 44,
+        "beta": 8.0,
+        "continuous_haar_original_rayleigh_abs_error": 4.440892098500626e-16,
+        "full_second_ratio": 0.0334060918611043,
+        "lambda0_shifted": 0.09101819104552931,
+        "parity_overlap": 0.03726065713055737,
+        "parity_pinched_norm_ratio": 0.5191979119546788,
+        "phase_flip_rayleigh_positive_quadrature_raw": 0.0025195803128237122,
+        "phase_flip_resolved_above_1e_minus_12": true,
+        "safe_omitted_norm_cap_over_lambda_float": 2.193249596738863e-64,
+        "same_charge_probability_max_difference": 0.0,
+        "schmidt_entropy_original_two_path_split": 2.161933070490945,
+        "schmidt_rank_for_90_percent": 10,
+        "schmidt_rank_for_99_percent": 24
+      },
+      {
+        "R": 58,
+        "beta": 16.0,
+        "continuous_haar_original_rayleigh_abs_error": 2.220446049250313e-16,
+        "full_second_ratio": 0.031188398816578932,
+        "lambda0_shifted": 0.08011048595751873,
+        "parity_overlap": 8.661474228982557e-05,
+        "parity_pinched_norm_ratio": 0.5000433407185035,
+        "phase_flip_rayleigh_positive_quadrature_raw": 7.340732851577578e-08,
+        "phase_flip_resolved_above_1e_minus_12": true,
+        "safe_omitted_norm_cap_over_lambda_float": 9.066911242453641e-66,
+        "same_charge_probability_max_difference": 0.0,
+        "schmidt_entropy_original_two_path_split": 3.2452449821881117,
+        "schmidt_rank_for_90_percent": 26,
+        "schmidt_rank_for_99_percent": 58
+      },
+      {
+        "R": 78,
+        "beta": 32.0,
+        "continuous_haar_original_rayleigh_abs_error": 2.220446049250313e-16,
+        "full_second_ratio": 0.03026572817905641,
+        "lambda0_shifted": 0.07538596069982968,
+        "parity_overlap": 2.1165247332533e-10,
+        "parity_pinched_norm_ratio": 0.5000000001058265,
+        "phase_flip_rayleigh_positive_quadrature_raw": 2.970044077883684e-17,
+        "phase_flip_resolved_above_1e_minus_12": false,
+        "safe_omitted_norm_cap_over_lambda_float": 3.864419620672833e-67,
+        "same_charge_probability_max_difference": 0.0,
+        "schmidt_entropy_original_two_path_split": 4.30542108820827,
+        "schmidt_rank_for_90_percent": 72,
+        "schmidt_rank_for_99_percent": 177
+      },
+      {
+        "R": 106,
+        "beta": 64.0,
+        "continuous_haar_original_rayleigh_abs_error": 2.220446049250313e-16,
+        "full_second_ratio": 0.02984078280912428,
+        "lambda0_shifted": 0.07317925144087874,
+        "parity_overlap": 7.216449660063518e-16,
+        "parity_pinched_norm_ratio": 0.5,
+        "phase_flip_rayleigh_positive_quadrature_raw": 3.5913414309381137e-31,
+        "phase_flip_resolved_above_1e_minus_12": false,
+        "safe_omitted_norm_cap_over_lambda_float": 1.479893978144403e-67,
+        "same_charge_probability_max_difference": 0.0,
+        "schmidt_entropy_original_two_path_split": 5.355071297305109,
+        "schmidt_rank_for_90_percent": 197,
+        "schmidt_rank_for_99_percent": 486
+      },
+      {
+        "R": 146,
+        "beta": 128.0,
+        "continuous_haar_original_rayleigh_abs_error": 2.220446049250313e-16,
+        "full_second_ratio": 0.029636458517483286,
+        "lambda0_shifted": 0.07211198881954937,
+        "parity_overlap": 1.1102230246251565e-16,
+        "parity_pinched_norm_ratio": 0.49999999999999983,
+        "phase_flip_rayleigh_positive_quadrature_raw": 2.219251956119355e-32,
+        "phase_flip_resolved_above_1e_minus_12": false,
+        "safe_omitted_norm_cap_over_lambda_float": 1.1926344709776048e-67,
+        "same_charge_probability_max_difference": 0.0,
+        "schmidt_entropy_original_two_path_split": 6.399686247072627,
+        "schmidt_rank_for_90_percent": 564,
+        "schmidt_rank_for_99_percent": 1381
+      },
+      {
+        "R": 202,
+        "beta": 256.0,
+        "continuous_haar_original_rayleigh_abs_error": 1.9984014443252818e-15,
+        "full_second_ratio": 0.029536229292209882,
+        "lambda0_shifted": 0.07158705869295107,
+        "parity_overlap": 1.1102230246251565e-16,
+        "parity_pinched_norm_ratio": 0.5000000000000003,
+        "phase_flip_rayleigh_positive_quadrature_raw": 2.677183246097001e-32,
+        "phase_flip_resolved_above_1e_minus_12": false,
+        "safe_omitted_norm_cap_over_lambda_float": 8.247328988510966e-67,
+        "same_charge_probability_max_difference": 0.0,
+        "schmidt_entropy_original_two_path_split": 7.441836941076419,
+        "schmidt_rank_for_90_percent": 1590,
+        "schmidt_rank_for_99_percent": 3875
+      }
+    ],
+    "status": "NUMERICAL_DIAGNOSTIC",
+    "tail_note": "2 c_(R+1)^2 bounds ||G-P_R G P_R|| after magnetic shift <=1; evaluated floating only"
+  },
+  "continuous_u1": {
+    "geometry": "continuous U(1) original four-link one face",
+    "inference": "same phase obstruction occurs; this fixed graph is not a Maxwell thermodynamic spectrum",
+    "rows": [
+      {
+        "R": 34,
+        "beta": 4.0,
+        "full_second_ratio": 0.16867194656086246,
+        "parity_pinched_norm_ratio": 0.5545652644769665,
+        "phase_flip_rayleigh_positive_quadrature_raw": 0.017716174378636856,
+        "phase_flip_resolved_above_1e_minus_12": true,
+        "same_charge_probability_max_difference": 0.0
+      },
+      {
+        "R": 58,
+        "beta": 16.0,
+        "full_second_ratio": 0.17109522719659181,
+        "parity_pinched_norm_ratio": 0.5000017261781763,
+        "phase_flip_rayleigh_positive_quadrature_raw": 7.542332123261511e-10,
+        "phase_flip_resolved_above_1e_minus_12": true,
+        "same_charge_probability_max_difference": 0.0
+      },
+      {
+        "R": 106,
+        "beta": 64.0,
+        "full_second_ratio": 0.1714606636274716,
+        "parity_pinched_norm_ratio": 0.5000000000000002,
+        "phase_flip_rayleigh_positive_quadrature_raw": 1.1798705631691129e-31,
+        "phase_flip_resolved_above_1e_minus_12": false,
+        "same_charge_probability_max_difference": 0.0
+      }
+    ],
+    "status": "NUMERICAL_DIAGNOSTIC"
+  },
+  "correlated_rank_exact": {
+    "details": [
+      {
+        "joint_labels": 4,
+        "schmidt_dimension": 26,
+        "switches": 1
+      },
+      {
+        "joint_labels": 4,
+        "schmidt_dimension": 26,
+        "switches": 1
+      },
+      {
+        "joint_labels": 4,
+        "schmidt_dimension": 26,
+        "switches": 1
+      },
+      {
+        "joint_labels": 4,
+        "schmidt_dimension": 26,
+        "switches": 1
+      },
+      {
+        "joint_labels": 4,
+        "schmidt_dimension": 26,
+        "switches": 1
+      },
+      {
+        "joint_labels": 4,
+        "schmidt_dimension": 26,
+        "switches": 1
+      },
+      {
+        "joint_labels": 4,
+        "schmidt_dimension": 26,
+        "switches": 1
+      },
+      {
+        "joint_labels": 4,
+        "schmidt_dimension": 26,
+        "switches": 1
+      },
+      {
+        "joint_labels": 7,
+        "schmidt_dimension": 154,
+        "switches": 2
+      },
+      {
+        "joint_labels": 8,
+        "schmidt_dimension": 210,
+        "switches": 2
+      },
+      {
+        "joint_labels": 8,
+        "schmidt_dimension": 210,
+        "switches": 2
+      },
+      {
+        "joint_labels": 7,
+        "schmidt_dimension": 190,
+        "switches": 2
+      },
+      {
+        "joint_labels": 8,
+        "schmidt_dimension": 194,
+        "switches": 2
+      },
+      {
+        "joint_labels": 8,
+        "schmidt_dimension": 190,
+        "switches": 2
+      },
+      {
+        "joint_labels": 8,
+        "schmidt_dimension": 210,
+        "switches": 2
+      },
+      {
+        "joint_labels": 7,
+        "schmidt_dimension": 214,
+        "switches": 2
+      },
+      {
+        "joint_labels": 8,
+        "schmidt_dimension": 770,
+        "switches": 3
+      },
+      {
+        "joint_labels": 7,
+        "schmidt_dimension": 950,
+        "switches": 3
+      },
+      {
+        "joint_labels": 8,
+        "schmidt_dimension": 726,
+        "switches": 3
+      },
+      {
+        "joint_labels": 8,
+        "schmidt_dimension": 818,
+        "switches": 3
+      },
+      {
+        "joint_labels": 8,
+        "schmidt_dimension": 602,
+        "switches": 3
+      },
+      {
+        "joint_labels": 8,
+        "schmidt_dimension": 922,
+        "switches": 3
+      },
+      {
+        "joint_labels": 8,
+        "schmidt_dimension": 850,
+        "switches": 3
+      },
+      {
+        "joint_labels": 8,
+        "schmidt_dimension": 930,
+        "switches": 3
+      }
+    ],
+    "independence_assumed": false,
+    "joint_laws": 24,
+    "rank_inequalities": 240,
+    "status": "EXACT_CORRELATED_FINITE_LAWS"
+  },
+  "massive_gaussian_exact": {
+    "hamiltonian": "S(r)(N_L+N_R)S(r)^*, gap=1",
+    "rows": [
+      {
+        "complete_nonvacuum_norm_exact": "1/2",
+        "relative_squeeze_parameter_T": "16/25",
+        "same_both_marginals": true,
+        "t": "1/4",
+        "true_wrong_phase_rayleigh_exact": "3/7",
+        "true_wrong_phase_rayleigh_float": 0.42857142857142855
+      },
+      {
+        "complete_nonvacuum_norm_exact": "1/2",
+        "relative_squeeze_parameter_T": "8/9",
+        "same_both_marginals": true,
+        "t": "1/2",
+        "true_wrong_phase_rayleigh_exact": "1/7",
+        "true_wrong_phase_rayleigh_float": 0.14285714285714285
+      },
+      {
+        "complete_nonvacuum_norm_exact": "1/2",
+        "relative_squeeze_parameter_T": "48/49",
+        "same_both_marginals": true,
+        "t": "3/4",
+        "true_wrong_phase_rayleigh_exact": "1/37",
+        "true_wrong_phase_rayleigh_float": 0.02702702702702703
+      },
+      {
+        "complete_nonvacuum_norm_exact": "1/2",
+        "relative_squeeze_parameter_T": "360/361",
+        "same_both_marginals": true,
+        "t": "9/10",
+        "true_wrong_phase_rayleigh_exact": "1/271",
+        "true_wrong_phase_rayleigh_float": 0.0036900369003690036
+      },
+      {
+        "complete_nonvacuum_norm_exact": "1/2",
+        "relative_squeeze_parameter_T": "39600/39601",
+        "same_both_marginals": true,
+        "t": "99/100",
+        "true_wrong_phase_rayleigh_exact": "1/29701",
+        "true_wrong_phase_rayleigh_float": 3.366890003703579e-05
+      }
+    ],
+    "status": "EXACT_MASSIVE_GAUSSIAN_SPECTRAL_SUM",
+    "time": "log(2)"
+  },
+  "pinching_phase_exact": {
+    "phase_curve_cases": 24,
+    "pinching_matrices": 9,
+    "ritz_matrices": 12,
+    "status": "EXACT_FINITE_ALGEBRA"
+  },
+  "quaternion_exact": {
+    "four_link_configurations": 120,
+    "identities": [
+      "unit quaternion",
+      "full gauge invariance",
+      "partial center commutes full gauge",
+      "crossing face changes sign"
+    ],
+    "status": "EXACT_CONTINUOUS_GROUP_RATIONAL_POINTS"
+  },
+  "round": "ETD41-THERMAL-BOUNDARY-COHERENCE",
+  "schmidt_exact": {
+    "cases": 12,
+    "details": [
+      {
+        "charge_blocks": 3,
+        "dimension_each_side": 28
+      },
+      {
+        "charge_blocks": 3,
+        "dimension_each_side": 40
+      },
+      {
+        "charge_blocks": 3,
+        "dimension_each_side": 52
+      },
+      {
+        "charge_blocks": 3,
+        "dimension_each_side": 12
+      },
+      {
+        "charge_blocks": 3,
+        "dimension_each_side": 24
+      },
+      {
+        "charge_blocks": 3,
+        "dimension_each_side": 36
+      },
+      {
+        "charge_blocks": 3,
+        "dimension_each_side": 42
+      },
+      {
+        "charge_blocks": 3,
+        "dimension_each_side": 38
+      },
+      {
+        "charge_blocks": 3,
+        "dimension_each_side": 20
+      },
+      {
+        "charge_blocks": 3,
+        "dimension_each_side": 26
+      },
+      {
+        "charge_blocks": 3,
+        "dimension_each_side": 38
+      },
+      {
+        "charge_blocks": 3,
+        "dimension_each_side": 34
+      }
+    ],
+    "status": "EXACT_FINITE_ALGEBRA"
+  },
+  "spatial_geometry_exact": {
+    "details": [
+      {
+        "original_spatial_faces_retained": 192,
+        "period": 4,
+        "selected_switches": 4,
+        "witness_sign_entries": 16
+      },
+      {
+        "original_spatial_faces_retained": 648,
+        "period": 6,
+        "selected_switches": 9,
+        "witness_sign_entries": 81
+      },
+      {
+        "original_spatial_faces_retained": 1536,
+        "period": 8,
+        "selected_switches": 16,
+        "witness_sign_entries": 256
+      },
+      {
+        "original_spatial_faces_retained": 3000,
+        "period": 10,
+        "selected_switches": 25,
+        "witness_sign_entries": 625
+      },
+      {
+        "original_spatial_faces_retained": 5184,
+        "period": 12,
+        "selected_switches": 36,
+        "witness_sign_entries": 1296
+      },
+      {
+        "original_spatial_faces_retained": 12288,
+        "period": 16,
+        "selected_switches": 64,
+        "witness_sign_entries": 4096
+      }
+    ],
+    "full_window_scope": "dyadic periods >=8 only; other periods check geometry, not SD5",
+    "geometries": 6,
+    "status": "EXACT_ORIGINAL_LINK_GEOMETRY"
+  },
+  "status": "ALL_CHECKS_PASS",
+  "versions": {
+    "numpy": "2.3.5",
+    "python": "3.12.16",
+    "scipy": "1.17.0",
+    "sympy": "1.14.0"
+  }
+}

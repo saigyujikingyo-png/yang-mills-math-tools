@@ -1,0 +1,482 @@
+{
+  "status": "ALL_CHECKS_PASSED",
+  "scope": "NUMERICAL-DIAGNOSTIC; actual continuous full-Gauss theta graph; no interval eigenvalue certification",
+  "results": [
+    {
+      "beta": 1.0,
+      "R": 10,
+      "dimension": 506,
+      "quadrature_order": 44,
+      "lambda": [
+        0.17317388719312235,
+        0.0005137335280854562,
+        0.000510519884671173,
+        2.932784776944324e-05
+      ],
+      "q_actual_core": 0.002966576176190721,
+      "eigensolver_residuals": [
+        5.314794258526569e-17,
+        1.7374043075773624e-17,
+        3.844561697851335e-19,
+        1.93070542446898e-17
+      ],
+      "analytic_omitted_kinetic_bound_float_eval": 7.770256438801872e-37,
+      "relative_tail_diagnostic": 4.486967732113407e-36,
+      "analytic_quadrature_bound_float_eval": 1.6128801106090494e-96,
+      "radial_orthogonality_max_error": 2.90878432451791e-14,
+      "casimir_eigenvalue_max_error": 1.7053025658242404e-13,
+      "neutral_best_Rayleigh_ratio": 0.9992278759249527,
+      "phase_flipped_true_vacuum_Rayleigh_ratio": 0.996914027082974,
+      "phase_preserves_charge_prob_error": 0.0,
+      "m_quantiles": {
+        "0.1": 0,
+        "0.5": 0,
+        "0.9": 0,
+        "0.99": 0
+      },
+      "m_mean_over_sqrt_beta": 0.0007744474952554621,
+      "m_second_over_beta": 0.0007745142062172144,
+      "subthermal_charge_mass": 0.9999999666449436,
+      "trials": {
+        "correlated_kinetic": {
+          "diag_precision": 0.3672890887359784,
+          "cross_precision": -0.0691466917360064,
+          "Rayleigh_over_true_l0_diagnostic": 0.8666113564083179,
+          "vacuum_fidelity_diagnostic": 0.8662327106960002,
+          "coefficient_norm": 0.43613004585808574,
+          "deflated_norm_over_l0_diagnostic": 0.13622160780825404,
+          "q_certificate_core_diagnostic": 0.1571888099560872,
+          "deflated_eigensolver_residual": 1.2791329017162774e-17
+        },
+        "independent_thermal": {
+          "diag_precision": 0.3607215127026265,
+          "cross_precision": 0.0,
+          "Rayleigh_over_true_l0_diagnostic": 0.8732742367107189,
+          "vacuum_fidelity_diagnostic": 0.8729091596678983,
+          "coefficient_norm": 0.4390713964205568,
+          "deflated_norm_over_l0_diagnostic": 0.12960014641806805,
+          "q_certificate_core_diagnostic": 0.148407156618087,
+          "deflated_eigensolver_residual": 1.4932386048947793e-17
+        },
+        "positive_outer_loop": {
+          "tau": 0.29814239699997197,
+          "upsilon": 0.0691466917360064,
+          "Rayleigh_over_true_l0_diagnostic": 0.9686595756719384,
+          "vacuum_fidelity_diagnostic": 0.9685697926553066,
+          "coefficient_norm": 0.5386835921135477,
+          "deflated_norm_over_l0_diagnostic": 0.03420562040310018,
+          "q_certificate_core_diagnostic": 0.03531232360901659,
+          "deflated_eigensolver_residual": 4.721306075245366e-18
+        }
+      }
+    },
+    {
+      "beta": 2.0,
+      "R": 12,
+      "dimension": 819,
+      "quadrature_order": 47,
+      "lambda": [
+        0.04891464898816295,
+        0.001132021222219246,
+        0.00107126924331163,
+        0.00019453733919643857
+      ],
+      "q_actual_core": 0.0231427853544076,
+      "eigensolver_residuals": [
+        2.1719621079986912e-17,
+        8.541363013838087e-18,
+        3.0477948291284645e-18,
+        6.666323084580135e-18
+      ],
+      "analytic_omitted_kinetic_bound_float_eval": 4.578684316558933e-34,
+      "relative_tail_diagnostic": 9.36055846514803e-33,
+      "analytic_quadrature_bound_float_eval": 3.942345225273071e-79,
+      "radial_orthogonality_max_error": 3.6193270602780103e-14,
+      "casimir_eigenvalue_max_error": 3.410605131648481e-13,
+      "neutral_best_Rayleigh_ratio": 0.9730261568393052,
+      "phase_flipped_true_vacuum_Rayleigh_ratio": 0.8952799155991558,
+      "phase_preserves_charge_prob_error": 0.0,
+      "m_quantiles": {
+        "0.1": 0,
+        "0.5": 0,
+        "0.9": 0,
+        "0.99": 1
+      },
+      "m_mean_over_sqrt_beta": 0.019552665430221997,
+      "m_second_over_beta": 0.0138839841987849,
+      "subthermal_charge_mass": 0.9999418793420656,
+      "trials": {
+        "correlated_kinetic": {
+          "diag_precision": 0.3672890887359784,
+          "cross_precision": -0.0691466917360064,
+          "Rayleigh_over_true_l0_diagnostic": 0.7986416264431603,
+          "vacuum_fidelity_diagnostic": 0.7940219661086138,
+          "coefficient_norm": 0.24751366468544797,
+          "deflated_norm_over_l0_diagnostic": 0.2238409954607191,
+          "q_certificate_core_diagnostic": 0.28027714565495415,
+          "deflated_eigensolver_residual": 3.720393135846248e-18
+        },
+        "independent_thermal": {
+          "diag_precision": 0.3607215127026265,
+          "cross_precision": 0.0,
+          "Rayleigh_over_true_l0_diagnostic": 0.8059232793043379,
+          "vacuum_fidelity_diagnostic": 0.801663784054443,
+          "coefficient_norm": 0.24906717121952043,
+          "deflated_norm_over_l0_diagnostic": 0.2156809527063498,
+          "q_certificate_core_diagnostic": 0.2676197080353885,
+          "deflated_eigensolver_residual": 3.2654634894411243e-18
+        },
+        "positive_outer_loop": {
+          "tau": 0.29814239699997197,
+          "upsilon": 0.0691466917360064,
+          "Rayleigh_over_true_l0_diagnostic": 0.9599584704800351,
+          "vacuum_fidelity_diagnostic": 0.9590666007346258,
+          "coefficient_norm": 0.31904962892142985,
+          "deflated_norm_over_l0_diagnostic": 0.0622872574861229,
+          "q_certificate_core_diagnostic": 0.06488536681693703,
+          "deflated_eigensolver_residual": 1.7354706765991164e-18
+        }
+      }
+    },
+    {
+      "beta": 4.0,
+      "R": 16,
+      "dimension": 1785,
+      "quadrature_order": 54,
+      "lambda": [
+        0.014915212740745592,
+        0.000684559153592288,
+        0.0005815191739832189,
+        0.00025283690949958436
+      ],
+      "q_actual_core": 0.04589670730757996,
+      "eigensolver_residuals": [
+        5.431984706740599e-18,
+        1.5091768152323814e-18,
+        2.5754237129527143e-18,
+        4.859081520068308e-19
+      ],
+      "analytic_omitted_kinetic_bound_float_eval": 1.3841565736462365e-34,
+      "relative_tail_diagnostic": 9.280166483076555e-33,
+      "analytic_quadrature_bound_float_eval": 1.2111390747010285e-65,
+      "radial_orthogonality_max_error": 1.2234657731369225e-13,
+      "casimir_eigenvalue_max_error": 3.410605131648481e-13,
+      "neutral_best_Rayleigh_ratio": 0.7264437007837073,
+      "phase_flipped_true_vacuum_Rayleigh_ratio": 0.2353678104397361,
+      "phase_preserves_charge_prob_error": 0.0,
+      "m_quantiles": {
+        "0.1": 0,
+        "0.5": 0,
+        "0.9": 1,
+        "0.99": 2
+      },
+      "m_mean_over_sqrt_beta": 0.14963199147787562,
+      "m_second_over_beta": 0.0824092842387051,
+      "subthermal_charge_mass": 0.985199891228753,
+      "trials": {
+        "correlated_kinetic": {
+          "diag_precision": 0.3672890887359784,
+          "cross_precision": -0.0691466917360064,
+          "Rayleigh_over_true_l0_diagnostic": 0.9118746176372038,
+          "vacuum_fidelity_diagnostic": 0.9079114688875002,
+          "coefficient_norm": 0.11689192785205929,
+          "deflated_norm_over_l0_diagnostic": 0.1318779759632347,
+          "q_certificate_core_diagnostic": 0.14462292667488563,
+          "deflated_eigensolver_residual": 2.1950953287197056e-18
+        },
+        "independent_thermal": {
+          "diag_precision": 0.3607215127026265,
+          "cross_precision": 0.0,
+          "Rayleigh_over_true_l0_diagnostic": 0.9079294729040222,
+          "vacuum_fidelity_diagnostic": 0.9047237210760145,
+          "coefficient_norm": 0.11741111096095865,
+          "deflated_norm_over_l0_diagnostic": 0.127826144906685,
+          "q_certificate_core_diagnostic": 0.14078862810547574,
+          "deflated_eigensolver_residual": 1.935481150779335e-18
+        },
+        "positive_outer_loop": {
+          "tau": 0.29814239699997197,
+          "upsilon": 0.0691466917360064,
+          "Rayleigh_over_true_l0_diagnostic": 0.9929856872131037,
+          "vacuum_fidelity_diagnostic": 0.9928540051113143,
+          "coefficient_norm": 0.1441704623641858,
+          "deflated_norm_over_l0_diagnostic": 0.04869226955934278,
+          "q_certificate_core_diagnostic": 0.04903622497923576,
+          "deflated_eigensolver_residual": 4.022882157071039e-19
+        }
+      }
+    },
+    {
+      "beta": 8.0,
+      "R": 22,
+      "dimension": 4324,
+      "quadrature_order": 66,
+      "lambda": [
+        0.00856091880293579,
+        0.00037594315102623416,
+        0.00029065824055584473,
+        0.00017977010247618053
+      ],
+      "q_actual_core": 0.04391387883474753,
+      "eigensolver_residuals": [
+        3.963377700750358e-18,
+        1.5628527647924633e-18,
+        2.9808949824519134e-19,
+        3.666601367414474e-19
+      ],
+      "analytic_omitted_kinetic_bound_float_eval": 9.734852669094471e-36,
+      "relative_tail_diagnostic": 1.1371270880125746e-33,
+      "analytic_quadrature_bound_float_eval": 6.39257118272384e-55,
+      "radial_orthogonality_max_error": 4.6851411639181606e-14,
+      "casimir_eigenvalue_max_error": 1.3642420526593924e-12,
+      "neutral_best_Rayleigh_ratio": 0.35654488037112664,
+      "phase_flipped_true_vacuum_Rayleigh_ratio": 0.0019687556877784427,
+      "phase_preserves_charge_prob_error": 0.0,
+      "m_quantiles": {
+        "0.1": 0,
+        "0.5": 1,
+        "0.9": 2,
+        "0.99": 3
+      },
+      "m_mean_over_sqrt_beta": 0.3106977276694981,
+      "m_second_over_beta": 0.17329682715691966,
+      "subthermal_charge_mass": 0.8045288999727036,
+      "trials": {
+        "correlated_kinetic": {
+          "diag_precision": 0.3672890887359784,
+          "cross_precision": -0.0691466917360064,
+          "Rayleigh_over_true_l0_diagnostic": 0.9779929787965086,
+          "vacuum_fidelity_diagnostic": 0.9771134492173552,
+          "coefficient_norm": 0.048503874670128434,
+          "deflated_norm_over_l0_diagnostic": 0.06302710428923258,
+          "q_certificate_core_diagnostic": 0.06444535457380483,
+          "deflated_eigensolver_residual": 5.626269513722198e-19
+        },
+        "independent_thermal": {
+          "diag_precision": 0.3607215127026265,
+          "cross_precision": 0.0,
+          "Rayleigh_over_true_l0_diagnostic": 0.9629316729925792,
+          "vacuum_fidelity_diagnostic": 0.9621073705293001,
+          "coefficient_norm": 0.048632350677270696,
+          "deflated_norm_over_l0_diagnostic": 0.06048997301144192,
+          "q_certificate_core_diagnostic": 0.06281855162521804,
+          "deflated_eigensolver_residual": 5.256453850126653e-19
+        },
+        "positive_outer_loop": {
+          "tau": 0.29814239699997197,
+          "upsilon": 0.0691466917360064,
+          "Rayleigh_over_true_l0_diagnostic": 0.9972252000617737,
+          "vacuum_fidelity_diagnostic": 0.9972202727386013,
+          "coefficient_norm": 0.054942014795832966,
+          "deflated_norm_over_l0_diagnostic": 0.04391763886453934,
+          "q_certificate_core_diagnostic": 0.044039840611547754,
+          "deflated_eigensolver_residual": 3.821400342759263e-19
+        }
+      }
+    },
+    {
+      "beta": 16.0,
+      "R": 30,
+      "dimension": 10416,
+      "quadrature_order": 86,
+      "lambda": [
+        0.006692211566094813,
+        0.0002918088129305542,
+        0.000214180212681826,
+        0.00014313126623837874
+      ],
+      "q_actual_core": 0.043604242042939015,
+      "eigensolver_residuals": [
+        3.7238739033815885e-18,
+        7.88322813556536e-19,
+        4.722359113728343e-19,
+        3.2388361511929026e-19
+      ],
+      "analytic_omitted_kinetic_bound_float_eval": 1.214967395467087e-35,
+      "relative_tail_diagnostic": 1.8154945991584534e-33,
+      "analytic_quadrature_bound_float_eval": 1.4724460877659716e-47,
+      "radial_orthogonality_max_error": 1.4166445794216997e-13,
+      "casimir_eigenvalue_max_error": 2.7284841053187847e-12,
+      "neutral_best_Rayleigh_ratio": 0.1456679318356723,
+      "phase_flipped_true_vacuum_Rayleigh_ratio": 4.3981592295473896e-08,
+      "phase_preserves_charge_prob_error": 0.0,
+      "m_quantiles": {
+        "0.1": 0,
+        "0.5": 2,
+        "0.9": 3,
+        "0.99": 5
+      },
+      "m_mean_over_sqrt_beta": 0.42393970058442654,
+      "m_second_over_beta": 0.2604647740813219,
+      "subthermal_charge_mass": 0.7754996707272094,
+      "trials": {
+        "correlated_kinetic": {
+          "diag_precision": 0.3672890887359784,
+          "cross_precision": -0.0691466917360064,
+          "Rayleigh_over_true_l0_diagnostic": 0.9945593145217757,
+          "vacuum_fidelity_diagnostic": 0.9943540458932499,
+          "coefficient_norm": 0.018653009683241222,
+          "deflated_norm_over_l0_diagnostic": 0.047514419518399076,
+          "q_certificate_core_diagnostic": 0.047774344701850116,
+          "deflated_eigensolver_residual": 3.4462672052015113e-19
+        },
+        "independent_thermal": {
+          "diag_precision": 0.3607215127026265,
+          "cross_precision": 0.0,
+          "Rayleigh_over_true_l0_diagnostic": 0.9738541287585726,
+          "vacuum_fidelity_diagnostic": 0.9732551668312335,
+          "coefficient_norm": 0.018679978038631594,
+          "deflated_norm_over_l0_diagnostic": 0.051689613867873026,
+          "q_certificate_core_diagnostic": 0.05307736789468124,
+          "deflated_eigensolver_residual": 3.626971203739975e-19
+        },
+        "positive_outer_loop": {
+          "tau": 0.29814239699997197,
+          "upsilon": 0.0691466917360064,
+          "Rayleigh_over_true_l0_diagnostic": 0.9992769765953567,
+          "vacuum_fidelity_diagnostic": 0.9992756748086326,
+          "coefficient_norm": 0.019922579220446806,
+          "deflated_norm_over_l0_diagnostic": 0.04360682915910639,
+          "q_certificate_core_diagnostic": 0.0436383807297147,
+          "deflated_eigensolver_residual": 3.228457061411113e-19
+        }
+      }
+    },
+    {
+      "beta": 32.0,
+      "R": 42,
+      "dimension": 27434,
+      "quadrature_order": 122,
+      "lambda": [
+        0.0059526500179697345,
+        0.00025932450356934184,
+        0.00018564952347608886,
+        0.0001272633325284633
+      ],
+      "q_actual_core": 0.0435645473505915,
+      "eigensolver_residuals": [
+        4.326777160717703e-18,
+        3.8863402647806477e-19,
+        4.130321767578558e-19,
+        5.290944802980887e-19
+      ],
+      "analytic_omitted_kinetic_bound_float_eval": 2.9023420866857816e-36,
+      "relative_tail_diagnostic": 4.875714308625994e-34,
+      "analytic_quadrature_bound_float_eval": 5.657183705934783e-44,
+      "radial_orthogonality_max_error": 2.639000129533997e-13,
+      "casimir_eigenvalue_max_error": 3.637978807091713e-12,
+      "neutral_best_Rayleigh_ratio": 0.055159972550048925,
+      "phase_flipped_true_vacuum_Rayleigh_ratio": 1.072644703420322e-17,
+      "phase_preserves_charge_prob_error": 0.0,
+      "m_quantiles": {
+        "0.1": 1,
+        "0.5": 3,
+        "0.9": 5,
+        "0.99": 7
+      },
+      "m_mean_over_sqrt_beta": 0.5021063240256258,
+      "m_second_over_beta": 0.33426877574146807,
+      "subthermal_charge_mass": 0.45196038667453364,
+      "trials": {
+        "correlated_kinetic": {
+          "diag_precision": 0.3672890887359784,
+          "cross_precision": -0.0691466917360064,
+          "Rayleigh_over_true_l0_diagnostic": 0.9986491426516453,
+          "vacuum_fidelity_diagnostic": 0.9985995399752926,
+          "coefficient_norm": 0.006885066306334202,
+          "deflated_norm_over_l0_diagnostic": 0.04443242989625913,
+          "q_certificate_core_diagnostic": 0.04449253296135689,
+          "deflated_eigensolver_residual": 3.3731297444977297e-19
+        },
+        "independent_thermal": {
+          "diag_precision": 0.3607215127026265,
+          "cross_precision": 0.0,
+          "Rayleigh_over_true_l0_diagnostic": 0.9752475793539136,
+          "vacuum_fidelity_diagnostic": 0.9745734644361183,
+          "coefficient_norm": 0.0068902654214806885,
+          "deflated_norm_over_l0_diagnostic": 0.05636713609372353,
+          "q_certificate_core_diagnostic": 0.05779777082970653,
+          "deflated_eigensolver_residual": 3.070921481930801e-19
+        },
+        "positive_outer_loop": {
+          "tau": 0.29814239699997197,
+          "upsilon": 0.0691466917360064,
+          "Rayleigh_over_true_l0_diagnostic": 0.9998221880733167,
+          "vacuum_fidelity_diagnostic": 0.9998218203489561,
+          "coefficient_norm": 0.007121077913142262,
+          "deflated_norm_over_l0_diagnostic": 0.04356600562187728,
+          "q_certificate_core_diagnostic": 0.043573753554949704,
+          "deflated_eigensolver_residual": 3.4792828948619637e-19
+        }
+      }
+    },
+    {
+      "beta": 64.0,
+      "R": 58,
+      "dimension": 70210,
+      "quadrature_order": 186,
+      "lambda": [
+        0.00562170266783648,
+        0.0002448785574973955,
+        0.00017320540793560137,
+        0.000119975745046245
+      ],
+      "q_actual_core": 0.04355950002450723,
+      "eigensolver_residuals": [
+        3.0290108773332496e-18,
+        7.02918213636475e-19,
+        8.361692728733458e-19,
+        3.3651544341276596e-19
+      ],
+      "analytic_omitted_kinetic_bound_float_eval": 2.1168152282635384e-35,
+      "relative_tail_diagnostic": 3.7654343414042524e-33,
+      "analytic_quadrature_bound_float_eval": 1.123927480265622e-44,
+      "radial_orthogonality_max_error": 6.288303211476887e-13,
+      "casimir_eigenvalue_max_error": 6.366462912410498e-12,
+      "neutral_best_Rayleigh_ratio": 0.020166258930676854,
+      "phase_flipped_true_vacuum_Rayleigh_ratio": 4.926872399065257e-31,
+      "phase_preserves_charge_prob_error": 0.0,
+      "m_quantiles": {
+        "0.1": 2,
+        "0.5": 4,
+        "0.9": 8,
+        "0.99": 10
+      },
+      "m_mean_over_sqrt_beta": 0.556363913898219,
+      "m_second_over_beta": 0.3922961651145037,
+      "subthermal_charge_mass": 0.20932138134068212,
+      "trials": {
+        "correlated_kinetic": {
+          "diag_precision": 0.3672890887359784,
+          "cross_precision": -0.0691466917360064,
+          "Rayleigh_over_true_l0_diagnostic": 0.9996635550146978,
+          "vacuum_fidelity_diagnostic": 0.9996513639255731,
+          "coefficient_norm": 0.0024878689831896905,
+          "deflated_norm_over_l0_diagnostic": 0.043765804506133196,
+          "q_certificate_core_diagnostic": 0.043780534247334565,
+          "deflated_eigensolver_residual": 3.167590073177025e-19
+        },
+        "independent_thermal": {
+          "diag_precision": 0.3607215127026265,
+          "cross_precision": 0.0,
+          "Rayleigh_over_true_l0_diagnostic": 0.9749611959663553,
+          "vacuum_fidelity_diagnostic": 0.9742091799502951,
+          "coefficient_norm": 0.0024888289591391754,
+          "deflated_norm_over_l0_diagnostic": 0.05914317688218773,
+          "q_certificate_core_diagnostic": 0.06066208288789033,
+          "deflated_eigensolver_residual": 3.8277042557947658e-19
+        },
+        "positive_outer_loop": {
+          "tau": 0.29814239699997197,
+          "upsilon": 0.0691466917360064,
+          "Rayleigh_over_true_l0_diagnostic": 0.9999560637016977,
+          "vacuum_fidelity_diagnostic": 0.9999559659059766,
+          "coefficient_norm": 0.0025306219901230177,
+          "deflated_norm_over_l0_diagnostic": 0.04355996942867178,
+          "q_certificate_core_diagnostic": 0.04356188337657443,
+          "deflated_eigensolver_residual": 2.5442164912230434e-19
+        }
+      }
+    }
+  ]
+}

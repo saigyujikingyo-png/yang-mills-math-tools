@@ -1,0 +1,29 @@
+{
+  "command": [
+    "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+    "check_band_cold.py"
+  ],
+  "exit_code": 0,
+  "group": "root",
+  "job": "bw_cold",
+  "outputs": [
+    {
+      "byte_identical": true,
+      "original_sha256": "7de41c69ac392154423df8e891ff4350bcdb15d224cc3d3815039ad53c57f9a7",
+      "output": "band_cold_results.json",
+      "replay_sha256": "7de41c69ac392154423df8e891ff4350bcdb15d224cc3d3815039ad53c57f9a7"
+    }
+  ],
+  "scope": "Unchanged-script isolated same-environment replay; not independent model or formal validation",
+  "source_copy_sha256": {
+    "root/BW1-SUBTHERMAL-COHERENCE-NOGO.md": "2a3ac1fc75bb2a4ae8a2229488884245e946cedc4e62a2a8f7ebfe32530ff31b",
+    "root/BW2-POSITIVE-COHERENCE-BAND.md": "dbc8e745d7db41b22b43f041b7c14b7999f3039ddffff9ddbbb53d87c5bf1f46",
+    "root/BW3-ACTUAL-BAND-LOSS-SHARPNESS.md": "0d2dbb222d4b50139b574ceafb2fdc99593c14d8cc0a5605a679c36242cda7f3",
+    "root/BW4-COLLECTIVE-COHERENCE-COST.md": "1778e97da7a07d7d2af99c58d458d09e8d219b4ff9283ae95bae64e559001407",
+    "root/TRIGGERS.md": "b2e978398b327a0969394704d70140e68b141c7743aa7511249ddd488f8fce37",
+    "root/check_band_cold.py": "19adfcd4dc481ac1b9cb2de06ec03a9301e0619706b46c1c8effb6fc4868b8cb",
+    "root/check_cactus_band.py": "fadd01a59a4fa3e162a9b725def90f870e8db95e26e8a21546b4b961c02266cb",
+    "root/check_coherence_band.py": "ca68c11032fb13bd4c7d9aa731a38c0bca509d5c65d8bd8981b2d7b7e9f6e4b7"
+  },
+  "stderr_bytes": 0
+}

@@ -1,0 +1,51 @@
+{
+  "public_round": "ETD41-THERMAL-BOUNDARY-COHERENCE",
+  "work_directory": "etd40-work-20261209/infrared_dynamics",
+  "baseline": "e1a424c19cc205fcf4473c560eec08178b52f046",
+  "status": "PROVED-DRAFT",
+  "proposed_new_events": 5,
+  "counting_note": "Root may reduce after concurrent deduplication. Controls, inherited SK1/SK2, checks, finite-beta lifting corollaries, PKR intake and same-model cross-review count zero.",
+  "events": [
+    {
+      "id": "ETD41-IR1",
+      "obstacle": "Actual finite-depth slab dressing can lose its Perron Rayleigh denominator extensively even when every crossing factor is retained.",
+      "primary_source": "Reshetikhin–Vertman arXiv:1403.6170v2, complete Theorem 6.1 proof and Gaussian boundary integral",
+      "return": "Exact full slab Schur recursion, determinant normalization, overlap and Rayleigh products; fixed-depth extensive loss",
+      "proof": "REPORT.md IR1"
+    },
+    {
+      "id": "ETD41-IR2",
+      "obstacle": "A growing depth can restore the Rayleigh denominator without aligning the actual vacuum direction.",
+      "primary_source": "Mora–Waintal cond-mat/0703004v2, complete equation (4) proof and equations (3)–(7) scope",
+      "return": "Different mesoscopic preparation exponents; actual dressed trials with R tending to one, O tending to zero and full deflation Q greater than one",
+      "proof": "REPORT.md IR2"
+    },
+    {
+      "id": "ETD41-IR3",
+      "obstacle": "Need a concrete complete-physical repair after the false Rayleigh-only fix is excluded.",
+      "primary_source": "Cramer–Eisert quant-ph/0509167v3, complete Lemma 1 and Theorem 1 proof",
+      "return": "Depth 2(L+1) with explicit full physical deflation margin; fixed-graph actual Wilson lift and a massive Gaussian scale control",
+      "proof": "REPORT.md IR3"
+    },
+    {
+      "id": "ETD41-IR4",
+      "obstacle": "A bounded-range quadratic precision replaces the true infrared square root by a polynomial.",
+      "primary_source": "Benzi–Razouk TR2007-003 complete Theorem 4.1 proof; Shadrin Markov manuscript section 4.1 complete first-derivative proof",
+      "return": "Explicit range-overlap obstruction under uniform ultraviolet cap, plus fixed-degree extensive Rayleigh loss",
+      "proof": "REPORT.md IR4"
+    },
+    {
+      "id": "ETD41-IR5",
+      "obstacle": "Need a concrete coherent multiscale precision rather than an assumed dense exact square root.",
+      "primary_source": "Bonito–Pasciak arXiv:1307.0888v2 section 3.3 and Theorem 3.5 finite-dimensional proof",
+      "return": "Positive shifted-resolvent relative approximation with whole-state error and complete physical deflation paid; O(log^2 L) global solves",
+      "proof": "REPORT.md IR5"
+    }
+  ],
+  "target_4d_uniform_dynamics": "OPEN",
+  "uniform_beta_log_L_limit": "NOT_PROVED",
+  "external_or_different_model_review": false,
+  "lean_validation": false,
+  "interval_spectrum": false,
+  "actual_4d_gibbs_sampling": false
+}

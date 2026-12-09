@@ -1,0 +1,43 @@
+{
+  "command": [
+    "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+    "check_boundary_coherence.py"
+  ],
+  "exit_code": 0,
+  "group": "boundary_coherence",
+  "job": "bc_main",
+  "outputs": [
+    {
+      "byte_identical": true,
+      "original_sha256": "3fd452a8710d42e862153a982e8801e0de22fa786201377ff1059695b107c083",
+      "output": "boundary_coherence_results.json",
+      "replay_sha256": "3fd452a8710d42e862153a982e8801e0de22fa786201377ff1059695b107c083"
+    }
+  ],
+  "scope": "Unchanged-script isolated same-environment replay; not independent model or formal validation",
+  "source_copy_sha256": {
+    "boundary_coherence/BC1-THERMAL-CARRIER-SCHMIDT.md": "f771c17980577597c0b0472b1a5fb029cfaa9563d8d8164277201c9fa2406216",
+    "boundary_coherence/BC2-LOW-RANK-RAYLEIGH-NOGO.md": "60bd4195f4b12698f6eee867171894dfcecd9f78dfb33914cc253b57ff703201",
+    "boundary_coherence/BC3-SAME-MARGINAL-WRONG-PHASE.md": "903e3f6e1cc1012a9f07abe1deee2265648adf9cc5f64f89044d59b55a0434ef",
+    "boundary_coherence/BC4-PARITY-PINCHING-LOSS.md": "077d1feea1ee3288d134d6480ce1cc5bf0c09ed270ff44654ea111e0a4d769ed",
+    "boundary_coherence/BDR-DEDUP-REVIEW.md": "a95227a218e94cf49da873f08bfc0c5b378a75ddd5ded6fd42aaf5cbbc4aa8d5",
+    "boundary_coherence/BW-COLD-REVIEW.md": "32ac3cae19ccde97cbb303af8a04a094ed5a1edca0d596d81aad4ac62197f6d0",
+    "boundary_coherence/CONTRACT.md": "8cfe0065051d172dcbc42564d8793a6edf9d92e38b8228d4209f7a6bd4374035",
+    "boundary_coherence/INITIAL-OBSTACLES.md": "65dce9c8aeead104ac193f514732210a6375ef855209c54356085b69b9575dbc",
+    "boundary_coherence/IR-COLD-REVIEW.md": "176ff4d5c596eeabc40375c34419d002cb524a89c28fedc3f3e76a327c7fdc8f",
+    "boundary_coherence/README.md": "51e6622da69719aa985f24e57d5869ebd58bdea691cd3cea2e2a3771809d068d",
+    "boundary_coherence/SOURCE-READING.md": "09591f2315c3fd7882c6be1126659fb4a7531eae8057103067cce7bbc046ac91",
+    "boundary_coherence/check_boundary_coherence.py": "4057c52f50797f250c43bcbe2865e0393a424038e4c18a186878ac6bbed5a341",
+    "root/BW1-SUBTHERMAL-COHERENCE-NOGO.md": "2a3ac1fc75bb2a4ae8a2229488884245e946cedc4e62a2a8f7ebfe32530ff31b",
+    "root/BW2-POSITIVE-COHERENCE-BAND.md": "dbc8e745d7db41b22b43f041b7c14b7999f3039ddffff9ddbbb53d87c5bf1f46",
+    "root/BW3-ACTUAL-BAND-LOSS-SHARPNESS.md": "0d2dbb222d4b50139b574ceafb2fdc99593c14d8cc0a5605a679c36242cda7f3",
+    "root/BW4-COLLECTIVE-COHERENCE-COST.md": "1778e97da7a07d7d2af99c58d458d09e8d219b4ff9283ae95bae64e559001407",
+    "root/README.md": "d1d70e682a9366bb05bba5f2d377070a0497e9062b1f46dfa912242aaaa2a2f2",
+    "root/SOURCES.md": "dc880095999b27c9f997ecac3de2c68e03bb8e017fe338b2f73b618b4272fca0",
+    "root/TRIGGERS.md": "b2e978398b327a0969394704d70140e68b141c7743aa7511249ddd488f8fce37",
+    "root/check_band_cold.py": "19adfcd4dc481ac1b9cb2de06ec03a9301e0619706b46c1c8effb6fc4868b8cb",
+    "root/check_cactus_band.py": "fadd01a59a4fa3e162a9b725def90f870e8db95e26e8a21546b4b961c02266cb",
+    "root/check_coherence_band.py": "ca68c11032fb13bd4c7d9aa731a38c0bca509d5c65d8bd8981b2d7b7e9f6e4b7"
+  },
+  "stderr_bytes": 0
+}

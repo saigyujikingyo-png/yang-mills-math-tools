@@ -1,0 +1,13 @@
+{
+  "public_round": "ETD41-THERMAL-BOUNDARY-COHERENCE",
+  "initial_head": "e1a424c19cc205fcf4473c560eec08178b52f046",
+  "events": [
+    {"id":"BW1","trigger":"Thermal charge labels do not control off-diagonal charge coherence; a narrow band has no paid original norm.","primary_proof":"Watrous complete mixed-unitary pinching proof, Proposition 4.6","return":"Original-law arbitrary-bin tail/uncertainty comparison and full positive subthermal-coherence norm no-go","proof":"BW1-SUBTHERMAL-COHERENCE-NOGO.md"},
+    {"id":"BW2","trigger":"Bare band deletion may lose positivity and entrywise error does not pay the physical operator norm.","primary_proof":"Cambridge Lecture 9 positive fourth-power kernel and complete second-difference proof","return":"Actual Wilson charge moment and bounded double commutator yield a CP finite-band approximation at paid beta/w^2 cost","proof":"BW2-POSITIVE-COHERENCE-BAND.md"},
+    {"id":"BW3","trigger":"Executed continuous one-face diagnostic at w=4 sqrt(beta) leaves persistent norm error; investigate whether the bound is merely crude.","primary_proof":"Kloeckner complete isolated-eigenvalue implicit-function and derivative proof","return":"Original spin-kernel filter limit, nonzero C0/c^2 root loss and strictly positive normalized-second-ratio distortion","proof":"BW3-ACTUAL-BAND-LOSS-SHARPNESS.md"},
+    {"id":"BW4","trigger":"A one-switch sharpness result does not establish the extensive cost with all angular sectors and actual bridge/Gauss correlations retained.","primary_proof":"Meremianin complete needed normalization argument and S3 specialization; recurrence independently derived","return":"Complete rooted angular comparison and exact connected-cactus filtered root product; sqrt(beta M) minimum bandwidth order for fixed tolerance in successive limits","proof":"BW4-COLLECTIVE-COHERENCE-COST.md"}
+  ],
+  "zero_count": ["Moment maximization and direct many-switch telescoping corollaries", "All checks and replays", "Three-lab/community source refresh", "Same-model reviews", "Inherited cold spectra and tree channel", "ETD40-PKR and ETD40-BDR incoming results"],
+  "physical_mass_gap": "OPEN",
+  "twenty_cycle_claim": false
+}

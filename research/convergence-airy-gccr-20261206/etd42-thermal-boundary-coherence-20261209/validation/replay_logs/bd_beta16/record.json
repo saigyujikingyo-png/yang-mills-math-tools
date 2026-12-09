@@ -1,0 +1,44 @@
+{
+  "command": [
+    "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+    "theta_certificate.py",
+    "--beta",
+    "16",
+    "--R",
+    "12"
+  ],
+  "exit_code": 0,
+  "group": "boundary_dressed",
+  "job": "bd_beta16",
+  "outputs": [
+    {
+      "byte_identical": true,
+      "original_sha256": "51bbd01ef74918edf6876680c074aa46e1990b2dafc18992ab05bac65af78f9c",
+      "output": "certificate_beta16_R12.json",
+      "replay_sha256": "51bbd01ef74918edf6876680c074aa46e1990b2dafc18992ab05bac65af78f9c"
+    }
+  ],
+  "scope": "Unchanged-script isolated same-environment replay; not independent model or formal validation",
+  "source_copy_sha256": {
+    "boundary_dressed/CHECKS.md": "a49b0dbbb7ff8077998658b737843ad911cf2ffb6dd02fa8e50eb504478601a4",
+    "boundary_dressed/CONCURRENT-INTAKE.md": "986950d01d97d2e32ef54c1452f45e816f0d99c87607a721f38920e2d72e9849",
+    "boundary_dressed/README.md": "b60efe49f78e169ffefe0c05a778580e42e5b2b76b35219d6abd6507acd7dac1",
+    "boundary_dressed/REPORT.md": "3ce954147648b9987877e098b2229094749f7f1a0b08387553d02bb2e88d563e",
+    "boundary_dressed/SOURCES.md": "31fec8379cef1be6234396539185991f3eed58447f90aee49b2c7e374ddbfbd3",
+    "boundary_dressed/TRIGGERS.md": "8e1394614c7393d868601766d834ab18a11d45d5cfe40e33680d815b4668111f",
+    "boundary_dressed/check_exact.py": "dc5c128f2a34da1da16d2d29fdce543e890051fe0641011fa369c55ed1b2097e",
+    "boundary_dressed/make_seeds.py": "f760cf8e5cfeeb231cefbc0219d007ae26047a5816e7771789125f53fdfda9c1",
+    "boundary_dressed/theta_certificate.py": "3e0b5d4e161f712bee8f396f3bb38ecbe98c40ecc2f075ea5c0d3e7576b2b380",
+    "boundary_dressed/theta_numeric.py": "3fd2ef3c971ba88d82efd725944592b6eccfc0e528c3f6367921d105700d3c01",
+    "boundary_dressed/trial_beta16_R12.json": "ce0ce1edabf76850d5256ace40f8327a0262abeeb650ae0df25b489cc1ce056b",
+    "boundary_dressed/trial_beta4_R6.json": "da51a856a1a3bf128e81187ffdd4678829789aa73ce9006ed3fae45cdad7f36f",
+    "boundary_dressed/trial_beta8_R8.json": "7a5bd9bdf2c1adc60587face991d2c2a795ce59d5df004059a82d28153cc6a72",
+    "root/BW1-SUBTHERMAL-COHERENCE-NOGO.md": "2a3ac1fc75bb2a4ae8a2229488884245e946cedc4e62a2a8f7ebfe32530ff31b",
+    "root/BW2-POSITIVE-COHERENCE-BAND.md": "dbc8e745d7db41b22b43f041b7c14b7999f3039ddffff9ddbbb53d87c5bf1f46",
+    "root/BW3-ACTUAL-BAND-LOSS-SHARPNESS.md": "0d2dbb222d4b50139b574ceafb2fdc99593c14d8cc0a5605a679c36242cda7f3",
+    "root/TRIGGERS.md": "b2e978398b327a0969394704d70140e68b141c7743aa7511249ddd488f8fce37",
+    "root/check_band_cold.py": "19adfcd4dc481ac1b9cb2de06ec03a9301e0619706b46c1c8effb6fc4868b8cb",
+    "root/check_coherence_band.py": "ca68c11032fb13bd4c7d9aa731a38c0bca509d5c65d8bd8981b2d7b7e9f6e4b7"
+  },
+  "stderr_bytes": 0
+}

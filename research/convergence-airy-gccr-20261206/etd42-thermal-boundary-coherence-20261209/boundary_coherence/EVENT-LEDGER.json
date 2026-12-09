@@ -1,0 +1,64 @@
+{
+  "public_round": "ETD41-THERMAL-BOUNDARY-COHERENCE",
+  "initial_head": "e1a424c19cc205fcf4473c560eec08178b52f046",
+  "target_gate": "P1-ACTUAL-THERMAL-BOUNDARY-DRESSED-GLUING",
+  "candidate_primary_returns": 4,
+  "strict_twenty_cycle_claim": false,
+  "accounting_note": "Four proof units, not a claim that a quota is met. BC1 and BC2 are linked representation/rank returns; the parent may conservatively count them as one chain. Direct corollaries, source cross-checks, numerical cases and the BW review are zero additional cycles.",
+  "returns": [
+    {
+      "id": "BC1",
+      "trigger": "Thermal charge probabilities do not control representation carriers, multiplicities or raw Schmidt rank.",
+      "failed_attempt": "Infer an admissible small-rank joint boundary trial from the thermal label window alone.",
+      "primary_proof_read": "Donnelly 1109.0036 Section II equations 14--32; Van Acoleyen et al. 1511.04369 complete Appendix A.",
+      "return": "Actual kinetic full-window carrier singlets force correlated collective Schmidt-rank and entropy bounds without vertex independence.",
+      "artifact": "BC1-THERMAL-CARRIER-SCHMIDT.md",
+      "status": "PROVED-DRAFT; actual occupation-dependent application CONDITIONAL"
+    },
+    {
+      "id": "BC2",
+      "trigger": "A vacuum fidelity obstruction alone does not rule out another high-Rayleigh vector.",
+      "failed_attempt": "Use only the known true-vacuum overlap to exclude a variational Rayleigh certificate.",
+      "primary_proof_read": "Complete pinned QICLean MaximalOverlap.lean source and the attributed Wolf Lemma 3.1 transcription; original TUM PDF failed.",
+      "return": "Uniform one-irrep carrier norm beta^-3/5 and complete-window spectral splitting exclude every rank o(beta^3/5) trial; collective rank exponent per switch below one-half also fails.",
+      "artifact": "BC2-LOW-RANK-RAYLEIGH-NOGO.md",
+      "status": "PROVED-DRAFT; actual occupation-dependent application CONDITIONAL"
+    },
+    {
+      "id": "BC3",
+      "trigger": "Even thermal labels, carrier dimensions and both complete local marginals omit coherent relative phase.",
+      "failed_attempt": "Certify an adequate joint vacuum solely from the two exact reduced density matrices and charge/multiplicity data.",
+      "primary_proof_read": "Van Acoleyen et al. complete local-superselection indistinguishability proof before equation 1.",
+      "return": "A legal partial center rotation preserves both complete marginals and every electric sector but its true Wilson Rayleigh ratio vanishes as O(beta^-1/2).",
+      "artifact": "BC3-SAME-MARGINAL-WRONG-PHASE.md",
+      "status": "Unconditional exact marginal identity; actual Rayleigh conclusion CONDITIONAL",
+      "zero_count_corollaries": ["exact phase-energy curve", "oracle two-parity Ritz compression", "true massive squeezed quadratic control", "U1 control"]
+    },
+    {
+      "id": "BC4",
+      "trigger": "After BC3, replacing omitted phase information by a positive parity-dephased operator still has no paid actual-law norm error.",
+      "trigger_timing": "Arose after BC3, rather than being retrospectively listed among the three initial triggers.",
+      "failed_attempt": "Keep every spin and multiplicity block but delete only relative parity coherence, assuming positivity makes this a useful reference.",
+      "primary_proof_read": "Watrous TQI Chapter 4 Definition 4.4 and complete Proposition 4.6 mixed-unitary pinching proof.",
+      "return": "For s independent original witness switches, the complete pinched-operator norm ratio is 2^-s plus a uniform O(beta^-1/3) error, despite retaining all spin labels.",
+      "artifact": "BC4-PARITY-PINCHING-LOSS.md",
+      "status": "PROVED-DRAFT; whole-Wilson application CONDITIONAL on full-window occupation"
+    }
+  ],
+  "excluded_from_count": [
+    "Numerical replay of inherited one-face spectrum",
+    "All exact algebra and quaternion verification cases",
+    "All U1 and massive Gaussian controls",
+    "Parent BW1 and BW2 proofs and this agent's cold review",
+    "Companion connected two-face construction",
+    "Arriving ETD40-PKR frame, native positive kernel, and deck-support results",
+    "Failed original Wolf PDF accesses",
+    "SciSpace discovery records without original proof reading"
+  ],
+  "remaining_open": [
+    "Inherited ETD38-SD5/RP/free-energy input independent audit",
+    "Constructive actual full-Wilson joint boundary vacuum reserve",
+    "Complete fixed-physical-time nonvacuum contraction",
+    "Spatial extension and continuum physical spectrum matching"
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "command": [
+    "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+    "checks.py"
+  ],
+  "exit_code": 0,
+  "group": "infrared_dynamics",
+  "job": "ir_main",
+  "outputs": [
+    {
+      "byte_identical": true,
+      "original_sha256": "318b5a1676c5a53a75ce8c0a97cf4b3553459fd0d969401c2e86cb1e51a83f02",
+      "output": "checks.json",
+      "replay_sha256": "318b5a1676c5a53a75ce8c0a97cf4b3553459fd0d969401c2e86cb1e51a83f02"
+    }
+  ],
+  "scope": "Unchanged-script isolated same-environment replay; not independent model or formal validation",
+  "source_copy_sha256": {
+    "infrared_dynamics/BW3-COLD-REVIEW.md": "d096e7bd8bb88f8ac477ec69835169902a9609a422e52c4d5a89e6addb06dd3c",
+    "infrared_dynamics/CHECKS.md": "c1b6c18e1e6db1cba52c7ca2baf083abbe82b98211a9945856146daea73afd42",
+    "infrared_dynamics/OPEN-INPUTS.md": "4da8f6730667b2058c8cced850a631b2e78e12f3bcf31706b99e08d55b5f3885",
+    "infrared_dynamics/README.md": "b982776648cb02f2f7cfca34021476eccb5e44e46c926cb2591e9991a760658b",
+    "infrared_dynamics/REPORT.md": "baeb7c996eb649c40738f8172ac60f628eb8187103039f57fb022c198f9fc268",
+    "infrared_dynamics/SOURCES.md": "b7e01b5ecb9e4e2a8ae0d46c8125e2b62f0cc12f1ea43187d939c7ca8db113e1",
+    "infrared_dynamics/TRIGGERS.md": "32feef08b3e3d6843c4d8a5d4be91ee4adf7b17a9d95f2091849ec96a38d5891",
+    "infrared_dynamics/checks.py": "9d603eabda7f2fc43650cbe849742b02cc93dc522123e1309486a0e3bb07f927",
+    "infrared_dynamics/review_bw3.py": "13008e1931d2b74452958a89a91bdac6f7263e036555b2884a99e54f521d7725",
+    "root/BW1-SUBTHERMAL-COHERENCE-NOGO.md": "2a3ac1fc75bb2a4ae8a2229488884245e946cedc4e62a2a8f7ebfe32530ff31b",
+    "root/BW2-POSITIVE-COHERENCE-BAND.md": "dbc8e745d7db41b22b43f041b7c14b7999f3039ddffff9ddbbb53d87c5bf1f46",
+    "root/BW3-ACTUAL-BAND-LOSS-SHARPNESS.md": "0d2dbb222d4b50139b574ceafb2fdc99593c14d8cc0a5605a679c36242cda7f3",
+    "root/BW4-COLLECTIVE-COHERENCE-COST.md": "9a49893dde21f534c0989fb6212958a9eef4365a38e99e9f83084bfba2204955",
+    "root/TRIGGERS.md": "b2e978398b327a0969394704d70140e68b141c7743aa7511249ddd488f8fce37",
+    "root/check_band_cold.py": "19adfcd4dc481ac1b9cb2de06ec03a9301e0619706b46c1c8effb6fc4868b8cb",
+    "root/check_coherence_band.py": "ca68c11032fb13bd4c7d9aa731a38c0bca509d5c65d8bd8981b2d7b7e9f6e4b7"
+  },
+  "stderr_bytes": 0
+}
