@@ -1,0 +1,48 @@
+{
+  "title": "Chat PR 长时返回的全谱误差与深度，两盒 Wilson 新带的两时间检验",
+  "kind": "解析界、完整原作用动能截断、反例、有限盒工作检验",
+  "assumes": "原 Wilson 正转移，正交荷投影的补块至多 δ。两批数据各以本盒时间真空、真实端片与整链平衡工作模型为前提。",
+  "gives": "含两端返回的完整算子界与有序归一谱界，δ=1/2 的百万步只需到第 13 阶矩即把谱截断误差压到 .000447。新链 PM 新带份额下端 .13922/.11798，三行仍容许秩一。",
+  "next_step": "对同一完整原 Wilson 荷表计算未归一块矩铅笔的惯性或其带余项上界，在细化和扩盒保持正时间。",
+  "skeptic": [
+    "高荷投影的对数返回深度仍保留低荷空间，空间维数未获控制。",
+    "旧六格事后最弱方向检验没有独立复现。两批风险不拼接。"
+  ],
+  "falsifiers": [
+    "星形正转移族给出最坏深度的匹配下界。",
+    "第五矩差可以不定，两盒三词的正空间模型容许零响应。"
+  ],
+  "open": "真实低荷共同收缩、同一稠密词与指定真空极限。",
+  "refs": [
+    "wilson",
+    "multilevel"
+  ],
+  "notes": [
+    "math_tools/handoffs/2026-12-10/least-response/BATCH.md",
+    "math_tools/handoffs/2026-12-10/least-response/KINETIC.md",
+    "math_tools/handoffs/2026-12-10/least-response/PR.md",
+    "math_tools/handoffs/2026-12-10/least-response/README.md",
+    "math_tools/handoffs/2026-12-10/least-response/SHARP.md",
+    "math_tools/handoffs/2026-12-10/proof50/README.md",
+    "math_tools/handoffs/2026-12-10/sample50/README.md",
+    "math_tools/handoffs/2026-12-10/survey50/README.md",
+    "math_tools/handoffs/2026-12-10/survey50/RESPONSE.md"
+  ],
+  "code": [
+    "math_tools/handoffs/2026-12-10/least-response/check.py",
+    "math_tools/handoffs/2026-12-10/least-response/returns.py",
+    "math_tools/handoffs/2026-12-10/proof50/check.py",
+    "math_tools/handoffs/2026-12-10/sample50/check.py",
+    "math_tools/handoffs/2026-12-10/sample50/observe.cpp",
+    "math_tools/handoffs/2026-12-10/sample50/replay.py",
+    "math_tools/handoffs/2026-12-10/survey50/check.py"
+  ],
+  "data": [
+    "math_tools/handoffs/2026-12-10/sample50/design.json",
+    "math_tools/handoffs/2026-12-10/sample50/report.json",
+    "math_tools/handoffs/2026-12-10/sample50/samples4.npz",
+    "math_tools/handoffs/2026-12-10/sample50/samples6.npz",
+    "math_tools/handoffs/2026-12-10/survey50/sources.json",
+    "math_tools/handoffs/2026-12-10/survey50/weights.csv"
+  ]
+}

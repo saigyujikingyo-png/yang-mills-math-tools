@@ -1,0 +1,773 @@
+{
+  "fixed": {
+    "openai/math": {
+      "head": "231fff3d84657fd4e36282e32c099d048bbe6b68",
+      "committed_utc": "2026-12-05T01:03:54Z",
+      "diff_count_commits": 2,
+      "files_reported": 300,
+      "base": "3344da59991ed94f9ba711217b29c1d760badfa6",
+      "baseline": "3344da59991ed94f9ba711217b29c1d760badfa6",
+      "local_feeds": "231fff3d84657fd4e36282e32c099d048bbe6b68"
+    },
+    "yang-mills-group/YM": {
+      "head": "319ecd5274241200b27bb5b143a59133fd670ea6",
+      "committed_utc": "2026-11-25T14:43:55Z",
+      "baseline": "319ecd5274241200b27bb5b143a59133fd670ea6",
+      "local_feeds": "319ecd5274241200b27bb5b143a59133fd670ea6"
+    },
+    "yang-mills-group/OpenAI-YM-20261028": {
+      "head": "3456e5e75cf8d4cd558955a5c7638fba2d68f464",
+      "committed_utc": "2026-11-05T23:01:12Z"
+    },
+    "anthropics/formal-math": {
+      "head": "6bb031d7ecd6f25331359cd20e5d4333f389da9b",
+      "committed_utc": "2026-12-02T18:16:55Z",
+      "diff_count_commits": 2,
+      "files_reported": 29,
+      "base": "487d55985d80f85f6b749248c513ec43eae38336",
+      "baseline": "487d55985d80f85f6b749248c513ec43eae38336",
+      "local_feeds": "6bb031d7ecd6f25331359cd20e5d4333f389da9b"
+    },
+    "google-deepmind/alphaproof-nexus-results": {
+      "head": "0647711a71183c1ea492ad60860776617ce1ea88",
+      "committed_utc": "2026-06-05T14:10:13Z",
+      "baseline": "0647711a71183c1ea492ad60860776617ce1ea88",
+      "local_feeds": "0647711a71183c1ea492ad60860776617ce1ea88"
+    },
+    "google-deepmind/superhuman": {
+      "head": "cec5818b73529a492d37c2cdc09e45d21dd368a0",
+      "committed_utc": "2026-12-03T04:18:32Z",
+      "diff_count_commits": 2,
+      "files_reported": 5,
+      "base": "9b620a92886b3a7655b30ddcfe36e725e9596509",
+      "baseline": "9b620a92886b3a7655b30ddcfe36e725e9596509",
+      "local_feeds": "cec5818b73529a492d37c2cdc09e45d21dd368a0"
+    },
+    "anthropics/fermats-last-theorem": {
+      "head": "6e837e75355538c7f80bab5b956861e86c4eacc2",
+      "committed_utc": "2026-09-24T14:06:36Z",
+      "baseline": "6e837e75355538c7f80bab5b956861e86c4eacc2",
+      "local_feeds": "6e837e75355538c7f80bab5b956861e86c4eacc2"
+    },
+    "akio-tomiya/Gaugefields.jl": {
+      "head": "556d63fde9e7cdd75d015dcb3a5f92117a6a5d6a",
+      "committed_utc": "2026-11-17T06:34:02Z",
+      "baseline": "556d63fde9e7cdd75d015dcb3a5f92117a6a5d6a",
+      "local_feeds": "556d63fde9e7cdd75d015dcb3a5f92117a6a5d6a"
+    },
+    "davidsd/sdpb": {
+      "head": "ce8bf66cc814e81ca71740b692b23b9d388ef55e",
+      "committed_utc": "2026-12-08T23:16:12Z",
+      "diff_count_commits": 3,
+      "files_reported": 1,
+      "base": "d1877a06874373056cc4b71ebc3f61b5ce45e6a6",
+      "baseline": "d1877a06874373056cc4b71ebc3f61b5ce45e6a6",
+      "local_feeds": "ce8bf66cc814e81ca71740b692b23b9d388ef55e"
+    },
+    "yang-mills-group/submissions": {
+      "head": "923ac56b962c3981c9068f0b47ef47eb6ae3e9d7",
+      "committed_utc": "2026-11-25T20:56:01Z"
+    },
+    "yang-mills-group/OpenAI-YM-20261104": {
+      "head": "c1bb5a5566b2bad9d593980d470439f815895317",
+      "committed_utc": "2026-11-24T18:08:47Z"
+    },
+    "google-deepmind/formal-conjectures": {
+      "head": "800b41d39f40887675bf5d78b617ac7cc8148414",
+      "committed_utc": "2026-12-10T05:15:39Z"
+    }
+  },
+  "search": [
+    {
+      "q": "\"Yang-Mills\" \"mass gap\" pushed:2026-12-04..2026-12-10",
+      "head_count": 20
+    },
+    {
+      "q": "\"reflection positivity\" \"Yang-Mills\" pushed:2026-12-04..2026-12-10",
+      "head_count": 2
+    },
+    {
+      "q": "\"Yang-Mills\" \"Wilson\" pushed:2026-12-04..2026-12-10",
+      "head_count": 3
+    }
+  ],
+  "indexes": {
+    "Dr-Logvinovich/round-square": {
+      "head": "29115e5dbbdd0268662295703b8d0340fc613eb6",
+      "head_utc": "2026-12-06T14:48:21Z",
+      "readme_blob": "a9e0fd549cb902b11a95c8feab56b65a6fc96f86",
+      "queries": [
+        1
+      ]
+    },
+    "FujoJTOP/yang-mills-mass-gap": {
+      "head": "4b57d1ff555a709dfe68b413404cf73c5a38b81e",
+      "head_utc": "2026-12-10T13:15:22Z",
+      "readme_blob": "6e41e55d738470235b98f7e048456f845fbbc13c",
+      "queries": [
+        1
+      ]
+    },
+    "JesseBrown1980/Finite-universe-Yang-mills-existence-and-mass-gap-using-HEB-C": {
+      "head": "ad917e873e50f1c33170f599debaccd328629509",
+      "head_utc": "2026-12-06T02:06:14Z",
+      "readme_blob": "1f78c855ad0732f3191788cea99546a6d931a981",
+      "queries": [
+        1
+      ]
+    },
+    "Lorhlona/LonalogyNew": {
+      "head": "0a4f21c2c5b0cebf84e92abb99a33d2df1521e74",
+      "head_utc": "2026-12-09T14:28:17Z",
+      "readme_blob": "8ecd4c9bd0afc191f1afb29c3fc3996faa7d5e74",
+      "queries": [
+        1
+      ]
+    },
+    "TORNADOG69/yang-mills-wilson-audit": {
+      "head": "53f1b75c022716f03579af933a87be9b22c8570a",
+      "head_utc": "2026-12-10T12:39:20Z",
+      "readme_blob": "382c88ffe7bb60ea7a21412867b21a7c24de5753",
+      "queries": [
+        1,
+        3
+      ]
+    },
+    "Tornadoguy69/yang-mills-mass-gap-lattice": {
+      "head": "2f81bd7e6aebb98f26dec8af140a0334286ddc29",
+      "head_utc": "2026-12-06T07:05:47Z",
+      "readme_blob": "0a1599a99651ed78402b0c9239182c6a1af3e1e5",
+      "queries": [
+        1
+      ]
+    },
+    "arthurpetron/ym_mass_gap_sheaf": {
+      "head": "c4f7322f2012bff1135ef9643e4e9fdcd8608940",
+      "head_utc": "2026-12-10T16:18:33Z",
+      "readme_blob": "0947c4d0a3f3c7e1d3467dca60707a6d3142b0dc",
+      "queries": [
+        1
+      ]
+    },
+    "david-vostrak/exact-mathematics-and-physics": {
+      "head": "4f898fba10238d600a63444b932bba685a648ac1",
+      "head_utc": "2026-12-10T05:22:45Z",
+      "readme_blob": "a4a70eefa93ae5ded5fb48630f7c22c429874f83",
+      "queries": [
+        1
+      ]
+    },
+    "dicipler-pixel/yang-mills-lean": {
+      "head": "a105b540404fceede619c3ec989793a21de22363",
+      "head_utc": "2026-12-09T22:34:18Z",
+      "readme_blob": "fc8bfa4a23babe68673571c1cf3e39501ccbc016",
+      "queries": [
+        1
+      ]
+    },
+    "drakestapleton/omega-math": {
+      "head": "7a66c16656e577c875dd8a527110ed48c0da1c6f",
+      "head_utc": "2026-12-10T07:55:35Z",
+      "readme_blob": "e344aa38ad0a91edb34b063aef4432b7d3e40552",
+      "queries": [
+        1
+      ]
+    },
+    "fabelian/riemann-hypothesis-grh": {
+      "head": "d287bebcb02f62a8cd823f569d579df1a1aed849",
+      "head_utc": "2026-12-10T08:23:56Z",
+      "readme_blob": "bf8eab954f10072b4caecef12c73b49dda9286ea",
+      "queries": [
+        1
+      ]
+    },
+    "grok-Ramage/YM-cusp-ledger": {
+      "head": "4953aac472e6b98e62a8df33b135a481d853f7b2",
+      "head_utc": "2026-12-04T01:50:51Z",
+      "readme_blob": "f5311f99e485d06a84cf23ddf68d70be19a723c9",
+      "queries": [
+        1
+      ]
+    },
+    "javadnoorb/yang-mills-lean": {
+      "head": "f166987af24033d3126f14520470133666c432b1",
+      "head_utc": "2026-12-10T10:04:38Z",
+      "readme_blob": "fb7de4b775dfad8b8690b5d1dc9eadd34b8525d7",
+      "queries": [
+        1
+      ]
+    },
+    "lluiseriksson/d4-petrie-ym-symanzik-action": {
+      "head": "c2f4774c6c1b8b8d9b4ee0ae8dbb742e014a7a4e",
+      "head_utc": "2026-12-06T04:52:28Z",
+      "readme_blob": "7d1d3b3b155db8e5a5e7bf9d3b3c00330015c98a",
+      "queries": [
+        2
+      ]
+    },
+    "lluiseriksson/d4-triality-ym-symanzik-dichotomy": {
+      "head": "0c100b2855bec3e9e2986d2d04fcdf307a5b03a4",
+      "head_utc": "2026-12-05T20:18:52Z",
+      "readme_blob": "ece9e5d286c62145fb523bd8c4989db89ecd3fdd",
+      "queries": [
+        2
+      ]
+    },
+    "lluiseriksson/ym-su2-exact-single-trace-bootstrap": {
+      "head": "7efba645f247faad04c0f50562950310b1582d9a",
+      "head_utc": "2026-12-09T10:27:05Z",
+      "readme_blob": "ca9b4b316f828f011f1175776ad35c41dafcbfb5",
+      "queries": [
+        3
+      ]
+    },
+    "mieayam9/yang-mills": {
+      "head": "0f17e4297df13e578ac1b922dfe2a16c02649372",
+      "head_utc": "2026-12-03T14:39:17Z",
+      "readme_blob": "4491ed309bbf76c3d3dd43b1d3254d932dd17eee",
+      "queries": [
+        1
+      ]
+    },
+    "nllerpark/riemann-hypothesis-grh": {
+      "head": "d287bebcb02f62a8cd823f569d579df1a1aed849",
+      "head_utc": "2026-12-10T08:23:56Z",
+      "readme_blob": "bf8eab954f10072b4caecef12c73b49dda9286ea",
+      "queries": [
+        1
+      ]
+    },
+    "noneNAME114/yang-mills-mass-gap-lean": {
+      "head": "83036a579e4e9fb7507312e8469b5a3403340b24",
+      "head_utc": "2026-12-04T10:09:34Z",
+      "readme_blob": null,
+      "queries": [
+        1
+      ]
+    },
+    "richardsondx/infinite-cube": {
+      "head": "6d2870323e459158d5468c2b8d5a89e1e8b01b6b",
+      "head_utc": "2026-12-10T07:15:38Z",
+      "readme_blob": "4edd959a2420cfba70ef023be5b7a020cf40a08a",
+      "queries": [
+        3
+      ]
+    },
+    "stjordanis/riemann-hypothesis-grh": {
+      "head": "23eb7558cc9aa972633b9162986d71a7971cc830",
+      "head_utc": "2026-12-09T00:58:42Z",
+      "readme_blob": "9ddd5a8ec656a7170664d3aaa937aaa94f1f1b74",
+      "queries": [
+        1
+      ]
+    },
+    "umpolungfish/yang-mills-lean4": {
+      "head": "e0ff1fe2f5eb34238c4206494a05287710c667db",
+      "head_utc": "2026-12-10T06:47:25Z",
+      "readme_blob": "88fec4c54d7d28ae33338afaf5e7f2850eba8d46",
+      "queries": [
+        1
+      ]
+    },
+    "using-system/yang-mills": {
+      "head": "0f17e4297df13e578ac1b922dfe2a16c02649372",
+      "head_utc": "2026-12-03T14:39:17Z",
+      "readme_blob": "4491ed309bbf76c3d3dd43b1d3254d932dd17eee",
+      "queries": [
+        1
+      ]
+    },
+    "yoonalimsuwan/STANDARD-ONE": {
+      "head": "e19320d3ad973718a404e85fd5d19ea6b80c9bc9",
+      "head_utc": "2026-12-08T03:20:39Z",
+      "readme_blob": "a094f92d711a1adea6ed798bafc49782eabfc68b",
+      "queries": [
+        1
+      ]
+    }
+  },
+  "anchors": {
+    "openai/math": {
+      "README.md": "4b7858421d783b3dcb43c37a180c09949526ffe9",
+      "history.md": "dd08e5ea6d80eeb57df1906b93d2f94e20286370",
+      "lean/ComparatorChallenges/SmoothPoincare.json": "f3f437f0be8029db58b2df19fc2ac8ba22367c3f",
+      "lean/ComparatorChallenges/SmoothPoincare.lean": "8e7aebaef4326d8b5dce4aeceb1164d540cb24fa",
+      "lean/OAI/Geometry/SmoothPoincare.lean": "9bc8f7a776250d44bbe255a11f56904f3333475d"
+    },
+    "yang-mills-group/YM": {
+      "README.md": "c749bc51ba4ce26dea598a103bf0f85b5550e770"
+    },
+    "yang-mills-group/OpenAI-YM-20261028": {
+      "README.md": "5a28085a2c3ec28df4f0b3e91d478c607ad2c747"
+    },
+    "anthropics/formal-math": {
+      "isp-hilbert-spaces/Statement.lean": "e45b1edc7cebccf330125c854400bb1d7b0626be",
+      "isp-hilbert-spaces/DEVIATIONS.md": "b629dee3c278f52c2508430ea84495a3c7e9ce76",
+      "isp-hilbert-spaces/README.md": "471d1819e34e3f618c354a8e97b75da693e6e86b"
+    },
+    "google-deepmind/alphaproof-nexus-results": {
+      "README.md": "a9e64e4fab4cd3988ca1633262042dc5d42e2d85"
+    },
+    "google-deepmind/superhuman": {
+      "README.md": "603a44b99c3feb57e9f520817e50e36ec5e655ed",
+      "cohen_lenstra/README.md": "7e4d69504a94a14bc2504c6f5797cfe773436bcc",
+      "leap/README.md": "f3d4c9089d397826c26679f927fa5e33411c2d9e"
+    },
+    "davidsd/sdpb": {
+      "docs/Experimental.md": "65b732b871ded9fec18786117331b81ff677e881"
+    },
+    "yang-mills-group/submissions": {
+      "README.md": "c25bd4f7c8a5d42aac6a7501d42a8f1934c91182"
+    },
+    "yang-mills-group/OpenAI-YM-20261104": {
+      "README.md": "81165ea219f6d304ba9ba18a95a601be0c713ec4",
+      "lean/Comparators/Existence/Challenge.lean": "3b2ce7001b0e2ec30f874c31311b669ca8f9206e",
+      "lean/Comparators/Matching/Challenge.lean": "daf5973092d2694c82575174b17b3ac8c1042fed"
+    },
+    "TORNADOG69/yang-mills-wilson-audit": {
+      "Wilson-Temporal-Pair-Conditional-Obstruction-2026-12-10.md": "b75575e49dbfb499b3a4430a20f0245209db6b98",
+      "Wilson-Isotropic-Conditional-Covariance-2026-12-10.md": "04fb803831d3f15acb46145e521a1b62a02355eb"
+    },
+    "lluiseriksson/ym-su2-exact-single-trace-bootstrap": {
+      "paper/ym248_su2_exact_bootstrap.tex": "58730f65f83138a80b11dac1789605bf1a032da0",
+      "src/certify_ym248.py": "3651aead0a042cc2a99435b66b221d9d1c1a1838"
+    },
+    "umpolungfish/yang-mills-lean4": {
+      "Imscribing/YangMills/SUClosure.lean": "2b6385bbf6ea030cb9d84f41ca23d302a61b1071",
+      "Imscribing/YangMills/IIDSchwingerFromWilson.lean": "3f3f64c343c4778d28c193d975a4cc069f8f6910",
+      "Imscribing/YangMills/UnifiedClosure.lean": "7fc2b98e9a9116d8c7449eb05441cd36f0f6c90b"
+    },
+    "FujoJTOP/yang-mills-mass-gap": {
+      "lean/Pillar2/ClayYangMillsAllSimpleGroupsMaster.lean": "a59ecc5001b6df58f310f15ff325deaf12395358",
+      "lean/Pillar2/UnconditionalNonPerturbativeClosure.lean": "9f8d6682d063e6adb256d3607452a8d91169e536"
+    }
+  },
+  "baseline": {
+    "sha256": "4b0bca062f6bd0c2716125644365a0cc01cd1ba909885c23da9e423273a72582",
+    "n": 11,
+    "checked_utc": {
+      "Yang–Mills 公开核验仓": "2026-12-03T22:02:31+00:00",
+      "Gaugefields.jl 独立代码": "2026-12-03T22:02:31+00:00",
+      "arXiv 数学物理": "2026-12-03T22:04:31+00:00",
+      "arXiv 格点": "2026-12-03T22:04:31+00:00",
+      "SDPB 独立代码": "2026-12-02T16:28:24+00:00",
+      "INSPIRE 高能文献库": "2026-12-02T16:28:24+00:00",
+      "OpenAI 数学手稿": "2026-12-02T16:31:52+00:00",
+      "Anthropic 费马形式化": "2026-12-02T16:31:52+00:00",
+      "DeepMind Superhuman": "2026-12-02T16:31:52+00:00",
+      "Anthropic formal-math": "2026-12-02T16:46:22+00:00",
+      "DeepMind AlphaProof Nexus": "2026-12-02T16:46:22+00:00"
+    }
+  },
+  "local_feeds": {
+    "sha256": "ecfa90233f08fe939421e9460a002a2c4476c25a64f5c8644ddcc784f7e39144",
+    "n": 11,
+    "checked_utc": {
+      "Yang–Mills 公开核验仓": "2026-12-10T16:08:33+00:00",
+      "Gaugefields.jl 独立代码": "2026-12-10T16:12:34+00:00",
+      "arXiv 数学物理": "2026-12-10T16:14:33+00:00",
+      "arXiv 格点": "2026-12-10T16:14:33+00:00",
+      "SDPB 独立代码": "2026-12-10T16:27:55+00:00",
+      "INSPIRE 高能文献库": "2026-12-10T16:27:56+00:00",
+      "OpenAI 数学手稿": "2026-12-10T16:27:55+00:00",
+      "Anthropic 费马形式化": "2026-12-10T16:27:55+00:00",
+      "DeepMind Superhuman": "2026-12-10T16:27:56+00:00",
+      "Anthropic formal-math": "2026-12-10T16:27:56+00:00",
+      "DeepMind AlphaProof Nexus": "2026-12-10T16:27:56+00:00"
+    }
+  },
+  "inspire_candidates": [
+    "3237355",
+    "3237386",
+    "3235889",
+    "3230899",
+    "3226301",
+    "3204577",
+    "3189943",
+    "3187907",
+    "3188070",
+    "3187134",
+    "3177372",
+    "3174081"
+  ],
+  "announcement_lists": {
+    "hep-lat": {
+      "url": "https://arxiv.org/list/hep-lat/recent?show=2000",
+      "html_sha256": "9b1ae6d384d63d3dff5bfc60acbf9a020190ec5ca576095b08420d3682e85708",
+      "ids_by_utc_date": {
+        "2026-12-04": [
+          "2612.06247",
+          "2612.06189",
+          "2612.05924",
+          "2612.04614",
+          "2612.06299",
+          "2612.05797",
+          "2612.05375",
+          "2612.04528",
+          "2612.04479"
+        ],
+        "2026-12-07": [
+          "2612.07905",
+          "2612.07172",
+          "2612.07007",
+          "2612.06428",
+          "2612.07855",
+          "2612.07215"
+        ],
+        "2026-12-08": [
+          "2612.11254",
+          "2612.10674",
+          "2612.10180",
+          "2612.11234",
+          "2612.10863",
+          "2612.10736",
+          "2612.10358",
+          "2612.09887",
+          "2612.09134",
+          "2612.08934"
+        ],
+        "2026-12-09": [
+          "2612.12776",
+          "2612.13464",
+          "2612.13334",
+          "2612.13099",
+          "2612.11991",
+          "2612.11890"
+        ],
+        "2026-12-10": [
+          "2612.14785",
+          "2612.14556",
+          "2612.15406",
+          "2612.15173"
+        ]
+      }
+    },
+    "math-ph": {
+      "url": "https://arxiv.org/list/math-ph/recent?show=2000",
+      "html_sha256": "9e3d5b7cba88d0f45fd3c0ae11a6069e0c645a8bc1cd5f47148bdb01fcb82dff",
+      "ids_by_utc_date": {
+        "2026-12-04": [
+          "2612.05987",
+          "2612.05813",
+          "2612.05622",
+          "2612.05563",
+          "2612.05517",
+          "2612.05431",
+          "2612.05335",
+          "2612.05328",
+          "2612.04787",
+          "2612.04730",
+          "2612.04519",
+          "2612.04434",
+          "2612.06286",
+          "2612.06224",
+          "2612.06196",
+          "2612.06179",
+          "2612.06146",
+          "2612.06131",
+          "2612.06112",
+          "2612.06085",
+          "2612.06010",
+          "2612.05960",
+          "2612.05944",
+          "2612.05902",
+          "2612.05840",
+          "2612.05781",
+          "2612.05779",
+          "2612.05629",
+          "2612.05487",
+          "2612.05436",
+          "2612.05401",
+          "2612.05103",
+          "2612.04998",
+          "2612.04977",
+          "2612.04819",
+          "2612.04751",
+          "2612.04696",
+          "2612.04636",
+          "2612.04631",
+          "2612.04624",
+          "2612.04551",
+          "2612.04424"
+        ],
+        "2026-12-07": [
+          "2612.07727",
+          "2612.07447",
+          "2612.07346",
+          "2612.07304",
+          "2612.07267",
+          "2612.07191",
+          "2612.06819",
+          "2612.07973",
+          "2612.07964",
+          "2612.07961",
+          "2612.07888",
+          "2612.07886",
+          "2612.07849",
+          "2612.07803",
+          "2612.07760",
+          "2612.07742",
+          "2612.07683",
+          "2612.07681",
+          "2612.07567",
+          "2612.07497",
+          "2612.07416",
+          "2612.07241",
+          "2612.07029",
+          "2612.06992",
+          "2612.06970",
+          "2612.06938",
+          "2612.06926",
+          "2612.06815",
+          "2612.06809",
+          "2612.06680",
+          "2612.06590",
+          "2612.06485",
+          "2612.06484",
+          "2612.06468",
+          "2612.06441",
+          "2612.06433",
+          "2612.06426",
+          "2612.06383"
+        ],
+        "2026-12-08": [
+          "2612.11427",
+          "2612.11197",
+          "2612.11120",
+          "2612.11102",
+          "2612.10928",
+          "2612.10908",
+          "2612.10766",
+          "2612.10740",
+          "2612.10574",
+          "2612.10503",
+          "2612.10493",
+          "2612.10169",
+          "2612.10036",
+          "2612.09892",
+          "2612.09622",
+          "2612.09462",
+          "2612.09443",
+          "2612.09295",
+          "2612.09165",
+          "2612.08865",
+          "2612.08472",
+          "2612.11708",
+          "2612.11682",
+          "2612.11352",
+          "2612.11329",
+          "2612.11257",
+          "2612.11215",
+          "2612.11130",
+          "2612.11113",
+          "2612.11092",
+          "2612.10962",
+          "2612.10846",
+          "2612.10845",
+          "2612.10700",
+          "2612.10671",
+          "2612.10581",
+          "2612.10563",
+          "2612.10555",
+          "2612.10407",
+          "2612.10387",
+          "2612.10373",
+          "2612.10307",
+          "2612.10268",
+          "2612.10212",
+          "2612.10143",
+          "2612.10083",
+          "2612.10065",
+          "2612.10034",
+          "2612.10014",
+          "2612.09962",
+          "2612.09921",
+          "2612.09898",
+          "2612.09847",
+          "2612.09841",
+          "2612.09838",
+          "2612.09808",
+          "2612.09740",
+          "2612.09608",
+          "2612.09603",
+          "2612.09592",
+          "2612.09582",
+          "2612.09574",
+          "2612.09433",
+          "2612.09416",
+          "2612.09364",
+          "2612.09215",
+          "2612.09201",
+          "2612.09171",
+          "2612.09058",
+          "2612.09012",
+          "2612.08906",
+          "2612.08846",
+          "2612.08798",
+          "2612.08769",
+          "2612.08765",
+          "2612.08616",
+          "2612.08615",
+          "2612.08601",
+          "2612.08523",
+          "2612.08515",
+          "2612.08440",
+          "2612.08362",
+          "2612.08256",
+          "2612.08222",
+          "2612.08221",
+          "2612.08213",
+          "2612.07363",
+          "2612.06813",
+          "2612.04406",
+          "2506.06814"
+        ],
+        "2026-12-09": [
+          "2612.13483",
+          "2612.13293",
+          "2612.13290",
+          "2612.13233",
+          "2612.13145",
+          "2612.13100",
+          "2612.13093",
+          "2612.13034",
+          "2612.12837",
+          "2612.12412",
+          "2612.12270",
+          "2612.12234",
+          "2612.11899",
+          "2612.11809",
+          "2612.13690",
+          "2612.13659",
+          "2612.13601",
+          "2612.13476",
+          "2612.13370",
+          "2612.13343",
+          "2612.13277",
+          "2612.13186",
+          "2612.13144",
+          "2612.13133",
+          "2612.13106",
+          "2612.12980",
+          "2612.12807",
+          "2612.12792",
+          "2612.12771",
+          "2612.12659",
+          "2612.12610",
+          "2612.12574",
+          "2612.12562",
+          "2612.12537",
+          "2612.12459",
+          "2612.12432",
+          "2612.12347",
+          "2612.12312",
+          "2612.12311",
+          "2612.12174",
+          "2612.12117",
+          "2612.12047",
+          "2612.12001",
+          "2612.11897",
+          "2612.11890",
+          "2612.08403"
+        ],
+        "2026-12-10": [
+          "2612.15474",
+          "2612.15359",
+          "2612.15356",
+          "2612.15229",
+          "2612.14681",
+          "2612.14099",
+          "2612.15375",
+          "2612.15231",
+          "2612.15001",
+          "2612.14975",
+          "2612.14966",
+          "2612.14802",
+          "2612.14801",
+          "2612.14770",
+          "2612.14676",
+          "2612.14606",
+          "2612.14430",
+          "2612.14416",
+          "2612.14371",
+          "2612.14009",
+          "2612.13996",
+          "2612.13982",
+          "2612.13937",
+          "2612.13868",
+          "2612.13849",
+          "2612.13813",
+          "2612.13803",
+          "2607.16932"
+        ]
+      }
+    }
+  },
+  "papers": {
+    "2612.04479v1": {
+      "title": "$3+1$D $SU(2)$ Yang--Mills lattice gauge theory with tree tensor networks --- gauge observables, entanglement, and magic",
+      "pdf_sha256": "0102e848d356ec2103e89aea338d24f81192e3a666b7a8f7541516dbf918051e",
+      "pages": 26
+    },
+    "2612.04551v1": {
+      "title": "Spectral gap bounds for parallel tempering derived from the partition function",
+      "pdf_sha256": "b92b903c70e6c808c10a380502846eb1cdc2e798ca23e4868ce044b3355caa0c",
+      "pages": 72
+    },
+    "2612.04614v1": {
+      "title": "Experiences with optimization - based methods for extracting properties of Minkowski spectral functions from Euclidean lattice data",
+      "pdf_sha256": "07ea8b43a52d4d92901aa74f454615e7384523f9875cb4ef47f9946e07fc3779",
+      "pages": 28
+    },
+    "2612.06189v1": {
+      "title": "Roadmap for proving the Yang--Mills gap with the Tensor Renormalization Group",
+      "pdf_sha256": "050b159b030fecb010712ea6fffdc261c7a88dab5f7858be57721f3a5a7ec7d6",
+      "pages": 7
+    },
+    "2612.06426v1": {
+      "title": "Off-shell color-kinematics duality for self-dual Yang-Mills theory",
+      "pdf_sha256": "af04f22143910f17518ed39094ccff55292da416c3fdde2be758bfe4e79a5476",
+      "pages": 66
+    },
+    "2612.06428v1": {
+      "title": "Learning the real-space renormalisation group via the flow-improved Jarzynski equality",
+      "pdf_sha256": "ae67c5b3d047318100242370be7495189ee7efbde5e175c30bd0620eb3f1838c",
+      "pages": 44
+    },
+    "2612.06813v1": {
+      "title": "Covariance Matrices in Long-Range Harmonic Lattices: An Inverse-Closedness Approach",
+      "pdf_sha256": "30d58c77a3b0f86c37f608c273b401f62daae025d6d94e64ca2a6e301f0a2db5",
+      "pages": 7
+    },
+    "2612.07172v1": {
+      "title": "Finite-Temperature Gauge-Field Sampling from Zero-Temperature Configurations",
+      "pdf_sha256": "346c9938bea8278ed9ea4e7eee69e8bf9dee9f35234d9a922d93d86efd46cd38",
+      "pages": 7
+    },
+    "2612.09592v1": {
+      "title": "Polynomial and almost-linear light cones in lattice $ϕ^4$ systems",
+      "pdf_sha256": "6cea766881089ca1157202b6ae8efa26512d2bf033e406f6ee9305016d952b44",
+      "pages": 46
+    },
+    "2612.12776v1": {
+      "title": "Gauge dependence of caloron boundary terms and local reconstruction of constituent parameters",
+      "pdf_sha256": "284077bc25f2072803254f1b5a0cbf11b4848ddc7d57a8e9d74ef7a9b97f9851",
+      "pages": 35
+    },
+    "2612.13803v1": {
+      "title": "Statistical Mechanics of One-Dimensional Long Range Quantum Systems: Complex Time Evolution and Transfer Operators",
+      "pdf_sha256": "cf79080dbad72b2a1c8593e5656c26a6d6fda672f4ef9fd87d07f277a01a7ad0",
+      "pages": 86
+    },
+    "2612.14785v1": {
+      "title": "Extending large $N$ twisted volume reduction to the Veneziano limit, $\\mathcal{N}=4$ super Yang-Mills and other theories",
+      "pdf_sha256": "e44bbaf78cef04808a240754c449c1405bdd1b249cb42ef492b6262bbce69b5f",
+      "pages": 42
+    },
+    "2612.15406v1": {
+      "title": "Screened massive expansion of Yang-Mills theory in first-order form",
+      "pdf_sha256": "9e843d117a127090fdcd2436cf04b916bd8ce2adceb04e5d655fa3e8f69f48e0",
+      "pages": 29
+    }
+  }
+}

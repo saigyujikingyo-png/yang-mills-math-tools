@@ -1,0 +1,25 @@
+{
+  "scope": "Prospective fixed-cohort production on L=4,6, beta=2.299188, N=288, ordinary periodic isotropic SU(2). Take each spatial box's own time vacuum. Both complete ends have ell>=96. Central old plane A0 has all positive outgoing spatial edges based on z=0, J contains A0,A1,A2. One new layer of normal plaquettes rooted at z=1 lies entirely in J (r=1, alpha=1/sqrt(L)); no winding paths.",
+  "target": "F=(PM,(P-44P^2+256P^3)M/256), M=sum(p_na-p_nb)/sqrt(L^3). Aim to approximate the normal zero mode of p_i(P)G_1, exactly alpha F, using central contractible plaquette powers on one cut. The full signed 2x2 and both source and reader costs decide rank. The second row uses s(u)=u^2-lambda*u, lambda=152495694/268435456, from tilted SU(2) Haar one-face moments before observations. The shift in the second source Fstar-PM/256 may be used for the determinant without changing the tested table.",
+  "cohort": {
+    "sides": [
+      4,
+      6
+    ],
+    "chains": 40,
+    "frames": 32,
+    "warm": 480,
+    "stride": 8,
+    "width": 3,
+    "inner": 24,
+    "period": 288,
+    "outer_seed": 863149127528731,
+    "inner_seed": 574149839121907,
+    "starts": "even cold, odd Haar",
+    "seed_offset": "paired::stream_offset(L,ch); separate per slab and frame",
+    "cpu": "one process per complete outer chain"
+  },
+  "rows": "Keep at every wall the full raw layer components G_z for q=u and q=s(u) for all three matching shear polarizations and all origins; store four-edge conditional magnetic and s(u) global components on both interiors of every width-three block. For lag 1 always take raw wall M and conditional integrated local word on the adjacent interior only (two equal orientations). For lags 2..6 use all time translations for which both endpoints are interiors of distinct blocks, both orientations for mixed words. All cross products retain identical shear polarization; spatial sums within each normal precede branch multiplication for the zero-mode Gram. Preserve genuine single-layout cost as a separate full matrix. Cross-check temporal, mirror, gauge and raw spatial normalization and thermal-to-vacuum pads.",
+  "inference": "Per box: one 4-component Hotelling working ellipsoid with total .010 for (R1_M,R2_M,R1_H,R2_H), where R1=<word,PM>, R2=<word,(P^3-11P^2/64)M>; all are volume-root normalized global word pairs. Allow .010 for nine simultaneous two-sided whole-chain t intervals (3 source Gram, 3 global and 3 single-plane Gram); plus .015 for the inherited ordinary short-purity working event. Whole-box working risk at most .035, both boxes .070. Exact deterministic operator caps also allowed. Choose any fixed rational invertible change of the 4 measured coordinates or contain the entire joint ellipsoid when fitting. If the determinant range crosses zero, report a feasible rank-one matrix inside the ellipsoid if possible, and state that this word table is inconclusive. Estimate known endpoint terms uniformly in both these half-infinite sets: ell>=96 and ell>=144, without using a thermal circle as the true conditional end law. Initially open all 40 chains together. Alternate samples, retrospective analyses and other archives labelled separately.",
+  "tests": "Check full correction given endpoint and old plane, translated layouts, protected ranks, total norm A, full single-layout cost (including cross), and whether the weak table is actually certified. Quantify magnitude of conditional correction cost in area. Record any first-direction-only result separately. Disjoint- and overlapping-dependency countermodels to test projection versus physical support. Fixed physical step and fixed physical width need fresh matching. No optional stopping."
+}
