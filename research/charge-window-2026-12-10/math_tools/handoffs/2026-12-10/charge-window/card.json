@@ -1,0 +1,39 @@
+{
+  "title": "原 Wilson 总荷窗的体积指数尾界、热圆与完整等时空间谱",
+  "kind": "解析估计、精确有理小格谱证书、旧档复核与反例",
+  "assumes": "标准 SU(2) Wilson 转移，时间耦合正，Gauss 投影和所有中心扇区保留。总荷窗取 s=9/8，代价至多 3b/2+7。",
+  "gives": "b≥192 时原归一转移与截断归一转移的 N 步范数差至多 N exp(−b/1200)。整圆迹和反射配对有单列预算。完整低荷谱可由三维空间 Wilson 面权与逆动能的正惯性检验。",
+  "next_step": "证明不显式枚举空间矩阵的余维一上界，并在同一物理格族控制真空匹配。",
+  "skeptic": [
+    "六格盒保留空间超过 10^281 维，两项有理全谱测试只覆盖两个二维小图。",
+    "热迹污染还需估计。第 265 阶段单弦工作上端仍为目标的 20.91 倍。"
+  ],
+  "falsifiers": [
+    "逐边固定标签截断丢失真空。时间换基单独不能控制短矩病态。",
+    "两方向严格正平面可推翻给定锚点的空间惯性上界。"
+  ],
+  "open": "生产格族的空间谱共同余量、热圆至指定真空相及全稠密词的极限匹配。",
+  "refs": [
+    "wilson",
+    "multilevel"
+  ],
+  "notes": [
+    "math_tools/handoffs/2026-12-10/audit51/README.md",
+    "math_tools/handoffs/2026-12-10/charge-window/CIRCLE.md",
+    "math_tools/handoffs/2026-12-10/charge-window/COST.md",
+    "math_tools/handoffs/2026-12-10/charge-window/README.md",
+    "math_tools/handoffs/2026-12-10/charge-window/SPATIAL.md",
+    "math_tools/handoffs/2026-12-10/charge-window/WINDOW.md",
+    "math_tools/handoffs/2026-12-10/compact51/README.md",
+    "math_tools/handoffs/2026-12-10/electric51/README.md"
+  ],
+  "code": [
+    "math_tools/handoffs/2026-12-10/audit51/check.py",
+    "math_tools/handoffs/2026-12-10/charge-window/check.py",
+    "math_tools/handoffs/2026-12-10/compact51/check.py",
+    "math_tools/handoffs/2026-12-10/electric51/check.py"
+  ],
+  "data": [
+    "math_tools/handoffs/2026-12-10/audit51/data.json"
+  ]
+}
