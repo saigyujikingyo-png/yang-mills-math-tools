@@ -1,0 +1,65 @@
+{
+  "title": "同一物理方体的热谱、换带与全相三圆差",
+  "kind": "十月原路径的条件信息、谱尾、局域见证和空间亲和度",
+  "assumes": "同一指定构造的 Selected 与 Poetry，忠实酉表示、正惩罚与原先后提取。第 265 阶段另需同裸参数的启动条件。",
+  "gives": "新纸面上端 S₂(R)≤CεR^(3+ε)，对固定物理盒的任意深细化一致。按四分之一圆控制固定阶热谱矩。任一支撑相在 (0,g) 有谱则 J_R(t)≥c_g R³ exp(−gt)。原壳小球及 0.93710 单盒充分条件另列。",
+  "next_step": "直接估计同一盒较短物理时间的三圆差，独立攻击条件复制后坏胞与填充。",
+  "skeptic": [
+    "逐层误差必须按共同粗带的真实边缘平均。",
+    "同历史上同一盒的裸耦合不跨不同体积认同。",
+    "原概率上的局域方差与反射配对分别计费。"
+  ],
+  "falsifiers": [
+    "正核可有全体固定信息矩有界而较短圆发散。",
+    "只按对径片常数倍互信息不能控制热谱熵。",
+    "一次空间亲和度充分条件缺少真实原作用的上端。"
+  ],
+  "open": "短圆三圆差的共同指数上端、指定原相正质量与第 265 阶段的真启动值未得。",
+  "refs": [
+    "wilson",
+    "multilevel"
+  ],
+  "notes": [
+    "math_tools/handoffs/2026-12-12/physical-cone83/AUDIT.md",
+    "math_tools/handoffs/2026-12-12/physical-cone83/CONE.md",
+    "math_tools/handoffs/2026-12-12/physical-cone83/ENTROPY.md",
+    "math_tools/handoffs/2026-12-12/physical-cone83/LIFT.md",
+    "math_tools/handoffs/2026-12-12/physical-cone83/README.md",
+    "math_tools/handoffs/2026-12-12/physical-cone83/SHELL-TEST.md",
+    "math_tools/handoffs/2026-12-12/physical-cone83/TAIL.md",
+    "math_tools/handoffs/2026-12-12/physical-rg83/CELLS.md",
+    "math_tools/handoffs/2026-12-12/physical-rg83/FILL.md",
+    "math_tools/handoffs/2026-12-12/physical-rg83/GAS.md",
+    "math_tools/handoffs/2026-12-12/physical-rg83/INPUT.md",
+    "math_tools/handoffs/2026-12-12/physical-rg83/PIN.md",
+    "math_tools/handoffs/2026-12-12/physical-rg83/README.md",
+    "math_tools/handoffs/2026-12-12/physical-rg83/SWAP.md",
+    "math_tools/handoffs/2026-12-12/physical-rg83/THEOREM.md",
+    "math_tools/handoffs/2026-12-12/physical-shape83/AFFINE.md",
+    "math_tools/handoffs/2026-12-12/physical-shape83/AXES.md",
+    "math_tools/handoffs/2026-12-12/physical-shape83/CENTRE.md",
+    "math_tools/handoffs/2026-12-12/physical-shape83/DENOMINATORS.md",
+    "math_tools/handoffs/2026-12-12/physical-shape83/SHAPE.md",
+    "math_tools/handoffs/2026-12-12/physical-shape83/SIDE.md",
+    "math_tools/handoffs/2026-12-12/physical-shape83/SPECTRUM.md",
+    "math_tools/handoffs/2026-12-12/physical-shape83/TREE.md",
+    "math_tools/handoffs/2026-12-12/physical-ward83/CONTACT.md",
+    "math_tools/handoffs/2026-12-12/physical-ward83/CORRECTION.md",
+    "math_tools/handoffs/2026-12-12/physical-ward83/CYLINDER.md",
+    "math_tools/handoffs/2026-12-12/physical-ward83/FOURIER.md",
+    "math_tools/handoffs/2026-12-12/physical-ward83/LABELS.md",
+    "math_tools/handoffs/2026-12-12/physical-ward83/NOISE.md",
+    "math_tools/handoffs/2026-12-12/physical-ward83/SHELL.md",
+    "math_tools/handoffs/2026-12-12/physical-ward83/ULTRAVIOLET.md"
+  ],
+  "code": [
+    "math_tools/handoffs/2026-12-12/physical-cone83/check.py",
+    "math_tools/handoffs/2026-12-12/physical-rg83/check.py",
+    "math_tools/handoffs/2026-12-12/physical-shape83/check.py",
+    "math_tools/handoffs/2026-12-12/physical-ward83/check.py",
+    "math_tools/handoffs/2026-12-12/physical-ward83/sources.py"
+  ],
+  "data": [
+    "math_tools/handoffs/2026-12-12/physical-rg83/sources.sha256"
+  ]
+}
