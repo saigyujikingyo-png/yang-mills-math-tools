@@ -1,0 +1,62 @@
+{
+  "title": "Wilson 真预测的连续电步、时间管与非平坦根余量",
+  "kind": "原格不等式及条件判据",
+  "assumes": "同一原格两道切口，真实正预测。时间管 b→∞、ab→0。真源相匹配沿十月构造。单缝非平坦界和小盒更新采用基本 SU(2)。",
+  "gives": "时间平均保留末端，角导数同列绝对值和平方受预测损失的 1/(4b) 控制。Hermite 阶数加权精确积分。非平坦极限单缝平均至多保留 1/3 或 63/65。给出有界时段与条件壳判据。",
+  "next_step": "在相同传播输入上下控时间和平方或高阶项，控制空间条件更新后剩余的长期记忆。",
+  "skeptic": [
+    "局部作用趋零不保证物理正隙。",
+    "给定前缀后的壳收缩不能用无钉值替代。"
+  ],
+  "falsifiers": [
+    "对同一输入打破一阶时间和平方界。",
+    "找满足固定物理前缀壳假设而混合谱贴零的真实模型。"
+  ],
+  "open": "未证支撑相、体积、细化和晚时距的统一正余量。",
+  "refs": [
+    "wilson",
+    "multilevel"
+  ],
+  "notes": [
+    "math_tools/handoffs/2026-12-12/coherent-gauss56/ABS.md",
+    "math_tools/handoffs/2026-12-12/coherent-gauss56/BARRIER.md",
+    "math_tools/handoffs/2026-12-12/coherent-gauss56/GEOMETRY.md",
+    "math_tools/handoffs/2026-12-12/coherent-gauss56/GREEN.md",
+    "math_tools/handoffs/2026-12-12/coherent-gauss56/README.md",
+    "math_tools/handoffs/2026-12-12/coherent-gauss56/WILSON.md",
+    "math_tools/handoffs/2026-12-12/coherent-tube/BLOCK.md",
+    "math_tools/handoffs/2026-12-12/coherent-tube/DENSITY.md",
+    "math_tools/handoffs/2026-12-12/coherent-tube/INTERPOLATION.md",
+    "math_tools/handoffs/2026-12-12/coherent-tube/MASK.md",
+    "math_tools/handoffs/2026-12-12/coherent-tube/README.md",
+    "math_tools/handoffs/2026-12-12/coherent-tube/SIDES.md",
+    "math_tools/handoffs/2026-12-12/coherent-tube/SOURCES.md",
+    "math_tools/handoffs/2026-12-12/coherent-tube/TUBES.md",
+    "math_tools/handoffs/2026-12-12/pressure-bridge57/ENTROPY.md",
+    "math_tools/handoffs/2026-12-12/pressure-bridge57/FRONTIER.md",
+    "math_tools/handoffs/2026-12-12/pressure-bridge57/LAYERS.md",
+    "math_tools/handoffs/2026-12-12/pressure-bridge57/README.md",
+    "math_tools/handoffs/2026-12-12/pressure-bridge57/SCREEN.md",
+    "math_tools/handoffs/2026-12-12/pressure-bridge57/SOURCES.md",
+    "math_tools/handoffs/2026-12-12/pressure-bridge57/TILT.md",
+    "math_tools/handoffs/2026-12-12/pressure-bridge57/VARIANCE.md",
+    "math_tools/handoffs/2026-12-12/slice-force56/BOUNDARY.md",
+    "math_tools/handoffs/2026-12-12/slice-force56/CENTER.md",
+    "math_tools/handoffs/2026-12-12/slice-force56/CHAIN.md",
+    "math_tools/handoffs/2026-12-12/slice-force56/EXACT.md",
+    "math_tools/handoffs/2026-12-12/slice-force56/MIRROR.md",
+    "math_tools/handoffs/2026-12-12/slice-force56/PIN.md",
+    "math_tools/handoffs/2026-12-12/slice-force56/README.md",
+    "math_tools/handoffs/2026-12-12/slice-force56/REPLACE.md",
+    "math_tools/handoffs/2026-12-12/slice-force56/SIGN.md"
+  ],
+  "code": [
+    "math_tools/handoffs/2026-12-12/coherent-gauss56/check.py",
+    "math_tools/handoffs/2026-12-12/coherent-tube/check.py",
+    "math_tools/handoffs/2026-12-12/pressure-bridge57/check.py",
+    "math_tools/handoffs/2026-12-12/slice-force56/chain_check.py",
+    "math_tools/handoffs/2026-12-12/slice-force56/check.py",
+    "math_tools/handoffs/2026-12-12/slice-force56/sign_check.py"
+  ],
+  "data": []
+}
