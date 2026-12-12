@@ -1,0 +1,41 @@
+{
+  "title": "原 Wilson 中性荷截断、指定空间类型热态计数与强耦合下端",
+  "kind": "严格推导与有限精确复算",
+  "assumes": "紧连通半单群及忠实表示，立方偶周期 L≥4。热计数另需 β→∞、L≥((1+β)/log(2+β))^(1/4)，n→∞ 且 n⁴ε→0。强耦合和连续序列分别计费。",
+  "gives": "投影后 log 秩=gV log β+O(V)，同一截断的指定类型 log 热迹∼(gπ²/45)V/n³，含有限能量段计数。原 SU(2) β≤.63、空间 L≥64 时格点隙>.14。",
+  "next_step": "把粗上端的 Vε^(3/4) 体积项缩到固定物理时距，再试原片热迹或动力学判据。",
+  "skeptic": [
+    "荷截断维数不能给出低能重数。",
+    "紫外主项不决定指定真空的最低激发。"
+  ],
+  "falsifiers": [
+    "移频标记用频率 6j+2 时第 6j 模不能被消去。",
+    "格点能量 a² 的附加双重态保持所有热主项，却使物理能量趋零。"
+  ],
+  "open": "生产耦合、细化和扩盒后，各支撑相的正谱下端仍未知。",
+  "refs": [
+    "wilson",
+    "multilevel"
+  ],
+  "notes": [
+    "math_tools/handoffs/2026-12-12/charge-pressure56/BLOCKS.md",
+    "math_tools/handoffs/2026-12-12/charge-pressure56/README.md",
+    "math_tools/handoffs/2026-12-12/charge-pressure56/SOURCES.md",
+    "math_tools/handoffs/2026-12-12/neutral-growth/CASIMIR.md",
+    "math_tools/handoffs/2026-12-12/neutral-growth/MARKER.md",
+    "math_tools/handoffs/2026-12-12/neutral-growth/MICROCANONICAL.md",
+    "math_tools/handoffs/2026-12-12/neutral-growth/RANK.md",
+    "math_tools/handoffs/2026-12-12/neutral-growth/README.md",
+    "math_tools/handoffs/2026-12-12/neutral-growth/SOURCES.md",
+    "math_tools/handoffs/2026-12-12/neutral-growth/TILT.md",
+    "math_tools/handoffs/2026-12-12/pressure55/README.md",
+    "math_tools/handoffs/2026-12-12/pressure55/SOURCES.md",
+    "math_tools/handoffs/2026-12-12/pressure55/SU2.md"
+  ],
+  "code": [
+    "math_tools/handoffs/2026-12-12/charge-pressure56/check.py",
+    "math_tools/handoffs/2026-12-12/neutral-growth/check.py",
+    "math_tools/handoffs/2026-12-12/pressure55/check.py"
+  ],
+  "data": []
+}
