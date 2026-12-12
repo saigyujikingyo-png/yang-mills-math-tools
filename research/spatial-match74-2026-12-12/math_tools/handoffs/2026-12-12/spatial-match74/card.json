@@ -1,0 +1,78 @@
+{
+  "title": "原 Wilson 中性谱的四阶有限项与忠实表示的配准",
+  "kind": "真转移逐阶约化、原格电磁恒等式、整数波和区间热核",
+  "assumes": "紧连通单群，固定忠实酉表示，空间 4≤L_i≤β^{o(1)}，β→∞。同一 Gauss 转移，固定中心扇区，格隙减中性真空。三通道的数值采用基本 SU(2) 立方格。",
+  "gives": "配二次型后，任一固定低能簇的表示依赖由共同平移 (rσ−rρ)c_L 吸收至四阶。两张量和下一标量用固定支撑原环提取，L 倍格隙中 α⁴ 的有限项约为 .026784822、.070876279、−.00508294。α=(4/β)^(1/3)。",
+  "next_step": "控制四次型也相同时的首个真实谱差，比较不同中心商、扩大尺寸与实际物理尺度。",
+  "skeptic": [
+    "两种表示须先用归一实迹配平原二次型。",
+    "四阶径向回返要保留归一扣项和负预解。",
+    "奇异格和先合并电磁通量，再取连续积分。"
+  ],
+  "falsifiers": [
+    "每个有限长方体的 c_L 都严格大于 1/4，三轴变长时趋于 1/4。",
+    "立方两张量同一裸定义下的四阶有限项差严格在 (.0440914566962,.0440914566968)。",
+    "固定真空中心扇区内的配准不能用于除去全热迹的中心重数。"
+  ],
+  "open": "没有控制固定物理体积与各支撑相的共同正指数，未完成克雷质量间隙部分。",
+  "refs": [
+    "wilson",
+    "multilevel"
+  ],
+  "notes": [
+    "math_tools/handoffs/2026-12-12/small-coulomb74/FINITE.md",
+    "math_tools/handoffs/2026-12-12/small-coulomb74/MATCH.md",
+    "math_tools/handoffs/2026-12-12/small-coulomb74/README.md",
+    "math_tools/handoffs/2026-12-12/small-coulomb74/SOURCES.md",
+    "math_tools/handoffs/2026-12-12/small-coulomb74/SYMBOL.md",
+    "math_tools/handoffs/2026-12-12/small-numeric74/CROSS.md",
+    "math_tools/handoffs/2026-12-12/small-numeric74/EXTRA.md",
+    "math_tools/handoffs/2026-12-12/small-numeric74/HERMITE.md",
+    "math_tools/handoffs/2026-12-12/small-numeric74/RADIAL.md",
+    "math_tools/handoffs/2026-12-12/small-numeric74/README.md",
+    "math_tools/handoffs/2026-12-12/small-numeric74/SOURCE.md",
+    "math_tools/handoffs/2026-12-12/small-shape74/AXIAL.md",
+    "math_tools/handoffs/2026-12-12/small-shape74/MATCH.md",
+    "math_tools/handoffs/2026-12-12/small-shape74/PAIR.md",
+    "math_tools/handoffs/2026-12-12/small-shape74/README.md",
+    "math_tools/handoffs/2026-12-12/small-shape74/SLICE.md",
+    "math_tools/handoffs/2026-12-12/small-shape74/TANGENT.md",
+    "math_tools/handoffs/2026-12-12/small-shape74/THETA.md",
+    "math_tools/handoffs/2026-12-12/small-shape74/WINDING.md",
+    "math_tools/handoffs/2026-12-12/spatial-match74/DIRECT.md",
+    "math_tools/handoffs/2026-12-12/spatial-match74/HEAT.md",
+    "math_tools/handoffs/2026-12-12/spatial-match74/MATCH.md",
+    "math_tools/handoffs/2026-12-12/spatial-match74/README.md",
+    "math_tools/handoffs/2026-12-12/spatial-match74/REDUCE.md",
+    "math_tools/handoffs/2026-12-12/spatial-match74/SCALAR.md",
+    "math_tools/handoffs/2026-12-12/spatial-match74/SOURCES.md"
+  ],
+  "code": [
+    "math_tools/handoffs/2026-12-12/small-coulomb74/certificate.py",
+    "math_tools/handoffs/2026-12-12/small-coulomb74/check.py",
+    "math_tools/handoffs/2026-12-12/small-coulomb74/crosscheck.py",
+    "math_tools/handoffs/2026-12-12/small-numeric74/chaos.py",
+    "math_tools/handoffs/2026-12-12/small-numeric74/check.py",
+    "math_tools/handoffs/2026-12-12/small-numeric74/extra.py",
+    "math_tools/handoffs/2026-12-12/small-numeric74/lattice.py",
+    "math_tools/handoffs/2026-12-12/small-numeric74/propose.py",
+    "math_tools/handoffs/2026-12-12/small-numeric74/radial.py",
+    "math_tools/handoffs/2026-12-12/small-numeric74/search.py",
+    "math_tools/handoffs/2026-12-12/small-numeric74/source.py",
+    "math_tools/handoffs/2026-12-12/small-numeric74/tables.py",
+    "math_tools/handoffs/2026-12-12/small-shape74/axisproof.py",
+    "math_tools/handoffs/2026-12-12/small-shape74/check.py",
+    "math_tools/handoffs/2026-12-12/small-shape74/jet.py",
+    "math_tools/handoffs/2026-12-12/small-shape74/match.py",
+    "math_tools/handoffs/2026-12-12/spatial-match74/check.py",
+    "math_tools/handoffs/2026-12-12/spatial-match74/heat.py",
+    "math_tools/handoffs/2026-12-12/spatial-match74/profiles.py",
+    "math_tools/handoffs/2026-12-12/spatial-match74/symbol.py",
+    "math_tools/handoffs/2026-12-12/spatial-match74/tight.py"
+  ],
+  "data": [
+    "math_tools/handoffs/2026-12-12/small-numeric74/probes.txt",
+    "math_tools/handoffs/2026-12-12/small-numeric74/transition.txt",
+    "math_tools/handoffs/2026-12-12/small-numeric74/waves.txt"
+  ]
+}
