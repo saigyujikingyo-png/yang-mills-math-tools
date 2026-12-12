@@ -1,0 +1,55 @@
+{
+  "title": "原电步的积分梯度、相邻联合散度与可扣除的条件方差",
+  "kind": "有限格恒等式与变分下界，双片 SU(2) 及固定紧连通矩阵群，含有理角模证书",
+  "assumes": "真实 Wilson 同一双切口，给边界片后两臂独立，规范框架与时间键保留。试场只读本层，端点为零。使用坏集时另需固定物理几何、同一有界源、有限替换及压力估计。",
+  "gives": "按缝拆开真实散度，在相同连续观测下精确扣除其不可见条件方差。基本 SU(2) 下无掩码势可取 2ρβ cos(π/m)，投到标量梯度后再把剩余全阶成本交两侧。固定连通矩阵群的单边协方差有多项式下端。",
+  "interface": "JOINT (43) 先按同一源选择切场，用 COMBINE (32)–(35) 读有符号交叉，再对标量残余使用 CHANNEL (26)。angular.enclosure 认证 S³ 单边谱隙，gram.rank_test 处理奇异复成本和真分母。",
+  "skeptic": [
+    "原源直接乘同一配置的联合散度通常为零。须用给同一边界后的条件响应。",
+    "高斯后验只投到 Z 可能留下非梯度向量。标量成本要再投梯度闭包或扣近似误差。",
+    "有限替换的指数误差是绝对误差。单电缝和固定外场的条件列没有四维真空的统一份额。"
+  ],
+  "falsifiers": [
+    "罕见概率 1/1000 的事件给方差除条件均值 999/1000，排除小分母除法。",
+    "开放纯电链在 m→∞ 且 m/β→0 时 4R°/D 趋一。单靠此平方的严格剩余无法给一致比例。",
+    "在固定非交换有理表上，漏掉原场力项的 1536 个面方程全部失败。"
+  ],
+  "open": "平坦根的慢方向、真实支撑相的物理归一和全源低惯性尚缺统一下端。",
+  "refs": [
+    "wilson"
+  ],
+  "notes": [
+    "math_tools/handoffs/2026-12-12/pin-overlap/README.md",
+    "math_tools/handoffs/2026-12-12/pin-overlap/IDENTITY.md",
+    "math_tools/handoffs/2026-12-12/pin-overlap/PRESSURE.md",
+    "math_tools/handoffs/2026-12-12/pin-overlap/GLUE.md",
+    "math_tools/handoffs/2026-12-12/pin-overlap/MASK.md",
+    "math_tools/handoffs/2026-12-12/pin-overlap/TABLE.md",
+    "math_tools/handoffs/2026-12-12/pin-overlap/ANGULAR.md",
+    "math_tools/handoffs/2026-12-12/pin-overlap/CHANNEL.md",
+    "math_tools/handoffs/2026-12-12/pin-overlap/PARALLEL.md",
+    "math_tools/handoffs/2026-12-12/pin-overlap/COMBINE.md",
+    "math_tools/handoffs/2026-12-12/pin-overlap/GROUPS.md",
+    "math_tools/handoffs/2026-12-12/pin-overlap/FLAT.md",
+    "math_tools/handoffs/2026-12-12/pin-overlap/AUDIT.md",
+    "math_tools/handoffs/2026-12-12/pin-overlap/JOINT.md",
+    "math_tools/handoffs/2026-12-12/pin-overlap/UPSTREAM.md",
+    "math_tools/handoffs/2026-12-12/pin-overlap/SOURCES.md"
+  ],
+  "code": [
+    "math_tools/handoffs/2026-12-12/pin-overlap/angular.py",
+    "math_tools/handoffs/2026-12-12/pin-overlap/bridge.py",
+    "math_tools/handoffs/2026-12-12/pin-overlap/channel.py",
+    "math_tools/handoffs/2026-12-12/pin-overlap/checks.py",
+    "math_tools/handoffs/2026-12-12/pin-overlap/curvature.py",
+    "math_tools/handoffs/2026-12-12/pin-overlap/gram.py",
+    "math_tools/handoffs/2026-12-12/pin-overlap/wilson_chain.py",
+    "math_tools/handoffs/2026-12-12/pin-overlap/verify.py",
+    "math_tools/handoffs/2026-12-12/pin-overlap/report.json",
+    "math_tools/handoffs/2026-12-12/pin-overlap/PinOverlap.lean",
+    "math_tools/handoffs/2026-12-12/pin-overlap/lean-toolchain"
+  ],
+  "reproduce": [
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-12/pin-overlap/verify.py --lean"
+  ]
+}
