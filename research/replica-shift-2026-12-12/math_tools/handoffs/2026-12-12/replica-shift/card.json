@@ -1,0 +1,70 @@
+{
+  "title": "原 Wilson 弱标记的条件副本、磁带同源响应与两矩形压力差",
+  "kind": "后验方差和两弧配对，有限格恒等式、增长微观模板的极限及正核反例",
+  "assumes": "同一裸格、完整投影和真实两端。固定模板的双份 Gibbs 法需紧耦合区间。磁带取固定群与表，β≥l²⁰，各偶格周期至少 8l⁷。压力法保留相同裸参数和四个周期的实格换轴。",
+  "gives": "弱符号的固定局部差预测趋零。对增长磁带的指数差母词，补弧完整交叉给整表正下端，标签后验平方平均≤C(l⁻¹+√(bI/M))。斜向费用可用一个普通矩形上跨缝的后验相对熵和两项真实热迹差上控。",
+  "interface": "RETURN (46)–(48) 先组同分母，再用 BUFFER (54)–(59) 与 SMOOTH (65)。PRESSURE (72)–(77) 先核四个平移字符，按同一矩形的真实弧密度重建。calibrate.verify 取双时距有理区间。pressure.verify 检查几何与反例。",
+  "skeptic": [
+    "顺序揭示按输出算重叠，给标签后不允许读取额外噪声。未付同源分母时不能把平均后验变成相对份额。",
+    "格步增长的空间模板在原对数轨迹上物理直径趋零。斜环只从四字符不能得到长距正号。"
+  ],
+  "falsifiers": [
+    "COUNTER 的隐藏奇偶号使后验协方差成本不可删。",
+    "BRIDGE60 的正核保留两次换轴和真空符号，立方体 H 趋零而 Γ 线性增长。此对照没有共同 Wilson 局部作用。"
+  ],
+  "open": "同一物理支架的原场热压差、跨矩形后验余量和稠密源的共同时间损失均尚未控制。",
+  "refs": [
+    "wilson"
+  ],
+  "notes": [
+    "math_tools/handoffs/2026-12-12/replica-shift/ARMS.md",
+    "math_tools/handoffs/2026-12-12/replica-shift/ASSOCIATION.md",
+    "math_tools/handoffs/2026-12-12/replica-shift/AUDIT.md",
+    "math_tools/handoffs/2026-12-12/replica-shift/AXIS.md",
+    "math_tools/handoffs/2026-12-12/replica-shift/BLOCK.md",
+    "math_tools/handoffs/2026-12-12/replica-shift/BRIDGE60.md",
+    "math_tools/handoffs/2026-12-12/replica-shift/BUFFER.md",
+    "math_tools/handoffs/2026-12-12/replica-shift/CALIBRATION.md",
+    "math_tools/handoffs/2026-12-12/replica-shift/CHECK59.md",
+    "math_tools/handoffs/2026-12-12/replica-shift/CHECK60.md",
+    "math_tools/handoffs/2026-12-12/replica-shift/COUNTER.md",
+    "math_tools/handoffs/2026-12-12/replica-shift/CURL.md",
+    "math_tools/handoffs/2026-12-12/replica-shift/DEGREE.md",
+    "math_tools/handoffs/2026-12-12/replica-shift/DUAL.md",
+    "math_tools/handoffs/2026-12-12/replica-shift/EXTEND.md",
+    "math_tools/handoffs/2026-12-12/replica-shift/FLOW.md",
+    "math_tools/handoffs/2026-12-12/replica-shift/JOIN.md",
+    "math_tools/handoffs/2026-12-12/replica-shift/JS.md",
+    "math_tools/handoffs/2026-12-12/replica-shift/LIFT.md",
+    "math_tools/handoffs/2026-12-12/replica-shift/MATCH.md",
+    "math_tools/handoffs/2026-12-12/replica-shift/POSTERIOR.md",
+    "math_tools/handoffs/2026-12-12/replica-shift/PRESSURE.md",
+    "math_tools/handoffs/2026-12-12/replica-shift/RADIAL.md",
+    "math_tools/handoffs/2026-12-12/replica-shift/README.md",
+    "math_tools/handoffs/2026-12-12/replica-shift/RETURN.md",
+    "math_tools/handoffs/2026-12-12/replica-shift/SCALE.md",
+    "math_tools/handoffs/2026-12-12/replica-shift/SMOOTH.md",
+    "math_tools/handoffs/2026-12-12/replica-shift/SOURCES.md",
+    "math_tools/handoffs/2026-12-12/replica-shift/SQRT.md",
+    "math_tools/handoffs/2026-12-12/replica-shift/TILT.md"
+  ],
+  "code": [
+    "math_tools/handoffs/2026-12-12/replica-shift/ReplicaShift.lean",
+    "math_tools/handoffs/2026-12-12/replica-shift/arms.py",
+    "math_tools/handoffs/2026-12-12/replica-shift/bridge.py",
+    "math_tools/handoffs/2026-12-12/replica-shift/calibrate.py",
+    "math_tools/handoffs/2026-12-12/replica-shift/field-report.json",
+    "math_tools/handoffs/2026-12-12/replica-shift/fields.py",
+    "math_tools/handoffs/2026-12-12/replica-shift/geometry.py",
+    "math_tools/handoffs/2026-12-12/replica-shift/lean-toolchain",
+    "math_tools/handoffs/2026-12-12/replica-shift/order.py",
+    "math_tools/handoffs/2026-12-12/replica-shift/pressure.py",
+    "math_tools/handoffs/2026-12-12/replica-shift/radial.py",
+    "math_tools/handoffs/2026-12-12/replica-shift/report.json",
+    "math_tools/handoffs/2026-12-12/replica-shift/shift.py",
+    "math_tools/handoffs/2026-12-12/replica-shift/verify.py"
+  ],
+  "reproduce": [
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-12/replica-shift/verify.py --lean"
+  ]
+}
