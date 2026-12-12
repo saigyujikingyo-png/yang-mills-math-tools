@@ -1,0 +1,66 @@
+{
+  "title": "三轴联合起读时间与全部平坦分支的定时作用",
+  "kind": "正扭转路径、带标号条件估计和真实首谱",
+  "assumes": "固定紧连通简单型群和忠实酉表示，h=β^(−1/2)，4≤L_i≤L=h^−o(1)。中心平凡时无非单位标签。",
+  "gives": "所有整数 n≥P_*/h 逐标号相对误差 O(exp(−c h^(−1/3))) 读出中心跳跃律。配平到 2r 阶差给 O_*(h^(2r−3))。有限定时的负 h 对数在真实平坦商最小作用的 [−O_*(h^1/8),+O_*(h^2/3)] 内。",
+  "next_step": "缩小共同时间中的空间与对数因子，判定指定联合标号的非环面分支代价，改进全谱的定时误差。",
+  "skeptic": [
+    "给定中心标号后比较相对误差。",
+    "长窗的时间边可调，短窗才固定。",
+    "有限中心覆盖按所有提升求和。"
+  ],
+  "falsifiers": [
+    "领先作用平台本身不能确保相对读数。",
+    "无中心群没有非平凡电通量读数。",
+    "定时桥高斯行列式的最优量级不能直接外推到非线性核。"
+  ],
+  "open": "尚需物理尺度稠密局域场上的统一衰减上端。",
+  "refs": [
+    "wilson",
+    "multilevel"
+  ],
+  "notes": [
+    "math_tools/handoffs/2026-12-12/small-bridge81/DEFECT.md",
+    "math_tools/handoffs/2026-12-12/small-bridge81/LOWER.md",
+    "math_tools/handoffs/2026-12-12/small-bridge81/MARKOV.md",
+    "math_tools/handoffs/2026-12-12/small-bridge81/README.md",
+    "math_tools/handoffs/2026-12-12/small-bridge81/SCALE.md",
+    "math_tools/handoffs/2026-12-12/small-coulomb81/CRITICAL.md",
+    "math_tools/handoffs/2026-12-12/small-coulomb81/DIRECTION.md",
+    "math_tools/handoffs/2026-12-12/small-coulomb81/EXCEPTION.md",
+    "math_tools/handoffs/2026-12-12/small-coulomb81/FIELD.md",
+    "math_tools/handoffs/2026-12-12/small-coulomb81/LEVEL.md",
+    "math_tools/handoffs/2026-12-12/small-coulomb81/LIFT.md",
+    "math_tools/handoffs/2026-12-12/small-coulomb81/ODD.md",
+    "math_tools/handoffs/2026-12-12/small-coulomb81/PRICE.md",
+    "math_tools/handoffs/2026-12-12/small-coulomb81/README.md",
+    "math_tools/handoffs/2026-12-12/small-coulomb81/SPIN.md",
+    "math_tools/handoffs/2026-12-12/small-coulomb81/VECTOR.md",
+    "math_tools/handoffs/2026-12-12/small-shape81/ACTUAL.md",
+    "math_tools/handoffs/2026-12-12/small-shape81/COMPONENT.md",
+    "math_tools/handoffs/2026-12-12/small-shape81/DENSITY.md",
+    "math_tools/handoffs/2026-12-12/small-shape81/DISTANCE.md",
+    "math_tools/handoffs/2026-12-12/small-shape81/JET.md",
+    "math_tools/handoffs/2026-12-12/small-shape81/MINIMUM.md",
+    "math_tools/handoffs/2026-12-12/small-shape81/POTENTIAL.md",
+    "math_tools/handoffs/2026-12-12/small-shape81/QUADRATURE.md",
+    "math_tools/handoffs/2026-12-12/small-shape81/README.md",
+    "math_tools/handoffs/2026-12-12/small-shape81/SHAPE.md",
+    "math_tools/handoffs/2026-12-12/small-shape81/SHORT.md",
+    "math_tools/handoffs/2026-12-12/small-shape81/SPEED.md",
+    "math_tools/handoffs/2026-12-12/small-shape81/STEP.md",
+    "math_tools/handoffs/2026-12-12/spatial-action81/ACTION.md",
+    "math_tools/handoffs/2026-12-12/spatial-action81/COVER.md",
+    "math_tools/handoffs/2026-12-12/spatial-action81/LOCAL.md",
+    "math_tools/handoffs/2026-12-12/spatial-action81/PULSES.md",
+    "math_tools/handoffs/2026-12-12/spatial-action81/README.md",
+    "math_tools/handoffs/2026-12-12/spatial-action81/RETURN.md"
+  ],
+  "code": [
+    "math_tools/handoffs/2026-12-12/small-bridge81/check.py",
+    "math_tools/handoffs/2026-12-12/small-coulomb81/check.py",
+    "math_tools/handoffs/2026-12-12/small-shape81/check.py",
+    "math_tools/handoffs/2026-12-12/spatial-action81/check.py"
+  ],
+  "data": []
+}
