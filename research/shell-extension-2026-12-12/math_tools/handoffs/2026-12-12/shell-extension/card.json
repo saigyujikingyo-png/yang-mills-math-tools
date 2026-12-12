@@ -1,0 +1,49 @@
+{
+  "title": "原 Wilson 梯度选点和四维有限作用驻点的集中",
+  "kind": "真实原作用的必要条件、离散驻点作用下限、局部衰减及反例",
+  "assumes": "同一原 SU(2) 四维各向同性格族。固定物理盒和传播长度，以有界切口读数、全套噪声方差至多 Ca 作梯度选点。",
+  "gives": "弱极限只见 S≤12π²/11 的带钉驻点。弥散非平坦驻点列下极限至少 2π²。低于门槛，曲率到有限多个核心按四次幂衰减。带钉根的核心离时间缝有界。",
+  "next_step": "尝试按时间对实际相邻预测波同时微分，剔除稀薄的非平坦核心，检验留下的集体长波。",
+  "skeptic": [
+    "极限是带权局部场。无权真实圆不受总作用上限约束。",
+    "受钉场的有限改动要保留和变量代价。第一阶梯度测度也可以为零。"
+  ],
+  "falsifiers": [
+    "一条负中心边给作用 12 的局部驻点，不是有限替换的极小值。",
+    "真实高 β 圆上的点态负方向个数会随截止增长，固定维数例外不足以保证点态曲率非负。"
+  ],
+  "open": "有界真空传播波在原轨迹上的共同正损失仍缺。",
+  "refs": [
+    "wilson",
+    "multilevel"
+  ],
+  "notes": [
+    "math_tools/handoffs/2026-12-12/curvature-extra55/PAIR.md",
+    "math_tools/handoffs/2026-12-12/curvature-extra55/STAR.md",
+    "math_tools/handoffs/2026-12-12/curvature-extra55/TAIL.md",
+    "math_tools/handoffs/2026-12-12/curvature54/ANGLE.md",
+    "math_tools/handoffs/2026-12-12/curvature54/COMPRESSION.md",
+    "math_tools/handoffs/2026-12-12/curvature54/FORCE.md",
+    "math_tools/handoffs/2026-12-12/curvature54/NEGATIVE.md",
+    "math_tools/handoffs/2026-12-12/curvature54/README.md",
+    "math_tools/handoffs/2026-12-12/shell-audit55/ENDPOINT.md",
+    "math_tools/handoffs/2026-12-12/shell-audit55/MAXWELL.md",
+    "math_tools/handoffs/2026-12-12/shell-audit55/README.md",
+    "math_tools/handoffs/2026-12-12/shell-audit55/WEIGHT.md",
+    "math_tools/handoffs/2026-12-12/shell-extension/BUBBLE.md",
+    "math_tools/handoffs/2026-12-12/shell-extension/CONE.md",
+    "math_tools/handoffs/2026-12-12/shell-extension/DIFFUSE.md",
+    "math_tools/handoffs/2026-12-12/shell-extension/NECK.md",
+    "math_tools/handoffs/2026-12-12/shell-extension/README.md",
+    "math_tools/handoffs/2026-12-12/shell-extension/SOURCES.md"
+  ],
+  "code": [
+    "math_tools/handoffs/2026-12-12/curvature-extra55/check.py",
+    "math_tools/handoffs/2026-12-12/curvature-extra55/pair_check.py",
+    "math_tools/handoffs/2026-12-12/curvature54/check.py",
+    "math_tools/handoffs/2026-12-12/curvature54/force_check.py",
+    "math_tools/handoffs/2026-12-12/shell-audit55/check.py",
+    "math_tools/handoffs/2026-12-12/shell-extension/check.py"
+  ],
+  "data": []
+}
