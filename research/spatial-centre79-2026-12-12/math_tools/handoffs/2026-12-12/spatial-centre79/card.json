@@ -1,0 +1,68 @@
+{
+  "title": "紧简单型 Wilson 转移的中心通量、覆盖和中性路径",
+  "kind": "有限盒带电谱与中性观测，紧群上真实扭转积分",
+  "assumes": "固定紧连通群、固定忠实酉表示。主分裂公式要求非阿贝尔简单李代数，h=β^(−1/2)→0，4≤L_i≤L=h^−o(1)。路径首态比较另只用中性隙及有限中心。",
+  "gives": "非平凡特征的 −h log δχ 等于各可见轴和余权的 qJ−κ(E_g−E_k)T 取小，加 O_*(h^.7)。按 Hessian 配平后，有限中心商的共同特征能量比为 1+O_*(h)。固定正标记可在 P(L)/h 格步读出。不同轴特征的合能严格小于能量和。任意中心中性有界 t 步路径的首态差保留分裂的一次幂和一个对数。",
+  "next_step": "逐混合扭转求真路径作用，解开全部中心的联合分裂，再区分固定格盒与真正无限体积中性谱的要求。",
+  "skeptic": [
+    "覆盖换元按真实首片、末规变和三根绕向一起计，须剥出不可提升支。",
+    "非零连续中心电量在平坦实提升上取相位。",
+    "扭转热迹与插入带电首态的复路径泛函有不同正性。"
+  ],
+  "falsifiers": [
+    "只用中性隙和可逆正转移，带电首态读数的上界在双井链上必须保留对数损失。",
+    "未经投影的 SU(2) 与 SO(3) 全迹在多项式长圆上相差七个低能态。",
+    "检测不同轴时不能把真中心能严格相加。"
+  ],
+  "open": "没有给出物理格距去零且扩盒时所有局域中性激发的共同正下界。",
+  "refs": [
+    "wilson",
+    "multilevel"
+  ],
+  "notes": [
+    "math_tools/handoffs/2026-12-12/small-bridge79/CONTOUR.md",
+    "math_tools/handoffs/2026-12-12/small-bridge79/COUPLED.md",
+    "math_tools/handoffs/2026-12-12/small-bridge79/LIFT.md",
+    "math_tools/handoffs/2026-12-12/small-bridge79/MARKS.md",
+    "math_tools/handoffs/2026-12-12/small-bridge79/ORBITS.md",
+    "math_tools/handoffs/2026-12-12/small-bridge79/PATH.md",
+    "math_tools/handoffs/2026-12-12/small-bridge79/RATES.md",
+    "math_tools/handoffs/2026-12-12/small-bridge79/README.md",
+    "math_tools/handoffs/2026-12-12/small-bridge79/SPIN.md",
+    "math_tools/handoffs/2026-12-12/small-bridge79/THERMAL.md",
+    "math_tools/handoffs/2026-12-12/small-bridge79/WORDS.md",
+    "math_tools/handoffs/2026-12-12/small-coulomb79/CONE.md",
+    "math_tools/handoffs/2026-12-12/small-coulomb79/EXACT.md",
+    "math_tools/handoffs/2026-12-12/small-coulomb79/OUTER.md",
+    "math_tools/handoffs/2026-12-12/small-coulomb79/README.md",
+    "math_tools/handoffs/2026-12-12/small-coulomb79/RETURN.md",
+    "math_tools/handoffs/2026-12-12/small-coulomb79/SLOPES.md",
+    "math_tools/handoffs/2026-12-12/small-shape79/CHARGE.md",
+    "math_tools/handoffs/2026-12-12/small-shape79/ENTRY.md",
+    "math_tools/handoffs/2026-12-12/small-shape79/FLUX.md",
+    "math_tools/handoffs/2026-12-12/small-shape79/GENERAL.md",
+    "math_tools/handoffs/2026-12-12/small-shape79/HEAT.md",
+    "math_tools/handoffs/2026-12-12/small-shape79/MIXED.md",
+    "math_tools/handoffs/2026-12-12/small-shape79/README.md",
+    "math_tools/handoffs/2026-12-12/small-shape79/SECTOR.md",
+    "math_tools/handoffs/2026-12-12/small-shape79/SLOPE.md",
+    "math_tools/handoffs/2026-12-12/small-shape79/TORUS.md",
+    "math_tools/handoffs/2026-12-12/small-shape79/TUBE.md",
+    "math_tools/handoffs/2026-12-12/small-shape79/TWIST.md",
+    "math_tools/handoffs/2026-12-12/small-shape79/VACUUM.md",
+    "math_tools/handoffs/2026-12-12/spatial-centre79/CENSOR.md",
+    "math_tools/handoffs/2026-12-12/spatial-centre79/COVER.md",
+    "math_tools/handoffs/2026-12-12/spatial-centre79/ENERGY.md",
+    "math_tools/handoffs/2026-12-12/spatial-centre79/OBSERVE.md",
+    "math_tools/handoffs/2026-12-12/spatial-centre79/README.md",
+    "math_tools/handoffs/2026-12-12/spatial-centre79/SHORT.md"
+  ],
+  "code": [
+    "math_tools/handoffs/2026-12-12/small-bridge79/check.py",
+    "math_tools/handoffs/2026-12-12/small-bridge79/roots.py",
+    "math_tools/handoffs/2026-12-12/small-coulomb79/check.py",
+    "math_tools/handoffs/2026-12-12/small-shape79/check.py",
+    "math_tools/handoffs/2026-12-12/spatial-centre79/check.py"
+  ],
+  "data": []
+}
