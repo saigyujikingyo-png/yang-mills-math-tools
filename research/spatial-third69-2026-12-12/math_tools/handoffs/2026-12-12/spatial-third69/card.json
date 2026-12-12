@@ -1,0 +1,52 @@
+{
+  "title": "四条边在裸参数平方根量级的定形压力与热能方差",
+  "kind": "紧群高模试分布、循环迹、极限谱测度与单轴解析延拓",
+  "assumes": "四维普通周期、固定紧连通矩阵群的忠实酉表示，每个几何面一次，概率 Haar。各边格步数除以 √β 保持在固定正紧区间。",
+  "gives": "原对数配分精确到 o(1)，每格保留 c_G^(2)/β² 与完整形状项。热能方差、热碰撞熵与中心化谱测度由相同极限读出。",
+  "next_step": "在固定低频变量后控制高频积分与真实片小球，排除稀有方向抬高首值。",
+  "skeptic": [
+    "单轴解析收敛只在固定紧区间成立。",
+    "必须先消去首修正中可能的 m^−2 项并保留联通方差。",
+    "原格长度 √β 在指定对数轨迹下对应趋零的物理长度。"
+  ],
+  "falsifiers": [
+    "圆群检验去掉联通方差时系数符号反转。",
+    "一个权趋零的态能在任意固定正时间的归一迹及其导数不变时改变首值。"
+  ],
+  "open": "固定形状实际首值对应的反向，及全部空间体积和物理长度上的共同正隙均待证。",
+  "refs": [
+    "wilson",
+    "multilevel"
+  ],
+  "notes": [
+    "math_tools/handoffs/2026-12-12/bulk-nine69/COVARIANT.md",
+    "math_tools/handoffs/2026-12-12/bulk-nine69/COVER.md",
+    "math_tools/handoffs/2026-12-12/bulk-nine69/DET.md",
+    "math_tools/handoffs/2026-12-12/bulk-nine69/EXPAND.md",
+    "math_tools/handoffs/2026-12-12/bulk-nine69/README.md",
+    "math_tools/handoffs/2026-12-12/bulk-nine69/SLICE.md",
+    "math_tools/handoffs/2026-12-12/pressure-ghost69/CHAOS.md",
+    "math_tools/handoffs/2026-12-12/pressure-ghost69/DENSITY.md",
+    "math_tools/handoffs/2026-12-12/pressure-ghost69/GHOST.md",
+    "math_tools/handoffs/2026-12-12/pressure-ghost69/LINEAR.md",
+    "math_tools/handoffs/2026-12-12/pressure-ghost69/RATE.md",
+    "math_tools/handoffs/2026-12-12/pressure-ghost69/README.md",
+    "math_tools/handoffs/2026-12-12/pressure-ghost69/SOURCES.md",
+    "math_tools/handoffs/2026-12-12/spatial-third69/ABELIAN.md",
+    "math_tools/handoffs/2026-12-12/spatial-third69/ANALYTIC.md",
+    "math_tools/handoffs/2026-12-12/spatial-third69/CONTIGUITY.md",
+    "math_tools/handoffs/2026-12-12/spatial-third69/FIFTH.md",
+    "math_tools/handoffs/2026-12-12/spatial-third69/FLUCTUATIONS.md",
+    "math_tools/handoffs/2026-12-12/spatial-third69/LOCAL.md",
+    "math_tools/handoffs/2026-12-12/spatial-third69/ORDER.md",
+    "math_tools/handoffs/2026-12-12/spatial-third69/README.md",
+    "math_tools/handoffs/2026-12-12/spatial-third69/SOURCES.md",
+    "math_tools/handoffs/2026-12-12/spatial-third69/THIRD.md"
+  ],
+  "code": [
+    "math_tools/handoffs/2026-12-12/bulk-nine69/check.py",
+    "math_tools/handoffs/2026-12-12/pressure-ghost69/check.py",
+    "math_tools/handoffs/2026-12-12/spatial-third69/check.py"
+  ],
+  "data": []
+}

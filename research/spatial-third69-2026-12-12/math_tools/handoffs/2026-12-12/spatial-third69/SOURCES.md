@@ -1,0 +1,5 @@
+# 依赖与独立对照
+
+* 采用[指定构造固定版本](https://github.com/yang-mills-group/OpenAI-YM-20261028/tree/3456e5e75cf8d4cd558955a5c7638fba2d68f464)的原格归一，引用位置见[同轮记录](../pressure-ghost69/SOURCES.md)。本轮从原配分算起，没有以任何连续谱结论作为假设。[上轮的常值积分、Casimir 形状与高模余项](https://github.com/saigyujikingyo-png/yang-mills-math-tools/tree/68ca0a0b8d427b1ac3d8e26e6f5ebabe93e21f8a/research/spatial-pressure68-2026-12-12)为主要中间估计。
+* Allés、Campostrini、Feo、Panagopoulos 的 [The Three-Loop Lattice Free Energy](https://arxiv.org/pdf/hep-lat/9306001) 第 2 至 3 页把纯规范 \(SU(n)\) 的面量系数转到真空图，并指出部分图要合并后才有红外收敛。后续 [hep-lat/9801003](https://arxiv.org/pdf/hep-lat/9801003) 式 (6)、(10) 更新了纯胶子部分。对照仅取无费米子部分。按 \(\beta=2n/g^2\) 且每格六个面，形式微扰展开中 \(c_G^{(1)}\) 应比对 \(6(2n)^2 c_2^g\)，\(c_G^{(2)}\) 应比对 \(3(2n)^3 c_3^g\)。这是形式级数的换元，由 \(-\partial_\beta F/(6N)\) 给出。不能把本轮对数值的 \(o(1)\) 直接对 \(\beta\) 求导。尚未做两种非交换表达式的逐图比对，不据此文取数值或代替一致余项。可先核 [FLUCTUATIONS](FLUCTUATIONS.md) 的 Wick 二次项需要合并，再用 [ABELIAN](ABELIAN.md) 的有理例核验联通方差。
+* 2026 年 12 月 12 日重读公开源列表，与[第 68 轮记录](../spatial-pressure68/SOURCES.md)的近两日扫描一致，输出 SHA256 为 0b7ae13c7348df4c8f139e251453006aac23996e336ea41caf513988a8f569e9。沿用所列公开工具与 PR 的有符号等式核验办法，本轮用两个独立坐标系计算同一个四次系数，并保留去掉方差项的失败结果。未引入模型内部权重或未公开推理。
