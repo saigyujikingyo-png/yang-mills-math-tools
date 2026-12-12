@@ -1,0 +1,64 @@
+{
+  "title": "原 Wilson 小盒的真实低能级、中心通量和可收缩环",
+  "kind": "原转移真谱，Lie 代数约化，普通周期和紧简单群",
+  "assumes": "普通各向同性四维 Wilson，固定紧连通单 Lie 群、固定忠实酉表示、概率 Haar 和原 Gauss 投影。β→∞，三个空间周期 4≤Lᵢ≤β^(1/100)。",
+  "gives": "每个中心等型的真空及固定低能级、热迹和热幂矩。中性首隙为 (βV)^(-1/3)(E₁−E₀+o(1))，固定空间的非平凡中心分裂按 √β 指数小。可收缩环覆盖全部慢态。附四维有界形状的边缘比较。",
+  "next_step": "二阶慢能的原电核、协变频率和形状修正。仍需把增长盒推进到固定物理厚度。",
+  "skeptic": [
+    "先区分对象是中性谱还是全中心谱。",
+    "核比较必须相对非零动量的高斯首值，不能只控制绝对范数。",
+    "一般群一表示读法需要复迹和正确的图自同构稳定子。"
+  ],
+  "falsifiers": [
+    "第一层交换子分不出 x 和 −x。",
+    "内部能隙的尺度不会自动传给非平凡中心通量。",
+    "单个逐点同宽误差上端在真切片上失败。"
+  ],
+  "open": "此盒在指定对数裸轨迹的物理尺度趋零。无限体积、空间细化与指定相的共同正下界仍开放。",
+  "refs": [
+    "wilson",
+    "multilevel"
+  ],
+  "notes": [
+    "math_tools/handoffs/2026-12-12/pressure-probe71/MARGINAL.md",
+    "math_tools/handoffs/2026-12-12/pressure-probe71/ORIGINAL.md",
+    "math_tools/handoffs/2026-12-12/pressure-probe71/PROBE.md",
+    "math_tools/handoffs/2026-12-12/pressure-probe71/README.md",
+    "math_tools/handoffs/2026-12-12/small-flat71/AGMON.md",
+    "math_tools/handoffs/2026-12-12/small-flat71/CENTRE.md",
+    "math_tools/handoffs/2026-12-12/small-flat71/CUT.md",
+    "math_tools/handoffs/2026-12-12/small-flat71/GAP.md",
+    "math_tools/handoffs/2026-12-12/small-flat71/README.md",
+    "math_tools/handoffs/2026-12-12/small-flat71/ROOTS.md",
+    "math_tools/handoffs/2026-12-12/small-flat71/SOFT.md",
+    "math_tools/handoffs/2026-12-12/small-flat71/SPECTRAL.md",
+    "math_tools/handoffs/2026-12-12/small-flat71/TRANSFER.md",
+    "math_tools/handoffs/2026-12-12/small-frame71/COLLAR.md",
+    "math_tools/handoffs/2026-12-12/small-frame71/ELECTRIC.md",
+    "math_tools/handoffs/2026-12-12/small-frame71/FRAME.md",
+    "math_tools/handoffs/2026-12-12/small-frame71/NARROW.md",
+    "math_tools/handoffs/2026-12-12/small-frame71/OBSTRUCTION.md",
+    "math_tools/handoffs/2026-12-12/small-frame71/README.md",
+    "math_tools/handoffs/2026-12-12/small-frame71/RELATIVE.md",
+    "math_tools/handoffs/2026-12-12/small-frame71/SOURCES.md",
+    "math_tools/handoffs/2026-12-12/small-valley71/AGMON.md",
+    "math_tools/handoffs/2026-12-12/small-valley71/LIMIT.md",
+    "math_tools/handoffs/2026-12-12/small-valley71/OSCILLATOR.md",
+    "math_tools/handoffs/2026-12-12/small-valley71/README.md",
+    "math_tools/handoffs/2026-12-12/small-valley71/SPECTRUM.md",
+    "math_tools/handoffs/2026-12-12/spatial-well71/FAST.md",
+    "math_tools/handoffs/2026-12-12/spatial-well71/LOCALIZE.md",
+    "math_tools/handoffs/2026-12-12/spatial-well71/README.md",
+    "math_tools/handoffs/2026-12-12/spatial-well71/READOUT.md",
+    "math_tools/handoffs/2026-12-12/spatial-well71/SOURCES.md",
+    "math_tools/handoffs/2026-12-12/spatial-well71/SPECTRUM.md"
+  ],
+  "code": [
+    "math_tools/handoffs/2026-12-12/pressure-probe71/check.py",
+    "math_tools/handoffs/2026-12-12/small-flat71/check.py",
+    "math_tools/handoffs/2026-12-12/small-frame71/check.py",
+    "math_tools/handoffs/2026-12-12/small-valley71/check.py",
+    "math_tools/handoffs/2026-12-12/spatial-well71/check.py"
+  ],
+  "data": []
+}
