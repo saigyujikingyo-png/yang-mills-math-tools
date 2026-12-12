@@ -1,0 +1,36 @@
+{
+  "title": "单端停用与全路径费用",
+  "kind": "真实紧群 Wilson 电面上的自适应半核估计。给三维热计数一个依原场概率的充分条件。",
+  "assumes": "普通热圆、两两不共边的单片实规范不变多项式时间差。完整计数另需同一低窗有界代理、反射范数逼近、同一路径累计费用和原次序相覆盖。",
+  "gives": "两端独立判断是否停用校正，单端收 min(c0,2b)，全路径均费可截至一，另加 log 2。若 (5) 成立，L(t)≥c_g R³ t exp(−gt)，δ<3 时给 (3−δ)/C。",
+  "next_step": "改进按真实物理步累计的单片差表，事前冻结支架、系数、着色与 λ，再同时核反射误差和路径费用。使用同一原空间热迹估上端。",
+  "skeptic": [
+    "停用须分别由本端决定，且不能漏掉停用端的阻尼。核的逐点上端不当成 Loewner 序。",
+    "先固定精度和时间差表，再取小 λ 和大的固定噪声。路径截断不能变成删掉罕见样本。",
+    "起点对跖、末端不对跖，末端用补弧的 Q_A 平方，归一费用在较长方向求和。",
+    "先固定物理 R 细化。路径真实 k 格相加，支架着色、全交叉和相覆盖均需同一提取。"
+  ],
+  "falsifiers": [
+    "只停用特征不支付阻尼，同侧可出现 5/3。",
+    "四维 SU2 单条裸长环全停用，费用饱和。",
+    "单一标签软平坦模型有轴反射，镜面负方向和半圆 Nyquist 权直接否定把前稿动量界外推到一般轴反射输入。"
+  ],
+  "open": "真实弱裸耦合的任意精度近似及短圆热熵上端尚未证明。有限群及旧 16 份原场只作核验。",
+  "refs": [
+    "wilson"
+  ],
+  "notes": [
+    "math_tools/handoffs/2026-12-12/stopped-tilt/README.md",
+    "math_tools/handoffs/2026-12-12/stopped-tilt/KERNEL.md",
+    "math_tools/handoffs/2026-12-12/stopped-tilt/PREDICTION.md",
+    "math_tools/handoffs/2026-12-12/stopped-tilt/BORDER.md"
+  ],
+  "code": [
+    "math_tools/handoffs/2026-12-12/stopped-tilt/check.py",
+    "math_tools/handoffs/2026-12-12/stopped-tilt/fields.py"
+  ],
+  "data": [
+    "math_tools/handoffs/2026-12-12/stopped-tilt/RESULTS.txt",
+    "math_tools/handoffs/2026-12-12/stopped-tilt/FIELDS.txt"
+  ]
+}
