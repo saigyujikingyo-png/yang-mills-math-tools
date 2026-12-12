@@ -1,0 +1,37 @@
+{
+  "title": "三圆漂移与条件信息",
+  "kind": "一般正转移三片换位、普通 Wilson 两片互信息差和有限矩误差",
+  "assumes": "同一完整 Gauss 投影、空间和裸耦合。原时间圆 R，交换后外臂各延长一步成为 R+2a。先在每个固定物理 R 细化，再扩盒。",
+  "gives": "三片反向相对熵沿整段之和≤2J_R(2b)。镜像行另给四片条件信息的精确互信息差。沿上游指定轨迹，J_R(2s)+W_s≤R^(δ+o(1))、2s∼C log R、δ<3 且 log(1+Γ)=o(R/log R) 时，每个覆盖相的谱隙≥(3−δ)/C。",
+  "next_step": "在真实前缀下读取三圆与原圆的混合条件矩，先检验同一邻接布局的联合上界。另检验只保留有界局部标签的可能。",
+  "skeptic": [
+    "换位必须保留 R+2a 新圆的归一。换回原 R 圆时略短时距的 J 在固定盒细化中有界。",
+    "四片费用两次差必须按同一移动方向。近片与远片的平均系数不同。",
+    "互信息差的四项按符号选端，稀有前缀要按各自参照律重新积分。",
+    "旧 SU(2) 档只检验给定其他边的一位中心符号。"
+  ],
+  "falsifiers": [
+    "严格正 d 态核的 d 重积使 J 有界而给定两端的完整标签条件信息随 log d 发散。",
+    "只估一阶时等量反号的非零场混合可与 Haar 有同一矩。"
+  ],
+  "open": "真实弱裸耦合下的压力与互信息增长率及独立斜缝费用尚未验收。",
+  "refs": [
+    "wilson"
+  ],
+  "notes": [
+    "math_tools/handoffs/2026-12-12/three-ring-drift/README.md",
+    "math_tools/handoffs/2026-12-12/three-ring-drift/DRIFT.md",
+    "math_tools/handoffs/2026-12-12/three-ring-drift/LABEL.md",
+    "math_tools/handoffs/2026-12-12/three-ring-drift/PREFIX.md",
+    "math_tools/handoffs/2026-12-12/three-ring-drift/RED.md",
+    "math_tools/handoffs/2026-12-12/three-ring-drift/AUDIT.md"
+  ],
+  "code": [
+    "math_tools/handoffs/2026-12-12/three-ring-drift/check.py",
+    "math_tools/handoffs/2026-12-12/three-ring-drift/fields.py"
+  ],
+  "data": [
+    "math_tools/handoffs/2026-12-12/three-ring-drift/RESULTS.txt",
+    "math_tools/handoffs/2026-12-12/three-ring-drift/FIELDS.txt"
+  ]
+}
