@@ -1,0 +1,56 @@
+{
+  "title": "原 Wilson 短热圆的三维下界与支撑相的低能谱",
+  "kind": "原热圆的反射、条件信息与相对热迹判据",
+  "assumes": "同一原四维 Wilson 格及完整 Gauss 转移，十月构造的代理、稠密性、支撑相和极限次序。沿指定体积先细化再放大。",
+  "gives": "支撑相低窗推出短圆相对热迹的三维下界。给定斜环代价次线性和对数热长处严格体积幂差，逐相给出显式正隙。",
+  "next_step": "独立上控同一调参上的真空归一热迹差以及等体积异形周期的配分差，或去除斜环前提。",
+  "skeptic": [
+    "斜切带有半周期扭转，不能直接把其迹当作原方环。",
+    "共享的热简并度可消去，时间转移的最大本征值和相依赖的代理仍要匹配。"
+  ],
+  "falsifiers": [
+    "无质量自由标量的对数热迹为次体积，幂仍为三。",
+    "有限群 Wilson 格的斜环和方环有严格不同的配分函数。"
+  ],
+  "open": "真实 Wilson 沿连续轨道的热端和斜环上界及无条件质量间隙仍开放。",
+  "refs": [
+    "wilson",
+    "multilevel"
+  ],
+  "notes": [
+    "math_tools/handoffs/2026-12-12/bulk-box60/CUTOFF.md",
+    "math_tools/handoffs/2026-12-12/bulk-box60/GAUGE.md",
+    "math_tools/handoffs/2026-12-12/bulk-box60/POSTERIOR.md",
+    "math_tools/handoffs/2026-12-12/bulk-box60/PROJECTION.md",
+    "math_tools/handoffs/2026-12-12/bulk-box60/README.md",
+    "math_tools/handoffs/2026-12-12/bulk-box60/WINDOW.md",
+    "math_tools/handoffs/2026-12-12/dual-innovation60/CROSS.md",
+    "math_tools/handoffs/2026-12-12/dual-innovation60/PRESSURE.md",
+    "math_tools/handoffs/2026-12-12/dual-innovation60/README.md",
+    "math_tools/handoffs/2026-12-12/dual-innovation60/SHARP.md",
+    "math_tools/handoffs/2026-12-12/dual-innovation60/SHIFT.md",
+    "math_tools/handoffs/2026-12-12/dual-innovation60/SOURCES.md",
+    "math_tools/handoffs/2026-12-12/innovations60/DRIFT.md",
+    "math_tools/handoffs/2026-12-12/innovations60/LABEL.md",
+    "math_tools/handoffs/2026-12-12/innovations60/README.md",
+    "math_tools/handoffs/2026-12-12/innovations60/SOURCES.md",
+    "math_tools/handoffs/2026-12-12/variance60/AUDIT.md",
+    "math_tools/handoffs/2026-12-12/variance60/CROSSNOTE.md",
+    "math_tools/handoffs/2026-12-12/variance60/LOCAL.md",
+    "math_tools/handoffs/2026-12-12/variance60/MOMENT.md",
+    "math_tools/handoffs/2026-12-12/variance60/PARITY.md",
+    "math_tools/handoffs/2026-12-12/variance60/README.md",
+    "math_tools/handoffs/2026-12-12/variance60/SCALES.md",
+    "math_tools/handoffs/2026-12-12/variance60/TILT.md",
+    "math_tools/handoffs/2026-12-12/variance60/TUBE.md",
+    "math_tools/handoffs/2026-12-12/variance60/WILSON.md"
+  ],
+  "code": [
+    "math_tools/handoffs/2026-12-12/bulk-box60/check.py",
+    "math_tools/handoffs/2026-12-12/dual-innovation60/check.py",
+    "math_tools/handoffs/2026-12-12/dual-innovation60/wilson.py",
+    "math_tools/handoffs/2026-12-12/innovations60/check.py",
+    "math_tools/handoffs/2026-12-12/variance60/check.py"
+  ],
+  "data": []
+}
