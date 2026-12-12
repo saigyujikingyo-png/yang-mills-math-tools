@@ -1,0 +1,43 @@
+{
+  "title": "短圆热熵与逐边条件力",
+  "kind": "普通各向同性 Wilson 全扇区的双向归约、强耦合原群上端及负对照",
+  "assumes": "同一空间、同一裸参数、普通偶热圆。固定紧连通矩阵群。真实已读前缀、归一热核、两种条件读法各自保留。",
+  "gives": "两片力差平方积分 J2 上控热熵。四片积分 J4 与同一时长的二阶热熵相差固定群因子。有限次条件更新可上下夹逼。单邻边影响 c<1/18 时给真实全热迹格点指数 α。基本 SU(2) 的 c 取到精确极值。",
+  "next_step": "在同一普通短圆用两个同根独立末端读力差，减掉只看前缀和带噪链接的共同预测。沿指定原提取先固定物理体积细化，再扩盒。",
+  "skeptic": [
+    "每次只能给当前边加噪声，树已读仍须留在前缀。条件根要取真平衡。",
+    "四片公式以长圆为外层。短圆另按相同前缀条件化。伪造共同根会改变费用。",
+    "同一圆上的 S2 下端不直接支付同一圆上 I 的上端。移动一个固定正物理时间后比较。",
+    "强耦合的 α 用格点单位，两档生产耦合的 18c 都大于一。"
+  ],
+  "falsifiers": [
+    "两位的带翻转奇偶只在完整前缀有信息。",
+    "严格正转移的等权大尾使同周期的二阶热熵有界而互信息发散。",
+    "可解 SU(2) 环的浮点读数出现 S2>I，不可把 S2≤2I 中的 2 直接去掉。"
+  ],
+  "open": "未获各向同性原运行弱裸耦合上的总费用增长幂 δ<1，三维填充路线还须支付低窗代理。未证共同物理质量下端。",
+  "refs": [
+    "wilson",
+    "multilevel"
+  ],
+  "notes": [
+    "math_tools/handoffs/2026-12-12/entropy-forces/README.md",
+    "math_tools/handoffs/2026-12-12/entropy-forces/HEAT.md",
+    "math_tools/handoffs/2026-12-12/entropy-forces/FOUR.md",
+    "math_tools/handoffs/2026-12-12/entropy-forces/MEASURE.md",
+    "math_tools/handoffs/2026-12-12/entropy-forces/STRONG.md",
+    "math_tools/handoffs/2026-12-12/entropy-forces/RING.md"
+  ],
+  "code": [
+    "math_tools/handoffs/2026-12-12/entropy-forces/check.py",
+    "math_tools/handoffs/2026-12-12/entropy-forces/strong.py",
+    "math_tools/handoffs/2026-12-12/entropy-forces/ring.py",
+    "math_tools/handoffs/2026-12-12/entropy-forces/fields.py"
+  ],
+  "data": [
+    "math_tools/handoffs/2026-12-12/entropy-forces/RESULTS.txt",
+    "math_tools/handoffs/2026-12-12/entropy-forces/STRONG.txt",
+    "math_tools/handoffs/2026-12-12/entropy-forces/RING.txt",
+    "math_tools/handoffs/2026-12-12/entropy-forces/FIELDS.txt"
+  ]
+}
