@@ -1,0 +1,59 @@
+{
+  "title": "特殊酉群的中心化子修正与双色扭转热迹的时间门槛",
+  "kind": "小物理盒中心分裂，有限中心商，时间变分",
+  "assumes": "h=β^(−1/2)，4≤L_i≤L=h^−o(1)，固定 SU(N) 与固定忠实酉表示。SU(2) 时间用基本度量配平，n≥2 且至多多项式。",
+  "gives": "−hlogδχ=S−κ(E_G−E_H)T+O_*(h^.7)，H 的半单部分为原度量下的 SU(N−1)。SU(2) 任意多项式热时的扭转率为 min_{q≥E} S(q)+(q−E)nh。正扭转迹除以 n 读出真分裂有两侧时间门槛 T(0)/h。",
+  "next_step": "用原中心商及中心化子结构处理其它根系，继续极限所需的中性长距上端。",
+  "skeptic": [
+    "覆盖表每个匹配原像的测度和电归一必须同时变换。",
+    "短时需要允许非居中起点，并取反演后的真实末端。",
+    "短时最小化 q≥E；整段大于定时时额外时间留给原正转移真空。"
+  ],
+  "falsifiers": [
+    "E_H 不能在 N>2 时取零。",
+    "形状不等时取被检测轴中的最长轴。",
+    "当 nh=(1−h^.2)T₀，nδχ 会超多项式低估原扭转比。"
+  ],
+  "open": "物理盒扩张和指定相的中性局域谱尚未由此得到共同正下端。",
+  "refs": [
+    "wilson",
+    "multilevel"
+  ],
+  "notes": [
+    "math_tools/handoffs/2026-12-12/small-bridge78/CENTRALIZER.md",
+    "math_tools/handoffs/2026-12-12/small-bridge78/KERNEL.md",
+    "math_tools/handoffs/2026-12-12/small-bridge78/OFFSET.md",
+    "math_tools/handoffs/2026-12-12/small-bridge78/ORDER.md",
+    "math_tools/handoffs/2026-12-12/small-bridge78/QUARTIC.md",
+    "math_tools/handoffs/2026-12-12/small-bridge78/README.md",
+    "math_tools/handoffs/2026-12-12/small-bridge78/SPLIT.md",
+    "math_tools/handoffs/2026-12-12/small-coulomb78/CLOCK.md",
+    "math_tools/handoffs/2026-12-12/small-coulomb78/CONVEX.md",
+    "math_tools/handoffs/2026-12-12/small-coulomb78/OUTSIDE.md",
+    "math_tools/handoffs/2026-12-12/small-coulomb78/PATCH.md",
+    "math_tools/handoffs/2026-12-12/small-coulomb78/README.md",
+    "math_tools/handoffs/2026-12-12/small-coulomb78/SCALE.md",
+    "math_tools/handoffs/2026-12-12/small-coulomb78/WALL.md",
+    "math_tools/handoffs/2026-12-12/small-coulomb78/WEIGHT.md",
+    "math_tools/handoffs/2026-12-12/small-shape78/ACTION.md",
+    "math_tools/handoffs/2026-12-12/small-shape78/ENTRY.md",
+    "math_tools/handoffs/2026-12-12/small-shape78/FREQ.md",
+    "math_tools/handoffs/2026-12-12/small-shape78/JACOBIAN.md",
+    "math_tools/handoffs/2026-12-12/small-shape78/LINE.md",
+    "math_tools/handoffs/2026-12-12/small-shape78/README.md",
+    "math_tools/handoffs/2026-12-12/small-shape78/SHIFT.md",
+    "math_tools/handoffs/2026-12-12/small-shape78/SLOPE.md",
+    "math_tools/handoffs/2026-12-12/small-shape78/STEP.md",
+    "math_tools/handoffs/2026-12-12/spatial-block78/ENERGY.md",
+    "math_tools/handoffs/2026-12-12/spatial-block78/FACTOR.md",
+    "math_tools/handoffs/2026-12-12/spatial-block78/README.md",
+    "math_tools/handoffs/2026-12-12/spatial-block78/ROUND.md"
+  ],
+  "code": [
+    "math_tools/handoffs/2026-12-12/small-bridge78/check.py",
+    "math_tools/handoffs/2026-12-12/small-coulomb78/check.py",
+    "math_tools/handoffs/2026-12-12/small-shape78/check.py",
+    "math_tools/handoffs/2026-12-12/spatial-block78/check.py"
+  ],
+  "data": []
+}
