@@ -1,0 +1,80 @@
+{
+  "title": "物理矩形上的 Wilson 热熵、谱计数与长时压力",
+  "kind": "逐轴延拓、原方体信息、离散谱与低温判据",
+  "assumes": "同一十月历史的 Selected 与 Poetry、完整 Gauss 正转移以及第 83 轮局部估计。先在每盒细化再按原提取扩盒。",
+  "gives": "对物理空间体积 V、空间周期有固定正下限、任意 t>0，纸面热熵上端 CV(1+1/t)^3[1+log(1+1/t)]^K。三圆密度用同列两种尺度的压力相减，另有同一圆互信息降幅判据。",
+  "next_step": "攻击每空间体积真实低温压力减去同一列上的剩余常数，或同圆互信息降幅的正指数上端。",
+  "skeptic": [
+    "弧同时延拓需同一裸参数，不能对每个空间盒独立拟合。",
+    "共同标记、共同条件和稀有前缀须按原概率保留。",
+    "同一对矩形极限中才能相减，两种尺度不可分开择优。"
+  ],
+  "falsifiers": [
+    "四轴配分相同、单真空和 CV/t³ 热熵仍可给 t⁻³ 衰减。",
+    "单段二阶信息不足以倒推同一短圆的稠密谱。",
+    "全隔层条件信息小仍可有正的无条件尾率。"
+  ],
+  "open": "四维各向同性原作用的统一指数上端、第 265 阶段的实际启动预算与指定全部相的正隙仍开放。",
+  "refs": [
+    "wilson",
+    "multilevel"
+  ],
+  "notes": [
+    "math_tools/handoffs/2026-12-12/physical-audit84/ALL.md",
+    "math_tools/handoffs/2026-12-12/physical-audit84/AUDIT.md",
+    "math_tools/handoffs/2026-12-12/physical-audit84/COUNT.md",
+    "math_tools/handoffs/2026-12-12/physical-audit84/DET.md",
+    "math_tools/handoffs/2026-12-12/physical-audit84/DROP.md",
+    "math_tools/handoffs/2026-12-12/physical-audit84/FOLD.md",
+    "math_tools/handoffs/2026-12-12/physical-audit84/PINNING.md",
+    "math_tools/handoffs/2026-12-12/physical-audit84/PREDICT.md",
+    "math_tools/handoffs/2026-12-12/physical-audit84/PROFILE.md",
+    "math_tools/handoffs/2026-12-12/physical-audit84/README.md",
+    "math_tools/handoffs/2026-12-12/physical-audit84/RECT.md",
+    "math_tools/handoffs/2026-12-12/physical-audit84/SCALES.md",
+    "math_tools/handoffs/2026-12-12/physical-audit84/SHORT.md",
+    "math_tools/handoffs/2026-12-12/physical-audit84/TILT.md",
+    "math_tools/handoffs/2026-12-12/physical-audit84/WINDOW.md",
+    "math_tools/handoffs/2026-12-12/physical-axis84/AREA.md",
+    "math_tools/handoffs/2026-12-12/physical-axis84/BRIDGE.md",
+    "math_tools/handoffs/2026-12-12/physical-axis84/LOCAL.md",
+    "math_tools/handoffs/2026-12-12/physical-axis84/MARKED.md",
+    "math_tools/handoffs/2026-12-12/physical-axis84/ONCUBE.md",
+    "math_tools/handoffs/2026-12-12/physical-axis84/PRESSURE.md",
+    "math_tools/handoffs/2026-12-12/physical-axis84/README.md",
+    "math_tools/handoffs/2026-12-12/physical-axis84/RECTANGLE.md",
+    "math_tools/handoffs/2026-12-12/physical-axis84/RECURSION.md",
+    "math_tools/handoffs/2026-12-12/physical-axis84/SPARSE.md",
+    "math_tools/handoffs/2026-12-12/physical-axis84/TOPOLOGY.md",
+    "math_tools/handoffs/2026-12-12/physical-axis84/UV.md",
+    "math_tools/handoffs/2026-12-12/physical-codim84/AXIS.md",
+    "math_tools/handoffs/2026-12-12/physical-codim84/CYLINDER.md",
+    "math_tools/handoffs/2026-12-12/physical-codim84/FINITE.md",
+    "math_tools/handoffs/2026-12-12/physical-codim84/MARKER.md",
+    "math_tools/handoffs/2026-12-12/physical-codim84/MOMENTS.md",
+    "math_tools/handoffs/2026-12-12/physical-codim84/NOISY.md",
+    "math_tools/handoffs/2026-12-12/physical-codim84/OBSERVED.md",
+    "math_tools/handoffs/2026-12-12/physical-codim84/PAIR.md",
+    "math_tools/handoffs/2026-12-12/physical-codim84/README.md",
+    "math_tools/handoffs/2026-12-12/physical-codim84/REPAIR.md",
+    "math_tools/handoffs/2026-12-12/physical-codim84/SOURCES.md",
+    "math_tools/handoffs/2026-12-12/physical-codim84/TAIL.md",
+    "math_tools/handoffs/2026-12-12/physical-codim84/THEOREM.md",
+    "math_tools/handoffs/2026-12-12/physical-density84/AUDIT.md",
+    "math_tools/handoffs/2026-12-12/physical-density84/COUNT.md",
+    "math_tools/handoffs/2026-12-12/physical-density84/EXTENSIVE.md",
+    "math_tools/handoffs/2026-12-12/physical-density84/FOUR.md",
+    "math_tools/handoffs/2026-12-12/physical-density84/README.md",
+    "math_tools/handoffs/2026-12-12/physical-density84/RECTANGLE.md",
+    "math_tools/handoffs/2026-12-12/physical-density84/REVERSAL.md"
+  ],
+  "code": [
+    "math_tools/handoffs/2026-12-12/physical-audit84/check.py",
+    "math_tools/handoffs/2026-12-12/physical-axis84/check.py",
+    "math_tools/handoffs/2026-12-12/physical-codim84/check.py",
+    "math_tools/handoffs/2026-12-12/physical-density84/check.py"
+  ],
+  "data": [
+    "math_tools/handoffs/2026-12-12/physical-audit84/sources.sha256"
+  ]
+}
