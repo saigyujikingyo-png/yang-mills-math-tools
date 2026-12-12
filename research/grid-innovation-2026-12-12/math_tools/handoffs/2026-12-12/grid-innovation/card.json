@@ -1,0 +1,72 @@
+{
+  "title": "双端预测、网格分组与 Wilson 全图热噪声",
+  "kind": "真实原格上端、条件判据和模型反例",
+  "assumes": "四维偶周期、同一紧连通单李群及原表示。先固定物理周期细化，β 与 log L 同阶。热观测为各边独立的额外噪声。",
+  "gives": "两个相反端臂与公共中带精确分离。给各组自配对和正定交叉时的最优放宽。(20) 在 Ne^(−4ct)≤β^(2+η)、η<1/80 时使规范不变中心有界读数失去预测。真实低窗由此迫使累计后验角导数放大。",
+  "next_step": "估计首次半衰前的后验曲率积分，或在同一物理投影表上累计双端分组的正差异。",
+  "skeptic": [
+    "额外噪声时间不能按物理时间取谱。",
+    "两臂相反，归一化各依其真正起点。只读自配对时不能丢掉正定交叉的方向。"
+  ],
+  "falsifiers": [
+    "单圆本征函数足以使不停时的纯曲率预算发散。",
+    "带永久钉的 Maxwell 通量管可使无钉时的壳收缩失效。",
+    "长磁走线模型中同一能带的单步无权梯度比可增长为根号 β。"
+  ],
+  "open": "同源同相的物理正损失、细化及无界体积的一致性未证。",
+  "refs": [
+    "wilson",
+    "multilevel"
+  ],
+  "notes": [
+    "math_tools/handoffs/2026-12-12/bulk-next58/FORCE.md",
+    "math_tools/handoffs/2026-12-12/bulk-next58/GAPLESS.md",
+    "math_tools/handoffs/2026-12-12/bulk-next58/HEAT.md",
+    "math_tools/handoffs/2026-12-12/bulk-next58/KERNEL.md",
+    "math_tools/handoffs/2026-12-12/bulk-next58/LOCAL.md",
+    "math_tools/handoffs/2026-12-12/bulk-next58/PLANE.md",
+    "math_tools/handoffs/2026-12-12/bulk-next58/README.md",
+    "math_tools/handoffs/2026-12-12/bulk-next58/RELATIVE.md",
+    "math_tools/handoffs/2026-12-12/bulk-next58/SKELETON.md",
+    "math_tools/handoffs/2026-12-12/bulk-next58/SPARSE.md",
+    "math_tools/handoffs/2026-12-12/bulk-next58/STRONG.md",
+    "math_tools/handoffs/2026-12-12/bulk-next58/SWAP.md",
+    "math_tools/handoffs/2026-12-12/bulk-next58/TRANSFER.md",
+    "math_tools/handoffs/2026-12-12/conditioned-shell58/LONG.md",
+    "math_tools/handoffs/2026-12-12/conditioned-shell58/MAXWELL.md",
+    "math_tools/handoffs/2026-12-12/conditioned-shell58/PLAQUETTE.md",
+    "math_tools/handoffs/2026-12-12/conditioned-shell58/README.md",
+    "math_tools/handoffs/2026-12-12/conditioned-shell58/RECTANGLE.md",
+    "math_tools/handoffs/2026-12-12/conditioned-shell58/SOURCES.md",
+    "math_tools/handoffs/2026-12-12/conditioned-shell58/TRANSFER.md",
+    "math_tools/handoffs/2026-12-12/conditioned-shell58/TUBE.md",
+    "math_tools/handoffs/2026-12-12/conditioned-shell58/TWO_ARM.md",
+    "math_tools/handoffs/2026-12-12/conditioned-shell58/WILSON.md",
+    "math_tools/handoffs/2026-12-12/cut-kernel58/CENTER.md",
+    "math_tools/handoffs/2026-12-12/cut-kernel58/EIGEN.md",
+    "math_tools/handoffs/2026-12-12/cut-kernel58/MOMENTUM.md",
+    "math_tools/handoffs/2026-12-12/cut-kernel58/README.md",
+    "math_tools/handoffs/2026-12-12/cut-kernel58/RECTANGLE.md",
+    "math_tools/handoffs/2026-12-12/cut-kernel58/REPLICA.md",
+    "math_tools/handoffs/2026-12-12/cut-kernel58/SPECTRAL.md",
+    "math_tools/handoffs/2026-12-12/cut-kernel58/THERMAL.md",
+    "math_tools/handoffs/2026-12-12/cut-kernel58/WILSON.md",
+    "math_tools/handoffs/2026-12-12/grid-innovation/ARMS.md",
+    "math_tools/handoffs/2026-12-12/grid-innovation/CURVATURE.md",
+    "math_tools/handoffs/2026-12-12/grid-innovation/DEFICIT.md",
+    "math_tools/handoffs/2026-12-12/grid-innovation/HORIZON.md",
+    "math_tools/handoffs/2026-12-12/grid-innovation/ORBIT.md",
+    "math_tools/handoffs/2026-12-12/grid-innovation/ORTHOGONAL.md",
+    "math_tools/handoffs/2026-12-12/grid-innovation/README.md",
+    "math_tools/handoffs/2026-12-12/grid-innovation/SOURCES.md",
+    "math_tools/handoffs/2026-12-12/grid-innovation/STRIP.md",
+    "math_tools/handoffs/2026-12-12/grid-innovation/WILSON.md"
+  ],
+  "code": [
+    "math_tools/handoffs/2026-12-12/bulk-next58/check.py",
+    "math_tools/handoffs/2026-12-12/conditioned-shell58/check.py",
+    "math_tools/handoffs/2026-12-12/cut-kernel58/check.py",
+    "math_tools/handoffs/2026-12-12/grid-innovation/check.py"
+  ],
+  "data": []
+}
