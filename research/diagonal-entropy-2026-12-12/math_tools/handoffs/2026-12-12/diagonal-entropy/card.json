@@ -1,0 +1,38 @@
+{
+  "title": "斜带上的空间行与三维热熵",
+  "kind": "普通 Wilson 各群的条件质量判据、等体积矩形费用与有限负对照",
+  "assumes": "第54轮的实有界双差低窗代理、各支撑相传递，原周期四整除，正普通转移，原空间和裸参数，先固定物理周期细化再扩盒。",
+  "gives": "若某相在 (0,g) 有谱，log Z(t)≥c_g min(R,R³ exp(−gt))。t∼C log R，同一二重下极限的 S₂ 增长幂 δ<1 给每相 Δ≥(3−δ)/C。另有等体积矩形对数差 o(R) 时 δ 可放宽到 <2。",
+  "next_step": "先上控短圆同一完整转移的条件力总量，可用 entropy-forces。若同一子列能另压长时矩形差，分开平面间隔 s 和所测时长 t，再用 (22)。",
+  "skeptic": [
+    "斜切保留半周期移位直到 Schatten Hölder。镜像交换 y,z，原源须分别有两轴差。",
+    "行比较只在该面的边际上作。行前缀和全局前缀要分层计相对熵。",
+    "新增物理周期由原空弧向外取整，误差含 exp(L)，必须固定 R 先细化。",
+    "两端预测取原三片联合律，平均移动的背景项均须按长边收费。相支撑和有界局域代理另有输入。"
+  ],
+  "falsifiers": [
+    "四格自旋斜切遗漏半周期缝会把真实 48002415106 改为 51347048962。",
+    "轴反射正的完全支撑乘积符号，斜反射 Gram 行列式为 −1/256。",
+    "两向可分的凸热表可有负矩形费用，普通轴对数凸性单独不足。"
+  ],
+  "open": "未给十月原族大 β 下短圆谱熵的指定次幂上端。无新的生产链，无整体形式化或无条件质量结论。",
+  "refs": [
+    "wilson"
+  ],
+  "notes": [
+    "math_tools/handoffs/2026-12-12/diagonal-entropy/README.md",
+    "math_tools/handoffs/2026-12-12/diagonal-entropy/DIAGONAL.md",
+    "math_tools/handoffs/2026-12-12/diagonal-entropy/ROUNDING.md",
+    "math_tools/handoffs/2026-12-12/diagonal-entropy/LABELS.md",
+    "math_tools/handoffs/2026-12-12/diagonal-entropy/THERMAL.md",
+    "math_tools/handoffs/2026-12-12/diagonal-entropy/TEST.md"
+  ],
+  "code": [
+    "math_tools/handoffs/2026-12-12/diagonal-entropy/check.py",
+    "math_tools/handoffs/2026-12-12/diagonal-entropy/torus.py"
+  ],
+  "data": [
+    "math_tools/handoffs/2026-12-12/diagonal-entropy/RESULTS.txt",
+    "math_tools/handoffs/2026-12-12/diagonal-entropy/TORUS.txt"
+  ]
+}
