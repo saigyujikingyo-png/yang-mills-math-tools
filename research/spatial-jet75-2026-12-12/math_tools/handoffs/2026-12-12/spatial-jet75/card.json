@@ -1,0 +1,51 @@
+{
+  "title": "高阶面价差与中性格隙对中心商的分辨能力",
+  "kind": "真实慢谱的同阶响应、中心商表示构造与最高自旋的必要维数",
+  "assumes": "固定忠实酉表示，紧连通单群，按二次型配平价格参数 b。三维空间周期 4≤L_i≤b^{o(1)}，同一 Gauss 投影，固定慢簇和中心扇区。",
+  "gives": "若差从 2n 次开始，h=(bV)^(-1/3)，ρ=EΔΦ/d，立方格隙在 hb^(1−n) 阶的首差为 ρ(E−E₀)[s^(n−1)−2(1−s)^(n−1)]/3。两倍自旋截止 N 时，SU(2) 和 SO(3) 最多配到 2N 次之前，给出达到该阶所需的 SU(2) 最小维数。",
+  "next_step": "估计中心非平凡特征的指数分裂，并保持真空与中性读数分开。",
+  "skeptic": [
+    "面价先配二次型，格隙分别扣真空。",
+    "非零的不变多项式可以有零径向收缩，首次候选算子不保证每个慢簇的压缩都非零。",
+    "真实体积余项不允许最高自旋或慢簇编号同步增长。"
+  ],
+  "falsifiers": [
+    "N 从 2 至 8 的最小维数依次 2、32、16、512、512、8192、2048。",
+    "电面单色方差为 1−s_i，缺少常模会改写所有高阶响应。",
+    "中心商可匹配指定有限阶，同时保留完整热迹的不同重数。"
+  ],
+  "open": "未控制指定物理盒及各支撑相的共同正指数。",
+  "refs": [
+    "wilson",
+    "multilevel"
+  ],
+  "notes": [
+    "math_tools/handoffs/2026-12-12/small-coulomb75/BESSEL.md",
+    "math_tools/handoffs/2026-12-12/small-coulomb75/DIRECTION.md",
+    "math_tools/handoffs/2026-12-12/small-coulomb75/README.md",
+    "math_tools/handoffs/2026-12-12/small-coulomb75/RECTANGLE.md",
+    "math_tools/handoffs/2026-12-12/small-coulomb75/SHAPE.md",
+    "math_tools/handoffs/2026-12-12/small-coulomb75/SOURCES.md",
+    "math_tools/handoffs/2026-12-12/small-shape75/BLOCK.md",
+    "math_tools/handoffs/2026-12-12/small-shape75/HARMONIC.md",
+    "math_tools/handoffs/2026-12-12/small-shape75/HIGH.md",
+    "math_tools/handoffs/2026-12-12/small-shape75/LOCAL.md",
+    "math_tools/handoffs/2026-12-12/small-shape75/ORDER.md",
+    "math_tools/handoffs/2026-12-12/small-shape75/README.md",
+    "math_tools/handoffs/2026-12-12/small-shape75/RECT.md",
+    "math_tools/handoffs/2026-12-12/small-shape75/WICK.md",
+    "math_tools/handoffs/2026-12-12/spatial-jet75/PARITY.md",
+    "math_tools/handoffs/2026-12-12/spatial-jet75/RANKONE.md",
+    "math_tools/handoffs/2026-12-12/spatial-jet75/README.md",
+    "math_tools/handoffs/2026-12-12/spatial-jet75/RESPONSE.md",
+    "math_tools/handoffs/2026-12-12/spatial-jet75/SOURCES.md",
+    "math_tools/handoffs/2026-12-12/spatial-jet75/TOPOLOGY.md"
+  ],
+  "code": [
+    "math_tools/handoffs/2026-12-12/small-coulomb75/check.py",
+    "math_tools/handoffs/2026-12-12/small-coulomb75/direction.py",
+    "math_tools/handoffs/2026-12-12/small-shape75/check.py",
+    "math_tools/handoffs/2026-12-12/spatial-jet75/check.py"
+  ],
+  "data": []
+}
