@@ -1,0 +1,63 @@
+{
+  "title": "真实真空首值、无限体积压力与各向异性热迹",
+  "kind": "原高模条件积分、三向空间绕圈、热迹与单片电荷",
+  "assumes": "普通周期四维 Wilson 作用。固定紧连通矩阵群、忠实酉表示、概率 Haar 及全 Gauss 投影，β→∞。m→∞，m=O(√β)，各周期不小于 m。",
+  "gives": "首值对数每格至 o(m^−4)，无需最长轴条件。热迹保留一个共同截距。无限体积压力至 o(β^−2)，首修正化为三个标量积分。全时长单片切分的最大本征值首项及单缝电荷极限。",
+  "next_step": "辨认空间盒低能谱的中心通量扇区和中性零模，保留原转移真空归一。",
+  "skeptic": [
+    "截距不能由固定次数的热迹形状单侧认定。",
+    "升高频截断值不应让随长宽比增长的费用进入极限上端。",
+    "先固定一组整数周期再对 β 取割线。"
+  ],
+  "falsifiers": [
+    "相对质量趋零的谱方向可抬高首值。",
+    "删掉真实斜率项会破坏换轴对称性。",
+    "不同规范的有限体积 Wick 系数有可检验的非零差。"
+  ],
+  "open": "四维连续指定相、物理时间和稠密局域源的统一正隙仍开放。",
+  "refs": [
+    "wilson",
+    "multilevel"
+  ],
+  "notes": [
+    "math_tools/handoffs/2026-12-12/bulk-ten70/ASPECT.md",
+    "math_tools/handoffs/2026-12-12/bulk-ten70/AXIAL.md",
+    "math_tools/handoffs/2026-12-12/bulk-ten70/BANDS.md",
+    "math_tools/handoffs/2026-12-12/bulk-ten70/COVER.md",
+    "math_tools/handoffs/2026-12-12/bulk-ten70/JACOBIAN.md",
+    "math_tools/handoffs/2026-12-12/bulk-ten70/LIFT.md",
+    "math_tools/handoffs/2026-12-12/bulk-ten70/README.md",
+    "math_tools/handoffs/2026-12-12/bulk-ten70/TRIAL.md",
+    "math_tools/handoffs/2026-12-12/bulk-ten70/UNIQUE.md",
+    "math_tools/handoffs/2026-12-12/pressure-ghost70/CONDITIONAL.md",
+    "math_tools/handoffs/2026-12-12/pressure-ghost70/FP.md",
+    "math_tools/handoffs/2026-12-12/pressure-ghost70/INPUT.md",
+    "math_tools/handoffs/2026-12-12/pressure-ghost70/README.md",
+    "math_tools/handoffs/2026-12-12/pressure-ghost70/SHARP.md",
+    "math_tools/handoffs/2026-12-12/pressure-ghost70/SOURCES.md",
+    "math_tools/handoffs/2026-12-12/spatial-low70/ACTION.md",
+    "math_tools/handoffs/2026-12-12/spatial-low70/BULK.md",
+    "math_tools/handoffs/2026-12-12/spatial-low70/COEFFICIENT.md",
+    "math_tools/handoffs/2026-12-12/spatial-low70/INTEGRAL.md",
+    "math_tools/handoffs/2026-12-12/spatial-low70/LOW.md",
+    "math_tools/handoffs/2026-12-12/spatial-low70/READ.md",
+    "math_tools/handoffs/2026-12-12/spatial-low70/README.md",
+    "math_tools/handoffs/2026-12-12/spatial-low70/SOURCES.md",
+    "math_tools/handoffs/2026-12-12/spatial-low70/TAIL.md",
+    "math_tools/handoffs/2026-12-12/spatial-low70/VACUUM.md",
+    "math_tools/handoffs/2026-12-12/variance69/CASIMIR.md",
+    "math_tools/handoffs/2026-12-12/variance69/CUT.md",
+    "math_tools/handoffs/2026-12-12/variance69/LOCAL.md",
+    "math_tools/handoffs/2026-12-12/variance69/README.md",
+    "math_tools/handoffs/2026-12-12/variance69/SIEVE.md",
+    "math_tools/handoffs/2026-12-12/variance69/TRANSFER.md"
+  ],
+  "code": [
+    "math_tools/handoffs/2026-12-12/bulk-ten70/check.py",
+    "math_tools/handoffs/2026-12-12/pressure-ghost70/check.py",
+    "math_tools/handoffs/2026-12-12/spatial-low70/check.py",
+    "math_tools/handoffs/2026-12-12/spatial-low70/su2wick.py",
+    "math_tools/handoffs/2026-12-12/variance69/check.py"
+  ],
+  "data": []
+}
