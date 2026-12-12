@@ -1,0 +1,40 @@
+{
+  "title": "原方环删片与多段位移",
+  "kind": "同一 Wilson 热圆的两臂带符号交乘、紧群单边估计和三圆位移角距离",
+  "assumes": "固定表示和原 Gauss 投影。删片只改一电层及中片磁面，β≥1，固定有限格取 s↓0。多段位移须在同一盒、同一切线和共同稍短 J 上端下先细化。",
+  "gives": "原两臂交叉可直接换成逐边 O_G(β) 读数，基本 SU2 正规化电项的锐界为 [−2,(9+√17)β]。多段角距离合计≤g_s+o_R(1)，合格单行成本≤J/(2h²)+o_R(1)。一条空间圈的实际 Wilson 删片给热方差的物理极限。",
+  "next_step": "保留镜像两端全部空间交叉，选独立参数对同参双圆，检验 (10) 的有符号均值除以 a² 是否可控。空间带先比较角距离再逐步改进条件读数。",
+  "skeptic": [
+    "同一臂上不同边的条件操作一般没有共同投影。",
+    "混合协方差须按真参数 s,t 生场，不能仅用 s=t=1 的原档。",
+    "MOTION 的边界项与固定盒 G 包络同时保留，不能从有限单盒放大。"
+  ],
+  "falsifiers": [
+    "五根非指定钉全反向可达正上端极限，不允许把单边上界换成与 β 无关。",
+    "同一参数取不同独立端点会令协方差为零，而真实一空间圈有正能方差。",
+    "二次读数可能放大单臂噪声，旧16场给实例。"
+  ],
+  "open": "缺四维弱裸耦合的 a² 与物理长时一致上端以及空间方差。",
+  "refs": [
+    "wilson"
+  ],
+  "notes": [
+    "math_tools/handoffs/2026-12-12/layer-score/README.md",
+    "math_tools/handoffs/2026-12-12/layer-score/BOUNDED.md",
+    "math_tools/handoffs/2026-12-12/layer-score/SHARP.md",
+    "math_tools/handoffs/2026-12-12/layer-score/TORUS.md",
+    "math_tools/handoffs/2026-12-12/layer-score/MOTION.md",
+    "math_tools/handoffs/2026-12-12/layer-score/ANGLES.md",
+    "math_tools/handoffs/2026-12-12/layer-score/AUDIT.md"
+  ],
+  "code": [
+    "math_tools/handoffs/2026-12-12/layer-score/check.py",
+    "math_tools/handoffs/2026-12-12/layer-score/torus.py",
+    "math_tools/handoffs/2026-12-12/layer-score/fields.py"
+  ],
+  "data": [
+    "math_tools/handoffs/2026-12-12/layer-score/RESULTS.txt",
+    "math_tools/handoffs/2026-12-12/layer-score/TORUS.txt",
+    "math_tools/handoffs/2026-12-12/layer-score/FIELDS.txt"
+  ]
+}
