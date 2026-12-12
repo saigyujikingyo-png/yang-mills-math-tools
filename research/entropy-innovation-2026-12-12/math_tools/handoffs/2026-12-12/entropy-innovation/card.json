@@ -1,0 +1,38 @@
+{
+  "title": "两片三维计数、原群混合导数和热迹上端",
+  "kind": "独立补篇，有限格不等式及带条件的逐相定隙",
+  "assumes": "同一原热圆、同一组物理分离词、同一归一。先固定物理周期再细化、再按指定序列扩盒。",
+  "gives": "当剩余条件方差下端为 η，短圆 t~C log R 的热熵增长幂 δ<3 时给 η(3−δ)/C。同色条件球的 j 阶付费至少 (7/3)^j−1。",
+  "next_step": "优先核查固定粗层两个 1/log R 倾斜的时间差，或原四维物理盒外部预测平方。另需同提取的热熵幂上端。",
+  "skeptic": [
+    "不把两端试态当作独立端点，初始分母并非对跖反射平方。",
+    "单格 β 固定的周期消除不能填补粗化律倾斜后的平移不变性。",
+    "给定标签的联合重抽与不读标签的热浴分开。"
+  ],
+  "falsifiers": [
+    "三列公平号的乘积和全部独立号二点 Gram 相同，带噪预测剩余可趋零。",
+    "在高质量标签下，观测后方差与无条件总方差之比可任意小。"
+  ],
+  "open": "实际四维连续族上剩余条件方差和短圆热熵均未取得共同预算。",
+  "refs": [
+    "wilson",
+    "multilevel"
+  ],
+  "notes": [
+    "math_tools/handoffs/2026-12-12/entropy-innovation/README.md",
+    "math_tools/handoffs/2026-12-12/entropy-innovation/PROOF.md",
+    "math_tools/handoffs/2026-12-12/entropy-innovation/PRESSURE.md",
+    "math_tools/handoffs/2026-12-12/entropy-innovation/COVERAGE.md",
+    "math_tools/handoffs/2026-12-12/entropy-innovation/MIXED.md",
+    "math_tools/handoffs/2026-12-12/entropy-innovation/GROUPS.md",
+    "math_tools/handoffs/2026-12-12/entropy-innovation/AUDIT.md",
+    "math_tools/handoffs/2026-12-12/entropy-innovation/SOURCES.md",
+    "math_tools/handoffs/2026-12-12/entropy-innovation/EXAMPLE.md"
+  ],
+  "code": [
+    "math_tools/handoffs/2026-12-12/entropy-innovation/check.py"
+  ],
+  "data": [
+    "math_tools/handoffs/2026-12-12/entropy-innovation/RESULTS.txt"
+  ]
+}
