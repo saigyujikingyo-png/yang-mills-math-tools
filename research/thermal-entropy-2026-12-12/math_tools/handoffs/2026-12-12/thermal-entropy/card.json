@@ -1,0 +1,32 @@
+{
+  "title": "原 Wilson 短圆热熵、多位置 Gram 与线性体积边界",
+  "kind": "逐相条件定隙、低谱的热迹下界、四轴反例与独立有理复算",
+  "assumes": "取十月存在性输入的同一格族和支撑相。原立方体上只用固定探针两个时距收敛。短圆同空间、同裸耦合。",
+  "gives": "若某相在 (0,g) 有谱，则短圆热熵至少 c_g min(X,X³)，X=R exp(−gt/3)。t~C log R 时，熵上界 R^(δ+o(1))、δ<1 给全部支撑相 Δ≥3(1−δ)/C。",
+  "next_step": "检验短长双圆压力差的原作用上界，或用坐标轴反射以外的 Wilson 输入提高空间幂。",
+  "skeptic": [
+    "先在每个充分大的原盒取足够细的原格。未核收敛的单条对角序列不足。",
+    "热跃迁含高能初端。丢掉双端 Hölder 的第二个热迹项会误报。"
+  ],
+  "falsifiers": [
+    "四轴严格正的有限程自旋模型可有线性热熵和任意小的正能量。只沿三个坐标轴计数不足以推出体积级下界。",
+    "同一个横轴的近邻可能落在别的盒中，逐一按三维位置收费不成立。"
+  ],
+  "open": "在指定 Wilson 序列证明低温压力所需的统一上界。",
+  "refs": [
+    "wilson",
+    "multilevel"
+  ],
+  "notes": [
+    "math_tools/handoffs/2026-12-12/many54/README.md",
+    "math_tools/handoffs/2026-12-12/thermal-entropy/BORDER.md",
+    "math_tools/handoffs/2026-12-12/thermal-entropy/ENTROPY.md",
+    "math_tools/handoffs/2026-12-12/thermal-entropy/README.md",
+    "math_tools/handoffs/2026-12-12/thermal-entropy/SOURCES.md"
+  ],
+  "code": [
+    "math_tools/handoffs/2026-12-12/many54/check.py",
+    "math_tools/handoffs/2026-12-12/thermal-entropy/check.py"
+  ],
+  "data": []
+}
