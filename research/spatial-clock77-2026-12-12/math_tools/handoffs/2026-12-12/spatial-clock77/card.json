@@ -1,0 +1,53 @@
+{
+  "title": "原 Wilson 中心分裂的次指数与同度量作用的相对比较",
+  "kind": "小盒扭转圆、变频钉桥和激发谱配对",
+  "assumes": "配置的价格先在单位处配平。h=β^−1/2，L_i≥4。SU(2) 次指数及配对用 L=h^−o(1)，一般紧连通单李代数的相对比较用 L≤C₀h^−1/50。同群且表示固定忠实。",
+  "gives": "SU(2) 真格隙 −hlogδχ 的两项为 min_i(S_i−κ E₀ T_i)，余项 O_*(h^.70)。立方角系数乘慢真空在 (16.13059589081,16.13059589098)。twist 正路径给同群真分裂比 1+O(h^.12)，SU(2) 小尺寸可到 1+O_*(h)。",
+  "next_step": "在中心化子非阿贝尔时恢复它的内部慢能量，进一步对中性和物理盒进行独立控制。",
+  "skeptic": [
+    "扣除主作用时保留本格真实数值。",
+    "原扭转权使用中心字符实部，尖锐上端对激发谱整个低能子空间作估计。",
+    "尾加权核不必正半定，负谱按绝对值计。"
+  ],
+  "falsifiers": [
+    "基本 SU(2) 立方的角时间积分趋于 3.918312863094109891。",
+    "格步 n≥(2+ε)T*/h 时要比较中心特征与平凡特征的热差，不能各自扔掉背景。",
+    "标记坏步的高阶矩只能对总坏价付一次，乘格步数会破坏精度。"
+  ],
+  "open": "中心带电的有限规模估计没有给出中性局域稠密场的共同指数。",
+  "refs": [
+    "wilson",
+    "multilevel"
+  ],
+  "notes": [
+    "math_tools/handoffs/2026-12-12/small-bridge77/KERNEL.md",
+    "math_tools/handoffs/2026-12-12/small-bridge77/PIN.md",
+    "math_tools/handoffs/2026-12-12/small-bridge77/README.md",
+    "math_tools/handoffs/2026-12-12/small-bridge77/SPLIT.md",
+    "math_tools/handoffs/2026-12-12/small-coulomb77/ALCOVE.md",
+    "math_tools/handoffs/2026-12-12/small-coulomb77/CURVATURE.md",
+    "math_tools/handoffs/2026-12-12/small-coulomb77/FRAME.md",
+    "math_tools/handoffs/2026-12-12/small-coulomb77/LOW.md",
+    "math_tools/handoffs/2026-12-12/small-coulomb77/README.md",
+    "math_tools/handoffs/2026-12-12/small-coulomb77/RESULT.md",
+    "math_tools/handoffs/2026-12-12/small-coulomb77/SCHUR.md",
+    "math_tools/handoffs/2026-12-12/small-shape77/ACTION.md",
+    "math_tools/handoffs/2026-12-12/small-shape77/FIXED.md",
+    "math_tools/handoffs/2026-12-12/small-shape77/GATES.md",
+    "math_tools/handoffs/2026-12-12/small-shape77/JOIN.md",
+    "math_tools/handoffs/2026-12-12/small-shape77/README.md",
+    "math_tools/handoffs/2026-12-12/small-shape77/TIME.md",
+    "math_tools/handoffs/2026-12-12/spatial-clock77/CLOCK.md",
+    "math_tools/handoffs/2026-12-12/spatial-clock77/CUBE.md",
+    "math_tools/handoffs/2026-12-12/spatial-clock77/PAIR.md",
+    "math_tools/handoffs/2026-12-12/spatial-clock77/README.md",
+    "math_tools/handoffs/2026-12-12/spatial-clock77/TWIST.md"
+  ],
+  "code": [
+    "math_tools/handoffs/2026-12-12/small-bridge77/check.py",
+    "math_tools/handoffs/2026-12-12/small-coulomb77/check.py",
+    "math_tools/handoffs/2026-12-12/small-shape77/check.py",
+    "math_tools/handoffs/2026-12-12/spatial-clock77/check.py"
+  ],
+  "data": []
+}
