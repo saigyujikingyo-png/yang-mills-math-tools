@@ -1,0 +1,62 @@
+{
+  "title": "Wilson 全片自适应电缝、短矩形与斜向反射的热迹检验",
+  "kind": "原 Wilson 有限格定理、噪声后验与条件质量隙归约",
+  "assumes": "固定紧连通矩阵群、原各向同性 Wilson 律及含真空的 Gauss 投影。物理结论采用十月有界代理、稠密性与支撑相，先细化再放大体积。",
+  "gives": "各缝全部可预测平均增量由一份互信息支付。给出热方程延拓的精确费用、真矩形矩、远壳条件矩和斜环与短圆热迹二分。",
+  "next_step": "为同一物理词给出反射近似与输出成本，独立控制热迹幂和斜环边界。",
+  "skeptic": [
+    "端点和是随机变量，终端场的协方差费用不能无故删去。",
+    "斜环多一次切向扭转，辅助群热时间与物理热迹时间不同。"
+  ],
+  "falsifiers": [
+    "标量高斯的精确逆费用超过前两项。",
+    "匹配所有给定短矩的抽象扭转链仍有线性斜环代价。"
+  ],
+  "open": "真实物理传播的共同正余量、低温热迹上端及逐相质量隙均开放。",
+  "refs": [
+    "wilson",
+    "multilevel"
+  ],
+  "notes": [
+    "math_tools/handoffs/2026-12-12/bulk-soft59/BOOTSTRAP.md",
+    "math_tools/handoffs/2026-12-12/bulk-soft59/INTEGRATE.md",
+    "math_tools/handoffs/2026-12-12/bulk-soft59/ORBIT-RESPONSE.md",
+    "math_tools/handoffs/2026-12-12/bulk-soft59/README.md",
+    "math_tools/handoffs/2026-12-12/bulk-soft59/RECTANGLE.md",
+    "math_tools/handoffs/2026-12-12/bulk-soft59/SHELL.md",
+    "math_tools/handoffs/2026-12-12/bulk-soft59/SOFT.md",
+    "math_tools/handoffs/2026-12-12/heat-variance59/AUDIT.md",
+    "math_tools/handoffs/2026-12-12/heat-variance59/BOUNDARY.md",
+    "math_tools/handoffs/2026-12-12/heat-variance59/COMPRESSION.md",
+    "math_tools/handoffs/2026-12-12/heat-variance59/CONTROL.md",
+    "math_tools/handoffs/2026-12-12/heat-variance59/EARLY.md",
+    "math_tools/handoffs/2026-12-12/heat-variance59/JOINT.md",
+    "math_tools/handoffs/2026-12-12/heat-variance59/MARKER.md",
+    "math_tools/handoffs/2026-12-12/heat-variance59/POSTERIOR.md",
+    "math_tools/handoffs/2026-12-12/heat-variance59/README.md",
+    "math_tools/handoffs/2026-12-12/heat-variance59/UNIFORM.md",
+    "math_tools/handoffs/2026-12-12/innovations59/ARMS.md",
+    "math_tools/handoffs/2026-12-12/innovations59/DIAGONAL.md",
+    "math_tools/handoffs/2026-12-12/innovations59/FOLD.md",
+    "math_tools/handoffs/2026-12-12/innovations59/MOMENTS.md",
+    "math_tools/handoffs/2026-12-12/innovations59/README.md",
+    "math_tools/handoffs/2026-12-12/innovations59/SOURCES.md",
+    "math_tools/handoffs/2026-12-12/innovations59/TESTS.md",
+    "math_tools/handoffs/2026-12-12/innovations59/THERMAL.md",
+    "math_tools/handoffs/2026-12-12/strip-tilt59/ADAPTIVE.md",
+    "math_tools/handoffs/2026-12-12/strip-tilt59/ARITHMETIC.md",
+    "math_tools/handoffs/2026-12-12/strip-tilt59/BUDGET.md",
+    "math_tools/handoffs/2026-12-12/strip-tilt59/HEAT.md",
+    "math_tools/handoffs/2026-12-12/strip-tilt59/LINEAR.md",
+    "math_tools/handoffs/2026-12-12/strip-tilt59/PRODUCT.md",
+    "math_tools/handoffs/2026-12-12/strip-tilt59/README.md",
+    "math_tools/handoffs/2026-12-12/strip-tilt59/SOURCES.md"
+  ],
+  "code": [
+    "math_tools/handoffs/2026-12-12/bulk-soft59/check.py",
+    "math_tools/handoffs/2026-12-12/heat-variance59/check.py",
+    "math_tools/handoffs/2026-12-12/innovations59/check.py",
+    "math_tools/handoffs/2026-12-12/strip-tilt59/check.py"
+  ],
+  "data": []
+}
