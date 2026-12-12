@@ -1,0 +1,42 @@
+{
+  "title": "六钉热浴、两套闭圈与全树平均更新数",
+  "kind": "有限 SU(2) 正上端与一般紧群的固定条件更新必要量",
+  "assumes": "给原远片和同一树规前缀后真平衡。每步固定正自伴次核保留当前弦，事前选择循环数，两支独立。整组重抽另计。",
+  "gives": "三节点全场下端，18 管及 24 圈的几何和真实联合重抽上端。全树有限支架散度下端和树规行列式，给指定更新方法所需的平均步数。",
+  "next_step": "查清后段在不冻结未来同片余弦下的上端，先在同一树和相同总费用上验收。",
+  "skeptic": [
+    "不同位置能否共用同一未条件化的保留平方。",
+    "是否释放了未公开的同一弦，是否逐周期修改次核。",
+    "先固定层数、正则化与相位频率，再放格距和空间体积。"
+  ],
+  "falsifiers": [
+    "高斯次核变化可以清空所有有界读数。",
+    "24 圈的联合重抽已避开固定核的同一门槛。",
+    "中心号固定时不得直接引用增秩位的零均值。"
+  ],
+  "open": "余下 3433 根的可行共同费用与指定连续相的物理正质量间隙。",
+  "refs": [
+    "wilson"
+  ],
+  "notes": [
+    "math_tools/handoffs/2026-12-12/six-pin-return/ENDPOINTS.md",
+    "math_tools/handoffs/2026-12-12/six-pin-return/ENVELOPE.md",
+    "math_tools/handoffs/2026-12-12/six-pin-return/MAXWELL.md",
+    "math_tools/handoffs/2026-12-12/six-pin-return/OPTIMAL-AUDIT.md",
+    "math_tools/handoffs/2026-12-12/six-pin-return/README.md"
+  ],
+  "code": [
+    "math_tools/handoffs/2026-12-12/six-pin-return/check.py",
+    "math_tools/handoffs/2026-12-12/six-pin-return/opt.py",
+    "math_tools/handoffs/2026-12-12/six-pin-return/tree.py",
+    "math_tools/handoffs/2026-12-12/six-pin-return/tubes.py",
+    "math_tools/handoffs/2026-12-12/six-pin-return/verify.py"
+  ],
+  "data": [
+    "math_tools/handoffs/2026-12-12/six-pin-return/OPT.txt",
+    "math_tools/handoffs/2026-12-12/six-pin-return/TESTED.txt",
+    "math_tools/handoffs/2026-12-12/six-pin-return/TREE.txt",
+    "math_tools/handoffs/2026-12-12/six-pin-return/TUBES.txt",
+    "math_tools/handoffs/2026-12-12/six-pin-return/VERIFY.txt"
+  ]
+}
