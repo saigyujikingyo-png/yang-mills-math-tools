@@ -1,0 +1,80 @@
+{
+  "title": "Wilson 原格张量隙分裂、局域方环提取与尺寸对数",
+  "kind": "原格真谱的有限阶展开、电磁对接与两套整数张量计算",
+  "assumes": "原四维各向同性 Wilson，固定紧连通单群及忠实酉表示，Gauss 投影与中心扇区。β→∞，空间周期 4≤L_i≤β^{o(1)}。立方表示及面词取基本 SU(2) 等周期。",
+  "gives": "中性首簇 E 先于 T₂，格隙差 (1.100327,1.100337)κ³，单个基本面半迹取到首隙。L 倍隙对 α=(4/β)^(1/3) 的四阶对数系数为 11 d₁/(36π²)，两表示的四阶有限项差在 (.04409125,.04409167) 内。一般群的归一簇对数系数为 11 C_Ad/(72π²)。",
+  "next_step": "求非交换四次势与动能的共同有限项，检验跨态配准和超出次多项式长度的误差。",
+  "skeptic": [
+    "形状极限不可在扣除低阶真系数前代入。",
+    "纯共线场看不到真实磁 Hessian 的非驻点项。",
+    "转移的真半步导数和有序簇内交叉都需保留。"
+  ],
+  "falsifiers": [
+    "去掉三阶格距修正的四阶张量差仍同号。",
+    "动能和磁能的各自系数会随慢标架共轭改变，压在同一簇的伸缩对易子为零。",
+    "同一裸耦合的五格长读数不能用极限权替代逐格权。"
+  ],
+  "open": "固定物理厚度、空间扩盒和指定真空相对稠密局域输入的共同正谱下端仍开放。",
+  "refs": [
+    "wilson",
+    "multilevel"
+  ],
+  "notes": [
+    "math_tools/handoffs/2026-12-12/small-coulomb73/AXIS.md",
+    "math_tools/handoffs/2026-12-12/small-coulomb73/KERNEL.md",
+    "math_tools/handoffs/2026-12-12/small-coulomb73/MOMENT.md",
+    "math_tools/handoffs/2026-12-12/small-coulomb73/README.md",
+    "math_tools/handoffs/2026-12-12/small-coulomb73/REDUCTION.md",
+    "math_tools/handoffs/2026-12-12/small-coulomb73/SCALAR.md",
+    "math_tools/handoffs/2026-12-12/small-coulomb73/SHAPE.md",
+    "math_tools/handoffs/2026-12-12/small-coulomb73/SOURCES.md",
+    "math_tools/handoffs/2026-12-12/small-numeric73/ALGEBRA.md",
+    "math_tools/handoffs/2026-12-12/small-numeric73/FOURTH.md",
+    "math_tools/handoffs/2026-12-12/small-numeric73/LARGE.md",
+    "math_tools/handoffs/2026-12-12/small-numeric73/README.md",
+    "math_tools/handoffs/2026-12-12/small-numeric73/VIRIAL.md",
+    "math_tools/handoffs/2026-12-12/small-shape73/ANGULAR.md",
+    "math_tools/handoffs/2026-12-12/small-shape73/BLOCK.md",
+    "math_tools/handoffs/2026-12-12/small-shape73/FRAME.md",
+    "math_tools/handoffs/2026-12-12/small-shape73/KINETIC.md",
+    "math_tools/handoffs/2026-12-12/small-shape73/MAGNETIC.md",
+    "math_tools/handoffs/2026-12-12/small-shape73/METRIC.md",
+    "math_tools/handoffs/2026-12-12/small-shape73/MOTION.md",
+    "math_tools/handoffs/2026-12-12/small-shape73/PROJECT.md",
+    "math_tools/handoffs/2026-12-12/small-shape73/README.md",
+    "math_tools/handoffs/2026-12-12/small-shape73/RUN.md",
+    "math_tools/handoffs/2026-12-12/spatial-anisotropy73/BREAK.md",
+    "math_tools/handoffs/2026-12-12/spatial-anisotropy73/CUBE.md",
+    "math_tools/handoffs/2026-12-12/spatial-anisotropy73/FILTER.md",
+    "math_tools/handoffs/2026-12-12/spatial-anisotropy73/FINITE.md",
+    "math_tools/handoffs/2026-12-12/spatial-anisotropy73/LOCAL.md",
+    "math_tools/handoffs/2026-12-12/spatial-anisotropy73/README.md",
+    "math_tools/handoffs/2026-12-12/spatial-anisotropy73/RESPONSE.md",
+    "math_tools/handoffs/2026-12-12/spatial-anisotropy73/SOURCES.md",
+    "math_tools/handoffs/2026-12-12/spatial-anisotropy73/SPLIT.md",
+    "math_tools/handoffs/2026-12-12/spatial-anisotropy73/STEP.md"
+  ],
+  "code": [
+    "math_tools/handoffs/2026-12-12/small-coulomb73/check.py",
+    "math_tools/handoffs/2026-12-12/small-coulomb73/shape.py",
+    "math_tools/handoffs/2026-12-12/small-numeric73/cartesian.py",
+    "math_tools/handoffs/2026-12-12/small-numeric73/check.py",
+    "math_tools/handoffs/2026-12-12/small-numeric73/dual.py",
+    "math_tools/handoffs/2026-12-12/small-numeric73/isotropic.py",
+    "math_tools/handoffs/2026-12-12/small-numeric73/moments.py",
+    "math_tools/handoffs/2026-12-12/small-numeric73/quartic.py",
+    "math_tools/handoffs/2026-12-12/small-numeric73/signed.py",
+    "math_tools/handoffs/2026-12-12/small-numeric73/sphere.py",
+    "math_tools/handoffs/2026-12-12/small-shape73/check.py",
+    "math_tools/handoffs/2026-12-12/small-shape73/magnetic.py",
+    "math_tools/handoffs/2026-12-12/small-shape73/runproof.py",
+    "math_tools/handoffs/2026-12-12/spatial-anisotropy73/check.py",
+    "math_tools/handoffs/2026-12-12/spatial-anisotropy73/response.py"
+  ],
+  "data": [
+    "math_tools/handoffs/2026-12-12/small-numeric73/dual.txt",
+    "math_tools/handoffs/2026-12-12/small-numeric73/ground.txt",
+    "math_tools/handoffs/2026-12-12/small-numeric73/isotropic.txt",
+    "math_tools/handoffs/2026-12-12/small-numeric73/quartic.txt"
+  ]
+}
