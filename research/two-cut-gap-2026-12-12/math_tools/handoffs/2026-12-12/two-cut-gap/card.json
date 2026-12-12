@@ -1,0 +1,66 @@
+{
+  "title": "原热圆的两排电面、同源反射平方与逐相质量阈值",
+  "kind": "精确等式、条件判据、有限和解析对照、原格强耦合定理与八链回读",
+  "assumes": "十月给定闭矩阵群的 Wilson 族。原圆双端同步移动，时间差在真实反射正几何内。源可取固定盒中每个分离点词的一列微小时移。",
+  "gives": "反向条件预测的能量差等于四倍高斯微分成本加两个非负余项。(S4)–(S7) 若有共同 α<1，全部支撑相 Δ≥−log(α)/4。另得基本表示 SU(2) 各向同性 0<β≤1/2 的全空间格点隙大于 0.30。",
+  "next_step": "对原轨迹的正时间差源证明 (S4) 的共同严格余量，尤其检查高阶空间交互对低能的贡献。",
+  "skeptic": [
+    "热圆的两个末端须恰为同一反射的固定片。单端只付正向词范数有反例。",
+    "极低及极高总荷尾很小，中间带仍未定。第265阶段旧单弦工作上端仍为预算的20.91倍。"
+  ],
+  "falsifiers": [
+    "共享符号模型可保持单环与森林读数并隐藏慢量。",
+    "一个负惯性方向否证给定切口预算，有限次通过不外推全谱。"
+  ],
+  "open": "各紧单群原 Wilson 轨迹同一正物理下界，含全部微小时移和有界代理时的统一控制。",
+  "refs": [
+    "wilson",
+    "multilevel"
+  ],
+  "notes": [
+    "math_tools/handoffs/2026-12-12/proof52/README.md",
+    "math_tools/handoffs/2026-12-12/ramanujan52/README.md",
+    "math_tools/handoffs/2026-12-12/sources52/README.md",
+    "math_tools/handoffs/2026-12-12/two-cut-gap/CUT.md",
+    "math_tools/handoffs/2026-12-12/two-cut-gap/GROUPS.md",
+    "math_tools/handoffs/2026-12-12/two-cut-gap/MEASURE.md",
+    "math_tools/handoffs/2026-12-12/two-cut-gap/MODELS.md",
+    "math_tools/handoffs/2026-12-12/two-cut-gap/README.md",
+    "math_tools/handoffs/2026-12-12/two-cut-gap/SOURCE.md",
+    "math_tools/handoffs/2026-12-12/uv53/README.md",
+    "math_tools/handoffs/2026-12-12/verify52/PROXY.md",
+    "math_tools/handoffs/2026-12-12/verify52/README.md",
+    "math_tools/handoffs/2026-12-12/verify52/RESISTANCE.md"
+  ],
+  "code": [
+    "math_tools/handoffs/2026-12-12/proof52/check.py",
+    "math_tools/handoffs/2026-12-12/ramanujan52/check.py",
+    "math_tools/handoffs/2026-12-12/sources52/check.py",
+    "math_tools/handoffs/2026-12-12/two-cut-gap/check.py",
+    "math_tools/handoffs/2026-12-12/two-cut-gap/links.py",
+    "math_tools/handoffs/2026-12-12/two-cut-gap/measure.py",
+    "math_tools/handoffs/2026-12-12/two-cut-gap/return_matrix.py",
+    "math_tools/handoffs/2026-12-12/uv53/check.py",
+    "math_tools/handoffs/2026-12-12/verify52/check.py"
+  ],
+  "data": [
+    "math_tools/handoffs/2026-12-12/uv53/sources.json",
+    "math_tools/handoffs/2026-12-12/uv53/verified.txt",
+    "scalar/mixed_paired_cover_probe_data/chain0_draw16.f32",
+    "scalar/mixed_paired_cover_probe_data/chain0_draw48.f32",
+    "scalar/mixed_paired_cover_probe_data/chain1_draw16.f32",
+    "scalar/mixed_paired_cover_probe_data/chain1_draw48.f32",
+    "scalar/mixed_paired_cover_probe_data/chain2_draw16.f32",
+    "scalar/mixed_paired_cover_probe_data/chain2_draw48.f32",
+    "scalar/mixed_paired_cover_probe_data/chain3_draw16.f32",
+    "scalar/mixed_paired_cover_probe_data/chain3_draw48.f32",
+    "scalar/mixed_paired_cover_probe_data/chain4_draw16.f32",
+    "scalar/mixed_paired_cover_probe_data/chain4_draw48.f32",
+    "scalar/mixed_paired_cover_probe_data/chain5_draw16.f32",
+    "scalar/mixed_paired_cover_probe_data/chain5_draw48.f32",
+    "scalar/mixed_paired_cover_probe_data/chain6_draw16.f32",
+    "scalar/mixed_paired_cover_probe_data/chain6_draw48.f32",
+    "scalar/mixed_paired_cover_probe_data/chain7_draw16.f32",
+    "scalar/mixed_paired_cover_probe_data/chain7_draw48.f32"
+  ]
+}

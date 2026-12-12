@@ -1,0 +1,396 @@
+{
+  "repository": "https://github.com/yang-mills-group/OpenAI-YM-20261028",
+  "commit": "3456e5e75cf8d4cd558955a5c7638fba2d68f464",
+  "references": {
+    "scale": {
+      "file": "YM/Lattice/Scale.lean",
+      "first": 26,
+      "last": 117,
+      "sha256": "d395395835175af3aa44016340d78419345d5c92fcda42a1f6be7c8d11efd6b1"
+    },
+    "headline": {
+      "file": "YM/Nonperturbative/Headlines.lean",
+      "first": 19,
+      "last": 30,
+      "sha256": "8c36180f8cae5ff1d6575358daf880e593aec140b6e0e28df9c14c2c3738a194"
+    },
+    "run": {
+      "file": "YM/Independent/ConstructionRun.lean",
+      "first": 13,
+      "last": 31,
+      "sha256": "6e58a11542db2742fc0fd6e2efaca343499168642dde8ed62f7db5fe4fcd4b38"
+    },
+    "contin": {
+      "file": "YM/Nonperturbative/Continuum.lean",
+      "first": 25,
+      "last": 46,
+      "sha256": "dc710c47a991b8bc08daf0bd12f675e0e2e92c849c298bd18d57872d3b9859ad"
+    },
+    "again": {
+      "file": "YM/FullVolume/Cross.lean",
+      "first": 62,
+      "last": 75,
+      "sha256": "95002a0da3b21e51311a7ed289dbfae9c53a2505f613bb6eb699fe16c3adeff2"
+    },
+    "center": {
+      "file": "YM/Cells/Packing.lean",
+      "first": 31,
+      "last": 50,
+      "sha256": "39da8c67ab5024c6c1f21417b4af2d4839c8191c7432ca8cdcd8fd738b148a6a"
+    },
+    "root": {
+      "file": "YM/Cells/Tiling.lean",
+      "first": 221,
+      "last": 227,
+      "sha256": "e0c8344b9003e980cdd28eabd05f56988ac84a3571c4e250c0af94fcdb94742e"
+    },
+    "interior": {
+      "file": "YM/Cells/Cut.lean",
+      "first": 106,
+      "last": 117,
+      "sha256": "2aff86527891b14a304ddd149d5903a7e845af8dadff9fc33db52545b965a7fb"
+    },
+    "seam": {
+      "file": "YM/Cells/Certificate.lean",
+      "first": 13,
+      "last": 24,
+      "sha256": "9132fa91c1213753c4f77832c8c36b26b9dd8d367f5217bd351c526889355f6e"
+    },
+    "wc": {
+      "file": "YM/Extraction/Center.lean",
+      "first": 20,
+      "last": 40,
+      "sha256": "e1a3d5a0a2c295f077cef1495391da4e0ea4f67492627cfbe0136a1644db6eea"
+    },
+    "tabs": {
+      "file": "YM/Overlay/Prior.lean",
+      "first": 23,
+      "last": 62,
+      "sha256": "3806a25f308589ebc7ac453a88442ef965e9f4f3a8acf3b826b5b0ac2bb2b318"
+    },
+    "dine": {
+      "file": "YM/MergeProof/South/Dine.lean",
+      "first": 25,
+      "last": 81,
+      "sha256": "4ff16e12fd505b764e2f36972afa91cfa7a91a53a4ac84b8147b58d44b586367"
+    },
+    "stakes": {
+      "file": "YM/MergeProof/Strudel.lean",
+      "first": 20,
+      "last": 23,
+      "sha256": "5caf0607976aaefed936d3c1f99e705e08dc56bf3605f975c8564e904b90f32d"
+    },
+    "clear": {
+      "file": "YM/Overlay/Supplier.lean",
+      "first": 66,
+      "last": 82,
+      "sha256": "dcdce41c3827438269dd837cf8d90d1d3e45190f82986a243f51c1956d44313f"
+    },
+    "logs": {
+      "file": "YM/Work/D01.lean",
+      "first": 22,
+      "last": 64,
+      "sha256": "0d3114ccf35ff5a8aac938cb135e18e7b61c37a3dbd57f6d22d31c5beda41f14"
+    },
+    "gain": {
+      "file": "YM/Bid/Loan.lean",
+      "first": 130,
+      "last": 130,
+      "sha256": "2b0bf6ec2ec7c7031a7d7741373c8edd0829121038da7b9a1bd0618aef29360b"
+    },
+    "intime": {
+      "file": "YM/MergeProof/South/FinalG.lean",
+      "first": 47,
+      "last": 83,
+      "sha256": "73fe2a7eba4683e20eb8521badb33ffb1aae8f3cf1b49095d7123739cdd5b699"
+    },
+    "back": {
+      "file": "YM/Push/GRID_APPROXIMATION/Iterate.lean",
+      "first": 24,
+      "last": 71,
+      "sha256": "aee0c2935934ccb0d60bd5ee0af42fadad7e50f1bf0a8d62155d6681639b1860"
+    },
+    "lens": {
+      "file": "YM/MergeProof/South/Lens.lean",
+      "first": 21,
+      "last": 51,
+      "sha256": "598d82acb6b321e0ceddc579ed85041d5e6864ba826a40cee4bb6df80522c26e"
+    },
+    "candidate": {
+      "file": "YM/Push/GRID_APPROXIMATION/Candidates.lean",
+      "first": 25,
+      "last": 46,
+      "sha256": "2636f8c22fbce5d32a493f0ddb41ecef5fe5e12c4840e7b55d08fb77df249bde"
+    },
+    "room": {
+      "file": "YM/Push/GRID_APPROXIMATION/Geometry.lean",
+      "first": 97,
+      "last": 161,
+      "sha256": "88306db2b8e4aefd03a9019ada07ef84c153608cffaa174063f0c26ffc952346"
+    },
+    "cohort": {
+      "file": "YM/FullVolume/Cohort.lean",
+      "first": 14,
+      "last": 70,
+      "sha256": "c797c0a1e6334d47db1a747b29e31d97f97a53c049cac6f0788350114054dafe"
+    },
+    "fits": {
+      "file": "YM/Cells/Proximity.lean",
+      "first": 53,
+      "last": 81,
+      "sha256": "2350734e4036fd2d02d682facb3695e99f1b64408ce9d149eb19fe3fa36dc74d"
+    },
+    "orientation": {
+      "file": "YM/Push/RELAY_DIFFERENCE/Placement.lean",
+      "first": 132,
+      "last": 160,
+      "sha256": "4f819f5dcd43e0274b600a6daa0bd8dd6bb8989eefa25e5fa6c667f29f5b82eb"
+    },
+    "offset": {
+      "file": "YM/Push/RELAY_DIFFERENCE/Placement.lean",
+      "first": 228,
+      "last": 267,
+      "sha256": "4f819f5dcd43e0274b600a6daa0bd8dd6bb8989eefa25e5fa6c667f29f5b82eb"
+    },
+    "planted": {
+      "file": "YM/Cells/Embedded.lean",
+      "first": 25,
+      "last": 39,
+      "sha256": "832d39d3288a1538e189edcf5f8285a17c987df4d5be34d6c72348a22b4cd6d7"
+    },
+    "reflect": {
+      "file": "YM/Extraction/Pairs.lean",
+      "first": 16,
+      "last": 20,
+      "sha256": "9cd6416bf64c4dc0d57e08fe71415c0fc85fb4c48885e07913ff1a613e3d5fd7"
+    },
+    "uv": {
+      "file": "YM/FullVolume/Profiles.lean",
+      "first": 25,
+      "last": 36,
+      "sha256": "ddcec78fb024b75afc15a0b16dac58f2b626f22ea935641307e8af421835075e"
+    },
+    "cluster": {
+      "file": "YM/FullVolume/Strings.lean",
+      "first": 51,
+      "last": 58,
+      "sha256": "4c263c46ed46d1b83523ae6f10eb0a44769adb5c9a946b231439980f6591d649"
+    },
+    "fixed": {
+      "file": "YM/FullVolume/Discrete.lean",
+      "first": 48,
+      "last": 52,
+      "sha256": "6727438c227d6e641218303fd44776c562bf6948ae2b3a426cf84192e6db77ae"
+    },
+    "genuine": {
+      "file": "YM/FullVolume/Literal.lean",
+      "first": 58,
+      "last": 62,
+      "sha256": "d832c7df22e70819f9f5511849294a4ee0d544c23cae70b8adb60299aab5b635"
+    },
+    "lip": {
+      "file": "YM/FullVolume/Region.lean",
+      "first": 32,
+      "last": 54,
+      "sha256": "5ba836d0dffdbb7166fa2bcb86d7a95610981d7757046df192ef7936e850e7a1"
+    },
+    "phase": {
+      "file": "YM/Phase/Mixture.lean",
+      "first": 65,
+      "last": 142,
+      "sha256": "6f0f1e1465f5365231fe7f7749df7ae7c8c7357dfa971c554cf43794fd379c5e"
+    },
+    "heat": {
+      "file": "YM/EveryPhase/Projection.lean",
+      "first": 90,
+      "last": 103,
+      "sha256": "750716277b118b3cbddb3da52a7afaeda7416bfd6b2bc7ee2991ed9445999029"
+    },
+    "packs": {
+      "file": "YM/EveryPhase/Pack.lean",
+      "first": 108,
+      "last": 132,
+      "sha256": "9c3cc5fc708f4c144c05d2f720659190cd8bd60c0ae461ec5b9ca42c0a21a275"
+    },
+    "wick": {
+      "file": "YM/Work/C20.lean",
+      "first": 145,
+      "last": 155,
+      "sha256": "bdc5637defa3e54802f695b1883c6abb6169841078207a5e0db302f42e90621f"
+    },
+    "roots": {
+      "file": "YM/Next/BOUNDARY/Derivative.lean",
+      "first": 88,
+      "last": 101,
+      "sha256": "0d3f172b3741e85cb7dbfc29577145c949aec44ef87c10ab2599bcaff09a3158"
+    },
+    "smooth": {
+      "file": "YM/Euclid/Table.lean",
+      "first": 86,
+      "last": 92,
+      "sha256": "4aa0a8c1b530b627c005ee629ff0a40c96d0169e27102bffc2dc14378fc6bc3e"
+    },
+    "words": {
+      "file": "YM/Euclid/Words.lean",
+      "first": 103,
+      "last": 124,
+      "sha256": "91d0f6b00a2a5272da45c204376e6a830916a58f57f138ec4aa5b3fcd7fd9bd9"
+    },
+    "gram": {
+      "file": "YM/OS/Schwinger.lean",
+      "first": 78,
+      "last": 83,
+      "sha256": "3c7aba64e030ee20a3c65c23b135ae787e28a968101f39959b8c25438041c855"
+    },
+    "kol": {
+      "file": "YM/Hilbert/Kolmogorov.lean",
+      "first": 33,
+      "last": 38,
+      "sha256": "60eecc122617b3e83ddee24409767848546f45340346d2ab65e956a4ec80f980"
+    },
+    "onto": {
+      "file": "YM/EveryPhase/Projection.lean",
+      "first": 17,
+      "last": 25,
+      "sha256": "750716277b118b3cbddb3da52a7afaeda7416bfd6b2bc7ee2991ed9445999029"
+    },
+    "vacuum": {
+      "file": "YM/Nonperturbative/HeadlineSpec.lean",
+      "first": 49,
+      "last": 81,
+      "sha256": "df0eb870b2ece0a17c96816e265558cb8cbd713c47b5214aca375602571ac1fc"
+    },
+    "cells": {
+      "file": "YM/Push/GRID_APPROXIMATION/Many.lean",
+      "first": 43,
+      "last": 55,
+      "sha256": "8de35fcbc6e6561c0fe78f23a0da8593890b3ed7b7fec922c926488028cf3c0d"
+    },
+    "orient": {
+      "file": "YM/Push/GRID_APPROXIMATION/Iterate.lean",
+      "first": 105,
+      "last": 126,
+      "sha256": "aee0c2935934ccb0d60bd5ee0af42fadad7e50f1bf0a8d62155d6681639b1860"
+    },
+    "factors": {
+      "file": "YM/Push/GRID_APPROXIMATION/KernelLocal.lean",
+      "first": 141,
+      "last": 160,
+      "sha256": "75eea869535505d9f6c8f7364c686d194a33d3ebc1aa208bd8b4fb2183fb5ddd"
+    },
+    "dual": {
+      "file": "YM/Push/GRID_APPROXIMATION/Iterate.lean",
+      "first": 92,
+      "last": 102,
+      "sha256": "aee0c2935934ccb0d60bd5ee0af42fadad7e50f1bf0a8d62155d6681639b1860"
+    },
+    "block": {
+      "file": "YM/RG/Block.lean",
+      "first": 49,
+      "last": 150,
+      "sha256": "f6c75b9e072cf30c89a7a5974d62584d37e429cc575f0c2203dea0a6a7a3c341"
+    },
+    "history": {
+      "file": "YM/RG/History.lean",
+      "first": 213,
+      "last": 243,
+      "sha256": "ab604669cec205cd92020d34e4e672417ab40a0f484621067803548ba7bf81f6"
+    },
+    "price": {
+      "file": "YM/Gauge/MatrixGroup.lean",
+      "first": 109,
+      "last": 119,
+      "sha256": "6f711c96a30764ead7e4ceced4fd76a18c3ee307879945699b5059f3361a59d8"
+    },
+    "jewel": {
+      "file": "YM/R2I/Campaign/Accepted.lean",
+      "first": 86,
+      "last": 91,
+      "sha256": "f8de63bddc4e08350cd6fbd632f73568365d07d76c3a0bcee242c62fba91399b"
+    },
+    "winter": {
+      "file": "YM/FullVolume/Finale/Program.lean",
+      "first": 133,
+      "last": 148,
+      "sha256": "e6e79b8f07bce6e52c841371de643e2daf211f77f8e3e56e4974e68e172c9e87"
+    },
+    "rising": {
+      "file": "YM/FullVolume/Fields/Filled.lean",
+      "first": 30,
+      "last": 34,
+      "sha256": "b37371ba44af0ceafaff76a8c595e853e80240c8b8c2af1718c257b87da49bb4"
+    },
+    "flood": {
+      "file": "YM/FullVolume/Fields/Capital.lean",
+      "first": 19,
+      "last": 35,
+      "sha256": "b6b06a18e04ff11b221be9d961cc000cd180dadd6645dc6dcb5534ccd35d48d8"
+    },
+    "fanned": {
+      "file": "YM/FullVolume/Fields/Cement.lean",
+      "first": 14,
+      "last": 57,
+      "sha256": "f261fe074667ab3c6ea9acea32fdadf903d44bbd28e370bb4ba8c8371a283d59"
+    },
+    "conflu": {
+      "file": "YM/FullVolume/Fields/Basin.lean",
+      "first": 10,
+      "last": 13,
+      "sha256": "b3427776c1766865b527fe95cd911dba0200ce6eaf13b7179e1edf48bd8f6ddc"
+    },
+    "census": {
+      "file": "YM/Marker/Console.lean",
+      "first": 22,
+      "last": 26,
+      "sha256": "51d46f1f2fd485d2ce119d11455a68c602faa5c326c5f1821e08798d9073d8d5"
+    },
+    "till": {
+      "file": "YM/FullVolume/Fields/Till.lean",
+      "first": 9,
+      "last": 52,
+      "sha256": "d2b20747ac103cff72f71eaefa428a0fc0e014cfcc1b53f98afe17e2e9f0542f"
+    },
+    "initial": {
+      "file": "YM/Source/Insertion.lean",
+      "first": 77,
+      "last": 87,
+      "sha256": "50a2e303c4d0241d9817fb6493e83fc485f4d77cd70dfa3f416235a7f315ab6f"
+    },
+    "mask": {
+      "file": "YM/RG/Masks.lean",
+      "first": 29,
+      "last": 42,
+      "sha256": "4f2a9b761b1a170ec4527dad7c1cc0062c0385d871c8831c54e684a13ef87a5f"
+    },
+    "analytic": {
+      "file": "YM/Shift/Sol.lean",
+      "first": 116,
+      "last": 124,
+      "sha256": "bb091f0dff45bf1b18c02b5ef6afd07189a16d198791263ff7719f98966783b7"
+    },
+    "char": {
+      "file": "YM/EveryPhase/Pages.lean",
+      "first": 152,
+      "last": 170,
+      "sha256": "50e5b1bd60ca4169e1ec4002840b029e9681f07dbe27d003705ef630a137932d"
+    },
+    "literal": {
+      "file": "YM/Source/Construction.lean",
+      "first": 71,
+      "last": 74,
+      "sha256": "bb1295924e7ddf502d1b7a04b8eec3d86de3a347eba813e5b0535a88353ae353"
+    },
+    "boltz": {
+      "file": "YM/EveryPhase/Projection.lean",
+      "first": 35,
+      "last": 45,
+      "sha256": "750716277b118b3cbddb3da52a7afaeda7416bfd6b2bc7ee2991ed9445999029"
+    },
+    "project": {
+      "file": "YM/Euclid/Lift.lean",
+      "first": 64,
+      "last": 74,
+      "sha256": "64eaa79b9e7b4b0180384f9af8504916a822b6bae0998eab35f5eef008c2a1de"
+    }
+  }
+}
