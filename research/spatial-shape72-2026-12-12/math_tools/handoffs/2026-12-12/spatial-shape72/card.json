@@ -1,0 +1,69 @@
+{
+  "title": "Wilson 小盒有序谱的逐阶展开、张量态与单个基本面",
+  "kind": "原格转移谱、解析余项、整数试探波及形状常数",
+  "assumes": "紧连通单群和固定忠实酉表示，各向同性四维 Wilson，周期空间和原时间真空。β→∞，4≤L_i≤β^{o(1)}，首阶计数与大环可到 L≤β^{1/100}。",
+  "gives": "中性及各等型的固定能簇有任意固定阶矩阵展开。SU(2) 立方 L a Δ_n 的首两系数分别在 (1.8977794156,1.8977794260) 和大 L 极限 (−.62854700,−.62854623)。一枚基本方环的归一首簇平方投影最终大于 .127 κ²/V²，给定短传播后有一致慢相关极限。",
+  "next_step": "真格第三阶的张量分裂、四次势与动能回返的共同对数及固定物理厚度估计。",
+  "skeptic": [
+    "中心中性隙与全部扇区的第一条隙不同。",
+    "真实快振子频率需同时改变商度量和磁 Hessian，并计快模回返。",
+    "裸面与跨盒原环的归一投影有不同的尺度。"
+  ],
+  "falsifiers": [
+    "短轴的二次势可与最长轴异号。",
+    "原圈交换子和基本面不共用常阶归一投影。",
+    "电通量分裂不能用中性首簇的有限阶式辨认。"
+  ],
+  "open": "这些空间尺寸在对数裸轨迹下仍是趋于零的物理盒。缺指定各相、物理细化与无界空间的一致正余量。",
+  "refs": [
+    "wilson",
+    "multilevel"
+  ],
+  "notes": [
+    "math_tools/handoffs/2026-12-12/small-coulomb72/COVARIANT.md",
+    "math_tools/handoffs/2026-12-12/small-coulomb72/FREEZE.md",
+    "math_tools/handoffs/2026-12-12/small-coulomb72/README.md",
+    "math_tools/handoffs/2026-12-12/small-coulomb72/SOURCES.md",
+    "math_tools/handoffs/2026-12-12/small-coulomb72/ZERO.md",
+    "math_tools/handoffs/2026-12-12/small-numeric72/AUDIT.md",
+    "math_tools/handoffs/2026-12-12/small-numeric72/GENERAL.md",
+    "math_tools/handoffs/2026-12-12/small-numeric72/INDEX.md",
+    "math_tools/handoffs/2026-12-12/small-numeric72/MOMENTS.md",
+    "math_tools/handoffs/2026-12-12/small-numeric72/OVERLAP.md",
+    "math_tools/handoffs/2026-12-12/small-numeric72/README.md",
+    "math_tools/handoffs/2026-12-12/small-shape72/ASPECT.md",
+    "math_tools/handoffs/2026-12-12/small-shape72/AXIS.md",
+    "math_tools/handoffs/2026-12-12/small-shape72/CERTIFICATE.md",
+    "math_tools/handoffs/2026-12-12/small-shape72/LUSCHER.md",
+    "math_tools/handoffs/2026-12-12/small-shape72/MULTI.md",
+    "math_tools/handoffs/2026-12-12/small-shape72/PERIODIC.md",
+    "math_tools/handoffs/2026-12-12/small-shape72/README.md",
+    "math_tools/handoffs/2026-12-12/small-shape72/SIGNS.md",
+    "math_tools/handoffs/2026-12-12/spatial-shape72/PHYSICAL.md",
+    "math_tools/handoffs/2026-12-12/spatial-shape72/PLAQUETTE.md",
+    "math_tools/handoffs/2026-12-12/spatial-shape72/RADIUS.md",
+    "math_tools/handoffs/2026-12-12/spatial-shape72/README.md",
+    "math_tools/handoffs/2026-12-12/spatial-shape72/REDUCE.md",
+    "math_tools/handoffs/2026-12-12/spatial-shape72/SECOND.md",
+    "math_tools/handoffs/2026-12-12/spatial-shape72/SERIES.md",
+    "math_tools/handoffs/2026-12-12/spatial-shape72/SOURCES.md",
+    "math_tools/handoffs/2026-12-12/spatial-shape72/TIME.md"
+  ],
+  "code": [
+    "math_tools/handoffs/2026-12-12/small-coulomb72/check.py",
+    "math_tools/handoffs/2026-12-12/small-numeric72/airy.py",
+    "math_tools/handoffs/2026-12-12/small-numeric72/angular.py",
+    "math_tools/handoffs/2026-12-12/small-numeric72/check.py",
+    "math_tools/handoffs/2026-12-12/small-numeric72/propose.py",
+    "math_tools/handoffs/2026-12-12/small-numeric72/trials.py",
+    "math_tools/handoffs/2026-12-12/small-shape72/certificate.py",
+    "math_tools/handoffs/2026-12-12/small-shape72/check.py",
+    "math_tools/handoffs/2026-12-12/spatial-shape72/check.py",
+    "math_tools/handoffs/2026-12-12/spatial-shape72/plaquette.py",
+    "math_tools/handoffs/2026-12-12/spatial-shape72/radial.py"
+  ],
+  "data": [
+    "math_tools/handoffs/2026-12-12/small-numeric72/vectors.txt",
+    "math_tools/handoffs/2026-12-12/spatial-shape72/duals.txt"
+  ]
+}
