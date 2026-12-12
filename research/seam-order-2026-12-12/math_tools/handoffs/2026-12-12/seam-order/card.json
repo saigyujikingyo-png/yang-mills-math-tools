@@ -1,0 +1,44 @@
+{
+  "title": "原 Wilson 切口的慢方向数、稀疏空间词与可删维数",
+  "kind": "条件定隙判据、弱裸耦合局部定理、正核反例及独立有限复算",
+  "assumes": "固定原轨迹和支撑相，先固定物理区间和原周期，对可用细格和原体积抽取分别取极限，最后加长区间。每层双缝真实律。",
+  "gives": "l 为固定二幂时，各层允许施加 o(R^(3l)) 个连续奇实约束。若余下读数在 θ 比例的层上有成本≥ca，则 Δ≥2θc/l。另给低占盒有界和及 SU(2) 至多 cβ 条边的控制。",
+  "next_step": "寻找有增长例外维数时的一致原作用代价，比较多位置热迹上界，保留高占盒读数。",
+  "skeptic": [
+    "球面连续奇映射的像不一定线性。固定振幅上端时整个有界线性空间的维数本有上限。",
+    "层数多时，固定精度的截断误差只能进乘数。局部正号不能转给全部读数。"
+  ],
+  "falsifiers": [
+    "近 Wilson 的共同隐分支只改一层磁先验，极小逐面误差经整片放大仍有低成本方向。",
+    "一般正核的预测增量可以趋一。四态可逆链能因删一个方向误报正号。"
+  ],
+  "open": "真实四维各向同性族在全部有界高占盒读数上，按格距归一的共同正下界。",
+  "refs": [
+    "wilson",
+    "multilevel"
+  ],
+  "notes": [
+    "math_tools/handoffs/2026-12-12/bridge53/DENSITY_AUDIT.md",
+    "math_tools/handoffs/2026-12-12/bridge53/README.md",
+    "math_tools/handoffs/2026-12-12/pair53/COLUMNS.md",
+    "math_tools/handoffs/2026-12-12/pair53/FULL.md",
+    "math_tools/handoffs/2026-12-12/pair53/MIXTURE.md",
+    "math_tools/handoffs/2026-12-12/pair53/NEAR.md",
+    "math_tools/handoffs/2026-12-12/pair53/PAIR.md",
+    "math_tools/handoffs/2026-12-12/pair53/README.md",
+    "math_tools/handoffs/2026-12-12/pair53/SCALE.md",
+    "math_tools/handoffs/2026-12-12/pair53audit/README.md",
+    "math_tools/handoffs/2026-12-12/seam-order/DENSITY.md",
+    "math_tools/handoffs/2026-12-12/seam-order/NECESSITY.md",
+    "math_tools/handoffs/2026-12-12/seam-order/README.md",
+    "math_tools/handoffs/2026-12-12/seam-order/SOURCES.md",
+    "math_tools/handoffs/2026-12-12/seam-order/SPARSE.md"
+  ],
+  "code": [
+    "math_tools/handoffs/2026-12-12/bridge53/check.py",
+    "math_tools/handoffs/2026-12-12/pair53/check.py",
+    "math_tools/handoffs/2026-12-12/pair53audit/check.py",
+    "math_tools/handoffs/2026-12-12/seam-order/check.py"
+  ],
+  "data": []
+}
