@@ -1,0 +1,41 @@
+{
+  "title": "原电核的时间差指数矩与多条长环",
+  "kind": "真实 Wilson 有限格上端、带条件的物理判据及连续失效对照",
+  "assumes": "原单片有界规范不变多项式，支持不共边或按颜色付费。路径反演要求紧连通矩阵群。普通同圆，含 Gauss 和全部中心扇区。",
+  "gives": "任意观测的总预测平方由完整带阶乘的电核导数成本乘互信息上控。两端从对跖向外移动，试词误差只需对跖反射平方。私有边足够多时整组长径的条件联合密度一致接近乘积 Haar。",
+  "next_step": "固定原低窗源，优先在同一初始反射平方上检验可控时间差逼近，保留新旧交叉项。另取同提取短圆热熵的上端。",
+  "skeptic": [
+    "半核中重复偏导必须带阶乘。规范投影前后的热迹要使用同一热圆。",
+    "起点为对跖，末端的分母由 Q_A 的平方支付。单条旧圆上端不可直接替代。",
+    "共用边不可算作私有边。改变支架、读到活动边的原外部或不同时间端点均需另算。"
+  ],
+  "falsifiers": [
+    "一般闭环重复同边时可恒等于常数，单环指数费用下界要求不重复无向边。",
+    "同向短带平均与快速正负交替的时间费用不同。",
+    "具有非零光滑面积响应的三维长路径平均可有很小费用和消失的原场时间差。"
+  ],
+  "open": "原物理代理的反射精度与共同导数预算尚缺。实际热熵幂上端及所有支撑相共同正质量仍未得。",
+  "refs": [
+    "wilson",
+    "multilevel"
+  ],
+  "notes": [
+    "math_tools/handoffs/2026-12-12/temporal-tilt/README.md",
+    "math_tools/handoffs/2026-12-12/temporal-tilt/KERNEL.md",
+    "math_tools/handoffs/2026-12-12/temporal-tilt/PREDICTION.md",
+    "math_tools/handoffs/2026-12-12/temporal-tilt/TABLE.md",
+    "math_tools/handoffs/2026-12-12/temporal-tilt/LOOPS.md",
+    "math_tools/handoffs/2026-12-12/temporal-tilt/PATHS.md",
+    "math_tools/handoffs/2026-12-12/temporal-tilt/PRIVATE.md"
+  ],
+  "code": [
+    "math_tools/handoffs/2026-12-12/temporal-tilt/check.py",
+    "math_tools/handoffs/2026-12-12/temporal-tilt/paths.py",
+    "math_tools/handoffs/2026-12-12/temporal-tilt/fields.py"
+  ],
+  "data": [
+    "math_tools/handoffs/2026-12-12/temporal-tilt/RESULTS.txt",
+    "math_tools/handoffs/2026-12-12/temporal-tilt/GEOMETRY.txt",
+    "math_tools/handoffs/2026-12-12/temporal-tilt/FIELDS.txt"
+  ]
+}
