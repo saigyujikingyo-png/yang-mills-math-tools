@@ -1,0 +1,36 @@
+{
+  "title": "近行错位与远行动量尾",
+  "kind": "普通紧群 Wilson 的面积级短圆热熵判据、有界整行的动量比较及原档混叠核查",
+  "assumes": "沿用第54轮相与代理输入、同一空间同一裸参数、实源含一次 z 平移差，真实中心扇区与原极限顺序不改。",
+  "gives": "若某支撑相在 (0,g) 有谱，log Z(t)≥c_g min(R²,R³ exp(−gt))。t∼C log R，S₂ 二重下极限增长幂 δ<2 给每相 Δ≥(3−δ)/C。无需另加矩形条件。",
+  "next_step": "核整行动量与近行插值，再攻 S₂(t) 的原群上端。若幂不足，另选同一空间的 s 检查 (15)。",
+  "skeptic": [
+    "近中心纯轴、纯斜各自延拓。只用两种方向之一取 n 阶差，不能任意假设联合复移。",
+    "每档 P 单独取格步。频权必须非负。Nyquist 代表不可重复。",
+    "整行插值回零时保留全部 24^k 系数及余项。符号行的条件镜像只在该面边际下使用。",
+    "秩尾先固定物理 R 再细化消去。代理的支架和幅度要一致。"
+  ],
+  "falsifiers": [
+    "固定偶格步 b=2 完全漏掉 Nyquist。",
+    "没有正频带时，符号 Fourier 消去会使中心偶差小而个别频率不小。",
+    "独立四格对照去掉真半周期缝后配分已变。原16个实场的有限样本有负频权，不能当概率输入。"
+  ],
+  "open": "尚无各向同性弱裸耦合的同一热熵上端。整幅度支架增长及跨相覆盖以第54轮为前提。分析证明未整体形式化。",
+  "refs": [
+    "wilson"
+  ],
+  "notes": [
+    "math_tools/handoffs/2026-12-12/row-momentum/README.md",
+    "math_tools/handoffs/2026-12-12/row-momentum/MOMENTUM.md",
+    "math_tools/handoffs/2026-12-12/row-momentum/CROSSING.md",
+    "math_tools/handoffs/2026-12-12/row-momentum/ENTROPY.md"
+  ],
+  "code": [
+    "math_tools/handoffs/2026-12-12/row-momentum/check.py",
+    "math_tools/handoffs/2026-12-12/row-momentum/fields.py"
+  ],
+  "data": [
+    "math_tools/handoffs/2026-12-12/row-momentum/RESULTS.txt",
+    "math_tools/handoffs/2026-12-12/row-momentum/FIELDS.txt"
+  ]
+}
