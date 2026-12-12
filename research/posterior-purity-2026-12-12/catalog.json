@@ -1,0 +1,62 @@
+{
+  "sources": {},
+  "cards": {
+    "analysis-posterior-purity": {
+      "title": "同圆两片、整圈多弧和条件前缀上控三圆差",
+      "kind": "有限正转移定理、条件物理判据和独立审核",
+      "assumes": "同一完整转移、同裸参数、同空间和原归一。粗表须付未读误差，预测按同一真实历史。物理应用沿十月原构造先细化再扩体，另用第 83 轮各相下端。",
+      "gives": "两种间距的二阶密度差和对径算子可上控 J_R(t)。交替有向弧的正函数乘积给另一个上端。用真实同片前缀与单侧参考可不收静态独立化成本。21 个有理先验、成对后验及固定多份共同中间律另给短圆纯度检验。",
+      "next_step": "先在三维小格比较真实前缀的两组范数和二阶密度比，再对同一裸作用证明低温指数矩与粗化信息损失的共同次立方上端。",
+      "skeptic": [
+        "检查同一个原周期、两臂取向和归一。粗化噪声必须入条件核。",
+        "条件前缀须给全部已读段，真实外部不能独立重抽。两端的试验参考各自只依赖本端前缀。",
+        "上界需要上控全部候选函数。正的某一试验只给下端。",
+        "中心平均在平方后做。不要分别归一扭缝，分母由普通全迹确定。"
+      ],
+      "falsifiers": [
+        "固定热圆上的常标签有全损失，不能把粗表直接当完整片。",
+        "严格正转移可令 exp J 超过 1+χ²。",
+        "每个有限阶热谱矩受控而短圆可无界。",
+        "公平旗全部命中时强制两位，条件费用平均趋零但整圈乘积上确界不衰减。"
+      ],
+      "open": "没有给出真实各向同性 Wilson 沿原物理提取的统一短圆上端，未证明 Clay 质量间隙。",
+      "refs": [],
+      "notes": [
+        "research/posterior-purity-2026-12-12/ARC.md",
+        "research/posterior-purity-2026-12-12/AUDIT83.md",
+        "research/posterior-purity-2026-12-12/FINITE.md",
+        "research/posterior-purity-2026-12-12/LEGACY.md",
+        "research/posterior-purity-2026-12-12/METHODS.md",
+        "research/posterior-purity-2026-12-12/MULTI.md",
+        "research/posterior-purity-2026-12-12/ORIGINAL.md",
+        "research/posterior-purity-2026-12-12/PREFIX.md",
+        "research/posterior-purity-2026-12-12/PROOF.md",
+        "research/posterior-purity-2026-12-12/README.md",
+        "research/posterior-purity-2026-12-12/REUSE.md",
+        "research/posterior-purity-2026-12-12/SCALE.md",
+        "research/posterior-purity-2026-12-12/SWITCH.md",
+        "research/posterior-purity-2026-12-12/TWIST.md"
+      ],
+      "code": [
+        "research/posterior-purity-2026-12-12/check.py",
+        "research/posterior-purity-2026-12-12/check.mjs",
+        "research/posterior-purity-2026-12-12/prefix.py",
+        "research/posterior-purity-2026-12-12/legacy.py"
+      ],
+      "data": [
+        "research/posterior-purity-2026-12-12/copies.tsv",
+        "research/posterior-purity-2026-12-12/legacy-extra.json",
+        "research/posterior-purity-2026-12-12/legacy-results.json",
+        "research/posterior-purity-2026-12-12/links.tsv",
+        "research/posterior-purity-2026-12-12/october.tsv",
+        "research/posterior-purity-2026-12-12/report.json",
+        "research/posterior-purity-2026-12-12/snapshot.tsv"
+      ],
+      "reproduce": [
+        "python3 -B research/posterior-purity-2026-12-12/check.py",
+        "node research/posterior-purity-2026-12-12/check.mjs 12 1024 750"
+      ]
+    }
+  },
+  "routes": {}
+}
