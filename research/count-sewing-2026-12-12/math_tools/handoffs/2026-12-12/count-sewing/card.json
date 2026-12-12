@@ -1,0 +1,55 @@
+{
+  "title": "Wilson 多处删片、同圆方向交换和有限报告",
+  "kind": "有限格压力比较、条件分支上端、原群单边校验及反例",
+  "assumes": "同一裸参数和空间，普通周期圆且保留完整 Gauss 投影。真实两端条件根，分支给根后独立。几何选层要求原后验方差增量上端及前瞻范围。",
+  "gives": "对称删片计数在真平衡点的反射协方差夹在 c² tanh(J/4) 与 tanh(J/4)/4 之间。给定报告后的真实方向交换免两圆配分比，几何选层保留前瞻。另有粗段乘积、三圆标签费、有限余宽二阶界、逐边残差四色界和不等长两空距比较。",
+  "interface": "COUNT、MATCH、RETURN 从同一混合臂取得三圆差上界。ANTIPODE、COARSE、BRANCH 按同圆两带读。REPORT、PAIRED 处理公开层号和真实后验。LAYER 独立核对分析侧 84789753。各入口的分母分别保留。",
+  "skeptic": [
+    "有选择地只取一端的换位权会改变条件均值，真路径上的配对要保留反票及完整符号。",
+    "同层与各自独立层号的亲和度开方次序不同。仅观察某个局部事件通常不能上控完整布局。"
+  ],
+  "falsifiers": [
+    "有隙独立号的过细分段费用可趋一。",
+    "固定不同报告在不同先验各自取小不能保证任一报告同样准确。两段的普通期望乘法在正核模型中失败。"
+  ],
+  "open": "无实际四维低温均匀上端、无体积一致混合速度、无指定连续相质量隙结论。",
+  "refs": [
+    "wilson"
+  ],
+  "notes": [
+    "math_tools/handoffs/2026-12-12/count-sewing/README.md",
+    "math_tools/handoffs/2026-12-12/count-sewing/COUNT.md",
+    "math_tools/handoffs/2026-12-12/count-sewing/MATCH.md",
+    "math_tools/handoffs/2026-12-12/count-sewing/RETURN.md",
+    "math_tools/handoffs/2026-12-12/count-sewing/SLOPE.md",
+    "math_tools/handoffs/2026-12-12/count-sewing/ANTIPODE.md",
+    "math_tools/handoffs/2026-12-12/count-sewing/COARSE.md",
+    "math_tools/handoffs/2026-12-12/count-sewing/BRANCH.md",
+    "math_tools/handoffs/2026-12-12/count-sewing/SPINS.md",
+    "math_tools/handoffs/2026-12-12/count-sewing/SHARP.md",
+    "math_tools/handoffs/2026-12-12/count-sewing/INFORMATION.md",
+    "math_tools/handoffs/2026-12-12/count-sewing/REPORT.md",
+    "math_tools/handoffs/2026-12-12/count-sewing/PAIRED.md",
+    "math_tools/handoffs/2026-12-12/count-sewing/LAYER.md",
+    "math_tools/handoffs/2026-12-12/count-sewing/SOURCES.md"
+  ],
+  "code": [
+    "math_tools/handoffs/2026-12-12/count-sewing/count.py",
+    "math_tools/handoffs/2026-12-12/count-sewing/match.py",
+    "math_tools/handoffs/2026-12-12/count-sewing/branches.py",
+    "math_tools/handoffs/2026-12-12/count-sewing/spins.py",
+    "math_tools/handoffs/2026-12-12/count-sewing/circles.py",
+    "math_tools/handoffs/2026-12-12/count-sewing/information.py",
+    "math_tools/handoffs/2026-12-12/count-sewing/posterior.py",
+    "math_tools/handoffs/2026-12-12/count-sewing/layer.py",
+    "math_tools/handoffs/2026-12-12/count-sewing/verify.py",
+    "math_tools/handoffs/2026-12-12/count-sewing/compare_notes.py",
+    "math_tools/handoffs/2026-12-12/count-sewing/CountSewing.lean",
+    "math_tools/handoffs/2026-12-12/count-sewing/lean-toolchain",
+    "math_tools/handoffs/2026-12-12/count-sewing/report.json",
+    "math_tools/handoffs/2026-12-12/count-sewing/upstream.json"
+  ],
+  "reproduce": [
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-12/count-sewing/verify.py --lean"
+  ]
+}
