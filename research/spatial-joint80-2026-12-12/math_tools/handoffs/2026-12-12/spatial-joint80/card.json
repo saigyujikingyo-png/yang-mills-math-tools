@@ -1,0 +1,62 @@
+{
+  "title": "全部中心扭转的正跃迁率与三轴最短路",
+  "kind": "真实 Wilson 联合扭转谱、中心商和读出时间",
+  "assumes": "固定紧连通简单型群，固定忠实酉表示，h=β^(−1/2)→0，4≤L_i≤L=h^−o(1)。无中心时没有非单位跃迁结论。",
+  "gives": "每个非单位三轴中心缝在首谱对数中严格有正率，−h log rη 等于联合环面最短作用加 O_*(h^.1)。比较任一提升的率之和在二阶作用配平后有 O_*(h^(13/30)) 相对精度。立方 SU2 两轴、三轴的形状数为 9.86256447318 和 12.82489984532。",
+  "next_step": "研究短时间真实扭转圆在所有平坦分支上的路径作用，核对各简单型的起读时长及例外。",
+  "skeptic": [
+    "共同共轭与各轴分别共轭会给不同的混合势。",
+    "保留所有提升和末规变。",
+    "立方的共同角不适用于一般长宽比。"
+  ],
+  "falsifiers": [
+    "实对称正定且各元正的转移未必给对数正率。",
+    "Sp(2) 的 16×4×4 盒在 5T/4 仍由更便宜路径主导。",
+    "三轴混合格修正中个别绕数项可负。"
+  ],
+  "open": "小盒的中心通量不能给出固定物理距离上局域中性源族的统一衰减。",
+  "refs": [
+    "wilson",
+    "multilevel"
+  ],
+  "notes": [
+    "math_tools/handoffs/2026-12-12/small-bridge80/CERTIFICATE.md",
+    "math_tools/handoffs/2026-12-12/small-bridge80/DIAGONAL.md",
+    "math_tools/handoffs/2026-12-12/small-bridge80/GEODESIC.md",
+    "math_tools/handoffs/2026-12-12/small-bridge80/LOWER.md",
+    "math_tools/handoffs/2026-12-12/small-bridge80/README.md",
+    "math_tools/handoffs/2026-12-12/small-bridge80/REARRANGE.md",
+    "math_tools/handoffs/2026-12-12/small-bridge80/STRICT.md",
+    "math_tools/handoffs/2026-12-12/small-coulomb80/BALL.md",
+    "math_tools/handoffs/2026-12-12/small-coulomb80/CORE.md",
+    "math_tools/handoffs/2026-12-12/small-coulomb80/FOLD.md",
+    "math_tools/handoffs/2026-12-12/small-coulomb80/PAIR.md",
+    "math_tools/handoffs/2026-12-12/small-coulomb80/README.md",
+    "math_tools/handoffs/2026-12-12/small-coulomb80/STATIC.md",
+    "math_tools/handoffs/2026-12-12/small-coulomb80/SUPPORT.md",
+    "math_tools/handoffs/2026-12-12/small-shape80/ALMOST.md",
+    "math_tools/handoffs/2026-12-12/small-shape80/CLOSE.md",
+    "math_tools/handoffs/2026-12-12/small-shape80/FIELD.md",
+    "math_tools/handoffs/2026-12-12/small-shape80/LIFT.md",
+    "math_tools/handoffs/2026-12-12/small-shape80/PATH.md",
+    "math_tools/handoffs/2026-12-12/small-shape80/PIN.md",
+    "math_tools/handoffs/2026-12-12/small-shape80/README.md",
+    "math_tools/handoffs/2026-12-12/small-shape80/SLICE.md",
+    "math_tools/handoffs/2026-12-12/spatial-joint80/AGMON.md",
+    "math_tools/handoffs/2026-12-12/spatial-joint80/COMPARE.md",
+    "math_tools/handoffs/2026-12-12/spatial-joint80/CUBE.md",
+    "math_tools/handoffs/2026-12-12/spatial-joint80/JOINT.md",
+    "math_tools/handoffs/2026-12-12/spatial-joint80/JUMPS.md",
+    "math_tools/handoffs/2026-12-12/spatial-joint80/README.md",
+    "math_tools/handoffs/2026-12-12/spatial-joint80/SHAPE.md"
+  ],
+  "code": [
+    "math_tools/handoffs/2026-12-12/small-bridge80/box.py",
+    "math_tools/handoffs/2026-12-12/small-bridge80/check.py",
+    "math_tools/handoffs/2026-12-12/small-coulomb80/check.py",
+    "math_tools/handoffs/2026-12-12/small-shape80/check.py",
+    "math_tools/handoffs/2026-12-12/spatial-joint80/check.py",
+    "math_tools/handoffs/2026-12-12/spatial-joint80/cube.py"
+  ],
+  "data": []
+}
