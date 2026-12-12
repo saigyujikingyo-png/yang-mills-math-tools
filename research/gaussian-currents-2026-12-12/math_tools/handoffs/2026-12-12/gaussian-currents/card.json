@@ -1,0 +1,38 @@
+{
+  "title": "高斯平移电流与三维慢方向计数",
+  "kind": "普通紧矩阵群 Wilson 热圆的联合指数矩、带阈值热计数及原场极分解读数。另有固定空间的时间真空条件单射性。",
+  "assumes": "真实电核、Gauss 平均、同一时间圆及完整中心。每个控制器只看本切口第一份高斯。整表按联合算子范数，正侧固定物理宽度。",
+  "gives": "log Z(t)+1≥c t exp(−gt) min(mε,⌊ct/a⌋)。M≥R^(b−o(1))，t∼C log R，热熵≤R^(δ+o(1))，b>δ 时，整表最优平均响应在原提取上至多 exp(−(b−δ)s/C)。固定有限空间先取时间真空，0<θ<1 时非恒定条件波都有非零响应。",
+  "next_step": "同一物理宽度下验真实电流与低窗代理的有符号反射交乘，全部方向用联合算子成本。两片或四片条件力另行核同谱热熵。",
+  "skeptic": [
+    "每步先依原时间链接对齐两片。试向量不可偷读被平移的第二份高斯或别的时间切口。",
+    "计数是绝对阈值，逐列归一后必须再核整表的联合指数矩，保留秩尾。",
+    "移墙先取对跖，再延伸源弧，末端费用用 Q_A²，前进方向不预设单调。",
+    "每个反射源按同一对跖平方归一。有限圆和固定盒时间真空使用不同条件律。",
+    "原格旧档用整链标准误，不可拼作验收事件。"
+  ],
+  "falsifiers": [
+    "重复一列使逐列费用误报整表容量，真实控制范数放大 √M。",
+    "二元自环 β=log(1/a) 时响应严格非零却在固定物理带趋零。",
+    "有限圆另一弧缩短可使定向源的 Q_d 增加。"
+  ],
+  "open": "弱裸耦合的实际短圆热熵上端、物理电流覆盖和无界时距的共同下端待证。",
+  "refs": [
+    "wilson"
+  ],
+  "notes": [
+    "math_tools/handoffs/2026-12-12/gaussian-currents/README.md",
+    "math_tools/handoffs/2026-12-12/gaussian-currents/SHIFT.md",
+    "math_tools/handoffs/2026-12-12/gaussian-currents/COUNT.md",
+    "math_tools/handoffs/2026-12-12/gaussian-currents/NUCLEAR.md",
+    "math_tools/handoffs/2026-12-12/gaussian-currents/VACUUM.md"
+  ],
+  "code": [
+    "math_tools/handoffs/2026-12-12/gaussian-currents/check.py",
+    "math_tools/handoffs/2026-12-12/gaussian-currents/fields.py"
+  ],
+  "data": [
+    "math_tools/handoffs/2026-12-12/gaussian-currents/RESULTS.txt",
+    "math_tools/handoffs/2026-12-12/gaussian-currents/FIELDS.txt"
+  ]
+}
