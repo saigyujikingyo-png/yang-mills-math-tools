@@ -1,0 +1,58 @@
+{
+  "title": "有限空间 Wilson 时间转移的中心分裂与绕圈读数",
+  "kind": "任意长宽比的格谱指数、中心方向能量和及热迹",
+  "assumes": "固定紧连通矩阵群，李代数非阿贝尔简单，归一实迹的忠实表示，三维原周期 4≤L_i≤β^α，固定 α<1/12。真空由同一 Gauss 转移给出。",
+  "gives": "每个中心特征有一条简单首值，各非平凡电通量的 −log(1−λχ/λ₀)/√β 等于变号方向中最小的单轴作用乘 1+o(1)。各轴能量相加至相对指数误差。SU(2) 立方的活跃轴分裂比趋于 1:2:3。",
+  "next_step": "对 SU(2) 在真格上控制次指数和两端井内匹配，继续查空间增长的适用宽度。",
+  "skeptic": [
+    "全物理率按最大变号代价选第一隙，局域可收缩环只读中性。",
+    "真实周期含所有 Gauss 约束，方向数只计算空间三向。",
+    "长宽比可变，用各自主段时长与对应作用之比。"
+  ],
+  "falsifiers": [
+    "SU(2) 单轴作用在立方格趋于 6.2318622774152818576，L^−2 项为正。",
+    "中心平凡时只有一条该指数尺度的低位。",
+    "在真单轴交叉时间上，SU(2) 全热迹趋于 (1+exp(−x))³。"
+  ],
+  "open": "尺寸区间仍是裸耦合的小幂，未达固定物理尺度，未证稠密局域场的统一隙。",
+  "refs": [
+    "wilson",
+    "multilevel"
+  ],
+  "notes": [
+    "math_tools/handoffs/2026-12-12/small-bridge76/BLOCK.md",
+    "math_tools/handoffs/2026-12-12/small-bridge76/CENTRE.md",
+    "math_tools/handoffs/2026-12-12/small-bridge76/README.md",
+    "math_tools/handoffs/2026-12-12/small-coulomb76/LITERATURE.md",
+    "math_tools/handoffs/2026-12-12/small-coulomb76/NUMBERS.md",
+    "math_tools/handoffs/2026-12-12/small-coulomb76/ORDER.md",
+    "math_tools/handoffs/2026-12-12/small-coulomb76/README.md",
+    "math_tools/handoffs/2026-12-12/small-coulomb76/SHAPE.md",
+    "math_tools/handoffs/2026-12-12/small-shape76/CAPS.md",
+    "math_tools/handoffs/2026-12-12/small-shape76/CENTRES.md",
+    "math_tools/handoffs/2026-12-12/small-shape76/COUNT.md",
+    "math_tools/handoffs/2026-12-12/small-shape76/EXTREME.md",
+    "math_tools/handoffs/2026-12-12/small-shape76/GEODESIC.md",
+    "math_tools/handoffs/2026-12-12/small-shape76/LIMIT.md",
+    "math_tools/handoffs/2026-12-12/small-shape76/README.md",
+    "math_tools/handoffs/2026-12-12/small-shape76/RELATIVE.md",
+    "math_tools/handoffs/2026-12-12/small-shape76/SHAPE.md",
+    "math_tools/handoffs/2026-12-12/spatial-flux76/AXIS.md",
+    "math_tools/handoffs/2026-12-12/spatial-flux76/BARRIER.md",
+    "math_tools/handoffs/2026-12-12/spatial-flux76/BRIDGE.md",
+    "math_tools/handoffs/2026-12-12/spatial-flux76/LONG.md",
+    "math_tools/handoffs/2026-12-12/spatial-flux76/README.md",
+    "math_tools/handoffs/2026-12-12/spatial-flux76/SCHUR.md",
+    "math_tools/handoffs/2026-12-12/spatial-flux76/SIXTH.md",
+    "math_tools/handoffs/2026-12-12/spatial-flux76/SOURCES.md",
+    "math_tools/handoffs/2026-12-12/spatial-flux76/THERMAL.md"
+  ],
+  "code": [
+    "math_tools/handoffs/2026-12-12/small-bridge76/check.py",
+    "math_tools/handoffs/2026-12-12/small-coulomb76/check.py",
+    "math_tools/handoffs/2026-12-12/small-shape76/check.py",
+    "math_tools/handoffs/2026-12-12/small-shape76/roots.py",
+    "math_tools/handoffs/2026-12-12/spatial-flux76/check.py"
+  ],
+  "data": []
+}
