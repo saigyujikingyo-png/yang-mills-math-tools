@@ -1,0 +1,40 @@
+{
+  "title": "完整磁耦合的三维周期小格原矩与全荷窗惯性",
+  "kind": "普通 SU(2) Wilson、精确 Gauss 投影、有限盒有理证书",
+  "assumes": "2³ 周期空间，βt=βs=1/8，24 个空间磁面，所有站点 Gauss；另有一站三自环、βt=βs=2.299188 或 2.510363 的全正转移。",
+  "gives": "2³ 全荷窗原矩铅笔在第50轮阈值恰有一个正方向，完整次顶比介于 .00093031 和 .00165283，首激发分属三个单奇通量扇区。三电荷读者的0至13阶原矩逐元有理包围。一站两档次顶比百万次幂上界 .129876/.562749。",
+  "interface": "以 b*H 读 (1,Zx)，在其核上比较 C 与 H，保留奇通量及真 Gram 零空间。cube.raw_cube() 返回有符号区间，audit.returns_check() 独立检验非交换次序。",
+  "skeptic": [
+    "三列原矩为完整荷窗的子表，全窗惯性另用明确余维一证书。",
+    "一站以整核比较和压缩顶值良近性证相对门槛，其高维原矩未逐项积分。",
+    "体积、磁权及真空归一分盒保留。解析外包与上游两盒统计独立。"
+  ],
+  "falsifiers": [
+    "删去三列探针漏出的返回，会少掉 >9.35857e-8 的原二阶对角量。",
+    "34份有隙张量对照保留一步次顶比1/2；固定电常数的真空重叠已不足以支持指定超平面。"
+  ],
+  "open": "生产耦合的连通4³/6³盒、沿细化和扩盒的第二方向估计及指定相共同物理隙均待证。",
+  "refs": [
+    "wilson"
+  ],
+  "notes": [
+    "math_tools/handoffs/2026-12-12/gauss-return-pencil/README.md",
+    "math_tools/handoffs/2026-12-12/gauss-return-pencil/CUBE.md",
+    "math_tools/handoffs/2026-12-12/gauss-return-pencil/PR-AUDIT.md",
+    "math_tools/handoffs/2026-12-12/gauss-return-pencil/SITE.md",
+    "math_tools/handoffs/2026-12-12/gauss-return-pencil/SCALE.md",
+    "math_tools/handoffs/2026-12-12/gauss-return-pencil/SOURCES.md",
+    "math_tools/handoffs/2026-12-12/gauss-return-pencil/FLUX.md"
+  ],
+  "code": [
+    "math_tools/handoffs/2026-12-12/gauss-return-pencil/cube.py",
+    "math_tools/handoffs/2026-12-12/gauss-return-pencil/audit.py",
+    "math_tools/handoffs/2026-12-12/gauss-return-pencil/verify.py",
+    "math_tools/handoffs/2026-12-12/gauss-return-pencil/report.json",
+    "math_tools/handoffs/2026-12-12/gauss-return-pencil/GaussReturn.lean",
+    "math_tools/handoffs/2026-12-12/gauss-return-pencil/lean-toolchain"
+  ],
+  "reproduce": [
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-12/gauss-return-pencil/verify.py --lean"
+  ]
+}
