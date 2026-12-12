@@ -1,0 +1,53 @@
+{
+  "title": "Wilson 两臂删片的上端、带内解析延拓与空间跃迁费用",
+  "kind": "同一时间转移的有限格恒等式、条件估计和正核反例",
+  "assumes": "保持同一裸空间、参数和完整热迹。两臂共用完整端片。格上换片按真实整数时长。同中心缩放允许更长的圆。空间延拓另需正文的支架、斜环和实格条件。",
+  "gives": "同一中心的 arcosh(exp(J(h)/2))/h 随 h 非减。以有界删片方向位的完整双端预测给一格热迹差和热方差上端。另有远镜对插回、三片换位、双电缝高斯电流、谱亲和度与多步谱路径下界。",
+  "interface": "SEWING (37)–(41) 接 UPPER (42)–(44)。预定位置和混合权后，在同一混合律读取标签与交叉，固定共同端片校正。SPECTRAL (31)–(34) 按全部重数建边，PATH (35)–(36) 收取反向占用及路径筛选成本。其余入口见 README。",
+  "skeptic": [
+    "热迹步长比较要固定中心。统计上的分母下端必须为正，混合根从真实条件平稳律抽取。",
+    "零空间结论不控制最弱正奇异值，键心切口和站点切口、逐片与联合读数分别登记。"
+  ],
+  "falsifiers": [
+    "两能级同中心取等。共同右端无法推出同一缩放。",
+    "共享激发位模型有正转移和正交位置表，反向占用仍与位置数同阶。单端条件信息在三圆差趋零时也可能保持正值。"
+  ],
+  "open": "尚缺各向同性原作用的低温统一上端、随体积增长的真实低能跃迁费用和指定相匹配。没有用该卡证明质量间隙。",
+  "refs": [
+    "wilson"
+  ],
+  "notes": [
+    "math_tools/handoffs/2026-12-12/strip-continuation/README.md",
+    "math_tools/handoffs/2026-12-12/strip-continuation/STRIP.md",
+    "math_tools/handoffs/2026-12-12/strip-continuation/MIRROR.md",
+    "math_tools/handoffs/2026-12-12/strip-continuation/DRIFT.md",
+    "math_tools/handoffs/2026-12-12/strip-continuation/CIRCLE.md",
+    "math_tools/handoffs/2026-12-12/strip-continuation/EXAMPLE.md",
+    "math_tools/handoffs/2026-12-12/strip-continuation/PAIR.md",
+    "math_tools/handoffs/2026-12-12/strip-continuation/FOLD.md",
+    "math_tools/handoffs/2026-12-12/strip-continuation/SPECTRAL.md",
+    "math_tools/handoffs/2026-12-12/strip-continuation/PATH.md",
+    "math_tools/handoffs/2026-12-12/strip-continuation/SEWING.md",
+    "math_tools/handoffs/2026-12-12/strip-continuation/UPPER.md",
+    "math_tools/handoffs/2026-12-12/strip-continuation/AUDIT.md"
+  ],
+  "code": [
+    "math_tools/handoffs/2026-12-12/strip-continuation/geometry.py",
+    "math_tools/handoffs/2026-12-12/strip-continuation/circle.py",
+    "math_tools/handoffs/2026-12-12/strip-continuation/pair.py",
+    "math_tools/handoffs/2026-12-12/strip-continuation/currents.py",
+    "math_tools/handoffs/2026-12-12/strip-continuation/posterior.py",
+    "math_tools/handoffs/2026-12-12/strip-continuation/spectral.py",
+    "math_tools/handoffs/2026-12-12/strip-continuation/sewing.py",
+    "math_tools/handoffs/2026-12-12/strip-continuation/upper.py",
+    "math_tools/handoffs/2026-12-12/strip-continuation/verify.py",
+    "math_tools/handoffs/2026-12-12/strip-continuation/compare_notes.py",
+    "math_tools/handoffs/2026-12-12/strip-continuation/StripContinuation.lean",
+    "math_tools/handoffs/2026-12-12/strip-continuation/lean-toolchain",
+    "math_tools/handoffs/2026-12-12/strip-continuation/report.json",
+    "math_tools/handoffs/2026-12-12/strip-continuation/upstream.json"
+  ],
+  "reproduce": [
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-12/strip-continuation/verify.py --lean"
+  ]
+}
