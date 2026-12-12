@@ -1,0 +1,36 @@
+{
+  "title": "弱符号观测与三维短圆热熵",
+  "kind": "给定热熵增长幂和原场后验的条件定理，附有限格试验",
+  "assumes": "原存在性提取、支撑相、固定物理粗代理和原两端预测。强度和热熵沿同一子列，细化在先。",
+  "gives": "后验平方 Q→0、强度幂 ρ、短圆 t~C log R 的 S₂ 幂 δ<3−ρ 即给 (3−δ−ρ)/C。任意紧矩阵群分离四向差在零标记强度有 Q′(0)<1.001。",
+  "next_step": "先在每个固定有界代理上给出弱标记后验 Q 或其积分上端。用同一普通原场起点与条件独立两臂，保留标记及所有成本交叉。另需原短圆 S₂ 上端。",
+  "skeptic": [
+    "Q′(0) 无法外推到收缩区间。不能假定倾斜后仍有所有原反射对称性。",
+    "全符号与前缀的条件核不同。每次比较热浴布局必须共享同一组标记。",
+    "有限表先验和真实原场律分列。复用真实样本的整链标准误不能充当置信上端。"
+  ],
+  "falsifiers": [
+    "三列符号乘积与独立公平号有相同 Gram，前者可在稀弱标记下恢复。",
+    "稀有有序表使最坏外场压力过大，同时仍有 Q 趋零。",
+    "可逆两态核单步读零，两独立臂给 1/3 而真后验为 1/4。"
+  ],
+  "open": "未控制连续弱耦合 Wilson 族上全部固定物理代理的 Q，也未取得热熵增长幂的群别上端。",
+  "refs": [
+    "wilson",
+    "multilevel"
+  ],
+  "notes": [
+    "math_tools/handoffs/2026-12-12/entropy-posteriors/README.md",
+    "math_tools/handoffs/2026-12-12/entropy-posteriors/SIGNS.md",
+    "math_tools/handoffs/2026-12-12/entropy-posteriors/SUSCEPTIBILITY.md",
+    "math_tools/handoffs/2026-12-12/entropy-posteriors/REPLAY.md"
+  ],
+  "code": [
+    "math_tools/handoffs/2026-12-12/entropy-posteriors/check.py",
+    "math_tools/handoffs/2026-12-12/entropy-posteriors/replay.py"
+  ],
+  "data": [
+    "math_tools/handoffs/2026-12-12/entropy-posteriors/RESULTS.txt",
+    "math_tools/handoffs/2026-12-12/entropy-posteriors/FIELDS.txt"
+  ]
+}
