@@ -1,0 +1,11 @@
+collar: paths=512 T_X=0.0001619931856 T_Y=0.01147015878 lost=0.01130816559 2*delta=0.02348477688
+reversal: paths=64 endpoint_T=path_T=0.001274164689 odd_tail=156250/18203125
+noise: Q8 plaquettes=4096 chi2=61230625/9788768652 ANOVA_shifts=64 layer_L2=40/169,5/12
+octahedron: H1_zero_cases=27 cuts_at_cost_0_to_4=[0, 0, 0, 0, 99]
+center: oriented_cones=200 moduli=2,3,4,5,6 torus_fill_areas=[4, 12]
+nonabelian: Q8 common_corner_eliminations=500
+stripes: Q8 three_step_tests=828 unique_mod_center=554 triangular_image=512
+stripes: side=4..50 vertices=42911 reports=17568 horizontal_squares=42911 max_sweeps=24
+stripes: omitted_boundary_counterexample=6,9,12 hidden_flux_faces=4*n
+quarter: staggered_columns=4..50 all_links_and_vertical_faces_recovered
+OK. Finite identities only. No mass-gap or limiting-rate assertion.
