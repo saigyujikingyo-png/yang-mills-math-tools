@@ -1,0 +1,233 @@
+{
+  "cards": {
+    "magnetic-move": {
+      "stage": 3,
+      "title": "只看规范轨道的近层检测",
+      "kind": "独立分析推导，附具体有限核验",
+      "assumes": "各向同性紧矩阵群真圆，(M1) 的增长格步，三空间与两种时间周期各自够大。",
+      "gives": "(M2)–(M3) 真配对与独立配对的错误概率指数至少为 cV/r³，近层改动量按场后选仍收费。",
+      "next_step": "对原场换序先检查是否留下了这些位置的规范不变幅度。",
+      "skeptic": "给 (M6) 保留整圆。只限制实际动作保留的近层，不上控理想五端。",
+      "falsifiers": "把近层和中心一同换走就改变检验。散度很小的非平衡步骤仍可有逆幂坏质量。",
+      "open": "物理固定厚度与有效常数。",
+      "reproduce": "python3 -B proof.py && python3 -B incidence.py",
+      "notes": [
+        "MAGNETIC.md"
+      ],
+      "code": [
+        "proof.py",
+        "proof.json",
+        "incidence.py",
+        "incidence.json"
+      ],
+      "lean": [],
+      "refs": [
+        "p97"
+      ],
+      "changed": []
+    },
+    "magnetic-box": {
+      "stage": 3,
+      "title": "盒内确定性扰动和同时起点",
+      "kind": "独立分析推导，附具体有限核验",
+      "assumes": "同一真实条件律，固定外部，只沿活动边升起投影方向，逐原状态重新计算树框架。",
+      "gives": "(P5) 平移全部有效高斯方向，付重算框架误差，(F6) 去掉任意缓变调和项。",
+      "next_step": "给一个或多个物理时间层的联合分类测试。",
+      "skeptic": "先固定扰动才可换元。邻盒要给共同外部后才独立。每组投影维数有限。",
+      "falsifiers": "改成按原状态自行选平移而漏 Jacobian 会错。在对照脚本中用反号直接反推旧树一般失败。",
+      "open": "未得指数格步的高斯误差控制。",
+      "reproduce": "python3 -B incidence.py && python3 -B frame.py",
+      "notes": [
+        "FOURIER.md",
+        "PACKET.md"
+      ],
+      "code": [
+        "incidence.py",
+        "incidence.json",
+        "frame.py",
+        "frame.json",
+        "proof.py",
+        "proof.json"
+      ],
+      "lean": [],
+      "refs": [
+        "ch",
+        "br"
+      ],
+      "changed": []
+    },
+    "magnetic-information": {
+      "stage": 3,
+      "title": "共享信息与有符号秩的容错下界",
+      "kind": "独立分析推导，附具体有限核验",
+      "assumes": "同一真实两栏检验。误差为总质量一的总变差距离，允许固定小于一。",
+      "gives": "(I2)–(I3) 给共同信息加剩余项与有符号秩对数的体积价格，(I4)–(I6) 用真实热迹给上端。",
+      "next_step": "将有限字母表、整片和正生成器放在同一误差下比较。",
+      "skeptic": "两边缘都按绝对值截断。热迹两点必须是同一转移。",
+      "falsifiers": "少量高尖峰可毁掉未经截断的平方范数，正负项的范数不可用总质量一代替。",
+      "open": "同阶判断 (I7) 另依赖第 62 轮短距展开。",
+      "reproduce": "python3 -B proof.py && python3 -B quadrature.py",
+      "notes": [
+        "INFORMATION.md"
+      ],
+      "code": [
+        "proof.py",
+        "proof.json",
+        "quadrature.py",
+        "quadrature.json"
+      ],
+      "lean": [],
+      "refs": [
+        "p97",
+        "uv"
+      ],
+      "changed": []
+    },
+    "magnetic-width": {
+      "stage": 3,
+      "title": "欧氏放置的多时间网络",
+      "kind": "独立分析推导，附具体有限核验",
+      "assumes": "等距离完整时间圆，(W1)，每个跨位置共享指标只计一次，所有额外标签都需计入。",
+      "gives": "(W3) 输入网络价格的双边界。下端容许实符号，上端用真实热核的非负求积。",
+      "next_step": "筛查以时间表为输出的短距张量压缩及其多个独立副本。",
+      "skeptic": "每个切割取匹配，独立复制跨侧，绝不能把同侧内部也换成独立。",
+      "falsifiers": "共享同一个标签的三点与三个独立标签价格不同。二点的时间环要算两段。",
+      "open": "上端依赖实际热迹，没有倒推出热迹。",
+      "reproduce": "python3 -B proof.py && python3 -B quadrature.py",
+      "notes": [
+        "WIDTH.md"
+      ],
+      "code": [
+        "proof.py",
+        "proof.json",
+        "quadrature.py",
+        "quadrature.json"
+      ],
+      "lean": [],
+      "refs": [
+        "eu",
+        "uv"
+      ],
+      "changed": []
+    },
+    "magnetic-sums": {
+      "stage": 3,
+      "title": "有符号替代的成本与系数放大",
+      "kind": "独立分析推导，附具体有限核验",
+      "assumes": "同一概率目标的多个实现，允许不同辅助布局，验证每一项输出总变差的上端。",
+      "gives": "(A3)–(A5) 项数、最大网络价格及负系数放大量的联立下端。",
+      "next_step": "用于校正词展开前检查是否接受得了最坏独立舍入误差。",
+      "skeptic": "事件针对不同项单独选。保留公共部分后才可分配给各实现。",
+      "falsifiers": "已知大数相消的代数关联时，独立最大误差不能用作实际误差下端。",
+      "open": "不提供完整算术退化的谱点。",
+      "reproduce": "python3 -B angular.py && python3 -B proof.py",
+      "notes": [
+        "ADDITION.md"
+      ],
+      "code": [
+        "angular.py",
+        "angular.json",
+        "proof.py",
+        "proof.json"
+      ],
+      "lean": [],
+      "refs": [
+        "eu",
+        "arith"
+      ],
+      "changed": []
+    },
+    "magnetic-lie": {
+      "stage": 3,
+      "title": "在一张片上只读李括号",
+      "kind": "独立分析推导，附具体有限核验",
+      "assumes": "两个面在共同框架中居中并用同一个空间表，代数非阿贝尔。",
+      "gives": "(L1) 在非阿贝尔组保留近层价格下端，在阿贝尔组逐场为零，(L2) 为 SU(2) 标定。",
+      "next_step": "对照相同价格机器在两类群的差别。",
+      "skeptic": "居中处理半步相位，高斯只在单点两方向独立。",
+      "falsifiers": "三个独立无质量高斯色可复现同一括号统计，不能从它判质量。",
+      "open": "仍需约束作用里的非交换项。",
+      "reproduce": "python3 -B angular.py && python3 -B proof.py",
+      "notes": [
+        "BRACKET.md"
+      ],
+      "code": [
+        "angular.py",
+        "angular.json",
+        "proof.py",
+        "proof.json"
+      ],
+      "lean": [],
+      "refs": [
+        "spin",
+        "p97"
+      ],
+      "changed": []
+    },
+    "magnetic-electric": {
+      "stage": 3,
+      "title": "固定电层的非交换旋转与最小二阶表示",
+      "kind": "独立分析推导，附具体有限核验",
+      "assumes": "同一真实电核，协变差与固定时边钉。另行给无倾斜独立电核、平坦环和完整磁权三个适用域。",
+      "gives": "(E1)–(E2) 逐端点成立，(R1) 给平坦二阶代价的最小值，(E5) 为真实协方差入口。",
+      "next_step": "先在原同一端点比较一次与二次得分，测量或界定所有交叉。",
+      "skeptic": "磁倾斜时单边得分不能直接按独立 (E4) 收费。全局共轭会消去单色响应。",
+      "falsifiers": "删平行运输后 140 组非平坦矩阵全部失败。阿贝尔周期性也能给单一 1/L 导数上端。",
+      "open": "三维没有该表在二维的对数节省。",
+      "reproduce": "python3 -B ward.py && python3 -B angular.py",
+      "notes": [
+        "ELECTRIC.md",
+        "FLAT.md"
+      ],
+      "code": [
+        "ward.py",
+        "ward.json",
+        "angular.py",
+        "angular.json"
+      ],
+      "lean": [],
+      "refs": [
+        "spin"
+      ],
+      "changed": []
+    }
+  },
+  "routes": {},
+  "sources": {
+    "p97": [
+      "第 97 轮原坐标",
+      "https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/eae00aba0424af54cbf105bd3c5993a643361627/research/physical-positive97-2026-12-13/math_tools/handoffs/2026-12-13/physical-positive97/LOCK.md",
+      "同层角色及自选读取"
+    ],
+    "eu": [
+      "欧氏张量几何",
+      "https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/preprints/Euclidean-geometry-in-the-asymptotic-spectrum-of-tensors-November-24-2026/build/intro.tex#L21-L116",
+      "按张量腿的切割计费"
+    ],
+    "arith": [
+      "算术张量几何",
+      "https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/preprints/Arithmetic-tensor-geometry-December-11-2026/build/main.tex#L391-L480",
+      "以整数子式对照实秩误差"
+    ],
+    "uv": [
+      "第 62 轮短热迹",
+      "https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/6576f23080367b3cecdab90da945de5d6f28359a/research/arc-pressure62-2026-12-12/math_tools/handoffs/2026-12-12/variance62/THIN.md",
+      "THIN (106)，只供同阶上端使用"
+    ],
+    "spin": [
+      "经典自旋的旋转换元",
+      "https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/preprints/Exponential-decay-in-two-dimensional-classical-On-models-September-23-2026/build/sections/rotation.tex",
+      "旋转交叉项"
+    ],
+    "ch": [
+      "Chatterjee",
+      "https://arxiv.org/abs/1602.01222",
+      "自由能和轴规背景"
+    ],
+    "br": [
+      "Brennecke",
+      "https://arxiv.org/abs/2511.07297",
+      "Maxwell 边界项对照"
+    ]
+  }
+}
