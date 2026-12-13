@@ -1,0 +1,529 @@
+{
+  "notice": "Discovery index, not a list of proofs. Historical feed times in UTC. GitHub heads rechecked 2026-12-13. Read SOURCES.md for the subset used.",
+  "sources": [
+    {
+      "name": "Yang–Mills 公开核验仓",
+      "UTC": "2026-12-12T22:11:34.409Z",
+      "ids": [
+        "319ecd5274241200b27bb5b143a59133fd670ea6",
+        "e0dd7cb730c162e5df654af00279b8c1c1e6595b",
+        "b379615f559643d30b49fb2e05e1efb83d755fc8"
+      ]
+    },
+    {
+      "name": "Gaugefields.jl 独立代码",
+      "UTC": "2026-12-12T22:15:34.595Z",
+      "ids": [
+        "556d63fde9e7cdd75d015dcb3a5f92117a6a5d6a",
+        "ddb348f99ffbda56886affad4934ec1a3450a839",
+        "0272e1fd1c2f156ff28f7a438f99d967f1ffbf94"
+      ]
+    },
+    {
+      "name": "arXiv 数学物理",
+      "UTC": "2026-12-12T22:15:34.595Z",
+      "ids": [
+        "2604.07503",
+        "2612.10962",
+        "2612.06426",
+        "2612.04819",
+        "2612.00046",
+        "2612.00849",
+        "2611.38488",
+        "2611.38886",
+        "2611.39042",
+        "2611.40854",
+        "2603.19525",
+        "2502.03521",
+        "2611.36171",
+        "2611.37723",
+        "2605.16162",
+        "2610.00486"
+      ]
+    },
+    {
+      "name": "arXiv 格点",
+      "UTC": "2026-12-12T22:16:34.263Z",
+      "ids": [
+        "2612.15713",
+        "2612.16889",
+        "2612.14556",
+        "2612.14785",
+        "2612.15406",
+        "2510.06704",
+        "2606.14642",
+        "2612.03296",
+        "2608.23674",
+        "2612.06189",
+        "2612.04479",
+        "2506.00755",
+        "2510.20893",
+        "2608.28253",
+        "2612.03300",
+        "2606.29885",
+        "2612.00418",
+        "2612.00849",
+        "2612.02264",
+        "2611.41356"
+      ]
+    },
+    {
+      "name": "SDPB 独立代码",
+      "UTC": "2026-12-12T16:45:06.633Z",
+      "ids": [
+        "c01a127e864cc65677761176d15722aaab4ca663",
+        "1fd3f7b65acf33b3d14930e963c8f3795d8074b1",
+        "f16eb4a1b48ad7d4fead172d805c95db1d3ba483",
+        "ce8bf66cc814e81ca71740b692b23b9d388ef55e",
+        "1e6c390e8fbf1ff35f1ae8e274ed8bdcd920d929",
+        "472103992f488c980f2f43b8e7b5aaf287047ec6",
+        "d1877a06874373056cc4b71ebc3f61b5ce45e6a6",
+        "b648cfc3051c59088aadba10f95e089ada82dd63",
+        "0bdb416995f41888b679ddb954b5054f88975533"
+      ]
+    },
+    {
+      "name": "INSPIRE 高能文献库",
+      "UTC": "2026-12-12T16:45:07.584Z",
+      "ids": [
+        "https://inspirehep.net/literature/3237355",
+        "https://inspirehep.net/literature/3237386",
+        "https://inspirehep.net/literature/3235889",
+        "https://inspirehep.net/literature/3230899",
+        "https://inspirehep.net/literature/3226301",
+        "https://inspirehep.net/literature/3204577",
+        "https://inspirehep.net/literature/3189943",
+        "https://inspirehep.net/literature/3187907",
+        "https://inspirehep.net/literature/3188070",
+        "https://inspirehep.net/literature/3187134",
+        "https://inspirehep.net/literature/3177372",
+        "https://inspirehep.net/literature/3174081",
+        "https://inspirehep.net/literature/3170824",
+        "https://inspirehep.net/literature/3163011"
+      ]
+    },
+    {
+      "name": "OpenAI 数学手稿",
+      "UTC": "2026-12-12T16:45:06.634Z",
+      "ids": [
+        "231fff3d84657fd4e36282e32c099d048bbe6b68",
+        "14ea6cac63e09eabec378c78c21b8c106640cc33",
+        "3344da59991ed94f9ba711217b29c1d760badfa6",
+        "92b516ef8e2abf66c3db7aa31438d3010bc7956f",
+        "f5702854040e97fa7675c21ba37a9608f5f92dd3"
+      ]
+    },
+    {
+      "name": "Anthropic 费马形式化",
+      "UTC": "2026-12-12T16:45:06.945Z",
+      "ids": [
+        "6e837e75355538c7f80bab5b956861e86c4eacc2",
+        "fe99c326124b73189bb5369492822f2190eb2a22",
+        "aa2d8b34692b16c70f699536de0d8e75b9a3e9ef"
+      ]
+    },
+    {
+      "name": "DeepMind Superhuman",
+      "UTC": "2026-12-12T16:45:07.268Z",
+      "ids": [
+        "40c1a885f5c9a8fee7fd857fce1d661ceb8210d9",
+        "467788943027ec6800a7fe5dd5d7c8750f574a0c",
+        "cec5818b73529a492d37c2cdc09e45d21dd368a0",
+        "93815913c98e284b5dfd3548596444062ae0a187",
+        "9b620a92886b3a7655b30ddcfe36e725e9596509",
+        "f78413ae6980b2bf61b3ab77d74e118b89bd19a8",
+        "36532bfe19e4ba3f62088d10546d65d1ecececb2"
+      ]
+    },
+    {
+      "name": "Anthropic formal-math",
+      "UTC": "2026-12-12T16:45:06.998Z",
+      "ids": [
+        "6bb031d7ecd6f25331359cd20e5d4333f389da9b",
+        "9d13dac5bac6f5906b044da4b0d7fb114271117b",
+        "487d55985d80f85f6b749248c513ec43eae38336",
+        "44431b0b294e191241f480adc840c811fda1f44e",
+        "db8472ee0fe3ebea21765160a6e3a04f5eaba4c5"
+      ]
+    },
+    {
+      "name": "DeepMind AlphaProof Nexus",
+      "UTC": "2026-12-12T16:45:07.274Z",
+      "ids": [
+        "0647711a71183c1ea492ad60860776617ce1ea88",
+        "c58c3cd01dd8cb5705606565ac23bfd81d432ae5",
+        "a1912f87962d51aae63d14051b95dabc28afab35"
+      ]
+    }
+  ],
+  "updates": {
+    "openai/math": [
+      "0a7d702ba75db81ba09de7600adeefcd637588c1",
+      "2c4c41bc28c6b9ea621a8ca587988cfff55c269c",
+      "231fff3d84657fd4e36282e32c099d048bbe6b68"
+    ],
+    "anthropics/formal-math": [
+      "6bb031d7ecd6f25331359cd20e5d4333f389da9b",
+      "9d13dac5bac6f5906b044da4b0d7fb114271117b",
+      "487d55985d80f85f6b749248c513ec43eae38336"
+    ]
+  },
+  "items": {
+    "319ecd5274241200b27bb5b143a59133fd670ea6": {
+      "title": "Clarify AI draft assessments and group receipt dates",
+      "url": "https://github.com/yang-mills-group/YM/commit/319ecd5274241200b27bb5b143a59133fd670ea6"
+    },
+    "e0dd7cb730c162e5df654af00279b8c1c1e6595b": {
+      "title": "Link final November assessment and update review index",
+      "url": "https://github.com/yang-mills-group/YM/commit/e0dd7cb730c162e5df654af00279b8c1c1e6595b"
+    },
+    "b379615f559643d30b49fb2e05e1efb83d755fc8": {
+      "title": "List Alpöge and Sussman's November 15 submission",
+      "url": "https://github.com/yang-mills-group/YM/commit/b379615f559643d30b49fb2e05e1efb83d755fc8"
+    },
+    "556d63fde9e7cdd75d015dcb3a5f92117a6a5d6a": {
+      "title": "Merge pull request #203 from akio-tomiya/milc-format",
+      "url": "https://github.com/akio-tomiya/Gaugefields.jl/commit/556d63fde9e7cdd75d015dcb3a5f92117a6a5d6a"
+    },
+    "ddb348f99ffbda56886affad4934ec1a3450a839": {
+      "title": "Prepare v1.1.16 and match MILC reunitarization checks",
+      "url": "https://github.com/akio-tomiya/Gaugefields.jl/commit/ddb348f99ffbda56886affad4934ec1a3450a839"
+    },
+    "0272e1fd1c2f156ff28f7a438f99d967f1ffbf94": {
+      "title": "changes: record the manual CUDA run of the MILC I/O tests",
+      "url": "https://github.com/akio-tomiya/Gaugefields.jl/commit/0272e1fd1c2f156ff28f7a438f99d967f1ffbf94"
+    },
+    "2604.07503": {
+      "title": "Super-Grassmannians for $\\mathcal{N}=2$ to $4$ SCFT$_3$: From AdS$_4$ Correlators to $\\mathcal{N}=4$ SYM scattering Amplitudes",
+      "url": "https://arxiv.org/abs/2604.07503"
+    },
+    "2612.10962": {
+      "title": "A pre-geometric route to JT gravity, Schwarzian quantum mechanics and SYK",
+      "url": "https://arxiv.org/abs/2612.10962"
+    },
+    "2612.06426": {
+      "title": "Off-shell color-kinematics duality for self-dual Yang-Mills theory",
+      "url": "https://arxiv.org/abs/2612.06426"
+    },
+    "2612.04819": {
+      "title": "Komaba Lectures on Chern-Simons Theory with Complex Gauge Groups",
+      "url": "https://arxiv.org/abs/2612.04819"
+    },
+    "2612.00046": {
+      "title": "Towards an understanding of the Yang-Mills Existence and Mass Gap problem",
+      "url": "https://arxiv.org/abs/2612.00046"
+    },
+    "2612.00849": {
+      "title": "Glueball bound state and mass gap at weak coupling in SU(2) lattice gauge theory on $\\mathbb R^2 \\times T^2$ with 't Hooft flux",
+      "url": "https://arxiv.org/abs/2612.00849"
+    },
+    "2611.38488": {
+      "title": "Area law for three-dimensional U(1) lattice gauge theory with the Wilson action at every coupling",
+      "url": "https://arxiv.org/abs/2611.38488"
+    },
+    "2611.38886": {
+      "title": "Free cumulants and the analytic trajectory bootstrap for Yang-Mills matrix integrals",
+      "url": "https://arxiv.org/abs/2611.38886"
+    },
+    "2611.39042": {
+      "title": "Anisotropic lattice Yang-Mills: mass gap at semi-strong couplings",
+      "url": "https://arxiv.org/abs/2611.39042"
+    },
+    "2611.40854": {
+      "title": "Blowup Wilson loop fusion in 5d $\\mathcal{N}=1$ SYM from Hirota hierarchy",
+      "url": "https://arxiv.org/abs/2611.40854"
+    },
+    "2603.19525": {
+      "title": "Homotopy lattice gauge fields 1: The fields and their properties",
+      "url": "https://arxiv.org/abs/2603.19525"
+    },
+    "2502.03521": {
+      "title": "From noncommutative Yang-Mills to noncommutative gravity through a classical double copy map",
+      "url": "https://arxiv.org/abs/2502.03521"
+    },
+    "2611.36171": {
+      "title": "Hadamard States for Yang-Mills Theory Linearised Around Flat Connections on Globally Hyperbolic Spacetimes",
+      "url": "https://arxiv.org/abs/2611.36171"
+    },
+    "2611.37723": {
+      "title": "$\\mathcal{N}=2^*$ Partition Function on $\\mathbb{S}^4$ and Gauss-deformed Zeta functions",
+      "url": "https://arxiv.org/abs/2611.37723"
+    },
+    "2605.16162": {
+      "title": "Deconfinement For $\\mathrm{SO}(3)$ Lattice Yang-Mills at Strong Coupling",
+      "url": "https://arxiv.org/abs/2605.16162"
+    },
+    "2610.00486": {
+      "title": "Gaugino condensates in $\\mathcal{N}=1$ super-Yang-Mills Theory on Eguchi-Hanson space",
+      "url": "https://arxiv.org/abs/2610.00486"
+    },
+    "2612.15713": {
+      "title": "Observation of string breaking in a minimal $2+1$D non-Abelian lattice gauge theory with dynamical matter on a fluxonium quantum computer",
+      "url": "https://arxiv.org/abs/2612.15713"
+    },
+    "2612.16889": {
+      "title": "Tensor network study of confining flux tubes and effective strings in (2+1)D compact U(1) gauge theory",
+      "url": "https://arxiv.org/abs/2612.16889"
+    },
+    "2612.14556": {
+      "title": "Pseudoscalar Systems below 2.6 GeV from Lattice QCD with $N_f=1$ Strange Quarks",
+      "url": "https://arxiv.org/abs/2612.14556"
+    },
+    "2612.14785": {
+      "title": "Extending large $N$ twisted volume reduction to the Veneziano limit, $\\mathcal{N}=4$ super Yang-Mills and other theories",
+      "url": "https://arxiv.org/abs/2612.14785"
+    },
+    "2612.15406": {
+      "title": "Screened massive expansion of Yang-Mills theory in first-order form",
+      "url": "https://arxiv.org/abs/2612.15406"
+    },
+    "2510.06704": {
+      "title": "Bootstrapping Yang-Mills matrix integrals",
+      "url": "https://arxiv.org/abs/2510.06704"
+    },
+    "2606.14642": {
+      "title": "Zeros of the partition function for 12 flavor QCD",
+      "url": "https://arxiv.org/abs/2606.14642"
+    },
+    "2612.03296": {
+      "title": "Non-invertible Symmetries and Emergent Maxwell Theories in $\\mathbb{Z}_N$ Lattice Gauge Theories",
+      "url": "https://arxiv.org/abs/2612.03296"
+    },
+    "2608.23674": {
+      "title": "Non-perturbative news from the conformal window",
+      "url": "https://arxiv.org/abs/2608.23674"
+    },
+    "2612.06189": {
+      "title": "Roadmap for proving the Yang--Mills gap with the Tensor Renormalization Group",
+      "url": "https://arxiv.org/abs/2612.06189"
+    },
+    "2612.04479": {
+      "title": "$3+1$D $SU(2)$ Yang--Mills lattice gauge theory with tree tensor networks --- gauge observables, entanglement, and magic",
+      "url": "https://arxiv.org/abs/2612.04479"
+    },
+    "2506.00755": {
+      "title": "The Kogut-Susskind Hamiltonian from the orbifold lattice at finite lattice spacing",
+      "url": "https://arxiv.org/abs/2506.00755"
+    },
+    "2510.20893": {
+      "title": "$\\mathbb{Z}_2$ lattice gauge theories: fermionic gauging, transmutation, and Kramers-Wannier dualities",
+      "url": "https://arxiv.org/abs/2510.20893"
+    },
+    "2608.28253": {
+      "title": "Revisiting the $U(1)$-$CP$ tension in QCD from a 1PI-action perspective",
+      "url": "https://arxiv.org/abs/2608.28253"
+    },
+    "2612.03300": {
+      "title": "Ancilla-free quantum simulation of string and matter dynamics in a $(2+1)$-dimensional $\\mathbb Z_2$-Higgs gauge theory",
+      "url": "https://arxiv.org/abs/2612.03300"
+    },
+    "2606.29885": {
+      "title": "The topological susceptibility slope $\\chi^\\prime$ in the large-$N$ limit",
+      "url": "https://arxiv.org/abs/2606.29885"
+    },
+    "2612.00418": {
+      "title": "Two-colour $\\mathrm{QCD}_2$, Cartan geometry and baryon binding",
+      "url": "https://arxiv.org/abs/2612.00418"
+    },
+    "2612.02264": {
+      "title": "Resource-efficient quantum simulation of $(2+1)$-dimensional $\\mathbb{Z}_d$ lattice gauge theory using qudits",
+      "url": "https://arxiv.org/abs/2612.02264"
+    },
+    "2611.41356": {
+      "title": "ASTRA: Action-based stochastic transport for lattice field theory",
+      "url": "https://arxiv.org/abs/2611.41356"
+    },
+    "c01a127e864cc65677761176d15722aaab4ca663": {
+      "title": "Merge pull request #366 from davidsd/namespace-sdpb",
+      "url": "https://github.com/davidsd/sdpb/commit/c01a127e864cc65677761176d15722aaab4ca663"
+    },
+    "1fd3f7b65acf33b3d14930e963c8f3795d8074b1": {
+      "title": "Changelog: namespace Sdpb",
+      "url": "https://github.com/davidsd/sdpb/commit/1fd3f7b65acf33b3d14930e963c8f3795d8074b1"
+    },
+    "f16eb4a1b48ad7d4fead172d805c95db1d3ba483": {
+      "title": "Put SDPB into namespace Sdpb",
+      "url": "https://github.com/davidsd/sdpb/commit/f16eb4a1b48ad7d4fead172d805c95db1d3ba483"
+    },
+    "ce8bf66cc814e81ca71740b692b23b9d388ef55e": {
+      "title": "Merge pull request #363 from davidsd/docs-experimental-chain",
+      "url": "https://github.com/davidsd/sdpb/commit/ce8bf66cc814e81ca71740b692b23b9d388ef55e"
+    },
+    "1e6c390e8fbf1ff35f1ae8e274ed8bdcd920d929": {
+      "title": "lab: retire unused standalone listings from the experimental guide (#1638)",
+      "url": "https://github.com/davidsd/sdpb/commit/1e6c390e8fbf1ff35f1ae8e274ed8bdcd920d929"
+    },
+    "472103992f488c980f2f43b8e7b5aaf287047ec6": {
+      "title": "docs/Experimental.md: the chain from cpu-combined to sdp-points",
+      "url": "https://github.com/davidsd/sdpb/commit/472103992f488c980f2f43b8e7b5aaf287047ec6"
+    },
+    "d1877a06874373056cc4b71ebc3f61b5ce45e6a6": {
+      "title": "Merge pull request #337 from davidsd/lab/pub-guide-gpu-sdpa",
+      "url": "https://github.com/davidsd/sdpb/commit/d1877a06874373056cc4b71ebc3f61b5ce45e6a6"
+    },
+    "b648cfc3051c59088aadba10f95e089ada82dd63": {
+      "title": "docs/Experimental.md: gpu-sdpa (#336)",
+      "url": "https://github.com/davidsd/sdpb/commit/b648cfc3051c59088aadba10f95e089ada82dd63"
+    },
+    "0bdb416995f41888b679ddb954b5054f88975533": {
+      "title": "Merge pull request #309 from davidsd/cpu-trsm-large",
+      "url": "https://github.com/davidsd/sdpb/commit/0bdb416995f41888b679ddb954b5054f88975533"
+    },
+    "https://inspirehep.net/literature/3237355": {
+      "title": "$3+1$D $SU(2)$ Yang--Mills lattice gauge theory with tree tensor networks --- gauge observables, entanglement, and magic",
+      "url": "https://inspirehep.net/literature/3237355"
+    },
+    "https://inspirehep.net/literature/3237386": {
+      "title": "Experiences with optimization - based methods for extracting properties of Minkowski spectral functions from Euclidean lattice data",
+      "url": "https://inspirehep.net/literature/3237386"
+    },
+    "https://inspirehep.net/literature/3235889": {
+      "title": "Towards an understanding of the Yang-Mills Existence and Mass Gap problem",
+      "url": "https://inspirehep.net/literature/3235889"
+    },
+    "https://inspirehep.net/literature/3230899": {
+      "title": "Interpretable uncertainties for bounds on spectral functionals from Euclidean correlators",
+      "url": "https://inspirehep.net/literature/3230899"
+    },
+    "https://inspirehep.net/literature/3226301": {
+      "title": "Emergence and polymer physics of the center-vortex network: Confronting SU(4) lattice Yang-Mills theory",
+      "url": "https://inspirehep.net/literature/3226301"
+    },
+    "https://inspirehep.net/literature/3204577": {
+      "title": "The soft-gluon limit of the Landau gauge ghost-gluon vertex: results for pure Yang-Mills SU(3) theory from lattice simulations",
+      "url": "https://inspirehep.net/literature/3204577"
+    },
+    "https://inspirehep.net/literature/3189943": {
+      "title": "Towards a Proof of Mass Gap in 3d Yang-Mills Theory",
+      "url": "https://inspirehep.net/literature/3189943"
+    },
+    "https://inspirehep.net/literature/3187907": {
+      "title": "From One to Eight: Supersymmetry Restoration in Lattice 3D ${\\cal N} = 4$ Super Yang--Mills",
+      "url": "https://inspirehep.net/literature/3187907"
+    },
+    "https://inspirehep.net/literature/3188070": {
+      "title": "Exact Lattice Identities and Continuum-Limit Dyson--Schwinger Equations for Yang-Mills Theory",
+      "url": "https://inspirehep.net/literature/3188070"
+    },
+    "https://inspirehep.net/literature/3187134": {
+      "title": "Confinement as Decoding: Higher Form Codes and Lattice Yang-Mills Theory",
+      "url": "https://inspirehep.net/literature/3187134"
+    },
+    "https://inspirehep.net/literature/3177372": {
+      "title": "Operator learning for spectral reconstruction from Euclidean correlators",
+      "url": "https://inspirehep.net/literature/3177372"
+    },
+    "https://inspirehep.net/literature/3174081": {
+      "title": "Spectral densities from Euclidean correlators via integral transforms: theoretical framework",
+      "url": "https://inspirehep.net/literature/3174081"
+    },
+    "https://inspirehep.net/literature/3170824": {
+      "title": "Event-Chain Monte Carlo for Yang-Mills SU(N) lattice field theory I : Design and proof of concept",
+      "url": "https://inspirehep.net/literature/3170824"
+    },
+    "https://inspirehep.net/literature/3163011": {
+      "title": "Spectral Admissibility of Real Observers in Euclidean de Sitter Gravity",
+      "url": "https://inspirehep.net/literature/3163011"
+    },
+    "231fff3d84657fd4e36282e32c099d048bbe6b68": {
+      "title": "Merge pull request #7 from openai/codex/update-12-04",
+      "url": "https://github.com/openai/math/commit/231fff3d84657fd4e36282e32c099d048bbe6b68"
+    },
+    "14ea6cac63e09eabec378c78c21b8c106640cc33": {
+      "title": "Add six manuscripts on exotic four-spheres and the accompanying Lean formalization",
+      "url": "https://github.com/openai/math/commit/14ea6cac63e09eabec378c78c21b8c106640cc33"
+    },
+    "3344da59991ed94f9ba711217b29c1d760badfa6": {
+      "title": "Merge pull request #6 from openai/codex/update-11-24",
+      "url": "https://github.com/openai/math/commit/3344da59991ed94f9ba711217b29c1d760badfa6"
+    },
+    "92b516ef8e2abf66c3db7aa31438d3010bc7956f": {
+      "title": "Add November 24 mathematics manuscripts and Lean formalizations",
+      "url": "https://github.com/openai/math/commit/92b516ef8e2abf66c3db7aa31438d3010bc7956f"
+    },
+    "f5702854040e97fa7675c21ba37a9608f5f92dd3": {
+      "title": "Merge pull request #5 from openai/codex/update-11-23",
+      "url": "https://github.com/openai/math/commit/f5702854040e97fa7675c21ba37a9608f5f92dd3"
+    },
+    "6e837e75355538c7f80bab5b956861e86c4eacc2": {
+      "title": "Merge pull request #9 from anthropics/tianyi-ant-patch-1",
+      "url": "https://github.com/anthropics/fermats-last-theorem/commit/6e837e75355538c7f80bab5b956861e86c4eacc2"
+    },
+    "fe99c326124b73189bb5369492822f2190eb2a22": {
+      "title": "Update README.md",
+      "url": "https://github.com/anthropics/fermats-last-theorem/commit/fe99c326124b73189bb5369492822f2190eb2a22"
+    },
+    "aa2d8b34692b16c70f699536de0d8e75b9a3e9ef": {
+      "title": "Fermat's Last Theorem in Lean 4 (Lean 4.33.1, Mathlib v4.33.0)",
+      "url": "https://github.com/anthropics/fermats-last-theorem/commit/aa2d8b34692b16c70f699536de0d8e75b9a3e9ef"
+    },
+    "40c1a885f5c9a8fee7fd857fce1d661ceb8210d9": {
+      "title": "Add the zero-custom-axiom Lean 4 formalization tarballs (cohen_lenstra_5_torsion.tar.gz, cohen_lenstra_3_torsion_second_moment.tar.gz) and SHA256SUMS to cohen_l",
+      "url": "https://github.com/google-deepmind/superhuman/commit/40c1a885f5c9a8fee7fd857fce1d661ceb8210d9"
+    },
+    "467788943027ec6800a7fe5dd5d7c8750f574a0c": {
+      "title": "Link the zero-custom-axiom Lean 4 formalizations of the average 5-torsion and 3-torsion second-moment results from the `cohen-lenstra-lean-v1` GitHub Release, w",
+      "url": "https://github.com/google-deepmind/superhuman/commit/467788943027ec6800a7fe5dd5d7c8750f574a0c"
+    },
+    "cec5818b73529a492d37c2cdc09e45d21dd368a0": {
+      "title": "Add Cohen-Lenstra heuristics papers and README.",
+      "url": "https://github.com/google-deepmind/superhuman/commit/cec5818b73529a492d37c2cdc09e45d21dd368a0"
+    },
+    "93815913c98e284b5dfd3548596444062ae0a187": {
+      "title": "Link the LEAP CLI and LEAP website from the LEAP README.",
+      "url": "https://github.com/google-deepmind/superhuman/commit/93815913c98e284b5dfd3548596444062ae0a187"
+    },
+    "9b620a92886b3a7655b30ddcfe36e725e9596509": {
+      "title": "Add link to Nguyen's arXiv paper in the Erdos-Hajnal README.",
+      "url": "https://github.com/google-deepmind/superhuman/commit/9b620a92886b3a7655b30ddcfe36e725e9596509"
+    },
+    "f78413ae6980b2bf61b3ab77d74e118b89bd19a8": {
+      "title": "Fix typo in FutureMath link in README.",
+      "url": "https://github.com/google-deepmind/superhuman/commit/f78413ae6980b2bf61b3ab77d74e118b89bd19a8"
+    },
+    "36532bfe19e4ba3f62088d10546d65d1ecececb2": {
+      "title": "Clarify the purpose of the FutureMath directory and benchmark in its README.",
+      "url": "https://github.com/google-deepmind/superhuman/commit/36532bfe19e4ba3f62088d10546d65d1ecececb2"
+    },
+    "6bb031d7ecd6f25331359cd20e5d4333f389da9b": {
+      "title": "Merge pull request #72 from anthropics/isp-hilbert-spaces",
+      "url": "https://github.com/anthropics/formal-math/commit/6bb031d7ecd6f25331359cd20e5d4333f389da9b"
+    },
+    "9d13dac5bac6f5906b044da4b0d7fb114271117b": {
+      "title": "isp-hilbert-spaces: a bounded operator on l^2 with no non-trivial closed invariant subspace (paper and Lean proof)",
+      "url": "https://github.com/anthropics/formal-math/commit/9d13dac5bac6f5906b044da4b0d7fb114271117b"
+    },
+    "487d55985d80f85f6b749248c513ec43eae38336": {
+      "title": "Merge pull request #66 from anthropics/lattice-papers",
+      "url": "https://github.com/anthropics/formal-math/commit/487d55985d80f85f6b749248c513ec43eae38336"
+    },
+    "44431b0b294e191241f480adc840c811fda1f44e": {
+      "title": "Add lattices: four papers and their Lean formalization",
+      "url": "https://github.com/anthropics/formal-math/commit/44431b0b294e191241f480adc840c811fda1f44e"
+    },
+    "db8472ee0fe3ebea21765160a6e3a04f5eaba4c5": {
+      "title": "Merge pull request #54 from juliwind/readme-vp-vnp",
+      "url": "https://github.com/anthropics/formal-math/commit/db8472ee0fe3ebea21765160a6e3a04f5eaba4c5"
+    },
+    "0647711a71183c1ea492ad60860776617ce1ea88": {
+      "title": "Add results from Stacks Project",
+      "url": "https://github.com/google-deepmind/alphaproof-nexus-results/commit/0647711a71183c1ea492ad60860776617ce1ea88"
+    },
+    "c58c3cd01dd8cb5705606565ac23bfd81d432ae5": {
+      "title": "Update README to follow paper section updates",
+      "url": "https://github.com/google-deepmind/alphaproof-nexus-results/commit/c58c3cd01dd8cb5705606565ac23bfd81d432ae5"
+    },
+    "a1912f87962d51aae63d14051b95dabc28afab35": {
+      "title": "Add attempted Erdos problem list.",
+      "url": "https://github.com/google-deepmind/alphaproof-nexus-results/commit/a1912f87962d51aae63d14051b95dabc28afab35"
+    },
+    "0a7d702ba75db81ba09de7600adeefcd637588c1": {
+      "title": "Merge pull request #8 from openai/codex/update-12-12",
+      "url": "https://github.com/openai/math/commit/0a7d702ba75db81ba09de7600adeefcd637588c1"
+    },
+    "2c4c41bc28c6b9ea621a8ca587988cfff55c269c": {
+      "title": "Add December 12 mathematics manuscripts and Lean formalizations",
+      "url": "https://github.com/openai/math/commit/2c4c41bc28c6b9ea621a8ca587988cfff55c269c"
+    }
+  }
+}

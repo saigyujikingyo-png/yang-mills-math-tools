@@ -1,0 +1,74 @@
+{
+  "model": "SHARP (16) and POLES (P1), R=1, h=2 n=1, c=0 a=1/4 chi=5",
+  "bits": 704,
+  "scale": "[m,k] means m*10^k, node error retains at least half lower bound",
+  "tested_cusps": 13433,
+  "longest_orbit": 128,
+  "rows": [
+    {
+      "d": 8,
+      "j": 4,
+      "weighted_max_lower": [
+        38,
+        0
+      ],
+      "weighted_max_upper": [
+        39,
+        0
+      ],
+      "safe_abs_node_error": "1/47"
+    },
+    {
+      "d": 16,
+      "j": 4,
+      "weighted_max_lower": [
+        38,
+        0
+      ],
+      "weighted_max_upper": [
+        39,
+        0
+      ],
+      "safe_abs_node_error": "1/43"
+    },
+    {
+      "d": 32,
+      "j": 30,
+      "weighted_max_lower": [
+        139,
+        0
+      ],
+      "weighted_max_upper": [
+        140,
+        0
+      ],
+      "safe_abs_node_error": "1/17079178687380458685"
+    },
+    {
+      "d": 64,
+      "j": 62,
+      "weighted_max_lower": [
+        14768,
+        0
+      ],
+      "weighted_max_upper": [
+        14769,
+        0
+      ],
+      "safe_abs_node_error": "1/3740441036533069410492732215344385280667"
+    },
+    {
+      "d": 128,
+      "j": 126,
+      "weighted_max_lower": [
+        169654,
+        3
+      ],
+      "weighted_max_upper": [
+        169655,
+        3
+      ],
+      "safe_abs_node_error": "1/176456876462636133318620907585805463447787741932996549079969413964363660304229595"
+    }
+  ]
+}

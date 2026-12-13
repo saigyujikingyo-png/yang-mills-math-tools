@@ -1,0 +1,1179 @@
+{
+  "cold-cover": {
+    "title": "只收局部三圆差的凸性覆盖",
+    "kind": "无条件凸性引理与条件谱传递",
+    "uses": [],
+    "evidence": [
+      "COVER.md",
+      "cover.py",
+      "scale-examples.json"
+    ],
+    "reproduce": [
+      "python3 -B cover.py scale-examples.json"
+    ],
+    "assumes": "F 凸，同一空间、作用、归一。格步时各项须实有对齐的长度。",
+    "gives": "原长差介于小网格三圆差和的 1/2 和 3 倍之间，可接各相谱窗。",
+    "skeptic": [
+      "第一、最后的截点是否都在真实长差内？",
+      "不能只估最冷的一项。"
+    ],
+    "falsifiers": [
+      "将一个铰函数的折点放在漏收的唯一支撑区，即能反驳给定小权。"
+    ],
+    "next_step": "按真实长度表逐项估计 J，带余项累加后再读整表幂率。",
+    "open": "生产格所有网格代价的次体积幂上端未给。",
+    "six": {
+      "drop": [
+        "proved",
+        "无需实周期热谱的整数重数。"
+      ],
+      "widen": [
+        "proved",
+        "适用于任意有限值凸函数。"
+      ],
+      "reformulate": [
+        "proved",
+        "检验全部凸函数等价于有限个折点的铰函数检验。"
+      ],
+      "combine": [
+        "conditional",
+        "组合原热熵下界，免去斜缝归一。"
+      ],
+      "counterexample": [
+        "refuted",
+        "漏掉一个孤立铰的权不能靠其余项弥补。"
+      ],
+      "finite": [
+        "proved",
+        "端点及两种三角函数的全部折点给精确证书。"
+      ]
+    }
+  },
+  "cold-curves": {
+    "title": "同测量点的三圆差和压强比较",
+    "kind": "连续形状条件引理",
+    "uses": [
+      "cold-cover"
+    ],
+    "evidence": [
+      "PRESSURE.md",
+      "spectrum.py",
+      "examples.json"
+    ],
+    "reproduce": [
+      "python3 -B spectrum.py examples.json"
+    ],
+    "assumes": "e 非负凸，t e(t) 非增。用到真实盒时还需 85 轮形状与误差传递。",
+    "gives": "e(s)/9+e(3s)/3≤D₃(s)≤e(s)，常数 1/9 为锐。",
+    "skeptic": [
+      "先取物理长度固定的内极限，不能把内层常数随外盒改变。"
+    ],
+    "falsifiers": [
+      "在 1/x 上拼正部切线，最右端缩到 2s 即可漏检。"
+    ],
+    "next_step": "把固定长度 J 的热力学密度用作压强上端，审查 sR 误差是否主导。",
+    "open": "还缺真实连续压强密度的低温指数。",
+    "six": {
+      "drop": [
+        "proved",
+        "消去末温度截距，不假设二阶可微。"
+      ],
+      "widen": [
+        "proved",
+        "适用于任意伸缩比 r>1。"
+      ],
+      "reformulate": [
+        "proved",
+        "固定物理族上的同一指数可由 D₃ 和 e 互读。"
+      ],
+      "combine": [
+        "conditional",
+        "组合 P9 得 J_R(s)≤9J(s)+73CsR。"
+      ],
+      "counterexample": [
+        "refuted",
+        "在 r≤2 时不能要求正的共同系数。"
+      ],
+      "finite": [
+        "checked",
+        "正部切线和有理伸缩表可直接检验。"
+      ]
+    }
+  },
+  "cold-groups": {
+    "title": "同圆分组的纯度与三阶热矩",
+    "kind": "联合概率引理",
+    "uses": [],
+    "evidence": [
+      "GATE.md",
+      "spectrum.py",
+      "examples.json",
+      "z2.py"
+    ],
+    "reproduce": [
+      "python3 -B spectrum.py examples.json",
+      "python3 -B z2.py"
+    ],
+    "assumes": "同一真实对径片。组内用条件独立原根，组间用共同报告。",
+    "gives": "用组内耗损和组间上端分别控制纯度、三圆差、外幂质量。",
+    "skeptic": [
+      "异组提议的接受率下端是亲和度下端，用于三圆差时所需方向相反。"
+    ],
+    "falsifiers": [
+      "复制同一标签可给好看的组内结果，保留完整尾巴的校验会暴露错误。"
+    ],
+    "next_step": "按时间长度比较组内耗损和组间可区分性。",
+    "open": "真实生产格上的共同报告尚未验收。",
+    "six": {
+      "drop": [
+        "proved",
+        "谱表引理本身不需要群中心或均匀分组。"
+      ],
+      "widen": [
+        "proved",
+        "可分空间的任意平方根密度核。"
+      ],
+      "reformulate": [
+        "proved",
+        "对径片逐元开根给三个热迹的原谱表达。"
+      ],
+      "combine": [
+        "proved",
+        "组合 Schur 行和比较可消去显式标签数项。"
+      ],
+      "counterexample": [
+        "checked",
+        "固定绕圈标签在两段热长度表现相反。"
+      ],
+      "finite": [
+        "proved",
+        "有限分割和已付未读余项控制所需方向。"
+      ]
+    }
+  },
+  "cold-cells": {
+    "title": "带真根的两阶段似然比",
+    "kind": "条件反射配对",
+    "uses": [
+      "cold-cover"
+    ],
+    "evidence": [
+      "CELLS.md",
+      "cover.py",
+      "innovation.py"
+    ],
+    "reproduce": [
+      "python3 -B innovation.py",
+      "python3 -B cover.py scale-examples.json"
+    ],
+    "assumes": "短圆与不等双臂在同一支撑上，热核相对正。",
+    "gives": "三圆差等于对径片二阶似然比的对数，前缀逐层相乘。",
+    "skeptic": [
+      "中间权是平方似然比倾斜。末端 H 的边缘不作中间权。"
+    ],
+    "falsifiers": [
+      "在小 Wilson 图上直接用普通历史重算会有非零偏差。"
+    ],
+    "next_step": "先按真根采两端，再只对未读边收条件误差。",
+    "open": "前缀总增长与模拟混合费仍待控制。",
+    "six": {
+      "drop": [
+        "proved",
+        "不需虚构中间重叠的真空归一。"
+      ],
+      "widen": [
+        "proved",
+        "任何有正点核的同一对称传递半群。"
+      ],
+      "reformulate": [
+        "proved",
+        "对数亲和亏损等于中圆相对短圆的二阶散度。"
+      ],
+      "combine": [
+        "conditional",
+        "与凸性覆盖联用避免直接长短圆比。"
+      ],
+      "counterexample": [
+        "checked",
+        "普通历史在 y=15 与 n=2 漏掉平方倾斜。"
+      ],
+      "finite": [
+        "proved",
+        "SU2 有有限分箱及未读振幅上端。"
+      ]
+    }
+  },
+  "cold-signed": {
+    "title": "有符号低秩分解与三次矩",
+    "kind": "算子及取样判据",
+    "uses": [
+      "cold-groups"
+    ],
+    "evidence": [
+      "SIGNED.md",
+      "spectrum.py",
+      "REDTEAM.md",
+      "redteam.py"
+    ],
+    "reproduce": [
+      "python3 -B spectrum.py examples.json",
+      "python3 -B redteam.py"
+    ],
+    "assumes": "保留真相位。平坦秩的非零奇异值相等。",
+    "gives": "公平后验读数和最优平坦奇异值比较，固定秩上给显式三圆差上端。",
+    "skeptic": [
+      "负区必须付费，模拟出平方分布不会自动给符号。"
+    ],
+    "falsifiers": [
+      "取秩二投影除以根号二，在负区逐元取正会改变秩。"
+    ],
+    "next_step": "对多首根模型比较带符号平坦试验与正标签重建。",
+    "open": "试词随体积增长时需加高根费用。",
+    "six": {
+      "drop": [
+        "proved",
+        "不必令核逐元为正。"
+      ],
+      "widen": [
+        "proved",
+        "任意矩形联合密度的 Hilbert–Schmidt 根。"
+      ],
+      "reformulate": [
+        "proved",
+        "有符号损失趋零等价于相应平坦向量的最优逼近趋零。"
+      ],
+      "combine": [
+        "proved",
+        "用奇异值比较免去未知特征向量的符号固定。"
+      ],
+      "counterexample": [
+        "refuted",
+        "去掉符号只比较两张平方分布可能误判。"
+      ],
+      "finite": [
+        "proved",
+        "有限秩读取直接给余项和同一母波的成本。"
+      ]
+    }
+  },
+  "cold-growth": {
+    "title": "增长秩下的完整三次矩判据",
+    "kind": "精确等价与严格不等式",
+    "uses": [
+      "cold-signed"
+    ],
+    "evidence": [
+      "UNBOUNDED.md",
+      "REDTEAM.md",
+      "rank.py",
+      "redteam.py",
+      "rank-examples.json"
+    ],
+    "reproduce": [
+      "python3 -B rank.py rank-examples.json",
+      "python3 -B redteam.py"
+    ],
+    "assumes": "秩和谱的归一均在同一端片表，尾阈值 R>1 固定。",
+    "gives": "公平损失趋零加阈上三次矩趋零等价于三圆差趋零。",
+    "skeptic": [
+      "高根逃逸需另付。粗表能控幂和，逐个特征值不服从同判据。"
+    ],
+    "falsifiers": [
+      "红队升秩模型使公平误差趋零而三次矩不趋零。"
+    ],
+    "next_step": "按 h=4 的有限标签上端和有符号公平试词联合测。",
+    "open": "生产格上没有已证的有界归一高矩。",
+    "six": {
+      "drop": [
+        "proved",
+        "去掉秩固定的前提，另付逃逸高根。"
+      ],
+      "widen": [
+        "proved",
+        "对任意整数 h≥4 给插值指数。"
+      ],
+      "reformulate": [
+        "proved",
+        "一个固定阈值足够，成功后可换任一固定阈值。"
+      ],
+      "combine": [
+        "proved",
+        "有限标签第四热矩可替代超阈值行的直接积分。"
+      ],
+      "counterexample": [
+        "refuted",
+        "仅有无权均方逼近不能保证三次矩逼近。"
+      ],
+      "finite": [
+        "proved",
+        "完整联合概率上端的有限矩阵给高阶热迹上端。"
+      ]
+    }
+  },
+  "cold-overlap": {
+    "title": "对径片共同标签的无秩判据",
+    "kind": "可测分组引理",
+    "uses": [
+      "cold-signed"
+    ],
+    "evidence": [
+      "OVERLAP.md",
+      "CLUSTER.md",
+      "REDTEAM.md",
+      "rank.py",
+      "innovation.py"
+    ],
+    "reproduce": [
+      "python3 -B rank.py rank-examples.json",
+      "python3 -B innovation.py",
+      "python3 -B redteam.py"
+    ],
+    "assumes": "对称成对概率，条件平方根取值于共同可分空间，真根按联合律。",
+    "gives": "最优不交组内独立重拼误差 D* 在 χ/5 与 226χ 之间。",
+    "skeptic": [
+      "真实一对和两个独立圆的第一片读数须分开。"
+    ],
+    "falsifiers": [
+      "完全图的边点关联使三圆差趋零而 χ 趋向 1/2。"
+    ],
+    "next_step": "先筛公共标签，失败时换有符号低秩试验。",
+    "open": "可测分组存在不保证有效搜索成本。",
+    "six": {
+      "drop": [
+        "proved",
+        "去掉秩、最小组重和核半正定前提。"
+      ],
+      "widen": [
+        "proved",
+        "对任意对称成对分布，固定共同平方根空间。"
+      ],
+      "reformulate": [
+        "proved",
+        "当三圆差趋零时等权共同分组可行恰等价于 χ 趋零。"
+      ],
+      "combine": [
+        "proved",
+        "有界秩的旧充分条件被同一条件读数覆盖。"
+      ],
+      "counterexample": [
+        "refuted",
+        "任意增长秩下谱平坦不能自动给共同正标签。"
+      ],
+      "finite": [
+        "proved",
+        "利用真实双端独立重抽的换号流可以上控 χ。"
+      ]
+    }
+  },
+  "cold-axes": {
+    "title": "同一物理矩形切两根时间轴",
+    "kind": "条件物理估计与实格诊断",
+    "uses": [
+      "cold-groups"
+    ],
+    "evidence": [
+      "AXES.md",
+      "MEASURE.md",
+      "z2.py",
+      "archives.py"
+    ],
+    "reproduce": [
+      "python3 -B z2.py",
+      "python3 -B archives.py"
+    ],
+    "assumes": "同一实矩形两方向，实轴与每个严格长宽假设按所用式逐一保留。",
+    "gives": "长轴只收首热权的有向上端。原始配分常数相消。",
+    "skeptic": [
+      "只允许切轴，不能另选耦合或另选扇区。"
+    ],
+    "falsifiers": [
+      "16 份 SU2 旧场的两个 Fourier 负值均排除把频表当总体。"
+    ],
+    "next_step": "对同一矩形冻结短轴试词及长轴报告，再另付共同工作风险。",
+    "open": "小盒代入数不证明大盒压强上端。",
+    "six": {
+      "drop": [
+        "proved",
+        "用首根比消去原矩形总配分。"
+      ],
+      "widen": [
+        "conditional",
+        "在具有同一轴热谱的多方向正传递模型可用。"
+      ],
+      "reformulate": [
+        "proved",
+        "两方向首权之比由同一配分的真空差表示。"
+      ],
+      "combine": [
+        "conditional",
+        "与 X4 联用把分母换成已验证的实长度差。"
+      ],
+      "counterexample": [
+        "checked",
+        "两个方向的三维 Wilson 枚举及四维失败诊断。"
+      ],
+      "finite": [
+        "proved",
+        "一边 Rayleigh 下端，另一边有限分组上端。"
+      ]
+    }
+  },
+  "cold-height": {
+    "title": "第四列保号的两首根判据",
+    "kind": "条件数学定理",
+    "uses": [
+      "cold-curves"
+    ],
+    "evidence": [
+      "HEIGHT.md",
+      "twoheight.py"
+    ],
+    "reproduce": [
+      "python3 -B twoheight.py"
+    ],
+    "assumes": "85 轮实形状表与逐相桥。热谱计完整重数。",
+    "gives": "P≥1/2 且 T/s≥50 足够。另一输入为 T/2 处第三外幂≤2⁻⁸⁰⁰。",
+    "skeptic": [
+      "换轴五列属于同一张表。近等高处必须保留第三列的凸性。"
+    ],
+    "falsifiers": [
+      "把不同横截面积的任意五张正谱表直接拼接会违反双序幂和恒等式。"
+    ],
+    "next_step": "把不等式按第二根区间分开，缩小辅助宽度。",
+    "open": "真实两首根预算未付。",
+    "six": {
+      "drop": [
+        "proved",
+        "第四列无需第三外幂小。"
+      ],
+      "widen": [
+        "conditional",
+        "任意 p>1/3 可用实形状下的根次充分倍率。"
+      ],
+      "reformulate": [
+        "proved",
+        "双序幂和给 Newton 消元后的带符号多项式。"
+      ],
+      "combine": [
+        "conditional",
+        "用 RANK 出口或 PAIR 的单根出口分别支付低温端。"
+      ],
+      "counterexample": [
+        "checked",
+        "等高分支不可忽略，第三根和第四列余项分别检。"
+      ],
+      "finite": [
+        "checked",
+        "288 次有理恒等采点及有限区间检查。"
+      ]
+    }
+  },
+  "cold-sixteen": {
+    "title": "固定物理立方盒的十六倍倍率",
+    "kind": "条件数学定理",
+    "uses": [
+      "cold-height",
+      "cold-groups"
+    ],
+    "evidence": [
+      "FINE.md",
+      "fine.py",
+      "fine_verify.py",
+      "fine-table.json",
+      "rank.py"
+    ],
+    "reproduce": [
+      "python3 -B fine.py --one 16 1/2 --full",
+      "python3 -B fine_verify.py",
+      "python3 -B rank.py rank-examples.json"
+    ],
+    "assumes": "四轴共同实形状、同一裸作用及原逐相传递，与第 85 轮相同。",
+    "gives": "同一空间 T³，普通纯度≥1/2 且 T/s≥16，则各支撑相 TΔ>.00331。",
+    "skeptic": [
+      "表中 16 是充分倍率。不能将一次有限热圆的统计代入当作固定实形状真值。"
+    ],
+    "falsifiers": [
+      "若有无隙支撑相，则该表须在每个 T 违反纯度阈值。闭区间空隙或独立算法未过线均应撤回对应行。"
+    ],
+    "next_step": "联合测组内与异组真实交换流下端，只在同一事件合成 P。",
+    "open": "四维连续同一提取的输入未验收。",
+    "six": {
+      "drop": [
+        "proved",
+        "放宽 150 的长宽前提至 16，其余假设不变。"
+      ],
+      "widen": [
+        "conditional",
+        "对 17 行纯度及长宽下限都给同一结论。"
+      ],
+      "reformulate": [
+        "proved",
+        "纯度下端等价于二阶 Rényi 熵的同盒上端。"
+      ],
+      "combine": [
+        "conditional",
+        "真实异组交换流可补齐同组下端剩余亏量。"
+      ],
+      "counterexample": [
+        "checked",
+        "每一行都要求闭区间覆盖而非网格抽点。"
+      ],
+      "finite": [
+        "checked",
+        "双有理程序交叉核 101 个闭区间，半纯度用 17 个。"
+      ]
+    }
+  },
+  "cold-nine": {
+    "title": "用三次换轴检验九倍普通热圆",
+    "kind": "条件数学定理",
+    "uses": [
+      "cold-sixteen",
+      "cold-groups"
+    ],
+    "evidence": [
+      "CYCLE.md",
+      "cycore.py",
+      "orbit.py",
+      "cycle_table.py",
+      "cycle-results.json",
+      "recheck.py",
+      "export_trees.py",
+      "cutvalues.py",
+      "cut-values.json",
+      "cycle-proof.txt",
+      "rank.py"
+    ],
+    "reproduce": [
+      "python3 -B recheck.py",
+      "python3 -B cycle_table.py --verify",
+      "python3 -B rank.py rank-examples.json"
+    ],
+    "assumes": "第 85 轮普通全迹、同一第二层形状表、矩形交换和逐相提取。",
+    "gives": "同盒真纯度≥1/2 且 T/s≥9 时，各支撑相 TΔ>.00331。",
+    "skeptic": [
+      "每个周期用同一个实形状表及其正整重谱。三角乘积的两条出边必须共用同一尾权。",
+      "核计排序第二项、真空重数及所有分支的严格余量。"
+    ],
+    "falsifiers": [
+      "若同一支撑相无隙，这套前提下每个 T 的 P(T/9) 必小于一半。",
+      "未控制的热态遗漏、估计区间和端点近似不能计作严格下端。"
+    ],
+    "next_step": "检验同一实空间、普通 s,2s 原作用上 P 的误差下端，兼顾组间有符号交换。",
+    "open": "真实输入和最小倍率都未知。",
+    "six": {
+      "drop": [
+        "proved",
+        "可去掉长宽比大于等于 150 的限制，保留大于等于 9。"
+      ],
+      "widen": [
+        "conditional",
+        "有共同换轴形状、正整重谱及多相传递的族均可接入。"
+      ],
+      "reformulate": [
+        "proved",
+        "两根缺陷正时，每个周期三角形的有向比值乘积为一。"
+      ],
+      "combine": [
+        "proved",
+        "同一尾权使两项误差按一次分式的两个端点支付。"
+      ],
+      "counterexample": [
+        "checked",
+        "对严格冲突叶保留有向环或上端低于下端的证书。"
+      ],
+      "finite": [
+        "checked",
+        "56 个初段和 11501 个终端闭矩形可逐一独立重算。"
+      ]
+    }
+  },
+  "cold-dilation": {
+    "title": "三轴实伸缩系数与热压力幂",
+    "kind": "条件数学定理",
+    "uses": [
+      "cold-curves"
+    ],
+    "evidence": [
+      "DILATION.md",
+      "dilation.py"
+    ],
+    "reproduce": [
+      "python3 -B dilation.py"
+    ],
+    "assumes": "每个实立方正整重热谱，固定时长热力学极限，实表 Chebyshev 系数满足 D2。",
+    "gives": "r 为伸缩对数的复短半轴，t^(6r/π)e(t) 非增。r>π/6 即改进一阶幂。",
+    "skeptic": [
+      "每个固定 R 先取时间幂次极限，同一组实盒、同一减法。有限试验不能给系数尾上界。"
+    ],
+    "falsifiers": [
+      "自由无隙二态乘积可达三次幂。",
+      "缺四轴结构时存在 e(t) 等于常数除以 t 的实谱。"
+    ],
+    "next_step": "对同时伸缩的三个空间轴建立真实物理表的高次差余项。",
+    "open": "还没有四维指定原作用的 D2，改善压力幂仍需另证红外指数。",
+    "six": {
+      "drop": [
+        "proved",
+        "每盒可删任意有限个低阶幂和。"
+      ],
+      "widen": [
+        "conditional",
+        "只在正实体积上有热谱的同一热力学表亦适用。"
+      ],
+      "reformulate": [
+        "proved",
+        "宽度允许任意小的损失时，实网格条件与椭圆延拓的增长控制互推。"
+      ],
+      "combine": [
+        "proved",
+        "消体积减法、正规化行列式、角度比较和高能切尾一起给 D3。"
+      ],
+      "counterexample": [
+        "checked",
+        "有一阶幂时 D7 给更宽系数窗的必要超支。"
+      ],
+      "finite": [
+        "checked",
+        "有理区间可逐个检验任意二幂网格，保留各项误差。"
+      ]
+    }
+  },
+  "cold-poles": {
+    "title": "同一有限尺度上的谱极点障碍",
+    "kind": "解析定理与反向检验",
+    "uses": [
+      "cold-dilation"
+    ],
+    "evidence": [
+      "POLES.md",
+      "poles.py",
+      "pole-table.json"
+    ],
+    "reproduce": [
+      "python3 -B poles.py"
+    ],
+    "assumes": "同一实伸缩族精确含 A(t/L^m) 因子，互补乘子在指定复邻域无零点且其逆至多按时间指数增长。",
+    "gives": "超过 π/(2m) 时，时间阶上实读数系数上界的对数不可能至多线性。第 85 轮 SHARP 在每一个固定正周期上已失败。",
+    "skeptic": [
+      "区分复变量延拓失败和延拓后增长过快。",
+      "只在实点上近似分解不允许推断复极点。"
+    ],
+    "falsifiers": [
+      "有限谱列没有无界极点。无限谱条件无法直接丢掉。"
+    ],
+    "next_step": "先在同一有限表上定位单个超支，保留逐节点绝对误差。",
+    "open": "无法从一般 Wilson 有限个正整数矩恢复这种解析乘积分解。",
+    "six": {
+      "drop": [
+        "proved",
+        "不需要指数等距或模反演。"
+      ],
+      "widen": [
+        "proved",
+        "任意相邻倍率趋一的正整数幂次子列仍有障碍。"
+      ],
+      "reformulate": [
+        "proved",
+        "正谱求和换成 Laplace 变换的非零极点列。"
+      ],
+      "combine": [
+        "proved",
+        "伸缩实系数控制与射线转动不相容。"
+      ],
+      "counterexample": [
+        "checked",
+        "一阶幂对照在宽度大于临界角时有稠密边界奇点。"
+      ],
+      "finite": [
+        "checked",
+        "有理尖点算法 13433 个输入及五个实读数网格。"
+      ]
+    }
+  },
+  "cold-race": {
+    "title": "从真实边抽共同标签",
+    "kind": "定理及构造",
+    "uses": [
+      "cold-overlap"
+    ],
+    "evidence": [
+      "RACE.md",
+      "race.py",
+      "race-table.json",
+      "rank.py"
+    ],
+    "reproduce": [
+      "python3 -B race.py",
+      "python3 -B rank.py rank-examples.json"
+    ],
+    "assumes": "对称端片律，相对边缘乘积有密度，真实条件 Markov 核。",
+    "gives": "不交标签平方亲和误差在 χ/2 与 14χ 之间。保留原边缘可用 36χ，半正定时可取 28χ。",
+    "skeptic": [
+      "抽取过程共用 Poisson 点，条件核要先取两步。",
+      "组数和组内误差须来自同一实现。"
+    ],
+    "falsifiers": [
+      "对周期二交替链直接把一步 TV 按两步算会失去一步信息。"
+    ],
+    "next_step": "先用 (R4) 的实际组内成本和组重检验双圆纯度。",
+    "open": "还没有实际四维大盒上可计算的共同标签与响应下界。",
+    "six": {
+      "drop": [
+        "proved",
+        "不靠最小组重和组数。"
+      ],
+      "widen": [
+        "proved",
+        "可分平方根空间内允许可数标签。"
+      ],
+      "reformulate": [
+        "proved",
+        "固定组的最大平方亲和度恰为限制块算子范数平方和。"
+      ],
+      "combine": [
+        "proved",
+        "两步中心化取消一阶混合误差，平均切分只付 O(χ)。"
+      ],
+      "counterexample": [
+        "checked",
+        "包含非正定、零分量和不连通的有限联合律。"
+      ],
+      "finite": [
+        "checked",
+        "在 221 份表上精确积分抽取过程并给有向界。"
+      ]
+    }
+  },
+  "cold-meeting": {
+    "title": "双圆纯度的交换与合流检验",
+    "kind": "条件定理及有限测量",
+    "uses": [
+      "cold-race",
+      "cold-nine"
+    ],
+    "evidence": [
+      "MEETING.md",
+      "race.py",
+      "race-table.json",
+      "meeting.py",
+      "meeting-examples.json"
+    ],
+    "reproduce": [
+      "python3 -B meeting.py meeting-examples.json",
+      "python3 -B race.py"
+    ],
+    "assumes": "同一原热圆、相同投影和裸耦合，真条件链和独立边缘。",
+    "gives": "首步交换率至少 4/5、两步合流概率至少 41/50 即给纯度≥1/2，保留第 85 轮原提取可接九倍。",
+    "skeptic": [
+      "合流是完整端点相等。每次条件步都要收费，不可换成长圆。",
+      "取样工作事件须保存所有实际联合风险。"
+    ],
+    "falsifiers": [
+      "在三维 Z2 的 y=5,n=8 上真纯度过半，两步证书仍未通过。"
+    ],
+    "next_step": "降低实际换接的端点损失或在同一参数上核定更长条件步。",
+    "open": "没有四维生产格的合流下端或换接费用。",
+    "six": {
+      "drop": [
+        "proved",
+        "无需条件链遍历或预估总混合时间。"
+      ],
+      "widen": [
+        "proved",
+        "k 与 j 只要求正整数且 j≥k。"
+      ],
+      "reformulate": [
+        "proved",
+        "纯度补量是中心化二重行向量的总方差。"
+      ],
+      "combine": [
+        "conditional",
+        "交换率和合流成功率按 (M4) 进入同一纯度门槛。"
+      ],
+      "counterexample": [
+        "checked",
+        "两个独立等重组能在阈值上取等。"
+      ],
+      "finite": [
+        "checked",
+        "20 个三维 Z2 有限真热圆和五条数值输入。"
+      ]
+    }
+  },
+  "cold-window": {
+    "title": "同点剪切的低能窗和有限时间表",
+    "kind": "独立核对第 86 轮并作有限增强",
+    "uses": [],
+    "evidence": [
+      "MOMENT.md",
+      "muntz.py",
+      "layer-example.json"
+    ],
+    "reproduce": [
+      "python3 -B muntz.py --layer layer-example.json",
+      "python3 -B muntz.py"
+    ],
+    "assumes": "同一正谱时间曲线，正紧段互异节点，密度非降。19/4 次另用真应力张量壳。",
+    "gives": "平方对数除 32S 给可见阈。非降类各窗的最佳常数是平核乘积分的一维最大值。2Sb≤1 时可用真实剪切的 (2Sb)^(19/4) 加强。",
+    "skeptic": [
+      "点值用了全 Gram 还是末行？",
+      "是否先完成每行的物理匹配？",
+      "密度非降与密度除 E^(15/4) 非降是两件事。"
+    ],
+    "falsifiers": [
+      "给 m>0 的曲线加任意小的无隙密度，有限窗上端仍小，谱底变为零。"
+    ],
+    "next_step": "对同一剪切源的冻结试词由实际 Wilson 误差给出归一平方上端。",
+    "open": "尚无沿原提取无界阶的指数预算。",
+    "six": {
+      "drop": [
+        "proved",
+        "节点不需等距或相互隔开，M4 不需预知 m。"
+      ],
+      "widen": [
+        "proved",
+        "非降密度均有 M4，幂次强化需另核。"
+      ],
+      "reformulate": [
+        "proved",
+        "所有同向时间商不超过阈 b 的三次权参考商，当且仅当可见谱底至少 b。"
+      ],
+      "combine": [
+        "conditional",
+        "接 READER 的两端阈值比较，常数 32 转成每相的 64。"
+      ],
+      "counterexample": [
+        "refuted",
+        "有限个小正平方不能推出严格正谱底。"
+      ],
+      "finite": [
+        "checked",
+        "将阈点分段，指数与逆矩阵用有理区间，给定试词不需逆测量表。"
+      ]
+    }
+  },
+  "cold-kernel": {
+    "title": "任意正紧时间网格的逆 Gram 首项",
+    "kind": "解析推导与有限阶对照",
+    "uses": [
+      "cold-window"
+    ],
+    "evidence": [
+      "KERNEL.md",
+      "muntz.py",
+      "muntz-table.json"
+    ],
+    "reproduce": [
+      "python3 -B muntz.py"
+    ],
+    "assumes": "0<m<∞，阈上非降正密度至多多项式增长，没有阈点原子。",
+    "gives": "exp(4√(2Sm)) D_n 趋于 8πm 乘 Poisson 几何平均再除 C(2l)。",
+    "skeptic": [
+      "实轴两侧覆盖是否各付半份？",
+      "有限指数和远处的增长是否已先用半盘而非全平面处理？",
+      "高能控制和阈点的对数可积性是否分开？"
+    ],
+    "falsifiers": [
+      "密度在阈上为 exp(−1/x) 可使首项为零而指数 32 仍成立。"
+    ],
+    "next_step": "对每个固定候选先验证壳密度与幂上端，再考虑首项。",
+    "open": "没有真实剪切的阈上形状和格点一致误差。",
+    "six": {
+      "drop": [
+        "proved",
+        "容许 Poisson 对数积分为负无穷。"
+      ],
+      "widen": [
+        "proved",
+        "允许逐行更换全部节点。"
+      ],
+      "reformulate": [
+        "proved",
+        "归一 Gram 逆化为半线外负点的加权赋值。"
+      ],
+      "combine": [
+        "proved",
+        "等值目标由 Hardy 外函数和原有半线正交基共同给出。"
+      ],
+      "counterexample": [
+        "refuted",
+        "正阈值不能强迫去指数后的首项也为正。"
+      ],
+      "finite": [
+        "checked",
+        "平密度示例核算到 256 阶，通用极限为独立解析证明。"
+      ]
+    }
+  },
+  "cold-rational": {
+    "title": "候选阈值的有理反射平方",
+    "kind": "无拟合判据与误差工具",
+    "uses": [
+      "cold-kernel"
+    ],
+    "evidence": [
+      "RATIONAL.md",
+      "muntz.py",
+      "muntz-table.json"
+    ],
+    "reproduce": [
+      "python3 -B muntz.py --order 8 --candidate 1",
+      "python3 -B muntz.py"
+    ],
+    "assumes": "同一正谱曲线，非降密度至多多项式增长，极点数按 d 选取，候选 b 固定。",
+    "gives": "等距特例每阶只有 2n−1 个有理读数系数，阈下有确切的有限极限，阈上按 4√(b−m) 逃逸。",
+    "skeptic": [
+      "使用的各时距是否有共同归一？",
+      "b_n 是否从下逼近 b？",
+      "误差是否按合并后系数绝对值收费？"
+    ],
+    "falsifiers": [
+      "无隙 t^−8 在零候选上有极小有限极限。单行小值无法确认正阈。"
+    ],
+    "next_step": "在原场用整个反射平方估计代替逐读数最坏费用，并校验整个误差区间。",
+    "open": "对正候选 b，实际各向同性 Wilson 尚缺无界子列的次指数上界。",
+    "six": {
+      "drop": [
+        "proved",
+        "不用逆观测 Gram，也不需模态间隔。"
+      ],
+      "widen": [
+        "proved",
+        "任意正紧异点列有 Q2，等距列可取全有理。"
+      ],
+      "reformulate": [
+        "proved",
+        "候选通过等价于任一无界子列通过根号指数检验。"
+      ],
+      "combine": [
+        "proved",
+        "将半平面极点残数变成一条冻结时间反射平方。"
+      ],
+      "counterexample": [
+        "refuted",
+        "掺入极小的低能正密度可使晚期反号。"
+      ],
+      "finite": [
+        "checked",
+        "给出每阶精确合并权和逐点误差最坏放大量，默认演示至 128 阶。"
+      ]
+    }
+  },
+  "cold-origin": {
+    "title": "三轴平移的端片轨道合并",
+    "kind": "轨道夹逼与有条件的逐相传递",
+    "uses": [],
+    "evidence": [
+      "ORIGIN.md",
+      "origin.py",
+      "origin-table.json"
+    ],
+    "reproduce": [
+      "python3 -B origin.py"
+    ],
+    "assumes": "同一普通圆和联合提取，保留轨道内整片信息，三个整数分母满足 BALANCE，粗层另付可恢复性。",
+    "gives": "可隐去根基数陪集的相对位置。有效方向的最大亲和度与商上亲和度相差至多 |H|，两臂恢复只扣一次根误差。",
+    "skeptic": [
+      "混合在密度开根之前完成了吗？",
+      "同一低能相是否迫使整张表对全部角度同时付费？",
+      "各后验抽样是否共享了本应隐藏的群元？"
+    ],
+    "falsifiers": [
+      "五阶素数的三次幂周期正转移使原值 4/225、商值 4/9，支持损失 25。"
+    ],
+    "next_step": "在兼容粗时钟选三个分母，保留真实两带，按同一轨道商估计公平后验剩余下端。",
+    "open": "未得生产轨迹上的固定逆多项式下端。",
+    "six": {
+      "drop": [
+        "proved",
+        "无需各个分母互素，也无需预选单一固定分子。"
+      ],
+      "widen": [
+        "proved",
+        "轨道夹逼适用任意有限交换群平移的联合律。"
+      ],
+      "reformulate": [
+        "proved",
+        "有效方向均值等于三个 Ramanujan 权在同一热谱上的联合均值。"
+      ],
+      "combine": [
+        "conditional",
+        "组合整窗、换轴、共同恢复，在对数代价内保留每相 3/C。"
+      ],
+      "counterexample": [
+        "refuted",
+        "一般正转移中不能对任意子群省去系数 |H|。"
+      ],
+      "finite": [
+        "checked",
+        "直接核小分母 Fourier 权和严格正核扰动，未用随机生产数据。"
+      ]
+    }
+  },
+  "cold-edge": {
+    "title": "真剪切的已知节点低窗系数",
+    "kind": "正密度比较及任意实数幂的加权插值",
+    "uses": [
+      "cold-window"
+    ],
+    "evidence": [
+      "EDGE.md",
+      "edge.py",
+      "edge-table.json",
+      "layer-example.json"
+    ],
+    "reproduce": [
+      "python3 -B edge.py --layer layer-example.json",
+      "python3 -B edge.py"
+    ],
+    "assumes": "a≥1，原密度除 E^(a−1) 非降，无原子。参考表逆和 k_a 满足 E1 的窗口条件。",
+    "gives": "该类允许的最佳系数 k_a w_a(b) 只用零截断的单一参考矩阵，剪切可取 a=19/4。",
+    "skeptic": [
+      "是否保留原剪切归一和方向系数和一？",
+      "Kulikov 的 Hardy 及 Bergman 规范是否配对？",
+      "未证 E1 的大窗需另算。"
+    ],
+    "falsifiers": [
+      "纯幂律在零截断单层可取等，单节点小窗逼近免求逆的统一常数。"
+    ],
+    "next_step": "在同一真空的三高度联合包围上支付实际 d(c)，冻结方向读一行并单列误差。",
+    "open": "全阶物理平方的动力学额外衰减。",
+    "six": {
+      "drop": [
+        "proved",
+        "E1 内无需在整条正半轴搜索隐藏截断。"
+      ],
+      "widen": [
+        "proved",
+        "a 允许任意实数且至少一。"
+      ],
+      "reformulate": [
+        "proved",
+        "参考逆和等于半平面中各节点取一的最小插值代价。"
+      ],
+      "combine": [
+        "proved",
+        "Kulikov 收缩把 E2 转成只用 2Σt 的 E3。"
+      ],
+      "counterexample": [
+        "refuted",
+        "单看 1/A 缩窗下的幂律消失不能推出有隙。"
+      ],
+      "finite": [
+        "checked",
+        "用第四根有向取整及对称矩阵相对余量包住 19/4 次幂的真实系数。"
+      ]
+    }
+  },
+  "cold-hankel": {
+    "title": "零阈幂律的全部首项和移动校准",
+    "kind": "解析推导与小阶有理回代",
+    "uses": [
+      "cold-edge",
+      "cold-kernel"
+    ],
+    "evidence": [
+      "HANKEL.md",
+      "hankel.py",
+      "hankel-table.json"
+    ],
+    "reproduce": [
+      "python3 -B hankel.py",
+      "python3 -B edge.py"
+    ],
+    "assumes": "密度正、非降，零点正则变化指数 a−1≥0，远端至多多项式增长。",
+    "gives": "原时间表缩放到 1/A，点值范数的极限由 Hankel 核给出。固定零阈时 A C(2l)D_n/ρ(1/A) 趋 Γ(a)Γ(a+1)。",
+    "skeptic": [
+      "τ 固定还是无界？",
+      "有无附加零原子？",
+      "支撑闭包是否对加权范数仍成立？"
+    ],
+    "falsifiers": [
+      "在零能附近取 exp(−1/E) 可使幂律读法失效，原根指数仍为零。"
+    ],
+    "next_step": "按观测精度分别用幂律、移动阈和极轻无隙尾校准，勿将固定阈和 1/A 量级移动阈混用。",
+    "open": "未由正则变化推出原曲线形状或正隙。",
+    "six": {
+      "drop": [
+        "proved",
+        "无需节点分离或等差结构。"
+      ],
+      "widen": [
+        "proved",
+        "容许任意慢变因子和有界收敛的尺度化偏移。"
+      ],
+      "reformulate": [
+        "proved",
+        "极限 Hankel 赋值转化为有界区间上的带权积分。"
+      ],
+      "combine": [
+        "proved",
+        "接 E1，a=19/4 时 v≤6 的 v/A 窗足够晚只付零层。"
+      ],
+      "counterexample": [
+        "refuted",
+        "无阈原子和密度非降不保证正则变化。"
+      ],
+      "finite": [
+        "checked",
+        "80 项原矩有理检查，分开非整数幂及极限级数。"
+      ]
+    }
+  },
+  "cold-shell": {
+    "title": "真剪切全部壳的六次幂低窗",
+    "kind": "正壳积分、参考矩阵和有理区间",
+    "uses": [
+      "cold-edge",
+      "cold-hankel"
+    ],
+    "evidence": [
+      "SHELL.md",
+      "shell.py",
+      "shell-table.json"
+    ],
+    "reproduce": [
+      "python3 -B shell.py --layer layer-example.json",
+      "python3 -B shell.py"
+    ],
+    "assumes": "同一点 J11−J22，完整张量壳、中心化且无额外零原子。d(c) 归一必须与窗口相同。",
+    "gives": "A=2Σt，Ab≤1 时，窗口权重至多 d(c)(Ab)^6/221。任意窗宽另有显式 K(201b/200) 系数。",
+    "skeptic": [
+      "自旋二角平均中是否仍保留 11v/2+19v²/4？",
+      "标量壳先分层了吗？",
+      "参考表与真实波是否混用？"
+    ],
+    "falsifiers": [
+      "单独自旋二壳会使密度除能量五次幂下降。缩窗最坏的比值大于 3.24707375。"
+    ],
+    "next_step": "对原时间表最弱允许方向保留同一真空分母，估整行带联合误差的上端。",
+    "open": "真实固定正宽窗无谱仍缺。",
+    "six": {
+      "drop": [
+        "proved",
+        "小窗版不需要 Kulikov 收缩和已知节点矩阵的逆。"
+      ],
+      "widen": [
+        "proved",
+        "任意正的允许自旋二、标量及光锥壳混合都可用。"
+      ],
+      "reformulate": [
+        "proved",
+        "缩窗最坏比值化为一个角参数的实函数最大值。"
+      ],
+      "combine": [
+        "proved",
+        "结合 H3 给大阶 1/A 窗的明示系数。"
+      ],
+      "counterexample": [
+        "refuted",
+        "不能把全部壳按五次幂非降权处理。"
+      ],
+      "finite": [
+        "checked",
+        "有理 Bernstein 及矩阵区间检验 24 个表和固定例。"
+      ]
+    }
+  }
+}

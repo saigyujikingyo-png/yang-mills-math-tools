@@ -1,0 +1,58 @@
+[
+  {
+    "rule": "growth",
+    "rank": 2,
+    "fair_loss_upper": "1/20000",
+    "joint_upper": [
+      [
+        "1/2",
+        0
+      ],
+      [
+        0,
+        "1/2"
+      ]
+    ],
+    "h": 4,
+    "cutoff": 2
+  },
+  {
+    "rule": "blocks",
+    "change_lower": "999999/1000000",
+    "E_upper": "1/50000"
+  },
+  {
+    "rule": "aspect",
+    "weights": [
+      "1/2",
+      "1/2"
+    ],
+    "loss_upper": [
+      "1/200",
+      "1/200"
+    ],
+    "aspect_lower": 9
+  },
+  {
+    "rule": "aspect",
+    "weights": [
+      "1/2",
+      "1/2"
+    ],
+    "loss_upper": [
+      "1/200",
+      "1/200"
+    ],
+    "aspect_lower": 9,
+    "between_change_lower": [
+      [
+        0,
+        "1/200"
+      ],
+      [
+        "1/200",
+        0
+      ]
+    ]
+  }
+]

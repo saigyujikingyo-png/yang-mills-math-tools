@@ -1,0 +1,254 @@
+{
+  "block-purity": {
+    "title": "由条件块距离加出全周期纯度误差",
+    "reference": "scalar/opposite_slice_purity.md",
+    "next_step": "把整片真实条件亲和亏损累加为短圆纯度下端。先用小表逐前缀对账，再换原片。",
+    "skeptic": [
+      "远片和每个前缀均来自同一圆。单块边缘独立不推出整张片独立。"
+    ],
+    "falsifiers": [
+      "公平 X 决定两位 Y 的奇偶，出错率 1/50。单个 Y 都与 X 独立，整片平方根表四次迹只有 337/625，联合对乘积的 H²=1/5。"
+    ],
+    "reproduce": [
+      "python3 -B research/posterior-purity-2026-12-12/legacy.py block-purity"
+    ]
+  },
+  "bridge": {
+    "title": "四张真实切片的最坏钉端最大相关",
+    "reference": "scalar/bridge_recursion.md",
+    "next_step": "把固定物理厚度的统一四片相关上端延至倍距。先检 c<1/2 是否有严格余量。",
+    "skeptic": [
+      "要求对全部端点及中间函数成立，局部相关没有控制遗漏的片变量。"
+    ],
+    "falsifiers": [
+      "两倍距离公式 c²/(1−2c²) 把 1/3 变成 1/7，临界 1/2 却原地不动。"
+    ],
+    "reproduce": [
+      "python3 -B research/posterior-purity-2026-12-12/legacy.py bridge"
+    ]
+  },
+  "finite-spectra": {
+    "title": "有限谱的精确有理纯度与长圆证书",
+    "reference": "scalar/opposite_slice_purity.md",
+    "next_step": "用同一有限谱比较相邻圆长，再付截断尾。",
+    "skeptic": [
+      "先把真空权定为一，整数延长要给每个权一起乘方。"
+    ],
+    "falsifiers": [
+      "权为 1、1/2、1/4 时，纯度从 3/7 到 13/21。分别归一后混用会破坏三热迹插值检查。"
+    ],
+    "reproduce": [
+      "python3 -B research/posterior-purity-2026-12-12/legacy.py finite-spectra"
+    ]
+  },
+  "flux": {
+    "title": "用中性电通量扇区覆盖局域场",
+    "reference": "scalar/local_flux_purity.md",
+    "next_step": "把八个中心标签上的均值偏差换成同一标签两份条件复本的方差。",
+    "skeptic": [
+      "局域词保持电通量，必须在同一几何中核对。中心平凡群无此八重表。"
+    ],
+    "falsifiers": [
+      "零和向量 (7,−1,…,−1) 的首项平方占比恰 7/8。只靠零和条件不能缩小。"
+    ],
+    "reproduce": [
+      "python3 -B research/posterior-purity-2026-12-12/legacy.py flux"
+    ]
+  },
+  "limit-counterexample": {
+    "title": "有限真空隙与钉端收缩仍可丢失到极限",
+    "reference": "scalar/bridge_phase_transfer.md",
+    "next_step": "从有限隙转到指定相时先查相同热权是否压住大量激发对。",
+    "skeptic": [
+      "真空到第一激发的差与两个激发之间的差分开计。"
+    ],
+    "falsifiers": [
+      "第 m 个模型含真空及 k=1,…,m 各 2^(m−k) 对激发，权 1/2、k/[2(k+1)]，在时长 m 的热迹小于 3。逐对交换的有界算子在 log(1+1/k) 处有至少 2^(−k)/3 的热起始权。真空隙 log2 不阻止热极限有任意小正能差。"
+    ],
+    "reproduce": [
+      "python3 -B research/posterior-purity-2026-12-12/legacy.py limit-counterexample"
+    ]
+  },
+  "mesoscopic": {
+    "title": "尺度反检验，过短的时间圆容纳很多激发",
+    "reference": "scalar/mesoscopic_thermal_count.md",
+    "next_step": "用短时热态数筛掉过小的起始盒，再检查 SCALE 的必要尺度。",
+    "skeptic": [
+      "把格步 n 先换回物理长 an。固定原点到连续极限的正物理时长未由微观窗覆盖。"
+    ],
+    "falsifiers": [
+      "真空加 n 个一步权 1−1/n 的激发，n 步后每个权仍至少 1/4，故纯度至多 4/(n+4)。程序验 n=2,…,50，普遍性由 n log(1−1/n) 单调递增可得。"
+    ],
+    "reproduce": [
+      "python3 -B research/posterior-purity-2026-12-12/legacy.py mesoscopic"
+    ]
+  },
+  "neutral-wall": {
+    "title": "零中心通量下的两条红外检验",
+    "reference": "scalar/neutral_wall_transfer.md",
+    "next_step": "在同一中心投影里对完整墙轨道作比较，再付重建误差。",
+    "skeptic": [
+      "中心投影必须在两臂和热分母中同时实施。截断后局部独立性需重证。"
+    ],
+    "falsifiers": [
+      "八个扇区各有一个等权态。中性纯度为一，完整纯度仅 1/8。"
+    ],
+    "reproduce": [
+      "python3 -B research/posterior-purity-2026-12-12/legacy.py neutral-wall"
+    ]
+  },
+  "open-block": {
+    "title": "从共边方格检验边界影响",
+    "reference": "scalar/two_loop_pinned.md",
+    "next_step": "用两格开放面测试共享边的符号，再补全外部变量的代价。",
+    "skeptic": [
+      "固定外部后的相关不决定外部混合后的值。"
+    ],
+    "falsifiers": [
+      "给定公平隐藏符号 H，两符号条件独立且条件均值同为 4H/5。条件相关零，无条件相关 16/25。"
+    ],
+    "reproduce": [
+      "python3 -B research/posterior-purity-2026-12-12/legacy.py open-block"
+    ]
+  },
+  "opposite-slice-entropy": {
+    "title": "普通短圆的相对切片信息与热纯度",
+    "reference": "scalar/mixed_paired_fixed_anchor_entropy.md",
+    "next_step": "把对径联合律与边缘积的双向 KL 转成普通热纯度下端。",
+    "skeptic": [
+      "两方向相加不除二。只看投影量产生下端，要证纯度则需完整损失上端。"
+    ],
+    "falsifiers": [
+      "取平方根表正比于 [[3,1],[1,3]]。μ=(2/5) log9≥4/5，大于 2(1−u)=16/25。仅按半价支付会使此例的线性下端失真。"
+    ],
+    "reproduce": [
+      "python3 -B research/posterior-purity-2026-12-12/legacy.py opposite-slice-entropy"
+    ]
+  },
+  "phase-test": {
+    "title": "指定纯相的质量壳、移位热动量和真空时间矩判据",
+    "reference": "scalar/physical_phase_pressure.md",
+    "next_step": "把固定相、固定时步的正谱平方用于筛选候选上端。",
+    "skeptic": [
+      "同一稠密聚合和无界阶不可删。低阶上界只会暂时保留候选。"
+    ],
+    "falsifiers": [
+      "a=3/4，取 x=1/2、9/10 两点。以检查器里的有理权混合，前十二个 Chebyshev 平方均小于一，第十三个超过一。"
+    ],
+    "reproduce": [
+      "python3 -B research/posterior-purity-2026-12-12/legacy.py phase-test"
+    ]
+  },
+  "reflected-seam-purity": {
+    "title": "相隔半周的两处副本交换与普通热纯度",
+    "reference": "scalar/mixed_paired_reflected_path.md",
+    "next_step": "将两道缝的得分协方差在完整参数方形积分，按四角交比读回 −2 log u。",
+    "skeptic": [
+      "要用连通部分，共同配分常数相消。只读一个端点无积分等式。"
+    ],
+    "falsifiers": [
+      "取两条同长圆的四角权为 400、272、272、400。交比 625/289=1/u²，漏一条缝会错一个二倍。"
+    ],
+    "reproduce": [
+      "python3 -B research/posterior-purity-2026-12-12/legacy.py reflected-seam-purity"
+    ]
+  },
+  "sampling": {
+    "title": "Wilson 格的端点探针、条件均方与双臂留存",
+    "reference": "scalar/iterated_measurement.md",
+    "next_step": "用独立条件分支乘积估计预测平方，先冻结系数，再测全交叉。",
+    "skeptic": [
+      "两臂可共用外部，不能偷用同一内部噪声。检验单元按独立外链计算。"
+    ],
+    "falsifiers": [
+      "公平符号真均值为零。自乘均值一，独立交乘均值零。"
+    ],
+    "reproduce": [
+      "python3 -B research/posterior-purity-2026-12-12/legacy.py sampling"
+    ]
+  },
+  "short-circle": {
+    "title": "短时间圆的纯度误差推出物理质量阈值",
+    "reference": "scalar/opposite_slice_purity.md",
+    "next_step": "按每块或每块对的个数支付所有误差，再送入同转移短圆判据。",
+    "skeptic": [
+      "逐块和逐块对的体积次数不同。物理时间及先后限序保持不变。"
+    ],
+    "falsifiers": [
+      "单位预算 L⁻⁴，在 L³ 块时总费 L⁻¹，在 L⁶ 块对时总费 L²。L=40 给 1/40 与 1600。"
+    ],
+    "reproduce": [
+      "python3 -B research/posterior-purity-2026-12-12/legacy.py short-circle"
+    ]
+  },
+  "spatial-prefix-purity": {
+    "title": "完整空间切片的顺序亲和损失与条件均力",
+    "reference": "scalar/mixed_paired_spatial_affinity.md",
+    "next_step": "以真实老前缀顺序累加 Hellinger 损失，驱动整片纯度或新 PREFIX 的条件估计。",
+    "skeptic": [
+      "当前弦的条件量要先对未读场积分。完整旧层和同一道墙的单个符号不等价。"
+    ],
+    "falsifiers": [
+      "沿用 block-purity 的奇偶表。不同 X 下的整片亲和度 7/25，普通平均前缀损失 9/25，(1−9/25)²=256/625≤337/625。"
+    ],
+    "reproduce": [
+      "python3 -B research/posterior-purity-2026-12-12/legacy.py spatial-prefix-purity"
+    ]
+  },
+  "spin-cutoff": {
+    "title": "把有限电表示的纯度证书传回原转移",
+    "reference": "scalar/physical_spin_cutoff.md",
+    "next_step": "把真迹遗漏 e 和截断纯度亏损 d 合并为原亏损上端 d+2e。",
+    "skeptic": [
+      "只给有限秩或截断谱隙还缺 e。热圆和真空范数的归一要分别处理。"
+    ],
+    "falsifiers": [
+      "保留权一，删权 1/4 时，e=1/5。保留纯度一，原纯度 17/25。"
+    ],
+    "reproduce": [
+      "python3 -B research/posterior-purity-2026-12-12/legacy.py spin-cutoff"
+    ]
+  },
+  "swap-boundary": {
+    "title": "局部复制交换中的紫外边界代价",
+    "reference": "scalar/gauge_swap_boundary.md",
+    "next_step": "先分离局部交换的边界费用，再检查整片配分比。",
+    "skeptic": [
+      "冻结贴身邻层会为每根边追加损失。全谱结论需保留未读场积分。"
+    ],
+    "falsifiers": [
+      "在纯度一的秩一系统上附加相反偏的辅助独立位，概率 9/10 和 1/10。十二位亲和度 (3/5)^12<1/400，遗忘这些位后仍为一。"
+    ],
+    "reproduce": [
+      "python3 -B research/posterior-purity-2026-12-12/legacy.py swap-boundary"
+    ]
+  },
+  "thermal-limit": {
+    "title": "用同一周期的分离四词传递有限体积真空隙",
+    "reference": "scalar/thermal_purity_transfer.md",
+    "next_step": "在同一热圆同时计入前后跃迁，逐组固定分离词再过连续和体积极限。",
+    "skeptic": [
+      "真空窗权上端还需支付真空概率和共同时间分母。热圆几何可强迫错误符号。"
+    ],
+    "falsifiers": [
+      "N=6，n=1，q=1/2，跃迁权 x=3/4。真空核为 1/16，配对后未归一的前向组合为 −39/2048。"
+    ],
+    "reproduce": [
+      "python3 -B research/posterior-purity-2026-12-12/legacy.py thermal-limit"
+    ]
+  },
+  "wall": {
+    "title": "从完整 Wilson 块移到薄带内的墙轨道",
+    "reference": "scalar/block_uv_disclosure.md",
+    "next_step": "换入保护带时保留真实旧前缀，再把条件信息误差逐层相加。",
+    "skeptic": [
+      "绝对全变差只保障普通事件，不自动控制罕见前缀上的相对读数。"
+    ],
+    "falsifiers": [
+      "同一奇偶表，单独末位猜 X 只有 1/2，保留第一位后可达 49/50。把老前缀丢掉会漏掉新带。"
+    ],
+    "reproduce": [
+      "python3 -B research/posterior-purity-2026-12-12/legacy.py wall"
+    ]
+  }
+}
