@@ -1,0 +1,45 @@
+{
+  "title": "固定十盒的原 Wilson 冷端压力递推、圆盘导数与共同正隙判据",
+  "kind": "四轴通常配分、原总面作用、有序根和低温形状平均",
+  "assumes": "原十月紧单群、原 Wilson 表示和原历史同一提取的相容第二层普通实表与逐相回传。定长四空间方案用第 85 轮 P3 和第 91 轮 COST (18)。裸位移总面读取另用真实尺度律，热端锚另用定形主项。圆盘路线用全体有序根的复化。",
+  "gives": "固定边数 n、7n、49n 的四空间三时长差合并为十只普通盒的非负量 A。b≤27F/200+2A/5。对每一固定正幂，A 的长度一窗口积分与 b 的同幂上端等价。liminf ∫A/log X<log 7 给指定支撑相共同正隙。一列原裸总面一阶矩负部为 o(R exp(2R/c_G)) 就给全尾 b=o(u²)。另有裸位移有符号一阶矩判据、热能到压力的局部一次递推。任意尖峰的压力和热能积分门槛分别为 .27029、.02029，稀疏门槛 .78341、.53341。",
+  "next_step": "在固定原表示的负裸位移上证明 RAW (G1) 的一列深谷与有符号一阶矩上端，或直接检验 BOXES (X3)。区分仅降正幂和取得共同正隙。",
+  "skeptic": [
+    "核对 BOXES (X15) 中归一热迹的真空扣项、(X7) 逐轴外推符号及最近时段 2/25 的例外。",
+    "核对 DISK 的多重有序根和 MIXED 的混合偏导、共用正谱质量及全能段余项。",
+    "热端形状公式只给锚点。各格先固定物理长度与裸位移区间，不能直接给出冷端读数。"
+  ],
+  "falsifiers": [
+    "加性平方倒数压强满足 P3 和迹导数比较，外推有符号差为零却有 b=3A0u²。它缺离散热谱，不能反驳真实 Wilson 判据。",
+    "若无共同正隙，十盒非负积分的下极限系数至少为 log 7。若有一列该读数趋零，总面期望差的有符号一阶矩上极限系数至少为 c_G log 7。"
+  ],
+  "open": "未验证原 Wilson 冷端输入，未无条件降低 b=O(u²) 的通用幂，未证共同质量间隙，未作 Lean 形式化。",
+  "refs": [
+    "wilson"
+  ],
+  "notes": [
+    "math_tools/handoffs/2026-12-13/physical-cold93/AREA.md",
+    "math_tools/handoffs/2026-12-13/physical-cold93/BARE.md",
+    "math_tools/handoffs/2026-12-13/physical-cold93/BOXES.md",
+    "math_tools/handoffs/2026-12-13/physical-cold93/DISK.md",
+    "math_tools/handoffs/2026-12-13/physical-cold93/LIMITS.md",
+    "math_tools/handoffs/2026-12-13/physical-cold93/LINEAR.md",
+    "math_tools/handoffs/2026-12-13/physical-cold93/MIXED.md",
+    "math_tools/handoffs/2026-12-13/physical-cold93/POWER.md",
+    "math_tools/handoffs/2026-12-13/physical-cold93/RAW.md",
+    "math_tools/handoffs/2026-12-13/physical-cold93/README.md",
+    "math_tools/handoffs/2026-12-13/physical-cold93/TESTS.md",
+    "math_tools/handoffs/2026-12-13/physical-cold93/VARIANCE.md"
+  ],
+  "code": [
+    "math_tools/handoffs/2026-12-13/physical-cold93/bernstein.py",
+    "math_tools/handoffs/2026-12-13/physical-cold93/boxes.py",
+    "math_tools/handoffs/2026-12-13/physical-cold93/check.py",
+    "math_tools/handoffs/2026-12-13/physical-cold93/power.py",
+    "math_tools/handoffs/2026-12-13/physical-cold93/rows.py"
+  ],
+  "data": [
+    "math_tools/handoffs/2026-12-13/physical-cold93/weights.json",
+    "math_tools/handoffs/2026-12-13/physical-cold93/CHECKS.txt"
+  ]
+}
