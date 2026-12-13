@@ -1,0 +1,26 @@
+SU2 exact corners=40 opposite_pairs=20 nonzero_entries=208
+4-torus cells=256 faces=1536 edges=1024 adjacency=2+6+12 parallel_half_budget=1 raw_row=3
+local paths J=75 stabilized=2 modified=6 max_slope_units=14 bad_shortcut_violations=9608
+chessboard cuts=6368 simultaneous_face_tail_denominator=16
+dyadic seams p<=256 exact_rounded_branches=278 remaining_units=0
+Schatten even_cases=240 odd_p3_exact_excess=80811241347/68719476736
+ROW exact Tplus=5432024/3145731 Tminus=13209261767/6442457088 signed_frequency_moment=93717139/50331696
+HEAT ODE_72_division=excluded c(1)<=14 Rayleigh_integral_max_residual=2.40e-11
+wavefront numerical H10/H7 z=1,3,8,16 0.872251,0.574488,0.508666,0.502127
+ordered products exact ranks=16,121,576,1941,4944 odd_Jensen=1/8000<4657463/3375000000 hidden_rate_gap=9/256
+Gaussian OU exact level multiplicities 0..8=1,1,1,9,9,37,73,129,353
+filters exact even_moments=498 largest_order=480 averaged_sets=40 coefficient_l1<5 remainder_ratio=1/2047
+4D colors exact tables=96 projection_conflicts=334 isolated_direction_tests=2280
+close pairs exact clusters=980 near=128 far=448 near_collisions=222 recolored=38 isolation_tests=2688
+common shift exact real_edge_tests=16385 vertical_clearance>128B
+endpoint numerical contact=0.0800139914 spectral=0.1649841537 balanced=0.1806002443 one_step=0.1833365415 midpoint=0.1864751342 J=0.1931112642
+cut modes exact redraws=4368 Walsh_supports=65536 cross_all_at_degree2=8 trace=22981355178976/152587890625
+flip exact layouts=41 Tphi<=Tdiff<Tfar Tfar=0.0332325290 max_equal_ratio=1.00211238 X5,Y1,Y3,Z1=ok
+bridge exact mean_matched_pairs=81 nonnegative_bias=ok
+bridge exact short_vs_far_layouts=36 conditional_ratio_limit=2
+midpoint exact posterior_losses=21 entropy_drop_numerical=ok
+half bridges exact endpoint_pairs=81 V1,V2=ok
+score numerical flip_limit=1.00000032 score=0.01864486 short_Tsum=0.02926305 Hellinger_sum=0.02982961 Gdrop=0.06008435
+local prediction exact time_steps=54 signed_gate_difference=ok
+local timing exact two_state_cases=18 affinity_numerical=ok
+all checks passed

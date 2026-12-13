@@ -1,0 +1,55 @@
+{
+  "title": "原 Wilson 扩散单个四维动量的多项式检验与零端指数重数",
+  "kind": "逐相低窗必要条件、相对曲率、真实时间桥、有限尺寸检验",
+  "assumes": "同一十月 Wilson 历史和原提取，先固定 R 细化再扩盒。用第 62 轮原有界正窗、第 84 轮普通热迹、第 88 轮斜切、第 93 轮四维行和、第 94 轮单位速度及 POWER (20)、(24)。把非零动量的全部零端送回相对曲率时另需连通性或保留严格零根。",
+  "gives": "若任一支撑相在 (0,λ/√m) 有正谱，固定偶数 m≥4，(D120) 迫使每个 |k|∞≤εR 的单一完整字符上至少有 cR^(4m−4) 个 [0,λ²] 方向。(D121)、(D132) 只验一份非零字符的任意多项式上端，或有界读数可见的投影逼近维数上端。任意固定正整数 p 下，若任一支撑相在 (0,λ/√p) 有正谱，(D112) 迫使剔除零端的原扩散正谱有 cR^(4p) 个方向，或任一预定非零四维字符的任意小固定上端下有 exp(cR) 个方向，同一格先取两计数最大值。第二支有幅度一致有界及 Gram 下端，可按 (D103) 检验相对曲率。另得固定盒有限片桥可见冻结端排除、尖锐四片和多段条件、原梯度平移损失 3/4、抛物带阈值 3/2 和四维盒阈值小于 4.72076。真实三原步在 tanh β≤7/120 已验证四片条件。",
+  "next_step": "先在 k=(1,0,0,0) 一份动量检验 (D103) 的相对曲率根数是否为多项式。若该动量本身也有过多零端，在固定正物理尺度检验 (D34) 的有界输入正中间谱并另验 (D94) 的可见性。另一入口是 (D60) 的四片一次条件预测及 (D65) 的截断误差。",
+  "skeptic": [
+    "核对 (D123) 平移自相关的四轴分别计数、(D125) 近表费用小于 1/R^4、(D126) 不按大热时间缩小物理平均、(D131) 用 P>4m 的逐轴匹配以及 (D133) 的四次矩。单一字符是全细格字符。",
+    "核对 (D117) 可让第二次配置热时间依固定盒任意增大，只有奇次乘积保留整体变号。(D118) 对任意幂成立，但两次热时间都固定。",
+    "核对 (D96) 的全场慢乘子与局部支架分部，(D107) 以同一传播时长和四维平移平均只支付一次正谱余量。",
+    "核对 (D110) 的各插入独立复位移、偶 Schatten 指数和未整除带宽。固定盒完成指数多个字符函数逼近后才能扩盒。",
+    "第一支的下切口不能由单边极小极大送往相对曲率。非连通群在第二支仍可能有严格零根。固定盒热迹控制普通转移，不直接控制原扩散。",
+    "四片 (D58) 没有提供 1/2 门槛。四维盒 (D34) 不排除零原子，需要 (D35)、(D94) 或 (D104) 的零端输入。"
+  ],
+  "falsifiers": [
+    "若无共同正隙，则任意一份预定 |k_R|∞=o(R) 的四维字符内，每个固定原扩散低窗的含零计数必须快于任意多项式。",
+    "若正中间谱满足 (D104) 第一项而仍有低物理窗，则任何单个预选非零四维字符在任意固定小上端下都不能只有 exp(o(R)) 个慢方向。",
+    "三值退化空间 Wilson 例有真实正隙，但两内片相关为 1430/2829，大于 1/2。固定粗网的半正定八点环可有重抽不动而时间平移改变的绕圈读数。",
+    "有质量的实 Gaussian 链使四片指数及 (D19) 的偏置权在首根处取等。"
+  ],
+  "open": "尚未在十月生产参数上验证 (D121)、(D113)、(D34) 或 (D9) 的充分小量，未证明共同正隙。小 β 全体积例不覆盖生产尾。复算只含离线算术和有限模型。未作 Lean 形式化。",
+  "refs": [
+    "wilson"
+  ],
+  "notes": [
+    "math_tools/handoffs/2026-12-13/physical-dir94/README.md",
+    "math_tools/handoffs/2026-12-13/physical-dir94/FIBER.md",
+    "math_tools/handoffs/2026-12-13/physical-dir94/PRODUCT.md",
+    "math_tools/handoffs/2026-12-13/physical-dir94/RANK.md",
+    "math_tools/handoffs/2026-12-13/physical-dir94/ORBIT.md",
+    "math_tools/handoffs/2026-12-13/physical-dir94/ONE.md",
+    "math_tools/handoffs/2026-12-13/physical-dir94/MOMENT.md",
+    "math_tools/handoffs/2026-12-13/physical-dir94/LIFT.md",
+    "math_tools/handoffs/2026-12-13/physical-dir94/BAND.md",
+    "math_tools/handoffs/2026-12-13/physical-dir94/LOCALIZE.md",
+    "math_tools/handoffs/2026-12-13/physical-dir94/DIFFUSION.md",
+    "math_tools/handoffs/2026-12-13/physical-dir94/WEIGHTS.md",
+    "math_tools/handoffs/2026-12-13/physical-dir94/SPATIAL.md",
+    "math_tools/handoffs/2026-12-13/physical-dir94/STATIC.md",
+    "math_tools/handoffs/2026-12-13/physical-dir94/HEAT.md",
+    "math_tools/handoffs/2026-12-13/physical-dir94/FOUR.md",
+    "math_tools/handoffs/2026-12-13/physical-dir94/CHAIN.md",
+    "math_tools/handoffs/2026-12-13/physical-dir94/EVEN.md",
+    "math_tools/handoffs/2026-12-13/physical-dir94/AVERAGE.md",
+    "math_tools/handoffs/2026-12-13/physical-dir94/FINITE.md",
+    "math_tools/handoffs/2026-12-13/physical-dir94/HOT.md",
+    "math_tools/handoffs/2026-12-13/physical-dir94/EXAMPLES.md"
+  ],
+  "code": [
+    "math_tools/handoffs/2026-12-13/physical-dir94/check.py"
+  ],
+  "data": [
+    "math_tools/handoffs/2026-12-13/physical-dir94/CHECKS.txt"
+  ]
+}

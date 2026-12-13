@@ -1,0 +1,51 @@
+{
+  "title": "同一十盒的紧支正定律、有限正转移和单连通冷端约化",
+  "kind": "原 Wilson 非交换删面、逐面小的正定单面权、Gauss 谱与形状上端",
+  "assumes": "有限格结论按各页固定原表示。矩形替代沿十月原历史，采用第 83–84 轮局部估计和矩形熵界、第 89 轮逐场推前、收缩及粗带恢复、第 90 轮固定裸位移控制的纸面前提。十盒冷端门槛另用第 93 轮 BOXES 的共同实表和逐相回传。固定裸位移的总面读取另用 R1。",
+  "gives": "同格矩形上硬壁及正定紧支面权的配分比对数按物理体积归一后，跨形状差趋零。每面 q≤4M/√b，裸导数仍读原总面，可精确保留 Θ(M²) 阶单位导数，M=exp((log log b)²)。另有正定有限多项式，单边秩及正求积节点 b^(D/2+o(1))。单连通覆盖群仅用近单位正定单面权即有同一无穷轴压力及十盒判据。独立有限格证明原 Wilson 所有型在高裸强度后同时单调，给任意删面及任意降强度的指数矩上端、一层正谱和隔层联合边缘上端。",
+  "next_step": "在 MOMENTS 的真实小面律上控制十盒原总面差的有符号一阶矩，或在 COVER 的单连通表直接检验 X3。须另付跨物理尺度的形状变化，逐边 Ward 上端不足以相加。",
+  "skeptic": [
+    "按原启动逐一核对 JET 第 3 节的正则空槽、触旗小面和所有带符号方向的完整超阈代价。",
+    "检查 HARD 第 4–5 节的负根符号及偶步恢复、MOMENTS 的高阶 Hermite 系数和 COVER 的有限中心计数。",
+    "MARGINAL 只用第 1–4 节。第 5 节的镜像图案存在相邻时间步，硬壁改用 FOREST 的独立证明。有限求积的裸导数需微分多项式权。"
+  ],
+  "falsifiers": [
+    "CURVE 给全体 q≤t/2 仍有至少 cVt² 个水平 Hessian 根 ≤−ct 的场。没有由此得到热概率下端。",
+    "PROFILE 在变化的有限分支和表示上固定斜率与颜色内积，在任意指定有限组位移点预设总面导数符号。CONNECTED 另给连通群任意高的有限强度换号。均未推翻固定原表示的渐近定号。",
+    "原 Wilson 所有面都小的事件概率可低至 exp(−d_N^(4−o(1)))。矩形结论只传物理体积密度差，不能改称每只裸盒对数误差趋零。"
+  ],
+  "open": "未验证真实冷端 X3 或 G1，未无条件降低 b(x)=O(u²)，未证明共同质量间隙，未作 Lean 形式化。",
+  "refs": [
+    "wilson"
+  ],
+  "notes": [
+    "math_tools/handoffs/2026-12-13/physical-infra94/BARRIER.md",
+    "math_tools/handoffs/2026-12-13/physical-infra94/CHAIN.md",
+    "math_tools/handoffs/2026-12-13/physical-infra94/COMPACT.md",
+    "math_tools/handoffs/2026-12-13/physical-infra94/CONNECTED.md",
+    "math_tools/handoffs/2026-12-13/physical-infra94/COVER.md",
+    "math_tools/handoffs/2026-12-13/physical-infra94/CURVE.md",
+    "math_tools/handoffs/2026-12-13/physical-infra94/CUT.md",
+    "math_tools/handoffs/2026-12-13/physical-infra94/DELETION.md",
+    "math_tools/handoffs/2026-12-13/physical-infra94/FILL.md",
+    "math_tools/handoffs/2026-12-13/physical-infra94/FINITE.md",
+    "math_tools/handoffs/2026-12-13/physical-infra94/FLAGS.md",
+    "math_tools/handoffs/2026-12-13/physical-infra94/FOREST.md",
+    "math_tools/handoffs/2026-12-13/physical-infra94/FOURIER.md",
+    "math_tools/handoffs/2026-12-13/physical-infra94/HARD.md",
+    "math_tools/handoffs/2026-12-13/physical-infra94/JET.md",
+    "math_tools/handoffs/2026-12-13/physical-infra94/LIFT.md",
+    "math_tools/handoffs/2026-12-13/physical-infra94/LOCAL.md",
+    "math_tools/handoffs/2026-12-13/physical-infra94/MARGINAL.md",
+    "math_tools/handoffs/2026-12-13/physical-infra94/MOMENTS.md",
+    "math_tools/handoffs/2026-12-13/physical-infra94/PROFILE.md",
+    "math_tools/handoffs/2026-12-13/physical-infra94/README.md",
+    "math_tools/handoffs/2026-12-13/physical-infra94/WARD.md"
+  ],
+  "code": [
+    "math_tools/handoffs/2026-12-13/physical-infra94/check.py"
+  ],
+  "data": [
+    "math_tools/handoffs/2026-12-13/physical-infra94/CHECKS.txt"
+  ]
+}
