@@ -1,0 +1,42 @@
+{
+  "title": "三次动量窗的逐式核查、嵌套模数、余弦界与复极点间隔",
+  "kind": "第 92 轮独立审计、条件定理、删前提反向例与有理复算",
+  "assumes": "同一原提取的相容第二层实形状表，普通和斜向正谱、真实联合整数标记、实支角度界、共同面积减法、普通与有理缝换轴，以及第 89 轮线性初值到指定支撑相的传递。K 为完整 Gauss 热迹，能量减去真空，重数按正整数计，m=T/s。",
+  "gives": "核查第 92 轮立方盒三次动量窗。嵌套模数给 K exp(sE) 至少为常数乘 m³/(log m)^12，适用于所有非零动量。以最短边定义 m 时，长短比 R≤m^κ 的长方盒仅多付 R^6，固定 0<κ<1/5，且固定幂上端下左侧可仅计非零动量。稍晚时长的非零动量平方和对数幂从 63 降至 12。复边长余弦界与单向积分给 ρ=1.373138 的原相充分条件。独立复核同轮双向热时间的更强条件 ρ<3π/B(1/2,1/4)，给出另一套有理包围。热时间转动后单个复谱极点与外边界内部紧角段有统一间隔。",
+  "next_step": "进一步研究整列预解式在极点间隔内的指数控制，以及实际 Wilson 运行的单次普通迹上端。从项目根运行 python3 -I -B math_tools/handoffs/2026-12-13/physical-audit92/check.py。",
+  "skeptic": [
+    "BOX (8) 只需实线段，MOMENTS (P8) 须与其引用的归一化一致。",
+    "合数同盒模的不可逆频率要另估，模窄坐标仍可能来自外部真整数点。",
+    "热时长平移用于非零动量的权，不能在取正谱和换轴前改变普通真空。",
+    "复长度的无限个小根在两个实极点处须分别控制辐角，复指数要沿任意细切分消除对数歧义。",
+    "双向积分的热时间平均仅在固定空间换路。末轮须用 ROOF 的中心缝谱幂次余量，单极点间隔未控制全部谱的绝对和。"
+  ],
+  "falsifiers": [
+    "同盒三坐标线表有模逆、全部离散角非负和一次量级有效数。",
+    "单行可精确保持去均值平方和，同时留有平方根阶误差。三向行平均和稀疏支撑的三分之一次幂也有匹配例。",
+    "两个实极点的计数若删中心条件，可出现非实交点。",
+    "单支 s T^(−3) 和 −4s T^(−3) 分别触及热时间扇形的两个端点。"
+  ],
+  "open": "未证明实际 Wilson 运行达到单次普通热迹上端，未解临界等号，未数值化起始尺度。没有从复极点间隔推出比同轮三角形更大的原相充分幂。",
+  "refs": [
+    "wilson",
+    "multilevel"
+  ],
+  "notes": [
+    "math_tools/handoffs/2026-12-13/physical-audit92/README.md",
+    "math_tools/handoffs/2026-12-13/physical-audit92/AUDIT.md",
+    "math_tools/handoffs/2026-12-13/physical-audit92/NESTED.md",
+    "math_tools/handoffs/2026-12-13/physical-audit92/RECTANGLE.md",
+    "math_tools/handoffs/2026-12-13/physical-audit92/COSINE.md",
+    "math_tools/handoffs/2026-12-13/physical-audit92/RESTART.md",
+    "math_tools/handoffs/2026-12-13/physical-audit92/RAY.md",
+    "math_tools/handoffs/2026-12-13/physical-audit92/MAP.md",
+    "math_tools/handoffs/2026-12-13/physical-audit92/TRIANGLE_AUDIT.md",
+    "math_tools/handoffs/2026-12-13/physical-audit92/POLES.md"
+  ],
+  "code": [
+    "math_tools/handoffs/2026-12-13/physical-audit92/check.py",
+    "math_tools/handoffs/2026-12-13/physical-audit92/certificate.py"
+  ],
+  "data": []
+}

@@ -1,0 +1,37 @@
+{
+  "title": "两枚素数的压缩平方和与三方向整数剪切",
+  "kind": "第 92 轮有限谱条件定理、有效动量数、删假设边界例和整数有理复算",
+  "assumes": "沿同一份 Wilson 历史先取相容第二层实形状表，完整普通热谱按正整数重数，联合标记沿各实形状轴解析接续，共用面积减法、普通和斜向正转移、三向有理缝换基及实支的横轴比较。空间边长 T，s=T/m，K 为 s 时真空归一普通热迹。",
+  "gives": "立方盒全部非零动量满足 K exp(sE)>m³/(log m)^200。固定 ρ<3 时达到任意系数 c<3−ρ 的低动量排除。任意固定幂 K≤m^B 和稍晚固定比例时长下，非零动量热权的平方和至多为总非零热权平方乘 O((log m)^63/m³)，另加任意固定负幂。长方盒的三边可在 m 的次幂以下变化，幂次阈值只需加在非零动量子表。",
+  "next_step": "把实矩形 (27) 的非零动量下端接到全零动量计数与迭代回传。复算从项目根运行 python3 -B math_tools/handoffs/2026-12-13/physical-prime92/check.py，纯标准库，只读本目录文稿并核查相对链接，不写文件。",
+  "skeptic": [
+    "非等距相位的高阶差分可为负。先逐个固定热编号对整数分母求平均，再用整迹差分界。",
+    "小素数压缩后的首因子须保留。只有非零横向行可以先删除整块精确零动量。",
+    "行平均作用于模余类，平方前先合并同一精确动量的热权。大素数剪切前要对内外两块分别控制折叠。",
+    "有效动量数的归一化下端需要稍晚热时长的非零热权达到一个固定负幂。"
+  ],
+  "falsifiers": [
+    "取 k=2、E=0、n=q²−1，单个分母的有号差分严格为负。",
+    "EDGE 的同一套正整数谱在单个旧时长保持全部压缩模数和连续角非负性，K 可在三次量级，且有非零低能。该表在无缝交换时间与空间时失败。"
+  ],
+  "open": "未证明实际运行满足需要的热迹增长条件，未从完整相容表的精确三次幂临界上端推出排除，未处理全零动量向各指定原相的回传。渐近常数未数值化。",
+  "refs": [
+    "wilson",
+    "multilevel"
+  ],
+  "notes": [
+    "math_tools/handoffs/2026-12-13/physical-prime92/README.md",
+    "math_tools/handoffs/2026-12-13/physical-prime92/POWER.md",
+    "math_tools/handoffs/2026-12-13/physical-prime92/MOMENTS.md",
+    "math_tools/handoffs/2026-12-13/physical-prime92/BOX.md",
+    "math_tools/handoffs/2026-12-13/physical-prime92/SQUARE.md",
+    "math_tools/handoffs/2026-12-13/physical-prime92/SHEARS.md",
+    "math_tools/handoffs/2026-12-13/physical-prime92/SPREAD.md",
+    "math_tools/handoffs/2026-12-13/physical-prime92/RECT.md",
+    "math_tools/handoffs/2026-12-13/physical-prime92/EDGE.md"
+  ],
+  "code": [
+    "math_tools/handoffs/2026-12-13/physical-prime92/check.py"
+  ],
+  "data": []
+}

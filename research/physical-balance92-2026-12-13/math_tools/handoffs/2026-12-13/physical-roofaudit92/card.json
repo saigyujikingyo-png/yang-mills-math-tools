@@ -1,0 +1,39 @@
+{
+  "title": "第 92 轮实热谱定理的独立审计、固定秩回传及低窗复核",
+  "kind": "独立复核条件定理，给出十位小数严格余量、原相传递和有限反向检验",
+  "assumes": "同一指定 Wilson 运行、原有序提取、矩形热熵上端及相容第二层实形状表。保留完整 Gauss 热迹、普通真空归一、真实整数重数、联合平移标记、实际余缝和两层聚点顺序。原相回传用十月原件的满支撑重心、反射热核、强连续庞加莱作用和有界带逼近。",
+  "gives": "复核任意固定 ρ<3π/B(1/2,1/4) 时，单个充分大且有限的 m=T/s 若 K(s,T)≤m^ρ 或纯度≥m^(−ρ)，则指定支撑相有共同正隙。以算术几何平均独立夹住门槛至六十位小数，对 ρ=1.7972103521 给出严格余量。用终点余量得 Δξ≥max(2^(−11),θ log(m_e)/2^16)/s_e。另证只用两时距混合反射矩阵即可排除原格固定秩，以及任意固定 ρ₀<3 的低窗零动量推论。 对充分大单盒 m 且 K≤m/2^23，借固定幂动量窗还得 Δξ≥max(2^(−11),log(m/K)/2^16)/s。",
+  "next_step": "需同一张表的真实普通短热迹上端或相应低窗计数。单独引用三角形检验时显式保留中心缝谱的幂次小量。",
+  "reproduce": "从项目根运行 python3 -B math_tools/handoffs/2026-12-13/physical-roofaudit92/check.py，仅读，标准库即可。可另加 --papers 和 --october 核对原件。",
+  "skeptic": [
+    "固定 m 后才能对各实际标记避开素因子。进入反演以后所有 U 和两种换轴都共用一枚素数。",
+    "热时间的转动在固定实空间实施。两端边只在重叠圆盘内取绝对值，再由有限串三圆传播至目标。",
+    "低能实谱上的检验要逐项非负，闭合竖线的极点按二维积分处理。两次反演可合并成一个在全部普通实谱上非负的带极点检验。",
+    "先将固定八倍盒的严格上端送至第一层表。每个原周期各走有限次倍距，原相的无限秩只借两个固定时距传给充分细的原格。"
+  ],
+  "falsifiers": [
+    "仅保留 (T1)–(T3) 的 o(B) 缝谱上端时，常值整数零能表能使两谱完全抵消。原稿最终引用了更强的 O(B m^(−θ)) 条件。",
+    "仅用含 s 极点的一式，单个负实指数能完全抵消所要的留数。正谱留数的另一式排除了这一退化。",
+    "外部预算在临界 d 的超调和上端同时支配全部较小 d，因此固定 s,r 时不能靠单次大跳跨过临界。此处限制的仅是这类检验。"
+  ],
+  "open": "没有证明真实运行达到短热迹预算，未确定可用起点。第 84 轮矩形热熵所用底层重整化估计仍为上游纸面输入。未重编十月工程或完成形式化。",
+  "refs": [
+    "wilson",
+    "multilevel"
+  ],
+  "notes": [
+    "math_tools/handoffs/2026-12-13/physical-roofaudit92/README.md",
+    "math_tools/handoffs/2026-12-13/physical-roofaudit92/INPUT.md",
+    "math_tools/handoffs/2026-12-13/physical-roofaudit92/PROOF.md",
+    "math_tools/handoffs/2026-12-13/physical-roofaudit92/PHASE.md",
+    "math_tools/handoffs/2026-12-13/physical-roofaudit92/ZERO.md"
+  ],
+  "code": [
+    "math_tools/handoffs/2026-12-13/physical-roofaudit92/check.py"
+  ],
+  "data": [
+    "math_tools/handoffs/2026-12-13/physical-roofaudit92/TESTED.txt",
+    "math_tools/handoffs/2026-12-13/physical-roofaudit92/sources.sha256",
+    "math_tools/handoffs/2026-12-13/physical-roofaudit92/papers.sha256"
+  ]
+}
