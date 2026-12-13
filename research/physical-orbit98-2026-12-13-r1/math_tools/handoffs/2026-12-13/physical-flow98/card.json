@@ -1,0 +1,42 @@
+{
+  "title": "单份 Wilson 普通真圆的物理桥交换和确定性全迹区间",
+  "kind": "保留五端的可逆转移、短圆对角候选、正核 Schur 补选列、厚度的反向界",
+  "assumes": "固定紧矩阵李群的忠实酉表示，同一裸格和首根归一。主算法从一份长短圆真根出发，另有总变差可控的制备。确定性算法需群的固定矩阵数据和精确实算术。规模渐近另取第62轮压力上端。",
+  "gives": "第 (53) 式给真实成功率和有界读数分别逼近最优较小质量和五端亲和度。第 (68) 式给普通对数热迹的确定性区间。固定物理形状、逆多项式误差，两个算法的工作量对数均为 o(n^3)。另有第 (34) 式按允许活动的时间厚度给出的反向指数。",
+  "next_step": "独立复核第 (58) 至 (63) 式的候选重合和两种布局归一，验证第 (73) 式对产品基前缀的短圆消去。若要回传正隙，仍须在指定相容形状上统一控制整迹或真实得分。",
+  "skeptic": [
+    "单张表的实际编号保留原值，须先对独立表核对积分误差再转回真表。",
+    "短段的表核没有正谱保证，(58) 只在原整格正核上作谱比较。",
+    "选列条目可以有符号，区间认证依赖精确算术和残差。"
+  ],
+  "falsifiers": [
+    "活动厚度 b≤cβ^(1/8) 且还有一张近片不动时，实际交换量至多 C exp(−c n^3/b^3)。",
+    "公开辅助样本的朝向会使每行一位确定复制完全暴露主位。"
+  ],
+  "open": "没有获得随 m 一致的 A_d≥m^(−7/4)，也没有在生产体积执行精确张量消去，未据此证明各指定相正质量隙。",
+  "refs": [
+    "wilson",
+    "multilevel"
+  ],
+  "notes": [
+    "math_tools/handoffs/2026-12-13/physical-flow98/README.md",
+    "math_tools/handoffs/2026-12-13/physical-flow98/BRIDGE.md",
+    "math_tools/handoffs/2026-12-13/physical-flow98/TRACE.md",
+    "math_tools/handoffs/2026-12-13/physical-flow98/POOL.md",
+    "math_tools/handoffs/2026-12-13/physical-flow98/BANK.md",
+    "math_tools/handoffs/2026-12-13/physical-flow98/ACTION.md",
+    "math_tools/handoffs/2026-12-13/physical-flow98/FRAME.md",
+    "math_tools/handoffs/2026-12-13/physical-flow98/DENSITY.md",
+    "math_tools/handoffs/2026-12-13/physical-flow98/RAW.md",
+    "math_tools/handoffs/2026-12-13/physical-flow98/SOURCES.md"
+  ],
+  "code": [
+    "math_tools/handoffs/2026-12-13/physical-flow98/check.py",
+    "math_tools/handoffs/2026-12-13/physical-flow98/actual.py",
+    "math_tools/handoffs/2026-12-13/physical-flow98/thin.py",
+    "math_tools/handoffs/2026-12-13/physical-flow98/slab.py"
+  ],
+  "data": [
+    "math_tools/handoffs/2026-12-13/physical-flow98/results.json"
+  ]
+}

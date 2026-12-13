@@ -1,0 +1,142 @@
+{
+  "orbit": {
+    "bounds": [
+      {
+        "beta": "2",
+        "per_edge_upper_pico": 803212403622,
+        "power10_upper": -164
+      },
+      {
+        "beta": "2.299188",
+        "per_edge_upper_pico": 756560277173,
+        "power10_upper": -209
+      },
+      {
+        "beta": "2.510363",
+        "per_edge_upper_pico": 723723907439,
+        "power10_upper": -242
+      }
+    ],
+    "cycles": 3,
+    "group_splits": 321,
+    "trees": 3840
+  },
+  "planes": {
+    "asymmetric": 28,
+    "cmi": 124,
+    "collision": [
+      129497,
+      1104907,
+      3969187,
+      17074009
+    ],
+    "gram": 16,
+    "line_integrals": 144,
+    "swap_entries": 625
+  },
+  "sectors": {
+    "fusion": {
+      "derivatives": 35,
+      "micro_second": [
+        [
+          3,
+          -116657
+        ],
+        [
+          12,
+          1042272
+        ],
+        [
+          32,
+          953107
+        ],
+        [
+          64,
+          913742
+        ],
+        [
+          96,
+          900702
+        ]
+      ],
+      "torus_checks": 9
+    },
+    "series": 198,
+    "swap": {
+      "q8": [
+        [
+          2,
+          1,
+          {
+            "minus": 2,
+            "plus": 2,
+            "purity_micro": 995983,
+            "zero": 0
+          }
+        ],
+        [
+          2,
+          2,
+          {
+            "minus": 2,
+            "plus": 2,
+            "purity_micro": 979270,
+            "zero": 0
+          }
+        ],
+        [
+          2,
+          4,
+          {
+            "minus": 2,
+            "plus": 2,
+            "purity_micro": 976529,
+            "zero": 0
+          }
+        ],
+        [
+          4,
+          1,
+          {
+            "minus": 2,
+            "plus": 2,
+            "purity_micro": 905322,
+            "zero": 0
+          }
+        ],
+        [
+          4,
+          2,
+          {
+            "minus": 2,
+            "plus": 2,
+            "purity_micro": 719038,
+            "zero": 0
+          }
+        ],
+        [
+          4,
+          4,
+          {
+            "minus": 2,
+            "plus": 2,
+            "purity_micro": 700576,
+            "zero": 0
+          }
+        ]
+      ],
+      "rank_one": {
+        "minus": 0,
+        "plus": 0,
+        "purity_micro": 1000000,
+        "zero": 4
+      },
+      "strict_positive": {
+        "minus": 2,
+        "plus": 2,
+        "purity_micro": 569025,
+        "zero": 0
+      }
+    }
+  }
+}
