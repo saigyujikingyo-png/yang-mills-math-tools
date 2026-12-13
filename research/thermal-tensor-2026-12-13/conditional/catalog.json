@@ -1,0 +1,304 @@
+{
+  "cards": {
+    "root-votes": {
+      "stage": 2,
+      "title": "一个真根上的重复标签",
+      "kind": "条件恒等式与合成风险例",
+      "assumes": "真平衡根，给定根后每票独立重启相同的不变核。",
+      "gives": "熵和亲和度两读数同一次停止，平均至多三张票，(B2) 扣同一共同解码误差。",
+      "next_step": "可固定五个真端，或把经核对的温度报告代入。",
+      "skeptic": "根间检验另需条件期望上界。达到上限未完成时分数记零。",
+      "falsifiers": "原标签当第一票、支路间强制交替会伪造得分。保持原标签不变也合法但得零。",
+      "open": "未给原四维真实换位率。票数未含内核运算量。",
+      "reproduce": "python3 -B replay.py votes-input.json",
+      "notes": [
+        "VOTES.md"
+      ],
+      "code": [
+        "replay.py",
+        "replay.json",
+        "votes-input.json"
+      ],
+      "lean": [],
+      "refs": [
+        "p96",
+        "mix96",
+        "ib"
+      ],
+      "changed": []
+    },
+    "signed-circle": {
+      "stage": 2,
+      "title": "同一端点上多投影与有符号反射",
+      "kind": "条件命题，配有限例复核",
+      "assumes": "同一两布局和共同端点，算子在每个端点内收缩。",
+      "gives": "(E2) 一次最小化保留全交叉，(E7) 条件反射可取回局部根。在有限四元数群圆上四次反射达四邻片边缘。",
+      "next_step": "作为有符号读数与真实随机核的共同上端参照。",
+      "skeptic": "核对正性、半正定及算子范数。四臂的乘积须先给外部再平均。",
+      "falsifiers": "投影和反射对同一四邻片给 .041607 与 .065770，混成同一个随机程序会错。",
+      "open": "负系数的实现与估计方差另付。",
+      "reproduce": "python3 -B proof.py && python3 -B circle.py",
+      "notes": [
+        "ENERGY.md",
+        "CIRCLE.md"
+      ],
+      "code": [
+        "proof.py",
+        "proof.json",
+        "quaternion.py",
+        "circle.py",
+        "circle.json"
+      ],
+      "lean": [],
+      "refs": [
+        "p96",
+        "pm",
+        "sz",
+        "euc"
+      ],
+      "changed": []
+    },
+    "bounded-correction": {
+      "stage": 2,
+      "title": "全局有界的标签校正与局部代价",
+      "kind": "条件命题，配有限例复核",
+      "assumes": "公平标签，校正对所留报告条件零均值。",
+      "gives": "(C5)–(C6) 误差至多 1/(2B)，最优校正绝对值至多二。",
+      "next_step": "给旧词的线性组合加真实条件中心化分量，再统一评分。",
+      "skeptic": "保留负分，内积按两种布局的公平分母。",
+      "falsifiers": "给换号核钉住噪声率 ε 的复制位，最优校正有界而实现费用按 1/ε 增长。",
+      "open": "真实原场实现代价与温度误差仍需界。",
+      "reproduce": "python3 -B proof.py",
+      "notes": [
+        "CONTROL.md"
+      ],
+      "code": [
+        "proof.py",
+        "proof.json"
+      ],
+      "lean": [],
+      "refs": [
+        "p96",
+        "mix96"
+      ],
+      "changed": []
+    },
+    "direction-path": {
+      "stage": 2,
+      "title": "正反路径的精确方向费用",
+      "kind": "条件命题，配有限例复核",
+      "assumes": "给真端的两臂内场，中间每个正反试验满足相应详细平衡。",
+      "gives": "(T3) 有限步最小能量恰等于 (1−h)/(1+h)，(T4) 逐步允许残差。",
+      "next_step": "先比较换位导数方向的代理价，再按 (T1) 测全部路径。",
+      "skeptic": "反向扫描倒序，条件标签、框架和选择概率进入真实路径比。",
+      "falsifiers": "独立旁观因子可使整体混合任意慢，却不增加该方向费用。",
+      "open": "未给跨体积同一方向的上界。",
+      "reproduce": "python3 -B path.py",
+      "notes": [
+        "TEMPER.md"
+      ],
+      "code": [
+        "path.py",
+        "path.json"
+      ],
+      "lean": [],
+      "refs": [
+        "p96",
+        "fr",
+        "neq",
+        "nei"
+      ],
+      "changed": []
+    },
+    "mixture-barrier": {
+      "stage": 2,
+      "title": "全局混合的障碍与逐面替代",
+      "kind": "条件命题，配有限例复核",
+      "assumes": "固定原坐标，保正自伴收缩给定外部不变，根有单调逐点包络。",
+      "gives": "(F2) 以各步保留边缘的亲和度和上控读数。逐面流程 (P4) 反向显式保证达到一半，成本仍高。",
+      "next_step": "筛除全局混合，优先对局部作用依次插值或先积分。",
+      "skeptic": "每个算子都须逐根保正。指数上端只约束该路径读取，不上控五片亲和度。",
+      "falsifiers": "独立二态先逐因子混合再相乘，即可从指数盲读变为 47/49。",
+      "open": "四维逐面通用价仍含截面指数。",
+      "reproduce": "python3 -B star.py && python3 -B barrier.py",
+      "notes": [
+        "BARRIER.md",
+        "CUTS.md"
+      ],
+      "code": [
+        "star.py",
+        "star.json",
+        "barrier.py",
+        "barrier.json",
+        "path.py",
+        "path.json"
+      ],
+      "lean": [],
+      "refs": [
+        "p96",
+        "p97",
+        "fr"
+      ],
+      "changed": []
+    },
+    "parity-arm": {
+      "stage": 2,
+      "title": "二维符号格的精确换桥",
+      "kind": "二维原作用推导及穷举",
+      "assumes": "二维 Z₂ Wilson 圆柱，固定空间端，单面符号只有一个总乘积限制。",
+      "gives": "(Z3) 四臂各一次正耦合达到端点亲和度，(Z5) 单边方向价多项式。",
+      "next_step": "用作表到链接的提升及内部动作成本对照。",
+      "skeptic": "不同绕数也要试，末步和非末步的路径费用分开。",
+      "falsifiers": "四维任一根边可动六张面，单一路径的偶奇计数已不足。",
+      "open": "尚无四维非交换逐面版本。",
+      "reproduce": "python3 -B parity.py",
+      "notes": [
+        "PARITY.md"
+      ],
+      "code": [
+        "parity.py",
+        "parity.json"
+      ],
+      "lean": [],
+      "refs": [
+        "p96",
+        "cyl"
+      ],
+      "changed": []
+    },
+    "positive-cylinder": {
+      "stage": 2,
+      "title": "紧群圆柱、相对框架和独立计数",
+      "kind": "条件恒等式，二维圆柱数值诊断",
+      "assumes": "紧连通群，真实单面样本，失败必须连相对框架重抽。每份计数给定路径后独立。",
+      "gives": "(I4) 未知比正负幂的非负无偏读数，(G1)–(G5) 二维非交换顺序和四臂精确重抽。",
+      "next_step": "可把分解后的纵向圆柱嵌回四维，按 (I6) 或 (A12) 计费。",
+      "skeptic": "成功前的轨迹不能改变后面路径。双向共有八个率。截断失败记零。",
+      "falsifiers": "固定 H 重试漏掉后验。短补弧不能用完整对径的解析值替代。",
+      "open": "浮点核验不构成严格抽样置信事件。",
+      "reproduce": "python3 -B coins.py && python3 -B sample.py",
+      "notes": [
+        "COINS.md",
+        "CYLINDER.md"
+      ],
+      "code": [
+        "coins.py",
+        "coins.json",
+        "sample.py",
+        "sample.json",
+        "transverse.py",
+        "replay.py"
+      ],
+      "lean": [],
+      "refs": [
+        "twist",
+        "p96",
+        "ib",
+        "cyl"
+      ],
+      "changed": []
+    },
+    "transverse-cylinder": {
+      "stage": 2,
+      "title": "四维各向异性下的真实四臂与热谱",
+      "kind": "四维有限各向异性格，解析与有理核验",
+      "assumes": "第一表要求指定混合面小，第二表只要求两种横向电耦合小，热谱另需时间均匀。",
+      "gives": "(A5) 四臂路径下端，(A12) 只需一次目标重生。(A8)–(A11) 在 12³ 普通盒给六层纯度的有理下端。",
+      "next_step": "比较积分路径与整表热谱，尝试在无向平均前处理强横向作用。",
+      "skeptic": "确认 01、23 与混合面分类，保留原外链和两中心磁权。",
+      "falsifiers": "把磁面任意改成电面任意会使柱间条件独立失效。两个孤立强方向不可当四轴等方。",
+      "open": "生产各向同性、连续提取和扩盒输入未付。",
+      "reproduce": "python3 -B transverse.py",
+      "notes": [
+        "ANISO.md"
+      ],
+      "code": [
+        "transverse.py",
+        "transverse.json",
+        "coins.py",
+        "replay.py"
+      ],
+      "lean": [],
+      "refs": [
+        "p96",
+        "twist",
+        "p92",
+        "cyl"
+      ],
+      "changed": []
+    }
+  },
+  "routes": {},
+  "sources": {
+    "p96": [
+      "第 96 轮生成片",
+      "https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/b061c13930eaa1c58499adcccc5bbd5bd0e6180e/research/physical-sheet96-2026-12-13/math_tools/handoffs/2026-12-13/physical-sheet96/GENERATOR.md",
+      "真实长圆的补弧"
+    ],
+    "mix96": [
+      "第 96 轮温度混合",
+      "https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/b061c13930eaa1c58499adcccc5bbd5bd0e6180e/research/physical-sheet96-2026-12-13/math_tools/handoffs/2026-12-13/physical-sheet96/MIXED.md",
+      "共同解码"
+    ],
+    "p92": [
+      "第 92 轮热谱门槛",
+      "https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/e81305ce408ff339f900e746acb04b5505656c11/research/physical-balance92-2026-12-13/math_tools/handoffs/2026-12-13/physical-balance92/README.md",
+      "上游形状和群条件"
+    ],
+    "euc": [
+      "欧氏张量几何",
+      "https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/preprints/Euclidean-geometry-in-the-asymptotic-spectrum-of-tensors-November-24-2026/build/intro.tex#L21-L116",
+      "按张量腿的切割计费"
+    ],
+    "arith": [
+      "算术张量几何",
+      "https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/preprints/Arithmetic-tensor-geometry-December-11-2026/build/main.tex#L391-L480",
+      "以整数子式对照实秩误差"
+    ],
+    "twist": [
+      "第 65 轮群桥",
+      "https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/a36cbed8c0bf3cb6b920ff019b747f6845f38f57/research/spatial-ward65-2026-12-12/math_tools/handoffs/2026-12-12/spatial-ward65/TWIST.md",
+      "双票改正与相对框架"
+    ],
+    "p97": [
+      "第 97 轮原坐标",
+      "https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/eae00aba0424af54cbf105bd3c5993a643361627/research/physical-positive97-2026-12-13/math_tools/handoffs/2026-12-13/physical-positive97/LOCK.md",
+      "同层角色及自选读取"
+    ],
+    "ib": [
+      "逆二项抽样",
+      "https://doi.org/10.1371/journal.pcbi.1008483",
+      "调和和及熵"
+    ],
+    "pm": [
+      "Watrous 条件纯化",
+      "https://cs.uwaterloo.ca/~watrous/TQI/TQI.double.pdf#page=80",
+      "条件根的 Hilbert 解释"
+    ],
+    "sz": [
+      "Szegedy 反射",
+      "https://arxiv.org/abs/quant-ph/0401053",
+      "投影和反射的区分"
+    ],
+    "fr": [
+      "Sivak 与 Crooks",
+      "https://arxiv.org/abs/1201.4166",
+      "慢路径方向费用"
+    ],
+    "neq": [
+      "Nilmeier 等",
+      "https://arxiv.org/abs/1105.2278",
+      "正反路径和功"
+    ],
+    "cyl": [
+      "Sengupta 二维规范场",
+      "https://arxiv.org/abs/0707.4136",
+      "二维群面元与黏合"
+    ],
+    "nei": [
+      "Neal 多温度路径",
+      "https://glizen.com/radfordneal/ttrans.abstract.html",
+      "中间层对称转移"
+    ]
+  }
+}
