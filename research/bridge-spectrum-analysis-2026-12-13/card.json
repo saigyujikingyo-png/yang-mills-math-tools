@@ -1,0 +1,79 @@
+{
+  "title": "双臂厚带的条件信息与同一普通热圆的多层压缩",
+  "kind": "分析侧第 89 轮的独立证明、原作用障碍和有限群核对",
+  "assumes": "正转移与同一原热圆的两端边缘。厚带收敛依赖第 84 轮的 Q1 及 Q6 至 Q11，传递到各支撑相依赖第 89 轮相容实表。漏配常数仅用于基本 SU(2) 所列几何。",
+  "gives": "真实两端厚带按 TANGENT (U4) 读 [0,1] 的 W。若 a=m EW/(m+1)>0，未读平均 KL 至多 c，则普通首根归一热迹 K/m≤exp(c/a)/(4a²)。式 (U1) 给三矩放宽的锐界。同圆两次投影控制重复遗漏，平台奇次体积项另有段长限制。",
+  "next_step": "取同一对径两片，先在同一物理表认证报告费用 δ 的上端和不重复根的读数下端，再比较各物理表。替代路线按 TWOCUT 同时付相邻遗漏和首根归一费用。沿相容表 K/m 有界才可接第 89 轮 (62)。",
+  "skeptic": [
+    "同层已读胞在给完整上一层之前不能删去。两端报告只按真实联合边缘收费。",
+    "普通全迹要包括全部中心扇区。厚带压缩的自身纯度未回推前不能开门。",
+    "平均 KL 受控不代表每格小。多份报告律的指数公式另需整表独立积或已证明的比较。",
+    "高作用量概率只在盒的尺寸假设内有效。热谱整数和局域源谱权使用不同归一。",
+    "读数 W 采用按比例 m 对 1 的混合。根指标不同，内核及条件积分须按同一律校准。有限批可能与真重叠相差很大。"
+  ],
+  "falsifiers": [
+    "有限四元数群经历压缩后自身纯度 .64232690 高于真实 .63410129。",
+    "完全复制四标签误用同根构造独立边缘会给首权 1，真实值为 1/4。",
+    "单边对齐的 4⁴ 周期中心场仍能靠八条边同时翻转降能。",
+    "二元张量表恒定总误差下的每份费用先降后升，固定有限阶不能读出极限。"
+  ],
+  "reproduce": [
+    "python3 -B math_tools/handoffs/2026-12-13/bridge-spectrum-analysis/check.py",
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-13/bridge-spectrum-analysis/check.py --full --lean --archive scalar/mixed_paired_cover_probe_data",
+    "python3 -B math_tools/handoffs/2026-12-13/bridge-spectrum-analysis/gate.py math_tools/handoffs/2026-12-13/bridge-spectrum-analysis/example.json",
+    "python3 -B math_tools/handoffs/2026-12-13/bridge-spectrum-analysis/tangent.py math_tools/handoffs/2026-12-13/bridge-spectrum-analysis/tangent-example.json"
+  ],
+  "open": "未给真实各向同性四维原族上的跨盒、细化和指定相统一上端。有限群、合成表、16 份快照均未支付物理正隙。",
+  "refs": [
+    "wilson",
+    "multilevel"
+  ],
+  "notes": [
+    "math_tools/handoffs/2026-12-13/bridge-spectrum-analysis/BARRIER.md",
+    "math_tools/handoffs/2026-12-13/bridge-spectrum-analysis/BRIDGE.md",
+    "math_tools/handoffs/2026-12-13/bridge-spectrum-analysis/CAPACITY.md",
+    "math_tools/handoffs/2026-12-13/bridge-spectrum-analysis/DECIMATE.md",
+    "math_tools/handoffs/2026-12-13/bridge-spectrum-analysis/ENVELOPE.md",
+    "math_tools/handoffs/2026-12-13/bridge-spectrum-analysis/HARMONIC.md",
+    "math_tools/handoffs/2026-12-13/bridge-spectrum-analysis/MATCHING.md",
+    "math_tools/handoffs/2026-12-13/bridge-spectrum-analysis/ODD.md",
+    "math_tools/handoffs/2026-12-13/bridge-spectrum-analysis/OVERLAP.md",
+    "math_tools/handoffs/2026-12-13/bridge-spectrum-analysis/Q8.md",
+    "math_tools/handoffs/2026-12-13/bridge-spectrum-analysis/README.md",
+    "math_tools/handoffs/2026-12-13/bridge-spectrum-analysis/SOURCES.md",
+    "math_tools/handoffs/2026-12-13/bridge-spectrum-analysis/STAGE.md",
+    "math_tools/handoffs/2026-12-13/bridge-spectrum-analysis/TANGENT.md",
+    "math_tools/handoffs/2026-12-13/bridge-spectrum-analysis/TWOCUT.md",
+    "math_tools/handoffs/2026-12-13/bridge-spectrum-analysis/WINDOW.md"
+  ],
+  "code": [
+    "math_tools/handoffs/2026-12-13/bridge-spectrum-analysis/Scalars.lean",
+    "math_tools/handoffs/2026-12-13/bridge-spectrum-analysis/archive.py",
+    "math_tools/handoffs/2026-12-13/bridge-spectrum-analysis/audit.py",
+    "math_tools/handoffs/2026-12-13/bridge-spectrum-analysis/bands.py",
+    "math_tools/handoffs/2026-12-13/bridge-spectrum-analysis/barrier.py",
+    "math_tools/handoffs/2026-12-13/bridge-spectrum-analysis/boundcore.py",
+    "math_tools/handoffs/2026-12-13/bridge-spectrum-analysis/bundle.py",
+    "math_tools/handoffs/2026-12-13/bridge-spectrum-analysis/capacity.py",
+    "math_tools/handoffs/2026-12-13/bridge-spectrum-analysis/check.py",
+    "math_tools/handoffs/2026-12-13/bridge-spectrum-analysis/decimate.py",
+    "math_tools/handoffs/2026-12-13/bridge-spectrum-analysis/envelope.py",
+    "math_tools/handoffs/2026-12-13/bridge-spectrum-analysis/finite.py",
+    "math_tools/handoffs/2026-12-13/bridge-spectrum-analysis/gate.py",
+    "math_tools/handoffs/2026-12-13/bridge-spectrum-analysis/harmonic.py",
+    "math_tools/handoffs/2026-12-13/bridge-spectrum-analysis/matching.py",
+    "math_tools/handoffs/2026-12-13/bridge-spectrum-analysis/odd.py",
+    "math_tools/handoffs/2026-12-13/bridge-spectrum-analysis/overlap.py",
+    "math_tools/handoffs/2026-12-13/bridge-spectrum-analysis/q8report.py",
+    "math_tools/handoffs/2026-12-13/bridge-spectrum-analysis/quaternion.py",
+    "math_tools/handoffs/2026-12-13/bridge-spectrum-analysis/tangent.py",
+    "math_tools/handoffs/2026-12-13/bridge-spectrum-analysis/window.py"
+  ],
+  "data": [
+    "math_tools/handoffs/2026-12-13/bridge-spectrum-analysis/REPORT.json",
+    "math_tools/handoffs/2026-12-13/bridge-spectrum-analysis/example.json",
+    "math_tools/handoffs/2026-12-13/bridge-spectrum-analysis/pins.json",
+    "math_tools/handoffs/2026-12-13/bridge-spectrum-analysis/tangent-example.json",
+    "math_tools/handoffs/2026-12-13/bridge-spectrum-analysis/witnesses.json"
+  ]
+}
