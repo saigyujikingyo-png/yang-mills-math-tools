@@ -1,0 +1,53 @@
+{
+  "title": "Wilson 真实生成片、共同解码与正张量秩",
+  "kind": "五片亲和度、同格不同周长的重生、换元上限及热谱张量",
+  "assumes": "同一普通 Wilson 裸格、对径短圆和独立长圆、同一核保留固定长补弧。相传递沿用 ROOF 的实形状表和十月原提取。重生另要第84轮壳估计。",
+  "gives": "m=L/s、d=ks、K=Tr T_s。在长圆生成独立交换片，原五片亲和度满足 K^(−1−1/k−1/m)≤A_d≤1/K。第84轮条件下五处共用一个解码器。A_d≥m^(−7/4) 可接各相正隙。独立二态给固定误差非负生成首项，另有 SU(2) 多层换元必要条件。",
+  "next_step": "直接在真实形状上控制五片亲和度或其粗表误差，移动多层空间场。研究任意真场低窗的正生成秩。",
+  "skeptic": [
+    "长短圆用相同空间体积、裸参数及真空归一。",
+    "只给局部报告的条件律可以因周长不同而不同，需验证共同核。",
+    "理想端点下端不传给实际换元。",
+    "正概率项数与有符号秩分开计。"
+  ],
+  "falsifiers": [
+    "固定空间边的局部树换元只能到 exp(−Θ(V))，得分仍趋零。",
+    "独立二态正生成的首项是 Mθ，信息首项是 Mθ²/2。"
+  ],
+  "open": "实际四维指定提取上的真实换元正率、共同粗表的热迹幂下端及全群逐相正隙均未支付。",
+  "refs": [
+    "wilson",
+    "multilevel"
+  ],
+  "notes": [
+    "math_tools/handoffs/2026-12-13/physical-motion96/ADVANCE.md",
+    "math_tools/handoffs/2026-12-13/physical-motion96/LOCAL.md",
+    "math_tools/handoffs/2026-12-13/physical-motion96/MOTION.md",
+    "math_tools/handoffs/2026-12-13/physical-motion96/ORBIT.md",
+    "math_tools/handoffs/2026-12-13/physical-motion96/README.md",
+    "math_tools/handoffs/2026-12-13/physical-motion96/SOURCES.md",
+    "math_tools/handoffs/2026-12-13/physical-motion96/STAR.md",
+    "math_tools/handoffs/2026-12-13/physical-motion96/TRANSPORT.md",
+    "math_tools/handoffs/2026-12-13/physical-roots96/README.md",
+    "math_tools/handoffs/2026-12-13/physical-sheet96/BINARY.md",
+    "math_tools/handoffs/2026-12-13/physical-sheet96/GENERATOR.md",
+    "math_tools/handoffs/2026-12-13/physical-sheet96/MIXED.md",
+    "math_tools/handoffs/2026-12-13/physical-sheet96/README.md",
+    "math_tools/handoffs/2026-12-13/physical-sheet96/REPORT.md",
+    "math_tools/handoffs/2026-12-13/physical-sheet96/SOURCES.md",
+    "math_tools/handoffs/2026-12-13/physical-sheet96/TEMPERATURE.md",
+    "math_tools/handoffs/2026-12-13/physical-tensor96/README.md"
+  ],
+  "code": [
+    "math_tools/handoffs/2026-12-13/physical-motion96/check.py",
+    "math_tools/handoffs/2026-12-13/physical-roots96/check.py",
+    "math_tools/handoffs/2026-12-13/physical-sheet96/binary.py",
+    "math_tools/handoffs/2026-12-13/physical-sheet96/check.py",
+    "math_tools/handoffs/2026-12-13/physical-sheet96/sheet.py",
+    "math_tools/handoffs/2026-12-13/physical-sheet96/thermal.py",
+    "math_tools/handoffs/2026-12-13/physical-tensor96/check.py"
+  ],
+  "data": [
+    "math_tools/handoffs/2026-12-13/physical-sheet96/results.json"
+  ]
+}
