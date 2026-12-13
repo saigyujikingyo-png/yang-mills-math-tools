@@ -1,0 +1,65 @@
+{
+  "title": "普通局域谱的同相压缩、逐真空重数与任意横宽的通量能量",
+  "kind": "第 88 轮指定 Wilson 提取的局域谱比较、条件性通量下界和有限代数核查",
+  "assumes": "十月 3456e5e7 的同一原历史、同一局域分离词及细化后扩盒。第一组覆盖不连通群。逐相分型与禁用通量结论另需普通实表 PLATEAU (66) 和有限循环或双二阶覆盖中心。",
+  "gives": "(T30) 普通零空间绕圈轨道与电中性压缩保留全部相和局域正能开窗，基本 SU(2) 再限立方体标量下界为 1/384。(T118) 以同一正矩阵分解近似每个固定词的热夹心。(T132) 逐相逐热权整数分配。(T136)、(T152) 禁用通量在无限制横向长度下的线性能量下界及最佳指数。",
+  "next_step": "在原提取上验证 (T98) 所用固定秩短迹预测误差的指数上端，或直接证明普通短迹条件。对热圆近首簇用 (T129) 检查零权与正权之间的局域混合。",
+  "skeptic": [
+    "未归一的局域表统一使用原普通热迹作分母。保留两能级之间的实际局域矩阵元。",
+    "第二层固定形状的低根分型不能直接移至第一层对角位置。用外幂固定起点传递维数，另保留每个正热权。",
+    "横向无上限时先付双线性压强再改普通首根归一，只在第一段同步放大两个轴。",
+    "中心绕圈代价、局域正能谱和矩形 Wilson 环不作同一判定。"
+  ],
+  "falsifiers": [
+    "起点距 10 的两面反射后可距 11，改用面心图。",
+    "平移补偿多加平链会改变整周标记。两磁边的轴交换允许固定提升。",
+    "单个慢能级可完全没有正能局域跃迁，热行比较仍需原热质量。",
+    "指数宽度的低根误差只按短边计，强行按长边计不足以证明横向外推。"
+  ],
+  "open": "实际普通短迹条件、活跃通量集合与统一质量隙尚未证明。任意横宽结论允许最佳面积指数为无穷。",
+  "refs": [
+    "wilson",
+    "multilevel"
+  ],
+  "notes": [
+    "math_tools/handoffs/2026-12-13/physical-twist88/ARITHMETIC.md",
+    "math_tools/handoffs/2026-12-13/physical-twist88/AUDIT.md",
+    "math_tools/handoffs/2026-12-13/physical-twist88/BLOCKS.md",
+    "math_tools/handoffs/2026-12-13/physical-twist88/COHERENCE.md",
+    "math_tools/handoffs/2026-12-13/physical-twist88/CUBIC.md",
+    "math_tools/handoffs/2026-12-13/physical-twist88/CUT.md",
+    "math_tools/handoffs/2026-12-13/physical-twist88/HOLES.md",
+    "math_tools/handoffs/2026-12-13/physical-twist88/LIFT.md",
+    "math_tools/handoffs/2026-12-13/physical-twist88/LINK.md",
+    "math_tools/handoffs/2026-12-13/physical-twist88/MATCH.md",
+    "math_tools/handoffs/2026-12-13/physical-twist88/MIX.md",
+    "math_tools/handoffs/2026-12-13/physical-twist88/MOMENTUM.md",
+    "math_tools/handoffs/2026-12-13/physical-twist88/MSEAM.md",
+    "math_tools/handoffs/2026-12-13/physical-twist88/PAIR.md",
+    "math_tools/handoffs/2026-12-13/physical-twist88/PHASE.md",
+    "math_tools/handoffs/2026-12-13/physical-twist88/PREDICT.md",
+    "math_tools/handoffs/2026-12-13/physical-twist88/PRESSURE.md",
+    "math_tools/handoffs/2026-12-13/physical-twist88/RANK.md",
+    "math_tools/handoffs/2026-12-13/physical-twist88/README.md",
+    "math_tools/handoffs/2026-12-13/physical-twist88/REFLECTION.md",
+    "math_tools/handoffs/2026-12-13/physical-twist88/RESIDUES.md",
+    "math_tools/handoffs/2026-12-13/physical-twist88/SHARP.md",
+    "math_tools/handoffs/2026-12-13/physical-twist88/SHEAR-AUDIT.md",
+    "math_tools/handoffs/2026-12-13/physical-twist88/SLAB.md",
+    "math_tools/handoffs/2026-12-13/physical-twist88/SLOW.md",
+    "math_tools/handoffs/2026-12-13/physical-twist88/SOURCES.md",
+    "math_tools/handoffs/2026-12-13/physical-twist88/SPECTRAL.md",
+    "math_tools/handoffs/2026-12-13/physical-twist88/SPLIT.md",
+    "math_tools/handoffs/2026-12-13/physical-twist88/TANGENT.md",
+    "math_tools/handoffs/2026-12-13/physical-twist88/TENSION-AUDIT.md",
+    "math_tools/handoffs/2026-12-13/physical-twist88/TWIST.md",
+    "math_tools/handoffs/2026-12-13/physical-twist88/WIDE.md"
+  ],
+  "code": [
+    "math_tools/handoffs/2026-12-13/physical-twist88/check.py"
+  ],
+  "data": [
+    "math_tools/handoffs/2026-12-13/physical-twist88/sources.sha256",
+    "math_tools/handoffs/2026-12-13/physical-twist88/TESTED.txt"
+  ]
+}

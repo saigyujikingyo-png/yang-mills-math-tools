@@ -1,0 +1,44 @@
+{
+  "title": "有理斜切的局域动量差和普通热谱的共同阈值",
+  "kind": "有限格估计、条件谱定理、有理算术反向核验",
+  "assumes": "同一十月 Wilson 提取，先细化后扩盒。动量差估计用指定正转移和形状预算。大盒谱结论另需在某个固定尺度满足普通热尾及三份半缝上端。",
+  "gives": "m≥2^19 K^(7/3) 时，每个指定支撑相有 TΔ≥24 K^(1/3)，其中 K 为真空归一的普通短迹上端。满足初始尾界后，若大盒首个非近零阈值有限，则各有界长宽比都趋于同一阈值，每个固定三维动量余类的去低端最小能量也趋于该值。另有有限格局域算子的差动量指数尾。",
+  "next_step": "在真实 Wilson 作用上验证一次短热圆预算。对绝对动量锥另需量化高动量本征态与参照态间的局域矩阵元。",
+  "skeptic": [
+    "原始整迹与对数迹不同，普通谱去掉的是固定编号数。",
+    "沿半缝取横向时间后仍有符号。任意多轴有理角必须保留斜空间的余缝。",
+    "近零秩可能大于一。有限盒的 Perron 单重不足以决定渐近真空数。",
+    "动量余类不指定每个整数代表元。固定形状的结论与原盒传相的极限次序分别处理。"
+  ],
+  "falsifiers": [
+    "每轴扣 (31+2j)h 时三轴总余量为负的 3h。",
+    "负八次幂在二重节点 1/2 的一次 Hermite 插值在 1 处为负。",
+    "单独的恒等局域算子不能限制绝对动量。",
+    "向量平移 (1/2,1/3,0) 的总阶未在单个分量出现。"
+  ],
+  "open": "实际短迹条件、全部支撑相共同正质量隙和真有限体积绝对动量线性锥均未证。",
+  "refs": ["wilson", "multilevel"],
+  "notes": [
+    "math_tools/handoffs/2026-12-13/physical-angle88/README.md",
+    "math_tools/handoffs/2026-12-13/physical-angle88/AUDIT.md",
+    "math_tools/handoffs/2026-12-13/physical-angle88/SCALE-AUDIT.md",
+    "math_tools/handoffs/2026-12-13/physical-angle88/PACKET.md",
+    "math_tools/handoffs/2026-12-13/physical-angle88/LOCAL.md",
+    "math_tools/handoffs/2026-12-13/physical-angle88/OPERATOR.md",
+    "math_tools/handoffs/2026-12-13/physical-angle88/HERMITE.md",
+    "math_tools/handoffs/2026-12-13/physical-angle88/CUBIC.md",
+    "math_tools/handoffs/2026-12-13/physical-angle88/VARIABLE.md",
+    "math_tools/handoffs/2026-12-13/physical-angle88/UNIFORM.md",
+    "math_tools/handoffs/2026-12-13/physical-angle88/RATES.md",
+    "math_tools/handoffs/2026-12-13/physical-angle88/THRESHOLD.md",
+    "math_tools/handoffs/2026-12-13/physical-angle88/LONG.md",
+    "math_tools/handoffs/2026-12-13/physical-angle88/RESIDUES.md",
+    "math_tools/handoffs/2026-12-13/physical-angle88/DIAGONAL.md",
+    "math_tools/handoffs/2026-12-13/physical-angle88/PRESSURE.md",
+    "math_tools/handoffs/2026-12-13/physical-angle88/VOLUME.md",
+    "math_tools/handoffs/2026-12-13/physical-angle88/SOURCES.md",
+    "math_tools/handoffs/2026-12-13/physical-angle88/VERIFY.md"
+  ],
+  "code": ["math_tools/handoffs/2026-12-13/physical-angle88/check.py"],
+  "data": []
+}
