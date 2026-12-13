@@ -1,0 +1,52 @@
+{
+  "title": "不对称带估计、真实压力与 0.78245 长时充分条件",
+  "kind": "全 Gauss 热迹、形状压力、谱流与有限 Wilson 反例",
+  "assumes": "同一十月指定原历史两层相容实表，全部有序根、横轴复化、普通换轴、逐相回传。总面期望差的热端锚另用第 91 轮物理尺度律与固定形状短时主项。",
+  "gives": "不对称竖带收紧热能级向右上导数，长度三的平均热能积分有界即得 b 有界。若 I=∫b，且 ∫ exp(−4I+I^(2/5)/5000) 发散，则有共同正隙。容许稀疏尖峰时，I≤(0.78245+o(1))log X 与 ∫ b min(1,b)=o(log X) 沿同列也充分。给出有限同体积双盒版本、低能动量排除及原面期望差变号例。",
+  "next_step": "在原固定表示上证明冷端平均热能或同体积总面异常的上端。复核 STRIP (64) 的割线误差、KINETIC (57) 的平台收缩和 STATIC (71) 的正谱测度分解。",
+  "skeptic": [
+    "0.78245 为条件门槛，未验证真实 Wilson 长时输入。",
+    "形状权重需要对每个迟起分段付起始次数，旧权重经重新展开仍保原数值。",
+    "正裸位移的高温公式不控制负裸位移冷尾。"
+  ],
+  "falsifiers": [
+    "固定 n=3 时同体积两格的模二边界矩阵秩均为 3885，仅长盒允许奇面积闭面。借伴随鞍点给忠实 SU(2) 表示内总面期望差的严格变号，表示可能依赖 n 和裸强度门槛。"
+  ],
+  "open": "尚未无条件改善 b=O(u²) 的通用幂，未证共同质量间隙。未作 Lean 形式化。",
+  "refs": [
+    "wilson"
+  ],
+  "notes": [
+    "math_tools/handoffs/2026-12-13/physical-pressure91/AUDIT.md",
+    "math_tools/handoffs/2026-12-13/physical-pressure91/AVERAGE.md",
+    "math_tools/handoffs/2026-12-13/physical-pressure91/BALANCE.md",
+    "math_tools/handoffs/2026-12-13/physical-pressure91/CERTIFICATE.md",
+    "math_tools/handoffs/2026-12-13/physical-pressure91/CHARGED.md",
+    "math_tools/handoffs/2026-12-13/physical-pressure91/COST.md",
+    "math_tools/handoffs/2026-12-13/physical-pressure91/DUAL.md",
+    "math_tools/handoffs/2026-12-13/physical-pressure91/ENERGY.md",
+    "math_tools/handoffs/2026-12-13/physical-pressure91/ENTROPY.md",
+    "math_tools/handoffs/2026-12-13/physical-pressure91/FINITE.md",
+    "math_tools/handoffs/2026-12-13/physical-pressure91/GAUGE.md",
+    "math_tools/handoffs/2026-12-13/physical-pressure91/JOINT.md",
+    "math_tools/handoffs/2026-12-13/physical-pressure91/KINETIC.md",
+    "math_tools/handoffs/2026-12-13/physical-pressure91/PLATEAU.md",
+    "math_tools/handoffs/2026-12-13/physical-pressure91/README.md",
+    "math_tools/handoffs/2026-12-13/physical-pressure91/SIGN.md",
+    "math_tools/handoffs/2026-12-13/physical-pressure91/STATIC.md",
+    "math_tools/handoffs/2026-12-13/physical-pressure91/STRIP.md",
+    "math_tools/handoffs/2026-12-13/physical-pressure91/WINDOW.md"
+  ],
+  "code": [
+    "math_tools/handoffs/2026-12-13/physical-pressure91/cap.py",
+    "math_tools/handoffs/2026-12-13/physical-pressure91/check.py",
+    "math_tools/handoffs/2026-12-13/physical-pressure91/uvcheck.py",
+    "math_tools/handoffs/2026-12-13/physical-pressure91/verify_cap.py",
+    "math_tools/handoffs/2026-12-13/physical-entropy91/spectra.py"
+  ],
+  "data": [
+    "math_tools/handoffs/2026-12-13/physical-pressure91/cap.json",
+    "math_tools/handoffs/2026-12-13/physical-pressure91/CHECKS.txt",
+    "math_tools/handoffs/2026-12-13/physical-entropy91/shape_flux.json"
+  ]
+}

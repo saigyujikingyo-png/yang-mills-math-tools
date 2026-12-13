@@ -1,0 +1,68 @@
+{
+  "title": "真实相邻切口的乘积热迹上端与单个锚位的开桥耗散",
+  "kind": "普通 Wilson 热圆、条件互信息、物理段积分、Stein 校正与有限 SU(2) 证书",
+  "assumes": "同一十月原群、原表示、被接受历史和指定逐相提取。面积及壳插值引用第 84 轮 Q1、Q6–Q11 等纸面估计，回传用第 83 轮 CONE (7)–(9)。固定盒先细化再扩盒。",
+  "gives": "固定物理厚度 2τ 的真开桥若在均匀距离上平均移动单个锚位预测方差的 c 比例，则各指定支撑相隙至少 c/(4τ)。三带也可只在正比例距离上支付。原空间侧面积界把检验送到局部极限。一个有界有号读数可用于有限盒。有限三环连续 SU(2) 的两处全热迹、首激发三重性与开桥耗散已有有理包围。",
+  "next_step": "复核 SLICE (102)–(106) 的反向开臂和前步费用、LOCAL (111)–(116) 的多层侧壳与极限。沿 READOUT (123) 或 SCORE (127)–(130) 找原群上真实的预测分离或均值上端。",
+  "skeptic": [
+    "所有位置的比例按同一提取的总体律计，单个样本或单一时长的有利值不能代替。",
+    "固定物理段的真条件更新保留两端，不能把末边独立噪声的重刷误当原片耗散。每个正平方内的两路末值须由同一真实态条件独立生成。",
+    "局部概率必须来自原大盒的真实边缘，独立小周期格没有这项保证。",
+    "连续 SU(2) 三环严格算例只有一个空间顶点，τ 按有限格步计，未向十月运行作细化外推。"
+  ],
+  "falsifiers": [
+    "原边无序集合即便精确消去所有编号，换端纯度算法的收益仍至多 exp(−c(T/a)^3 log β)，见 OBSTRUCTION (59)–(61)。",
+    "arm_check.py 的精确路径反例表明逐段无偏比不能直接代入共同记录的非线性奇偶乘积。",
+    "若无共同正隙，几乎全部大距离必须存在同时能读出锚位且经相邻物理段重抽仍稳定的一对二值事件，见 READOUT (123)–(124)。"
+  ],
+  "open": "尚未在指定四维 Wilson 运行上证得正的平均开桥更新比例、正比例的预测分离或 SCORE 所需有号平均上端。质量隙未解决。",
+  "refs": [
+    "wilson",
+    "multilevel"
+  ],
+  "notes": [
+    "math_tools/handoffs/2026-12-13/physical-stein91/ARM.md",
+    "math_tools/handoffs/2026-12-13/physical-stein91/BANDS.md",
+    "math_tools/handoffs/2026-12-13/physical-stein91/BIT.md",
+    "math_tools/handoffs/2026-12-13/physical-stein91/COUPLING.md",
+    "math_tools/handoffs/2026-12-13/physical-stein91/GAUGE.md",
+    "math_tools/handoffs/2026-12-13/physical-stein91/LOCAL.md",
+    "math_tools/handoffs/2026-12-13/physical-stein91/OBSTRUCTION.md",
+    "math_tools/handoffs/2026-12-13/physical-stein91/OPENBRIDGE.md",
+    "math_tools/handoffs/2026-12-13/physical-stein91/PAIR.md",
+    "math_tools/handoffs/2026-12-13/physical-stein91/PARITY.md",
+    "math_tools/handoffs/2026-12-13/physical-stein91/PREDICT.md",
+    "math_tools/handoffs/2026-12-13/physical-stein91/PRODUCT.md",
+    "math_tools/handoffs/2026-12-13/physical-stein91/RADIAL.md",
+    "math_tools/handoffs/2026-12-13/physical-stein91/README.md",
+    "math_tools/handoffs/2026-12-13/physical-stein91/READOUT.md",
+    "math_tools/handoffs/2026-12-13/physical-stein91/RECTANGULAR.md",
+    "math_tools/handoffs/2026-12-13/physical-stein91/RIBBON.md",
+    "math_tools/handoffs/2026-12-13/physical-stein91/SCORE.md",
+    "math_tools/handoffs/2026-12-13/physical-stein91/SITE.md",
+    "math_tools/handoffs/2026-12-13/physical-stein91/SLABS.md",
+    "math_tools/handoffs/2026-12-13/physical-stein91/SLICE.md",
+    "math_tools/handoffs/2026-12-13/physical-stein91/SOURCES.md",
+    "math_tools/handoffs/2026-12-13/physical-stein91/SUCCESS.md",
+    "math_tools/handoffs/2026-12-13/physical-stein91/TABLE.md",
+    "math_tools/handoffs/2026-12-13/physical-stein91/THERMAL.md",
+    "math_tools/handoffs/2026-12-13/physical-stein91/WORDS.md"
+  ],
+  "code": [
+    "math_tools/handoffs/2026-12-13/physical-stein91/archive_check.py",
+    "math_tools/handoffs/2026-12-13/physical-stein91/arm_check.py",
+    "math_tools/handoffs/2026-12-13/physical-stein91/bit_check.py",
+    "math_tools/handoffs/2026-12-13/physical-stein91/check.py",
+    "math_tools/handoffs/2026-12-13/physical-stein91/gauge_check.py",
+    "math_tools/handoffs/2026-12-13/physical-stein91/magnetic.py",
+    "math_tools/handoffs/2026-12-13/physical-stein91/open_local_check.py",
+    "math_tools/handoffs/2026-12-13/physical-stein91/parity_check.py",
+    "math_tools/handoffs/2026-12-13/physical-stein91/predict_check.py",
+    "math_tools/handoffs/2026-12-13/physical-stein91/radial_check.py",
+    "math_tools/handoffs/2026-12-13/physical-stein91/readout_check.py",
+    "math_tools/handoffs/2026-12-13/physical-stein91/ribbon_check.py",
+    "math_tools/handoffs/2026-12-13/physical-stein91/sector_bridge.py",
+    "math_tools/handoffs/2026-12-13/physical-stein91/site_bound.py"
+  ],
+  "data": []
+}

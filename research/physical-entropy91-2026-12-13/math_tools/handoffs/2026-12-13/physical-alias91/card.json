@@ -1,0 +1,38 @@
+{
+  "title": "固定斜空间的频率上端与真空抵消后的任意有理倍角",
+  "kind": "第 91 轮 (70)–(82) 独立审计、有限谱条件定理、模数反向表和有理复算",
+  "assumes": "同一相容第二层表、普通实矩形角度比较、联合整数标记、共同有理周期的正转移及固定斜空间上的有限格正转移。空间立方边长 T，s=T/m，K 为 s 时的真空归一全热迹，M 为其中非零动量的热权。",
+  "gives": "固定 1≤ρ<2 且 K≤m^ρ，任意非零动量的 sE≥(2−ρ)log m−5log log m−O(1)。一般地 log K≤m/(log m)^2 时，非零动量且 x=sE≤2log m 的每个目标满足 e^(−x)≪M(1+x)[log K+(1+x)log m]^2/m²。同一动量的重数和二维投影方向还有各自的热权上端。",
+  "next_step": "将 SHARP (S1) 的同表动量下端接到独立的零动量谱传输。进一步排除二次幂背景时，需检验单模数反向表能否保持较短时长的整迹和全部实形状的同源性。从项目根运行 python3 -B math_tools/handoffs/2026-12-13/physical-alias91/check.py，仅用标准库且不写文件。",
+  "skeptic": [
+    "共同斜空间上的两只单位字符只有单侧比较。其空间缝的整周期平移会进入新时间缝。",
+    "ACTIVE (B8) 在保留首因子的两张普通矩形之间成立。真空归一后不能原样引用。",
+    "SHARP 的第一枚素数支配全部有理角，第二枚独立读取模线。两次取限均在既定实表上。",
+    "提高总热迹的许可幂次另需非零动量热权 M 的条件。固定斜空间的高阶差仍需要有限格斜正转移。"
+  ],
+  "falsifiers": [
+    "奇数倍 l=p 时 c_(2p)(l)−c_p(l)=−2，取绝对值会破坏倍角上端。",
+    "COUNTERS (C1)–(C2) 的一张三向对称正 Fourier 表同时允许 O(p²) 的总权、O(p) 的模线权以及至少为一的非零三向原子。",
+    "若只有倍角误差上端，取不同二次幂上各一份权，误差至多二而总非零权等于项数。"
+  ],
+  "open": "未从指定四维 Wilson 运行导出短时全迹或 M 的动力学上端，未由单个二次幂全迹条件排除低能动量，未处理全零动量谱到原相的质量传输。有限复算不替代渐近证明。",
+  "refs": [
+    "wilson",
+    "multilevel"
+  ],
+  "notes": [
+    "math_tools/handoffs/2026-12-13/physical-alias91/README.md",
+    "math_tools/handoffs/2026-12-13/physical-alias91/AUDIT.md",
+    "math_tools/handoffs/2026-12-13/physical-alias91/COUNTERS.md",
+    "math_tools/handoffs/2026-12-13/physical-alias91/SLICE.md",
+    "math_tools/handoffs/2026-12-13/physical-alias91/SHEAR.md",
+    "math_tools/handoffs/2026-12-13/physical-alias91/ACTIVE.md",
+    "math_tools/handoffs/2026-12-13/physical-alias91/PRIMES.md",
+    "math_tools/handoffs/2026-12-13/physical-alias91/SHARP.md",
+    "math_tools/handoffs/2026-12-13/physical-alias91/MASS.md"
+  ],
+  "code": [
+    "math_tools/handoffs/2026-12-13/physical-alias91/check.py"
+  ],
+  "data": []
+}
