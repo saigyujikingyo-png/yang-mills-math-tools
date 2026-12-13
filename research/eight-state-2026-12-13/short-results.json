@@ -1,0 +1,83 @@
+{
+  "boundary": {
+    "K": 8,
+    "aux_total_up": "9/8",
+    "cost_up": "101/1125",
+    "d_up": "16/125",
+    "m": 4,
+    "requires": "common physical shapes, complete conditional prefixes",
+    "sufficient": true
+  },
+  "cases": 420,
+  "coarsening_hides_strict_failure": true,
+  "k_d_times_exp_up": "339632/303125",
+  "l3_m1": {
+    "K": 8,
+    "aux_total_up": "32/25",
+    "cost_up": "1/5",
+    "d_up": "16/125",
+    "m": 4,
+    "requires": "common physical shapes, complete conditional prefixes",
+    "sufficient": false
+  },
+  "l3_m2": {
+    "K": 8,
+    "aux_total_up": "3328/3125",
+    "cost_up": "1/26",
+    "d_up": "16/125",
+    "m": 4,
+    "requires": "common physical shapes, complete conditional prefixes",
+    "sufficient": true
+  },
+  "mutual_info": "9/100",
+  "table": [
+    {
+      "single": {
+        "K": 8,
+        "aux_total_up": "9/8",
+        "cost_up": "101/1125",
+        "d_up": "16/125",
+        "m": 4,
+        "requires": "common physical shapes, complete conditional prefixes",
+        "sufficient": true
+      },
+      "two_lengths_tail_up": "1/8"
+    },
+    {
+      "single": {
+        "K": 8,
+        "aux_total_up": "112/81",
+        "cost_up": "19/100",
+        "d_up": "7/50",
+        "m": 9,
+        "requires": "common physical shapes, complete conditional prefixes",
+        "sufficient": true
+      },
+      "two_lengths_tail_up": "3/8"
+    },
+    {
+      "single": {
+        "K": 8,
+        "aux_total_up": "3/2",
+        "cost_up": "1/5",
+        "d_up": "3/20",
+        "m": 12,
+        "requires": "common physical shapes, complete conditional prefixes",
+        "sufficient": true
+      },
+      "two_lengths_tail_up": "1/2"
+    },
+    {
+      "single": {
+        "K": 8,
+        "aux_total_up": "128/75",
+        "cost_up": "1/4",
+        "d_up": "4/25",
+        "m": 24,
+        "requires": "common physical shapes, complete conditional prefixes",
+        "sufficient": true
+      },
+      "two_lengths_tail_up": "45/64"
+    }
+  ]
+}
