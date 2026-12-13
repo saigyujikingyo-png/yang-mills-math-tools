@@ -1,0 +1,47 @@
+{
+  "grid": 1000000000000,
+  "observations": 6400,
+  "parents_per_observation": 2,
+  "kl_upper": "19/1000",
+  "risk_if_iid": "1/20",
+  "risk_per_row": "1/100",
+  "rows": [
+    {
+      "u": "z",
+      "observed_lower": 825952577156,
+      "population_lower": 811260156214,
+      "cost_upper": 165563298400,
+      "net_lower": 645696857814
+    },
+    {
+      "u": "1",
+      "observed_lower": 763282728477,
+      "population_lower": 746909842143,
+      "cost_upper": 27411205777,
+      "net_lower": 719498636366
+    },
+    {
+      "u": "1/2",
+      "observed_lower": 818017724236,
+      "population_lower": 803079714614,
+      "cost_upper": 42573491119,
+      "net_lower": 760506223495
+    },
+    {
+      "u": "1/4",
+      "observed_lower": 825952577156,
+      "population_lower": 811260156214,
+      "cost_upper": 78351004224,
+      "net_lower": 732909151990
+    },
+    {
+      "u": "1/8",
+      "observed_lower": 825952577156,
+      "population_lower": 811260156214,
+      "cost_upper": 153184431476,
+      "net_lower": 658075724738
+    }
+  ],
+  "affinity_lower": 760506223495,
+  "heat_trace_upper_if_applicable": "200000000000/152101244699"
+}

@@ -1,0 +1,325 @@
+{
+  "sources": {
+    "euc": [
+      "欧氏张量几何",
+      "https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/preprints/Euclidean-geometry-in-the-asymptotic-spectrum-of-tensors-November-24-2026/build/intro.tex#L21-L116",
+      "按张量腿的切割计费"
+    ],
+    "arith": [
+      "算术张量几何",
+      "https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/preprints/Arithmetic-tensor-geometry-December-11-2026/build/main.tex#L391-L480",
+      "以整数子式对照实秩误差"
+    ],
+    "p92": [
+      "第 92 轮热谱门槛",
+      "https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/e81305ce408ff339f900e746acb04b5505656c11/research/physical-balance92-2026-12-13/math_tools/handoffs/2026-12-13/physical-balance92/README.md",
+      "上游形状和群条件"
+    ],
+    "p94": [
+      "第 94 轮单字符",
+      "https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/7fe2a01c2ba2ccf8fcf1222d108d16ddce8d0075/research/physical-speed94-2026-12-13/math_tools/handoffs/2026-12-13/physical-dir94/FIBER.md",
+      "扩散低窗和锚点"
+    ],
+    "p95": [
+      "第 95 轮双臂",
+      "https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/2ad0bdd9a4abf936573ecaf1963f2dbf2c29b631/research/physical-order95-2026-12-13/math_tools/handoffs/2026-12-13/physical-order95/TWOARMS.md",
+      "同一时距的信息密度"
+    ],
+    "p96": [
+      "第 96 轮生成片",
+      "https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/b061c13930eaa1c58499adcccc5bbd5bd0e6180e/research/physical-sheet96-2026-12-13/math_tools/handoffs/2026-12-13/physical-sheet96/GENERATOR.md",
+      "真实长圆的补弧"
+    ],
+    "mix96": [
+      "第 96 轮温度混合",
+      "https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/b061c13930eaa1c58499adcccc5bbd5bd0e6180e/research/physical-sheet96-2026-12-13/math_tools/handoffs/2026-12-13/physical-sheet96/MIXED.md",
+      "共同解码"
+    ],
+    "wyner": [
+      "Yu 与 Tan",
+      "https://arxiv.org/abs/1709.02168",
+      "固定信道强逆"
+    ],
+    "kr": [
+      "Krivine 舍入",
+      "https://arxiv.org/abs/1103.6161",
+      "奇张量与高斯化"
+    ],
+    "path": [
+      "Jarzynski",
+      "https://arxiv.org/abs/cond-mat/0109461",
+      "双向路径换元"
+    ]
+  },
+  "cards": {
+    "thermal-cuts": {
+      "stage": 1,
+      "title": "层状切割和单片生成",
+      "kind": "条件命题，配有限例复核",
+      "assumes": "每条独立边有共享谱表，每组切割可定向成层状族。",
+      "gives": "按 (G1) 用切割权分摊秩，(G6) 把三角候选压回单片非负函数。",
+      "next_step": "把秩费用和同一试量的完整范数送入 (O1)。",
+      "skeptic": "保留复系数交叉、切割朝向、全部扇区与重数。",
+      "falsifiers": "漏掉的负交叉可让归一得分变大。若均匀谱块上超过 (G1)，原比较失效。",
+      "open": "候选可能依赖未知本征基。",
+      "reproduce": "python3 -B controls.py",
+      "notes": [
+        "GEOMETRY.md"
+      ],
+      "code": [
+        "controls.py",
+        "controls.json"
+      ],
+      "lean": [],
+      "refs": [
+        "euc",
+        "p92"
+      ],
+      "changed": []
+    },
+    "mixed-minors": {
+      "stage": 1,
+      "title": "互素模数和实残差联合验秩",
+      "kind": "条件命题，配有限例复核",
+      "assumes": "同一清分母整数矩阵，互素模、给定模分解与实秩一展开。",
+      "gives": "(A1) 通过整数乘积严格排除高秩，示例上端为四。",
+      "next_step": "给 (G1) 的每个切割准备可查的秩上端。",
+      "skeptic": "合数模只验分解。残差用完整 Frobenius 平方。",
+      "falsifiers": "对角矩阵 diag(1,2^b) 在有限模上降秩。等号或不可控实误差均不能过线。",
+      "open": "实 Wilson 矩有测量误差时需另记。",
+      "reproduce": "python3 -B mixed.py",
+      "notes": [
+        "MIXED.md"
+      ],
+      "code": [
+        "mixed.py",
+        "mixed-input.json",
+        "mixed.json"
+      ],
+      "lean": [],
+      "refs": [
+        "arith"
+      ],
+      "changed": []
+    },
+    "open-arc": {
+      "stage": 1,
+      "title": "倒序开链及真实长圆生成片",
+      "kind": "条件命题，配有限例复核",
+      "assumes": "正自伴转移，首根归一。同空间真短圆与独立长圆。",
+      "gives": "开链给单片 Rayleigh 商，保留长补弧后 (L3) 的两端亲和度平方有真实三片信息下端。",
+      "next_step": "接五片报告和 (W3)，或按正反双射付内臂损失。",
+      "skeptic": "补弧、短圆对径和两布局共同底测度不能删，T 不是自由采样器。",
+      "falsifiers": "有隙自旋的固定薄带最优值随体积指数下降。非恒首态会检出丢掉的三片校正。",
+      "open": "真实互换的条件运输仍缺体积一致预算。",
+      "reproduce": "python3 -B arcs.py",
+      "notes": [
+        "OPEN.md",
+        "FLOW.md"
+      ],
+      "code": [
+        "controls.py",
+        "arcs.py",
+        "arcs.json"
+      ],
+      "lean": [],
+      "refs": [
+        "p96",
+        "path"
+      ],
+      "changed": []
+    },
+    "swap-posterior": {
+      "stage": 1,
+      "title": "后验熵、亲和度与最优罚价",
+      "kind": "条件命题，配有限例复核",
+      "assumes": "公平换序，共同解码的平均 KL 上端，同一几何的独立真父场和完整配对密度。",
+      "gives": "(W3) 线性付费，(W6) 不改原分数时用锐平方根系数。",
+      "next_step": "若下端达到 m^(−7/4)，核对第 92 轮形状后送入全迹门槛。",
+      "skeptic": "核对同层旧胞、父场末噪声、换序两栏全密度、未交换端及误差联合事件。",
+      "falsifiers": "两种镜像报告在真端完全揭示标签，用原亲和分减线性误差可给假正号。",
+      "open": "无实际生产父场或共同 KL 数值上端。",
+      "reproduce": "python3 -B swap.py 及 python3 -B posterior.py",
+      "notes": [
+        "SWAP.md"
+      ],
+      "code": [
+        "swap.py",
+        "swap.json",
+        "posterior.py",
+        "posterior-input.json",
+        "posterior.json"
+      ],
+      "lean": [],
+      "refs": [
+        "p96",
+        "mix96"
+      ],
+      "changed": []
+    },
+    "frozen-neighbours": {
+      "stage": 1,
+      "title": "保留相邻信息的原作用障碍",
+      "kind": "条件命题，配有限例复核",
+      "assumes": "普通四维原 Wilson，按各式给定的群、几何和不变坐标。",
+      "gives": "同色星、短路森林或非树边两侧电钉和给交换得分上端。",
+      "next_step": "先筛掉冻结过多的换元，再试实际改变相邻臂的方案。",
+      "skeptic": "裸片与树规片分开，保留的路径或总钉须逐值相同。",
+      "falsifiers": "若运输实际改变 W_e 或有重用超支的面，本费用不能沿用。",
+      "open": "上端只排除指定运输，对端点理想亲和度无否定结论。",
+      "reproduce": "python3 -B star.py 及 python3 -B controls.py",
+      "notes": [
+        "WARD.md",
+        "FOREST.md",
+        "QUOTIENT.md"
+      ],
+      "code": [
+        "star.py",
+        "star.json",
+        "controls.py",
+        "controls.json"
+      ],
+      "lean": [],
+      "refs": [
+        "path",
+        "p96"
+      ],
+      "changed": []
+    },
+    "positive-delay": {
+      "stage": 1,
+      "title": "同距带符号近似与双倍时间正生成",
+      "kind": "条件命题，配有限例复核",
+      "assumes": "同一原圆，自伴半群，实际两边缘和对径桥。",
+      "gives": "(R1) 控制高似然尾，(R5) 反向给双倍时距的正混合字典。",
+      "next_step": "用同一时距的秩或事件送第 95 轮。反向构造另核倍距。",
+      "skeptic": "不得令截断核与原转移对易，正分量的两边可异。",
+      "falsifiers": "独立二态乘积把同距正生成对数秩与带符号近似的体积幂分开。",
+      "open": "双倍时距的方向不能收回原时距的谱常数。",
+      "reproduce": "python3 -B rank.py",
+      "notes": [
+        "RANK.md",
+        "SHARP.md"
+      ],
+      "code": [
+        "rank.py",
+        "rank.json",
+        "controls.py"
+      ],
+      "lean": [],
+      "refs": [
+        "p95",
+        "wyner"
+      ],
+      "changed": []
+    },
+    "tagged-cost": {
+      "stage": 1,
+      "title": "带标签的正谱底与单份代价",
+      "kind": "条件命题，配有限例复核",
+      "assumes": "消去零能、固定各源归一、前缀最终含每个固定标签。",
+      "gives": "用 (C3) 的正混合率或 (H1) 的单份优化，按 (H7) 读可见正谱底。",
+      "next_step": "尝试给同一生成律的标记信息及剩余相关作独立上端。",
+      "skeptic": "两侧标签独立，给定标记后先保留整列过去。零谱与相选择必须单列。",
+      "falsifiers": "若标签权任意随晚时缩减，最低模可消失。免费共享标记会使有信号的表报零。",
+      "open": "未证稠密物理源的统一低费用。",
+      "reproduce": "python3 -B capacity.py",
+      "notes": [
+        "CAPACITY.md",
+        "OVERLAP.md"
+      ],
+      "code": [
+        "capacity.py",
+        "capacity.json",
+        "ticket.py"
+      ],
+      "lean": [],
+      "refs": [
+        "wyner",
+        "p95"
+      ],
+      "changed": []
+    },
+    "sine-generation": {
+      "stage": 1,
+      "title": "标签正弦生成和两臂条件残余",
+      "kind": "条件命题，配有限例复核",
+      "assumes": "有限实半正定标签 Gram，对角至多 1/4。真臂方案另有条件独立要求。",
+      "gives": "(S4) 给 Wyner 共同信息的一阶项与四倍二次余量，(S6) 严控截断。",
+      "next_step": "用有界私有输出计费，再对照真臂条件协方差和 (H8)。",
+      "skeptic": "两套腿的奇阶符号相反，给报告后余项先平方再平均。",
+      "falsifiers": "把反双曲正弦改成反正弦，非零相关的绝对值一般增大。取同号张量腿可检出此误差。",
+      "open": "高斯辅助量的数学存在不等于低成本原场采样。",
+      "reproduce": "python3 -B ticket.py",
+      "notes": [
+        "SINE.md",
+        "BRIDGE.md"
+      ],
+      "code": [
+        "ticket.py",
+        "ticket-input.json",
+        "ticket.json",
+        "capacity.py"
+      ],
+      "lean": [],
+      "refs": [
+        "kr",
+        "wyner"
+      ],
+      "changed": []
+    },
+    "quaternion-anchors": {
+      "stage": 1,
+      "title": "固定盒近似秩与四元数群的八个中心锚点",
+      "kind": "条件命题，配有限例复核",
+      "assumes": "(E1) 要求固定谱、单首态和有界本征函数比。数例为单空间点四元数模型。",
+      "gives": "四个有限布局在所列一范数误差门槛下，近似秩与非负混合最少项数均恰为四。",
+      "next_step": "用真实桥的中心投影设计非负单形，再用同表四词 Gram 卡下界。",
+      "skeptic": "校验原权、群轨道、全表非负、误差范数及时间比。",
+      "falsifiers": "同为 b=12 时，把 R=48 改为 24，四项误差升到约 .3512。",
+      "open": "有限群和固定空间不能替代连续紧单群的扩盒。",
+      "reproduce": "python3 -B quaternion.py 及 python3 -B anchors.py",
+      "notes": [
+        "LEVELS.md"
+      ],
+      "code": [
+        "quaternion.py",
+        "anchors.py",
+        "q8.json",
+        "anchors.json"
+      ],
+      "lean": [],
+      "refs": [
+        "p92",
+        "p95"
+      ],
+      "changed": []
+    },
+    "character-cuts": {
+      "stage": 1,
+      "title": "单字符上的有界乘积秩障碍",
+      "kind": "条件命题，配有限例复核",
+      "assumes": "第 94 轮扩散和逐相输入，同一非零平移字符下的有界规范不变读数。",
+      "gives": "若指定低窗非空，(F6) 排除低秩且在有界乘积上过准的近似。",
+      "next_step": "用一个字符中可计算的秩上端和误差反证低窗。",
+      "skeptic": "区分配置扩散与物理欧氏时间，所有方向用同一个截断事件。",
+      "falsifiers": "按不同列分别截断会损坏零空间和逐场范数控制。",
+      "open": "上游格极限与实际拟合误差尚须支付。",
+      "reproduce": "python3 -B fiber.py",
+      "notes": [
+        "FIBER.md"
+      ],
+      "code": [
+        "fiber.py",
+        "fiber.json"
+      ],
+      "lean": [],
+      "refs": [
+        "p94",
+        "kr"
+      ],
+      "changed": []
+    }
+  },
+  "routes": {}
+}

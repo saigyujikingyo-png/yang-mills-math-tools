@@ -1,0 +1,66 @@
+{
+  "triangle": 5120,
+  "signed_trials": 120,
+  "rotation": {
+    "permutations": 870,
+    "one_way_fails": 754
+  },
+  "clipping": {
+    "bit_windows": 18,
+    "grid_comparisons": 4896
+  },
+  "quotient": [
+    {
+      "beta_min": "2",
+      "q": "1/224",
+      "upper_milli": 526
+    },
+    {
+      "beta_min": "2.299188",
+      "q": "330391591209/70269081134096",
+      "upper_milli": 508
+    },
+    {
+      "beta_min": "2.510363",
+      "q": "6301922391769/1300969096414736",
+      "upper_milli": 498
+    }
+  ],
+  "spins": [
+    {
+      "R": 16,
+      "b": 4,
+      "scaled_info_moment": 256,
+      "scaled_generation": 1024,
+      "generation_at_double": 256
+    },
+    {
+      "R": 64,
+      "b": 6,
+      "scaled_info_moment": 4096,
+      "scaled_generation": 32768,
+      "generation_at_double": 4096
+    },
+    {
+      "R": 256,
+      "b": 8,
+      "scaled_info_moment": 65536,
+      "scaled_generation": 1048576,
+      "generation_at_double": 65536
+    },
+    {
+      "R": 1024,
+      "b": 10,
+      "scaled_info_moment": 1048576,
+      "scaled_generation": 33554432,
+      "generation_at_double": 1048576
+    },
+    {
+      "R": 4096,
+      "b": 12,
+      "scaled_info_moment": 16777216,
+      "scaled_generation": 1073741824,
+      "generation_at_double": 16777216
+    }
+  ]
+}
