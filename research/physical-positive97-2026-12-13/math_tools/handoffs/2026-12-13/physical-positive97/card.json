@@ -1,0 +1,81 @@
+{
+  "title": "Wilson 两张空间片的共同信息与后验取票障碍",
+  "kind": "共享信息与剩余互信息、补弧、合成、原星端片试验",
+  "assumes": "同一普通 R^4 Wilson 裸格，时距 b=C log R+O(1)，十月指定提取和各支撑相，有界正带代理、普通和斜转移及定域厚带。近似须在整张联合律的总变差下成立。",
+  "gives": "真实两片的近似共享信息幂 α 和剩余条件信息幂 δ 均低于 3 时，CΔ≥min(3−α,(4−α)/2,(3−δ)/2)。一次折叠四片可删去中项。同一真根后验取票给有界亲和下端。SU(2) 两层同时按角色缩放，原星固定时给任意平衡转移的标签变位指数上端。",
+  "next_step": "消去整层高频后实付有界生成，或在同一真圆上证明完整端点共同信息的次立方幂。",
+  "skeptic": [
+    "补位的费用按互信息计，不改用离散熵。",
+    "带联合必须按各自两端真实桥联合生成。",
+    "交换标签应付完整原场或经证的积分律。",
+    "原坐标保持和规范轨道保持的障碍不同。"
+  ],
+  "falsifiers": [
+    "给最近片再各自独立生长的联合律可变。",
+    "每步最多动一半原星，在 12³ 和 β=2.299188 下即使轮换位置，平衡换号率低于 2.9e−174。"
+  ],
+  "open": "共同信息或真实生成的次立方幂及真实五片亲和度所需下端尚未得到，未证全群逐相正隙。",
+  "refs": [
+    "wilson",
+    "multilevel"
+  ],
+  "notes": [
+    "math_tools/handoffs/2026-12-13/physical-block97/AUDIT.md",
+    "math_tools/handoffs/2026-12-13/physical-block97/BITS.md",
+    "math_tools/handoffs/2026-12-13/physical-block97/BRIDGE.md",
+    "math_tools/handoffs/2026-12-13/physical-block97/INFO.md",
+    "math_tools/handoffs/2026-12-13/physical-block97/LIMIT.md",
+    "math_tools/handoffs/2026-12-13/physical-block97/METRIC.md",
+    "math_tools/handoffs/2026-12-13/physical-block97/MIDPOINT.md",
+    "math_tools/handoffs/2026-12-13/physical-block97/PAIRBITS.md",
+    "math_tools/handoffs/2026-12-13/physical-block97/PHASE.md",
+    "math_tools/handoffs/2026-12-13/physical-block97/README.md",
+    "math_tools/handoffs/2026-12-13/physical-block97/RECTANGLES.md",
+    "math_tools/handoffs/2026-12-13/physical-block97/RESET.md",
+    "math_tools/handoffs/2026-12-13/physical-block97/WALSH.md",
+    "math_tools/handoffs/2026-12-13/physical-positive97/FOLD.md",
+    "math_tools/handoffs/2026-12-13/physical-positive97/LOCK.md",
+    "math_tools/handoffs/2026-12-13/physical-positive97/README.md",
+    "math_tools/handoffs/2026-12-13/physical-positive97/REFINE.md",
+    "math_tools/handoffs/2026-12-13/physical-positive97/SOURCES.md",
+    "math_tools/handoffs/2026-12-13/physical-positive97/TIPS.md",
+    "math_tools/handoffs/2026-12-13/physical-positive97/VOTES.md",
+    "math_tools/handoffs/2026-12-13/physical-source97/CRITICAL.md",
+    "math_tools/handoffs/2026-12-13/physical-source97/FLOOR.md",
+    "math_tools/handoffs/2026-12-13/physical-source97/GAUSSIAN.md",
+    "math_tools/handoffs/2026-12-13/physical-source97/INDEX.md",
+    "math_tools/handoffs/2026-12-13/physical-source97/INTERSECTION.md",
+    "math_tools/handoffs/2026-12-13/physical-source97/PARITY.md",
+    "math_tools/handoffs/2026-12-13/physical-source97/PROJECTION.md",
+    "math_tools/handoffs/2026-12-13/physical-source97/README.md",
+    "math_tools/handoffs/2026-12-13/physical-source97/RECTANGLE.md",
+    "math_tools/handoffs/2026-12-13/physical-source97/RUNS.md",
+    "math_tools/handoffs/2026-12-13/physical-source97/SLOPE.md",
+    "math_tools/handoffs/2026-12-13/physical-source97/SOURCES.md",
+    "math_tools/handoffs/2026-12-13/physical-source97/TAIL.md",
+    "math_tools/handoffs/2026-12-13/physical-source97/TRANSFER.md",
+    "math_tools/handoffs/2026-12-13/physical-source97/TUBE.md",
+    "math_tools/handoffs/2026-12-13/physical-source97/WILSON.md",
+    "math_tools/handoffs/2026-12-13/physical-source97/WINDING.md",
+    "math_tools/handoffs/2026-12-13/physical-thick97/ANALYTIC.md",
+    "math_tools/handoffs/2026-12-13/physical-thick97/CHECKS.md",
+    "math_tools/handoffs/2026-12-13/physical-thick97/CHESS.md",
+    "math_tools/handoffs/2026-12-13/physical-thick97/PAIR.md",
+    "math_tools/handoffs/2026-12-13/physical-thick97/README.md",
+    "math_tools/handoffs/2026-12-13/physical-thick97/WINDOW.md"
+  ],
+  "code": [
+    "math_tools/handoffs/2026-12-13/physical-block97/check.py",
+    "math_tools/handoffs/2026-12-13/physical-positive97/check.py",
+    "math_tools/handoffs/2026-12-13/physical-positive97/common.py",
+    "math_tools/handoffs/2026-12-13/physical-positive97/lock.py",
+    "math_tools/handoffs/2026-12-13/physical-positive97/posterior.py",
+    "math_tools/handoffs/2026-12-13/physical-source97/check.py",
+    "math_tools/handoffs/2026-12-13/physical-source97/extra.py",
+    "math_tools/handoffs/2026-12-13/physical-source97/numeric.py",
+    "math_tools/handoffs/2026-12-13/physical-thick97/check.py"
+  ],
+  "data": [
+    "math_tools/handoffs/2026-12-13/physical-positive97/results.json"
+  ]
+}
