@@ -1,0 +1,74 @@
+{
+  "title": "原 Wilson 整片桥、有限正规核屏蔽与一位物理谱检验",
+  "kind": "第 87 轮同一指定构造的局部更新、有限频数、谱重数与反例",
+  "assumes": "固定十月 3456e5e7 构造及原先细化再扩盒的提取，保留真实裸值、Gauss 与同一历史下传。桥检验另需 (J8)，物理接口沿用既有点场词和热谱识别。",
+  "gives": "不分裂中心扩张排除最坏单钉。有限正规核在局部盒壳上按真实条件边缘消去。对任意有限直积因子得到热谱分批重数。四片条件相关缺额若按 (J8) 消失，全部支撑相有 arcosh(1/(2c))/a 下界。单个规变不变二值读数的归一四配对极限精确给共同物理谱下端。",
+  "next_step": "在实际四端条件表上控制 (J6) 的有界方差缺额，或在 (J23) 改用更长内段。对实际下传带可应用 (J22) 双向比较。",
+  "skeptic": [
+    "整片更新涉及全部空间，不能借逐站点几何直接推断其条件方差。",
+    "粗层只用真实下传边缘和两向条件恢复，未假定新转移。",
+    "热圆近首簇与物理正能谱分别判定。",
+    "时间插值先固定物理周期，再令原格步缩小。"
+  ],
+  "falsifiers": [
+    "SU(4) 的二次外幂像已经排除最坏单钉。",
+    "热谱有限群复制可与固定物理局部上端同时存在。",
+    "低秩检验还需真实尾项和同一形状表的平台条件。",
+    "二值归一比的零时距分母可以极小。"
+  ],
+  "open": "指定历史 (J8)、(J24) 或局部变号耗散的严格正输入尚未得到。全部支撑相的物理正质量隙未证明。",
+  "refs": [
+    "wilson",
+    "multilevel"
+  ],
+  "notes": [
+    "math_tools/handoffs/2026-12-13/physical-transport87/ADJOINT.md",
+    "math_tools/handoffs/2026-12-13/physical-transport87/AUDIT.md",
+    "math_tools/handoffs/2026-12-13/physical-transport87/BRIDGE.md",
+    "math_tools/handoffs/2026-12-13/physical-transport87/CELL.md",
+    "math_tools/handoffs/2026-12-13/physical-transport87/CENTER.md",
+    "math_tools/handoffs/2026-12-13/physical-transport87/CERT.md",
+    "math_tools/handoffs/2026-12-13/physical-transport87/CLOCK.md",
+    "math_tools/handoffs/2026-12-13/physical-transport87/COARSE.md",
+    "math_tools/handoffs/2026-12-13/physical-transport87/COLLISION.md",
+    "math_tools/handoffs/2026-12-13/physical-transport87/COMPARE.md",
+    "math_tools/handoffs/2026-12-13/physical-transport87/COPIES.md",
+    "math_tools/handoffs/2026-12-13/physical-transport87/CUT.md",
+    "math_tools/handoffs/2026-12-13/physical-transport87/FIBRE.md",
+    "math_tools/handoffs/2026-12-13/physical-transport87/FLAT.md",
+    "math_tools/handoffs/2026-12-13/physical-transport87/HELIX.md",
+    "math_tools/handoffs/2026-12-13/physical-transport87/HISTOGRAM.md",
+    "math_tools/handoffs/2026-12-13/physical-transport87/LAYER.md",
+    "math_tools/handoffs/2026-12-13/physical-transport87/METRIC.md",
+    "math_tools/handoffs/2026-12-13/physical-transport87/ODD.md",
+    "math_tools/handoffs/2026-12-13/physical-transport87/ONE.md",
+    "math_tools/handoffs/2026-12-13/physical-transport87/PATCH.md",
+    "math_tools/handoffs/2026-12-13/physical-transport87/PHYSICAL.md",
+    "math_tools/handoffs/2026-12-13/physical-transport87/PRODUCT.md",
+    "math_tools/handoffs/2026-12-13/physical-transport87/RANK.md",
+    "math_tools/handoffs/2026-12-13/physical-transport87/RARE.md",
+    "math_tools/handoffs/2026-12-13/physical-transport87/README.md",
+    "math_tools/handoffs/2026-12-13/physical-transport87/RECORD.md",
+    "math_tools/handoffs/2026-12-13/physical-transport87/REMEZ.md",
+    "math_tools/handoffs/2026-12-13/physical-transport87/SELECT.md",
+    "math_tools/handoffs/2026-12-13/physical-transport87/SINGLE.md",
+    "math_tools/handoffs/2026-12-13/physical-transport87/SLICE.md",
+    "math_tools/handoffs/2026-12-13/physical-transport87/SOURCES.md",
+    "math_tools/handoffs/2026-12-13/physical-transport87/SPECTRUM.md",
+    "math_tools/handoffs/2026-12-13/physical-transport87/SUM.md",
+    "math_tools/handoffs/2026-12-13/physical-transport87/THERMAL.md",
+    "math_tools/handoffs/2026-12-13/physical-transport87/TOPOLOGY.md",
+    "math_tools/handoffs/2026-12-13/physical-transport87/TORUS.md",
+    "math_tools/handoffs/2026-12-13/physical-transport87/WALL.md",
+    "math_tools/handoffs/2026-12-13/physical-transport87/WINDOW.md"
+  ],
+  "code": [
+    "math_tools/handoffs/2026-12-13/physical-transport87/check.py",
+    "math_tools/handoffs/2026-12-13/physical-transport87/checks_bridge.py",
+    "math_tools/handoffs/2026-12-13/physical-transport87/checks_extra.py"
+  ],
+  "data": [
+    "math_tools/handoffs/2026-12-13/physical-transport87/sources.sha256",
+    "math_tools/handoffs/2026-12-13/physical-transport87/TESTED.txt"
+  ]
+}
