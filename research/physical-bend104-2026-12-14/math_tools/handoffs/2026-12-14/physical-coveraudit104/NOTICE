@@ -1,0 +1,16 @@
+Wilson Yang–Mills source distribution
+Project license: Apache License, Version 2.0 (see LICENSE).
+
+Cover.lean adapts the color and adjoint proofs of
+https://github.com/yang-mills-group/OpenAI-YM-20261028
+revision 3456e5e75cf8d4cd558955a5c7638fba2d68f464.
+Relevant files include YM/Gauge/Casimir.lean, YM/Push/STRESS_FLUX/Color.lean
+and YM/Next/MAXWELL/Simple.lean. The new Joint predicate changes the
+admissible ideals. The group-invariant real pairing, finite-sheet transfer,
+slope scaling and bounded-trial selection are checked in the accompanying file.
+The local verification script additionally extracts selected source statements
+from the same revision into a temporary module, changes their group hypothesis
+and supplies new proofs. These changes have not been applied to the source tree.
+The original archive's complete NOTICE and attribution list are available at
+https://github.com/yang-mills-group/OpenAI-YM-20261028/blob/3456e5e75cf8d4cd558955a5c7638fba2d68f464/NOTICE
+
