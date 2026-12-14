@@ -1,0 +1,51 @@
+{
+  "title": "四维原 Wilson 小空间的零能重数、正能下端与固定时间空间增长",
+  "kind": "第 105 轮原紧单李群普通热表的纸面结论、有限格反向对照与复算",
+  "assumes": "十月同一原 Wilson 运行和原提取，完整 Gauss 迹，前轮正谱、共同体积减法、同群尺度律。所有空间的重数下端用第 86 轮有限分支补洞与正热谱。小立方空间下端另用第 91 轮真实高段、平坦图、带交换、树行列式与矩。固定正有理空间倍率另用第 104 轮 FOLD 的单步交换及实截断。一次初值回到原相沿用 FORMS 的压强、低窗及原支撑相接口。",
+  "gives": "令 C=ker Ad，Γ=G/G°，m 为 C 内交换三元组的 Γ 像模同时共轭的轨道数。任一矩形空间有至少 m 个零能根。任意固定正有理空间倍率 ua，H=log(1/u)，充分小 u 时恰有 m 个零能根，u E_{m+1}≥b(H)=exp[−C√H(1+log H)^C]。连通群首根单重。在同一小空间上时长比 r≥1+(d+1)log H/b(H) 时，倍时长 U、J 的各自整尾和均 O(1/H)。负向给保留第 104 轮小盒严格反屏蔽却趋于光子的四轴局部正核对照。原律中可标记正核分支有全色短时热迹，收缩的小球与全外围的全变差量级在指定倍率内为半径比四次幂。",
+  "next_step": "按 SPATIAL (84) 读 S_n=u_n(4,8,32)、t=16u_n 下三边放大 16 倍前后的对数纯度倒数之差。累计并保留首末各四项后 D_N 介于 2∑J_n 和 4∑J_n，liminf D_N/log N<45/128 即足够。只加倍空间用 (85)。另按 SEED (73)，若在空间 (2s)^3 上普通纯度倒数至多 m+61/961，则共同隙至少 .04/s。复算从项目根运行 OPENBLAS_NUM_THREADS=1 python3 -I -B math_tools/handoffs/2026-12-14/physical-irfork105/check.py，需 NumPy，不写文件。",
+  "skeptic": [
+    "先在伴随核内取交换提升，再向分支群投影和计轨道。一般未取得每一激发能级的 m 倍可除性。",
+    "原片的割先用两侧带估计验证每次固定负幂流量。最后指数小的价格只在未经近似的真实核上支付。",
+    "从 FOLD (50) 逐步重抽保留单带条件，给定整个末层后的独立性不足以替代此步。",
+    "近真空试函数两端的开链可不平稳，须在乘热迹平方根以后仍控制亲和度误差。",
+    "小区域四次幂只在 K≤W(t)^(1/100000) 的紫外区间成立。不能默许固定内外条件或对整张切片求和。",
+    "固定小空间拉长时间与第 102、104 轮时间空间共同放大是不同的序列。"
+  ],
+  "falsifiers": [
+    "对 (SU(2)×Q8)/⟨(−1,−1)⟩，三种计数分别为 22、64、92。只投影后判交换会给出过大的下端。",
+    "附加光子块的有限程正核对照保留小盒费用的首个严格下降、正谱与小空间根界，红外 U>.18、J>.12。它含附加场，不能当作原 Wilson 反例。",
+    "独立一色块违反原可标记分支的全色短迹。单个非真空谱支在大盒趋于零则尚未被排除。"
+  ],
+  "open": "没有证明原共同放大序列满足 U_n≤.13 或第 102 轮 J 预算。未建立无条件无限空间质量隙，未作 Lean 形式化。外部资料见 SOURCES.md。",
+  "refs": [
+    "wilson",
+    "multilevel"
+  ],
+  "notes": [
+    "math_tools/handoffs/2026-12-14/physical-irfork105/README.md",
+    "math_tools/handoffs/2026-12-14/physical-irfork105/COLD.md",
+    "math_tools/handoffs/2026-12-14/physical-irfork105/ALL.md",
+    "math_tools/handoffs/2026-12-14/physical-irfork105/COUNT.md",
+    "math_tools/handoffs/2026-12-14/physical-irfork105/OPEN.md",
+    "math_tools/handoffs/2026-12-14/physical-irfork105/TWIST.md",
+    "math_tools/handoffs/2026-12-14/physical-irfork105/GAP.md",
+    "math_tools/handoffs/2026-12-14/physical-irfork105/SEED.md",
+    "math_tools/handoffs/2026-12-14/physical-irfork105/SPATIAL.md",
+    "math_tools/handoffs/2026-12-14/physical-irfork105/FORK.md",
+    "math_tools/handoffs/2026-12-14/physical-irfork105/LOCAL.md",
+    "math_tools/handoffs/2026-12-14/physical-irfork105/SECTOR.md",
+    "math_tools/handoffs/2026-12-14/physical-irfork105/TRANSVERSE.md",
+    "math_tools/handoffs/2026-12-14/physical-irfork105/SHARP.md",
+    "math_tools/handoffs/2026-12-14/physical-irfork105/GERM.md",
+    "math_tools/handoffs/2026-12-14/physical-irfork105/CHESS.md",
+    "math_tools/handoffs/2026-12-14/physical-irfork105/WINDOW.md",
+    "math_tools/handoffs/2026-12-14/physical-irfork105/SOURCES.md"
+  ],
+  "code": [
+    "math_tools/handoffs/2026-12-14/physical-irfork105/check.py"
+  ],
+  "data": [
+    "math_tools/handoffs/2026-12-14/physical-irfork105/CHECKS.txt"
+  ]
+}

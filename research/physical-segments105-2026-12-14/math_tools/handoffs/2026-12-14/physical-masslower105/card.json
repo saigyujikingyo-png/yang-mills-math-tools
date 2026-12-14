@@ -1,0 +1,45 @@
+{
+  "title": "立方空间普通短圆的原面作用与热秩增长",
+  "kind": "第 105 轮真实热表的压强上端、非阿贝尔单顶点响应、条件回传及有理复算",
+  "assumes": "同一 Wilson 历史及提取的相容完整 Gauss 实热谱、共同体积减法、首根归一、有序根与矩形比较、方形比较和第 89 轮 LINEAR 到原支撑相的前提。原作用版本另用第 91 轮统一裸位移律。小盒主系数另用第 104 轮同群折叠和导数回传。空间 u³，时间 tu/2，x=log(u/u₀)，Z_t 为普通配分，X=Z₁²/Z₂，Q=Z_{3/2}²/(Z₁Z₂)，δ=1−Q，U=Xδ。仅 GRID 与 DISSIPATION 改用时间单位 u/3。",
+  "gives": "真实表的 u⁴P(∞,u,u,u)≤1764 log(1+√(XD))，其中 D=Z₁Z₃/Z₂²−1。原作用差 C=c_G nV(E_{3/2}L−E₁L) 满足 (log(X/Q))′=−3C。若指定相无共同正隙，则 ∫₀^Y δ≥log log Y/(2895 log 30)−O(1)，liminf (log Y)/Y ∫₀^Y U≥2⁻¹⁵¹。令 A₀=∫₀^Y δ，J₀ 为原分离反射协方差除以 Q 的累计下极限。若无共同正隙且 A₀=O(log Y)，则 3√(A₀J₀)≥log Y−log log Y−O(1)。任一条件的严格违反即给同历史共同正隙，另有一个有限区间版本及允许符号相消的原作用版本。",
+  "next_step": "对同一短圆的两只正交投影余项密度，CURVATURE (79) 闭合两项作用差。估计 η₀=Q(2C_{3/2}−C₂)/δ 的长期下端或 (81) 的前缀上端。若 η₀ 最终非负且积分无穷即足够。一次 δ≤2⁻¹⁵⁹X⁻⁷ 已按 SUM (87) 给共同下端 3/(2¹⁹u)。复算从项目根运行 python3 -I -B math_tools/handoffs/2026-12-14/physical-masslower105/check.py，只需标准库，不写文件。",
+  "skeptic": [
+    "原短圆对径联合律在完整片上取点态根，再算算子三次与四次迹。压缩片会丢失信息。",
+    "面价取较长圆减短圆。单一正 Casimir 力平方取短圆减较长圆。一般表示要保留 Casimir 逆和零空间修正。",
+    "先固定有限物理前缀，再按原限序取作用导数的原函数。实表投影平方不能替代原格平方上界。",
+    "有限段使用一个固定体积减法。回到首根与伸盒时仍用原压力。第 104 轮整数收敛只用于明确引用的旁路。",
+    "小盒作用响应先对每组有限有理时间取极限，再对组取上确界，未交换两者。",
+    "两只密度都是正算子。跨时间层的原作用由线性插入定义，不预设路径权的正性。实际小盒端两项作用差的符号相反。"
+  ],
+  "falsifiers": [
+    "对正转移作小正交共轭可保持全部热熵，中心条件响应范数仍可为正。该例没有单一 Wilson 面作用。",
+    "m 个权一外加固定权 r∈(0,1) 时 D→0 但 XD→r(1−r)²。单空间相对差小不足以给绝对整数识别。",
+    "尺度不变且 Q<1 的表有 C=0，累计 δ 线性增长。热端的一次严格下降不提供所需冷端上端。"
+  ],
+  "open": "未证明实际四维运行满足任何长期验收条件。有限群和 SU(2) 单边只检验恒等式，不能给出原连续表的质量隙。",
+  "refs": [
+    "wilson",
+    "multilevel"
+  ],
+  "notes": [
+    "math_tools/handoffs/2026-12-14/physical-masslower105/README.md",
+    "math_tools/handoffs/2026-12-14/physical-masslower105/CUBE.md",
+    "math_tools/handoffs/2026-12-14/physical-masslower105/LOCAL.md",
+    "math_tools/handoffs/2026-12-14/physical-masslower105/PROJECTION.md",
+    "math_tools/handoffs/2026-12-14/physical-masslower105/GRID.md",
+    "math_tools/handoffs/2026-12-14/physical-masslower105/DISSIPATION.md",
+    "math_tools/handoffs/2026-12-14/physical-masslower105/ENDPOINT.md",
+    "math_tools/handoffs/2026-12-14/physical-masslower105/AVERAGE.md",
+    "math_tools/handoffs/2026-12-14/physical-masslower105/BLOCKS.md",
+    "math_tools/handoffs/2026-12-14/physical-masslower105/RESPONSE.md",
+    "math_tools/handoffs/2026-12-14/physical-masslower105/RECORD.md",
+    "math_tools/handoffs/2026-12-14/physical-masslower105/TRIANGLE.md",
+    "math_tools/handoffs/2026-12-14/physical-masslower105/CURVATURE.md",
+    "math_tools/handoffs/2026-12-14/physical-masslower105/SUM.md"
+  ],
+  "code": [
+    "math_tools/handoffs/2026-12-14/physical-masslower105/check.py"
+  ],
+  "data": []
+}
