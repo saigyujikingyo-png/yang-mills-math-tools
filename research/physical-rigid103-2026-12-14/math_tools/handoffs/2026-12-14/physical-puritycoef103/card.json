@@ -1,0 +1,35 @@
+{
+  "title": "短圆的长轴半移，原盒双步曲率和有限线性证书的最优系数",
+  "kind": "条件判据、解析对偶表和离线有理证书",
+  "assumes": "沿用 BRIDGE、ONE、LOCAL 的同一原提取和普通四轴表。原盒双步与压力版本另用有序根比较 (R2)，半缝版本使用 TRIANGLE (T10)。",
+  "gives": "原盒 (4,8,32) 若同一短圆的 log(K(1)/K(2)) 趋零，则长轴半移比乘积沿一列至少 c N^(-p) 对任意固定 p<45/14 足够。若只读半移比，(4,8,2H) 允许 p=(H-1)/14，H≥16，含端点。另有变形选择、压力和 (2,4,8) 上仅范数与幂迹的判据。",
+  "next_step": "独立复核 ORIGINAL (25) 的错位空间、(27)–(33) 的收费方向、PRESSURE (15)–(20) 的整数恢复。比较实际运行上原盒的附加降幅与改读长边 64 的半移费用。",
+  "skeptic": [
+    "原 32 长边若只读半移比，仍仅有 15/14 的既证端点。45/14 需要附加读数且不含等号。",
+    "极端表仅针对任意固定有限个线性压力和凸性行。它没有给出整数热谱。",
+    "长轴极限在固定 n 先取原两层限序之后才读，不能以有限 H 的简单除法代替。"
+  ],
+  "falsifiers": [
+    "DUAL (8)–(11) 的逐轴凸表使归一势的尺度差为一，而普通跨盒差恰为 (H-1)/14。",
+    "ORIGINAL §6 中理想有序根双步路径使总标量费用恰为二。"
+  ],
+  "open": "未验证实际 Wilson 表满足动力学读数。没有证明只给原半移比时可突破 15/14。",
+  "refs": [
+    "wilson"
+  ],
+  "notes": [
+    "math_tools/handoffs/2026-12-14/physical-puritycoef103/README.md",
+    "math_tools/handoffs/2026-12-14/physical-puritycoef103/ORIGINAL.md",
+    "math_tools/handoffs/2026-12-14/physical-puritycoef103/THREE.md",
+    "math_tools/handoffs/2026-12-14/physical-puritycoef103/SHAPES.md",
+    "math_tools/handoffs/2026-12-14/physical-puritycoef103/DUAL.md",
+    "math_tools/handoffs/2026-12-14/physical-puritycoef103/PRESSURE.md"
+  ],
+  "code": [
+    "math_tools/handoffs/2026-12-14/physical-puritycoef103/check.py"
+  ],
+  "data": [
+    "math_tools/handoffs/2026-12-14/physical-puritycoef103/INPUTS.sha256",
+    "math_tools/handoffs/2026-12-14/physical-puritycoef103/CHECKS.txt"
+  ]
+}

@@ -1,0 +1,389 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[T1]{fontenc}
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage[sc]{mathpazo}
+\usepackage{microtype}
+\usepackage[a4paper,top=24mm,bottom=24mm,left=27mm,right=27mm]{geometry}
+\usepackage{xcolor}
+\definecolor{ink}{rgb}{0.09,0.24,0.39}
+\usepackage[colorlinks,linkcolor=ink,citecolor=ink,urlcolor=ink]{hyperref}
+\hypersetup{pdftitle={A cube-root bound for the depth of cosine sums},
+  pdfsubject={Symmetric Fourier sums on the circle and coefficients near one},
+  pdfauthor={}}
+\newcommand{\T}{\mathbb T}
+\newcommand{\Z}{\mathbb Z}
+\newcommand{\R}{\mathbb R}
+\newcommand{\dd}{\,\mathrm d}
+\newcommand{\av}[1]{\mathcal I\bigl[#1\bigr]}
+\newcommand{\arxiv}[1]{\href{https://arxiv.org/abs/#1}{arXiv:#1}}
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}{Lemma}
+\setlength{\parindent}{1.15em}
+\setlength{\parskip}{2pt}
+\setlength{\emergencystretch}{1em}
+\begin{document}
+\begin{center}
+  {\LARGE\bfseries A cube-root bound for the depth of cosine sums\par}
+  \vspace{5pt}
+  {\small Research note for review \quad $\cdot$ \quad 14 December 2026}
+\end{center}
+
+\noindent
+For distinct positive integers $m_1,\ldots,m_N$, how far below zero must
+$\sum_j\cos(m_jx)$ fall? We bound its depth, the negative of its minimum,
+from below by $(N/164)^{1/3}$ with no restriction on the largest frequency.
+The same exponent holds if each coefficient lies in $[0.96,1.04]$.
+
+\begin{theorem}\label{thm}
+Let $\varnothing\ne E=-E\subset\Z\setminus\{0\}$ be finite, and let
+$c_{-m}=c_m>0$. Put
+\[
+ n=|E|,\qquad F(x)=\sum_{m\in E} c_m e^{imx},\qquad K=-\min_x F(x).
+\]
+If $|c_m-1|\le\delta$ for every $m\in E$, then
+$n<C K^2(K-1)$ for each pair below.
+\[
+\begin{array}{c|ccccc}
+ \delta&0&0.01&0.02&0.03&0.04\\ \hline
+ C&41&69&102&190&888
+\end{array}
+\]
+\end{theorem}
+
+For $E=\{\pm m_1,\ldots,\pm m_N\}$ we have $n=2N$, so the depth of
+$\sum_j c_{m_j}\cos(m_jx)$ is $K/2>(N/(4C))^{1/3}$. This exceeds
+$N^{1/3}/6$ for unit coefficients and $N^{1/3}/7$ on $[0.99,1.01]$.
+
+For comparison, Shankar \cite[Theorem 1.1]{quarter} obtains
+$\gg (N/\log(2N))^{1/4}$ for unit coefficients.
+His Theorem 1.2 retains a term involving a conditional distribution.
+The general estimate of Bu et al.\ \cite[Theorem 9.11]{bu}
+contains the squared $L^1$ norm of the sum. On the interval
+$[0.99,1.01]$ in Ruzsa's question \cite[p.~2]{bedert}, Knowledge Sense
+\cite[Theorem 1.1]{near} gives $N^{1/9}/20$. The examples in
+\cite[Theorem 1]{counter} have depth $o(\sqrt N)$ along a sequence,
+which is compatible with a cube-root lower bound.
+
+\section{Two smoothings}
+Use probability Haar measure on $\T=\R/(2\pi\Z)$ for integration and
+convolution $*$. Put $g=K+F\ge0$ and $D=K(K-1)$. Averaging $g$ over the
+$M$ points where $Mx=\pi\bmod 2\pi$, for $M=\max E$, gives
+$K\ge2c_M$. In particular $K>1$ in the stated ranges.
+
+For a scale $s>0$ write $\partial=s\partial_x$ and define
+\[
+ Q=Q_s=(1-\partial^2)^{-1},\quad q_m=(1+s^2m^2)^{-1},
+ \quad U=Qg,\quad W=Q^2g,\quad B=\partial W .
+\]
+The multiplier of $Q$ is $q_m$ and its kernel on the line is
+$p_s(y)=e^{-|y|/s}/(2s)$, acting on periodic functions with Lebesgue
+measure. With $t=|y|/s$, the kernel of $Q^2$ is $(1+t)p_s(y)/2$
+and the absolute value of its scaled derivative is $t p_s(y)/2$.
+Consequently
+\begin{equation}\label{kernel}
+ U,W>0,\qquad |B|\le W-U/2,\qquad
+ \partial B=W-U=\tfrac12 s\partial_s U .
+\end{equation}
+The equalities follow from the multipliers. The bound on $|B|$
+will control a fourth power of the derivative.
+
+Write $\av{f}=\int_0^\infty\int_\T f\dd s/s$, integrating first in $x$.
+For real trigonometric polynomials $f,h$, Parseval gives
+\begin{equation}\label{scale}
+ \av{(\partial Q^2 f)(\partial Q^2 h)}
+   =\tfrac16 \int_\T(f-\bar f)(h-\bar h),
+ \qquad \bar f=\int_\T f .
+\end{equation}
+Indeed, every nonzero frequency $m$ contributes the same factor
+$\int_0^\infty r(1+r^2)^{-4}\dd r=1/6$, with $r=s|m|$.
+In particular $\av{B^2}=S/6$, where $S=\sum_{m\in E}c_m^2$.
+
+\section{An odd test on three points}
+The error in convolution is
+$\Delta=F*F-F=\sum_{m\in E} c_m(c_m-1)e^{imx}$.
+Since convolution multiplies Fourier coefficients, we have
+\[
+ U*U=W+L,\qquad L=Q^2 H,\qquad H=D+\Delta .
+\]
+For unit coefficients $L=D$ at all scales. In general take
+$R=W+L_+\ge U*U$, where $y_+=\max(y,0)$. We compare
+\[
+ X_s=\int_\T\frac{U}{R}B^2,\qquad
+ X=\int_0^\infty X_s\frac{\dd s}{s}
+\]
+with the unweighted energy in \eqref{scale}.
+
+\begin{lemma}\label{odd}
+One has $X\le T/8$, where $T=\sum_{m\in E}c_m$.
+\end{lemma}
+\begin{proof}
+Set $\phi=B/R$ and $A=U\phi$, both real and odd. Integrate
+\[
+ U(x)U(y)U(z)\bigl(\phi(x)+\phi(y)+\phi(z)\bigr)^2,
+ \qquad z=-x-y,
+\]
+over $(x,y)\in\T^2$. Each square contributes
+$\int U(U*U)\phi^2\le X_s$. By symmetry each ordered cross term equals
+$\int A(x)A(y)U(x+y)=-\langle A,U*A\rangle$, via $y\mapsto-y$. Thus $2\langle A,U*A\rangle\le X_s$.
+Only $B$ needs to be supported in frequency on $E$. Since
+$\widehat U(m)=c_mq_m>0$ there, Cauchy--Schwarz gives
+\[
+ X_s^2=\langle A,B\rangle^2
+ \le\langle A,U*A\rangle
+          \sum_{m\in E}\frac{|\widehat B(m)|^2}{c_mq_m}
+ \le\frac{X_s}2\sum_{m\in E}c_m(s m)^2q_m^3 .
+\]
+Cancel $X_s$ when positive. The resulting upper bound also holds at zero.
+Integration uses $\int_0^\infty r(1+r^2)^{-3}\dd r=1/4$.
+\end{proof}
+
+\begin{lemma}\label{space}
+Put $d=L_+/R$, $J=\partial L$ and $v(d)=(7d+d^2)/9$.
+For some function $\kappa=\kappa_s(x)$ with $0\le\kappa\le5/9$,
+\begin{equation}\label{lower}
+ X_s\ \ge\ \int_\T\bigl(\tfrac89-v(d)\bigr)B^2-\int_\T\kappa B J .
+\end{equation}
+\end{lemma}
+\begin{proof}
+Use $b=B/W$, $a=|b|$ and $\tau=W/R=1-d$. From \eqref{kernel},
+$a<1$ and $\partial B/W\ge 2a-1$. The odd function
+$\Psi(b)=b^3(1+4|b|)/15$ has $\Psi'(b)=a^2(3+16a)/15\ge0$. Hence
+\begin{align*}
+ \partial(W^2\Psi(b))
+ &\ge W^2\bigl(2b\Psi(b)-(1-a)^2\Psi'(b)\bigr)\\
+ &= B^2\left(a^2-\tfrac13+\tfrac{2}{15}(1-a)(1-2a)^2\right).
+\end{align*}
+Set $J^\circ=\partial(L_+)=\mathbf1_{\{L>0\}}J$ almost everywhere.
+Multiply by $\tau^2$ before integrating. Since
+$\partial\tau=(d B-\tau J^\circ)/R$ and $B\Psi(b)\ge0$, we obtain
+\[
+ \int \tau^2 a^2 B^2\le\tfrac13\int\tau^2 B^2
+  -\int W^2\Psi(b)\partial(\tau^2)
+ \le\tfrac13\int\tau^2 B^2+2\int \tau^3 W\Psi(b)J^\circ .
+\]
+On the other hand, integrating $\partial(B^3)/R$ and using
+$U=W-\partial B$ gives
+\[
+ X_s=\int \tau B^2-\tfrac13\int\tau^2a^2(B^2+BJ^\circ).
+\]
+Both integrations by parts use Lipschitz functions, as $W>0$. Since
+$\tau-\tau^2/9=8/9-v(d)$, the two displays yield \eqref{lower} with
+$\kappa=\mathbf1_{\{L>0\}}\tau^2a^2(1+2\tau(1+4a)/15)/3$.
+\end{proof}
+
+\section{A bound below each threshold}
+Write $\sigma=\|\Delta\|_2$. The next estimate bounds the derivative
+energy where $W$ is small relative to $L$. The input $H$ may change sign.
+
+\begin{lemma}\label{layers}
+For every $t>0$ one has
+\begin{equation}\label{threshold}
+ \av{\mathbf1_{\{W<tL\}}(B-tJ)^2}
+     \le \tfrac12 tKD+\tfrac14t^2\sigma^2 .
+\end{equation}
+\end{lemma}
+\begin{proof}
+Put $f=g-tH$, $u=Qf$, $w=Q^2f=W-tL$. Take
+$\Phi(y)=\tfrac12(-y)_+^2$, so $\Phi'(y)=\min(y,0)$. Since
+$\partial^2w=w-u=\frac12s\partial_s u$, integration by parts gives
+\begin{align*}
+ \int\mathbf1_{\{w<0\}}(\partial w)^2
+ &=\int(u-w)\Phi'(w)\\
+ &\le\int(u-w)\Phi'(u)
+ =-\tfrac12s\partial_s\int\Phi(u).
+\end{align*}
+Here $\partial\Phi'(w)=\mathbf1_{\{w<0\}}\partial w$ almost everywhere,
+and $\Phi'$ is nondecreasing. Integrate with $\dd s/s$.
+As $s$ runs from zero to infinity, $u$ tends uniformly to $f$ and $\bar f$, respectively, since
+the Fourier sums are finite. The resulting bound is
+\[
+ \tfrac14\left(\int(tH-g)_+^2-(tD-K)_+^2\right).
+\]
+The first term is at most
+$t^2\int H^2=t^2(D^2+\sigma^2)$ because $g\ge0$ and $\bar\Delta=0$.
+The subtracted term is at least $t^2D^2-2tDK$, giving \eqref{threshold}.
+\end{proof}
+
+\paragraph{Choice of thresholds.}
+Take $\epsilon=v(1/16)=113/2304$ and
+$\omega(t)=-\frac{\mathrm d}{\mathrm dt}v((1+t)^{-1})$ for $0\le t\le15$.
+Then
+\begin{equation}\label{slice}
+ (v(d)-\epsilon)_+=\int_0^{15}\mathbf1_{\{W<tL\}}\omega(t)\dd t .
+\end{equation}
+For $L>0$ this follows by integrating from $W/L$ when $W/L<15$.
+Both sides vanish for $L\le0$. Direct integration gives
+\begin{align*}
+ A_0&=\int_0^{15} t\,\omega(t)\dd t
+       =(28\log 2-1455/256)/9<1.526,\\
+ A_1&=\tfrac12\int_0^{15} t^2\omega(t)\dd t
+       =(27855/512-24\log 2)/9<4.2 .
+\end{align*}
+
+\paragraph{Unit coefficients.}
+Here $\Delta=J=0$, $S=T=n$ and $L=D$. Lemmas~\ref{odd}
+and~\ref{space} give, with $\lambda=8/9-3/4-\epsilon=23/256$,
+\[
+ \frac{\lambda n}{6}\le\av{(v(d)-\epsilon)_+ B^2}
+          \le \frac{A_0}2 K D .
+\]
+For the first inequality use $X\le n/8=(3/4)(n/6)$, then
+subtract $\epsilon n/6$ from the two sides. The last step integrates
+\eqref{threshold} against $\omega(t)\dd t$ using \eqref{slice}
+and Tonelli's theorem. Thus $n\le (3A_0/\lambda)K D<51K D$.
+
+This already gives a cube-root bound. The next section uses the
+monotonicity of the kernel of $sQ^2$ to replace the coefficient $1/2$
+of $tKD$ in \eqref{threshold} by $2/5$ when $H=D$. Section~\ref{sec:variable} returns
+to the signed estimate \eqref{threshold} for varying coefficients.
+
+\newpage
+\section{Improving the constant for unit coefficients}
+\begin{lemma}\label{monotone}
+For every $a>0$ one has
+$\av{\mathbf1_{\{W<a\}} B^2}\le \tfrac25 a K$.
+\end{lemma}
+\begin{proof}
+Use a dot to denote $s\partial_s$. The multiplier of $Q^2$ gives
+\[
+ \dot W=4(QW-W)=4\partial^2(QW),\qquad \dot B=4QB-3B .
+\]
+Moreover $\dot W\ge-W$. Indeed, the kernel of $sQ^2$ on the line is
+$(1+|y|/s)e^{-|y|/s}/4$, nondecreasing in $s$ at each $y$, and $g\ge0$.
+
+We want a nonincreasing weight $h$ for which $3h(w)+wh'(w)/2$
+selects $w<a$. Take
+\[
+ h(w)=\tfrac13\min\{1,(a/w)^6\}\quad(w>0),\qquad h(0)=1/3 .
+\]
+Let $\Phi''=h$ on $[0,\infty)$ with $\Phi(0)=\Phi'(0)=0$.
+By integration by parts in $x$,
+\[
+ -s\partial_s\int\Phi(W)=4\int h(W)B\,QB
+ =\int h(W)\bigl(3 B^2+\tfrac12 s\partial_s(B^2)\bigr).
+\]
+Integrate with $\dd s/s$ and integrate the last term by parts in scale.
+The endpoint terms $h(W)B^2$ vanish uniformly, since the spectrum is
+finite and $B$ vanishes at both ends. Hence
+\begin{align*}
+ \int\Phi(g)-\Phi(K)
+ &=\av{\bigl(3h(W)-\tfrac12 h'(W)\dot W\bigr)B^2}\\
+ &\ge\av{\bigl(3h(W)+\tfrac12 W h'(W)\bigr)B^2}
+   =\av{\mathbf1_{\{W<a\}}B^2}.
+\end{align*}
+The inequality uses $h'\le0$ and $\dot W\ge-W$. The weight is Lipschitz, and $W=a$ has measure zero at each
+scale since $W$ is a nonconstant trigonometric polynomial. Finally $\Phi(w)\le w\int_0^\infty h
+=\tfrac25 a w$. The claim follows from $\int g=K$.
+\end{proof}
+
+Apply Lemma~\ref{monotone} with $a=tD$ in \eqref{slice}.
+The unit coefficient bound becomes
+\[
+ \frac{n}{KD}\le\frac{12A_0}{5\lambda}
+   =\frac{4(7168\log2-1455)}{345}<41 .
+\]
+
+\section{Allowing variation in the coefficients}\label{sec:variable}
+First suppose the coefficients are normalized by
+\begin{equation}\label{normal}
+ \sum_{m\in E}c_m^2(c_m-1)=0 .
+\end{equation}
+This is exactly $\int F\Delta=0$, hence $\av{BJ}=0$ by \eqref{scale}.
+Also $\av{J^2}=\sigma^2/6$. We can therefore center the last term of
+\eqref{lower} and apply Cauchy--Schwarz to obtain
+\[
+ \av{\kappa BJ}
+    =\av{(\kappa-5/18)BJ}\le\tfrac5{18}\,\sqrt S\,\sigma/6 .
+\]
+For $\alpha>0$, use
+$B^2\le(1+\alpha)(B-tJ)^2+(1+1/\alpha)t^2J^2$
+on each set in \eqref{slice}. Lemma~\ref{layers} then yields
+\[
+ \av{(v(d)-\epsilon)_+ B^2}
+ \le (1+\alpha)\left(\tfrac12 A_0KD+\tfrac12 A_1\sigma^2\right)
+      +(1+1/\alpha) A_1\sigma^2/3 .
+\]
+Combining this with Lemmas~\ref{odd} and~\ref{space} and multiplying
+by six gives
+\begin{equation}\label{master}
+ \lambda S\le 3(1+\alpha)A_0KD+\tfrac34(T-S)
+   +\tfrac5{18}\sqrt S\,\sigma
+   +(5+3\alpha+2/\alpha)A_1\sigma^2 .
+\end{equation}
+
+\paragraph{Rescaling.}
+Now start with any coefficients in $[1-\delta,1+\delta]$ from
+Theorem~\ref{thm}. Write $\mathbb E_j$ for expectation on $E$ with weights
+proportional to $c_m^j$, and $\operatorname{Var}_j$ for the corresponding
+variance. Set
+\[
+ \eta=\mathbb E_2 c,\qquad c'_m=c_m/\eta,\qquad r=\delta/(1-\delta^2).
+\]
+The primed coefficients satisfy \eqref{normal}, and
+$K'=K/\eta\ge 2(1-\delta)/(1+\delta)>1$.
+For the primed quantities in \eqref{master} we have
+\[
+ \frac{(\sigma')^2}{S'}=\frac{\operatorname{Var}_2(c)}{\eta^2}\le r^2,
+ \qquad
+ \frac{T'}{S'}=\frac{\mathbb E_1 c^2}{(\mathbb E_1 c)^2}
+       =1+\frac{\operatorname{Var}_1(c)}{(\mathbb E_1 c)^2}\le1+r^2 ,
+\]
+where for $b=\mathbb E_j c$ we used
+$\operatorname{Var}_j(c)\le\delta^2-(b-1)^2\le b^2\delta^2/(1-\delta^2)\le b^2r^2$.
+The middle inequality follows from $(b-1+\delta^2)^2\ge0$.
+Put
+\[
+ m=\lambda-\tfrac5{18}r-
+   \left(\tfrac34+4.2(5+3\alpha+2/\alpha)\right)r^2 .
+\]
+Whenever $m>0$, \eqref{master} gives
+$mS'< 3(1+\alpha)\cdot1.526\,(K')^2(K'-1)$.
+Now $S'\ge n(1-\delta)^2/\eta^2$ and
+\[
+ \frac{K'-1}{K-1}\le
+ \frac{1+\delta/(K-1)}{1-\delta}\le\frac1{1-2\delta}
+\]
+by $K\ge2(1-\delta)$. It follows that
+\begin{equation}\label{numeric}
+ \frac{n}{K^2(K-1)}
+   < \frac{3(1+\alpha)\cdot1.526}{m(1-\delta)^2(1-2\delta)} .
+\end{equation}
+
+\paragraph{Numerical bounds.}
+The following choices give a positive $m$ and upper bounds for the
+right side of \eqref{numeric} by rational arithmetic.
+\[
+\begin{array}{c|cccc}
+ \delta & 0.01&0.02&0.03&0.04\\
+ \alpha & 1/8&1/4&1/2&3/4\\ \hline
+ m\text{ exceeds}&0.078&0.06086&0.041&0.01065\\
+ \text{upper bound}&69&102&190&888
+\end{array}
+\]
+The estimates for $A_0,A_1$ follow from $0.6931<\log 2<0.6932$,
+for example by using the first four terms of
+$2\sum_{j\ge0}3^{-2j-1}/(2j+1)$ and bounding the tail geometrically.
+This proves Theorem~\ref{thm}.\hfill$\square$
+
+\begin{thebibliography}{9}
+\small
+\bibitem{bedert}
+B.~Bedert, \emph{Polynomial bounds for the Chowla Cosine Problem},
+\arxiv{2509.05260v3}.
+\bibitem{bu}
+B.~Bu, F.~Khan, H.~Yi, J.~Barreto, A.~Jha, I.~Chandupatla and M.~Nagpal,
+\emph{A half-constant upper bound for Chowla's cosine problem},
+\arxiv{2610.17160v4}.
+\bibitem{near}
+Knowledge Sense, \emph{Chowla's cosine problem with near-unit coefficients},
+\href{https://github.com/KnowledgeSense/math/tree/91f1bdd2a10abeb28acc742ce3ee884874caf124/preprints/Chowlas-Cosine-Problem-with-Near-Unit-Coefficients-October-12-2026}{preprint, 12 October 2026}.
+\bibitem{quarter}
+A.~Shankar, \emph{A quarter-power bound for Chowla's cosine problem},
+\arxiv{2611.11144v1}.
+\bibitem{counter}
+\emph{A prime-square counterexample to Chowla's cosine conjecture},
+\href{https://github.com/shengtongz/chowla-cosine-counterexample/tree/23b05e1a1668ee82b595de99a9e870db95adb927}{manuscript and Lean sources, November 2026}.
+The repository credits Astra 6.2, prompted by Shengtong Zhang,
+for the manuscript and Claude Opus 5.5 agents for the formalization.
+\end{thebibliography}
+\end{document}

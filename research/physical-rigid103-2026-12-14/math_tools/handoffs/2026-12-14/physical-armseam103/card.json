@@ -1,0 +1,35 @@
+{
+  "title": "单圆长轴半移的一臂变分、磁面失配及固定低频的原场方差",
+  "kind": "有限原格等式、条件短距限制、固定小裸参数证书",
+  "assumes": "ARM 使用紧矩阵群与正 Wilson 核。LOCK 用分析稿 MAGNETIC、FOURIER、PACKET 的原格短距输入。RARE 另用固定物理形状首根归一热迹的有限上端。",
+  "gives": "普通短圆上全规变积分后的平移卷积，逐样本有界下端和两个平方变分。最大切口间距 s≤β^(1/8−ε) 时，过密切口的半移票至多 2 exp(−cV/s³)，固定低频单位组合方差至少 exp(cV/s³)。有限原比例 l=128、β=1/32 给 −log ρ<5×10⁻¹³。",
+  "next_step": "核对 LOCK 的同盒偏移投影和带缝 Cauchy 转移。物理尺度测试应直接消去完整内部区域，并分别验收频率尾与隐藏记录方差。",
+  "skeptic": [
+    "每个公共顶点时间键需联合积分。切口留在场上时轨道权为 F_d k_d。",
+    "短距格步的物理厚度趋零，不能据此判断物理宽度上的真实半移比。",
+    "有限 Haar 矩逐格可算，没有声称加细一致的工作量。"
+  ],
+  "falsifiers": [
+    "2×2×4 的真 Z2 例中，切口卷积直接代入端点频率表所得值不等于真实亲和度。",
+    "固定低频带内所有单位组合的原场方差都有指数下端，不能靠低频相消避开密切口。"
+  ],
+  "open": "未在原裸轨道验证 ONE 所需的半移积下端。",
+  "refs": [
+    "wilson"
+  ],
+  "notes": [
+    "math_tools/handoffs/2026-12-14/physical-armseam103/README.md",
+    "math_tools/handoffs/2026-12-14/physical-armseam103/ARM.md",
+    "math_tools/handoffs/2026-12-14/physical-armseam103/ERROR.md",
+    "math_tools/handoffs/2026-12-14/physical-armseam103/LOCK.md",
+    "math_tools/handoffs/2026-12-14/physical-armseam103/RARE.md",
+    "math_tools/handoffs/2026-12-14/physical-armseam103/FINITE.md"
+  ],
+  "code": [
+    "math_tools/handoffs/2026-12-14/physical-armseam103/check.py"
+  ],
+  "data": [
+    "math_tools/handoffs/2026-12-14/physical-armseam103/INPUTS.sha256",
+    "math_tools/handoffs/2026-12-14/physical-armseam103/CHECKS.txt"
+  ]
+}

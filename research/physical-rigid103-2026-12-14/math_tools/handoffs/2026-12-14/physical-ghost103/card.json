@@ -1,0 +1,41 @@
+{
+  "title": "协变高斯的归一、真实片价格与端点上界",
+  "kind": "有限格恒等式、原律渐近分离、条件熵判据与紧圆群有理下截",
+  "assumes": "基本 SU(2) 四维普通 Wilson 作用。TILT 用 TRANSFER (3) 和 COLOR (G69)–(G70)，SEAM 加用第 102 轮时间键耦合与熵，ABEL 用第 99 与 101 轮紧圆群比较。回传需 BRIDGE、MATRIX 或 ONE 的全部纸面条件。",
+  "gives": "完整端点共同高斯扩张和两圆乘积路径换元给 J 上端。行列式零绕数每格有尖锐 A^(3/4) 上端。有限区间重叠且四步系数不退化时，单片漏归一造成至少 cV/β² 的负对数亲和度损失。时间键直接替代有每点熵公式。紧 U(1)^3 有 J 和 b 的严格正下端。",
+  "next_step": "保留中心扇区和全部路径归一，检验改变真实隐藏路径的试流能否使 (23) 或 (34) 通过原有限前缀。若取得实际正有理表，核对用途、移位、零点交错、归一幂和谱窗。",
+  "skeptic": [
+    "未见所指 257 项的原始参数。测试函数不作该表使用。",
+    "实线性源号为正，边场局部平方给抑制号。单一合并协方差与独立辅助场的行列式一般不同。",
+    "单片改权分离不下控未改的 J。单格小熵亦不提供整条路径上端。"
+  ],
+  "falsifiers": [
+    "同一有理协方差的两份归一高斯若分别使用不同端片 H_X、H_Y，且 -f′(12)/f(12) 不退化，即使逐点选最优色标架，J 的扩张上端仍多付至少 cV/β。",
+    "只交换完整空间片而保留其余原链接，路径票至少损失 cV log β。",
+    "中心翻转保留所有伴随链接和基本可收缩环，同时严格改变两圆或半移的似然比。",
+    "紧 U(1)^3 每色 B log(1/a), B>8，真实伴随价格为零，J 与 b 的加细下极限仍分别大于 339.81205108 和 642.96137659。"
+  ],
+  "open": "未验证实际物理低温前缀。没有证明原 SU(2) 支撑相质量隙。",
+  "refs": [
+    "wilson"
+  ],
+  "notes": [
+    "math_tools/handoffs/2026-12-14/physical-ghost103/README.md",
+    "math_tools/handoffs/2026-12-14/physical-ghost103/PRICE.md",
+    "math_tools/handoffs/2026-12-14/physical-ghost103/TILT.md",
+    "math_tools/handoffs/2026-12-14/physical-ghost103/BOSON.md",
+    "math_tools/handoffs/2026-12-14/physical-ghost103/PATH.md",
+    "math_tools/handoffs/2026-12-14/physical-ghost103/CENTER.md",
+    "math_tools/handoffs/2026-12-14/physical-ghost103/POLY.md",
+    "math_tools/handoffs/2026-12-14/physical-ghost103/SEAM.md",
+    "math_tools/handoffs/2026-12-14/physical-ghost103/ABEL.md",
+    "math_tools/handoffs/2026-12-14/physical-ghost103/PAIR.md"
+  ],
+  "code": [
+    "math_tools/handoffs/2026-12-14/physical-ghost103/check.py"
+  ],
+  "data": [
+    "math_tools/handoffs/2026-12-14/physical-ghost103/CHECKS.txt",
+    "math_tools/handoffs/2026-12-14/physical-ghost103/INPUTS.sha256"
+  ]
+}

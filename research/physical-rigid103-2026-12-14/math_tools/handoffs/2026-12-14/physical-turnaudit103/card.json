@@ -1,0 +1,35 @@
+{
+  "title": "一只短圆的长轴半移、累计费用和二进网格严格初值",
+  "kind": "条件判据、四轴换向独立复核和离线有理证书",
+  "assumes": "同一原提取与 BRIDGE 的热谱、普通压力和支撑相接口。使用第 102 轮四轴证书。主判据另用同轮 TRIANGLE (T10) 的非负热核、整动量及有限群极限。",
+  "gives": "W_N 为原短圆逐尺度半移一片后的亲和度乘积。若 Σ W_N^(14/15)/(1+log(1/W_N)) 发散，则有严格初值、共同正隙及原盒次立方低温上端。特别地 W_N≥c N^(-15/14) 足够。另有独立两圆判据、单短圆绝对费用 2^(-194) 和相邻纯度差 2^(-192) 判据，均不另要 J 前缀条件。",
+  "next_step": "在原短圆对径两片上检验半移判别的最优误判下界。请独立核对 ONE (24)–(27) 的普通盒置换、LOCAL (30)–(31) 的区间端点和 T10 的原格取限。",
+  "skeptic": [
+    "换轴等式只在带缝的两盒间成立，去缝侧只能作上端。",
+    "亲和度读完整两片，不能把粗化读数作为原律的下界。",
+    "先固定尺度前缀取原限序，再放长前缀。单短圆只省读数，仍调用辅助形状证明。"
+  ],
+  "falsifiers": [
+    "平移平凡的二点正核有 X=9/5>Y=4295098369/4294967297，违背相邻尺度换向，排除只凭单截面保正的推论。",
+    "无严格初值必有 ONE (22) 级数收敛。相邻纯度差的保守门槛没有提高到原稿带附加条件的 0.917。"
+  ],
+  "open": "未验证实际 Wilson 轨道的半移读数。没有证明未附加条件的质量隙或指数最优性。",
+  "refs": [
+    "wilson"
+  ],
+  "notes": [
+    "math_tools/handoffs/2026-12-14/physical-turnaudit103/README.md",
+    "math_tools/handoffs/2026-12-14/physical-turnaudit103/ONE.md",
+    "math_tools/handoffs/2026-12-14/physical-turnaudit103/LOCAL.md",
+    "math_tools/handoffs/2026-12-14/physical-turnaudit103/SERIES.md",
+    "math_tools/handoffs/2026-12-14/physical-turnaudit103/GRID.md",
+    "math_tools/handoffs/2026-12-14/physical-turnaudit103/SMALL.md"
+  ],
+  "code": [
+    "math_tools/handoffs/2026-12-14/physical-turnaudit103/check.py"
+  ],
+  "data": [
+    "math_tools/handoffs/2026-12-14/physical-turnaudit103/INPUTS.sha256",
+    "math_tools/handoffs/2026-12-14/physical-turnaudit103/CHECKS.txt"
+  ]
+}
