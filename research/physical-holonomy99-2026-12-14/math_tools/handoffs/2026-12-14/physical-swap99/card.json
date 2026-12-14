@@ -1,0 +1,41 @@
+{
+  "title": "局部条件谱、两份试律的共同真质量与原 Wilson 热迹",
+  "kind": "有限格恒等式及不等式，条件性支撑相传递",
+  "assumes": "普通 Gauss 正转移，偶热长。低温增长率另需第 61 轮原相低窗与第 85 轮 P6。固定形状另需第 92 轮 ROOF 的同表实谱和逐相传递。",
+  "gives": "局部试律的共同真覆盖率给 log K 上端，允许只付一次成功分位数。条件态正整数幂尾由较短同盒全迹上控。局部前秩覆盖可按空白盒树合并。四副本 N 在 p² 与 p 间，滑移反射八项只留换轴零动量宇称差。",
+  "next_step": "在原 s=C log R 的两条等长弧上检验 LOCAL (39b) 的双端单块正积分票数。共同真质量、投影漏失、横向支配分别按原式付费。",
+  "skeptic": [
+    "原 R^4 长圆与时长 C log R 的短圆两片律不相同。",
+    "仅给两个小覆盖率不能将其相乘，翻译后仍须同一真构型。",
+    "主卷的量子子区支配只用于 POVM 页。",
+    "格上有限的副本深度不等于物理大盒上可行的工作量。"
+  ],
+  "falsifiers": [
+    "正定一步转移的坐标投影平均把 1/k 阈值取到极限。",
+    "共享局部报告的乘积混合在相同边缘下仍需三次共同覆盖率。",
+    "横向无质量 Gaussian 立方空白的条件秩成本至少按 (r/s)^3 增长。"
+  ],
+  "open": "没有证明十月原 Wilson 各紧单群的真实低温覆盖率、条件谱或滑移反射达到充分阈值，尚无无条件逐相正质量隙。",
+  "refs": [
+    "wilson",
+    "multilevel"
+  ],
+  "notes": [
+    "math_tools/handoffs/2026-12-14/physical-swap99/README.md",
+    "math_tools/handoffs/2026-12-14/physical-swap99/AUDIT98.md",
+    "math_tools/handoffs/2026-12-14/physical-swap99/COMMON.md",
+    "math_tools/handoffs/2026-12-14/physical-swap99/THRESHOLD.md",
+    "math_tools/handoffs/2026-12-14/physical-swap99/POSTERIOR.md",
+    "math_tools/handoffs/2026-12-14/physical-swap99/TRANSVERSE.md",
+    "math_tools/handoffs/2026-12-14/physical-swap99/PACKING.md",
+    "math_tools/handoffs/2026-12-14/physical-swap99/MERGE.md",
+    "math_tools/handoffs/2026-12-14/physical-swap99/RACE.md",
+    "math_tools/handoffs/2026-12-14/physical-swap99/POVM.md",
+    "math_tools/handoffs/2026-12-14/physical-swap99/SQUARE.md",
+    "math_tools/handoffs/2026-12-14/physical-swap99/GLIDE.md",
+    "math_tools/handoffs/2026-12-14/physical-swap99/MAXWELL.md",
+    "math_tools/handoffs/2026-12-14/physical-swap99/SOURCES.md",
+    "math_tools/handoffs/2026-12-14/physical-swap99/LOCAL.md"
+  ],
+  "replay": "python3 -B math_tools/handoffs/2026-12-14/physical-swap99/check.py"
+}
