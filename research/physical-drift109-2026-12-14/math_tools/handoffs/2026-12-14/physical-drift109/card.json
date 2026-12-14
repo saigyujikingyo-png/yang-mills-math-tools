@@ -1,0 +1,59 @@
+{
+  "title": "等长立方、三个整数动量与重叠热浴",
+  "kind": "四维 Wilson 纸面条件归约、实谱计数及基本 SU(2) 原格局部估计",
+  "assumes": "十月原历史、同一群和提取，保留第100轮纸面前提，全部 Gauss 重数。联合动量式依第108轮有界绝对费用和立方首指数趋零，在剩余聚点形成后增大能窗。局部隙只对基本 SU(2) 的固定物理盒。",
+  "gives": "等长四维立方的短圆对径根核四、六次迹给出连续尺度判据。无严格初值的受限分支中，高温能窗内光锥内部每个三维整动量按 T³ 增长，零动量与原始动量的 E^(-3) 加权计数比趋于 ζ(5)。基本 SU(2) 全盒共面条件热浴隙同时下端提升为 1/202。",
+  "next_step": "从局部谱和有理缝反查离散正谱。沿压强峰检验末段热秩，追踪原四维整圆热浴的低谱。",
+  "skeptic": [
+    "单个格点下端依赖联合有理角及完整余尾。",
+    "等长短圆对数平均在一列上验证时仍需保留式 L1 的右端热秩或 L2 的对数分母。",
+    "全盒内各对条件热浴隙不能替代整圆低谱，质量间隙的物理输入仍缺。"
+  ],
+  "falsifiers": [
+    "有公因子的换轴若省略旁观分数余数，会给出不相同的商格。",
+    "连续的四维格和也有同一 ζ(5) 比值，未实现整数重数。",
+    "普通四轴实表上短区间的尖峰可以使对数位置的交换失效。"
+  ],
+  "open": "平方体积项仍未排除，真实低温上端及各紧单群的共同正质量下界未得。",
+  "refs": [
+    "wilson",
+    "multilevel"
+  ],
+  "reproduce": [
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-14/physical-drift109/check.py"
+  ],
+  "notes": [
+    "math_tools/handoffs/2026-12-14/physical-bath109/AUDIT.md",
+    "math_tools/handoffs/2026-12-14/physical-bath109/CHAIN.md",
+    "math_tools/handoffs/2026-12-14/physical-bath109/FLAT.md",
+    "math_tools/handoffs/2026-12-14/physical-bath109/ODD.md",
+    "math_tools/handoffs/2026-12-14/physical-bath109/README.md",
+    "math_tools/handoffs/2026-12-14/physical-cube109/MODEL.md",
+    "math_tools/handoffs/2026-12-14/physical-cube109/README.md",
+    "math_tools/handoffs/2026-12-14/physical-cube109/REAL.md",
+    "math_tools/handoffs/2026-12-14/physical-cubelog109/ODD.md",
+    "math_tools/handoffs/2026-12-14/physical-cubelog109/PEAK.md",
+    "math_tools/handoffs/2026-12-14/physical-cubelog109/README.md",
+    "math_tools/handoffs/2026-12-14/physical-cut109/AUDIT.md",
+    "math_tools/handoffs/2026-12-14/physical-cut109/JET.md",
+    "math_tools/handoffs/2026-12-14/physical-cut109/LATTICE.md",
+    "math_tools/handoffs/2026-12-14/physical-cut109/README.md",
+    "math_tools/handoffs/2026-12-14/physical-double109/POINT.md",
+    "math_tools/handoffs/2026-12-14/physical-double109/README.md",
+    "math_tools/handoffs/2026-12-14/physical-double109/THREE.md",
+    "math_tools/handoffs/2026-12-14/physical-double109/THRESHOLD.md",
+    "math_tools/handoffs/2026-12-14/physical-double109/WINDING.md",
+    "math_tools/handoffs/2026-12-14/physical-drift109/JOINT.md",
+    "math_tools/handoffs/2026-12-14/physical-drift109/README.md"
+  ],
+  "code": [
+    "math_tools/handoffs/2026-12-14/physical-bath109/check.py",
+    "math_tools/handoffs/2026-12-14/physical-bath109/prices.py",
+    "math_tools/handoffs/2026-12-14/physical-cube109/check.py",
+    "math_tools/handoffs/2026-12-14/physical-cubelog109/check.py",
+    "math_tools/handoffs/2026-12-14/physical-cut109/check.py",
+    "math_tools/handoffs/2026-12-14/physical-double109/check.py",
+    "math_tools/handoffs/2026-12-14/physical-drift109/check.py"
+  ],
+  "data": []
+}
