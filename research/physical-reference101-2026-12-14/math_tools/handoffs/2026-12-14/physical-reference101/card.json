@@ -1,0 +1,60 @@
+{
+  "title": "原 Wilson 短圆的有限参考积分与热谱检验",
+  "kind": "同一格的周期换接、实射击、局部填充、扩盒热谱及稀有倾斜",
+  "assumes": "同一十月指定历史、Poetry、83–92轮的真实原格与相容热表示、支撑相传递。按盒长 R 固定再细化，辅助裸位移仅用作尺度改算。",
+  "gives": "两窗交错拼接和限制密度比较，从单个有限参考积分还原短圆热迹差。单向法只读两带的逐点开根核，严格低于1.79721035的对数系数可给逐相正隙。另有八盒判别及消失物理片距上非负混合、换接的可达指数。",
+  "next_step": "审计(6)两批换接、(15)真移位命中、(28)正反积分和一般群填充。优先上控低测量层短圆的两带实际互信息或换序费用，以及八盒结合的热响应。",
+  "skeptic": [
+    "长短两项都要在同一局部合格域上计算，不能删掉第二项。",
+    "射击扫描使用同一极限路径近似，不能把任意固定深度的小误差当作带速度的细化。",
+    "两条粗带的平方根逐点计算，保留正反读取和完整真实概率。"
+  ],
+  "falsifiers": [
+    "非对称正核的方向交比能让(29)严格。",
+    "三份紧圆群的真实原场判别费用在明确的对数斜率上逐尺度有正下端。",
+    "几何换接只要保留过近片就可能因高频付指数费用，未验证向固定正物理厚度过渡。"
+  ],
+  "open": "未证明各向同性指定运行上的低温预算，也未给出达到门槛的一只实际原盒。四维正质量间隙仍待证。",
+  "refs": [
+    "wilson",
+    "multilevel"
+  ],
+  "notes": [
+    "math_tools/handoffs/2026-12-14/physical-cold101/ABEL.md",
+    "math_tools/handoffs/2026-12-14/physical-cold101/ANGLE.md",
+    "math_tools/handoffs/2026-12-14/physical-cold101/CIRCLES.md",
+    "math_tools/handoffs/2026-12-14/physical-cold101/EIGHT.md",
+    "math_tools/handoffs/2026-12-14/physical-cold101/FEEDBACK.md",
+    "math_tools/handoffs/2026-12-14/physical-cold101/MATCH.md",
+    "math_tools/handoffs/2026-12-14/physical-cold101/RAW.md",
+    "math_tools/handoffs/2026-12-14/physical-cold101/README.md",
+    "math_tools/handoffs/2026-12-14/physical-cold101/SLAB.md",
+    "math_tools/handoffs/2026-12-14/physical-cold101/SUM.md",
+    "math_tools/handoffs/2026-12-14/physical-pilot101/README.md",
+    "math_tools/handoffs/2026-12-14/physical-rare101/ASYMMETRIC.md",
+    "math_tools/handoffs/2026-12-14/physical-rare101/ATTAIN.md",
+    "math_tools/handoffs/2026-12-14/physical-rare101/GROWTH.md",
+    "math_tools/handoffs/2026-12-14/physical-rare101/README.md",
+    "math_tools/handoffs/2026-12-14/physical-rare101/REFLECT.md",
+    "math_tools/handoffs/2026-12-14/physical-rare101/REPORT.md",
+    "math_tools/handoffs/2026-12-14/physical-rare101/TILT.md",
+    "math_tools/handoffs/2026-12-14/physical-reference101/CIRCLE.md",
+    "math_tools/handoffs/2026-12-14/physical-reference101/COST.md",
+    "math_tools/handoffs/2026-12-14/physical-reference101/PILOT.md",
+    "math_tools/handoffs/2026-12-14/physical-reference101/README.md",
+    "math_tools/handoffs/2026-12-14/physical-reference101/SHADOW.md",
+    "math_tools/handoffs/2026-12-14/physical-reference101/SOURCES.md",
+    "math_tools/handoffs/2026-12-14/physical-reference101/TRANSFER.md",
+    "math_tools/handoffs/2026-12-14/physical-reference101/TWO.md"
+  ],
+  "code": [
+    "math_tools/handoffs/2026-12-14/physical-cold101/check.py",
+    "math_tools/handoffs/2026-12-14/physical-pilot101/check.py",
+    "math_tools/handoffs/2026-12-14/physical-rare101/check.py",
+    "math_tools/handoffs/2026-12-14/physical-reference101/check.py"
+  ],
+  "data": [
+    "math_tools/handoffs/2026-12-14/physical-cold101/CHECKS.txt",
+    "math_tools/handoffs/2026-12-14/physical-reference101/sources.sha256"
+  ]
+}

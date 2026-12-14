@@ -1,0 +1,39 @@
+{
+  "title": "普通 Wilson 十盒的欧氏更新和八盒判别",
+  "kind": "有限格动力学上端、前缀误差与临界判据",
+  "assumes": "转移与更新估计取固定紧矩阵群、概率 Haar 和有限正裸参数。跨尺度采用第 100 轮同一原提取、相容实表、普通压力和逐相回传。面环反向比较另用第 92 轮 Hardy 估计。",
+  "gives": "配置更新对转移模态的耗散上端为 12tE。此前读数决定的时长使四空间三时长差的累计绝对误差有界。两个重复盒可按未归一损失匹配。q=4 的八盒单一公平位判据在无严格初值时要求最优错误率至多 C(log N/N)^(81/8)。",
+  "next_step": "核查真实单边条件积分的总亲和度下端或用面环向量场上控正二次型，独立复核跨层混合项及 (58) 的全前缀控制。",
+  "skeptic": [
+    "匹配前是十二个标轴读数。分别除去各自真空首指数后不可按十盒权换轴。",
+    "位的最优错误率与特定分类器错误率不同。更新的两份振幅先积分再平方。",
+    "每个固定前缀先取原限序。原支撑相、普通有限格首根和更新核中的零模不能互换。"
+  ],
+  "falsifiers": [
+    "真实紧 U(1)^3 的对数斜率对照给 q=4 每尺度费用严格大于 1450498/1689603，角向更新恒等。",
+    "另一条每色 b=a^(-16) 的紧圆群轨道中，所有固定物理时长更新仍有线性累计。"
+  ],
+  "open": "未证明原指定 Wilson 轨道满足八盒或正二次型的临界上端，未证明共同正质量隙。",
+  "refs": [
+    "wilson",
+    "multilevel"
+  ],
+  "notes": [
+    "math_tools/handoffs/2026-12-14/physical-cold101/README.md",
+    "math_tools/handoffs/2026-12-14/physical-cold101/SLAB.md",
+    "math_tools/handoffs/2026-12-14/physical-cold101/CIRCLES.md",
+    "math_tools/handoffs/2026-12-14/physical-cold101/SUM.md",
+    "math_tools/handoffs/2026-12-14/physical-cold101/EIGHT.md",
+    "math_tools/handoffs/2026-12-14/physical-cold101/FEEDBACK.md",
+    "math_tools/handoffs/2026-12-14/physical-cold101/MATCH.md",
+    "math_tools/handoffs/2026-12-14/physical-cold101/ANGLE.md",
+    "math_tools/handoffs/2026-12-14/physical-cold101/RAW.md",
+    "math_tools/handoffs/2026-12-14/physical-cold101/ABEL.md"
+  ],
+  "code": [
+    "math_tools/handoffs/2026-12-14/physical-cold101/check.py"
+  ],
+  "data": [
+    "math_tools/handoffs/2026-12-14/physical-cold101/CHECKS.txt"
+  ]
+}
