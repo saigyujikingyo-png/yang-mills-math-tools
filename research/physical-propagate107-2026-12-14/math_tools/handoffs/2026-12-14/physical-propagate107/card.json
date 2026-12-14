@@ -1,0 +1,60 @@
+{
+  "title": "单个短圆的四次、六次迹与任意段上的热谱判据",
+  "kind": "四维 Wilson 条件定理、移动能窗、面积对照和有限带解码",
+  "assumes": "十月固定群、原历史和同一提取，先原格细化再扩盒。第 100 轮相接口所列实形状、谱和逐相回传。窄带读法另限 SU(2)。",
+  "gives": "在 235、125、124、123、122 五种固定空间之一，同一短圆四次、六次迹给出对数平均充分条件。任意段只付首端一次。无严格初值要求指数级数可和，235 的 32 倍累计门槛 1647/4784 可含界点。普通 235 等体积对数比累计门槛 1868/2093。",
+  "next_step": "控制普通真实谱上未被高峰排除的有界奇动量分支。尝试在固定立方中以有限个原场子表证明绝对费用的上端。",
+  "skeptic": [
+    "所有段和形状先在同一张实表固定，不能沿每层另选历史。",
+    "累积常数只用在列明的形状和时长。",
+    "各空间逐个减首能再换轴会丢失压强差。"
+  ],
+  "falsifiers": [
+    "任意个等权根都能使单尺度 Q 为零。",
+    "不报普通圆的三个中心提升位，会允许不同热谱产生相同伴随读数。",
+    "原级数还乘 1/(1+G) 时，G=log N+log log N 可逃过验收。"
+  ],
+  "open": "没有证明真实四维原运行通过任一条件。上游实表和逐相传递仍按纸面前提列入。",
+  "refs": [
+    "wilson",
+    "multilevel"
+  ],
+  "reproduce": [
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-14/physical-propagate107/check.py"
+  ],
+  "notes": [
+    "math_tools/handoffs/2026-12-14/physical-mark107/README.md",
+    "math_tools/handoffs/2026-12-14/physical-positive107/README.md",
+    "math_tools/handoffs/2026-12-14/physical-prefixaudit107/README.md",
+    "math_tools/handoffs/2026-12-14/physical-proofcheck107/README.md",
+    "math_tools/handoffs/2026-12-14/physical-propagate107/INTERVAL.md",
+    "math_tools/handoffs/2026-12-14/physical-propagate107/PREFIX.md",
+    "math_tools/handoffs/2026-12-14/physical-propagate107/README.md",
+    "math_tools/handoffs/2026-12-14/physical-propagate107/SLIT.md",
+    "math_tools/handoffs/2026-12-14/physical-propagate107/SOURCES.md",
+    "math_tools/handoffs/2026-12-14/physical-propagate107/WINDOW.md",
+    "math_tools/handoffs/2026-12-14/physical-slitaudit107/README.md",
+    "math_tools/handoffs/2026-12-14/physical-wilson107/DECODE.md",
+    "math_tools/handoffs/2026-12-14/physical-wilson107/README.md",
+    "math_tools/handoffs/2026-12-14/physical-wilson107/SHIFTS.md",
+    "math_tools/handoffs/2026-12-14/physical-wilson107/SPECTRUM.md",
+    "math_tools/handoffs/2026-12-14/physical-wilson107/SWITCH.md",
+    "math_tools/handoffs/2026-12-14/physical-wilson107/TRACE.md",
+    "math_tools/handoffs/2026-12-14/physical-winaudit107/MIXED.md",
+    "math_tools/handoffs/2026-12-14/physical-winaudit107/POWER.md",
+    "math_tools/handoffs/2026-12-14/physical-winaudit107/PREFIX.md",
+    "math_tools/handoffs/2026-12-14/physical-winaudit107/README.md",
+    "math_tools/handoffs/2026-12-14/physical-winaudit107/TWO.md"
+  ],
+  "code": [
+    "math_tools/handoffs/2026-12-14/physical-mark107/check.py",
+    "math_tools/handoffs/2026-12-14/physical-positive107/check.py",
+    "math_tools/handoffs/2026-12-14/physical-prefixaudit107/check.py",
+    "math_tools/handoffs/2026-12-14/physical-proofcheck107/check.py",
+    "math_tools/handoffs/2026-12-14/physical-propagate107/check.py",
+    "math_tools/handoffs/2026-12-14/physical-slitaudit107/check.py",
+    "math_tools/handoffs/2026-12-14/physical-wilson107/check.py",
+    "math_tools/handoffs/2026-12-14/physical-winaudit107/check.py"
+  ],
+  "data": []
+}
