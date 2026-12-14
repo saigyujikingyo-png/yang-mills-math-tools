@@ -1,0 +1,59 @@
+{
+  "title": "电中性热迹的共同正隙充分条件与 SU(2) 电谱匹配的锐阈值",
+  "kind": "第 106 轮，同一十月指定裸历史的条件定理、真实小空间推导、有限有理证书和无质量反查",
+  "assumes": "采用 R100 BRIDGE 指定的原 Wilson 群、表示、Gauss 迹、同一实裸历史、各原周期的细化和原扩盒提取、四轴压强端点、真实中心扭曲、整数动量、有序根比较和原相传递。两缝另需 R88 斜切，附两圆的读法另需 R103 TRIANGLE。小空间另用 R89–91 同群上移、R104 同格比较及 R105 BANDS、SEGMENTS、PRODUCTS 与动量论证。具体依赖与限制见 SOURCES.md。",
+  "gives": "SU(2) 的 u(4,8,32) 空间，若某个 u>0 的时间 u/32 中性纯度倒数，或时间 u/64 各自电中性及总动量零的双副本纯度倒数，一次不超过 3/2，则全部指定支撑相 Δ≥2⁻²⁹/u。原群任取有限中心 C，选 p≥2 为中心指数的倍数。在 u_n(2p,4p,16p) 空间只留平凡电通量，时间 u_n 沿长轴和时间 16u_n 沿短轴均平移 2u_n。两缝负对数比各自最终 ≤0.65/(n+1) 即得普通严格有限初值及全部指定支撑相共同正隙，另有 (N41) 加权级数。SU(2) 原空间还可只读时间 u_n/4 的中性 U≤.0054，或时间 u_n/8 的双副本总动量零 U≤.00534，或不缩时的两圆中性 J 子列前缀 o(log N)。真实小空间的 SU(2) 电角色 χ 与中性谱逐根指数接近的能窗上确界为 (N66)，不限动量与真零动量均锐，端点未定。另得 (N49) 连通群的分动量分电荷密度、(N56) 非平凡中心电缝绝对首项及 (N76) 本原 SU(s) 版本。",
+  "next_step": "在原格 (N44)–(N45) 核验单次中性门槛 (N79) 或 (N82)。直接估计 (N33) 或 (N46)–(N47) 的两种单片磁面费用，先在原格上作完整有符号积分或条件概率比，再取物理极限。验证 (N41) 的累计预算。离线只读复算从项目根运行 python3 -I -B math_tools/handoffs/2026-12-14/physical-neutral106/check.py，仅需 Python 3.10 以上标准库。",
+  "skeptic": [
+    "普通时间与单根空间轴直接交换通常留下磁背景。两缝分母 p、8p 必须被中心指数整除。普通初值回传前不得只保留中性谱。",
+    "分数重数只用于横轴正指数、凸性与复上端。低根数、平方迹和极小极大始终按原时间的整数重数。",
+    "估计临界值时先从两块中分别减去全未标记词。在角代价区域之外直接用真实核的交叉压制。任意负幂误差只用于多项式小的热权。",
+    "小盒绝对首项要计四个 SU(2) 共轭类、二元稳定子和空间零波数的 1/4。精确每步标量与连续真空项之间有格和误差。",
+    "小正有理空间的冷却与时间空间共同放大是两种限序。未由小空间的严格下降作跨尺度单调延拓。"
+  ],
+  "falsifiers": [
+    "真实紧 U(1)^3 即便同时平均整个连续电中心和全部空间平移，也有 U 下极限大于 1/100、J 下极限大于 1/200。三光子整数表在同样投影下 U>0.8、J>0.60。",
+    "在加入八份按正则表示排列的光子块后，非零中心二周期的小盒绝对首项仍可不变，红外电中性迹却趋于光子表。该反查没有实现原 Wilson 作用。",
+    "对 SU(2) 任何高于 g_χ 的固定窗，(N64) 在零动量内找出至少逆幂大的逐根差。不能在所有有界能窗都用指数匹配。"
+  ],
+  "open": "未证明原共同放大轨道满足任一红外充分条件，未建立无条件质量隙。非零动量更大匹配窗只证下端，未判临界点。本卷为纸面推导与有限验算，没有 Lean 形式化或新生产抽样。",
+  "refs": [
+    "wilson"
+  ],
+  "notes": [
+    "math_tools/handoffs/2026-12-14/physical-neutral106/README.md",
+    "math_tools/handoffs/2026-12-14/physical-neutral106/ANCHOR.md",
+    "math_tools/handoffs/2026-12-14/physical-neutral106/BAND.md",
+    "math_tools/handoffs/2026-12-14/physical-neutral106/CONTROLS.md",
+    "math_tools/handoffs/2026-12-14/physical-neutral106/CUBE.md",
+    "math_tools/handoffs/2026-12-14/physical-neutral106/DETERMINANT.md",
+    "math_tools/handoffs/2026-12-14/physical-neutral106/GENERAL.md",
+    "math_tools/handoffs/2026-12-14/physical-neutral106/JOINT.md",
+    "math_tools/handoffs/2026-12-14/physical-neutral106/LOCAL.md",
+    "math_tools/handoffs/2026-12-14/physical-neutral106/MOVING.md",
+    "math_tools/handoffs/2026-12-14/physical-neutral106/ONCE.md",
+    "math_tools/handoffs/2026-12-14/physical-neutral106/PAIR.md",
+    "math_tools/handoffs/2026-12-14/physical-neutral106/PREFIX.md",
+    "math_tools/handoffs/2026-12-14/physical-neutral106/PRESSURE.md",
+    "math_tools/handoffs/2026-12-14/physical-neutral106/PRIMITIVE.md",
+    "math_tools/handoffs/2026-12-14/physical-neutral106/SCALAR.md",
+    "math_tools/handoffs/2026-12-14/physical-neutral106/SHIFTS.md",
+    "math_tools/handoffs/2026-12-14/physical-neutral106/SHORT.md",
+    "math_tools/handoffs/2026-12-14/physical-neutral106/SOURCES.md",
+    "math_tools/handoffs/2026-12-14/physical-neutral106/SPLITTING.md",
+    "math_tools/handoffs/2026-12-14/physical-neutral106/TABLE.md",
+    "math_tools/handoffs/2026-12-14/physical-neutral106/WINDOW.md"
+  ],
+  "code": [
+    "math_tools/handoffs/2026-12-14/physical-neutral106/check.py",
+    "math_tools/handoffs/2026-12-14/physical-neutral106/certificate.py",
+    "math_tools/handoffs/2026-12-14/physical-neutral106/window_check.py"
+  ],
+  "data": [
+    "math_tools/handoffs/2026-12-14/physical-neutral106/CHECKS.txt",
+    "math_tools/handoffs/2026-12-14/physical-neutral106/positive.json",
+    "math_tools/handoffs/2026-12-14/physical-neutral106/shifts.json",
+    "math_tools/handoffs/2026-12-14/physical-neutral106/marked.json",
+    "math_tools/handoffs/2026-12-14/physical-neutral106/INPUTS.sha256"
+  ]
+}
