@@ -1,0 +1,81 @@
+{
+  "title": "两片恢复时间键的读取门槛与两种时长的热谱判据",
+  "kind": "原 Wilson 后验、磁面差分、非交换有序导数、热谱仿射证书",
+  "assumes": "时间层结果取各向同性普通四维紧连通半单群及指定联合极限。冷端另须原两次提取、完整热谱与逐相回传。",
+  "gives": "两片各读半径 r 的盒，恢复时间键伴随后验均值到 o(β^{−1/2}) 均方根所需且足够 r/β^{1/3}→∞。整层条件熵、带中心的每点 KL 及高斯耦合。普通原物理热表上同空间(4,8,32)的两种时长可付累计压力。",
+  "next_step": "独核 (7)、(27)、(44)–(46) 的条件归一和真实退出项，检验两时长形状上 J_n 能否不指定速率地衰减。",
+  "skeptic": [
+    "高斯整层误差按格点平均，总误差仍可能很大。",
+    "热上端保留三个磁方向和同一真空。",
+    "双副本重叠的均值平方不可换成实际时间质量隙。"
+  ],
+  "falsifiers": [
+    "U(1)^3 伴随方向恒定。",
+    "真细长圆可翻转中心。",
+    "旧 16 份原场的一次校正得分较低。"
+  ],
+  "open": "指定四维普通圆未证明真实长距反射或累计热谱判据，正质量隙仍开放。",
+  "refs": [
+    "wilson",
+    "multilevel"
+  ],
+  "notes": [
+    "math_tools/handoffs/2026-12-14/physical-affine102/AREA.md",
+    "math_tools/handoffs/2026-12-14/physical-affine102/PROOF.md",
+    "math_tools/handoffs/2026-12-14/physical-affine102/README.md",
+    "math_tools/handoffs/2026-12-14/physical-affine102/TEST.md",
+    "math_tools/handoffs/2026-12-14/physical-coldpose102/README.md",
+    "math_tools/handoffs/2026-12-14/physical-lawtest102/README.md",
+    "math_tools/handoffs/2026-12-14/physical-onceaudit102/README.md",
+    "math_tools/handoffs/2026-12-14/physical-orient102/README.md",
+    "math_tools/handoffs/2026-12-14/physical-readtest102/README.md",
+    "math_tools/handoffs/2026-12-14/physical-relative102/BLOCK.md",
+    "math_tools/handoffs/2026-12-14/physical-relative102/CHARGE.md",
+    "math_tools/handoffs/2026-12-14/physical-relative102/DIFFUSION.md",
+    "math_tools/handoffs/2026-12-14/physical-relative102/GAUSS.md",
+    "math_tools/handoffs/2026-12-14/physical-relative102/GREEN.md",
+    "math_tools/handoffs/2026-12-14/physical-relative102/LINES.md",
+    "math_tools/handoffs/2026-12-14/physical-relative102/LOW.md",
+    "math_tools/handoffs/2026-12-14/physical-relative102/ORDER.md",
+    "math_tools/handoffs/2026-12-14/physical-relative102/README.md",
+    "math_tools/handoffs/2026-12-14/physical-relative102/SCORE.md",
+    "math_tools/handoffs/2026-12-14/physical-relative102/SIGN.md",
+    "math_tools/handoffs/2026-12-14/physical-relative102/STATIC.md",
+    "math_tools/handoffs/2026-12-14/physical-stiff102/COMPACT.md",
+    "math_tools/handoffs/2026-12-14/physical-stiff102/COUPLE.md",
+    "math_tools/handoffs/2026-12-14/physical-stiff102/ENTROPY.md",
+    "math_tools/handoffs/2026-12-14/physical-stiff102/GAUSSIAN.md",
+    "math_tools/handoffs/2026-12-14/physical-stiff102/LAW.md",
+    "math_tools/handoffs/2026-12-14/physical-stiff102/NECESSARY.md",
+    "math_tools/handoffs/2026-12-14/physical-stiff102/OBSERVE.md",
+    "math_tools/handoffs/2026-12-14/physical-stiff102/ONCE.md",
+    "math_tools/handoffs/2026-12-14/physical-stiff102/README.md",
+    "math_tools/handoffs/2026-12-14/physical-stiff102/REPLAY.md",
+    "math_tools/handoffs/2026-12-14/physical-stiff102/SOURCES.md",
+    "math_tools/handoffs/2026-12-14/physical-stiff102/WORK.md",
+    "math_tools/handoffs/2026-12-14/physical-thermtest102/README.md",
+    "math_tools/handoffs/2026-12-14/physical-tilt102/AFFINE.md",
+    "math_tools/handoffs/2026-12-14/physical-tilt102/FOREST.md",
+    "math_tools/handoffs/2026-12-14/physical-tilt102/MAGNET.md",
+    "math_tools/handoffs/2026-12-14/physical-tilt102/README.md",
+    "math_tools/handoffs/2026-12-14/physical-tilt102/THERMAL.md"
+  ],
+  "code": [
+    "math_tools/handoffs/2026-12-14/physical-affine102/check.py",
+    "math_tools/handoffs/2026-12-14/physical-coldpose102/check.py",
+    "math_tools/handoffs/2026-12-14/physical-lawtest102/check.py",
+    "math_tools/handoffs/2026-12-14/physical-onceaudit102/check.py",
+    "math_tools/handoffs/2026-12-14/physical-orient102/check.py",
+    "math_tools/handoffs/2026-12-14/physical-readtest102/check.py",
+    "math_tools/handoffs/2026-12-14/physical-relative102/check.py",
+    "math_tools/handoffs/2026-12-14/physical-stiff102/check.py",
+    "math_tools/handoffs/2026-12-14/physical-stiff102/predict.py",
+    "math_tools/handoffs/2026-12-14/physical-thermtest102/check.py",
+    "math_tools/handoffs/2026-12-14/physical-tilt102/check.py"
+  ],
+  "data": [
+    "math_tools/handoffs/2026-12-14/physical-affine102/CHECKS.txt",
+    "math_tools/handoffs/2026-12-14/physical-relative102/CHECKS.txt",
+    "math_tools/handoffs/2026-12-14/physical-tilt102/CHECKS.txt"
+  ]
+}

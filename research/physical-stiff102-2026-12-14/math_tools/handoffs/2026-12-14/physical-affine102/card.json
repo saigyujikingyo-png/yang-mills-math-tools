@@ -1,0 +1,33 @@
+{
+  "title": "同一个空间的两只圆及单形状热压检验",
+  "kind": "普通 Wilson 热表上的有理证书、条件判据与单形状增长率",
+  "assumes": "第 100 轮 BRIDGE 所列的同一原提取、兼容普通实表、正紧上端、压力及逐相回传。动力学采用第 101 轮真空带和生成元，二次幂比较另用第 93 轮面积上端。",
+  "gives": "每尺度只读空间 (4,8,32) 的短圆 1 和长圆 32。用一份对径两片的共同判别位，若没有严格初值，则 2 p_N 至多 C(log N/N)^(45/256)。同一短圆相对二阶矩精确给出负对数亲和度的两倍。J(u)/u^2 的渐近系数在 191 A∞ 与 533 A∞ 之间。",
+  "next_step": "对指定紧单李代数原 Wilson 运行，检验真实两盒记录的亲和度下端。先判定单形状的二次幂系数，再试第 (14) 式的累计对数门槛。",
+  "skeptic": [
+    "辅助盒和 105 项压强比较只用于证明。未观测盒不可各自扣真空再跨轴合并。",
+    "完整两片的相对二阶矩一般不能由一次中间路径的方差替代。更新的两份振幅须用同一核。",
+    "先固定有限前缀取原两层限序。面积系数为零不足以推出共同隙。"
+  ],
+  "falsifiers": [
+    "紧 U(1)^3 对数裸强度上每层两盒费用的下极限大于 3/4，角向更新恒等。",
+    "二维 Z3 原正转移上，无偏单路径估计的相对二阶矩比真正所需的量大四十万倍以上。"
+  ],
+  "open": "没有获得真实四维指定 Wilson 运行的临界亲和度下端，没有证明共同正隙。",
+  "refs": [
+    "wilson",
+    "multilevel"
+  ],
+  "notes": [
+    "math_tools/handoffs/2026-12-14/physical-affine102/README.md",
+    "math_tools/handoffs/2026-12-14/physical-affine102/PROOF.md",
+    "math_tools/handoffs/2026-12-14/physical-affine102/AREA.md",
+    "math_tools/handoffs/2026-12-14/physical-affine102/TEST.md"
+  ],
+  "code": [
+    "math_tools/handoffs/2026-12-14/physical-affine102/check.py"
+  ],
+  "data": [
+    "math_tools/handoffs/2026-12-14/physical-affine102/CHECKS.txt"
+  ]
+}

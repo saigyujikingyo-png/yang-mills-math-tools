@@ -1,0 +1,40 @@
+{
+  "title": "同一时间缝双重抽、时间柱联合律与静荷能量首项",
+  "kind": "四维各向同性基本 SU(2) 普通 Wilson 原格估计与极限，纸面推导及有限复算",
+  "assumes": "第 69 轮真面联合指数矩和固定模板曲率极限。首项用 β 与时间周期趋无穷、空间最短周期 L 远大于 β^(1/3)，跨点符号另用 log L最大=o(β^(1/8)L)。真静荷首根和固定空间路的长矩形只需 β 与三空间周期趋无穷。",
+  "gives": "逐点对一致，β(1−E_*s_xs_y) 在外层 L¹ 趋于 6g₃。固定有限点的相对时间柱在 ℓ/β→τ 时趋于相关群扩散乘共同中心符号。真静荷和增长时长矩形的固定格距系数为 3[g₃−g(z)]。未投影转移的局部非零荷首能量乘 β 趋于 1/2，最近邻基本荷对以外的非零型下极限至少 19/36。",
+  "next_step": "用于检验局部规范荷与普通 Gauss 热表的分离。宏观路径必须另控长度增长的流试函数及减自能后的费用。",
+  "skeptic": [
+    "上确界在外层期望之外。给空间片历史的条件律不等于未保留历史的热谱。",
+    "三维格林核作用在相对变量上，逐步直接估计一份时间键会保留二阶余项。",
+    "时间柱乘积必须先分别按序形成，再取两套的相对积。多步奇异值的下端另用真实矩形。"
+  ],
+  "falsifiers": [
+    "固定 X=Y=1 时 E_*s_x²=1/4。超长周期的截面翻号给真实 Wilson 反例。",
+    "两步有相同单步奇异值和总行列式时，颜色方向错开仍可产生不同总谱。"
+  ],
+  "open": "普通 Gauss 热迹、物理去自能后的静态势和指定支撑相质量隙尚待证明。",
+  "refs": [
+    "wilson"
+  ],
+  "notes": [
+    "math_tools/handoffs/2026-12-14/physical-relative102/README.md",
+    "math_tools/handoffs/2026-12-14/physical-relative102/GREEN.md",
+    "math_tools/handoffs/2026-12-14/physical-relative102/BLOCK.md",
+    "math_tools/handoffs/2026-12-14/physical-relative102/SCORE.md",
+    "math_tools/handoffs/2026-12-14/physical-relative102/LOW.md",
+    "math_tools/handoffs/2026-12-14/physical-relative102/SIGN.md",
+    "math_tools/handoffs/2026-12-14/physical-relative102/ORDER.md",
+    "math_tools/handoffs/2026-12-14/physical-relative102/CHARGE.md",
+    "math_tools/handoffs/2026-12-14/physical-relative102/STATIC.md",
+    "math_tools/handoffs/2026-12-14/physical-relative102/LINES.md",
+    "math_tools/handoffs/2026-12-14/physical-relative102/DIFFUSION.md",
+    "math_tools/handoffs/2026-12-14/physical-relative102/GAUSS.md"
+  ],
+  "code": [
+    "math_tools/handoffs/2026-12-14/physical-relative102/check.py"
+  ],
+  "data": [
+    "math_tools/handoffs/2026-12-14/physical-relative102/CHECKS.txt"
+  ]
+}
