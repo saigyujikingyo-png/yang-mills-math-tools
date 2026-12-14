@@ -1,0 +1,73 @@
+{
+  "title": "单立方短圆、整数绕数与共面条件隙",
+  "kind": "四维 Wilson 纸面条件归约、实谱计数及基本 SU(2) 原格局部估计",
+  "assumes": "十月原群、裸历史及同一提取。实表、整数动量和逐相接口依第100轮所列上游。绕数的物理推论用有界绝对费用。原格局部结论在基本 SU(2) 固定物理盒上。",
+  "gives": "立方的时间与空间之比可在 [1/2,τ*] 逐层选择，τ*<1。无严格初值且绝对费用有界时，热逆纯度乘立方首指数平方的下极限严格为正。进一步若立方首指数趋零，剩余聚点正谱按 T^6 增长。基本 SU(2) 全四维盒的每一对共面边条件热浴隙以趋一概率同时至少为 1/5002。",
+  "next_step": "检验平方体积增长时的整动量分布及二阶零原子。沿原圆计数配置热浴慢谱，追踪重叠块间的残余。",
+  "skeptic": [
+    "原严格初值返回全部指定支撑相依赖第100轮所列前提。",
+    "立方上的逆纯度和 235 长方盒上的逆纯度不得混为同一读数。",
+    "共面条件隙只适用于固定其它原边的更新，不能当整圆的隙。"
+  ],
+  "falsifiers": [
+    "保留整动量标签但允许非整数重数时，绕数整除结论可失败。",
+    "同一张抽象谱可有 Q 趋向八分之一而最大热概率差读数趋零。",
+    "漏去换向频率伸缩的因子，775 组分圆权重全部不符。"
+  ],
+  "open": "未取得整圆的热迹上端或真实运行的共同正质量下界，未排除平方体积增长。",
+  "refs": [
+    "wilson",
+    "multilevel"
+  ],
+  "reproduce": [
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-14/physical-bulk108/check.py"
+  ],
+  "notes": [
+    "math_tools/handoffs/2026-12-14/physical-bulk108/ACTION.md",
+    "math_tools/handoffs/2026-12-14/physical-bulk108/CUBE.md",
+    "math_tools/handoffs/2026-12-14/physical-bulk108/RATIO.md",
+    "math_tools/handoffs/2026-12-14/physical-bulk108/README.md",
+    "math_tools/handoffs/2026-12-14/physical-cusp108/ASYMPTOTIC.md",
+    "math_tools/handoffs/2026-12-14/physical-cusp108/BOOTSTRAP.md",
+    "math_tools/handoffs/2026-12-14/physical-cusp108/CUBIC.md",
+    "math_tools/handoffs/2026-12-14/physical-cusp108/DISPERSION.md",
+    "math_tools/handoffs/2026-12-14/physical-cusp108/FAREY.md",
+    "math_tools/handoffs/2026-12-14/physical-cusp108/HOT.md",
+    "math_tools/handoffs/2026-12-14/physical-cusp108/LINEAR.md",
+    "math_tools/handoffs/2026-12-14/physical-cusp108/MELLIN.md",
+    "math_tools/handoffs/2026-12-14/physical-cusp108/MIDDLE.md",
+    "math_tools/handoffs/2026-12-14/physical-cusp108/MODELS.md",
+    "math_tools/handoffs/2026-12-14/physical-cusp108/QUADRATIC.md",
+    "math_tools/handoffs/2026-12-14/physical-cusp108/README.md",
+    "math_tools/handoffs/2026-12-14/physical-cusp108/REAL.md",
+    "math_tools/handoffs/2026-12-14/physical-holonomy108/ACTION.md",
+    "math_tools/handoffs/2026-12-14/physical-holonomy108/PAIRS.md",
+    "math_tools/handoffs/2026-12-14/physical-holonomy108/README.md",
+    "math_tools/handoffs/2026-12-14/physical-holonomy108/RING.md",
+    "math_tools/handoffs/2026-12-14/physical-holonomy108/SECOND.md",
+    "math_tools/handoffs/2026-12-14/physical-holonomy108/STAR.md",
+    "math_tools/handoffs/2026-12-14/physical-holonomy108/TRACE.md",
+    "math_tools/handoffs/2026-12-14/physical-windcheck108/ACTION.md",
+    "math_tools/handoffs/2026-12-14/physical-windcheck108/CUBE.md",
+    "math_tools/handoffs/2026-12-14/physical-windcheck108/CUSP.md",
+    "math_tools/handoffs/2026-12-14/physical-windcheck108/DIAGONAL.md",
+    "math_tools/handoffs/2026-12-14/physical-windcheck108/INTERVAL.md",
+    "math_tools/handoffs/2026-12-14/physical-windcheck108/PRESSURE.md",
+    "math_tools/handoffs/2026-12-14/physical-windcheck108/README.md",
+    "math_tools/handoffs/2026-12-14/physical-winding108/CONE.md",
+    "math_tools/handoffs/2026-12-14/physical-winding108/LOCAL.md",
+    "math_tools/handoffs/2026-12-14/physical-winding108/MOMENTS.md",
+    "math_tools/handoffs/2026-12-14/physical-winding108/README.md",
+    "math_tools/handoffs/2026-12-14/physical-winding108/RESIDUES.md",
+    "math_tools/handoffs/2026-12-14/physical-winding108/SIX.md",
+    "math_tools/handoffs/2026-12-14/physical-winding108/TILT.md"
+  ],
+  "code": [
+    "math_tools/handoffs/2026-12-14/physical-bulk108/check.py",
+    "math_tools/handoffs/2026-12-14/physical-cusp108/check.py",
+    "math_tools/handoffs/2026-12-14/physical-holonomy108/check.py",
+    "math_tools/handoffs/2026-12-14/physical-windcheck108/check.py",
+    "math_tools/handoffs/2026-12-14/physical-winding108/check.py"
+  ],
+  "data": []
+}
