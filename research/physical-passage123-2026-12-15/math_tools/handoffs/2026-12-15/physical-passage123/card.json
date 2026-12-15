@@ -1,0 +1,38 @@
+{
+  "title": "三槽反射与整张横片的条件乘积",
+  "kind": "普通 S1 下的斜切正转移、桥条件概率与原格匹配检验",
+  "assumes": "同历史 S1、#107 正时热表、#119 真实斜片及 #120 标签。另两项延拓和退化结果各依其文列出的输入。",
+  "gives": "两张对径全横片增厚至 t,x 边长 w≤1，给参考带、纵标签或时间墙后，TV 条件乘积差的平方均值≤C((log X)^(-4/3)+w²)，不要求 b→0。三槽交换消去四分之一转反号，固定正宽的失败要求一张斜片上保持从常见区向稀有区的正核配对。",
+  "next_step": "核查单时缝响应能否以原四维条件动力学或换轴消失，检验有限正宽的过渡与低秩信息。",
+  "skeptic": [
+    "斜带有原闭合平移，切向对齐后须重新给出匹配误差。",
+    "同格的平方和需在丢掉左槽之前完成。",
+    "原带方向与斜法向转置相差四分之一转。"
+  ],
+  "falsifiers": [
+    "384 组非平凡自旋对照的实际缝值与去缝值不同。",
+    "固定正宽的端区可能与稀罕区保有有限耦合。",
+    "紧致 U(1)、共形和有限温度临界没有被正转移几何排除。"
+  ],
+  "open": "缺无条件的同历史动力学上端、全零标记根数上端与 32 单尺度下端。",
+  "refs": [
+    "wilson",
+    "multilevel"
+  ],
+  "reproduce": [
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-15/physical-passage123/check.py"
+  ],
+  "notes": [
+    "math_tools/handoffs/2026-12-15/physical-degeneracy123/README.md",
+    "math_tools/handoffs/2026-12-15/physical-doubled123/README.md",
+    "math_tools/handoffs/2026-12-15/physical-passage123/README.md",
+    "math_tools/handoffs/2026-12-15/physical-reflect123/README.md"
+  ],
+  "code": [
+    "math_tools/handoffs/2026-12-15/physical-degeneracy123/check.py",
+    "math_tools/handoffs/2026-12-15/physical-doubled123/check.py",
+    "math_tools/handoffs/2026-12-15/physical-passage123/check.py",
+    "math_tools/handoffs/2026-12-15/physical-reflect123/check.py"
+  ],
+  "data": []
+}
