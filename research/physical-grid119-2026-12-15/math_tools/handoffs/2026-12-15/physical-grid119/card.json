@@ -1,0 +1,39 @@
+{
+  "title": "两端公共标签、四向小盒交换和移动的热容峰",
+  "kind": "同一普通 Wilson 圆上的条件定理、有限原边检验和响应恒等式",
+  "assumes": "普通 S1 的全尾费用与 #107 原表、指定相限序、整步 Gauss 正核、真实平移与换轴。M35 加 S5。",
+  "gives": "两端标签错配 X^(-1+o(1))，同场交点盒任意置换和按类后验全变差控制。16 定向低窗与陪集排列角色必要条件。高纪录层须支付多段互斥的三圆原作用响应。",
+  "next_step": "检查全零动量堆积迫使的小首指数，可否在长盒重复同一宽带并验证可收缩区域读数的真实下端。",
+  "skeptic": [
+    "不能用一个方向的公共标签代替全体方向。",
+    "真实原热浴的时间不是物理传递时间。",
+    "三圆响应保留原体积系数，积分要沿同一裸参数。"
+  ],
+  "falsifiers": [
+    "正半群有 c/X 的路径错配。",
+    "平坦有限群的各轴绕数可不同。",
+    "紧三色单标量替换失败，Maxwell、共形和 Ising 限序分开。"
+  ],
+  "open": "原作用有界检验下端、热秩排除和全尾低温条件仍待证明。",
+  "refs": [
+    "wilson",
+    "multilevel"
+  ],
+  "reproduce": [
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-15/physical-grid119/check.py"
+  ],
+  "notes": [
+    "math_tools/handoffs/2026-12-15/physical-grid119/GRID.md",
+    "math_tools/handoffs/2026-12-15/physical-grid119/README.md",
+    "math_tools/handoffs/2026-12-15/physical-move119/README.md",
+    "math_tools/handoffs/2026-12-15/physical-slope119/README.md",
+    "math_tools/handoffs/2026-12-15/physical-wide119/README.md"
+  ],
+  "code": [
+    "math_tools/handoffs/2026-12-15/physical-grid119/check.py",
+    "math_tools/handoffs/2026-12-15/physical-move119/check.py",
+    "math_tools/handoffs/2026-12-15/physical-slope119/check.py",
+    "math_tools/handoffs/2026-12-15/physical-wide119/check.py"
+  ],
+  "data": []
+}
