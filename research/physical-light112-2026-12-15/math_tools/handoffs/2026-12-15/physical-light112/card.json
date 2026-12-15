@@ -1,0 +1,62 @@
+{
+  "title": "光锥层的精确计数、移动谱窗与原场检验",
+  "kind": "四维 Wilson 剩余热谱、动量算术、压力与局部热浴的条件推导",
+  "assumes": "同一十月历史、完整 Gauss 和整数平移谱及共同四体积减法。压力检验按有界绝对费用及无严格初值。光锥按有界绝对费用且立方首指数趋零的剩余聚点。原单片检验按第 109 轮同圆。",
+  "gives": "定质量平方窗的热极限，全部旁观整数的除数分解，宽于平方根的每段纵整数的平均绝对误差，两种纵长的有序根位移，未来压强折扣必要下端，四轴局部预测与单片硬窗的碰墙充分条件。",
+  "next_step": "追踪纵整数例外及有序根的形状限制。在同圆热浴上检验碰墙费用能否仅由响应的原局部预算支付。",
+  "skeptic": [
+    "先固定原实表和极限，再伸长纵轴及移动质量窗。逐整数的单侧上端不能直接给下端。",
+    "原零旁观行必须保留全部公因子。除数项应在反演后才相加。",
+    "低温压强、带内分类准确率与单片碰墙费用的额外前提各自保留。"
+  ],
+  "falsifiers": [
+    "丢掉连续项或阈值原子会改变计数的主项。仅凭扣动量后的能量除纵长单调不能推出质量平方单调。",
+    "不连通群的有限分支即使在整个跳层以外的场已知时也可保留不可预测的分类分量。",
+    "单空间模型满足压强折扣发散但不满足缩短时间后的必要下端。"
+  ],
+  "open": "没有证明原 Wilson 低温上端、判据的真实成立或共同质量间隙。",
+  "refs": [
+    "wilson",
+    "multilevel"
+  ],
+  "reproduce": [
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-15/physical-light112/check.py"
+  ],
+  "notes": [
+    "math_tools/handoffs/2026-12-15/physical-bridgeaudit112/README.md",
+    "math_tools/handoffs/2026-12-15/physical-erasure112/BRANCH.md",
+    "math_tools/handoffs/2026-12-15/physical-erasure112/LOCAL.md",
+    "math_tools/handoffs/2026-12-15/physical-erasure112/README.md",
+    "math_tools/handoffs/2026-12-15/physical-fixed112/MODEL.md",
+    "math_tools/handoffs/2026-12-15/physical-fixed112/README.md",
+    "math_tools/handoffs/2026-12-15/physical-light112/ARITHMETIC.md",
+    "math_tools/handoffs/2026-12-15/physical-light112/LIGHT.md",
+    "math_tools/handoffs/2026-12-15/physical-light112/MEASURE.md",
+    "math_tools/handoffs/2026-12-15/physical-light112/RATE.md",
+    "math_tools/handoffs/2026-12-15/physical-light112/README.md",
+    "math_tools/handoffs/2026-12-15/physical-light112/TRAJECTORY.md",
+    "math_tools/handoffs/2026-12-15/physical-light112/WINDOW.md",
+    "math_tools/handoffs/2026-12-15/physical-lightaudit112/README.md",
+    "math_tools/handoffs/2026-12-15/physical-orderaudit112/README.md",
+    "math_tools/handoffs/2026-12-15/physical-pa112/README.md",
+    "math_tools/handoffs/2026-12-15/physical-pdouble112/MOVING.md",
+    "math_tools/handoffs/2026-12-15/physical-pdouble112/README.md",
+    "math_tools/handoffs/2026-12-15/physical-pdouble112/SUPPORT.md",
+    "math_tools/handoffs/2026-12-15/physical-pdouble112/WINDOWS.md",
+    "math_tools/handoffs/2026-12-15/physical-rateaudit112/README.md",
+    "math_tools/handoffs/2026-12-15/physical-winaudit112/README.md"
+  ],
+  "code": [
+    "math_tools/handoffs/2026-12-15/physical-bridgeaudit112/check.py",
+    "math_tools/handoffs/2026-12-15/physical-erasure112/check.py",
+    "math_tools/handoffs/2026-12-15/physical-fixed112/check.py",
+    "math_tools/handoffs/2026-12-15/physical-light112/check.py",
+    "math_tools/handoffs/2026-12-15/physical-lightaudit112/check.py",
+    "math_tools/handoffs/2026-12-15/physical-orderaudit112/check.py",
+    "math_tools/handoffs/2026-12-15/physical-pa112/check.py",
+    "math_tools/handoffs/2026-12-15/physical-pdouble112/check.py",
+    "math_tools/handoffs/2026-12-15/physical-rateaudit112/check.py",
+    "math_tools/handoffs/2026-12-15/physical-winaudit112/check.py"
+  ],
+  "data": []
+}
