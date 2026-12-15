@@ -1,0 +1,38 @@
+{
+  "title": "正错位下的两道折面、共同慢窗与长边截断动量",
+  "kind": "条件原核、两侧嵌套极大不等式、跨缝磁力与位移",
+  "assumes": "同一原 Wilson 历史、完整 Gauss 谱、普通 S1、P1–7 和正首指数峰子列。固定有限物理前缀后沿原次序加细、扩外盒、取层限。OP5 另假设正错位，EX13l 的稀疏检验另需 #108 P1。",
+  "gives": "同时给出多组异侧半片仍保留线性多个字母。任两完整折面给 OP27 的近全解码，经 OP29–32 两侧各嵌套时事后挑选不付切面总数。JL31 给峰心错位质量的对径奇异值读数。EX13l–m 给长边截断动量门槛。B20 以跨缝磁力重写两项低温检验。",
+  "next_step": "从同一普通原作用检验是否能压住 OP21 的条件互信息、JL31 的奇异值尾或 EX13m 的奇动量截断矩。另查不同轴已对齐的全零公共平台。",
+  "skeptic": [
+    "两端换律必须保留给内段后的外弧连接。OP32 控制总错率，固定更新后才去除少数坏字母。",
+    "稀疏子列门槛、整尾门槛及反号动量副本必须使用各自限序。",
+    "同一低能窗的紫外展开不足以支付乘回格点四体积后的余项。"
+  ],
+  "falsifiers": [
+    "真实正时间分隔允许一份无序二元票误率远大于两票。",
+    "中性投影后的互补矩阵可以只有中间本征值。",
+    "正的非均匀四维 Wilson 反查中闭合比导数和三位置协方差差均可变号。"
+  ],
+  "open": "未证真 Wilson 热容峰错位消失、整尾反向动量上端或普通 S1，未触发单尺度 32。零错位亦不排除所有全零标记。",
+  "refs": [
+    "wilson",
+    "multilevel"
+  ],
+  "reproduce": [
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-15/physical-opening128/check.py"
+  ],
+  "notes": [
+    "math_tools/handoffs/2026-12-15/physical-excess128/README.md",
+    "math_tools/handoffs/2026-12-15/physical-joint128/README.md",
+    "math_tools/handoffs/2026-12-15/physical-opening128/README.md",
+    "math_tools/handoffs/2026-12-15/physical-probe128/README.md"
+  ],
+  "code": [
+    "math_tools/handoffs/2026-12-15/physical-excess128/check.py",
+    "math_tools/handoffs/2026-12-15/physical-joint128/check.py",
+    "math_tools/handoffs/2026-12-15/physical-opening128/check.py",
+    "math_tools/handoffs/2026-12-15/physical-probe128/check.py"
+  ],
+  "data": []
+}
