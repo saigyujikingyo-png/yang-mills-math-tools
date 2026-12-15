@@ -1,0 +1,76 @@
+{
+  "title": "单片分类、外弧符号与连通热浴网",
+  "kind": "四维 Wilson 条件归约、热核分类定理、SU(2) 原格局部谱估计与实热谱计数",
+  "assumes": "同一十月原群、指定支撑相和真空归一。单片判据用立方空间的半边长时间圆和有界绝对费用。稀疏判据改用四边等长。欧氏锥用剩余表与趋零立方首指数。原格局部常数限基本 SU(2) 对数裸轨迹。",
+  "gives": "发散热秩有约 X 个几乎等概率片事件，在同一分类下控制多片联合密度。奇单片符号在原热浴固定短正时间有 c/X 级自相关。共面双边同时条件隙升至 1/7，连通大网有小于 2 的格距指数。等长立方低均值前缀可用平方间隔或整数点上端。剩余离散谱有系数一的欧氏光锥和两整数标记薄层。",
+  "next_step": "对分割取相交时间方向，检查高热秩的类别稳定性及热迹谱窗。排除单片奇符号在整圆原更新下的慢性。",
+  "skeptic": [
+    "类别可随格变动。可要求预先给定的有限有理平移群不变，不能擅换所有微观格平移。",
+    "整网与原热浴比较在好场版本先平滑再取原极限。各个条件隙不等于整圆谱隙。",
+    "两组有界费用与等长四维稀疏平均的时长不同，剩余谱计数先形成聚点再扩窗。"
+  ],
+  "falsifiers": [
+    "顶点与边的可逆链达到分类误差的对数阶。",
+    "交错外弧多走一步即改变两端内积。",
+    "行列式为负的换基若多乘一个方向符号会改变热缝。"
+  ],
+  "open": "实际四维弱裸耦合的低温输入与共同正隙仍未得，纸面条件未全部形式化。",
+  "refs": [
+    "wilson",
+    "multilevel"
+  ],
+  "reproduce": [
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-15/physical-arc110/check.py"
+  ],
+  "notes": [
+    "math_tools/handoffs/2026-12-15/physical-arc110/CLASSES.md",
+    "math_tools/handoffs/2026-12-15/physical-arc110/README.md",
+    "math_tools/handoffs/2026-12-15/physical-arc110/SIGNS.md",
+    "math_tools/handoffs/2026-12-15/physical-arc110/SQUARE.md",
+    "math_tools/handoffs/2026-12-15/physical-cone110/ANGLES.md",
+    "math_tools/handoffs/2026-12-15/physical-cone110/EUCLIDEAN.md",
+    "math_tools/handoffs/2026-12-15/physical-cone110/EXACT.md",
+    "math_tools/handoffs/2026-12-15/physical-cone110/EXCESS.md",
+    "math_tools/handoffs/2026-12-15/physical-cone110/FLUX.md",
+    "math_tools/handoffs/2026-12-15/physical-cone110/README.md",
+    "math_tools/handoffs/2026-12-15/physical-cone110/ROTATE.md",
+    "math_tools/handoffs/2026-12-15/physical-cone110/ROWS.md",
+    "math_tools/handoffs/2026-12-15/physical-cone110/SHELL.md",
+    "math_tools/handoffs/2026-12-15/physical-cone110/SPECTRAL.md",
+    "math_tools/handoffs/2026-12-15/physical-cone110/TILTED.md",
+    "math_tools/handoffs/2026-12-15/physical-coneaudit110/ANALYTIC.md",
+    "math_tools/handoffs/2026-12-15/physical-coneaudit110/GEOMETRY.md",
+    "math_tools/handoffs/2026-12-15/physical-coneaudit110/JOINT.md",
+    "math_tools/handoffs/2026-12-15/physical-coneaudit110/LATTICES.md",
+    "math_tools/handoffs/2026-12-15/physical-coneaudit110/README.md",
+    "math_tools/handoffs/2026-12-15/physical-coneaudit110/SHELL.md",
+    "math_tools/handoffs/2026-12-15/physical-odd110/FILTER.md",
+    "math_tools/handoffs/2026-12-15/physical-odd110/LOCAL.md",
+    "math_tools/handoffs/2026-12-15/physical-odd110/PRESSURE.md",
+    "math_tools/handoffs/2026-12-15/physical-odd110/README.md",
+    "math_tools/handoffs/2026-12-15/physical-oddaudit110/AUDIT.md",
+    "math_tools/handoffs/2026-12-15/physical-oddaudit110/ENDPOINT.md",
+    "math_tools/handoffs/2026-12-15/physical-oddaudit110/README.md",
+    "math_tools/handoffs/2026-12-15/physical-pair110/PRICE.md",
+    "math_tools/handoffs/2026-12-15/physical-pair110/README.md",
+    "math_tools/handoffs/2026-12-15/physical-pair110/WIRE-AUDIT.md",
+    "math_tools/handoffs/2026-12-15/physical-wilson110/MESH.md",
+    "math_tools/handoffs/2026-12-15/physical-wilson110/PINS.md",
+    "math_tools/handoffs/2026-12-15/physical-wilson110/README.md",
+    "math_tools/handoffs/2026-12-15/physical-wilson110/ROUND.md",
+    "math_tools/handoffs/2026-12-15/physical-wilson110/SWEEPS.md",
+    "math_tools/handoffs/2026-12-15/physical-wilson110/WIRE.md"
+  ],
+  "code": [
+    "math_tools/handoffs/2026-12-15/physical-arc110/check.py",
+    "math_tools/handoffs/2026-12-15/physical-cone110/check.py",
+    "math_tools/handoffs/2026-12-15/physical-coneaudit110/check.py",
+    "math_tools/handoffs/2026-12-15/physical-odd110/check.py",
+    "math_tools/handoffs/2026-12-15/physical-oddaudit110/check.py",
+    "math_tools/handoffs/2026-12-15/physical-pair110/bridge.py",
+    "math_tools/handoffs/2026-12-15/physical-pair110/check.py",
+    "math_tools/handoffs/2026-12-15/physical-pair110/geometry.py",
+    "math_tools/handoffs/2026-12-15/physical-wilson110/check.py"
+  ],
+  "data": []
+}
