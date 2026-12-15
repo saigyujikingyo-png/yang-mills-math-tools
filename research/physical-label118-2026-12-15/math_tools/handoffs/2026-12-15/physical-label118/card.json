@@ -1,0 +1,40 @@
+{
+  "title": "原传递的短时正性、全零动量公共标签与热容峰的截尾",
+  "kind": "有条件的 Wilson 实表定理、正核反例和原场检验",
+  "assumes": "同一历史、普通 Gauss 正转移、平移紧性与消混叠、四轴共同减法。CIRCLE 与交叉低窗用 #107 的 XJ 上端，热容峰用 #117 T2 或 T10。原作用小盒信息另用真实下传。",
+  "gives": "一个实际正短时幂给平移不变的单片公共标签，条件多片总相关趋零。T5 热权窄化保留匹配和 TV 双等式。全零近零根无界将迫使放大立方的整批低根及六项条件来源检验失败。峰上交错两组热浴有极小平衡割。",
+  "next_step": "检验真实原场有无足以同时支付横带和交叉条件信息的来源。核查双端标签的错配速度与原热浴。",
+  "skeptic": [
+    "短时正性必须作用在实际配置坐标。",
+    "热容峰主阶不决定 F=2X 的中心。",
+    "真实热浴抽样谱隙与物理转移能量分开。"
+  ],
+  "falsifiers": [
+    "同谱 B± 在一份短幂的符号上分开。",
+    "配对半群给两中心的不同极限。",
+    "紧圆群、三色 Maxwell 和固定厚度 Ising 对照保留限序。"
+  ],
+  "open": "全尾低温上端、真实换轴对齐与稀有近零堆积排除未获无条件验证。",
+  "refs": [
+    "wilson",
+    "multilevel"
+  ],
+  "reproduce": [
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-15/physical-label118/check.py"
+  ],
+  "notes": [
+    "math_tools/handoffs/2026-12-15/physical-coexist118/README.md",
+    "math_tools/handoffs/2026-12-15/physical-cross118/README.md",
+    "math_tools/handoffs/2026-12-15/physical-label118/CIRCLE.md",
+    "math_tools/handoffs/2026-12-15/physical-label118/PEAK.md",
+    "math_tools/handoffs/2026-12-15/physical-label118/README.md",
+    "math_tools/handoffs/2026-12-15/physical-rate118/README.md"
+  ],
+  "code": [
+    "math_tools/handoffs/2026-12-15/physical-coexist118/check.py",
+    "math_tools/handoffs/2026-12-15/physical-cross118/check.py",
+    "math_tools/handoffs/2026-12-15/physical-label118/check.py",
+    "math_tools/handoffs/2026-12-15/physical-rate118/check.py"
+  ],
+  "data": []
+}
