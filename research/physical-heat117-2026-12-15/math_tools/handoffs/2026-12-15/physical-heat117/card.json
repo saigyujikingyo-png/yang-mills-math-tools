@@ -1,0 +1,39 @@
+{
+  "title": "热容极值、单层费用和中性粗带检验",
+  "kind": "同一 Wilson 实表条件定理、普通热谱极值和有限原格接口",
+  "assumes": "完整 Gauss 热谱、同一十月构造、四轴共同减法和指定相接口。WT2、T10 采用 #115 的带标记聚点谱引理。A22–30 及 T15–16 另用 #84、#89 的真下传。",
+  "gives": "一层 XJ 控制下一层费用和热秩差。若纪录附近费用有界但热秩无界，必多次出现达到尖锐系数 1/4 的热容峰及三时长凸差的极值。中性两节点检验可推出普通热迹有界，粗带可传递检验。零旁观行和逐整数质量测度另作审计。",
+  "next_step": "寻找真实传播场阻止近乎均匀的大量静态标签及热容峰的条件，独核四维低温费用。",
+  "skeptic": [
+    "热秩无界时每个有限前缀先沿原次序提取。",
+    "热容峰缺失仅给有界，另需同一历史上 J 的零下极限。",
+    "粗带仍需完整联合律。"
+  ],
+  "falsifiers": [
+    "两块等权热表可达到尖锐系数。",
+    "紧三色圆群可在中性来源表保留非零信号。",
+    "实秩一形变的对照仍能违反短时换轴。"
+  ],
+  "open": "实际四维原作用的费用与极值排除仍缺少共同上端。",
+  "refs": [
+    "wilson",
+    "multilevel"
+  ],
+  "reproduce": [
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-15/physical-heat117/check.py"
+  ],
+  "notes": [
+    "math_tools/handoffs/2026-12-15/physical-action117/README.md",
+    "math_tools/handoffs/2026-12-15/physical-checkboost117/README.md",
+    "math_tools/handoffs/2026-12-15/physical-heat117/README.md",
+    "math_tools/handoffs/2026-12-15/physical-heat117/TRANSITION.md",
+    "math_tools/handoffs/2026-12-15/physical-weighted117/README.md"
+  ],
+  "code": [
+    "math_tools/handoffs/2026-12-15/physical-action117/check.py",
+    "math_tools/handoffs/2026-12-15/physical-checkboost117/check.py",
+    "math_tools/handoffs/2026-12-15/physical-heat117/check.py",
+    "math_tools/handoffs/2026-12-15/physical-weighted117/check.py"
+  ],
+  "data": []
+}
