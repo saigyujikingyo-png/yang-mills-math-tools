@@ -1,0 +1,38 @@
+{
+  "title": "半移热权与整条原圆的停留概率",
+  "kind": "原格正转移的条件定理、熵变分与有限核反向检验",
+  "assumes": "同历史普通 S1、#107 的热表与先后限。半移奇热权正下端另限无严格初值分支。",
+  "gives": "在 X 增长的分支，原片单层概率 O((log X)^(-2/3)) 的平移不变集合，限制全部细格时间层仍保留奇热权至 o(1)，普通圆整圈停留概率至少 c/X。若 Xb 有界，固定损失下单片概率 O(1/X)。另给横带信息、时间错配和绕向检验。",
+  "next_step": "用原四维作用、轴间联合和长时间比较核对稀有区的整圈停留，检验热峰双侧延拓。",
+  "skeptic": [
+    "每层边缘的熵控制不能直接乘以细格步数。",
+    "扭转和普通圆的闭路差可逐项为负。",
+    "不同低能方向截断后必须处理列间重叠。"
+  ],
+  "falsifiers": [
+    "单个稀有二点组在严格正连续半群中保留整个奇根。",
+    "联合报告有组内相关的有限字符例。",
+    "三色 Maxwell、共形窗口和单轴 Ising 临界点未排除。"
+  ],
+  "open": "未取得真实四维整圈退出下端、S1 无条件证明或单尺度 32 下端。",
+  "refs": [
+    "wilson",
+    "multilevel"
+  ],
+  "reproduce": [
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-15/physical-seam121/check.py"
+  ],
+  "notes": [
+    "math_tools/handoffs/2026-12-15/physical-algebra121/README.md",
+    "math_tools/handoffs/2026-12-15/physical-loop121/README.md",
+    "math_tools/handoffs/2026-12-15/physical-seam121/README.md",
+    "math_tools/handoffs/2026-12-15/physical-side121/README.md"
+  ],
+  "code": [
+    "math_tools/handoffs/2026-12-15/physical-algebra121/check.py",
+    "math_tools/handoffs/2026-12-15/physical-loop121/check.py",
+    "math_tools/handoffs/2026-12-15/physical-seam121/check.py",
+    "math_tools/handoffs/2026-12-15/physical-side121/check.py"
+  ],
+  "data": []
+}
