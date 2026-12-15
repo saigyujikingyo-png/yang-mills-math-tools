@@ -1,0 +1,40 @@
+{
+  "title": "增长长圆上的稀有事件、双向改长与三热迹",
+  "kind": "同历史热谱的条件估计及正半群反例",
+  "assumes": "长圆保留普通 S1 和 #107 原历史。U4 与 U5 另用 #88 的第二层实表、紧集传递、逐相计数。",
+  "gives": "控制热容峰等距原片相对奇迹损失，给出保留全部原格步时的同阶时长障碍。三热迹的单形状传递，双向矩形补充、横带条件平移及联合整数标记的低簇审计。",
+  "next_step": "核对完整交片的斜切匹配与横向延伸，寻找原四维对稀有路径的退出下端。",
+  "skeptic": [
+    "README 中 D3、D4 仅作撤回记录，使用 D5–D14。",
+    "一组横纵观测表不等于全历史同一局部作用。",
+    "有限裸格的自反频点需要单独处理。"
+  ],
+  "falsifiers": [
+    "D11–D14 的连续正转移反例。",
+    "两方向严格正热核的共同观测表。",
+    "自由纵模、共形窗口及有限横向临界点不能据此排除。"
+  ],
+  "open": "尚无实际三迹小尾、单尺度 32 门槛或指定相共同正隙。",
+  "refs": [
+    "wilson",
+    "multilevel"
+  ],
+  "reproduce": [
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-15/physical-dwell122/check.py"
+  ],
+  "notes": [
+    "math_tools/handoffs/2026-12-15/physical-dwell122/DENSE.md",
+    "math_tools/handoffs/2026-12-15/physical-dwell122/README.md",
+    "math_tools/handoffs/2026-12-15/physical-dwell122/THREE.md",
+    "math_tools/handoffs/2026-12-15/physical-filter122/README.md",
+    "math_tools/handoffs/2026-12-15/physical-quant122/README.md",
+    "math_tools/handoffs/2026-12-15/physical-window122/README.md"
+  ],
+  "code": [
+    "math_tools/handoffs/2026-12-15/physical-dwell122/check.py",
+    "math_tools/handoffs/2026-12-15/physical-filter122/check.py",
+    "math_tools/handoffs/2026-12-15/physical-quant122/check.py",
+    "math_tools/handoffs/2026-12-15/physical-window122/check.py"
+  ],
+  "data": []
+}
