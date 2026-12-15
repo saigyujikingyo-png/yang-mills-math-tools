@@ -1,0 +1,54 @@
+{
+  "title": "近零组的原带读数、整片剩余项和双列真桥",
+  "kind": "冷圆路径、谱滤波、横带分解、中心分组、网格条件信息与单片重抽",
+  "assumes": "同一原 Wilson 历史，完整 Gauss 谱，按有限物理前缀先加细、再扩外盒、最后推层。主线用普通 S1、发散平台及正首指数列。活跃片的 AC4–15 另用 AC2 小集条件。峰心错位支用 P1–7、CV。WD 另列有限原格与物理假设。",
+  "gives": "AP1 比较含全部原边的峰心半圆。RK、KN 与 AP8 给时间和一轴收缩的报告在同一位置的多时联合分解。AP14–17 把完整片依赖压为单个指数剩余。R20 给冷热共同质量的名单障碍。CU、NT 给跨尺度估计和中性低能方向。GG、GS 要求同态双列整圈条件互信息至少为 (δ/2−o(1))N L。WD43 给 S1 的原作用重抽充分条件。",
+  "next_step": "去掉 RK 空间净距与带时宽的比例限制。检查任一短横带对整个补弧的共同剩余，核验原格上给壁真桥的条件信息及 WD43。",
+  "skeptic": [
+    "保留同一支架几何与外端列。不能凭成对独立合并整个阵列。",
+    "固定长窗比例时归一分母仍含返回概率。先给定真实桥边界再分解。",
+    "小能窗与高动量计数不是全谱粗暴截断。平台剩余只付二阶热权。"
+  ],
+  "falsifiers": [
+    "移动内核而不移动外端列会改变零动量分量。",
+    "互相独立的任意两坐标可以携带共同的三坐标奇偶校验。",
+    "条件独立号可藏在完整片，去掉任一份额即读不到。"
+  ],
+  "open": "没有排除任意固定缺口都漏掉同一份整体信息的零动量平台。未证普通 S1、首压强趋零、峰心两判别对齐、原格单尺度 32 或指定相物理正隙。",
+  "refs": [
+    "wilson",
+    "multilevel"
+  ],
+  "reproduce": [
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-15/physical-active130/check.py"
+  ],
+  "notes": [
+    "math_tools/handoffs/2026-12-15/physical-active130/PEAK.md",
+    "math_tools/handoffs/2026-12-15/physical-active130/RARE.md",
+    "math_tools/handoffs/2026-12-15/physical-active130/README.md",
+    "math_tools/handoffs/2026-12-15/physical-cold130/README.md",
+    "math_tools/handoffs/2026-12-15/physical-cuts130/NEUTRAL.md",
+    "math_tools/handoffs/2026-12-15/physical-cuts130/README.md",
+    "math_tools/handoffs/2026-12-15/physical-grid130/README.md",
+    "math_tools/handoffs/2026-12-15/physical-grid130/SELECTION.md",
+    "math_tools/handoffs/2026-12-15/physical-rank130/NARROW.md",
+    "math_tools/handoffs/2026-12-15/physical-rank130/README.md",
+    "math_tools/handoffs/2026-12-15/physical-rank130/TESTS.md",
+    "math_tools/handoffs/2026-12-15/physical-rank130/TIME.md",
+    "math_tools/handoffs/2026-12-15/physical-rank130/TRANSLATION.md",
+    "math_tools/handoffs/2026-12-15/physical-ward130/README.md"
+  ],
+  "code": [
+    "math_tools/handoffs/2026-12-15/physical-active130/check.py",
+    "math_tools/handoffs/2026-12-15/physical-active130/peak.py",
+    "math_tools/handoffs/2026-12-15/physical-cold130/check.py",
+    "math_tools/handoffs/2026-12-15/physical-cuts130/check.py",
+    "math_tools/handoffs/2026-12-15/physical-cuts130/neutral.py",
+    "math_tools/handoffs/2026-12-15/physical-grid130/check.py",
+    "math_tools/handoffs/2026-12-15/physical-grid130/select_grid.py",
+    "math_tools/handoffs/2026-12-15/physical-rank130/check.py",
+    "math_tools/handoffs/2026-12-15/physical-ward130/bridge.py",
+    "math_tools/handoffs/2026-12-15/physical-ward130/check.py"
+  ],
+  "data": []
+}
