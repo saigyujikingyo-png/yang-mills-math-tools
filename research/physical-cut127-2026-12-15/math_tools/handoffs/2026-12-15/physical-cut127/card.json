@@ -1,0 +1,38 @@
+{
+  "title": "热峰两分支的联合交换、开口小块与双向原核",
+  "kind": "原圆高权基、局部条件乘积、双向秩与剪切",
+  "assumes": "同一原 Wilson 历史，完整 Gauss 实表、普通 S1、P1–7 和 C17 的峰子列。x=4，X→∞，L=log X，c≥c_*，固定物理前缀后按原次序加细、扩外盒、取层列。",
+  "gives": "错位率 δ 迫使总权至少 δ−o(1) 的高权态在间隔 K L^(−1/3) 的半片带上趋于乘积。给短墙后 N≈L^(2/3) 格室的联合条件信息密度至少 (1/2−o(1))NL。固定正距时，普通四圆只补一组小块的平均增量仍需 Ω(L^(1/3))。另有换向、剪切、横片中心与变群检验。",
+  "next_step": "尝试用普通正时间原核上控 CT31–32 的固定正距小块增量，并研究即使错位消失仍可保留的公共平台。",
+  "skeptic": [
+    "乘积近似不等于全部真边缘相乘，数目发散时不能按因子累加 TV。",
+    "CT26–32 拿普通圆自己的条件分母，有限保条件更新不能直接下控独立重抽的平均亲和。",
+    "裸带分开与给墙后条件独立是不同命题。同一整面不能无代价替代半片。"
+  ],
+  "falsifiers": [
+    "固定 SU(2) 各向异性正权可同时有带独立和给墙后强相关。",
+    "改变群与表示维数的完整 Gauss 迹可使两横片失明。",
+    "可加细高斯对照能满足剪切热谱检验而失去共同条件桥。"
+  ],
+  "open": "未付真实条件桥增量上端和普通 S1。δ→0 也不排除所有全零三动量堆积，单尺度 32 和真相正隙仍待输入。",
+  "refs": [
+    "wilson",
+    "multilevel"
+  ],
+  "reproduce": [
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-15/physical-cut127/check.py"
+  ],
+  "notes": [
+    "math_tools/handoffs/2026-12-15/physical-axis127/README.md",
+    "math_tools/handoffs/2026-12-15/physical-cut127/README.md",
+    "math_tools/handoffs/2026-12-15/physical-defect127/README.md",
+    "math_tools/handoffs/2026-12-15/physical-shape127/README.md"
+  ],
+  "code": [
+    "math_tools/handoffs/2026-12-15/physical-axis127/check.py",
+    "math_tools/handoffs/2026-12-15/physical-cut127/check.py",
+    "math_tools/handoffs/2026-12-15/physical-defect127/check.py",
+    "math_tools/handoffs/2026-12-15/physical-shape127/check.py"
+  ],
+  "data": []
+}
