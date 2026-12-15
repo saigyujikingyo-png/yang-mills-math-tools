@@ -1,0 +1,39 @@
+{
+  "title": "分析侧补件　单侧条件重叠、前向压力窗口与整数热矩",
+  "kind": "独立增补，有限表解析定理、条件 Wilson 归约、Lean 代数检查及抽象正半群对照",
+  "assumes": "单表为有限非负矩形振幅，允许零项。跨层保留 #107 实表、全尾 S1、逐轴压力单调、同一普通历史与原限序。粗表回传使用 #117 A25、T15–T16。",
+  "gives": "A1 无分数幂界及 A3 单端分组解码。W6–W7 连续层塌缩，W1–W4 两个对数时长检验在有界测量间隔下与排除塌缩等价，W8–W9 控制粗带取幂。",
+  "next_step": "在同一 Wilson 历史的高秩层上求证 §2.1 的有界来源或迹比阈值，并另查 c 不趋零的高秩分支。",
+  "skeptic": [
+    "c 是最大平方奇异值与纯度之比的对数。一般矩形表须用条件行 Gram。",
+    "短圆粗表的整数次乘积只定义检验量，物理比较另付 A25。",
+    "单表标签不产生跨盒标签对应。"
+  ],
+  "falsifiers": [
+    "允许歧义边报告的顶点表可以有 e_* 趋零而错配不消失。",
+    "带一根固定激发的全时正半群，V 有界、T2 和费用正下端同时成立，仍有稀疏塌缩段。"
+  ],
+  "open": "没有验证原场全尾费用、P1b 的高秩验收式或指定相正隙。",
+  "upstream": "https://github.com/saigyujikingyo-png/yang-mills-math-tools/tree/d98d479024f01526620c214d85176e55e8c10f7d/research/physical-label118-2026-12-15",
+  "refs": [
+    "wilson",
+    "multilevel"
+  ],
+  "notes": [
+    "research/analysis-collapse-2026-12-15/README.md",
+    "research/analysis-collapse-2026-12-15/LABELS.md",
+    "research/analysis-collapse-2026-12-15/WINDOWS.md"
+  ],
+  "code": [
+    "research/analysis-collapse-2026-12-15/check.py",
+    "research/analysis-collapse-2026-12-15/Collapse.lean",
+    "research/analysis-collapse-2026-12-15/verify_lean.py",
+    "research/analysis-collapse-2026-12-15/lakefile.toml",
+    "research/analysis-collapse-2026-12-15/lean-toolchain"
+  ],
+  "data": [],
+  "reproduce": [
+    "OPENBLAS_NUM_THREADS=1 python3 -I -B research/analysis-collapse-2026-12-15/check.py",
+    "python3 -I -B research/analysis-collapse-2026-12-15/verify_lean.py --negative"
+  ]
+}
