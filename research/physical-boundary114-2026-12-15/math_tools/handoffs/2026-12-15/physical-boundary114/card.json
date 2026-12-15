@@ -1,0 +1,49 @@
+{
+  "title": "临界原子、长轴剩余阈值与相邻动量热和",
+  "kind": "原 Wilson 热迹的条件谱限制、整数算术平方谱和同面积实角积分",
+  "assumes": "沿用上游十月实表、平移标记、原历史和共同减法，绝对亲和费用有界且立方首指数趋零。使用 V43 时再沿用 W17 的无严格初值分支。",
+  "gives": "严格余量平方谱排除临界质量原子。双长轴同面积差消失，非零纵标记在固定旁观边下具有统一正下端。同一热时间上，逐整数最低能量趋于相对论色散，扣去零行参考后完整热和有局部高斯极限。无严格初值时原绝对费用下极限严格大于 1/2000。",
+  "next_step": "分析第二根空间边同时伸长后低能谱的增长率，检查余下的连续密度和稀疏整数分支能否与所有方向的逐根形变相容。",
+  "skeptic": [
+    "D 指长轴测度在零点的八倍，原迹二阶原子 A 仍需另查。",
+    "零动量上的相邻行比较只适用于扣过同面积方形参考的量。",
+    "三维能量下端仍可随第二长的空间边而变。聚点表内的极限在原提取之后。"
+  ],
+  "falsifiers": [
+    "用非整数分箱权时代替平方谱的整数下界失效。",
+    "复移位反号下驻点处的一阶项一般非零。",
+    "只取原始向量的第一分母会漏计更短绕向，零行不能省去共同参考项。"
+  ],
+  "open": "真实全尾费用、起始压力和三空间共同正下端未证。没有无条件质量隙。",
+  "refs": [
+    "wilson",
+    "multilevel"
+  ],
+  "reproduce": [
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-15/physical-boundary114/check.py"
+  ],
+  "notes": [
+    "math_tools/handoffs/2026-12-15/physical-boost114/README.md",
+    "math_tools/handoffs/2026-12-15/physical-boundary114/BESSEL.md",
+    "math_tools/handoffs/2026-12-15/physical-boundary114/BOUNDARY.md",
+    "math_tools/handoffs/2026-12-15/physical-boundary114/DICHOTOMY.md",
+    "math_tools/handoffs/2026-12-15/physical-boundary114/PRIMITIVE.md",
+    "math_tools/handoffs/2026-12-15/physical-boundary114/README.md",
+    "math_tools/handoffs/2026-12-15/physical-boundary114/SHELL.md",
+    "math_tools/handoffs/2026-12-15/physical-cone114/README.md",
+    "math_tools/handoffs/2026-12-15/physical-cusp114/README.md",
+    "math_tools/handoffs/2026-12-15/physical-energy114/README.md",
+    "math_tools/handoffs/2026-12-15/physical-energycheck114/README.md",
+    "math_tools/handoffs/2026-12-15/physical-extend114/README.md"
+  ],
+  "code": [
+    "math_tools/handoffs/2026-12-15/physical-boost114/check.py",
+    "math_tools/handoffs/2026-12-15/physical-boundary114/check.py",
+    "math_tools/handoffs/2026-12-15/physical-cone114/check.py",
+    "math_tools/handoffs/2026-12-15/physical-cusp114/check.py",
+    "math_tools/handoffs/2026-12-15/physical-energy114/check.py",
+    "math_tools/handoffs/2026-12-15/physical-energycheck114/check.py",
+    "math_tools/handoffs/2026-12-15/physical-extend114/check.py"
+  ],
+  "data": []
+}
