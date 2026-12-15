@@ -1,0 +1,38 @@
+{
+  "title": "共同号的逐轴收缩、中心分组与冷圆原场检验",
+  "kind": "交区后验、穿孔带、长圆连续读号和电核导数",
+  "assumes": "同一原 Wilson 历史、完整 Gauss 谱、普通 S1 和增长热秩列。先给有限几何，再沿原次序加细、扩外盒、取层限。峰心用 P1–7 与正首指数，中心用基本 SU2，FI 的固定低能压缩另需固定时长归一热迹有界。",
+  "gives": "NW8 给同一批原场的三轴名单和条件密度预算。NW25 用中心背景限制局部名单的近全命中率。NW27–28 在至少错位率的普通质量上逼出有净距的翼检验。CP6、CP33、CP50 给小盒跨层、逐号分组与长圆非平台缺陷尾。UN25–27 可在穿孔带上保留同批读号，FI68–76 约束固定数目原边的低能压缩。",
+  "next_step": "查原普通圆的长弧是否必须把持续的高首指数与大平台分开。检验给壁后条件奇异值与跨翼交换，及 FI 的跨边抵消。",
+  "skeptic": [
+    "条件名单必须由交区本身计算。换第二份真实原场时保留同壁分母。",
+    "CP50 的坏块要按同一长圆路径计，普通整圆与去平台子律有不同质量。",
+    "热迹上端、有限根数的原边算子及读到许多原边的穿孔带不互代。"
+  ],
+  "falsifiers": [
+    "射影平面给多候选时只计近一奇异值的反例。",
+    "一二八分组达到 NW19 的各个顶点。",
+    "逐项守恒的更新条件不能由每条原边单独留下的概率推出。"
+  ],
+  "open": "未证普通 S1、首压强趋零、峰心错位必消失或无全零三动量高平台。尚未触发单尺度 32，未得原四维连续正隙。",
+  "refs": [
+    "wilson",
+    "multilevel"
+  ],
+  "reproduce": [
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-15/physical-network129/check.py"
+  ],
+  "notes": [
+    "math_tools/handoffs/2026-12-15/physical-compression129/README.md",
+    "math_tools/handoffs/2026-12-15/physical-field129/README.md",
+    "math_tools/handoffs/2026-12-15/physical-network129/README.md",
+    "math_tools/handoffs/2026-12-15/physical-universal129/README.md"
+  ],
+  "code": [
+    "math_tools/handoffs/2026-12-15/physical-compression129/check.py",
+    "math_tools/handoffs/2026-12-15/physical-field129/check.py",
+    "math_tools/handoffs/2026-12-15/physical-network129/check.py",
+    "math_tools/handoffs/2026-12-15/physical-universal129/check.py"
+  ],
+  "data": []
+}
