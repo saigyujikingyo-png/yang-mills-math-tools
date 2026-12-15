@@ -1,0 +1,40 @@
+{
+  "title": "两份反向配对与固定正宽横片的条件乘积",
+  "kind": "普通 S1 的三行斜切、低秩投影消除、热迹高阶计数及五片条件检验",
+  "assumes": "同历史普通 S1、#107 正时热表、#119 真实斜片、#120 标签及共同减法。LC2–8 另依 T2，DR60 依指定正压强和峰窗错位。",
+  "gives": "两张对径全横片，t,x 边长均≤1、和<4/3，条件 TV 平方均值≤X^(−1/7+o(1))，免 b→0。另给增长阶无放回抽样后的光滑计数、四轴小盒条件熵和固定短圆五片的条件信息下端。",
+  "next_step": "向非对径与多张片扩展，追踪同一方向全部标签对剩余空间的条件可恢复性。",
+  "skeptic": [
+    "TH 需对真对角缝保周期平移，投影须与标签无关。",
+    "投影涉及同一标签下的两份不同样本，次序不能颠倒。",
+    "LC4 需控制原 F 与对称和比的乘积至 o(X/k)。"
+  ],
+  "falsifiers": [
+    "局部增益集中在同一小事件仍可具有任意高秩。",
+    "DR60 的条件竖壁与 LK1 的时间参考不同。",
+    "U(1)、共形与临界情形没有被正转移几何排除。"
+  ],
+  "open": "缺真正的低温费用、全零动量近零堆积排除与有限纵长单尺度输入。",
+  "refs": [
+    "wilson",
+    "multilevel"
+  ],
+  "reproduce": [
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-15/physical-link124/check.py"
+  ],
+  "notes": [
+    "math_tools/handoffs/2026-12-15/physical-direct124/README.md",
+    "math_tools/handoffs/2026-12-15/physical-link124/COLLISION.md",
+    "math_tools/handoffs/2026-12-15/physical-link124/README.md",
+    "math_tools/handoffs/2026-12-15/physical-test124/README.md",
+    "math_tools/handoffs/2026-12-15/physical-thick124/README.md"
+  ],
+  "code": [
+    "math_tools/handoffs/2026-12-15/physical-direct124/check.py",
+    "math_tools/handoffs/2026-12-15/physical-link124/check.py",
+    "math_tools/handoffs/2026-12-15/physical-link124/collision.py",
+    "math_tools/handoffs/2026-12-15/physical-test124/check.py",
+    "math_tools/handoffs/2026-12-15/physical-thick124/check.py"
+  ],
+  "data": []
+}
