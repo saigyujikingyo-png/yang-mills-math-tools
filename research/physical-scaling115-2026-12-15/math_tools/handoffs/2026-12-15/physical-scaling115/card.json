@@ -1,0 +1,44 @@
+{
+  "title": "有理谱窗、固定低能计数和同一运行的条件正隙",
+  "kind": "Wilson 原热谱条件定理、共用能窗与有限维算术障碍",
+  "assumes": "十月历史、共同四体积减法、完整 Gauss 谱与整数缝、实表和原相回传。第 114 轮 E1、C34 及本轮 Y3 所引上游输入。固定物理尺度先加细、扩盒，所得同一实表满足 X_n J_n 有界且 b_n 趋零。",
+  "gives": "固定小阈值下低能计数最终非增，稳定为有限正整数。正紧空间和时间盒的普通迹与首根归零迹趋于同一个整数，得指数余量并触发严格有限初值。两项充分条件可同用一张空间的短圆核幂表示。",
+  "next_step": "处理立方首指数不趋零的有界费用分支，并在原运行上检验真实低温热迹与绝对费用。",
+  "skeptic": [
+    "条件上端没有从四维 Wilson 作用推出。",
+    "上界允许任意有限常数，第一项却是乘逆纯度后的绝对费用。",
+    "有限窗先固定且在所有聚点上用共同阈值。原相回传仍需相容提取和稠密词接口。"
+  ],
+  "falsifiers": [
+    "光子加有限静态直和满足四轴谱的一部分假设，不能只凭绝对费用有界去掉第二项。",
+    "仅有单轴比较不排除空间加倍时能量减半。",
+    "二阶质量在零点和双长轴质量平方测度在零点是不同原子。"
+  ],
+  "open": "原群各自的真实两项全尾条件尚未证明。没有无条件质量隙。",
+  "refs": [
+    "wilson",
+    "multilevel"
+  ],
+  "reproduce": [
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-15/physical-scaling115/check.py"
+  ],
+  "notes": [
+    "math_tools/handoffs/2026-12-15/physical-paudit115/README.md",
+    "math_tools/handoffs/2026-12-15/physical-pressure115/README.md",
+    "math_tools/handoffs/2026-12-15/physical-scaling115/CLOSE.md",
+    "math_tools/handoffs/2026-12-15/physical-scaling115/DET.md",
+    "math_tools/handoffs/2026-12-15/physical-scaling115/README.md",
+    "math_tools/handoffs/2026-12-15/physical-select115/README.md",
+    "math_tools/handoffs/2026-12-15/physical-shape115/README.md",
+    "math_tools/handoffs/2026-12-15/physical-yaudit115/README.md"
+  ],
+  "code": [
+    "math_tools/handoffs/2026-12-15/physical-paudit115/check.py",
+    "math_tools/handoffs/2026-12-15/physical-pressure115/check.py",
+    "math_tools/handoffs/2026-12-15/physical-scaling115/check.py",
+    "math_tools/handoffs/2026-12-15/physical-select115/check.py",
+    "math_tools/handoffs/2026-12-15/physical-shape115/check.py",
+    "math_tools/handoffs/2026-12-15/physical-yaudit115/check.py"
+  ],
+  "data": []
+}
