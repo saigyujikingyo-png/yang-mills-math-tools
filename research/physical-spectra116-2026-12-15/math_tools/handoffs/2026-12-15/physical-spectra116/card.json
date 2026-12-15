@@ -1,0 +1,43 @@
+{
+  "title": "单短圆热概率、秩纪录和三时长谱的局部判据",
+  "kind": "Wilson 实表条件定理、同一历史的热秩增长及低能计数",
+  "assumes": "同一十月原历史、完整 Gauss 正热谱、四轴共同减法与整数平移、实表和原相桥。W1、W31 引用 #107、#108 的有限段几何与绕数。S2 及其投影版加用全尾 XJ 有界、#115 局部聚点输入。",
+  "gives": "同盒两时长热迹差有界等价于短圆热迹有界。热迹差按密度有界并且 J 趋零可验收。绝对费用有界时，一切固定正次的偏大热概率矩在无严格初值下要按对数累计。压强趋零的局部极限族有纯体积项和余谱分解，离散亚底根满足整数回绕律。",
+  "next_step": "核实四维 Wilson 全量短圆矩上端，检验有界费用分支的正压强纪录能否持续，及回绕整数限制与联合标记。",
+  "skeptic": [
+    "实际冷端上端仍未付，有限样本不替代原提取。",
+    "量词中无穷前缀属于同一历史，各热时长固定后才加细与扩盒。",
+    "剩余谱的第二长边下端没有直接给真实物理质量。"
+  ],
+  "falsifiers": [
+    "单表等权根加一个半权根可以绕开正部高次累计。",
+    "正压强带有限静态副本可以在有界绝对费用下存在。",
+    "回绕号的整数比较只能用于严格低于极限质量谱底的根。"
+  ],
+  "open": "没有真实四维动力学的无条件共同上端，也未排除全部正压强分支。",
+  "refs": [
+    "wilson",
+    "multilevel"
+  ],
+  "reproduce": [
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-15/physical-spectra116/check.py"
+  ],
+  "notes": [
+    "math_tools/handoffs/2026-12-15/physical-pos116/README.md",
+    "math_tools/handoffs/2026-12-15/physical-spectra116/README.md",
+    "math_tools/handoffs/2026-12-15/physical-spectra116/RECORDS.md",
+    "math_tools/handoffs/2026-12-15/physical-weak116/README.md",
+    "math_tools/handoffs/2026-12-15/physical-zedge116/README.md",
+    "math_tools/handoffs/2026-12-15/physical-zero116/README.md",
+    "math_tools/handoffs/2026-12-15/physical-zreview116/README.md"
+  ],
+  "code": [
+    "math_tools/handoffs/2026-12-15/physical-pos116/check.py",
+    "math_tools/handoffs/2026-12-15/physical-spectra116/check.py",
+    "math_tools/handoffs/2026-12-15/physical-weak116/check.py",
+    "math_tools/handoffs/2026-12-15/physical-zedge116/check.py",
+    "math_tools/handoffs/2026-12-15/physical-zero116/check.py",
+    "math_tools/handoffs/2026-12-15/physical-zreview116/check.py"
+  ],
+  "data": []
+}
