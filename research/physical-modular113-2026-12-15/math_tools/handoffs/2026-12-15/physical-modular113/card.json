@@ -1,0 +1,48 @@
+{
+  "title": "双长轴的整数谱、临界权与正模变换",
+  "kind": "Wilson 剩余热迹在实长轴上的模变换、逐根形变和整数重数的条件审计",
+  "assumes": "沿用上游十月实表、平移标记、原历史和共同减法，绝对亲和费用有界且立方首指数趋零。光锥内计数的定量强化另需零旁观行的阈值权为正。",
+  "gives": "双长轴零纵行的二阶导数完全单调。给出双变量正谱和显式变号测试。单长轴零旁观行的临界权不随两根旁观边改变，双长轴相应原子及全部非零旁观行临界原子消失。给出空间剪切的形变界、固定严格余量窗的整数占据率、短窗例外和零频纯点检验。",
+  "next_step": "联用左右热参数的换基、模形式的单行均方、空间形变和整数重数，检查零旁观权和零纵行连续余项能否同时存在。",
+  "skeptic": [
+    "D 是单长轴零旁观行临界权的八倍，不能和普通热迹二阶原子相混。",
+    "先在所有固定几何取原极限，然后增长谱窗。零纵行允许边缘连续谱。",
+    "乘积权消去完全光状根。八维外部径向符号只用于 W9、P11 以后。"
+  ],
+  "falsifiers": [
+    "M11 展示整数短弦在弱极限中给出连续密度。即使固定编号全部发散也可能留下一个整数原子。",
+    "零点与无穷处的剪切分母不可直接放大。只核对多项式在相等两坐标时的符号会漏掉负区。",
+    "固定余量窗的一阶计数与单点上端不能推出正比例的非空整数。"
+  ],
+  "open": "未证真实四维低温假设，未排除零旁观阈值为正或所有双长轴根均逃逸。没有无条件质量隙。",
+  "refs": [
+    "wilson",
+    "multilevel"
+  ],
+  "reproduce": [
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-15/physical-modular113/check.py"
+  ],
+  "notes": [
+    "math_tools/handoffs/2026-12-15/physical-modular113/DIFFERENCE.md",
+    "math_tools/handoffs/2026-12-15/physical-modular113/HERGLOTZ.md",
+    "math_tools/handoffs/2026-12-15/physical-modular113/INTEGER.md",
+    "math_tools/handoffs/2026-12-15/physical-modular113/POSITIVE.md",
+    "math_tools/handoffs/2026-12-15/physical-modular113/README.md",
+    "math_tools/handoffs/2026-12-15/physical-pack113/README.md",
+    "math_tools/handoffs/2026-12-15/physical-rigid113/README.md",
+    "math_tools/handoffs/2026-12-15/physical-scale113/README.md",
+    "math_tools/handoffs/2026-12-15/physical-stress113/README.md",
+    "math_tools/handoffs/2026-12-15/physical-weight113/README.md",
+    "math_tools/handoffs/2026-12-15/physical-zeroaudit113/README.md"
+  ],
+  "code": [
+    "math_tools/handoffs/2026-12-15/physical-modular113/check.py",
+    "math_tools/handoffs/2026-12-15/physical-pack113/check.py",
+    "math_tools/handoffs/2026-12-15/physical-rigid113/check.py",
+    "math_tools/handoffs/2026-12-15/physical-scale113/check.py",
+    "math_tools/handoffs/2026-12-15/physical-stress113/check.py",
+    "math_tools/handoffs/2026-12-15/physical-weight113/check.py",
+    "math_tools/handoffs/2026-12-15/physical-zeroaudit113/check.py"
+  ],
+  "data": []
+}
