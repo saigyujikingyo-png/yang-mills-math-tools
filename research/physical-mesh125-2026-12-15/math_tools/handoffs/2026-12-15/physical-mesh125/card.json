@@ -1,0 +1,39 @@
+{
+  "title": "横片检验、峰心错位与竖墙缺口的条件代价",
+  "kind": "真实斜切、可测名单、中心中性秩与原单边热浴",
+  "assumes": "同历史普通 S1 全尾、#119 真实斜核、#120 L15 与峰心 P6–7、P24。名单分支取 x=4 及 c_n(4)≥c_*>0。",
+  "gives": "在普通时间一 x=4 上，两份小横片同场与独立的 TV 趋一足以排除持续错位，免精确译码。另给误报率 1/m 下的中性预测秩、四轴增长网格、单侧解析移位及正错位迫使的原单边热浴条件响应。",
+  "next_step": "检验横片条件近独立能否扩到更宽区域，考察原单边响应和条件墙成本能否通过第二方向的真实热迹约束。",
+  "skeptic": [
+    "跨圆换出时先裁到共同边缘，独立误报不得放大换圆误差。",
+    "起端分类的真律与给错位子律分开，后者只能单边支配。",
+    "固定 C、U 与空间两墙的条件域不同。"
+  ],
+  "falsifiers": [
+    "严格正半群上的分组能分同场与独立而不解全标签。",
+    "给类后任意若干小区的独立性不自动排除整表高阶约束。",
+    "短距两份样本可区分本身不给出非阿贝尔正隙。"
+  ],
+  "open": "未证明真实横片可区分或对端角响应给出上端。错位消失仍未排除全零标记近零堆积。",
+  "refs": [
+    "wilson",
+    "multilevel"
+  ],
+  "reproduce": [
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-15/physical-mesh125/check.py"
+  ],
+  "notes": [
+    "math_tools/handoffs/2026-12-15/physical-corner125/README.md",
+    "math_tools/handoffs/2026-12-15/physical-mesh125/README.md",
+    "math_tools/handoffs/2026-12-15/physical-unilateral125/ANALYTIC.md",
+    "math_tools/handoffs/2026-12-15/physical-unilateral125/README.md",
+    "math_tools/handoffs/2026-12-15/physical-weave125/README.md"
+  ],
+  "code": [
+    "math_tools/handoffs/2026-12-15/physical-corner125/check.py",
+    "math_tools/handoffs/2026-12-15/physical-mesh125/check.py",
+    "math_tools/handoffs/2026-12-15/physical-unilateral125/check.py",
+    "math_tools/handoffs/2026-12-15/physical-weave125/check.py"
+  ],
+  "data": []
+}
