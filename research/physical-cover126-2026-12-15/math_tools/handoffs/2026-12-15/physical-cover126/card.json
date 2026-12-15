@@ -1,0 +1,45 @@
+{
+  "title": "热峰两分支可容纳的半片预测、高权态与给墙检验",
+  "kind": "正时间半群、有限状态比较、条件低秩与短墙双票",
+  "assumes": "固定原 Wilson 同历史，完整 Gauss 实表和普通 S1，峰窗在 x=4、X→∞、c≥c_*；CV1–25 保持先原限再层列。",
+  "gives": "峰心错位率 δ 迫使至少 δ 质量的短圆半片预测集中到 r 个高权中心。对应的非负态在 O((log X)^(1/3)) 窗内对所有有界半片观测失明，给两堵短墙后仍须有强条件信息。另给两缝几何、横片角、条件奇异值和中性环版本。",
+  "next_step": "检验同一批高权态的短墙条件信息能否经改变空间周期、角重排或有界能量波强制转出。",
+  "skeptic": [
+    "任一方向的窄条报告不能直接代用另一个方向的整面。",
+    "错位子律只由平台或另一分支支配，不能直接按条件独立重复。",
+    "有限个高权根按峰心权重取非负基，不得把全部权重交首根。"
+  ],
+  "falsifiers": [
+    "正半群的隐藏增量使无条件独立和给墙后强相关并存。",
+    "分隔独立与轴反射性不足以在两处空隙中删掉一道。",
+    "改变群或全局扇区能使双薄横片失明。"
+  ],
+  "open": "未证原 Wilson 的半片低能响应下端或给墙条件上端。即使错位消失，全零动量的其余堆积和单尺度 32 仍开放。",
+  "refs": [
+    "wilson",
+    "multilevel"
+  ],
+  "reproduce": [
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-15/physical-cover126/check.py"
+  ],
+  "notes": [
+    "math_tools/handoffs/2026-12-15/physical-cone126/EXTENSION.md",
+    "math_tools/handoffs/2026-12-15/physical-cone126/FAMILIES.md",
+    "math_tools/handoffs/2026-12-15/physical-cone126/LOOPS.md",
+    "math_tools/handoffs/2026-12-15/physical-cone126/ONE_GAP.md",
+    "math_tools/handoffs/2026-12-15/physical-cone126/QUANTITATIVE.md",
+    "math_tools/handoffs/2026-12-15/physical-cone126/README.md",
+    "math_tools/handoffs/2026-12-15/physical-cone126/TUBES.md",
+    "math_tools/handoffs/2026-12-15/physical-cone126/TWO_PLANES.md",
+    "math_tools/handoffs/2026-12-15/physical-cover126/README.md",
+    "math_tools/handoffs/2026-12-15/physical-glue126/README.md",
+    "math_tools/handoffs/2026-12-15/physical-trace126/README.md"
+  ],
+  "code": [
+    "math_tools/handoffs/2026-12-15/physical-cone126/check.py",
+    "math_tools/handoffs/2026-12-15/physical-cover126/check.py",
+    "math_tools/handoffs/2026-12-15/physical-glue126/check.py",
+    "math_tools/handoffs/2026-12-15/physical-trace126/check.py"
+  ],
+  "data": []
+}
