@@ -1,0 +1,67 @@
+{
+  "title": "换轴删带、零频谱窗与三个整数薄壳",
+  "kind": "四维 Wilson 实热谱条件归约、单片奇热浴、换轴后验及有限平坦场反查",
+  "assumes": "同一十月相容实表与指定原历史。发散热秩与有界绝对费用下利用同圆片分类。原热浴单片用半长圆。零频窗用有界绝对费用。薄壳下端另取立方首指数趋零的剩余聚点。",
+  "gives": "给定时间分类时，另一轴类别的条件熵和预测方差随删带占比有定量损失。单闭带只需四分点。给出普通热概率在首指数宽度内的必要二阶质量、逆纯度的移动时间下端、任意时间凸平均的奇符号相关及定三动量的薄壳计数。",
+  "next_step": "用双向交点信息与真条件重生核检验隐藏类别，查首指数与三向无限压强如何限制零频谱窗。",
+  "skeptic": [
+    "横向类别须逐场保持分点平移。条件乘积来自端点和独立种子，桥本身需共用端点。",
+    "单片固定硬窗仍开放。原 N49 两条件合用已经与 N18 矛盾。",
+    "薄壳先形成剩余谱后扩窗，动量尺度和移动热时间不可通用。"
+  ],
+  "falsifiers": [
+    "四维二元平坦场两轴各有八个准确类别，轴间仍有一个独立绕数。",
+    "仅保留分布平移不变时一个输入位就可确定整个标签。",
+    "抽象可逆链的条件平均可与慢根相关而单片符号与慢根严格正交。"
+  ],
+  "open": "没有从四维原作用推出真实低温上端、横向配对、无条件的指定相共同正隙或全连续极限。",
+  "refs": [
+    "wilson",
+    "multilevel"
+  ],
+  "reproduce": [
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-15/physical-cross111/check.py"
+  ],
+  "notes": [
+    "math_tools/handoffs/2026-12-15/physical-atomaudit111/MOVING.md",
+    "math_tools/handoffs/2026-12-15/physical-atomaudit111/README.md",
+    "math_tools/handoffs/2026-12-15/physical-atomaudit111/SECTOR.md",
+    "math_tools/handoffs/2026-12-15/physical-atomaudit111/TIME.md",
+    "math_tools/handoffs/2026-12-15/physical-classaudit111/README.md",
+    "math_tools/handoffs/2026-12-15/physical-cross111/ERASE.md",
+    "math_tools/handoffs/2026-12-15/physical-cross111/FLAT.md",
+    "math_tools/handoffs/2026-12-15/physical-cross111/README.md",
+    "math_tools/handoffs/2026-12-15/physical-cut111/CUT.md",
+    "math_tools/handoffs/2026-12-15/physical-cut111/README.md",
+    "math_tools/handoffs/2026-12-15/physical-eraseaudit111/README.md",
+    "math_tools/handoffs/2026-12-15/physical-noatom111/DENSITY.md",
+    "math_tools/handoffs/2026-12-15/physical-noatom111/DISCOUNT.md",
+    "math_tools/handoffs/2026-12-15/physical-noatom111/FUTURE.md",
+    "math_tools/handoffs/2026-12-15/physical-noatom111/PRESSURE.md",
+    "math_tools/handoffs/2026-12-15/physical-noatom111/README.md",
+    "math_tools/handoffs/2026-12-15/physical-noatom111/SECTOR.md",
+    "math_tools/handoffs/2026-12-15/physical-noatom111/TIME.md",
+    "math_tools/handoffs/2026-12-15/physical-thin111/ENDPOINT.md",
+    "math_tools/handoffs/2026-12-15/physical-thin111/INVERSION.md",
+    "math_tools/handoffs/2026-12-15/physical-thin111/LONG.md",
+    "math_tools/handoffs/2026-12-15/physical-thin111/PROJECTION.md",
+    "math_tools/handoffs/2026-12-15/physical-thin111/README.md",
+    "math_tools/handoffs/2026-12-15/physical-thin111/ROTATION.md",
+    "math_tools/handoffs/2026-12-15/physical-thin111/SMOOTH.md",
+    "math_tools/handoffs/2026-12-15/physical-thin111/WINDOWS.md",
+    "math_tools/handoffs/2026-12-15/physical-thinaudit111/DOUBLING.md",
+    "math_tools/handoffs/2026-12-15/physical-thinaudit111/INTERVAL.md",
+    "math_tools/handoffs/2026-12-15/physical-thinaudit111/README.md"
+  ],
+  "code": [
+    "math_tools/handoffs/2026-12-15/physical-atomaudit111/check.py",
+    "math_tools/handoffs/2026-12-15/physical-classaudit111/check.py",
+    "math_tools/handoffs/2026-12-15/physical-cross111/check.py",
+    "math_tools/handoffs/2026-12-15/physical-cut111/check.py",
+    "math_tools/handoffs/2026-12-15/physical-eraseaudit111/check.py",
+    "math_tools/handoffs/2026-12-15/physical-noatom111/check.py",
+    "math_tools/handoffs/2026-12-15/physical-thin111/check.py",
+    "math_tools/handoffs/2026-12-15/physical-thinaudit111/check.py"
+  ],
+  "data": []
+}
