@@ -1,0 +1,40 @@
+{
+  "title": "长盒横向平移、条件重生与零动量根的原场检验",
+  "kind": "固定 Wilson 历史上的条件定理、联合概率比较和有限正核复算",
+  "assumes": "普通 S1 的全尾费用和 #107 原相、实表、先后限。完整 Gauss 正核、原格平移和换轴。中心角色另限基本 SU(2)。",
+  "gives": "在同一立方短圆，给定参考带的两块横向读数与边缘积的均方 TV 至多 C(e+N^(-η))，N 为宽 e 的零动量根数。增长长盒的独立平移与条件重生，十五种非平凡中心角色的慢维数约束，移动峰错位的条件信息账单。",
+  "next_step": "分析各方向标签的同场条件信息，找原四维两块判别的下端，或排除缓慢变化的正压强纪录。",
+  "skeptic": [
+    "同一平衡根的两分支不能擅自当作给定参考带的独立补场。",
+    "多次观察必须保留同一个潜在类。",
+    "中心角色的热浴慢维数和物理能量窗分开。"
+  ],
+  "falsifiers": [
+    "二元向量空间给出混合障碍。",
+    "正半群保留位移和错配的小量。",
+    "紧 U(1)、三色 Maxwell、共形和 Ising 的检验仍需原作用输入。"
+  ],
+  "open": "未取得原场判别优势下端、S1 全尾上端或共同正隙。",
+  "refs": [
+    "wilson",
+    "multilevel"
+  ],
+  "reproduce": [
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-15/physical-strip120/check.py"
+  ],
+  "notes": [
+    "math_tools/handoffs/2026-12-15/physical-group120/README.md",
+    "math_tools/handoffs/2026-12-15/physical-long120/README.md",
+    "math_tools/handoffs/2026-12-15/physical-strip120/MATCH.md",
+    "math_tools/handoffs/2026-12-15/physical-strip120/README.md",
+    "math_tools/handoffs/2026-12-15/physical-strip120/RETURN.md",
+    "math_tools/handoffs/2026-12-15/physical-wall120/README.md"
+  ],
+  "code": [
+    "math_tools/handoffs/2026-12-15/physical-group120/check.py",
+    "math_tools/handoffs/2026-12-15/physical-long120/check.py",
+    "math_tools/handoffs/2026-12-15/physical-strip120/check.py",
+    "math_tools/handoffs/2026-12-15/physical-wall120/check.py"
+  ],
+  "data": []
+}
