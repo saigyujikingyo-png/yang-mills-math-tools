@@ -1,0 +1,41 @@
+{
+  "title": "移动盒的三维热谱锥、逐分位单调性与原 Wilson 短缝的热迹",
+  "kind": "斜换轴、复扇形、真实动量联合律、实时间多项式证书、原四维开放盒",
+  "assumes": "EC35、OR1–2 用 H1 反设及 AG1 与两个几何入口之一，实形状先固定再取限。AM24 另要求完整径向形式。FL 的微观结论只用给定尺度和体积余量下的四维 SU(2) 基本表示普通 Wilson 圆。",
+  "gives": "EC35、71–72 在热秩尺度使固定能窗锥外副本数为小阶，故排 PE85。EC95 的长对数平均与 OR1–2 的逐点检验均有严格缺口。OR5、8 比较每一个共同分位，不需谱簇空隙。AM 给出径向律的极值、单轴反向表和另一种单点核验。FL 在 t≤β^γ、γ<1/20 的真实薄盒给两片信息同阶界和普通及剪切热迹首项。",
+  "next_step": "对一般非饱和压强曲线应用逐根比较，检验宽盒的主方向与高阶位移，另需跨到固定物理尺度。",
+  "skeptic": [
+    "热锥容许每窗有小阶异常。仅三个坐标平面不能替代完整三维联合谱。",
+    "OR7 在固定指数步长切除扇形的两端后才能送步长趋零。压强直线不能漏。",
+    "FL 的热迹证明需要空间余量，开放盒仍只有趋零物理厚度。"
+  ],
+  "falsifiers": [
+    "AM 的单轴和双轴正延拓表限制只用截面的检验。",
+    "紧圆和三色 Maxwell 区分纵模限序。四维共形热表不允许直接套 AG1，三维 Ising 临界厚度未排。"
+  ],
+  "open": "未证全尾 S1、全部压力曲线排除、真实四维单尺度条件或正质量隙。",
+  "refs": [
+    "wilson",
+    "multilevel"
+  ],
+  "reproduce": [
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-15/physical-angle138/check.py",
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-15/physical-moment138/check.py",
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-15/physical-cone138/check.py",
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-15/physical-local138/check.py"
+  ],
+  "notes": [
+    "math_tools/handoffs/2026-12-15/physical-angle138/ORDER.md",
+    "math_tools/handoffs/2026-12-15/physical-angle138/README.md",
+    "math_tools/handoffs/2026-12-15/physical-cone138/README.md",
+    "math_tools/handoffs/2026-12-15/physical-local138/README.md",
+    "math_tools/handoffs/2026-12-15/physical-moment138/README.md"
+  ],
+  "code": [
+    "math_tools/handoffs/2026-12-15/physical-angle138/check.py",
+    "math_tools/handoffs/2026-12-15/physical-cone138/check.py",
+    "math_tools/handoffs/2026-12-15/physical-local138/check.py",
+    "math_tools/handoffs/2026-12-15/physical-moment138/check.py"
+  ],
+  "data": []
+}
