@@ -1,0 +1,41 @@
+{
+  "title": "普通圆四室联合条件信息、原作用短热迹与逐根慢窗",
+  "kind": "条件信息、热谱、四维原格短热圆、慢热浴与换轴热峰",
+  "assumes": "RS 与 LL 取同一原历史、普通 S1 和热秩 X→∞，沿用 AC、CU 上游。CR 另取对应正峰输入。G 直接取四维各向同性 SU(2) 基本表示、真实整数热圆与文中 β 及空间尺寸窗。",
+  "gives": "RS1、10、15 在同一大圆中放至少 2^((4−η)k) 份试验，联合每份四室信息下端 log X−I(U:Y_k)−O(1)。RS10 可在择层后公开同树其余全部叶。LL 给真实热浴投影慢秩，CR 对换轴根的有频率迁移再约束。G3–6、G37–39 以 R≤β^γ、γ<1/4 的原格短热圆给带源渐近与横墙读数上端。",
+  "next_step": "找能付 RS17 联合真墙分母的 Wilson 动力学上界，或排除整个号从四向小立方读取的分支。",
+  "skeptic": [
+    "RS7 只比较每个父结点的无标签律。RS10 公开的是本树其余叶子的记录。RS14 中有墙的三类不可少扣一份。",
+    "LL 读采样生成元，按给墙后的原条件律。有限样本投影不能替代整条慢谱。CR 正峰不涵盖首指数随层趋零。",
+    "G18 轨道积分和 G25 移动点规要保 Haar 体积，G29 截断秩只在固定 γ<1/4 用。G41–44 另有整数布局和短热假设。"
+  ],
+  "falsifiers": [
+    "完全共用的一枚号让无墙重复信息保持一份。仅单猜有错不能推出名单所需熵。",
+    "给定不同墙可使每个孩子都补别家的漏位，RS14 用错系数即败。",
+    "真短圆对照不排除物理厚度上的无隙标度，不把 G39 当作纵向正隙。"
+  ],
+  "open": "未证明普通 S1、RS17 的真实物理上界、短格距到固定物理厚度的延拓或任何指定相的一致正隙。",
+  "refs": [
+    "wilson",
+    "multilevel"
+  ],
+  "reproduce": [
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-15/physical-residue143/check.py",
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-15/physical-curves143/check.py",
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-15/physical-local143/check.py",
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-15/physical-gauge143/check.py"
+  ],
+  "notes": [
+    "math_tools/handoffs/2026-12-15/physical-curves143/README.md",
+    "math_tools/handoffs/2026-12-15/physical-gauge143/README.md",
+    "math_tools/handoffs/2026-12-15/physical-local143/README.md",
+    "math_tools/handoffs/2026-12-15/physical-residue143/README.md"
+  ],
+  "code": [
+    "math_tools/handoffs/2026-12-15/physical-curves143/check.py",
+    "math_tools/handoffs/2026-12-15/physical-gauge143/check.py",
+    "math_tools/handoffs/2026-12-15/physical-local143/check.py",
+    "math_tools/handoffs/2026-12-15/physical-residue143/check.py"
+  ],
+  "data": []
+}
