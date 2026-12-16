@@ -1,0 +1,39 @@
+{
+  "title": "密铺四室、有限边界记录与多轴热迹曲率",
+  "kind": "原场条件检验、带符号张量网络、真实短环与有限差分",
+  "assumes": "同一四维基本 SU(2) Wilson 原历史、真实正整步、普通 S1 高秩列和 CP、CU、AC 的上游前提。W 的压强结论另设 W16 和 O10，正峰另设 CR1、PK14。FN 按实际裸格计位数。",
+  "gives": "SP7–19 在一只大圆密铺 N=2^(4k−10) 组开盒，各墙分开取边缘的四室对数秩和平均至少 log X−O(1)，任意多处共享的联合切割至少 N[log(X/Θ*)−O(1)]。FN9 给全部三栏按裸面积编码。LX 用四、六步实迹替换开盒及对径片。W11–24 用镜像换轴把热迹二阶差集中至少量字母，限制可见组与有界压强同存。",
+  "next_step": "检验非局域共享指标的联合费用与可见大组的热曲率，区分共享的物理标签和无界紫外分辨率。",
+  "skeptic": [
+    "SP14 给定各自墙，按同一份共同子律比较。SP23 只用 C2 的短时迹。SP26 的低分叉只用 O(log log X) 层。",
+    "FN4 要在每根边上保留所有相邻面号，截断后不再套用 DLR。LX12 公开原墙与短环墙的代价不同。",
+    "W4 是逐点上界，非算子序。W9 保留整算子的八个步长。W19 要先固定每份布局再缓增截面。"
+  ],
+  "falsifiers": [
+    "公共号复制可有每室秩 d、联合秩 d。共享指标的直径不能在每个房间重复收取。",
+    "只保留最大面号会使给记录墙后的独立性失效。",
+    "非恒首向量单轴半群检验不能替代四向真实换轴。三色 Maxwell 的纵模在固定宽与方盒限序不同。"
+  ],
+  "open": "尚缺原物理厚度上的统一费用和真实低温输入。未证普通 S1 或指定相正隙。",
+  "refs": [
+    "wilson",
+    "multilevel"
+  ],
+  "reproduce": [
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-15/physical-split145/check.py",
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-15/physical-visible145/check.py",
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-15/physical-loops145/check.py"
+  ],
+  "notes": [
+    "math_tools/handoffs/2026-12-15/physical-loops145/README.md",
+    "math_tools/handoffs/2026-12-15/physical-split145/FINITE.md",
+    "math_tools/handoffs/2026-12-15/physical-split145/README.md",
+    "math_tools/handoffs/2026-12-15/physical-visible145/README.md"
+  ],
+  "code": [
+    "math_tools/handoffs/2026-12-15/physical-loops145/check.py",
+    "math_tools/handoffs/2026-12-15/physical-split145/check.py",
+    "math_tools/handoffs/2026-12-15/physical-visible145/check.py"
+  ],
+  "data": []
+}
