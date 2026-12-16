@@ -1,0 +1,36 @@
+{
+  "title": "第 152 轮　解码种子的条件信息、共同窄窗与纵向半周移",
+  "kind": "真实 Wilson 局部更新、开桥、两层平均和交网读数",
+  "assumes": "原基本 SU(2) 及共同历史。LU 使用 IN17、DC 的完整胞和 MS36 试量。MH 用实平移、两层正平均及同表极限。DO、HO 分别保留普通 S1 和 SP 的几何前提。",
+  "gives": "LU3 真表更新只付外界面积。LU23 限制整个逆种子，LU31 在同一个高概率事件上给所有预置区域和费率 cX 个六次幂宽度的慢方向。MH38 用方盒半周移和两份改接判别非零纵模。DO 降至线网或两翼近一谱，HO 给真开桥内部角度。",
+  "next_step": "改在整张表上比较联合热浴的长时压缩，追踪更新历史和真表的费用。复核非零标记半周移的初值能否在原作用上支付。",
+  "skeptic": "从删表向全表搬运会漏掉罕见通道。MH38 不省四阶迹，也不向全零标记赋予谱下端。",
+  "falsifiers": [
+    "LU14 的局部可辨度与条件方差必须同时加权。单有小的平均量不能用乘积。",
+    "自由纵模半周移不达初值。共形对照与解禁闭临界未由本轮一般核界排除。"
+  ],
+  "open": "无真实全表反向更新估计或四维低温输入，未得指定相正隙。",
+  "refs": [
+    "wilson",
+    "multilevel"
+  ],
+  "reproduce": [
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-15/physical-local152/check.py",
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-15/physical-moment152/check.py",
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-15/physical-intersect152/check.py",
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-15/physical-hollow152/check.py"
+  ],
+  "notes": [
+    "math_tools/handoffs/2026-12-15/physical-hollow152/README.md",
+    "math_tools/handoffs/2026-12-15/physical-intersect152/README.md",
+    "math_tools/handoffs/2026-12-15/physical-local152/README.md",
+    "math_tools/handoffs/2026-12-15/physical-moment152/README.md"
+  ],
+  "code": [
+    "math_tools/handoffs/2026-12-15/physical-hollow152/check.py",
+    "math_tools/handoffs/2026-12-15/physical-intersect152/check.py",
+    "math_tools/handoffs/2026-12-15/physical-local152/check.py",
+    "math_tools/handoffs/2026-12-15/physical-moment152/check.py"
+  ],
+  "data": []
+}
