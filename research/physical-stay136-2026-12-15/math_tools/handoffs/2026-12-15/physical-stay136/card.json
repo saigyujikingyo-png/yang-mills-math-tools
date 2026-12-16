@@ -1,0 +1,40 @@
+{
+  "title": "普通圆上的全步驻留、热浴低窗、短时中片码与多长轴整数热表",
+  "kind": "首次命中、原时间弧、无框 Fourier 权、相邻条件律和多轴热迹",
+  "assumes": "ST1–18 仅用原整格步保正收缩。ST19 后、MX 与 H 用共同 S1、无严格初值和小首指数长层段，保持整数重数及原历史。CN 用真实短圆的 GG 峰支、C17 与固定物理时间前缀。",
+  "gives": "在一只原圆给定对径两端按动量筛选，全部格步共用一张稀有名单，允许去掉相对平移和中心框。受限热浴有整批慢方向。只读中片容许省去 n/2 log log n 位。两三长轴整数热表、首指数窗和电通量满足联合计数限制。",
+  "next_step": "尝试用真实换轴、相交体区的条件律和变形流排除整径驻留，并核查共同通量约束对首指数窗的可实现性。",
+  "skeptic": [
+    "去掉框架后的分子校准仍需完整的相对框表。",
+    "逐物理盒的截尾和整数读出不能无条件与长盒增大交换。",
+    "中片重建及近邻信息下端均有观测限制。"
+  ],
+  "falsifiers": [
+    "连续正半群的稀有双态反查能实现全步驻留。",
+    "相同热表未给 Wilson 四轴同史。紧圆和三色 Maxwell 的两个限序、共形固定点与固定 Zc 分开核算。"
+  ],
+  "open": "仍缺真实同史的反向驻留或热浴上端，未证明普通 S1、单尺度 32 或四维统一正隙。",
+  "refs": [
+    "wilson",
+    "multilevel"
+  ],
+  "reproduce": [
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-15/physical-stay136/check.py",
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-15/physical-cones136/check.py",
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-15/physical-mixing136/check.py",
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-15/physical-hodge136/check.py"
+  ],
+  "notes": [
+    "math_tools/handoffs/2026-12-15/physical-cones136/README.md",
+    "math_tools/handoffs/2026-12-15/physical-hodge136/README.md",
+    "math_tools/handoffs/2026-12-15/physical-mixing136/README.md",
+    "math_tools/handoffs/2026-12-15/physical-stay136/README.md"
+  ],
+  "code": [
+    "math_tools/handoffs/2026-12-15/physical-cones136/check.py",
+    "math_tools/handoffs/2026-12-15/physical-hodge136/check.py",
+    "math_tools/handoffs/2026-12-15/physical-mixing136/check.py",
+    "math_tools/handoffs/2026-12-15/physical-stay136/check.py"
+  ],
+  "data": []
+}
