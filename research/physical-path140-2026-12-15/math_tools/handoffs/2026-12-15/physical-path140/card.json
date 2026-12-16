@@ -1,0 +1,44 @@
+{
+  "title": "单片驻留的最优常数、事后选片和原矩形中墙试验",
+  "kind": "正短时半群、首次命中、单片压缩、反射判据和近零堆积",
+  "assumes": "PTH、B、TP 用同历史普通 S1、原热迹短时上端和完整 Gauss 正转移。IS 另有 H1 等小首指数输入。PTH17、TP12 与 CL6 另取峰窗错位及 SH 和 GG 的几何假设。",
+  "gives": "PTH8 给全裸步单片同号下端 max p exp(−pc)，CB1–8 在单半群放宽取等。B11、15 使固定宽带错配率达 O(1/X)。TP1–15 分隔的片可事后选择，两张付 log X/X，三张付 1/X，MT 有两张片的真实正半群反向。IS2–4 每个受限片集只留一根，压缩谱隙不转作原谱隙。CL6 每张矩形只查一个事件，CL30 条件中墙信息可计入远处记录。",
+  "next_step": "从同一原历史比较跨轴的两套标签，在物理宽度的矩形检验上寻求独立上端，并继续考察高秩峰完全对齐的情形。",
+  "skeptic": [
+    "实际格先固定物理前缀，仅用整数裸步正性。TP1 左侧事件按全部裸时刻求存在，不是固定时刻平均。",
+    "PTH20 的更新要求每步核正半定。不可将普通保平衡的自适应更新直接代入。",
+    "CL 的两条远处记录之间仍有空档，低分均值一般不足以替代计数的依概率下端。"
+  ],
+  "falsifiers": [
+    "CB 和 MT 的严格正传递例只反查单半群。不同轴的共同相容几何尚未给出。",
+    "紧致 U(1) 和三色 Maxwell 的方盒纵模与固定横宽的极限不同，未由本轮排除四维共形窗口与 3D Ising 临界厚度。"
+  ],
+  "open": "没有由原 Wilson 权推出实际低分充足、全尾 S1、单尺度 32 或共同正隙。",
+  "refs": [
+    "wilson",
+    "multilevel"
+  ],
+  "reproduce": [
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-15/physical-path140/check.py",
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-15/physical-bands140/check.py",
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-15/physical-isolated140/check.py",
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-15/physical-collar140/check.py"
+  ],
+  "notes": [
+    "math_tools/handoffs/2026-12-15/physical-bands140/README.md",
+    "math_tools/handoffs/2026-12-15/physical-collar140/README.md",
+    "math_tools/handoffs/2026-12-15/physical-isolated140/README.md",
+    "math_tools/handoffs/2026-12-15/physical-path140/CABLE.md",
+    "math_tools/handoffs/2026-12-15/physical-path140/MEET.md",
+    "math_tools/handoffs/2026-12-15/physical-path140/README.md",
+    "math_tools/handoffs/2026-12-15/physical-path140/TWO.md"
+  ],
+  "code": [
+    "math_tools/handoffs/2026-12-15/physical-bands140/check.py",
+    "math_tools/handoffs/2026-12-15/physical-collar140/check.py",
+    "math_tools/handoffs/2026-12-15/physical-isolated140/check.py",
+    "math_tools/handoffs/2026-12-15/physical-path140/check.py",
+    "math_tools/handoffs/2026-12-15/physical-path140/verify.py"
+  ],
+  "data": []
+}
