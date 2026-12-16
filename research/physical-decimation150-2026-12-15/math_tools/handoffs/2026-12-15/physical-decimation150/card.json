@@ -1,0 +1,39 @@
+{
+  "title": "第 150 轮　四维墙网局部解码与固定层慢方向",
+  "kind": "原 Wilson 局部重抽、分层条件信息及带标记正能根",
+  "assumes": "DC1–16 取原 SU(2) 对数裸斜率，读数规变与中心不变。DC17–29 独立采用 Q6、Q11 与同历史四轴真实层输入。高秩后果另用 B11 与 MS36。ST、RM、SE 各守本身的时间标度、取整及提取。",
+  "gives": "DC4 面积阶伴随查询，重建和多盒撤去分开计费。DC29 在预先选出的有限物理层，整色重抽必须有 cX 个谱值落入 C(D/u)^2/X。RM 给多根分离管壁，ST64 由单空间非零标记恢复离零热质量，SE 给中心扭缝面积界与开链门槛。",
+  "next_step": "审查 DC21 远同层记录及 DC23 补全核，研究这些逐层必要条件能否从真实层的固定范围热浴或进一步降维中排除。",
+  "skeptic": [
+    "DC4 利用共同记录下交换，不能在各室分别付整表重建。DC23 的补全必须保留全部已报层。",
+    "ST 与 RM 仅同各自选定的提取。SE 的短圆、正物理宽与纵向限序不可混。"
+  ],
+  "falsifiers": [
+    "漏掉同层已读胞或允许旧历史预读新层，链式上端一般错误。",
+    "紧 U(1) 与三色 Maxwell 的方盒、长纵顺序不同。共形与热临界不能仅靠墙网解码排除。"
+  ],
+  "open": "没有统一固定层的慢谱数上界，也没有低温 32 门槛或指定相正隙。",
+  "refs": [
+    "wilson",
+    "multilevel"
+  ],
+  "reproduce": [
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-15/physical-decimation150/check.py",
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-15/physical-split150/check.py",
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-15/physical-rooms150/check.py",
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-15/physical-seam150/check.py"
+  ],
+  "notes": [
+    "math_tools/handoffs/2026-12-15/physical-decimation150/README.md",
+    "math_tools/handoffs/2026-12-15/physical-rooms150/README.md",
+    "math_tools/handoffs/2026-12-15/physical-seam150/README.md",
+    "math_tools/handoffs/2026-12-15/physical-split150/README.md"
+  ],
+  "code": [
+    "math_tools/handoffs/2026-12-15/physical-decimation150/check.py",
+    "math_tools/handoffs/2026-12-15/physical-rooms150/check.py",
+    "math_tools/handoffs/2026-12-15/physical-seam150/check.py",
+    "math_tools/handoffs/2026-12-15/physical-split150/check.py"
+  ],
+  "data": []
+}
