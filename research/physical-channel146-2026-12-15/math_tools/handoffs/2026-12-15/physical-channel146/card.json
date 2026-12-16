@@ -1,0 +1,42 @@
+{
+  "title": "四室有序换接、密铺有符号下端和逐名次硬谱窗",
+  "kind": "真实条件核、四室信息与热谱、弱裸耦合原面估计",
+  "assumes": "原四维基本 SU(2) Wilson 全圆，同一历史和先后限。CH、SG 及 NW 对接原普通 S1、B11–17、AR、SP 输入，PO 的换轴另列形状和压强前提。F 用裸格整数周期，OA 是原边有限表。",
+  "gives": "CH22–39 给定真起点，按序四次在保持墙和远带时移出旧内端，整程成功率 O(1/X)，单张无序双场的最优断开质量恰为 1−TV。SG11–13 给全密铺每组费用的正亏量 o(1)，以 log 2 为首个整数阈。NW2 逐名次硬窗跨全部层，NW6 给期望损失首项 C₀ log log X。OA 只读分箱短环，PO 给局部误判及大原子障碍，F87 把原六面作用压强余项压至 Oδ(β^δ[(βR²)⁻¹+β⁻³⁄²])。",
+  "next_step": "检验实际四室的可达成功率与组内残余信息，利用同一大圆各层兼容性，检验大原子上的可观测方向。",
+  "skeptic": [
+    "CH11 只检验旧内端。串接必须逐步验 CH22 的联合输出，第四室的额外报告不能预揭给第一室。",
+    "NW2 在同一 t 取给最短前缀的一张表，不交换 max 与期望。SG9 保留负部，首次停下的方案按选择熵另付。",
+    "OA 的恢复用全组约束。PO 的零动量界保留同一历史。F 的压强误差在物理热长度上仍比热信号大。"
+  ],
+  "falsifiers": [
+    "CH §8 单步通过但二步总权为 2。NW7 的严格正可逆实半群达期望损失首项，不能从 AR32 单独消去。",
+    "低维正表、短程热迹和三色 Maxwell 的方盒估计不能排除指定相的纵模。"
+  ],
+  "open": "未取得四维原作用的物理统一换接下端或预测费用上端，未排除所有大原子，未得质量间隙。",
+  "refs": [
+    "wilson",
+    "multilevel"
+  ],
+  "reproduce": [
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-15/physical-channel146/check.py",
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-15/physical-force146/check.py",
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-15/physical-orbit146/check.py",
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-15/physical-poles146/check.py"
+  ],
+  "notes": [
+    "math_tools/handoffs/2026-12-15/physical-channel146/README.md",
+    "math_tools/handoffs/2026-12-15/physical-channel146/SIGNED.md",
+    "math_tools/handoffs/2026-12-15/physical-channel146/WINDOW.md",
+    "math_tools/handoffs/2026-12-15/physical-force146/README.md",
+    "math_tools/handoffs/2026-12-15/physical-orbit146/README.md",
+    "math_tools/handoffs/2026-12-15/physical-poles146/README.md"
+  ],
+  "code": [
+    "math_tools/handoffs/2026-12-15/physical-channel146/check.py",
+    "math_tools/handoffs/2026-12-15/physical-force146/check.py",
+    "math_tools/handoffs/2026-12-15/physical-orbit146/check.py",
+    "math_tools/handoffs/2026-12-15/physical-poles146/check.py"
+  ],
+  "data": []
+}
