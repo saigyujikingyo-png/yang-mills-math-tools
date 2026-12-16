@@ -1,0 +1,42 @@
+{
+  "title": "单弧换接、移动谱窗的单片稀有集与整格室编码",
+  "kind": "有限格单弧非负分解、原半群逐点比较、同史全零热谱与真实小盒检验",
+  "assumes": "SU1–6、UW1–4 只用真实整数步正转移。SU7–21 另用 S1、CP2、CL14–32。UW5–6、DL3–31 用小首指数分支的同史及换轴，QR5、9 只用 GG19 的峰支。不同分支不相加。",
+  "gives": "单弧半次矩的截尾信号判别正负离零热窗在原单片上的共同集中。移动窗由两迹控制全子空间，无重数成本。GG19 的反向码预算、逐边有限码和运输反例齐备。另给多盒联合中性读数、真壳换接与面积级记录、移动长盒逐整数计数与全零行等面积下端。",
+  "next_step": "独核普通片上的有界开臂读数，进一步压缩可检验的中片报告成本，挑战同史近零根按纵长成比例逃逸。",
+  "skeptic": [
+    "实对径单弧与不等臂的矩对称不同。",
+    "控制投影算子范数没有压住谱秩。",
+    "GG22 的汇总不能替换 M，固定物理网距区别于裸格薄管。"
+  ],
+  "falsifiers": [
+    "非恒首向量同谱正半群给不同的截尾极限，整表均方运输可在双帽例发散。",
+    "紧圆群、自由 Maxwell、共形窗口和固定 Zc 不给发散小首指数的全部同史假设。"
+  ],
+  "open": "尚缺同一原作用的红外动力学上端、S1 或纵长单尺度 32 初值。未取得四维正隙。",
+  "refs": [
+    "wilson",
+    "multilevel"
+  ],
+  "reproduce": [
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-15/physical-surgery134/check.py",
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-15/physical-algebra134/check.py",
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-15/physical-flux134/check.py",
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-15/physical-dilation134/check.py"
+  ],
+  "notes": [
+    "math_tools/handoffs/2026-12-15/physical-algebra134/README.md",
+    "math_tools/handoffs/2026-12-15/physical-dilation134/README.md",
+    "math_tools/handoffs/2026-12-15/physical-flux134/README.md",
+    "math_tools/handoffs/2026-12-15/physical-surgery134/README.md",
+    "math_tools/handoffs/2026-12-15/physical-surgery134/REPORT.md",
+    "math_tools/handoffs/2026-12-15/physical-surgery134/WINDOW.md"
+  ],
+  "code": [
+    "math_tools/handoffs/2026-12-15/physical-algebra134/check.py",
+    "math_tools/handoffs/2026-12-15/physical-dilation134/check.py",
+    "math_tools/handoffs/2026-12-15/physical-flux134/check.py",
+    "math_tools/handoffs/2026-12-15/physical-surgery134/check.py"
+  ],
+  "data": []
+}
