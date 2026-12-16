@@ -1,0 +1,36 @@
+{
+  "title": "第 155 轮　规变取商的往返迹、薄层整批、外片曲率和单面开合",
+  "kind": "同历史 Wilson 真条件、局部投影、时间曲率与格面响应",
+  "assumes": "基本 SU(2)，普通短时正核。QO、FL 用 SF、IN 和 KY 的同史高秩分支与真层局部性，RX、BA 按各自所列的普通格和相传递。",
+  "gives": "QO15、21、24–25 只用局部条件，正倒两扫取商检验近 X 个零动量方向。FL2、31–32 可同时撤下许多完整横层。BA6 用同圆外片预测恢复截断曲率，BA34 允许坏时刻。RX8–10 给删面正分母，RX32 只用两只圆的单面响应。",
+  "next_step": "直接从原参考大盒的局部作用构造行，估计混合和层间断开代价。",
+  "skeptic": "规变与平移分别处理。扫序不平移协变时两端各投。外移读数的降幅与删面后的响应尚未有共同物理上端。",
+  "falsifiers": [
+    "两条平行边裸返回可以发散，商返回恒为一。不能把辅助更新算子的窗当成原热谱。",
+    "自由 Maxwell 同形缩放与固定截面纵向极限不同。共形窗口及 Ising 解禁闭临界未获排除。"
+  ],
+  "open": "未证 S1、同历史物理混合代价或各指定相的共同质量隙。",
+  "refs": [
+    "wilson",
+    "multilevel"
+  ],
+  "reproduce": [
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-15/physical-quotient155/check.py",
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-15/physical-balance155/check.py",
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-15/physical-resolve155/check.py",
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-15/physical-film155/check.py"
+  ],
+  "notes": [
+    "math_tools/handoffs/2026-12-15/physical-balance155/README.md",
+    "math_tools/handoffs/2026-12-15/physical-film155/README.md",
+    "math_tools/handoffs/2026-12-15/physical-quotient155/README.md",
+    "math_tools/handoffs/2026-12-15/physical-resolve155/README.md"
+  ],
+  "code": [
+    "math_tools/handoffs/2026-12-15/physical-balance155/check.py",
+    "math_tools/handoffs/2026-12-15/physical-film155/check.py",
+    "math_tools/handoffs/2026-12-15/physical-quotient155/check.py",
+    "math_tools/handoffs/2026-12-15/physical-resolve155/check.py"
+  ],
+  "data": []
+}
