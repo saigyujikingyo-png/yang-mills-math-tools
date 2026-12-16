@@ -1,0 +1,41 @@
+{
+  "title": "局部环带的慢谱、条件配对和短墙的原作用检验",
+  "kind": "同史 Wilson 普通平台的条件秩定理、冷组原墙、有限原格单边热浴与局部力",
+  "assumes": "FR1–2 和 QH 的算子步骤只用有限正密度和逐面相互作用。FR3–21 另用同历史普通 S1、CP2、L15–16 及相容的有限前缀。冷组与力检验各有附加假设。",
+  "gives": "若六种给墙慢方向计数紧，小盒有固定长度名单，后移约 (log₂X)/4 层后，任意固定比例小环带的真实边缘在 B/(XD²) 窗中必有 Ω(X) 个中心中性方向。内外可加速，环带原边每根 o(XD²) 次的平衡更新仍有近全体检测。另有两臂配对源的锐主项、局部五面力与不假定冷热共同质量的冷组窄墙论证。",
+  "next_step": "区分给墙秩不紧和局部环带慢谱，检验是否在原 Wilson 作用上存在单位代价的失忆日程。",
+  "skeptic": [
+    "FR8 只在去号后对两两分布求平均，不能把整网格当条件独立。",
+    "FR12 与 FR21 结论在后继层，不能挪回当前层的同尺度盒。",
+    "辅助热浴秩不能直接当作物理转移秩。"
+  ],
+  "falsifiers": [
+    "有限开链给配对窄窗取到主项。",
+    "单边条件信息消失仍可能被格边数抵消。",
+    "紧 U1、三色 Maxwell、共形窗口和固定 Zc 临界未排除。"
+  ],
+  "open": "未得六种原墙紧性、反向失忆、S1、真实单尺度 32 或四维正隙。",
+  "refs": [
+    "wilson",
+    "multilevel"
+  ],
+  "reproduce": [
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-15/physical-fiber132/check.py",
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-15/physical-cut132/check.py",
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-15/physical-force132/check.py",
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-15/physical-bridge132/check.py"
+  ],
+  "notes": [
+    "math_tools/handoffs/2026-12-15/physical-bridge132/README.md",
+    "math_tools/handoffs/2026-12-15/physical-cut132/README.md",
+    "math_tools/handoffs/2026-12-15/physical-fiber132/README.md",
+    "math_tools/handoffs/2026-12-15/physical-force132/README.md"
+  ],
+  "code": [
+    "math_tools/handoffs/2026-12-15/physical-bridge132/check.py",
+    "math_tools/handoffs/2026-12-15/physical-cut132/check.py",
+    "math_tools/handoffs/2026-12-15/physical-fiber132/check.py",
+    "math_tools/handoffs/2026-12-15/physical-force132/check.py"
+  ],
+  "data": []
+}
