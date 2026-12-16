@@ -1,0 +1,36 @@
+{
+  "title": "第 156 轮　重叠长圆与局部作用、长短错位的网墙、开弧判别与电面接法",
+  "kind": "同史四维 Wilson 真弧延拓、参考层比较、热圆曲率与标号恢复",
+  "assumes": "基本 SU(2) 原单面 Wilson 历史。RT 和 BC 使用 S1 无界及 IN、SF 的真实层估计。AC 和 PL 各用自己的原格布局和相回传接口。",
+  "gives": "RT5–10 重叠延拓，RT16–23 用参考大盒局部作用给一次全扫的条件熵总预算，及取商回程下端。BC6、21、27 给不规则横墙与错位全批。AC31、36 原方差检验免截断。PL29–32 给普通圆猜测与共享接法下一面事件的两条充分阈值。",
+  "next_step": "对固定物理室和同一实作用，在多层联合律中估计往返迹，保留真空抵消并检查有限层速率。",
+  "skeptic": "RT16 要局部修补的单连通群条件，不能假设目标粗作用是参考盒作用。PL 使用改变了平衡律的标号。",
+  "falsifiers": [
+    "全条件散度按颜色求和可以超过联合 KL，RT19 必须先缩到室外领再付 RT20。",
+    "辅助慢谱不自动给物理低根。自由纵模、共形及临界慢化仍要分辨。"
+  ],
+  "open": "未得原作用热压上端、原低温条件、物理混合或共同正隙。",
+  "refs": [
+    "wilson",
+    "multilevel"
+  ],
+  "reproduce": [
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-15/physical-return156/check.py",
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-15/physical-arc156/check.py",
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-15/physical-batch156/check.py",
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-15/physical-plane156/check.py"
+  ],
+  "notes": [
+    "math_tools/handoffs/2026-12-15/physical-return156/README.md",
+    "math_tools/handoffs/2026-12-15/physical-arc156/README.md",
+    "math_tools/handoffs/2026-12-15/physical-batch156/README.md",
+    "math_tools/handoffs/2026-12-15/physical-plane156/README.md"
+  ],
+  "code": [
+    "math_tools/handoffs/2026-12-15/physical-return156/check.py",
+    "math_tools/handoffs/2026-12-15/physical-arc156/check.py",
+    "math_tools/handoffs/2026-12-15/physical-batch156/check.py",
+    "math_tools/handoffs/2026-12-15/physical-plane156/check.py"
+  ],
+  "data": []
+}
