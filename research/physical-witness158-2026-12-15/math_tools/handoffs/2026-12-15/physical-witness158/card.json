@@ -1,0 +1,36 @@
+{
+  "title": "第 158 轮　原场局部条件熵、双端回程与删面试验",
+  "kind": "同史四维 Wilson 原场和局部试验律的熵下端与辅助动力学",
+  "assumes": "普通 S1 无界、真 B11 双墙及整格平移比较。粗场另用 RT、IN、DF 同史，LP 的作用扩张另审。HV 使用同一原作用和真实局域窗口。",
+  "gives": "WT7–15 开根平均后的条件熵重抽。WT21–25 在原裸格给有限输出同时携带 log X 量级全局信息和 O(1/(XL²)) 的局部条件信息。LP1 构造受真律支配的局部律，GM17、36–48 给真起点与矩阵回程。HV32–52 计近全开删面、邻边与整图成本。",
+  "next_step": "上控真实原作用中有可见质量的标签所需的条件熵比，或压低同一墙集合上的回程。核对 LP 的投影半径、HV 的真谱窗。",
+  "skeptic": "WT25 仅为必要条件。原 RT 试验律与 LP 独立局部律不可互代，固定次数墙矩可漏读高频号，局部删面不能当热区均匀控制。",
+  "falsifiers": [
+    "跨三格直接相互作用可使重抽把远区条件熵从零提高。",
+    "低次墙检验可漏读变作用真场。不同方向的删面标号在微观极限仍不独立。"
+  ],
+  "open": "未排除原 S1 无界分支，未证单尺度 32、低温上端或各相正隙。",
+  "refs": [
+    "wilson",
+    "multilevel"
+  ],
+  "notes": [
+    "math_tools/handoffs/2026-12-15/physical-witness158/README.md",
+    "math_tools/handoffs/2026-12-15/physical-archive158/README.md",
+    "math_tools/handoffs/2026-12-15/physical-markers158/README.md",
+    "math_tools/handoffs/2026-12-15/physical-valve158/README.md"
+  ],
+  "code": [
+    "math_tools/handoffs/2026-12-15/physical-witness158/check.py",
+    "math_tools/handoffs/2026-12-15/physical-archive158/check.py",
+    "math_tools/handoffs/2026-12-15/physical-markers158/check.py",
+    "math_tools/handoffs/2026-12-15/physical-valve158/check.py"
+  ],
+  "reproduce": [
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-15/physical-witness158/check.py",
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-15/physical-archive158/check.py",
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-15/physical-markers158/check.py",
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-15/physical-valve158/check.py"
+  ],
+  "data": []
+}
