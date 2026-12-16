@@ -1,0 +1,41 @@
+{
+  "title": "整圈有向细分、可缩开放盒、短缝原作用与中心扭迹的多长轴限制",
+  "kind": "正差核乘积、全树分区、真实小盒响应、局部热浴和移动压强",
+  "assumes": "CT1–11、LO17–32 仅用有限格正传递与对称。真实坏列后果须同一 S1 与原限序。SW17、SW26 另用四维基本表示 Wilson；DE 保留 GG 分支，PE 的位移四阶必要偏差有特定的压强取等条件。",
+  "gives": "原普通圆有向细分可按已见片选点，额外桥熵有界。固定树读完后可选择任意互不相含段，全树最大平方和有界。SW17–37 区分薄缝和真实后验总价。DE 用不绕圈开放盒核，原中片份额可扣一次联合预报。PE1、PE58、PE80–89 给出磁正性、压强和位移矩检验，取等支必有热秩阶锥外态。",
+  "next_step": "在移动立方盒用同史换轴排除热秩阶锥外态。另须反查真实整圈驻留与中段后验费用。",
+  "skeptic": [
+    "LO28–32 对预定二叉树成立，未测任意改变切点的事后最优值。",
+    "局部读数可在初段及末段失效，真实中段仍可承载信息。",
+    "移动阈值必须由同一批态、同一盒上的联合动量谱核验。"
+  ],
+  "falsifiers": [
+    "全实严格正半群的叶和圆例排除单片定价的直接推广。",
+    "短缝换接贵在普通场已成立。紧圆及三色 Maxwell 两个纵模限序、四维共形热表与固定解禁闭厚度分开检验。"
+  ],
+  "open": "尚未证普通 S1、原 Wilson 的反向概率上端、单尺度初值或四维共同正隙。",
+  "refs": [
+    "wilson",
+    "multilevel"
+  ],
+  "reproduce": [
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-15/physical-contact137/check.py",
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-15/physical-pressure137/check.py",
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-15/physical-sweep137/check.py",
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-15/physical-decode137/check.py"
+  ],
+  "notes": [
+    "math_tools/handoffs/2026-12-15/physical-contact137/LOOP.md",
+    "math_tools/handoffs/2026-12-15/physical-contact137/README.md",
+    "math_tools/handoffs/2026-12-15/physical-decode137/README.md",
+    "math_tools/handoffs/2026-12-15/physical-pressure137/README.md",
+    "math_tools/handoffs/2026-12-15/physical-sweep137/README.md"
+  ],
+  "code": [
+    "math_tools/handoffs/2026-12-15/physical-contact137/check.py",
+    "math_tools/handoffs/2026-12-15/physical-decode137/check.py",
+    "math_tools/handoffs/2026-12-15/physical-pressure137/check.py",
+    "math_tools/handoffs/2026-12-15/physical-sweep137/check.py"
+  ],
+  "data": []
+}
