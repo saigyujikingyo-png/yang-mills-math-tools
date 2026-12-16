@@ -1,0 +1,38 @@
+{
+  "title": "四树联合信息密度、对径单片幂和与消去二阶真空压强",
+  "kind": "同场子批检验、选后条件概率、真实整数谱、四维原格热圆",
+  "assumes": "AR 与 V 用同一原 Wilson 历史、普通 S1、热秩 X→∞、完整 Gauss 全迹及文中 CU、CP、AC 前提。V 的整数结论另用小盒可见性。H 直接取四维各向同性基本表示 SU(2)，取 H2 的空间尺寸与裸时长窗。",
+  "gives": "AR19–35 对 0<α<1 的 X^α 层段中大多数尺度，把同一大圆四种开盒的事后子批条件信息密度下端化成对径单片的往返幂和，AR36 还给有符号秩检验。V11–25 用单片、跨层整数和两步幂和接收可见号。H2–3 消去共同的二阶体压后，给 R≤β^γ、γ<.261 的首根归一热迹与带源上端。",
+  "next_step": "检验 AR34 的四组真开盒后验和单片往返幂和是否可在原作用同时饱和，向只读有限长度小环的检验压缩。",
+  "skeptic": [
+    "AR20 按预先固定的选址规则总概率结算。AR28 固定路径的后续坏事件先不条件化，再在子律换一次。AR33 按预测字母的一阶质量归一。",
+    "V17 对删去的正校准根同时用正负时间偏移控制。V21 和 AR34 取往返算子谱，不等同物理热根。",
+    "H15 保留非平坦点规方向，H22 在开壁须对边层付费，H31–37 要控制同一份二阶体积项。H2 仍是趋零物理厚度。"
+  ],
+  "falsifiers": [
+    "免费先看所有样本再选择预测会让似然比约束失效。保留同场的真实选后核与独立条件核才能作二元检验。",
+    "两位翻转例的被删平移奇根可有正校准指数。仅用谱上界的单侧时间比较不足。",
+    "三色 Maxwell 可以复现热主项，紧致 U(1) 的单点时间环均匀。短热圆不能替代单尺度 32 的真实输入。"
+  ],
+  "open": "未得普通 S1 或原物理厚度的费用上端，未排尽全零动量近零堆积，也未证各指定相质量间隙。",
+  "refs": [
+    "wilson",
+    "multilevel"
+  ],
+  "reproduce": [
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-15/physical-array144/check.py",
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-15/physical-visible144/check.py",
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-15/physical-heat144/check.py"
+  ],
+  "notes": [
+    "math_tools/handoffs/2026-12-15/physical-array144/README.md",
+    "math_tools/handoffs/2026-12-15/physical-heat144/README.md",
+    "math_tools/handoffs/2026-12-15/physical-visible144/README.md"
+  ],
+  "code": [
+    "math_tools/handoffs/2026-12-15/physical-array144/check.py",
+    "math_tools/handoffs/2026-12-15/physical-heat144/check.py",
+    "math_tools/handoffs/2026-12-15/physical-visible144/check.py"
+  ],
+  "data": []
+}
