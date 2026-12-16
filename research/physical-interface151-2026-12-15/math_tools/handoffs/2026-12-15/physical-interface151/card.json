@@ -1,0 +1,36 @@
+{
+  "title": "第 151 轮　四轴延拓、共同删表及片间中心号",
+  "kind": "原 Wilson 慢方向、物理网、标记热谱与有限矩检验",
+  "assumes": "IN 用基本 SU(2) 单连通支路的原层输入、Q1、Q6 交换几何和同一历史的 S1 无界支路及 MS36。SP、ME、TW 分别沿自己稿件的后尾、采样及群约定。",
+  "gives": "IN17 用延拓密度和局部壳层费用同时结算四体积。IN24 的单格条件重抽在同一删表上保留 cX 个宽 C(D/u)^6/X 的谱值。IN26–28 保留真表。ME 第三室可用单带，SP 保非零标记端片筛选，TW 普通圆给片间中心位及有限 Hankel 检验。",
+  "next_step": "将删表只看作上界误差，独立研究是否能在物理网距趋零时免去每步重付。检查非零标记单端与零标记堆积是否可经相同报告分离。",
+  "skeptic": "删去极小概率的通道即可制造不存在的低谱，IN24 与 IN26 必须分开。局部解码有赖定向的原层条件，不可将被钉数据任意放大。",
+  "falsifiers": [
+    "两个相关公平位的真谱隙正好等于删去的概率，受限谱隙为零。",
+    "自由纵模的方盒与无限纵长次序、共形支路和解禁闭临界均未被一般的条件核检验排除。"
+  ],
+  "open": "尚未对有限粗表证明所需反向动态不等式，未证 32、低温费用或原相质量间隙。",
+  "refs": [
+    "wilson",
+    "multilevel"
+  ],
+  "reproduce": [
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-15/physical-interface151/check.py",
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-15/physical-mesh151/check.py",
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-15/physical-split151/check.py",
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-15/physical-twist151/check.py"
+  ],
+  "notes": [
+    "math_tools/handoffs/2026-12-15/physical-interface151/README.md",
+    "math_tools/handoffs/2026-12-15/physical-mesh151/README.md",
+    "math_tools/handoffs/2026-12-15/physical-split151/README.md",
+    "math_tools/handoffs/2026-12-15/physical-twist151/README.md"
+  ],
+  "code": [
+    "math_tools/handoffs/2026-12-15/physical-interface151/check.py",
+    "math_tools/handoffs/2026-12-15/physical-mesh151/check.py",
+    "math_tools/handoffs/2026-12-15/physical-split151/check.py",
+    "math_tools/handoffs/2026-12-15/physical-twist151/check.py"
+  ],
+  "data": []
+}
