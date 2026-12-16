@@ -1,0 +1,42 @@
+{
+  "title": "四道错开断口、两次免损传号与正热峰的换轴宽度",
+  "kind": "公共标签、开盒条件信息、热浴变分窗、正热峰和斜向轨道",
+  "assumes": "AD、AC 用普通 S1、同历史 #107 的原形状比较和高秩分支、实际整数正转移与四维单面原律。AC8 另用 CP5。PK 和 TA 各用峰支前提，H 用斜向扭表及相应对齐前提。",
+  "gives": "AC5–8 四只可收缩室的条件信息和至少 log X−O(1)，换 k=o(X) 个层后再扣 O(k log X/X)。AD7–11 先分色后传号，四室筛选的近单位秩幂 a 和亏损幂 b 到 4a+2b=1，二者可取 1/6。TA13 给真热浴逐根比较，PK3–4 排除换轴后 o(√t) 窄窗占正热重，H16–23 限斜轴中心表的共同余位。",
+  "next_step": "核对后继普通圆中共同可读的热标签能否解释四室的条件传播。寻找保留真实扇区与邻接更新的原作用上端。",
+  "skeptic": [
+    "AC4 端面包括所有剩余侧面。AC8 只移植单室的有界检验，各分母须在新圆中重新计算。",
+    "AD6 固定颜色只允许两侧分别筛，AD7 可识别第一次的空表。AD9 计实际通过质量，AD16 限内退的条件热浴。",
+    "PK1 正峰列和首指数趋零的堆积列分开，首根重合时不能假定已有实解析参数化。"
+  ],
+  "falsifiers": [
+    "NO2 的换号例按一般 AD2–3 约束排除把所有步骤当成首次传号。该例没有原 Wilson 的空间几何。",
+    "未取得区分紧致 U(1) 与三色 Maxwell、共形窗口或固定 Zc 临界行为的原场动力学结论。"
+  ],
+  "open": "缺少真实四维普通后尾条件和四室信息或谱上界，未证单尺度 32 或相正隙。",
+  "refs": [
+    "wilson",
+    "multilevel"
+  ],
+  "reproduce": [
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-15/physical-advice142/check.py",
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-15/physical-peak142/check.py",
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-15/physical-tangent142/check.py",
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-15/physical-sheaf142/check.py"
+  ],
+  "notes": [
+    "math_tools/handoffs/2026-12-15/physical-advice142/COVER.md",
+    "math_tools/handoffs/2026-12-15/physical-advice142/NOISE.md",
+    "math_tools/handoffs/2026-12-15/physical-advice142/README.md",
+    "math_tools/handoffs/2026-12-15/physical-peak142/README.md",
+    "math_tools/handoffs/2026-12-15/physical-sheaf142/README.md",
+    "math_tools/handoffs/2026-12-15/physical-tangent142/README.md"
+  ],
+  "code": [
+    "math_tools/handoffs/2026-12-15/physical-advice142/check.py",
+    "math_tools/handoffs/2026-12-15/physical-peak142/check.py",
+    "math_tools/handoffs/2026-12-15/physical-sheaf142/check.py",
+    "math_tools/handoffs/2026-12-15/physical-tangent142/check.py"
+  ],
+  "data": []
+}
