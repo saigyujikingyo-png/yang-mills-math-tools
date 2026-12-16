@@ -1,0 +1,42 @@
+{
+  "title": "两壁互换的四重对数代价与原热圆单弧半次矩",
+  "kind": "同史普通平台的必要条件、两份独立原场局部换接、真实时间半群及有限码行表",
+  "assumes": "RA2–4、RA18–20 是有限格不等式。RA1、RA13–17 另用 S1、CP2–7、同一历史与首层局部名单。RA23 免去名单，须保留 WS7 的窄带维数。谱窗组合还用 P1b 及实表换轴。",
+  "gives": "在局部可读分支，原场两份独立内外壁的换接对数代价至少为 4 log X 减依概率有界的量。整壳运输同样受限。没有名单时，低代价强制窄带中出现大量不被小盒读到的慢向。普通 R 圆任意单弧换接有 K_R E exp(−D/2)≤1。另给中性有限码更新下端、原 Gauss 向量和长盒纵向余类检验。",
+  "next_step": "用非局部可读分支的有限码表和热态压缩，直接限制同一原格有限比例的换接费用，反查真实作用能否禁止线性多的慢方向。",
+  "skeptic": [
+    "典型代价不能代入交换率期望，须保留罕见同号碰撞。",
+    "整圈单弧与两壁换接的系数不同。",
+    "中性码计数在 WC5 中只保证 d_neu，不能用全 X。"
+  ],
+  "falsifiers": [
+    "连续正半群的均匀混合表分别达到局部四份和单弧两份对数。",
+    "紧 U1、三色 Maxwell、共形窗口与固定物理 Zc 仍须单独排除。"
+  ],
+  "open": "未给 Wilson 壳层反向换接、首层带码维数上端、同史 S1 或单尺度 32，未取得四维正隙。",
+  "refs": [
+    "wilson",
+    "multilevel"
+  ],
+  "reproduce": [
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-15/physical-radial133/check.py",
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-15/physical-wall133/check.py",
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-15/physical-interior133/check.py",
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-15/physical-spectral133/check.py"
+  ],
+  "notes": [
+    "math_tools/handoffs/2026-12-15/physical-interior133/README.md",
+    "math_tools/handoffs/2026-12-15/physical-radial133/README.md",
+    "math_tools/handoffs/2026-12-15/physical-spectral133/README.md",
+    "math_tools/handoffs/2026-12-15/physical-wall133/CODES.md",
+    "math_tools/handoffs/2026-12-15/physical-wall133/README.md",
+    "math_tools/handoffs/2026-12-15/physical-wall133/TRANSFER.md"
+  ],
+  "code": [
+    "math_tools/handoffs/2026-12-15/physical-interior133/check.py",
+    "math_tools/handoffs/2026-12-15/physical-radial133/check.py",
+    "math_tools/handoffs/2026-12-15/physical-spectral133/check.py",
+    "math_tools/handoffs/2026-12-15/physical-wall133/check.py"
+  ],
+  "data": []
+}
