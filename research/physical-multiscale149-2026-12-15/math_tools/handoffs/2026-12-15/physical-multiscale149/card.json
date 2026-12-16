@@ -1,0 +1,39 @@
+{
+  "title": "同一四维圆的全宽度慢号、带噪伴随读数与短热力差",
+  "kind": "分层正核的局部更新比较、离散提升与正能副本",
+  "assumes": "四维基本 SU(2) 各向同性原 Wilson 圆，同一普通历史与限序。MS20 后使用普通 S1 高秩分支 B11 真实正转移。MS46 后另需对数裸斜率和普通权。AL 与 LY 注意原子、换轴及层宽。",
+  "gives": "MS14 只用局部速率的宽度二次矩比较多尺度重抽及扩散。MS26、36、45 同一组读数同时给逐盒六次幂、指定扫描全路径两律亲和下端。MS46–58 在带噪伴随表上保持阶数，排除靠中心提升独自承担所有慢向。LY 固定四室有一室至少 X^(1/4−ε) 个 O(1/X) 亏损方向。AL51 在移动余格上保留本征值一的正能计数。DA1–3 无源原六面力差达到任意 γ<1/2 裸热长。",
+  "next_step": "查验带噪伴随表的平衡动力学上端，另审接触点 AL39–49 和 DA53、79–85，尽量把这一组读数转到随细化增长的空间尺度。",
+  "skeptic": [
+    "MS17–19 保留所有细端符号交叉。MS52 的条件小率先扣异号例外，整盒上不能假定推送严格局部。",
+    "LY 的固定、变化、原室三种几何不可混用。AL 与 DA 独立待交叉审查。"
+  ],
+  "falsifiers": [
+    "逐时反射无负谱余量时可在累计平方费用趋零下改号，预定单块费用不能送给事后选址。MS49 的两项条件均值可换元，单边翻转后的联合律一般改变。",
+    "固定模数的整数谱通过未必保住移动余格。"
+  ],
+  "open": "没有证明伴随表快动力学或排除完整的高秩历史。短热长仍在物理紫外，未获原物理单尺度32或指定相正隙。",
+  "refs": [
+    "wilson",
+    "multilevel"
+  ],
+  "reproduce": [
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-15/physical-multiscale149/check.py",
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-15/physical-atomlaw149/check.py",
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-15/physical-layer149/check.py",
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-15/physical-audit149/check.py"
+  ],
+  "notes": [
+    "math_tools/handoffs/2026-12-15/physical-atomlaw149/README.md",
+    "math_tools/handoffs/2026-12-15/physical-audit149/README.md",
+    "math_tools/handoffs/2026-12-15/physical-layer149/README.md",
+    "math_tools/handoffs/2026-12-15/physical-multiscale149/README.md"
+  ],
+  "code": [
+    "math_tools/handoffs/2026-12-15/physical-atomlaw149/check.py",
+    "math_tools/handoffs/2026-12-15/physical-audit149/check.py",
+    "math_tools/handoffs/2026-12-15/physical-layer149/check.py",
+    "math_tools/handoffs/2026-12-15/physical-multiscale149/check.py"
+  ],
+  "data": []
+}
