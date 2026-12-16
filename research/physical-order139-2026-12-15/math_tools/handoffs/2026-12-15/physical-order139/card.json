@@ -1,0 +1,41 @@
+{
+  "title": "首指数曲线的逐根比较、中心扭迹和保留时间带的共同慢方向",
+  "kind": "正传递谱、换轴、径向矩、重抽障碍、条件算子",
+  "assumes": "O、GM 和 SE 沿用同历史 H1 与各节注明的移动盒和扭迹条件。SH 和 OS 独立考察 c 有正下端且错位持续的分支，在固定物理前缀按原限序取普通圆。",
+  "gives": "O8–19 给出逐根速度、临界降阶及同史压力的必要检验。GM 由三道位移约束低阶矩，SE 在磁扭和电投影下给出移动盒热谱锥。SH 撤条带时在同批对径片上同时控制多个掩码，给出共同慢子空间。OS7 在预选子空间上将保整带的一般日程步数下界提高到 X 的一减小量次幂。",
+  "next_step": "检验用单张片代替整带的可行性，并寻找可用原四维边权独立估算的反向计数。",
+  "skeptic": [
+    "O8 对孤立排序分位的比较不自动给共同本征基。",
+    "SH 的预选分组和同一短圆不得换成峰窗重加权条件律。",
+    "OS7 要在每步有一份真实报告没动。单步保留相关性的平均下端不够。"
+  ],
+  "falsifiers": [
+    "GM 的非径向对照保留有限矩，不能据此认定全旋转不变。",
+    "紧致 U(1) 与三色 Maxwell 的方盒和纵长限序不同。四维共形窗口和 Ising 临界厚度没有由更新障碍排除。"
+  ],
+  "open": "未给出真实更新的统一成功率，未排全部正错位或小首指数分支，未证单尺度门槛或质量隙。",
+  "refs": [
+    "wilson",
+    "multilevel"
+  ],
+  "reproduce": [
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-15/physical-order139/check.py",
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-15/physical-geometry139/check.py",
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-15/physical-sector139/check.py",
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-15/physical-shell139/check.py"
+  ],
+  "notes": [
+    "math_tools/handoffs/2026-12-15/physical-geometry139/README.md",
+    "math_tools/handoffs/2026-12-15/physical-order139/README.md",
+    "math_tools/handoffs/2026-12-15/physical-order139/STEPS.md",
+    "math_tools/handoffs/2026-12-15/physical-sector139/README.md",
+    "math_tools/handoffs/2026-12-15/physical-shell139/README.md"
+  ],
+  "code": [
+    "math_tools/handoffs/2026-12-15/physical-geometry139/check.py",
+    "math_tools/handoffs/2026-12-15/physical-order139/check.py",
+    "math_tools/handoffs/2026-12-15/physical-sector139/check.py",
+    "math_tools/handoffs/2026-12-15/physical-shell139/check.py"
+  ],
+  "data": []
+}
