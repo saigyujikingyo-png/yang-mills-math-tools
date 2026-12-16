@@ -1,0 +1,41 @@
+{
+  "title": "可收缩的八只开盒、后验筛选与两对对面的读号障碍",
+  "kind": "公共标签、条件信息、采样慢谱、中心轨道和峰窗对齐",
+  "assumes": "FA 用普通 S1 后尾、同历史高秩、#107 的形状比较、实际正转移、四维原 SU(2) Wilson 面律。O 另有斜轴接口，AL 和 WL 另有峰支及各自的对齐或错位前提。",
+  "gives": "FA14–16 无需正热峰，四类可收缩开盒中至少一类条件信息达到 (log X−O(1))/8。FA18 未筛八个前 m 根平方和乘积为 Ω_Pr(X)，FA21–22 给乘积筛选后的近单位秩和热浴窗。FG4–7 的射影空间反查单直角读号。O27 限制跨轴中心轨道互译，AL5–17 提高对齐峰的真实两墙代价，WL10a–d 一只短圆上用一对镜像插入检验正错位。",
+  "next_step": "用实际条件作用估计开盒普通墙下的信息或谱上尾。检查在固定正质量的主扇区能否取消两侧筛选，及其与跨轴的相容性。",
+  "skeptic": [
+    "FA13 只按同一步给齐全部端面后取乘积。FA18 按尚存的记录给条件，不能一律只给两墙。",
+    "FA19 只在恰有一项通过时读号，FA21 乘原通过质量，FA22 需内退后改端片更新。",
+    "FG2 仍有对面象限耦合，未从一对直角推出相互独立。"
+  ],
+  "falsifiers": [
+    "有限射影三空间给严格正四循环，两个对面几乎同号，但一个直角单猜成功为 O(1/X)。未给共同四维历史。",
+    "没有排除紧致 U(1)、三色 Maxwell、四维共形窗口或固定厚度的三维 Ising 临界点。"
+  ],
+  "open": "没有取得原四维所需的条件谱上界、单尺度 32、实际相间隙。",
+  "refs": [
+    "wilson",
+    "multilevel"
+  ],
+  "reproduce": [
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-15/physical-faces141/check.py",
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-15/physical-orbit141/check.py",
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-15/physical-aligned141/check.py",
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-15/physical-walls141/check.py"
+  ],
+  "notes": [
+    "math_tools/handoffs/2026-12-15/physical-aligned141/README.md",
+    "math_tools/handoffs/2026-12-15/physical-faces141/FLAGS.md",
+    "math_tools/handoffs/2026-12-15/physical-faces141/README.md",
+    "math_tools/handoffs/2026-12-15/physical-orbit141/README.md",
+    "math_tools/handoffs/2026-12-15/physical-walls141/README.md"
+  ],
+  "code": [
+    "math_tools/handoffs/2026-12-15/physical-aligned141/check.py",
+    "math_tools/handoffs/2026-12-15/physical-faces141/check.py",
+    "math_tools/handoffs/2026-12-15/physical-orbit141/check.py",
+    "math_tools/handoffs/2026-12-15/physical-walls141/check.py"
+  ],
+  "data": []
+}
