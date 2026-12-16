@@ -1,0 +1,36 @@
+{
+  "title": "第 153 轮　真墙全表、整批条件记忆与三圆积分",
+  "kind": "原场局部热浴、真实条件预测、管网和异形热迹",
+  "assumes": "基本 SU(2)、普通 S1 的 B11 及 IN 局部层输入，固定历史和物理限序。DU 另需触发室几何。SH 分开用两层正平均及原普通三圆。",
+  "gives": "KY2–15 在完整真表给每个预置室宽的六次幂敏感度和 cX 慢空间。MM8–17 若整批加速则同一组 cX 方向须经远场近乎完美恢复，条件差分集中到一份稀集。DU 传到整段线网，SH44a 用同点三圆协方差的裸参数积分接第 102 轮。",
+  "next_step": "用同一真实表比较不同宽度的撤格和远场记忆，检查能否消去整批误差或约束稀集。",
+  "skeptic": "给原场后独立重抽会慢，全部联合热浴未必慢。平均互信息小不控制条件相关的秩。",
+  "falsifiers": [
+    "MM21 严格正稀疏标签表有任意多近一方向。外表旋转例击破先平均条件矩。",
+    "SH 的非零纵标与普通热迹分开，强耦合积分不延伸到全部裸参数。"
+  ],
+  "open": "尚无原四维全零动量排除或共同低温输入，未得指定相正隙。",
+  "refs": [
+    "wilson",
+    "multilevel"
+  ],
+  "reproduce": [
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-15/physical-memory153/check.py",
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-15/physical-key153/check.py",
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-15/physical-double153/check.py",
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-15/physical-shape153/check.py"
+  ],
+  "notes": [
+    "math_tools/handoffs/2026-12-15/physical-double153/README.md",
+    "math_tools/handoffs/2026-12-15/physical-key153/README.md",
+    "math_tools/handoffs/2026-12-15/physical-memory153/README.md",
+    "math_tools/handoffs/2026-12-15/physical-shape153/README.md"
+  ],
+  "code": [
+    "math_tools/handoffs/2026-12-15/physical-double153/check.py",
+    "math_tools/handoffs/2026-12-15/physical-key153/check.py",
+    "math_tools/handoffs/2026-12-15/physical-memory153/check.py",
+    "math_tools/handoffs/2026-12-15/physical-shape153/check.py"
+  ],
+  "data": []
+}
