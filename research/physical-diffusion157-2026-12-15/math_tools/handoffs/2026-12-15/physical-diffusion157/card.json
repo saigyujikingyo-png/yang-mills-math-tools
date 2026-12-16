@@ -1,0 +1,36 @@
+{
+  "title": "第 157 轮　扩散尺度的共同谱窗、不交正试函数与局部开关",
+  "kind": "同史四维 Wilson 粗场条件投影、增长过程与热圆检验",
+  "assumes": "原 SU(2) 普通 S1 无界历史，RT 的相容局部作用、真大盒费用和两墙预测。不交标签逐号下端与辅助生成元同一输入。ND 另取原同史物理几何及 #107 回传。",
+  "gives": "DF4 加权局部谱比较。DF18–27 从真标签得到不交低能正函数，指数时钟扩张只付一次边界。LS3–4 的扩散尺度共同窗，OV1–3 预置更新及低压延时。ND25g 的接法试验同时读出 X 与 J 的组合。",
+  "next_step": "对同一组真实标签与试验律，证明无法同时存在足量满足 DF18–20 的不交集合，或直接上控扩散尺度往返。",
+  "skeptic": "严格区分墙尺度与更新格距、粗场真律与局部作用。各正试函数的 Rayleigh 低不能代成支撑在硬谱窗内。",
+  "falsifiers": [
+    "远处作用若不交换会破坏 DF21 的远区估计，有限非局部项给出对照。",
+    "允许任意稀有慢态不能代付真标签的投影重叠。"
+  ],
+  "open": "未证普通 S1、真实谱上界、32 的单尺度输入、低温概率所需极限或共同正隙。",
+  "refs": [
+    "wilson",
+    "multilevel"
+  ],
+  "reproduce": [
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-15/physical-diffusion157/check.py",
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-15/physical-cost157/check.py",
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-15/physical-overlap157/check.py",
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-15/physical-needle157/check.py"
+  ],
+  "notes": [
+    "math_tools/handoffs/2026-12-15/physical-diffusion157/README.md",
+    "math_tools/handoffs/2026-12-15/physical-cost157/README.md",
+    "math_tools/handoffs/2026-12-15/physical-overlap157/README.md",
+    "math_tools/handoffs/2026-12-15/physical-needle157/README.md"
+  ],
+  "code": [
+    "math_tools/handoffs/2026-12-15/physical-diffusion157/check.py",
+    "math_tools/handoffs/2026-12-15/physical-cost157/check.py",
+    "math_tools/handoffs/2026-12-15/physical-overlap157/check.py",
+    "math_tools/handoffs/2026-12-15/physical-needle157/check.py"
+  ],
+  "data": []
+}
