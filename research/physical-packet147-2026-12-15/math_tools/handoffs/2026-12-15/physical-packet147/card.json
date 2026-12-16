@@ -1,0 +1,40 @@
+{
+  "title": "任意两条窄带的条件信息、共同随机量和原作用比热",
+  "kind": "普通正整步的实际壁记录、条件生成与多尺度低模",
+  "assumes": "四维基本表示 SU(2) 原 Wilson 全圆，同一历史及先后限。PK、MR、AT 沿普通 S1 高热秩、CP、AR 与 SG。AT 的小首根结论另列条件。U 的原作用估计分裸格周期给出。",
+  "gives": "PK3–8 在任意两窗给定其余指定记录后仍付整组 log m_G。PK12–20 的 q 栏共同量下端为 (q−1)N₀ log m_G，允许固定共同质量并单计符号相消。MR22a 处理删窗的联合几何。AT42–64 以两壁读取局部可见部分并加强大原子下端。U45–57 核对 G18、G29、H16，U1–3 及 U95 给比热下端、六面均值与局部条件高斯极限。",
+  "next_step": "对实际原盒比较给定边界下的多窗连接与随机量支出，另查局部可见号全开时的真实壁交换、低温费用与单尺度 32。",
+  "skeptic": [
+    "删左窗时须保留右窗和右端整个记录。不能用仅两端的小条件信息替换。PK10 的两笔比值各用自己的底。",
+    "PK17 约去的是同一张全批真条件密度。混合近似的有符号版本需计入相消前绝对质量。",
+    "轨道体积下端需要内区代表。逐点六面均值窗口 R≤β^γ、γ<5/16 沿对数裸轨迹的物理宽度仍趋零。"
+  ],
+  "falsifiers": [
+    "模加法表给定余栏后任意两栏都需 log m，变换到字符表只用 m 项。截停的两笔同时移到参考律会出错。",
+    "三色 Maxwell 的方盒读数不能判固定横宽纵模。给墙凭空恢复真窄带号也会漏掉大原子。"
+  ],
+  "open": "没有实际原圆的低费用上端来排除多窗高相关，尚未排除所有单号组或取得固定物理热长结论，未得质量隙。",
+  "refs": [
+    "wilson",
+    "multilevel"
+  ],
+  "reproduce": [
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-15/physical-packet147/check.py",
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-15/physical-reflect147/check.py",
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-15/physical-atoms147/check.py",
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-15/physical-uniform147/check.py"
+  ],
+  "notes": [
+    "math_tools/handoffs/2026-12-15/physical-atoms147/README.md",
+    "math_tools/handoffs/2026-12-15/physical-packet147/README.md",
+    "math_tools/handoffs/2026-12-15/physical-reflect147/README.md",
+    "math_tools/handoffs/2026-12-15/physical-uniform147/README.md"
+  ],
+  "code": [
+    "math_tools/handoffs/2026-12-15/physical-atoms147/check.py",
+    "math_tools/handoffs/2026-12-15/physical-packet147/check.py",
+    "math_tools/handoffs/2026-12-15/physical-reflect147/check.py",
+    "math_tools/handoffs/2026-12-15/physical-uniform147/check.py"
+  ],
+  "data": []
+}
