@@ -1,0 +1,36 @@
+{
+  "title": "第 154 轮　同一真表的多尺度移动截面、局部熵及真实合力",
+  "kind": "普通 Wilson 真表、谱窗、点规球热流、异时长条件力",
+  "assumes": "基本 SU(2)，SF SC TH 各用原谱假设与相应读锥/裸尺度，SF 另需 IN 和 KY 的局部比较。PM 保持第 102 轮同历史指定相和两层取限。",
+  "gives": "SF16 一份函数跨盒宽按整扫保留 cX 慢方向，SF28 仅由相邻真边缘约束全条件比较核。SC47–54 由有限热窗的两带混合导数保留全谱。TH15–16 撤掉原同片交网。PM17 总和只截一次，PM44 用短圆一片真实合力响应接低温判据。",
+  "next_step": "比较条件响应与远端奇异谱，寻求消去点规后对真实 Wilson 输入有效的熵下端，检验任意批能否保留全表窗。",
+  "skeptic": "SF 的不同层共享同一个试量但并行批仍需 MM 控制。PM 的整体边界响应不能由单边集中代替。",
+  "falsifiers": [
+    "TH34–35 点规足以挡住裸边的强收缩。不得将失败当作真正的宏观记忆。",
+    "自由 Maxwell 方盒和固定横长下首纵模不同。共形同尺度热曲率持续，未推跨 Ising 临界上端。"
+  ],
+  "open": "没有在共同历史排尽 S1 或取得真实热曲率上端，未证四维质量间隙。",
+  "refs": [
+    "wilson",
+    "multilevel"
+  ],
+  "reproduce": [
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-15/physical-surface154/check.py",
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-15/physical-score154/check.py",
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-15/physical-moment154/check.py",
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-15/physical-thread154/check.py"
+  ],
+  "notes": [
+    "math_tools/handoffs/2026-12-15/physical-moment154/README.md",
+    "math_tools/handoffs/2026-12-15/physical-score154/README.md",
+    "math_tools/handoffs/2026-12-15/physical-surface154/README.md",
+    "math_tools/handoffs/2026-12-15/physical-thread154/README.md"
+  ],
+  "code": [
+    "math_tools/handoffs/2026-12-15/physical-moment154/check.py",
+    "math_tools/handoffs/2026-12-15/physical-score154/check.py",
+    "math_tools/handoffs/2026-12-15/physical-surface154/check.py",
+    "math_tools/handoffs/2026-12-15/physical-thread154/check.py"
+  ],
+  "data": []
+}
