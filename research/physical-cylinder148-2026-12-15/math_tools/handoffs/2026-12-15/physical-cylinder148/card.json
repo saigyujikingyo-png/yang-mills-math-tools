@@ -1,0 +1,40 @@
+{
+  "title": "普通热圆的截面微分谱、对称小周界事件与原场热浴",
+  "kind": "分层正核的双向预测、加权微分谱和两条热圆的六面差",
+  "assumes": "四维基本 SU(2) 各向同性 Wilson 原圆，同一普通历史和限序。CY15 后沿普通 S1 高秩及 B11。CY34–35 另用对数裸斜率和局部双边条件隙。MA 的质量平方分解需小盒收缩与斜向标记。",
+  "gives": "CY5、10–14 以高斯桥谱和双向矩阵条件压缩端到端奇异值。CY22 迫使约 X 个双片慢方向。CY32–35 给至少 cX 个质量约 1/X 的完全对称小周界事件和重抽加扩散的共同低窗。RT41–49 把隐藏信息变成有界原面反射检验。MA31、36、44、59 按局部原子分别比较热能量和质量平方，保留重复覆盖。DF2、62 给无源六面期望差至任意 γ<3/8 的裸热长。",
+  "next_step": "在同一高秩分支上，对原场的分室微分谱、全对称事件周界或支持这些号的原场改号时间找矛盾。独立核查无源 DF 和两圆长热程反测。",
+  "skeptic": [
+    "CY11 中每个有向跨步只付一次。双片谱不能直接送到单片。",
+    "CY34 的弱边数要按每处的固定面集计期望。先固定物理热层再细化。",
+    "RT 的实际反射交换可能昂贵，不能将大费用反推为高信息。DF 的高斯配对和分部需要独立复核。"
+  ],
+  "falsifiers": [
+    "CY10 的反序矩阵有取等放宽。非可逆重抽的耗时不能直接用可逆型。",
+    "MA 的总表比较可能在不同原子间抵消。附带隐变量的 DF 对照场能保短时压强和绕时角而有长程斜率峰。"
+  ],
+  "open": "尚无实际原场的快动力学或周界下端，未排高秩。DF 的物理热长仍趋零，未取得单尺度 32 或全相正隙。",
+  "refs": [
+    "wilson",
+    "multilevel"
+  ],
+  "reproduce": [
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-15/physical-cylinder148/check.py",
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-15/physical-aperture148/check.py",
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-15/physical-mass148/check.py",
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-15/physical-difference148/check.py"
+  ],
+  "notes": [
+    "math_tools/handoffs/2026-12-15/physical-aperture148/README.md",
+    "math_tools/handoffs/2026-12-15/physical-cylinder148/README.md",
+    "math_tools/handoffs/2026-12-15/physical-difference148/README.md",
+    "math_tools/handoffs/2026-12-15/physical-mass148/README.md"
+  ],
+  "code": [
+    "math_tools/handoffs/2026-12-15/physical-aperture148/check.py",
+    "math_tools/handoffs/2026-12-15/physical-cylinder148/check.py",
+    "math_tools/handoffs/2026-12-15/physical-difference148/check.py",
+    "math_tools/handoffs/2026-12-15/physical-mass148/check.py"
+  ],
+  "data": []
+}
