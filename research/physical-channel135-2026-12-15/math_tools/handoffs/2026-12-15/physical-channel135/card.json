@@ -1,0 +1,40 @@
+{
+  "title": "中片的有限码、普通三片的奇热权与长盒零行",
+  "kind": "普通 Wilson 真圆、局部三球通道、正整数联合谱和等面积比较",
+  "assumes": "CH2–5 和 BC1–6 是有限格计算。CH7–10、BC7–18 沿 GG 峰支同史、普通 S1、C17 与全 Gauss 热迹。VI 和 T 沿小首指数的长层段与原换轴。",
+  "gives": "只读中片的预置码保住原格室全部子网格的判别及互信息门槛。加厚各一格可降至每根 86 位。球通道反例给前一位数主项的适用限制。三片探针与第一带亲和度给奇动量集中检验，长盒的全零行在移动窗有计数极限。",
+  "next_step": "检验多时刻稀有集，进一步缩小长盒上的全零根逃逸，并核对只读中片时利用真实近邻结构的条件。",
+  "skeptic": [
+    "仅控制重建边缘，不足以保住原分数的每个细节。",
+    "跨窗的私有随机数不可作为额外观测。",
+    "稀有集内可以容纳很多离零能量的正交方向。"
+  ],
+  "falsifiers": [
+    "三球随机表不具备真实四轴 Wilson 动力学，较粗的中片码可能完全丢掉给墙信息。",
+    "紧圆、自由 Maxwell、共形谱和固定 Zc 不能凭有限码或热迹检验排除。"
+  ],
+  "open": "缺同史原场上的反向预算和稀有集非集中。未得 S1、单尺度 32 初值或四维正隙。",
+  "refs": [
+    "wilson",
+    "multilevel"
+  ],
+  "reproduce": [
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-15/physical-channel135/check.py",
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-15/physical-codes135/check.py",
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-15/physical-visible135/check.py",
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-15/physical-torus135/check.py"
+  ],
+  "notes": [
+    "math_tools/handoffs/2026-12-15/physical-channel135/README.md",
+    "math_tools/handoffs/2026-12-15/physical-codes135/README.md",
+    "math_tools/handoffs/2026-12-15/physical-torus135/README.md",
+    "math_tools/handoffs/2026-12-15/physical-visible135/README.md"
+  ],
+  "code": [
+    "math_tools/handoffs/2026-12-15/physical-channel135/check.py",
+    "math_tools/handoffs/2026-12-15/physical-codes135/check.py",
+    "math_tools/handoffs/2026-12-15/physical-torus135/check.py",
+    "math_tools/handoffs/2026-12-15/physical-visible135/check.py"
+  ],
+  "data": []
+}
