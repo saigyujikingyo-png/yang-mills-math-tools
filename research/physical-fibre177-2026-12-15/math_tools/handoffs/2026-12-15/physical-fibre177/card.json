@@ -1,0 +1,42 @@
+{
+  "title": "第 177 轮　逐号精度和四轴换号约束",
+  "kind": "原热圆判别与四轴辅助扩散的必要条件",
+  "assumes": "同史普通 S1 无界支及原热尾、同一工作圆、原两片号，FP18 另用 B1、B12 的实际短时包络，DE11、NQ 和 XI 各保留文内条件。",
+  "gives": "FP18 将共同交区检验从 log(D*/k)≫ℓ^(6/7) 放宽至 ≫ℓ^(3/4)。NQ 在快换号下逼出三轴以上同换或两种三点图。XI 排除带全短圈的窄管保留中心位。DE 用单份一次去向表和双份中间作用层作反查。",
+  "next_step": "去掉删号处的费用或压缩四轴三点分支，核查中心中性报告能否给足原号分辨率。",
+  "skeptic": "核对近距时小档先胜、按实际异号事件支付梯度、总作用固定时的伙伴空间，以及四轴必须取同一对端点。",
+  "falsifiers": [
+    "将所有近距胜者改为大档会漏掉小档误差。",
+    "去掉逐对作用和、只看单份换号或只给四轴的两两边缘，均可能改掉联合路径结论。"
+  ],
+  "open": "尚未证明原号在厚交区可读、单份与双份的统一反向或原四维正隙。",
+  "refs": [
+    "wilson",
+    "multilevel"
+  ],
+  "notes": [
+    "math_tools/handoffs/2026-12-15/physical-entire177/README.md",
+    "math_tools/handoffs/2026-12-15/physical-fibre177/COST.md",
+    "math_tools/handoffs/2026-12-15/physical-fibre177/RACE.md",
+    "math_tools/handoffs/2026-12-15/physical-fibre177/README.md",
+    "math_tools/handoffs/2026-12-15/physical-intact177/README.md",
+    "math_tools/handoffs/2026-12-15/physical-squares177/README.md"
+  ],
+  "code": [
+    "math_tools/handoffs/2026-12-15/physical-entire177/Audit.lean",
+    "math_tools/handoffs/2026-12-15/physical-entire177/check.py",
+    "math_tools/handoffs/2026-12-15/physical-fibre177/Audit.lean",
+    "math_tools/handoffs/2026-12-15/physical-fibre177/check.py",
+    "math_tools/handoffs/2026-12-15/physical-intact177/Audit.lean",
+    "math_tools/handoffs/2026-12-15/physical-intact177/check.py",
+    "math_tools/handoffs/2026-12-15/physical-squares177/Audit.lean",
+    "math_tools/handoffs/2026-12-15/physical-squares177/check.py"
+  ],
+  "reproduce": [
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-15/physical-fibre177/check.py",
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-15/physical-squares177/check.py",
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-15/physical-intact177/check.py",
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-15/physical-entire177/check.py"
+  ],
+  "data": []
+}
