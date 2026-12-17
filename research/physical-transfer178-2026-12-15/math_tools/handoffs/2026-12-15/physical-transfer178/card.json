@@ -1,0 +1,43 @@
+{
+  "title": "第 178 轮　窄带判别、辅助谱和两份作用层",
+  "kind": "原圆同场检验与双份穿隙的必要条件",
+  "assumes": "同史普通 S1 无界支和原尾。共同交区检验取 D*/k≫(log X)²，保持真实短时正传递核，NO、XT、DP 各保留文内额外前提。",
+  "gives": "TF16、21、28 允许删号效应集中在 X^o(1) 个小球。快换号使两份窄带同场命中率严格低于 5/6，独立误报率≤1/M。NO 强化轴同换门槛。XT 用半周差和条件方差处理管网。DP 分开单份与同总作用层两份的穿隙费用。",
+  "next_step": "寻找在 TF8 几何下的同场命中下端，核小球内部换号的成本，定位原角向低谱。",
+  "skeptic": "逐项保留独立圆同类概率。真穿隙需先聚合各路再平方，还需按同总作用层伙伴积分。",
+  "falsifiers": [
+    "小的总变差误差乘 M^(r−1) 会改变独立误报预算。",
+    "固定总作用下只比较单份跨带密度会漏去伙伴的额外费用。"
+  ],
+  "open": "未得同一原四维物理史的命中率、极慢排除或正隙。",
+  "refs": [
+    "wilson",
+    "multilevel"
+  ],
+  "notes": [
+    "math_tools/handoffs/2026-12-15/physical-orbits178/README.md",
+    "math_tools/handoffs/2026-12-15/physical-passage178/README.md",
+    "math_tools/handoffs/2026-12-15/physical-towers178/README.md",
+    "math_tools/handoffs/2026-12-15/physical-transfer178/CLUSTERS.md",
+    "math_tools/handoffs/2026-12-15/physical-transfer178/README.md",
+    "math_tools/handoffs/2026-12-15/physical-transfer178/TEST.md",
+    "math_tools/handoffs/2026-12-15/physical-transfer178/TRIM.md"
+  ],
+  "code": [
+    "math_tools/handoffs/2026-12-15/physical-orbits178/Audit.lean",
+    "math_tools/handoffs/2026-12-15/physical-orbits178/check.py",
+    "math_tools/handoffs/2026-12-15/physical-passage178/Audit.lean",
+    "math_tools/handoffs/2026-12-15/physical-passage178/check.py",
+    "math_tools/handoffs/2026-12-15/physical-towers178/Audit.lean",
+    "math_tools/handoffs/2026-12-15/physical-towers178/check.py",
+    "math_tools/handoffs/2026-12-15/physical-transfer178/Audit.lean",
+    "math_tools/handoffs/2026-12-15/physical-transfer178/check.py"
+  ],
+  "reproduce": [
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-15/physical-transfer178/check.py",
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-15/physical-orbits178/check.py",
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-15/physical-towers178/check.py",
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-15/physical-passage178/check.py"
+  ],
+  "data": []
+}
