@@ -1,0 +1,68 @@
+{
+  "title": "第 168 轮　三路检验同一批两片可见标量",
+  "kind": "原 Wilson 逐场有理证书、条件谱计数、双副本障碍、小格数值",
+  "assumes": "基本 SU(2) 单面权、同史普通 S1 无界支、原热秩、双锚与全格平移，原限序、指定相和共同减法。各有限格定理范围另列。",
+  "gives": "ST1–4 核对(54)–(60)，N1、N9 为混合抵消给出方向，ST17–19 的有限有理滤波恢复系数一。EX44 从片残差控制真错位。N22–26 给圈读数限制。D1 在全反对称扇区否定整色统一加速，D4–7 反查特征标流。",
+  "next_step": "在同一批号上求 ST19 正谱计数的反向上端或 EX44 的趋零因子。对极慢支需检验 N26 全片 Gram。",
+  "skeptic": "乘子导数可大于右端。逼近逆、单局部截断和小格高 Ritz 值均不证明真低窗为空。",
+  "falsifiers": [
+    "小能壳否定全反对称扇区统一加速。",
+    "非整数幂流 β=2 的第 19 维内积分严格负。",
+    "四个大矩形的联合读数可恢复小面。"
+  ],
+  "open": "未给同史全片极慢秩与原有序括号的反向估计，未得物理质量间隙。",
+  "refs": [
+    "wilson",
+    "multilevel"
+  ],
+  "notes": [
+    "math_tools/handoffs/2026-12-15/physical-dirac168/FLOW.md",
+    "math_tools/handoffs/2026-12-15/physical-dirac168/METHODS.md",
+    "math_tools/handoffs/2026-12-15/physical-dirac168/README.md",
+    "math_tools/handoffs/2026-12-15/physical-dirac168/REPLICA.md",
+    "math_tools/handoffs/2026-12-15/physical-einstein168/CONTROL.md",
+    "math_tools/handoffs/2026-12-15/physical-einstein168/FACE.md",
+    "math_tools/handoffs/2026-12-15/physical-einstein168/FLOW.md",
+    "math_tools/handoffs/2026-12-15/physical-einstein168/README.md",
+    "math_tools/handoffs/2026-12-15/physical-einstein168/SLICE.md",
+    "math_tools/handoffs/2026-12-15/physical-einstein168/WAVE.md",
+    "math_tools/handoffs/2026-12-15/physical-noether168/CHECKS.md",
+    "math_tools/handoffs/2026-12-15/physical-noether168/LOOPS.md",
+    "math_tools/handoffs/2026-12-15/physical-noether168/MIXED.md",
+    "math_tools/handoffs/2026-12-15/physical-noether168/README.md",
+    "math_tools/handoffs/2026-12-15/physical-stride168/FILTER.md",
+    "math_tools/handoffs/2026-12-15/physical-stride168/INPUT.md",
+    "math_tools/handoffs/2026-12-15/physical-stride168/README.md",
+    "math_tools/handoffs/2026-12-15/physical-stride168/WINDOW.md"
+  ],
+  "code": [
+    "math_tools/handoffs/2026-12-15/physical-dirac168/Audit.lean",
+    "math_tools/handoffs/2026-12-15/physical-dirac168/check.py",
+    "math_tools/handoffs/2026-12-15/physical-dirac168/gpu.py",
+    "math_tools/handoffs/2026-12-15/physical-dirac168/guards.py",
+    "math_tools/handoffs/2026-12-15/physical-dirac168/interval_flow.py",
+    "math_tools/handoffs/2026-12-15/physical-dirac168/ledger.cpp",
+    "math_tools/handoffs/2026-12-15/physical-dirac168/loops.hpp",
+    "math_tools/handoffs/2026-12-15/physical-dirac168/moments.cpp",
+    "math_tools/handoffs/2026-12-15/physical-dirac168/probe.py",
+    "math_tools/handoffs/2026-12-15/physical-dirac168/sample.cpp",
+    "math_tools/handoffs/2026-12-15/physical-dirac168/selftest.cpp",
+    "math_tools/handoffs/2026-12-15/physical-dirac168/wilson.hpp",
+    "math_tools/handoffs/2026-12-15/physical-einstein168/Audit.lean",
+    "math_tools/handoffs/2026-12-15/physical-einstein168/check.py",
+    "math_tools/handoffs/2026-12-15/physical-noether168/Audit.lean",
+    "math_tools/handoffs/2026-12-15/physical-noether168/check.py",
+    "math_tools/handoffs/2026-12-15/physical-stride168/Audit.lean",
+    "math_tools/handoffs/2026-12-15/physical-stride168/check.py"
+  ],
+  "reproduce": [
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-15/physical-stride168/check.py",
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-15/physical-noether168/check.py",
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-15/physical-einstein168/check.py",
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-15/physical-dirac168/check.py"
+  ],
+  "data": [
+    "math_tools/handoffs/2026-12-15/physical-dirac168/ledger.csv",
+    "math_tools/handoffs/2026-12-15/physical-dirac168/moments.csv.gz"
+  ]
+}
