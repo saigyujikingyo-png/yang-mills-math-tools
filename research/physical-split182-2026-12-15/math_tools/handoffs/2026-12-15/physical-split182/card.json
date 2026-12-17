@@ -1,0 +1,43 @@
+{
+  "title": "第 182 轮　短时正传递下两种固定壳交换的门槛",
+  "kind": "真实原壳交比、短步重复、条件桥和中心重数",
+  "assumes": "普通 S1 无界同史，保留指定相、c 有界、XD6–7、B1–3、11、18 和 XL1–4 的同一号表。",
+  "gives": "SP24 控制密集重复全漏。SP27–30 两壳与薄环有限表在 o(X^(8/3)) 的亏损和至少一减消失误差，o(X³) 时至少 2/3 减消失误差。SP18–20 给截断对数与取等分支。NR、ME、DMO 另列删位、粗网与作用试验。",
+  "next_step": "对固定物理环区检验真实可用交换的质量，并分开两条取等端点。",
+  "skeptic": "稠密时间读数用原正核传播，短时补谱先计秩，再按号求和。第二种条件不增补读数。",
+  "falsifiers": [
+    "只给热谱不足以支配每次插入后的向量。",
+    "同时给粗网的桥收缩没有无条件固定物理环区的含义。"
+  ],
+  "open": "未给 Wilson 统一反向上端，未排除全部慢根，尚未证明质量隙。",
+  "refs": [
+    "wilson",
+    "multilevel"
+  ],
+  "notes": [
+    "math_tools/handoffs/2026-12-15/physical-mesh182/README.md",
+    "math_tools/handoffs/2026-12-15/physical-mode182/README.md",
+    "math_tools/handoffs/2026-12-15/physical-neutral182/README.md",
+    "math_tools/handoffs/2026-12-15/physical-split182/AVOID.md",
+    "math_tools/handoffs/2026-12-15/physical-split182/README.md",
+    "math_tools/handoffs/2026-12-15/physical-split182/SPLIT.md",
+    "math_tools/handoffs/2026-12-15/physical-split182/STEPS.md"
+  ],
+  "code": [
+    "math_tools/handoffs/2026-12-15/physical-mesh182/Audit.lean",
+    "math_tools/handoffs/2026-12-15/physical-mesh182/check.py",
+    "math_tools/handoffs/2026-12-15/physical-mode182/Audit.lean",
+    "math_tools/handoffs/2026-12-15/physical-mode182/check.py",
+    "math_tools/handoffs/2026-12-15/physical-neutral182/Audit.lean",
+    "math_tools/handoffs/2026-12-15/physical-neutral182/check.py",
+    "math_tools/handoffs/2026-12-15/physical-split182/Audit.lean",
+    "math_tools/handoffs/2026-12-15/physical-split182/check.py"
+  ],
+  "reproduce": [
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-15/physical-split182/check.py",
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-15/physical-neutral182/check.py",
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-15/physical-mesh182/check.py",
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-15/physical-mode182/check.py"
+  ],
+  "data": []
+}
