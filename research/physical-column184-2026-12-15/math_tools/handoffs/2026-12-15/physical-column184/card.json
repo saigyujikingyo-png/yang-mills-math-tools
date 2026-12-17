@@ -1,0 +1,45 @@
+{
+  "title": "第 184 轮　一张近片报告与两种远号的判别",
+  "kind": "原正传递、双壳端点、四向交割、作用与半圈差",
+  "assumes": "原历史普通 S1 无界支、指定相、真 Gauss 热迹及 B1–3、B11–12、B18、XD6–7、XL1–4。FI 与 DAC 各自另列原格条件。",
+  "gives": "CL2 在给号比较桥上先逐对投票再换一次律，CL15 第一种弱到 o(X²) 必有整半片独立，CL21、27 含缓增端点与真实计数同根。CL35 商壳另加方框位。WY 四向核心，FI 分离原表上端，DAC 不读壳的总作用检验。",
+  "next_step": "核实能否省方框位，或用固定物理宽的双壳重叠排除一支。",
+  "skeptic": "移出号只许放行。给同一截面和给两根各自的截面须分开。FI 仍付裸格面积，DAC 仍有真密度条件。",
+  "falsifiers": [
+    "交叉行忘了本列原边缘会伪造大交比。",
+    "两条壳不能在同一场各自独立翻中心位。",
+    "同码和独立两种伙伴的联合律没有一般等价。"
+  ],
+  "open": "尚缺所用原作用的反向判据。未排普通 S1、全零标记堆积或极慢支，未得正隙。",
+  "refs": [
+    "wilson",
+    "multilevel"
+  ],
+  "notes": [
+    "math_tools/handoffs/2026-12-15/physical-action184/README.md",
+    "math_tools/handoffs/2026-12-15/physical-column184/CENSUS.md",
+    "math_tools/handoffs/2026-12-15/physical-column184/CENTRE.md",
+    "math_tools/handoffs/2026-12-15/physical-column184/README.md",
+    "math_tools/handoffs/2026-12-15/physical-column184/ROWS.md",
+    "math_tools/handoffs/2026-12-15/physical-column184/SAME.md",
+    "math_tools/handoffs/2026-12-15/physical-film184/README.md",
+    "math_tools/handoffs/2026-12-15/physical-weave184/README.md"
+  ],
+  "code": [
+    "math_tools/handoffs/2026-12-15/physical-action184/Audit.lean",
+    "math_tools/handoffs/2026-12-15/physical-action184/check.py",
+    "math_tools/handoffs/2026-12-15/physical-column184/Audit.lean",
+    "math_tools/handoffs/2026-12-15/physical-column184/check.py",
+    "math_tools/handoffs/2026-12-15/physical-film184/Audit.lean",
+    "math_tools/handoffs/2026-12-15/physical-film184/check.py",
+    "math_tools/handoffs/2026-12-15/physical-weave184/Audit.lean",
+    "math_tools/handoffs/2026-12-15/physical-weave184/check.py"
+  ],
+  "reproduce": [
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-15/physical-column184/check.py",
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-15/physical-weave184/check.py",
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-15/physical-film184/check.py",
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-15/physical-action184/check.py"
+  ],
+  "data": []
+}
