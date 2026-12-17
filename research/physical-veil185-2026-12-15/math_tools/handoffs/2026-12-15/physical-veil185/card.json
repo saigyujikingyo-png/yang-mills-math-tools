@@ -1,0 +1,46 @@
+{
+  "title": "第 185 轮　两张壳各自在本侧只读短圈",
+  "kind": "中心扭转、原双壳、交网条件秩与截断作用差",
+  "assumes": "同史普通 S1 无界支、指定相、原热表与工作方盒、完整 Gauss 迹、B1–3、B11–12、B18、XD6–7 与 XL1–4。FD 和 DMM 另列所需原格条件。",
+  "gives": "VL37–54 同一张中心缝消去两个方框位，保留原号、原送行与真分母。第一壳弱到 o(X²) 必有中性半片总变差独立。NG 两组交网，FD 原交比面积上端，DMM 作用差真截断矩。",
+  "next_step": "用同一空间各中心投影比较真实留号率和扭转权，排查换号后是否丢失基本扇区。",
+  "skeptic": "测度支配本身不保条件独立。短时正传递须重调平，行耦合须补边缘，两个交叉权不能单独付给扭转配分。",
+  "falsifiers": [
+    "支配下保持同一个新号可以掩盖原号的相关。",
+    "二元扭转试验要按未归一化权相加。",
+    "带表小密度尾不由逐片独立取商后的热谱决定。"
+  ],
+  "open": "仍缺原四维上的反向物理界，未排全零标记堆积或极慢支，未证正隙。",
+  "refs": [
+    "wilson",
+    "multilevel"
+  ],
+  "notes": [
+    "math_tools/handoffs/2026-12-15/physical-drape185/README.md",
+    "math_tools/handoffs/2026-12-15/physical-gauze185/README.md",
+    "math_tools/handoffs/2026-12-15/physical-moment185/README.md",
+    "math_tools/handoffs/2026-12-15/physical-veil185/CAPS.md",
+    "math_tools/handoffs/2026-12-15/physical-veil185/EVEN.md",
+    "math_tools/handoffs/2026-12-15/physical-veil185/LIST.md",
+    "math_tools/handoffs/2026-12-15/physical-veil185/PARITY.md",
+    "math_tools/handoffs/2026-12-15/physical-veil185/README.md",
+    "math_tools/handoffs/2026-12-15/physical-veil185/RETURN.md"
+  ],
+  "code": [
+    "math_tools/handoffs/2026-12-15/physical-drape185/Audit.lean",
+    "math_tools/handoffs/2026-12-15/physical-drape185/check.py",
+    "math_tools/handoffs/2026-12-15/physical-gauze185/Audit.lean",
+    "math_tools/handoffs/2026-12-15/physical-gauze185/check.py",
+    "math_tools/handoffs/2026-12-15/physical-moment185/Audit.lean",
+    "math_tools/handoffs/2026-12-15/physical-moment185/check.py",
+    "math_tools/handoffs/2026-12-15/physical-veil185/Audit.lean",
+    "math_tools/handoffs/2026-12-15/physical-veil185/check.py"
+  ],
+  "reproduce": [
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-15/physical-veil185/check.py",
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-15/physical-gauze185/check.py",
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-15/physical-drape185/check.py",
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-15/physical-moment185/check.py"
+  ],
+  "data": []
+}
