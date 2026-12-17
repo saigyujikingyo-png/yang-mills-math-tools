@@ -1,0 +1,38 @@
+{
+  "title": "第 166 轮　坏盒梯度、三色体积、四向扫描与闭圆求积",
+  "kind": "原四维 Wilson 的条件必要性、平衡运动与普通无缝圆的条件算法",
+  "assumes": "基本 SU(2) 原 Wilson，RI、RD 用 RI2，接公共标签保留普通 S1 无界支、同一原提取和指定相。WT、OD、ME 分别列上游及热时间。普通矩形对齐、原 Gauss 全迹、颜色、标记与减法不变。",
+  "gives": "RI9、21 给条件可降作用盒的定时梯度质量，RD2 把锚半径伸至 cβ^(1/4)，RI27、32 给未截格差与真实协变速度的首末相合必要条件。WT2–3 给三色体积的小球界；OD3、52、56 比较轴扩散、完整扫描与容量。ME1 给普通无缝圆的随机位数上端，ME37、40 给同四格上的通过与不通过例。",
+  "next_step": "把固定时刻未截梯度与非阿贝尔力的多尺度响应相接，检验同一真核能否打破 RI31，或从普通热圆直接付单尺度门槛。",
+  "skeptic": "外壁条件下的一阶小概率不能替代 RI12 的二阶压制。辅助时间不充当物理时间。不同平滑时刻的下端不能直接用同一个上端反驳。ME1 不给加细收敛模。",
+  "falsifiers": [
+    "随场路重叠若只看路长会漏掉 RI29 的占用数。少一次条件归一求导即改变 RI9 的余项。",
+    "紧圆群或三色 Maxwell 无动力学转色；共形表和固定临界横截面未被单独的局部代价排除。"
+  ],
+  "open": "实际弱裸耦合的同核首末相合率上端和指定原热史的统一低温费用尚缺，未得各支撑相的严格正隙。",
+  "refs": [
+    "wilson",
+    "multilevel"
+  ],
+  "notes": [
+    "math_tools/handoffs/2026-12-15/physical-rings166/README.md",
+    "math_tools/handoffs/2026-12-15/physical-rings166/DISTANCE.md",
+    "math_tools/handoffs/2026-12-15/physical-weights166/README.md",
+    "math_tools/handoffs/2026-12-15/physical-order166/README.md",
+    "math_tools/handoffs/2026-12-15/physical-mesh166/README.md"
+  ],
+  "code": [
+    "math_tools/handoffs/2026-12-15/physical-rings166/check.py",
+    "math_tools/handoffs/2026-12-15/physical-rings166/distance.py",
+    "math_tools/handoffs/2026-12-15/physical-weights166/check.py",
+    "math_tools/handoffs/2026-12-15/physical-order166/check.py",
+    "math_tools/handoffs/2026-12-15/physical-mesh166/check.py"
+  ],
+  "reproduce": [
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-15/physical-rings166/check.py",
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-15/physical-weights166/check.py",
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-15/physical-order166/check.py",
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-15/physical-mesh166/check.py"
+  ],
+  "data": []
+}
