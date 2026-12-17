@@ -1,0 +1,36 @@
+{
+  "title": "第 165 轮　公共标签的空间差、非阿贝尔小球与原热圆回弧",
+  "kind": "四维 Wilson 的条件必要性、真热迹检验与离线数值对照",
+  "assumes": "SU 用 CF2、S1 的普通无界支，BA 用相应四维实一形式的近零性与小作用支撑。FL、ZM 另用指定历史、同一减法、原限序和所列对齐格。全部中心、原重数、支撑相保留。",
+  "gives": "SU2、20a、33 将 X−o(X) 分到更慢标量或 β 倍精度的截后一形式，SU41、45 将下端以负部迹送回未截标签。BA6、50、54–58 给有序括号、格差分与第三奇异值的小球代价。FL35、52 的普通闭圆判据和固定层数随机计算，ZM22–25 用长圆一段、条件回弧及同体积作用差给整尾双向检验。",
+  "next_step": "检验中频与局部平衡的冲突，处理更慢标量支，或直接控制同体积普通回弧的成功率。",
+  "skeptic": "所有辅助时间均非物理时间。SU41 不控制未截有序括号符号，BA50 允许饱和。FL 的任意固定层深不能径作无穷递归，ZM 的反向更新数没有多项式保证。",
+  "falsifiers": [
+    "逐点独立三色不能代入伴随搬运的李括号项。固定横长的 Maxwell 纵模极限有别于方盒，四维共形及固定 Ising 临界需另付。",
+    "只用一段弧时去掉条件回弧的归一会破坏 ZM23。随机算法的有限自由对照不能作四维热预算。"
+  ],
+  "open": "尚无真实弱裸耦合下的统一原热圆检验下端，未得同一提取所有指定相正隙。",
+  "refs": [
+    "wilson",
+    "multilevel"
+  ],
+  "notes": [
+    "math_tools/handoffs/2026-12-15/physical-screen165/README.md",
+    "math_tools/handoffs/2026-12-15/physical-flight165/README.md",
+    "math_tools/handoffs/2026-12-15/physical-balance165/README.md",
+    "math_tools/handoffs/2026-12-15/physical-zoom165/README.md"
+  ],
+  "code": [
+    "math_tools/handoffs/2026-12-15/physical-screen165/check.py",
+    "math_tools/handoffs/2026-12-15/physical-flight165/check.py",
+    "math_tools/handoffs/2026-12-15/physical-balance165/check.py",
+    "math_tools/handoffs/2026-12-15/physical-zoom165/check.py"
+  ],
+  "reproduce": [
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-15/physical-screen165/check.py",
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-15/physical-flight165/check.py",
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-15/physical-balance165/check.py",
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-15/physical-zoom165/check.py"
+  ],
+  "data": []
+}
