@@ -1,0 +1,37 @@
+{
+  "title": "第 162 轮　动量长程回读、单点一形式、磁行根与单圆检验",
+  "kind": "有限核不等式、原 Wilson 有限格估计与同史条件归约",
+  "assumes": "KT、WF 的慢谱取普通 S1 无界列和原 CF1–2。CE 取 Z1、IF41、带磁图的换轴及所列同史输入。TD 的跨层端另取 L1、指定相源与实热表。严格保留全 Gauss、共同体积减法和真实正整数步。",
+  "gives": "KT6 允许重复负谱核，KT10、19–24 给规范平均、动量耗散与低维片伴随逆的真实收费，KT25、28 分别有锐常数。WF11、19 与 WF35h 给十九边真实下界及单顶点残差。CE1–2 逐个局部律、密度约束电磁重数为 8a+d⁺+d⁻。TD67–89 用已知辅助片消去完整内桥抽取，给真正磁读数的路径限制。",
+  "next_step": "请检 KT25、KT28 两种小份额、KT23 极端尾、WF11 与 WF35、CE1 及 TD73–89 的同史分母；尝试上控闭合整张原片的相关维数或单圆投影误差。",
+  "skeptic": "KT 的时间仅为采样时间，协变加速仍有裸 β 损失。CE 保留仅一份中性根。TD81–89 只限指定位置的平移和投影试验。",
+  "falsifiers": [
+    "不同确定交换虽各自可逆，逐一轮换可使整条路的存活概率为零。",
+    "WF42 逐场负例排除把一形式的积分界换为逐点下界。",
+    "TD35–49b 未变权路中，漏掉 t≤β^α 的完整一层可留下近乎完整的配对信号。"
+  ],
+  "open": "未得全尾上端、单尺度 32、冷斜率或原相正隙。未动冻结快照，未新开生产链。",
+  "refs": [
+    "wilson",
+    "multilevel"
+  ],
+  "notes": [
+    "math_tools/handoffs/2026-12-15/physical-kinetic162/README.md",
+    "math_tools/handoffs/2026-12-15/physical-forms162/README.md",
+    "math_tools/handoffs/2026-12-15/physical-cascade162/README.md",
+    "math_tools/handoffs/2026-12-15/physical-thread162/README.md"
+  ],
+  "code": [
+    "math_tools/handoffs/2026-12-15/physical-kinetic162/check.py",
+    "math_tools/handoffs/2026-12-15/physical-forms162/check.py",
+    "math_tools/handoffs/2026-12-15/physical-cascade162/check.py",
+    "math_tools/handoffs/2026-12-15/physical-thread162/check.py"
+  ],
+  "reproduce": [
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-15/physical-kinetic162/check.py",
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-15/physical-forms162/check.py",
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-15/physical-cascade162/check.py",
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-15/physical-thread162/check.py"
+  ],
+  "data": []
+}
