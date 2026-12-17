@@ -1,0 +1,36 @@
+{
+  "title": "第 164 轮　公共标签的平坦梯度、正峰实边、负指标与空间平切",
+  "kind": "原 Wilson 同一历史的条件必要性、离散几何与确定计算",
+  "assumes": "基本 SU(2) 原单面。SV 用 CF2 的普通无界 S1 支，FN 用普通 S1 正峰列，PI 的有限窗为静态，AX 的热上端另依赖 #84 和同史格距。保留原限序与全部标记。",
+  "gives": "SV3–21 把 X−o(X) 维分到更窄的标量窗或同一辅助热时间下的平坦梯度，保留强残差。FN2–5、20–28 正峰交换轴后按动量余类的集中上端及中性重数限制，FN32b 一只圆的对径条件分布判别。PI31–45 有限作用指标至多一的非平坦驻点在每个坐标半空间有稠密和乐。AX1、23 以 k² 乘多对数的对数位费近似热表与带缝配分，AX2 给保留端片平切的秩下端。",
+  "next_step": "检验微小面曲率与有序括号在 β 倍刻度的抵消，压缩极慢支。对短边移动的接触频率及单形状正峰另作原场检验。",
+  "skeptic": "SV 不把辅助时间换成物理时间，平坦代价尚未达到 o(1/β)。FN 允许例外点和移动接触。PI 不排一般稠密和乐的非平坦场。AX 仍为指数预算。",
+  "falsifiers": [
+    "对 CF2 热平滑后的表直接假定所有局部方差不增会漏跨盒费用。SV10 必须对整张表作一次分部。",
+    "紧光子与三色 Maxwell 的方盒纵波和固定横长极限不同。四维共形峰与固定 Ising 临界均未由此排除。"
+  ],
+  "open": "仍缺真实同历史 S1、正峰上端、辅助极慢秩和指定相共同正隙。",
+  "refs": [
+    "wilson",
+    "multilevel"
+  ],
+  "notes": [
+    "math_tools/handoffs/2026-12-15/physical-survival164/README.md",
+    "math_tools/handoffs/2026-12-15/physical-front164/README.md",
+    "math_tools/handoffs/2026-12-15/physical-index164/README.md",
+    "math_tools/handoffs/2026-12-15/physical-accelerate164/README.md"
+  ],
+  "code": [
+    "math_tools/handoffs/2026-12-15/physical-survival164/check.py",
+    "math_tools/handoffs/2026-12-15/physical-front164/check.py",
+    "math_tools/handoffs/2026-12-15/physical-index164/check.py",
+    "math_tools/handoffs/2026-12-15/physical-accelerate164/check.py"
+  ],
+  "reproduce": [
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-15/physical-survival164/check.py",
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-15/physical-front164/check.py",
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-15/physical-index164/check.py",
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-15/physical-accelerate164/check.py"
+  ],
+  "data": []
+}
