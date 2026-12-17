@@ -1,0 +1,66 @@
+{
+  "title": "第 173 轮　保壁校正与固定双份的时空对偶检验",
+  "kind": "原 Wilson 作用壳、散度校正、保序换位、时空二阶锥",
+  "assumes": "四维基本 SU(2) Wilson，8 整除 L，β→∞ 且 β=O(log L)。OR2 取 NV39 及 DA、F、DF 输入。真号另用同史普通 S1 无界支与 CF1。",
+  "gives": "ND、XF、OR1–24 把首次四分之一失配的对数上端压到 L³ β^(−1/2) 乘固定次 logβ。ZR1–96、OR25–42 给固定两份真 m_A 的单份有限表反向判据，保留全部时间相消。",
+  "next_step": "在有信号的单份预解式流线上直接上控 OR28，或通过空间协变校正继续消去体内余项。",
+  "skeptic": "整盒雅可比、壁通量、稀壳尾和补偿时间都保留。两份真核没有每步刷新伙伴。",
+  "falsifiers": [
+    "OR36–40 的小幅脉冲使逐项时间绝对和发散。",
+    "ND 的非零壁三次项不能由零壁代数丢掉。",
+    "稀壳反对称原谱可逼近一。自由双模与物质场不能由这条辅助时间上端排除。"
+  ],
+  "open": "未给星号律的统一时空费用，未排除普通 S1 全零动量极慢支，未给物理正隙。",
+  "refs": [
+    "wilson",
+    "multilevel"
+  ],
+  "notes": [
+    "math_tools/handoffs/2026-12-15/physical-fold173/ANCHOR-AUDIT.md",
+    "math_tools/handoffs/2026-12-15/physical-fold173/AUDIT.md",
+    "math_tools/handoffs/2026-12-15/physical-fold173/BAND.md",
+    "math_tools/handoffs/2026-12-15/physical-fold173/CHART.md",
+    "math_tools/handoffs/2026-12-15/physical-fold173/COST.md",
+    "math_tools/handoffs/2026-12-15/physical-fold173/GRID.md",
+    "math_tools/handoffs/2026-12-15/physical-fold173/HODGE.md",
+    "math_tools/handoffs/2026-12-15/physical-fold173/README.md",
+    "math_tools/handoffs/2026-12-15/physical-fold173/RETURN.md",
+    "math_tools/handoffs/2026-12-15/physical-nodal173/AUDIT.md",
+    "math_tools/handoffs/2026-12-15/physical-nodal173/FRAME.md",
+    "math_tools/handoffs/2026-12-15/physical-nodal173/HARMONIC.md",
+    "math_tools/handoffs/2026-12-15/physical-nodal173/KNIFE.md",
+    "math_tools/handoffs/2026-12-15/physical-nodal173/NORMAL.md",
+    "math_tools/handoffs/2026-12-15/physical-nodal173/README.md",
+    "math_tools/handoffs/2026-12-15/physical-nodal173/RETURN.md",
+    "math_tools/handoffs/2026-12-15/physical-orbit173/ANCHOR.md",
+    "math_tools/handoffs/2026-12-15/physical-orbit173/COUNT.md",
+    "math_tools/handoffs/2026-12-15/physical-orbit173/DUAL.md",
+    "math_tools/handoffs/2026-12-15/physical-orbit173/README.md",
+    "math_tools/handoffs/2026-12-15/physical-zero173/CURRENT.md",
+    "math_tools/handoffs/2026-12-15/physical-zero173/FREQUENCY.md",
+    "math_tools/handoffs/2026-12-15/physical-zero173/LIFT.md",
+    "math_tools/handoffs/2026-12-15/physical-zero173/LOW.md",
+    "math_tools/handoffs/2026-12-15/physical-zero173/MARK.md",
+    "math_tools/handoffs/2026-12-15/physical-zero173/README.md",
+    "math_tools/handoffs/2026-12-15/physical-zero173/RESERVE.md",
+    "math_tools/handoffs/2026-12-15/physical-zero173/WEIGHT.md"
+  ],
+  "code": [
+    "math_tools/handoffs/2026-12-15/physical-fold173/Audit.lean",
+    "math_tools/handoffs/2026-12-15/physical-fold173/check.py",
+    "math_tools/handoffs/2026-12-15/physical-nodal173/Audit.lean",
+    "math_tools/handoffs/2026-12-15/physical-nodal173/check.py",
+    "math_tools/handoffs/2026-12-15/physical-orbit173/Audit.lean",
+    "math_tools/handoffs/2026-12-15/physical-orbit173/check.py",
+    "math_tools/handoffs/2026-12-15/physical-zero173/Audit.lean",
+    "math_tools/handoffs/2026-12-15/physical-zero173/band.py",
+    "math_tools/handoffs/2026-12-15/physical-zero173/check.py"
+  ],
+  "reproduce": [
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-15/physical-orbit173/check.py",
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-15/physical-nodal173/check.py",
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-15/physical-fold173/check.py",
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-15/physical-zero173/check.py"
+  ],
+  "data": []
+}
