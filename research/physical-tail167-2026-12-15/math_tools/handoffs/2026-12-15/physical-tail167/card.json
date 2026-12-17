@@ -1,0 +1,38 @@
+{
+  "title": "第 167 轮　公共标签的固定频带、力校正运动与热圆回返",
+  "kind": "原 Wilson 几何估计与条件质量间隙判据，有限矩阵及有理复算",
+  "assumes": "基本 SU(2) 原格作用、RI2 和同一原历史。TA1、IR 的局部输入逐项保留。SE 用普通 S1、Z1 及明列附加输入。RP 取真实完整热迹、同一减法、规定时钟、整数标记和指定支撑相。",
+  "gives": "TA2 给完整梯度的二阶格差，IR4、IR53、IR79 处理时间平均、换形后的单时刻与延长失配窗，TI14 给每个正频带的原力响应。TC14 的 288 和 TC18 导出特定局部满秩运动的 TC21。SE56–58 给三次换轴后的真近零根失配；RP67、80–82 给单热圆半移回返的前缀检验。",
+  "next_step": "对固定小胞和两片可见方向搜索完整混合平方，实测同源投影并检验分支；用较高阶热迹和分数平移放宽回返门槛。",
+  "skeptic": "不得把辅助时间当作物理能量。IR4 先平均标量再求梯度，TI14 单时刻可能有内圈余项。TC18 只在定次局部多项式中截去负谱。RP80 不能用估计的回返下端替掉真实定向亏量。",
+  "falsifiers": [
+    "漏左乘起点相位或漏 Wilson 三阶导数的频带公式在独立符号测试中失败。三份 Maxwell 不生成原动力括号，单有括号仍未排共形与固定临界横截面。",
+    "未付的固定网格限序、截墙几何或全表归一会把有限标签的结论错推到物理相。"
+  ],
+  "open": "未证真实原格整片号可由适当墙恢复，未获实际回返亏量的对数级上端。没有据此推出四维各指定相的正质量间隙。",
+  "refs": [
+    "wilson",
+    "multilevel"
+  ],
+  "notes": [
+    "math_tools/handoffs/2026-12-15/physical-tail167/README.md",
+    "math_tools/handoffs/2026-12-15/physical-tail167/IDENTITY.md",
+    "math_tools/handoffs/2026-12-15/physical-tail167/CORRECTOR.md",
+    "math_tools/handoffs/2026-12-15/physical-sector167/README.md",
+    "math_tools/handoffs/2026-12-15/physical-replica167/README.md",
+    "math_tools/handoffs/2026-12-15/physical-inner167/README.md"
+  ],
+  "code": [
+    "math_tools/handoffs/2026-12-15/physical-tail167/check.py",
+    "math_tools/handoffs/2026-12-15/physical-sector167/check.py",
+    "math_tools/handoffs/2026-12-15/physical-replica167/check.py",
+    "math_tools/handoffs/2026-12-15/physical-inner167/check.py"
+  ],
+  "reproduce": [
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-15/physical-tail167/check.py",
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-15/physical-sector167/check.py",
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-15/physical-replica167/check.py",
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-15/physical-inner167/check.py"
+  ],
+  "data": []
+}
