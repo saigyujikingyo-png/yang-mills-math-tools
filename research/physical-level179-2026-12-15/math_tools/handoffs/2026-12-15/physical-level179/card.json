@@ -1,0 +1,44 @@
+{
+  "title": "第 179 轮　带宽、同场报告与全部后验方向",
+  "kind": "原圆反向所需的短圈检验和角向判据",
+  "assumes": "普通 S1 无界同史、正传递核和原尾，c=O(1)。LV1 取 D*≫k log X，LV25–29 另取 TF8。三路各守本文的几何和作用条件。",
+  "gives": "LV9 保持两份、三份误报和命中门槛，少付一个 log X。LV18–23 把后验 Gram 的正方向同时限制到原辅助慢空间。XS 给两张有限表的下端与逐柱费用，诺特给半盒四次互换检验，DQ 给同总作用上的反向移位。",
+  "next_step": "查真实时带与横墙的后验有效秩和来回条件积分，缩小例外类内剩余的号熵，分开原角向及法向耗散。",
+  "skeptic": "报告的独立误报不得用总变差余项替换。辅助时间不替换物理时间。纯信息估计未给物理下端。",
+  "falsifiers": [
+    "只验标量最小方向不能说明全部后验方向的集中。",
+    "同圆真实报告与另抽报告对辅助终号的条件律不同。"
+  ],
+  "open": "未排极慢支、全零标记堆积、共形饱和或解禁闭临界点，未得质量隙。",
+  "refs": [
+    "wilson",
+    "multilevel"
+  ],
+  "notes": [
+    "math_tools/handoffs/2026-12-15/physical-deficit179/README.md",
+    "math_tools/handoffs/2026-12-15/physical-incidence179/README.md",
+    "math_tools/handoffs/2026-12-15/physical-level179/COVARIANCE.md",
+    "math_tools/handoffs/2026-12-15/physical-level179/ENTROPY.md",
+    "math_tools/handoffs/2026-12-15/physical-level179/README.md",
+    "math_tools/handoffs/2026-12-15/physical-level179/SPARSE.md",
+    "math_tools/handoffs/2026-12-15/physical-level179/VECTOR.md",
+    "math_tools/handoffs/2026-12-15/physical-sections179/README.md"
+  ],
+  "code": [
+    "math_tools/handoffs/2026-12-15/physical-deficit179/Audit.lean",
+    "math_tools/handoffs/2026-12-15/physical-deficit179/check.py",
+    "math_tools/handoffs/2026-12-15/physical-incidence179/Audit.lean",
+    "math_tools/handoffs/2026-12-15/physical-incidence179/check.py",
+    "math_tools/handoffs/2026-12-15/physical-level179/Audit.lean",
+    "math_tools/handoffs/2026-12-15/physical-level179/check.py",
+    "math_tools/handoffs/2026-12-15/physical-sections179/Audit.lean",
+    "math_tools/handoffs/2026-12-15/physical-sections179/check.py"
+  ],
+  "reproduce": [
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-15/physical-level179/check.py",
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-15/physical-incidence179/check.py",
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-15/physical-sections179/check.py",
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-15/physical-deficit179/check.py"
+  ],
+  "data": []
+}
