@@ -1,0 +1,60 @@
+{
+  "title": "第 169 轮　原硬号的正辅助窗迹趋零与物理前缀",
+  "kind": "同史真桥分解、反对称谱投影、条件熵、等体积换轴和双覆盖障碍",
+  "assumes": "相同指定历史、实际整步、共同减法和原提取顺序。EX96 用基本 SU(2) 原 Wilson 普通 S1 无界支的 B1、B11、FO1，另证和后续用 B12 等。QT1–30 可独立于无界支，物理推论须沿上游初值传递。",
+  "gives": "EX96、EX110–118 排除同一批原号的固定正失配。QT34–38 使两份整色逐对保和副本降到幂小需 XL²(log X)² 时间。SH38、CT42 另给真实力配对、同批逐边熵。QT7–19 给回传严格初值的多种条件，QT26–30 排除大批原坐标交换。",
+  "next_step": "直接检查同批真号的反向衰减、极慢支的真实非局部展开或短周期平移的净费用。",
+  "skeptic": "辅助扩散没有物理转移时间的含义。须扣全体固定函数和换号回归，不可将真壳平均下端分发给任一指定壳。",
+  "falsifiers": [
+    "在 EX96 共用的各真实臂、外权和热迹中找到分隔失效，或四带交叉项超过 EX113。",
+    "在同一历史下构造符合前缀预算、保持非零动量平移损失且无严格初值的真换轴表。",
+    "检查三色 Maxwell 方盒与纵长限序、伴随物质临界及解禁闭有限厚度，另审原边交换的 Haar 障碍。"
+  ],
+  "open": "没有分支 B 的 Wilson 动力学反向下界，没有证明任何真实物理平移前缀过线。尚未证明四维质量间隙。",
+  "refs": [
+    "wilson",
+    "multilevel"
+  ],
+  "notes": [
+    "math_tools/handoffs/2026-12-15/physical-cut169/CHECKS.md",
+    "math_tools/handoffs/2026-12-15/physical-cut169/CLOCK.md",
+    "math_tools/handoffs/2026-12-15/physical-cut169/LAYERS.md",
+    "math_tools/handoffs/2026-12-15/physical-cut169/MESH.md",
+    "math_tools/handoffs/2026-12-15/physical-cut169/README.md",
+    "math_tools/handoffs/2026-12-15/physical-cut169/TREE.md",
+    "math_tools/handoffs/2026-12-15/physical-press169/FOUR.md",
+    "math_tools/handoffs/2026-12-15/physical-press169/PLATEAU.md",
+    "math_tools/handoffs/2026-12-15/physical-press169/PRESS.md",
+    "math_tools/handoffs/2026-12-15/physical-press169/README.md",
+    "math_tools/handoffs/2026-12-15/physical-press169/TEST.md",
+    "math_tools/handoffs/2026-12-15/physical-press169/TRIPLE.md",
+    "math_tools/handoffs/2026-12-15/physical-press169/TWOWAY.md",
+    "math_tools/handoffs/2026-12-15/physical-press169/WALL.md",
+    "math_tools/handoffs/2026-12-15/physical-quarter169/CREDIT.md",
+    "math_tools/handoffs/2026-12-15/physical-quarter169/FLOW.md",
+    "math_tools/handoffs/2026-12-15/physical-quarter169/README.md",
+    "math_tools/handoffs/2026-12-15/physical-quarter169/SLOW.md",
+    "math_tools/handoffs/2026-12-15/physical-quarter169/TURN.md",
+    "math_tools/handoffs/2026-12-15/physical-quarter169/VARIABLE.md",
+    "math_tools/handoffs/2026-12-15/physical-shell169/DUAL.md",
+    "math_tools/handoffs/2026-12-15/physical-shell169/README.md",
+    "math_tools/handoffs/2026-12-15/physical-shell169/SHELL.md"
+  ],
+  "code": [
+    "math_tools/handoffs/2026-12-15/physical-cut169/Audit.lean",
+    "math_tools/handoffs/2026-12-15/physical-cut169/check.py",
+    "math_tools/handoffs/2026-12-15/physical-press169/Audit.lean",
+    "math_tools/handoffs/2026-12-15/physical-press169/check.py",
+    "math_tools/handoffs/2026-12-15/physical-quarter169/Audit.lean",
+    "math_tools/handoffs/2026-12-15/physical-quarter169/check.py",
+    "math_tools/handoffs/2026-12-15/physical-shell169/Audit.lean",
+    "math_tools/handoffs/2026-12-15/physical-shell169/check.py"
+  ],
+  "reproduce": [
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-15/physical-quarter169/check.py",
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-15/physical-cut169/check.py",
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-15/physical-press169/check.py",
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-15/physical-shell169/check.py"
+  ],
+  "data": []
+}
