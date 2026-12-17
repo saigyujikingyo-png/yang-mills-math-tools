@@ -1,0 +1,72 @@
+{
+  "title": "第 172 轮　逐盒选规与真实双份交换的次面积上端",
+  "kind": "规范轨道矩、壳内交换、局部守恒和辅助扩散",
+  "assumes": "四维基本 SU(2) Wilson 原历史，8 整除 L，β→∞ 且 β=O(log L)。LY1 调 NV39 及 DA、F、DF 无源筛选。真号另用普通 S1 无界支和 CF1。",
+  "gives": "LY1–24、ES1–100、NV1–71 给辅助交换时长的对数上端 L³β^(−1/4+o(1))。TT1–91 保留原色首次改号时多份反向，指定轨道联合尾下分母可用 1+m_A(1+logβ)²/((n−1)β²)。",
+  "next_step": "对固定两份的真 m_A 检查守恒作用量带内改号概率，另在原路径上对三次误差做有符号处理。",
+  "skeptic": "稀壳不可删。未碰带子树的选址权要保留至归一，混合壁点须先固定。",
+  "falsifiers": [
+    "带外选址权按上端二逐个替换将产生整盒指数。",
+    "二元混合端点反向积分可为 33/25。",
+    "短波自由高斯正交旋转不能区分正隙，保留 Maxwell 长柱、物质共形和临界热边对照。"
+  ],
+  "open": "未给固定两份在 m_A 的统一正失配，未排极慢支，未给物理正隙。",
+  "refs": [
+    "wilson",
+    "multilevel"
+  ],
+  "notes": [
+    "math_tools/handoffs/2026-12-15/physical-layer172/BAND.md",
+    "math_tools/handoffs/2026-12-15/physical-layer172/README.md",
+    "math_tools/handoffs/2026-12-15/physical-layer172/REFINE.md",
+    "math_tools/handoffs/2026-12-15/physical-layer172/RETURN.md",
+    "math_tools/handoffs/2026-12-15/physical-spin172/FOUR.md",
+    "math_tools/handoffs/2026-12-15/physical-spin172/FRAME.md",
+    "math_tools/handoffs/2026-12-15/physical-spin172/GIBBS.md",
+    "math_tools/handoffs/2026-12-15/physical-spin172/MULTI.md",
+    "math_tools/handoffs/2026-12-15/physical-spin172/POWER.md",
+    "math_tools/handoffs/2026-12-15/physical-spin172/README.md",
+    "math_tools/handoffs/2026-12-15/physical-spin172/RETURN.md",
+    "math_tools/handoffs/2026-12-15/physical-spin172/REVIEW.md",
+    "math_tools/handoffs/2026-12-15/physical-spin172/SPIN.md",
+    "math_tools/handoffs/2026-12-15/physical-spin172/TAIL.md",
+    "math_tools/handoffs/2026-12-15/physical-stable172/AUDIT.md",
+    "math_tools/handoffs/2026-12-15/physical-stable172/BOARD.md",
+    "math_tools/handoffs/2026-12-15/physical-stable172/BRANCH.md",
+    "math_tools/handoffs/2026-12-15/physical-stable172/FOUR.md",
+    "math_tools/handoffs/2026-12-15/physical-stable172/PATCH.md",
+    "math_tools/handoffs/2026-12-15/physical-stable172/README.md",
+    "math_tools/handoffs/2026-12-15/physical-stable172/TILT.md",
+    "math_tools/handoffs/2026-12-15/physical-stable172/TREE.md",
+    "math_tools/handoffs/2026-12-15/physical-stable172/WALL.md",
+    "math_tools/handoffs/2026-12-15/physical-stable172/WEDGE.md",
+    "math_tools/handoffs/2026-12-15/physical-trace172/ALIGN.md",
+    "math_tools/handoffs/2026-12-15/physical-trace172/CENTER.md",
+    "math_tools/handoffs/2026-12-15/physical-trace172/CLOCK.md",
+    "math_tools/handoffs/2026-12-15/physical-trace172/CUBE.md",
+    "math_tools/handoffs/2026-12-15/physical-trace172/FRAME.md",
+    "math_tools/handoffs/2026-12-15/physical-trace172/LAYER.md",
+    "math_tools/handoffs/2026-12-15/physical-trace172/PHASE.md",
+    "math_tools/handoffs/2026-12-15/physical-trace172/README.md",
+    "math_tools/handoffs/2026-12-15/physical-trace172/ROTATE.md",
+    "math_tools/handoffs/2026-12-15/physical-trace172/SWEEP.md",
+    "math_tools/handoffs/2026-12-15/physical-trace172/WINDOW.md"
+  ],
+  "code": [
+    "math_tools/handoffs/2026-12-15/physical-layer172/Audit.lean",
+    "math_tools/handoffs/2026-12-15/physical-layer172/check.py",
+    "math_tools/handoffs/2026-12-15/physical-spin172/Audit.lean",
+    "math_tools/handoffs/2026-12-15/physical-spin172/check.py",
+    "math_tools/handoffs/2026-12-15/physical-stable172/Audit.lean",
+    "math_tools/handoffs/2026-12-15/physical-stable172/check.py",
+    "math_tools/handoffs/2026-12-15/physical-trace172/Audit.lean",
+    "math_tools/handoffs/2026-12-15/physical-trace172/check.py"
+  ],
+  "reproduce": [
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-15/physical-layer172/check.py",
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-15/physical-stable172/check.py",
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-15/physical-spin172/check.py",
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-15/physical-trace172/check.py"
+  ],
+  "data": []
+}
