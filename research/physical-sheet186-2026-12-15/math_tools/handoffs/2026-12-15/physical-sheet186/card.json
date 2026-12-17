@@ -1,0 +1,45 @@
+{
+  "title": "第 186 轮　从一张中心缝的变号记录读热指数",
+  "kind": "原正传递、中心轨道、真实换向与反向相对熵",
+  "assumes": "同史普通 S1 无界支、指定相、完整 Gauss 迹、工作方圆，B1–3、B11–12、B18、B22、PE2–5。三路另列原真根与条件律前件。",
+  "gives": "固定号在有余隙真段上保整律，一次变号强度给出热对数的同轨非对角元，误差全表可和。轨道大小若只有常数例外，变号质量 O(1/X)。NQ 十六方向真网，FE 双壳反向熵，DPL 三半圈联合预测。",
+  "next_step": "同一张秩二中心缝沿两向读，寻找一次变号的相交约束，独核可加的真实上端。",
+  "skeptic": "未归一扭转与原普通圆的质量差不能平摊到每个号。比较两窗必须换距离，两次变化不许复用一个坏段。",
+  "falsifiers": [
+    "即使所有角色的一次迹抵消，单轴正半群仍能有平方根总变号强度。",
+    "不同热圆只按自身迹归一时，比较先验会读错一次变号。",
+    "同根局部交换正率和真正作用的条件预测长度须分列。"
+  ],
+  "open": "未给原四维真实反向上端，未排全零标记堆积或极慢支，未推正隙。",
+  "refs": [
+    "wilson",
+    "multilevel"
+  ],
+  "notes": [
+    "math_tools/handoffs/2026-12-15/physical-lattice186/README.md",
+    "math_tools/handoffs/2026-12-15/physical-lens186/README.md",
+    "math_tools/handoffs/2026-12-15/physical-pulse186/README.md",
+    "math_tools/handoffs/2026-12-15/physical-sheet186/EXAMPLE.md",
+    "math_tools/handoffs/2026-12-15/physical-sheet186/JUMP.md",
+    "math_tools/handoffs/2026-12-15/physical-sheet186/ORBITS.md",
+    "math_tools/handoffs/2026-12-15/physical-sheet186/RATES.md",
+    "math_tools/handoffs/2026-12-15/physical-sheet186/README.md"
+  ],
+  "code": [
+    "math_tools/handoffs/2026-12-15/physical-lattice186/Audit.lean",
+    "math_tools/handoffs/2026-12-15/physical-lattice186/check.py",
+    "math_tools/handoffs/2026-12-15/physical-lens186/Audit.lean",
+    "math_tools/handoffs/2026-12-15/physical-lens186/check.py",
+    "math_tools/handoffs/2026-12-15/physical-pulse186/Audit.lean",
+    "math_tools/handoffs/2026-12-15/physical-pulse186/check.py",
+    "math_tools/handoffs/2026-12-15/physical-sheet186/Audit.lean",
+    "math_tools/handoffs/2026-12-15/physical-sheet186/check.py"
+  ],
+  "reproduce": [
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-15/physical-sheet186/check.py",
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-15/physical-lattice186/check.py",
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-15/physical-lens186/check.py",
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-15/physical-pulse186/check.py"
+  ],
+  "data": []
+}
