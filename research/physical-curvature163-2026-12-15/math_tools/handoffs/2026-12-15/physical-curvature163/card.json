@@ -1,0 +1,36 @@
+{
+  "title": "第 163 轮　慢梯度下的协变谱、驻点、单圆标记与绕圈管",
+  "kind": "原 Wilson 有限格估计与同史条件排除",
+  "assumes": "基本 SU(2) 原单面，四维周期。MC1–25 不需 S1。MC30–47 要 β→∞、L/√β→∞。热史应用保留原提取、颜色及指定相，中心塔另用 Z1、CE 的小领先指数列。",
+  "gives": "MC3、24 逐梯度平均的协变极低谱与负矩不付盒体积，MC30–47 四维下端 47/15。PF13、22、29–46 有根 Wilson 驻点、负指标至多一、有限作用分支的改场填充。CI4–11 一只普通圆标记漏迹，CI14–41 短带确定消元。TU13 八重组的绕圈管，TU27–31 磁正负根的密度和。",
+  "next_step": "对驻点轴向约化的横向 Hessian 提升 MC42，查非平坦负指标一与极慢方向；检验磁塔整数限制和真实单盒低温上端。",
+  "skeptic": "MC 的谱是辅助空间谱。PF 的有限作用依赖额外稀有事件上端。CI 的算法仍是指数复杂度，强耦合例不通过原历史。TU 未排全零塔。",
+  "falsifiers": [
+    "若抹去轴向旋转，非平坦横向块的二阶迹不再相符。若把同面两边并入允许集合，MC8 会漏双导。",
+    "紧致 U(1) 与三色 Maxwell 的伴随投影保留常数，固定盒不能代替纵长极限。共形物质、Ising 临界和普通正峰均另计。"
+  ],
+  "open": "仍缺原历史中全尾 S1 或单尺度 32，未给出指定相正质量隙。",
+  "refs": [
+    "wilson",
+    "multilevel"
+  ],
+  "notes": [
+    "math_tools/handoffs/2026-12-15/physical-curvature163/README.md",
+    "math_tools/handoffs/2026-12-15/physical-force163/README.md",
+    "math_tools/handoffs/2026-12-15/physical-circle163/README.md",
+    "math_tools/handoffs/2026-12-15/physical-torsion163/README.md"
+  ],
+  "code": [
+    "math_tools/handoffs/2026-12-15/physical-curvature163/check.py",
+    "math_tools/handoffs/2026-12-15/physical-force163/check.py",
+    "math_tools/handoffs/2026-12-15/physical-circle163/check.py",
+    "math_tools/handoffs/2026-12-15/physical-torsion163/check.py"
+  ],
+  "reproduce": [
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-15/physical-curvature163/check.py",
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-15/physical-force163/check.py",
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-15/physical-circle163/check.py",
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-15/physical-torsion163/check.py"
+  ],
+  "data": []
+}
