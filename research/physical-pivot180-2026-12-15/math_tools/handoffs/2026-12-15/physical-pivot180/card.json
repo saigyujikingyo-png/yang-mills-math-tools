@@ -1,0 +1,42 @@
+{
+  "title": "第 180 轮　单份换样与完整条件律分离数",
+  "kind": "原圈辅助极慢窗与四维闭壳的反向检验",
+  "assumes": "普通 S1 无界同史、真实正核、原尾及 c=O(1)。PU1 的 D*≫k log X。闭壳、中心及耦合导数读数各有正文所列条件。",
+  "gives": "PU12 逐份作 Hodge 配对，PU16 留全报告 Hellinger 分离数与共同辅助极慢窗。PU17 给球质量比。NH 给两半内积读法，EX 给条件厚壳检验，DY 给物理耦合导数矩阵。",
+  "next_step": "检验球比能否消除、闭壳的真实来回收缩和同圆耦合导数矩阵。",
+  "skeptic": "不能对任意高维表直接求逐坐标灵敏度的平方和。未由条件读数推出原场反向上界。",
+  "falsifiers": [
+    "二进制串在所有统一 Lipschitz 标量上集中，整表两份距离却有固定下端。",
+    "逐根斜率相同仍允许窗内非对角项分散。"
+  ],
+  "open": "未排极慢支、零标记堆积、三色 Maxwell、共形或有限盒解禁闭临界。未得正隙。",
+  "refs": [
+    "wilson",
+    "multilevel"
+  ],
+  "notes": [
+    "math_tools/handoffs/2026-12-15/physical-energy180/README.md",
+    "math_tools/handoffs/2026-12-15/physical-holonomy180/README.md",
+    "math_tools/handoffs/2026-12-15/physical-pivot180/METRIC.md",
+    "math_tools/handoffs/2026-12-15/physical-pivot180/README.md",
+    "math_tools/handoffs/2026-12-15/physical-pivot180/ROBUST.md",
+    "math_tools/handoffs/2026-12-15/physical-slab180/README.md"
+  ],
+  "code": [
+    "math_tools/handoffs/2026-12-15/physical-energy180/Audit.lean",
+    "math_tools/handoffs/2026-12-15/physical-energy180/check.py",
+    "math_tools/handoffs/2026-12-15/physical-holonomy180/Audit.lean",
+    "math_tools/handoffs/2026-12-15/physical-holonomy180/check.py",
+    "math_tools/handoffs/2026-12-15/physical-pivot180/Audit.lean",
+    "math_tools/handoffs/2026-12-15/physical-pivot180/check.py",
+    "math_tools/handoffs/2026-12-15/physical-slab180/Audit.lean",
+    "math_tools/handoffs/2026-12-15/physical-slab180/check.py"
+  ],
+  "reproduce": [
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-15/physical-pivot180/check.py",
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-15/physical-holonomy180/check.py",
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-15/physical-slab180/check.py",
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-15/physical-energy180/check.py"
+  ],
+  "data": []
+}
