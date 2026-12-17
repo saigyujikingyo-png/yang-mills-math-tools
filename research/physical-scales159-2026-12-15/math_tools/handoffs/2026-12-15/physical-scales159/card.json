@@ -1,0 +1,36 @@
+{
+  "title": "第 159 轮　扣除总作用守恒后的角向扫描、条件熵与真实切口",
+  "kind": "四维 SU(2) 普通 Wilson 圆的能壳几何及同史慢号检验",
+  "assumes": "SC3–4 用偶周期 L≥Cβ、基本单面及大 β。SC5–6 与 FO 加普通 S1 无界、B11 和 CY23。RA 用 LP 的真解码与局部作用。DX 按同史普通热圆切换。",
+  "gives": "SC3–4 以共面李括号和四色能量补偿识别高概率固定空间。SC5 双圆只加一根能量交换，反对称窗内至少 cX² 维，SC23–26 给可读的留序减换序概率。SC6 为单圆的总作用覆盖检验。FO3、23 给有限组宽度的逐号条件熵及真根存活。RA12 给带种子两向条件熵，DX27、32 将切口平衡窗的费用降至空间体积阶。",
+  "next_step": "独核 SC7–14 的余维和路径、SC20–26 的真实分母及 DX9–14、26–31。主攻在共用物理布局上界留序差，或比较 DX48 的中长距均值差。",
+  "skeptic": "辅助扫描时间与物理时间分开。正则能壳连通只在高概率部分使用，严禁由此假定有用的混合率。DX 需要各变权窗取到独立真平衡根，RA 不把种子消去后的真轨道当自主热浴。",
+  "falsifiers": [
+    "单根慢谱的归一方向商也可以恒为一。有限二元能壳给非零长时平台。",
+    "若 B11 留序差在 o(XL²) 的双圆扫描后有固定降幅，普通 S1 无界分支即不成立。"
+  ],
+  "open": "未给单份原真律的总比热上端、真实中长距换接费用、单尺度 32 或各相正隙。",
+  "refs": [
+    "wilson",
+    "multilevel"
+  ],
+  "notes": [
+    "math_tools/handoffs/2026-12-15/physical-scales159/README.md",
+    "math_tools/handoffs/2026-12-15/physical-defect159/README.md",
+    "math_tools/handoffs/2026-12-15/physical-fisher159/README.md",
+    "math_tools/handoffs/2026-12-15/physical-ratio159/README.md"
+  ],
+  "code": [
+    "math_tools/handoffs/2026-12-15/physical-scales159/check.py",
+    "math_tools/handoffs/2026-12-15/physical-defect159/check.py",
+    "math_tools/handoffs/2026-12-15/physical-fisher159/check.py",
+    "math_tools/handoffs/2026-12-15/physical-ratio159/check.py"
+  ],
+  "reproduce": [
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-15/physical-scales159/check.py",
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-15/physical-defect159/check.py",
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-15/physical-fisher159/check.py",
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-15/physical-ratio159/check.py"
+  ],
+  "data": []
+}
