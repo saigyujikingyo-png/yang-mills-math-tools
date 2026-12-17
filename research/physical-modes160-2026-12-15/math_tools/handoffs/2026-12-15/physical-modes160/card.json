@@ -1,0 +1,36 @@
+{
+  "title": "第 160 轮　全尺度条件熵、真实起点的末场读号与原缝响应",
+  "kind": "四维 SU(2) 普通 Wilson 热圆的多尺度混合检验与条件响应",
+  "assumes": "MO、CF 用普通 S1 无界、B11、CY23 和原历史。MO 另用 RT16–20、OV8–9、DF8。AG1–4 为固定偶格，AG22–32 的附加前提逐式列明。RP 用 DX 两段切口真平衡。",
+  "gives": "MO2、9、19 在同一局部参考律上逐号给全部宽度的条件 KL 六次幂。MO12–16 给不留步的正程末场解码、镜序检查和有限批正序幂次的两墙命中率。CF2–3 原裸场同时给全部尺度和互斥闭支撑。AG1–4 说明扣完所有守恒量后的维数也可由稀有壳供给，AG8–32 另验真实质量。RP40 把独立真平衡根的样本数上端降至 O(Vβ^(−1/456)/误差²+logβ)。",
+  "next_step": "独核 MO4–6 跳跃、MO12–19 的真起点与平移，CF21–35 两侧条件化，AG8–23 的典型质量，RP37–42 的真平衡数。给真实读数衰减上端或进一步控制中长距响应。",
+  "skeptic": "单圆谱的维数不能代替真号质量。正序子段从原律重启，非任意指定正序单次末墙。RP 仍须取得各窗独立平衡根。",
+  "falsifiers": [
+    "低作用的平坦绕圈已在任意固定格给出无限多个慢方向。",
+    "任一有界总费用的合格确定扫描若在有限批幂次上对所有平衡墙号达到幂次遗忘，则与 MO16 冲突。"
+  ],
+  "open": "未给真实原参考律快速遗忘、RP 全场均匀混合或物理上界，未证共同正隙。",
+  "refs": [
+    "wilson",
+    "multilevel"
+  ],
+  "notes": [
+    "math_tools/handoffs/2026-12-15/physical-modes160/README.md",
+    "math_tools/handoffs/2026-12-15/physical-angle160/README.md",
+    "math_tools/handoffs/2026-12-15/physical-clock160/README.md",
+    "math_tools/handoffs/2026-12-15/physical-response160/README.md"
+  ],
+  "code": [
+    "math_tools/handoffs/2026-12-15/physical-modes160/check.py",
+    "math_tools/handoffs/2026-12-15/physical-angle160/check.py",
+    "math_tools/handoffs/2026-12-15/physical-clock160/check.py",
+    "math_tools/handoffs/2026-12-15/physical-response160/check.py"
+  ],
+  "reproduce": [
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-15/physical-modes160/check.py",
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-15/physical-angle160/check.py",
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-15/physical-clock160/check.py",
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-15/physical-response160/check.py"
+  ],
+  "data": []
+}
