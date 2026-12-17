@@ -1,0 +1,46 @@
+{
+  "title": "第 181 轮　两种环区的交换交比和真实窄管",
+  "kind": "同史两片号、壳交换与原作用的有限格比较",
+  "assumes": "普通 S1 无界同史，c 有界，XL3–4，固定物理层几何和同一原热迹。每份读数保持自己的给定资料。",
+  "gives": "CR44–52 对两种原壳，在 o(X²) 给尾和至少一，在 o(X³) 给两平方根之和至少一，均容许消失误差。NZ 给中性壳，TU 给窄管及原作用判据，DZ 接首谐波。",
+  "next_step": "压低固定物理环区的交换上端，或将稠密窄墙替换成可用于辅助慢窗的少量资料。",
+  "skeptic": "只在证明内重复第一半原报告。第二种给两片环区边，样本各自按其真实条件律取。",
+  "falsifiers": [
+    "给相同条件取两根与无条件取两根的和事件可差三分之一。",
+    "窄管收缩不直接给固定物理横截面，且固定墙不能省掉。"
+  ],
+  "open": "未排零动量堆积，未证明原 Wilson 壳的统一反向上端或正隙。",
+  "refs": [
+    "wilson",
+    "multilevel"
+  ],
+  "notes": [
+    "math_tools/handoffs/2026-12-15/physical-centre181/README.md",
+    "math_tools/handoffs/2026-12-15/physical-cross181/ERROR.md",
+    "math_tools/handoffs/2026-12-15/physical-cross181/LIST.md",
+    "math_tools/handoffs/2026-12-15/physical-cross181/MOMENT.md",
+    "math_tools/handoffs/2026-12-15/physical-cross181/POWER.md",
+    "math_tools/handoffs/2026-12-15/physical-cross181/README.md",
+    "math_tools/handoffs/2026-12-15/physical-cross181/ROOT.md",
+    "math_tools/handoffs/2026-12-15/physical-cross181/TAILS.md",
+    "math_tools/handoffs/2026-12-15/physical-thermal181/README.md",
+    "math_tools/handoffs/2026-12-15/physical-tube181/README.md"
+  ],
+  "code": [
+    "math_tools/handoffs/2026-12-15/physical-centre181/Audit.lean",
+    "math_tools/handoffs/2026-12-15/physical-centre181/check.py",
+    "math_tools/handoffs/2026-12-15/physical-cross181/Audit.lean",
+    "math_tools/handoffs/2026-12-15/physical-cross181/check.py",
+    "math_tools/handoffs/2026-12-15/physical-thermal181/Audit.lean",
+    "math_tools/handoffs/2026-12-15/physical-thermal181/check.py",
+    "math_tools/handoffs/2026-12-15/physical-tube181/Audit.lean",
+    "math_tools/handoffs/2026-12-15/physical-tube181/check.py"
+  ],
+  "reproduce": [
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-15/physical-cross181/check.py",
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-15/physical-centre181/check.py",
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-15/physical-tube181/check.py",
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-15/physical-thermal181/check.py"
+  ],
+  "data": []
+}
