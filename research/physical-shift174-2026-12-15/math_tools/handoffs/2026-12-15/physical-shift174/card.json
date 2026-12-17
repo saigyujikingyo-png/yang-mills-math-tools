@@ -1,0 +1,72 @@
+{
+  "title": "第 174 轮　首次失配、作用行程和双份慢谱",
+  "kind": "原 Wilson 相邻守恒双份、共同校准、低频作用、条件互信息",
+  "assumes": "纯 SU(2) 四维原作用，8 整除 L，β→∞ 为 O(log L)，同史普通 S1 无界支和 CF1。NR 另沿 NV7–14、NV21–23、DA8、RT60–67、RT83–95 及其上游。",
+  "gives": "SF1–45 给任意偶数份的真实首次失配留存下端判据，按 1/N 分摊空间流与储存指数。NR1–96 给 log m_A≤L³β^(-.509+o(1))。EC70 在同一原方盒用 64 胞条件互信息改进下端，JC68 把单份零模换为一族 P(H)Y。",
+  "next_step": "查原指定裸点的零模行程或直接压缩同批可见号上的双臂持续失败。",
+  "skeptic": "同一时长、同名逐边保和、整表扣换号。对裸参数的平均不覆盖指定点，随机扩散端点不能替代确定性流线。",
+  "falsifiers": [
+    "SF26 的刚性平移尖峰，单点矩不能改进穿越幂。",
+    "EC 的真实正表能有同阶双臂互信息。",
+    "辅助晚时上界带 sup 和稀壳费用，不能推出全扇区恒正隙或排除共形饱和。"
+  ],
+  "open": "未证真实双份首次正损失，未排全零动量极慢堆积，未证四维物理正隙。",
+  "refs": [
+    "wilson",
+    "multilevel"
+  ],
+  "notes": [
+    "math_tools/handoffs/2026-12-15/physical-current174/BANDS.md",
+    "math_tools/handoffs/2026-12-15/physical-current174/EARLY.md",
+    "math_tools/handoffs/2026-12-15/physical-current174/FILTER.md",
+    "math_tools/handoffs/2026-12-15/physical-current174/GAUSS.md",
+    "math_tools/handoffs/2026-12-15/physical-current174/INPUT.md",
+    "math_tools/handoffs/2026-12-15/physical-current174/LIFT.md",
+    "math_tools/handoffs/2026-12-15/physical-current174/MOVE.md",
+    "math_tools/handoffs/2026-12-15/physical-current174/README.md",
+    "math_tools/handoffs/2026-12-15/physical-current174/SHARP.md",
+    "math_tools/handoffs/2026-12-15/physical-current174/VALUES.md",
+    "math_tools/handoffs/2026-12-15/physical-echo174/APPLICATION.md",
+    "math_tools/handoffs/2026-12-15/physical-echo174/BITS.md",
+    "math_tools/handoffs/2026-12-15/physical-echo174/BRIDGE.md",
+    "math_tools/handoffs/2026-12-15/physical-echo174/CONTROLS.md",
+    "math_tools/handoffs/2026-12-15/physical-echo174/ECHO.md",
+    "math_tools/handoffs/2026-12-15/physical-echo174/GRAPH.md",
+    "math_tools/handoffs/2026-12-15/physical-echo174/PROPAGATION.md",
+    "math_tools/handoffs/2026-12-15/physical-echo174/README.md",
+    "math_tools/handoffs/2026-12-15/physical-echo174/ROOTS.md",
+    "math_tools/handoffs/2026-12-15/physical-echo174/SETUP.md",
+    "math_tools/handoffs/2026-12-15/physical-echo174/SHORT.md",
+    "math_tools/handoffs/2026-12-15/physical-normal174/AUDIT.md",
+    "math_tools/handoffs/2026-12-15/physical-normal174/FLOW.md",
+    "math_tools/handoffs/2026-12-15/physical-normal174/GRID.md",
+    "math_tools/handoffs/2026-12-15/physical-normal174/LOW.md",
+    "math_tools/handoffs/2026-12-15/physical-normal174/README.md",
+    "math_tools/handoffs/2026-12-15/physical-normal174/RETURN.md",
+    "math_tools/handoffs/2026-12-15/physical-normal174/TRACE.md",
+    "math_tools/handoffs/2026-12-15/physical-normal174/TRIAL.md",
+    "math_tools/handoffs/2026-12-15/physical-normal174/WILSON.md",
+    "math_tools/handoffs/2026-12-15/physical-shift174/BLOCKS.md",
+    "math_tools/handoffs/2026-12-15/physical-shift174/CROSSING.md",
+    "math_tools/handoffs/2026-12-15/physical-shift174/FAMILY.md",
+    "math_tools/handoffs/2026-12-15/physical-shift174/README.md"
+  ],
+  "code": [
+    "math_tools/handoffs/2026-12-15/physical-current174/Audit.lean",
+    "math_tools/handoffs/2026-12-15/physical-current174/check.py",
+    "math_tools/handoffs/2026-12-15/physical-current174/wilson.py",
+    "math_tools/handoffs/2026-12-15/physical-echo174/Audit.lean",
+    "math_tools/handoffs/2026-12-15/physical-echo174/check.py",
+    "math_tools/handoffs/2026-12-15/physical-normal174/Audit.lean",
+    "math_tools/handoffs/2026-12-15/physical-normal174/check.py",
+    "math_tools/handoffs/2026-12-15/physical-shift174/Audit.lean",
+    "math_tools/handoffs/2026-12-15/physical-shift174/check.py"
+  ],
+  "reproduce": [
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-15/physical-shift174/check.py",
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-15/physical-normal174/check.py",
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-15/physical-echo174/check.py",
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-15/physical-current174/check.py"
+  ],
+  "data": []
+}
