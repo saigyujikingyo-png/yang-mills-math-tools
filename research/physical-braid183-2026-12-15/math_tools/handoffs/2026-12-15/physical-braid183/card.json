@@ -1,0 +1,45 @@
+{
+  "title": "第 183 轮　两份独立原场上的方框交换和绕行折面",
+  "kind": "条件行重排、中性短圈、壳费用与作用读数",
+  "assumes": "普通 S1 无界同史、完整 Gauss 迹、指定相及 B1–3、B11、B18、XD6–7、XL1–4。LA1 另列其原格假设。",
+  "gives": "BR8–19 两根条件行交换的三次幂和式及有限数。BR20–31 单换一行可取 3/2 次幂，平均对数和旧实验相同。NF 折面重接给四次幂。LA 给真壳平均的次面积上端，DTX 给部分作用和多维角向正窗。",
+  "next_step": "直接检验同一起点两路可行交换质量，或从固定物理环消去进一步的面积费。",
+  "skeptic": "BR4 的条件行边缘必须重算。NF 改变了绕数，LA 只给原格平均，DTX 的条件根不能偷换。",
+  "falsifiers": [
+    "抹掉条件码可能使两侧在原律恰好独立。",
+    "相同双向 KL 不保证有相同截断亏量。",
+    "孤立壳的无条件上端不能用于折面合表。"
+  ],
+  "open": "尚无固定物理壳的充分小反向上端。没有排尽普通 S1、全零根或证明单尺度 32。",
+  "refs": [
+    "wilson",
+    "multilevel"
+  ],
+  "notes": [
+    "math_tools/handoffs/2026-12-15/physical-braid183/BRAID.md",
+    "math_tools/handoffs/2026-12-15/physical-braid183/COUNT.md",
+    "math_tools/handoffs/2026-12-15/physical-braid183/PRICE.md",
+    "math_tools/handoffs/2026-12-15/physical-braid183/PRODUCT.md",
+    "math_tools/handoffs/2026-12-15/physical-braid183/README.md",
+    "math_tools/handoffs/2026-12-15/physical-fuse183/README.md",
+    "math_tools/handoffs/2026-12-15/physical-lace183/README.md",
+    "math_tools/handoffs/2026-12-15/physical-twist183/README.md"
+  ],
+  "code": [
+    "math_tools/handoffs/2026-12-15/physical-braid183/Audit.lean",
+    "math_tools/handoffs/2026-12-15/physical-braid183/check.py",
+    "math_tools/handoffs/2026-12-15/physical-fuse183/Audit.lean",
+    "math_tools/handoffs/2026-12-15/physical-fuse183/check.py",
+    "math_tools/handoffs/2026-12-15/physical-lace183/Audit.lean",
+    "math_tools/handoffs/2026-12-15/physical-lace183/check.py",
+    "math_tools/handoffs/2026-12-15/physical-twist183/Audit.lean",
+    "math_tools/handoffs/2026-12-15/physical-twist183/check.py"
+  ],
+  "reproduce": [
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-15/physical-braid183/check.py",
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-15/physical-fuse183/check.py",
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-15/physical-lace183/check.py",
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-15/physical-twist183/check.py"
+  ],
+  "data": []
+}
