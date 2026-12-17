@@ -1,0 +1,36 @@
+{
+  "title": "第 161 轮　守恒扫描的六个截面、普通圆换接与近零正能块",
+  "kind": "有限格恒等式与同史条件定理",
+  "assumes": "CT、SP 取普通 S1 无界子列、真实短时正核与 CF1。IF 另取无严格初值和小首根列及 Z1、ST 等标记输入。SM 指定相结论用 #102–115 的原路径、实表与共同四体积减法。",
+  "gives": "CT4、15 在单圆仅改六张空间片，扣去所有固定分量仍有 cX 个典型号的非固定慢窗。CT16–20 含单面及同余对照。SP13 允许看场选址，SP22 给双向条件熵的半径。IF3–5 去掉 PO2 两项，以 N 计同一局部律的中性真子空间。SM13–14 与 SM32–39 给同一热秩费用的普通圆次序检验，并给附加冷斜率条件。",
+  "next_step": "独核 CT5 对分面权的处理、CT7 正则壳、CT10–15 的守恒扣除、SP13 自适应核、IF2 的例外与 SM35 的共同转移。需反向估计真实连通响应或同一原律的典型遗忘。",
+  "skeptic": "CT3 保留有符号广延量，测的是辅助回程。原七步角扫、CT3 和单边同余重抽的长程谱不能互换。SM 读数含条件均值或完整次序后验。",
+  "falsifiers": [
+    "CT20 的单边真更新虽每步常数概率换能，同一核仍使总作用按体积慢化。",
+    "同史条件下，CT15 左边在 m=o(XL²) 的一致上端若严格低于一即可排除普通 S1 无界支。"
+  ],
+  "open": "未得原四维 Wilson 上的全尾谱预算、实际遗忘或正隙。没有修改三座冻结库和生产链。",
+  "refs": [
+    "wilson",
+    "multilevel"
+  ],
+  "notes": [
+    "math_tools/handoffs/2026-12-15/physical-contrast161/README.md",
+    "math_tools/handoffs/2026-12-15/physical-seam161/README.md",
+    "math_tools/handoffs/2026-12-15/physical-speed161/README.md",
+    "math_tools/handoffs/2026-12-15/physical-infra161/README.md"
+  ],
+  "code": [
+    "math_tools/handoffs/2026-12-15/physical-contrast161/check.py",
+    "math_tools/handoffs/2026-12-15/physical-seam161/check.py",
+    "math_tools/handoffs/2026-12-15/physical-speed161/check.py",
+    "math_tools/handoffs/2026-12-15/physical-infra161/check.py"
+  ],
+  "reproduce": [
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-15/physical-contrast161/check.py",
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-15/physical-seam161/check.py",
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-15/physical-speed161/check.py",
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-15/physical-infra161/check.py"
+  ],
+  "data": []
+}
