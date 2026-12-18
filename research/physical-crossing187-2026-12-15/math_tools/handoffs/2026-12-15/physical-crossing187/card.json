@@ -1,0 +1,43 @@
+{
+  "title": "第 187 轮　变号与固定号的普通局部记录配对",
+  "kind": "原盒插入、条件行配对、两分母换轴及分扇区复核",
+  "assumes": "同一纯 Wilson 历史，普通 S1 无界列，方圆调平迹及 SS 的电缝等变原号表，固定正空隙。",
+  "gives": "D² ≤ C(1+XΣε_g)，各 ε_g 只判别普通号是否由 g 固定。任意正幂级的一次跳量逼出两片局部条件表的加权近配对。",
+  "next_step": "检查两轴绕行时能否以真带的相对中心位重建稳定子，或给出响应差必须藏入第三个绕行方向的定量界。",
+  "skeptic": "四向空隙内可判别性仍待支付。固定副本和逐根紧性不自动给出随尺度一致的平均误差。",
+  "falsifiers": [
+    "两向开口不能直接以同秩合并所有磁背景，奇分母会留下静态磁型。",
+    "先验偏低的负例总量可大于真变号量，普通概率归一后的两类 TV 不由有符号比较控制。"
+  ],
+  "open": "实际低温费用、固定性位的可读性、单尺度 32 与全相正隙仍缺。",
+  "refs": [
+    "wilson",
+    "multilevel"
+  ],
+  "notes": [
+    "math_tools/handoffs/2026-12-15/physical-crossing187/BALANCE.md",
+    "math_tools/handoffs/2026-12-15/physical-crossing187/HINGE.md",
+    "math_tools/handoffs/2026-12-15/physical-crossing187/PROBE.md",
+    "math_tools/handoffs/2026-12-15/physical-crossing187/README.md",
+    "math_tools/handoffs/2026-12-15/physical-current187/README.md",
+    "math_tools/handoffs/2026-12-15/physical-facet187/README.md",
+    "math_tools/handoffs/2026-12-15/physical-weld187/README.md"
+  ],
+  "code": [
+    "math_tools/handoffs/2026-12-15/physical-crossing187/Audit.lean",
+    "math_tools/handoffs/2026-12-15/physical-crossing187/check.py",
+    "math_tools/handoffs/2026-12-15/physical-current187/Audit.lean",
+    "math_tools/handoffs/2026-12-15/physical-current187/check.py",
+    "math_tools/handoffs/2026-12-15/physical-facet187/Audit.lean",
+    "math_tools/handoffs/2026-12-15/physical-facet187/check.py",
+    "math_tools/handoffs/2026-12-15/physical-weld187/Audit.lean",
+    "math_tools/handoffs/2026-12-15/physical-weld187/check.py"
+  ],
+  "reproduce": [
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-15/physical-crossing187/check.py",
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-15/physical-weld187/check.py",
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-15/physical-facet187/check.py",
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-15/physical-current187/check.py"
+  ],
+  "data": []
+}
