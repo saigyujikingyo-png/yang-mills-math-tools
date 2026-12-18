@@ -1,0 +1,41 @@
+{
+  "title": "第 191 轮　闭框交叉信息、锚点消元和可辨一次变号权",
+  "kind": "原圆条件信息与有符号秩的必要条件",
+  "assumes": "普通四维 SU(2) Wilson 原 S1 无界支，同裸历史整 Gauss 表与指定相，固定小矩形留余量，中心一次变号权，实际整步热迹。",
+  "gives": "SH13–28 按横竖交点相乘收费，逐组消去分隔锚点，截断损失线性。NF 横排与多内室、FXI 共墙前缀和消息、DM 缺边有噪绕路各自给出独立条件。",
+  "next_step": "对角区在一侧作有限精度保留，另一侧用真正补桥，核对 SH31 的原场误差和条件秩能否同时下降。",
+  "skeptic": "两向各自近积不保证共同近积。原边角区共读能让横竖互信息无穷。压缩后无 Markov 保证，不能让最内预测无条件占一份。",
+  "falsifiers": [
+    "各交点有独立秘密时两侧整组无条件独立，只有给秘密的秩增长。",
+    "纯加法共享同一秘密时只能收交点数减一，给秘密后才可收全。",
+    "缺边或单项读数近盲不能替代联合后验损失检验。"
+  ],
+  "open": "未得同时控制条件秩和实得损失的 Wilson 报告，未排除 W 无界，未证明指定相质量间隙。",
+  "refs": [
+    "wilson",
+    "multilevel"
+  ],
+  "notes": [
+    "math_tools/handoffs/2026-12-15/physical-facade191/README.md",
+    "math_tools/handoffs/2026-12-15/physical-incline191/README.md",
+    "math_tools/handoffs/2026-12-15/physical-mesh191/README.md",
+    "math_tools/handoffs/2026-12-15/physical-shield191/README.md"
+  ],
+  "code": [
+    "math_tools/handoffs/2026-12-15/physical-facade191/Audit.lean",
+    "math_tools/handoffs/2026-12-15/physical-facade191/check.py",
+    "math_tools/handoffs/2026-12-15/physical-incline191/Audit.lean",
+    "math_tools/handoffs/2026-12-15/physical-incline191/check.py",
+    "math_tools/handoffs/2026-12-15/physical-mesh191/Audit.lean",
+    "math_tools/handoffs/2026-12-15/physical-mesh191/check.py",
+    "math_tools/handoffs/2026-12-15/physical-shield191/Audit.lean",
+    "math_tools/handoffs/2026-12-15/physical-shield191/check.py"
+  ],
+  "reproduce": [
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-15/physical-shield191/check.py",
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-15/physical-facade191/check.py",
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-15/physical-incline191/check.py",
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-15/physical-mesh191/check.py"
+  ],
+  "data": []
+}
