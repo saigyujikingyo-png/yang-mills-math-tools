@@ -1,0 +1,40 @@
+{
+  "title": "第 190 轮　一道开口的厚窗、变号权和真实长圆",
+  "kind": "长短空隙互换、逐号信息、同根两向墙、带电群积",
+  "assumes": "同一普通 S1 无界支，完整 Gauss 与中心磁面，真实整数步短核，固定空间开口。",
+  "gives": "对任意变号权子批，在一个固定厚窗上逐号检测，费用由矩形首指数和子批熵控制。首指数趋零给次幂上端。薄斜带、闭合外框、两向真实墙及共用原边的多路另计。",
+  "next_step": "压低拉长热圆的首指数费用，查验厚室中逐号信息能否由可见的中性读数控制。",
+  "skeptic": "有号差张量对逐项减权不单调。只在两份检验样本平方后减权。真长圆的热迹不能直接用固定形状误差。",
+  "falsifiers": [
+    "稀有无噪奇位使 JS 与 TV 等阶，不能按 TV 平方收费。",
+    "全给中性资料后可读出绕圈相对位。"
+  ],
+  "open": "全厚室的统一可辨权，真实总变号量，低温预算、单尺度 32 与指定相正隙。",
+  "refs": [
+    "wilson",
+    "multilevel"
+  ],
+  "notes": [
+    "math_tools/handoffs/2026-12-15/physical-cap190/README.md",
+    "math_tools/handoffs/2026-12-15/physical-interface190/README.md",
+    "math_tools/handoffs/2026-12-15/physical-perimeter190/README.md",
+    "math_tools/handoffs/2026-12-15/physical-string190/README.md"
+  ],
+  "code": [
+    "math_tools/handoffs/2026-12-15/physical-cap190/Audit.lean",
+    "math_tools/handoffs/2026-12-15/physical-cap190/check.py",
+    "math_tools/handoffs/2026-12-15/physical-interface190/Audit.lean",
+    "math_tools/handoffs/2026-12-15/physical-interface190/check.py",
+    "math_tools/handoffs/2026-12-15/physical-perimeter190/Audit.lean",
+    "math_tools/handoffs/2026-12-15/physical-perimeter190/check.py",
+    "math_tools/handoffs/2026-12-15/physical-string190/Audit.lean",
+    "math_tools/handoffs/2026-12-15/physical-string190/check.py"
+  ],
+  "reproduce": [
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-15/physical-interface190/check.py",
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-15/physical-perimeter190/check.py",
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-15/physical-cap190/check.py",
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-15/physical-string190/check.py"
+  ],
+  "data": []
+}
