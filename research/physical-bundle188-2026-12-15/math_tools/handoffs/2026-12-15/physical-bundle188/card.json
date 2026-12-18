@@ -1,0 +1,42 @@
+{
+  "title": "第 188 轮　条件行、错时空间带与高秩剩余",
+  "kind": "多批检验、真带交换、两室最小割与电扇区复热核",
+  "assumes": "同一纯 Wilson 历史、普通 S1 无界、真实短时正核、固定正空隙、原方圆硬号。",
+  "gives": "薄窗内分离空间室可以给号后独立到任意预定 TV 精度，至多常数个异常号。厚窗的联合差若仍显著，其测试响应需线性秩。各真号可见的变号权至多常数。",
+  "next_step": "在真正半群上查高秩剩余能否靠移位或界面条件化暴露。",
+  "skeptic": "全部平移留隙，未处理无缝拼接。截断检验需按同一真根律计费。",
+  "falsifiers": [
+    "正字符表能在固定复制下隐藏高秩依赖。",
+    "一轴正半群满足局部检验仍可在组内藏住平方根量级变号。"
+  ],
+  "open": "高秩剩余、S1 无界支、原低温、单尺度 32、全相质量隙。",
+  "refs": [
+    "wilson",
+    "multilevel"
+  ],
+  "notes": [
+    "math_tools/handoffs/2026-12-15/physical-bundle188/EXCHANGE.md",
+    "math_tools/handoffs/2026-12-15/physical-bundle188/README.md",
+    "math_tools/handoffs/2026-12-15/physical-bundle188/THIN.md",
+    "math_tools/handoffs/2026-12-15/physical-conduit188/README.md",
+    "math_tools/handoffs/2026-12-15/physical-filter188/README.md",
+    "math_tools/handoffs/2026-12-15/physical-transfer188/README.md"
+  ],
+  "code": [
+    "math_tools/handoffs/2026-12-15/physical-bundle188/Audit.lean",
+    "math_tools/handoffs/2026-12-15/physical-bundle188/check.py",
+    "math_tools/handoffs/2026-12-15/physical-conduit188/Audit.lean",
+    "math_tools/handoffs/2026-12-15/physical-conduit188/check.py",
+    "math_tools/handoffs/2026-12-15/physical-filter188/Audit.lean",
+    "math_tools/handoffs/2026-12-15/physical-filter188/check.py",
+    "math_tools/handoffs/2026-12-15/physical-transfer188/Audit.lean",
+    "math_tools/handoffs/2026-12-15/physical-transfer188/check.py"
+  ],
+  "reproduce": [
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-15/physical-bundle188/check.py",
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-15/physical-transfer188/check.py",
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-15/physical-conduit188/check.py",
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-15/physical-filter188/check.py"
+  ],
+  "data": []
+}
