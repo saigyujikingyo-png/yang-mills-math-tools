@@ -1,0 +1,41 @@
+{
+  "title": "第 189 轮　厚时间窗内分隔的两室与相交矩形墙",
+  "kind": "真半桥的子集插值、两向条件投影和空隙差",
+  "assumes": "同一纯 Wilson 历史、普通 S1 无界、完整 Gauss 迹、真实短时正核、固定正空隙。",
+  "gives": "厚时间窗任意子集内都可按原号检验两室条件乘积。单室可辨变号权若无界，须在同一原场两向给公共墙后都出现有界慢方向。",
+  "next_step": "核查内室传播能否穿过截短的开框，及更大单室上的真实中心变号条件。",
+  "skeptic": "延长墙能泄漏额外外部信息。双室留正隙，给定号的普通根不同于带缝根。",
+  "falsifiers": [
+    "同样的单墙边缘可隐藏异号的联合后验。",
+    "有限正场上延长边界后后验确实改变。"
+  ],
+  "open": "无缝区、厚单室变号权、原低温、单尺度 32、指定相质量隙。",
+  "refs": [
+    "wilson",
+    "multilevel"
+  ],
+  "notes": [
+    "math_tools/handoffs/2026-12-15/physical-corridor189/README.md",
+    "math_tools/handoffs/2026-12-15/physical-polar189/README.md",
+    "math_tools/handoffs/2026-12-15/physical-pulse189/README.md",
+    "math_tools/handoffs/2026-12-15/physical-window189/README.md",
+    "math_tools/handoffs/2026-12-15/physical-window189/RIM.md"
+  ],
+  "code": [
+    "math_tools/handoffs/2026-12-15/physical-corridor189/Audit.lean",
+    "math_tools/handoffs/2026-12-15/physical-corridor189/check.py",
+    "math_tools/handoffs/2026-12-15/physical-polar189/Audit.lean",
+    "math_tools/handoffs/2026-12-15/physical-polar189/check.py",
+    "math_tools/handoffs/2026-12-15/physical-pulse189/Audit.lean",
+    "math_tools/handoffs/2026-12-15/physical-pulse189/check.py",
+    "math_tools/handoffs/2026-12-15/physical-window189/Audit.lean",
+    "math_tools/handoffs/2026-12-15/physical-window189/check.py"
+  ],
+  "reproduce": [
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-15/physical-window189/check.py",
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-15/physical-corridor189/check.py",
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-15/physical-polar189/check.py",
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-15/physical-pulse189/check.py"
+  ],
+  "data": []
+}
