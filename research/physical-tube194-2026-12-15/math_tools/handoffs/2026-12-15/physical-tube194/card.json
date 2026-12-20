@@ -1,0 +1,41 @@
+{
+  "title": "第 194 轮　单柱条件传输与候选端慢谱",
+  "kind": "原圆必要条件、成对短端、局部条件迹与有符号秩",
+  "assumes": "四维基本 SU(2) 等方纯 Wilson，普通 S1 无界支，同史、指定相和完整 Gauss，双厚内室与变号可辨子列，真实整步及固定余量。",
+  "gives": "ES4 在普通单柱逼出 cδ U log U 的实得条件对数，U=log W。TB7 压到一端 2m−1 个条件矩，TB11 对给定随机候选端表逼出 1−o(1/m²) 的大量慢根。NS28 压横纵联合秩。DR37e 以同周界位的开放伴随箱支付超过 W 任意固定幂的可靠行数。",
+  "next_step": "用真实局部作用控制给联合短端的单柱传播或条件矩，辨别端表慢方向能否转回单柱外的真几何。",
+  "skeptic": "原柱慢谱和给表慢谱不同。固定两墙的桥交换不是半移。不可把伴随分箱的近分隔代入精确投影。",
+  "falsifiers": [
+    "即使端表平均精确恢复原律，独立二态链乘积的原核仍可有统一隙。",
+    "有限群平坦圆的半移和桥反射奇谱均可为零，公开两个热号后的条件秩仍可发散。",
+    "非齐次链比允许步次多走一步，144 个端点联合表均有偏差。"
+  ],
+  "open": "缺真实纯作用单柱的反向估计，未排不可辨号或全零动量堆积，未得单尺度 32 或物理正隙。",
+  "refs": [
+    "wilson",
+    "multilevel"
+  ],
+  "notes": [
+    "math_tools/handoffs/2026-12-15/physical-relative194/README.md",
+    "math_tools/handoffs/2026-12-15/physical-slit194/README.md",
+    "math_tools/handoffs/2026-12-15/physical-strand194/README.md",
+    "math_tools/handoffs/2026-12-15/physical-tube194/README.md"
+  ],
+  "code": [
+    "math_tools/handoffs/2026-12-15/physical-relative194/Audit.lean",
+    "math_tools/handoffs/2026-12-15/physical-relative194/check.py",
+    "math_tools/handoffs/2026-12-15/physical-slit194/Audit.lean",
+    "math_tools/handoffs/2026-12-15/physical-slit194/check.py",
+    "math_tools/handoffs/2026-12-15/physical-strand194/Audit.lean",
+    "math_tools/handoffs/2026-12-15/physical-strand194/check.py",
+    "math_tools/handoffs/2026-12-15/physical-tube194/Audit.lean",
+    "math_tools/handoffs/2026-12-15/physical-tube194/check.py"
+  ],
+  "reproduce": [
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-15/physical-tube194/check.py",
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-15/physical-slit194/check.py",
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-15/physical-strand194/check.py",
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-15/physical-relative194/check.py"
+  ],
+  "data": []
+}
