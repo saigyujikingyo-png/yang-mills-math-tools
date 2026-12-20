@@ -1,0 +1,41 @@
+{
+  "title": "第 195 轮　真墙缺口、单柱平方对数与正配分",
+  "kind": "原圆条件信息、成对破口、正配分零点及开放截面条件谱",
+  "assumes": "四维基本 SU(2) 等方纯 Wilson，同一原历史和指定相，普通 S1 全尾无界支，双厚室可辨一次变号权无界，整步和固定余量。局部标架及薄层另需正文所列裸格假设。",
+  "gives": "ESP4 把同一窄柱的真条件对数门槛推到 cδ(log W)²。CH15–27 对左右各缺一段给所有子集比较，推成随层增长的交错差和正配分扇形边界。NCX24–29 将多数切口的相应代价留给两端薄层的余面。DRB13、24、30–34 保留四类绕向，在同一批开放盒行上给逐段永久积和秩检验。",
+  "next_step": "控制真实切向墙在指定端点重抽后的条件亲和，检查物理尺度以下薄层的余面如何传递跨柱信息。",
+  "skeptic": "ESP10 同一检测不能换成逐号 TV。破口需左右同时有隙。CH21 的档位不是裸耦合，NCX25 在完整墙上有补缝费。",
+  "falsifiers": [
+    "加噪循环差的两种严格正表分别使单侧读数或跨侧条件耦合支配。",
+    "正交符号表的公共检验平方和有界时，各号 TV 仍可不降。",
+    "漏掉两长墙的周期差会把不同开放行误配。"
+  ],
+  "open": "缺四维原场的统一反向上端，未排不可辨号、不变号和三维零标记堆积，未过有限纵长单尺度 32。",
+  "refs": [
+    "wilson",
+    "multilevel"
+  ],
+  "notes": [
+    "math_tools/handoffs/2026-12-15/physical-central195/README.md",
+    "math_tools/handoffs/2026-12-15/physical-channel195/README.md",
+    "math_tools/handoffs/2026-12-15/physical-ribbon195/README.md",
+    "math_tools/handoffs/2026-12-15/physical-spine195/README.md"
+  ],
+  "code": [
+    "math_tools/handoffs/2026-12-15/physical-central195/Audit.lean",
+    "math_tools/handoffs/2026-12-15/physical-central195/check.py",
+    "math_tools/handoffs/2026-12-15/physical-channel195/Audit.lean",
+    "math_tools/handoffs/2026-12-15/physical-channel195/check.py",
+    "math_tools/handoffs/2026-12-15/physical-ribbon195/Audit.lean",
+    "math_tools/handoffs/2026-12-15/physical-ribbon195/check.py",
+    "math_tools/handoffs/2026-12-15/physical-spine195/Audit.lean",
+    "math_tools/handoffs/2026-12-15/physical-spine195/check.py"
+  ],
+  "reproduce": [
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-15/physical-channel195/check.py",
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-15/physical-central195/check.py",
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-15/physical-spine195/check.py",
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-15/physical-ribbon195/check.py"
+  ],
+  "data": []
+}
