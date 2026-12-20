@@ -1,0 +1,40 @@
+{
+  "title": "第 197 轮　逐处断墙、三类谱尾与共用标签的总费用",
+  "kind": "conditional theorem + finite audits",
+  "assumes": "普通 S1 无界支，同一裸历史、全谱、指定相与固定余隙。可辨变号一次权 W 发散，U=log W。",
+  "gives": "LK4、9 保留真实短端的漏读检验。LK20–28 用一套后验连乘，在固定 TV 容差下给单圆条件正生成的对数秩下端 cU^(8/3)，有符号模型另付相消前总量。NFC42、85–86 同圆三类谱尾与截幅对偶，EVT47、64–73 长记录与高传递类，DEC26–68 真条件扩散回读与厚带估计。",
+  "next_step": "以真实有限矩形的较少读数上控公共生成或远片的密度比，排除给号后相关与未知标签共享之间的互相替代。",
+  "skeptic": "只削可辨权分支，未付 Wilson 谱尾或生成上端、统一四维物理阈值。有限复算和 Lean 只核局部。",
+  "falsifiers": [
+    "模和表的有符号秩低而相消前总变差大，不能直接套正秩下端。",
+    "平均逆迹小不保证所有方向一致椭圆。把给号独立的试验塞入原圆会多计。"
+  ],
+  "open": "真实上端、不可辨权与三维零动量堆积仍未排除。",
+  "refs": [
+    "wilson",
+    "multilevel"
+  ],
+  "notes": [
+    "math_tools/handoffs/2026-12-15/physical-echo197/README.md",
+    "math_tools/handoffs/2026-12-15/physical-facet197/README.md",
+    "math_tools/handoffs/2026-12-15/physical-link197/README.md",
+    "math_tools/handoffs/2026-12-15/physical-veto197/README.md"
+  ],
+  "code": [
+    "math_tools/handoffs/2026-12-15/physical-echo197/Audit.lean",
+    "math_tools/handoffs/2026-12-15/physical-echo197/check.py",
+    "math_tools/handoffs/2026-12-15/physical-facet197/Audit.lean",
+    "math_tools/handoffs/2026-12-15/physical-facet197/check.py",
+    "math_tools/handoffs/2026-12-15/physical-link197/Audit.lean",
+    "math_tools/handoffs/2026-12-15/physical-link197/check.py",
+    "math_tools/handoffs/2026-12-15/physical-veto197/Audit.lean",
+    "math_tools/handoffs/2026-12-15/physical-veto197/check.py"
+  ],
+  "reproduce": [
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-15/physical-link197/check.py",
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-15/physical-facet197/check.py",
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-15/physical-veto197/check.py",
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-15/physical-echo197/check.py"
+  ],
+  "data": []
+}
