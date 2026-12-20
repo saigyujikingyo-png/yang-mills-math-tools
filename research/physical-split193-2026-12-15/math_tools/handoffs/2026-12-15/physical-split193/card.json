@@ -1,0 +1,41 @@
+{
+  "title": "第 193 轮　从四个错位切口到单个薄框的条件预测",
+  "kind": "原圆必要条件、框内核与三周期换接",
+  "assumes": "四维基本 SU(2) 纯 Wilson，普通 S1 无界支，同史、指定相及全 Gauss，变号可辨的双厚室，真实整步、固定余隙与相容有限菜单。",
+  "gives": "SP4–18 在高度 h≈(log W)^(-1/3)、长边可固定的单个薄框内逼出 (1/8−o(1)) log W 预测费用。NA5 推两轴墙到 (log W)^(1/3) 与整组 (log W)^(5/3)。EC45 固定短柱付 √W。DO5 在真实环壳用伴随箱与三个校正位，DO39d 固定电荷通道。",
+  "next_step": "在单个薄框中检验沿长方向的有界代价、有无空间绕行与薄层端点预测的真实上界。",
+  "skeptic": "长墙和短端不可互换。SP6 必须给两张完整端片。EC45 的轴与 SP3 不同。DO 必须保留围孔周期，并按整段同一电荷。",
+  "falsifiers": [
+    "端片只给短段的 24 个依赖图全绕通。",
+    "独立转移的成对桥不能从两臂直接收回全指数。",
+    "DO41 中性五开关保持而可辨号归零。"
+  ],
+  "open": "未证原史薄框预测上端、W 有界或不可辨分支的排除，物理质量隙仍缺动力学输入。",
+  "refs": [
+    "wilson",
+    "multilevel"
+  ],
+  "notes": [
+    "math_tools/handoffs/2026-12-15/physical-arc193/README.md",
+    "math_tools/handoffs/2026-12-15/physical-chamber193/README.md",
+    "math_tools/handoffs/2026-12-15/physical-odd193/README.md",
+    "math_tools/handoffs/2026-12-15/physical-split193/README.md"
+  ],
+  "code": [
+    "math_tools/handoffs/2026-12-15/physical-arc193/Audit.lean",
+    "math_tools/handoffs/2026-12-15/physical-arc193/check.py",
+    "math_tools/handoffs/2026-12-15/physical-chamber193/Audit.lean",
+    "math_tools/handoffs/2026-12-15/physical-chamber193/check.py",
+    "math_tools/handoffs/2026-12-15/physical-odd193/Audit.lean",
+    "math_tools/handoffs/2026-12-15/physical-odd193/check.py",
+    "math_tools/handoffs/2026-12-15/physical-split193/Audit.lean",
+    "math_tools/handoffs/2026-12-15/physical-split193/check.py"
+  ],
+  "reproduce": [
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-15/physical-split193/check.py",
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-15/physical-arc193/check.py",
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-15/physical-chamber193/check.py",
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-15/physical-odd193/check.py"
+  ],
+  "data": []
+}
