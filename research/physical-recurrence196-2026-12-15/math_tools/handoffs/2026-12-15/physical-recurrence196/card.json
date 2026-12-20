@@ -1,0 +1,40 @@
+{
+  "title": "第 196 轮　开弧预测、完整墙折叠与多次回读",
+  "kind": "conditional theorem + finite audits",
+  "assumes": "普通 S1 无界支，同一裸历史、完整热表及指定相。可辨变号总权 W 发散，U=log W。双厚窗固定正余隙。",
+  "gives": "RC4 允许开弧资料跨过原公开区。RC22、30–33 将按号预测失守压成给余片和墙后单缺口的高密度、条件秩和互信息下端。NFD 折叠完整墙，EPO 给真实高模漏量检验，DBD 给相邻截面平滑的多步回读。",
+  "next_step": "在同一裸格上为完整片损失找上端，分清多份独立资料和一张片的互补读法。",
+  "skeptic": "有限表和 Lean 只核局部步骤。未付 Wilson 条件秩上端、低温统一输入、指定相正隙。",
+  "falsifiers": [
+    "同一份开弧补全可泄漏全部秘密。不能按独立样本拼片。",
+    "小 TV 不控制异常密度的无截断对数。不能以辅助时间作物理时间。"
+  ],
+  "open": "真实的缺口代价、可辨变号总权及零动量堆积仍未解决。",
+  "refs": [
+    "wilson",
+    "multilevel"
+  ],
+  "notes": [
+    "math_tools/handoffs/2026-12-15/physical-band196/README.md",
+    "math_tools/handoffs/2026-12-15/physical-fold196/README.md",
+    "math_tools/handoffs/2026-12-15/physical-pole196/README.md",
+    "math_tools/handoffs/2026-12-15/physical-recurrence196/README.md"
+  ],
+  "code": [
+    "math_tools/handoffs/2026-12-15/physical-band196/Audit.lean",
+    "math_tools/handoffs/2026-12-15/physical-band196/check.py",
+    "math_tools/handoffs/2026-12-15/physical-fold196/Audit.lean",
+    "math_tools/handoffs/2026-12-15/physical-fold196/check.py",
+    "math_tools/handoffs/2026-12-15/physical-pole196/Audit.lean",
+    "math_tools/handoffs/2026-12-15/physical-pole196/check.py",
+    "math_tools/handoffs/2026-12-15/physical-recurrence196/Audit.lean",
+    "math_tools/handoffs/2026-12-15/physical-recurrence196/check.py"
+  ],
+  "reproduce": [
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-15/physical-recurrence196/check.py",
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-15/physical-fold196/check.py",
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-15/physical-pole196/check.py",
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-15/physical-band196/check.py"
+  ],
+  "data": []
+}
