@@ -1,0 +1,41 @@
+{
+  "title": "第 199 轮　半矩形换配、薄条四个缺口与单圆回访",
+  "kind": "conditional theorem + finite audits",
+  "assumes": "同史普通 Wilson S1 全尾和共同物理限序。半矩形另取 CL2 一次权可辨无界子列。普通正峰读数不用 CL2。",
+  "gives": "PA4、23、27–33 同墙换配及共享删行。NRX104、117、ESL93 可只留中间底墙或一条四个缺口。PA49 把逆向缩到纯空间积分的对数谱。DAP100、106 只报两张预定中片。PA53–60 同一平稳整圆同一片在任意正质量片集上的回访平方迹。",
+  "next_step": "在真实 Wilson 作用上检验薄条对数交互谱或有条件四缺口信息的 o(b^-6) 上端。独立检验普通长管典型回访或冷却片半圆错配概率。",
+  "skeptic": "PA58 是二次型序，不能按核元逐点比较。启动时须分别按本带真实条件独立补弧，不能共用同一完整启动替代 DAP103。正峰与一次可辨权不可互换。",
+  "falsifiers": [
+    "保留权重到下一层会破坏错配预算，错误时间规会漏端线。",
+    "三色 Maxwell 的普通正峰同样能有大量两时刻信息。"
+  ],
+  "open": "尚缺四维 SU2 逆向上端。没有排除全部全零堆积，没有指定相正隙。",
+  "refs": [
+    "wilson",
+    "multilevel"
+  ],
+  "notes": [
+    "math_tools/handoffs/2026-12-15/physical-aperture199/README.md",
+    "math_tools/handoffs/2026-12-15/physical-pairing199/INPUT.md",
+    "math_tools/handoffs/2026-12-15/physical-pairing199/README.md",
+    "math_tools/handoffs/2026-12-15/physical-response199/README.md",
+    "math_tools/handoffs/2026-12-15/physical-slices199/README.md"
+  ],
+  "code": [
+    "math_tools/handoffs/2026-12-15/physical-aperture199/Audit.lean",
+    "math_tools/handoffs/2026-12-15/physical-aperture199/check.py",
+    "math_tools/handoffs/2026-12-15/physical-pairing199/Audit.lean",
+    "math_tools/handoffs/2026-12-15/physical-pairing199/check.py",
+    "math_tools/handoffs/2026-12-15/physical-response199/Audit.lean",
+    "math_tools/handoffs/2026-12-15/physical-response199/check.py",
+    "math_tools/handoffs/2026-12-15/physical-slices199/Audit.lean",
+    "math_tools/handoffs/2026-12-15/physical-slices199/check.py"
+  ],
+  "reproduce": [
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-15/physical-pairing199/check.py",
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-15/physical-response199/check.py",
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-15/physical-slices199/check.py",
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-15/physical-aperture199/check.py"
+  ],
+  "data": []
+}
