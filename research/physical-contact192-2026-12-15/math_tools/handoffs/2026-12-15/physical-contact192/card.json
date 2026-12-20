@@ -1,0 +1,41 @@
+{
+  "title": "第 192 轮　分开横竖墙的公共短段和五组连通响应",
+  "kind": "普通圆上的条件归约与有限反例",
+  "assumes": "四维基本 SU(2) 原 Wilson，普通 S1 无界支，同史指定相、整 Gauss 谱、固定双厚内室、中心可辨一次变号权和有余隙的真实整步。",
+  "gives": "CP14–20 五组对数交错差的两种积分及同根开关检验。CP23–29 给公共短段后保留整组相隔原边，斜墙交叉对数秩下端达 (log W)^(23/15)。NE 斜向延拓，FCV 两段桥交叉比，DD 环区方向传递。",
+  "next_step": "核对给公共短段后的物理上端和逐框局域化，尝试让两向距离保持常数同时保住增长的交点数。",
+  "skeptic": "公开所有延长段后不可漏同向代价。内公开边会改变单对的条件密度。CP20 内室的两条校准臂在交错和中同号。给号共根与给带共根不同。",
+  "falsifiers": [
+    "模加法给出只损一个组合的锐例。",
+    "公开完整延长段可使两向条件独立，单向原墙仍精确近积。",
+    "一轴有隙模型仍能有许多中心奇方向。"
+  ],
+  "open": "没有原史一致的正尾或条件秩上端，未排 W 无界或全零动量漏项，未证明指定相物理正隙。",
+  "refs": [
+    "wilson",
+    "multilevel"
+  ],
+  "notes": [
+    "math_tools/handoffs/2026-12-15/physical-cavity192/README.md",
+    "math_tools/handoffs/2026-12-15/physical-contact192/README.md",
+    "math_tools/handoffs/2026-12-15/physical-detour192/README.md",
+    "math_tools/handoffs/2026-12-15/physical-elbow192/README.md"
+  ],
+  "code": [
+    "math_tools/handoffs/2026-12-15/physical-cavity192/Audit.lean",
+    "math_tools/handoffs/2026-12-15/physical-cavity192/check.py",
+    "math_tools/handoffs/2026-12-15/physical-contact192/Audit.lean",
+    "math_tools/handoffs/2026-12-15/physical-contact192/check.py",
+    "math_tools/handoffs/2026-12-15/physical-detour192/Audit.lean",
+    "math_tools/handoffs/2026-12-15/physical-detour192/check.py",
+    "math_tools/handoffs/2026-12-15/physical-elbow192/Audit.lean",
+    "math_tools/handoffs/2026-12-15/physical-elbow192/check.py"
+  ],
+  "reproduce": [
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-15/physical-contact192/check.py",
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-15/physical-cavity192/check.py",
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-15/physical-elbow192/check.py",
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-15/physical-detour192/check.py"
+  ],
+  "data": []
+}
