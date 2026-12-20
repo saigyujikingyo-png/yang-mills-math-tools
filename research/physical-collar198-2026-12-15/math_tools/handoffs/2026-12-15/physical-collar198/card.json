@@ -1,0 +1,41 @@
+{
+  "title": "第 198 轮　预定单段、半圈反射与普通圆三格冷却",
+  "kind": "conditional theorem + finite audits",
+  "assumes": "普通 S1、同一裸历史与指定相。CL2 的可辨一次权 W 发散，U=log W。DDR55–71 另走普通圆，不要求 CL2。",
+  "gives": "CL5、33–41 的预定半圈只留两截同片残墙，CL21–25 允许固定 TV 容差和带符号张量，单圆对数秩至少 cU^(8/3)。NPU30–36、76–90、110–119 普通短圈截幅与真实双源检验。ESI84 单段逐号失守率 O(U^(-5/2))，CL42 给单侧整批。DDR16–32 的回读对数、DDR62 实际冷却与 DDR70 三格带必要费用。",
+  "next_step": "在一只真实开口矩形内直接比较两种配对的作用差，分离外核与真实曲率所付的代价。同时检验普通圆冷却的紫外基线。",
+  "skeptic": "单侧依赖同一个正半定外核及真实标签近似。三格冷却的回读密度对角不等同两次实际输出。未获 Wilson 物理上端。",
+  "falsifiers": [
+    "逐元正的星形外核或随目标改变的正半定外核都可使指定单臂漏读。",
+    "固定外源发出的不同消息与同一外源的行间可译码数不能混同。"
+  ],
+  "open": "可辨号的物理排除、不可辨号和全零标记近零根、普通圆正峰仍未闭合。",
+  "refs": [
+    "wilson",
+    "multilevel"
+  ],
+  "notes": [
+    "math_tools/handoffs/2026-12-15/physical-collar198/INPUT.md",
+    "math_tools/handoffs/2026-12-15/physical-collar198/README.md",
+    "math_tools/handoffs/2026-12-15/physical-drift198/README.md",
+    "math_tools/handoffs/2026-12-15/physical-pulse198/README.md",
+    "math_tools/handoffs/2026-12-15/physical-sieve198/README.md"
+  ],
+  "code": [
+    "math_tools/handoffs/2026-12-15/physical-collar198/Audit.lean",
+    "math_tools/handoffs/2026-12-15/physical-collar198/check.py",
+    "math_tools/handoffs/2026-12-15/physical-drift198/Audit.lean",
+    "math_tools/handoffs/2026-12-15/physical-drift198/check.py",
+    "math_tools/handoffs/2026-12-15/physical-pulse198/Audit.lean",
+    "math_tools/handoffs/2026-12-15/physical-pulse198/check.py",
+    "math_tools/handoffs/2026-12-15/physical-sieve198/Audit.lean",
+    "math_tools/handoffs/2026-12-15/physical-sieve198/check.py"
+  ],
+  "reproduce": [
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-15/physical-collar198/check.py",
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-15/physical-pulse198/check.py",
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-15/physical-sieve198/check.py",
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-15/physical-drift198/check.py"
+  ],
+  "data": []
+}
