@@ -1,0 +1,43 @@
+{
+  "title": "第 200 轮　单片辅助长时、共墙换配正谱及真实电层半格权",
+  "kind": "条件定理、有限格比较与反例",
+  "assumes": "同一基本 SU(2) 四维原 Wilson 历史，原 Gauss 全迹、共同减法及限序。ME 压力判据沿普通 S1 与 L1、DDR、DAP，薄室另需 PA2。",
+  "gives": "ME15 将正峰等价到任意固定正辅助时长的单片交叉矩删秩尾。ME43 由电层 5/4 水平平方给真实对径预测的预解下端。ME50 双端校准有限轮。ME57 四条同墙只付入选双端换配表正谱 G。",
+  "next_step": "在同史长管直接证残余超指数下降，或以 PA2 下固定物理间隔的真实磁力/窄缝混合反向上端排可辨支。",
+  "skeptic": "交叉作用中须保留真实时间键、同根条件和全部正根。辅助谱不等于传递谱。独立商桥与原桥不可免费互换。",
+  "falsifiers": [
+    "ME58 后的极小正根不可截为零。固定时长缺少补圆半群。",
+    "独立中心若忽略相对权，96 张有限商表全部检出差异。",
+    "紧致 U(1) 与三色 Maxwell 及共形对照仍可有长管压力。"
+  ],
+  "open": "原四维低温反向、不可辨近零堆积、指定相及 32 门槛均未闭合。",
+  "refs": [
+    "wilson",
+    "multilevel"
+  ],
+  "notes": [
+    "math_tools/handoffs/2026-12-15/physical-memory200/ASTRA.md",
+    "math_tools/handoffs/2026-12-15/physical-memory200/INPUT.md",
+    "math_tools/handoffs/2026-12-15/physical-memory200/README.md",
+    "math_tools/handoffs/2026-12-15/physical-persistence200/README.md",
+    "math_tools/handoffs/2026-12-15/physical-slit200/README.md",
+    "math_tools/handoffs/2026-12-15/physical-trace200/README.md"
+  ],
+  "code": [
+    "math_tools/handoffs/2026-12-15/physical-memory200/Audit.lean",
+    "math_tools/handoffs/2026-12-15/physical-memory200/check.py",
+    "math_tools/handoffs/2026-12-15/physical-persistence200/Audit.lean",
+    "math_tools/handoffs/2026-12-15/physical-persistence200/check.py",
+    "math_tools/handoffs/2026-12-15/physical-slit200/Audit.lean",
+    "math_tools/handoffs/2026-12-15/physical-slit200/check.py",
+    "math_tools/handoffs/2026-12-15/physical-trace200/Audit.lean",
+    "math_tools/handoffs/2026-12-15/physical-trace200/check.py"
+  ],
+  "reproduce": [
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-15/physical-memory200/check.py",
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-15/physical-trace200/check.py",
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-15/physical-slit200/check.py",
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-15/physical-persistence200/check.py"
+  ],
+  "data": []
+}
