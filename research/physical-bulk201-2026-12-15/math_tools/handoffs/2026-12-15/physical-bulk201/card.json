@@ -1,0 +1,45 @@
+{
+  "title": "第 201 轮，普通长圆的单片检验、固定小框的条件桥与原轨道商",
+  "kind": "conditional theorem + finite audits",
+  "assumes": "普通 S1 与原四维指定相同史，先固定有限物理菜单，再取二重限、层限、长盒限。分清 DAP 正峰、标准热秩有界或无界、PA2 附加可辨及 SQ 的适用域。",
+  "gives": "BU1–64 有界标准热秩按分量给单片任意固定滞后检验或固定小框条件信息异常。DOB 在无界支放大原单片读数。NFA、EPK 给抹外层与同时铺满的必要检验。OR 保真两端而只读两远片各自轨道。",
+  "next_step": "在有界标准热秩和正峰下，检验固定小框异常能否只靠边界条件制造，或从纯 Wilson 输入给出统一上端。",
+  "skeptic": "层限没有随盒长的统一速率。给一端后再看另一端的标签增益可以消失。直接观察相邻原边也会有紫外锁定。",
+  "falsifiers": [
+    "真滞后优势趋零且同列固定小框纯度下端超过 BU64 上端，即可排除相应正峰子列。",
+    "三色自由 Maxwell 与共形开窗信号、固定临界短边、强耦合近层和隐变量表逐个反查。"
+  ],
+  "open": "未证原 Wilson 动力学上端或单尺度 32 门槛，未推出物理正隙。",
+  "refs": [
+    "wilson",
+    "multilevel"
+  ],
+  "notes": [
+    "math_tools/handoffs/2026-12-15/physical-bulk201/INPUT.md",
+    "math_tools/handoffs/2026-12-15/physical-bulk201/README.md",
+    "math_tools/handoffs/2026-12-15/physical-far201/README.md",
+    "math_tools/handoffs/2026-12-15/physical-observer201/README.md",
+    "math_tools/handoffs/2026-12-15/physical-orbits201/README.md",
+    "math_tools/handoffs/2026-12-15/physical-packet201/README.md"
+  ],
+  "code": [
+    "math_tools/handoffs/2026-12-15/physical-bulk201/Audit.lean",
+    "math_tools/handoffs/2026-12-15/physical-bulk201/check.py",
+    "math_tools/handoffs/2026-12-15/physical-far201/Audit.lean",
+    "math_tools/handoffs/2026-12-15/physical-far201/check.py",
+    "math_tools/handoffs/2026-12-15/physical-observer201/Audit.lean",
+    "math_tools/handoffs/2026-12-15/physical-observer201/check.py",
+    "math_tools/handoffs/2026-12-15/physical-orbits201/Audit.lean",
+    "math_tools/handoffs/2026-12-15/physical-orbits201/check.py",
+    "math_tools/handoffs/2026-12-15/physical-packet201/Audit.lean",
+    "math_tools/handoffs/2026-12-15/physical-packet201/check.py"
+  ],
+  "reproduce": [
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-15/physical-bulk201/check.py",
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-15/physical-far201/check.py",
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-15/physical-packet201/check.py",
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-15/physical-observer201/check.py",
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-15/physical-orbits201/check.py"
+  ],
+  "data": []
+}
