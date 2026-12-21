@@ -1,0 +1,41 @@
+{
+  "title": "第 203 轮，单片条件慢方向、整根竖段滞后与错位缺口的热谱",
+  "kind": "conditional theorem + finite audits",
+  "assumes": "普通 S1 正峰且标准热秩有界，同史、指定相、先原二重限及层限再管长限，单片消失。给极薄余带时另需 WN11。",
+  "gives": "SL1–32 量化单片小秩改速和原速正失配的方向信息下端。NG1–71 给原速静态检验及右导数指数，DR 给真竖段滞后下双单片名单，ET 给两真臂的热长检验与按类直和的条件谱。",
+  "next_step": "核同源跨口有符号协方差 SL25、NG23 以及 ET52、DR32 的物理上端。",
+  "skeptic": "真四维单口、全场和单片使用不同辅助时间。小平均改速不保留单位系数谱，名单相交也不等于单个硬标签同号。",
+  "falsifiers": [
+    "窄口持续正失配要求 SL30–32 的联合方向代价。",
+    "NG29–57 正紧群链、DR33–44 变群模型和 ET78–81 单轴模型分别反查，另保留三色 Maxwell、共形与固定临界短边。"
+  ],
+  "open": "未证原 Wilson 低温上端、有限纵长 32 门槛或指定相正隙。",
+  "refs": [
+    "wilson",
+    "multilevel"
+  ],
+  "notes": [
+    "math_tools/handoffs/2026-12-15/physical-native203/README.md",
+    "math_tools/handoffs/2026-12-15/physical-repeat203/README.md",
+    "math_tools/handoffs/2026-12-15/physical-slit203/INPUT.md",
+    "math_tools/handoffs/2026-12-15/physical-slit203/README.md",
+    "math_tools/handoffs/2026-12-15/physical-thermal203/README.md"
+  ],
+  "code": [
+    "math_tools/handoffs/2026-12-15/physical-native203/Audit.lean",
+    "math_tools/handoffs/2026-12-15/physical-native203/check.py",
+    "math_tools/handoffs/2026-12-15/physical-repeat203/Audit.lean",
+    "math_tools/handoffs/2026-12-15/physical-repeat203/check.py",
+    "math_tools/handoffs/2026-12-15/physical-slit203/Audit.lean",
+    "math_tools/handoffs/2026-12-15/physical-slit203/check.py",
+    "math_tools/handoffs/2026-12-15/physical-thermal203/Audit.lean",
+    "math_tools/handoffs/2026-12-15/physical-thermal203/check.py"
+  ],
+  "reproduce": [
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-15/physical-slit203/check.py",
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-15/physical-native203/check.py",
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-15/physical-thermal203/check.py",
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-15/physical-repeat203/check.py"
+  ],
+  "data": []
+}
