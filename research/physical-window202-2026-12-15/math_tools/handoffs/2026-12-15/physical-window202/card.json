@@ -1,0 +1,41 @@
+{
+  "title": "第 202 轮，单片真滞后、删口后的条件扩散和共同标签",
+  "kind": "conditional theorem + finite audits",
+  "assumes": "普通 S1 正峰且标准热秩有界，沿原四维 SU(2) 共同历史、指定相及逐有限菜单的二重限、层限、管长限。未用 PA2。",
+  "gives": "WN1–49 以原单片给一次滞后的线性信息，或在真极薄带的一处窄口内强制指数多低方向、低对数 Sobolev 速率及共同标签。QA 给单片后验，AX 给周长得分，RN 给共底的两个端口及两种接法。",
+  "next_step": "在给定余带后去掉最后一层或求实际扩散上端。核对共用标签的长时效力及两片周长得分的局部性。",
+  "skeptic": "压回单片后的微分含条件得分。辅助扩散不是物理时间，整条带的后验与给固定带外的条件律不同。",
+  "falsifiers": [
+    "若同列 WN2 失效而 WN17 所需的高维慢窗在正比例余带中缺失，则排除相应普通正峰。",
+    "以紧致 U(1)、三色自由 Maxwell、可能的四维共形窗口、短边临界与单轴严格正权反查。"
+  ],
+  "open": "未证指定相物理正隙、低温上端或有限纵长 32 门槛。",
+  "refs": [
+    "wilson",
+    "multilevel"
+  ],
+  "notes": [
+    "math_tools/handoffs/2026-12-15/physical-axes202/README.md",
+    "math_tools/handoffs/2026-12-15/physical-quiet202/README.md",
+    "math_tools/handoffs/2026-12-15/physical-rim202/README.md",
+    "math_tools/handoffs/2026-12-15/physical-window202/INPUT.md",
+    "math_tools/handoffs/2026-12-15/physical-window202/README.md"
+  ],
+  "code": [
+    "math_tools/handoffs/2026-12-15/physical-axes202/Audit.lean",
+    "math_tools/handoffs/2026-12-15/physical-axes202/check.py",
+    "math_tools/handoffs/2026-12-15/physical-quiet202/Audit.lean",
+    "math_tools/handoffs/2026-12-15/physical-quiet202/check.py",
+    "math_tools/handoffs/2026-12-15/physical-rim202/Audit.lean",
+    "math_tools/handoffs/2026-12-15/physical-rim202/check.py",
+    "math_tools/handoffs/2026-12-15/physical-window202/Audit.lean",
+    "math_tools/handoffs/2026-12-15/physical-window202/check.py"
+  ],
+  "reproduce": [
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-15/physical-window202/check.py",
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-15/physical-axes202/check.py",
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-15/physical-quiet202/check.py",
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-15/physical-rim202/check.py"
+  ],
+  "data": []
+}
