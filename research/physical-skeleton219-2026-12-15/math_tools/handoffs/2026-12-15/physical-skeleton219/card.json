@@ -1,0 +1,46 @@
+{
+  "title": "第 219 轮　给一行后任取两墙的同时检验与四种条件核的相对秩",
+  "kind": "条件重抽、两向鞅、真实有序转移、伴随短词、截断奇异值",
+  "assumes": "SK3–15 用同一条件正路径，SK18–25 接普通原格 S1 标准热秩有界、正压力峰及 BU28 单片消失的同史 4,4,8,32 布局。SK28–38 只加第 62 轮裸格热压。NB 的小概率账另需原斜率。",
+  "gives": "SK9、19、25 在看完场后任选两处仍能限制来自异源的成功率，无选位数损失。SK28–30 每份给定值的四个真条件核有相对秩和一次指数矩的次体积上端。NB53 压缩额外号码，EXS1 的平均指数矩使用较弱输入。DG43–55 同谱分离及沿真列的阻断。",
+  "next_step": "缩小两臂真实有序积的秩或直接限制三处检验的固定门槛尾，保留公共资料与两个真回程。",
+  "skeptic": [
+    "真根上择墙后同时使用外臂预测。不能事后只比较被选区间的分母。",
+    "裸格缩短的热长需单独的普通迹上端，秩截断允许有符号的项，整体须正。"
+  ],
+  "falsifiers": [
+    "SK15、26–27 反查条件成功的幂和多候选表的费用。",
+    "DG43–45 两端方向每段同谱而整段尾不同，NB34–41 反查公共中心号。"
+  ],
+  "open": "仍未压到固定正物理宽的紧尾。没有证明同一提取上足够高的真换接成功率，不推出四维正隙。",
+  "refs": [
+    "wilson",
+    "multilevel"
+  ],
+  "notes": [
+    "math_tools/handoffs/2026-12-15/physical-braces219/README.md",
+    "math_tools/handoffs/2026-12-15/physical-channels219/README.md",
+    "math_tools/handoffs/2026-12-15/physical-flats219/README.md",
+    "math_tools/handoffs/2026-12-15/physical-skeleton219/INPUT.md",
+    "math_tools/handoffs/2026-12-15/physical-skeleton219/README.md",
+    "math_tools/handoffs/2026-12-15/physical-skeleton219/Rank.md",
+    "math_tools/handoffs/2026-12-15/physical-skeleton219/WATCH.md"
+  ],
+  "code": [
+    "math_tools/handoffs/2026-12-15/physical-braces219/Audit.lean",
+    "math_tools/handoffs/2026-12-15/physical-braces219/check.py",
+    "math_tools/handoffs/2026-12-15/physical-channels219/Audit.lean",
+    "math_tools/handoffs/2026-12-15/physical-channels219/check.py",
+    "math_tools/handoffs/2026-12-15/physical-flats219/Audit.lean",
+    "math_tools/handoffs/2026-12-15/physical-flats219/check.py",
+    "math_tools/handoffs/2026-12-15/physical-skeleton219/Audit.lean",
+    "math_tools/handoffs/2026-12-15/physical-skeleton219/check.py"
+  ],
+  "reproduce": [
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-15/physical-skeleton219/check.py",
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-15/physical-braces219/check.py",
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-15/physical-flats219/check.py",
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-15/physical-channels219/check.py"
+  ],
+  "data": []
+}
