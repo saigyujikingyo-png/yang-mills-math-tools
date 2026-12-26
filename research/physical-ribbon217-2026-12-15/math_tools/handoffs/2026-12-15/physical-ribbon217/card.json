@@ -1,0 +1,45 @@
+{
+  "title": "第 217 轮　单行条件下的两墙传播和同一真圆的两半换接",
+  "kind": "原圆双反射、四维 Wilson 规范约化、正核预测和同谱反例",
+  "assumes": "RB1–3、5–9 有限格。沿同一原史普通 S1 标准热秩有界、压力正峰、BU28 单片消失，4,4,8,32 工作圆，给固定正宽行。可见标记在旋转前后各自按 EA4 使用。",
+  "gives": "RB16、20–23 将单行和原半圆逐层换接直接比较。单行紧时每轮预定细分的可见部分整半段换接概率趋零。NR6 转横键，NR42–52 另给两行必要量。DI24–29、59–66 给开段预测与端对谱的等价条件。EP1、26–44 以同谱正半群和四维胞元反例分清条件。",
+  "next_step": "在同一物理正长度段，尝试以开端正核的低秩投影、互补墙转移和接法的可计算下端比较 RB23。注意零标记留数以及单行宽度只许缩短的方向。",
+  "skeptic": [
+    "给两竖墙才能把左右当成条件独立的两根，给另两张时间墙才可做时间反射平方。两种条件不能混用。",
+    "给一行后的核常依行外场。仅凭未给行时的热迹或逐步全部奇异值不能控制它。"
+  ],
+  "falsifiers": [
+    "EP 的同谱严格正半群与四维局部权不替代 SU(2) Wilson，DI57 的三色 Maxwell 在去平坦势的特定商上可有上端。",
+    "固定正宽时的热迹不能排除共形窗口或紧致绕数，方盒与长管限序分开。临界厚度与裸格双模修正另判。"
+  ],
+  "open": "真实单行预测成本以及半段可实现换接重合均缺物理统一估计。未排尽压力分支，未证明原四维正隙。",
+  "refs": [
+    "wilson",
+    "multilevel"
+  ],
+  "notes": [
+    "math_tools/handoffs/2026-12-15/physical-instrument217/README.md",
+    "math_tools/handoffs/2026-12-15/physical-ribbon217/INPUT.md",
+    "math_tools/handoffs/2026-12-15/physical-ribbon217/README.md",
+    "math_tools/handoffs/2026-12-15/physical-ribbon217/WATCH.md",
+    "math_tools/handoffs/2026-12-15/physical-rim217/README.md",
+    "math_tools/handoffs/2026-12-15/physical-shadowrow217/README.md"
+  ],
+  "code": [
+    "math_tools/handoffs/2026-12-15/physical-instrument217/Audit.lean",
+    "math_tools/handoffs/2026-12-15/physical-instrument217/check.py",
+    "math_tools/handoffs/2026-12-15/physical-ribbon217/Audit.lean",
+    "math_tools/handoffs/2026-12-15/physical-ribbon217/check.py",
+    "math_tools/handoffs/2026-12-15/physical-rim217/Audit.lean",
+    "math_tools/handoffs/2026-12-15/physical-rim217/check.py",
+    "math_tools/handoffs/2026-12-15/physical-shadowrow217/Audit.lean",
+    "math_tools/handoffs/2026-12-15/physical-shadowrow217/check.py"
+  ],
+  "reproduce": [
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-15/physical-ribbon217/check.py",
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-15/physical-rim217/check.py",
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-15/physical-shadowrow217/check.py",
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-15/physical-instrument217/check.py"
+  ],
+  "data": []
+}
