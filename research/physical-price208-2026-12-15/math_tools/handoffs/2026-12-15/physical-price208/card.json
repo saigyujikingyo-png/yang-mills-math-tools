@@ -1,0 +1,47 @@
+{
+  "title": "第 208 轮　开条交叉比、偶圈与规范转动",
+  "kind": "原条件链反向判据和有限热浴恒等式",
+  "assumes": "普通原 SU2、同一热列和上游提取，S1 标准热秩有界，正峰；PR17 及相关下端另用 BU28。整条共底不含私端；各物理菜单预定。",
+  "gives": "PR1–16 对角正权下允许任意选集的乘法半定证书，PR20–30 给单条条件底及单一固定盒上开积分对数的谱门槛，PR36 标量高斯检验。EC8–40 余弧最优势及多缝预测。DC14–29 给真实端权和相邻费用。NH11–53 原时间键积的精确转动、短段 Ward 量和真热浴。",
+  "next_step": "查能否只付小奇异值的平方和，采用同一盒上条件端对的实得读数或双向切断。独核 PR6、PR21、PR27 和 NH11 的真实条件底。",
+  "skeptic": [
+    "改权是否先给 Z 再各求新边缘？",
+    "只在样本端对成立的微分误差能否支付交叉角？",
+    "多缝同一根的预测能否相乘？"
+  ],
+  "falsifiers": [
+    "满秩 Vandermonde 核可有有界交叉代价。",
+    "近零质量高斯场的带内正隙不产生全场正隙。",
+    "随机换块在相邻通道的条件端权下可改变读数。"
+  ],
+  "open": "尚未给原四维真固定盒的谱和紧性，或原时间臂一侧力的有界总费用。未证明连续极限质量隙。",
+  "refs": [
+    "wilson",
+    "multilevel"
+  ],
+  "notes": [
+    "math_tools/handoffs/2026-12-15/physical-cycle208/README.md",
+    "math_tools/handoffs/2026-12-15/physical-gap208/README.md",
+    "math_tools/handoffs/2026-12-15/physical-price208/INPUT.md",
+    "math_tools/handoffs/2026-12-15/physical-price208/README.md",
+    "math_tools/handoffs/2026-12-15/physical-price208/WATCH.md",
+    "math_tools/handoffs/2026-12-15/physical-ward208/README.md"
+  ],
+  "code": [
+    "math_tools/handoffs/2026-12-15/physical-cycle208/Audit.lean",
+    "math_tools/handoffs/2026-12-15/physical-cycle208/check.py",
+    "math_tools/handoffs/2026-12-15/physical-gap208/Audit.lean",
+    "math_tools/handoffs/2026-12-15/physical-gap208/check.py",
+    "math_tools/handoffs/2026-12-15/physical-price208/Audit.lean",
+    "math_tools/handoffs/2026-12-15/physical-price208/check.py",
+    "math_tools/handoffs/2026-12-15/physical-ward208/Audit.lean",
+    "math_tools/handoffs/2026-12-15/physical-ward208/check.py"
+  ],
+  "reproduce": [
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-15/physical-price208/check.py",
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-15/physical-gap208/check.py",
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-15/physical-ward208/check.py",
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-15/physical-cycle208/check.py"
+  ],
+  "data": []
+}
