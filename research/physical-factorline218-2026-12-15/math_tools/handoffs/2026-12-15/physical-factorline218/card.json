@@ -1,0 +1,45 @@
+{
+  "title": "第 218 轮　打乱右墙后的固定点、原单面候选表与给行后留下的方向",
+  "kind": "多副本真后验、单面 Wilson 局部作用、伴随表和同谱反例",
+  "assumes": "FL3–26b 在有限正表或基本 SU(2) 普通原格。星限接同一原史，普通 S1 标准热秩有界、正压力峰及 BU28 单片消失，4,4,8,32 工作圆。NS25、45 等另用 NS4 的原裸斜率。",
+  "gives": "FL9、11b、31–32 以真配对的留存率刻画单行逃逸量及三处联合反查。每键可用 FL26a 的正表。NS31、45、54 退到两侧伴随短闭词和带号行。DC12、27、38 以普通热迹和超额方向数付费。EXF1–26a、37–44 排除固定电核及积分前的低秩替换捷径。",
+  "next_step": "检验真实单行和两墙条件下三批换接是否能在同一物理样本同时改配，或用短闭词与普通谱方向约束相反分支。",
+  "skeptic": [
+    "给表的正确更新须保重配边缘。保留全部无序内部表可以额外泄漏原排列，需用 FL5、16 另付。",
+    "候选表每键多对数大小没有给全场多项式求和或物理时间混合。正矩比较只控制指定积分。"
+  ],
+  "falsifiers": [
+    "固定电核、线性外场和归首全迹趋一仍可有两端条件信息发散，EXF 用平行边，未实现超立方单面作用。",
+    "三色 Maxwell 在特定商上也可过普通谱比较。分清方盒和固定横向长管，有限临界厚度与裸格双模另判。"
+  ],
+  "open": "原 Wilson 同一正物理宽度下的三处换接下端、伴随场信息及超额方向数上端均缺。未证明全相正隙。",
+  "refs": [
+    "wilson",
+    "multilevel"
+  ],
+  "notes": [
+    "math_tools/handoffs/2026-12-15/physical-cardinal218/README.md",
+    "math_tools/handoffs/2026-12-15/physical-factorline218/INPUT.md",
+    "math_tools/handoffs/2026-12-15/physical-factorline218/README.md",
+    "math_tools/handoffs/2026-12-15/physical-factorline218/WATCH.md",
+    "math_tools/handoffs/2026-12-15/physical-polar218/README.md",
+    "math_tools/handoffs/2026-12-15/physical-potential218/README.md"
+  ],
+  "code": [
+    "math_tools/handoffs/2026-12-15/physical-cardinal218/Audit.lean",
+    "math_tools/handoffs/2026-12-15/physical-cardinal218/check.py",
+    "math_tools/handoffs/2026-12-15/physical-factorline218/Audit.lean",
+    "math_tools/handoffs/2026-12-15/physical-factorline218/check.py",
+    "math_tools/handoffs/2026-12-15/physical-polar218/Audit.lean",
+    "math_tools/handoffs/2026-12-15/physical-polar218/check.py",
+    "math_tools/handoffs/2026-12-15/physical-potential218/Audit.lean",
+    "math_tools/handoffs/2026-12-15/physical-potential218/check.py"
+  ],
+  "reproduce": [
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-15/physical-factorline218/check.py",
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-15/physical-polar218/check.py",
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-15/physical-potential218/check.py",
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-15/physical-cardinal218/check.py"
+  ],
+  "data": []
+}
