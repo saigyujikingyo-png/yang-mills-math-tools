@@ -1,0 +1,50 @@
+{
+  "title": "第 213 轮　单行给定后的两墙信息与多列恢复",
+  "kind": "原圆条件信息、联合生成、反射换接和 Wilson 闭词",
+  "assumes": "同一裸史普通 S1 有界热秩正峰和 BU28 各换轴首分量内单片消失。按 EV20 的同一标记，先定布局与正隙，原外盒、各自细化、增层，然后才增管长。保直键用 DL5 的条件密度界。",
+  "gives": "PA34–46 在方框给出一项预定检验的正概率下端，压成两次补全、一位和一根真边力。在一般矩形给定框上其余资料，在每边两次切分的八项同边检验中定位高信息。同一优势方向内，预定有限菜单至多漏一处。PA10–11 将开路径归为每个法向一种单行检验。PA13–22、30–33 对指定多列同时给出条件信息、m−1 倍公共码量、保直键时的双力必要费用和整份重建下端。NO 确定基本面及特定六环网保留边界，ER 给前缀热积分与不同多环作用的反例，DL 给原换接率的条件预测下端。",
+  "next_step": "在原作用下控制给一行后的条件传播，或直接上控 PA31 的两处横向力协方差。PA45 只需在方框上控一种同边力响应。定量检验框上其余原边对两端读数的作用。",
+  "skeptic": [
+    "每列默认合读两底。两处单口的直接传递另有整行条件费用。轨道符号估计与只删横向边是两种读法。",
+    "固定 T 的热迹界不能随意作增长管长的统一上端。原换接的好集按直接桥分母和开积分换比。"
+  ],
+  "falsifiers": [
+    "有限模加法表使条件总相关只有一份而双总相关有 m−1 份。带符号项须付相消前绝对积分。",
+    "正局部多环权保留两轴正性和长管热迹增长却能有单底信息发散。该族没有实现原单面作用。"
+  ],
+  "open": "未得真实原力上端、统一非消失换接率或四维正隙。",
+  "refs": [
+    "wilson",
+    "multilevel"
+  ],
+  "notes": [
+    "math_tools/handoffs/2026-12-15/physical-hinge213/Binary.md",
+    "math_tools/handoffs/2026-12-15/physical-hinge213/Pressure.md",
+    "math_tools/handoffs/2026-12-15/physical-hinge213/README.md",
+    "math_tools/handoffs/2026-12-15/physical-hinge213/Scale.md",
+    "math_tools/handoffs/2026-12-15/physical-holonomy213/README.md",
+    "math_tools/handoffs/2026-12-15/physical-path213/INPUT.md",
+    "math_tools/handoffs/2026-12-15/physical-path213/README.md",
+    "math_tools/handoffs/2026-12-15/physical-path213/Rows.md",
+    "math_tools/handoffs/2026-12-15/physical-path213/WATCH.md",
+    "math_tools/handoffs/2026-12-15/physical-shift213/README.md"
+  ],
+  "code": [
+    "math_tools/handoffs/2026-12-15/physical-hinge213/Audit.lean",
+    "math_tools/handoffs/2026-12-15/physical-hinge213/check.py",
+    "math_tools/handoffs/2026-12-15/physical-holonomy213/Audit.lean",
+    "math_tools/handoffs/2026-12-15/physical-holonomy213/check.py",
+    "math_tools/handoffs/2026-12-15/physical-path213/Audit.lean",
+    "math_tools/handoffs/2026-12-15/physical-path213/check.py",
+    "math_tools/handoffs/2026-12-15/physical-path213/rows.py",
+    "math_tools/handoffs/2026-12-15/physical-shift213/Audit.lean",
+    "math_tools/handoffs/2026-12-15/physical-shift213/check.py"
+  ],
+  "reproduce": [
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-15/physical-path213/check.py",
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-15/physical-holonomy213/check.py",
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-15/physical-hinge213/check.py",
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-15/physical-shift213/check.py"
+  ],
+  "data": []
+}
