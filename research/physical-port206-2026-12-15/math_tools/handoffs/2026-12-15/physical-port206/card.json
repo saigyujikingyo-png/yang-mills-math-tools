@@ -1,0 +1,46 @@
+{
+  "title": "第 206 轮　两墙开积分、整圈截面传递和真实条件力",
+  "kind": "原热圆条件必要界与独立的单片反查",
+  "assumes": "普通 S1 有界热秩及正峰同一历史；PT 和 EX 的必要界另取换轴各首分量内单片信号消失；真实双向补段、正宽预定、原两限后增层再增管长。",
+  "gives": "PT6–15 给双截面条件配对和单条删行列秩率；PT26–37 闭圆仅损一份，单条二阶矩允许任意有符号试表，必要对数秩率 (h−1)/(2h)。EX13、23、26 给两道远墙和固定盒换配。NB58–71 逐片倒推及固定方盒反例。DP6–50 给两底重测及同热谱切换对照。",
+  "next_step": "独立检查真短臂两侧条件响应的物理上界，或从真实换轴分量排除信号消失；核 PT28 分割与 PT34 的给底先后。",
+  "skeptic": [
+    "开臂预测与实得后验的分母是否混淆？",
+    "不同位置的同时间接缝是否仍有未给横边？",
+    "低秩试验是否在漏看交叉的情况下误报？"
+  ],
+  "falsifiers": [
+    "条件桥积分、错位边入射、受损字和闭环归一反例。",
+    "负中心局部盒、切换有噪外圈及三色 Maxwell、共形和临界盒对照。"
+  ],
+  "open": "未得原 Wilson 远墙条件响应上端、原始热力学费用上端或正隙。",
+  "refs": [
+    "wilson",
+    "multilevel"
+  ],
+  "notes": [
+    "math_tools/handoffs/2026-12-15/physical-bridge206/README.md",
+    "math_tools/handoffs/2026-12-15/physical-corner206/README.md",
+    "math_tools/handoffs/2026-12-15/physical-port206/INPUT.md",
+    "math_tools/handoffs/2026-12-15/physical-port206/README.md",
+    "math_tools/handoffs/2026-12-15/physical-port206/WATCH.md",
+    "math_tools/handoffs/2026-12-15/physical-source206/README.md"
+  ],
+  "code": [
+    "math_tools/handoffs/2026-12-15/physical-bridge206/Audit.lean",
+    "math_tools/handoffs/2026-12-15/physical-bridge206/check.py",
+    "math_tools/handoffs/2026-12-15/physical-corner206/Audit.lean",
+    "math_tools/handoffs/2026-12-15/physical-corner206/check.py",
+    "math_tools/handoffs/2026-12-15/physical-port206/Audit.lean",
+    "math_tools/handoffs/2026-12-15/physical-port206/check.py",
+    "math_tools/handoffs/2026-12-15/physical-source206/Audit.lean",
+    "math_tools/handoffs/2026-12-15/physical-source206/check.py"
+  ],
+  "reproduce": [
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-15/physical-port206/check.py",
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-15/physical-source206/check.py",
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-15/physical-corner206/check.py",
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-15/physical-bridge206/check.py"
+  ],
+  "data": []
+}
