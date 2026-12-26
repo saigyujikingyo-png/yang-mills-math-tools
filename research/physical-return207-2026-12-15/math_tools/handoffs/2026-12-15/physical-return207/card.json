@@ -1,0 +1,46 @@
+{
+  "title": "第 207 轮　真配对的逐段往返、偶圈熵及条件横片",
+  "kind": "真条件链必要界及一侧力的独立反查",
+  "assumes": "原普通 SU2，S1 有界热秩、正峰、原提取。RT3 另取换轴各首分量 BU28，给整套余片，预定有限物理菜单，先外盒再细化后增层，最后增管长。",
+  "gives": "RT4–12 真实往返密度的联合低尾和可裁剪 Schatten 界，RT13–19 以偶圈最小相对熵表述逐段最优费用，RT20–23 排除直接推公共位。EI33–47 比较积分和保留横片。DT17a、24–33 单条多根和外部回程。NG14–41 一侧力的八色局部条件积分与时间键差。",
+  "next_step": "检验保持整套横片时偶圈费用上界，尤其分离每一条的行列权及同一底上的换配。反查 RT8、RT14 和 EI47 的分母。",
+  "skeptic": [
+    "末点重抽的真联合律是否与起初的真对混用？",
+    "是否错误按单段真边缘替代给整底的真边缘？",
+    "分段多次扣除总端点失败率是否会使信息率虚高？"
+  ],
+  "falsifiers": [
+    "每段只搬一个随机块，真配对可认而中心化范数趋零。",
+    "固定负中心面反对逐片一致的时间键代价，不能据此排除平均上界。"
+  ],
+  "open": "未取得保持全横底的次临界条件费用，未排除正峰支、无界热秩支或全零动量堆积，未证明原连续极限质量隙。",
+  "refs": [
+    "wilson",
+    "multilevel"
+  ],
+  "notes": [
+    "math_tools/handoffs/2026-12-15/physical-pass207/README.md",
+    "math_tools/handoffs/2026-12-15/physical-return207/INPUT.md",
+    "math_tools/handoffs/2026-12-15/physical-return207/README.md",
+    "math_tools/handoffs/2026-12-15/physical-return207/WATCH.md",
+    "math_tools/handoffs/2026-12-15/physical-reverse207/README.md",
+    "math_tools/handoffs/2026-12-15/physical-ribbon207/README.md"
+  ],
+  "code": [
+    "math_tools/handoffs/2026-12-15/physical-pass207/Audit.lean",
+    "math_tools/handoffs/2026-12-15/physical-pass207/check.py",
+    "math_tools/handoffs/2026-12-15/physical-return207/Audit.lean",
+    "math_tools/handoffs/2026-12-15/physical-return207/check.py",
+    "math_tools/handoffs/2026-12-15/physical-reverse207/Audit.lean",
+    "math_tools/handoffs/2026-12-15/physical-reverse207/check.py",
+    "math_tools/handoffs/2026-12-15/physical-ribbon207/Audit.lean",
+    "math_tools/handoffs/2026-12-15/physical-ribbon207/check.py"
+  ],
+  "reproduce": [
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-15/physical-return207/check.py",
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-15/physical-reverse207/check.py",
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-15/physical-pass207/check.py",
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-15/physical-ribbon207/check.py"
+  ],
+  "data": []
+}
