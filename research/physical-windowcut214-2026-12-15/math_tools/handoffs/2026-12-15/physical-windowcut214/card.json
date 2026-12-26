@@ -1,0 +1,45 @@
+{
+  "title": "第 214 轮　每个局部小框的共同可见质量与真桥谱检验",
+  "kind": "普通 Wilson 条件后验、两次反射、真端片与偶次迹、三维闭词",
+  "assumes": "同裸史普通 S1 有界热秩正峰，BU28 各换轴首分量单片消失。固定有限菜单、正宽与余距，原外盒、各自细格、增层后才增辅助长管。横口保直键用 PA30。",
+  "gives": "WC10–17 用两次不同的反射将双口缺列压到任意预定小框的单一横口与整份可见质量，另三边可合读，或只读给顶的两梢。WC18–27 给完整端片后未拟合核须保全首簇，真最优核沿普通长偶次迹比趋一。WC28 只用一堵私墙。NS 给同史弯折六环、逐前缀真预测和正距两根四向量的条件协方差门槛。EB 给四轴对称同谱异读对照及可见余谱上端。DB 给开积分端列、插入换号及真试律的反向条件。",
+  "next_step": "在真 Wilson 分析 NS61 双前缀的正距星形协方差平方，或在同一组完整端片上证明局部拟合的严格正下端以破 WC26。",
+  "skeptic": [
+    "长管与固定圆换底必须以同一横截面开段为中介，反射两臂不能各自条件在可见事件上。",
+    "给完整端片做拟合与先积端权后做拟合是不同条件表。单一试表不能反推最优拟合为零。"
+  ],
+  "falsifiers": [
+    "同谱四轴正传递对照可让只读直线的两端条件信息相反，未实现 Wilson 单面作用。",
+    "两个对称正表分别使一堵墙从不公开或总公开时漏掉大信息。只看最大奇异值可以遗漏另一首分量。"
+  ],
+  "open": "未证明 NS61 的原四维上端或 WC26 的反向严格式，未得各指定相正隙。",
+  "refs": [
+    "wilson",
+    "multilevel"
+  ],
+  "notes": [
+    "math_tools/handoffs/2026-12-15/physical-bow214/README.md",
+    "math_tools/handoffs/2026-12-15/physical-isobox214/README.md",
+    "math_tools/handoffs/2026-12-15/physical-spine214/README.md",
+    "math_tools/handoffs/2026-12-15/physical-windowcut214/INPUT.md",
+    "math_tools/handoffs/2026-12-15/physical-windowcut214/README.md",
+    "math_tools/handoffs/2026-12-15/physical-windowcut214/WATCH.md"
+  ],
+  "code": [
+    "math_tools/handoffs/2026-12-15/physical-bow214/Audit.lean",
+    "math_tools/handoffs/2026-12-15/physical-bow214/check.py",
+    "math_tools/handoffs/2026-12-15/physical-isobox214/Audit.lean",
+    "math_tools/handoffs/2026-12-15/physical-isobox214/check.py",
+    "math_tools/handoffs/2026-12-15/physical-spine214/Audit.lean",
+    "math_tools/handoffs/2026-12-15/physical-spine214/check.py",
+    "math_tools/handoffs/2026-12-15/physical-windowcut214/Audit.lean",
+    "math_tools/handoffs/2026-12-15/physical-windowcut214/check.py"
+  ],
+  "reproduce": [
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-15/physical-windowcut214/check.py",
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-15/physical-spine214/check.py",
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-15/physical-isobox214/check.py",
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-15/physical-bow214/check.py"
+  ],
+  "data": []
+}
