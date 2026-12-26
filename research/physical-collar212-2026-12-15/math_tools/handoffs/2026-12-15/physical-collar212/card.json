@@ -1,0 +1,45 @@
+{
+  "title": "第 212 轮　从两堵墙到矩形边界上任意两处短口",
+  "kind": "同一普通圆上的边界条件信息、局部重抽和反射换接",
+  "assumes": "沿普通 S1 有界热秩正峰同裸史、BU28 换轴每个首分量单片消失。按 EV20 及其有标记证明，先定 T、正距与有限几何，取原外盒、各自充分细格、增层，最后才能增 T。",
+  "gives": "CL7–14 给任意两段短口或至多四个开路径读数的共同概率与近似秩下端。CL16 合用 EH7d、DK12，将同圆换接率上端改由只读局部框的一口两梢支付。NT 给五路八环与密集局部短环的保留障碍。",
+  "next_step": "独立估计同一原圆开路径项的正尾，或比较有足够环值变化的真换接率与局部框条件信息。",
+  "skeptic": [
+    "各开路径只给一段直边，两头可经拐角。两隙热迹界不支付这种有条件连接。",
+    "局部两梢与整片单梢只按指定方向比较。反射权给一堵墙时的上界不能直接加给另一堵墙。"
+  ],
+  "falsifiers": [
+    "有限循环路径的严格正和约束可使两隙资料独立而指定开路径项逃逸。",
+    "双轴正性和普通短迹本身无法替代二维卷积中的表示维数控制。七环近似保留的下端仍带原率。"
+  ],
+  "open": "未证开路径项的真实紧性或反射换接正下端，未排除单片消失支，未得四维质量隙。",
+  "refs": [
+    "wilson",
+    "multilevel"
+  ],
+  "notes": [
+    "math_tools/handoffs/2026-12-15/physical-collar212/INPUT.md",
+    "math_tools/handoffs/2026-12-15/physical-collar212/README.md",
+    "math_tools/handoffs/2026-12-15/physical-collar212/WATCH.md",
+    "math_tools/handoffs/2026-12-15/physical-holes212/README.md",
+    "math_tools/handoffs/2026-12-15/physical-klein212/README.md",
+    "math_tools/handoffs/2026-12-15/physical-twins212/README.md"
+  ],
+  "code": [
+    "math_tools/handoffs/2026-12-15/physical-collar212/Audit.lean",
+    "math_tools/handoffs/2026-12-15/physical-collar212/check.py",
+    "math_tools/handoffs/2026-12-15/physical-holes212/Audit.lean",
+    "math_tools/handoffs/2026-12-15/physical-holes212/check.py",
+    "math_tools/handoffs/2026-12-15/physical-klein212/Audit.lean",
+    "math_tools/handoffs/2026-12-15/physical-klein212/check.py",
+    "math_tools/handoffs/2026-12-15/physical-twins212/Audit.lean",
+    "math_tools/handoffs/2026-12-15/physical-twins212/check.py"
+  ],
+  "reproduce": [
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-15/physical-collar212/check.py",
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-15/physical-twins212/check.py",
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-15/physical-holes212/check.py",
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-15/physical-klein212/check.py"
+  ],
+  "data": []
+}
