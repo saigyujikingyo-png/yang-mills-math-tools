@@ -1,0 +1,47 @@
+{
+  "title": "第 205 轮　钉住初片的补弧电面力、短时补口和四墙条件信息",
+  "kind": "原 Wilson 作用条件定理、有限核和自由桥反查",
+  "assumes": "同史基本 SU(2)，真时间键、Gauss 迹和全部重数。有限格 FL3–18 不用 S1。热极限沿普通 S1、有界标准热秩正峰，硬号和 ES13 另要求各换轴首分量内单片消失。固定物理正宽后按原次序取限。",
+  "gives": "FL3–25 以单侧 O(log²N/N²) 低谱或双侧整条补弧电面力控制单片原速损失。只需固定管长时 N 倍算子范数的均值有界。NF6–15 去掉 JM 的二矩前提，需给随机口补一次短时条件扩散。ES20a 给固定四墙短截的线性条件信息下端。DA15–19 将真全场单竖段归到固定圆上的两个条件方差。",
+  "next_step": "检验 FL27–28 在真实补弧上的有界代价，核对 ES20a 短墙能否排除纯短距发散，或对 DA15 的固定圆短距预测给逆向估计。",
+  "skeptic": [
+    "FL15 硬窗含对数平方，FL17 交叉保留符号，时间传播使用辅助扩散。",
+    "给初片和给完整外场的条件律不可互换。单片原速与慢化张量的低窗须分开。",
+    "近墙与第二片接触，ES20a 下端可能受紫外量贡献。"
+  ],
+  "falsifiers": [
+    "固定势四元数链 NG52 使单热方向的 N 倍边界响应发散。",
+    "自由 Maxwell 通过 FL29，无隙不受此判据单独排除。",
+    "DA31–37 高斯例在 1/T 宽仍有固定正失配，但缺少 Wilson 真实热列。"
+  ],
+  "open": "未得真实原史的补弧电面力上端、四墙逆向、低温费用或单尺度 32。未证正隙。",
+  "refs": [
+    "wilson",
+    "multilevel"
+  ],
+  "notes": [
+    "math_tools/handoffs/2026-12-15/physical-array205/README.md",
+    "math_tools/handoffs/2026-12-15/physical-flow205/INPUT.md",
+    "math_tools/handoffs/2026-12-15/physical-flow205/README.md",
+    "math_tools/handoffs/2026-12-15/physical-flow205/WATCH.md",
+    "math_tools/handoffs/2026-12-15/physical-flux205/README.md",
+    "math_tools/handoffs/2026-12-15/physical-seam205/README.md"
+  ],
+  "code": [
+    "math_tools/handoffs/2026-12-15/physical-array205/Audit.lean",
+    "math_tools/handoffs/2026-12-15/physical-array205/check.py",
+    "math_tools/handoffs/2026-12-15/physical-flow205/Audit.lean",
+    "math_tools/handoffs/2026-12-15/physical-flow205/check.py",
+    "math_tools/handoffs/2026-12-15/physical-flux205/Audit.lean",
+    "math_tools/handoffs/2026-12-15/physical-flux205/check.py",
+    "math_tools/handoffs/2026-12-15/physical-seam205/Audit.lean",
+    "math_tools/handoffs/2026-12-15/physical-seam205/check.py"
+  ],
+  "reproduce": [
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-15/physical-flow205/check.py",
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-15/physical-flux205/check.py",
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-15/physical-seam205/check.py",
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-15/physical-array205/check.py"
+  ],
+  "data": []
+}
