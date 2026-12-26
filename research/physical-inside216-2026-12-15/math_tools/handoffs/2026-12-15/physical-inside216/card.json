@@ -1,0 +1,45 @@
+{
+  "title": "第 216 轮　小框换接的自适应细分、整批容错秩和局部中心号",
+  "kind": "有限正核、真圆反射、SU(2) 相对中心消去、自由 Maxwell 反查",
+  "assumes": "同一原历史，普通 S1 标准有界热秩、正峰与 BU28 单片消失合取，沿 WC14 固定底口与其余三边正距。先固定物理几何后外盒、细化、增层，辅助长管另送。",
+  "gives": "IN8–13 同时控制所有已揭有序墙上的换接，IN22–28 将高信息质量变为同一批逐层误差容许下的满秩比例。NI6、43–47 局部重抽中心号并在有序桥上只付一次投影。DQ3、10、46 给一份真场和镜像框的预测试验。EM3、37–42 分清整框和逐格假阳性。",
+  "next_step": "试对固定正厚度的环带核构造行列因子或低秩试核。优先保整组三边角点配平，在真圆上对 DQ46 两份内框预测的平方差给物理上端。",
+  "skeptic": [
+    "有序墙可以决定下一刀，揭过的墙必须保留。事后把相交候选区间并回会丢失原真桥条件。",
+    "对称化三边后另按投影核补内部。只看中心号不保证两个邻域的伴随表示独立。"
+  ],
+  "falsifiers": [
+    "IN §3 的独立通路表可在事后找到等权错配，整框交比仍发散。两份亮对角表给出整批过线数的平方根极限。",
+    "三色 Maxwell 在整框上有正交换率，逐格各层仍以面积量级分离。给零参照、单留顶边各有失配。"
+  ],
+  "open": "缺原四维 Wilson 正厚度换接的统一反向。尚未排除该合取，未得指定相正隙。",
+  "refs": [
+    "wilson",
+    "multilevel"
+  ],
+  "notes": [
+    "math_tools/handoffs/2026-12-15/physical-inside216/INPUT.md",
+    "math_tools/handoffs/2026-12-15/physical-inside216/README.md",
+    "math_tools/handoffs/2026-12-15/physical-inside216/WATCH.md",
+    "math_tools/handoffs/2026-12-15/physical-interchange216/README.md",
+    "math_tools/handoffs/2026-12-15/physical-matchfree216/README.md",
+    "math_tools/handoffs/2026-12-15/physical-quartet216/README.md"
+  ],
+  "code": [
+    "math_tools/handoffs/2026-12-15/physical-inside216/Audit.lean",
+    "math_tools/handoffs/2026-12-15/physical-inside216/check.py",
+    "math_tools/handoffs/2026-12-15/physical-interchange216/Audit.lean",
+    "math_tools/handoffs/2026-12-15/physical-interchange216/check.py",
+    "math_tools/handoffs/2026-12-15/physical-matchfree216/Audit.lean",
+    "math_tools/handoffs/2026-12-15/physical-matchfree216/check.py",
+    "math_tools/handoffs/2026-12-15/physical-quartet216/Audit.lean",
+    "math_tools/handoffs/2026-12-15/physical-quartet216/check.py"
+  ],
+  "reproduce": [
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-15/physical-inside216/check.py",
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-15/physical-interchange216/check.py",
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-15/physical-matchfree216/check.py",
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-15/physical-quartet216/check.py"
+  ],
+  "data": []
+}
