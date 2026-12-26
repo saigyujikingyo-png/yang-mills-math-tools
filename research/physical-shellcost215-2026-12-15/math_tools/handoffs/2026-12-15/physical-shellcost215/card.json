@@ -1,0 +1,45 @@
+{
+  "title": "第 215 轮　真框内侧两层面读数和带截短权的正距信息",
+  "kind": "Wilson 条件后验、镜像臂分解、高斯微分、紧群轨道及 Maxwell 反查",
+  "assumes": "同历史普通 S1 有界热秩、正峰及 BU28 各换轴首分量单片消失，WC14 原圆可见支。固定正宽，先外盒后各自细化、增层，辅助长管另在末后增长。",
+  "gives": "SH17–25 把底口和三边改成仅朝内一层的原面读数。SH29 与 NP52–55 给衰减权后的两面强制门槛。SH30 去掉公共标架至多付一位。NP64 和 DH60 给无对数余费的真实六钉公式。DH63–68 给四个框内开积分交比的有界检验。",
+  "next_step": "优先判定固定小框的单臂交比是否上尾紧，或按 SH29 对两组各自去点规的正距后验给出加权上端。",
+  "skeptic": [
+    "SH25 的另一臂只付半份端点信息，角上两根直键须用同一张面。整组条件后验不允许缩成仅给被抽中两面。",
+    "给一对竖片后的双根交比只按 DH68 转移截到一的数，桥上不可套无条件二次矩。"
+  ],
+  "falsifiers": [
+    "非紧 Maxwell 保留公共底相对位移时可使 SH29 各档饱和，两侧分别去平坦方向后恢复 k 的负六次方。",
+    "NP40–41 中真边独立时未扣回的局部放大项仍可发散，EG21 把未来直键给到盒壳另有高频误判。"
+  ],
+  "open": "未证明真实 Wilson 的 SH29、DH61 或 DH68 反向物理估计，不推出各相正隙。",
+  "refs": [
+    "wilson",
+    "multilevel"
+  ],
+  "notes": [
+    "math_tools/handoffs/2026-12-15/physical-domain215/README.md",
+    "math_tools/handoffs/2026-12-15/physical-edgefree215/README.md",
+    "math_tools/handoffs/2026-12-15/physical-nearpair215/README.md",
+    "math_tools/handoffs/2026-12-15/physical-shellcost215/INPUT.md",
+    "math_tools/handoffs/2026-12-15/physical-shellcost215/README.md",
+    "math_tools/handoffs/2026-12-15/physical-shellcost215/WATCH.md"
+  ],
+  "code": [
+    "math_tools/handoffs/2026-12-15/physical-domain215/Audit.lean",
+    "math_tools/handoffs/2026-12-15/physical-domain215/check.py",
+    "math_tools/handoffs/2026-12-15/physical-edgefree215/Audit.lean",
+    "math_tools/handoffs/2026-12-15/physical-edgefree215/check.py",
+    "math_tools/handoffs/2026-12-15/physical-nearpair215/Audit.lean",
+    "math_tools/handoffs/2026-12-15/physical-nearpair215/check.py",
+    "math_tools/handoffs/2026-12-15/physical-shellcost215/Audit.lean",
+    "math_tools/handoffs/2026-12-15/physical-shellcost215/check.py"
+  ],
+  "reproduce": [
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-15/physical-shellcost215/check.py",
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-15/physical-nearpair215/check.py",
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-15/physical-edgefree215/check.py",
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-15/physical-domain215/check.py"
+  ],
+  "data": []
+}
