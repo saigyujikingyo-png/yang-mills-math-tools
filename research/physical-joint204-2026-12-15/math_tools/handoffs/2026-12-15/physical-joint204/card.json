@@ -1,0 +1,42 @@
+{
+  "title": "第204轮　多口联合重抽、低精度双侧电场与同一热编号",
+  "kind": "conditional theorem + finite audits",
+  "assumes": "四维原 SU(2) Wilson，时间整步。JM11–26 用有限格和真实条件独立。JM5–10 另用普通 S1 标准热秩有界正峰支及首分量的单片消失，缺口宽在每个 T 的物理菜单内先定。",
+  "gives": "全场预排更新在 TΣcᵢwᵢ→0 时留住接近热熵率的编号。单片原速若保持正失配且每口得分二矩有界，则随机重抽 T/q 比例的口及同阶精度的双侧电场读数须给固定有符号配对。换轴仅付一次整圈余谱，另给真邻片低窗及全场多口必要条件。",
+  "next_step": "在相同原史上约束联合重抽后带符号配对的高阶分量，并辨清原片边缘和四维条件更新。",
+  "skeptic": "逐口上端未控制相加后的二矩，随机口按真外场条件重抽，不能换成先积分片外再分别重抽。",
+  "falsifiers": [
+    "独立符号积可使单阶投影不等式取等，重抽率不可仅靠条件独立继续降阶。",
+    "方盒与长管自由纵模、共形短边及 Ising 临界未排。三球点规的方向熵可在无相互作用的背景上发散。"
+  ],
+  "open": "尚未得到 JM24 的真实物理上端、全场固定时间的统一信号、低温预算或有限纵长 32。",
+  "refs": [
+    "wilson",
+    "multilevel"
+  ],
+  "notes": [
+    "math_tools/handoffs/2026-12-15/physical-arms204/README.md",
+    "math_tools/handoffs/2026-12-15/physical-global204/README.md",
+    "math_tools/handoffs/2026-12-15/physical-joint204/INPUT.md",
+    "math_tools/handoffs/2026-12-15/physical-joint204/README.md",
+    "math_tools/handoffs/2026-12-15/physical-joint204/WATCH.md",
+    "math_tools/handoffs/2026-12-15/physical-score204/README.md"
+  ],
+  "code": [
+    "math_tools/handoffs/2026-12-15/physical-arms204/Audit.lean",
+    "math_tools/handoffs/2026-12-15/physical-arms204/check.py",
+    "math_tools/handoffs/2026-12-15/physical-global204/Audit.lean",
+    "math_tools/handoffs/2026-12-15/physical-global204/check.py",
+    "math_tools/handoffs/2026-12-15/physical-joint204/Audit.lean",
+    "math_tools/handoffs/2026-12-15/physical-joint204/check.py",
+    "math_tools/handoffs/2026-12-15/physical-score204/Audit.lean",
+    "math_tools/handoffs/2026-12-15/physical-score204/check.py"
+  ],
+  "reproduce": [
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-15/physical-joint204/check.py",
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-15/physical-score204/check.py",
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-15/physical-arms204/check.py",
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-15/physical-global204/check.py"
+  ],
+  "data": []
+}
