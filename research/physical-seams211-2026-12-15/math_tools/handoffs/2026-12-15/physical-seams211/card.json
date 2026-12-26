@@ -1,0 +1,45 @@
+{
+  "title": "第 211 轮　一只圆内的两条反射臂，或一处短梢与远口",
+  "kind": "原普通圆上的真实反射、桥段换序和条件信息",
+  "assumes": "SM6 后的下端取普通 S1 有界秩正峰及同裸史换轴首分量单片消失 BU28。两张对径 t 片完整给定，先取固定管长星限再增长管。",
+  "gives": "SM16、24 只在一只圆内，指定开段换配分与一梢远口的条件信息不能同时紧。SM17、31 区分反射一阶迹与中间矩。NL47–51 排除给定段底后逐边轨道保留，DA 给切树可选性，EXB 给扰动预算与次线性限制。",
+  "next_step": "分别核对短梢整片条件与开段中间矩能否直接从原场判别，保留两臂共享的完整横底。",
+  "skeptic": [
+    "拉开两底与私墙后仍须给梢末整片。切到局部的开表没有整盒回程，真实取样有。",
+    "用两只只共局部底的圆得到的逐边障碍未直接搬到同圆两臂。"
+  ],
+  "falsifiers": [
+    "条件交换倍率均值可超过一，亦可均值恰一且任一中间矩趋零。",
+    "外部共同字母固定和两根各重抽一次，可给相反的成功率。"
+  ],
+  "open": "未给出足够的真实换接下端或梢端信息的统一上端，尚未闭合物理质量隙。",
+  "refs": [
+    "wilson",
+    "multilevel"
+  ],
+  "notes": [
+    "math_tools/handoffs/2026-12-15/physical-bonds211/README.md",
+    "math_tools/handoffs/2026-12-15/physical-budget211/README.md",
+    "math_tools/handoffs/2026-12-15/physical-escape211/README.md",
+    "math_tools/handoffs/2026-12-15/physical-seams211/INPUT.md",
+    "math_tools/handoffs/2026-12-15/physical-seams211/README.md",
+    "math_tools/handoffs/2026-12-15/physical-seams211/WATCH.md"
+  ],
+  "code": [
+    "math_tools/handoffs/2026-12-15/physical-bonds211/Audit.lean",
+    "math_tools/handoffs/2026-12-15/physical-bonds211/check.py",
+    "math_tools/handoffs/2026-12-15/physical-budget211/Audit.lean",
+    "math_tools/handoffs/2026-12-15/physical-budget211/check.py",
+    "math_tools/handoffs/2026-12-15/physical-escape211/Audit.lean",
+    "math_tools/handoffs/2026-12-15/physical-escape211/check.py",
+    "math_tools/handoffs/2026-12-15/physical-seams211/Audit.lean",
+    "math_tools/handoffs/2026-12-15/physical-seams211/check.py"
+  ],
+  "reproduce": [
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-15/physical-seams211/check.py",
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-15/physical-bonds211/check.py",
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-15/physical-budget211/check.py",
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-15/physical-escape211/check.py"
+  ],
+  "data": []
+}
