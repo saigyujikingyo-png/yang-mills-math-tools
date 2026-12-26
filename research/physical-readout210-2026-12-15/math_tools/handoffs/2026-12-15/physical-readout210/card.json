@@ -1,0 +1,45 @@
+{
+  "title": "第 210 轮　逐段换配、真实断开试验和共底匹配容量",
+  "kind": "条件桥的逐段排列与逐面正分解、真实删减和邻边反馈",
+  "assumes": "主结论 RA14 只需有限非负开积分，原场下端接普通 S1 有界秩正峰及首分量 BU28。EW55 和 NK 局部计算按各自原作用与同史限序。",
+  "gives": "RA14–17 一次总赔率控制有序自适应逐段换配，RA23–25 两份原场活面连接。DS3 给离散编号和有界分的容量等式，EW55 给热噪声下逐根删减费用，NK34–40 排除逐边独看自身与完整第二层的反馈方案。",
+  "next_step": "以实际可算的局部积分下控配对换接，检验长管上的多重消失条件。",
+  "skeptic": [
+    "自由排列实验必须按真实末编号条件回去，原短圆回程仍在。高分样本可删错配行不等于整份可恢复。",
+    "RA14 不是把试后选择的所有重叠段作一条路径。局部状态残差不直接相加作整带费用。"
+  ],
+  "falsifiers": [
+    "三中间字母的稀有公共路径使每段截后费用之和的均值发散，整带换号概率仍趋零。",
+    "相同二元正核的细分可以达到乘积上端，单条面积擦除不能区分阿贝尔模型。"
+  ],
+  "open": "未在真实弱裸耦合上得到足够大的断开或局部换接概率，未证四维全相正隙。",
+  "refs": [
+    "wilson",
+    "multilevel"
+  ],
+  "notes": [
+    "math_tools/handoffs/2026-12-15/physical-assign210/README.md",
+    "math_tools/handoffs/2026-12-15/physical-layer210/README.md",
+    "math_tools/handoffs/2026-12-15/physical-readout210/INPUT.md",
+    "math_tools/handoffs/2026-12-15/physical-readout210/README.md",
+    "math_tools/handoffs/2026-12-15/physical-readout210/WATCH.md",
+    "math_tools/handoffs/2026-12-15/physical-sparse210/README.md"
+  ],
+  "code": [
+    "math_tools/handoffs/2026-12-15/physical-assign210/Audit.lean",
+    "math_tools/handoffs/2026-12-15/physical-assign210/check.py",
+    "math_tools/handoffs/2026-12-15/physical-layer210/Audit.lean",
+    "math_tools/handoffs/2026-12-15/physical-layer210/check.py",
+    "math_tools/handoffs/2026-12-15/physical-readout210/Audit.lean",
+    "math_tools/handoffs/2026-12-15/physical-readout210/check.py",
+    "math_tools/handoffs/2026-12-15/physical-sparse210/Audit.lean",
+    "math_tools/handoffs/2026-12-15/physical-sparse210/check.py"
+  ],
+  "reproduce": [
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-15/physical-readout210/check.py",
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-15/physical-sparse210/check.py",
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-15/physical-layer210/check.py",
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-15/physical-assign210/check.py"
+  ],
+  "data": []
+}
