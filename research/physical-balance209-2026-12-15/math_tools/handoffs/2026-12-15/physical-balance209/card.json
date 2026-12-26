@@ -1,0 +1,45 @@
+{
+  "title": "第 209 轮　短条预测的有界分数、条件重配及逐格停止",
+  "kind": "带选择的熵变分、原条件桥与规变热浴",
+  "assumes": "BA、EV、DR 沿普通 S1 有界热秩正峰、同一裸史及 BU28 分量消失。NJ 单用普通原格补弧和指定初片，指数误差按 β=O(log N) 的限序。",
+  "gives": "BA7 的可放弃重配对偶、BA17 的三项单侧尾检验、BA22 沿实际开条在任一格停止。EV 只动下底远缝和一端短段，NJ 以短区间点规更新比较一头电面力，DR 按真实桥的二次误差检验重配近似。",
+  "next_step": "研究把两底移入对角观测后的正传递，分清裸时间规、真实预测的方向及热迹归一。",
+  "skeptic": [
+    "整张端对表的最低平均代价不能代替 BA7 的分数选择。开积分通常并非真实端对密度。",
+    "BA22 的超鞅按一次次序取停时。中心翻号用两票混合后还要换回原桥。"
+  ],
+  "falsifiers": [
+    "BA11 的两组正表令单次整表代价保持有界，而固定比例真端对都能过任意固定门槛。",
+    "双去均值后对角尖峰使平方谱和趋零但真对预测发散。有界 Walsh 作用给出相反的谱和检验。"
+  ],
+  "open": "未证真实四维固定圆的 BA17 三尾紧性，亦未取得实得桥比较或首层力的统一物理上端。",
+  "refs": [
+    "wilson",
+    "multilevel"
+  ],
+  "notes": [
+    "math_tools/handoffs/2026-12-15/physical-balance209/INPUT.md",
+    "math_tools/handoffs/2026-12-15/physical-balance209/README.md",
+    "math_tools/handoffs/2026-12-15/physical-balance209/WATCH.md",
+    "math_tools/handoffs/2026-12-15/physical-cross209/README.md",
+    "math_tools/handoffs/2026-12-15/physical-inner209/README.md",
+    "math_tools/handoffs/2026-12-15/physical-reflect209/README.md"
+  ],
+  "code": [
+    "math_tools/handoffs/2026-12-15/physical-balance209/Audit.lean",
+    "math_tools/handoffs/2026-12-15/physical-balance209/check.py",
+    "math_tools/handoffs/2026-12-15/physical-cross209/Audit.lean",
+    "math_tools/handoffs/2026-12-15/physical-cross209/check.py",
+    "math_tools/handoffs/2026-12-15/physical-inner209/Audit.lean",
+    "math_tools/handoffs/2026-12-15/physical-inner209/check.py",
+    "math_tools/handoffs/2026-12-15/physical-reflect209/Audit.lean",
+    "math_tools/handoffs/2026-12-15/physical-reflect209/check.py"
+  ],
+  "reproduce": [
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-15/physical-balance209/check.py",
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-15/physical-reflect209/check.py",
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-15/physical-inner209/check.py",
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-15/physical-cross209/check.py"
+  ],
+  "data": []
+}
