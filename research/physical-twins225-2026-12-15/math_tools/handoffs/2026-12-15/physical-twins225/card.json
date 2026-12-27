@@ -1,0 +1,45 @@
+{
+  "title": "第 225 轮　同步角更新、单行边界与辅助时间",
+  "kind": "变速角热浴、单行条件投影、删峰与迭代对数时刻、错位磁片和第一刀",
+  "assumes": "基本 SU(2) 四维各向同性 Wilson，原六面单键条件核。TW 单对不需形状。NIN、TW 有界支逃逸依 QD16、BU28 的同史输入与短迹。ELS 用 OR11 及单面矩，DBC 依 DFK15–16。",
+  "gives": "TW22 同名角热浴按整色与完全重抽的比较至少 1/84。TW31 单层边界变分，TW42、45 只验一个时刻或临界幂稀疏表。NIN 两处漏段的响应删掉固定个慢峰仍须发散。ELS 磁检测到格距 β^α、α<1/6，DBC 只抹端墙横键、固定第一刀。",
+  "next_step": "对单行 NIN31 源求 TW31 的局部校正、TW40 的临界幂或 TW42 的单点上端。查 DBC22 有符号换面响应能否回到未删端。",
+  "skeptic": [
+    "真角核不保存两份作用之和。TW31 给两份球外，TW37 的有限传播限于多项式。",
+    "NIN29 逐根归还精确值，前缀不能越墙。ELS 保网点内向量的分组。DBC 的随机遮挡不是原端。"
+  ],
+  "falsifiers": [
+    "固定一两套标架的同速圈存在慢轴。TW47–48 严格正自旋表排除普遍只查固定个数的临界时刻。",
+    "NIN36 四元交叉遮掉任一列就全不可见。非交换群的局部角比较不排除共形或全场慢方向。"
+  ],
+  "open": "未证所需普通原圆相关衰减、未删端冲突或统一低温上端，未得质量间隙。",
+  "refs": [
+    "wilson",
+    "multilevel"
+  ],
+  "notes": [
+    "math_tools/handoffs/2026-12-15/physical-bifurcate225/README.md",
+    "math_tools/handoffs/2026-12-15/physical-interior225/README.md",
+    "math_tools/handoffs/2026-12-15/physical-slabs225/README.md",
+    "math_tools/handoffs/2026-12-15/physical-twins225/INPUT.md",
+    "math_tools/handoffs/2026-12-15/physical-twins225/README.md",
+    "math_tools/handoffs/2026-12-15/physical-twins225/WATCH.md"
+  ],
+  "code": [
+    "math_tools/handoffs/2026-12-15/physical-bifurcate225/Audit.lean",
+    "math_tools/handoffs/2026-12-15/physical-bifurcate225/check.py",
+    "math_tools/handoffs/2026-12-15/physical-interior225/Audit.lean",
+    "math_tools/handoffs/2026-12-15/physical-interior225/check.py",
+    "math_tools/handoffs/2026-12-15/physical-slabs225/Audit.lean",
+    "math_tools/handoffs/2026-12-15/physical-slabs225/check.py",
+    "math_tools/handoffs/2026-12-15/physical-twins225/Audit.lean",
+    "math_tools/handoffs/2026-12-15/physical-twins225/check.py"
+  ],
+  "reproduce": [
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-15/physical-twins225/check.py",
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-15/physical-slabs225/check.py",
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-15/physical-bifurcate225/check.py",
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-15/physical-interior225/check.py"
+  ],
+  "data": []
+}
