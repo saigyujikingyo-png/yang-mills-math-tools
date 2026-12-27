@@ -1,0 +1,45 @@
+{
+  "title": "第 222 轮　反射真实首根的换接纯度与沿程首个判向冲突",
+  "kind": "开段条件密度矩阵鞅、置换矩、磁墙有限报告、局部奇偶换接与真实后验误差",
+  "assumes": "QD1–14 与 QD18–26 在反射正的开段上用真首根。QD16 另用普通 S1 有界、同史正峰、所有指定首分量 BU28 与 RN3 高度二版。普通短圆及移动批量另列物理与短热迹前提。",
+  "gives": "QD9 按总排列循环给换接均值，QD12 回程交比二阶矩至多一。QD26、35 用未改序真样本统计首次父子判向冲突与末段损失。NM34a 给大批量的消零次数。EXT38–42 在单侧磁墙上保留条件信息。DRC47a 从任一行连续场不变事件下控完整后验误差。",
+  "next_step": "在固定正物理宽度，用同一真开段或可比较的普通圆证明父子判向冲突概率的正下端。另核返回交比能否用单侧路径条件期望直接计算。",
+  "skeptic": [
+    "首根在每个有限格内计算。QD15 沿 BU 近首分量回传，不能把小圆标记改成概率一。",
+    "QD25 只用于每个截面分别换序不变的读数。固定批量星限和格内增长批量分别计费。"
+  ],
+  "falsifiers": [
+    "QD28 严格正的排列记录例中纯度为一，开积分换接票的截断质量仍趋零。",
+    "QD29 随机稀疏支撑令相同检验趋零而纯度也趋零。QD30–33 可保持整个矩阵鞅及宏观增长而消去所有冲突。"
+  ],
+  "open": "缺同史真实四维正宽下的冲突概率下界，或等效的物理反向估计。未证明质量隙。",
+  "refs": [
+    "wilson",
+    "multilevel"
+  ],
+  "notes": [
+    "math_tools/handoffs/2026-12-15/physical-magnetic222/README.md",
+    "math_tools/handoffs/2026-12-15/physical-quadrant222/INPUT.md",
+    "math_tools/handoffs/2026-12-15/physical-quadrant222/README.md",
+    "math_tools/handoffs/2026-12-15/physical-quadrant222/WATCH.md",
+    "math_tools/handoffs/2026-12-15/physical-reconnect222/README.md",
+    "math_tools/handoffs/2026-12-15/physical-transit222/README.md"
+  ],
+  "code": [
+    "math_tools/handoffs/2026-12-15/physical-magnetic222/Audit.lean",
+    "math_tools/handoffs/2026-12-15/physical-magnetic222/check.py",
+    "math_tools/handoffs/2026-12-15/physical-quadrant222/Audit.lean",
+    "math_tools/handoffs/2026-12-15/physical-quadrant222/check.py",
+    "math_tools/handoffs/2026-12-15/physical-reconnect222/Audit.lean",
+    "math_tools/handoffs/2026-12-15/physical-reconnect222/check.py",
+    "math_tools/handoffs/2026-12-15/physical-transit222/Audit.lean",
+    "math_tools/handoffs/2026-12-15/physical-transit222/check.py"
+  ],
+  "reproduce": [
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-15/physical-quadrant222/check.py",
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-15/physical-magnetic222/check.py",
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-15/physical-transit222/check.py",
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-15/physical-reconnect222/check.py"
+  ],
+  "data": []
+}
