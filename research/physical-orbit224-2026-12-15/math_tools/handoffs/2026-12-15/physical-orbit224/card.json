@@ -1,0 +1,45 @@
+{
+  "title": "第 224 轮　拆开原键、磁读数与补段的换接费用",
+  "kind": "柱面回收首项、反向群乘、双缺口条件协方差、纵积、两刀判向",
+  "assumes": "基本 SU(2) 四维各向同性 Wilson，原面矩及独立点规。普通圆保留 CL1，OR17 另需 DM29、DPP16–19 所用短迹。NVS 的开段为固定格无限回程。可见命题依同史普通 S1 有界热秩、压力正峰及 BU28。",
+  "gives": "OR6 首项 3n log β/2，OR16 改一层法向键降至 Θ(k³)，OR17 只留稀疏磁墙仍付 Θ((k/h)³)。OR19、22 给三次反向群乘的可达性和 Haar 密度。NVS 两处磁缺口，EXK 真实纵积与群字母，DFK 两刀定位少读外墙时的真冲突。",
+  "next_step": "求不保留原内部配对的实际换接率。查 NVS 的截断条件矩和 DFK32 的原面响应，分离中间状态的物理费用与群乘次数。",
+  "skeptic": [
+    "OR3 两端同时用原正半臂的交换布局，回程编号不换，OR25 的目标抽取不能按固定乘子的雅可比计。",
+    "DFK16 的宽度上确界在星限外，DFK32 仍缺上界。NVS 的共用条件路径不可换成两个独立的后验。"
+  ],
+  "falsifiers": [
+    "交换群的闭路和守恒，局部磁比较却可在自由场成立。",
+    "EXK 排除仅以限定的折线和不可见标签代替真实交比。两个缺口边缘各自局部可控不使联合积分有界。"
+  ],
+  "open": "未给未删端补段的统一正概率下端，未得四维原物理低温上端或质量间隙。",
+  "refs": [
+    "wilson",
+    "multilevel"
+  ],
+  "notes": [
+    "math_tools/handoffs/2026-12-15/physical-corners224/README.md",
+    "math_tools/handoffs/2026-12-15/physical-forks224/README.md",
+    "math_tools/handoffs/2026-12-15/physical-orbit224/INPUT.md",
+    "math_tools/handoffs/2026-12-15/physical-orbit224/README.md",
+    "math_tools/handoffs/2026-12-15/physical-orbit224/WATCH.md",
+    "math_tools/handoffs/2026-12-15/physical-strip224/README.md"
+  ],
+  "code": [
+    "math_tools/handoffs/2026-12-15/physical-corners224/Audit.lean",
+    "math_tools/handoffs/2026-12-15/physical-corners224/check.py",
+    "math_tools/handoffs/2026-12-15/physical-forks224/Audit.lean",
+    "math_tools/handoffs/2026-12-15/physical-forks224/check.py",
+    "math_tools/handoffs/2026-12-15/physical-orbit224/Audit.lean",
+    "math_tools/handoffs/2026-12-15/physical-orbit224/check.py",
+    "math_tools/handoffs/2026-12-15/physical-strip224/Audit.lean",
+    "math_tools/handoffs/2026-12-15/physical-strip224/check.py"
+  ],
+  "reproduce": [
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-15/physical-orbit224/check.py",
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-15/physical-strip224/check.py",
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-15/physical-corners224/check.py",
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-15/physical-forks224/check.py"
+  ],
+  "data": []
+}
