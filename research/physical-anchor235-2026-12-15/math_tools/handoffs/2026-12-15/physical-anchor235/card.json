@@ -1,0 +1,40 @@
+{
+  "title": "第 235 轮　原片缺口的每键信息、外壳厚度和接缝代价",
+  "kind": "原场短距上下端、分段共享量、真实补全与稀疏反号",
+  "assumes": "同一普通四维 SU2 基本表示 Wilson 完整 Gauss 迹，β→∞、β=O(log k)。ANC2 给两肩后读法向整数厚度 d≥1 的外壳，零厚度另算。DAL22 另需相同 RG 历史。WLV、MTX 的物理合取与真实标记仅用于反查。",
+  "gives": "ANC2 的每键信息为三维 log coth 积分加统一小量，ANC27 给多段相接的共享秩与对数损失，ANC30a 可同时保留壳信息。NSH 把热积分送至两次真实补全，DOB 证明一侧整块、另一侧稀疏私键和合格真长积不能保持原反号。",
+  "next_step": "检验净距严格大于生成半径时纯磁面能否仍否定独立补全，沿长肩考察壳候选的可辨性。",
+  "skeptic": [
+    "外壳带负侧入键，d=0 时点规计数不同。ANC9 把法向时间键的移动和标架依存一并计算。",
+    "试律读取外壳时，真分子也须给外壳。未给外壳时不能把未知时间柱当作免费标架。"
+  ],
+  "falsifiers": [
+    "给两段分母增加壳条件却把分子改为未给壳，固定 d=1 时平均对数比可为负的体积阶。",
+    "整口直接独立补全再交换即使保留熵增，NSH28 仍给约 4βn。自由凸场能有有界代价。"
+  ],
+  "open": "尚未在正物理宽的真 Wilson 圆上完成整段信息的上尾预算。短距积分与共享标架不排无质量对照。",
+  "refs": [
+    "wilson",
+    "multilevel"
+  ],
+  "notes": [
+    "math_tools/handoffs/2026-12-15/physical-anchor235/INPUT.md",
+    "math_tools/handoffs/2026-12-15/physical-anchor235/README.md",
+    "math_tools/handoffs/2026-12-15/physical-observable235/README.md",
+    "math_tools/handoffs/2026-12-15/physical-scaleheat235/README.md"
+  ],
+  "code": [
+    "math_tools/handoffs/2026-12-15/physical-anchor235/Audit.lean",
+    "math_tools/handoffs/2026-12-15/physical-anchor235/check.py",
+    "math_tools/handoffs/2026-12-15/physical-observable235/Audit.lean",
+    "math_tools/handoffs/2026-12-15/physical-observable235/check.py",
+    "math_tools/handoffs/2026-12-15/physical-scaleheat235/Audit.lean",
+    "math_tools/handoffs/2026-12-15/physical-scaleheat235/check.py"
+  ],
+  "reproduce": [
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-15/physical-anchor235/check.py",
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-15/physical-observable235/check.py",
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-15/physical-scaleheat235/check.py"
+  ],
+  "data": []
+}
