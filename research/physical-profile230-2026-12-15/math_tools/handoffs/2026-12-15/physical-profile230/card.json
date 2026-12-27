@@ -1,0 +1,44 @@
+{
+  "title": "第 230 轮　用独立普通圆的三列缩放读回长段条件信息",
+  "kind": "后验删根、三列缩放、真实前缀与原作用局部预测",
+  "assumes": "独立普通圆给真三元组。原作用用四维基本表示 SU2 和 β=O(log k)。物理反查另需同史有界 S1、压力峰和首分量消失。",
+  "gives": "PRF15、19、30–49 在 log n 远大于 k³β^(-3/160) 时，一张三列缩放表恢复每根首尾条件信息与全批量理论曲线。NCQ 给区间割和分数三根反查，EXC 给混合导数评分集中，DLG 给局部高斯比较与每个预定墙前缀的信息趋零。",
+  "next_step": "核对加入多列后，覆盖数与删根误差能否统一收敛。估计原两行与私墙的总相关可否再从次体积降到面积。",
+  "skeptic": [
+    "独立抽样只用于原联合律。保留角键一份和同一张表的边缘，不能分开抽两个槽。",
+    "缩放成本不含原积分和真抽样。移动批量只逼近固定阈值，没有给原物理信息的增长速度。"
+  ],
+  "falsifiers": [
+    "若一处固定阈值上 PRF33 在共同子列失效，则排除有界 S1 指定残支。",
+    "固定小批量上两端分别认回可同时掩盖条件信息趋零与发散。"
+  ],
+  "open": "未得 Wilson 长距信息上尾紧或四维统一低温上端。",
+  "refs": [
+    "wilson",
+    "multilevel"
+  ],
+  "notes": [
+    "math_tools/handoffs/2026-12-15/physical-continuum230/README.md",
+    "math_tools/handoffs/2026-12-15/physical-cutcurve230/README.md",
+    "math_tools/handoffs/2026-12-15/physical-linklaw230/README.md",
+    "math_tools/handoffs/2026-12-15/physical-profile230/INPUT.md",
+    "math_tools/handoffs/2026-12-15/physical-profile230/README.md"
+  ],
+  "code": [
+    "math_tools/handoffs/2026-12-15/physical-continuum230/Audit.lean",
+    "math_tools/handoffs/2026-12-15/physical-continuum230/check.py",
+    "math_tools/handoffs/2026-12-15/physical-cutcurve230/Audit.lean",
+    "math_tools/handoffs/2026-12-15/physical-cutcurve230/check.py",
+    "math_tools/handoffs/2026-12-15/physical-linklaw230/Audit.lean",
+    "math_tools/handoffs/2026-12-15/physical-linklaw230/check.py",
+    "math_tools/handoffs/2026-12-15/physical-profile230/Audit.lean",
+    "math_tools/handoffs/2026-12-15/physical-profile230/check.py"
+  ],
+  "reproduce": [
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-15/physical-profile230/check.py",
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-15/physical-cutcurve230/check.py",
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-15/physical-continuum230/check.py",
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-15/physical-linklaw230/check.py"
+  ],
+  "data": []
+}
