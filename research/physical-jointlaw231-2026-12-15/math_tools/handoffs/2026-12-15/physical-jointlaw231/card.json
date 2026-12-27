@@ -1,0 +1,44 @@
+{
+  "title": "第 231 轮　用横向两轴切面和四列缩放读回真条件信息",
+  "kind": "多列分数覆盖、未给键积分、交面费用和共同区间测度",
+  "assumes": "独立同律普通真圆，四维基本表示 SU2、β→∞ 且 β=O(log k)。面积级另需 DAL9 和矩形上端。物理检验仍依同史有界 S1、压力正峰与指定首分量消失。",
+  "gives": "JLW1–30 先把横向切面合为一列，求和恢复原三列条件信息。含未给键积分的对数工作量裸格 o(k³)，同史 k^(2+o(1))。DAL 森林和 JLW27 的 KL 界排除小批缩放。NFC8–24 给共同分数覆盖与停止界，EXB 给带端点类型的共同区间测度。",
+  "next_step": "在未给真根的情形核算抽样和原权的额外成本，并试在同一有限物理阈值上界定四列表的越界概率。",
+  "skeptic": [
+    "先对 D 求和再取比，须用同一张联合表的边缘。给 D 后的两墙条件信息可以不同。",
+    "JLW25 用同史粗化及整胞分隔，不能把裸格无条件版说成面积级。实数计算次数未含抽样与舍入。"
+  ],
+  "falsifiers": [
+    "切面处若存在尚未积分且横跨两子室的面，递归失效。",
+    "三列模加法的全组价格可小而二列读回失败。原 Wilson 两角生成树还会让小批表退化为零。"
+  ],
+  "open": "未证实际生成独立真根的代价、物理阈值反向上端或质量隙。",
+  "refs": [
+    "wilson",
+    "multilevel"
+  ],
+  "notes": [
+    "math_tools/handoffs/2026-12-15/physical-arealaw231/README.md",
+    "math_tools/handoffs/2026-12-15/physical-bars231/README.md",
+    "math_tools/handoffs/2026-12-15/physical-fractcover231/README.md",
+    "math_tools/handoffs/2026-12-15/physical-jointlaw231/INPUT.md",
+    "math_tools/handoffs/2026-12-15/physical-jointlaw231/README.md"
+  ],
+  "code": [
+    "math_tools/handoffs/2026-12-15/physical-arealaw231/Audit.lean",
+    "math_tools/handoffs/2026-12-15/physical-arealaw231/check.py",
+    "math_tools/handoffs/2026-12-15/physical-bars231/Audit.lean",
+    "math_tools/handoffs/2026-12-15/physical-bars231/check.py",
+    "math_tools/handoffs/2026-12-15/physical-fractcover231/Audit.lean",
+    "math_tools/handoffs/2026-12-15/physical-fractcover231/check.py",
+    "math_tools/handoffs/2026-12-15/physical-jointlaw231/Audit.lean",
+    "math_tools/handoffs/2026-12-15/physical-jointlaw231/check.py"
+  ],
+  "reproduce": [
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-15/physical-jointlaw231/check.py",
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-15/physical-fractcover231/check.py",
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-15/physical-bars231/check.py",
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-15/physical-arealaw231/check.py"
+  ],
+  "data": []
+}
