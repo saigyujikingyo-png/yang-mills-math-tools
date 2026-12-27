@@ -1,0 +1,40 @@
+{
+  "title": "第 242 轮　固定一条时间带的两墙条件信息与同底换律",
+  "kind": "原 Wilson 矩形的条件互信息、两周长测度支配、多段选取与可生成秩",
+  "assumes": "四维基本表示 SU2 Wilson，普通 S1 标准热秩有界、正峰与各横向首分量开窗全消失。固定有限几何先传原限，标记最后取极限。",
+  "gives": "STR43–49 只给一只固定矩形两底，私墙端对真信息密度在每个非零标记上越过任意有限门槛。STR33–38 同时控制按场选段。GRP46–63 给长盒热权与细分系数。LCT2 在同一份短圆筛选上比较长圆。",
+  "next_step": "直接检验一只固定框，给底后是否能用有界平均迹范数保留一份真实端对重叠。考察四条边各自开口和整墙张量的差别。",
+  "skeptic": [
+    "固定短圆不可把长圆端对分母原样拿来。STR27 在同一份保留律上付四个边缘。",
+    "GRP 的正重叠秩下端不保证无额外报告时存在近一奇异值。STR34 两侧选择规则须镜像。"
+  ],
+  "falsifiers": [
+    "固定一只真框，若给两底后两端互信息沿本史有界，足以排本合取。",
+    "在非零标记下，均值迹范数有界的生成表若能保住固定正重叠，也排本合取。"
+  ],
+  "open": "缺真实四维矩形的上端。未推出纯 Wilson 正隙。",
+  "refs": [
+    "wilson",
+    "multilevel"
+  ],
+  "notes": [
+    "math_tools/handoffs/2026-12-15/physical-contiguity242/README.md",
+    "math_tools/handoffs/2026-12-15/physical-grip242/README.md",
+    "math_tools/handoffs/2026-12-15/physical-strain242/INPUT.md",
+    "math_tools/handoffs/2026-12-15/physical-strain242/README.md"
+  ],
+  "code": [
+    "math_tools/handoffs/2026-12-15/physical-contiguity242/Audit.lean",
+    "math_tools/handoffs/2026-12-15/physical-contiguity242/check.py",
+    "math_tools/handoffs/2026-12-15/physical-grip242/Audit.lean",
+    "math_tools/handoffs/2026-12-15/physical-grip242/check.py",
+    "math_tools/handoffs/2026-12-15/physical-strain242/Audit.lean",
+    "math_tools/handoffs/2026-12-15/physical-strain242/check.py"
+  ],
+  "reproduce": [
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-15/physical-strain242/check.py",
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-15/physical-contiguity242/check.py",
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-15/physical-grip242/check.py"
+  ],
+  "data": []
+}
