@@ -1,0 +1,45 @@
+{
+  "title": "第 239 轮　正振幅、共同标签与密排片的条件公共信息",
+  "kind": "非负热核、谱分位点、真实时间路径、平移轨道与多列条件信息",
+  "assumes": "真实四维基本 SU2 Wilson 同史普通全尾 S1。有界标准热秩、正峰、全部横轴首分量开窗失明。先固定正距与相容分母，持同一物理提取。",
+  "gives": "POS18、28、42–46 迫使同窗律的非负振幅及整段近恒的真实标签。DEN27–42 的多列对数项数必须同时付正阶热权和时间加密费。NCH 逐类分动量及中心，DBL 压到单口，EDI 用两斜墙试验。",
+  "next_step": "把多列下端放回一条固定长度、物理高度趋零的原条，再查可供独核的反向估计。",
+  "skeptic": [
+    "DEN8 的次概率必须同时支配所有去列边缘。给定标记后不直接移动原时间。",
+    "首次进入小半移差的概率要在原圆计。DEN39 仅为球体积选谱窗，不改变路径。"
+  ],
+  "falsifiers": [
+    "若有给余片的列内独立有限混合，在 DEN41 阈值下仍保持固定重叠，则排此合取。",
+    "EDI 的双奇部分需有足够大能见度才允许普通两轴首标记错开。"
+  ],
+  "open": "缺原场随带变薄的上端。未排除全零堆积，未证明物理正隙。",
+  "refs": [
+    "wilson",
+    "multilevel"
+  ],
+  "notes": [
+    "math_tools/handoffs/2026-12-15/physical-blocks239/README.md",
+    "math_tools/handoffs/2026-12-15/physical-charge239/README.md",
+    "math_tools/handoffs/2026-12-15/physical-diagonal239/README.md",
+    "math_tools/handoffs/2026-12-15/physical-positive239/Dense.md",
+    "math_tools/handoffs/2026-12-15/physical-positive239/INPUT.md",
+    "math_tools/handoffs/2026-12-15/physical-positive239/README.md"
+  ],
+  "code": [
+    "math_tools/handoffs/2026-12-15/physical-blocks239/Audit.lean",
+    "math_tools/handoffs/2026-12-15/physical-blocks239/check.py",
+    "math_tools/handoffs/2026-12-15/physical-charge239/Audit.lean",
+    "math_tools/handoffs/2026-12-15/physical-charge239/check.py",
+    "math_tools/handoffs/2026-12-15/physical-diagonal239/Audit.lean",
+    "math_tools/handoffs/2026-12-15/physical-diagonal239/check.py",
+    "math_tools/handoffs/2026-12-15/physical-positive239/Audit.lean",
+    "math_tools/handoffs/2026-12-15/physical-positive239/check.py"
+  ],
+  "reproduce": [
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-15/physical-positive239/check.py",
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-15/physical-blocks239/check.py",
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-15/physical-charge239/check.py",
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-15/physical-diagonal239/check.py"
+  ],
+  "data": []
+}
