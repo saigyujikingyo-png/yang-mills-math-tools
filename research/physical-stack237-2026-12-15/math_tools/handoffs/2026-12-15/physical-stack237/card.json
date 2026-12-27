@@ -1,0 +1,44 @@
+{
+  "title": "第 237 轮　相交时间带的共同低能方向和条件换名",
+  "kind": "原时间片、有限谱截断、路径读数和自由场空窗",
+  "assumes": "普通 SU2 基本表示 Wilson 全迹。沿 WLV3 与 RIB34 同一有界 S1 正峰、全部首分量开窗消失。固定有限菜单和正宽先传限，后送墙标记。",
+  "gives": "STK9 保留链熵及两端代价。STK12–27 同一原时间片给出同时低能的试方向和有限矩阵反查。BFR 逐边界核自由标量和三色非紧 Maxwell。BPT 读有限路径奇偶票。BOV 控同根相交带的超界位置。",
+  "next_step": "沿另一物理轴检验可见标记给出的低能方向，用真实时间桥的可算反向费用替代全谱。",
+  "skeptic": [
+    "每次空段须有普通真实两壁和真长度。删高谱只对带余量的算子或同一个试向量。",
+    "小概率漏量不足以直接替换 KL。取交后只对有界测试移回原标记。"
+  ],
+  "falsifiers": [
+    "给同史矩阵上、下误差后验证 STK25 的严格违反，或普通混合圆上压低 STK22。",
+    "BFR 先缩带会虚报满窗。BOV 二态对照不控制跨尺度一阶矩。"
+  ],
+  "open": "没有原四维反向估计，未证明全相正隙。",
+  "refs": [
+    "wilson",
+    "multilevel"
+  ],
+  "notes": [
+    "math_tools/handoffs/2026-12-15/physical-bandfree237/README.md",
+    "math_tools/handoffs/2026-12-15/physical-bandpath237/README.md",
+    "math_tools/handoffs/2026-12-15/physical-overlap237/README.md",
+    "math_tools/handoffs/2026-12-15/physical-stack237/INPUT.md",
+    "math_tools/handoffs/2026-12-15/physical-stack237/README.md"
+  ],
+  "code": [
+    "math_tools/handoffs/2026-12-15/physical-bandfree237/Audit.lean",
+    "math_tools/handoffs/2026-12-15/physical-bandfree237/check.py",
+    "math_tools/handoffs/2026-12-15/physical-bandpath237/Audit.lean",
+    "math_tools/handoffs/2026-12-15/physical-bandpath237/check.py",
+    "math_tools/handoffs/2026-12-15/physical-overlap237/Audit.lean",
+    "math_tools/handoffs/2026-12-15/physical-overlap237/check.py",
+    "math_tools/handoffs/2026-12-15/physical-stack237/Audit.lean",
+    "math_tools/handoffs/2026-12-15/physical-stack237/check.py"
+  ],
+  "reproduce": [
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-15/physical-stack237/check.py",
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-15/physical-bandfree237/check.py",
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-15/physical-bandpath237/check.py",
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-15/physical-overlap237/check.py"
+  ],
+  "data": []
+}
