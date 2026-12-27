@@ -1,0 +1,45 @@
+{
+  "title": "第 220 轮　逐带消元后必须保留的负二次型与三种真圆检测",
+  "kind": "条件密度、对角短迹、两点差、逐包消元、中心号、双随机缩放与往返幂",
+  "assumes": "CL1–19 固定格正路径与普通短圆，紧尾用固定正宽 EV6 上端。CL20 接 S1 共同提取、正峰及 BU28 上游。NC 的小概率另用原斜率。EXC4 用第 70 轮普通迹。",
+  "gives": "CL14、19 在任意有限个预定切段有符号消元后，条件正信息与两点负差的对数相差双侧紧，保持真样本标记。NC55 保原端只给伴随，另付远端原力。EXC4、35 给最坏条件秩尺度和无标签批量谱检验。DT33 用一次高幂和真接受层数。",
+  "next_step": "在真实有序传递上核两点负差，控制同一给定行下的不可逆方向。保留两端真值及真实回程。",
+  "skeptic": [
+    "按真联合归一，删段须带补场似然，不能给每一项分别改底。",
+    "任一固定普通几何的热迹预算不外推到任意多窄段。"
+  ],
+  "falsifiers": [
+    "有键异或的普通正传递全实幂可正，任一漏步信息紧而整段逃逸。",
+    "有界 Walsh 扰动的总负迹发散，不能替代 CL5 或 CL16。"
+  ],
+  "open": "还缺原 Wilson 同史固定物理宽度上的紧尾或阻断输入。未证质量间隙。",
+  "refs": [
+    "wilson",
+    "multilevel"
+  ],
+  "notes": [
+    "math_tools/handoffs/2026-12-15/physical-closure220/INPUT.md",
+    "math_tools/handoffs/2026-12-15/physical-closure220/README.md",
+    "math_tools/handoffs/2026-12-15/physical-closure220/WATCH.md",
+    "math_tools/handoffs/2026-12-15/physical-neutral220/README.md",
+    "math_tools/handoffs/2026-12-15/physical-slab220/README.md",
+    "math_tools/handoffs/2026-12-15/physical-turn220/README.md"
+  ],
+  "code": [
+    "math_tools/handoffs/2026-12-15/physical-closure220/Audit.lean",
+    "math_tools/handoffs/2026-12-15/physical-closure220/check.py",
+    "math_tools/handoffs/2026-12-15/physical-neutral220/Audit.lean",
+    "math_tools/handoffs/2026-12-15/physical-neutral220/check.py",
+    "math_tools/handoffs/2026-12-15/physical-slab220/Audit.lean",
+    "math_tools/handoffs/2026-12-15/physical-slab220/check.py",
+    "math_tools/handoffs/2026-12-15/physical-turn220/Audit.lean",
+    "math_tools/handoffs/2026-12-15/physical-turn220/check.py"
+  ],
+  "reproduce": [
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-15/physical-closure220/check.py",
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-15/physical-neutral220/check.py",
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-15/physical-slab220/check.py",
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-15/physical-turn220/check.py"
+  ],
+  "data": []
+}
