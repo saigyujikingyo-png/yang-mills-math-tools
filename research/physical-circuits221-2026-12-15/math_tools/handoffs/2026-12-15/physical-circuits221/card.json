@@ -1,0 +1,45 @@
+{
+  "title": "第 221 轮　打乱右端后的一位奇偶检验与原 Wilson 双副本返回",
+  "kind": "条件信息尾、行列式消元、磁面高斯扩张、原面排序、双副本回访与短段代价",
+  "assumes": "CI1–13 固定条件后独立补全，同分布有密度。CI14、24 用普通 S1 有界支、同史正峰、换轴 BU28 及原标记。对数格宽的带取原斜率，逐步配对先固定批量。",
+  "gives": "CI11–14 证明后验奇偶、全列命中在开根后检测同一正信息尾，CI23 允许消去漏段，CI24 只用相隔宏观距离的两条窄带内的磁面读数。NCB35、40 保留合场的短闭词。EXH37、46 指定的逐步排序分界为 2/3。DM29、52–57 给微观段换接和回访的双向指数阶。",
+  "next_step": "给定同一组无配对端列表，定量下控两次真补全的返回排列反号概率，优先核 CI24 所用磁面读数的联合条件律。",
+  "skeptic": [
+    "同一根编号逐步复原成功不代表给端列表再独立补场仍复原。",
+    "先按同一条件取 n 次根再平均。有限扫双臂必须始于同一真根，段内不可重新归一两臂。"
+  ],
+  "falsifiers": [
+    "漏去一个正宽包的原 Wilson 圆仍能极准地识别短段配对，但整段信息上尾紧。",
+    "有限概率给完全相同的大字母表，其余给独立表。先平均再开根会把稀有批次放大到一。"
+  ],
+  "open": "尚缺同史原四维正宽两带反号率或相应变分上界。没有给出真实质量间隙。",
+  "refs": [
+    "wilson",
+    "multilevel"
+  ],
+  "notes": [
+    "math_tools/handoffs/2026-12-15/physical-cells221/README.md",
+    "math_tools/handoffs/2026-12-15/physical-circuits221/INPUT.md",
+    "math_tools/handoffs/2026-12-15/physical-circuits221/README.md",
+    "math_tools/handoffs/2026-12-15/physical-circuits221/WATCH.md",
+    "math_tools/handoffs/2026-12-15/physical-doubles221/README.md",
+    "math_tools/handoffs/2026-12-15/physical-heatline221/README.md"
+  ],
+  "code": [
+    "math_tools/handoffs/2026-12-15/physical-cells221/Audit.lean",
+    "math_tools/handoffs/2026-12-15/physical-cells221/check.py",
+    "math_tools/handoffs/2026-12-15/physical-circuits221/Audit.lean",
+    "math_tools/handoffs/2026-12-15/physical-circuits221/check.py",
+    "math_tools/handoffs/2026-12-15/physical-doubles221/Audit.lean",
+    "math_tools/handoffs/2026-12-15/physical-doubles221/check.py",
+    "math_tools/handoffs/2026-12-15/physical-heatline221/Audit.lean",
+    "math_tools/handoffs/2026-12-15/physical-heatline221/check.py"
+  ],
+  "reproduce": [
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-15/physical-circuits221/check.py",
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-15/physical-cells221/check.py",
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-15/physical-heatline221/check.py",
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-15/physical-doubles221/check.py"
+  ],
+  "data": []
+}
