@@ -1,0 +1,52 @@
+{
+  "title": "第 240 轮　原场削尾、两向平移与短带有效作用",
+  "kind": "真实热谱熵、同圆条件互信息、开矩形分解、交叉比及缺口试表",
+  "assumes": "普通 SU2 Wilson 全尾 S1、标准热秩有界、正峰和所有横轴首分量开窗失明。同史、真 Gauss 表及相容正距，先固定全部有限菜单后细化。",
+  "gives": "两向非平凡半移同时付压差。THN24–32 的按位成本须含削尾热熵和 log(n/T)，同一单矩形也有完整均值下端。THN43–44 对两端有效作用的开口相加拟合给正部或 KL 下界。",
+  "next_step": "在原带上直接控制交换两端的误差，或将单矩形下端与真实开放转移的反向估计碰合。",
+  "skeptic": [
+    "微移标记削回须在无条件律上做，整圆坏集在计算期望时才删。",
+    "数字菜单可任意大但先定。固定两端内场未积分的逐面式不属于 THN39。"
+  ],
+  "falsifiers": [
+    "若固定正峰上 THN43 的交换余量可控为 o(T)，即排此合取。",
+    "用给底的正分解将单矩形代价压在 THN32 以下，也能否定该分支。"
+  ],
+  "open": "纯 y 缝、Wilson 真短带的反向上端仍缺。未获四维物理正隙。",
+  "refs": [
+    "wilson",
+    "multilevel"
+  ],
+  "notes": [
+    "math_tools/handoffs/2026-12-15/physical-diffusion240/README.md",
+    "math_tools/handoffs/2026-12-15/physical-rectangle240/README.md",
+    "math_tools/handoffs/2026-12-15/physical-shifts240/README.md",
+    "math_tools/handoffs/2026-12-15/physical-slit240/README.md",
+    "math_tools/handoffs/2026-12-15/physical-thinning240/INPUT.md",
+    "math_tools/handoffs/2026-12-15/physical-thinning240/README.md",
+    "math_tools/handoffs/2026-12-15/physical-tree240/README.md"
+  ],
+  "code": [
+    "math_tools/handoffs/2026-12-15/physical-diffusion240/Audit.lean",
+    "math_tools/handoffs/2026-12-15/physical-diffusion240/check.py",
+    "math_tools/handoffs/2026-12-15/physical-rectangle240/Audit.lean",
+    "math_tools/handoffs/2026-12-15/physical-rectangle240/check.py",
+    "math_tools/handoffs/2026-12-15/physical-shifts240/Audit.lean",
+    "math_tools/handoffs/2026-12-15/physical-shifts240/check.py",
+    "math_tools/handoffs/2026-12-15/physical-slit240/Audit.lean",
+    "math_tools/handoffs/2026-12-15/physical-slit240/check.py",
+    "math_tools/handoffs/2026-12-15/physical-thinning240/Audit.lean",
+    "math_tools/handoffs/2026-12-15/physical-thinning240/check.py",
+    "math_tools/handoffs/2026-12-15/physical-tree240/Audit.lean",
+    "math_tools/handoffs/2026-12-15/physical-tree240/check.py"
+  ],
+  "reproduce": [
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-15/physical-thinning240/check.py",
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-15/physical-diffusion240/check.py",
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-15/physical-rectangle240/check.py",
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-15/physical-shifts240/check.py",
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-15/physical-slit240/check.py",
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-15/physical-tree240/check.py"
+  ],
+  "data": []
+}
