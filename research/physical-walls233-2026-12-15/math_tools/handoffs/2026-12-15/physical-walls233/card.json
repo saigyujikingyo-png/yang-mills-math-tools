@@ -1,0 +1,52 @@
+{
+  "title": "第 233 轮　由可见标记约束两份原圆的换名概率",
+  "kind": "条件必要下端、辅助谱、精确条件抽样与双轴算法",
+  "assumes": "普通四维 SU2 基本表示 Wilson 全迹，β→∞，β=O(log k)，原史、指定相。必要下端取普通 S1 有界、正峰与全部指定 BU28 开窗消失，使用同一真根的标记。双轴面积级仅在所列 DAL9 原方体输入下。",
+  "gives": "WLV1–31 对任意固定 A>0 保住辅助交换算子 (1−A/k²,1) 窗的可见质量，可按换名奇偶或散度残差反查。DCP 使给真报告的精确补全、平滑票及有限表路径可按真报告平均付费。SWD 两向比较，EXV 可停截面，BIA 与 RTR 给双轴 TV 采样。",
+  "next_step": "攻正物理宽度下的原作用反向，核对自由场对照、网络电流、单场六面力平方和及错误终点偏置。",
+  "skeptic": [
+    "WLV3 的可见标记必须与越阈事件同根，不能仅据无条件概率。最大差界仍要求控制停下时的终点分布。",
+    "整色费用不直接给逐边总和。使用同一条件桥的热流先做四层平滑。选票只向当前与新选中的布局要求精确条件补全。"
+  ],
+  "falsifiers": [
+    "两真实布局各半，无星权一边常一、另一边等概率 1/2 和 3/2，均按无星重抽时旧布局的边缘变为 8/15。",
+    "端点独立的二态格对可令裸缝辅助慢窗趋满。要排支需固定合法宽度，在一个固定窄窗或固定时间下严格违背可见质量下端。"
+  ],
+  "open": "未在原四维 Wilson 史上取得反向上端，不据抽样成本或辅助谱窗判断质量隙。无生产格新链。",
+  "refs": [
+    "wilson",
+    "multilevel"
+  ],
+  "notes": [
+    "math_tools/handoffs/2026-12-15/physical-biaxis233/README.md",
+    "math_tools/handoffs/2026-12-15/physical-covers233/README.md",
+    "math_tools/handoffs/2026-12-15/physical-fibres233/README.md",
+    "math_tools/handoffs/2026-12-15/physical-return233/README.md",
+    "math_tools/handoffs/2026-12-15/physical-sweep233/README.md",
+    "math_tools/handoffs/2026-12-15/physical-walls233/INPUT.md",
+    "math_tools/handoffs/2026-12-15/physical-walls233/README.md"
+  ],
+  "code": [
+    "math_tools/handoffs/2026-12-15/physical-biaxis233/Audit.lean",
+    "math_tools/handoffs/2026-12-15/physical-biaxis233/check.py",
+    "math_tools/handoffs/2026-12-15/physical-covers233/Audit.lean",
+    "math_tools/handoffs/2026-12-15/physical-covers233/check.py",
+    "math_tools/handoffs/2026-12-15/physical-fibres233/Audit.lean",
+    "math_tools/handoffs/2026-12-15/physical-fibres233/check.py",
+    "math_tools/handoffs/2026-12-15/physical-return233/Audit.lean",
+    "math_tools/handoffs/2026-12-15/physical-return233/check.py",
+    "math_tools/handoffs/2026-12-15/physical-sweep233/Audit.lean",
+    "math_tools/handoffs/2026-12-15/physical-sweep233/check.py",
+    "math_tools/handoffs/2026-12-15/physical-walls233/Audit.lean",
+    "math_tools/handoffs/2026-12-15/physical-walls233/check.py"
+  ],
+  "reproduce": [
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-15/physical-walls233/check.py",
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-15/physical-biaxis233/check.py",
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-15/physical-covers233/check.py",
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-15/physical-fibres233/check.py",
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-15/physical-return233/check.py",
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-15/physical-sweep233/check.py"
+  ],
+  "data": []
+}
