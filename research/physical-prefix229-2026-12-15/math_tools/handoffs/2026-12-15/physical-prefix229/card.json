@@ -1,0 +1,45 @@
+{
+  "title": "第 229 轮　多列共同配对的区间最大流与末时刻反查",
+  "kind": "排列信息谱、统一切口预算、共同前缀、末段带号矩",
+  "assumes": "给同一原样本公共余键，按真条件律补全。物理解释用同裸史普通有界 S1、压力正峰、BU28 和各固定正宽迹预算。先物理限再增批量。",
+  "gives": "PX12–22 有限批信息由分割最小值控制，二段极限由后验重抽的环维数控制。PX29–40 给原圆区间流和两份积分之比。NFG36–45 留子表与预读提示，EXN6–29 全割四次纯度及删列近核，DS14、27 用末段时刻重建并检验交替。",
+  "next_step": "检验贯穿成分能否在原热浴下由独立晚段及真实双端成本上控。研究相邻传递的非阿贝尔限制能否穿过原积分。",
+  "skeptic": [
+    "多列重抽只读连通分量，短段接力可掩盖贯穿项。原格的共同前缀要区分删口与给满口。",
+    "八份数学手稿作工具来源，未据数论证明推物理结论。辅助扩散时间不同于物理能量。"
+  ],
+  "falsifiers": [
+    "两张严格正表的所有真子集边缘都相同而整段条件信息可相差任意大。",
+    "EXN 的同格改作用保点规而不保原 Wilson 下一步核。"
+  ],
+  "open": "尚缺四维原作用上排除多列同时逃逸的反向上端。",
+  "refs": [
+    "wilson",
+    "multilevel"
+  ],
+  "notes": [
+    "math_tools/handoffs/2026-12-15/physical-flag229/README.md",
+    "math_tools/handoffs/2026-12-15/physical-near229/README.md",
+    "math_tools/handoffs/2026-12-15/physical-prefix229/INPUT.md",
+    "math_tools/handoffs/2026-12-15/physical-prefix229/README.md",
+    "math_tools/handoffs/2026-12-15/physical-prefix229/WATCH.md",
+    "math_tools/handoffs/2026-12-15/physical-sieve229/README.md"
+  ],
+  "code": [
+    "math_tools/handoffs/2026-12-15/physical-flag229/Audit.lean",
+    "math_tools/handoffs/2026-12-15/physical-flag229/check.py",
+    "math_tools/handoffs/2026-12-15/physical-near229/Audit.lean",
+    "math_tools/handoffs/2026-12-15/physical-near229/check.py",
+    "math_tools/handoffs/2026-12-15/physical-prefix229/Audit.lean",
+    "math_tools/handoffs/2026-12-15/physical-prefix229/check.py",
+    "math_tools/handoffs/2026-12-15/physical-sieve229/Audit.lean",
+    "math_tools/handoffs/2026-12-15/physical-sieve229/check.py"
+  ],
+  "reproduce": [
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-15/physical-prefix229/check.py",
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-15/physical-flag229/check.py",
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-15/physical-near229/check.py",
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-15/physical-sieve229/check.py"
+  ],
+  "data": []
+}
