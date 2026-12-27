@@ -1,0 +1,45 @@
+{
+  "title": "第 226 轮　同一路径与共用外边界",
+  "kind": "逐根预测的正概率下端、共同外界与 Maxwell 对照、单角反查和低频消项",
+  "assumes": "四维各向同性 SU(2) Wilson，真原圆保前缀热浴。物理反查按 BU28、WC14、NIN2 和短迹的同史有界支输入。",
+  "gives": "AN6、17 在一条真路径上读连续键 KL 或有限位平方。AN28 单趟试验、AN37 纵向尾段整批披露。EXM24、36 区分共界与逐根小球。DRP11 单角回真树，NSR52 去单向可见部分后仍有正概率下端。",
+  "next_step": "在共用外界和整批真实前缀下证明 AN24 的紧性，或给 NSR52 低频余量的联合上界。检验 AN37 之后的反向能否由原时间与空间两向的短迹同时获得。",
+  "skeptic": [
+    "AN3 的大过滤保留原轨迹，小过滤只看已报资料。AN15 估分路径不能送往下一根。",
+    "EXM24 给共用外界的自由场上界，AN38 只返回整树某处冲突。各带单独可见不能代替联合。"
+  ],
+  "falsifiers": [
+    "AN27 的严格正表使静态和依概率趋零而轨迹和发散。",
+    "EXM36 的三色 Maxwell 局部热浴即使只取第一位也可出现假阳性。"
+  ],
+  "open": "未得真实等方原圆所需共界或低频反向上端，未得质量间隙。",
+  "refs": [
+    "wilson",
+    "multilevel"
+  ],
+  "notes": [
+    "math_tools/handoffs/2026-12-15/physical-annuli226/INPUT.md",
+    "math_tools/handoffs/2026-12-15/physical-annuli226/README.md",
+    "math_tools/handoffs/2026-12-15/physical-annuli226/WATCH.md",
+    "math_tools/handoffs/2026-12-15/physical-maxwell226/README.md",
+    "math_tools/handoffs/2026-12-15/physical-returns226/README.md",
+    "math_tools/handoffs/2026-12-15/physical-sources226/README.md"
+  ],
+  "code": [
+    "math_tools/handoffs/2026-12-15/physical-annuli226/Audit.lean",
+    "math_tools/handoffs/2026-12-15/physical-annuli226/check.py",
+    "math_tools/handoffs/2026-12-15/physical-maxwell226/Audit.lean",
+    "math_tools/handoffs/2026-12-15/physical-maxwell226/check.py",
+    "math_tools/handoffs/2026-12-15/physical-returns226/Audit.lean",
+    "math_tools/handoffs/2026-12-15/physical-returns226/check.py",
+    "math_tools/handoffs/2026-12-15/physical-sources226/Audit.lean",
+    "math_tools/handoffs/2026-12-15/physical-sources226/check.py"
+  ],
+  "reproduce": [
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-15/physical-annuli226/check.py",
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-15/physical-maxwell226/check.py",
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-15/physical-returns226/check.py",
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-15/physical-sources226/check.py"
+  ],
+  "data": []
+}
