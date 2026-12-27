@@ -1,0 +1,48 @@
+{
+  "title": "第 234 轮　一行原键上能否以有界代价反向生成",
+  "kind": "条件必要下端、原场单时刻平方检验、反号与接缝精确抽样、自由场对照",
+  "assumes": "同史普通四维 SU2 基本表示 Wilson、完整 Gauss 迹，β→∞，β=O(log k)，原指定相。MTX6 用普通 S1 有界、正峰、全部指定 BU28 开窗消失、EA4–6 同根标记和长圆反射。固定有限格路径式不需物理合取。",
+  "gives": "MTX1–30 以同根实得信息约束联合反向热路径。只用一份原场和一个热时的 MTX22 凹下界须低于 1−p_vis(4)。零预测另付 n log β 短距项。NOD 给单键平方消元，EXI 给两种电流，ORB 精确抽接缝，DGS 给固定正宽与亚线性宽度的自由场分界。",
+  "next_step": "检验真实补全是否能消去短距代价，独核稀疏私键读数的能力，争取 MTX25 反向。",
+  "skeptic": [
+    "镜像框连外壳，只能按普通时间反射，长圆比较先于标记的回传。给 A 按 S 真律平均，b 不读 S。",
+    "反向路径须含校正伴随的私漂移。事后换名的流量仍收终点一致可积条件，差分入口不能只罚正部。"
+  ],
+  "falsifiers": [
+    "MTX27–30 同一套表在冻结原场上以趋一概率给极小平方，在真正联合演化中以趋一概率至少付约 n log β。",
+    "自由实场和三色 Maxwell 在所有 m=o(k) 的反号窄窗上趋满。仅在固定正宽出现空的固定小窗。"
+  ],
+  "open": "未在原四维历史上证出超过 1−p_vis(4) 的下界。辅助热时不同于物理转移，未得质量间隙。",
+  "refs": [
+    "wilson",
+    "multilevel"
+  ],
+  "notes": [
+    "math_tools/handoffs/2026-12-15/physical-current234/README.md",
+    "math_tools/handoffs/2026-12-15/physical-gauss234/README.md",
+    "math_tools/handoffs/2026-12-15/physical-mouth234/INPUT.md",
+    "math_tools/handoffs/2026-12-15/physical-mouth234/README.md",
+    "math_tools/handoffs/2026-12-15/physical-odd234/README.md",
+    "math_tools/handoffs/2026-12-15/physical-orbit234/README.md"
+  ],
+  "code": [
+    "math_tools/handoffs/2026-12-15/physical-current234/Audit.lean",
+    "math_tools/handoffs/2026-12-15/physical-current234/check.py",
+    "math_tools/handoffs/2026-12-15/physical-gauss234/Audit.lean",
+    "math_tools/handoffs/2026-12-15/physical-gauss234/check.py",
+    "math_tools/handoffs/2026-12-15/physical-mouth234/Audit.lean",
+    "math_tools/handoffs/2026-12-15/physical-mouth234/check.py",
+    "math_tools/handoffs/2026-12-15/physical-odd234/Audit.lean",
+    "math_tools/handoffs/2026-12-15/physical-odd234/check.py",
+    "math_tools/handoffs/2026-12-15/physical-orbit234/Audit.lean",
+    "math_tools/handoffs/2026-12-15/physical-orbit234/check.py"
+  ],
+  "reproduce": [
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-15/physical-mouth234/check.py",
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-15/physical-current234/check.py",
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-15/physical-gauss234/check.py",
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-15/physical-odd234/check.py",
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-15/physical-orbit234/check.py"
+  ],
+  "data": []
+}
