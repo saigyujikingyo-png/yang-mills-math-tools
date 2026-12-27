@@ -1,0 +1,40 @@
+{
+  "title": "第 236 轮　同时删补、多层共同谱预算与短距生成",
+  "kind": "同根有限试验、条件窄谱窗和原磁面生成障碍",
+  "assumes": "普通四维 SU2 基本表示 Wilson 全迹。沿 WLV3、MTX6 同一有界 S1 正峰及首分量开窗消失输入，固定正物理宽与有限菜单后传限。短距另按 DLGAP 使用裸格条件。",
+  "gives": "RIB31–34 将同一可见标记下各不交时间带宽交换的谱损失平方根之和限制在 log(1/p) 内，r 份有自己的 r 次根式。NSD 给真实候选回返的双向判据，RIB35 消去欧拉余项。DLGAP 只用相隔的局部磁面位即可排除低共享量。",
+  "next_step": "检查跨宽度选带对同一标记的风险、三色 Maxwell 条件带及真热浴路径的反查。",
+  "skeptic": [
+    "逐带先给真实边界，再在同一根上平均。用旧外场补内墙后测试新墙会污染误报。",
+    "固定表只对真实同源补场。不能把固定数目的层或复制份数换成预定增长率。"
+  ],
+  "falsifiers": [
+    "严格正二叉树的两个条件信息都发散，两后验仍重合一半。",
+    "单侧与另一侧分别和缺口独立时，联合信息仍可能是面积阶。"
+  ],
+  "open": "原场在正物理带宽的谱损失反向下端尚缺。短距磁面位的成本并不区分无质量对照。",
+  "refs": [
+    "wilson",
+    "multilevel"
+  ],
+  "notes": [
+    "math_tools/handoffs/2026-12-15/physical-localgap236/README.md",
+    "math_tools/handoffs/2026-12-15/physical-ribbon236/INPUT.md",
+    "math_tools/handoffs/2026-12-15/physical-ribbon236/README.md",
+    "math_tools/handoffs/2026-12-15/physical-shoulder236/README.md"
+  ],
+  "code": [
+    "math_tools/handoffs/2026-12-15/physical-localgap236/Audit.lean",
+    "math_tools/handoffs/2026-12-15/physical-localgap236/check.py",
+    "math_tools/handoffs/2026-12-15/physical-ribbon236/Audit.lean",
+    "math_tools/handoffs/2026-12-15/physical-ribbon236/check.py",
+    "math_tools/handoffs/2026-12-15/physical-shoulder236/Audit.lean",
+    "math_tools/handoffs/2026-12-15/physical-shoulder236/check.py"
+  ],
+  "reproduce": [
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-15/physical-ribbon236/check.py",
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-15/physical-localgap236/check.py",
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-15/physical-shoulder236/check.py"
+  ],
+  "data": []
+}
