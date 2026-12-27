@@ -1,0 +1,45 @@
+{
+  "title": "第 241 轮　两个缺口的条件补全、开带交叉比与横向正迹",
+  "kind": "真实短带条件互信息、前缀秩、整圈交换、单段谱压缩与原场开积分",
+  "assumes": "四维基本表示 SU2 Wilson，普通 S1 标准热秩有界、正峰与各横向首分量开窗全消失。预定相容菜单先传原限。CLR 另需局部可恢复。",
+  "gives": "LP24、40 给单条短带交叉比的低分位，LP33 允许闭环带符号分离表改权且只付一次总 KL。CAS 处理一批细分。RSV、RSE 把真实短臂的必要正迹费用提高到 1/h 量级。",
+  "next_step": "追问横长改变后，短矩形的原始概率和有符号秩本身能否保住同一指数，检验固定底的真开核。",
+  "skeptic": [
+    "给同一批余片与两份原圆独立的试验不同。交叉分割不能套一次细分的例外概率。",
+    "RSV 正迹含补带。开核相乘时给两底，余弧保留真实端片联合。"
+  ],
+  "falsifiers": [
+    "在 N≥T² 时将 LP20 有符号均值上控到 o(T) 可否定条件分支。",
+    "RSV24 的固定短盒正迹和有限秩费用之和若为 o(1/h) 也能排除本合取。"
+  ],
+  "open": "尚无原场上端，未由条件合取推出四维质量间隙。",
+  "refs": [
+    "wilson",
+    "multilevel"
+  ],
+  "notes": [
+    "math_tools/handoffs/2026-12-15/physical-cascade241/README.md",
+    "math_tools/handoffs/2026-12-15/physical-column241/README.md",
+    "math_tools/handoffs/2026-12-15/physical-loops241/INPUT.md",
+    "math_tools/handoffs/2026-12-15/physical-loops241/README.md",
+    "math_tools/handoffs/2026-12-15/physical-resolvent241/Extra.md",
+    "math_tools/handoffs/2026-12-15/physical-resolvent241/README.md"
+  ],
+  "code": [
+    "math_tools/handoffs/2026-12-15/physical-cascade241/Audit.lean",
+    "math_tools/handoffs/2026-12-15/physical-cascade241/check.py",
+    "math_tools/handoffs/2026-12-15/physical-column241/Audit.lean",
+    "math_tools/handoffs/2026-12-15/physical-column241/check.py",
+    "math_tools/handoffs/2026-12-15/physical-loops241/Audit.lean",
+    "math_tools/handoffs/2026-12-15/physical-loops241/check.py",
+    "math_tools/handoffs/2026-12-15/physical-resolvent241/Audit.lean",
+    "math_tools/handoffs/2026-12-15/physical-resolvent241/check.py"
+  ],
+  "reproduce": [
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-15/physical-loops241/check.py",
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-15/physical-cascade241/check.py",
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-15/physical-column241/check.py",
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-15/physical-resolvent241/check.py"
+  ],
+  "data": []
+}
