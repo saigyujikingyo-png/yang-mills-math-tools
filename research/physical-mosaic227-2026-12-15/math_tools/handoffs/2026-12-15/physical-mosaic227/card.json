@@ -1,0 +1,45 @@
+{
+  "title": "第 227 轮　事后选段与原角给定律",
+  "kind": "换标打分、交叉区间计费、低能投影与径向真链",
+  "assumes": "正开积分、同一公共行下真实条件复制。径向需真实两射线。物理反查用有界 S1、正峰、BU28、DRP 同史条件。",
+  "gives": "MOS8 事后选址按最大交叉权计。MOS21–29 只跟一根，MOS33–45 保留普通回程及其稀疏正半群和双轴对照。NSY39、48 用秩的对数，DJ30 预定树不付段数，EXF32 收尾使用共同矩形。",
+  "next_step": "在真实角的真桥上给 MOS29 反向或在四轴外表中证明 NSY 残量紧。检验有回程时逐根独立选段的可用批量。",
+  "skeptic": [
+    "径向保一根时不能预给其他根对应。普通圆回程只在给足端后才作桥。",
+    "NSY 逐轨迹的投影规则须预定。Maxwell 的球内收尾反例不在真实非阿贝尔原格上直接使用。"
+  ],
+  "falsifiers": [
+    "MOS11 的私路例表明重叠扫描不应按一棵细分树收费。",
+    "MOS40 的稀疏正半群使整批评分在归一迹趋一时仍受两倍对数限制。"
+  ],
+  "open": "没有真实 Wilson 的必要上端，不能排除共同逃逸，也未得质量间隙。",
+  "refs": [
+    "wilson",
+    "multilevel"
+  ],
+  "notes": [
+    "math_tools/handoffs/2026-12-15/physical-futures227/README.md",
+    "math_tools/handoffs/2026-12-15/physical-junction227/README.md",
+    "math_tools/handoffs/2026-12-15/physical-mosaic227/INPUT.md",
+    "math_tools/handoffs/2026-12-15/physical-mosaic227/README.md",
+    "math_tools/handoffs/2026-12-15/physical-mosaic227/WATCH.md",
+    "math_tools/handoffs/2026-12-15/physical-synergy227/README.md"
+  ],
+  "code": [
+    "math_tools/handoffs/2026-12-15/physical-futures227/Audit.lean",
+    "math_tools/handoffs/2026-12-15/physical-futures227/check.py",
+    "math_tools/handoffs/2026-12-15/physical-junction227/Audit.lean",
+    "math_tools/handoffs/2026-12-15/physical-junction227/check.py",
+    "math_tools/handoffs/2026-12-15/physical-mosaic227/Audit.lean",
+    "math_tools/handoffs/2026-12-15/physical-mosaic227/check.py",
+    "math_tools/handoffs/2026-12-15/physical-synergy227/Audit.lean",
+    "math_tools/handoffs/2026-12-15/physical-synergy227/check.py"
+  ],
+  "reproduce": [
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-15/physical-mosaic227/check.py",
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-15/physical-futures227/check.py",
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-15/physical-synergy227/check.py",
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-15/physical-junction227/check.py"
+  ],
+  "data": []
+}
