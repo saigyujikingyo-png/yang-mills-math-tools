@@ -1,0 +1,48 @@
+{
+  "title": "第 232 轮　从短圆生成原场，在同一根上读条件信息",
+  "kind": "连续原圆抽样、条件积分、后验误差与候选混合",
+  "assumes": "普通四维 SU2 基本表示 Wilson 全迹，β→∞ 且 β=O(log k)。面积级另用逐层任意倾斜与额外固定胞、混合短热迹和局部表构造。物理方向按 BU28 合取及原限序。",
+  "gives": "NPL1–25 从薄圆候选池精确生成原场，ROR1–18 估四张边缘并双向夹住 J 的尾。含供根的裸档预期工作量取对数为 o(k³/β)，同史短热档 k^(9/4+o(1))。R1–17、ROR19–28 在更强输入下给误差 exp(−v)、对数费用 polylog(k)(k²+v)。另有 CTL 稀有格锐尾、RBT 近似根误差。",
+  "next_step": "将 ROR29–30 的有界门槛作为两份同一条件桥的物理检验，核查能否避免逐值最坏钉值及进入真实小谱反向上端。",
+  "skeptic": [
+    "候选池首次共同成功后要从过去回放。重号集应按整体平方，不可用各端片的边缘矩相乘。",
+    "整场 TV、按真报告平均的补场误差及最坏固定报告误差不同。插槽后控制倒比，星号正比可能没有好的一阶界。"
+  ],
+  "falsifiers": [
+    "二状态正传递漏回放使异态概率从 2/19 变成 32/253。均匀提议与二状态权 (9,1) 互换有星、无星方向，倒比均值成为 25/9。",
+    "一般严格正表存在真概率小于 exp(−v) 而平均缩放质量达常数除 v 的格。不能只据平均 KL 宣称统一幂上端。"
+  ],
+  "open": "未证有界 S1 正峰下 BU28 失效，运行成本不等于动力学衰减。无原格生产链或质量隙结论。",
+  "refs": [
+    "wilson",
+    "multilevel"
+  ],
+  "notes": [
+    "math_tools/handoffs/2026-12-15/physical-celltail232/README.md",
+    "math_tools/handoffs/2026-12-15/physical-pool232/README.md",
+    "math_tools/handoffs/2026-12-15/physical-rgdraw232/README.md",
+    "math_tools/handoffs/2026-12-15/physical-robust232/README.md",
+    "math_tools/handoffs/2026-12-15/physical-roots232/INPUT.md",
+    "math_tools/handoffs/2026-12-15/physical-roots232/README.md"
+  ],
+  "code": [
+    "math_tools/handoffs/2026-12-15/physical-celltail232/Audit.lean",
+    "math_tools/handoffs/2026-12-15/physical-celltail232/check.py",
+    "math_tools/handoffs/2026-12-15/physical-pool232/Audit.lean",
+    "math_tools/handoffs/2026-12-15/physical-pool232/check.py",
+    "math_tools/handoffs/2026-12-15/physical-rgdraw232/Audit.lean",
+    "math_tools/handoffs/2026-12-15/physical-rgdraw232/check.py",
+    "math_tools/handoffs/2026-12-15/physical-robust232/Audit.lean",
+    "math_tools/handoffs/2026-12-15/physical-robust232/check.py",
+    "math_tools/handoffs/2026-12-15/physical-roots232/Audit.lean",
+    "math_tools/handoffs/2026-12-15/physical-roots232/check.py"
+  ],
+  "reproduce": [
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-15/physical-roots232/check.py",
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-15/physical-celltail232/check.py",
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-15/physical-pool232/check.py",
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-15/physical-rgdraw232/check.py",
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-15/physical-robust232/check.py"
+  ],
+  "data": []
+}
