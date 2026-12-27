@@ -1,0 +1,45 @@
+{
+  "title": "第 223 轮　原边无序对的圆柱纠错与积分后双臂换接",
+  "kind": "逐面纠错、正向半墙抹除、真实条件分叉、镜像扭向与两轴反例",
+  "assumes": "SQ1–13 为有限格基本 SU(2) Wilson，独立规变和 TRANSFER (3)。普通圆保留 CL1。SQ15 与 DPP19 使用短迹输入。NT 和 QD16 的物理用途另需同史 S1 有界热秩、压力正峰及 BU28。EXB 只作对照。",
+  "gives": "SQ3、10、13 以原无序边恢复配对，对全报告得负对数 Θ(k³ log β)，容许事后改写少量原边。SQ15 与积分票直接相除。NT 给同一对手跨缺口与三处条件中心矩。EXB 的双向热迹可趋一而仍可判对。DPP 将整段冲突压到三次方向选择与极大匹配。",
+  "next_step": "解除两份场的原规框架后，计算只对磁面或弯折路径保留的信息。用积分后的真实分叉检验或 NT 三处条件矩寻找固定物理优势。",
+  "skeptic": [
+    "交叉票只改正半区，原两端的返回因子不换。SQ7 在未预先固定两根内部规范框架时使用。",
+    "短格的成功率与先星限的固定批量不可混用。普通圈保留真返回，固定格的首根取自原谱。"
+  ],
+  "falsifiers": [
+    "EXB 双轴例可具有两份弯折路线的正 Gram，依旧通过全程配对检验。",
+    "SQ3 对保留整组无序原边的算法给出负例。将这种失败代替积分票的物理失败会与 SQ15 冲突。"
+  ],
+  "open": "没有同史普通四维积分后固定正物理宽度的换接下端或真实动力学上端。未证明原质量间隙。",
+  "refs": [
+    "wilson",
+    "multilevel"
+  ],
+  "notes": [
+    "math_tools/handoffs/2026-12-15/physical-biaxis223/README.md",
+    "math_tools/handoffs/2026-12-15/physical-passage223/README.md",
+    "math_tools/handoffs/2026-12-15/physical-square223/INPUT.md",
+    "math_tools/handoffs/2026-12-15/physical-square223/README.md",
+    "math_tools/handoffs/2026-12-15/physical-square223/WATCH.md",
+    "math_tools/handoffs/2026-12-15/physical-torsion223/README.md"
+  ],
+  "code": [
+    "math_tools/handoffs/2026-12-15/physical-biaxis223/Audit.lean",
+    "math_tools/handoffs/2026-12-15/physical-biaxis223/check.py",
+    "math_tools/handoffs/2026-12-15/physical-passage223/Audit.lean",
+    "math_tools/handoffs/2026-12-15/physical-passage223/check.py",
+    "math_tools/handoffs/2026-12-15/physical-square223/Audit.lean",
+    "math_tools/handoffs/2026-12-15/physical-square223/check.py",
+    "math_tools/handoffs/2026-12-15/physical-torsion223/Audit.lean",
+    "math_tools/handoffs/2026-12-15/physical-torsion223/check.py"
+  ],
+  "reproduce": [
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-15/physical-square223/check.py",
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-15/physical-torsion223/check.py",
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-15/physical-biaxis223/check.py",
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-15/physical-passage223/check.py"
+  ],
+  "data": []
+}
