@@ -1,0 +1,44 @@
+{
+  "title": "第 228 轮　真实回程与局部两根换序",
+  "kind": "普通圆条件复制、局部二换位、真实双端积分、Maxwell 检查",
+  "assumes": "正核与同一公共行。共同中墙须按实得条件补充竞争者。物理接口用有界 S1、BU28、正峰及 DRP 同史假设。",
+  "gives": "RL9、15、20 以整信息指数控制事后选段的对手数。区分完整配对、只读局部两私墙的二换位及共用回程中墙。NIL6 保真积分，DX6–30 给三种条件积分，EXW26 核单角比矩。",
+  "next_step": "检验多条开口的条件信息是否能在共同原律上同时逃逸，保留逐段信息亏量。",
+  "skeptic": [
+    "局部全部二换位胜出不能替代全排列。共同中墙必须对所有补充路径相同。",
+    "两半的谱相同不允许丢去另一半，正矩失控不等于互信息无穷。"
+  ],
+  "falsifiers": [
+    "三阶循环给二换位和趋零、全排列赔率趋于无穷。",
+    "自由三色非紧 Maxwell 去零模后仍可有发散交叉比矩。"
+  ],
+  "open": "未证明原 Wilson 全排列通过率的物理上端，未获四维正隙。",
+  "refs": [
+    "wilson",
+    "multilevel"
+  ],
+  "notes": [
+    "math_tools/handoffs/2026-12-15/physical-crossroads228/README.md",
+    "math_tools/handoffs/2026-12-15/physical-interlock228/README.md",
+    "math_tools/handoffs/2026-12-15/physical-relay228/README.md",
+    "math_tools/handoffs/2026-12-15/physical-relay228/WATCH.md",
+    "math_tools/handoffs/2026-12-15/physical-wedges228/README.md"
+  ],
+  "code": [
+    "math_tools/handoffs/2026-12-15/physical-crossroads228/Audit.lean",
+    "math_tools/handoffs/2026-12-15/physical-crossroads228/check.py",
+    "math_tools/handoffs/2026-12-15/physical-interlock228/Audit.lean",
+    "math_tools/handoffs/2026-12-15/physical-interlock228/check.py",
+    "math_tools/handoffs/2026-12-15/physical-relay228/Audit.lean",
+    "math_tools/handoffs/2026-12-15/physical-relay228/check.py",
+    "math_tools/handoffs/2026-12-15/physical-wedges228/Audit.lean",
+    "math_tools/handoffs/2026-12-15/physical-wedges228/check.py"
+  ],
+  "reproduce": [
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-15/physical-relay228/check.py",
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-15/physical-crossroads228/check.py",
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-15/physical-interlock228/check.py",
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-15/physical-wedges228/check.py"
+  ],
+  "data": []
+}
