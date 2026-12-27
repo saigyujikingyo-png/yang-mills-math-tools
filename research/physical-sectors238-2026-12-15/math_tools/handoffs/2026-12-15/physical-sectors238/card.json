@@ -1,0 +1,44 @@
+{
+  "title": "第 238 轮　开窗读数、普通真窄窗和两向标记",
+  "kind": "时间热谱、同时压缩、斜带和条件路径检验",
+  "assumes": "四维基本 SU2 Wilson 同史普通全尾 S1。EA 同一有界热秩、正峰及所有首分量开窗消失。先固定相容物理菜单，后升层及增长盒。",
+  "gives": "SEC13、17、21–31 从真实标记的二矩得到停留热迹、半圆误差以及两种半移符号的高维真窄窗。NMR 给两轴可分的局域模型，EHX 在斜带重作同一真实缝，DVY 保第一份场做换向测试。",
+  "next_step": "利用有序正热核和公共空间的结构，比较真受限模态及一步局部可测量的余量。",
+  "skeptic": [
+    "先取极限再压到同一时间。SEC29 的平方须在物理压缩之后取。",
+    "两轴标记可以完全错开。额外读数是否读了私有变量必须分开。"
+  ],
+  "falsifiers": [
+    "SEC31 若连同一真窄窗的半移奇子空间也达不到所需重数，可排本合取。",
+    "EHX 需保留真实半周缝，DVY 允许有限预算与全带同源得分，不能用短裸缝的信号作物理上端。"
+  ],
+  "open": "缺真实低交叉矩算子的反向秩上端。窄窗可在热主体，未排零能堆积，未得物理正隙。",
+  "refs": [
+    "wilson",
+    "multilevel"
+  ],
+  "notes": [
+    "math_tools/handoffs/2026-12-15/physical-helix238/README.md",
+    "math_tools/handoffs/2026-12-15/physical-marker238/README.md",
+    "math_tools/handoffs/2026-12-15/physical-sectors238/INPUT.md",
+    "math_tools/handoffs/2026-12-15/physical-sectors238/README.md",
+    "math_tools/handoffs/2026-12-15/physical-visibility238/README.md"
+  ],
+  "code": [
+    "math_tools/handoffs/2026-12-15/physical-helix238/Audit.lean",
+    "math_tools/handoffs/2026-12-15/physical-helix238/check.py",
+    "math_tools/handoffs/2026-12-15/physical-marker238/Audit.lean",
+    "math_tools/handoffs/2026-12-15/physical-marker238/check.py",
+    "math_tools/handoffs/2026-12-15/physical-sectors238/Audit.lean",
+    "math_tools/handoffs/2026-12-15/physical-sectors238/check.py",
+    "math_tools/handoffs/2026-12-15/physical-visibility238/Audit.lean",
+    "math_tools/handoffs/2026-12-15/physical-visibility238/check.py"
+  ],
+  "reproduce": [
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-15/physical-sectors238/check.py",
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-15/physical-helix238/check.py",
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-15/physical-marker238/check.py",
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-15/physical-visibility238/check.py"
+  ],
+  "data": []
+}
