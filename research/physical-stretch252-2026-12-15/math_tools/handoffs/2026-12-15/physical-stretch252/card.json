@@ -1,0 +1,50 @@
+{
+  "title": "第 252 轮　同步改变两条周长与分离时间带的联合消失",
+  "kind": "两轴空段解析延拓、真动量尾与接触记录反查",
+  "assumes": "同史四维基本 SU(2) 普通全尾 S1 有界支，固定正形状真迹与横轴有限列。有限菜单和几何先固定，过星限后再按需要送横长或报告次数。",
+  "gives": "STC1 与 STN16 证明同组在有限横窗任意多个有正隙且各短于半周的时间带上联合 TV 消失。SHR 得局部跃迁线性动量尾。STC14–18 迫使仍可辨别的宽带在每一对窄缝端点传递同一位。STN、TGL 核相接臂，SLV 核短段及中心平均。",
+  "next_step": "排除只在连接各段的原边才恢复的标签，尤其查明两列混合上端点间的条件相关能否趋一。",
+  "skeptic": [
+    "大周长只改变空段，真实扭转必须留到取迹范。",
+    "有限多个正隙先固定。",
+    "对径缝的条件信息按编号求和不能换成无条件总信息。"
+  ],
+  "falsifiers": [
+    "奇偶校验使逐缝条件信息相加可远大于总信息。",
+    "去掉扭转后普通迹改变。",
+    "公共热谱不能替代带插入的矩阵元。"
+  ],
+  "open": "未排尽连通宽带、整圈及原 Wilson 动力学分支，未证明正隙。",
+  "refs": [
+    "wilson",
+    "multilevel"
+  ],
+  "notes": [
+    "math_tools/handoffs/2026-12-15/physical-shear252/README.md",
+    "math_tools/handoffs/2026-12-15/physical-sliver252/README.md",
+    "math_tools/handoffs/2026-12-15/physical-stencil252/README.md",
+    "math_tools/handoffs/2026-12-15/physical-stretch252/INPUT.md",
+    "math_tools/handoffs/2026-12-15/physical-stretch252/README.md",
+    "math_tools/handoffs/2026-12-15/physical-triangle252/README.md"
+  ],
+  "code": [
+    "math_tools/handoffs/2026-12-15/physical-shear252/Audit.lean",
+    "math_tools/handoffs/2026-12-15/physical-shear252/check.py",
+    "math_tools/handoffs/2026-12-15/physical-sliver252/Audit.lean",
+    "math_tools/handoffs/2026-12-15/physical-sliver252/check.py",
+    "math_tools/handoffs/2026-12-15/physical-stencil252/Audit.lean",
+    "math_tools/handoffs/2026-12-15/physical-stencil252/check.py",
+    "math_tools/handoffs/2026-12-15/physical-stretch252/Audit.lean",
+    "math_tools/handoffs/2026-12-15/physical-stretch252/check.py",
+    "math_tools/handoffs/2026-12-15/physical-triangle252/Audit.lean",
+    "math_tools/handoffs/2026-12-15/physical-triangle252/check.py"
+  ],
+  "reproduce": [
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-15/physical-stretch252/check.py",
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-15/physical-shear252/check.py",
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-15/physical-sliver252/check.py",
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-15/physical-stencil252/check.py",
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-15/physical-triangle252/check.py"
+  ],
+  "data": []
+}
