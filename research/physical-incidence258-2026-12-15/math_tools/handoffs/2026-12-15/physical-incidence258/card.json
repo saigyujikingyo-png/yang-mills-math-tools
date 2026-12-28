@@ -1,0 +1,42 @@
+{
+  "title": "第 258 轮　侧墙条件信息、两段镜像与分离私臂的联合检验",
+  "kind": "原场条件得分、投影估计、真热圆、奇格动量、联合操作与两类反例",
+  "assumes": "同史基本 SU(2) Wilson 普通全迹，指定相与原先后限序，矩形热迹和局部控制按 NRW。PSM 及接入分裂时取 S1 全尾有界支和原纸面谱投影条件。",
+  "gives": "给定一堵或两堵完整侧墙，真端片条件信息至多 C k² β^(−1/1000000)。给正时间隙时，热窗联合收缩可由独立私臂操作和中间正热根投影线性生成。整步镜像的外段系数二锐，连续正半群也不能直接降为一。",
+  "next_step": "移到同一横墙的空隙全报告和正热根分组，核实何种几何能把亚面积上端进一步降到统一有限门槛。",
+  "skeptic": [
+    "近层条件得分以完整相接面为底，不能给不完整侧墙直接套用。",
+    "联合操作的有限维压缩保留两端整窗，不能将消去关系未经证明地限制到某对根。",
+    "普通圆真律不能替成真空开段的独立积。"
+  ],
+  "falsifiers": [
+    "子集覆盖和三段反射表给 j/i 趋二，中段却有负的小次幂条目。",
+    "连续正传递半群在所有固定时长热迹受控时仍可有 j−i 线性增长。",
+    "随机置换表的端点量子约化有乘积上界，给完整置换后信息仍为 log N。"
+  ],
+  "open": "面积上端仍可发散。未排分裂列及不可达热谱，未得统一低温反向不等式。",
+  "refs": [
+    "wilson",
+    "multilevel"
+  ],
+  "notes": [
+    "math_tools/handoffs/2026-12-15/physical-incidence258/INPUT.md",
+    "math_tools/handoffs/2026-12-15/physical-incidence258/README.md",
+    "math_tools/handoffs/2026-12-15/physical-narrow258/README.md",
+    "math_tools/handoffs/2026-12-15/physical-prism258/README.md"
+  ],
+  "code": [
+    "math_tools/handoffs/2026-12-15/physical-incidence258/Audit.lean",
+    "math_tools/handoffs/2026-12-15/physical-incidence258/check.py",
+    "math_tools/handoffs/2026-12-15/physical-narrow258/Audit.lean",
+    "math_tools/handoffs/2026-12-15/physical-narrow258/check.py",
+    "math_tools/handoffs/2026-12-15/physical-prism258/Audit.lean",
+    "math_tools/handoffs/2026-12-15/physical-prism258/check.py"
+  ],
+  "reproduce": [
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-15/physical-incidence258/check.py",
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-15/physical-narrow258/check.py",
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-15/physical-prism258/check.py"
+  ],
+  "data": []
+}
