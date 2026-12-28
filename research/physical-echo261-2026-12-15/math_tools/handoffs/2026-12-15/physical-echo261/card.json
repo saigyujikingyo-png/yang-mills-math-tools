@@ -1,0 +1,42 @@
+{
+  "title": "第 261 轮　两路同时取奇异尾、窄带多窗检验和真实薄层中心化",
+  "kind": "真实热窗、双臂迹范变分、条件预测谱、SU(2) 多步平行搬运",
+  "assumes": "四维基本 SU(2) Wilson，完整 Gauss 迹，普通全尾 S1 有界支、NCK 固定正物理菜单。SKT 另用原裸档与 DX6。主极限先按同史外盒、细格再升层，增加截秩和横长在后。",
+  "gives": "分裂若向固定两缝送入质量，则同一普通圆的两条路同时取奇异尾仍须有正平方质量。任意一处付核迹范的有限项都受变分残差下端限制。宽带分裂使窄带的条件信息或多窗迹尾增长。真实下端上有限穿面能的非负单层重接只压到中心锥。",
+  "next_step": "分离只由高维短距造成的整圈余量，检验真正随列改变的振幅。用多步横窗搬运控制非中心重接，保留穿面权比的真分母。",
+  "skeptic": [
+    "不同奇异尾字的正交不许直接乘整圈联合事件。",
+    "多窗检验必须给每窗的两张切片，不能把真实条件边缘擅自换积。",
+    "只读下端和给全外场的两套检验条件不同。"
+  ],
+  "falsifiers": [
+    "HLO38 有单列且全尾平方趋一，必要条件不充分。",
+    "四阶 Walsh 锥可有多条中心轨道，单一极大行筛选不够。",
+    "普通圆的二阶矩不能代替开核算子范数。"
+  ],
+  "open": "真实 Wilson 史上尚无联合余量的反向小量、近首原列的中心连通性或指定相热预算。",
+  "refs": [
+    "wilson",
+    "multilevel"
+  ],
+  "notes": [
+    "math_tools/handoffs/2026-12-15/physical-echo261/INPUT.md",
+    "math_tools/handoffs/2026-12-15/physical-echo261/README.md",
+    "math_tools/handoffs/2026-12-15/physical-fan261/README.md",
+    "math_tools/handoffs/2026-12-15/physical-socket261/README.md"
+  ],
+  "code": [
+    "math_tools/handoffs/2026-12-15/physical-echo261/Audit.lean",
+    "math_tools/handoffs/2026-12-15/physical-echo261/check.py",
+    "math_tools/handoffs/2026-12-15/physical-fan261/Audit.lean",
+    "math_tools/handoffs/2026-12-15/physical-fan261/check.py",
+    "math_tools/handoffs/2026-12-15/physical-socket261/Audit.lean",
+    "math_tools/handoffs/2026-12-15/physical-socket261/check.py"
+  ],
+  "reproduce": [
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-15/physical-echo261/check.py",
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-15/physical-fan261/check.py",
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-15/physical-socket261/check.py"
+  ],
+  "data": []
+}
