@@ -1,0 +1,46 @@
+{
+  "title": "第 244 轮　整墙两侧开口与一张局部横盖，真后验的逐格熵损失",
+  "kind": "原 Wilson 信息密度、条件反射、窄带重抽与真初墙热浴",
+  "assumes": "四维基本表示 SU2 Wilson，同史 S1 标准热秩有界、正峰及各横向首分量开窗信号消失。物理间隔和全部有限菜单先固定，横轴标记误差最后消去。",
+  "gives": "HNG5 给定整墙及余行后，只读一张局部横盖及两侧辅助口即可迫使真分数在非零标记上发散。HNG13–22 检验单辅助口。ESC24 给双弧窄带高次幂迹比较，WHH4–27 改按真后验熵损失并可只用去程。",
+  "next_step": "在同一原条件律上给真初墙密度的可累积收缩，或检验一只辅助口在完整墙与一张局部盖下的例外能否消失。",
+  "skeptic": [
+    "两口移给对手后再给墙，不能直接预给未删口的一整行。",
+    "保留共同回程片。短墙低事件在无条件真圆上反射。",
+    "条件谱与熵段不能套用无底热迹。"
+  ],
+  "falsifiers": [
+    "PRN 的正表表明两盖各缺一处后中行可完全独立。",
+    "WHH3 证明 ESC31 右侧已被回程的纯规范纵键迫使发散。",
+    "双臂隐变量表有非零回程修正。"
+  ],
+  "open": "仍缺四维原场真后验收缩上端，未证物理质量隙。",
+  "refs": [
+    "wilson",
+    "multilevel"
+  ],
+  "notes": [
+    "math_tools/handoffs/2026-12-15/physical-escape244/README.md",
+    "math_tools/handoffs/2026-12-15/physical-hinge244/INPUT.md",
+    "math_tools/handoffs/2026-12-15/physical-hinge244/README.md",
+    "math_tools/handoffs/2026-12-15/physical-prune244/README.md",
+    "math_tools/handoffs/2026-12-15/physical-wallheat244/README.md"
+  ],
+  "code": [
+    "math_tools/handoffs/2026-12-15/physical-escape244/Audit.lean",
+    "math_tools/handoffs/2026-12-15/physical-escape244/check.py",
+    "math_tools/handoffs/2026-12-15/physical-hinge244/Audit.lean",
+    "math_tools/handoffs/2026-12-15/physical-hinge244/check.py",
+    "math_tools/handoffs/2026-12-15/physical-prune244/Audit.lean",
+    "math_tools/handoffs/2026-12-15/physical-prune244/check.py",
+    "math_tools/handoffs/2026-12-15/physical-wallheat244/Audit.lean",
+    "math_tools/handoffs/2026-12-15/physical-wallheat244/check.py"
+  ],
+  "reproduce": [
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-15/physical-hinge244/check.py",
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-15/physical-escape244/check.py",
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-15/physical-prune244/check.py",
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-15/physical-wallheat244/check.py"
+  ],
+  "data": []
+}
