@@ -1,0 +1,45 @@
+{
+  "title": "第 254 轮　两轴反射迫使首簇交换与相接读数的共同分块",
+  "kind": "原半墙矩阵锥、首簇完全正压缩、相接读数与时间中心",
+  "assumes": "同史四维基本 SU(2) Wilson 普通 S1 有界支，紧形状热迹上端、任意固定横窗与时间半移在有限首簇上平凡。固定误差和菜单先过原限再升物理层。",
+  "gives": "二阶矩阵正性加半臂同时反读排除所有非交换块。墙正锥原子与不交列的酉换基逐连通分量强制相接内积等均值，反射不动点数不小于反射复合时间中心的不动点数。另给开矩形谱尾、多缝消息和左右余场条件密度检验。",
+  "next_step": "检查哪些整臂插入在两份基之间有非零支撑，哪些细分会迫使固定宽余场的谱尾不紧。",
+  "skeptic": [
+    "矩阵正锥定义于原半墙，原格首簇正交投影本身不必完全正。",
+    "第二反射须同时反读两臂，附加的矩阵指标不转置。",
+    "正半定核与逐元非负的原列须分开。"
+  ],
+  "falsifiers": [
+    "二阶转置作用于纠缠向量的反对称检验给负号。",
+    "三点字符表仍可有反射奇线，排除非交换块不能排除该线。"
+  ],
+  "open": "尚未证明两份基同一、不分裂、真实余场一致可积或统一低温上端。没有得到指定相正隙。",
+  "refs": [
+    "wilson",
+    "multilevel"
+  ],
+  "notes": [
+    "math_tools/handoffs/2026-12-15/physical-hollow254/README.md",
+    "math_tools/handoffs/2026-12-15/physical-interlace254/INPUT.md",
+    "math_tools/handoffs/2026-12-15/physical-interlace254/README.md",
+    "math_tools/handoffs/2026-12-15/physical-tiling254/README.md",
+    "math_tools/handoffs/2026-12-15/physical-trellis254/README.md"
+  ],
+  "code": [
+    "math_tools/handoffs/2026-12-15/physical-hollow254/Audit.lean",
+    "math_tools/handoffs/2026-12-15/physical-hollow254/check.py",
+    "math_tools/handoffs/2026-12-15/physical-interlace254/Audit.lean",
+    "math_tools/handoffs/2026-12-15/physical-interlace254/check.py",
+    "math_tools/handoffs/2026-12-15/physical-tiling254/Audit.lean",
+    "math_tools/handoffs/2026-12-15/physical-tiling254/check.py",
+    "math_tools/handoffs/2026-12-15/physical-trellis254/Audit.lean",
+    "math_tools/handoffs/2026-12-15/physical-trellis254/check.py"
+  ],
+  "reproduce": [
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-15/physical-interlace254/check.py",
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-15/physical-hollow254/check.py",
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-15/physical-tiling254/check.py",
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-15/physical-trellis254/check.py"
+  ],
+  "data": []
+}
