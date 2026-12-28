@@ -1,0 +1,50 @@
+{
+  "title": "第 251 轮　交错切口、全体横截面与留在缝里的信息",
+  "kind": "同组横移、窄室交换、短时对角与真向三片",
+  "assumes": "四维基本 SU(2) 同史普通全尾 S1 有界支、固定正形状热迹与真谱平移。先固定每批几何和横长过原限。SHU 的覆盖消失另用正峰及 BU28。",
+  "gives": "TRI23 与 TCU1–6 消去横向同移可分的所有联合读数。TCU12、24–25 强制窄室内保留线性配对平方。COC 给四片和短时核对角，FLO 给真向三片信息，SHU 刻画固定矩形重配，TRI 还给三色重数和真实高动量必要条件。",
+  "next_step": "检验真实开段能否沿窄室保持相对位，核查对径动量下端及反向动量预算能否相容。",
+  "skeptic": [
+    "未给随横长一致的动量上端。",
+    "两份窄室共用同一实得侧墙，取向保留全环分母。",
+    "横截面数先固定，不能直接代付随格加密的表。"
+  ],
+  "falsifiers": [
+    "偶校验与奇校验在任意遗漏一位的表上合并。",
+    "闭环交换遗漏分母时有限核表失配。",
+    "一般有限正核的四片臂差不保证单边加性。"
+  ],
+  "open": "未排尽有向组及原 Wilson 正峰，未证明物理正隙。",
+  "refs": [
+    "wilson",
+    "multilevel"
+  ],
+  "notes": [
+    "math_tools/handoffs/2026-12-15/physical-cocycle251/README.md",
+    "math_tools/handoffs/2026-12-15/physical-flow251/README.md",
+    "math_tools/handoffs/2026-12-15/physical-shutter251/README.md",
+    "math_tools/handoffs/2026-12-15/physical-tracecut251/INPUT.md",
+    "math_tools/handoffs/2026-12-15/physical-tracecut251/README.md",
+    "math_tools/handoffs/2026-12-15/physical-triads251/README.md"
+  ],
+  "code": [
+    "math_tools/handoffs/2026-12-15/physical-cocycle251/Audit.lean",
+    "math_tools/handoffs/2026-12-15/physical-cocycle251/check.py",
+    "math_tools/handoffs/2026-12-15/physical-flow251/Audit.lean",
+    "math_tools/handoffs/2026-12-15/physical-flow251/check.py",
+    "math_tools/handoffs/2026-12-15/physical-shutter251/Audit.lean",
+    "math_tools/handoffs/2026-12-15/physical-shutter251/check.py",
+    "math_tools/handoffs/2026-12-15/physical-tracecut251/Audit.lean",
+    "math_tools/handoffs/2026-12-15/physical-tracecut251/check.py",
+    "math_tools/handoffs/2026-12-15/physical-triads251/Audit.lean",
+    "math_tools/handoffs/2026-12-15/physical-triads251/check.py"
+  ],
+  "reproduce": [
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-15/physical-tracecut251/check.py",
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-15/physical-cocycle251/check.py",
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-15/physical-flow251/check.py",
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-15/physical-shutter251/check.py",
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-15/physical-triads251/check.py"
+  ],
+  "data": []
+}
