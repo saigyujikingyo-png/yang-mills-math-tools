@@ -1,0 +1,39 @@
+{
+  "title": "第 269 轮　全部横长共用一个非负热向量",
+  "kind": "原 Wilson、横首部、共同下界、非负热向量、限制型与接缝",
+  "assumes": "各向同性基本 SU(2) 普通 S1 有界支，使用正峰及全部横首分量 BU28 处沿第 268 轮同一提取。固定有限批先过星限，再取行数、段长和增宽极限。",
+  "gives": "单底漏列要求同一活动理想中有一只单位非负向量，能量不超过横压力左切线截距，在每个横长和所有联合行检验下通过同一逐端比较。最优指数可达，零附加指数只需核对相邻两次读数。正隙下分段核精确相乘，真接缝少收的量等于两份限制热迹之差。",
+  "next_step": "沿分割细化考察补回接缝的代价，查墙上所有交面联合读数是否足以排除公共向量。",
+  "skeptic": [
+    "最大核只在同一横首参考下取，普通时间与横向分别归首。",
+    "求最大核时要有恒等插入，不能只用首部。",
+    "不同读数先留正距。",
+    "公共带允许任意窄的正宽，秩不作一致假定。"
+  ],
+  "falsifiers": [
+    "既不能假定开段核按二次型为正，也不能把任意两段无损拼接。",
+    "无公共窗口的分离乘积可能漏检全部误差。",
+    "有限个交面联合律遗漏了连接时间键。"
+  ],
+  "open": "未排尽真实活动横理想，未证 Wilson 真接缝无损，未得四维正隙。",
+  "refs": [
+    "wilson",
+    "multilevel"
+  ],
+  "notes": [
+    "math_tools/handoffs/2026-12-15/physical-alcove269/INPUT.md",
+    "math_tools/handoffs/2026-12-15/physical-alcove269/README.md",
+    "math_tools/handoffs/2026-12-15/physical-alcove269/Rate.md",
+    "math_tools/handoffs/2026-12-15/physical-alcove269/Seam.md"
+  ],
+  "code": [
+    "math_tools/handoffs/2026-12-15/physical-alcove269/Audit.lean",
+    "math_tools/handoffs/2026-12-15/physical-alcove269/check.py",
+    "math_tools/handoffs/2026-12-15/physical-alcove269/rate_check.py",
+    "math_tools/handoffs/2026-12-15/physical-alcove269/seam_check.py"
+  ],
+  "reproduce": [
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-15/physical-alcove269/check.py"
+  ],
+  "data": []
+}
