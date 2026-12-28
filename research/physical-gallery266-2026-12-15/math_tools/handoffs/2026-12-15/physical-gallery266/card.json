@@ -1,0 +1,39 @@
+{
+  "title": "第 266 轮　固定秩开窗、整批横首理想和普通半圆三线检验",
+  "kind": "Wilson 热迹、条件有限秩、双框反射、补部整数动量",
+  "assumes": "同一原 SU(2) Wilson 普通全尾 S1 有界支与固定正长菜单。GLR 另需 DAP10 正峰共同提取及 BU28 对每个横向首分量成立。",
+  "gives": "同一只局部有限秩检验消去全部横首理想，热质量至多为未标记余热。任一正宽框的三线条件信息必须有正概率越过所有固定门槛。补份最高动量非零时指定余谱须超过该动量组重数的 49/60。",
+  "next_step": "在普通原圆上检验三线的固定分母低分率，研究在给两条横线后左右两墙还能保留多少信息。",
+  "skeptic": [
+    "接触两臂仅共用控制端线，镜像乘积受一只投影控制。",
+    "测试盒参考分母须冻结后再换横长，分子由四边条件律保持。",
+    "仅逐点核序时用未标记事件，不能对变号谱逐向量比较。"
+  ],
+  "falsifiers": [
+    "随格增长的恒等投影可捕获全权。",
+    "两只插入之间留正隙时，横热列外输出可能被抹掉。",
+    "逐点被支配的正核在变号方向仍可更大。"
+  ],
+  "open": "缺实际三线信息的星限上端和补份指定周长余热上端。未证明各向同性 Wilson 正隙。",
+  "refs": [
+    "wilson",
+    "multilevel"
+  ],
+  "notes": [
+    "math_tools/handoffs/2026-12-15/physical-gallery266/INPUT.md",
+    "math_tools/handoffs/2026-12-15/physical-gallery266/README.md",
+    "math_tools/handoffs/2026-12-15/physical-kaleido266/README.md"
+  ],
+  "code": [
+    "math_tools/handoffs/2026-12-15/physical-gallery266/Audit.lean",
+    "math_tools/handoffs/2026-12-15/physical-gallery266/check.py",
+    "math_tools/handoffs/2026-12-15/physical-gallery266/frames.py",
+    "math_tools/handoffs/2026-12-15/physical-kaleido266/Audit.lean",
+    "math_tools/handoffs/2026-12-15/physical-kaleido266/check.py"
+  ],
+  "reproduce": [
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-15/physical-gallery266/check.py",
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-15/physical-kaleido266/check.py"
+  ],
+  "data": []
+}
