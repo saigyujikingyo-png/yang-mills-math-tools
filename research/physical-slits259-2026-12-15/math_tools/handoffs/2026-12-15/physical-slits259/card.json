@@ -1,0 +1,43 @@
+{
+  "title": "第 259 轮　四等分单墙的熵检验、变间距切缝和单墙分次",
+  "kind": "相邻条件预测、原墙信息密度、有限群分次、多阶矩、有限秩质量",
+  "assumes": "同一基本 SU(2) Wilson 裸史和普通全迹。几何与短迹上端按 NRW 的全尾支，接列分裂时用 NCK 和 PSM 的正热窗与共同细化。",
+  "gives": "两条小对径缝的列分裂要求四等分墙上双块熵减单块熵的四倍再扣整圈熵趋于无穷，且环分数有固定质量的高分尾。距 d 裸步的每次异类交替在 d 趋无穷时花 o(k²)。单墙最高层有限阿贝尔群的对偶置换所有有固定秩质量的原子并匹配热根及可达资料。",
+  "next_step": "控制整圈收口在实际热圆的分布，分清短段的可加改进和全局余项。检查各阶下降和隐含分裂能否共存。",
+  "skeptic": [
+    "相邻预测沿环相乘的总质量可任意大，确切补一个三块条件律后才是概率。",
+    "选前信息密度和选后分布的互信息代价不同。",
+    "原子同一轨道上的解析配对尚未排除多个轨道。"
+  ],
+  "falsifiers": [
+    "全体字母之和受软模约束时所有真子段是独立边缘，整圈条件信息仍可发散。",
+    "一范差 16/35 的单墙表不排除高阶矩趋于相同。",
+    "只看两份熵较小的短段不控制闭合时增加的那一项。"
+  ],
+  "open": "尚无原四维熵余项一致紧性，未排不可达态和其它支，未得低温反向上端。",
+  "refs": [
+    "wilson",
+    "multilevel"
+  ],
+  "notes": [
+    "math_tools/handoffs/2026-12-15/physical-collars259/README.md",
+    "math_tools/handoffs/2026-12-15/physical-grading259/CHAIN.md",
+    "math_tools/handoffs/2026-12-15/physical-grading259/README.md",
+    "math_tools/handoffs/2026-12-15/physical-slits259/INPUT.md",
+    "math_tools/handoffs/2026-12-15/physical-slits259/README.md"
+  ],
+  "code": [
+    "math_tools/handoffs/2026-12-15/physical-collars259/Audit.lean",
+    "math_tools/handoffs/2026-12-15/physical-collars259/check.py",
+    "math_tools/handoffs/2026-12-15/physical-grading259/Audit.lean",
+    "math_tools/handoffs/2026-12-15/physical-grading259/check.py",
+    "math_tools/handoffs/2026-12-15/physical-slits259/Audit.lean",
+    "math_tools/handoffs/2026-12-15/physical-slits259/check.py"
+  ],
+  "reproduce": [
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-15/physical-slits259/check.py",
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-15/physical-collars259/check.py",
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-15/physical-grading259/check.py"
+  ],
+  "data": []
+}
