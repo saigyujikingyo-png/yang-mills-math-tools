@@ -1,0 +1,46 @@
+{
+  "title": "第 245 轮　单口低分时的横向逐格检查和两条时向弧，稀疏网与真桥重抽",
+  "kind": "原 Wilson 条件信息密度、开链极大不等式、双根交叉与薄层热浴",
+  "assumes": "原四维基本表示 SU2 Wilson，同史普通 S1 热秩有界、正峰与各横轴首分量单片开窗信号消失。固定物理菜单、共同晚外盒、各盒充分细格，再升层和消横轴标记误差。",
+  "gives": "PKT2 迫使一口一盖低分时左墙远段有高分。CAN4–18 在全程同一条件下同时检查所有内收端点，正负两时向至少一侧高分。WFL25 给真实交叉接受检验，HLW18、26 给低分位置计数和薄片熵损失。",
+  "next_step": "核查两端可独立选址的损失，或在同一原圆的单串条件桥上证明可达的重抽下端。",
+  "skeptic": [
+    "原圆按预置链向内选最低分。开链才可逐步按已揭外部决定下一侧。",
+    "桥内条件积分需保留真实端片与回程。",
+    "网格计数的改进系数另需同史局部角域上端。"
+  ],
+  "falsifiers": [
+    "CAN21 改成逐步前缀分母后，最差切口可常低。",
+    "PKT 单特殊面留住逐步正性却破坏平移反射。",
+    "两张网的判别上端不随普通无钉热迹自动成立。"
+  ],
+  "open": "尚未在同史四维普通圆上排除单口低分，缺真实薄片混合上端与物理质量间隙。",
+  "refs": [
+    "wilson",
+    "multilevel"
+  ],
+  "notes": [
+    "math_tools/handoffs/2026-12-15/physical-canopy245/INPUT.md",
+    "math_tools/handoffs/2026-12-15/physical-canopy245/README.md",
+    "math_tools/handoffs/2026-12-15/physical-holwind245/README.md",
+    "math_tools/handoffs/2026-12-15/physical-pocket245/README.md",
+    "math_tools/handoffs/2026-12-15/physical-wallflow245/README.md"
+  ],
+  "code": [
+    "math_tools/handoffs/2026-12-15/physical-canopy245/Audit.lean",
+    "math_tools/handoffs/2026-12-15/physical-canopy245/check.py",
+    "math_tools/handoffs/2026-12-15/physical-holwind245/Audit.lean",
+    "math_tools/handoffs/2026-12-15/physical-holwind245/check.py",
+    "math_tools/handoffs/2026-12-15/physical-pocket245/Audit.lean",
+    "math_tools/handoffs/2026-12-15/physical-pocket245/check.py",
+    "math_tools/handoffs/2026-12-15/physical-wallflow245/Audit.lean",
+    "math_tools/handoffs/2026-12-15/physical-wallflow245/check.py"
+  ],
+  "reproduce": [
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-15/physical-canopy245/check.py",
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-15/physical-holwind245/check.py",
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-15/physical-pocket245/check.py",
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-15/physical-wallflow245/check.py"
+  ],
+  "data": []
+}
