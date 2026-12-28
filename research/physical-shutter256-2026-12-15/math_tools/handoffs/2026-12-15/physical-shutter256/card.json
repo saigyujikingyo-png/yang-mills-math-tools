@@ -1,0 +1,45 @@
+{
+  "title": "第 256 轮　同墙真配对、全程乱序与不等长两臂",
+  "kind": "开矩形的同墙重接、条件桥、有限群卷积、正谱解析接续及正锥约化",
+  "assumes": "同史基本 SU(2) Wilson 普通 S1 有界支，固定正物理长度先取星限。分裂指开半圈组在较宽连通带可分。不等长臂使用同史的加倍盒。",
+  "gives": "一旦分裂，同一对侧墙上的真端对可配回，共用两堵墙的副本逐层乱序也须整条配回，允许逐裸格步。正长解析根上的失败份额和不等长两臂上的原子约束可同时检查。",
+  "next_step": "将同墙配对改为两份真实内桥在中间层互换，检验能否通过规范不变开核的平均抵消或共用端片构造反向上端。",
+  "skeptic": [
+    "同墙抽样保留真实端点配对，不能用两个独立边缘。",
+    "后验排列给定总积，不能把未加条件的群卷积当作真实隐变量律。",
+    "分割可细至裸格，任意事后选择不嵌套区间另计。"
+  ],
+  "falsifiers": [
+    "时变正热核的交叉通路使端点错误率趋零而事后挑段仍能失败。",
+    "四轴归首热迹都趋一仍可有发散的条件信息。"
+  ],
+  "open": "缺真实 Wilson 上的同墙重接损失下端与低温统一上端。未推出正隙。",
+  "refs": [
+    "wilson",
+    "multilevel"
+  ],
+  "notes": [
+    "math_tools/handoffs/2026-12-15/physical-arcwall256/README.md",
+    "math_tools/handoffs/2026-12-15/physical-matrix256/README.md",
+    "math_tools/handoffs/2026-12-15/physical-shutter256/INPUT.md",
+    "math_tools/handoffs/2026-12-15/physical-shutter256/README.md",
+    "math_tools/handoffs/2026-12-15/physical-sidelaw256/README.md"
+  ],
+  "code": [
+    "math_tools/handoffs/2026-12-15/physical-arcwall256/Audit.lean",
+    "math_tools/handoffs/2026-12-15/physical-arcwall256/check.py",
+    "math_tools/handoffs/2026-12-15/physical-matrix256/Audit.lean",
+    "math_tools/handoffs/2026-12-15/physical-matrix256/check.py",
+    "math_tools/handoffs/2026-12-15/physical-shutter256/Audit.lean",
+    "math_tools/handoffs/2026-12-15/physical-shutter256/check.py",
+    "math_tools/handoffs/2026-12-15/physical-sidelaw256/Audit.lean",
+    "math_tools/handoffs/2026-12-15/physical-sidelaw256/check.py"
+  ],
+  "reproduce": [
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-15/physical-shutter256/check.py",
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-15/physical-arcwall256/check.py",
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-15/physical-matrix256/check.py",
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-15/physical-sidelaw256/check.py"
+  ],
+  "data": []
+}
