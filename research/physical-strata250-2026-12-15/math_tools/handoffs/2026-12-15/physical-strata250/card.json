@@ -1,0 +1,46 @@
+{
+  "title": "第 250 轮　同底三桥、两类慢方向与分离窗",
+  "kind": "有向组的三桥比较、联合矩与固定矩形换接",
+  "assumes": "四维基本 SU(2) 普通全尾 S1 有界支、同一裸史与固定正热长上端，先限后加长横轴。错位缺口另用首分量单片消失。",
+  "gives": "STA2–11 用三桥环和分离二类分差和双慢方向。STA12–21 以同一组概率向量约束全部同时出现的颜色，给三色行列式检验。SCR 压到给上下两行的真矩形。BRD、PSG 用同底错位与变时距控制短网信息。",
+  "next_step": "检验不同时间切口下二类与三类的拼接限制，攻击真实短矩形的低秩覆盖和改变间距的单边尾。",
+  "skeptic": [
+    "共底三桥先取真底，不能把三桥核全局重新归一。",
+    "颜色图必须实际同时出现。",
+    "只读正臂时才直接使用删口后的塔性质。"
+  ],
+  "falsifiers": [
+    "五边形表正定却不满足非负矩表示。",
+    "等分循环三类有非零环和。",
+    "BRD 的单片反例不能用整张网代付。"
+  ],
+  "open": "未给出四维原桥的逆向估计，未排全部有向组或建立指定相统一正隙。",
+  "refs": [
+    "wilson",
+    "multilevel"
+  ],
+  "notes": [
+    "math_tools/handoffs/2026-12-15/physical-braid250/README.md",
+    "math_tools/handoffs/2026-12-15/physical-passage250/README.md",
+    "math_tools/handoffs/2026-12-15/physical-secret250/README.md",
+    "math_tools/handoffs/2026-12-15/physical-strata250/INPUT.md",
+    "math_tools/handoffs/2026-12-15/physical-strata250/README.md"
+  ],
+  "code": [
+    "math_tools/handoffs/2026-12-15/physical-braid250/Audit.lean",
+    "math_tools/handoffs/2026-12-15/physical-braid250/check.py",
+    "math_tools/handoffs/2026-12-15/physical-passage250/Audit.lean",
+    "math_tools/handoffs/2026-12-15/physical-passage250/check.py",
+    "math_tools/handoffs/2026-12-15/physical-secret250/Audit.lean",
+    "math_tools/handoffs/2026-12-15/physical-secret250/check.py",
+    "math_tools/handoffs/2026-12-15/physical-strata250/Audit.lean",
+    "math_tools/handoffs/2026-12-15/physical-strata250/check.py"
+  ],
+  "reproduce": [
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-15/physical-strata250/check.py",
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-15/physical-braid250/check.py",
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-15/physical-passage250/check.py",
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-15/physical-secret250/check.py"
+  ],
+  "data": []
+}
