@@ -1,0 +1,38 @@
+{
+  "title": "第 270 轮　任意细分都给出同一套横向热步",
+  "kind": "原 Wilson、横首部、局部型域、等长接缝与双向短框",
+  "assumes": "各向同性基本 SU(2) 普通 S1 有界支，正峰与 BU28 沿用第 269 轮。读数与物理宽度先逐批固定，之后才加密或缩小。正热空间用原整圈保尾提取。",
+  "gives": "任意细分的开段乘积趋向同一紧热半群，整圆由普通时间的局部限制型给出；整段与细分的差可按等长镜像接缝逐级求和。单个正宽有支配已强迫每组固定交面在该理想上取参考独立律。",
+  "next_step": "比较一点处收窄的单行条件与全时间窗限制，检查两方向上能否同时识别一个不随位置变动的理想集合。",
+  "skeptic": [
+    "网的强极限与型闭包分别证明。",
+    "整圈用多段取迹范，避免对角取值。",
+    "同一开核留整步且辅助方盒有原扭缝。"
+  ],
+  "falsifiers": [
+    "有符号向量的型值常数一可被两点交换例否掉。",
+    "有限交面不含连接时间键。",
+    "单时刻反射矩非负，不能推出支撑逐表正半定。"
+  ],
+  "open": "未排除真实活动理想，未证明局部热成本等于整段费用，无四维正隙或低温上端。",
+  "refs": [
+    "wilson",
+    "multilevel"
+  ],
+  "notes": [
+    "math_tools/handoffs/2026-12-15/physical-marquetry270/Frame.md",
+    "math_tools/handoffs/2026-12-15/physical-marquetry270/INPUT.md",
+    "math_tools/handoffs/2026-12-15/physical-marquetry270/Mirror.md",
+    "math_tools/handoffs/2026-12-15/physical-marquetry270/README.md"
+  ],
+  "code": [
+    "math_tools/handoffs/2026-12-15/physical-marquetry270/Audit.lean",
+    "math_tools/handoffs/2026-12-15/physical-marquetry270/check.py",
+    "math_tools/handoffs/2026-12-15/physical-marquetry270/frame_check.py",
+    "math_tools/handoffs/2026-12-15/physical-marquetry270/mirror_check.py"
+  ],
+  "reproduce": [
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-15/physical-marquetry270/check.py"
+  ],
+  "data": []
+}
