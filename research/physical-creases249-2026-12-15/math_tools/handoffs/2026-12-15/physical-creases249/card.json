@@ -1,0 +1,50 @@
+{
+  "title": "第 249 轮　时间带辨向与同一真桥的共同信息",
+  "kind": "原圆的半桥信息、横向解析簇与反射检验",
+  "assumes": "同史普通 S1 有界支，固定正盒全迹，先限后加长横轴。缺口信息额外用首分量单片消失。",
+  "gives": "BR1 只容许同一解析根内的异号重数。XCP 解耦同组恰两列。CRS9 以时间片网格读方向，CRS17–24 落到半圆桥的近一奇异值与真实四片条件信息，CRS26 单缺口恢复公平位。ALS 核实逐格平移，LAT 构造真双轴正模型的周长交叉。",
+  "next_step": "用原核同底约束区分可发生的大重数与真正的反射自由度，检验近一奇异值能否跨分划同时存在。",
+  "skeptic": [
+    "两套时间表在同一半圆桥上，不能独立抽。",
+    "指数多重数要求同一粗组全可辨。",
+    "缺口给分量后用 EA7，不能把消条件后的错位比较替换进去。"
+  ],
+  "falsifiers": [
+    "LAT 的正模型在一个周长相交。",
+    "BR20 保谱却失去真实反射条件。",
+    "给独立公平位的奇偶标签可使每个单口都保一位。"
+  ],
+  "open": "未证原四维半圆桥上端、任意开带等律与全部指定相的正隙。",
+  "refs": [
+    "wilson",
+    "multilevel"
+  ],
+  "notes": [
+    "math_tools/handoffs/2026-12-15/physical-aliastight249/README.md",
+    "math_tools/handoffs/2026-12-15/physical-branch249/README.md",
+    "math_tools/handoffs/2026-12-15/physical-creases249/INPUT.md",
+    "math_tools/handoffs/2026-12-15/physical-creases249/README.md",
+    "math_tools/handoffs/2026-12-15/physical-crosscap249/README.md",
+    "math_tools/handoffs/2026-12-15/physical-lattice249/README.md"
+  ],
+  "code": [
+    "math_tools/handoffs/2026-12-15/physical-aliastight249/Audit.lean",
+    "math_tools/handoffs/2026-12-15/physical-aliastight249/check.py",
+    "math_tools/handoffs/2026-12-15/physical-branch249/Audit.lean",
+    "math_tools/handoffs/2026-12-15/physical-branch249/check.py",
+    "math_tools/handoffs/2026-12-15/physical-creases249/Audit.lean",
+    "math_tools/handoffs/2026-12-15/physical-creases249/check.py",
+    "math_tools/handoffs/2026-12-15/physical-crosscap249/Audit.lean",
+    "math_tools/handoffs/2026-12-15/physical-crosscap249/check.py",
+    "math_tools/handoffs/2026-12-15/physical-lattice249/Audit.lean",
+    "math_tools/handoffs/2026-12-15/physical-lattice249/check.py"
+  ],
+  "reproduce": [
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-15/physical-creases249/check.py",
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-15/physical-aliastight249/check.py",
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-15/physical-branch249/check.py",
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-15/physical-crosscap249/check.py",
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-15/physical-lattice249/check.py"
+  ],
+  "data": []
+}
