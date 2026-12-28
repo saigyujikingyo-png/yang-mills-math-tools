@@ -349,6 +349,29 @@ def odd_periods(rng):
     return diagonal, congruences, doubles, hybrid
 
 
+def all_ends(rng):
+    count = 0
+    for n, first, last, u, v in product((2, 3, 4), range(2), range(2), (1, 2), (1, 2)):
+        extra = first+last
+        p, q = F(2*u+extra, 2), F(2*v+extra, 2)
+        assert (p+q).denominator == 1
+        a, b = u+extra, v+extra
+        row = np.array(list(product(range(n), repeat=a)))
+        col = np.array(list(product(range(n), repeat=b)))
+        total = row[:, :u].sum(axis=1)[:, None]-col[:, :v].sum(axis=1)[None, :]
+        for j in range(extra):
+            total += (row[:, u+j][:, None]-col[:, v+j][None, :]) % n
+        for i in range(n):
+            r = np.exp(2j*np.pi*i*row.sum(axis=1)/n)/np.sqrt(len(row))
+            s = np.exp(2j*np.pi*i*col.sum(axis=1)/n)/np.sqrt(len(col))
+            X = np.exp(2j*np.pi*i*total/n)/np.sqrt(len(row)*len(col))
+            P, Q, _ = polar(np.exp(1j*rng.uniform(-np.pi, np.pi))*X)
+            close(P, np.outer(r, r.conj()))
+            close(Q, np.outer(s, s.conj()))
+            count += 1
+    return count
+
+
 def lean():
     here = Path(__file__).resolve().parent
     core = here.parents[3] / "VerifiedCore"
@@ -385,5 +408,6 @@ if __name__ == "__main__":
     print("MTX22 paired dimensions and center actions", paired_graph())
     print("MTX26-30 longer-arm overlaps and floor budgets", longer_arm(rng))
     print("MTX31-37 odd layers, congruences, dyadic tests and hybrid atoms", odd_periods(rng))
+    print("MTX38 pairs of end types and group characters", all_ends(rng))
     if "--lean" in sys.argv:
         lean()

@@ -169,6 +169,38 @@ theorem slots_budget (h : 0 < x) (hc : 0 < c) (ha : 0 ≤ a)
   apply le_of_mul_le_mul_left _ h
   nlinarith [step₁, step₂]
 
+/- MTX31-37. Odd diagonal coefficient, integer changes and dyadic masses. -/
+theorem odd_step_bound (hc : |c| ≤ x) (hx : 0 < x) :
+    |c/x| ≤ 1 := by
+  rw [abs_div, abs_of_pos hx]
+  exact (div_le_iff₀ hx).mpr (by simpa)
+
+theorem switch_lengths (s L w B : ℤ) :
+    (s+L)*w - s*(w-B*L) = L*(w+B*s) := by ring
+
+theorem switch_displacement (s L w B : ℤ) :
+    w+B*s = (w-B*L)+B*(s+L) := by ring
+
+theorem double_mass (h : a-b = 0) : a+b = 2*a := by linarith
+
+theorem iterated_mass (f : ℕ → ℝ) (h : ∀ j, f (j+1) = 2*f j) (j : ℕ) :
+    f j = 2^j * f 0 := by
+  induction j with
+  | zero => simp
+  | succ j ih => rw [h j, ih, pow_succ]; ring
+
+theorem mass_budget (f : ℕ → ℝ) (h : ∀ j, f (j+1) = 2*f j)
+    (hb : ∀ j, f j ≤ 1) (j : ℕ) : f 0 ≤ 1/(2^j) := by
+  apply (le_div_iff₀ (by positivity : 0 < (2:ℝ)^j)).mpr
+  rw [mul_comm, ← iterated_mass f h j]
+  exact hb j
+
+#print axioms odd_step_bound
+#print axioms switch_lengths
+#print axioms switch_displacement
+#print axioms double_mass
+#print axioms iterated_mass
+#print axioms mass_budget
 #print axioms separated_tail
 #print axioms projection_loss
 #print axioms off_block_bound
