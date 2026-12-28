@@ -1,0 +1,46 @@
+{
+  "title": "第 247 轮　分散短带对时间反射方向的判别限制",
+  "kind": "原 Wilson 开段、反射正性、解析延拓与联合判别",
+  "assumes": "同史普通 S1 有界、两轴固定正热长的全迹和首簇提取。固定 x 窗和有限带，带总长严格小于半周。单向试验应用另用正峰与首分量开窗消失。",
+  "gives": "TRN1 任意分散短带上首分量与时间反射像等律。TRN16–23 以 RLY33 的两向同分量开段率限制单向低分的可预测性。CV 给单串高分衰退，VRG 给周界的物理面积和截断前缀判据。",
+  "next_step": "核半圈临界边界，研究只缺一道窄隙时能否排除反射交换，区分单层信息和整墙共享标签。",
+  "skeptic": [
+    "两份远窗只在先取固定几何再拉大横向间距后作同分量重复。",
+    "解析的是均值向量的内积，整格正传递的分数幂未作逐元非负使用。",
+    "半数是允许弃权的判别界，未证后验完全无信息。"
+  ],
+  "falsifiers": [
+    "TRN24 的活动标签可读，反射方向不可读。",
+    "RLY 的反射正模型仍可交换两个首分量。",
+    "CV 的时间曲线对照未满足正峰的全部上游条件。"
+  ],
+  "open": "未得原四维折回正距上尾、低温费用或全相正隙。",
+  "refs": [
+    "wilson",
+    "multilevel"
+  ],
+  "notes": [
+    "math_tools/handoffs/2026-12-15/physical-curve247/README.md",
+    "math_tools/handoffs/2026-12-15/physical-relay247/README.md",
+    "math_tools/handoffs/2026-12-15/physical-turning247/INPUT.md",
+    "math_tools/handoffs/2026-12-15/physical-turning247/README.md",
+    "math_tools/handoffs/2026-12-15/physical-verge247/README.md"
+  ],
+  "code": [
+    "math_tools/handoffs/2026-12-15/physical-curve247/Audit.lean",
+    "math_tools/handoffs/2026-12-15/physical-curve247/check.py",
+    "math_tools/handoffs/2026-12-15/physical-relay247/Audit.lean",
+    "math_tools/handoffs/2026-12-15/physical-relay247/check.py",
+    "math_tools/handoffs/2026-12-15/physical-turning247/Audit.lean",
+    "math_tools/handoffs/2026-12-15/physical-turning247/check.py",
+    "math_tools/handoffs/2026-12-15/physical-verge247/Audit.lean",
+    "math_tools/handoffs/2026-12-15/physical-verge247/check.py"
+  ],
+  "reproduce": [
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-15/physical-turning247/check.py",
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-15/physical-curve247/check.py",
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-15/physical-relay247/check.py",
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-15/physical-verge247/check.py"
+  ],
+  "data": []
+}
