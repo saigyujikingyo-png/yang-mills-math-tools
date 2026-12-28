@@ -1,0 +1,42 @@
+{
+  "title": "第 243 轮　给两短墙后一行两口的条件分数与完整环墙的弧长例外",
+  "kind": "原 Wilson 时间反射、交叉斜口、条件生成与多位置预测检验",
+  "assumes": "四维基本表示 SU2 Wilson，同史 S1 标准热秩有界、正峰及各横向首分量开窗信号消失。物理间隔和全部有限菜单先固定，横轴标记误差最后消去。",
+  "gives": "RCT1、11 给同一行两口在短墙条件下逐非零标记发散的真信息密度，RCT16a 给整墙版本每一非零标记内的低事件至多占 a/4，RCT22–23 计多口条件生成。FEN9、12 允许交叉斜口重配，MNY8–19 用第二通道留墙协调第一通道上的近一预测。",
+  "next_step": "检验固定宽给完整墙的低事件能否被跨框一致性排除，或在固定原框给出未增长的真条件信息上端。",
+  "skeptic": [
+    "短墙反射只在真正的半圆事件上用。给完整墙后另行计数。",
+    "RCT1 的两个横截面要作为对手联合读取，删去它们另有 RCT23 的费用。",
+    "多码生成需要真正的物理速率才能排除随格增长的预算。"
+  ],
+  "falsifiers": [
+    "离散等概率标记与随机平移开弧给单纯计数的边界。",
+    "多口单和校验给双总相关的系数。共同隐藏源的正表检出缺失的后验项。",
+    "MNY 的双候选名单说明二元恢复不强制第三根接近一。"
+  ],
+  "open": "尚无四维反向原条件信息上端，未排除三项合取，未证明质量隙。",
+  "refs": [
+    "wilson",
+    "multilevel"
+  ],
+  "notes": [
+    "math_tools/handoffs/2026-12-15/physical-fence243/README.md",
+    "math_tools/handoffs/2026-12-15/physical-many243/README.md",
+    "math_tools/handoffs/2026-12-15/physical-rowcut243/INPUT.md",
+    "math_tools/handoffs/2026-12-15/physical-rowcut243/README.md"
+  ],
+  "code": [
+    "math_tools/handoffs/2026-12-15/physical-fence243/Audit.lean",
+    "math_tools/handoffs/2026-12-15/physical-fence243/check.py",
+    "math_tools/handoffs/2026-12-15/physical-many243/Audit.lean",
+    "math_tools/handoffs/2026-12-15/physical-many243/check.py",
+    "math_tools/handoffs/2026-12-15/physical-rowcut243/Audit.lean",
+    "math_tools/handoffs/2026-12-15/physical-rowcut243/check.py"
+  ],
+  "reproduce": [
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-15/physical-rowcut243/check.py",
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-15/physical-fence243/check.py",
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-15/physical-many243/check.py"
+  ],
+  "data": []
+}
