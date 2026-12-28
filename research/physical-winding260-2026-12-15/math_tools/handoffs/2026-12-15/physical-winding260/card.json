@@ -1,0 +1,42 @@
+{
+  "title": "第 260 轮　整圈信息的两段检验、单墙配对与固定字母障碍",
+  "kind": "热权端片、开矩形相接、条件耦合、有限字母与三维面模型",
+  "assumes": "基本 SU(2) Wilson，完整 Gauss 正热迹，普通全尾 S1 有界支与同史固定正紧盒热迹控制。列关系按 NCK、PSM。有限字母模型单独给出。",
+  "gives": "NCK 团损失要求只读两相邻短段的奇异矩阵出现高分尾。用算子范加过滤余迹可避开均匀置换的误报，余迹的有限时间热窗误差指数衰减。单墙非负收缩同时配对全部列，单层逐穿面保权且不读上端时只剩中心。四轴有限字母正权的整墙信息可发散。",
+  "next_step": "保留各相邻段奇异向量的相对方向，估计低能余迹或定位单段非消失来源。在真 Wilson 作用上检验非中心配对所需的操作。",
+  "skeptic": [
+    "闭段在交线共享原键，不能再用端点独立的底。",
+    "高权过滤的核不会自动保持正性。",
+    "单层保权分类要求能对所有上端同时比较。"
+  ],
+  "falsifiers": [
+    "置换矩阵例的真圈接近独立，逐段 Schatten 价格仍发散。",
+    "固定三维面字母和固定局部能量表的例子在每个固定正形状有归首迹趋一，整墙信息却按 k^(21/20) 增长。",
+    "单墙四列例保留原 Haar 键与中心，但不满足真实换轴。"
+  ],
+  "open": "尚无原 Wilson 相邻两段与过滤余迹的合并上界，尚未排除同一组内全圈标签，也未得到低温动力学反向上端。",
+  "refs": [
+    "wilson",
+    "multilevel"
+  ],
+  "notes": [
+    "math_tools/handoffs/2026-12-15/physical-aperture260/README.md",
+    "math_tools/handoffs/2026-12-15/physical-rotor260/README.md",
+    "math_tools/handoffs/2026-12-15/physical-winding260/INPUT.md",
+    "math_tools/handoffs/2026-12-15/physical-winding260/README.md"
+  ],
+  "code": [
+    "math_tools/handoffs/2026-12-15/physical-aperture260/Audit.lean",
+    "math_tools/handoffs/2026-12-15/physical-aperture260/check.py",
+    "math_tools/handoffs/2026-12-15/physical-rotor260/Audit.lean",
+    "math_tools/handoffs/2026-12-15/physical-rotor260/check.py",
+    "math_tools/handoffs/2026-12-15/physical-winding260/Audit.lean",
+    "math_tools/handoffs/2026-12-15/physical-winding260/check.py"
+  ],
+  "reproduce": [
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-15/physical-winding260/check.py",
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-15/physical-aperture260/check.py",
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-15/physical-rotor260/check.py"
+  ],
+  "data": []
+}
