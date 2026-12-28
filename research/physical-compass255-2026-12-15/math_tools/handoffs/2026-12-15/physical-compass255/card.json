@@ -1,0 +1,41 @@
+{
+  "title": "第 255 轮　任意色的相位界和分裂组的开矩形障碍",
+  "kind": "有限平稳流、两份正交基、反射类型重数、单墙固定秩与开矩形有号替换",
+  "assumes": "同史基本 SU(2) Wilson 普通 S1 有界支，横轴首簇和物理平移，星限先于横长增长。折回应用另用正峰和消窗，群分解另要真实固定秩正质量。",
+  "gives": "同一原子图选一份正型分母，各类型受有限圈相位约束。无不动点时每个类型占偶数列，任意闭半臂内积辨向至少需六列。宽带分裂时整组每列都须抵抗开矩形定秩替换。",
+  "next_step": "核对能否用双方向转移将持续留侧墙的相关压到非负固定秩，或由第二份基逐列排除高秩逃逸。",
+  "skeptic": [
+    "原子图的顶点数不能替代非零谱秩。",
+    "时间热迹对整片的控制必须保留正宽未读间隙。",
+    "闭臂内积与两臂的任意联合读数分开。"
+  ],
+  "falsifiers": [
+    "四点三层循环的非零谱秩为三。",
+    "六点相位表含两套三色，单纯的图代数不能排除一对三循环。"
+  ],
+  "open": "原模型未证持续钉住侧墙的开矩形有低费替换，未证实际正隙。",
+  "refs": [
+    "wilson",
+    "multilevel"
+  ],
+  "notes": [
+    "math_tools/handoffs/2026-12-15/physical-compass255/INPUT.md",
+    "math_tools/handoffs/2026-12-15/physical-compass255/README.md",
+    "math_tools/handoffs/2026-12-15/physical-hinge255/README.md",
+    "math_tools/handoffs/2026-12-15/physical-pinch255/README.md"
+  ],
+  "code": [
+    "math_tools/handoffs/2026-12-15/physical-compass255/Audit.lean",
+    "math_tools/handoffs/2026-12-15/physical-compass255/check.py",
+    "math_tools/handoffs/2026-12-15/physical-hinge255/Audit.lean",
+    "math_tools/handoffs/2026-12-15/physical-hinge255/check.py",
+    "math_tools/handoffs/2026-12-15/physical-pinch255/Audit.lean",
+    "math_tools/handoffs/2026-12-15/physical-pinch255/check.py"
+  ],
+  "reproduce": [
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-15/physical-compass255/check.py",
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-15/physical-hinge255/check.py",
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-15/physical-pinch255/check.py"
+  ],
+  "data": []
+}
