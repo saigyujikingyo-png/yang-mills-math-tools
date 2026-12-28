@@ -1,0 +1,42 @@
+{
+  "title": "第 267 轮　单底和多底的整墙信息、共同投影与真实原格障碍",
+  "kind": "原 Wilson、条件秩、序理想、共同支集、删链与反射",
+  "assumes": "各向同性 SU(2) 单面作用、同一普通全尾 S1 有界支及相容整步。联合正下端另加 DAP10 正峰和每条横首列 BU28。",
+  "gives": "每套底得到跨横周共用的高分投影。至少两底时低分只由单列活动组支持。正峰消失信号合取上单底与多底的有限菜单有同一严格正下端，全部多底保住每条横首列。原单面权允许删多钉森林，固定两底的逐底反射正性会失效。",
+  "next_step": "核对单底高分是否覆盖全部横首分量，研究由森林扩到短圈的费用与真实横底上端。",
+  "skeptic": [
+    "先星限，再放开任意固定门槛，再缩宽，最后才同址合并。",
+    "多底的循环密度先取共同不交分箱再开根。",
+    "弱极限保平方须先同最大纤维向量取大。",
+    "保留正宽回程，固定底时不能当作无条件反射。"
+  ],
+  "falsifiers": [
+    "只保半圆删顶可逐格无信号。",
+    "另有多面作用在一条公共原路上即可出现高分。",
+    "同横周的真条件律对几乎所有固定底都有负反射检验。"
+  ],
+  "open": "没有完整原横底信息的物理上端，尚未使单底覆盖全部横首列，未证明四维正隙。",
+  "refs": [
+    "wilson",
+    "multilevel"
+  ],
+  "notes": [
+    "math_tools/handoffs/2026-12-15/physical-ribbon267/FOREST.md",
+    "math_tools/handoffs/2026-12-15/physical-ribbon267/INPUT.md",
+    "math_tools/handoffs/2026-12-15/physical-ribbon267/PATH.md",
+    "math_tools/handoffs/2026-12-15/physical-ribbon267/README.md",
+    "math_tools/handoffs/2026-12-15/physical-ribbon267/RP.md",
+    "math_tools/handoffs/2026-12-15/physical-ribbon267/Single.md"
+  ],
+  "code": [
+    "math_tools/handoffs/2026-12-15/physical-ribbon267/Audit.lean",
+    "math_tools/handoffs/2026-12-15/physical-ribbon267/check.py",
+    "math_tools/handoffs/2026-12-15/physical-ribbon267/path_forest_check.py",
+    "math_tools/handoffs/2026-12-15/physical-ribbon267/rp_check.py",
+    "math_tools/handoffs/2026-12-15/physical-ribbon267/single_check.py"
+  ],
+  "reproduce": [
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-15/physical-ribbon267/check.py"
+  ],
+  "data": []
+}
