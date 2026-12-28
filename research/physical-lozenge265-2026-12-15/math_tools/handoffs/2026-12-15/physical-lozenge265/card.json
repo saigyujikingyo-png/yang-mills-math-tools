@@ -1,0 +1,46 @@
+{
+  "title": "第 265 轮　首部合并后的整列谱复制和中心缝换轴",
+  "kind": "正热圆、条件有限秩、序理想、中心翻转、斜切、移位反例",
+  "assumes": "同一普通全尾 S1 有界支的原 SU(2) Wilson、完整热列及固定正长菜单。二维反例另有变秩群和标量场。",
+  "gives": "每个合并块的整列正热根和整数动量按分量数复制，补份最高根逐中心号只含偶动量。真中心缝可沿高斯斜切传递。交叉给定计入非平凡主角平面。",
+  "next_step": "逐个分量检查复制外的额外热列和非零动量。试以真开弧算子判定同一正理想内的可达性。",
+  "skeptic": [
+    "压缩权恒定用保持非负的投影及有限格运算。",
+    "中心缝只在同一对轴用一次，奇步须先固定邻偶盒。",
+    "首部和整表的移位正性未传给补部。"
+  ],
+  "falsifiers": [
+    "全表中心两号可配平而补部的中心差为负。",
+    "局部二维模型在正半群、真斜切和保非负首部并存时仍有负补迹。",
+    "交叉条件秩增加不能直接推出原来两向对易。"
+  ],
+  "open": "未排同一正理想内的额外热列、非零偶动量和原 Wilson 补份，未得指定相统一正隙。",
+  "refs": [
+    "wilson",
+    "multilevel"
+  ],
+  "notes": [
+    "math_tools/handoffs/2026-12-15/physical-crossbar265/README.md",
+    "math_tools/handoffs/2026-12-15/physical-lozenge265/INPUT.md",
+    "math_tools/handoffs/2026-12-15/physical-lozenge265/README.md",
+    "math_tools/handoffs/2026-12-15/physical-summit265/README.md",
+    "math_tools/handoffs/2026-12-15/physical-torusfoil265/README.md"
+  ],
+  "code": [
+    "math_tools/handoffs/2026-12-15/physical-crossbar265/Audit.lean",
+    "math_tools/handoffs/2026-12-15/physical-crossbar265/check.py",
+    "math_tools/handoffs/2026-12-15/physical-lozenge265/Audit.lean",
+    "math_tools/handoffs/2026-12-15/physical-lozenge265/check.py",
+    "math_tools/handoffs/2026-12-15/physical-summit265/Audit.lean",
+    "math_tools/handoffs/2026-12-15/physical-summit265/check.py",
+    "math_tools/handoffs/2026-12-15/physical-torusfoil265/Audit.lean",
+    "math_tools/handoffs/2026-12-15/physical-torusfoil265/check.py"
+  ],
+  "reproduce": [
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-15/physical-lozenge265/check.py",
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-15/physical-crossbar265/check.py",
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-15/physical-summit265/check.py",
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-15/physical-torusfoil265/check.py"
+  ],
+  "data": []
+}
