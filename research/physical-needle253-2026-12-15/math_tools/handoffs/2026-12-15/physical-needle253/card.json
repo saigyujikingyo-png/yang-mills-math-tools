@@ -1,0 +1,58 @@
+{
+  "title": "第 253 轮　两条对径缝的条件判别与单墙分离秩缺口",
+  "kind": "开段乘积端权、横墙后验判别、带符号分离秩与相接反查",
+  "assumes": "同史四维基本 SU(2) 普通 S1 有界支，固定形状热迹与有限横轴首列。星限先于墙数、门槛和价目数加大，先固定一对严格分离的开缝。",
+  "gives": "NDL4–12 给异细组同时低费位置的直径尾和公共余场上的判别，NDL16 对每个粗组给单墙密度和振幅的固定秩总缺口。FLT、MRR 核一端与两端差异，INT 核任意长横移，JUN、STN、TGL 核相接臂、远处补全和多切口。",
+  "next_step": "判定原 Wilson 单墙给缝外记录后的两个私区能否有一致低费重叠，或迫使选出的细组更难随公开记录变化。",
+  "skeptic": [
+    "每份端权必须在同一墙给定公开坐标后分成两臂。",
+    "低费误判是联合质量。单独的低费均值不控制这项。",
+    "有符号近似先在每个截面求实际和的秩，再选体积基。"
+  ],
+  "falsifiers": [
+    "公共公平位可交替指定唯一低费组。",
+    "给定公共记录后概率乘积在增揭时没有统一单调方向。",
+    "严格正横轴核可使任一单端失明，两端合读恢复。"
+  ],
+  "open": "尚无原四维单墙有符号秩逼近上端或同一缝外记录的低费重叠下端。未得物理正隙。",
+  "refs": [
+    "wilson",
+    "multilevel"
+  ],
+  "notes": [
+    "math_tools/handoffs/2026-12-15/physical-filter253/README.md",
+    "math_tools/handoffs/2026-12-15/physical-integer253/README.md",
+    "math_tools/handoffs/2026-12-15/physical-junction253/README.md",
+    "math_tools/handoffs/2026-12-15/physical-mirror253/README.md",
+    "math_tools/handoffs/2026-12-15/physical-needle253/INPUT.md",
+    "math_tools/handoffs/2026-12-15/physical-needle253/README.md",
+    "math_tools/handoffs/2026-12-15/physical-stencil253/README.md",
+    "math_tools/handoffs/2026-12-15/physical-triptych253/README.md"
+  ],
+  "code": [
+    "math_tools/handoffs/2026-12-15/physical-filter253/Audit.lean",
+    "math_tools/handoffs/2026-12-15/physical-filter253/check.py",
+    "math_tools/handoffs/2026-12-15/physical-integer253/Audit.lean",
+    "math_tools/handoffs/2026-12-15/physical-integer253/check.py",
+    "math_tools/handoffs/2026-12-15/physical-junction253/Audit.lean",
+    "math_tools/handoffs/2026-12-15/physical-junction253/check.py",
+    "math_tools/handoffs/2026-12-15/physical-mirror253/Audit.lean",
+    "math_tools/handoffs/2026-12-15/physical-mirror253/check.py",
+    "math_tools/handoffs/2026-12-15/physical-needle253/Audit.lean",
+    "math_tools/handoffs/2026-12-15/physical-needle253/check.py",
+    "math_tools/handoffs/2026-12-15/physical-stencil253/Audit.lean",
+    "math_tools/handoffs/2026-12-15/physical-stencil253/check.py",
+    "math_tools/handoffs/2026-12-15/physical-triptych253/Audit.lean",
+    "math_tools/handoffs/2026-12-15/physical-triptych253/check.py"
+  ],
+  "reproduce": [
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-15/physical-needle253/check.py",
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-15/physical-filter253/check.py",
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-15/physical-integer253/check.py",
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-15/physical-junction253/check.py",
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-15/physical-mirror253/check.py",
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-15/physical-stencil253/check.py",
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-15/physical-triptych253/check.py"
+  ],
+  "data": []
+}
