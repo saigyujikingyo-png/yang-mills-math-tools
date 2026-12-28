@@ -1,0 +1,39 @@
+{
+  "title": "第 268 轮　单底漏列的异时信息损失、活动横分量与短圈",
+  "kind": "原 Wilson、单底、两时刻条件预测、共同横分量、条件删弦",
+  "assumes": "各向同性基本 SU(2) 普通 S1 有界支，斜率与有限候选另加 DAP10 正峰与全部横首分量 BU28，按同一原史先逐固定形状取星限。",
+  "gives": "若单底漏掉横首列，同一批低分真样本在任一异时删口预报上有线性损失，斜率可用首部的最低横能。需有同一条活动横列支持全部联合行检验并通过所有重复倾斜，候选能量不超过普通压力四处的左切线截距。固定宽局部树干和小盒附加短圈的逐弦条件信息至多 C_B/√β。",
+  "next_step": "查横首部能否支持前述重复读数，或以真实短圈消元压缩满片。",
+  "skeptic": [
+    "两事件交只按条件较小值，另筛币须真独立。",
+    "每个时差与所缺物理口先留正距。",
+    "共同横列先固定大整数周的整段再加候选表。",
+    "每弦强界在带形需 D² 邻域，空程物理宽度固定为正。"
+  ],
+  "falsifiers": [
+    "单点和内部多状态给不同信息来源。",
+    "横首部不保证等于活动理想之和。",
+    "裸格每步闭环的满梯还可能累积无界费用。"
+  ],
+  "open": "未能从有限列表中排尽所有活动横分量，缺满片条件信息上端，未得物理正隙。",
+  "refs": [
+    "wilson",
+    "multilevel"
+  ],
+  "notes": [
+    "math_tools/handoffs/2026-12-15/physical-canopy268/CYCLES.md",
+    "math_tools/handoffs/2026-12-15/physical-canopy268/Column.md",
+    "math_tools/handoffs/2026-12-15/physical-canopy268/INPUT.md",
+    "math_tools/handoffs/2026-12-15/physical-canopy268/README.md"
+  ],
+  "code": [
+    "math_tools/handoffs/2026-12-15/physical-canopy268/Audit.lean",
+    "math_tools/handoffs/2026-12-15/physical-canopy268/check.py",
+    "math_tools/handoffs/2026-12-15/physical-canopy268/column_check.py",
+    "math_tools/handoffs/2026-12-15/physical-canopy268/cycles_check.py"
+  ],
+  "reproduce": [
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-15/physical-canopy268/check.py"
+  ],
+  "data": []
+}
