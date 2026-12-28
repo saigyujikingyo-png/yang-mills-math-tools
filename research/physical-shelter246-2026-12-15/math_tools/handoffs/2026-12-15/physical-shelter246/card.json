@@ -1,0 +1,46 @@
+{
+  "title": "第 246 轮　单向两口漏检的宽度分布，时间反射与两端选址",
+  "kind": "原 Wilson 条件信息密度、真桥变差与正传递反例",
+  "assumes": "原四维基本表示 SU2 Wilson，同史普通 S1 热秩有界、正峰与各横轴首分量单片开窗信号消失。固定物理菜单、共同晚外盒、各盒充分细格，再升层和消横轴标记误差。",
+  "gives": "SLT5–8 将漏检限制在单行分数的下降区间，SLT10–15 在延长、缩口和时间对换后给任意纵横比的半质量上端。CRN 有固定宽反向条件。SPL、MAT 比较同一整行内单端和双端的选择。",
+  "next_step": "核固定宽的四周分离检验，查双臂相反朝向和未给全墙时能否仍保留同一判别。",
+  "skeptic": [
+    "SLT8 先取有限菜单和共同极限，不能相加各自的上极限。",
+    "SLT10 可以延长回程，不能任意在旧框内部新读一整墙。",
+    "选址时只允许已说明的报告前缀和条件分母。"
+  ],
+  "falsifiers": [
+    "MAT 的正时迹反例区分同时选址和空报告。",
+    "SPL 两个低分单串合在一起仍可高分。",
+    "CRN 的位置平移正核没有自动给出所需的双向反射输入。"
+  ],
+  "open": "缺真实四维的周界或单向低分输入，未得低温费用上界或正隙。",
+  "refs": [
+    "wilson",
+    "multilevel"
+  ],
+  "notes": [
+    "math_tools/handoffs/2026-12-15/physical-curtain246/README.md",
+    "math_tools/handoffs/2026-12-15/physical-matrix246/README.md",
+    "math_tools/handoffs/2026-12-15/physical-shelter246/INPUT.md",
+    "math_tools/handoffs/2026-12-15/physical-shelter246/README.md",
+    "math_tools/handoffs/2026-12-15/physical-spline246/README.md"
+  ],
+  "code": [
+    "math_tools/handoffs/2026-12-15/physical-curtain246/Audit.lean",
+    "math_tools/handoffs/2026-12-15/physical-curtain246/check.py",
+    "math_tools/handoffs/2026-12-15/physical-matrix246/Audit.lean",
+    "math_tools/handoffs/2026-12-15/physical-matrix246/check.py",
+    "math_tools/handoffs/2026-12-15/physical-shelter246/Audit.lean",
+    "math_tools/handoffs/2026-12-15/physical-shelter246/check.py",
+    "math_tools/handoffs/2026-12-15/physical-spline246/Audit.lean",
+    "math_tools/handoffs/2026-12-15/physical-spline246/check.py"
+  ],
+  "reproduce": [
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-15/physical-shelter246/check.py",
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-15/physical-curtain246/check.py",
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-15/physical-matrix246/check.py",
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-15/physical-spline246/check.py"
+  ],
+  "data": []
+}
