@@ -1,0 +1,46 @@
+{
+  "title": "第 263 轮　短弧投影的两轴换切、整圈守恒与单墙的消息费用",
+  "kind": "真实热圆、双向反射、短弧有限秩、条件通信、单层规变",
+  "assumes": "普通全尾 S1 有界支，原 SU(2) Wilson、同史完整热谱与正长度菜单。固定正隙先提取才缩宽。单层重接另用所列的裸格耦合与真热迹假设。",
+  "gives": "时间短段的首尾极限正交分裂。相邻段与双向反射在物理热根上给出两轴的守恒投影。能进入首部的领先列只能构成独立集。有限消息的最优平方预测等于单墙首部质量，交互协议有信息密度尾下界。带中心插入的检验保留整套热根。原作用上的双臂中点将受控穿面能扩大到 β 的三分之二次幂。",
+  "next_step": "审计两种局部实现成分如何交叠。对首部外仍可保持的标签，比较多次传递后的有限消息和同一原场的高秩交叉。",
+  "skeptic": [
+    "缩短时间弧前两方向的取限必须一致。",
+    "压缩与真实单臂投影不能直接等同。",
+    "有限格的通信界额外要求真支撑外也满足次概率条件。"
+  ],
+  "falsifiers": [
+    "全尾正表存在，点投影的补空间未必小。",
+    "主消息费系数一在内积位上已达。",
+    "稠密单层的输出不能只用平均损失趋零来控制。"
+  ],
+  "open": "未证明同史上存在足够多的首部方向，未得到真实低温上端或原指定相正隙。",
+  "refs": [
+    "wilson",
+    "multilevel"
+  ],
+  "notes": [
+    "math_tools/handoffs/2026-12-15/physical-brace263/README.md",
+    "math_tools/handoffs/2026-12-15/physical-lantern263/README.md",
+    "math_tools/handoffs/2026-12-15/physical-loom263/INPUT.md",
+    "math_tools/handoffs/2026-12-15/physical-loom263/README.md",
+    "math_tools/handoffs/2026-12-15/physical-pivot263/README.md"
+  ],
+  "code": [
+    "math_tools/handoffs/2026-12-15/physical-brace263/Audit.lean",
+    "math_tools/handoffs/2026-12-15/physical-brace263/check.py",
+    "math_tools/handoffs/2026-12-15/physical-lantern263/Audit.lean",
+    "math_tools/handoffs/2026-12-15/physical-lantern263/check.py",
+    "math_tools/handoffs/2026-12-15/physical-loom263/Audit.lean",
+    "math_tools/handoffs/2026-12-15/physical-loom263/check.py",
+    "math_tools/handoffs/2026-12-15/physical-pivot263/Audit.lean",
+    "math_tools/handoffs/2026-12-15/physical-pivot263/check.py"
+  ],
+  "reproduce": [
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-15/physical-loom263/check.py",
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-15/physical-brace263/check.py",
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-15/physical-lantern263/check.py",
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-15/physical-pivot263/check.py"
+  ],
+  "data": []
+}
