@@ -1,0 +1,42 @@
+{
+  "title": "第 264 轮　斜切反射识别两种守恒投影与移位热迹",
+  "kind": "普通热圆、真斜反射、整步换轴、相位检测、稠层规变",
+  "assumes": "普通全尾 S1 有界支，原 SU(2) Wilson、同史完整热谱与正长菜单。角向和交替层各按本稿所列附加输入。",
+  "gives": "同一轴面对的夹权首部和单片条件有限秩极限在全部正热列相等。两份标记可逐根换轴，补份在指定有理形状有严格正热迹。角向检验给出热量下端。多层错位反例有双窗消失的充要条件。",
+  "next_step": "以横向交叉相同条件投影，比较互不相同的两对轴。检验补空间是否能靠近对角线的真热迹支配。",
+  "skeptic": [
+    "镜像合并必须保留真实半移与奇偶。",
+    "无偏基需要逐端线的四臂支撑。",
+    "首部非负不推出补部保非负。"
+  ],
+  "falsifiers": [
+    "只有两轴同迹时，两个二维分量可完全错配。",
+    "逐层无条件独立仍可用相邻两层承载全部相位。",
+    "平均扰动损失趋零可伴随每个固定窗的压缩趋零。"
+  ],
+  "open": "未能在真实同史热圆排除补投影或证明四维指定相正隙。",
+  "refs": [
+    "wilson",
+    "multilevel"
+  ],
+  "notes": [
+    "math_tools/handoffs/2026-12-15/physical-braid264/README.md",
+    "math_tools/handoffs/2026-12-15/physical-chroma264/README.md",
+    "math_tools/handoffs/2026-12-15/physical-glide264/INPUT.md",
+    "math_tools/handoffs/2026-12-15/physical-glide264/README.md"
+  ],
+  "code": [
+    "math_tools/handoffs/2026-12-15/physical-braid264/Audit.lean",
+    "math_tools/handoffs/2026-12-15/physical-braid264/check.py",
+    "math_tools/handoffs/2026-12-15/physical-chroma264/Audit.lean",
+    "math_tools/handoffs/2026-12-15/physical-chroma264/check.py",
+    "math_tools/handoffs/2026-12-15/physical-glide264/Audit.lean",
+    "math_tools/handoffs/2026-12-15/physical-glide264/check.py"
+  ],
+  "reproduce": [
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-15/physical-glide264/check.py",
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-15/physical-braid264/check.py",
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-15/physical-chroma264/check.py"
+  ],
+  "data": []
+}
