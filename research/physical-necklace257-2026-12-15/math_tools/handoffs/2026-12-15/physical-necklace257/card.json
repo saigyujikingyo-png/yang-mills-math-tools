@@ -1,0 +1,47 @@
+{
+  "title": "第 257 轮　短弧检验、同墙多副本与双缝条件信息",
+  "kind": "横向可达热根、两基交叉支撑、真实开核换名、条件互信息与截断交换检验",
+  "assumes": "同史基本 SU(2) Wilson 普通全尾 S1 有界支、固定正形状的矩形迹上端。NCK 用两种首簇基，NCC 用给整段侧墙的普通真矩形与横镜两半。",
+  "gives": "短弧原子检验在各自带宽小于四的插入所达正热根上仍可读出同一原子。由支撑不交和外臂分类给普通单墙两缝高分质量下端。任一预定子段两外段的条件信息至多两端片条件信息的二倍加普通热迹的对数，保留指数上尾。",
+  "next_step": "检验系数二能否由真实正热圆结构进一步降低，以及双缝高分能否在共同热迹控制下化为整盒可测的矛盾。",
+  "skeptic": [
+    "可达热根未必占满整谱。短弧检验一般不对角。",
+    "给绕时整墙才有两横半独立。副本数在固定格先趋无穷。",
+    "列律的绝对连续只允许转移概率紧性，不能跨律使用普通圆一阶矩。"
+  ],
+  "falsifiers": [
+    "二维对角矩阵显示仅有首位选择不足以过墙。",
+    "低分列和高分列的非负根可渐近正交。",
+    "事后切片重接的三状态例显示不带指数损失的整段上端无法直接移用。"
+  ],
+  "open": "仍缺真实 Wilson 上端来排除分裂。未确定全部扇区和热支，无统一低温输入。",
+  "refs": [
+    "wilson",
+    "multilevel"
+  ],
+  "notes": [
+    "math_tools/handoffs/2026-12-15/physical-latticefold257/README.md",
+    "math_tools/handoffs/2026-12-15/physical-necklace257/CHAIN.md",
+    "math_tools/handoffs/2026-12-15/physical-necklace257/INPUT.md",
+    "math_tools/handoffs/2026-12-15/physical-necklace257/README.md",
+    "math_tools/handoffs/2026-12-15/physical-stitch257/README.md",
+    "math_tools/handoffs/2026-12-15/physical-uswitch257/README.md"
+  ],
+  "code": [
+    "math_tools/handoffs/2026-12-15/physical-latticefold257/Audit.lean",
+    "math_tools/handoffs/2026-12-15/physical-latticefold257/check.py",
+    "math_tools/handoffs/2026-12-15/physical-necklace257/Audit.lean",
+    "math_tools/handoffs/2026-12-15/physical-necklace257/check.py",
+    "math_tools/handoffs/2026-12-15/physical-stitch257/Audit.lean",
+    "math_tools/handoffs/2026-12-15/physical-stitch257/check.py",
+    "math_tools/handoffs/2026-12-15/physical-uswitch257/Audit.lean",
+    "math_tools/handoffs/2026-12-15/physical-uswitch257/check.py"
+  ],
+  "reproduce": [
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-15/physical-necklace257/check.py",
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-15/physical-latticefold257/check.py",
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-15/physical-stitch257/check.py",
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-15/physical-uswitch257/check.py"
+  ],
+  "data": []
+}
