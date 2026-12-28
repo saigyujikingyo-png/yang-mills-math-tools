@@ -1,0 +1,46 @@
+{
+  "title": "第 248 轮　反射缝换轴与过半周的首分量判别",
+  "kind": "原 Wilson 横向开段、谱投影、双盖与分散带检验",
+  "assumes": "同史普通 S1 有界，固定正盒的两向全迹与共同四体积扣除，有限横窗和严格正几何余量。折回应用另取同史正峰、首分量开窗消失。",
+  "gives": "ARC13 以变周真首重数约束可区分列。ARC16 在恰两列互换时保护超半周等律。CTZ 约去中心轨道，FC 给半墙极分解及条件纯度代价，HLF 给普通圈两行匹配。",
+  "next_step": "追踪首簇发生碰撞时的剩余反射方向，检查整墙读数对任意细的未读时间隙是否奇异。",
+  "skeptic": [
+    "正时间谱与真实相同重复边界同时用于 ARC15。",
+    "投影取整簇，不给相交根编号。",
+    "反射缝亏损只在首分量无固定列时给近周保护。"
+  ],
+  "falsifiers": [
+    "ARC19 的两态正半群具有整数普通迹，违反反射缝凸性。",
+    "FC 的两列乘积检验不能替代整墙全 TV。",
+    "CTZ 的原格交叉读数非零没有物理统一下端。"
+  ],
+  "open": "未证全簇无分裂、全墙等律、原四维低温费用或正隙。",
+  "refs": [
+    "wilson",
+    "multilevel"
+  ],
+  "notes": [
+    "math_tools/handoffs/2026-12-15/physical-arcade248/INPUT.md",
+    "math_tools/handoffs/2026-12-15/physical-arcade248/README.md",
+    "math_tools/handoffs/2026-12-15/physical-centers248/README.md",
+    "math_tools/handoffs/2026-12-15/physical-fibercut248/README.md",
+    "math_tools/handoffs/2026-12-15/physical-halflink248/README.md"
+  ],
+  "code": [
+    "math_tools/handoffs/2026-12-15/physical-arcade248/Audit.lean",
+    "math_tools/handoffs/2026-12-15/physical-arcade248/check.py",
+    "math_tools/handoffs/2026-12-15/physical-centers248/Audit.lean",
+    "math_tools/handoffs/2026-12-15/physical-centers248/check.py",
+    "math_tools/handoffs/2026-12-15/physical-fibercut248/Audit.lean",
+    "math_tools/handoffs/2026-12-15/physical-fibercut248/check.py",
+    "math_tools/handoffs/2026-12-15/physical-halflink248/Audit.lean",
+    "math_tools/handoffs/2026-12-15/physical-halflink248/check.py"
+  ],
+  "reproduce": [
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-15/physical-arcade248/check.py",
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-15/physical-centers248/check.py",
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-15/physical-fibercut248/check.py",
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-15/physical-halflink248/check.py"
+  ],
+  "data": []
+}
