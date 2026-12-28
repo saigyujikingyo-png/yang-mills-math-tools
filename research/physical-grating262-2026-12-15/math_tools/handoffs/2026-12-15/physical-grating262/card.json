@@ -1,0 +1,42 @@
+{
+  "title": "第 262 轮　条件振幅的连通分割、双臂中点与镜面共同预测",
+  "kind": "真实热圆、条件低秩逼近、半群谱投影、单层重接、反射条件谱",
+  "assumes": "原四维基本 SU(2) Wilson，普通全尾 S1 有界支，NCK 的同史正物理菜单和实全迹。先外盒、内格再升层，截秩和横长后取。双臂中点另用原裸档及 SKT 的下端条件。",
+  "gives": "给定有限多矩形记录，空程分组的最优有限秩极限恰为跨组各路均取首部的平方质量。两墙正谱把非连通分割的消失推到单墙全部有限热根。多步中点把穿面能窗推至 β 的三分之一次幂。两条反射检验均可扣去完全共同的预测。",
+  "next_step": "缩小分隔矩形，检验单个时间点上的极限算子。用单墙首部分割对比可见原子，追查非中心重接余量。",
+  "skeptic": [
+    "截断有限秩时联合事件仍要计首尾交叉。",
+    "给原墙底再投与给完整外场的截断要求不同。",
+    "条件预测减其平方后须重新排序。"
+  ],
+  "falsifiers": [
+    "HLO38 一列可有全尾。",
+    "热列彼此的非对角重叠不能以逐根概率相乘。",
+    "输出热窗外推仍须给出穿面损失率。"
+  ],
+  "open": "尚无真实首部正质量或非中心通道的统一上端，没有推出指定相正隙。",
+  "refs": [
+    "wilson",
+    "multilevel"
+  ],
+  "notes": [
+    "math_tools/handoffs/2026-12-15/physical-grating262/INPUT.md",
+    "math_tools/handoffs/2026-12-15/physical-grating262/README.md",
+    "math_tools/handoffs/2026-12-15/physical-ramp262/README.md",
+    "math_tools/handoffs/2026-12-15/physical-shores262/README.md"
+  ],
+  "code": [
+    "math_tools/handoffs/2026-12-15/physical-grating262/Audit.lean",
+    "math_tools/handoffs/2026-12-15/physical-grating262/check.py",
+    "math_tools/handoffs/2026-12-15/physical-ramp262/Audit.lean",
+    "math_tools/handoffs/2026-12-15/physical-ramp262/check.py",
+    "math_tools/handoffs/2026-12-15/physical-shores262/Audit.lean",
+    "math_tools/handoffs/2026-12-15/physical-shores262/check.py"
+  ],
+  "reproduce": [
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-15/physical-grating262/check.py",
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-15/physical-ramp262/check.py",
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-15/physical-shores262/check.py"
+  ],
+  "data": []
+}
