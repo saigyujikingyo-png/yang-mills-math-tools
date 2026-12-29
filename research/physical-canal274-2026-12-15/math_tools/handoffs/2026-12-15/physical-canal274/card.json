@@ -1,0 +1,38 @@
+{
+  "title": "两次加密的零动量单列检验与弱型稠密性",
+  "kind": "原 Wilson、活动热谱、限制型域、局部失败闭集",
+  "assumes": "同一基本 SU(2) 普通全尾 S1 有界支，正峰和 BU28。辅助四边 4,4,8,32 同一提取，RP 非空，先固定正隙。",
+  "gives": "若活动部分两域有差，固定非负小域本征列的放松能量带截断对数矩，乘以满圈一条指定零动量谱尾，下极限严格正。还可用预解型距离或短覆盖弧对数矩。弱型降权严格低于对数时可取一项使小域稠密。",
+  "next_step": "查 CWL10 混合段换轴、CHG8 回程及 CDN2 低于对数的稠密性。以另一向热限制检验 CNL7 的上端。",
+  "skeptic": [
+    "开路径端点要按真实回程重新加权，局部选择只能读短弧内的失败集。",
+    "弱型稠密不等于原型稠密，限制谱权不可偷换原热权。"
+  ],
+  "falsifiers": [
+    "若漏回程或错位仍得到同律，先复核 960 个有理桥标志和 120 个位置。",
+    "CDN7 的正热模型以零点容量区分半对数和原型。"
+  ],
+  "open": "未证 CNL7 的真实谱尾上端，未排除活动域差、分裂及 Wilson 低温饱和。",
+  "refs": [
+    "wilson",
+    "multilevel"
+  ],
+  "notes": [
+    "math_tools/handoffs/2026-12-15/physical-canal274/Charge.md",
+    "math_tools/handoffs/2026-12-15/physical-canal274/Cover.md",
+    "math_tools/handoffs/2026-12-15/physical-canal274/Dense.md",
+    "math_tools/handoffs/2026-12-15/physical-canal274/INPUT.md",
+    "math_tools/handoffs/2026-12-15/physical-canal274/README.md",
+    "math_tools/handoffs/2026-12-15/physical-canal274/Wall.md"
+  ],
+  "code": [
+    "math_tools/handoffs/2026-12-15/physical-canal274/Audit.lean",
+    "math_tools/handoffs/2026-12-15/physical-canal274/charge_check.py",
+    "math_tools/handoffs/2026-12-15/physical-canal274/check.py",
+    "math_tools/handoffs/2026-12-15/physical-canal274/wall_check.py"
+  ],
+  "reproduce": [
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-15/physical-canal274/check.py"
+  ],
+  "data": []
+}
