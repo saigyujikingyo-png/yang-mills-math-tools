@@ -1,0 +1,50 @@
+{
+  "title": "中片交错切割、远隔盒与整圈顺序生成",
+  "kind": "同史高秩、原 Wilson、真桥条件信息、顺序生成、正重叠",
+  "assumes": "普通 S1 同史无界热秩支，X 为立方短圆逆纯度，L=log X。原短时正核与同层换轴。",
+  "gives": "单张原中片 d≤3 次切割加两只在 d+1 向分离的盒，同一样本真信息密度和交换分数和≥L−o_P(L)。若同层短圆盒互信息 o(L)，一只未筛选长圆的正重叠顺序乘积生成器所需对数预算至少 L^(7/3) 量级。",
+  "next_step": "在原作用上寻找给两端和本刀公共区后的桥比较，或给低成本生成器的正重叠，覆盖非空支。",
+  "skeptic": [
+    "同中片历次删区积分，不能留作条件。全桥给端后才允许因式分解，每段只能放一刀。",
+    "峰圆给非空后的分数仍用原未筛选分母，重叠也得覆盖该支。"
+  ],
+  "falsifiers": [
+    "只给时间正半群，一次固定的连通切法和远盒可有约 22.9% 的同时漏检。",
+    "任意共享私币免费时顺序协议下端失效。均匀对角真律达到正重叠的平方根界。"
+  ],
+  "open": "缺原场桥、盒或正重叠生成上端。普通 S1 仍待证明，未得四维正隙。",
+  "refs": [
+    "wilson",
+    "multilevel"
+  ],
+  "notes": [
+    "math_tools/handoffs/2026-12-15/physical-slab282/Common.md",
+    "math_tools/handoffs/2026-12-15/physical-slab282/Crosscheck.md",
+    "math_tools/handoffs/2026-12-15/physical-slab282/Generate.md",
+    "math_tools/handoffs/2026-12-15/physical-slab282/INPUT.md",
+    "math_tools/handoffs/2026-12-15/physical-slab282/Information.md",
+    "math_tools/handoffs/2026-12-15/physical-slab282/Local.md",
+    "math_tools/handoffs/2026-12-15/physical-slab282/Long.md",
+    "math_tools/handoffs/2026-12-15/physical-slab282/Posterior.md",
+    "math_tools/handoffs/2026-12-15/physical-slab282/Quantum.md",
+    "math_tools/handoffs/2026-12-15/physical-slab282/README.md",
+    "math_tools/handoffs/2026-12-15/physical-slab282/Rate.md",
+    "math_tools/handoffs/2026-12-15/physical-slab282/Setup.md",
+    "math_tools/handoffs/2026-12-15/physical-slab282/Sharp.md",
+    "math_tools/handoffs/2026-12-15/physical-slab282/Two.md"
+  ],
+  "code": [
+    "math_tools/handoffs/2026-12-15/physical-slab282/Audit.lean",
+    "math_tools/handoffs/2026-12-15/physical-slab282/check.py",
+    "math_tools/handoffs/2026-12-15/physical-slab282/checks_bands.py",
+    "math_tools/handoffs/2026-12-15/physical-slab282/checks_bridges.py",
+    "math_tools/handoffs/2026-12-15/physical-slab282/checks_generate.py",
+    "math_tools/handoffs/2026-12-15/physical-slab282/checks_posterior.py",
+    "math_tools/handoffs/2026-12-15/physical-slab282/checks_product.py",
+    "math_tools/handoffs/2026-12-15/physical-slab282/checks_windows.py"
+  ],
+  "reproduce": [
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-15/physical-slab282/check.py"
+  ],
+  "data": []
+}
