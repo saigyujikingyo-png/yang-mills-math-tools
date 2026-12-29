@@ -1,0 +1,34 @@
+{
+  "title": "两向一致的小窗、局部热型与矩形开洞",
+  "kind": "原 Wilson、活动热理想、闭型、斜镜",
+  "assumes": "同史基本 SU(2) 普通 S1 全尾有界支，正峰 DAP10、横首 BU28，4,4,8,32 同步方盒，RP 非空，先过每批有限菜单星限。",
+  "gives": "两个斜投影与留段开洞排除不同行尺度失配的孤立点。活动任意细分热步等于原型在满圈局部域的限制。统一正宽与逐行正宽的剩余差若非零，则每个正宽洞同时有零右斜率和无穷二阶商，满长端另有无穷左斜率。",
+  "next_step": "查 CLP5 第二斜镜、CLP12 对称差及 CLH4 两端。寻找单轮洞长二次上端或任何正长弧上的共同宽度稠密性。",
+  "skeptic": [
+    "正时实迹有共同首部和正回程，不能只从两张同值迹推出开核相同。",
+    "二范闭包相同仍可有型域差。只用分开对数凸，不擅取同时的无损指数。"
+  ],
+  "falsifiers": [
+    "同迹二阶投影不必相等。单点狄利克雷型给两端相反阶数。",
+    "未获非阿贝尔低温优势。三色 Maxwell 纵模、共形及临界盒仍需独立检查。"
+  ],
+  "open": "未从普通原格证明二次开洞上端，未将统一小窗换为未分段整弧，未获 AP=AJ 或质量隙。",
+  "refs": [
+    "wilson",
+    "multilevel"
+  ],
+  "notes": [
+    "math_tools/handoffs/2026-12-15/physical-clearance276/Hole.md",
+    "math_tools/handoffs/2026-12-15/physical-clearance276/INPUT.md",
+    "math_tools/handoffs/2026-12-15/physical-clearance276/Patch.md",
+    "math_tools/handoffs/2026-12-15/physical-clearance276/README.md"
+  ],
+  "code": [
+    "math_tools/handoffs/2026-12-15/physical-clearance276/Audit.lean",
+    "math_tools/handoffs/2026-12-15/physical-clearance276/check.py"
+  ],
+  "reproduce": [
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-15/physical-clearance276/check.py"
+  ],
+  "data": []
+}
