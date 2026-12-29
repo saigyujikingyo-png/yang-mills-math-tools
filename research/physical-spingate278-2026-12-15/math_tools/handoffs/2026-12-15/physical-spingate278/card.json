@@ -1,0 +1,39 @@
+{
+  "title": "同步平移多位置颜色方向的原 Wilson 联合检验",
+  "kind": "真六钉、轨道、协变差、Hellinger、热窗",
+  "assumes": "各向同性基本 SU(2) 普通原圆，格密度 k，B=1+β→∞ 且 B=O(log k)。D=2,3,4 个活动方向，偏移互异，正向面一次，真时间键积分，联合角梯度为多项式量级。",
+  "gives": "给定一批方向，逐项使用真实键搬运。相邻条件输出的联合 Hellinger 平方以 Dsyn 计。各轴有提举空档时，[B+(s log k)^(2/D)]Dsyn→0 迫使 s 个方向的联合读数可换成各自类平均。一般外露面版把 s 换 s²。给中点投影面力的三次余项、正热窗和实际开核版。",
+  "next_step": "在真实峰标签上检验是否有同时要求非类函数响应与上述低费用的位置表。另需处理仅有标量的可见性。",
+  "skeptic": [
+    "按整个张积取下端，首轴路避私边，反向面与过去资料逐槽对齐。",
+    "核对 WB3 的参数固定与 WG3 双臂闭合，不能抹去原热迹。"
+  ],
+  "falsifiers": [
+    "共点总自旋零、所有固定判决都小而联合 TV 不小、各边缘无信息。",
+    "U(1) 伴随平凡。三色 Maxwell、共形标量和有限临界中心号均未由方向平均消去。"
+  ],
+  "open": "没有取得低能列必须有方向响应的物理输入，不给真实传递质量下端。",
+  "refs": [
+    "wilson",
+    "multilevel"
+  ],
+  "notes": [
+    "math_tools/handoffs/2026-12-15/physical-spingate278/Batch.md",
+    "math_tools/handoffs/2026-12-15/physical-spingate278/Examples.md",
+    "math_tools/handoffs/2026-12-15/physical-spingate278/Exposed.md",
+    "math_tools/handoffs/2026-12-15/physical-spingate278/INPUT.md",
+    "math_tools/handoffs/2026-12-15/physical-spingate278/Ordered.md",
+    "math_tools/handoffs/2026-12-15/physical-spingate278/README.md",
+    "math_tools/handoffs/2026-12-15/physical-spingate278/Spin.md",
+    "math_tools/handoffs/2026-12-15/physical-spingate278/Variation.md"
+  ],
+  "code": [
+    "math_tools/handoffs/2026-12-15/physical-spingate278/Audit.lean",
+    "math_tools/handoffs/2026-12-15/physical-spingate278/check.py",
+    "math_tools/handoffs/2026-12-15/physical-spingate278/spin_check.py"
+  ],
+  "reproduce": [
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-15/physical-spingate278/check.py"
+  ],
+  "data": []
+}
