@@ -1,0 +1,40 @@
+{
+  "title": "第 273 轮　把两次加密放在同一批场上",
+  "kind": "原 Wilson、两向型域、对数容量、限制谱重叠",
+  "assumes": "同一基本 SU(2) 普通全尾 S1 有界支、正峰及 BU28。两轴实格相同，先固定正布局过星限。活动部分两次加密用 RP 非零。",
+  "gives": "一条正长弧的任向型域包含即给每条弧两域相等。若不可比，新增样本的第一轮失败集在窗内无孤立点且零对数容量，每个充分短的固定弧上，限制能量尾质量乘对数趋无穷。整圈只要有损失就有理想分裂，最低分裂批中有短时热迹不可积者。",
+  "next_step": "判定限制型域的对数矩是否能用原始平移及热迹上控，并检验余下零容量完美集能否出现。",
+  "skeptic": [
+    "固定有限位置才可共取一宽。",
+    "第二次加密的通过集合用同一个原积分比较。",
+    "回程加整圈后只留部分通过的理想再取最低首能。"
+  ],
+  "falsifiers": [
+    "原热权不能换成限制热权。",
+    "无孤立点不排零容量完美集。",
+    "全轴相同才用同一热表。"
+  ],
+  "open": "未证固定弧对数谱尾条件，未排所有整圈差额，未得四维低温统一上界。",
+  "refs": [
+    "wilson",
+    "multilevel"
+  ],
+  "notes": [
+    "math_tools/handoffs/2026-12-15/physical-crossmesh273/Axes.md",
+    "math_tools/handoffs/2026-12-15/physical-crossmesh273/INPUT.md",
+    "math_tools/handoffs/2026-12-15/physical-crossmesh273/Lowest.md",
+    "math_tools/handoffs/2026-12-15/physical-crossmesh273/README.md",
+    "math_tools/handoffs/2026-12-15/physical-crossmesh273/Thin.md"
+  ],
+  "code": [
+    "math_tools/handoffs/2026-12-15/physical-crossmesh273/Audit.lean",
+    "math_tools/handoffs/2026-12-15/physical-crossmesh273/axes_check.py",
+    "math_tools/handoffs/2026-12-15/physical-crossmesh273/check.py",
+    "math_tools/handoffs/2026-12-15/physical-crossmesh273/lowest_check.py",
+    "math_tools/handoffs/2026-12-15/physical-crossmesh273/thin_check.py"
+  ],
+  "reproduce": [
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-15/physical-crossmesh273/check.py"
+  ],
+  "data": []
+}
