@@ -1,0 +1,42 @@
+{
+  "title": "峰圆公共标签、任意删片与最长重复段",
+  "kind": "同史 S1、高热秩、正传递、原片解码",
+  "assumes": "原四维基本 SU(2) 普通 S1 全尾、同一完整正圆、指定支撑相和各前缀真实格步，#116 上升点、#118–140 真短时正核与热尾。正紧空间上假设存在全零标记趋零窗无界堆积。",
+  "gives": "迫使任意晚立方上预定 T≈m log X 有热容峰和共同报告。两对短片在对径处整号错率至多 X^(−1/2+o(1))。L=log X 时只保留任意比例 ζ 的原格时间片，只要 Lζ−log L→∞ 就能恢复同一整号。固定加数在一般正半群上不够。",
+  "next_step": "对预置立方峰圆，构造保留这些片的保平衡原场更新，检验全部近半事件能否有一致正的变号率。另查改变间隔和逐微观平移的同步性。",
+  "skeptic": [
+    "T5 给热权，计重用 C24，单片对齐另用真正正短时，不能用任意同谱振幅。不同盒和不同圆的号都不预设相同。",
+    "D277.6 同时积分两处补桥。原格时刻任意多时按远距同号对的比例付费，未对逐时刻错误直接求并。"
+  ],
+  "falsifiers": [
+    "均匀重置和集中重置同谱。前者最长无跳段给固定加数障碍，后者单片已可恢复。",
+    "严格正半群对照不实现 Wilson 四向换轴。紧 U(1) 与三色 Maxwell 纵模、共形及固定临界盒按原限序分列。"
+  ],
+  "open": "没有给出物理盒族上近半事件的统一更新下端，没有排除 S1 无界堆积或证明正隙。",
+  "refs": [
+    "wilson",
+    "multilevel"
+  ],
+  "notes": [
+    "math_tools/handoffs/2026-12-15/physical-peakrelay277/BRIDGES.md",
+    "math_tools/handoffs/2026-12-15/physical-peakrelay277/ERASURE.md",
+    "math_tools/handoffs/2026-12-15/physical-peakrelay277/Four.md",
+    "math_tools/handoffs/2026-12-15/physical-peakrelay277/INPUT.md",
+    "math_tools/handoffs/2026-12-15/physical-peakrelay277/OPEN.md",
+    "math_tools/handoffs/2026-12-15/physical-peakrelay277/README.md",
+    "math_tools/handoffs/2026-12-15/physical-peakrelay277/REDTEAM.md",
+    "math_tools/handoffs/2026-12-15/physical-peakrelay277/Threshold.md",
+    "math_tools/handoffs/2026-12-15/physical-peakrelay277/Two.md"
+  ],
+  "code": [
+    "math_tools/handoffs/2026-12-15/physical-peakrelay277/Audit.lean",
+    "math_tools/handoffs/2026-12-15/physical-peakrelay277/check.py",
+    "math_tools/handoffs/2026-12-15/physical-peakrelay277/check_erasure.py",
+    "math_tools/handoffs/2026-12-15/physical-peakrelay277/check_open.py",
+    "math_tools/handoffs/2026-12-15/physical-peakrelay277/relay_check.py"
+  ],
+  "reproduce": [
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-15/physical-peakrelay277/check.py"
+  ],
+  "data": []
+}
