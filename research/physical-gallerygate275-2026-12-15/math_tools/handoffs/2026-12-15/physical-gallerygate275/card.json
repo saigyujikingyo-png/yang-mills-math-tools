@@ -1,0 +1,35 @@
+{
+  "title": "斜带指数矩与活动两次加密的型域相等",
+  "kind": "原 Wilson、斜反射、有界全尾、活动热理想",
+  "assumes": "同史基本 SU(2) 普通 S1 全尾有界支，正峰与 BU28，辅助盒 4,4,8,32，RP 非空，正隙及每批有限菜单先固定。",
+  "gives": "实际斜带两向检验给最优通用权 √2 的收缩。带首部局部律下每个指定可数行表两斜投影有限，活动部分原单行局部通过与两次加密同事件，两型域相同，免去额外对数尾条件。",
+  "next_step": "审 AGT5 奇格半步缝、AGW2 真实事件替换和 AGW7 反演。再查分段的统一性与原核的杀率。",
+  "skeptic": [
+    "同带只计一次。反演时先撤去具体竖向菜单事件，保留零行与横向联合律。",
+    "没有推出任意不分段的 E 等于 L，未证满圈 J 等于 P。"
+  ],
+  "falsifiers": [
+    "1.42 和去谱正性各有两态反例。规范块与自旋块同位移，丢缝会改变所测偶周期配分。",
+    "一条斜线可容纳任意多行，须用两个投影。"
+  ],
+  "open": "原低温费用、首部非活动分裂及真实四维正隙仍缺。",
+  "refs": [
+    "wilson",
+    "multilevel"
+  ],
+  "notes": [
+    "math_tools/handoffs/2026-12-15/physical-gallerygate275/INPUT.md",
+    "math_tools/handoffs/2026-12-15/physical-gallerygate275/README.md",
+    "math_tools/handoffs/2026-12-15/physical-gallerygate275/Rows.md",
+    "math_tools/handoffs/2026-12-15/physical-gallerygate275/Slab.md"
+  ],
+  "code": [
+    "math_tools/handoffs/2026-12-15/physical-gallerygate275/Audit.lean",
+    "math_tools/handoffs/2026-12-15/physical-gallerygate275/check.py",
+    "math_tools/handoffs/2026-12-15/physical-gallerygate275/twisted_check.py"
+  ],
+  "reproduce": [
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-15/physical-gallerygate275/check.py"
+  ],
+  "data": []
+}
