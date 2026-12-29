@@ -1,0 +1,46 @@
+{
+  "title": "原 Wilson 圆上四处低阶旋转检验控制任意多处颜色方向",
+  "kind": "紧群、同时搬运、旋转群字、真实格边、角谱",
+  "assumes": "各向同性基本表示 SU2 Wilson 普通圆，单位长度 k 步，总格数至多多项式，β→∞、β=O(log k)。D=2,3,4，活动周期至少 C_P log^(1/D)(2k)。",
+  "gives": "在单个 1−O(k^−P) 事件上任意多个互异位置、任意非零自旋及重数，协变差控制整表范数，系数 C_P(1+β+log^(2/D)(2k))log^γ(2+J)，γ=2log2/logξ<2.275，ξ³=ξ²+ξ+1。允许整图点规平均，另给连续联合律的平滑代价。",
+  "next_step": "用真实小面交换子检测共同点规平均留下的闭路与径向信息。检验所需右乘差能否由原物理条件控制。",
+  "skeptic": [
+    "四处只用于低矩与同一双路。末次共轭、压缩与越阈必须共用一份抽样。",
+    "全图的重复点要先合表示，共同轨道不保证各槽独立平均。"
+  ],
+  "falsifiers": [
+    "同向平行边相对实迹保持不变，独立 Haar 方差为 1/4。",
+    "阿贝尔伴随作用不通过 U3，另两类物理对照的中性读数也未排除。"
+  ],
+  "open": "没有给出原场公共号同步差、点规平凡方向的红外上端或物理质量隙。",
+  "refs": [
+    "wilson",
+    "multilevel"
+  ],
+  "notes": [
+    "math_tools/handoffs/2026-12-15/physical-allspin280/Audit.md",
+    "math_tools/handoffs/2026-12-15/physical-allspin280/Compression.md",
+    "math_tools/handoffs/2026-12-15/physical-allspin280/Hand.md",
+    "math_tools/handoffs/2026-12-15/physical-allspin280/INPUT.md",
+    "math_tools/handoffs/2026-12-15/physical-allspin280/Local.md",
+    "math_tools/handoffs/2026-12-15/physical-allspin280/Matrix.md",
+    "math_tools/handoffs/2026-12-15/physical-allspin280/Orbit.md",
+    "math_tools/handoffs/2026-12-15/physical-allspin280/README.md",
+    "math_tools/handoffs/2026-12-15/physical-allspin280/Three.md",
+    "math_tools/handoffs/2026-12-15/physical-allspin280/Uniform.md"
+  ],
+  "code": [
+    "math_tools/handoffs/2026-12-15/physical-allspin280/Audit.lean",
+    "math_tools/handoffs/2026-12-15/physical-allspin280/check.py",
+    "math_tools/handoffs/2026-12-15/physical-allspin280/check_algebra.py",
+    "math_tools/handoffs/2026-12-15/physical-allspin280/check_orbit.py",
+    "math_tools/handoffs/2026-12-15/physical-allspin280/check_sos.py",
+    "math_tools/handoffs/2026-12-15/physical-allspin280/check_three.py",
+    "math_tools/handoffs/2026-12-15/physical-allspin280/check_uniform.py",
+    "math_tools/handoffs/2026-12-15/physical-allspin280/explore.py"
+  ],
+  "reproduce": [
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-15/physical-allspin280/check.py"
+  ],
+  "data": ["math_tools/handoffs/2026-12-15/physical-allspin280/certificate.txt"]
+}
