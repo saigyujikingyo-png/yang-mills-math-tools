@@ -1,0 +1,38 @@
+{
+  "title": "第 271 轮　斜镜检验与短时约束的代价",
+  "kind": "原 Wilson、横首标签、稠密时间窗、限制型差商",
+  "assumes": "各向同性基本 SU(2) 普通 S1 全尾有界支。同一保尾提取、正峰与 BU28，双向开核先保整步和正隙，热限后缩框。",
+  "gives": "交面小框只在热理想上留标量，斜镜排除换轴同时置换。任意张数的相对支配等价于同一理想有非零向量满足单段支集和有限能量。加密窗口给支集投影，短时差商有界即消除相应型域损失。",
+  "next_step": "判断固定横点施加的型域条件能否借助覆盖、两轴移缝和短时相关从稠密时间窗传播到整圈。",
+  "skeptic": [
+    "真四分之一平移逐理想取正。",
+    "有限张数与任意张数用两套不同标签。",
+    "斜率发散证明扣除其它谱项总负部。"
+  ],
+  "falsifiers": [
+    "周期热核在一点附加零条件有平方根损失。",
+    "在已限制的段内开小洞只给反方向。",
+    "二范闭包相同不保证型域相同。"
+  ],
+  "open": "未证原短时差商有界，未消去所有接缝与活动分量，未获原四维正隙。",
+  "refs": [
+    "wilson",
+    "multilevel"
+  ],
+  "notes": [
+    "math_tools/handoffs/2026-12-15/physical-lantern271/Capacity.md",
+    "math_tools/handoffs/2026-12-15/physical-lantern271/INPUT.md",
+    "math_tools/handoffs/2026-12-15/physical-lantern271/Point.md",
+    "math_tools/handoffs/2026-12-15/physical-lantern271/README.md"
+  ],
+  "code": [
+    "math_tools/handoffs/2026-12-15/physical-lantern271/Audit.lean",
+    "math_tools/handoffs/2026-12-15/physical-lantern271/check.py",
+    "math_tools/handoffs/2026-12-15/physical-lantern271/slant_check.py",
+    "math_tools/handoffs/2026-12-15/physical-lantern271/slope_check.py"
+  ],
+  "reproduce": [
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-15/physical-lantern271/check.py"
+  ],
+  "data": []
+}
