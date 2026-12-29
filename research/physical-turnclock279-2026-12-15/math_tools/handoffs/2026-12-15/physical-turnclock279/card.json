@@ -1,0 +1,48 @@
+{
+  "title": "热容峰的临界删片曲线和保留更新的原谱",
+  "kind": "同史、公共号、临界窗、更新谱、达标号数",
+  "assumes": "普通 S1 和 #277 标记聚点及同历史前件，固定正紧形状窗内全零动量近零根数无界。按相容物理前缀细化，再取峰列。",
+  "gives": "L=log X，保留 (log L+w)/L 比例任意散布的原片，整号错误至多 (1−exp(−exp(−w)))/2+o(1)，普通时间正半群锐。正半定更新换号至多 R/(1+R)。临界 w=0 时原更新 >1/2 的非常数秩至少 (7/8−o(1))X。并号交叠、饱和时多步与双片保留分开。",
+  "next_step": "寻找在原峰圆上保留少量原片仍能给足够低谱秩的真正更新，或用不同法向的原桥信息排除大量达标号。",
+  "skeptic": [
+    "只有相容分母上先固定时距和分块数，才能送原限。网格事后移动需同步估计。",
+    "审查全号、单片和独立缩名单的关系。原多步迹不能用压缩幂代替。"
+  ],
+  "falsifiers": [
+    "给定旧两端函数的全部滑移可失败。时间正半群给出临界曲线与压缩谱的极值。",
+    "保留固定片可留下任意多固定方向。负谱更新与正半定更新不同。三类物理对照仍未排除。"
+  ],
+  "open": "没有证明原 Wilson 更新的反向秩或低温上端，不能由上述必要条件单独推出质量隙。",
+  "refs": [
+    "wilson",
+    "multilevel"
+  ],
+  "notes": [
+    "math_tools/handoffs/2026-12-15/physical-turnclock279/Audit.md",
+    "math_tools/handoffs/2026-12-15/physical-turnclock279/Blocks.md",
+    "math_tools/handoffs/2026-12-15/physical-turnclock279/Clash.md",
+    "math_tools/handoffs/2026-12-15/physical-turnclock279/FREE_GAP.md",
+    "math_tools/handoffs/2026-12-15/physical-turnclock279/INPUT.md",
+    "math_tools/handoffs/2026-12-15/physical-turnclock279/Original.md",
+    "math_tools/handoffs/2026-12-15/physical-turnclock279/PairSpectrum.md",
+    "math_tools/handoffs/2026-12-15/physical-turnclock279/Poisson.md",
+    "math_tools/handoffs/2026-12-15/physical-turnclock279/Positive.md",
+    "math_tools/handoffs/2026-12-15/physical-turnclock279/README.md",
+    "math_tools/handoffs/2026-12-15/physical-turnclock279/Reversible.md",
+    "math_tools/handoffs/2026-12-15/physical-turnclock279/SYNC.md",
+    "math_tools/handoffs/2026-12-15/physical-turnclock279/Sharp.md"
+  ],
+  "code": [
+    "math_tools/handoffs/2026-12-15/physical-turnclock279/Audit.lean",
+    "math_tools/handoffs/2026-12-15/physical-turnclock279/check.py",
+    "math_tools/handoffs/2026-12-15/physical-turnclock279/check_clash.py",
+    "math_tools/handoffs/2026-12-15/physical-turnclock279/check_moments.py",
+    "math_tools/handoffs/2026-12-15/physical-turnclock279/check_pair.py",
+    "math_tools/handoffs/2026-12-15/physical-turnclock279/check_sharp.py",
+    "math_tools/handoffs/2026-12-15/physical-turnclock279/check_sync.py"
+  ],
+  "reproduce": [
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-15/physical-turnclock279/check.py"
+  ],
+  "data": []
+}
