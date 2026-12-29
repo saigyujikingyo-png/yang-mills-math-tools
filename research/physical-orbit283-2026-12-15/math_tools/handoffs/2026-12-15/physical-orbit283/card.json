@@ -1,0 +1,46 @@
+{
+  "title": "热窗间的整层转动与沿下端路径的两端判决",
+  "kind": "原 Wilson、后选控制、近首列、二阶矩、单边信息",
+  "assumes": "同一历史、原 SU(2) 普通圆，β→∞ 且 β=O(log k)，回拉轴原二阶矩范数≤A。接近首列用普通 S1 有界支和 SKT 几何。",
+  "gives": "大角平方和部分的两窗范数≤C√(HA)(μ^(1/4)+1/k)，μ 是一次抽边的穿面均损，四点独立可取 C√H(√μ+k^(−P))。外段任意选角及独立轴另给指数衰减。仅依下端的真实原表可有不消失的 μ。",
+  "next_step": "对只读下端的简并角表控制定向面和，保留两侧原臂，检查是否能免一次抽边的费用。",
+  "skeptic": [
+    "停步只读角。降幅后只付起点幅度，重复终点不能按互异轴收费。",
+    "推前前的原配对行和可过一，Haar 换元不能代替普通圆律。"
+  ],
+  "falsifiers": [
+    "只读 V 的点规不变平移协变确定表也能有 μ≥c，Q1–4。",
+    "两色各复用一位时相邻轴不相关，平坦共轴有一半概率抵消。"
+  ],
+  "open": "未证所有后选控制都可删，未证明中心轨道连通、普通 S1 或四维正隙。",
+  "refs": [
+    "wilson",
+    "multilevel"
+  ],
+  "notes": [
+    "math_tools/handoffs/2026-12-15/physical-orbit283/Axes.md",
+    "math_tools/handoffs/2026-12-15/physical-orbit283/Choice.md",
+    "math_tools/handoffs/2026-12-15/physical-orbit283/Control.md",
+    "math_tools/handoffs/2026-12-15/physical-orbit283/External.md",
+    "math_tools/handoffs/2026-12-15/physical-orbit283/Four.md",
+    "math_tools/handoffs/2026-12-15/physical-orbit283/INPUT.md",
+    "math_tools/handoffs/2026-12-15/physical-orbit283/README.md",
+    "math_tools/handoffs/2026-12-15/physical-orbit283/Review.md",
+    "math_tools/handoffs/2026-12-15/physical-orbit283/Scale.md",
+    "math_tools/handoffs/2026-12-15/physical-orbit283/Signs.md",
+    "math_tools/handoffs/2026-12-15/physical-orbit283/Wilson.md"
+  ],
+  "code": [
+    "math_tools/handoffs/2026-12-15/physical-orbit283/Audit.lean",
+    "math_tools/handoffs/2026-12-15/physical-orbit283/check.py",
+    "math_tools/handoffs/2026-12-15/physical-orbit283/check_angle.py",
+    "math_tools/handoffs/2026-12-15/physical-orbit283/check_audit.py",
+    "math_tools/handoffs/2026-12-15/physical-orbit283/check_axes.py",
+    "math_tools/handoffs/2026-12-15/physical-orbit283/check_path.py",
+    "math_tools/handoffs/2026-12-15/physical-orbit283/check_radial.py"
+  ],
+  "reproduce": [
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-15/physical-orbit283/check.py"
+  ],
+  "data": []
+}
