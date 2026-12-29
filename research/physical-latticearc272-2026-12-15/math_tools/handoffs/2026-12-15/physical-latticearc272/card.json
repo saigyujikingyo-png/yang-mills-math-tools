@@ -1,0 +1,37 @@
+{
+  "title": "第 272 轮　一张原片识别整个稠密窗",
+  "kind": "原 Wilson、双侧秩、窗覆盖、整数动量",
+  "assumes": "基本 SU(2) 各向同性、普通 S1 全尾有界支、正峰与 BU28。同一热尾提取和整步矩形，固定窗口后取限。LAC11、14 用至少一只活动分量通过短框。",
+  "gives": "活动热理想上的稠密窗由同一原墙事件强实现，单点通过等价于短框通过。同一理想整圈部分通过强制平均失败格数乘单格失败质量有正下界。整圈与短窗的差额要求各整数动量无限重、热能不能统一超线性增长。",
+  "next_step": "在正长弧上比较局部通过与稠密窗约束，并检验两轴同时加密得到的型域是否还含额外损失。",
+  "skeptic": [
+    "外侧收缩不跨内带，两个真加倍周期分别付迹。",
+    "用两列条件秩把交叉迹范改成私段边缘分离。",
+    "限制域的一阶能量仅沿小域本征列回代。"
+  ],
+  "falsifiers": [
+    "只一侧秩一时两列边缘仍可相同。",
+    "无孤立点的结论不可从等分计数直接读。",
+    "圆周热核删一点违反两轴整数动量条件。"
+  ],
+  "open": "未在原四维排除整圈差额和接缝，未得统一热迹上端或质量隙。",
+  "refs": [
+    "wilson",
+    "multilevel"
+  ],
+  "notes": [
+    "math_tools/handoffs/2026-12-15/physical-latticearc272/Cover.md",
+    "math_tools/handoffs/2026-12-15/physical-latticearc272/Gaps.md",
+    "math_tools/handoffs/2026-12-15/physical-latticearc272/INPUT.md",
+    "math_tools/handoffs/2026-12-15/physical-latticearc272/README.md",
+    "math_tools/handoffs/2026-12-15/physical-latticearc272/Spectrum.md"
+  ],
+  "code": [
+    "math_tools/handoffs/2026-12-15/physical-latticearc272/Audit.lean",
+    "math_tools/handoffs/2026-12-15/physical-latticearc272/check.py"
+  ],
+  "reproduce": [
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-15/physical-latticearc272/check.py"
+  ],
+  "data": []
+}
