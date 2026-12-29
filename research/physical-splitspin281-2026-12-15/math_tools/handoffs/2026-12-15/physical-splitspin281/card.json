@@ -1,0 +1,43 @@
+{
+  "title": "重合端点的整批 Haar 判据与局部正负右乘",
+  "kind": "SU2 表示、紧群、原 Wilson、小面交换子、整批检验",
+  "assumes": "普通各向同性基本 SU2 Wilson。D=2,3,4 活动方向，周期≥C log^(1/D)(2k)，总体积多项式。每头端各对符号列按固定正比例分开。",
+  "gives": "同一对邻面可逐槽正反取向，同时检验任意重复头尾位置。去全 Haar 均值的平方由 C log^γ(2k)[log^(2/D)(2k)Dsyn+min{(1+β)²Dq,Dv}] 加任意小幂尾控制，γ<2.275，要求多项式全群导数预算。单个自旋块无须导数预算。重复码以拆图无环为精确全 Haar 判据。",
+  "next_step": "在真实 Gauss 热窗上比较不随独立 Haar 输入改变的整层控制，专门检验允许的径向信息与剩余面积费用。",
+  "skeptic": [
+    "同一原场上的联合右差须实际支付。相反幂不能先钉第二面逐个优化输入。",
+    "轴共轭保角不保证对原场求导时没有高倍费用。"
+  ],
+  "falsifiers": [
+    "同码双自环的相对实迹方差 1/4，两种差均为零。",
+    "交换群小面交换子恒为一，三色自由对照照样漏掉全部径向信息。"
+  ],
+  "open": "仍缺公共号判决的联合右差与同步差小量。未获原四维 Wilson 低温上端或正隙。",
+  "refs": [
+    "wilson",
+    "multilevel"
+  ],
+  "notes": [
+    "math_tools/handoffs/2026-12-15/physical-splitspin281/Axis.md",
+    "math_tools/handoffs/2026-12-15/physical-splitspin281/Forest.md",
+    "math_tools/handoffs/2026-12-15/physical-splitspin281/Haar.md",
+    "math_tools/handoffs/2026-12-15/physical-splitspin281/High.md",
+    "math_tools/handoffs/2026-12-15/physical-splitspin281/INPUT.md",
+    "math_tools/handoffs/2026-12-15/physical-splitspin281/Powers.md",
+    "math_tools/handoffs/2026-12-15/physical-splitspin281/README.md",
+    "math_tools/handoffs/2026-12-15/physical-splitspin281/Route.md",
+    "math_tools/handoffs/2026-12-15/physical-splitspin281/Shift.md"
+  ],
+  "code": [
+    "math_tools/handoffs/2026-12-15/physical-splitspin281/Audit.lean",
+    "math_tools/handoffs/2026-12-15/physical-splitspin281/check.py",
+    "math_tools/handoffs/2026-12-15/physical-splitspin281/check_forest.py",
+    "math_tools/handoffs/2026-12-15/physical-splitspin281/check_haar.py",
+    "math_tools/handoffs/2026-12-15/physical-splitspin281/check_route.py",
+    "math_tools/handoffs/2026-12-15/physical-splitspin281/check_shift.py"
+  ],
+  "reproduce": [
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-15/physical-splitspin281/check.py"
+  ],
+  "data": []
+}
