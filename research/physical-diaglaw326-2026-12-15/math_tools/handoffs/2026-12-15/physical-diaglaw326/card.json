@@ -1,0 +1,45 @@
+{
+  "title": "第 326 轮　保留两根横向真整数的临界带限",
+  "kind": "普通 S1 同史热谱、斜切换轴、三张移位网与联合 Fourier 反演",
+  "assumes": "固定充分大 m。同一下穿峰，Y/T 在正紧段，x=1+O(1/T)。完整 Gauss 迹、斜切同奇偶层两步正核、真平移、整数重数及实际四体积减法。",
+  "gives": "删真平台与固定份低根后，纵频 Y|θ|≥1+ε 的光滑外带在全三整数系数绝对和下为负幂。允许 ε log Y→∞。任取横标签分别平移 o(Y)，整表总变差趋零。",
+  "next_step": "用联合带限和各余类的计重矩约束个别谱根，检验条件熵能否超过 log Y 一个统一常数。",
+  "skeptic": [
+    "实际两横轴分别防混叠，保留同一 Y,x 下实值共同减数。",
+    "换空间时按有限角色同序配重，再取整除极限。相位在固定谱插值。",
+    "允许过渡带变窄时以 1/log Y 分段，不能只套固定窗的常数。"
+  ],
+  "falsifiers": [
+    "单凭三网会留下固定分母小窗。Net 的正系数例在中心保持质量一。",
+    "极少横标签条件化后不能直接除去真边缘质量。"
+  ],
+  "open": "未排除动量不紧和全零平台内的根分裂，未验证原四维低温上端或正隙。",
+  "refs": [
+    "wilson",
+    "multilevel"
+  ],
+  "notes": [
+    "math_tools/handoffs/2026-12-15/physical-diaglaw326/Diag.md",
+    "math_tools/handoffs/2026-12-15/physical-diaglaw326/Global.md",
+    "math_tools/handoffs/2026-12-15/physical-diaglaw326/Joint.md",
+    "math_tools/handoffs/2026-12-15/physical-diaglaw326/Lift.md",
+    "math_tools/handoffs/2026-12-15/physical-diaglaw326/Near.md",
+    "math_tools/handoffs/2026-12-15/physical-diaglaw326/Net.md",
+    "math_tools/handoffs/2026-12-15/physical-diaglaw326/README.md",
+    "math_tools/handoffs/2026-12-15/physical-diaglaw326/Sharp.md",
+    "math_tools/handoffs/2026-12-15/physical-diaglaw326/Twist.md"
+  ],
+  "code": [
+    "math_tools/handoffs/2026-12-15/physical-diaglaw326/Audit.lean",
+    "math_tools/handoffs/2026-12-15/physical-diaglaw326/check.py",
+    "math_tools/handoffs/2026-12-15/physical-diaglaw326/diagcheck.py",
+    "math_tools/handoffs/2026-12-15/physical-diaglaw326/globalcheck.py",
+    "math_tools/handoffs/2026-12-15/physical-diaglaw326/nearcheck.py",
+    "math_tools/handoffs/2026-12-15/physical-diaglaw326/netcheck.py",
+    "math_tools/handoffs/2026-12-15/physical-diaglaw326/twistcheck.py"
+  ],
+  "reproduce": [
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-15/physical-diaglaw326/check.py"
+  ],
+  "data": []
+}
