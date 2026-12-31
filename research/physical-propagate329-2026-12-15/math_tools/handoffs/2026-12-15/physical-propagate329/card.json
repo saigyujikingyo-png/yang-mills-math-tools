@@ -1,0 +1,41 @@
+{
+  "title": "第 329 轮　从一段能量间隔到同层任意长的空间",
+  "kind": "普通 S1 同史、正多项式与同层长轴极限",
+  "assumes": "旁观边一，b≥b0>0，短时 u 在正紧段，RB(u)≤C。完整 Gauss 迹、平移角色、同史换轴、共同体积减法。",
+  "gives": "所有 S≥R 上固定 K 份以外及非平凡角色的真能量至少 L=(logR+½loglogR−C*)/u，低簇共同斜率。固定表的零压强差支精确线性，严格正支下一能级趋于 M≥L，误差 O((logS/S)²)。",
+  "next_step": "固定层压强指数是否有极限，能否在换层前用同一组常数和起效长度。",
+  "skeptic": [
+    "扩展到每个目标 S 只须有限步，传播长度不受原峰 T 限制。",
+    "压强严格正时 R 仍受 1/B(u) 上界，S 不能换成新的起点。",
+    "斜缝余类按指定生成元分别判读。"
+  ],
+  "falsifiers": [
+    "低斜率跨层趋零未必逐层为零。",
+    "四轴有质量表允许正支指数尾，单向热表不能强迫超指数。"
+  ],
+  "open": "未排除全零根堆积，未证原 Wilson 低温预算或所有指定相正隙。",
+  "refs": [
+    "wilson",
+    "multilevel"
+  ],
+  "notes": [
+    "math_tools/handoffs/2026-12-15/physical-propagate329/Amplify.md",
+    "math_tools/handoffs/2026-12-15/physical-propagate329/Mass.md",
+    "math_tools/handoffs/2026-12-15/physical-propagate329/Pressure.md",
+    "math_tools/handoffs/2026-12-15/physical-propagate329/README.md",
+    "math_tools/handoffs/2026-12-15/physical-propagate329/Real.md",
+    "math_tools/handoffs/2026-12-15/physical-propagate329/Review.md",
+    "math_tools/handoffs/2026-12-15/physical-propagate329/Rigidity.md"
+  ],
+  "code": [
+    "math_tools/handoffs/2026-12-15/physical-propagate329/Audit.lean",
+    "math_tools/handoffs/2026-12-15/physical-propagate329/amplifycheck.py",
+    "math_tools/handoffs/2026-12-15/physical-propagate329/check.py",
+    "math_tools/handoffs/2026-12-15/physical-propagate329/pressurecheck.py",
+    "math_tools/handoffs/2026-12-15/physical-propagate329/realcheck.py"
+  ],
+  "reproduce": [
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-15/physical-propagate329/check.py"
+  ],
+  "data": []
+}
