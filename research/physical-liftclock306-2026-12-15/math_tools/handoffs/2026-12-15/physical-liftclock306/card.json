@@ -1,0 +1,49 @@
+{
+  "title": "短横周期上的三路换序时钟与中心缝",
+  "kind": "原四维 Wilson 伴随绕圈、截面换元、重复提升分部与预定码本",
+  "assumes": "四维纯基本 SU2 原格，纵周 N→∞，三横周至少 c β^(1/16) log β，固定横距，预定表和权，总长不超过 N。",
+  "gives": "按实际不同步与全滞后付时钟，含任意周期奇偶与满周。两路联合趋积 Haar 当且仅当 d/β² 发散。第 305 轮 C1 的原平均最优热误差在同一范围成立。",
+  "next_step": "核多路同场波动，并回到真实剪切下穿峰的双横零窗口。",
+  "skeptic": [
+    "截面均值处须保留完整面作用平方和行列式交叉。",
+    "E17 先对固定面求带符号的和，原边重复提升只分部一次。"
+  ],
+  "falsifiers": [
+    "中心缝令基本表示均值为零，伴随集中不能在基本表示沿用。",
+    "预定位置尾界不保证整条任意长圈同时良好。"
+  ],
+  "open": "无对数端点、按场选表及物理厚度逆向输入未解。未证原四维正隙。",
+  "refs": [
+    "wilson",
+    "multilevel"
+  ],
+  "notes": [
+    "math_tools/handoffs/2026-12-15/physical-liftclock306/Audit.md",
+    "math_tools/handoffs/2026-12-15/physical-liftclock306/Chart.md",
+    "math_tools/handoffs/2026-12-15/physical-liftclock306/Direct.md",
+    "math_tools/handoffs/2026-12-15/physical-liftclock306/Hybrid.md",
+    "math_tools/handoffs/2026-12-15/physical-liftclock306/Lift.md",
+    "math_tools/handoffs/2026-12-15/physical-liftclock306/Log.md",
+    "math_tools/handoffs/2026-12-15/physical-liftclock306/README.md",
+    "math_tools/handoffs/2026-12-15/physical-liftclock306/Second.md",
+    "math_tools/handoffs/2026-12-15/physical-liftclock306/Support.md",
+    "math_tools/handoffs/2026-12-15/physical-liftclock306/Torus.md",
+    "math_tools/handoffs/2026-12-15/physical-liftclock306/Trace.md"
+  ],
+  "code": [
+    "math_tools/handoffs/2026-12-15/physical-liftclock306/Audit.lean",
+    "math_tools/handoffs/2026-12-15/physical-liftclock306/angles.py",
+    "math_tools/handoffs/2026-12-15/physical-liftclock306/audit.py",
+    "math_tools/handoffs/2026-12-15/physical-liftclock306/chart.py",
+    "math_tools/handoffs/2026-12-15/physical-liftclock306/check.py",
+    "math_tools/handoffs/2026-12-15/physical-liftclock306/hybrid.py",
+    "math_tools/handoffs/2026-12-15/physical-liftclock306/log_check.py",
+    "math_tools/handoffs/2026-12-15/physical-liftclock306/second.py",
+    "math_tools/handoffs/2026-12-15/physical-liftclock306/support.py",
+    "math_tools/handoffs/2026-12-15/physical-liftclock306/trace.py"
+  ],
+  "reproduce": [
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-15/physical-liftclock306/check.py"
+  ],
+  "data": []
+}
