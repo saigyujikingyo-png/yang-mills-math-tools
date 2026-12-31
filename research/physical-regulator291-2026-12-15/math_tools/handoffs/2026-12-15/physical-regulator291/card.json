@@ -1,0 +1,62 @@
+{
+  "title": "小盒和长线查询受限时，整圈同号信息的最优保留量",
+  "kind": "四维原 SU2 条件熵、交互查询与普通 S1 无界支的峰圆定量检验",
+  "assumes": "原作用实半迹概率 Haar，同一提取及指定相。D1、LP40 按各自原格留白。峰列另需 A277.1–15 及 #290 固定网距的真短时正核，先物理前缀后原外盒细限。",
+  "gives": "D1 给增长原盒的对数费用。IQ22 给抹掉空号支定比例实得信息所需的相邻重复 L² 费用。IQ24、34、42 按最长驻留段取到平均预算下的条件互信息曲线，IQ43–49 给固定码本的逐样本答案。",
+  "next_step": "将可读的整圈负担和真实峰头的额外慢根相接，独核远时距、多时刻和空间分割。",
+  "skeptic": [
+    "全历史和任意摘要用不同口径。IQ50 的两个面迹合成一条消息即可引入人为的条件信息。",
+    "固定码本保留整字负担的波动。最优报告读取全部细弧色，不能据此断言原段协议达到同一曲线。"
+  ],
+  "falsifiers": [
+    "原段在所有平移上给互素长度时可完全反解原边。重切段必须保留历史出现过的相邻对。",
+    "两质量标量表的固定与平均容量不等。已选切口不能直接套未选取时的真桥分母。"
+  ],
+  "open": "尚缺真实峰圆上不依赖读取协议的反向上端，未证明同史低温费用、有限门槛或正隙。",
+  "refs": [
+    "wilson",
+    "multilevel"
+  ],
+  "notes": [
+    "math_tools/handoffs/2026-12-15/physical-regulator291/Adaptive.md",
+    "math_tools/handoffs/2026-12-15/physical-regulator291/Budget.md",
+    "math_tools/handoffs/2026-12-15/physical-regulator291/Color.md",
+    "math_tools/handoffs/2026-12-15/physical-regulator291/Coulomb.md",
+    "math_tools/handoffs/2026-12-15/physical-regulator291/Cross.md",
+    "math_tools/handoffs/2026-12-15/physical-regulator291/Dense.md",
+    "math_tools/handoffs/2026-12-15/physical-regulator291/Dialog.md",
+    "math_tools/handoffs/2026-12-15/physical-regulator291/Fixed.md",
+    "math_tools/handoffs/2026-12-15/physical-regulator291/Limits.md",
+    "math_tools/handoffs/2026-12-15/physical-regulator291/Lines.md",
+    "math_tools/handoffs/2026-12-15/physical-regulator291/Log.md",
+    "math_tools/handoffs/2026-12-15/physical-regulator291/Mask.md",
+    "math_tools/handoffs/2026-12-15/physical-regulator291/Open.md",
+    "math_tools/handoffs/2026-12-15/physical-regulator291/Ordinary.md",
+    "math_tools/handoffs/2026-12-15/physical-regulator291/Peak.md",
+    "math_tools/handoffs/2026-12-15/physical-regulator291/README.md",
+    "math_tools/handoffs/2026-12-15/physical-regulator291/Regulator.md",
+    "math_tools/handoffs/2026-12-15/physical-regulator291/Rods.md",
+    "math_tools/handoffs/2026-12-15/physical-regulator291/Stacks.md",
+    "math_tools/handoffs/2026-12-15/physical-regulator291/Stretch.md",
+    "math_tools/handoffs/2026-12-15/physical-regulator291/Tariff.md",
+    "math_tools/handoffs/2026-12-15/physical-regulator291/Verify.md",
+    "math_tools/handoffs/2026-12-15/physical-regulator291/Words.md"
+  ],
+  "code": [
+    "math_tools/handoffs/2026-12-15/physical-regulator291/Audit.lean",
+    "math_tools/handoffs/2026-12-15/physical-regulator291/angles.py",
+    "math_tools/handoffs/2026-12-15/physical-regulator291/bridges.py",
+    "math_tools/handoffs/2026-12-15/physical-regulator291/check.py",
+    "math_tools/handoffs/2026-12-15/physical-regulator291/coulomb_check.py",
+    "math_tools/handoffs/2026-12-15/physical-regulator291/exterior.py",
+    "math_tools/handoffs/2026-12-15/physical-regulator291/first.py",
+    "math_tools/handoffs/2026-12-15/physical-regulator291/interactive.py",
+    "math_tools/handoffs/2026-12-15/physical-regulator291/projection_check.py",
+    "math_tools/handoffs/2026-12-15/physical-regulator291/recompute.py",
+    "math_tools/handoffs/2026-12-15/physical-regulator291/tariff.py"
+  ],
+  "reproduce": [
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-15/physical-regulator291/check.py"
+  ],
+  "data": []
+}
