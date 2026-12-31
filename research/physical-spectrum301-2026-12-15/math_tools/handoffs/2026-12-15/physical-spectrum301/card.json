@@ -1,0 +1,51 @@
+{
+  "title": "空号峰头、完整原臂重抽与可见热谱",
+  "kind": "同一立方的真实正整步、条件相对熵和有符号秩检验",
+  "assumes": "四维基本 SU2 Wilson 同一原史普通 S1、A277.1–15 上升与反证计数、SR4 固定色表。先固定 m 取任意晚峰子列，随后才令 m 增长。",
+  "gives": "两臂正命中不超过峰头根数乘真边缘积误报的平方根加小量。固定 m 同一片上状态可按各臂真条件边缘独立抽回，联合 KL 为 o(1)。有限状态占用、对径循环改配及有符号尾部另有检验。",
+  "next_step": "检验同历史换短空间周长后的临界峰是否需要更多同时可见的能窗，区分同一空间的时长变化和改形状。",
+  "skeptic": [
+    "不能对短圆空号直接用主峰半圈读数。固定热尾质量不足以控制非对径全片。",
+    "从 TV 到 KL 需要整臂支配和两缝带符号余量。重抽须用真条件边缘。"
+  ],
+  "falsifiers": [
+    "正热权余项在非对径两点可负，有限观测可漏重数。",
+    "没有从抽象秩界区分 Maxwell、共形候选或固定解禁闭厚度。"
+  ],
+  "open": "未给跨任意晚峰的原场正命中与 o(m^−4) 误报，S1 与单尺度 32 的真实动力学上端仍缺。",
+  "refs": [
+    "wilson",
+    "multilevel"
+  ],
+  "notes": [
+    "math_tools/handoffs/2026-12-15/physical-spectrum301/Compact.md",
+    "math_tools/handoffs/2026-12-15/physical-spectrum301/Decode.md",
+    "math_tools/handoffs/2026-12-15/physical-spectrum301/Entropy.md",
+    "math_tools/handoffs/2026-12-15/physical-spectrum301/Examples.md",
+    "math_tools/handoffs/2026-12-15/physical-spectrum301/Gaps.md",
+    "math_tools/handoffs/2026-12-15/physical-spectrum301/Independent.md",
+    "math_tools/handoffs/2026-12-15/physical-spectrum301/Inverse.md",
+    "math_tools/handoffs/2026-12-15/physical-spectrum301/Local.md",
+    "math_tools/handoffs/2026-12-15/physical-spectrum301/Open.md",
+    "math_tools/handoffs/2026-12-15/physical-spectrum301/Price.md",
+    "math_tools/handoffs/2026-12-15/physical-spectrum301/Probe.md",
+    "math_tools/handoffs/2026-12-15/physical-spectrum301/README.md",
+    "math_tools/handoffs/2026-12-15/physical-spectrum301/Test.md"
+  ],
+  "code": [
+    "math_tools/handoffs/2026-12-15/physical-spectrum301/Audit.lean",
+    "math_tools/handoffs/2026-12-15/physical-spectrum301/check.py",
+    "math_tools/handoffs/2026-12-15/physical-spectrum301/compact.py",
+    "math_tools/handoffs/2026-12-15/physical-spectrum301/entropy.py",
+    "math_tools/handoffs/2026-12-15/physical-spectrum301/first.py",
+    "math_tools/handoffs/2026-12-15/physical-spectrum301/gaps.py",
+    "math_tools/handoffs/2026-12-15/physical-spectrum301/local.py",
+    "math_tools/handoffs/2026-12-15/physical-spectrum301/probe.py",
+    "math_tools/handoffs/2026-12-15/physical-spectrum301/recheck.py",
+    "math_tools/handoffs/2026-12-15/physical-spectrum301/signed.py"
+  ],
+  "reproduce": [
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-15/physical-spectrum301/check.py"
+  ],
+  "data": []
+}
