@@ -1,0 +1,41 @@
+{
+  "title": "下端任意选轴时的四向 Wilson 面与正热窗压缩",
+  "kind": "原 Wilson、斜切、上端换元、条件信息、原列分组",
+  "assumes": "普通 S1 有界支、同史、基本 SU(2) 原裸斜率和固定正热窗。改动单层或固定多层，彼此正物理间隔。原列另要 SKT 的短带和分组。",
+  "gives": "任读整批下端及远段，热列配对的 exp(ηβE) 矩有固定上端。任何保持非负的 Haar 二范收缩及配对掩膜均可返回两原词，完整组上只留 I 和 τ。另读近处可付条件信息和逐边误差。",
+  "next_step": "反查相邻两层的间隔限制，以及端墙条件核能否给出异轨道连通性。",
+  "skeptic": [
+    "保留第一刀的切向半移，四方向只共用下端。所有面枚举先固定位置再付减权。",
+    "有权实部与无权作用差分开。目标端在同一配对测度上换元。"
+  ],
+  "falsifiers": [
+    "V=Y=1，h=(1,i)，g=(j,ji)，正向作用相等而两只方向检验之和为 −2。",
+    "两记录若共享端点，独立参考律对该对角给零。"
+  ],
+  "open": "未给相邻多层的无条件估计，未证原列组连通、实际 S1、四维质量隙。",
+  "refs": [
+    "wilson",
+    "multilevel"
+  ],
+  "notes": [
+    "math_tools/handoffs/2026-12-15/physical-hinge284/Batch.md",
+    "math_tools/handoffs/2026-12-15/physical-hinge284/Cut.md",
+    "math_tools/handoffs/2026-12-15/physical-hinge284/Fixed.md",
+    "math_tools/handoffs/2026-12-15/physical-hinge284/INPUT.md",
+    "math_tools/handoffs/2026-12-15/physical-hinge284/README.md",
+    "math_tools/handoffs/2026-12-15/physical-hinge284/Selector.md"
+  ],
+  "code": [
+    "math_tools/handoffs/2026-12-15/physical-hinge284/Audit.lean",
+    "math_tools/handoffs/2026-12-15/physical-hinge284/check.py",
+    "math_tools/handoffs/2026-12-15/physical-hinge284/check_batch.py",
+    "math_tools/handoffs/2026-12-15/physical-hinge284/check_cut.py",
+    "math_tools/handoffs/2026-12-15/physical-hinge284/check_fixed.py",
+    "math_tools/handoffs/2026-12-15/physical-hinge284/check_spoke.py",
+    "math_tools/handoffs/2026-12-15/physical-hinge284/check_tilt.py"
+  ],
+  "reproduce": [
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-15/physical-hinge284/check.py"
+  ],
+  "data": []
+}
