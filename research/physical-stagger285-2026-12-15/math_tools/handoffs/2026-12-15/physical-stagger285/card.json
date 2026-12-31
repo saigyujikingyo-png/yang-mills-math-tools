@@ -1,0 +1,38 @@
+{
+  "title": "相邻两层的共享片测量、原位移反例及过去控制",
+  "kind": "原 Wilson、热窗、侧带信息、二维离散点值、三点比较",
+  "assumes": "普通 S1 有界支、固定正物理菜单、基本 SU(2) 原裸斜率、保 Gauss 全迹，原词须有带内余量。",
+  "gives": "两步积不变时按共享片的能量以 β/√log β 截取，返回一只非负短横窗原词。只看共享片及远段可删大能量。原两层合计位移需另付对数。逐层条件信息可处理近段。",
+  "next_step": "提高任意单层的截取门槛，区分固定零间隔与固定正间隔的条件信息。",
+  "skeptic": [
+    "只对时键和跨步键换元，依赖共享片的转动可多对一。",
+    "每端按各自普通圆读数。所有额外报告须含选址。"
+  ],
+  "falsifiers": [
+    "ST1 的两步积不动，原两层大位移在热窗内趋近恒等。",
+    "SB1 在任意给定速率下用依赖该速率的有限深度击败指数界。"
+  ],
+  "open": "未给全控制下共享片高能部分的统一删除，未证原列连通、实际 S1 或质量隙。",
+  "refs": [
+    "wilson",
+    "multilevel"
+  ],
+  "notes": [
+    "math_tools/handoffs/2026-12-15/physical-stagger285/INPUT.md",
+    "math_tools/handoffs/2026-12-15/physical-stagger285/Pressure.md",
+    "math_tools/handoffs/2026-12-15/physical-stagger285/README.md",
+    "math_tools/handoffs/2026-12-15/physical-stagger285/Sideband.md",
+    "math_tools/handoffs/2026-12-15/physical-stagger285/Stagger.md"
+  ],
+  "code": [
+    "math_tools/handoffs/2026-12-15/physical-stagger285/Audit.lean",
+    "math_tools/handoffs/2026-12-15/physical-stagger285/check.py",
+    "math_tools/handoffs/2026-12-15/physical-stagger285/check_pressure.py",
+    "math_tools/handoffs/2026-12-15/physical-stagger285/check_sideband.py",
+    "math_tools/handoffs/2026-12-15/physical-stagger285/check_stagger.py"
+  ],
+  "reproduce": [
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-15/physical-stagger285/check.py"
+  ],
+  "data": []
+}
