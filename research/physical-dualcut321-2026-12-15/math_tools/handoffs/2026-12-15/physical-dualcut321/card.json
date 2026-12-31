@@ -1,0 +1,43 @@
+{
+  "title": "第 321 轮　普通四圆两次换轴与低温费用的单层检验",
+  "kind": "正热谱换轴、亲和度、Gram 行列式和条件路径变分",
+  "assumes": "普通同史及完整 Gauss 表、相容偶格与斜方形比较。必要方向用真整数 T9。单层不假设 S1 或堆积。",
+  "gives": "短圆沿 1、长圆沿 4 的四次亲和度 u,v 满足 v≤u+Cu² 等价于普通 S1。另有单盒两种切口及只用原权的双路径上证。",
+  "next_step": "在同一历史为路径试量或双亲和度差寻找足够小的真实动力学上界。",
+  "skeptic": [
+    "反向精确全零整数要消去混叠。",
+    "只读样本不能把根核对角积分视为真值。",
+    "两次有界读数的乘积须用独立真根。"
+  ],
+  "falsifiers": [
+    "星形可逆跳链使长圆样本几乎相同而短圆逆纯度发散。",
+    "体积形式表给八次幂和十六次幂不可改进的例子。"
+  ],
+  "open": "未付原四维均值上端、b_n 趋零或单尺度 32。",
+  "refs": [
+    "wilson",
+    "multilevel"
+  ],
+  "notes": [
+    "math_tools/handoffs/2026-12-15/physical-dualcut321/Kernel.md",
+    "math_tools/handoffs/2026-12-15/physical-dualcut321/Ordinary.md",
+    "math_tools/handoffs/2026-12-15/physical-dualcut321/README.md",
+    "math_tools/handoffs/2026-12-15/physical-dualcut321/Race.md",
+    "math_tools/handoffs/2026-12-15/physical-dualcut321/Review.md",
+    "math_tools/handoffs/2026-12-15/physical-dualcut321/Twisted.md",
+    "math_tools/handoffs/2026-12-15/physical-dualcut321/Window.md"
+  ],
+  "code": [
+    "math_tools/handoffs/2026-12-15/physical-dualcut321/Audit.lean",
+    "math_tools/handoffs/2026-12-15/physical-dualcut321/check.py",
+    "math_tools/handoffs/2026-12-15/physical-dualcut321/kernelcheck.py",
+    "math_tools/handoffs/2026-12-15/physical-dualcut321/pathcheck.py",
+    "math_tools/handoffs/2026-12-15/physical-dualcut321/puritycheck.py",
+    "math_tools/handoffs/2026-12-15/physical-dualcut321/reviewcheck.py",
+    "math_tools/handoffs/2026-12-15/physical-dualcut321/windowcheck.py"
+  ],
+  "reproduce": [
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-15/physical-dualcut321/check.py"
+  ],
+  "data": []
+}
