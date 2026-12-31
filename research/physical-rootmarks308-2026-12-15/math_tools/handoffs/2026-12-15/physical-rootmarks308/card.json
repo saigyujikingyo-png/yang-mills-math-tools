@@ -1,0 +1,60 @@
+{
+  "title": "第 308 轮　真实换轴谱的共同整数、精确三维全零与热动量信息",
+  "kind": "条件推导与独立复算",
+  "assumes": "A277.1–9、普通四维 SU(2) Wilson 全尾 S1、下穿及同史实表，保留整步平移、四体积共同减法与指定相限序。",
+  "gives": "精确全零在原峰深负带有指数计重，固定代表的同一纵整数覆盖连续截面，横向任意固定 2r 阶热矩为 O(T^r)，整数动量熵至多 3 log T+O(1)。",
+  "next_step": "核对长轴动量的角导数与条件尾，检验指数窄窗的计重反向。",
+  "skeptic": [
+    "带缝商格换基不足以证明半群酉共轭。",
+    "筛后特征函数可能变号。",
+    "深带高能计重没有给归首近零的排除。"
+  ],
+  "falsifiers": [
+    "原峰全零宽一深窗计重上端低于 CH11。",
+    "给定代表与同一纵余类不存在 M15 所需的共同整数。"
+  ],
+  "open": "原 Wilson 低温上端、纵向高阶热矩、单尺度 32 与指定相质量隙均未闭合。",
+  "refs": [
+    "wilson",
+    "multilevel"
+  ],
+  "notes": [
+    "math_tools/handoffs/2026-12-15/physical-rootmarks308/Audit.md",
+    "math_tools/handoffs/2026-12-15/physical-rootmarks308/Checks.md",
+    "math_tools/handoffs/2026-12-15/physical-rootmarks308/Chirp.md",
+    "math_tools/handoffs/2026-12-15/physical-rootmarks308/Consequences.md",
+    "math_tools/handoffs/2026-12-15/physical-rootmarks308/Counts.md",
+    "math_tools/handoffs/2026-12-15/physical-rootmarks308/Directions.md",
+    "math_tools/handoffs/2026-12-15/physical-rootmarks308/Information.md",
+    "math_tools/handoffs/2026-12-15/physical-rootmarks308/KyFan.md",
+    "math_tools/handoffs/2026-12-15/physical-rootmarks308/Line.md",
+    "math_tools/handoffs/2026-12-15/physical-rootmarks308/LineMain.md",
+    "math_tools/handoffs/2026-12-15/physical-rootmarks308/Marks.md",
+    "math_tools/handoffs/2026-12-15/physical-rootmarks308/MarksMain.md",
+    "math_tools/handoffs/2026-12-15/physical-rootmarks308/Moments.md",
+    "math_tools/handoffs/2026-12-15/physical-rootmarks308/README.md",
+    "math_tools/handoffs/2026-12-15/physical-rootmarks308/Range.md",
+    "math_tools/handoffs/2026-12-15/physical-rootmarks308/Return.md",
+    "math_tools/handoffs/2026-12-15/physical-rootmarks308/Shear.md",
+    "math_tools/handoffs/2026-12-15/physical-rootmarks308/Tail.md",
+    "math_tools/handoffs/2026-12-15/physical-rootmarks308/Thermal.md",
+    "math_tools/handoffs/2026-12-15/physical-rootmarks308/Transfer.md",
+    "math_tools/handoffs/2026-12-15/physical-rootmarks308/Transport.md",
+    "math_tools/handoffs/2026-12-15/physical-rootmarks308/Uniform.md"
+  ],
+  "code": [
+    "math_tools/handoffs/2026-12-15/physical-rootmarks308/Audit.lean",
+    "math_tools/handoffs/2026-12-15/physical-rootmarks308/band.py",
+    "math_tools/handoffs/2026-12-15/physical-rootmarks308/bridge.py",
+    "math_tools/handoffs/2026-12-15/physical-rootmarks308/check.py",
+    "math_tools/handoffs/2026-12-15/physical-rootmarks308/chirp.py",
+    "math_tools/handoffs/2026-12-15/physical-rootmarks308/line.py",
+    "math_tools/handoffs/2026-12-15/physical-rootmarks308/marks.py",
+    "math_tools/handoffs/2026-12-15/physical-rootmarks308/product.py",
+    "math_tools/handoffs/2026-12-15/physical-rootmarks308/shear.py"
+  ],
+  "reproduce": [
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-15/physical-rootmarks308/check.py"
+  ],
+  "data": []
+}
