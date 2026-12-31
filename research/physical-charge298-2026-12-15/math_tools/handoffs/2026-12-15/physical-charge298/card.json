@@ -1,0 +1,48 @@
+{
+  "title": "共享面力的两根纵线、同步极限与重连符号",
+  "kind": "四维原 Wilson 观测通道的概率极限和两种端点判别阈值",
+  "assumes": "基本 SU2 周期原场，同层纵键互不共面。连续 q 层的 q/(6βm) 趋固定正数，β、m、最短格周除 β 发散，横距与分组沿 SY1、LA1。",
+  "gives": "两个端点的条件互信息按 1/m，分别只给半迹按 1/m²。固定 J>0 时用重连一位可保 m 级判别，逐组共同共轭类和隐藏接路的临界 TV 均显式。",
+  "next_step": "比较真实长空隙上的两套消息，另检验贴壁交换能否沿原测度付清。",
+  "skeptic": [
+    "给整条真接路时必须保留与端点的相对框架。两半迹的样本居中采用逐层独立分组。",
+    "所有组必须共享相同的两根真预留线，独立重抽每组框架会改变共同噪声。"
+  ],
+  "falsifiers": [
+    "固定物理距离或横距格步除 β 发散可使同步常数为零。零极限不作相对展开。",
+    "原 U1 三重积伴随恒等。人工热时间不能直接传递成质量。"
+  ],
+  "open": "未给原场隔未测带的红外收缩、普通 S1、单尺度 32 或指定相正隙。",
+  "refs": [
+    "wilson",
+    "multilevel"
+  ],
+  "notes": [
+    "math_tools/handoffs/2026-12-15/physical-charge298/Audit.md",
+    "math_tools/handoffs/2026-12-15/physical-charge298/Bit.md",
+    "math_tools/handoffs/2026-12-15/physical-charge298/Charge.md",
+    "math_tools/handoffs/2026-12-15/physical-charge298/Cutoff.md",
+    "math_tools/handoffs/2026-12-15/physical-charge298/Gap.md",
+    "math_tools/handoffs/2026-12-15/physical-charge298/Heat.md",
+    "math_tools/handoffs/2026-12-15/physical-charge298/Polynomial.md",
+    "math_tools/handoffs/2026-12-15/physical-charge298/README.md",
+    "math_tools/handoffs/2026-12-15/physical-charge298/Sharp.md",
+    "math_tools/handoffs/2026-12-15/physical-charge298/Smooth.md",
+    "math_tools/handoffs/2026-12-15/physical-charge298/Sync.md",
+    "math_tools/handoffs/2026-12-15/physical-charge298/Test.md",
+    "math_tools/handoffs/2026-12-15/physical-charge298/TwoOrders.md",
+    "math_tools/handoffs/2026-12-15/physical-charge298/Uniform.md"
+  ],
+  "code": [
+    "math_tools/handoffs/2026-12-15/physical-charge298/Audit.lean",
+    "math_tools/handoffs/2026-12-15/physical-charge298/check.py",
+    "math_tools/handoffs/2026-12-15/physical-charge298/endpoints.py",
+    "math_tools/handoffs/2026-12-15/physical-charge298/exact.py",
+    "math_tools/handoffs/2026-12-15/physical-charge298/first.py",
+    "math_tools/handoffs/2026-12-15/physical-charge298/smooth.py"
+  ],
+  "reproduce": [
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-15/physical-charge298/check.py"
+  ],
+  "data": []
+}
