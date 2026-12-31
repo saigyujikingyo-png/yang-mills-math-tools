@@ -1,0 +1,49 @@
+{
+  "title": "同场两路的稀疏时钟和预定码本的热误差",
+  "kind": "原 Wilson 切口与谱矩、熵率约束和固定间隔修正",
+  "assumes": "普通四维 SU2 原格，纵周 N 偶，总长不超过 N，借道宽度固定，表与权预定。完整时钟用最短周期远大于 β^(1/10) 或 SP6。",
+  "gives": "角色时钟按不同步和滞后精确付，联合趋积 Haar 当且仅当 d/β² 发散。热误差极值为同表费用加热密度修正，最优过程内点唯一且可由有限块双向逼近。",
+  "next_step": "以真实周期提升检验最薄横周的常号投影，再核四路与码本同场波动。",
+  "skeptic": [
+    "在禁用横向绕圈的盒中不能直接把回归误差外推至原最短周。",
+    "两端分数幂只针对原极限后的曲线。"
+  ],
+  "falsifiers": [
+    "二阶滞后测度不能直接给零时刻。",
+    "两两距离不决定多路联合律。"
+  ],
+  "open": "未付读入原键后自适应最优或同场高阶极限。未得物理低温正隙。",
+  "refs": [
+    "wilson",
+    "multilevel"
+  ],
+  "notes": [
+    "math_tools/handoffs/2026-12-15/physical-sequence305/Audit.md",
+    "math_tools/handoffs/2026-12-15/physical-sequence305/Capacity.md",
+    "math_tools/handoffs/2026-12-15/physical-sequence305/High.md",
+    "math_tools/handoffs/2026-12-15/physical-sequence305/Low.md",
+    "math_tools/handoffs/2026-12-15/physical-sequence305/Moments.md",
+    "math_tools/handoffs/2026-12-15/physical-sequence305/Process.md",
+    "math_tools/handoffs/2026-12-15/physical-sequence305/Projection.md",
+    "math_tools/handoffs/2026-12-15/physical-sequence305/README.md",
+    "math_tools/handoffs/2026-12-15/physical-sequence305/Review.md",
+    "math_tools/handoffs/2026-12-15/physical-sequence305/Sequence.md",
+    "math_tools/handoffs/2026-12-15/physical-sequence305/ShortPeriod.md",
+    "math_tools/handoffs/2026-12-15/physical-sequence305/Sparse.md",
+    "math_tools/handoffs/2026-12-15/physical-sequence305/Spectral.md"
+  ],
+  "code": [
+    "math_tools/handoffs/2026-12-15/physical-sequence305/Audit.lean",
+    "math_tools/handoffs/2026-12-15/physical-sequence305/capacity.py",
+    "math_tools/handoffs/2026-12-15/physical-sequence305/check.py",
+    "math_tools/handoffs/2026-12-15/physical-sequence305/entropy.py",
+    "math_tools/handoffs/2026-12-15/physical-sequence305/first.py",
+    "math_tools/handoffs/2026-12-15/physical-sequence305/project.py",
+    "math_tools/handoffs/2026-12-15/physical-sequence305/recheck.py",
+    "math_tools/handoffs/2026-12-15/physical-sequence305/sparse.py"
+  ],
+  "reproduce": [
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-15/physical-sequence305/check.py"
+  ],
+  "data": []
+}
