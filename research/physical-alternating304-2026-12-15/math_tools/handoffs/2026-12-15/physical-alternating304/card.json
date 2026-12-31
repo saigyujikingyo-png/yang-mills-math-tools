@@ -1,0 +1,39 @@
+{
+  "title": "预定换序的最慢原场时钟、变横距与转轴损失",
+  "kind": "各向同性原 Wilson 条件盒、反向伴随、格林矩与整数包围",
+  "assumes": "四维基本 SU2 普通圆，纵周期偶，最短周期至少 16(floor(β^(1/12))+2)，d/β² 到正有限值，每步两路反序，横向轴及正宽度预定，原场取极限时宽度有固定上限。",
+  "gives": "同一原场交替两路相对及联合密度收敛，极值由全单位固定横轴交替实现。无限格能量额外支付 7/144 倍总面积增量及每个相邻单位缺陷 .008306379，4D 处于 (.9470137424,.9470137446)。",
+  "next_step": "解除反号限制、对全表比较非中心项及自适应增宽的周期问题，检验哪些结论可用于粗尺度中性词。",
+  "skeptic": [
+    "有限耦合的有序积没有假定由高斯因子独立拼接。",
+    "任意宽度的无限格能量不自动给原场变宽的统一结论。"
+  ],
+  "falsifiers": [
+    "交替时钟小于忽略滞后给出的 4δ₀。",
+    "异轴且双端都加宽时行列式可非零。"
+  ],
+  "open": "未得含物质共形对照的排除、固定物理长度判据、P1 反向或原 Wilson 正隙。",
+  "refs": [
+    "wilson",
+    "multilevel"
+  ],
+  "notes": [
+    "math_tools/handoffs/2026-12-15/physical-alternating304/Alternating.md",
+    "math_tools/handoffs/2026-12-15/physical-alternating304/Cross.md",
+    "math_tools/handoffs/2026-12-15/physical-alternating304/FirstAudit.md",
+    "math_tools/handoffs/2026-12-15/physical-alternating304/Integer.md",
+    "math_tools/handoffs/2026-12-15/physical-alternating304/README.md",
+    "math_tools/handoffs/2026-12-15/physical-alternating304/Width.md"
+  ],
+  "code": [
+    "math_tools/handoffs/2026-12-15/physical-alternating304/Audit.lean",
+    "math_tools/handoffs/2026-12-15/physical-alternating304/check.py",
+    "math_tools/handoffs/2026-12-15/physical-alternating304/moments.py",
+    "math_tools/handoffs/2026-12-15/physical-alternating304/paths.py",
+    "math_tools/handoffs/2026-12-15/physical-alternating304/wide.py"
+  ],
+  "reproduce": [
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-15/physical-alternating304/check.py"
+  ],
+  "data": []
+}
