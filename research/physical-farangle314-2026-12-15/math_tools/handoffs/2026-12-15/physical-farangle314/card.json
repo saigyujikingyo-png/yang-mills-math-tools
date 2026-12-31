@@ -1,0 +1,49 @@
+{
+  "title": "第 314 轮　同谱取样和纵动量的高斯尾",
+  "kind": "同史热谱的解析取样与必要条件",
+  "assumes": "N1–14、B2–7 同史实表，三短边正紧，log(2+h_n)≤C_*T。下穿峰另用普通 S1 无界支、A277.1–9、S8–9，先定 m 和物理前缀，再取充分晚外盒及充分细整步。",
+  "gives": "长边真整数有 p(|k|≥K)≤C exp[−c min(K²/T³,T)]，截到 e^(aT) 的二阶矩≤CT³，完整≤CT⁶。负带同一外窗各个 Q≤cT 的每一余类有≥cTH/Q 个纵整数，截断的纵向和能量联合偏置沿一个方向锥严格凸。",
+  "next_step": "同热谱排除 #309 有界临界偏置分支。再以两向热迹和带符号角余量检验完整二阶矩。",
+  "skeptic": [
+    "G3 同时调两根斜边，G6 不能让每个节点改用另一张普通谱。",
+    "过渡频带需指数精度的 Fourier 负部控制。C1 两种次序必须插值。",
+    "R11 共用外窗，小窗可随整数变。J1 只在截断工作律和带限报告。"
+  ],
+  "falsifiers": [
+    "C6 标量满足局部比较仍可保住 T⁶。",
+    "四次模型满足实角非负与指数尾但在原点没有统一正曲率。"
+  ],
+  "open": "未证峰心完整二阶矩 O(T³)、堆积排除、同史低温或有限纵长 32。",
+  "refs": [
+    "wilson",
+    "multilevel"
+  ],
+  "notes": [
+    "math_tools/handoffs/2026-12-15/physical-farangle314/Angle.md",
+    "math_tools/handoffs/2026-12-15/physical-farangle314/Cut.md",
+    "math_tools/handoffs/2026-12-15/physical-farangle314/Grid.md",
+    "math_tools/handoffs/2026-12-15/physical-farangle314/GridAudit.md",
+    "math_tools/handoffs/2026-12-15/physical-farangle314/OPEN.md",
+    "math_tools/handoffs/2026-12-15/physical-farangle314/Pressure.md",
+    "math_tools/handoffs/2026-12-15/physical-farangle314/README.md",
+    "math_tools/handoffs/2026-12-15/physical-farangle314/Residue.md",
+    "math_tools/handoffs/2026-12-15/physical-farangle314/Review.md",
+    "math_tools/handoffs/2026-12-15/physical-farangle314/Squares.md",
+    "math_tools/handoffs/2026-12-15/physical-farangle314/Test.md",
+    "math_tools/handoffs/2026-12-15/physical-farangle314/Window.md"
+  ],
+  "code": [
+    "math_tools/handoffs/2026-12-15/physical-farangle314/Audit.lean",
+    "math_tools/handoffs/2026-12-15/physical-farangle314/angle.py",
+    "math_tools/handoffs/2026-12-15/physical-farangle314/check.py",
+    "math_tools/handoffs/2026-12-15/physical-farangle314/cut.py",
+    "math_tools/handoffs/2026-12-15/physical-farangle314/grid.py",
+    "math_tools/handoffs/2026-12-15/physical-farangle314/gridaudit.py",
+    "math_tools/handoffs/2026-12-15/physical-farangle314/gridbase.py",
+    "math_tools/handoffs/2026-12-15/physical-farangle314/squares.py"
+  ],
+  "reproduce": [
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-15/physical-farangle314/check.py"
+  ],
+  "data": []
+}
