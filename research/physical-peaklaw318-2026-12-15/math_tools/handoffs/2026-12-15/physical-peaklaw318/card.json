@@ -1,0 +1,56 @@
+{
+  "title": "第 318 轮　下穿峰的完整联合律和任意固定正倍数的短圆",
+  "kind": "有限指数和、真实中心窗和短时特征多项式",
+  "assumes": "第 277 轮 A277.1–9 同史反设，#302 Heat (13) 最后下穿，#308 真平移保标记，#313、#314、#316、#317 的短轴正性和各固定阶矩。",
+  "gives": "原峰二阶纵整数至少 c_m T² max(1,g log T)，g 为到下一不同首值的间隔截到一。删去零动量固定中心窗后，任意固定正倍数的同一联合极限由正测度实现。最高两阶由各能量原子分组确定，去线后有弱 L³ 上端。",
+  "next_step": "区分有界真能量、真零整数与极限速度零，检查中频段能否强制严格正扩散。",
+  "skeptic": [
+    "短圆须先作同一平台中心计重删除才能用 Hölder。",
+    "碰撞根的动量导数所带时间次数须计簇大小。",
+    "有限根和在实频率非负只沿已证长圆使用。"
+  ],
+  "falsifiers": [
+    "重斜率组可含复扩散系数。",
+    "三次阶二维质量不能按二次段公式消成零。"
+  ],
+  "open": "普通 S1 及同史全零堆积、P2 低温和单尺度 32 未解。",
+  "refs": [
+    "wilson",
+    "multilevel"
+  ],
+  "notes": [
+    "math_tools/handoffs/2026-12-15/physical-peaklaw318/Audit.md",
+    "math_tools/handoffs/2026-12-15/physical-peaklaw318/Below.md",
+    "math_tools/handoffs/2026-12-15/physical-peaklaw318/CenterAudit.md",
+    "math_tools/handoffs/2026-12-15/physical-peaklaw318/Central.md",
+    "math_tools/handoffs/2026-12-15/physical-peaklaw318/Classification.md",
+    "math_tools/handoffs/2026-12-15/physical-peaklaw318/ColdLaw.md",
+    "math_tools/handoffs/2026-12-15/physical-peaklaw318/Eliminate.md",
+    "math_tools/handoffs/2026-12-15/physical-peaklaw318/Energy.md",
+    "math_tools/handoffs/2026-12-15/physical-peaklaw318/Gap.md",
+    "math_tools/handoffs/2026-12-15/physical-peaklaw318/Joint.md",
+    "math_tools/handoffs/2026-12-15/physical-peaklaw318/Moments.md",
+    "math_tools/handoffs/2026-12-15/physical-peaklaw318/Positive.md",
+    "math_tools/handoffs/2026-12-15/physical-peaklaw318/README.md",
+    "math_tools/handoffs/2026-12-15/physical-peaklaw318/Real.md",
+    "math_tools/handoffs/2026-12-15/physical-peaklaw318/Segments.md",
+    "math_tools/handoffs/2026-12-15/physical-peaklaw318/Turn.md",
+    "math_tools/handoffs/2026-12-15/physical-peaklaw318/Vary.md",
+    "math_tools/handoffs/2026-12-15/physical-peaklaw318/Window.md"
+  ],
+  "code": [
+    "math_tools/handoffs/2026-12-15/physical-peaklaw318/Audit.lean",
+    "math_tools/handoffs/2026-12-15/physical-peaklaw318/centralcheck.py",
+    "math_tools/handoffs/2026-12-15/physical-peaklaw318/check.py",
+    "math_tools/handoffs/2026-12-15/physical-peaklaw318/coldcheck.py",
+    "math_tools/handoffs/2026-12-15/physical-peaklaw318/peel.py",
+    "math_tools/handoffs/2026-12-15/physical-peaklaw318/recurrence.py",
+    "math_tools/handoffs/2026-12-15/physical-peaklaw318/turncheck.py",
+    "math_tools/handoffs/2026-12-15/physical-peaklaw318/varycheck.py",
+    "math_tools/handoffs/2026-12-15/physical-peaklaw318/windowcheck.py"
+  ],
+  "reproduce": [
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-15/physical-peaklaw318/check.py"
+  ],
+  "data": []
+}
