@@ -1,0 +1,47 @@
+{
+  "title": "增长校正区与远墙的同时判别",
+  "kind": "普通热窗、原墙变分和真条件桥的双向必要条件",
+  "assumes": "普通 S1 有界支，固定有限正物理菜单及双热窗，基本 SU2 原几何，β→∞ 且 β/L 有界。近处控制不读被试时键，保持 SKT6 的点规条件与改层间隔。",
+  "gives": "G35–39 与 WR1–4 给后选增长盒组和总角的删失。RT1–5 把两类条件桥方差统一压至 C(L/β)d³ 倍单键常数平方和并给指数尾。RT9–10 只用同一补齐比较两类、双臂及所有深度。",
+  "next_step": "在未知分散支上找不直接读法向运输的识别困难度，或给两份普通真补齐同号分离的上端。",
+  "skeptic": [
+    "自由区响应保留面导正项。辅助图先给无序对再给开边及相对号，先删边再按半径内的标记点计费。",
+    "同臂余场嵌套与报告嵌套不同。两臂开核先按对墙的真实两侧比拆分。"
+  ],
+  "falsifiers": [
+    "只取冻结点直径开销会把整带 d³ 改成 d⁵。",
+    "近处后选尖峰可以有大墙差，仅由原圆中出现概率不能判断两窗重合。"
+  ],
+  "open": "未得任意近处控制的删失。所有深度范围仍是格内小距离，未得到物理判别的逆向条件或质量隙。",
+  "refs": [
+    "wilson",
+    "multilevel"
+  ],
+  "notes": [
+    "math_tools/handoffs/2026-12-15/physical-growing295/Area.md",
+    "math_tools/handoffs/2026-12-15/physical-growing295/Bridge.md",
+    "math_tools/handoffs/2026-12-15/physical-growing295/Fields.md",
+    "math_tools/handoffs/2026-12-15/physical-growing295/Flux.md",
+    "math_tools/handoffs/2026-12-15/physical-growing295/Growing.md",
+    "math_tools/handoffs/2026-12-15/physical-growing295/Mass.md",
+    "math_tools/handoffs/2026-12-15/physical-growing295/Proof.md",
+    "math_tools/handoffs/2026-12-15/physical-growing295/README.md",
+    "math_tools/handoffs/2026-12-15/physical-growing295/Response.md",
+    "math_tools/handoffs/2026-12-15/physical-growing295/Reverse.md",
+    "math_tools/handoffs/2026-12-15/physical-growing295/Simultaneous.md",
+    "math_tools/handoffs/2026-12-15/physical-growing295/Slab.md",
+    "math_tools/handoffs/2026-12-15/physical-growing295/Stack.md",
+    "math_tools/handoffs/2026-12-15/physical-growing295/Tail.md"
+  ],
+  "code": [
+    "math_tools/handoffs/2026-12-15/physical-growing295/Audit.lean",
+    "math_tools/handoffs/2026-12-15/physical-growing295/check.py",
+    "math_tools/handoffs/2026-12-15/physical-growing295/growing.py",
+    "math_tools/handoffs/2026-12-15/physical-growing295/tails.py",
+    "math_tools/handoffs/2026-12-15/physical-growing295/wall.py"
+  ],
+  "reproduce": [
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-15/physical-growing295/check.py"
+  ],
+  "data": []
+}
