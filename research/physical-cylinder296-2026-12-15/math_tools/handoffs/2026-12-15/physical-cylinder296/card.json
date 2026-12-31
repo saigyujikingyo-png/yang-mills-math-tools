@@ -1,0 +1,53 @@
+{
+  "title": "长圆三片的热迹分数与有限编码",
+  "kind": "同一普通空间上的短圆对照、共同端片桥与逐边可测检验",
+  "assumes": "有限格部分只需同一空间的普通自伴正转移，有限码匹配用基本 SU2 Wilson 作用。物理部分假定同史普通 S1 全尾、固定正紧窗内全零近零根堆积及 A277 上升输入。",
+  "gives": "CM11 给对数热迹的真端点提议加桥信息上端。CT1–7 给余项、整批时距和固定时距 O(1+cL) 的一范误差。Matched 在偶周期原格把三片 KL 编码损失压到 45β n d²。SC6 与 CP11 定位两种不同的一对小盒检验。",
+  "next_step": "在真实四维有限码或中片预测试验上给反向上端，或审计热迹平台与三片分数的下一阶偏差。",
+  "skeptic": [
+    "两个对照圆用同一裸空间及真实整数转移。给定两端后桥相同，先揭两端的捷径才可不读三片后验。",
+    "对角核差仅正半定，须先取对角平方根上界。匹配外推施独立点规后才是 Haar。"
+  ],
+  "falsifiers": [
+    "同谱严格正振幅的半次幂可有负元，不替代原转移。一个目标小盒单次无集中。",
+    "不同钉轴的单边倾斜例否定不使用真圆配对就直接删掉换律代价。"
+  ],
+  "open": "未得实际码表 KL 或预测积分的跨尺度上端，未将逐裸边码压为固定物理表。未证四维普通 S1、单尺度 32 或质量隙。",
+  "refs": [
+    "wilson",
+    "multilevel"
+  ],
+  "notes": [
+    "math_tools/handoffs/2026-12-15/physical-cylinder296/Bills.md",
+    "math_tools/handoffs/2026-12-15/physical-cylinder296/Codes.md",
+    "math_tools/handoffs/2026-12-15/physical-cylinder296/Column.md",
+    "math_tools/handoffs/2026-12-15/physical-cylinder296/Cylinder.md",
+    "math_tools/handoffs/2026-12-15/physical-cylinder296/Delay.md",
+    "math_tools/handoffs/2026-12-15/physical-cylinder296/Doubling.md",
+    "math_tools/handoffs/2026-12-15/physical-cylinder296/Drift.md",
+    "math_tools/handoffs/2026-12-15/physical-cylinder296/Grid.md",
+    "math_tools/handoffs/2026-12-15/physical-cylinder296/INPUT.md",
+    "math_tools/handoffs/2026-12-15/physical-cylinder296/Independent.md",
+    "math_tools/handoffs/2026-12-15/physical-cylinder296/Local.md",
+    "math_tools/handoffs/2026-12-15/physical-cylinder296/Marks.md",
+    "math_tools/handoffs/2026-12-15/physical-cylinder296/Matched.md",
+    "math_tools/handoffs/2026-12-15/physical-cylinder296/Middle.md",
+    "math_tools/handoffs/2026-12-15/physical-cylinder296/Price.md",
+    "math_tools/handoffs/2026-12-15/physical-cylinder296/README.md",
+    "math_tools/handoffs/2026-12-15/physical-cylinder296/Three.md",
+    "math_tools/handoffs/2026-12-15/physical-cylinder296/Traverse.md"
+  ],
+  "code": [
+    "math_tools/handoffs/2026-12-15/physical-cylinder296/Audit.lean",
+    "math_tools/handoffs/2026-12-15/physical-cylinder296/bills.py",
+    "math_tools/handoffs/2026-12-15/physical-cylinder296/cells.py",
+    "math_tools/handoffs/2026-12-15/physical-cylinder296/check.py",
+    "math_tools/handoffs/2026-12-15/physical-cylinder296/first.py",
+    "math_tools/handoffs/2026-12-15/physical-cylinder296/independent.py",
+    "math_tools/handoffs/2026-12-15/physical-cylinder296/matched.py"
+  ],
+  "reproduce": [
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-15/physical-cylinder296/check.py"
+  ],
+  "data": []
+}
