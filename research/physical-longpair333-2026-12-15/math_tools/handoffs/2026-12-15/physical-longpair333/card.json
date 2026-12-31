@@ -1,0 +1,59 @@
+{
+  "title": "第 333 轮　低压段内的三向压强和两条长边上的真实热谱",
+  "kind": "真实斜缝的双缩短、移动窗口和逐类热谱",
+  "assumes": "普通 S1 全尾、相容实表、真实标记换轴及 P1 全部前件，反设无严格初值。",
+  "gives": "晚端二向压强 b 小且起点热秩 V 大时，随后 O(log²V loglog V) 个原二幂层中有一层三向压强满足 Vp²≥c。层移只损 o(V) 的热秩。实际 b 末下穿另给真实两长边逐类高能计数。",
+  "next_step": "能否以多条有理缝联合比较压低搜索层数，并使三向压强相对二向的门槛升高。",
+  "skeptic": [
+    "量化的菜单需统一紧盒常数。",
+    "两次缩短必须保留同一缝和共同平台。",
+    "P1 仅用在起始二幂序列。"
+  ],
+  "falsifiers": [
+    "单层 P1 可由 b³ 付清，不能在原层直接删 b³。",
+    "一次斜缝误差只有线性阶时不可套二次余量。"
+  ],
+  "open": "未验证低立方压强与高热秩同时出现时的三向小量。未证明指定相正隙。",
+  "refs": [
+    "wilson",
+    "multilevel"
+  ],
+  "notes": [
+    "math_tools/handoffs/2026-12-15/physical-longpair333/Across.md",
+    "math_tools/handoffs/2026-12-15/physical-longpair333/Actual.md",
+    "math_tools/handoffs/2026-12-15/physical-longpair333/Classes.md",
+    "math_tools/handoffs/2026-12-15/physical-longpair333/Fork.md",
+    "math_tools/handoffs/2026-12-15/physical-longpair333/Fourier.md",
+    "math_tools/handoffs/2026-12-15/physical-longpair333/Gap.md",
+    "math_tools/handoffs/2026-12-15/physical-longpair333/Gapseam.md",
+    "math_tools/handoffs/2026-12-15/physical-longpair333/Guide.md",
+    "math_tools/handoffs/2026-12-15/physical-longpair333/Model.md",
+    "math_tools/handoffs/2026-12-15/physical-longpair333/Neighbour.md",
+    "math_tools/handoffs/2026-12-15/physical-longpair333/Peak.md",
+    "math_tools/handoffs/2026-12-15/physical-longpair333/PlateAudit.md",
+    "math_tools/handoffs/2026-12-15/physical-longpair333/README.md",
+    "math_tools/handoffs/2026-12-15/physical-longpair333/Rate.md",
+    "math_tools/handoffs/2026-12-15/physical-longpair333/Rebound.md",
+    "math_tools/handoffs/2026-12-15/physical-longpair333/Sharp.md",
+    "math_tools/handoffs/2026-12-15/physical-longpair333/Stratum.md",
+    "math_tools/handoffs/2026-12-15/physical-longpair333/Transfer.md",
+    "math_tools/handoffs/2026-12-15/physical-longpair333/TwoSlope.md"
+  ],
+  "code": [
+    "math_tools/handoffs/2026-12-15/physical-longpair333/Audit.lean",
+    "math_tools/handoffs/2026-12-15/physical-longpair333/acrosscheck.py",
+    "math_tools/handoffs/2026-12-15/physical-longpair333/actualcheck.py",
+    "math_tools/handoffs/2026-12-15/physical-longpair333/check.py",
+    "math_tools/handoffs/2026-12-15/physical-longpair333/forkcheck.py",
+    "math_tools/handoffs/2026-12-15/physical-longpair333/gapseamcheck.py",
+    "math_tools/handoffs/2026-12-15/physical-longpair333/plateaudit.py",
+    "math_tools/handoffs/2026-12-15/physical-longpair333/platecheck.py",
+    "math_tools/handoffs/2026-12-15/physical-longpair333/stratumcheck.py",
+    "math_tools/handoffs/2026-12-15/physical-longpair333/transfercheck.py",
+    "math_tools/handoffs/2026-12-15/physical-longpair333/twoslopecheck.py"
+  ],
+  "reproduce": [
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-15/physical-longpair333/check.py"
+  ],
+  "data": []
+}
