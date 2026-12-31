@@ -1,0 +1,43 @@
+{
+  "title": "第 327 轮　长边单根热权的半个双对数改进",
+  "kind": "普通 S1 同史、阈值平均、整数重数与双横缝",
+  "assumes": "固定充分大的 m。长边 S→∞，短时 u 在固定正紧段，A(u)/u≥a0>0。完整 Gauss 迹、真平移、同层换轴与共同体积减法。",
+  "gives": "第 K+1 份及任意非平凡角色满足 u(a_u S−ν_i)≥log S+½loglog S−O(1)。SB(u) 有界时换真首。两缝固定份共同配对。短边压强斜率依首簇份数给正下界。",
+  "next_step": "追踪低根是否强迫大量不同纵标记，检验首簇在同一物理层所有更大长边上的一致性。",
+  "skeptic": [
+    "阈值计数先对阈值平均再取模数比平均，保留整数重数。",
+    "半长高幂用普通单根界，不能在面积 S² 调用仅适用下穿峰的矩形误差。",
+    "真归首须另付 SB(u)，单份和整行分开。"
+  ],
+  "falsifiers": [
+    "高斯正表可取到余类矩层面的半个双对数。",
+    "单方面角表可以保留 1/S 阶真纵零行。"
+  ],
+  "open": "未排除全零平台根、紧支之外的动量与低温费用失败，未得全相正隙。",
+  "refs": [
+    "wilson",
+    "multilevel"
+  ],
+  "notes": [
+    "math_tools/handoffs/2026-12-15/physical-secondlog327/Audit.md",
+    "math_tools/handoffs/2026-12-15/physical-secondlog327/Contour.md",
+    "math_tools/handoffs/2026-12-15/physical-secondlog327/Density.md",
+    "math_tools/handoffs/2026-12-15/physical-secondlog327/Joint.md",
+    "math_tools/handoffs/2026-12-15/physical-secondlog327/Pressure.md",
+    "math_tools/handoffs/2026-12-15/physical-secondlog327/README.md",
+    "math_tools/handoffs/2026-12-15/physical-secondlog327/Row.md",
+    "math_tools/handoffs/2026-12-15/physical-secondlog327/Skew.md"
+  ],
+  "code": [
+    "math_tools/handoffs/2026-12-15/physical-secondlog327/Audit.lean",
+    "math_tools/handoffs/2026-12-15/physical-secondlog327/auditcheck.py",
+    "math_tools/handoffs/2026-12-15/physical-secondlog327/check.py",
+    "math_tools/handoffs/2026-12-15/physical-secondlog327/contourcheck.py",
+    "math_tools/handoffs/2026-12-15/physical-secondlog327/densitycheck.py",
+    "math_tools/handoffs/2026-12-15/physical-secondlog327/skewcheck.py"
+  ],
+  "reproduce": [
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-15/physical-secondlog327/check.py"
+  ],
+  "data": []
+}
