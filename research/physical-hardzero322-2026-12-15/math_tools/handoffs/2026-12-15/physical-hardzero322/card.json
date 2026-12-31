@@ -1,0 +1,45 @@
+{
+  "title": "第 322 轮　任意大长边的真全零根与两角余谱筛选",
+  "kind": "限额排序、热迹二差、实角插值和联合 Fourier 反演",
+  "assumes": "普通同史 S1 无界支、真实整数标记及完整 Gauss 迹。先固定峰参数。联合筛选在正紧倍长段。",
+  "gives": "一批真全零副本在有界复热时实现平台，按限额扣除后余谱含额外零根。远离热顶的正筛选同时给纵整数与一根横整数的总变差控制。",
+  "next_step": "控制热顶剩余质量在非有理高频的全段取值，核对有限压强差分支。",
+  "skeptic": [
+    "只删同一批副本，不能删整个固定窗。",
+    "乘平台后的一阶误差需保留符号。",
+    "先对整个横轴反演，再按矩尾选择有限行。"
+  ],
+  "falsifiers": [
+    "当峰时远大于长边时，逐根绝对误差乘平台会放大。",
+    "固定能量硬窗不是解析筛选，筛后总变差不自动传给子表。"
+  ],
+  "open": "未排除额外真全零近零堆积，未证四维单尺度 32 或正隙。",
+  "refs": [
+    "wilson",
+    "multilevel"
+  ],
+  "notes": [
+    "math_tools/handoffs/2026-12-15/physical-hardzero322/Audit.md",
+    "math_tools/handoffs/2026-12-15/physical-hardzero322/Combine.md",
+    "math_tools/handoffs/2026-12-15/physical-hardzero322/Hard.md",
+    "math_tools/handoffs/2026-12-15/physical-hardzero322/Patch.md",
+    "math_tools/handoffs/2026-12-15/physical-hardzero322/README.md",
+    "math_tools/handoffs/2026-12-15/physical-hardzero322/Review.md",
+    "math_tools/handoffs/2026-12-15/physical-hardzero322/Shortfilter.md",
+    "math_tools/handoffs/2026-12-15/physical-hardzero322/Split.md"
+  ],
+  "code": [
+    "math_tools/handoffs/2026-12-15/physical-hardzero322/Audit.lean",
+    "math_tools/handoffs/2026-12-15/physical-hardzero322/auditcheck.py",
+    "math_tools/handoffs/2026-12-15/physical-hardzero322/check.py",
+    "math_tools/handoffs/2026-12-15/physical-hardzero322/combinecheck.py",
+    "math_tools/handoffs/2026-12-15/physical-hardzero322/filtercheck.py",
+    "math_tools/handoffs/2026-12-15/physical-hardzero322/hardcheck.py",
+    "math_tools/handoffs/2026-12-15/physical-hardzero322/patchcheck.py",
+    "math_tools/handoffs/2026-12-15/physical-hardzero322/reviewcheck.py"
+  ],
+  "reproduce": [
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-15/physical-hardzero322/check.py"
+  ],
+  "data": []
+}
