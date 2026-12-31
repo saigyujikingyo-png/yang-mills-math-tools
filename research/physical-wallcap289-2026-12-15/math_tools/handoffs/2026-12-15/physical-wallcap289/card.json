@@ -1,0 +1,63 @@
+{
+  "title": "近处控制和多盒选址下的两端墙角检验",
+  "kind": "普通 S1 有界支，两端补齐、非交换角场、带行列式的真实开核",
+  "assumes": "原 Wilson 同一历史和格步，正热窗及短带余量预定，层距至少 40R+100。支持可按许可墙控制选取。",
+  "gives": "W2、W3 的实际几何上端和 WC11 的信息误差，WI2 删除成功尖峰，WD1–5 取全层 Jacobian 的实际角平方预算。",
+  "next_step": "在无支撑假设下，估计 IS9–13 的混合面误差或 IC8 的单方向条件副本差。",
+  "skeptic": [
+    "两端只共用控制和表值，各自从真墙补齐。不能用原圆二矩冒充开核算子范。",
+    "WC7 的总面能只在两端使用。中点只取单盒好集。真实逆映射保留正负步两个 Jacobian。"
+  ],
+  "falsifiers": [
+    "SP1 在原墙上可高概率选到大费用尖峰，成功配对却不保有固定热窗质量。",
+    "两种角模板均检测到非三角闭路，略去行列式的开核求积残差可超过 0.03。"
+  ],
+  "open": "未处理一般近处控制下的全层弥散场，未得低温统一上端或质量隙。",
+  "refs": [
+    "wilson",
+    "multilevel"
+  ],
+  "notes": [
+    "math_tools/handoffs/2026-12-15/physical-wallcap289/Approx.md",
+    "math_tools/handoffs/2026-12-15/physical-wallcap289/Arcs.md",
+    "math_tools/handoffs/2026-12-15/physical-wallcap289/Background.md",
+    "math_tools/handoffs/2026-12-15/physical-wallcap289/Boxes.md",
+    "math_tools/handoffs/2026-12-15/physical-wallcap289/Cap.md",
+    "math_tools/handoffs/2026-12-15/physical-wallcap289/Center.md",
+    "math_tools/handoffs/2026-12-15/physical-wallcap289/Cross.md",
+    "math_tools/handoffs/2026-12-15/physical-wallcap289/Det.md",
+    "math_tools/handoffs/2026-12-15/physical-wallcap289/INPUT.md",
+    "math_tools/handoffs/2026-12-15/physical-wallcap289/Joint.md",
+    "math_tools/handoffs/2026-12-15/physical-wallcap289/List.md",
+    "math_tools/handoffs/2026-12-15/physical-wallcap289/Local.md",
+    "math_tools/handoffs/2026-12-15/physical-wallcap289/Notes.md",
+    "math_tools/handoffs/2026-12-15/physical-wallcap289/Product.md",
+    "math_tools/handoffs/2026-12-15/physical-wallcap289/README.md",
+    "math_tools/handoffs/2026-12-15/physical-wallcap289/Radial.md",
+    "math_tools/handoffs/2026-12-15/physical-wallcap289/Review.md",
+    "math_tools/handoffs/2026-12-15/physical-wallcap289/Score.md",
+    "math_tools/handoffs/2026-12-15/physical-wallcap289/Selection.md",
+    "math_tools/handoffs/2026-12-15/physical-wallcap289/Series.md",
+    "math_tools/handoffs/2026-12-15/physical-wallcap289/Slot.md",
+    "math_tools/handoffs/2026-12-15/physical-wallcap289/Spectrum.md",
+    "math_tools/handoffs/2026-12-15/physical-wallcap289/Spike.md",
+    "math_tools/handoffs/2026-12-15/physical-wallcap289/Wall.md"
+  ],
+  "code": [
+    "math_tools/handoffs/2026-12-15/physical-wallcap289/Audit.lean",
+    "math_tools/handoffs/2026-12-15/physical-wallcap289/angle.py",
+    "math_tools/handoffs/2026-12-15/physical-wallcap289/budget.py",
+    "math_tools/handoffs/2026-12-15/physical-wallcap289/cell.py",
+    "math_tools/handoffs/2026-12-15/physical-wallcap289/check.py",
+    "math_tools/handoffs/2026-12-15/physical-wallcap289/joint.py",
+    "math_tools/handoffs/2026-12-15/physical-wallcap289/listtest.py",
+    "math_tools/handoffs/2026-12-15/physical-wallcap289/past.py",
+    "math_tools/handoffs/2026-12-15/physical-wallcap289/radial.py",
+    "math_tools/handoffs/2026-12-15/physical-wallcap289/review.py",
+    "math_tools/handoffs/2026-12-15/physical-wallcap289/shifts.py"
+  ],
+  "reproduce": [
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-15/physical-wallcap289/check.py"
+  ],
+  "data": []
+}
