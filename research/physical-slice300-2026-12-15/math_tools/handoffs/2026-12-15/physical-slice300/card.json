@@ -1,0 +1,55 @@
+{
+  "title": "驻留段、折线墙与同场单边谱窗",
+  "kind": "同史峰圆的空间缺口、二维短壁位置与逐前缀负阶矩检验",
+  "assumes": "四维各向同性基本 SU2 Wilson 同史，普通 S1 全尾、#277 反证计数及 #290 峰列。固定有限相容菜单和正缝，先在外盒细化及同提取扩盒，再升峰列。",
+  "gives": "二向原墙系数 4，三向附加 16/3。中片分数差有正下端时，固定二维位置窗中全部预列短矩形须同时过线。给真前缀后单边谱质量的负半阶幂平均也须有正概率下端。",
+  "next_step": "在真前缀压低相应热浴谱权，或用有限热根覆盖检验同圈分数的共同表示。",
+  "skeptic": [
+    "额外内侧壁改动第一组既往时仍须收费。不能在缺预列平移的冻结色表上去任意例外。",
+    "谱窗宽度有对数损失。实得事件可读两端，现付费用不得偷看两端。"
+  ],
+  "falsifiers": [
+    "穿过同一切口的条带使过线条数取等。奇数簇阻碍较长时距下的闭网选择。",
+    "三色 Maxwell、共形候选及固定解禁闭厚度仍需同史物理上端，辅助热浴不作物理时间。"
+  ],
+  "open": "没有实证 SW8 的反向上端。第一阶段未排掉所有标记堆积，第二阶段低温费用和 32 门槛仍开放。",
+  "refs": [
+    "wilson",
+    "multilevel"
+  ],
+  "notes": [
+    "math_tools/handoffs/2026-12-15/physical-slice300/Contacts.md",
+    "math_tools/handoffs/2026-12-15/physical-slice300/Free.md",
+    "math_tools/handoffs/2026-12-15/physical-slice300/Geometry.md",
+    "math_tools/handoffs/2026-12-15/physical-slice300/Independent.md",
+    "math_tools/handoffs/2026-12-15/physical-slice300/Layers.md",
+    "math_tools/handoffs/2026-12-15/physical-slice300/Log.md",
+    "math_tools/handoffs/2026-12-15/physical-slice300/Mesh.md",
+    "math_tools/handoffs/2026-12-15/physical-slice300/Ordered.md",
+    "math_tools/handoffs/2026-12-15/physical-slice300/Quantile.md",
+    "math_tools/handoffs/2026-12-15/physical-slice300/README.md",
+    "math_tools/handoffs/2026-12-15/physical-slice300/Review.md",
+    "math_tools/handoffs/2026-12-15/physical-slice300/Slices.md",
+    "math_tools/handoffs/2026-12-15/physical-slice300/Slots.md",
+    "math_tools/handoffs/2026-12-15/physical-slice300/Tests.md",
+    "math_tools/handoffs/2026-12-15/physical-slice300/Valley.md",
+    "math_tools/handoffs/2026-12-15/physical-slice300/Weakest.md",
+    "math_tools/handoffs/2026-12-15/physical-slice300/Window.md"
+  ],
+  "code": [
+    "math_tools/handoffs/2026-12-15/physical-slice300/Audit.lean",
+    "math_tools/handoffs/2026-12-15/physical-slice300/check.py",
+    "math_tools/handoffs/2026-12-15/physical-slice300/contact.py",
+    "math_tools/handoffs/2026-12-15/physical-slice300/first.py",
+    "math_tools/handoffs/2026-12-15/physical-slice300/mesh.py",
+    "math_tools/handoffs/2026-12-15/physical-slice300/ordered.py",
+    "math_tools/handoffs/2026-12-15/physical-slice300/recheck.py",
+    "math_tools/handoffs/2026-12-15/physical-slice300/reviewfree.py",
+    "math_tools/handoffs/2026-12-15/physical-slice300/valley.py",
+    "math_tools/handoffs/2026-12-15/physical-slice300/window.py"
+  ],
+  "reproduce": [
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-15/physical-slice300/check.py"
+  ],
+  "data": []
+}
