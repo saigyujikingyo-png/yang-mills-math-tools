@@ -1,0 +1,44 @@
+{
+  "title": "交叉墙上的贴壁消息与整排柱的条件总相关",
+  "kind": "固定正缝下的网格条件信息分解、真转移和局部反例",
+  "assumes": "普通 S1 全尾、原史上正紧盒全零动量近零根堆积、A277 上升输入和 SR12 的平移不变有限母报告。反查模型另列假设。",
+  "gives": "FP1–9 将单墙压到一次原上截与一次双上截。整柱逐墙多付量精确为给内区后的奇偶互信息。FS4 抵去首组并按整排共享墙，三向余量 27/64，上截 9L²。普通热表与合法轴转移不足以控制接触。",
+  "next_step": "直接在原 Wilson 条件律上控制固定宽的贴壁交换分数，检查短方柱与全壁的分母差。",
+  "skeptic": [
+    "每个交换的第二份记录由相同旧壁和公开内区给定后联合重抽。负部先结算再取上界。",
+    "整排共享后才缩一次上截，按柱先截时须增大高度。FS4 需要有限母报告。"
+  ],
+  "falsifiers": [
+    "相同普通热表的增广流允许两墙满分。没有固定单面 Wilson 作用和同史上升。",
+    "严格正邻接反例中稀有双转报令单墙系数趋三。此结论限于邻接假设。"
+  ],
+  "open": "未证明四维原场接触小量，未给低温费用、32 门槛或质量隙。",
+  "refs": [
+    "wilson",
+    "multilevel"
+  ],
+  "notes": [
+    "math_tools/handoffs/2026-12-15/physical-flux297/Collar.md",
+    "math_tools/handoffs/2026-12-15/physical-flux297/Corner.md",
+    "math_tools/handoffs/2026-12-15/physical-flux297/Exchange.md",
+    "math_tools/handoffs/2026-12-15/physical-flux297/Flux.md",
+    "math_tools/handoffs/2026-12-15/physical-flux297/Model.md",
+    "math_tools/handoffs/2026-12-15/physical-flux297/Parity.md",
+    "math_tools/handoffs/2026-12-15/physical-flux297/Peak.md",
+    "math_tools/handoffs/2026-12-15/physical-flux297/README.md",
+    "math_tools/handoffs/2026-12-15/physical-flux297/Review.md",
+    "math_tools/handoffs/2026-12-15/physical-flux297/Shared.md"
+  ],
+  "code": [
+    "math_tools/handoffs/2026-12-15/physical-flux297/Audit.lean",
+    "math_tools/handoffs/2026-12-15/physical-flux297/check.py",
+    "math_tools/handoffs/2026-12-15/physical-flux297/corner.py",
+    "math_tools/handoffs/2026-12-15/physical-flux297/first.py",
+    "math_tools/handoffs/2026-12-15/physical-flux297/parity.py",
+    "math_tools/handoffs/2026-12-15/physical-flux297/review.py"
+  ],
+  "reproduce": [
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-15/physical-flux297/check.py"
+  ],
+  "data": []
+}

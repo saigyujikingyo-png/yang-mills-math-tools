@@ -1,0 +1,36 @@
+# 12 月 27 日新成果的可移植部分
+
+2026-12-27。OpenAI 数学仓 [合入记录](https://github.com/openai/math/pull/11) 在 12 月 27 日更新，[仓内日期](https://github.com/openai/math/blob/0364b3e06d1c3b91010358658966a9ae79491f15/history.md#december-25-2026) 是 12 月 25 日。本次固定 0364b3e06d1c3b91010358658966a9ae79491f15，新增第 387 组八篇，主题为关于数域上阿贝尔簇的 BSD 公式。并列的是第 386 组一处生成元计数的[勘误](https://github.com/openai/math/blob/0364b3e06d1c3b91010358658966a9ae79491f15/preprints/Finiteness-of-Tate-Shafarevich-groups-of-abelian-varieties-over-number-fields-December-19-2026/README.md#correction-december-25-2026)。本页按仓内顺序编号。下载了下表的 TeX 原件和 Lean 范围说明，重算 Git 对象号和 SHA256。重点段落按行定位。未逐定理审计八份长稿，也未在本机复编其全部 Lean 库。
+
+## 八篇如何筛
+
+|号|所查方法|本项目采用的部分与限制|
+|---|---|---|
+|1|[Artin 正插值](https://github.com/openai/math/blob/0364b3e06d1c3b91010358658966a9ae79491f15/preprints/Artin-holomorphy-and-positive-interpolation-December-25-2026/build/main.tex#L1813-L1853)|远支撑区域上的非负函数可匹配指定非零虚频处的有限阶导数。零频残量、频率密度与支撑条件不能省。[DS15–19](../physical-sieve229/README.md) 改作有限带号热浴矩，代价在振幅上结算。实衰减率不能直接按虚频插值。|
+|2|[合成算术上同调 I 的正部积分和指数矩](https://github.com/openai/math/blob/0364b3e06d1c3b91010358658966a9ae79491f15/preprints/Synthetic-arithmetic-cohomology-I-Construction-and-Riemann-Roch-December-25-2026/build/main.tex#L23826-L23855)、[相继施加条件](https://github.com/openai/math/blob/0364b3e06d1c3b91010358658966a9ae79491f15/preprints/Synthetic-arithmetic-cohomology-I-Construction-and-Riemann-Roch-December-25-2026/build/main.tex#L30588-L30674)|对数变量的正部曲线先于指数矩。第二轮约束必须在第一轮的剩余自由度上收。[NFG7–9 和 NFG41–45](../physical-flag229/README.md) 改为未命中索引的阶乘计数及提示费用。没有把层范畴的熵等同于 Shannon 熵。|
+|3|[合成算术上同调 II 的像损失和体积](https://github.com/openai/math/blob/0364b3e06d1c3b91010358658966a9ae79491f15/preprints/Synthetic-arithmetic-cohomology-II-Comparison-to-Galois-cohomology-December-25-2026/build/main.tex#L654-L705)|把商的维数和核的维数分开。在 PX17 中逐块给出内部排列后仍有块间排列自由度。该等式直接计数，既不需要范畴比较定理，也不能由群指标推 Wilson 小球概率。|
+|4|[合成算术上同调 III 的局部因子与行列式体积](https://github.com/openai/math/blob/0364b3e06d1c3b91010358658966a9ae79491f15/preprints/Synthetic-arithmetic-cohomology-III-Periods-heights-and-regulators-December-25-2026/build/main.tex#L2043-L2055)|删除局部条件会留下额外体积因子，附加结构另作抵消。对这里的启发是重排前后保全真分母。[PX13–16](README.md) 单独验证它，未找到可直接移用的 Wilson 雅可比定理。|
+|5|[有理数上椭圆曲线强公式的沿片匹配](https://github.com/openai/math/blob/0364b3e06d1c3b91010358658966a9ae79491f15/preprints/The-strong-Birch-and-Swinnerton-Dyer-conjecture-for-elliptic-curves-over-Q-December-25-2026/build/main.tex#L4056-L4094)|同一编号跨尺度保留时须同时调直接和对偶截断，导出一族斜率约束。Wilson 没有原文的整数映射与斜率表。PX29 另在原切口给一个有限流表，只借用同时预算这个问题。|
+|6|[合成算术上同调 IV 的移动圆盘唯一性](https://github.com/openai/math/blob/0364b3e06d1c3b91010358658966a9ae79491f15/preprints/Synthetic-arithmetic-cohomology-IV-L-functions-of-abelian-varieties-December-25-2026/build/main.tex#L2216-L2260)|公共加项可避过所有删点差，必须另取绝对归一。本项目的只读信息差或热迹二阶差同样无法靠代数固定整体平移。没有原文增长输入，未用其唯一性。|
+|7|[数域一般式的逐段评分](https://github.com/openai/math/blob/0364b3e06d1c3b91010358658966a9ae79491f15/preprints/The-Birch-and-Swinnerton-Dyer-conjecture-for-abelian-varieties-over-number-fields-December-25-2026/build/main.tex#L3390-L3555)、[共同前缀](https://github.com/openai/math/blob/0364b3e06d1c3b91010358658966a9ae79491f15/preprints/The-Birch-and-Swinnerton-Dyer-conjecture-for-abelian-varieties-over-number-fields-December-25-2026/build/main.tex#L4257-L4277)、[近图能量差](https://github.com/openai/math/blob/0364b3e06d1c3b91010358658966a9ae79491f15/preprints/The-Birch-and-Swinnerton-Dyer-conjecture-for-abelian-varieties-over-number-fields-December-25-2026/build/main.tex#L4494-L4655)|本轮最有用。问同一对象的若干投影时各个问题可有不同编码，必须核对编码真正共享的部分。PX12–22 用两次独立真后验和有限熵计算共享秩。[EXN1、EXN22–23](../physical-near229/README.md) 把能量差变成一位被隐藏的物理标签的后验均方。|
+|8|[等变式各复分量的阶](https://github.com/openai/math/blob/0364b3e06d1c3b91010358658966a9ae79491f15/preprints/Artin-twists-and-the-equivariant-Birch-and-Swinnerton-Dyer-conjecture-December-25-2026/build/main.tex#L2577-L2598)|知道若干分量的总阶及共轭性，还不能向每个分量分摊。这是做逐通量检查的警告，不能从总热迹猜每一扇区的正下界。|
+
+已有相关思想可对照[多变量信息的分割归一公式](https://scholars.cityu.edu.hk/en/publications/multivariate-mutual-information-inspired-by-secret-key-agreement/)。PX2 在**一根上先取最小**，PX11 还允许每根选择不同分割。证明与这些类比独立。第 228 轮的[六条 Chat 侧分支及原来源核验](../physical-relay228/WATCH.md)在同一时间窗口，未把未公开对话当证据。
+
+## 形式化的分界
+
+[官方范围表](https://github.com/openai/math/blob/0364b3e06d1c3b91010358658966a9ae79491f15/lean/docs/387.md#scope) 有 11 个对照入口。例如 [Comparator 中的题面](https://github.com/openai/math/blob/0364b3e06d1c3b91010358658966a9ae79491f15/lean/ComparatorChallenges/NumberFieldBSD.lean#L626-L632) 与 [实际 Lean 定理](https://github.com/openai/math/blob/0364b3e06d1c3b91010358658966a9ae79491f15/lean/OAI/AlgebraicGeometry/AbelianVariety/BirchSwinnertonDyer.lean#L15-L29) 要分开查。官方说明中的扭转版本这里列的是消失阶；与 Kato 原构造的比较另需外部结果。这些材料没有验证本项目的条件极限或四维物理前提。该批报告中的 Lean 仅核各文件列明的有限引理。
+
+## 固定对象
+
+|号|Git blob|SHA256|
+|---|---|---|
+|[Lean](https://github.com/openai/math/blob/0364b3e06d1c3b91010358658966a9ae79491f15/lean/docs/387.md)|c902b5d1ca18dcd7abcde5ff32f7bfaff85b013a|9ac1dcc8657beb860c1f78a3154bf4d36c605199d71de50ee91f13fd26db822e|
+|[1](https://github.com/openai/math/blob/0364b3e06d1c3b91010358658966a9ae79491f15/preprints/Artin-holomorphy-and-positive-interpolation-December-25-2026/build/main.tex)|150187d2bddedcc400914f9dac387408685ea3b3|f4d02dab3453c2117a96893d53a7611135639bfeb517d52cd08cc77df62c273f|
+|[2](https://github.com/openai/math/blob/0364b3e06d1c3b91010358658966a9ae79491f15/preprints/Synthetic-arithmetic-cohomology-I-Construction-and-Riemann-Roch-December-25-2026/build/main.tex)|baa17b301af694e34f6e3032f66b90453b97f398|4451ae992822dce548aab3df5862002a4883bafec0f4478838a4e368aac8f36f|
+|[3](https://github.com/openai/math/blob/0364b3e06d1c3b91010358658966a9ae79491f15/preprints/Synthetic-arithmetic-cohomology-II-Comparison-to-Galois-cohomology-December-25-2026/build/main.tex)|bdfac3df54f55721de97467202f0b5dab6b65a49|1365ce044c69c6e21c1a6bf1f04b5b98850cac75a5b281a5fb5262a23d38b27a|
+|[4](https://github.com/openai/math/blob/0364b3e06d1c3b91010358658966a9ae79491f15/preprints/Synthetic-arithmetic-cohomology-III-Periods-heights-and-regulators-December-25-2026/build/main.tex)|2bc8c0d47f29281f403e5f0e48dc1db8e278096f|48befb921e0e809fb6eb6ee05bafb896bf20847ce1a5fceab903a799ed10f9b3|
+|[5](https://github.com/openai/math/blob/0364b3e06d1c3b91010358658966a9ae79491f15/preprints/The-strong-Birch-and-Swinnerton-Dyer-conjecture-for-elliptic-curves-over-Q-December-25-2026/build/main.tex)|c2e7f91dee94b879909ed21b8987f74675427d92|aed04b659489a61b29f60468dd783f064006a3be8a8d4d2bfd4723ada09a34dd|
+|[6](https://github.com/openai/math/blob/0364b3e06d1c3b91010358658966a9ae79491f15/preprints/Synthetic-arithmetic-cohomology-IV-L-functions-of-abelian-varieties-December-25-2026/build/main.tex)|e5ba830c4f0ee7cac46b789e0b441135cdc68199|b16e68addb25aa6f264e064f3fcb8b9ae0110fb1ffc1ad444e615012be8e8d88|
+|[7](https://github.com/openai/math/blob/0364b3e06d1c3b91010358658966a9ae79491f15/preprints/The-Birch-and-Swinnerton-Dyer-conjecture-for-abelian-varieties-over-number-fields-December-25-2026/build/main.tex)|4f3fe301e3ea1b321aff947c9361c4feff58fe99|a662cbbd56ad64324d16bd596c1aefd145dbedad208b189cec1fde0b36736ee4|
+|[8](https://github.com/openai/math/blob/0364b3e06d1c3b91010358658966a9ae79491f15/preprints/Artin-twists-and-the-equivariant-Birch-and-Swinnerton-Dyer-conjecture-December-25-2026/build/main.tex)|d6233cb0052760910fae4065ac45b66799f2b460|889a1afc9872aa783b6d3a0b364709e44f27f34dfe6f414ed85879bacedcd347|
