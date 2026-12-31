@@ -1,0 +1,41 @@
+{
+  "title": "第 324 轮　冷端接触、两轴斜率重数与实零点的常差分组",
+  "kind": "有限谱、平面厄米铅笔、整指数和、代数根分组及结果式",
+  "assumes": "普通同史 S1 无界峰。两次放长取 T(a−p) 有界，p 是三边放到无穷的归一压强。保持真实整数、谱重数和实际体积减法。",
+  "gives": "两轴同升最高斜率 j 份，首簇至少 3j 份。若存在实频率零点则 r≥9，另有零斜率时 r≥14；每个代数常差组的指数和及其时长导数均为零。",
+  "next_step": "检验最小重数的同步抵消能否同真剪切幂迹与两角余谱同时出现。",
+  "skeptic": [
+    "放长一轴、两轴均使用真实普通迹，不能在不同 Hilbert 空间拼同一根。",
+    "分别沿各旁观方向压缩，不把单轴正性拼为联合正性。",
+    "代数函数按常差分组后必须计重复根。"
+  ],
+  "falsifiers": [
+    "三个相同斜率的代数模型可有二阶零点。",
+    "K2 的总次数下界可成立而逐根覆盖失败。"
+  ],
+  "open": "未排除此接触支或全零无限堆积，未得原四维正隙。",
+  "refs": [
+    "wilson",
+    "multilevel"
+  ],
+  "notes": [
+    "math_tools/handoffs/2026-12-15/physical-contact324/Classes.md",
+    "math_tools/handoffs/2026-12-15/physical-contact324/Contact.md",
+    "math_tools/handoffs/2026-12-15/physical-contact324/Edge.md",
+    "math_tools/handoffs/2026-12-15/physical-contact324/Intro.md",
+    "math_tools/handoffs/2026-12-15/physical-contact324/Offset.md",
+    "math_tools/handoffs/2026-12-15/physical-contact324/README.md",
+    "math_tools/handoffs/2026-12-15/physical-contact324/Sign.md"
+  ],
+  "code": [
+    "math_tools/handoffs/2026-12-15/physical-contact324/Audit.lean",
+    "math_tools/handoffs/2026-12-15/physical-contact324/check.py",
+    "math_tools/handoffs/2026-12-15/physical-contact324/classcheck.py",
+    "math_tools/handoffs/2026-12-15/physical-contact324/contactcheck.py",
+    "math_tools/handoffs/2026-12-15/physical-contact324/edgecheck.py"
+  ],
+  "reproduce": [
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-15/physical-contact324/check.py"
+  ],
+  "data": []
+}
