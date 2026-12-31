@@ -1,0 +1,64 @@
+{
+  "title": "从同键换序的三球可达半径反演最优预存信息率",
+  "kind": "原四维纯 SU2 Wilson 纵段可达集、两私键转移与整场选词",
+  "assumes": "普通各向同性基本表示，单位三球，正面一次。各周期至少 16(n+2)，n=⌊β^(1/12)⌋，纵轴为偶周期，活动段事前固定且至多一周。AS–OP 固定横距，IF 与 OP 的 k/β 趋正常数。",
+  "gives": "S1–14 与 VO1–8 以交换子平方刻画同场随机路径的条件热时。TW 与 CB 给两张预定表和最坏细条件密度。AS1–5 全表可达半径 min(π,k√detC/β)；IF4–6 给随机码本率；OP1–6 将最优预存码率精确归到平稳行列式源，有限 l 块每步差≤C/l。",
+  "next_step": "对照固定物理厚度、延长的弧与同一预定序列的真实平均，核对最优率与随机率能差多少。",
+  "skeptic": [
+    "外部上确界与原场期望分开。AS–OP 使用完整原场选路，不能当成给远场后的独立重抽。",
+    "固定自旋收敛不提供离散律对连续 Haar 的总变差。组间独立只在保留共用端片横键并给全部未释放原边后成立。"
+  ],
+  "falsifiers": [
+    "交换群两种真实有向路逐场相等，三色 Maxwell 仍能仿造局部叉乘。",
+    "允许先看全场再在任意长周期上选位置时，固定段估计失效。经典导数仅几乎处处有界不足以保证 VO5。"
+  ],
+  "open": "尚缺 Wilson 物理长臂和固定厚度反向界。未证明低温费用、排尽全零堆积或取得正质量隙。",
+  "refs": [
+    "wilson",
+    "multilevel"
+  ],
+  "notes": [
+    "math_tools/handoffs/2026-12-15/physical-order293/Aligned.md",
+    "math_tools/handoffs/2026-12-15/physical-order293/Angular.md",
+    "math_tools/handoffs/2026-12-15/physical-order293/Boundary.md",
+    "math_tools/handoffs/2026-12-15/physical-order293/Code.md",
+    "math_tools/handoffs/2026-12-15/physical-order293/Controls.md",
+    "math_tools/handoffs/2026-12-15/physical-order293/CrossSection.md",
+    "math_tools/handoffs/2026-12-15/physical-order293/Fixed.md",
+    "math_tools/handoffs/2026-12-15/physical-order293/Flow.md",
+    "math_tools/handoffs/2026-12-15/physical-order293/Holonomy.md",
+    "math_tools/handoffs/2026-12-15/physical-order293/Information.md",
+    "math_tools/handoffs/2026-12-15/physical-order293/Invariant.md",
+    "math_tools/handoffs/2026-12-15/physical-order293/Long.md",
+    "math_tools/handoffs/2026-12-15/physical-order293/Many.md",
+    "math_tools/handoffs/2026-12-15/physical-order293/Nested.md",
+    "math_tools/handoffs/2026-12-15/physical-order293/Optimal.md",
+    "math_tools/handoffs/2026-12-15/physical-order293/Order.md",
+    "math_tools/handoffs/2026-12-15/physical-order293/Positive.md",
+    "math_tools/handoffs/2026-12-15/physical-order293/README.md",
+    "math_tools/handoffs/2026-12-15/physical-order293/Reproduce.md",
+    "math_tools/handoffs/2026-12-15/physical-order293/Review.md",
+    "math_tools/handoffs/2026-12-15/physical-order293/Shared.md",
+    "math_tools/handoffs/2026-12-15/physical-order293/Shell.md",
+    "math_tools/handoffs/2026-12-15/physical-order293/Single.md",
+    "math_tools/handoffs/2026-12-15/physical-order293/Stair.md",
+    "math_tools/handoffs/2026-12-15/physical-order293/Steer.md",
+    "math_tools/handoffs/2026-12-15/physical-order293/Transport.md",
+    "math_tools/handoffs/2026-12-15/physical-order293/TwoWords.md",
+    "math_tools/handoffs/2026-12-15/physical-order293/Visible.md"
+  ],
+  "code": [
+    "math_tools/handoffs/2026-12-15/physical-order293/Audit.lean",
+    "math_tools/handoffs/2026-12-15/physical-order293/channel.py",
+    "math_tools/handoffs/2026-12-15/physical-order293/check.py",
+    "math_tools/handoffs/2026-12-15/physical-order293/check_rate.py",
+    "math_tools/handoffs/2026-12-15/physical-order293/first.py",
+    "math_tools/handoffs/2026-12-15/physical-order293/independent.py",
+    "math_tools/handoffs/2026-12-15/physical-order293/spin.py",
+    "math_tools/handoffs/2026-12-15/physical-order293/steer.py"
+  ],
+  "reproduce": [
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-15/physical-order293/check.py"
+  ],
+  "data": []
+}
