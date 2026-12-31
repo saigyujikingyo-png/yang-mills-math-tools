@@ -1,0 +1,50 @@
+{
+  "title": "第 313 轮　指数近平台与原峰扣除后的三维全零权",
+  "kind": "同史热谱的解析延拓与必要条件",
+  "assumes": "普通 S1 无界支、A277.1–9 的原峰、原真实四轴与带缝 Gauss 正谱，先固定 m 与物理读数，再取充分晚外盒和充分细整步。深带定位另用 R1。",
+  "gives": "在固定比例邻域有至少 h(1−e^(−σT)) 份三维全零指数根满足 |μ|≤e^(−σT)。原峰 p(P=0)≥1/2+cT^(−5/2)，有 R1 时深负带 p(P=0,−DT≤μ≤−dT)≥cT^(−5/2)。",
+  "next_step": "以全零热迹减去 h 的真实余量、两长边低温增长和高动量窗检验堆积。另查无需 R1 能否定位。",
+  "skeptic": [
+    "给三维全零的角下端应先取完整热迹，筛能后不再有逐角正性。",
+    "B3 在两长度同时压去小余维异常方向，B6 的远端不等距且保全迹。",
+    "共同体积减法下 μ≈0 仍需恢复 q₀T，不能改作归首能量无条件趋零。"
+  ],
+  "falsifiers": [
+    "仅三个实长度的高重根不够，三次多项式可穿过三个零而没有指数小余量。",
+    "纵向截断二阶矩和熵不排除罕见的指数大整数。"
+  ],
+  "open": "未证原史 R1、近零堆积排除、低温费用、有限纵长 32 或物理正隙。",
+  "refs": [
+    "wilson",
+    "multilevel"
+  ],
+  "notes": [
+    "math_tools/handoffs/2026-12-15/physical-plateau313/Angle.md",
+    "math_tools/handoffs/2026-12-15/physical-plateau313/Bulk.md",
+    "math_tools/handoffs/2026-12-15/physical-plateau313/Cold.md",
+    "math_tools/handoffs/2026-12-15/physical-plateau313/Cross.md",
+    "math_tools/handoffs/2026-12-15/physical-plateau313/Deep.md",
+    "math_tools/handoffs/2026-12-15/physical-plateau313/Disk.md",
+    "math_tools/handoffs/2026-12-15/physical-plateau313/Exponential.md",
+    "math_tools/handoffs/2026-12-15/physical-plateau313/Inner.md",
+    "math_tools/handoffs/2026-12-15/physical-plateau313/Odd.md",
+    "math_tools/handoffs/2026-12-15/physical-plateau313/Operator.md",
+    "math_tools/handoffs/2026-12-15/physical-plateau313/README.md",
+    "math_tools/handoffs/2026-12-15/physical-plateau313/Return.md",
+    "math_tools/handoffs/2026-12-15/physical-plateau313/Right.md",
+    "math_tools/handoffs/2026-12-15/physical-plateau313/Wide.md"
+  ],
+  "code": [
+    "math_tools/handoffs/2026-12-15/physical-plateau313/Audit.lean",
+    "math_tools/handoffs/2026-12-15/physical-plateau313/angle.py",
+    "math_tools/handoffs/2026-12-15/physical-plateau313/bulk.py",
+    "math_tools/handoffs/2026-12-15/physical-plateau313/check.py",
+    "math_tools/handoffs/2026-12-15/physical-plateau313/exponential.py",
+    "math_tools/handoffs/2026-12-15/physical-plateau313/inner.py",
+    "math_tools/handoffs/2026-12-15/physical-plateau313/wide.py"
+  ],
+  "reproduce": [
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-15/physical-plateau313/check.py"
+  ],
+  "data": []
+}
