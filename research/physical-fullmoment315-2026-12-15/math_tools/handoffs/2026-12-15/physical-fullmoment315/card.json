@@ -1,0 +1,53 @@
+{
+  "title": "第 315 轮　原峰右侧的完整纵动量矩与首指数折点",
+  "kind": "全频纵矩上端和同史必要条件",
+  "assumes": "#277 A277.1–9、#310 A1–5 与 L1–12、#312 真缝、#313 解析算子、#314 B1、C5。普通 S1 同史、实际体积减法、短时与 X_nJ_n=O(1)，固定物理菜单再取晚外盒和内层充分细格，m 先定再选峰。",
+  "gives": "原峰右侧 x≥1+C log T/T 完整二阶矩 O(T³)。任意正紧短边上可比长边的上确界积分 O((log h)^5)。原峰六次幂系数至多首指数折点跳量的平方除以 16π²。",
+  "next_step": "在固定大小斜盒上查整数幂迹混合导数的可去极点和复谱控制。",
+  "skeptic": [
+    "P2 和 W8 必须先插未归一化纵矩。",
+    "Kubo 方差包括非对角项。G2 在固定每层形状后才让角趋零。",
+    "L=log h，W1 可取上确界，W2 不推出指定等边点小量。"
+  ],
+  "falsifiers": [
+    "三支标量可承载宽 1/T 尖峰。",
+    "一般大块不满足多层反射，正定键也不能省去余段。"
+  ],
+  "open": "一般原峰完整 O(T³)、全零堆积、原低温费用和有限纵长 32 仍待证。",
+  "refs": [
+    "wilson",
+    "multilevel"
+  ],
+  "notes": [
+    "math_tools/handoffs/2026-12-15/physical-fullmoment315/All.md",
+    "math_tools/handoffs/2026-12-15/physical-fullmoment315/Checks.md",
+    "math_tools/handoffs/2026-12-15/physical-fullmoment315/Curvature.md",
+    "math_tools/handoffs/2026-12-15/physical-fullmoment315/Folds.md",
+    "math_tools/handoffs/2026-12-15/physical-fullmoment315/Head.md",
+    "math_tools/handoffs/2026-12-15/physical-fullmoment315/Horizon.md",
+    "math_tools/handoffs/2026-12-15/physical-fullmoment315/Model.md",
+    "math_tools/handoffs/2026-12-15/physical-fullmoment315/Moment.md",
+    "math_tools/handoffs/2026-12-15/physical-fullmoment315/Peak.md",
+    "math_tools/handoffs/2026-12-15/physical-fullmoment315/Power.md",
+    "math_tools/handoffs/2026-12-15/physical-fullmoment315/Profile.md",
+    "math_tools/handoffs/2026-12-15/physical-fullmoment315/README.md",
+    "math_tools/handoffs/2026-12-15/physical-fullmoment315/Rigid.md",
+    "math_tools/handoffs/2026-12-15/physical-fullmoment315/Sharp.md",
+    "math_tools/handoffs/2026-12-15/physical-fullmoment315/Signed.md",
+    "math_tools/handoffs/2026-12-15/physical-fullmoment315/Sweep.md",
+    "math_tools/handoffs/2026-12-15/physical-fullmoment315/Tilt.md"
+  ],
+  "code": [
+    "math_tools/handoffs/2026-12-15/physical-fullmoment315/Audit.lean",
+    "math_tools/handoffs/2026-12-15/physical-fullmoment315/check.py",
+    "math_tools/handoffs/2026-12-15/physical-fullmoment315/core.py",
+    "math_tools/handoffs/2026-12-15/physical-fullmoment315/horizon.py",
+    "math_tools/handoffs/2026-12-15/physical-fullmoment315/moment.py",
+    "math_tools/handoffs/2026-12-15/physical-fullmoment315/rigid.py",
+    "math_tools/handoffs/2026-12-15/physical-fullmoment315/tilt.py"
+  ],
+  "reproduce": [
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-15/physical-fullmoment315/check.py"
+  ],
+  "data": []
+}
