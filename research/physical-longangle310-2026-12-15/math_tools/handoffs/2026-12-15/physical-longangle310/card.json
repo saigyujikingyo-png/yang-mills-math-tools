@@ -1,0 +1,41 @@
+{
+  "title": "第 310 轮　长轴大整数迫使同一普通截面指数增员",
+  "kind": "条件推导与独立复算",
+  "assumes": "普通四维原 SU(2) Wilson 同史，#107 (3)–(5) 与短时界，真实普通与偶步斜切两套整数谱。",
+  "gives": "在线性能窗若有指数大纵整数 k，则任意固定 0<ν<ε<1/2，在 4k 附近半宽 |k|^(1/2+ε) 的另一固定线性能窗有至少 |4k|^ν 份根。L4 全纯去平台。",
+  "next_step": "研究带重计数与不同整数的分离，以及如何利用两种短时谱避免迭代时窗扩大。",
+  "skeptic": [
+    "不以几何计重代替整数去重。",
+    "两次换轴的短时均先定，常数可不同。",
+    "斜柱的实正幂和不能从普通正性直接读出。"
+  ],
+  "falsifiers": [
+    "A2 低窗有指数大整数。",
+    "L13 的固定线性带内计重与真正两套有理换切不相容。"
+  ],
+  "open": "原史共同指数率、三维全零近零堆积、普通 S1 及单尺度 32 未闭合。",
+  "refs": [
+    "wilson",
+    "multilevel"
+  ],
+  "notes": [
+    "math_tools/handoffs/2026-12-15/physical-longangle310/Axis.md",
+    "math_tools/handoffs/2026-12-15/physical-longangle310/Pressure.md",
+    "math_tools/handoffs/2026-12-15/physical-longangle310/README.md",
+    "math_tools/handoffs/2026-12-15/physical-longangle310/Shear.md",
+    "math_tools/handoffs/2026-12-15/physical-longangle310/Spectator.md",
+    "math_tools/handoffs/2026-12-15/physical-longangle310/Tail.md",
+    "math_tools/handoffs/2026-12-15/physical-longangle310/Test.md"
+  ],
+  "code": [
+    "math_tools/handoffs/2026-12-15/physical-longangle310/Audit.lean",
+    "math_tools/handoffs/2026-12-15/physical-longangle310/axis.py",
+    "math_tools/handoffs/2026-12-15/physical-longangle310/check.py",
+    "math_tools/handoffs/2026-12-15/physical-longangle310/pressure.py",
+    "math_tools/handoffs/2026-12-15/physical-longangle310/sheardiff.py"
+  ],
+  "reproduce": [
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-15/physical-longangle310/check.py"
+  ],
+  "data": []
+}
