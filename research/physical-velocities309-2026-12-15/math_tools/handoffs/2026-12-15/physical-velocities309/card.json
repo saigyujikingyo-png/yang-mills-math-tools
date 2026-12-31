@@ -1,0 +1,47 @@
+{
+  "title": "第 309 轮　长轴整数的速度门槛、条件局部极限和可读模数",
+  "kind": "条件推导与独立复算",
+  "assumes": "普通四维原 SU(2) Wilson 同史，A277.1–9 及 S8–13。原峰用筛选，固定小左倾可用未筛双横零，临界结论另要求 F2。",
+  "gives": "SA15 的速度门槛分别为 v<A²/2 和 v<A²。若偏置有界，报告后模数可达 cT/D。临界饱和时有逐格局部极限与纵整数互信息趋零。",
+  "next_step": "检验未筛实表上的长轴高阶动量与固定截面的误差方向。",
+  "skeptic": [
+    "角正性只在未筛全迹使用。",
+    "F1 不容许报告精确能量。",
+    "SA20 只检验节点模型。"
+  ],
+  "falsifiers": [
+    "临界饱和但给 F12 的最优命中率与 F3 冲突。",
+    "小速度尾与偏置同时压低到 SA15 下端以下。"
+  ],
+  "open": "尚不知真实热律是否饱和，未闭合普通 S1、单尺度 32 与各指定相共同正隙。",
+  "refs": [
+    "wilson",
+    "multilevel"
+  ],
+  "notes": [
+    "math_tools/handoffs/2026-12-15/physical-velocities309/Audit.md",
+    "math_tools/handoffs/2026-12-15/physical-velocities309/Density.md",
+    "math_tools/handoffs/2026-12-15/physical-velocities309/Example.md",
+    "math_tools/handoffs/2026-12-15/physical-velocities309/Fiber.md",
+    "math_tools/handoffs/2026-12-15/physical-velocities309/Modes.md",
+    "math_tools/handoffs/2026-12-15/physical-velocities309/README.md",
+    "math_tools/handoffs/2026-12-15/physical-velocities309/Signal.md",
+    "math_tools/handoffs/2026-12-15/physical-velocities309/Speed.md",
+    "math_tools/handoffs/2026-12-15/physical-velocities309/Strip.md",
+    "math_tools/handoffs/2026-12-15/physical-velocities309/Tails.md",
+    "math_tools/handoffs/2026-12-15/physical-velocities309/Velocity.md",
+    "math_tools/handoffs/2026-12-15/physical-velocities309/Windows.md"
+  ],
+  "code": [
+    "math_tools/handoffs/2026-12-15/physical-velocities309/Audit.lean",
+    "math_tools/handoffs/2026-12-15/physical-velocities309/check.py",
+    "math_tools/handoffs/2026-12-15/physical-velocities309/fiber.py",
+    "math_tools/handoffs/2026-12-15/physical-velocities309/signal.py",
+    "math_tools/handoffs/2026-12-15/physical-velocities309/slant.py",
+    "math_tools/handoffs/2026-12-15/physical-velocities309/velocity.py"
+  ],
+  "reproduce": [
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-15/physical-velocities309/check.py"
+  ],
+  "data": []
+}
