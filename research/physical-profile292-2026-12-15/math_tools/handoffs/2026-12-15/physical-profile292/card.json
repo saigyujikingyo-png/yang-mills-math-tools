@@ -1,0 +1,58 @@
+{
+  "title": "从预算曲线与两个半圈的波动反演可见峰头能差",
+  "kind": "四维原 SU2 同史主峰上的整片、局部盒、时间谱与保留更新",
+  "assumes": "条件沿 A277.1–15 的普通 S1 无界支，先共同物理前缀，真整格加细，再扩原外盒，最后升层。PV1–8、13 加各自聚点假设。WP 固定足够大的二幂细分。",
+  "gives": "PI1–65 与 TP1–23 给整片时距律、局部盒阵列和真时间峰头协方差。WP1–6 用两种预算面积差读出窗口方差及矩。WP7–14 半周差有正余量就迫使两根满足 Tw≤2log m+O(1) 且能差为 1/T 量级，有限窗口可检验分离能差数。",
+  "next_step": "先独核有限根覆盖的可见分数分布结构，再对照原 Wilson 路序、长臂与交线的反向估计。",
+  "skeptic": [
+    "未筛选圆上正预算要加非空支共同首项，曲线差才直接成半。原片短距分数去对径项才能定位细网空号。",
+    "能差只在存在可见权的位置反演。更新谱与物理时间谱不能互换。"
+  ],
+  "falsifiers": [
+    "两组正时间半群模型可有两个热头及非零半周差。四轴正核模型未给固定裸史。",
+    "任意零能差的矩质量在移位 Hankel 表中消去，不能计为分裂。"
+  ],
+  "open": "没有排尽全零动量近零堆积，未取得真实 Wilson 低温费用或指定相质量隙。",
+  "refs": [
+    "wilson",
+    "multilevel"
+  ],
+  "notes": [
+    "math_tools/handoffs/2026-12-15/physical-profile292/Arms.md",
+    "math_tools/handoffs/2026-12-15/physical-profile292/Array.md",
+    "math_tools/handoffs/2026-12-15/physical-profile292/Audit.md",
+    "math_tools/handoffs/2026-12-15/physical-profile292/Control.md",
+    "math_tools/handoffs/2026-12-15/physical-profile292/Gate.md",
+    "math_tools/handoffs/2026-12-15/physical-profile292/Head.md",
+    "math_tools/handoffs/2026-12-15/physical-profile292/Identity.md",
+    "math_tools/handoffs/2026-12-15/physical-profile292/Local.md",
+    "math_tools/handoffs/2026-12-15/physical-profile292/Mixed.md",
+    "math_tools/handoffs/2026-12-15/physical-profile292/Obstacle.md",
+    "math_tools/handoffs/2026-12-15/physical-profile292/Path.md",
+    "math_tools/handoffs/2026-12-15/physical-profile292/Profile.md",
+    "math_tools/handoffs/2026-12-15/physical-profile292/Prune.md",
+    "math_tools/handoffs/2026-12-15/physical-profile292/README.md",
+    "math_tools/handoffs/2026-12-15/physical-profile292/Recover.md",
+    "math_tools/handoffs/2026-12-15/physical-profile292/Shift.md",
+    "math_tools/handoffs/2026-12-15/physical-profile292/Tail.md",
+    "math_tools/handoffs/2026-12-15/physical-profile292/Trace.md",
+    "math_tools/handoffs/2026-12-15/physical-profile292/Traces.md",
+    "math_tools/handoffs/2026-12-15/physical-profile292/Transport.md",
+    "math_tools/handoffs/2026-12-15/physical-profile292/Universal.md",
+    "math_tools/handoffs/2026-12-15/physical-profile292/Verify.md",
+    "math_tools/handoffs/2026-12-15/physical-profile292/Windows.md"
+  ],
+  "code": [
+    "math_tools/handoffs/2026-12-15/physical-profile292/Audit.lean",
+    "math_tools/handoffs/2026-12-15/physical-profile292/check.py",
+    "math_tools/handoffs/2026-12-15/physical-profile292/first.py",
+    "math_tools/handoffs/2026-12-15/physical-profile292/gains.py",
+    "math_tools/handoffs/2026-12-15/physical-profile292/head.py",
+    "math_tools/handoffs/2026-12-15/physical-profile292/recover.py",
+    "math_tools/handoffs/2026-12-15/physical-profile292/verify.py"
+  ],
+  "reproduce": [
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-15/physical-profile292/check.py"
+  ],
+  "data": []
+}
