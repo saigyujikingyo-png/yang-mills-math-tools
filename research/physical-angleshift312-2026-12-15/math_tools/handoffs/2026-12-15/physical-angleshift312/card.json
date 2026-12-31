@@ -1,0 +1,47 @@
+{
+  "title": "第 312 轮　大纵整数下方全段的高重数覆盖与正反余类",
+  "kind": "同史热谱条件推导与反例",
+  "assumes": "普通 S1 及 #107、#310 同一实表，完整 Gauss 正谱、整换基和平移，预定旁观边正紧段，层与 T 充分大。",
+  "gives": "若线性能窗有 K≥exp(2δT) 的纵整数，所有 exp(δT) 到 K 的中心 L 在 C_j T³√L 内都有两种正弦符号，各至少 K^(2j−1−η) 份，能量至多 C_* 2^(6j)T。互异整数可共用精确横标记和指数窄能箱。",
+  "next_step": "保留 Threshold (6) 全相位，寻找对能量奇部、余类有符号和或同箱计重的上端。",
+  "skeptic": [
+    "先按每行真实面积作减法，配在同一个角上才能相减。",
+    "最大化次数和能窗先定再取层，热权逐步传到最后一次缩回。",
+    "两种余类的能量次序只在缩回前成立，分箱需分别支付互异数与重数。"
+  ],
+  "falsifiers": [
+    "Envelope 的抽象热谱对每一热时和任意次数给正项增员，却有指数大整数，违反完整复相位。",
+    "Geometry 的短剪切在实际坐标读 k/T 时闭合周期增长。"
+  ],
+  "open": "未排除满足全部真实缝的稠密高重数谱。未证共同指数率、P1 近零排除、P2 或正隙。",
+  "refs": [
+    "wilson",
+    "multilevel"
+  ],
+  "notes": [
+    "math_tools/handoffs/2026-12-15/physical-angleshift312/Coincidence.md",
+    "math_tools/handoffs/2026-12-15/physical-angleshift312/Dense.md",
+    "math_tools/handoffs/2026-12-15/physical-angleshift312/Dual.md",
+    "math_tools/handoffs/2026-12-15/physical-angleshift312/Envelope.md",
+    "math_tools/handoffs/2026-12-15/physical-angleshift312/Geometry.md",
+    "math_tools/handoffs/2026-12-15/physical-angleshift312/README.md",
+    "math_tools/handoffs/2026-12-15/physical-angleshift312/Rate.md",
+    "math_tools/handoffs/2026-12-15/physical-angleshift312/Return.md",
+    "math_tools/handoffs/2026-12-15/physical-angleshift312/Threshold.md",
+    "math_tools/handoffs/2026-12-15/physical-angleshift312/Tilt.md"
+  ],
+  "code": [
+    "math_tools/handoffs/2026-12-15/physical-angleshift312/Audit.lean",
+    "math_tools/handoffs/2026-12-15/physical-angleshift312/check.py",
+    "math_tools/handoffs/2026-12-15/physical-angleshift312/dense.py",
+    "math_tools/handoffs/2026-12-15/physical-angleshift312/dual_checks.py",
+    "math_tools/handoffs/2026-12-15/physical-angleshift312/shift.py",
+    "math_tools/handoffs/2026-12-15/physical-angleshift312/stationary_checks.py",
+    "math_tools/handoffs/2026-12-15/physical-angleshift312/threshold.py",
+    "math_tools/handoffs/2026-12-15/physical-angleshift312/tilt.py"
+  ],
+  "reproduce": [
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-15/physical-angleshift312/check.py"
+  ],
+  "data": []
+}
