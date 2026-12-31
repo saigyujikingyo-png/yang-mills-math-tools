@@ -1,0 +1,42 @@
+{
+  "title": "第 325 轮　三整数余类的联合总变差与对数下界的单位首项",
+  "kind": "普通 S1 同史热谱、斜切平移、双网插值、带重数幂和",
+  "assumes": "固定充分大的 m，同一下穿峰 T 的 Y/T 在正紧段。原格正核、全 Gauss 迹、相容换轴、实际体积归一和真整数。",
+  "gives": "d_i=aY−μ_i<log Y−B₀ 的副本至多固定 K 份且全零。删去它们和真平台后，每个纵行热权 O(1/Y)，纵余类对两横向完整整数的联合偏差为负幂。",
+  "next_step": "在斜空间检验同一能量门槛，尝试由各模数和整数重数将 log Y−O(1) 升为 log Y+ω(1)。",
+  "skeptic": [
+    "实际面积相同的读数保留共同实数直至反演结束。",
+    "按两次插值核对无间隔节点的重数，避免漏入高幂。",
+    "d_i 和归首真能量相差 aY−A(Y)，只在有界压差时直接替换。"
+  ],
+  "falsifiers": [
+    "只用无速率的逐角误差不能在 Y 阶频点上求绝对和。",
+    "近大根即使多项式接近也会因高幂放大污染小组，见 onecheck。"
+  ],
+  "open": "不能控制真平台全零根的数目，未证明四维物理低温费用或正隙。",
+  "refs": [
+    "wilson",
+    "multilevel"
+  ],
+  "notes": [
+    "math_tools/handoffs/2026-12-15/physical-twoarc325/Narrow.md",
+    "math_tools/handoffs/2026-12-15/physical-twoarc325/One.md",
+    "math_tools/handoffs/2026-12-15/physical-twoarc325/Quant.md",
+    "math_tools/handoffs/2026-12-15/physical-twoarc325/README.md",
+    "math_tools/handoffs/2026-12-15/physical-twoarc325/Three.md",
+    "math_tools/handoffs/2026-12-15/physical-twoarc325/Torsion.md"
+  ],
+  "code": [
+    "math_tools/handoffs/2026-12-15/physical-twoarc325/Audit.lean",
+    "math_tools/handoffs/2026-12-15/physical-twoarc325/check.py",
+    "math_tools/handoffs/2026-12-15/physical-twoarc325/narrowcheck.py",
+    "math_tools/handoffs/2026-12-15/physical-twoarc325/onecheck.py",
+    "math_tools/handoffs/2026-12-15/physical-twoarc325/quantcheck.py",
+    "math_tools/handoffs/2026-12-15/physical-twoarc325/threecheck.py",
+    "math_tools/handoffs/2026-12-15/physical-twoarc325/torsioncheck.py"
+  ],
+  "reproduce": [
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-15/physical-twoarc325/check.py"
+  ],
+  "data": []
+}
