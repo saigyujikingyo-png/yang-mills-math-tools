@@ -1,0 +1,62 @@
+{
+  "title": "第 311 轮　两条旁观轴任意慢增的原场相对热核及短借道角估计",
+  "kind": "原格渐近推导与独立复算",
+  "assumes": "四维纯基本 SU(2) 周期 Wilson 律，四周期及 β 发散，固定横距，预定号表，纵路无重复。B1 或次短轴对数条件表。",
+  "gives": "若 Y³min(Y,Z)min(Y,W)≫√β，旁观轴允许任意慢增。任一轴借道另有最短周≫β^(1/18)H^(7/18)，按次短周可缩至 β^(1/34)H^(5/17)。传出 SP1 相对与联合热核、预定码本 C1。",
+  "next_step": "短轴恰为借道轴时，分离角平方源的均值和波动，审计变半径求和的最短尺度。",
+  "skeptic": [
+    "按原键一次分部，同一高斯读数计重复提升。",
+    "E17 只对固定面反对称部分作互逆比较，保留旁观整圈交换误差。",
+    "每个滞后重选半径，不能乘积累加固定最短轴的截断残量。"
+  ],
+  "falsifiers": [
+    "Pointwise 的两条不交换旁观圈使逐场散度至少为 c log(R/n)/n²。",
+    "M1 的借道轴奇旋度与伴随旋转奇部同号。"
+  ],
+  "open": "全短轴任意慢增、按场适应选表及物理低温上界未得。",
+  "refs": [
+    "wilson",
+    "multilevel"
+  ],
+  "notes": [
+    "math_tools/handoffs/2026-12-15/physical-thinclock311/Audit.md",
+    "math_tools/handoffs/2026-12-15/physical-thinclock311/Bypass.md",
+    "math_tools/handoffs/2026-12-15/physical-thinclock311/Curve.md",
+    "math_tools/handoffs/2026-12-15/physical-thinclock311/Gauge.md",
+    "math_tools/handoffs/2026-12-15/physical-thinclock311/Hybrid.md",
+    "math_tools/handoffs/2026-12-15/physical-thinclock311/Local.md",
+    "math_tools/handoffs/2026-12-15/physical-thinclock311/LogProof.md",
+    "math_tools/handoffs/2026-12-15/physical-thinclock311/Magnetic.md",
+    "math_tools/handoffs/2026-12-15/physical-thinclock311/Mirror.md",
+    "math_tools/handoffs/2026-12-15/physical-thinclock311/Pointwise.md",
+    "math_tools/handoffs/2026-12-15/physical-thinclock311/README.md",
+    "math_tools/handoffs/2026-12-15/physical-thinclock311/Rect.md",
+    "math_tools/handoffs/2026-12-15/physical-thinclock311/Shape.md",
+    "math_tools/handoffs/2026-12-15/physical-thinclock311/Slow.md",
+    "math_tools/handoffs/2026-12-15/physical-thinclock311/Strip.md",
+    "math_tools/handoffs/2026-12-15/physical-thinclock311/Wide.md"
+  ],
+  "code": [
+    "math_tools/handoffs/2026-12-15/physical-thinclock311/Audit.lean",
+    "math_tools/handoffs/2026-12-15/physical-thinclock311/bypass.py",
+    "math_tools/handoffs/2026-12-15/physical-thinclock311/check.py",
+    "math_tools/handoffs/2026-12-15/physical-thinclock311/curve.py",
+    "math_tools/handoffs/2026-12-15/physical-thinclock311/gauge.py",
+    "math_tools/handoffs/2026-12-15/physical-thinclock311/hybrid.py",
+    "math_tools/handoffs/2026-12-15/physical-thinclock311/local_check.py",
+    "math_tools/handoffs/2026-12-15/physical-thinclock311/magnetic.py",
+    "math_tools/handoffs/2026-12-15/physical-thinclock311/mirror.py",
+    "math_tools/handoffs/2026-12-15/physical-thinclock311/positive.py",
+    "math_tools/handoffs/2026-12-15/physical-thinclock311/powers.py",
+    "math_tools/handoffs/2026-12-15/physical-thinclock311/rect_check.py",
+    "math_tools/handoffs/2026-12-15/physical-thinclock311/repeats.py",
+    "math_tools/handoffs/2026-12-15/physical-thinclock311/shape.py",
+    "math_tools/handoffs/2026-12-15/physical-thinclock311/strip.py",
+    "math_tools/handoffs/2026-12-15/physical-thinclock311/wide.py",
+    "math_tools/handoffs/2026-12-15/physical-thinclock311/wind.py"
+  ],
+  "reproduce": [
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-15/physical-thinclock311/check.py"
+  ],
+  "data": []
+}
