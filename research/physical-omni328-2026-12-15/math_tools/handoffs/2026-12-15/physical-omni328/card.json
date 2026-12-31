@@ -1,0 +1,39 @@
+{
+  "title": "第 328 轮　最低横行窄窗的纵动量计数与条件熵",
+  "kind": "普通 S1 同史、模数差分与带限正密度",
+  "assumes": "固定大 m，长轴 Y/T 在正紧段，完整 Gauss 迹、真平移、同史换轴、共同体积减法。横行只保留非平凡总标记。",
+  "gives": "H=logY，d_L≤AH。一行窗宽 δ∈[C H³/Y²,1/H] 至少 cY√(Hδ) 份，至少 cY√(δ/H) 个不同纵整数。跨横行最大权和 O(1/(Y√H))，删平台余表纵条件熵常数大于 .52693303。",
+  "next_step": "检验最小窗与不同纵整数能否达到同阶，追踪固定物理层上的单根禁区。",
+  "skeptic": [
+    "d_L 相对于换轴参考压强，真归首须另付 YB(1)。",
+    "横零行丢零余类，计重数与不同整数须分开。",
+    "熵下界需删平台余表还有正质量。"
+  ],
+  "falsifiers": [
+    "同一横行只以有界个纵整数承载近底窗将违反整段换轴矩。",
+    "仅保有符号对角迹的模型不保证条件熵。"
+  ],
+  "open": "未排除全零近零平台，未给出原作用低温预算或正隙。",
+  "refs": [
+    "wilson",
+    "multilevel"
+  ],
+  "notes": [
+    "math_tools/handoffs/2026-12-15/physical-omni328/Difference.md",
+    "math_tools/handoffs/2026-12-15/physical-omni328/Edge.md",
+    "math_tools/handoffs/2026-12-15/physical-omni328/Entropy.md",
+    "math_tools/handoffs/2026-12-15/physical-omni328/Omni.md",
+    "math_tools/handoffs/2026-12-15/physical-omni328/README.md"
+  ],
+  "code": [
+    "math_tools/handoffs/2026-12-15/physical-omni328/Audit.lean",
+    "math_tools/handoffs/2026-12-15/physical-omni328/check.py",
+    "math_tools/handoffs/2026-12-15/physical-omni328/edgecheck.py",
+    "math_tools/handoffs/2026-12-15/physical-omni328/entropycheck.py",
+    "math_tools/handoffs/2026-12-15/physical-omni328/omnicheck.py"
+  ],
+  "reproduce": [
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-15/physical-omni328/check.py"
+  ],
+  "data": []
+}
