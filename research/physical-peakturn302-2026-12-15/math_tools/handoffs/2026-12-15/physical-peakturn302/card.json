@@ -1,0 +1,75 @@
+{
+  "title": "立方峰换轴的同谱计重窗与两墙实验",
+  "kind": "同史三轴热表、实整步、谱计重及统计实验替换",
+  "assumes": "四维基本 SU2 Wilson 原史沿普通全尾 S1、A277.1–15 标记上升、固定正紧实表控制和全零动量计重无界反设。充分大 m 先固定，随后取任意晚下穿峰。",
+  "gives": "令 L=log X。换轴熵至少 (7/6−o(1))L。√(L log L)≤R≤L 时同峰每短轴至少 c_m R 个不同宽一格各有概率 ≥exp(−C_m R²/L)，计重 ≥X^(1+B)exp(c_m R)。同截面整墙得分和归一热谱的 W₂≤C/√(mL)，候选长度表共用两向抽样核。",
+  "next_step": "在同一个真实原场上检验不同短轴的公共记录能否保住热谱判决与稀有负窗，区分单线正矩与三向联合正矩。",
+  "skeptic": [
+    "三轴同数值谱不提供联合本征标记。归首换轴能仍非负，微分共同减法不得改为逐长度归一。",
+    "实验比较允许使用真实条件抽样核，单位窗小于运输误差，不能把概率下端直接当作逐窗可测率。"
+  ],
+  "falsifiers": [
+    "严格正半群的单墙可丢掉全部得分。单点先验零风险的模仿核可能在别的时长失败。",
+    "任意短轴的一组必要谱窗或条件小盒读数若沿候选峰一致失败，可排除相应 A277.4 分支。"
+  ],
+  "open": "未获纯 Wilson 的反向动力学上端，未证普通 S1、全零分支排除、有限纵长 32 或各指定相质量隙。",
+  "refs": [
+    "wilson",
+    "multilevel"
+  ],
+  "notes": [
+    "math_tools/handoffs/2026-12-15/physical-peakturn302/Audit.md",
+    "math_tools/handoffs/2026-12-15/physical-peakturn302/Axis.md",
+    "math_tools/handoffs/2026-12-15/physical-peakturn302/BandTests.md",
+    "math_tools/handoffs/2026-12-15/physical-peakturn302/Bands.md",
+    "math_tools/handoffs/2026-12-15/physical-peakturn302/Cone.md",
+    "math_tools/handoffs/2026-12-15/physical-peakturn302/ConeAudit.md",
+    "math_tools/handoffs/2026-12-15/physical-peakturn302/Copies.md",
+    "math_tools/handoffs/2026-12-15/physical-peakturn302/Examples.md",
+    "math_tools/handoffs/2026-12-15/physical-peakturn302/Experiments.md",
+    "math_tools/handoffs/2026-12-15/physical-peakturn302/Heat.md",
+    "math_tools/handoffs/2026-12-15/physical-peakturn302/Linear.md",
+    "math_tools/handoffs/2026-12-15/physical-peakturn302/LinearAudit.md",
+    "math_tools/handoffs/2026-12-15/physical-peakturn302/Local.md",
+    "math_tools/handoffs/2026-12-15/physical-peakturn302/LocalHeat.md",
+    "math_tools/handoffs/2026-12-15/physical-peakturn302/Multiply.md",
+    "math_tools/handoffs/2026-12-15/physical-peakturn302/Near.md",
+    "math_tools/handoffs/2026-12-15/physical-peakturn302/Negative.md",
+    "math_tools/handoffs/2026-12-15/physical-peakturn302/Patches.md",
+    "math_tools/handoffs/2026-12-15/physical-peakturn302/Phase.md",
+    "math_tools/handoffs/2026-12-15/physical-peakturn302/Quantitative.md",
+    "math_tools/handoffs/2026-12-15/physical-peakturn302/README.md",
+    "math_tools/handoffs/2026-12-15/physical-peakturn302/Range.md",
+    "math_tools/handoffs/2026-12-15/physical-peakturn302/RootTests.md",
+    "math_tools/handoffs/2026-12-15/physical-peakturn302/Score.md",
+    "math_tools/handoffs/2026-12-15/physical-peakturn302/ScoreAudit.md",
+    "math_tools/handoffs/2026-12-15/physical-peakturn302/Split.md",
+    "math_tools/handoffs/2026-12-15/physical-peakturn302/Spread.md",
+    "math_tools/handoffs/2026-12-15/physical-peakturn302/TV.md",
+    "math_tools/handoffs/2026-12-15/physical-peakturn302/Tests.md",
+    "math_tools/handoffs/2026-12-15/physical-peakturn302/Transfer.md",
+    "math_tools/handoffs/2026-12-15/physical-peakturn302/TransferAudit.md",
+    "math_tools/handoffs/2026-12-15/physical-peakturn302/Walls.md",
+    "math_tools/handoffs/2026-12-15/physical-peakturn302/Windows.md",
+    "math_tools/handoffs/2026-12-15/physical-peakturn302/Zero.md"
+  ],
+  "code": [
+    "math_tools/handoffs/2026-12-15/physical-peakturn302/Audit.lean",
+    "math_tools/handoffs/2026-12-15/physical-peakturn302/band.py",
+    "math_tools/handoffs/2026-12-15/physical-peakturn302/check.py",
+    "math_tools/handoffs/2026-12-15/physical-peakturn302/cone.py",
+    "math_tools/handoffs/2026-12-15/physical-peakturn302/cross.py",
+    "math_tools/handoffs/2026-12-15/physical-peakturn302/experiment.py",
+    "math_tools/handoffs/2026-12-15/physical-peakturn302/first.py",
+    "math_tools/handoffs/2026-12-15/physical-peakturn302/linear.py",
+    "math_tools/handoffs/2026-12-15/physical-peakturn302/rangecheck.py",
+    "math_tools/handoffs/2026-12-15/physical-peakturn302/score.py",
+    "math_tools/handoffs/2026-12-15/physical-peakturn302/spread.py",
+    "math_tools/handoffs/2026-12-15/physical-peakturn302/wall.py",
+    "math_tools/handoffs/2026-12-15/physical-peakturn302/zeros.py"
+  ],
+  "reproduce": [
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-15/physical-peakturn302/check.py"
+  ],
+  "data": []
+}
