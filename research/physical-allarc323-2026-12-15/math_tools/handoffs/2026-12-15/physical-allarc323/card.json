@@ -1,0 +1,46 @@
+{
+  "title": "第 323 轮　全部纵向实位移、物理动量带限与有界峰分支",
+  "kind": "整换基、带符号热迹滤波、正迹弦比较、Fejér 取样和实指数计零",
+  "assumes": "普通同史 S1 无界支、真实整数、完整 Gauss 表、固定大峰参数。先确定可数菜单，按原限序取同一表，后取峰。",
+  "gives": "有限压强差分支补齐全部实高频。扣除两批全零副本后的物理动量极限带限。若峰上二阶矩有界，则某段短倍长的二阶矩局部一致发散。",
+  "next_step": "把固定物理位移下的竖层幂和与有界峰所需的不同倍长行为同时检验。",
+  "skeptic": [
+    "三端间距可比，长度二阶误差随峰消失。",
+    "按两个半平移角色先扣平台，避免用全质量给交叉斜率收费。",
+    "任意平移的局部极限可以失重，原列的下界需另证。"
+  ],
+  "falsifiers": [
+    "两个端点不足以排除第三点下陷。",
+    "正整数网格上的辅助实权能通过全部固定阶矩，不给定完整斜转移。"
+  ],
+  "open": "未排除物理二阶矩有界的所有分支，未得真实单尺度费用或四维正隙。",
+  "refs": [
+    "wilson",
+    "multilevel"
+  ],
+  "notes": [
+    "math_tools/handoffs/2026-12-15/physical-allarc323/Band.md",
+    "math_tools/handoffs/2026-12-15/physical-allarc323/End.md",
+    "math_tools/handoffs/2026-12-15/physical-allarc323/Filter.md",
+    "math_tools/handoffs/2026-12-15/physical-allarc323/Grid.md",
+    "math_tools/handoffs/2026-12-15/physical-allarc323/README.md",
+    "math_tools/handoffs/2026-12-15/physical-allarc323/Review.md",
+    "math_tools/handoffs/2026-12-15/physical-allarc323/Tight.md",
+    "math_tools/handoffs/2026-12-15/physical-allarc323/Whole.md"
+  ],
+  "code": [
+    "math_tools/handoffs/2026-12-15/physical-allarc323/Audit.lean",
+    "math_tools/handoffs/2026-12-15/physical-allarc323/bandcheck.py",
+    "math_tools/handoffs/2026-12-15/physical-allarc323/check.py",
+    "math_tools/handoffs/2026-12-15/physical-allarc323/endcheck.py",
+    "math_tools/handoffs/2026-12-15/physical-allarc323/filtercheck.py",
+    "math_tools/handoffs/2026-12-15/physical-allarc323/gridcheck.py",
+    "math_tools/handoffs/2026-12-15/physical-allarc323/reviewcheck.py",
+    "math_tools/handoffs/2026-12-15/physical-allarc323/tightcheck.py",
+    "math_tools/handoffs/2026-12-15/physical-allarc323/wholecheck.py"
+  ],
+  "reproduce": [
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-15/physical-allarc323/check.py"
+  ],
+  "data": []
+}
