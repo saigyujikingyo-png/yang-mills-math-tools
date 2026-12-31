@@ -1,0 +1,47 @@
+{
+  "title": "第 320 轮　短圆真实整数尾、全实角下端及有限根表的符号检验",
+  "kind": "半周期平移、旁观热时滤波、移网与对数导数",
+  "assumes": "#277 A277.1–9 普通 S1 同史堆积反设、#302 末下穿、#308 真标记、#313–319 整迹与解析输入。",
+  "gives": "任意正紧倍长上全整数尾以长边截顶，双实角扣平台后指数下端，纵角外段有压强差指数。全部正时长实频率非负排除 #318 C8 原参数。",
+  "next_step": "在短圆上把标量 h 改成限额的真实零标记根，并沿多截面核查内层共轭对。",
+  "skeptic": [
+    "固定 m 再取晚层，每层的实时间菜单先冻结。",
+    "去平台后方可在短圆乘以归一指数。",
+    "纵角上界需距整数至少 (1+ε)/Y，压强差乘 Y 有界时仅得常数。"
+  ],
+  "falsifiers": [
+    "把 C8 第二系数改成 7/10 后两条内部共轭根仍在。",
+    "固定横长后纵长趋无穷的自由纵模与方盒不同。"
+  ],
+  "open": "未排同史堆积，未给真实低温上端或指定相正隙。",
+  "refs": [
+    "wilson",
+    "multilevel"
+  ],
+  "notes": [
+    "math_tools/handoffs/2026-12-15/physical-subarc320/Arc.md",
+    "math_tools/handoffs/2026-12-15/physical-subarc320/Audit.md",
+    "math_tools/handoffs/2026-12-15/physical-subarc320/Double.md",
+    "math_tools/handoffs/2026-12-15/physical-subarc320/Full.md",
+    "math_tools/handoffs/2026-12-15/physical-subarc320/README.md",
+    "math_tools/handoffs/2026-12-15/physical-subarc320/Sign.md",
+    "math_tools/handoffs/2026-12-15/physical-subarc320/SignConsequences.md",
+    "math_tools/handoffs/2026-12-15/physical-subarc320/Subarc.md",
+    "math_tools/handoffs/2026-12-15/physical-subarc320/Verify.md"
+  ],
+  "code": [
+    "math_tools/handoffs/2026-12-15/physical-subarc320/Audit.lean",
+    "math_tools/handoffs/2026-12-15/physical-subarc320/arccheck.py",
+    "math_tools/handoffs/2026-12-15/physical-subarc320/auditcheck.py",
+    "math_tools/handoffs/2026-12-15/physical-subarc320/check.py",
+    "math_tools/handoffs/2026-12-15/physical-subarc320/doublecheck.py",
+    "math_tools/handoffs/2026-12-15/physical-subarc320/fullcheck.py",
+    "math_tools/handoffs/2026-12-15/physical-subarc320/signcheck.py",
+    "math_tools/handoffs/2026-12-15/physical-subarc320/subcheck.py",
+    "math_tools/handoffs/2026-12-15/physical-subarc320/verify.py"
+  ],
+  "reproduce": [
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-15/physical-subarc320/check.py"
+  ],
+  "data": []
+}
