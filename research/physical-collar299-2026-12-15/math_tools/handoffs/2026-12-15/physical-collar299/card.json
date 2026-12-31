@@ -1,0 +1,58 @@
+{
+  "title": "短侧壁交角、三角闭合与逐原边平方时间返回",
+  "kind": "同史立方峰条件信息的有限格局部化、双支辅助更新及正表反查",
+  "assumes": "同裸四维各向同性基本 SU2 Wilson，指定相和真实整步传递。#277、#290 普通全尾 S1 与全零标记无界支，先走每个固定物理前缀的细限和扩盒，再升物理层。",
+  "gives": "二向缩到一只短矩形，三向至多十二只短方柱加一百三十二只短矩形。每份局部费用受同一前缀原单边双支返回的截断对数和控制，指定几何步数均值按格距平方，读完当前边仍只付一次整墙截断。",
+  "next_step": "在同一普通峰圆估计逐前缀的返回方向，结合整圈有限码密度与错位测量削减交角的必要预算。",
+  "skeptic": [
+    "完整热浴含真实外部，随机步数在两条分支共用，给根和时刻才各自独立。辅助时长不能替代原物理时长。",
+    "给定两侧实得不同短壁后不能直接使用整圆反射压掉 Perron 余项。单程等式要求所减费用可积。"
+  ],
+  "falsifiers": [
+    "两张正表分别使全墙空且短试验满，或二向空但三向满。证伪只靠热表递归。",
+    "反射半臂的 Perron 费在真实信息趋零时仍可能发散。三色 Maxwell、共形候选及固定临界厚度仍须按同史量词分别检查。"
+  ],
+  "open": "尚无真实 Wilson 逐前缀返回小量、生产 S1、有限纵长单尺度 32 或指定相正隙。",
+  "refs": [
+    "wilson",
+    "multilevel"
+  ],
+  "notes": [
+    "math_tools/handoffs/2026-12-15/physical-collar299/Angle.md",
+    "math_tools/handoffs/2026-12-15/physical-collar299/Cross.md",
+    "math_tools/handoffs/2026-12-15/physical-collar299/Diagonal.md",
+    "math_tools/handoffs/2026-12-15/physical-collar299/Force.md",
+    "math_tools/handoffs/2026-12-15/physical-collar299/Loop.md",
+    "math_tools/handoffs/2026-12-15/physical-collar299/Models.md",
+    "math_tools/handoffs/2026-12-15/physical-collar299/Pairing.md",
+    "math_tools/handoffs/2026-12-15/physical-collar299/Prefix.md",
+    "math_tools/handoffs/2026-12-15/physical-collar299/Projection.md",
+    "math_tools/handoffs/2026-12-15/physical-collar299/README.md",
+    "math_tools/handoffs/2026-12-15/physical-collar299/Rank.md",
+    "math_tools/handoffs/2026-12-15/physical-collar299/Rare.md",
+    "math_tools/handoffs/2026-12-15/physical-collar299/Rectangle.md",
+    "math_tools/handoffs/2026-12-15/physical-collar299/RectangleMain.md",
+    "math_tools/handoffs/2026-12-15/physical-collar299/Spectrum.md",
+    "math_tools/handoffs/2026-12-15/physical-collar299/Stopping.md",
+    "math_tools/handoffs/2026-12-15/physical-collar299/Transfer.md",
+    "math_tools/handoffs/2026-12-15/physical-collar299/Triple.md",
+    "math_tools/handoffs/2026-12-15/physical-collar299/Walk.md"
+  ],
+  "code": [
+    "math_tools/handoffs/2026-12-15/physical-collar299/Audit.lean",
+    "math_tools/handoffs/2026-12-15/physical-collar299/check.py",
+    "math_tools/handoffs/2026-12-15/physical-collar299/cross.py",
+    "math_tools/handoffs/2026-12-15/physical-collar299/cuts.py",
+    "math_tools/handoffs/2026-12-15/physical-collar299/first.py",
+    "math_tools/handoffs/2026-12-15/physical-collar299/loop.py",
+    "math_tools/handoffs/2026-12-15/physical-collar299/models.py",
+    "math_tools/handoffs/2026-12-15/physical-collar299/paths.py",
+    "math_tools/handoffs/2026-12-15/physical-collar299/rate.py",
+    "math_tools/handoffs/2026-12-15/physical-collar299/stops.py",
+    "math_tools/handoffs/2026-12-15/physical-collar299/triple.py"
+  ],
+  "reproduce": [
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-15/physical-collar299/check.py"
+  ],
+  "data": []
+}
