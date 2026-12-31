@@ -1,0 +1,47 @@
+{
+  "title": "第 317 轮　纵整数的全部固定阶矩与高重数剪切谱的消元",
+  "kind": "完整动量矩、剪切谱聚簇与短时差分",
+  "assumes": "第 316 轮同史输入、#310 A1 与 L11、#312 (5)、#314 G1 及 #308 Transfer (6)。固定矩阶和有限菜单，先外盒再原格，在实表上变长边。",
+  "gives": "所有固定阶 E|k|^(2p)≤C_p Y^(3p)，超过 ηY² 的加权尾指数小。在 log(2+ah)=o(Y log Y) 时线性能窗内 log(2+|k|)=o(Y)。更大平台若失败，某些小角度要求线性多个可分开的剪切根。例外在对数角度段还需对数多个方向。",
+  "next_step": "检验动量和热能的联合极限，分离可见扩散和全零标记的简并分支。",
+  "skeptic": [
+    "补回实长边必须逐阶先做。",
+    "正弦相位的时间导数只取实参数。",
+    "消去一个谱值与抹去一组近聚簇需不同估计。"
+  ],
+  "falsifiers": [
+    "任意平台下归一矩不能直接反推未归一线性能窗。",
+    "普通偶步正性不足以把剪切根绝对和压回同体积普通热迹。"
+  ],
+  "open": "全零近零堆积、P2 真实低温动力学费用和指定相正隙仍缺。",
+  "refs": [
+    "wilson",
+    "multilevel"
+  ],
+  "notes": [
+    "math_tools/handoffs/2026-12-15/physical-momenttower317/Axis.md",
+    "math_tools/handoffs/2026-12-15/physical-momenttower317/Balance.md",
+    "math_tools/handoffs/2026-12-15/physical-momenttower317/Boundary.md",
+    "math_tools/handoffs/2026-12-15/physical-momenttower317/Filter.md",
+    "math_tools/handoffs/2026-12-15/physical-momenttower317/Prune.md",
+    "math_tools/handoffs/2026-12-15/physical-momenttower317/README.md",
+    "math_tools/handoffs/2026-12-15/physical-momenttower317/Rough.md",
+    "math_tools/handoffs/2026-12-15/physical-momenttower317/Sector.md"
+  ],
+  "code": [
+    "math_tools/handoffs/2026-12-15/physical-momenttower317/Audit.lean",
+    "math_tools/handoffs/2026-12-15/physical-momenttower317/axis.py",
+    "math_tools/handoffs/2026-12-15/physical-momenttower317/boundarycheck.py",
+    "math_tools/handoffs/2026-12-15/physical-momenttower317/certify.py",
+    "math_tools/handoffs/2026-12-15/physical-momenttower317/check.py",
+    "math_tools/handoffs/2026-12-15/physical-momenttower317/filtercheck.py",
+    "math_tools/handoffs/2026-12-15/physical-momenttower317/primitive.py",
+    "math_tools/handoffs/2026-12-15/physical-momenttower317/prunecheck.py",
+    "math_tools/handoffs/2026-12-15/physical-momenttower317/roughcheck.py",
+    "math_tools/handoffs/2026-12-15/physical-momenttower317/sectorcheck.py"
+  ],
+  "reproduce": [
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-15/physical-momenttower317/check.py"
+  ],
+  "data": []
+}
