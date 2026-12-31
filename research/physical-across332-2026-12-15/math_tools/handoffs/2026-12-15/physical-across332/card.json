@@ -1,0 +1,47 @@
+{
+  "title": "第 332 轮　移动峰上的逐行开窗计数与能值去重",
+  "kind": "真实动量余类提升、局部整数差及热矩正惯性判据",
+  "assumes": "普通 S1 全尾和 A277.4，同一实际下穿峰，Y 与 T 可比，固定横行底的对数上界。",
+  "gives": "令 H=log Y、X 为平方根坐标窗宽乘 Y/q。允许起点上 X≥CH 时，每类至少 cHX 份谱、cX log H/loglog H 个不同真纵整数，至少 cHX/log(2+HN/X) 个不同能值，N 为窗内份数。双横缝代价 O(H/Y²)。",
+  "next_step": "在移动峰中能否去掉能值计数的最后一个对数损失，何时能把不同整数和不同能值同时匹配。",
+  "skeptic": [
+    "真实横角恢复须防别名。",
+    "全零标记用非零提升绕开，未直接计为平台。",
+    "非原始高行的小分母可能抵消，保留各余类适用的起点。"
+  ],
+  "falsifiers": [
+    "交换次根位置的比较不可删离阈值距离。",
+    "正惯性法若不排横行混叠会多计。"
+  ],
+  "open": "没有给每个真纵整数一份根，未排原史全零近零堆积，未给出低温相正隙。",
+  "refs": [
+    "wilson",
+    "multilevel"
+  ],
+  "notes": [
+    "math_tools/handoffs/2026-12-15/physical-across332/Audit.md",
+    "math_tools/handoffs/2026-12-15/physical-across332/Compare.md",
+    "math_tools/handoffs/2026-12-15/physical-across332/Grid.md",
+    "math_tools/handoffs/2026-12-15/physical-across332/Inertia.md",
+    "math_tools/handoffs/2026-12-15/physical-across332/README.md",
+    "math_tools/handoffs/2026-12-15/physical-across332/Reading.md",
+    "math_tools/handoffs/2026-12-15/physical-across332/Resid.md",
+    "math_tools/handoffs/2026-12-15/physical-across332/Scale.md",
+    "math_tools/handoffs/2026-12-15/physical-across332/Transfer.md",
+    "math_tools/handoffs/2026-12-15/physical-across332/Visible.md"
+  ],
+  "code": [
+    "math_tools/handoffs/2026-12-15/physical-across332/Audit.lean",
+    "math_tools/handoffs/2026-12-15/physical-across332/check.py",
+    "math_tools/handoffs/2026-12-15/physical-across332/edgecheck.py",
+    "math_tools/handoffs/2026-12-15/physical-across332/gridcheck.py",
+    "math_tools/handoffs/2026-12-15/physical-across332/rankcheck.py",
+    "math_tools/handoffs/2026-12-15/physical-across332/residcheck.py",
+    "math_tools/handoffs/2026-12-15/physical-across332/scalecheck.py",
+    "math_tools/handoffs/2026-12-15/physical-across332/visiblecheck.py"
+  ],
+  "reproduce": [
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-15/physical-across332/check.py"
+  ],
+  "data": []
+}
