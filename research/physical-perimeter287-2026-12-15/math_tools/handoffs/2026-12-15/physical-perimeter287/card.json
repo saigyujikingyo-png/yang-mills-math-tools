@@ -1,0 +1,38 @@
+{
+  "title": "四维裸矩形和乐的双向密度与多路径上尾",
+  "kind": "基本 SU(2) 原 Wilson、电核、周长、条件信息",
+  "assumes": "四维普通各向同性偶周期原圆，最短周期至少 c(1+β)。真原框架，无绕回，整批按扩盒占用或实际私边。",
+  "gives": "原环积的全角度双向 Haar 密度，周长尺度的全阶矩与带权多矩形上尾。只放开长边时，条件密度与信息可控，读数编码有双向界。",
+  "next_step": "检验给定真管外记录后的短时缩放律，另查密集墙上读数能否在门内去掉对数。",
+  "skeptic": [
+    "各档先固定变动方向的接头，随后取四元数平均。",
+    "给定外场的峰值位置不必在一附近。"
+  ],
+  "falsifiers": [
+    "同一环重复两次破坏联合密度。",
+    "密集切向平移的绝对系数阵有法向二维对数下界。"
+  ],
+  "open": "未排除密集有符号网络，短距涨落不提供真实物理质量隙。",
+  "refs": [
+    "wilson",
+    "multilevel"
+  ],
+  "notes": [
+    "math_tools/handoffs/2026-12-15/physical-perimeter287/Batch.md",
+    "math_tools/handoffs/2026-12-15/physical-perimeter287/Fan.md",
+    "math_tools/handoffs/2026-12-15/physical-perimeter287/INPUT.md",
+    "math_tools/handoffs/2026-12-15/physical-perimeter287/Law.md",
+    "math_tools/handoffs/2026-12-15/physical-perimeter287/Ordinary.md",
+    "math_tools/handoffs/2026-12-15/physical-perimeter287/README.md"
+  ],
+  "code": [
+    "math_tools/handoffs/2026-12-15/physical-perimeter287/Audit.lean",
+    "math_tools/handoffs/2026-12-15/physical-perimeter287/check.py",
+    "math_tools/handoffs/2026-12-15/physical-perimeter287/check_batch.py",
+    "math_tools/handoffs/2026-12-15/physical-perimeter287/check_fan.py"
+  ],
+  "reproduce": [
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-15/physical-perimeter287/check.py"
+  ],
+  "data": []
+}
