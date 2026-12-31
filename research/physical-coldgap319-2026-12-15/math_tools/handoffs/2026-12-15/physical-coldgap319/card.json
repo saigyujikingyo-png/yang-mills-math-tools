@@ -1,0 +1,62 @@
+{
+  "title": "第 319 轮　有界真能量、冷端压强差与真实余类",
+  "kind": "整数幂和、实变角谱、热波动和冷端截面",
+  "assumes": "#277 A277.1–9 普通 S1 同史堆积反设、#302 末下穿、#308 真标记、#313–318 整迹与带缝热矩。",
+  "gives": "TΔ 有界时有限批有界真能量沿倍长线性变动，三维真整数全零。TΔ 发散时删平台后固定低能窗失重。每个固定模数的剩余纵余类渐近独立于联合缩放律。",
+  "next_step": "延长全角估计至所有短圆，判定有限能根之外的零缩放动量质量。",
+  "skeptic": [
+    "先两向按整重数作热迹，截面不能逐标号换轴。",
+    "一般短边热波动选择移动的 x_n。",
+    "A1 下界角距含 1+ε，且有界压强差支仅给常数。"
+  ],
+  "falsifiers": [
+    "全零动量的有限真能量根保持固定有理角值。",
+    "固定纵长和固定横长取极限的自由纵模不同。"
+  ],
+  "open": "未证排除堆积及四维低温条件，未得指定相正隙。",
+  "refs": [
+    "wilson",
+    "multilevel"
+  ],
+  "notes": [
+    "math_tools/handoffs/2026-12-15/physical-coldgap319/Angle.md",
+    "math_tools/handoffs/2026-12-15/physical-coldgap319/Audit.md",
+    "math_tools/handoffs/2026-12-15/physical-coldgap319/Clock.md",
+    "math_tools/handoffs/2026-12-15/physical-coldgap319/Cold.md",
+    "math_tools/handoffs/2026-12-15/physical-coldgap319/Endpoint.md",
+    "math_tools/handoffs/2026-12-15/physical-coldgap319/Exchange.md",
+    "math_tools/handoffs/2026-12-15/physical-coldgap319/Filter.md",
+    "math_tools/handoffs/2026-12-15/physical-coldgap319/Finite.md",
+    "math_tools/handoffs/2026-12-15/physical-coldgap319/Fluctuation.md",
+    "math_tools/handoffs/2026-12-15/physical-coldgap319/Fractions.md",
+    "math_tools/handoffs/2026-12-15/physical-coldgap319/Heat.md",
+    "math_tools/handoffs/2026-12-15/physical-coldgap319/High.md",
+    "math_tools/handoffs/2026-12-15/physical-coldgap319/Moving.md",
+    "math_tools/handoffs/2026-12-15/physical-coldgap319/Nodes.md",
+    "math_tools/handoffs/2026-12-15/physical-coldgap319/Plate.md",
+    "math_tools/handoffs/2026-12-15/physical-coldgap319/README.md",
+    "math_tools/handoffs/2026-12-15/physical-coldgap319/Rescale.md",
+    "math_tools/handoffs/2026-12-15/physical-coldgap319/Residue.md",
+    "math_tools/handoffs/2026-12-15/physical-coldgap319/Review.md",
+    "math_tools/handoffs/2026-12-15/physical-coldgap319/Selection.md",
+    "math_tools/handoffs/2026-12-15/physical-coldgap319/Sign.md",
+    "math_tools/handoffs/2026-12-15/physical-coldgap319/Slope.md",
+    "math_tools/handoffs/2026-12-15/physical-coldgap319/Spectator.md",
+    "math_tools/handoffs/2026-12-15/physical-coldgap319/Spectrum.md"
+  ],
+  "code": [
+    "math_tools/handoffs/2026-12-15/physical-coldgap319/Audit.lean",
+    "math_tools/handoffs/2026-12-15/physical-coldgap319/auditcheck.py",
+    "math_tools/handoffs/2026-12-15/physical-coldgap319/check.py",
+    "math_tools/handoffs/2026-12-15/physical-coldgap319/clockcheck.py",
+    "math_tools/handoffs/2026-12-15/physical-coldgap319/heatcheck.py",
+    "math_tools/handoffs/2026-12-15/physical-coldgap319/highcheck.py",
+    "math_tools/handoffs/2026-12-15/physical-coldgap319/platecheck.py",
+    "math_tools/handoffs/2026-12-15/physical-coldgap319/redcheck.py",
+    "math_tools/handoffs/2026-12-15/physical-coldgap319/slopecheck.py"
+  ],
+  "reproduce": [
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-15/physical-coldgap319/check.py"
+  ],
+  "data": []
+}
