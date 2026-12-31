@@ -1,0 +1,50 @@
+{
+  "title": "第 331 轮　每个余类的窄窗计数与有限热迹判据",
+  "kind": "热谱余类、相容短实段、有限矩阵正惯性指数",
+  "assumes": "第 329–330 轮普通 S1 同史条件。固定 B>0 实表、旁观边 1,1 及能量上端，最后送纵长 S 到无穷。",
+  "gives": "H=S/q、w 为开窗的平方根坐标长度。Hw≥C log S 时，每个余类有至少 cHw 个不同能值和 cHw/log S 个不同纵标记。有限热迹组成的实对称矩阵给检验下端。",
+  "next_step": "能否在随层移动的原峰上统一费用和起效长度，能否缩短判据的精度预算。",
+  "skeptic": [
+    "两种去重各自独立。",
+    "矩阵判据保留全谱，固定表上的检测保证还须同史换轴。",
+    "额外首簇形状界只在相应补篇使用。"
+  ],
+  "falsifiers": [
+    "严格正连续时间半群在所有实热时的全迹差指数小，窗内不同能值数可相差任意固定倍。",
+    "奇阶数组逆例没有真实换轴。"
+  ],
+  "open": "尚未排除原史全零近零堆积，未给出单尺度 32、原低温上端或指定相正隙。",
+  "refs": [
+    "wilson",
+    "multilevel"
+  ],
+  "notes": [
+    "math_tools/handoffs/2026-12-15/physical-nearband331/Array.md",
+    "math_tools/handoffs/2026-12-15/physical-nearband331/Divisor.md",
+    "math_tools/handoffs/2026-12-15/physical-nearband331/DivisorAudit.md",
+    "math_tools/handoffs/2026-12-15/physical-nearband331/Flat.md",
+    "math_tools/handoffs/2026-12-15/physical-nearband331/Mass.md",
+    "math_tools/handoffs/2026-12-15/physical-nearband331/Models.md",
+    "math_tools/handoffs/2026-12-15/physical-nearband331/README.md",
+    "math_tools/handoffs/2026-12-15/physical-nearband331/Read.md",
+    "math_tools/handoffs/2026-12-15/physical-nearband331/Resolution.md",
+    "math_tools/handoffs/2026-12-15/physical-nearband331/Scar.md",
+    "math_tools/handoffs/2026-12-15/physical-nearband331/Short.md",
+    "math_tools/handoffs/2026-12-15/physical-nearband331/Windows.md"
+  ],
+  "code": [
+    "math_tools/handoffs/2026-12-15/physical-nearband331/Audit.lean",
+    "math_tools/handoffs/2026-12-15/physical-nearband331/arraycheck.py",
+    "math_tools/handoffs/2026-12-15/physical-nearband331/check.py",
+    "math_tools/handoffs/2026-12-15/physical-nearband331/clustercheck.py",
+    "math_tools/handoffs/2026-12-15/physical-nearband331/masscheck.py",
+    "math_tools/handoffs/2026-12-15/physical-nearband331/readcheck.py",
+    "math_tools/handoffs/2026-12-15/physical-nearband331/scarcheck.py",
+    "math_tools/handoffs/2026-12-15/physical-nearband331/shortcheck.py",
+    "math_tools/handoffs/2026-12-15/physical-nearband331/windowcheck.py"
+  ],
+  "reproduce": [
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-15/physical-nearband331/check.py"
+  ],
+  "data": []
+}
