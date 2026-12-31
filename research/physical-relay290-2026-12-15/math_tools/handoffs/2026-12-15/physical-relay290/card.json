@@ -1,0 +1,82 @@
+{
+  "title": "三张原片和给侧壁的小柱识别峰圆驻留",
+  "kind": "普通 S1 无界支的真实正核、可检验峰形和空间截面必要条件",
+  "assumes": "同一 Wilson 原史和指定相。采用 A277.1–15 及实际整步的短时正转移，固定足够大的二幂细分，留真间隙。",
+  "gives": "RL1–3。半衰时距下两个相邻片信息密度的绝对差均值乘四读出空号驻留熵，同号长段逼出固定正宽柱内一对时间片的条件交换下端。",
+  "next_step": "在同史下独立上控柱内条件交换或固定桥及两盒的总费用。复核时间窗改变时的真实余核。",
+  "skeptic": [
+    "三片差分先取绝对值再平均。交换真分母和重抽都取未筛选原律，带平均下端不拆到每带每份场。",
+    "同一组真核用同一色，早期小名单不能代替 SR4。跨零重复可按起点单射去除。"
+  ],
+  "falsifiers": [
+    "CT11 同序检验若两号均删，则严格正半群可高概率重访。稀有条件事件上的失败率可接近一半。",
+    "有限流例在给全部侧壁后仍需完整私截面，漏一坐标即令两端独立。"
+  ],
+  "open": "没有同一历史上的 Wilson 反向上端，未验证 S1、有限门槛或正隙。",
+  "refs": [
+    "wilson",
+    "multilevel"
+  ],
+  "notes": [
+    "math_tools/handoffs/2026-12-15/physical-relay290/Audit.md",
+    "math_tools/handoffs/2026-12-15/physical-relay290/Band.md",
+    "math_tools/handoffs/2026-12-15/physical-relay290/Boxes.md",
+    "math_tools/handoffs/2026-12-15/physical-relay290/Bridge.md",
+    "math_tools/handoffs/2026-12-15/physical-relay290/Center.md",
+    "math_tools/handoffs/2026-12-15/physical-relay290/CheckColumn.md",
+    "math_tools/handoffs/2026-12-15/physical-relay290/Checks.md",
+    "math_tools/handoffs/2026-12-15/physical-relay290/Clock.md",
+    "math_tools/handoffs/2026-12-15/physical-relay290/Clockwork.md",
+    "math_tools/handoffs/2026-12-15/physical-relay290/Column.md",
+    "math_tools/handoffs/2026-12-15/physical-relay290/Corners.md",
+    "math_tools/handoffs/2026-12-15/physical-relay290/Counterexample.md",
+    "math_tools/handoffs/2026-12-15/physical-relay290/Details.md",
+    "math_tools/handoffs/2026-12-15/physical-relay290/Exterior.md",
+    "math_tools/handoffs/2026-12-15/physical-relay290/Flow.md",
+    "math_tools/handoffs/2026-12-15/physical-relay290/Full.md",
+    "math_tools/handoffs/2026-12-15/physical-relay290/Grid.md",
+    "math_tools/handoffs/2026-12-15/physical-relay290/Halving.md",
+    "math_tools/handoffs/2026-12-15/physical-relay290/Heat.md",
+    "math_tools/handoffs/2026-12-15/physical-relay290/INPUT.md",
+    "math_tools/handoffs/2026-12-15/physical-relay290/Jump.md",
+    "math_tools/handoffs/2026-12-15/physical-relay290/Loops.md",
+    "math_tools/handoffs/2026-12-15/physical-relay290/Models.md",
+    "math_tools/handoffs/2026-12-15/physical-relay290/Observed.md",
+    "math_tools/handoffs/2026-12-15/physical-relay290/Overlap.md",
+    "math_tools/handoffs/2026-12-15/physical-relay290/README.md",
+    "math_tools/handoffs/2026-12-15/physical-relay290/Readout.md",
+    "math_tools/handoffs/2026-12-15/physical-relay290/Reset.md",
+    "math_tools/handoffs/2026-12-15/physical-relay290/Return.md",
+    "math_tools/handoffs/2026-12-15/physical-relay290/Ring.md",
+    "math_tools/handoffs/2026-12-15/physical-relay290/Runs.md",
+    "math_tools/handoffs/2026-12-15/physical-relay290/SameBridge.md",
+    "math_tools/handoffs/2026-12-15/physical-relay290/Scores.md",
+    "math_tools/handoffs/2026-12-15/physical-relay290/Sharp.md",
+    "math_tools/handoffs/2026-12-15/physical-relay290/Signs.md",
+    "math_tools/handoffs/2026-12-15/physical-relay290/Slab.md",
+    "math_tools/handoffs/2026-12-15/physical-relay290/Tests.md",
+    "math_tools/handoffs/2026-12-15/physical-relay290/Through.md",
+    "math_tools/handoffs/2026-12-15/physical-relay290/Time.md",
+    "math_tools/handoffs/2026-12-15/physical-relay290/Trace.md",
+    "math_tools/handoffs/2026-12-15/physical-relay290/Traverse.md",
+    "math_tools/handoffs/2026-12-15/physical-relay290/Trial.md",
+    "math_tools/handoffs/2026-12-15/physical-relay290/Triple.md",
+    "math_tools/handoffs/2026-12-15/physical-relay290/Visits.md"
+  ],
+  "code": [
+    "math_tools/handoffs/2026-12-15/physical-relay290/Audit.lean",
+    "math_tools/handoffs/2026-12-15/physical-relay290/check.py",
+    "math_tools/handoffs/2026-12-15/physical-relay290/column.py",
+    "math_tools/handoffs/2026-12-15/physical-relay290/halving.py",
+    "math_tools/handoffs/2026-12-15/physical-relay290/lift.py",
+    "math_tools/handoffs/2026-12-15/physical-relay290/reset.py",
+    "math_tools/handoffs/2026-12-15/physical-relay290/returns.py",
+    "math_tools/handoffs/2026-12-15/physical-relay290/ringcost.py",
+    "math_tools/handoffs/2026-12-15/physical-relay290/through.py",
+    "math_tools/handoffs/2026-12-15/physical-relay290/turn.py"
+  ],
+  "reproduce": [
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-15/physical-relay290/check.py"
+  ],
+  "data": []
+}
