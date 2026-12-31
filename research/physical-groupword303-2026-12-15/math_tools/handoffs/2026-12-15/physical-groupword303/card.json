@@ -1,0 +1,54 @@
+{
+  "title": "同一批原键上的多路换序、四路充要条件及增长树表",
+  "kind": "原四维基本表示 Wilson 有限格、条件 Haar 乘积、非交换路径实验",
+  "assumes": "同场 ABX₂ 与 BAX₂，预定签名，纵步单次使用，给两外键以外全部原场。横截面留有实际可指定的六钉位置。增长表另取 T15 的临界保 Haar 几何。",
+  "gives": "四路最坏 TV 趋零当且仅当 a²d 与按 A₀ 切出的完整段数同时发散。五路同距可在原平均后留 1/54。二元长段按配对图算最大块。增长树表 TV 看 Σq^(2m)，一致密度看 Σq^m，前者有标准正态过渡。",
+  "next_step": "把小段原律时钟和投影损失接到多路不对易热流，再核次序在原 Wilson 平均下的效果。",
+  "skeptic": [
+    "四路下端和增长窗下端只对最坏精细背景，不能经塔性质下传。",
+    "同号列对五路可能有效，切段和逐段求积保原序。",
+    "树表增长结论要求临界映射保 Haar。两行的极弱钉还有独立的第二尺度。"
+  ],
+  "falsifiers": [
+    "交织和成组的四行列具有相同行距，成组有逐场闭词。",
+    "五路路径图两种排列都有混合的全部真子集，整体结果不同。",
+    "三色 Maxwell 使用真实交换相位时两个候选词逐场相同。"
+  ],
+  "open": "未证一般无界耦合任意路数的全部必要性、指定物理厚度的中性低温反向上界、全零动量排除或正隙。",
+  "refs": [
+    "wilson",
+    "multilevel"
+  ],
+  "notes": [
+    "math_tools/handoffs/2026-12-15/physical-groupword303/Audit.md",
+    "math_tools/handoffs/2026-12-15/physical-groupword303/Even.md",
+    "math_tools/handoffs/2026-12-15/physical-groupword303/Five.md",
+    "math_tools/handoffs/2026-12-15/physical-groupword303/General.md",
+    "math_tools/handoffs/2026-12-15/physical-groupword303/Group.md",
+    "math_tools/handoffs/2026-12-15/physical-groupword303/Growth.md",
+    "math_tools/handoffs/2026-12-15/physical-groupword303/Limits.md",
+    "math_tools/handoffs/2026-12-15/physical-groupword303/Minimal.md",
+    "math_tools/handoffs/2026-12-15/physical-groupword303/Necessary.md",
+    "math_tools/handoffs/2026-12-15/physical-groupword303/Pair.md",
+    "math_tools/handoffs/2026-12-15/physical-groupword303/Pairs.md",
+    "math_tools/handoffs/2026-12-15/physical-groupword303/README.md",
+    "math_tools/handoffs/2026-12-15/physical-groupword303/Singlet.md",
+    "math_tools/handoffs/2026-12-15/physical-groupword303/Split.md",
+    "math_tools/handoffs/2026-12-15/physical-groupword303/Sufficient.md"
+  ],
+  "code": [
+    "math_tools/handoffs/2026-12-15/physical-groupword303/Audit.lean",
+    "math_tools/handoffs/2026-12-15/physical-groupword303/audit.py",
+    "math_tools/handoffs/2026-12-15/physical-groupword303/check.py",
+    "math_tools/handoffs/2026-12-15/physical-groupword303/first.py",
+    "math_tools/handoffs/2026-12-15/physical-groupword303/greedy.py",
+    "math_tools/handoffs/2026-12-15/physical-groupword303/lower.py",
+    "math_tools/handoffs/2026-12-15/physical-groupword303/pair.py",
+    "math_tools/handoffs/2026-12-15/physical-groupword303/split.py",
+    "math_tools/handoffs/2026-12-15/physical-groupword303/upper.py"
+  ],
+  "reproduce": [
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-15/physical-groupword303/check.py"
+  ],
+  "data": []
+}
