@@ -1,0 +1,63 @@
+{
+  "title": "第 316 轮　两条中线的联合平衡与完整纵向二阶矩",
+  "kind": "混合剪切正矩阵平衡与同史全频界",
+  "assumes": "普通 S1 全尾、#277 A277.2、#310 A1 与 L11、#312 (5) 至 #315 P2 同史前件。原时间键及全 Gauss 迹，实表先定有限菜单，充分晚外盒内充分细格，再变物理尺度。",
+  "gives": "联合三组指标，竖层平方和至多普通余段首根乘双边迹。对全部充分晚层、紧短边与长边 T 有完整纵整数二阶热矩 O(T³)，含原峰两侧，不需动量截断。",
+  "next_step": "对消平台的解析式取任意固定阶导，控制原峰的线性能窗指数大动量，另查真正零标记计数。",
+  "skeptic": [
+    "相似变换须允许三组指标联合。",
+    "先在有限格扣二次幂迹实部。平方和有界不保证二次幂谱极限保迹。",
+    "有理分母的极点消除只给半径。系数统一估计另用正则行列式。"
+  ],
+  "falsifiers": [
+    "单腿优化可能仍有巨额剩余。",
+    "二阶矩允许极小热权落在指数大整数上。"
+  ],
+  "open": "全零动量近零堆积、原 Wilson 低温费用与有限纵长 32 仍开放。",
+  "refs": [
+    "wilson",
+    "multilevel"
+  ],
+  "notes": [
+    "math_tools/handoffs/2026-12-15/physical-shearroot316/Branches.md",
+    "math_tools/handoffs/2026-12-15/physical-shearroot316/Center.md",
+    "math_tools/handoffs/2026-12-15/physical-shearroot316/Charge.md",
+    "math_tools/handoffs/2026-12-15/physical-shearroot316/Cylinder.md",
+    "math_tools/handoffs/2026-12-15/physical-shearroot316/End.md",
+    "math_tools/handoffs/2026-12-15/physical-shearroot316/Family.md",
+    "math_tools/handoffs/2026-12-15/physical-shearroot316/Finite.md",
+    "math_tools/handoffs/2026-12-15/physical-shearroot316/Lifts.md",
+    "math_tools/handoffs/2026-12-15/physical-shearroot316/Marked.md",
+    "math_tools/handoffs/2026-12-15/physical-shearroot316/Mirror.md",
+    "math_tools/handoffs/2026-12-15/physical-shearroot316/Mixed.md",
+    "math_tools/handoffs/2026-12-15/physical-shearroot316/Packet.md",
+    "math_tools/handoffs/2026-12-15/physical-shearroot316/Prism.md",
+    "math_tools/handoffs/2026-12-15/physical-shearroot316/Published.md",
+    "math_tools/handoffs/2026-12-15/physical-shearroot316/README.md",
+    "math_tools/handoffs/2026-12-15/physical-shearroot316/Recheck.md",
+    "math_tools/handoffs/2026-12-15/physical-shearroot316/Review.md",
+    "math_tools/handoffs/2026-12-15/physical-shearroot316/Wide.md",
+    "math_tools/handoffs/2026-12-15/physical-shearroot316/Window.md"
+  ],
+  "code": [
+    "math_tools/handoffs/2026-12-15/physical-shearroot316/Audit.lean",
+    "math_tools/handoffs/2026-12-15/physical-shearroot316/branches.py",
+    "math_tools/handoffs/2026-12-15/physical-shearroot316/center.py",
+    "math_tools/handoffs/2026-12-15/physical-shearroot316/charge.py",
+    "math_tools/handoffs/2026-12-15/physical-shearroot316/check.py",
+    "math_tools/handoffs/2026-12-15/physical-shearroot316/cylinder.py",
+    "math_tools/handoffs/2026-12-15/physical-shearroot316/endcheck.py",
+    "math_tools/handoffs/2026-12-15/physical-shearroot316/family.py",
+    "math_tools/handoffs/2026-12-15/physical-shearroot316/finite.py",
+    "math_tools/handoffs/2026-12-15/physical-shearroot316/marked.py",
+    "math_tools/handoffs/2026-12-15/physical-shearroot316/mirror.py",
+    "math_tools/handoffs/2026-12-15/physical-shearroot316/mirrorcheck.py",
+    "math_tools/handoffs/2026-12-15/physical-shearroot316/mixed.py",
+    "math_tools/handoffs/2026-12-15/physical-shearroot316/prism.py",
+    "math_tools/handoffs/2026-12-15/physical-shearroot316/window.py"
+  ],
+  "reproduce": [
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-15/physical-shearroot316/check.py"
+  ],
+  "data": []
+}
