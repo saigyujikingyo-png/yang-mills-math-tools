@@ -1,0 +1,59 @@
+{
+  "title": "条件管截面与粗网格的 Haar 比较窗口",
+  "kind": "基本 SU(2) 真实 Wilson 原圆、裸格长路、热核、信息与查询",
+  "assumes": "普通周期原圆。短管 b≤Aβ 且各周期≥4b。长路与网格分开计，短端窗口 1≪b/β=o(β^(1/24))。Q7 另用 #277 同史条件峰圆。",
+  "gives": "矩形热核的定阶密度、一范及两向熵误差。长路网格中独立环付费，保留不同管外信息时两条阈值相差四倍。短端临界窗内显式弱 Wilson 比较律和高斯总变差曲线，给定远场仍可生成。",
+  "next_step": "核验放宽横截面和两端试函数的平方误差，定位无记录阈值的有效宽度。对近控墙增量检查同时选择损失。",
+  "skeptic": [
+    "自适应短管费用按比较侧已查图剪叶后计算。邻近的原始开边与管外框架不能同时免费保留。",
+    "临界窗的高斯曲线对应粗网格对独立 Haar 的检验，不能当作能预测另一片的优势。"
+  ],
+  "falsifiers": [
+    "绕满两轴的交换子极限半迹为 1/4。",
+    "两个共边方环漏掉六边外圈或共用贴合框架时可被小图积分检出。"
+  ],
+  "open": "没有去掉物理厚度上的整张标签分支，未给同一裸历史的 S1 上端、单尺度 32 或全相正隙。",
+  "refs": [
+    "wilson",
+    "multilevel"
+  ],
+  "notes": [
+    "math_tools/handoffs/2026-12-15/physical-tube288/Conjugate.md",
+    "math_tools/handoffs/2026-12-15/physical-tube288/Cycles.md",
+    "math_tools/handoffs/2026-12-15/physical-tube288/Density.md",
+    "math_tools/handoffs/2026-12-15/physical-tube288/Fixed.md",
+    "math_tools/handoffs/2026-12-15/physical-tube288/INPUT.md",
+    "math_tools/handoffs/2026-12-15/physical-tube288/Joint.md",
+    "math_tools/handoffs/2026-12-15/physical-tube288/Local.md",
+    "math_tools/handoffs/2026-12-15/physical-tube288/Long.md",
+    "math_tools/handoffs/2026-12-15/physical-tube288/Mesh.md",
+    "math_tools/handoffs/2026-12-15/physical-tube288/Poisson.md",
+    "math_tools/handoffs/2026-12-15/physical-tube288/Polygon.md",
+    "math_tools/handoffs/2026-12-15/physical-tube288/Query.md",
+    "math_tools/handoffs/2026-12-15/physical-tube288/README.md",
+    "math_tools/handoffs/2026-12-15/physical-tube288/Reset.md",
+    "math_tools/handoffs/2026-12-15/physical-tube288/Rows.md",
+    "math_tools/handoffs/2026-12-15/physical-tube288/Sharp.md",
+    "math_tools/handoffs/2026-12-15/physical-tube288/Time.md",
+    "math_tools/handoffs/2026-12-15/physical-tube288/Transport.md",
+    "math_tools/handoffs/2026-12-15/physical-tube288/Twist.md",
+    "math_tools/handoffs/2026-12-15/physical-tube288/Window.md"
+  ],
+  "code": [
+    "math_tools/handoffs/2026-12-15/physical-tube288/Audit.lean",
+    "math_tools/handoffs/2026-12-15/physical-tube288/check.py",
+    "math_tools/handoffs/2026-12-15/physical-tube288/compare.py",
+    "math_tools/handoffs/2026-12-15/physical-tube288/features.py",
+    "math_tools/handoffs/2026-12-15/physical-tube288/graph.py",
+    "math_tools/handoffs/2026-12-15/physical-tube288/joint.py",
+    "math_tools/handoffs/2026-12-15/physical-tube288/mesh.py",
+    "math_tools/handoffs/2026-12-15/physical-tube288/query.py",
+    "math_tools/handoffs/2026-12-15/physical-tube288/rows.py",
+    "math_tools/handoffs/2026-12-15/physical-tube288/twist.py",
+    "math_tools/handoffs/2026-12-15/physical-tube288/window.py"
+  ],
+  "reproduce": [
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-15/physical-tube288/check.py"
+  ],
+  "data": []
+}
