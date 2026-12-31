@@ -1,0 +1,46 @@
+{
+  "title": "第 330 轮　压强指数和每阶谱计数的精确门槛",
+  "kind": "同史统一两点上界、固定表光滑热矩反演及有限实根的变号控制",
+  "assumes": "第 329 轮普通 S1 同史前件，b≥b0>0，RB(u)≤C。计数限于先固定一张 B>0 的实表。",
+  "gives": "跨层 B(y)≤C B(v)exp(−L(y−v)/2)。同层极限 μ 在 [M/2,M]，T_k 两种计数下确界相同，正偶数 T_k=kμ。正奇数的超额最终恒定，偏离非减凹下包络至多 floor((J−1)/2) 次。",
+  "next_step": "怎样在收缩到门槛的实窗中定量数出不同的真纵整数，如何把固定表的起效长度改成随层可用的估计。",
+  "skeptic": [
+    "只在当前能段的最高次使用正性。",
+    "计数门槛是能量的下确界，门槛端点未必收满。",
+    "固定阶再扩大实长度，没有使用与层无关的实表极限。"
+  ],
+  "falsifiers": [
+    "四维投影热表允许每个 μ，原 Wilson 史仍未实现。",
+    "三份首簇有相同 M、μ 而奇数计数门槛不同。"
+  ],
+  "open": "未排原史全零近零堆积，未证明 S1、单尺度 32 或指定相质量隙。",
+  "refs": [
+    "wilson",
+    "multilevel"
+  ],
+  "notes": [
+    "math_tools/handoffs/2026-12-15/physical-rates330/Audit.md",
+    "math_tools/handoffs/2026-12-15/physical-rates330/Count.md",
+    "math_tools/handoffs/2026-12-15/physical-rates330/Energy.md",
+    "math_tools/handoffs/2026-12-15/physical-rates330/Envelope.md",
+    "math_tools/handoffs/2026-12-15/physical-rates330/Finite.md",
+    "math_tools/handoffs/2026-12-15/physical-rates330/Model.md",
+    "math_tools/handoffs/2026-12-15/physical-rates330/Odd.md",
+    "math_tools/handoffs/2026-12-15/physical-rates330/Powers.md",
+    "math_tools/handoffs/2026-12-15/physical-rates330/README.md",
+    "math_tools/handoffs/2026-12-15/physical-rates330/Shift.md",
+    "math_tools/handoffs/2026-12-15/physical-rates330/Uniform.md"
+  ],
+  "code": [
+    "math_tools/handoffs/2026-12-15/physical-rates330/Audit.lean",
+    "math_tools/handoffs/2026-12-15/physical-rates330/auditcheck.py",
+    "math_tools/handoffs/2026-12-15/physical-rates330/check.py",
+    "math_tools/handoffs/2026-12-15/physical-rates330/countcheck.py",
+    "math_tools/handoffs/2026-12-15/physical-rates330/energycheck.py",
+    "math_tools/handoffs/2026-12-15/physical-rates330/finitecheck.py"
+  ],
+  "reproduce": [
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-15/physical-rates330/check.py"
+  ],
+  "data": []
+}
