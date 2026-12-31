@@ -1,0 +1,39 @@
+{
+  "title": "四向路径平均与真实单层热窗截取",
+  "kind": "原 Wilson、高斯电核、交叠路径、单层压缩",
+  "assumes": "普通 S1 有界支、基本 SU(2) 四维原史、固定正窗和全迹、整层号。多层要求全局格距至少 40R+100。",
+  "gives": "单层左乘或经点规平均的控制在 b≤c β/ℓ³ 内由两只非负短词和中心表示。三向邻接加原余弧得到交叠路径平方矩，再用四向取整合并。",
+  "next_step": "在真实四维原场上以三方向平行路径减小长矩形的面积成本，追踪周界界能否同时化。",
+  "skeptic": [
+    "同组按真实交叠计。辅助长路只用于原圆坏概率。",
+    "完整原列组与去输出窗分别沿 SKT 及独立上端检验。"
+  ],
+  "falsifiers": [
+    "常负号可使 E=0，校正号不可删。",
+    "缓变根角揭示逐点最近号不保小能量。"
+  ],
+  "open": "尚不能处理任意 o(β)，未得大能量部分统一删除、同列连通或物理隙。",
+  "refs": [
+    "wilson",
+    "multilevel"
+  ],
+  "notes": [
+    "math_tools/handoffs/2026-12-15/physical-fourpath286/Bridge.md",
+    "math_tools/handoffs/2026-12-15/physical-fourpath286/Gaussian.md",
+    "math_tools/handoffs/2026-12-15/physical-fourpath286/INPUT.md",
+    "math_tools/handoffs/2026-12-15/physical-fourpath286/Interpolation.md",
+    "math_tools/handoffs/2026-12-15/physical-fourpath286/README.md",
+    "math_tools/handoffs/2026-12-15/physical-fourpath286/Rectangles.md",
+    "math_tools/handoffs/2026-12-15/physical-fourpath286/Stack.md"
+  ],
+  "code": [
+    "math_tools/handoffs/2026-12-15/physical-fourpath286/Audit.lean",
+    "math_tools/handoffs/2026-12-15/physical-fourpath286/check.py",
+    "math_tools/handoffs/2026-12-15/physical-fourpath286/check_path.py",
+    "math_tools/handoffs/2026-12-15/physical-fourpath286/check_telescope.py"
+  ],
+  "reproduce": [
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-15/physical-fourpath286/check.py"
+  ],
+  "data": []
+}
