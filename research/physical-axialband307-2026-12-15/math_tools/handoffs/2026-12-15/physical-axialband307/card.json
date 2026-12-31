@@ -1,0 +1,52 @@
+{
+  "title": "换轴深负能窗中的共用分箱与整数循环",
+  "kind": "同历史热表反查、平移角色和带限上下测试",
+  "assumes": "普通 S1 全尾、A277.2 正紧控制、A277.5 标记上升与全零标记近零堆积反设，真实斜切及整数标记。",
+  "gives": "Q=o(hT) 时在同一宽 h→0 的换轴窗给双横零整数根与热权的全余类相对等分，可逐模排成谱循环。另在同一组深带根上有 |k|≥cT²、计重及原热权下端。",
+  "next_step": "审计高动量根的不同整数数目及移动盒误差，查能否回到全零扇区。",
+  "skeptic": [
+    "同序配对须保留空列和实整数重数，不能用分数热权代替。",
+    "不同 q 的循环不要求对易，深带大动量和最细共同窗分开计。"
+  ],
+  "falsifiers": [
+    "热谱循环未给局域可测标签。",
+    "紧形状动量锥不能直接用于增长截面。"
+  ],
+  "open": "未排除原堆积，尚缺原作用逆向上端、普通 S1 和指定相正隙。",
+  "refs": [
+    "wilson",
+    "multilevel"
+  ],
+  "notes": [
+    "math_tools/handoffs/2026-12-15/physical-axialband307/Angular.md",
+    "math_tools/handoffs/2026-12-15/physical-axialband307/Audit.md",
+    "math_tools/handoffs/2026-12-15/physical-axialband307/Bias.md",
+    "math_tools/handoffs/2026-12-15/physical-axialband307/Cells.md",
+    "math_tools/handoffs/2026-12-15/physical-axialband307/CellsTilt.md",
+    "math_tools/handoffs/2026-12-15/physical-axialband307/Checks.md",
+    "math_tools/handoffs/2026-12-15/physical-axialband307/Cycles.md",
+    "math_tools/handoffs/2026-12-15/physical-axialband307/Large.md",
+    "math_tools/handoffs/2026-12-15/physical-axialband307/Project.md",
+    "math_tools/handoffs/2026-12-15/physical-axialband307/Proof.md",
+    "math_tools/handoffs/2026-12-15/physical-axialband307/README.md",
+    "math_tools/handoffs/2026-12-15/physical-axialband307/Ranks.md",
+    "math_tools/handoffs/2026-12-15/physical-axialband307/Seams.md",
+    "math_tools/handoffs/2026-12-15/physical-axialband307/Short.md",
+    "math_tools/handoffs/2026-12-15/physical-axialband307/Tilt.md",
+    "math_tools/handoffs/2026-12-15/physical-axialband307/Transverse.md",
+    "math_tools/handoffs/2026-12-15/physical-axialband307/Twist.md",
+    "math_tools/handoffs/2026-12-15/physical-axialband307/Windows.md"
+  ],
+  "code": [
+    "math_tools/handoffs/2026-12-15/physical-axialband307/Audit.lean",
+    "math_tools/handoffs/2026-12-15/physical-axialband307/check.py",
+    "math_tools/handoffs/2026-12-15/physical-axialband307/count.py",
+    "math_tools/handoffs/2026-12-15/physical-axialband307/ranks.py",
+    "math_tools/handoffs/2026-12-15/physical-axialband307/short.py",
+    "math_tools/handoffs/2026-12-15/physical-axialband307/tilt.py"
+  ],
+  "reproduce": [
+    "OPENBLAS_NUM_THREADS=1 python3 -B math_tools/handoffs/2026-12-15/physical-axialband307/check.py"
+  ],
+  "data": []
+}
