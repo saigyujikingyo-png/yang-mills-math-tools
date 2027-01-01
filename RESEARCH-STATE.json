@@ -1,6 +1,23 @@
 {
   "schema_version": 1,
   "updated": "2027-01-01",
+  "etd52_dyadic_wilson_spectrum": {
+    "id": "ETD52",
+    "base": "63bae19cf0e34a55bf622077b47b5c254f39422a",
+    "proof_commit": "3623a68cad3b436047d248bdadc500dac2794d35",
+    "entry": "research/convergence-airy-gccr-20261206/etd52-dyadic-wilson-spectrum-20270101/README.md",
+    "pinned": "https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/3623a68cad3b436047d248bdadc500dac2794d35/research/convergence-airy-gccr-20261206/etd52-dyadic-wilson-spectrum-20270101/README.md",
+    "gate": "P1-ACTUAL-THERMAL-BOUNDARY-DRESSED-GLUING",
+    "status": "OPEN",
+    "evidence": "PROVED-DRAFT / CONDITIONAL. Finite isotropic SU(2) Wilson. For ell=log(e beta), R=floor((beta ell)^(1/3)), spatial periods >=2R, Hplus=beta^(1/12) ell^(-1/6), A=j^3 D/V, sum of positive increments up to J<=R/2 is O((J/Hplus)^4 + J/R). Bounded through O(Hplus) only. Microcanonical asymptotic MC2 for j growing and o(Hplus) concerns vanishing energy density. MC4 full-scale equivalent finite count test remains unpaid. LS1 logarithmic record half-width hides nonincident tubes but needs exterior affinity. ST8 integer bound controls thin recut residual only. No new target field sampling or external proof audit.",
+    "next": [
+      "Independently audit SH3, SH5, SH8 and DY3, with CU1-3 dependencies. Check LS2-5 joint plaquette tails, cap contraction, multiplicative affinity bounds.",
+      "For each of the two LX1 geometries control MC4 cumulative counts including all multiplicity, with a single prior cap K. If projecting use ST3 on the final momentum scales as well as inside the zero-momentum neutral sector.",
+      "Retain the signed pair of shifted partition terms in ST5. The thin term is negligible but separate extensive costs cannot be dropped. No inference of uniform fixed-distance cost or physical gap."
+    ],
+    "event_ledger": "research/convergence-airy-gccr-20261206/etd52-dyadic-wilson-spectrum-20270101/EVENT-LEDGER.md",
+    "replay": "research/convergence-airy-gccr-20261206/etd52-dyadic-wilson-spectrum-20270101/REPLAY.json"
+  },
   "etd51_cycle_distinguishability": {
     "id": "ETD51",
     "base": "7dcc38c47a085afa3162c2811851b7c2ffa3cc84",
@@ -132,6 +149,7 @@
   "checkpoint": "4dc48c48f0556432196d27803807d191a3f3b745",
   "checkpoint_note": "ETD44-NVLB immutable additive proof/data checkpoint; resolve live branch for subsequent navigation. Preserve TCJS/JS/PBSD/PCVC and companion histories.",
   "read_first": [
+    "research/convergence-airy-gccr-20261206/etd52-dyadic-wilson-spectrum-20270101/README.md",
     "research/convergence-airy-gccr-20261206/etd51-cycle-distinguishability-20270101/README.md",
     "research/convergence-airy-gccr-20261206/etd50-collar-information-20270101/README.md",
     "research/convergence-airy-gccr-20261206/etd49-seam-response-20270101/README.md",
