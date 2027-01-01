@@ -31,6 +31,11 @@ def delayed():
         for i in reversed(range(n-1)):
             for j in range(i+1, n):
                 a[i][j] = -r[i]*a[i+1][j]
+        # Check (I+R)a=I and a(I+R)=I, not only the resulting norms.
+        for i in range(n):
+            for j in range(n):
+                require(a[i][j]+(r[i]*a[i+1][j] if i+1<n else 0)==(i==j))
+                require(a[i][j]+(a[i][j-1]*r[j-1] if j>0 else 0)==(i==j))
         require(max(sum(map(abs, row)) for row in a) <= 4)
         require(max(sum(map(abs, row)) for row in zip(*a)) <= 4)
 

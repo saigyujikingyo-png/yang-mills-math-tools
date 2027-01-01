@@ -117,7 +117,7 @@ $$
  M(X)^2(Kv)(X)\,k(X,Z).
 $$
 
-逐边改变 $S$ 时，$M^2$ 最多涉及 $4h$ 个取值在 $[-1,1]$ 的归一化空间迹，每项对数振幅至多 $2\beta$。直接时间因子给 $2\beta h$，$Kv$ 从相同时间因子对正测度积分再给 $2\beta h$。归一化后密度处处至少 $p=e^{-12\beta h}$。该论证没有分解 $\Omega$ 或引入独立的物理配对。
+固定三维空间片内，一条键有两个横向空间方向，每个方向有正反两侧，故属于 $2(3-1)=4$ 个空间面。另两个时间面已分别进入下述时间因子。逐边改变 $S$ 时，$M^2$ 最多涉及 $4h$ 个取值在 $[-1,1]$ 的归一化空间迹，每项对数振幅至多 $2\beta$。直接时间因子给 $2\beta h$，$Kv$ 从相同时间因子对正测度积分再给 $2\beta h$。归一化后密度处处至少 $p=e^{-12\beta h}$。该论证没有分解 $\Omega$ 或引入独立的物理配对。
 
 固定 $A$，将每个条件行写成 $p\nu+(1-p)\xi_{R,Z}$，其中 $\nu$ 是公共 Haar，$\bar\xi$ 表示对其余条件平均后的剩余律。条件均值的行间方差至多 $(1-p)^2\operatorname{Var}_{\bar\xi}g$，而总条件方差 $\operatorname{Var}(g\mid A)$ 至少为 $(1-p)\operatorname{Var}_{\bar\xi}g$。由全方差公式得结论，$p=1$ 时直接成立。
 
@@ -135,6 +135,6 @@ $$
 
 A、B、C、DE、F 为五组障碍和回攻。D 的能量损失和 E 的交换子费用使用同一组合引理，合并登记。全局计数仍需与并行稿及旧账本去重。来源只作方法对照：
 
-- A、B 的 [Hermite SVD，Theorem 2](https://web.mit.edu/18.338/www/2016s/projects/makur_report.pdf#page=8) 与 NS IV 指定证明段。C 参照 [Stable Approximation and Spectral Theory §3.2 Lemma 3.3](https://tore.tuhh.de/dspace-cris-server/api/core/bitstreams/0c0ccab7-17b1-4981-b089-0d00679a65bc/content#page=35) 的带算子局部下范数思路，改为二次型的平移相关损失。
+- A、B 的 [Hermite SVD，Theorem 2](https://web.mit.edu/18.338/www/2016s/projects/makur_report.pdf#page=8) 与 NS IV 指定证明段。C 参照 [Stable Approximation and Spectral Theory `3.2 Lemma 3.3](https://tore.tuhh.de/dspace-cris-server/api/core/bitstreams/0c0ccab7-17b1-4981-b089-0d00679a65bc/content#page=35) 的带算子局部下范数思路，改为二次型的平移相关损失。
 - DE 对照 [Burq–Dehman–Le Rousseau，Theorem 3.2](https://arxiv.org/pdf/2306.00536) 的频带可观测性及唯一延拓附加条件和[向量态 Jensen](https://ele-math.com/static/pdf/books/571-MIA01.pdf#page=19)。F 参照[擦除通道及数据处理](https://people.lids.mit.edu/yp/homepage/data/symch_dom.pdf)和 PCV-R2，另证公共行混合的方差公式。以上均未调用外部谱隙结论。
 - 跨组筛查包括 [Anthropic 模自举研究](https://www.anthropic.com/research/claude-black-hole-physics) 与[预印本](https://hexagonmath.org/pdf/2611.00174v1)，[DeepMind ACGKMP](https://github.com/google-deepmind/superhuman/tree/cec5818b73529a492d37c2cdc09e45d21dd368a0/aletheia/ACGKMP) 对应[附录 H 的有界整数组合尺度计数](https://arxiv.org/pdf/2601.23229)，[公开 Wilson 题面](https://github.com/yang-mills-group/OpenAI-YM-20261028/blob/main/PublicWilson.lean)，OpenAI [388](https://github.com/openai/math/blob/a2bbc6fd79ca59f967fa6599169d1e688ca75185/lean/docs/388.md) 与 [390](https://github.com/openai/math/blob/a2bbc6fd79ca59f967fa6599169d1e688ca75185/lean/docs/390.md) 的形式化范围。模不变与有界整系数均未在真实源上获得，不能借用其常数。这是同一轮共享检索，非逐项重跑各机构证明或外部审计。
