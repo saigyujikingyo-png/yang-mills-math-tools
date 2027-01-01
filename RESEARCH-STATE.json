@@ -1,6 +1,24 @@
 {
   "schema_version": 1,
-  "updated": "2027-01-01",
+  "updated": "2027-01-02",
+  "etd53_wilson_local_rank": {
+    "id": "ETD53",
+    "base": "d05b87cf65f61986e3e4060b05cd4db321ede603",
+    "proof_commit": "ff38a2fe1439c7aff527eabaca2b47313851f170",
+    "entry": "research/convergence-airy-gccr-20261206/etd53-wilson-local-rank-20270102/README.md",
+    "pinned": "https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/ff38a2fe1439c7aff527eabaca2b47313851f170/research/convergence-airy-gccr-20261206/etd53-wilson-local-rank-20270102/README.md",
+    "gate": "P1-ACTUAL-THERMAL-BOUNDARY-DRESSED-GLUING",
+    "status": "OPEN",
+    "evidence": "PROVED-DRAFT / CONDITIONAL. Same-beta isotropic periodic SU(2) Wilson. Coordinate interpolation bounds the infinite-volume pressure tail by a finite cube difference and yields multiplicity exclusion thresholds. Retaining one sparse-deletion record per scale gives an equivalent positive variation test on its second and fourth traces under the ETD52 hypotheses. Three-circle curvature loses the terminal multiplicity. Common-stencil determinant bounds, tilted-mirror transition estimates and record rank tests do not establish the required uniform infrared inputs. Eight finite regression suites, two matching isolated runs, no field simulation or Lean verification.",
+    "next": [
+      "Audit FL2–4 and RC1 independently, then bound record trace jumps or windowed product rank through the physical terminal scale.",
+      "Compute same-bare-pressure intervals on r and 2r cubes and compare the four ordered axial costs. Keep the terminal value when using AR3.",
+      "Extract paired vacuum scalar increments before normalization including indicator repairs and kinetic resets. Verify common lifted stencils, winding tails and reverse-law losses."
+    ],
+    "sources": "research/convergence-airy-gccr-20261206/etd53-wilson-local-rank-20270102/OPENAI-MAP.md",
+    "event_ledger": "research/convergence-airy-gccr-20261206/etd53-wilson-local-rank-20270102/EVENT-LEDGER.md",
+    "replay": "research/convergence-airy-gccr-20261206/etd53-wilson-local-rank-20270102/REPLAY.json"
+  },
   "etd52_dyadic_wilson_spectrum": {
     "id": "ETD52",
     "base": "63bae19cf0e34a55bf622077b47b5c254f39422a",
@@ -149,6 +167,7 @@
   "checkpoint": "4dc48c48f0556432196d27803807d191a3f3b745",
   "checkpoint_note": "ETD44-NVLB immutable additive proof/data checkpoint; resolve live branch for subsequent navigation. Preserve TCJS/JS/PBSD/PCVC and companion histories.",
   "read_first": [
+    "research/convergence-airy-gccr-20261206/etd53-wilson-local-rank-20270102/README.md",
     "research/convergence-airy-gccr-20261206/etd52-dyadic-wilson-spectrum-20270101/README.md",
     "research/convergence-airy-gccr-20261206/etd51-cycle-distinguishability-20270101/README.md",
     "research/convergence-airy-gccr-20261206/etd50-collar-information-20270101/README.md",
