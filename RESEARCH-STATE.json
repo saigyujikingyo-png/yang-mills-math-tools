@@ -1,6 +1,23 @@
 {
   "schema_version": 1,
   "updated": "2027-01-01",
+  "etd47_swap_projection": {
+    "id": "ETD47",
+    "base": "eb5a2c78977bf4090e9a642b460d2bb017fa16e9",
+    "proof_commit": "561876902bce9402c14fc975fd279232843b688b",
+    "entry": "research/convergence-airy-gccr-20261206/etd47-swap-projection-20270101/README.md",
+    "pinned": "https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/561876902bce9402c14fc975fd279232843b688b/research/convergence-airy-gccr-20261206/etd47-swap-projection-20270101/README.md",
+    "gate": "P1-ACTUAL-THERMAL-BOUNDARY-DRESSED-GLUING",
+    "status": "OPEN",
+    "evidence": "PROVED-DRAFT / CONDITIONAL. Analytic upper bound for raw slice swaps and a lower bound on relative affinity improvement at beta=2.299188. Nine scripts replayed twice. No production trajectory, formal certificate or continuum proof.",
+    "next": [
+      "SE: compare exact raw and marginalised seam scores for independent original-law replica pairs. Do not interpret the raw loss as a long-distance signal.",
+      "PA1/SC/DC: compare reverse-paired full sweeps and independent scans, including initialization error, action, schedule and work. Only correctly paired retained records contribute to K or AR.",
+      "AR: certify lower bounds for short A and long posterior a, and an upper bound on single-arm cost or tail on the requested geometry. QA3 is a separate conditional-resampling route."
+    ],
+    "event_ledger": "research/convergence-airy-gccr-20261206/etd47-swap-projection-20270101/EVENT-LEDGER.md",
+    "replay": "research/convergence-airy-gccr-20261206/etd47-swap-projection-20270101/REPLAY.json"
+  },
   "etd46_fixed_rectangle": {
     "id": "ETD46",
     "base": "eb4a56ff68b512bafd7b86c617db597c22589978",
@@ -46,6 +63,7 @@
   "checkpoint": "4dc48c48f0556432196d27803807d191a3f3b745",
   "checkpoint_note": "ETD44-NVLB immutable additive proof/data checkpoint; resolve live branch for subsequent navigation. Preserve TCJS/JS/PBSD/PCVC and companion histories.",
   "read_first": [
+    "research/convergence-airy-gccr-20261206/etd47-swap-projection-20270101/README.md",
     "research/convergence-airy-gccr-20261206/etd46-fixed-rectangle-20270101/README.md",
     "research/convergence-airy-gccr-20261206/etd45-six-bridges-20270101/README.md",
     "research/convergence-airy-gccr-20261206/ETD43-TEMPORAL-COHERENCE-JOINT-SCALING.md",
