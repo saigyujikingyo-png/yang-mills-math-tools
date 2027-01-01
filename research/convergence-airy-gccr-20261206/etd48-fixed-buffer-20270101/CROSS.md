@@ -1,5 +1,7 @@
 # CR · 把两处接缝的自能消掉，只留跨物理距离的响应
 
+**ETD49 补注。** [Bhattacharjee 等 v3，第 20.1 节](https://www.preprints.org/frontend/manuscript/5d32494805c6a439438e12fb9593307a/download_pub#page=194) 已有四角恒等式和连通响应积分。两种插值的端点辅助变量详见 [TH0](https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/a4f39dc0865aff2de9474ed83e00c40cb094c548/research/convergence-airy-gccr-20261206/etd49-seam-response-20270101/THERM.md)。本稿的原插值在两个交叉角严格为负，见 [WE](https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/a4f39dc0865aff2de9474ed83e00c40cb094c548/research/convergence-airy-gccr-20261206/etd49-seam-response-20270101/EDGE.md)。带符号积分有界不能推出原响应一致可积，见 [GC](https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/a4f39dc0865aff2de9474ed83e00c40cb094c548/research/convergence-airy-gccr-20261206/etd49-seam-response-20270101/GAUSS.md)。
+
 **PROVED-DRAFT。** [TR3](TRACE.md) 要精确相减两个体积量。这里固定同一裸参数与格数，不再对裸参数积分。用双份场的两道相距 b 步的接缝做相互作用的混合导数。若这条路线的上界可付，既可代入 TR1，也可两次代入 [LX1](LENGTH.md)。
 
 ## CR1 · 原作用上的混合导数
