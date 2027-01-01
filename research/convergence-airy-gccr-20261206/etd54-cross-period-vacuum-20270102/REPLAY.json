@@ -1,0 +1,53 @@
+{
+  "id": "ETD54",
+  "python": "3.12.16",
+  "numpy": "2.3.5",
+  "OPENBLAS_NUM_THREADS": 1,
+  "isolated_runs": 2,
+  "identical": true,
+  "scope": "Finite regression only. Finite covers, connected expansions, projection, propagation and moving-stop models only. No Wilson sampling, physical limit or analytic proof certification.",
+  "results": {
+    "gram.py": {
+      "command": "python3 -I -B gram.py",
+      "exit_code": 0,
+      "source_sha256": "55d4866867dcf2ac5f2d83d3a8b5dbe6bae00f78f7cef697598c1a6484b3baf6",
+      "stdout_sha256": "4e693cfc33125ae31d73db84f619f4f077b68be712198ddd50bad93036fb08d3",
+      "stdout": "GM2: 32 period pairs, 168 short trace identities, 28 nonsymmetric residuals; 3 unmatched controls\nGM4: 7 one-link quadratures, 28 derivative bounds\nGM5: 630 exact weight bounds, 180 signed sums\nGM6: 3253 cumulant bounds; 3 exact ring formulas; first unmatched order 5\n"
+    },
+    "local.py": {
+      "command": "python3 -I -B local.py",
+      "exit_code": 0,
+      "source_sha256": "3f7074b3ded9d7ff42920c95769abb1487f0d7df5cfaa3d73509c643fcdcedd9",
+      "stdout_sha256": "6a4f4c9a8fc6d22e77439705cfb6afba120de72ad91c903596f69ca7af599e4c",
+      "stdout": "projection pairs 189060 short lifted labels 1716\ncoverage budgets 100 flag cases and missing-correction failures (32, 26)\nprincipal window agreement and full inverse mismatch verified\n"
+    },
+    "match.py": {
+      "command": "python3 -I -B match.py",
+      "exit_code": 0,
+      "source_sha256": "22ce389543b24d17bcff9cb2bb0eebd8f59eafdcb975829c5fb5228213548de3",
+      "stdout_sha256": "96a44193286899ae4d4303218d49bfb1cf837e028af4e71ad52c7df0ee696a3b",
+      "stdout": "fold distances 70984 lift and hit tests 510 product contractions 25298 projection guard passed\n"
+    },
+    "mixed.py": {
+      "command": "python3 -I -B mixed.py",
+      "exit_code": 0,
+      "source_sha256": "c6b12e0e68c581524900c1842fdc169107b4a43007fa9d5be3816c774851c27c",
+      "stdout_sha256": "107695c9743647c2d91363f1ed4e33965ce87ceb0fd8db36536f50cfac8807df",
+      "stdout": "shared tag 22/21 rings 8 mixed coefficient checks 5455 first log mismatch at circumference; seam moments passed\n"
+    },
+    "shoot.py": {
+      "command": "python3 -I -B shoot.py",
+      "exit_code": 0,
+      "source_sha256": "f640d39d09266af5630ebf3097fbd8fa51d317297d8dc0e0e54dbc1784313907",
+      "stdout_sha256": "0d1944b52b2aeb497924a4b21638e5647ea4afcda7a3cbfeeafc5e6968445efd",
+      "stdout": "SS3: 40 weighted recursions, exact rational inputs.\nSS5-6: five common starts, summable derivative, unsummable volume control.\nSS7: periodic Hessian quadratic moments, including seam and winding controls.\n"
+    },
+    "stop.py": {
+      "command": "python3 -I -B stop.py",
+      "exit_code": 0,
+      "source_sha256": "48404dfa062d0d8f56d4a9b05844f158d15cef0d6c71a65f046317def30a89d0",
+      "stdout_sha256": "aec18ae430364df7b7fd8770f372799abd3b041e89c0b95050dded2888914bc6",
+      "stdout": "admitted moving stops 2612 recursion tracks 25 dyadic exponent 219/128; noncommuting test 1/4 to 0\n"
+    }
+  }
+}
