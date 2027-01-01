@@ -1,0 +1,103 @@
+{
+  "python": "3.12.16",
+  "scope": "finite synthetic controls, not target Wilson integration or Lean",
+  "isolated_runs": 2,
+  "scripts": [
+    {
+      "command": "python3 -B local_window.py",
+      "sha256": "20ab705f40a308b0689901c2c7355323126f0be191a09f739a513ecd4e5723b4",
+      "exit_codes": [
+        0,
+        0
+      ],
+      "stdout_sha256": "e0c95ae95816bc18b00ca4efa53f5baeadfac41c77c2f88dbbb3f9abe58b9aeb",
+      "stdout": "W1-W5 PASS | 1512 synthetic closed windows | outward rational bounds\n",
+      "stderr": "",
+      "identical": true
+    },
+    {
+      "command": "python3 -B thermal.py",
+      "sha256": "a04a43d9ff3b4058b3ac7bc78d0c8bd95b17904533fd577b6dfea0a3eec55a8b",
+      "exit_codes": [
+        0,
+        0
+      ],
+      "stdout_sha256": "09d3a6a2a032ca71cdc949ade5ffc2e18647a6827656c45175e37749adfa6116",
+      "stdout": "T1-T5 PASS | 108 thermal cases | closed and strict wedges, trace prices\n",
+      "stderr": "",
+      "identical": true
+    },
+    {
+      "command": "python3 -B tube.py",
+      "sha256": "6926b018311607bbcb77cb467a76d5dcbb5b19106b7f695d5988c8c2ca12673e",
+      "exit_codes": [
+        0,
+        0
+      ],
+      "stdout_sha256": "427ca76d6128fa512fb1e9b88f12d5aa0ca8b0a028708c6bd41297b64baa6e22",
+      "stdout": "BR1-BR3 PASS | 8 lengths, biased pairs, 24 tensor probes, moving ends, copy leak\n",
+      "stderr": "",
+      "identical": true
+    },
+    {
+      "command": "python3 -B wall.py",
+      "sha256": "76abc39fb6e5cda4384eca47b907eeb4db3d953f3fd1c64463c5ebbb8aaa526c",
+      "exit_codes": [
+        0,
+        0
+      ],
+      "stdout_sha256": "11247f46073d8601f56d971754511f42fa7e50d0a4cdc45461e6155fb13f1493",
+      "stdout": "R1-R4 PASS | full swap and 240 exact scan tests | nonuniform and rare labels\n",
+      "stderr": "",
+      "identical": true
+    },
+    {
+      "command": "python3 -B wall_scan.py",
+      "sha256": "be03b05f3fbf832b0d2ba5a79fe618c46fbe449dfd171d970f64b45b0a989b45",
+      "exit_codes": [
+        0,
+        0
+      ],
+      "stdout_sha256": "f51f6d12a27d6a875592eeea539fec45c59b83c7afd2611b4caca0e8c2581a6c",
+      "stdout": "wall_scan PASS | independent and copied walls, invalid input rejection\n",
+      "stderr": "",
+      "identical": true
+    },
+    {
+      "command": "python3 -B ym_limits.py",
+      "sha256": "07c96893c3009238e50f153a105e87d357ed265f34280b25c9457b176c18c362",
+      "exit_codes": [
+        0,
+        0
+      ],
+      "stdout_sha256": "3ad526c4e40a35c59a058f63b634ec434568c9ce6a909c4a1593fe99db906705",
+      "stdout": "ETD45-LIM: separated projectors, rare tails, 14 pencil pairs, signed trial and omitted return checks passed\n",
+      "stderr": "",
+      "identical": true
+    },
+    {
+      "command": "python3 -B ym_pde.py",
+      "sha256": "7b84f55e95443ae9dc3aa711465e8567cb2c0e18795b384705326188ecb13e92",
+      "exit_codes": [
+        0,
+        0
+      ],
+      "stdout_sha256": "a52e45bcccbfcb74e17b9e6eead53b13e91a81a2e7bfb78aff5eee35bf134eea",
+      "stdout": "PDE-A PASS\nPDE-B PASS\nPDE-C PASS\nPDE-DE PASS\nPDE-F PASS\n",
+      "stderr": "",
+      "identical": true
+    },
+    {
+      "command": "python3 -B ym_spectral.py",
+      "sha256": "dfc7dd648009da6f6a14228d13b1b63a79434e26b872e813802c5237ea31a5b7",
+      "exit_codes": [
+        0,
+        0
+      ],
+      "stdout_sha256": "0ee100daf4fd4e50feccaba436778d7025388519dc203d66fe9de2d7949b8ffa",
+      "stdout": "AS1-AS4: PASS | exact rational multiples, threshold equality, noncommuting\nsingular Gram, joint errors, 15 diagonal cases, rare and missing-sector controls\nSynthetic only. No Wilson integral or continuum limit was certified.\n",
+      "stderr": "",
+      "identical": true
+    }
+  ]
+}
