@@ -1,0 +1,85 @@
+{
+  "date": "2027-01-01",
+  "python": "3.12.16",
+  "command": "python3 -B <script>",
+  "identical_isolated_runs": 2,
+  "readme_example": "synthetic unit link 4^4, no Gibbs claim",
+  "scope": "Finite algebra, outward scalar checks, floating diagnostics. No production Monte Carlo, Lean or continuum certification.",
+  "scripts": {
+    "arm.py": {
+      "sha256": "f081d17dd1ef5cf3325e8ab047565b764101eb337977b5bbbcf4a3dc1e999adb",
+      "stdout": [
+        "AR PASS | 16 primal/dual optima + regaugings, 20 weighted Cauchy, both thresholds"
+      ],
+      "exit_code": 0,
+      "stderr": ""
+    },
+    "axis47.py": {
+      "sha256": "1e124a4b13f0809128ae5c95aec3d899187292ccaefef74028b1c21c9ea84a42",
+      "stdout": [
+        "WG PASS | beta=0.24 self-contained, 0.28 with sharp quarter | 729 finite positive kernels | target row lower 8.047158"
+      ],
+      "exit_code": 0,
+      "stderr": ""
+    },
+    "direction.py": {
+      "sha256": "884774a612f8267f4e8a70d637b8ffb030847c88f0d5c881ed1415fdc60c9fbc",
+      "stdout": [
+        "DC PASS | 36 ordered rational paths | frozen spectator"
+      ],
+      "exit_code": 0,
+      "stderr": ""
+    },
+    "paths.py": {
+      "sha256": "cfe100f3eb1919f749607df8b42a9e128d0b74ae3969f19d0e4f049f0f1271c9",
+      "stdout": [
+        "PA PASS | 21 exact path laws, detailed reversal, partial refresh, curvature, eight minima"
+      ],
+      "exit_code": 0,
+      "stderr": ""
+    },
+    "posterior.py": {
+      "sha256": "ae5b4af285c83f7db7cc11f9952afe2bc22dd921ea12392e4fc6367f15ab10fb",
+      "stdout": [
+        "Q1--5 PASS | 18 paired laws | 12 strict projection losses | saturation and coarse-label cycles"
+      ],
+      "exit_code": 0,
+      "stderr": ""
+    },
+    "scan.py": {
+      "sha256": "87d867e56c373b66ca3b4d6d0ab078ddcd5ab2e00846173b2517e2ff3ab41701",
+      "stdout": [
+        "SC PASS | 3 periodic masks, proposal incidence, 6 exact read-four products"
+      ],
+      "exit_code": 0,
+      "stderr": ""
+    },
+    "seam.py": {
+      "sha256": "997d1fbd7736d5aed9150e7c64f5d3ca43963b49f7ef392c38b0c5cf798d51a1",
+      "stdout": [
+        "SE PASS | 192 faces, 192 eliminated links, full action, reverse and hidden changes",
+        "beta=2.299188: 0.011629 < exponent/site < 0.011630; raw upper < 0.476, 0.082"
+      ],
+      "exit_code": 0,
+      "stderr": ""
+    },
+    "swap_check.py": {
+      "sha256": "b1e9ec547714ade78dff5b0e36255f76aeb2ebe945d40f710273d144f262a1bc",
+      "stdout": [
+        "SG1 PASS | 192 conditional tables, swap and rejection",
+        "SG2-3 PASS | 3 correlated four-arm tables",
+        "SG3 PASS | beta=1/14 | K < 1 + 1.371e-13 (conditional on AX7)"
+      ],
+      "exit_code": 0,
+      "stderr": ""
+    },
+    "wilson_path.py": {
+      "sha256": "7debcb2ac3d050c4c29e23e21343e89c224b299bf40a77764af0d3e26953f523",
+      "stdout": [
+        "Wilson path PASS | 4^4 synthetic, 6 local action deltas, 420 proposals, identity, paired full sweep"
+      ],
+      "exit_code": 0,
+      "stderr": ""
+    }
+  }
+}
