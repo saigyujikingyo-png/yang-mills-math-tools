@@ -1,0 +1,46 @@
+{
+  "id": "ETD52",
+  "python": "3.12.16",
+  "numpy": "2.3.5",
+  "OPENBLAS_NUM_THREADS": 1,
+  "isolated_runs": 2,
+  "identical": true,
+  "scope": "Finite regression only. ST8 integer inequality verified, no field sampling, physical limit or analytic proof certification.",
+  "results": {
+    "count.py": {
+      "command": "python3 -I -B count.py",
+      "exit_code": 0,
+      "source_sha256": "ca660987daa21e94f8f09d291d5c0e9c4e8fe653cc76cb10f8c42419db8d16a3",
+      "stdout_sha256": "41f20bf186e85670d736c3516a3c4a59915c3d8d00d0919557d24579c470271a",
+      "stdout": "ST8 | L=6 t=6 u=1296 thin residual < 10^-5\nST8 | L=8 t=8 u=4096 thin residual < 10^-24\nST8 | L=4 t=288 u=18432 thin residual < 10^-121\nST8 | L=6 t=288 u=62208 thin residual < 10^-416\nMC4 | 35 finite spectra, 645260 thresholds incl. repeated roots\nMC4 | multiplicity regression separates same-gap spectra\nMC1/2 | normalization and Legendre coefficients\n"
+    },
+    "dyad.py": {
+      "command": "python3 -I -B dyad.py",
+      "exit_code": 0,
+      "source_sha256": "08f1f5e5761f43b8c5e85383768a6ad2479e872b28b0b4f57b3c63360f4c631e",
+      "stdout_sha256": "7f8f47ff46f1ff6941736384015fa73f24e7b71065333689b446f0de0d8ac30a",
+      "stdout": "SH5: tested 140 single-mode twist deficit comparisons\nSH8: 20 inverses, compressed Jacobians and quadratic remainders\nDY3: 10 lattice comparisons and DY4 coefficient at j=128\n"
+    },
+    "local.py": {
+      "command": "python3 -I -B local.py",
+      "exit_code": 0,
+      "source_sha256": "ae5d2910fe2e597df63bb3266a81a61653bf94af5f03e430f487f0007162ae5d",
+      "stdout_sha256": "971699e654cd991cb5ca4fdf71af131c0c8a5a2bf223ee092f8eb45c49937549",
+      "stdout": "LS PASS: cap recurrence = 24 masks = 12 affinity = 160\n"
+    },
+    "sector.py": {
+      "command": "python3 -I -B sector.py",
+      "exit_code": 0,
+      "source_sha256": "a55552781db1716226c3d2b1e9ea0724cbfea95daffddc23e0dbacefab8ef237",
+      "stdout_sha256": "bd1ef83170938134596bb1d91b42147ee1f93803053be22019bf0c7a98a7d3c1",
+      "stdout": "ST OK | shifted directed links 16128 | Fourier cases 12 | SU(2) roots 346 | paths 346\n"
+    },
+    "sleeve.py": {
+      "command": "python3 -I -B sleeve.py",
+      "exit_code": 0,
+      "source_sha256": "0a1ae7622c0abb45f0e863af1673927d0220e7f46d52bbfdf238f46b4255e2a2",
+      "stdout_sha256": "08ddc7a932fac64836fa2647a294a292bbca71a4035f1a05fd665894078fd3d3",
+      "stdout": "endpoint contractions 64\ntwo-sleeve finite strips 18\nHaar dimensions through degree 5 [1, 5, 14, 30, 55, 91]\nspectral comparisons 15\n"
+    }
+  }
+}
