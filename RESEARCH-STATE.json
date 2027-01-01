@@ -1,6 +1,23 @@
 {
   "schema_version": 1,
   "updated": "2027-01-02",
+  "etd55_wilson_local_transplant": {
+    "id": "ETD55",
+    "base": "31c464d0669e7a2ae2104d2902c50c723cc41700",
+    "proof_commit": "3a98651937fa96ce6e9b305bf0fcfa6fc4233e7c",
+    "entry": "research/convergence-airy-gccr-20261206/etd55-wilson-local-transplant-20270102/README.md",
+    "pinned": "https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/3a98651937fa96ce6e9b305bf0fcfa6fc4233e7c/research/convergence-airy-gccr-20261206/etd55-wilson-local-transplant-20270102/README.md",
+    "gate": "P1-ACTUAL-THERMAL-BOUNDARY-DRESSED-GLUING",
+    "status": "OPEN",
+    "evidence": "Conditional under SP U1–2: rooted component pairing, reset amplification and moving-stop bounds. U3 adds cube pressure convergence. EN3 and TA1–3 give finite positive-transfer tests. IR gives a spectral rate inequality with equality under sublinear cube cost. No positive decay proved. Eight programs replayed twice, 8/20 returns, shortfall 12.",
+    "next": [
+      "Check U1–2 on the chosen common alphabet and both support exponents, especially shrinking outputs.",
+      "Estimate C^+(R)=o(R) and separately its exponential rate under the physical order of limits.",
+      "Compute TA3 signed windows only with simultaneous common-coupling coverage on the same spatial lattice."
+    ],
+    "event_ledger": "research/convergence-airy-gccr-20261206/etd55-wilson-local-transplant-20270102/EVENT-LEDGER.md",
+    "replay": "research/convergence-airy-gccr-20261206/etd55-wilson-local-transplant-20270102/REPLAY.json"
+  },
   "etd54_cross_period_vacuum": {
     "id": "ETD54",
     "base": "7b1075266e8f84b16287dbbe0e624543ed38ff1f",
@@ -184,6 +201,7 @@
   "checkpoint": "4dc48c48f0556432196d27803807d191a3f3b745",
   "checkpoint_note": "ETD44-NVLB immutable additive proof/data checkpoint; resolve live branch for subsequent navigation. Preserve TCJS/JS/PBSD/PCVC and companion histories.",
   "read_first": [
+    "research/convergence-airy-gccr-20261206/etd55-wilson-local-transplant-20270102/README.md",
     "research/convergence-airy-gccr-20261206/etd54-cross-period-vacuum-20270102/README.md",
     "research/convergence-airy-gccr-20261206/etd53-wilson-local-rank-20270102/README.md",
     "research/convergence-airy-gccr-20261206/etd52-dyadic-wilson-spectrum-20270101/README.md",
