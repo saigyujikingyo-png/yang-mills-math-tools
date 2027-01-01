@@ -1,0 +1,67 @@
+{
+  "id": "ETD55",
+  "python": "3.12.16",
+  "numpy": "2.3.5",
+  "OPENBLAS_NUM_THREADS": 1,
+  "isolated_runs": 2,
+  "identical": true,
+  "scope": "Finite regression only. Component and label models, group identities, heat and pressure controls. No Wilson sampling, physical limit or analytic proof certification.",
+  "results": {
+    "certify.py": {
+      "command": "python3 -I -B certify.py",
+      "exit_code": 0,
+      "source_sha256": "24460d57b89df8f59323c9f2f42e6799824d28ed976cbacca027e89e54d53bce",
+      "stdout_sha256": "65a2bd4b0ca3d4c7078e6cc19bf3ce44ae4ab659913a719d3ed5ddff61bcbddf",
+      "stdout": "interval checker: 2 spectral controls, 2 extensive translations, 4 rejections\n"
+    },
+    "entropy.py": {
+      "command": "python3 -I -B entropy.py",
+      "exit_code": 0,
+      "source_sha256": "81ec66ab11a41c1bd5fa95bc75b0f060954002e156f3a2379ac5936aaa407566",
+      "stdout_sha256": "f4671d2d137f720260cd3bd7d57963de92a6da3ad7c7a26b60a4dba00cc7b6d2",
+      "stdout": "mass times length 0.2 single-step errors 0.0593678 0.0295547 0.0150959 0.007659\nmass times length 1.0 single-step errors 0.055581 0.0276087 0.0141067 0.0071602\nmass times length 2.0 single-step errors 0.0456945 0.0225064 0.0115052 0.0058464\n100 spectral/determinant identities; 75 diagonal tests; 300 multiplicity bounds\n"
+    },
+    "jets.py": {
+      "command": "python3 -I -B jets.py",
+      "exit_code": 0,
+      "source_sha256": "8c113324ffd0ddfb76e6194eb174270a4d436b8728c8b3d8c0c2bd197a558e87",
+      "stdout_sha256": "f9d237f91705a5ec4c1b3b187e2c83743fb2ac38d788138cf3ec5383e821120c",
+      "stdout": "JT: 5 cycles with ordered pairs/self-pairs, 3 tensors, 4 Laurent alias controls.\nIndicator rebases 256 wrong if unshifted 198\nSU(2) exact Bianchi 100 wrong if two factors exchanged 100\n"
+    },
+    "norm.py": {
+      "command": "python3 -I -B norm.py",
+      "exit_code": 0,
+      "source_sha256": "bd14dd6755a06e07b82f96cc15ce82887b07e0e56bd5f3af5d02d4fd5e721937",
+      "stdout_sha256": "351740b30c0600840029f510ca5c5a6053f644e25a6a95c4ba4dbdd5faaeca10",
+      "stdout": "flag masks 16 connected lists 476 derivative checks 2380 prefix unit checks 1810 loss exponent 69/40\n"
+    },
+    "rate.py": {
+      "command": "python3 -I -B rate.py",
+      "exit_code": 0,
+      "source_sha256": "bb85f1fc48ab174054738c09554e1c4b59a3f8d617878744bcc100da0f0a66a8",
+      "stdout_sha256": "bb6a0996275e0a9b0117f57571daf4683c216c2734eaa53405e9614ddf23325d",
+      "stdout": "entropy bounds 600 soft, massive and crowded checks 6 each; pressure identity 12\n"
+    },
+    "record.py": {
+      "command": "python3 -I -B record.py",
+      "exit_code": 0,
+      "source_sha256": "d306717e68c8928bc2703acbb88594853091e1f7fc117aead2af4c0e2c888f49",
+      "stdout_sha256": "2b43cadc2b08360fe4fd1745b6026f0ed9aa9005f65486804ab952a5567ec711",
+      "stdout": "32 joint Gaussian jet checks; shared tags and exterior changes\ncross-row deletion, q suppression, split marginal and duplicated likelihood detected\n"
+    },
+    "splice.py": {
+      "command": "python3 -I -B splice.py",
+      "exit_code": 0,
+      "source_sha256": "38ecee4255117f9c99cbf84f30416eda05eb46b07b2018745d8dea95e5458387",
+      "stdout_sha256": "f1f885eeadb28a196e9ee7077bc03914b2dc3d3ec1461b1bce794d415dab7b6f",
+      "stdout": "hierarchical lift cases 4176 flag configurations 496\ngray band, signed projection, padded gas, amplification and UV uniqueness checked\n"
+    },
+    "thermal.py": {
+      "command": "python3 -I -B thermal.py",
+      "exit_code": 0,
+      "source_sha256": "82365688e22b2383a072af6766f4edca960a583287bf9c57530fe2f1984fb5a8",
+      "stdout_sha256": "66936ef721a8a307e175eb00f36aae7e0251200b6439b84078e1935ae1f96a41",
+      "stdout": "150 cold subtractions; 600 dyadic sums; 3 thermal derivatives; 2 grid controls\n"
+    }
+  }
+}
