@@ -1,0 +1,89 @@
+{
+  "date": "2027-01-01",
+  "python": "3.12.16",
+  "command": "python3 -B <script>",
+  "identical_isolated_runs": 2,
+  "readme_example": "synthetic unit links on (8,8,8,32), no Gibbs claim",
+  "scope": "Finite algebra, outward scalar checks, floating diagnostics. No production Monte Carlo, Lean or continuum certification.",
+  "scripts": {
+    "checks.py": {
+      "sha256": "baae9d6e92e742c2bd91bf2765b2ea9f4c9cc56a355235dacf417d02f4824032",
+      "stdout": [
+        "NX2 exact enclosure x 10^12, rounded out: 738718792695 738718792696",
+        "NX2 exact enclosure x 10^12, rounded out: 750751834501 750751834502",
+        "TR3 Ising diagnostic 0.45559670 0.47277814 0.48995821",
+        "TR1 CE1/2/4 NX3 PASS, rational tree bounds 2255/2048 1085281/1019745"
+      ],
+      "exit_code": 0,
+      "stderr": ""
+    },
+    "cross.py": {
+      "sha256": "d4d7d019393ef206da37c3163459219e25dc77d88488583214c4702ccc46ec0c",
+      "stdout": [
+        "CR 2 affinity 47/49 fee/integral/angle/path 0.0416726964 0.0416719970 0.2866951378 0.3148199169",
+        "CR 3 affinity 161/162 fee/integral/angle/path 0.0061919702 0.0061918656 0.1111683466 0.1294389450",
+        "CR 4 affinity 2207/2209 fee/integral/angle/path 0.0009057972 0.0009057818 0.0425564027 0.0565306489"
+      ],
+      "exit_code": 0,
+      "stderr": ""
+    },
+    "flock.py": {
+      "sha256": "ed41eac5ebf88ec6b499b6b1f8630f5ffb7cf3917f77cc727dfb9d7a47dff565",
+      "stdout": [
+        "plaquettes 48 144",
+        "beta v B rho 2.299188 0.0020661733827732663 13.835762214472492 0.00014931341283193236",
+        "finite algebra OK"
+      ],
+      "exit_code": 0,
+      "stderr": ""
+    },
+    "free.py": {
+      "sha256": "e1d696ee38d14c15f9ef37168de9f80a67b1e0ee21d424657f6c456550f99165",
+      "stdout": [
+        "GF PASS | 108 exact periodic and Dirichlet checks",
+        "n | d=1 | d=2 | d=1/n | n^-3 cost at one step (per real polarisation)",
+        "1 59.368027940 9.288843808 59.368027940 59.368027940",
+        "2 40.072185050 7.108108389 442.920186358 55.365023295",
+        "4 31.226714390 6.752129096 3522.415943971 55.037749125",
+        "8 29.776628051 6.672694621 28162.218190938 55.004332404",
+        "continuum (truncated) | 29.347198647 6.646872766",
+        "analytic d=1 tail, float evaluation 1.372e-10",
+        "n=2 T | length difference, m=0 and m=1",
+        "8 1.593118787 0.003828474",
+        "16 0.867033038 0.000000896",
+        "32 0.700655167 0.000000000",
+        "64 0.693161271 0.000000000",
+        "W/A n=1 (floating lower/upper) 0.0757289 0.0776820"
+      ],
+      "exit_code": 0,
+      "stderr": ""
+    },
+    "length.py": {
+      "sha256": "71152badf9bd908b530e1ad86eb336be474ab7e3932c2d10d13ab0e73e6c6690",
+      "stdout": [
+        "LX exact Ising slope enclosure, displayed floats 4 0.0657938073 0.2643950442",
+        "LX exact Ising slope enclosure, displayed floats 8 0.0978318799 0.2036411551",
+        "LX exact Ising slope enclosure, displayed floats 16 0.0998234946 0.199719159",
+        "LX PASS | 16 rational axial checks, 2-level budget, log enclosure"
+      ],
+      "exit_code": 0,
+      "stderr": ""
+    },
+    "tower.py": {
+      "sha256": "24973a351c3de0f5cddee5325884519379f5970142f5e87773aed8c3d41276c9",
+      "stdout": [
+        "TW PASS | 4608 exact paths | doubling, one arc, sparse posterior energy, brackets"
+      ],
+      "exit_code": 0,
+      "stderr": ""
+    },
+    "tower_path.py": {
+      "sha256": "c74d246e8609182bfdea85a9ccab6a7637ed12ba5ebbf0a9a7bd9199153054fb",
+      "stdout": [
+        "TW path PASS | 12x4^3 synthetic, 3 collars, full action, odd trial, 6 changes"
+      ],
+      "exit_code": 0,
+      "stderr": ""
+    }
+  }
+}
