@@ -1,0 +1,84 @@
+{
+  "date": "2027-01-01",
+  "python": "3.12.16",
+  "compiler": "g++ (Debian 14.2.0-19) 14.2.0",
+  "command": "See README. python3 -I -B, g++ -O3 -Wall -Wextra -std=c++17",
+  "identical_isolated_runs": 2,
+  "readme_example": "synthetic B intervals, exact slope check 37/2",
+  "scope": "Finite algebra, outward scalar checks and floating diagnostics. Wilson CPU on one history only. No production Monte Carlo, Lean or continuum certification.",
+  "scripts": {
+    "high.py": {
+      "sha256": "d3d58e5604b1670eba7a98ae591f6dd74ca1781a82213b9e750174809597541b",
+      "stdout": [
+        "Gaussian check, I(X; OY), I(X; Y), I(X; L), I(X; pair), I(X; Y, OA), I(X; A)",
+        "0.230465108 0.304246290 0.393018738 0.420487952 0.426222191 0.474255240",
+        "tail=0.147562363 replacement=0.380045688 derivative error=3.25e-10",
+        "projection and product envelopes: 9 cases passed"
+      ],
+      "exit_code": 0,
+      "stderr": ""
+    },
+    "joint.py": {
+      "sha256": "af7298cc03278e7a2a22c4c4446dc4ebd7c330246875bafea5467d4c081c00b7",
+      "stdout": [
+        "J1 J3 PASS | positive noncommuting transfer, b=2..7, 1350 rectangles",
+        "J2 J4 Gaussian PASS | cost 0.219010767 Fisher/4 0.1425790641",
+        "J5 low-end PASS | seven gauge vertices on side lengths 4,5,8",
+        "J4a PASS | rational interval inputs, order and endpoint checks"
+      ],
+      "exit_code": 0,
+      "stderr": ""
+    },
+    "loops.py": {
+      "sha256": "467e60c67790143dd91d05a5a8c59d074eb9ba547f0dbcda6c6f8438e18b28a8",
+      "stdout": [
+        "L4 floating SU(2) coefficient ratios: 100 checks PASS",
+        "L2 scalar Gaussian channel diagnostics PASS",
+        "L5 exact attached edge means PASS",
+        "L1 rational majorant and winding checks PASS"
+      ],
+      "exit_code": 0,
+      "stderr": ""
+    },
+    "probe.py": {
+      "sha256": "3e17a2054a6e2f40d0573ff75d3cdcd51d7b6e5604dae25928fe9aa8cb4ba704",
+      "stdout": [
+        "P3 exact conditional label moments: 12 cases PASS",
+        "P2 float mixture T, KL, E[A^2] 0.931402591 8.0 131.379122646",
+        "P2 float mixture T, KL, E[A^2] 0.000372561 0.000745218 5.78e-07",
+        "P2 float mixture T, KL, E[A^2] 0.176436943 0.467443894 0.489387553",
+        "P2 float mixture T, KL, E[A^2] 0.84067234 3.01341048 11.642695641",
+        "P4 example N, d, terms at NB truncation 1/100: 1179648 33 66045"
+      ],
+      "exit_code": 0,
+      "stderr": ""
+    },
+    "projected.py": {
+      "sha256": "3a5e13381a51f16d619194f88574a31fba13a44a07453e4240d21ef0d37a45e7",
+      "stdout": [
+        "24^4 Haar rule on one square, p2 = 1331/1250 p4 = -3316109/75000000",
+        "common marks, 16 pairs, direct/crossed traces and purity bias OK",
+        "strip and square budgets, exact rational checks OK"
+      ],
+      "exit_code": 0,
+      "stderr": ""
+    },
+    "wilson.cpp": {
+      "sha256": "b0f4d033e0e37c168d0bc259815371db5da463b6f6e4f5a1f15280bdeb5f4442",
+      "stdout": [
+        "CPU SU(2) 4^3 x 8, beta=2.2991880, one record. Cut mean deficit 0.3742352",
+        "plain u=0.0000000 raw=282.2183373 cross=7.9341165 raw-cross=274.2842208",
+        "orbit u=0.0000000 raw=0.0000000 cross=0.0000000 raw-cross=0.0000000",
+        "plain u=0.5747970 raw=178.1969251 cross=-8.9108485 raw-cross=187.1077736",
+        "orbit u=0.5747970 raw=120.4726888 cross=-8.1006286 raw-cross=128.5733175",
+        "plain u=1.1495940 raw=59.1534657 cross=0.5944901 raw-cross=58.5589756",
+        "orbit u=1.1495940 raw=38.8375670 cross=0.5924416 raw-cross=38.2451254",
+        "plain u=2.2991880 raw=15.3134769 cross=-0.5436576 raw-cross=15.8571345",
+        "orbit u=2.2991880 raw=9.6855644 cross=-0.4125843 raw-cross=10.0981487",
+        "Posterior action and local staple checks PASS. Single-history diagnostics only."
+      ],
+      "exit_code": 0,
+      "stderr": ""
+    }
+  }
+}
