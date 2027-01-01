@@ -1,6 +1,23 @@
 {
   "schema_version": 1,
   "updated": "2027-01-01",
+  "etd51_cycle_distinguishability": {
+    "id": "ETD51",
+    "base": "7dcc38c47a085afa3162c2811851b7c2ffa3cc84",
+    "proof_commit": "026d5208c4963690a704a6448ed3762de4b671d7",
+    "entry": "research/convergence-airy-gccr-20261206/etd51-cycle-distinguishability-20270101/README.md",
+    "pinned": "https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/026d5208c4963690a704a6448ed3762de4b671d7/research/convergence-airy-gccr-20261206/etd51-cycle-distinguishability-20270101/README.md",
+    "gate": "P1-ACTUAL-THERMAL-BOUNDARY-DRESSED-GLUING",
+    "status": "OPEN",
+    "evidence": "PROVED-DRAFT / CONDITIONAL. Ordinary SU(2) Wilson, H=beta^(3/40)/log(e beta)^(1/8) under CU spatial hypotheses. D/V=O(H^-3) at full periods j>=cH. For j growing and j=o(H), j^3 D/V tends to pi^2/8. No uniform physical total-cost result. Direction-averaged seam purity comparison only, isotropic loss may grow. Equal short trace counterexample is not Wilson. Small-volume prefix pilots at two chain lengths are noisy. No external proof audit.",
+    "next": [
+      "Audit W2, C3, CU2-4 and CU6 separately. Keep weaker C and CH routes separate. Check R8 entropy, ellipticity constants and the distinction between purity and log cost.",
+      "Use matched physical histories and both LX1 orientations. Test IR3 dyadic excess with simultaneous errors, R6 finite pressure differences and MC4 same-topology controls. Do not extrapolate the mesoscopic coefficient to fixed physical time.",
+      "Pay true low-energy multiplicities including all degeneracies in IR1, or derive Wilson structure controlling the cumulative excess across the remaining scales. Preserve the original physical gate."
+    ],
+    "event_ledger": "research/convergence-airy-gccr-20261206/etd51-cycle-distinguishability-20270101/EVENT-LEDGER.md",
+    "replay": "research/convergence-airy-gccr-20261206/etd51-cycle-distinguishability-20270101/REPLAY.json"
+  },
   "etd50_collar_information": {
     "id": "ETD50",
     "base": "29627341f952b1f2cd37661123b6d755605b5726",
@@ -115,6 +132,7 @@
   "checkpoint": "4dc48c48f0556432196d27803807d191a3f3b745",
   "checkpoint_note": "ETD44-NVLB immutable additive proof/data checkpoint; resolve live branch for subsequent navigation. Preserve TCJS/JS/PBSD/PCVC and companion histories.",
   "read_first": [
+    "research/convergence-airy-gccr-20261206/etd51-cycle-distinguishability-20270101/README.md",
     "research/convergence-airy-gccr-20261206/etd50-collar-information-20270101/README.md",
     "research/convergence-airy-gccr-20261206/etd49-seam-response-20270101/README.md",
     "research/convergence-airy-gccr-20261206/etd48-fixed-buffer-20270101/README.md",
