@@ -1,6 +1,23 @@
 {
   "schema_version": 1,
   "updated": "2027-01-01",
+  "etd48_fixed_buffer": {
+    "id": "ETD48",
+    "base": "3fc54ab5b0e74c2f07ed91c9d4aac214501f9bdc",
+    "proof_commit": "ac31e082a2c73477e2f9a50022c9a9b90e781d69",
+    "entry": "research/convergence-airy-gccr-20261206/etd48-fixed-buffer-20270101/README.md",
+    "pinned": "https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/ac31e082a2c73477e2f9a50022c9a9b90e781d69/research/convergence-airy-gccr-20261206/etd48-fixed-buffer-20270101/README.md",
+    "gate": "P1-ACTUAL-THERMAL-BOUNDARY-DRESSED-GLUING",
+    "status": "OPEN",
+    "evidence": "PROVED-DRAFT / CONDITIONAL. Fixed-layer obstruction at compact positive beta. Uniform fixed-buffer bound conditional on shorter thermal trace. Axial rate interval from two finite boxes. Seven scripts twice in isolation. No production Wilson measurements or weak-coupling continuum certificate.",
+    "next": [
+      "LX1/3: estimate upper log K_T / T with simultaneous plaquette intervals from (4,T0),(8,T0),(8,2T0), common transverse (8,32) and common physical history. Compare with upstream gamma.",
+      "TR/TW/CR: bound antipodal cost plus extra loss by doubled-circle paths, or integrate connected responses across separated seams. Preserve actual temporal Haar averaging.",
+      "CE2/4: test refining fixed physical labels and vanishing class defect to target uniqueness. Review FX3 conditional entropy and FX4 axial spectral projection independently."
+    ],
+    "event_ledger": "research/convergence-airy-gccr-20261206/etd48-fixed-buffer-20270101/EVENT-LEDGER.md",
+    "replay": "research/convergence-airy-gccr-20261206/etd48-fixed-buffer-20270101/REPLAY.json"
+  },
   "etd47_swap_projection": {
     "id": "ETD47",
     "base": "eb5a2c78977bf4090e9a642b460d2bb017fa16e9",
@@ -63,6 +80,7 @@
   "checkpoint": "4dc48c48f0556432196d27803807d191a3f3b745",
   "checkpoint_note": "ETD44-NVLB immutable additive proof/data checkpoint; resolve live branch for subsequent navigation. Preserve TCJS/JS/PBSD/PCVC and companion histories.",
   "read_first": [
+    "research/convergence-airy-gccr-20261206/etd48-fixed-buffer-20270101/README.md",
     "research/convergence-airy-gccr-20261206/etd47-swap-projection-20270101/README.md",
     "research/convergence-airy-gccr-20261206/etd46-fixed-rectangle-20270101/README.md",
     "research/convergence-airy-gccr-20261206/etd45-six-bridges-20270101/README.md",
