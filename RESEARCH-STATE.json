@@ -1,6 +1,23 @@
 {
   "schema_version": 1,
   "updated": "2027-01-01",
+  "etd46_fixed_rectangle": {
+    "id": "ETD46",
+    "base": "eb4a56ff68b512bafd7b86c617db597c22589978",
+    "proof_commit": "916905a62ddeda439fe28ce36d93224af28c5f30",
+    "entry": "research/convergence-airy-gccr-20261206/etd46-fixed-rectangle-20270101/README.md",
+    "pinned": "https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/916905a62ddeda439fe28ce36d93224af28c5f30/research/convergence-airy-gccr-20261206/etd46-fixed-rectangle-20270101/README.md",
+    "gate": "P1-ACTUAL-THERMAL-BOUNDARY-DRESSED-GLUING",
+    "status": "OPEN",
+    "evidence": "PROVED-DRAFT / CONDITIONAL. Fixed-box AX4 test and strong-coupling control only. Six rational checkers replayed twice. No weak-coupling certificate, Lean or production integration.",
+    "next": [
+      "AX4: certify S, Ax, joint H0 or pointwise domination for the same ordinary short-circle geometry, plus independent long-law A0.",
+      "U1/U2a: stop seeking the fixed-colour BR3 constant in the nonempty finite-energy obstruction regime. Test weighted collective variance instead.",
+      "WP5: audit full residual vectors on matched sources. Apply DP2/DP4 only with the stated data and preparation costs."
+    ],
+    "event_ledger": "research/convergence-airy-gccr-20261206/etd46-fixed-rectangle-20270101/EVENT-LEDGER.md",
+    "replay": "research/convergence-airy-gccr-20261206/etd46-fixed-rectangle-20270101/REPLAY.json"
+  },
   "etd45_six_bridges": {
     "id": "ETD45-SB",
     "base": "539aeb5cf4480bf82a47393fb4cbb0ee3328f478",
@@ -29,6 +46,7 @@
   "checkpoint": "4dc48c48f0556432196d27803807d191a3f3b745",
   "checkpoint_note": "ETD44-NVLB immutable additive proof/data checkpoint; resolve live branch for subsequent navigation. Preserve TCJS/JS/PBSD/PCVC and companion histories.",
   "read_first": [
+    "research/convergence-airy-gccr-20261206/etd46-fixed-rectangle-20270101/README.md",
     "research/convergence-airy-gccr-20261206/etd45-six-bridges-20270101/README.md",
     "research/convergence-airy-gccr-20261206/ETD43-TEMPORAL-COHERENCE-JOINT-SCALING.md",
     "research/convergence-airy-gccr-20261206/etd43-temporal-coherence-joint-scaling-20261209/README.md",
