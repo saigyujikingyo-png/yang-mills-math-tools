@@ -1,6 +1,23 @@
 {
   "schema_version": 1,
-  "updated": "2026-12-09",
+  "updated": "2027-01-01",
+  "etd45_six_bridges": {
+    "id": "ETD45-SB",
+    "base": "539aeb5cf4480bf82a47393fb4cbb0ee3328f478",
+    "proof_commit": "f26907a71e06b0a3ae3122fa01c81bca159b269b",
+    "entry": "research/convergence-airy-gccr-20261206/etd45-six-bridges-20270101/README.md",
+    "pinned": "https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/f26907a71e06b0a3ae3122fa01c81bca159b269b/research/convergence-airy-gccr-20261206/etd45-six-bridges-20270101/README.md",
+    "gate": "P1-ACTUAL-THERMAL-BOUNDARY-DRESSED-GLUING",
+    "status": "OPEN",
+    "evidence": "PROVED-DRAFT / CONDITIONAL, eight synthetic checkers replayed twice. No Lean or production Wilson integral.",
+    "next": [
+      "R3: seek a dominated submeasure of positive mass on actual two-wall returns under the same frozen law",
+      "W5: certify unprojected residual words for matched local sources, retaining high-charge feedback and normalization",
+      "AS3: full retained-block moment errors and two inertia tests where available"
+    ],
+    "event_ledger": "research/convergence-airy-gccr-20261206/etd45-six-bridges-20270101/EVENT-LEDGER.md",
+    "replay": "research/convergence-airy-gccr-20261206/etd45-six-bridges-20270101/REPLAY.json"
+  },
   "project": "4D pure SU(2) Wilson Yang–Mills mass-gap research",
   "mass_gap_status": "OPEN",
   "released_certificate_checkpoint": "930c434a1ea313c1067c5296d7ee076a83f9df9b",
@@ -12,6 +29,7 @@
   "checkpoint": "4dc48c48f0556432196d27803807d191a3f3b745",
   "checkpoint_note": "ETD44-NVLB immutable additive proof/data checkpoint; resolve live branch for subsequent navigation. Preserve TCJS/JS/PBSD/PCVC and companion histories.",
   "read_first": [
+    "research/convergence-airy-gccr-20261206/etd45-six-bridges-20270101/README.md",
     "research/convergence-airy-gccr-20261206/ETD43-TEMPORAL-COHERENCE-JOINT-SCALING.md",
     "research/convergence-airy-gccr-20261206/etd43-temporal-coherence-joint-scaling-20261209/README.md",
     "research/convergence-airy-gccr-20261206/etd43-temporal-coherence-joint-scaling-20261209/OPEN-INPUTS.md",
