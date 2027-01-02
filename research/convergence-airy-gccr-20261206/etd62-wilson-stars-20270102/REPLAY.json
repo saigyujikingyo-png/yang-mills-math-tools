@@ -1,0 +1,75 @@
+{
+  "round": "ETD62",
+  "python": "3.12.16",
+  "numpy": "2.3.5",
+  "numerical_threads": 1,
+  "scope": "finite controls, no actual Wilson sampling",
+  "script_sha256": {
+    "dual.py": "8ac8c9a90a7fa698aab462034e3edacde30b19ce8b8974502fc7b7f773ea3542",
+    "far.py": "c8b613f9f8b05cd45a1240d8c7a2e24293bc357fe5685ba377efc543a8494f2d",
+    "flow.py": "43e34f41d8f67281e82012edaa4da070b126cbb8581fc117884f1fb73f041243",
+    "gauge.py": "ffd35b496e2857cfff67adffd65cb47e3adc694aa1da6ed476de9db302760ec3",
+    "layers.py": "6f98c7ee2d52f854e189a7b2e025ecbc1edfd221288dfa896aec69db22d3e2b4",
+    "localtest.py": "6daac59bd1370afb47226d5cf4b8b0dfc40b64ac3a02c4eba2664816b231be87",
+    "near.py": "23600aa3568d6fe495604e345b5f28c3c0006952f8d9e3b8884496f6b95b42d7",
+    "orbit.py": "d0eede9254fd9c705e70123b4ac13955133522eeb4887ee99bc516e3e4f16685",
+    "replay.py": "e10e88abe3b2dd2baadfff7897d0a40fff3d907878435c415fd6fde651ebb334",
+    "slab.py": "d878d18d24d810483076d6e5cdab748d0fac54ab1fd070ecfd616cccc8c408a0"
+  },
+  "results": [
+    {
+      "command": "python3 -I -B near.py",
+      "stdout": "NR: 24 Haar ratios, 12 reflection kernels, 40 star and Ward checks, 60 conditional Jensen bounds.\n",
+      "stdout_sha256": "628ad42428b1d802b41aa93a42b0fe9abc230f1cf92b744ef5bdd43633dbd6f0",
+      "identical_runs": 2
+    },
+    {
+      "command": "python3 -I -B gauge.py",
+      "stdout": "GS: 40 joint kernels, 80 orbit moments, 36 quaternion stars, 4 torus, 3 tilts, 4 nested projections.\n",
+      "stdout_sha256": "581802ea62fcfc279fc5cfa205978d2c8d7216a52aaabdb1d39450f94c7d381e",
+      "identical_runs": 2
+    },
+    {
+      "command": "python3 -I -B orbit.py",
+      "stdout": "OB: 16 spherical integration-by-parts and orbit derivative tests, 96 source cancellations.\n",
+      "stdout_sha256": "ef3cad7da440f7bad1c3c29ea7d7d9558e0e3526018c4dffee4f8c281df228d0",
+      "identical_runs": 2
+    },
+    {
+      "command": "python3 -I -B dual.py",
+      "stdout": "DU: 36 paired Laplacians, 48 longitudinal and spherical bounds.\n",
+      "stdout_sha256": "ab98c3cc32a81b953dec64e4bbe05d41512b85d8bf7e85cb1f198b16aed02910",
+      "identical_runs": 2
+    },
+    {
+      "command": "python3 -I -B far.py",
+      "stdout": "FR: 36 conditional shell pairs, 8 periodic partitions, 4934 far blocks, 4 dyadic sums.\n",
+      "stdout_sha256": "319b0ace66c948679065c5905bfe3fef75e1c2017ec52c09af5e503370a88886",
+      "identical_runs": 2
+    },
+    {
+      "command": "python3 -I -B slab.py",
+      "stdout": "SL: 48 projected bridges and thermal envelopes, 144 weighted posterior tests.\n",
+      "stdout_sha256": "229b4aa8daf4d6531e088897fde59695b2fe9c256a087551b69b7e8fc2c714dd",
+      "identical_runs": 2
+    },
+    {
+      "command": "python3 -I -B flow.py",
+      "stdout": "FL: 36 transfer controls, 256 innovation paths at 4 grids, 96 selection tests, 8 occupation examples, 4 schedule checks.\n",
+      "stdout_sha256": "a0405389d763cbc35821d0c8627907438f0f0bcfd438d6eb23ffc89ddd5ca0cb",
+      "identical_runs": 2
+    },
+    {
+      "command": "python3 -I -B localtest.py",
+      "stdout": "LT: 10 second-order Gaussian identities and frozen variance derivatives, 27 high-band controls.\n",
+      "stdout_sha256": "886a251ac8a5841cd30560e9718f59bfd1e486c48c5231afb46162cb5b81cec4",
+      "identical_runs": 2
+    },
+    {
+      "command": "python3 -I -B layers.py",
+      "stdout": "LY: 1600 wall incidences, 5 conditional increments incl. terminal, 6 direction controls, 50 weighted bounds.\n",
+      "stdout_sha256": "42fd2f54ddd2e1a420dd192acdf2311332e797eb7d80b2123f25ec188afaa7f0",
+      "identical_runs": 2
+    }
+  ]
+}
