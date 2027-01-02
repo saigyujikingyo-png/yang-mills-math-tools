@@ -1,5 +1,6 @@
 """DL finite certificate. Exact fractions. No sampling or continuum extrapolation."""
 import json
+import re
 import sys
 from fractions import Fraction as Q
 from itertools import product
@@ -7,10 +8,38 @@ from itertools import product
 B = Q(23, 1000)
 
 
+def reject(x):
+    raise ValueError("expected integer or quoted decimal/fraction")
+
+
 def frac(x):
-    if type(x) not in (int, str):
-        raise ValueError("provide integers or decimal/rational strings")
-    return Q(x)
+    if type(x) is int:
+        return Q(x)
+    if type(x) is not str or not re.fullmatch(
+            r"[+-]?(?:[0-9]+(?:\.[0-9]*)?|\.[0-9]+|[0-9]+/[0-9]+)", x):
+        reject(x)
+    try:
+        return Q(x)
+    except ZeroDivisionError as exc:
+        raise ValueError("zero denominator") from exc
+
+
+def interval(pair):
+    if type(pair) is not list or len(pair) != 2:
+        raise ValueError("need an array with two endpoints")
+    return tuple(map(frac, pair))
+
+
+def unique(pairs):
+    result = dict(pairs)
+    if len(result) != len(pairs):
+        raise ValueError("duplicate JSON key")
+    return result
+
+
+def parse(raw):
+    return decision(json.loads(raw, object_pairs_hook=unique,
+                               parse_float=reject, parse_constant=reject))
 
 
 def exp_minus(x, n=18):
@@ -54,6 +83,9 @@ def threshold():
 
 def decision(data):
     """Applies only to a single cutoff, assumes valid simultaneous bounds."""
+    if type(data) is not dict or set(data) != {
+            "quantity", "bounds", "common_action_id", "joint_enclosure", "j", "space"}:
+        raise ValueError("need exactly six DL fields")
     if data.get("joint_enclosure") is not True:
         raise ValueError("simultaneous bound required")
     identity = data.get("common_action_id")
@@ -66,8 +98,8 @@ def decision(data):
         raise ValueError("need (2j)^3 space")
     tag = data["quantity"]
     if tag == "purity":
-        lo, hi = map(frac, data["bounds"])
-        if not 0 <= lo <= hi <= 1:
+        lo, hi = interval(data["bounds"])
+        if not 0 <= lo <= hi <= 1 or hi == 0:
             raise ValueError("purity must lie in [0,1]")
         if lo == 0:
             return {"status": "inconclusive"}
@@ -75,15 +107,15 @@ def decision(data):
         z = 1-lo
         bound = sum(z**k/k for k in range(1, 17)) + z**17/(17*lo)
     elif tag == "logZ":
-        if set(data["bounds"]) != {str(j), str(2*j)}:
+        if type(data["bounds"]) is not dict or set(data["bounds"]) != {str(j), str(2*j)}:
             raise ValueError("need exactly times j and 2j")
-        (l1, u1), (l2, u2) = [tuple(map(frac, data["bounds"][str(t)]))
+        (l1, u1), (l2, u2) = [interval(data["bounds"][str(t)])
                               for t in (j, 2*j)]
         if l1 > u1 or l2 > u2 or 2*u1 < l2:
             raise ValueError("inconsistent interval")
         bound = 2*u1-l2
     elif tag == "A":
-        lo, bound = map(frac, data["bounds"])
+        lo, bound = interval(data["bounds"])
         if lo < 0 or bound < lo:
             raise ValueError("bad entropy interval")
     else:
@@ -146,14 +178,33 @@ def tests():
         except ValueError:
             continue
         raise AssertionError("invalid data accepted")
-    print(f"DL: rational threshold .023, nonzero root in (.02322923,.02322925), {count} spectra, 100 sharp pairs, 16 pressure grids, 6 input rejections")
+    prefix = json.dumps(args)[:-1]
+    bad = [prefix+', "quantity":"A", "bounds":'+b+'}' for b in (
+        '"00"', '{"0":"x",".01":"y"}', '[0,1],"bounds":[0,0]',
+        '[0,"1/0"]', '[0,0],"extra":1', '[0,NaN]', '[1,0]', '[0]', '[0,"0_0"]')]
+    bad += [prefix+', "quantity":"logZ", "bounds":'+b+'}' for b in (
+        '{"4":"00","8":"00"}', '{"4":[0,1],"4":[0,0],"8":[0,0]}',
+        '{"4":[1,0],"8":[0,0]}', '{"4":[0,1],"8":[3,4]}')]
+    bad.extend(['[]', prefix+', "quantity":"purity", "bounds":[0,0]}'])
+    for raw in bad:
+        try:
+            parse(raw)
+        except ValueError:
+            continue
+        raise AssertionError("bad JSON input accepted")
+    print(f"DL: rational threshold .023, nonzero root in (.02322923,.02322925), {count} spectra, 100 sharp pairs, 16 pressure grids, {6+len(bad)} input rejections")
 
 
 if __name__ == "__main__":
     if len(sys.argv) == 1:
+        if not __debug__:
+            raise SystemExit("run tests without -O")
         tests()
     elif len(sys.argv) == 2:
-        with open(sys.argv[1], encoding="utf-8") as f:
-            print(json.dumps(decision(json.load(f)), ensure_ascii=False, indent=2))
+        try:
+            with open(sys.argv[1], encoding="utf-8") as f:
+                print(json.dumps(parse(f.read()), indent=2))
+        except (OSError, ValueError) as exc:
+            raise SystemExit(str(exc)) from exc
     else:
         raise SystemExit("usage: python3 dilation.py [data.json]")
