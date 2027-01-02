@@ -1,6 +1,23 @@
 {
   "schema_version": 1,
   "updated": "2027-01-02",
+  "etd60_wilson_cubes": {
+    "id": "ETD60",
+    "base": "b03c38a65979de8ff21f32f785dc69f5fb911b34",
+    "proof_commit": "0bb1f0ebc44b797bcfe7d017a6240475193b0a27",
+    "entry": "research/convergence-airy-gccr-20261206/etd60-wilson-cubes-20270102/README.md",
+    "pinned": "https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/0bb1f0ebc44b797bcfe7d017a6240475193b0a27/research/convergence-airy-gccr-20261206/etd60-wilson-cubes-20270102/README.md",
+    "gate": "P1-ACTUAL-THERMAL-BOUNDARY-DRESSED-GLUING",
+    "status": "OPEN",
+    "evidence": "PROVED-DRAFT / CONDITIONAL. Two actual periodic SU(2) Wilson cubes share a bare coupling. With Pei local absolute estimates valid for the modified inputs including CH-A, reference side >=C(log b)^3 controls the scalar and the pressure difference. An independent escort-entropy criterion removes the angle restriction. With bounded C_s and fixed h/s>1, L/h=4, m=3L^3, simultaneous mean over a fixed fractional SNR interval is O(1/(m beta)), pointwise t g(t)=O(1/sqrt m), endpoint beta g(beta)=O(h^-2). High strip vanishes, middle integral may remain positive. Direct uniform strong result only beta<=.352. No production sampling, Lean or physical seed. ETD59 matched. Seven controls replayed. 12/20 returns, shortfall 8.",
+    "next": [
+      "Audit the dependence of Pei C.4 ordinary majorants on C6 and the extra support reserve in CH-A.",
+      "Control CU2 length or bound the NS3 integrated single-sided posterior covariance tail, retaining center labels.",
+      "Separate simultaneous deletion costs from ordered histories. Verify any WM obstruction on the identical bare trajectory."
+    ],
+    "event_ledger": "research/convergence-airy-gccr-20261206/etd60-wilson-cubes-20270102/EVENT-LEDGER.md",
+    "replay": "research/convergence-airy-gccr-20261206/etd60-wilson-cubes-20270102/REPLAY.json"
+  },
   "etd59_wilson_thermal": {
     "id": "ETD59",
     "base": "b2328f345dfa136e56c0ef3286c17253a29e85f3",
