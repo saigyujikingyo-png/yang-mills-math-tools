@@ -1,6 +1,24 @@
 {
   "schema_version": 1,
   "updated": "2027-01-02",
+  "etd63_wilson_gains": {
+    "id": "ETD63",
+    "base": "7229c656a20653e5d53bba39d635c1757accc9fb",
+    "proof_commit": "1f3c83dbe4a63198eecfc35b46524c13cd1af553",
+    "entry": "research/convergence-airy-gccr-20261206/etd63-wilson-gains-20270102/README.md",
+    "pinned": "https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/1f3c83dbe4a63198eecfc35b46524c13cd1af553/research/convergence-airy-gccr-20261206/etd63-wilson-gains-20270102/README.md",
+    "gate": "P1-ACTUAL-THERMAL-BOUNDARY-DRESSED-GLUING",
+    "status": "OPEN",
+    "evidence": "PROVED-DRAFT / CONDITIONAL. Same-bare antipodal n:3n overlaps characterize the cube difference. A discounted O(log h)-level test suffices for the endpoint slope. Given Delta=O(h^-1) and limsup beta/log h <= b, the summed leave-one prediction cost is <= h^(-1+2b(1-c)+o(1)). Full simultaneous prediction is still open. True Wilson strips rule out uniform shell contraction. Center orbit remote terms vanish for the stated fixed cutoffs. Alternatives via a single Poisson right hand side, filtered time-boundary prediction and a log-width temporal band. 20 reattacks. Six isolated controls, ETD62 matched. No production sampling, Lean validation or physical closure.",
+    "next": [
+      "Check AF1 and AF3 on fixed-bare antipodal pairs. Keep the undiscounted tail distinct.",
+      "Measure RT5 by same-boundary and independent-boundary pairs at fixed z. Track conditional sampling bias.",
+      "Check FX3 residual and the response matrix on cut updates. Do not assume a cut-only inverse.",
+      "Separate SH4 center fluctuations from the remaining orbit means. Check LW2 signed truncations and endpoint ranks."
+    ],
+    "event_ledger": "research/convergence-airy-gccr-20261206/etd63-wilson-gains-20270102/EVENT-LEDGER.md",
+    "replay": "research/convergence-airy-gccr-20261206/etd63-wilson-gains-20270102/REPLAY.json"
+  },
   "etd62_wilson_stars": {
     "id": "ETD62",
     "base": "776932de9f7feb4ed930a50393e92bfda1d6f661",
