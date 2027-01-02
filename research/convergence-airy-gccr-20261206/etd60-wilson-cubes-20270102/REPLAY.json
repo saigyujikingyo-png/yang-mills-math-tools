@@ -1,0 +1,61 @@
+{
+  "round": "ETD60",
+  "python": "3.12.16",
+  "numpy": "2.3.5",
+  "numerical_threads": 1,
+  "scope": "finite controls, no actual Wilson sampling",
+  "script_sha256": {
+    "band.py": "a661748804d2c0d636770ab865fbcff8bafd4050c1369e8d20b4bd63ac38f88c",
+    "chart.py": "74a8cf22560c9ae7297595f67aff69221100690a6bcabfc4929a053fc6912984",
+    "cube.py": "a4ea54b789ac2dc8c484011843c90b33d79c8e5584426bc4d97c4d6d62a10b37",
+    "join.py": "9658182c03413b854a84ecfaca72ba84d81fca76f4e9f02819e183b305030072",
+    "noise.py": "a60067216041e008f0a8f45e93622229474882925cc043b8d417e76286e1db59",
+    "replay.py": "cfd435a73527c4f3075c3db9edbfe819c5888c33072c22def70be4bc14d8c0cc",
+    "score.py": "721be78ae72993ee3bf8897c50b6ac289e2d8b0fc71d6bfc5e8d63ec3c3e336d",
+    "sweep.py": "96b1e47bb1b8aa4650dc97ced3cf57c90b8bc7c062fc46bdeec7eb75791a8b63"
+  },
+  "results": [
+    {
+      "command": "python3 -I -B chart.py",
+      "stdout": "CH: 1812 boxed intervals, 1051 boxed and 964 unboxed changed decisions, 242 flag identities, 384 scale checks.\n",
+      "stdout_sha256": "fbcb7a17929bfe57ee253c8e0491e03fbdeee4dfb4a275307cce72d551756a12",
+      "identical_runs": 2
+    },
+    {
+      "command": "python3 -I -B cube.py",
+      "stdout": "CU: 6 paths, 360 integer responses, 360 derivatives and polynomial bounds, 12 openings, 18337 leaf tests.\n",
+      "stdout_sha256": "47080ce4d987db12cb16f4fa1c053fbe8f9aa9baa1224327014134cfa9bad72c",
+      "identical_runs": 2
+    },
+    {
+      "command": "python3 -I -B noise.py",
+      "stdout": "NS: 120 finite spectral/overlap/mixture checks and 5 Gaussian variance changes.\n",
+      "stdout_sha256": "115b47a27f217ce38ef1ad62c0b647a3cdb58e7892e72cc8fbca561743419e11",
+      "identical_runs": 2
+    },
+    {
+      "command": "python3 -I -B score.py",
+      "stdout": "SC: 216 spectral moment checks, 72 endpoint cancellations, 6 Gaussian score identities.\n",
+      "stdout_sha256": "a6be7b3c795251c20d80b3fc4ba287e56cfd37465789f3bf6b7f698acb277ffa",
+      "identical_runs": 2
+    },
+    {
+      "command": "python3 -I -B band.py",
+      "stdout": "HB: 16 variance and conditional-KL checks, 20 positive-rate controls.\n",
+      "stdout_sha256": "751d0021c64937c94cf27f1b804951d49f3453e2f48d75ab871e31db5b3365b5",
+      "identical_runs": 2
+    },
+    {
+      "command": "python3 -I -B sweep.py",
+      "stdout": "SW: 60 derivative recursions, 3 synchronous intervals, 6 ordered paths, 35 parity deletions.\n",
+      "stdout_sha256": "a153e29cb2c3757fdfcb2be0cb3021260d66c58a4a09b56bf176e3bab8910206",
+      "identical_runs": 2
+    },
+    {
+      "command": "python3 -I -B join.py",
+      "stdout": "JT: 1776 scalar and spectral comparisons including a triple level.\n",
+      "stdout_sha256": "9e60e4b20cf44919f68e4dfb61ec893fc6d2bf66bee20e3238e7b66ae72c8b6b",
+      "identical_runs": 2
+    }
+  ]
+}

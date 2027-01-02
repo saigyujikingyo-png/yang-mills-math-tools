@@ -1,0 +1,54 @@
+{
+  "round": "ETD61",
+  "python": "3.12.16",
+  "numpy": "2.3.5",
+  "numerical_threads": 1,
+  "scope": "finite controls, no actual Wilson sampling",
+  "script_sha256": {
+    "extend.py": "9f2f14330d957c4c2538fa8e68eb5ee621de070281e9cfb334b658fede669d31",
+    "local_check.py": "ba7f646589e61a4d1488f612ab81be3f60231d1765a61a68801cfbbd3f08b016",
+    "replay.py": "0be1cefa3934876330ad9f13c5aa02af84a05c2bd5eb50d95178b1ad9c413a5a",
+    "seam.py": "d9ab237c66bbdc2bba365365819b1a7d51d9107ced723308bf555c50e5f53fbf",
+    "space.py": "44dae358c2d34c0cdf4171d672cbecb2208f2c0985293df991b1775d0079464b",
+    "spike.py": "a08fc096b39f16df654e2910a703e404b8ba298f3d53ae70fb10db675bff9541",
+    "tilt.py": "e54c61536dbe7b0113257dba70ed3386f73f30f00ca0f575ad4f35792abf3266"
+  },
+  "results": [
+    {
+      "command": "python3 -I -B local_check.py",
+      "stdout": "{\"geometry_cases\": 45, \"max_derivative_error\": 3.9968028886505635e-14, \"weight_checks\": 3240}\n",
+      "stdout_sha256": "9b7bf4f1c1b6c1828e832dac8e569046ceb0b07b262dfa23950a3fb20e90c5b4",
+      "identical_runs": 2
+    },
+    {
+      "command": "python3 -I -B seam.py",
+      "stdout": "SM: 90 integer-circle and swap identities, 360 moment bounds, 7 SU(2) fourth-order checks, 6 tail maxima and 4 scale controls.\n",
+      "stdout_sha256": "aa743bdae59d918567e81c69b743bc1d2ec3e36ae52b0dffa2da4d8ace45983d",
+      "identical_runs": 2
+    },
+    {
+      "command": "python3 -I -B space.py",
+      "stdout": "SP: 4 circle endpoint and chi-square controls, 12 synchronous derivatives, 120 tail bounds, 24 quaternion Ward tests.\n",
+      "stdout_sha256": "73c0836253e20ccd1e67e705a275d77e5448f40cc66e4d9dd610adccc6077c4e",
+      "identical_runs": 2
+    },
+    {
+      "command": "python3 -I -B tilt.py",
+      "stdout": "KT: 8 derivative and entropy identities, 16 variance changes, 40 real-order band checks.\n",
+      "stdout_sha256": "2a2c15b9315c4077ac7708c93131b7ff0fa43e6bd1fb650db0616487f40db1ac",
+      "identical_runs": 2
+    },
+    {
+      "command": "python3 -I -B spike.py",
+      "stdout": "PK: 48 layouts, 1596 fixed-point-free shifts, 960 binary pairs, 18 rank-two transfers.\n",
+      "stdout_sha256": "d58a78aa21e26098c3ea3c4752b93468ceee893dd2ea1e9ef4547231705e68ba",
+      "identical_runs": 2
+    },
+    {
+      "command": "python3 -I -B extend.py",
+      "stdout": "EX: 18 extended intervals, 162 propagated points, 36 spatial bounds.\n",
+      "stdout_sha256": "9dc2952104f3a4560736f63289df36f737c5798a50000c29e9c85075f279d4cc",
+      "identical_runs": 2
+    }
+  ]
+}

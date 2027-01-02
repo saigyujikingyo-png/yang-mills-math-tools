@@ -1,6 +1,332 @@
 {
   "schema_version": 1,
-  "updated": "2026-12-09",
+  "updated": "2027-01-02",
+  "etd63_wilson_gains": {
+    "id": "ETD63",
+    "base": "7229c656a20653e5d53bba39d635c1757accc9fb",
+    "proof_commit": "1f3c83dbe4a63198eecfc35b46524c13cd1af553",
+    "entry": "research/convergence-airy-gccr-20261206/etd63-wilson-gains-20270102/README.md",
+    "pinned": "https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/1f3c83dbe4a63198eecfc35b46524c13cd1af553/research/convergence-airy-gccr-20261206/etd63-wilson-gains-20270102/README.md",
+    "gate": "P1-ACTUAL-THERMAL-BOUNDARY-DRESSED-GLUING",
+    "status": "OPEN",
+    "evidence": "PROVED-DRAFT / CONDITIONAL. Same-bare antipodal n:3n overlaps characterize the cube difference. A discounted O(log h)-level test suffices for the endpoint slope. Given Delta=O(h^-1) and limsup beta/log h <= b, the summed leave-one prediction cost is <= h^(-1+2b(1-c)+o(1)). Full simultaneous prediction is still open. True Wilson strips rule out uniform shell contraction. Center orbit remote terms vanish for the stated fixed cutoffs. Alternatives via a single Poisson right hand side, filtered time-boundary prediction and a log-width temporal band. 20 reattacks. Six isolated controls, ETD62 matched. No production sampling, Lean validation or physical closure.",
+    "next": [
+      "Check AF1 and AF3 on fixed-bare antipodal pairs. Keep the undiscounted tail distinct.",
+      "Measure RT5 by same-boundary and independent-boundary pairs at fixed z. Track conditional sampling bias.",
+      "Check FX3 residual and the response matrix on cut updates. Do not assume a cut-only inverse.",
+      "Separate SH4 center fluctuations from the remaining orbit means. Check LW2 signed truncations and endpoint ranks."
+    ],
+    "event_ledger": "research/convergence-airy-gccr-20261206/etd63-wilson-gains-20270102/EVENT-LEDGER.md",
+    "replay": "research/convergence-airy-gccr-20261206/etd63-wilson-gains-20270102/REPLAY.json"
+  },
+  "etd62_wilson_stars": {
+    "id": "ETD62",
+    "base": "776932de9f7feb4ed930a50393e92bfda1d6f661",
+    "proof_commit": "81bd02510235365e17793aa1fbeb0619ed6f53ba",
+    "entry": "research/convergence-airy-gccr-20261206/etd62-wilson-stars-20270102/README.md",
+    "pinned": "https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/81bd02510235365e17793aa1fbeb0619ed6f53ba/research/convergence-airy-gccr-20261206/etd62-wilson-stars-20270102/README.md",
+    "gate": "P1-ACTUAL-THERMAL-BOUNDARY-DRESSED-GLUING",
+    "status": "OPEN",
+    "evidence": "PROVED-DRAFT / CONDITIONAL. With L=4h and bare beta growing to infinity, limsup beta/log h <= B, the raw and Ward EX2 tails diverge at 4Bc<=1. The separate two-orbit residual candidate also diverges for 4Bc<1. Under Pei F.2, fixed terminal parameters and h comparable to D_N, B=11/(3 pi^2). This is not a lower bound on prediction. FR6-7 retain response weighting and only lose log m on the near term under the cube budget. Far thin-shell input and the FL or LT near-term improvement are open. Alternative slab and layered tests. Nine isolated controls replayed, ETD61 matched. 20 source reattacks. No production sampling, Lean or physical closure.",
+    "next": [
+      "Recheck NR3-4 and DU2. Do not seek a bounded unweighted EX2 integral in the excluded band.",
+      "Test LT1 local noise bias against FL4 one-link occupation under common Brownian observations and the same Wilson law. Retain temporal slack.",
+      "Bound FR6 shell gains or LY2 overlap with the terminal layer included. SL2 uses a different reference. Keep center sectors."
+    ],
+    "event_ledger": "research/convergence-airy-gccr-20261206/etd62-wilson-stars-20270102/EVENT-LEDGER.md",
+    "replay": "research/convergence-airy-gccr-20261206/etd62-wilson-stars-20270102/REPLAY.json"
+  },
+  "etd61_wilson_response": {
+    "id": "ETD61",
+    "base": "5d8ce2d2f696aaacf92bdf9166756963fd2a86fe",
+    "proof_commit": "8dd9505e7cf0249003ec92e5d092db0a42a9689c",
+    "entry": "research/convergence-airy-gccr-20261206/etd61-wilson-response-20270102/README.md",
+    "pinned": "https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/8dd9505e7cf0249003ec92e5d092db0a42a9689c/research/convergence-airy-gccr-20261206/etd61-wilson-response-20270102/README.md",
+    "gate": "P1-ACTUAL-THERMAL-BOUNDARY-DRESSED-GLUING",
+    "status": "OPEN",
+    "evidence": "PROVED-DRAFT / CONDITIONAL. Under Pei Hypothesis 2.2 local inputs, retain inherited norm at the anchor for long linear terms. Reference side C(log b)^2 suffices for the common bare coupling scalar bound. Integer seam start improves to sqrt(beta) V^(-1/4) for beta=o(sqrt V). When Delta=O(h^-1), L=4h, endpoint beta g(beta)=O(h^(-5/2) sqrt(log h)). Extending the left observation strength by relative 1/h removes the separate endpoint requirement given one-sided high spectral tail control. Nonlocal rank-two comparison admits synchronous spikes. No actual weak-coupling spectral-tail proof, production sampling or Lean. ETD60 matched. Six controls replayed. 14/20 returns, shortfall 6.",
+    "next": [
+      "Audit LC long support derivative and flag bounds under the modified common reset radius. Keep a single bare coupling.",
+      "Check SP1 on the same Wilson cut, then seek cutoff-uniform EX2 squared spectral excess with fixed K, including the 1/h extension.",
+      "Control SM2 one-sided conditional bridge moments at stronger seams for all four cross sections. Retain WM center sectors."
+    ],
+    "event_ledger": "research/convergence-airy-gccr-20261206/etd61-wilson-response-20270102/EVENT-LEDGER.md",
+    "replay": "research/convergence-airy-gccr-20261206/etd61-wilson-response-20270102/REPLAY.json"
+  },
+  "etd60_wilson_cubes": {
+    "id": "ETD60",
+    "base": "b03c38a65979de8ff21f32f785dc69f5fb911b34",
+    "proof_commit": "0bb1f0ebc44b797bcfe7d017a6240475193b0a27",
+    "entry": "research/convergence-airy-gccr-20261206/etd60-wilson-cubes-20270102/README.md",
+    "pinned": "https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/0bb1f0ebc44b797bcfe7d017a6240475193b0a27/research/convergence-airy-gccr-20261206/etd60-wilson-cubes-20270102/README.md",
+    "gate": "P1-ACTUAL-THERMAL-BOUNDARY-DRESSED-GLUING",
+    "status": "OPEN",
+    "evidence": "PROVED-DRAFT / CONDITIONAL. Two actual periodic SU(2) Wilson cubes share a bare coupling. With Pei local absolute estimates valid for the modified inputs including CH-A, reference side >=C(log b)^3 controls the scalar and the pressure difference. An independent escort-entropy criterion removes the angle restriction. With bounded C_s and fixed h/s>1, L/h=4, m=3L^3, simultaneous mean over a fixed fractional SNR interval is O(1/(m beta)), pointwise t g(t)=O(1/sqrt m), endpoint beta g(beta)=O(h^-2). High strip vanishes, middle integral may remain positive. Direct uniform strong result only beta<=.352. No production sampling, Lean or physical seed. ETD59 matched. Seven controls replayed. 12/20 returns, shortfall 8.",
+    "next": [
+      "Audit the dependence of Pei C.4 ordinary majorants on C6 and the extra support reserve in CH-A.",
+      "Control CU2 length or bound the NS3 integrated single-sided posterior covariance tail, retaining center labels.",
+      "Separate simultaneous deletion costs from ordered histories. Verify any WM obstruction on the identical bare trajectory."
+    ],
+    "event_ledger": "research/convergence-airy-gccr-20261206/etd60-wilson-cubes-20270102/EVENT-LEDGER.md",
+    "replay": "research/convergence-airy-gccr-20261206/etd60-wilson-cubes-20270102/REPLAY.json"
+  },
+  "etd59_wilson_thermal": {
+    "id": "ETD59",
+    "base": "b2328f345dfa136e56c0ef3286c17253a29e85f3",
+    "proof_commit": "d71cee9c8de9ee4cd9264204feaf08bb62efdd1d",
+    "entry": "research/convergence-airy-gccr-20261206/etd59-wilson-thermal-20270102/README.md",
+    "pinned": "https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/d71cee9c8de9ee4cd9264204feaf08bb62efdd1d/research/convergence-airy-gccr-20261206/etd59-wilson-thermal-20270102/README.md",
+    "gate": "P1-ACTUAL-THERMAL-BOUNDARY-DRESSED-GLUING",
+    "status": "OPEN",
+    "evidence": "PROVED-DRAFT. Full isotropic SU(2) Wilson periodic traces on (2j)^3. For beta<=.352 and even j>=8192, both A(j/2), A(j)<1e-6. This does not cover beta=2.299188. Two common-bare-action cubes suffice for an early trace bound on compact scale intervals, with extra RG assumptions open. Conditional Pei small box yields a triply degenerate low energy and an obstruction to near-unit purity. Exact one-link identity M mu_h=2I bounds A(h) from above. No live Wilson sampling. ETD58 replay matched, seven ETD59 controls repeated. 9/20 returns, shortfall 11.",
+    "next": [
+      "Check WM reflection support and center orbit before choosing a physical seed.",
+      "Prove HT6 unnormalized scalar comparison with common charts or bypass via ON1.",
+      "Control the unremoved RC4 range at a viable larger physical scale. Keep all electric flux sectors. Do not substitute long-strip frames for independent thermal circles."
+    ],
+    "event_ledger": "research/convergence-airy-gccr-20261206/etd59-wilson-thermal-20270102/EVENT-LEDGER.md",
+    "replay": "research/convergence-airy-gccr-20261206/etd59-wilson-thermal-20270102/REPLAY.json"
+  },
+  "etd58_wilson_information": {
+    "id": "ETD58",
+    "base": "e0e99437075919cb7ad87946d9a5631591ded42e",
+    "proof_commit": "0642657cf95bb3bbbbb6368f8a46cdae425b7f7f",
+    "entry": "research/convergence-airy-gccr-20261206/etd58-wilson-information-20270102/README.md",
+    "pinned": "https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/0642657cf95bb3bbbbb6368f8a46cdae425b7f7f/research/convergence-airy-gccr-20261206/etd58-wilson-information-20270102/README.md",
+    "gate": "P1-ACTUAL-THERMAL-BOUNDARY-DRESSED-GLUING",
+    "status": "OPEN",
+    "evidence": "PROVED-DRAFT. For even J>=4, space (2J)^3, r>=2, beta_fine<=2.299188, beta_reference>=2.29, raw straight products vs unmodified reference have KL>0.06144. Same-source purity>=.99 and total prediction variance<=1/1024 imply full purity>.97740. WT controls variance by a short time shift. PA gives a conditional one-shot test. Under the strict seed at fixed cutoff, VA gives Theta(v^q) in qg<y<(q+1)g plus a convolution coefficient at continuity points. No measured physical seed or continuum identification. ETD57 replayed and seven controls run twice. 8/20 returns, shortfall 12.",
+    "next": [
+      "Recheck CR2-3 independently. Avoid the raw reference comparison in the specified parameter range.",
+      "Measure the early trace and same-source record purity, or use PA with a frozen alphabet and a certified conditional sampler. Reassess errors after any compression.",
+      "Verify the VA forward and reverse rank maps. Establish a uniform physical seed and nontrivial continuum local-vacuum matching separately."
+    ],
+    "event_ledger": "research/convergence-airy-gccr-20261206/etd58-wilson-information-20270102/EVENT-LEDGER.md",
+    "replay": "research/convergence-airy-gccr-20261206/etd58-wilson-information-20270102/REPLAY.json"
+  },
+  "etd57_wilson_audit": {
+    "id": "ETD57",
+    "base": "1eb5d648d258d89dfa235e8a545b908f3b2d417c",
+    "proof_commit": "916d4fb167c8f4bab7d92950d60b2879eb3b99af",
+    "entry": "research/convergence-airy-gccr-20261206/etd57-wilson-audit-20270102/README.md",
+    "pinned": "https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/916d4fb167c8f4bab7d92950d60b2879eb3b99af/research/convergence-airy-gccr-20261206/etd57-wilson-audit-20270102/README.md",
+    "gate": "P1-ACTUAL-THERMAL-BOUNDARY-DRESSED-GLUING",
+    "status": "OPEN",
+    "evidence": "PROVED-DRAFT. Under a uniform physical seed A_j <= .023 exp(-eta), CN compares all rectangular periodic gaps at fixed physical energy cap with error O((log w/w)^2) for w=min L_i/j. Conditional interchange of two gap liminfs and O(physical volume) counts below 2m*. PE controls periodic states and fixed-cutoff reflection space. PL gives an unconditional first-gap upper bound at fixed beta>0. No target lower bound or continuum identification. Five legacy DL false passes fixed. 8 new finite checks plus repaired DL twice, ETD56 replayed before and after repair. 7/20 returns, shortfall 13.",
+    "next": [
+      "Independently audit CN1-7, including Perron subtraction, high spectral tail, rank injections and common multiples.",
+      "At one common bare action bound all eight sector masses and the neutral collision, or give full purity and a certified error for conditional sampling.",
+      "For refinement, bound projected endpoint mismatch and lost information in BR. Separately establish nontrivial continuum fields and dense vacuum coverage."
+    ],
+    "event_ledger": "research/convergence-airy-gccr-20261206/etd57-wilson-audit-20270102/EVENT-LEDGER.md",
+    "replay": "research/convergence-airy-gccr-20261206/etd57-wilson-audit-20270102/REPLAY.json"
+  },
+  "etd56_wilson_dilation": {
+    "id": "ETD56",
+    "base": "918ec2615dbaefbba3cc99dbee76272a47722f28",
+    "proof_commit": "2bc312e58b6ca98f6c34045a874341e85dfb4039",
+    "entry": "research/convergence-airy-gccr-20261206/etd56-wilson-dilation-20270102/README.md",
+    "pinned": "https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/2bc312e58b6ca98f6c34045a874341e85dfb4039/research/convergence-airy-gccr-20261206/etd56-wilson-dilation-20270102/README.md",
+    "gate": "P1-ACTUAL-THERMAL-BOUNDARY-DRESSED-GLUING",
+    "status": "OPEN",
+    "evidence": "PROVED-DRAFT: A_j < .023 gives a finite-cutoff gap for every rectangular spatial slice with min side >=2j. A physical conclusion needs uniform margin at one fixed physical scale. WG conditional check at beta=1/14. NUMERICAL-DIAGNOSTIC: beta=2.299188 first face and first antipodal pair only, not total purity. Six Python checks and two C++ pilot builds replayed twice. 6/20 returns, shortfall 14.",
+    "next": [
+      "Audit DL2, DL3 and RF1 for arbitrary rectangular slices and all physical sectors.",
+      "Use a verified same-action upper bound on Y E1 to exclude short candidates via RF2.",
+      "Bound the full directional purity on the chosen physical trajectory and check continuum Hilbert-space identification separately."
+    ],
+    "event_ledger": "research/convergence-airy-gccr-20261206/etd56-wilson-dilation-20270102/EVENT-LEDGER.md",
+    "replay": "research/convergence-airy-gccr-20261206/etd56-wilson-dilation-20270102/REPLAY.json"
+  },
+  "etd55_wilson_local_transplant": {
+    "id": "ETD55",
+    "base": "31c464d0669e7a2ae2104d2902c50c723cc41700",
+    "proof_commit": "3a98651937fa96ce6e9b305bf0fcfa6fc4233e7c",
+    "entry": "research/convergence-airy-gccr-20261206/etd55-wilson-local-transplant-20270102/README.md",
+    "pinned": "https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/3a98651937fa96ce6e9b305bf0fcfa6fc4233e7c/research/convergence-airy-gccr-20261206/etd55-wilson-local-transplant-20270102/README.md",
+    "gate": "P1-ACTUAL-THERMAL-BOUNDARY-DRESSED-GLUING",
+    "status": "OPEN",
+    "evidence": "Conditional under SP U1–2: rooted component pairing, reset amplification and moving-stop bounds. U3 adds cube pressure convergence. EN3 and TA1–3 give finite positive-transfer tests. IR gives a spectral rate inequality with equality under sublinear cube cost. No positive decay proved. Eight programs replayed twice, 8/20 returns, shortfall 12.",
+    "next": [
+      "Check U1–2 on the chosen common alphabet and both support exponents, especially shrinking outputs.",
+      "Estimate C^+(R)=o(R) and separately its exponential rate under the physical order of limits.",
+      "Compute TA3 signed windows only with simultaneous common-coupling coverage on the same spatial lattice."
+    ],
+    "event_ledger": "research/convergence-airy-gccr-20261206/etd55-wilson-local-transplant-20270102/EVENT-LEDGER.md",
+    "replay": "research/convergence-airy-gccr-20261206/etd55-wilson-local-transplant-20270102/REPLAY.json"
+  },
+  "etd54_cross_period_vacuum": {
+    "id": "ETD54",
+    "base": "7b1075266e8f84b16287dbbe0e624543ed38ff1f",
+    "proof_commit": "66ec6563ad6658c140145890911c2aba3ffa5e78",
+    "entry": "research/convergence-airy-gccr-20261206/etd54-cross-period-vacuum-20270102/README.md",
+    "pinned": "https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/66ec6563ad6658c140145890911c2aba3ffa5e78/research/convergence-airy-gccr-20261206/etd54-cross-period-vacuum-20270102/README.md",
+    "gate": "P1-ACTUAL-THERMAL-BOUNDARY-DRESSED-GLUING",
+    "status": "OPEN",
+    "evidence": "Conditional common-bare comparison. Mixed integrated clusters give scalar and kinetic moment under L and tail assumptions. ST1 inputs would give C_j <= C (1+log_+(n/j))^(37/128), bounded physical-box counts including multiplicity and VA2 geometry. Full transplant, X positive variation and gap remain open. Six finite programs twice, 5 groups of 20, shortfall 15.",
+    "next": [
+      "Check all one-component occurrences, shared tags and marginals under MX1 L at unequal periods.",
+      "Track local reductions, clover response and marked forced attachments in F with pre-L exponent reserves. Verify the terminal-prefix conditions separately.",
+      "Test fixed physical boxes before moving stops. Bound the signed changes in X separately from W."
+    ],
+    "event_ledger": "research/convergence-airy-gccr-20261206/etd54-cross-period-vacuum-20270102/EVENT-LEDGER.md",
+    "replay": "research/convergence-airy-gccr-20261206/etd54-cross-period-vacuum-20270102/REPLAY.json"
+  },
+  "etd53_wilson_local_rank": {
+    "id": "ETD53",
+    "base": "d05b87cf65f61986e3e4060b05cd4db321ede603",
+    "proof_commit": "ff38a2fe1439c7aff527eabaca2b47313851f170",
+    "entry": "research/convergence-airy-gccr-20261206/etd53-wilson-local-rank-20270102/README.md",
+    "pinned": "https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/ff38a2fe1439c7aff527eabaca2b47313851f170/research/convergence-airy-gccr-20261206/etd53-wilson-local-rank-20270102/README.md",
+    "gate": "P1-ACTUAL-THERMAL-BOUNDARY-DRESSED-GLUING",
+    "status": "OPEN",
+    "evidence": "PROVED-DRAFT / CONDITIONAL. Same-beta isotropic periodic SU(2) Wilson. Coordinate interpolation bounds the infinite-volume pressure tail by a finite cube difference and yields multiplicity exclusion thresholds. Retaining one sparse-deletion record per scale gives an equivalent positive variation test on its second and fourth traces under the ETD52 hypotheses. Three-circle curvature loses the terminal multiplicity. Common-stencil determinant bounds, tilted-mirror transition estimates and record rank tests do not establish the required uniform infrared inputs. Eight finite regression suites, two matching isolated runs, no field simulation or Lean verification.",
+    "next": [
+      "Audit FL2–4 and RC1 independently, then bound record trace jumps or windowed product rank through the physical terminal scale.",
+      "Compute same-bare-pressure intervals on r and 2r cubes and compare the four ordered axial costs. Keep the terminal value when using AR3.",
+      "Extract paired vacuum scalar increments before normalization including indicator repairs and kinetic resets. Verify common lifted stencils, winding tails and reverse-law losses."
+    ],
+    "sources": "research/convergence-airy-gccr-20261206/etd53-wilson-local-rank-20270102/OPENAI-MAP.md",
+    "event_ledger": "research/convergence-airy-gccr-20261206/etd53-wilson-local-rank-20270102/EVENT-LEDGER.md",
+    "replay": "research/convergence-airy-gccr-20261206/etd53-wilson-local-rank-20270102/REPLAY.json"
+  },
+  "etd52_dyadic_wilson_spectrum": {
+    "id": "ETD52",
+    "base": "63bae19cf0e34a55bf622077b47b5c254f39422a",
+    "proof_commit": "3623a68cad3b436047d248bdadc500dac2794d35",
+    "entry": "research/convergence-airy-gccr-20261206/etd52-dyadic-wilson-spectrum-20270101/README.md",
+    "pinned": "https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/3623a68cad3b436047d248bdadc500dac2794d35/research/convergence-airy-gccr-20261206/etd52-dyadic-wilson-spectrum-20270101/README.md",
+    "gate": "P1-ACTUAL-THERMAL-BOUNDARY-DRESSED-GLUING",
+    "status": "OPEN",
+    "evidence": "PROVED-DRAFT / CONDITIONAL. Finite isotropic SU(2) Wilson. For ell=log(e beta), R=floor((beta ell)^(1/3)), spatial periods >=2R, Hplus=beta^(1/12) ell^(-1/6), A=j^3 D/V, sum of positive increments up to J<=R/2 is O((J/Hplus)^4 + J/R). Bounded through O(Hplus) only. Microcanonical asymptotic MC2 for j growing and o(Hplus) concerns vanishing energy density. MC4 full-scale equivalent finite count test remains unpaid. LS1 logarithmic record half-width hides nonincident tubes but needs exterior affinity. ST8 integer bound controls thin recut residual only. No new target field sampling or external proof audit.",
+    "next": [
+      "Independently audit SH3, SH5, SH8 and DY3, with CU1-3 dependencies. Check LS2-5 joint plaquette tails, cap contraction, multiplicative affinity bounds.",
+      "For each of the two LX1 geometries control MC4 cumulative counts including all multiplicity, with a single prior cap K. If projecting use ST3 on the final momentum scales as well as inside the zero-momentum neutral sector.",
+      "Retain the signed pair of shifted partition terms in ST5. The thin term is negligible but separate extensive costs cannot be dropped. No inference of uniform fixed-distance cost or physical gap."
+    ],
+    "event_ledger": "research/convergence-airy-gccr-20261206/etd52-dyadic-wilson-spectrum-20270101/EVENT-LEDGER.md",
+    "replay": "research/convergence-airy-gccr-20261206/etd52-dyadic-wilson-spectrum-20270101/REPLAY.json"
+  },
+  "etd51_cycle_distinguishability": {
+    "id": "ETD51",
+    "base": "7dcc38c47a085afa3162c2811851b7c2ffa3cc84",
+    "proof_commit": "026d5208c4963690a704a6448ed3762de4b671d7",
+    "entry": "research/convergence-airy-gccr-20261206/etd51-cycle-distinguishability-20270101/README.md",
+    "pinned": "https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/026d5208c4963690a704a6448ed3762de4b671d7/research/convergence-airy-gccr-20261206/etd51-cycle-distinguishability-20270101/README.md",
+    "gate": "P1-ACTUAL-THERMAL-BOUNDARY-DRESSED-GLUING",
+    "status": "OPEN",
+    "evidence": "PROVED-DRAFT / CONDITIONAL. Ordinary SU(2) Wilson, H=beta^(3/40)/log(e beta)^(1/8) under CU spatial hypotheses. D/V=O(H^-3) at full periods j>=cH. For j growing and j=o(H), j^3 D/V tends to pi^2/8. No uniform physical total-cost result. Direction-averaged seam purity comparison only, isotropic loss may grow. Equal short trace counterexample is not Wilson. Small-volume prefix pilots at two chain lengths are noisy. No external proof audit.",
+    "next": [
+      "Audit W2, C3, CU2-4 and CU6 separately. Keep weaker C and CH routes separate. Check R8 entropy, ellipticity constants and the distinction between purity and log cost.",
+      "Use matched physical histories and both LX1 orientations. Test IR3 dyadic excess with simultaneous errors, R6 finite pressure differences and MC4 same-topology controls. Do not extrapolate the mesoscopic coefficient to fixed physical time.",
+      "Pay true low-energy multiplicities including all degeneracies in IR1, or derive Wilson structure controlling the cumulative excess across the remaining scales. Preserve the original physical gate."
+    ],
+    "event_ledger": "research/convergence-airy-gccr-20261206/etd51-cycle-distinguishability-20270101/EVENT-LEDGER.md",
+    "replay": "research/convergence-airy-gccr-20261206/etd51-cycle-distinguishability-20270101/REPLAY.json"
+  },
+  "etd50_collar_information": {
+    "id": "ETD50",
+    "base": "29627341f952b1f2cd37661123b6d755605b5726",
+    "proof_commit": "efb89c5aa288433a9a83ece0effe52df0dcd5b07",
+    "entry": "research/convergence-airy-gccr-20261206/etd50-collar-information-20270101/README.md",
+    "pinned": "https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/efb89c5aa288433a9a83ece0effe52df0dcd5b07/research/convergence-airy-gccr-20261206/etd50-collar-information-20270101/README.md",
+    "gate": "P1-ACTUAL-THERMAL-BOUNDARY-DRESSED-GLUING",
+    "status": "OPEN",
+    "evidence": "PROVED-DRAFT / CONDITIONAL. An O(a) strip admits a local fourth-order action replacement in absolute-response L1. The residual is unpaid. Exact finite SNR 0 to beta expression for exchange cost using a 4b circle versus two 2b circles. With N=12*V*ceil(beta) and mean squared label advantage B under P-prefixes, N*B <= D <= 74*N*B. Uniform B=O(1/N) on the target trajectory remains open. Five Python programs and one four-dimensional Wilson CPU diagnostic replayed twice. No production or continuum certificate.",
+    "next": [
+      "Check J1 odd offsets and shared endpoint frames, P1 prefix order, WP4 change of measure, A2 two-sided pressure bounds. Use joint intervals in both LX1 orientations.",
+      "Run independent posterior chains on fixed physical geometries with the same measured scale. Use orbital averaging and split products with mixing and observation-history errors paid. Estimate NB via P3/P4. The single-history diagnostic cannot bound D.",
+      "For the original h=L/n strips use J3 signed differences and separate WP4 absolute estimates. Pay the remaining time-layer energy change and paired plaquette term. Coupling averages do not cover the isotropic point."
+    ],
+    "event_ledger": "research/convergence-airy-gccr-20261206/etd50-collar-information-20270101/EVENT-LEDGER.md",
+    "replay": "research/convergence-airy-gccr-20261206/etd50-collar-information-20270101/REPLAY.json"
+  },
+  "etd49_seam_response": {
+    "id": "ETD49",
+    "base": "0f6c32c19edda3ce81083cc3b7d69e47a100f2aa",
+    "proof_commit": "a4f39dc0865aff2de9474ed83e00c40cb094c548",
+    "entry": "research/convergence-airy-gccr-20261206/etd49-seam-response-20270101/README.md",
+    "pinned": "https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/a4f39dc0865aff2de9474ed83e00c40cb094c548/research/convergence-airy-gccr-20261206/etd49-seam-response-20270101/README.md",
+    "gate": "P1-ACTUAL-THERMAL-BOUNDARY-DRESSED-GLUING",
+    "status": "OPEN",
+    "evidence": "PROVED-DRAFT / CONDITIONAL. Strict signs for CR corners. Small-window absolute and full-strip signed estimates on logarithmic bare trajectories. Original response can concentrate even for a massive Gaussian. Powers beta >> n^(19/2) obstruct an unrestricted Wilson claim. Six new and eight earlier scripts replayed twice. Full target track unknown.",
+    "next": [
+      "Replicate the free corner chart, compare WE endpoint signs and UI1 refining grid tails. Distinguish signed, absolute and uniformly integrable quantities.",
+      "Independently verify WC2 pressure, SP1 closing projection, SP3 layer rotation and TH3 gauge averaging. Establish the target's intermediate observation-window budget or the UI2 anchor and speed bounds.",
+      "Use TH5 or PC joint label bounds on both orientations in LX1. Preserve simultaneous errors and the prescribed continuum history. No production or continuum claim."
+    ],
+    "review_commit": "2b34a78f9126ba213ed7e3365baf9d176c69caf8",
+    "event_ledger": "research/convergence-airy-gccr-20261206/etd49-seam-response-20270101/EVENT-LEDGER.md",
+    "replay": "research/convergence-airy-gccr-20261206/etd49-seam-response-20270101/REPLAY.json"
+  },
+  "etd48_fixed_buffer": {
+    "id": "ETD48",
+    "base": "3fc54ab5b0e74c2f07ed91c9d4aac214501f9bdc",
+    "proof_commit": "ac31e082a2c73477e2f9a50022c9a9b90e781d69",
+    "entry": "research/convergence-airy-gccr-20261206/etd48-fixed-buffer-20270101/README.md",
+    "pinned": "https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/ac31e082a2c73477e2f9a50022c9a9b90e781d69/research/convergence-airy-gccr-20261206/etd48-fixed-buffer-20270101/README.md",
+    "gate": "P1-ACTUAL-THERMAL-BOUNDARY-DRESSED-GLUING",
+    "status": "OPEN",
+    "evidence": "PROVED-DRAFT / CONDITIONAL. Fixed-layer obstruction at compact positive beta. Uniform fixed-buffer bound conditional on shorter thermal trace. Axial rate interval from two finite boxes. Seven scripts twice in isolation. No production Wilson measurements or weak-coupling continuum certificate.",
+    "next": [
+      "LX1/3: estimate upper log K_T / T with simultaneous plaquette intervals from (4,T0),(8,T0),(8,2T0), common transverse (8,32) and common physical history. Compare with upstream gamma.",
+      "TR/TW/CR: bound antipodal cost plus extra loss by doubled-circle paths, or integrate connected responses across separated seams. Preserve actual temporal Haar averaging.",
+      "CE2/4: test refining fixed physical labels and vanishing class defect to target uniqueness. Review FX3 conditional entropy and FX4 axial spectral projection independently."
+    ],
+    "event_ledger": "research/convergence-airy-gccr-20261206/etd48-fixed-buffer-20270101/EVENT-LEDGER.md",
+    "replay": "research/convergence-airy-gccr-20261206/etd48-fixed-buffer-20270101/REPLAY.json"
+  },
+  "etd47_swap_projection": {
+    "id": "ETD47",
+    "base": "eb5a2c78977bf4090e9a642b460d2bb017fa16e9",
+    "proof_commit": "561876902bce9402c14fc975fd279232843b688b",
+    "entry": "research/convergence-airy-gccr-20261206/etd47-swap-projection-20270101/README.md",
+    "pinned": "https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/561876902bce9402c14fc975fd279232843b688b/research/convergence-airy-gccr-20261206/etd47-swap-projection-20270101/README.md",
+    "gate": "P1-ACTUAL-THERMAL-BOUNDARY-DRESSED-GLUING",
+    "status": "OPEN",
+    "evidence": "PROVED-DRAFT / CONDITIONAL. Analytic upper bound for raw slice swaps and a lower bound on relative affinity improvement at beta=2.299188. Nine scripts replayed twice. No production trajectory, formal certificate or continuum proof.",
+    "next": [
+      "SE: compare exact raw and marginalised seam scores for independent original-law replica pairs. Do not interpret the raw loss as a long-distance signal.",
+      "PA1/SC/DC: compare reverse-paired full sweeps and independent scans, including initialization error, action, schedule and work. Only correctly paired retained records contribute to K or AR.",
+      "AR: certify lower bounds for short A and long posterior a, and an upper bound on single-arm cost or tail on the requested geometry. QA3 is a separate conditional-resampling route."
+    ],
+    "event_ledger": "research/convergence-airy-gccr-20261206/etd47-swap-projection-20270101/EVENT-LEDGER.md",
+    "replay": "research/convergence-airy-gccr-20261206/etd47-swap-projection-20270101/REPLAY.json"
+  },
+  "etd46_fixed_rectangle": {
+    "id": "ETD46",
+    "base": "eb4a56ff68b512bafd7b86c617db597c22589978",
+    "proof_commit": "916905a62ddeda439fe28ce36d93224af28c5f30",
+    "entry": "research/convergence-airy-gccr-20261206/etd46-fixed-rectangle-20270101/README.md",
+    "pinned": "https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/916905a62ddeda439fe28ce36d93224af28c5f30/research/convergence-airy-gccr-20261206/etd46-fixed-rectangle-20270101/README.md",
+    "gate": "P1-ACTUAL-THERMAL-BOUNDARY-DRESSED-GLUING",
+    "status": "OPEN",
+    "evidence": "PROVED-DRAFT / CONDITIONAL. Fixed-box AX4 test and strong-coupling control only. Six rational checkers replayed twice. No weak-coupling certificate, Lean or production integration.",
+    "next": [
+      "AX4: certify S, Ax, joint H0 or pointwise domination for the same ordinary short-circle geometry, plus independent long-law A0.",
+      "U1/U2a: stop seeking the fixed-colour BR3 constant in the nonempty finite-energy obstruction regime. Test weighted collective variance instead.",
+      "WP5: audit full residual vectors on matched sources. Apply DP2/DP4 only with the stated data and preparation costs."
+    ],
+    "event_ledger": "research/convergence-airy-gccr-20261206/etd46-fixed-rectangle-20270101/EVENT-LEDGER.md",
+    "replay": "research/convergence-airy-gccr-20261206/etd46-fixed-rectangle-20270101/REPLAY.json"
+  },
+  "etd45_six_bridges": {
+    "id": "ETD45-SB",
+    "base": "539aeb5cf4480bf82a47393fb4cbb0ee3328f478",
+    "proof_commit": "f26907a71e06b0a3ae3122fa01c81bca159b269b",
+    "entry": "research/convergence-airy-gccr-20261206/etd45-six-bridges-20270101/README.md",
+    "pinned": "https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/f26907a71e06b0a3ae3122fa01c81bca159b269b/research/convergence-airy-gccr-20261206/etd45-six-bridges-20270101/README.md",
+    "gate": "P1-ACTUAL-THERMAL-BOUNDARY-DRESSED-GLUING",
+    "status": "OPEN",
+    "evidence": "PROVED-DRAFT / CONDITIONAL, eight synthetic checkers replayed twice. No Lean or production Wilson integral.",
+    "next": [
+      "R3: seek a dominated submeasure of positive mass on actual two-wall returns under the same frozen law",
+      "W5: certify unprojected residual words for matched local sources, retaining high-charge feedback and normalization",
+      "AS3: full retained-block moment errors and two inertia tests where available"
+    ],
+    "event_ledger": "research/convergence-airy-gccr-20261206/etd45-six-bridges-20270101/EVENT-LEDGER.md",
+    "replay": "research/convergence-airy-gccr-20261206/etd45-six-bridges-20270101/REPLAY.json"
+  },
   "project": "4D pure SU(2) Wilson Yang–Mills mass-gap research",
   "mass_gap_status": "OPEN",
   "released_certificate_checkpoint": "930c434a1ea313c1067c5296d7ee076a83f9df9b",
@@ -12,6 +338,17 @@
   "checkpoint": "4dc48c48f0556432196d27803807d191a3f3b745",
   "checkpoint_note": "ETD44-NVLB immutable additive proof/data checkpoint; resolve live branch for subsequent navigation. Preserve TCJS/JS/PBSD/PCVC and companion histories.",
   "read_first": [
+    "research/convergence-airy-gccr-20261206/etd55-wilson-local-transplant-20270102/README.md",
+    "research/convergence-airy-gccr-20261206/etd54-cross-period-vacuum-20270102/README.md",
+    "research/convergence-airy-gccr-20261206/etd53-wilson-local-rank-20270102/README.md",
+    "research/convergence-airy-gccr-20261206/etd52-dyadic-wilson-spectrum-20270101/README.md",
+    "research/convergence-airy-gccr-20261206/etd51-cycle-distinguishability-20270101/README.md",
+    "research/convergence-airy-gccr-20261206/etd50-collar-information-20270101/README.md",
+    "research/convergence-airy-gccr-20261206/etd49-seam-response-20270101/README.md",
+    "research/convergence-airy-gccr-20261206/etd48-fixed-buffer-20270101/README.md",
+    "research/convergence-airy-gccr-20261206/etd47-swap-projection-20270101/README.md",
+    "research/convergence-airy-gccr-20261206/etd46-fixed-rectangle-20270101/README.md",
+    "research/convergence-airy-gccr-20261206/etd45-six-bridges-20270101/README.md",
     "research/convergence-airy-gccr-20261206/ETD43-TEMPORAL-COHERENCE-JOINT-SCALING.md",
     "research/convergence-airy-gccr-20261206/etd43-temporal-coherence-joint-scaling-20261209/README.md",
     "research/convergence-airy-gccr-20261206/etd43-temporal-coherence-joint-scaling-20261209/OPEN-INPUTS.md",

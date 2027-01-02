@@ -1,0 +1,67 @@
+{
+  "id": "ETD53",
+  "python": "3.12.16",
+  "numpy": "2.3.5",
+  "OPENBLAS_NUM_THREADS": 1,
+  "isolated_runs": 2,
+  "identical": true,
+  "scope": "Finite regression only. Finite kernels, stencils, traces, windows, pressure and geometry only. No Wilson sampling, physical limit or analytic proof certification.",
+  "results": {
+    "arithmetic.py": {
+      "command": "python3 -I -B arithmetic.py",
+      "exit_code": 0,
+      "source_sha256": "484ae5f06566e473a1e1aa72758636a165f52a776b77add12d6e60c09d8ffc31",
+      "stdout_sha256": "845c5e98d0c2a79595fb73f1cd6b68a8d6485e19b9b834e2bfc4d6f37ac05160",
+      "stdout": "AR: 40 spectra, 240 variance integrals, 4 near-degenerate families, blind probe and copies.\n"
+    },
+    "budget.py": {
+      "command": "python3 -I -B budget.py",
+      "exit_code": 0,
+      "source_sha256": "754924029018f46084bf31d8f3a42702bb9ec2d72435d1c76e235cdd1573ed76",
+      "stdout_sha256": "257121c97812cedc4bc424de11b69a2f324b49d3763bf099f4c53ca80b44ce61",
+      "stdout": "CB4 exact rational spectra 13116 including equality. CB3/RC3 signed intervals OK.\n"
+    },
+    "causal.py": {
+      "command": "python3 -I -B causal.py",
+      "exit_code": 0,
+      "source_sha256": "c5f3257fe0bdb18d322fe16f6be78c5ea9cb426e9b363ce26e3ffd0e9d28137c",
+      "stdout_sha256": "676df3c1414bd3bd5d419d344b4353ebed053acc8c5a5d6d5548aae7b3f9e0d5",
+      "stdout": "CC2-CC5 OK: 12 positive matrices, 180 closed windows, 3 flat-spectrum obstructions, critical k=16\n"
+    },
+    "cover.py": {
+      "command": "python3 -I -B cover.py",
+      "exit_code": 0,
+      "source_sha256": "cbc3dee66b442df369ea2ca62463103ad65e347507a0d947e9d31cb622fb35f3",
+      "stdout_sha256": "99ae2a4b6d62031150abc10d7d8ab5bb8153b03867c3f033277026d6c954c544",
+      "stdout": "RG3-5: 10 paired flows, 243 paths each. WD1: 36 common stencils, 4 gap losses. WD3: 11 depths.\n"
+    },
+    "cube.py": {
+      "command": "python3 -I -B cube.py",
+      "exit_code": 0,
+      "source_sha256": "efd1724079583dfe91239d032b8e34572969ea427f0f471688f6bd424e1c21c6",
+      "stdout_sha256": "c010be625473e691e990e27a2659aa961dfd3b07275ee13c967585b61115b26b",
+      "stdout": "four-axis positive transfers and signed pressure integration 16\nVA2 chains 32, coupled VA1 comparisons 6\n"
+    },
+    "flow.py": {
+      "command": "python3 -I -B flow.py",
+      "exit_code": 0,
+      "source_sha256": "7c96d255b371dc83dd6b4459e3fb480a414f89d0f4833c67ab949ebff5cae475",
+      "stdout_sha256": "43c62b0e73615c9df5d8c293eaeb5641b0fce41e22e4ee30591bf5c34b8fc5d3",
+      "stdout": "FL2 | 12 two-tube products with coupled endpoint weights\nFL3–6 | exact redraw, circle trace and HS, 30 floating compressed spectrum tests\nFL4 | 9 exact nonempty marked-subset expansions\n"
+    },
+    "orbit.py": {
+      "command": "python3 -I -B orbit.py",
+      "exit_code": 0,
+      "source_sha256": "c602f83bedc3cd0b1e40e02e3a20eae5cca5046dd97ced6833ce89806b3397a4",
+      "stdout_sha256": "6b31e8a51f2e2ee83fb5e7e3720b5ecc657225c9dd245e2ab396d30991206e5e",
+      "stdout": "MP diagonal mirrors (faces, crossings) (38400, 1536)\nMP finite differences 72 double windows 576 hidden controls 3\n"
+    },
+    "record.py": {
+      "command": "python3 -I -B record.py",
+      "exit_code": 0,
+      "source_sha256": "c8bc136389e633e01c5c5cf3cc4d6ee95d71a352cc6c825f02d89d59e674571b",
+      "stdout_sha256": "694f565a17be29d331c102bd5034635ab34c9994266c36b2067a9a7d667d7e0d",
+      "stdout": "12 singular record fibers, matched zero sets\nRC1-4 108 reversible models with 108 indefinite compressions; lost-mode control passed.\n"
+    }
+  }
+}

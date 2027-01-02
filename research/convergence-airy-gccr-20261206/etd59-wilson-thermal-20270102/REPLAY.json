@@ -1,0 +1,61 @@
+{
+  "round": "ETD59",
+  "python": "3.12.16",
+  "numpy": "2.3.5",
+  "numerical_threads": 1,
+  "scope": "finite controls, no actual Wilson sampling",
+  "script_sha256": {
+    "fast.py": "57266aa9dfa2e6b6eb9fa2b4987d94719d5d4ebf3eadef49c07c99ad155e438b",
+    "heat.py": "0511b81e90844b708467c4f03d1c587d05f041a5ae863d836068ab3adb4d612c",
+    "one.py": "2bc5377978a40449071d6afbf315ae7521b4cb8e2e63de2eadbd1ebcee6d847e",
+    "record.py": "08850cf1e8c2bc77e8cf8e7b56aab710e54b467581180db5fe98f9e7886784ca",
+    "replay.py": "a45277fc83e470c571eb15acf95850bb9092ca96424acd21dd969b5fb32e758f",
+    "shape.py": "dc87e840aa0244b9ee378fea0675d2a7d70539a78f50074cb9c7dc3468ebb54a",
+    "strong.py": "3a62625acc107488d838c547c55bcf64c8f6db68310cb8f1c5c0549558a5dcd8",
+    "wind.py": "4b4db2b899180852966fbe52fb5ad5caec34657f2f50da780001f478a9b5f45b"
+  },
+  "results": [
+    {
+      "command": "python3 -I -B strong.py",
+      "stdout": "SG: 2 x 28 exact coefficients plus tail, 96 face classes, 288 block rows.\nbeta<=.300, alpha<.831, j=2048: B and A_j <1e-6.\nbeta<=.350, alpha<.993, j=65536: B and A_j <1e-6.\nbeta<=.352, alpha<.999, j=524288: B and A_j <1e-6.\n",
+      "stdout_sha256": "436237de1c59f58c6f046cb003adf8a655eb8458230bd452dc7783b4abc29230",
+      "identical_runs": 2
+    },
+    {
+      "command": "python3 -I -B fast.py",
+      "stdout": "FA: 48 infinite-cover rows, including two-step multiplicities.\nbeta<=.300, even j>=512: both exponents <1e-6\nbeta<=.350, even j>=3072: both exponents <1e-6\nbeta<=.352, even j>=8192: both exponents <1e-6\n",
+      "stdout_sha256": "ced0aa5c72abd62e88ed6fafe82475df6207b1cd4e4bbf510adfaf4ce83b7462",
+      "identical_runs": 2
+    },
+    {
+      "command": "python3 -I -B heat.py",
+      "stdout": "HT: 3951 Haar elimination pivots, 3 torus determinants, 200 bulk counts, 3 scalar tails, 225 pressure checks.\n",
+      "stdout_sha256": "f9386ccc9d36730e77e6b9350d39b29f24f513bbef4f256023a653f5b5485be6",
+      "identical_runs": 2
+    },
+    {
+      "command": "python3 -I -B shape.py",
+      "stdout": "SH: 90 deletion families, 12 positive bond tests, 4 pressure and 3 spectral controls.\n",
+      "stdout_sha256": "b7e2042feb80a30b4309a2f85eb583b30abd842641ff9de25af26e778922710d",
+      "identical_runs": 2
+    },
+    {
+      "command": "python3 -I -B record.py",
+      "stdout": "RC: rational thresholds, 80 spectral and fresh-channel controls, 9 Gaussian Hessian and endpoint quadratures, 20358 local parity tests.\n",
+      "stdout_sha256": "150d9bdd04d891e4d40b5c0102f7b733d6474578791288996309a38159e0202d",
+      "identical_runs": 2
+    },
+    {
+      "command": "python3 -I -B wind.py",
+      "stdout": "WM finite checks OK\n",
+      "stdout_sha256": "43f333222c5ad332f088d24becd7d7c5840e88541496a478a0658760b15848a2",
+      "identical_runs": 2
+    },
+    {
+      "command": "python3 -I -B one.py",
+      "stdout": "ON: 12 exact inner laws/k, 4 one-sided integrals. j=8 beta=2.299188 a=.13 margin=.01 k=170 batches=35 histories/batch=428547979981 false-pass<=0.000695696 (ideal draws only).\n",
+      "stdout_sha256": "374c5721448d8734a66ec7b888f2e6fb395c75bb0f44f109238e838a0779ae40",
+      "identical_runs": 2
+    }
+  ]
+}

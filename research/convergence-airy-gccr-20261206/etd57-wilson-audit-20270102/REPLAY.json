@@ -1,0 +1,358 @@
+{
+  "scope": "ETD57. Finite tests only. No Wilson sample or continuum certificate.",
+  "python": "3.12.16",
+  "numpy": "2.3.5",
+  "scipy": "1.17.0",
+  "environment": {
+    "OPENBLAS_NUM_THREADS": "1",
+    "OMP_NUM_THREADS": "1",
+    "LC_ALL": "C"
+  },
+  "runs": 2,
+  "identical": true,
+  "sha256": {
+    "stress.py": "e8ffc16480a898abce1ea1220ec131c19c79df3a1043d520c7e74780031f570f",
+    "limits.py": "2c573445ae17a24056ba10564d51b77c9c417a8f09732a57b4f954c920801924",
+    "conditional.py": "b90e6f863b91f2195a012dce9203bc5e3d623d172ba443071bd7b131cde3fa44",
+    "sectors.py": "3377f2992e834925a714d434f65c7c98724bc44076c09bcd4005820938f320dd",
+    "periodic.py": "70f98bca6d198b0621fd3b6ba0c28019793dafd08c3bf47ff14787c91165a054",
+    "plaquette.py": "5037464d4744ba41dd3648e7587c2961c62ac9524b7ec09f5917dd1c2b164adf",
+    "count.py": "d082e62f2c0a4584dc640733713b41683d2b5a68d1e2e0335be108aeeb660c49",
+    "bridge.py": "19cc6220450b8bd7d787cbfdf13952071ec17c6b350b0fb184e0548cc50d7ba6",
+    "dilation.py": "f21cf23b58d5f5a072c0d0ea0c5e03cbb8cbe0118f11a75ea71bac103980bc45",
+    "replay.py": "be0d28e8f3fbc5e46e2e245d596b22fb3ce21e7cbeca2ea5e44cc3c7ba31d5bf"
+  },
+  "results": {
+    "stress.py": {
+      "command": [
+        "python3",
+        "-I",
+        "-B",
+        "stress.py"
+      ],
+      "exit_code": 0,
+      "stdout": "ST: rational root and endpoints, Yg <= 8.79865, four chain axes, 13 rejections\n",
+      "stderr": ""
+    },
+    "limits.py": {
+      "command": [
+        "python3",
+        "-I",
+        "-B",
+        "limits.py"
+      ],
+      "exit_code": 0,
+      "stdout": "LS: 60 spectra, 324 boxes, 18 windows\n",
+      "stderr": ""
+    },
+    "conditional.py": {
+      "command": [
+        "python3",
+        "-I",
+        "-B",
+        "conditional.py"
+      ],
+      "exit_code": 0,
+      "stdout": "20 posterior-coin and square-root stopping sums.\nRank one: true 1.000000, n=1 0.262144, n=65 0.985194\n48 positive matrices x 8 sample sizes, 50 proposal identities.\nWilson envelope 66.055980, m(C-1) 66682.380, target > 0.977262484.\nNo Wilson ensemble sampled.\n",
+      "stderr": ""
+    },
+    "sectors.py": {
+      "command": [
+        "python3",
+        "-I",
+        "-B",
+        "sectors.py"
+      ],
+      "exit_code": 0,
+      "stdout": "SC: 1250 neutral checks, 14 rejections, same P=19/50, joint good A<0.0094, bad A>0.49\n",
+      "stderr": ""
+    },
+    "periodic.py": {
+      "command": [
+        "python3",
+        "-I",
+        "-B",
+        "periodic.py"
+      ],
+      "exit_code": 0,
+      "stdout": "PE: 1548 cap schedules, 160 positive-transfer controls with complex insertions\n",
+      "stderr": ""
+    },
+    "plaquette.py": {
+      "command": [
+        "python3",
+        "-I",
+        "-B",
+        "plaquette.py"
+      ],
+      "exit_code": 0,
+      "stdout": "PL: beta=.24, A_30<.0108, .616<lim gap<19.88. beta=2.299188: upper <29.21 only.\n",
+      "stderr": ""
+    },
+    "count.py": {
+      "command": [
+        "python3",
+        "-I",
+        "-B",
+        "count.py"
+      ],
+      "exit_code": 0,
+      "stdout": "CN: two rotation models, 303 filter points, 36 Chebyshev polynomials, 8 tilings, 1280 counts\n",
+      "stderr": ""
+    },
+    "bridge.py": {
+      "command": [
+        "python3",
+        "-I",
+        "-B",
+        "bridge.py"
+      ],
+      "exit_code": 0,
+      "stdout": "BR: rational purity > 9791413/10^7, 200 lifts, hidden bit, 1024 rare labels\n",
+      "stderr": ""
+    },
+    "dilation.py": {
+      "command": [
+        "python3",
+        "-I",
+        "-B",
+        "dilation.py"
+      ],
+      "exit_code": 0,
+      "stdout": "DL: rational threshold .023, nonzero root in (.02322923,.02322925), 625 spectra, 100 sharp pairs, 16 pressure grids, 21 input rejections\n",
+      "stderr": ""
+    },
+    "input_0": {
+      "raw": "{\"common_action_id\":\"mock\",\"joint_enclosure\":true,\"j\":4,\"space\":[8,8,8],\"quantity\":\"A\",\"bounds\":\"00\"}",
+      "results": [
+        {
+          "command": [
+            "python3",
+            "-I",
+            "-B",
+            "dilation.py",
+            "input.json"
+          ],
+          "exit_code": 1,
+          "stdout": "",
+          "stderr": "need an array with two endpoints\n"
+        },
+        {
+          "command": [
+            "python3",
+            "-I",
+            "-B",
+            "stress.py",
+            "input.json"
+          ],
+          "exit_code": 1,
+          "stdout": "",
+          "stderr": "two-element JSON array required\n"
+        }
+      ]
+    },
+    "input_1": {
+      "raw": "{\"common_action_id\":\"mock\",\"joint_enclosure\":true,\"j\":4,\"space\":[8,8,8],\"quantity\":\"A\",\"bounds\":{\"0\":\"x\",\".01\":\"y\"}}",
+      "results": [
+        {
+          "command": [
+            "python3",
+            "-I",
+            "-B",
+            "dilation.py",
+            "input.json"
+          ],
+          "exit_code": 1,
+          "stdout": "",
+          "stderr": "need an array with two endpoints\n"
+        },
+        {
+          "command": [
+            "python3",
+            "-I",
+            "-B",
+            "stress.py",
+            "input.json"
+          ],
+          "exit_code": 1,
+          "stdout": "",
+          "stderr": "two-element JSON array required\n"
+        }
+      ]
+    },
+    "input_2": {
+      "raw": "{\"common_action_id\":\"mock\",\"joint_enclosure\":true,\"j\":4,\"space\":[8,8,8],\"quantity\":\"A\",\"bounds\":[0,1],\"bounds\":[0,0]}",
+      "results": [
+        {
+          "command": [
+            "python3",
+            "-I",
+            "-B",
+            "dilation.py",
+            "input.json"
+          ],
+          "exit_code": 1,
+          "stdout": "",
+          "stderr": "duplicate JSON key\n"
+        },
+        {
+          "command": [
+            "python3",
+            "-I",
+            "-B",
+            "stress.py",
+            "input.json"
+          ],
+          "exit_code": 1,
+          "stdout": "",
+          "stderr": "duplicate JSON key\n"
+        }
+      ]
+    },
+    "input_3": {
+      "raw": "{\"common_action_id\":\"mock\",\"joint_enclosure\":true,\"j\":4,\"space\":[8,8,8],\"quantity\":\"logZ\",\"bounds\":{\"4\":\"00\",\"8\":\"00\"}}",
+      "results": [
+        {
+          "command": [
+            "python3",
+            "-I",
+            "-B",
+            "dilation.py",
+            "input.json"
+          ],
+          "exit_code": 1,
+          "stdout": "",
+          "stderr": "need an array with two endpoints\n"
+        },
+        {
+          "command": [
+            "python3",
+            "-I",
+            "-B",
+            "stress.py",
+            "input.json"
+          ],
+          "exit_code": 1,
+          "stdout": "",
+          "stderr": "two-element JSON array required\n"
+        }
+      ]
+    },
+    "input_4": {
+      "raw": "{\"common_action_id\":\"mock\",\"joint_enclosure\":true,\"j\":4,\"space\":[8,8,8],\"quantity\":\"logZ\",\"bounds\":{\"4\":[0,1],\"4\":[0,0],\"8\":[0,0]}}",
+      "results": [
+        {
+          "command": [
+            "python3",
+            "-I",
+            "-B",
+            "dilation.py",
+            "input.json"
+          ],
+          "exit_code": 1,
+          "stdout": "",
+          "stderr": "duplicate JSON key\n"
+        },
+        {
+          "command": [
+            "python3",
+            "-I",
+            "-B",
+            "stress.py",
+            "input.json"
+          ],
+          "exit_code": 1,
+          "stdout": "",
+          "stderr": "duplicate JSON key\n"
+        }
+      ]
+    },
+    "input_5": {
+      "raw": "{\"common_action_id\":\"mock\",\"joint_enclosure\":true,\"j\":4,\"space\":[8,8,8],\"quantity\":\"purity\",\"bounds\":[\"0.978\",1]}",
+      "results": [
+        {
+          "command": [
+            "python3",
+            "-I",
+            "-B",
+            "dilation.py",
+            "input.json"
+          ],
+          "exit_code": 0,
+          "stdout": "{\n  \"status\": \"conditional_finite_pass\",\n  \"common_action_id\": \"mock\",\n  \"A_upper\": \"12325506586886177936190782389121629757440531093817/554064697265625000000000000000000000000000000000000\",\n  \"eta_lower\": \"835962900446394127618435221756740485118937812366/25068994623995552936190782389121629757440531093817\",\n  \"E1_lattice_lower\": \"417981450223197063809217610878370242559468906183/50137989247991105872381564778243259514881062187634\",\n  \"cubic_edge_min\": 8\n}\n",
+          "stderr": ""
+        },
+        {
+          "command": [
+            "python3",
+            "-I",
+            "-B",
+            "stress.py",
+            "input.json"
+          ],
+          "exit_code": 0,
+          "stdout": "{\n  \"status\": \"conditional_finite_pass\",\n  \"common_action_id\": \"mock\",\n  \"A_upper\": \"42767030863193306076165441278528956822738720970956283/1922493151995559620301212090744569342863931388388701000\",\n  \"eta_lower\": \"1450311632704565190762436808596138063131700961983840/43492186679545588671546659682827025854304571451948203\",\n  \"E1_lattice_lower\": \"362577908176141297690609202149034515782925240495960/43492186679545588671546659682827025854304571451948203\",\n  \"cubic_edge_min\": 8\n}\n",
+          "stderr": ""
+        }
+      ]
+    },
+    "input_6": {
+      "raw": "{\"common_action_id\":\"mock\",\"joint_enclosure\":true,\"j\":4,\"space\":[8,8,8],\"quantity\":\"A\",\"bounds\":[0,\".023\"]}",
+      "results": [
+        {
+          "command": [
+            "python3",
+            "-I",
+            "-B",
+            "dilation.py",
+            "input.json"
+          ],
+          "exit_code": 0,
+          "stdout": "{\n  \"status\": \"inconclusive\",\n  \"A_upper\": \"23/1000\"\n}\n",
+          "stderr": ""
+        },
+        {
+          "command": [
+            "python3",
+            "-I",
+            "-B",
+            "stress.py",
+            "input.json"
+          ],
+          "exit_code": 0,
+          "stdout": "{\n  \"status\": \"inconclusive\",\n  \"A_upper\": \"23/1000\"\n}\n",
+          "stderr": ""
+        }
+      ]
+    },
+    "input_7": {
+      "raw": "{\"common_action_id\":\"mock\",\"joint_enclosure\":true,\"j\":4,\"space\":[8,8,8],\"quantity\":\"logZ\",\"bounds\":{\"4\":[1,1],\"8\":[\"1.98\",2]}}",
+      "results": [
+        {
+          "command": [
+            "python3",
+            "-I",
+            "-B",
+            "dilation.py",
+            "input.json"
+          ],
+          "exit_code": 0,
+          "stdout": "{\n  \"status\": \"conditional_finite_pass\",\n  \"common_action_id\": \"mock\",\n  \"A_upper\": \"1/50\",\n  \"eta_lower\": \"6/43\",\n  \"E1_lattice_lower\": \"3/86\",\n  \"cubic_edge_min\": 8\n}\n",
+          "stderr": ""
+        },
+        {
+          "command": [
+            "python3",
+            "-I",
+            "-B",
+            "stress.py",
+            "input.json"
+          ],
+          "exit_code": 0,
+          "stdout": "{\n  \"status\": \"conditional_finite_pass\",\n  \"common_action_id\": \"mock\",\n  \"A_upper\": \"1/50\",\n  \"eta_lower\": \"6/43\",\n  \"E1_lattice_lower\": \"3/86\",\n  \"cubic_edge_min\": 8\n}\n",
+          "stderr": ""
+        }
+      ]
+    }
+  }
+}

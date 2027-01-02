@@ -1,0 +1,24 @@
+# ETD58 · 逐项来源、反例和重新推导
+
+2027-01-02。起点为 [ETD57 分支](https://github.com/saigyujikingyo-png/yang-mills-math-tools/commit/e0e99437075919cb7ad87946d9a5631591ded42e) 的 BR，希望把参考纯度至少 0.99 以 0.001 的总误差传给所有更细截止，回到 P1-ACTUAL-THERMAL-BOUNDARY-DRESSED-GLUING。按沿用的二十次目标记录 **8/20，缺 12**。合并同源推论，实施前后均有回读。受限于实际粗律、早时热迹和条件抽样的未知界，未把改常数、同组复核及代码重放拆成独立回攻。总门槛 OPEN。
+
+## 主要原稿与八次回攻
+
+核对 [OpenAI 数学仓库](https://github.com/openai/math/blob/a2bbc6fd79ca59f967fa6599169d1e688ca75185/README.md)、[目录](https://github.com/openai/math/blob/a2bbc6fd79ca59f967fa6599169d1e688ca75185/CONTENTS.md) 和 [历史](https://github.com/openai/math/blob/a2bbc6fd79ca59f967fa6599169d1e688ca75185/history.md)。本轮两次与 main 比较均与 a2bbc6fd 相同。最新条目为 2026-12-31。目录有 821 篇、386 组，来自未具名内部模型的公开材料。仅检索公开结果与原始 TeX。上轮已对 388、390、391 的物理稿取过段落，本轮改查条件读数、谱和熵的相关推导。只摘用可迁移的方法，下列 Wilson 断言均需另证。
+
+|编号|具体障碍和所读段落|重新推导、核查及尚缺输入|
+|---|---|---|
+|TH|固定参考盒的单环期望不能回答**整片**能否携带信息。读 [Chatterjee §12，特别是 Lemmas 12.2–3](https://arxiv.org/pdf/2006.16229#page=32) 的条件化与周长衰减。|[TH1–6](THIN.md) 对不共面键积分，全谐波求和并用规范不变消去叶项。给原始粗律的体积 KL 下界及任意后处理的保留信息上界。[thin.py](thin.py) 检验粗面跨周期切口及系数。共同路径或流场需另做。|
+|CR|TH 用整条边内段，二倍时内段为空。回读 [Jaffe–Janssens §IX 的反射正性](https://arxiv.org/pdf/1607.07126#page=44)，只借用跨切口的正核结构。|[CR1–4](CORNER.md) 改用四个角的两键积分，球面对数二阶界，参考缺面插入任意特征标。单次二倍已可严格超支。[corner.py](corner.py) 有理复算并检 54 个周期几何。上限只在给定裸耦合范围验证。|
+|LO|BR 的角度放宽吞掉大部分精度，线性按 KL 收费又被稀薄格击穿。核对 [119 的 Hellinger 代价](https://github.com/openai/math/blob/a2bbc6fd79ca59f967fa6599169d1e688ca75185/preprints/Hellinger-contraction-with-arbitrary-Boolean-output-bias-September-24-2026/build/sections/continuation.tex#L30-L72)、[229 后验归一](https://github.com/openai/math/blob/a2bbc6fd79ca59f967fa6599169d1e688ca75185/preprints/A-Capacity-Criterion-for-Four-State-Potts-Reconstruction-on-Trees-October-5-2026/build/main.tex#L426-L463)、[238 条件逐步误差](https://github.com/openai/math/blob/a2bbc6fd79ca59f967fa6599169d1e688ca75185/preprints/Conditional-information-under-deterministic-coordinate-sweeps-September-26-2026/build/sections/05-martingales.tex#L199-L224)。|[LO1–5](LOSS.md) 采用四次范数支撑泛函，逐格保留权重及停止项。[loss.py](loss.py) 验算两套预算与正半定稀薄格反例。不能假定格内符号独立、逐个取无条件平均或删掉停时。|
+|EH|有限秩熵界带入切片维数，格距趋零即失效。读 [273，截断及熵](https://github.com/openai/math/blob/a2bbc6fd79ca59f967fa6599169d1e688ca75185/preprints/The-entropy-photon-number-inequality-September-24-2026/build/sections/01-preliminaries.tex#L23-L79) 及 [Shirokov 的连续系综](https://arxiv.org/pdf/1106.3297#page=11)。|[EH](ENTROPY.md) 去掉条件最大本征方向，以无条件半时间迹控制剩余熵。[FC](CODE.md) 的固定字母表和 [BI](BINARY.md) 的同事件协方差是附加推论。[records.py](records.py) 检查完整事件枚举和原型。未证 B 有界，亦未获得局域性。|
+|RP|固定字母表的存在证明要选谱基，如何只用原场重抽。读 [140 选出的样本与新观测](https://github.com/openai/math/blob/a2bbc6fd79ca59f967fa6599169d1e688ca75185/preprints/Replacing-Gaussian-observations-in-memory-constrained-inference-September-27-2026/build/sections/05-hybrids.tex#L176-L215)、[265 副本标记](https://github.com/openai/math/blob/a2bbc6fd79ca59f967fa6599169d1e688ca75185/preprints/A-two-dimensional-area-law-from-a-global-spectral-gap-September-24-2026/build/sections/05-replicas.tex#L39-L85) 和 [条件权](https://github.com/openai/math/blob/a2bbc6fd79ca59f967fa6599169d1e688ca75185/preprints/A-two-dimensional-area-law-from-a-global-spectral-gap-September-24-2026/build/sections/04-conditional.tex#L31-L56)。|[RP](REPLICA.md) 用真条件副本的下一次信息增量及对称张量占据熵。每份纯向量都在对称空间，单有交换不变不够。检验 240 个斜率。通用上界可能要求数十万份副本，张量化二态例排除无热矩的普适保证。|
+|WT|RP 的副本开销太大，且半时间幂的正平方根不保证逐点为正。回查 [Wilson 时间规的分解](https://arxiv.org/pdf/hep-lat/9804029#page=8) 与 [PL1](../etd57-wilson-audit-20270102/PLAQUETTE.md) 的 Gauss 平均。|[WT](WINDOW.md) 构造逐键八个 Poisson 数的非负分解，正核范数给出一次平移导致的方差上界，投影给无 KL 判据。[window.py](window.py) 检验 120 个热核与 36 个单键分解。双真空反例说明仍需记录纯度。|
+|VA|原计数上界容许固定能窗内仅有一个低态。重读 [215 正多项式和高能权](https://github.com/openai/math/blob/a2bbc6fd79ca59f967fa6599169d1e688ca75185/preprints/An-Isolated-Particle-Pole-for-the-Two-Dimensional-O3-Spin-Field-October-4-2026/build/sections/06-counting.tex#L39-L208)，特别是 109 行附近不能丢的指数权。|[VA](AUDIT.md) 去真空，改谱底角变量，反向合并各盒激发。得到有条件的双边体积幂、连续点主系数和热压力首项。[audit.py](audit.py) 有限对照。未借二维 O(3) 的孤立极点，未推出连续谱可见性。|
+|PA|WT5 任意标签的方差检验要反复抽取给定稀有标签的切片，经验表还存在零格。查 [Csiszár–Shields 推论 2.1](https://www.renyi.hu/~csiszar/Publications/Information_Theory_and_Statistics%3A_A_Tutorial.pdf#page=19) 的类型界和 [有界变量的指数集中](https://www.stat.cmu.edu/~larry/%3Dstat705/Lecture3.pdf)。|[PA](PA.md) 在普通独立盒中同标记配对，给不丢落单者的指数矩上界。用经验表的四次范数方向付一次误差。[paired.py](paired.py) 枚举标签，拒绝不可能的计数。CH 内层和整批抽样偏差尚未解决。|
+
+## 复核范围
+
+重查 [Ospina 操作 Claude 的公开稿](https://rstation.ai/problems/yang_mills/papers/4)、[Anthropic 合作稿的真空项](https://hexagonmath.org/pdf/2611.00174v1#page=9) 和 [Google DeepMind Aletheia 附录 C](https://arxiv.org/pdf/2602.21201#page=27)。用于校对热迹减真空及区分有限秩试验和全谱结论，计零。没有独立验证这些长稿中的全部断言。无外部同行审查、内部模型访问或 Lean 验证。
+
+同组分开审读 CN/LS/PE/PL、BR/CH 及 TH/CR。原 PR 的 ETD57 目录 20 个文件逐一比对，原版 replay.py 重放结果与 REPLAY.json 逐字节一致。上轮无质量 U(1)、有质量高斯场和隐藏慢态的限制沿用 [DL5](../etd56-wilson-dilation-20270102/DILATION.md)。TH/CR 只用 SU(2) 的四元数表示。WT4 的双真空、RP3 的噪声位和 LO3 的稀薄格各针对一条可能的误推，均非实测 Wilson 轨道。没有借用外部模型的间隙、唯一真空或边界条件来补 Wilson 的缺口。

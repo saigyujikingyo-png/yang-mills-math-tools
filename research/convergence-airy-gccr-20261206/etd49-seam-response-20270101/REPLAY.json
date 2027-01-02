@@ -1,0 +1,77 @@
+{
+  "date": "2027-01-01",
+  "python": "3.12.16",
+  "command": "python3 -B <script>",
+  "identical_isolated_runs": 2,
+  "readme_example": "synthetic risk bounds, exact slope check 3/10",
+  "scope": "Finite algebra, outward scalar checks and floating diagnostics. No production Monte Carlo, Lean or continuum certification.",
+  "scripts": {
+    "corner.py": {
+      "sha256": "bc369f673fd541a3e5f149d5750fbeb9b13856aa44c14618cc929956772450bf",
+      "stdout": [
+        "WC non-tree counts 17 136 513 1376 3025",
+        "WC PASS | quaternion remainder, direction weights, trace Holder, both corner signs"
+      ],
+      "exit_code": 0,
+      "stderr": ""
+    },
+    "gauss.py": {
+      "sha256": "8c4483ff00dc790eb181804e0e7bc5ffd6eaa123b1ecae66a01b2c2198dc6cb9",
+      "stdout": [
+        "GC exact rational covariance checks 240",
+        "n, D, uniform32, chart16, corner_share, arc, a*diag",
+        "4 0.27377134 0.27116521 0.27293860 0.30356951 0.98870425 0.46578830",
+        "16 0.27243120 0.23879321 0.26960685 0.27504073 1.06150358 0.41854928",
+        "64 0.27234708 0.11650727 0.26988496 0.26892902 1.08382575 0.40888760",
+        "256 0.27234182 0.02074908 0.27140306 0.26745546 1.08969694 0.40660381",
+        "1024 0.27234149 0.00185851 0.27206911 0.26709039 1.09117848 0.40604105",
+        "4096 0.27234147 0.00012835 0.27226145 0.26699933 1.09154646 0.40590087",
+        "limits D, corner_share, arc, a*diag 0.27234147 0.26696900 1.09168354 0.40585420"
+      ],
+      "exit_code": 0,
+      "stderr": ""
+    },
+    "response.py": {
+      "sha256": "3f7f96e4e0cba097eb6aa424bfad61fababf8f77a97b516ddf9ce291744068d1",
+      "stdout": [
+        "UI PASS | cancellation, shifts, interval bounds, shrinking support, anchors",
+        "PC PASS | 288 exact label-response identities"
+      ],
+      "exit_code": 0,
+      "stderr": ""
+    },
+    "spread.py": {
+      "sha256": "78f1963266527a248a55d0f0f8fd4d08accc5fcd763b6483de11368d5b11287a",
+      "stdout": [
+        "SP1 PASS | Q8, three closure checks, full-wrap C_8 348793121/1395152801",
+        "SP3/SP4 PASS | spread, last layer, symmetric costs, power 19/2"
+      ],
+      "exit_code": 0,
+      "stderr": ""
+    },
+    "therm.py": {
+      "sha256": "ca4ca134632d7e7e1ad35143c0a484cb5cb7c76483e431b0d31f600adb9a3d4e",
+      "stdout": [
+        "TH PASS | 11 transfer and doubled-circle bounds, binary I vs mean J/2 0.36806421 0.36806422",
+        "TH tail+grid synthetic budget 8.46147e-07 2.299733e-05 0.000691348"
+      ],
+      "exit_code": 0,
+      "stderr": ""
+    },
+    "wil.py": {
+      "sha256": "81cd7dc17537410dec8147ea54750a3c2cfc47b36d11cf97f97d75a0427e20e5",
+      "stdout": [
+        "W3 (4, 4, 4, 4) tree 255 loops 4 ordered faces 765",
+        "W3 (4, 5, 6, 7) tree 839 loops 4 ordered faces 2517",
+        "W3 (4, 8, 8, 32) tree 8191 loops 4 ordered faces 24573",
+        "W3/4 rational exponential slack PASS",
+        "W1 extreme bare trajectory, n 1 D lower 12288",
+        "W1 extreme bare trajectory, n 2 D lower 196608",
+        "W1 extreme bare trajectory, n 4 D lower 3145728",
+        "WT2/3 | 500 rotation checks, polynomial exponent 42 PASS"
+      ],
+      "exit_code": 0,
+      "stderr": ""
+    }
+  }
+}

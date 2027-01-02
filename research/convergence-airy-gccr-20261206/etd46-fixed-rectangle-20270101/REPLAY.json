@@ -1,0 +1,66 @@
+{
+  "date": "2027-01-01",
+  "python": "3.12.16",
+  "command": "python3 -B <script>",
+  "identical_isolated_runs": 2,
+  "scope": "Finite algebra, rational enclosures and countermodels only. No production Monte Carlo, Lean or continuum certification.",
+  "scripts": {
+    "ax_bound.py": {
+      "sha256": "89c4a094e5665695a06c9a6ef4a61a1ae72ddba05be26cf88d0e58396a1e784e",
+      "stdout": [
+        "AX1--2 PASS | 54 tilted tables, endpoint and rejection controls",
+        "AX3--4 PASS | 186 reflected spectral checks",
+        "AX6--8 PASS | beta=1/14 n=128 T=64 | K < 1.000004 | q < 0.06275",
+        "AX9 PASS | 16 observed pairs, hidden spectrum and return law"
+      ],
+      "exit_code": 0,
+      "stderr": ""
+    },
+    "depth.py": {
+      "sha256": "37871d626539efb1f0df949e4dd89011446407c031841cc27b5da9ffaa3c6b26",
+      "stdout": [
+        "DP1--5 PASS | walk, stride, shared root, tail, interpolation",
+        "N, m, floor(10^6 * exact hidden mass): 128 15 242480",
+        "N, m, floor(10^6 * exact hidden mass): 1024 18 739727",
+        "N, m, floor(10^6 * exact hidden mass): 4096 20 908331",
+        "N, m, floor(10^6 * exact hidden mass): 65536 24 991261"
+      ],
+      "exit_code": 0,
+      "stderr": ""
+    },
+    "new_buffer.py": {
+      "sha256": "a6c3824d75986ea1a6a80c39a73f6dbb1d6e29a1f16fc7ac7caa7b652047c4a1",
+      "stdout": [
+        "BW1-BW4 PASS | 1024 signed/scan, 512 trial affinity tests | rank(2,16)=221901 | guaranteed 3-cut mass >= 1503/10000 (scalar budget only)"
+      ],
+      "exit_code": 0,
+      "stderr": ""
+    },
+    "new_tubes.py": {
+      "sha256": "d7094f66c7c0d1a59a76e193e50b3625d483d98f2a169a930bbacfc285940359",
+      "stdout": [
+        "U1-U3 PASS | inner times 33 | exact S3 intervals 120 | interacting binary cuts 96"
+      ],
+      "exit_code": 0,
+      "stderr": ""
+    },
+    "new_tubes_sharp.py": {
+      "sha256": "366d5ff22630969f69d0019b3bce722c9d9ae16c98288816d1415c87176d100a",
+      "stdout": [
+        "U2a: s = 0 beta = 2.299188 | gap x10000 in 2402 to 2403",
+        "U2a: s = 2 beta = 2.299188 | gap x10000 in 3567 to 3633",
+        "U2a: s = 4 beta = 2.299188 | gap x10000 in 5425 to 5544"
+      ],
+      "exit_code": 0,
+      "stderr": ""
+    },
+    "new_witness.py": {
+      "sha256": "71e2b626cff4001bbe59e131941b6d3cc9f224d3475d217c9c3fcf0a56271a04",
+      "stdout": [
+        "WP1-WP5 PASS | 35 complex shifts | 18 sharp indistinguishable pairs | 30 recurrence trials"
+      ],
+      "exit_code": 0,
+      "stderr": ""
+    }
+  }
+}
