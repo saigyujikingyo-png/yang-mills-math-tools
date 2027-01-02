@@ -1,0 +1,54 @@
+{
+  "round": "ETD63",
+  "python": "3.12.16",
+  "numpy": "2.3.5",
+  "numerical_threads": 1,
+  "scope": "finite controls, no actual Wilson sampling",
+  "script_sha256": {
+    "affinity.py": "ef6aa4692778148f540785bf3e648a4ff44c380f493c51fa73a27aec7f3331b0",
+    "current.py": "a12d536d7db92afca373262db2516dc0d40f84807340de1de319d564cbb0b4ad",
+    "gain.py": "dfc9e4835be588ad923e52ec5fca5cf4bedd450b5991f3f1efb63717ae04e948",
+    "low.py": "48952d288c35ed236deb6fbc940f457828b1c38d3a391ee965481c8407843b15",
+    "replay.py": "3b806efcc3975630db5cf49ccd30cfdb061b672ad3bf81f3815259fc02a1f7ce",
+    "return.py": "0c18880d70475c10addcf49163c289b0f98d849edcb4dcb953880bfd944fa9da",
+    "shell.py": "2e83a19ded10c252a1b40e7304c5534a931266e64a90af6fba240311668628c4"
+  },
+  "results": [
+    {
+      "command": "python3 -I -B affinity.py",
+      "stdout": "AF: 504 antipodal and conditional affinity checks, 36 discounted sums, 4 cold-tail obstructions.\n",
+      "stdout_sha256": "ea2f68a8d7d71b6bb200e7749eb92647a602c4d8a4d551eb9b48f42032460b96",
+      "identical_runs": 2
+    },
+    {
+      "command": "python3 -I -B gain.py",
+      "stdout": "GT: 24 Gaussian quadratures and source shifts, 48 entropy transfers, 6800 mixture bridges, 3 redundancy checks.\n",
+      "stdout_sha256": "7878bd72ff167a6a2a9f26d161cd11e2240c2c29c27c41f89824b96e7bb65752",
+      "identical_runs": 2
+    },
+    {
+      "command": "python3 -I -B current.py",
+      "stdout": "FX: 12 full Poisson solves, 72 label/residual tests, cut-only obstruction, Gaussian score and local entropy.\n",
+      "stdout_sha256": "0044f17fad55310366a39922582f6635a7a8c1c8ebed464c7c39609442fea3cf",
+      "identical_runs": 2
+    },
+    {
+      "command": "python3 -I -B return.py",
+      "stdout": "RT: 96 filtered responses, 36 two-boundary factorizations, forward/reverse noise, noncommuting spectral tests.\n",
+      "stdout_sha256": "a7474ced904af5947bb9ca104f3a1689263c957337a417b0c480364af730e060",
+      "identical_runs": 2
+    },
+    {
+      "command": "python3 -I -B shell.py",
+      "stdout": "SH1-2 strip: 96 steps, 5 simultaneous dyadic scales, k = 390\nSH3 torus: two winding components of size 36 and two exact stars\nSH3-4 exhaustive pairs: 65536 separated cancellations: 9216\nSH4 illustrative fixed r0: 2 power vs 3: 3.71511\nSH5 illustrative fixed r0: 32 power vs 3: 5.201154\n",
+      "stdout_sha256": "22d3bb16a26a07adb9e47dc972caf133999f30a3020de50d0ab04422b1b7bcd0",
+      "identical_runs": 2
+    },
+    {
+      "command": "python3 -I -B low.py",
+      "stdout": "LW: 27 Gaussian cut tests, 81 band/risk/SLD checks, signed truncations and rank-one endpoints.\n",
+      "stdout_sha256": "13f49363271401fe7c733b0ff6fc746f00559bd81e223a302ef3544f68210a80",
+      "identical_runs": 2
+    }
+  ]
+}
