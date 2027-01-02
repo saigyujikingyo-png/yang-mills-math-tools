@@ -1,0 +1,61 @@
+{
+  "round": "ETD58",
+  "python": "3.12.16",
+  "numpy": "2.3.5",
+  "numerical_threads": 1,
+  "scope": "finite controls, no actual Wilson sampling",
+  "script_sha256": {
+    "audit.py": "b91f8ed80819f24d8f8cbb058f71d587965424c2f27c8b36b447bb14ad43e03d",
+    "corner.py": "435e2b2991ec289f864ca499a54095682b1aa5323f3b50ae05711b6d0ef59498",
+    "loss.py": "20a8874fb8f1ef0ae3169ac80b6f7f983b5c6dc8c1409f10624e1d0fbb6d76f7",
+    "paired.py": "5af24f50dd0856e12f4f3e2e1052569f959c3829ba73f248b4ee316253513f73",
+    "records.py": "743040b486c1155841611cb252f17e6a13d738c5350ca5f755838b82307a8833",
+    "replay.py": "d70dcddaa3c48fdbaa033be5d39ef26d0466e77b28a9660b268283de15880c72",
+    "thin.py": "f316eac3cd8ebafde214d900797963c8e8c27349ae7e25b4a03f51d7c62ff789",
+    "window.py": "3cfee48e9da6afa6375063b3071f2f3ae36ce34c580d72b1ecbb86af08eca3cd"
+  },
+  "results": [
+    {
+      "command": "python3 -I -B audit.py",
+      "stdout": "VA: 1206 angular filter points, 9 longest-edge trees, 20 multiplicities, 30 pressure checks\n",
+      "stdout_sha256": "06209cbbd49b3c2eed04b189845f517092d2703ebbcb756b7ddbab879e01c40e",
+      "identical_runs": 2
+    },
+    {
+      "command": "python3 -I -B thin.py",
+      "stdout": "TH: 238 beta intervals, 36864 selected links, 4 crossing loops.\nbeta=2.299188: r=8 KL lower >30.62, r=64 information upper <1.3e-11.\n",
+      "stdout_sha256": "72ef661fd597aa01f2b14bccfe7ef9c183f12aced95af941656cafc8b68ba944",
+      "identical_runs": 2
+    },
+    {
+      "command": "python3 -I -B corner.py",
+      "stdout": "CR: 54 periodic corner checks. K<7.685, fine<.474, coarse>.476, raw KL>.06144.\n",
+      "stdout_sha256": "be14498509f7bc4471d2917268cbf4a6a31a67225457ec8200e2fb9d0bccd4b8",
+      "identical_runs": 2
+    },
+    {
+      "command": "python3 -I -B loss.py",
+      "stdout": "LO: P0>=.99 and lost MI<=.00378 => P1>.9772847. 120 lifts, 20 reveal/stop tests, 5 rare controls, 30 sign laws.\n",
+      "stdout_sha256": "17b43039bf6b9b39773598859da29686f2d76c307911caf0a0286914fc8e5ade",
+      "identical_runs": 2
+    },
+    {
+      "command": "python3 -I -B window.py",
+      "stdout": "WT: 120 Gram/thermal controls, 36 Poisson kernels. t<=1/1024 and P0>=.99 imply P1>.97740.\n",
+      "stdout_sha256": "8578f97e6c134a766d7f36ee04a971017ae00b36b76b60a4e73c8f8532a17ee0",
+      "identical_runs": 2
+    },
+    {
+      "command": "python3 -I -B records.py",
+      "stdout": "BI/FC: 112 full event enumerations and prototype tables. RP: 240 slopes, 144 paired records.\n",
+      "stdout_sha256": "d10d2fbf177af96ca0dedc32929dce312622718cb96645fc6541a13c4d980e44",
+      "identical_runs": 2
+    },
+    {
+      "command": "python3 -I -B paired.py --test",
+      "stdout": "PA: 48 exact label-mgf cases, 5 synthetic decisions/count checks, 10 malformed inputs rejected.\n",
+      "stdout_sha256": "0556d4634e3f6a5c7b878c573a48f6f6897bb6b605f18ef0ccd52a4b312f0819",
+      "identical_runs": 2
+    }
+  ]
+}
