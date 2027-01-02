@@ -1,0 +1,149 @@
+{
+  "scope": "ETD56. Finite algebra tests, conditional bounds and short 4D Wilson pilots only.",
+  "runs": 2,
+  "identical": true,
+  "python": "3.12.16",
+  "numpy": "2.3.5",
+  "scipy": "1.17.0",
+  "compiler": "g++ (Debian 14.2.0-19) 14.2.0",
+  "environment": {
+    "OPENBLAS_NUM_THREADS": "1",
+    "OMP_NUM_THREADS": "1",
+    "LC_ALL": "C"
+  },
+  "sha256": {
+    "audit.py": "38ecea65142ac856396943352938bad239bd66d3667300b4527babce134eb44f",
+    "control.py": "56778c0e98329390a631797697e7b6de26140ecac0ed798cde61097bfb5bec92",
+    "dilation.py": "77833fe87201ca0419ff82094fd3419fed2e63c02fac45cb9f3313eed218dd4b",
+    "link.py": "26fd02d83791bc6b92939a97ef1acf5cc13bcdd874e7dea22ad2ce39264d8e45",
+    "rectangle.py": "4dc83bc118e775a54994ecdf6507b5d0de8cecdd1f54dafd5ecc28e0c46b34e6",
+    "seed.py": "d5075b343800453010d331494e4c8be900084b9d304ef9981e8e7df354e5f044",
+    "pilot.cpp": "a85e42d01f3f496800c2cd1d923c51c21f6c92dc483d99c82fd0df92509190c9",
+    "replay.py": "8973c13b8514468daaefdd781c7b3ecf90b61c511e25c8b30c18f93634505f67"
+  },
+  "results": {
+    "audit.py": [
+      {
+        "command": [
+          "python3",
+          "-I",
+          "-B",
+          "audit.py"
+        ],
+        "exit_code": 0,
+        "stdout": "GA: 144 heat controls, 48 window controls\n"
+      }
+    ],
+    "control.py": [
+      {
+        "command": [
+          "python3",
+          "-I",
+          "-B",
+          "control.py"
+        ],
+        "exit_code": 0,
+        "stdout": "CO: 162 local counts, 648 trace checks, 289 spectra, 2 integer controls, 1 refusal\n"
+      }
+    ],
+    "dilation.py": [
+      {
+        "command": [
+          "python3",
+          "-I",
+          "-B",
+          "dilation.py"
+        ],
+        "exit_code": 0,
+        "stdout": "DL: rational threshold .023, nonzero root in (.02322923,.02322925), 625 spectra, 100 sharp pairs, 16 pressure grids, 6 input rejections\n"
+      }
+    ],
+    "link.py": [
+      {
+        "command": [
+          "python3",
+          "-I",
+          "-B",
+          "link.py"
+        ],
+        "exit_code": 0,
+        "stdout": "SU2: 7 radial, 64 conditional. Routing: 8 mask counts, 36 positive toy cells.\nWaiting time: 3 moment controls. No gauge ensemble sampled.\n"
+      }
+    ],
+    "rectangle.py": [
+      {
+        "command": [
+          "python3",
+          "-I",
+          "-B",
+          "rectangle.py"
+        ],
+        "exit_code": 0,
+        "stdout": "RF: 512 rectangles, all active counts, 16002 stop tests, Yg<=4 obstruction\n"
+      }
+    ],
+    "seed.py": [
+      {
+        "command": [
+          "python3",
+          "-I",
+          "-B",
+          "seed.py"
+        ],
+        "exit_code": 0,
+        "stdout": "SD: 96 heat matrices, 41 staple mixtures, WG conditional at beta=1/14: A_4 <= 128/7875, E1(y>=8) > .086\n"
+      }
+    ],
+    "pilot4": [
+      {
+        "command": [
+          "g++",
+          "-std=c++17",
+          "-O3",
+          "-Wall",
+          "-Wextra",
+          "-Werror",
+          "-ffp-contract=off",
+          "pilot.cpp",
+          "-o",
+          "pilot"
+        ],
+        "exit_code": 0,
+        "stdout": ""
+      },
+      {
+        "command": [
+          "./pilot"
+        ],
+        "exit_code": 0,
+        "stdout": "j=4 space=4 beta=2.299188 burn=128 blocks=64 width=16, 32 action checks\ncold seed=560001 mean_w=0.61050175 N=262144\n  direct r=0.62581155 sd=1.42586682 max=59.345575 ESS/N=0.161519 batchSE=0.00346230 p=0.38492256\n  anchor r=0.62242706 sd=0.89518131 max=38.614479 ESS/N=0.325897 batchSE=0.00278552 p=0.38363947\n  anchor+Haar r=0.62111201 sd=0.54792788 max=11.581631 ESS/N=0.562358 batchSE=0.00246293 p=0.38313948\n  antipodal covariance=0.000249242 batchSE=0.000870815 L00_plug=0.000645865\n  paired diff0=0.00338449 batchSE=0.00219658\n  paired diff1=0.00131505 batchSE=0.00158327\nhot seed=560002 mean_w=0.61076548 N=262144\n  direct r=0.62247441 sd=1.39415414 max=63.685805 ESS/N=0.166217 batchSE=0.00407988 p=0.38365746\n  anchor r=0.62359218 sd=0.89025668 max=33.909082 ESS/N=0.329151 batchSE=0.00312612 p=0.38408178\n  anchor+Haar r=0.62128859 sd=0.54775713 max=11.343868 ESS/N=0.562651 batchSE=0.00276867 p=0.38320666\n  antipodal covariance=0.000088065 batchSE=0.000815755 L00_plug=0.000228123\n  paired diff0=-0.00111777 batchSE=0.00218781\n  paired diff1=0.00230359 batchSE=0.00174692\n"
+      }
+    ],
+    "pilot8": [
+      {
+        "command": [
+          "g++",
+          "-std=c++17",
+          "-O3",
+          "-Wall",
+          "-Wextra",
+          "-Werror",
+          "-ffp-contract=off",
+          "-DSEED_BOX",
+          "pilot.cpp",
+          "-o",
+          "pilot"
+        ],
+        "exit_code": 0,
+        "stdout": ""
+      },
+      {
+        "command": [
+          "./pilot"
+        ],
+        "exit_code": 0,
+        "stdout": "j=4 space=8 beta=2.299188 burn=128 blocks=64 width=16, 32 action checks\ncold seed=560001 mean_w=0.60314741 N=2097152\n  direct r=0.63458052 sd=1.45259652 max=94.295531 ESS/N=0.160261 batchSE=0.00156826 p=0.38822225\n  anchor r=0.63456604 sd=0.91729258 max=40.684476 ESS/N=0.323667 batchSE=0.00133084 p=0.38821683\n  anchor+Haar r=0.63522066 sd=0.57062049 max=12.100763 ESS/N=0.553419 batchSE=0.00107272 p=0.38846174\n  antipodal covariance=0.000740530 batchSE=0.000309270 L00_plug=0.001833561\n  paired diff0=0.00001448 batchSE=0.00067519\n  paired diff1=-0.00065462 batchSE=0.00061926\nhot seed=560002 mean_w=0.60407909 N=2097152\n  direct r=0.63321133 sd=1.43879511 max=82.338801 ESS/N=0.162259 batchSE=0.00150723 p=0.38770936\n  anchor r=0.63334143 sd=0.90913907 max=37.263308 ESS/N=0.326738 batchSE=0.00114445 p=0.38775814\n  anchor+Haar r=0.63307760 sd=0.56669391 max=12.310900 ESS/N=0.555161 batchSE=0.00108950 p=0.38765923\n  antipodal covariance=0.001446106 batchSE=0.000302088 L00_plug=0.003601669\n  paired diff0=-0.00013010 batchSE=0.00084280\n  paired diff1=0.00026382 batchSE=0.00049668\n"
+      }
+    ]
+  }
+}
