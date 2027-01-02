@@ -1,6 +1,23 @@
 {
   "schema_version": 1,
   "updated": "2027-01-02",
+  "etd56_wilson_dilation": {
+    "id": "ETD56",
+    "base": "918ec2615dbaefbba3cc99dbee76272a47722f28",
+    "proof_commit": "2bc312e58b6ca98f6c34045a874341e85dfb4039",
+    "entry": "research/convergence-airy-gccr-20261206/etd56-wilson-dilation-20270102/README.md",
+    "pinned": "https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/2bc312e58b6ca98f6c34045a874341e85dfb4039/research/convergence-airy-gccr-20261206/etd56-wilson-dilation-20270102/README.md",
+    "gate": "P1-ACTUAL-THERMAL-BOUNDARY-DRESSED-GLUING",
+    "status": "OPEN",
+    "evidence": "PROVED-DRAFT: A_j < .023 gives a finite-cutoff gap for every rectangular spatial slice with min side >=2j. A physical conclusion needs uniform margin at one fixed physical scale. WG conditional check at beta=1/14. NUMERICAL-DIAGNOSTIC: beta=2.299188 first face and first antipodal pair only, not total purity. Six Python checks and two C++ pilot builds replayed twice. 6/20 returns, shortfall 14.",
+    "next": [
+      "Audit DL2, DL3 and RF1 for arbitrary rectangular slices and all physical sectors.",
+      "Use a verified same-action upper bound on Y E1 to exclude short candidates via RF2.",
+      "Bound the full directional purity on the chosen physical trajectory and check continuum Hilbert-space identification separately."
+    ],
+    "event_ledger": "research/convergence-airy-gccr-20261206/etd56-wilson-dilation-20270102/EVENT-LEDGER.md",
+    "replay": "research/convergence-airy-gccr-20261206/etd56-wilson-dilation-20270102/REPLAY.json"
+  },
   "etd55_wilson_local_transplant": {
     "id": "ETD55",
     "base": "31c464d0669e7a2ae2104d2902c50c723cc41700",
