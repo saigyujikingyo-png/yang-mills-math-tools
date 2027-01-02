@@ -1,6 +1,23 @@
 {
   "schema_version": 1,
   "updated": "2027-01-02",
+  "etd58_wilson_information": {
+    "id": "ETD58",
+    "base": "e0e99437075919cb7ad87946d9a5631591ded42e",
+    "proof_commit": "0642657cf95bb3bbbbb6368f8a46cdae425b7f7f",
+    "entry": "research/convergence-airy-gccr-20261206/etd58-wilson-information-20270102/README.md",
+    "pinned": "https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/0642657cf95bb3bbbbb6368f8a46cdae425b7f7f/research/convergence-airy-gccr-20261206/etd58-wilson-information-20270102/README.md",
+    "gate": "P1-ACTUAL-THERMAL-BOUNDARY-DRESSED-GLUING",
+    "status": "OPEN",
+    "evidence": "PROVED-DRAFT. For even J>=4, space (2J)^3, r>=2, beta_fine<=2.299188, beta_reference>=2.29, raw straight products vs unmodified reference have KL>0.06144. Same-source purity>=.99 and total prediction variance<=1/1024 imply full purity>.97740. WT controls variance by a short time shift. PA gives a conditional one-shot test. Under the strict seed at fixed cutoff, VA gives Theta(v^q) in qg<y<(q+1)g plus a convolution coefficient at continuity points. No measured physical seed or continuum identification. ETD57 replayed and seven controls run twice. 8/20 returns, shortfall 12.",
+    "next": [
+      "Recheck CR2-3 independently. Avoid the raw reference comparison in the specified parameter range.",
+      "Measure the early trace and same-source record purity, or use PA with a frozen alphabet and a certified conditional sampler. Reassess errors after any compression.",
+      "Verify the VA forward and reverse rank maps. Establish a uniform physical seed and nontrivial continuum local-vacuum matching separately."
+    ],
+    "event_ledger": "research/convergence-airy-gccr-20261206/etd58-wilson-information-20270102/EVENT-LEDGER.md",
+    "replay": "research/convergence-airy-gccr-20261206/etd58-wilson-information-20270102/REPLAY.json"
+  },
   "etd57_wilson_audit": {
     "id": "ETD57",
     "base": "1eb5d648d258d89dfa235e8a545b908f3b2d417c",
