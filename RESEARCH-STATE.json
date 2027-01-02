@@ -1,6 +1,23 @@
 {
   "schema_version": 1,
   "updated": "2027-01-02",
+  "etd57_wilson_audit": {
+    "id": "ETD57",
+    "base": "1eb5d648d258d89dfa235e8a545b908f3b2d417c",
+    "proof_commit": "916d4fb167c8f4bab7d92950d60b2879eb3b99af",
+    "entry": "research/convergence-airy-gccr-20261206/etd57-wilson-audit-20270102/README.md",
+    "pinned": "https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/916d4fb167c8f4bab7d92950d60b2879eb3b99af/research/convergence-airy-gccr-20261206/etd57-wilson-audit-20270102/README.md",
+    "gate": "P1-ACTUAL-THERMAL-BOUNDARY-DRESSED-GLUING",
+    "status": "OPEN",
+    "evidence": "PROVED-DRAFT. Under a uniform physical seed A_j <= .023 exp(-eta), CN compares all rectangular periodic gaps at fixed physical energy cap with error O((log w/w)^2) for w=min L_i/j. Conditional interchange of two gap liminfs and O(physical volume) counts below 2m*. PE controls periodic states and fixed-cutoff reflection space. PL gives an unconditional first-gap upper bound at fixed beta>0. No target lower bound or continuum identification. Five legacy DL false passes fixed. 8 new finite checks plus repaired DL twice, ETD56 replayed before and after repair. 7/20 returns, shortfall 13.",
+    "next": [
+      "Independently audit CN1-7, including Perron subtraction, high spectral tail, rank injections and common multiples.",
+      "At one common bare action bound all eight sector masses and the neutral collision, or give full purity and a certified error for conditional sampling.",
+      "For refinement, bound projected endpoint mismatch and lost information in BR. Separately establish nontrivial continuum fields and dense vacuum coverage."
+    ],
+    "event_ledger": "research/convergence-airy-gccr-20261206/etd57-wilson-audit-20270102/EVENT-LEDGER.md",
+    "replay": "research/convergence-airy-gccr-20261206/etd57-wilson-audit-20270102/REPLAY.json"
+  },
   "etd56_wilson_dilation": {
     "id": "ETD56",
     "base": "918ec2615dbaefbba3cc99dbee76272a47722f28",
