@@ -1,6 +1,23 @@
 {
   "schema_version": 1,
   "updated": "2027-01-02",
+  "etd59_wilson_thermal": {
+    "id": "ETD59",
+    "base": "b2328f345dfa136e56c0ef3286c17253a29e85f3",
+    "proof_commit": "d71cee9c8de9ee4cd9264204feaf08bb62efdd1d",
+    "entry": "research/convergence-airy-gccr-20261206/etd59-wilson-thermal-20270102/README.md",
+    "pinned": "https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/d71cee9c8de9ee4cd9264204feaf08bb62efdd1d/research/convergence-airy-gccr-20261206/etd59-wilson-thermal-20270102/README.md",
+    "gate": "P1-ACTUAL-THERMAL-BOUNDARY-DRESSED-GLUING",
+    "status": "OPEN",
+    "evidence": "PROVED-DRAFT. Full isotropic SU(2) Wilson periodic traces on (2j)^3. For beta<=.352 and even j>=8192, both A(j/2), A(j)<1e-6. This does not cover beta=2.299188. Two common-bare-action cubes suffice for an early trace bound on compact scale intervals, with extra RG assumptions open. Conditional Pei small box yields a triply degenerate low energy and an obstruction to near-unit purity. Exact one-link identity M mu_h=2I bounds A(h) from above. No live Wilson sampling. ETD58 replay matched, seven ETD59 controls repeated. 9/20 returns, shortfall 11.",
+    "next": [
+      "Check WM reflection support and center orbit before choosing a physical seed.",
+      "Prove HT6 unnormalized scalar comparison with common charts or bypass via ON1.",
+      "Control the unremoved RC4 range at a viable larger physical scale. Keep all electric flux sectors. Do not substitute long-strip frames for independent thermal circles."
+    ],
+    "event_ledger": "research/convergence-airy-gccr-20261206/etd59-wilson-thermal-20270102/EVENT-LEDGER.md",
+    "replay": "research/convergence-airy-gccr-20261206/etd59-wilson-thermal-20270102/REPLAY.json"
+  },
   "etd58_wilson_information": {
     "id": "ETD58",
     "base": "e0e99437075919cb7ad87946d9a5631591ded42e",
