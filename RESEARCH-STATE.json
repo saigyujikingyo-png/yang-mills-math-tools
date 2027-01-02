@@ -1,6 +1,23 @@
 {
   "schema_version": 1,
   "updated": "2027-01-02",
+  "etd62_wilson_stars": {
+    "id": "ETD62",
+    "base": "776932de9f7feb4ed930a50393e92bfda1d6f661",
+    "proof_commit": "81bd02510235365e17793aa1fbeb0619ed6f53ba",
+    "entry": "research/convergence-airy-gccr-20261206/etd62-wilson-stars-20270102/README.md",
+    "pinned": "https://github.com/saigyujikingyo-png/yang-mills-math-tools/blob/81bd02510235365e17793aa1fbeb0619ed6f53ba/research/convergence-airy-gccr-20261206/etd62-wilson-stars-20270102/README.md",
+    "gate": "P1-ACTUAL-THERMAL-BOUNDARY-DRESSED-GLUING",
+    "status": "OPEN",
+    "evidence": "PROVED-DRAFT / CONDITIONAL. With L=4h and bare beta growing to infinity, limsup beta/log h <= B, the raw and Ward EX2 tails diverge at 4Bc<=1. The separate two-orbit residual candidate also diverges for 4Bc<1. Under Pei F.2, fixed terminal parameters and h comparable to D_N, B=11/(3 pi^2). This is not a lower bound on prediction. FR6-7 retain response weighting and only lose log m on the near term under the cube budget. Far thin-shell input and the FL or LT near-term improvement are open. Alternative slab and layered tests. Nine isolated controls replayed, ETD61 matched. 20 source reattacks. No production sampling, Lean or physical closure.",
+    "next": [
+      "Recheck NR3-4 and DU2. Do not seek a bounded unweighted EX2 integral in the excluded band.",
+      "Test LT1 local noise bias against FL4 one-link occupation under common Brownian observations and the same Wilson law. Retain temporal slack.",
+      "Bound FR6 shell gains or LY2 overlap with the terminal layer included. SL2 uses a different reference. Keep center sectors."
+    ],
+    "event_ledger": "research/convergence-airy-gccr-20261206/etd62-wilson-stars-20270102/EVENT-LEDGER.md",
+    "replay": "research/convergence-airy-gccr-20261206/etd62-wilson-stars-20270102/REPLAY.json"
+  },
   "etd61_wilson_response": {
     "id": "ETD61",
     "base": "5d8ce2d2f696aaacf92bdf9166756963fd2a86fe",
